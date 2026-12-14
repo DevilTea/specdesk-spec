@@ -1,0 +1,69 @@
+{
+  "expression": {
+    "predicates": {
+      "01a276c4-aca4-749c-b9b3-326df97c67c1": {
+        "key": "approvalsMet",
+        "predicate": {
+          "args": [
+            {
+              "noun": "01a276c4-ac9c-70f6-b93d-2df3fd1d8472"
+            },
+            {
+              "noun": "01a276c4-ac9c-70f5-9b48-60755a406160"
+            }
+          ],
+          "op": "gte"
+        },
+        "title": "這個分類的核准規則滿足"
+      }
+    },
+    "properties": {
+      "01a276c4-aca4-749b-b05e-7889e253961f": {
+        "assume": {
+          "predicate": "01a276c4-aca4-749c-b9b3-326df97c67c1"
+        },
+        "followUp": {
+          "01a276c4-ac9c-70f6-b93d-2df3fd1d8472": {
+            "args": [
+              {
+                "noun": "01a276c4-ac9c-70f6-b93d-2df3fd1d8472"
+              },
+              {
+                "literal": {
+                  "type": "integer",
+                  "value": "1"
+                }
+              }
+            ],
+            "op": "add"
+          }
+        },
+        "holds": {
+          "predicate": "01a276c4-aca4-749c-b9b3-326df97c67c1",
+          "run": "followUp"
+        },
+        "key": "moreApprovalsKeepMet"
+      }
+    }
+  },
+  "id": "01a276c4-ac9c-70ff-a51a-d5b23abebf64",
+  "parent": "01a276c4-ac9c-70f4-8ab7-ddb8ba18e2e7",
+  "rank": "a1",
+  "statement": [
+    {
+      "text": "每個被改到的分類各要 "
+    },
+    {
+      "ref": "01a276c4-ac9c-70f5-9b48-60755a406160"
+    },
+    {
+      "text": " 位有效的核准；"
+    },
+    {
+      "ref": "01a276c4-ac9c-70f6-b93d-2df3fd1d8472"
+    },
+    {
+      "text": " 不少於它時這個分類的核准規則滿足（22 §2.1）。"
+    }
+  ]
+}

@@ -1,0 +1,108 @@
+{
+  "demonstrates": [
+    "01a276c4-ac9c-7102-9252-872432ae3cce",
+    "01a276c4-ac9c-7103-83dd-8f648b66529f"
+  ],
+  "eventPath": {
+    "events": [
+      "01a276c4-ac9d-7698-bc87-0137e521d0c2",
+      "01a276c4-ac9d-769c-af87-3c23d53f1296",
+      "01a276c4-ac9d-76a1-8f4e-d5ba12229a0e",
+      "01a276c4-ac9d-76a4-b1f7-930e9ee742d6",
+      "01a276c4-ac9d-76a2-9e20-a2ec291fc23a"
+    ],
+    "lifecycleId": "01a276c4-ac9c-70fd-87c9-77f4464ed568"
+  },
+  "examples": {
+    "expects": [],
+    "inputs": [
+      {
+        "id": "01a276c4-aca9-77f8-b2e2-3b5f7e88abff",
+        "source": {
+          "noun": "01a276c4-ac9c-70fc-9940-5aa2ce9f89db"
+        }
+      },
+      {
+        "id": "01a276c4-aca9-77f9-887f-c29ec0570cae",
+        "source": {
+          "noun": "01a276c4-ac9c-70fa-ae35-2e260038db31"
+        }
+      },
+      {
+        "id": "01a276c4-aca9-77fa-9b8b-0aec58281466",
+        "source": {
+          "noun": "01a276c4-ac9c-70fb-a18a-f3647645ffee"
+        }
+      },
+      {
+        "id": "01a276c4-aca9-77fb-a54f-4e9363679f2e",
+        "source": {
+          "noun": "01a276c4-ac9c-70f5-9b48-60755a406160"
+        }
+      },
+      {
+        "id": "01a276c4-aca9-77fc-a4ae-a084ec4f0677",
+        "source": {
+          "noun": "01a276c4-ac9c-70f6-b93d-2df3fd1d8472"
+        }
+      },
+      {
+        "id": "01a276c4-aca9-77fd-81e0-ce208fc32267",
+        "source": {
+          "noun": "01a276c4-ac9c-70f7-a823-6aa6d93aaa04"
+        }
+      },
+      {
+        "id": "01a276c4-aca9-77fe-9447-9fb5cd3396f0",
+        "source": {
+          "noun": "01a276c4-ac9c-70f8-917c-d51c158920b1"
+        }
+      },
+      {
+        "id": "01a276c4-aca9-77ff-b1c5-6c76cea8b2e7",
+        "source": {
+          "noun": "01a276c4-ac9c-70f9-8dd3-d2950c7a0499"
+        }
+      }
+    ],
+    "rows": [
+      {
+        "expect": {},
+        "id": "01a276c4-aca9-7800-b347-8ae8efe8107a",
+        "source": "requirement",
+        "title": "核准齊全",
+        "values": {
+          "01a276c4-aca9-77f8-b2e2-3b5f7e88abff": true,
+          "01a276c4-aca9-77f9-887f-c29ec0570cae": true,
+          "01a276c4-aca9-77fa-9b8b-0aec58281466": false,
+          "01a276c4-aca9-77fb-a54f-4e9363679f2e": "1",
+          "01a276c4-aca9-77fc-a4ae-a084ec4f0677": "1",
+          "01a276c4-aca9-77fd-81e0-ce208fc32267": "0",
+          "01a276c4-aca9-77fe-9447-9fb5cd3396f0": "0",
+          "01a276c4-aca9-77ff-b1c5-6c76cea8b2e7": true
+        }
+      }
+    ]
+  },
+  "given": [],
+  "id": "01a276c4-ac9c-7109-8760-8b3c726caa8c",
+  "then": [
+    {
+      "text": [
+        {
+          "text": "變更集變成已 merge"
+        }
+      ]
+    }
+  ],
+  "title": "push 結果不明時放棄，之後確認已經落地",
+  "when": [
+    {
+      "text": [
+        {
+          "text": "merge 的 push 結果不明，建立者放棄變更集，之後 fetch 確認那個 commit 已經在目標分支上"
+        }
+      ]
+    }
+  ]
+}

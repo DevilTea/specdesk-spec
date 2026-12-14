@@ -1,0 +1,135 @@
+{
+  "demonstrates": [
+    "01a276c4-ac9c-70ff-a51a-d5b23abebf64"
+  ],
+  "examples": {
+    "expects": [
+      {
+        "id": "01a276c4-aca8-73cd-956d-7a34e0f5b4f6",
+        "source": {
+          "predicate": "01a276c4-aca4-749c-b9b3-326df97c67c1"
+        }
+      }
+    ],
+    "inputs": [
+      {
+        "id": "01a276c4-aca8-73cb-8a14-c301290b2863",
+        "source": {
+          "noun": "01a276c4-ac9c-70f5-9b48-60755a406160"
+        }
+      },
+      {
+        "id": "01a276c4-aca8-73cc-9d25-31b7abf61109",
+        "source": {
+          "noun": "01a276c4-ac9c-70f6-b93d-2df3fd1d8472"
+        }
+      }
+    ],
+    "rows": [
+      {
+        "expect": {
+          "01a276c4-aca8-73cd-956d-7a34e0f5b4f6": false
+        },
+        "id": "01a276c4-aca9-77c7-ae64-40f552f8876f",
+        "source": "requirement",
+        "title": "預設一位、還沒有人核准",
+        "values": {
+          "01a276c4-aca8-73cb-8a14-c301290b2863": "1",
+          "01a276c4-aca8-73cc-9d25-31b7abf61109": "0"
+        }
+      },
+      {
+        "expect": {
+          "01a276c4-aca8-73cd-956d-7a34e0f5b4f6": true
+        },
+        "id": "01a276c4-aca9-77c8-8e5a-9f7c077a14ef",
+        "source": "requirement",
+        "title": "預設一位、一位核准",
+        "values": {
+          "01a276c4-aca8-73cb-8a14-c301290b2863": "1",
+          "01a276c4-aca8-73cc-9d25-31b7abf61109": "1"
+        }
+      },
+      {
+        "expect": {
+          "01a276c4-aca8-73cd-956d-7a34e0f5b4f6": true
+        },
+        "id": "01a276c4-aca9-77c9-9a90-05fdfcf655fb",
+        "source": "requirement",
+        "title": "topic 不需要核准",
+        "values": {
+          "01a276c4-aca8-73cb-8a14-c301290b2863": "0",
+          "01a276c4-aca8-73cc-9d25-31b7abf61109": "0"
+        }
+      },
+      {
+        "expect": {
+          "01a276c4-aca8-73cd-956d-7a34e0f5b4f6": true
+        },
+        "id": "01a276c4-aca9-77ca-94a6-58a7e245151e",
+        "source": "requirement",
+        "title": "要一位、有兩位",
+        "values": {
+          "01a276c4-aca8-73cb-8a14-c301290b2863": "1",
+          "01a276c4-aca8-73cc-9d25-31b7abf61109": "2"
+        }
+      },
+      {
+        "expect": {
+          "01a276c4-aca8-73cd-956d-7a34e0f5b4f6": false
+        },
+        "id": "01a276c4-aca9-77cb-8b20-454f316bfd03",
+        "source": "requirement",
+        "title": "要兩位、只有一位",
+        "values": {
+          "01a276c4-aca8-73cb-8a14-c301290b2863": "2",
+          "01a276c4-aca8-73cc-9d25-31b7abf61109": "1"
+        }
+      }
+    ]
+  },
+  "given": [
+    {
+      "text": [
+        {
+          "text": "這個分類需要 "
+        },
+        {
+          "value": "01a276c4-aca8-73cb-8a14-c301290b2863"
+        },
+        {
+          "text": " 位核准"
+        }
+      ]
+    }
+  ],
+  "id": "01a276c4-ac9c-7104-806c-81c920b925ed",
+  "then": [
+    {
+      "text": [
+        {
+          "text": "這個分類的核准規則滿足是 "
+        },
+        {
+          "value": "01a276c4-aca8-73cd-956d-7a34e0f5b4f6"
+        }
+      ]
+    }
+  ],
+  "title": "核准數夠不夠",
+  "when": [
+    {
+      "text": [
+        {
+          "text": "有 "
+        },
+        {
+          "value": "01a276c4-aca8-73cc-9d25-31b7abf61109"
+        },
+        {
+          "text": " 位有效的核准"
+        }
+      ]
+    }
+  ]
+}

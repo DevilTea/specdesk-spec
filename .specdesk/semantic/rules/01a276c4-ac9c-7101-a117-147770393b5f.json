@@ -1,0 +1,313 @@
+{
+  "anchors": [
+    {
+      "event": "01a276c4-ac9d-769c-af87-3c23d53f1296",
+      "kind": "condition",
+      "lifecycleId": "01a276c4-ac9c-70fd-87c9-77f4464ed568"
+    },
+    {
+      "event": "01a276c4-ac9d-769d-b145-1fba0143b176",
+      "kind": "condition",
+      "lifecycleId": "01a276c4-ac9c-70fd-87c9-77f4464ed568"
+    }
+  ],
+  "decisionTable": {
+    "guards": [
+      {
+        "event": "01a276c4-ac9d-769c-af87-3c23d53f1296",
+        "output": "01a276c4-aca6-7289-b33c-d0f035a5159c",
+        "values": [
+          true
+        ]
+      },
+      {
+        "event": "01a276c4-ac9d-769d-b145-1fba0143b176",
+        "output": "01a276c4-aca6-7289-b33c-d0f035a5159c",
+        "values": [
+          false
+        ]
+      }
+    ],
+    "hitPolicy": "first",
+    "id": "01a276c4-aca5-73c3-8eeb-4eb2dbf04c6b",
+    "inputs": [
+      {
+        "id": "01a276c4-aca5-73c4-bbab-cfd26991d24e",
+        "source": {
+          "lifecycleId": "01a276c4-ac9c-70fd-87c9-77f4464ed568",
+          "member": [
+            "01a276c4-ac9d-7696-85f3-925208f354d9"
+          ]
+        }
+      },
+      {
+        "id": "01a276c4-aca5-73c5-bc75-098c3a2aa6ab",
+        "source": {
+          "lifecycleId": "01a276c4-ac9c-70fd-87c9-77f4464ed568",
+          "member": [
+            "01a276c4-ac9d-7697-bb05-999333311bc1"
+          ]
+        }
+      },
+      {
+        "id": "01a276c4-aca6-7282-bc64-3836a664b225",
+        "source": {
+          "noun": "01a276c4-ac9c-70fc-9940-5aa2ce9f89db"
+        }
+      },
+      {
+        "id": "01a276c4-aca6-7283-b1b3-ce9e5aa7a9bb",
+        "source": {
+          "noun": "01a276c4-ac9c-70fa-ae35-2e260038db31"
+        }
+      },
+      {
+        "id": "01a276c4-aca6-7284-a3c5-1fa8534bec7b",
+        "source": {
+          "noun": "01a276c4-ac9c-70fb-a18a-f3647645ffee"
+        }
+      },
+      {
+        "id": "01a276c4-aca6-7285-9879-1eca12de0123",
+        "source": {
+          "predicate": "01a276c4-aca4-749c-b9b3-326df97c67c1"
+        }
+      },
+      {
+        "id": "01a276c4-aca6-7286-a2d4-9b86fd9ab3a0",
+        "source": {
+          "noun": "01a276c4-ac9c-70f7-a823-6aa6d93aaa04"
+        }
+      },
+      {
+        "id": "01a276c4-aca6-7287-8ccb-0dda5939eb22",
+        "source": {
+          "noun": "01a276c4-ac9c-70f8-917c-d51c158920b1"
+        }
+      },
+      {
+        "id": "01a276c4-aca6-7288-9681-936e14d35ea7",
+        "source": {
+          "noun": "01a276c4-ac9c-70f9-8dd3-d2950c7a0499"
+        }
+      }
+    ],
+    "key": "mergeRestrictions",
+    "outputs": [
+      {
+        "id": "01a276c4-aca6-7289-b33c-d0f035a5159c",
+        "key": "allowed",
+        "title": "可以 merge",
+        "type": {
+          "type": "boolean"
+        }
+      }
+    ],
+    "rules": [
+      {
+        "id": "01a276c4-aca6-728a-934b-5d496adf9b4c",
+        "key": "closed",
+        "then": {
+          "01a276c4-aca6-7289-b33c-d0f035a5159c": false
+        },
+        "when": {
+          "01a276c4-aca5-73c4-bbab-cfd26991d24e": [
+            "01a276c4-ac9d-76b2-8957-6cc9a883c56c",
+            "01a276c4-ac9d-76b3-96cd-4f59cab68d04",
+            "01a276c4-ac9d-76b1-ad84-0b323a092355"
+          ]
+        },
+        "why": [
+          {
+            "text": "已經關閉的變更集不能 merge（change_set.closed）。"
+          }
+        ]
+      },
+      {
+        "id": "01a276c4-aca6-728b-9359-287139d4c64a",
+        "key": "pushing",
+        "then": {
+          "01a276c4-aca6-7289-b33c-d0f035a5159c": false
+        },
+        "when": {
+          "01a276c4-aca5-73c4-bbab-cfd26991d24e": "01a276c4-ac9d-76af-9c23-0a300504fda5"
+        },
+        "why": [
+          {
+            "text": "同一個目標分支的 merge 排隊，前一次還在進行（23 §5）。"
+          }
+        ]
+      },
+      {
+        "id": "01a276c4-aca6-728c-b46e-368f0e161650",
+        "key": "resultUnknown",
+        "then": {
+          "01a276c4-aca6-7289-b33c-d0f035a5159c": false
+        },
+        "when": {
+          "01a276c4-aca5-73c4-bbab-cfd26991d24e": "01a276c4-ac9d-76b0-96a5-8295da2b64a0"
+        },
+        "why": [
+          {
+            "text": "結果不明時重按 merge 不重新檢查限制，而是再推同一個 commit（23 §5 第 5 點，D183）；這張表不適用。"
+          }
+        ]
+      },
+      {
+        "id": "01a276c4-aca6-728d-b4ec-a38f65894e51",
+        "key": "draft",
+        "then": {
+          "01a276c4-aca6-7289-b33c-d0f035a5159c": false
+        },
+        "when": {
+          "01a276c4-aca5-73c4-bbab-cfd26991d24e": "01a276c4-ac9d-76ad-a7a2-d3fd8ef473e6"
+        },
+        "why": [
+          {
+            "text": "草稿不能 merge（D132、D145，merge.draft）。"
+          }
+        ]
+      },
+      {
+        "id": "01a276c4-aca6-728e-a0be-06c956c3b871",
+        "key": "noPermission",
+        "then": {
+          "01a276c4-aca6-7289-b33c-d0f035a5159c": false
+        },
+        "when": {
+          "01a276c4-aca6-7282-bc64-3836a664b225": false
+        },
+        "why": [
+          {
+            "text": "要有 changeset.merge 權限，Agent token 不能 merge（22 §1、§2）。"
+          }
+        ]
+      },
+      {
+        "id": "01a276c4-aca6-728f-ad7c-8c7c3e6f91ae",
+        "key": "empty",
+        "then": {
+          "01a276c4-aca6-7289-b33c-d0f035a5159c": false
+        },
+        "when": {
+          "01a276c4-aca6-7283-b1b3-ce9e5aa7a9bb": false
+        },
+        "why": [
+          {
+            "text": "空的變更集不能 merge（merge.empty）。"
+          }
+        ]
+      },
+      {
+        "id": "01a276c4-aca6-7290-84e2-7586316bb91f",
+        "key": "outsideWorkspace",
+        "then": {
+          "01a276c4-aca6-7289-b33c-d0f035a5159c": false
+        },
+        "when": {
+          "01a276c4-aca6-7284-a3c5-1fa8534bec7b": true
+        },
+        "why": [
+          {
+            "text": "只能改 Workspace 資料夾（D70，merge.outside_workspace）。"
+          }
+        ]
+      },
+      {
+        "id": "01a276c4-aca6-7291-92cb-600a01de075e",
+        "key": "conflicts",
+        "then": {
+          "01a276c4-aca6-7289-b33c-d0f035a5159c": false
+        },
+        "when": {
+          "01a276c4-aca5-73c5-bc75-098c3a2aa6ab": "01a276c4-ac9d-76c2-b7a0-fd026b02dce9"
+        },
+        "why": [
+          {
+            "text": "還有沒解的衝突（D133、D176，merge.conflicts）。"
+          }
+        ]
+      },
+      {
+        "id": "01a276c4-aca6-7292-88de-dcf501ac6547",
+        "key": "approvals",
+        "then": {
+          "01a276c4-aca6-7289-b33c-d0f035a5159c": false
+        },
+        "when": {
+          "01a276c4-aca6-7285-9879-1eca12de0123": false
+        },
+        "why": [
+          {
+            "text": "核准規則沒有滿足（22 §2.1，merge.approvals）。"
+          }
+        ]
+      },
+      {
+        "id": "01a276c4-aca6-7293-8c7f-bd8df28b178c",
+        "key": "threads",
+        "then": {
+          "01a276c4-aca6-7289-b33c-d0f035a5159c": false
+        },
+        "when": {
+          "01a276c4-aca6-7286-a2d4-9b86fd9ab3a0": {
+            "gt": "0"
+          }
+        },
+        "why": [
+          {
+            "text": "還有開著的阻擋性留言串（27 §3、D126，merge.review_threads）。"
+          }
+        ]
+      },
+      {
+        "id": "01a276c4-aca6-7294-bd00-ae05d11a262b",
+        "key": "impacts",
+        "then": {
+          "01a276c4-aca6-7289-b33c-d0f035a5159c": false
+        },
+        "when": {
+          "01a276c4-aca6-7287-8ccb-0dda5939eb22": {
+            "gt": "0"
+          }
+        },
+        "why": [
+          {
+            "text": "還有受影響的資源沒有確認（27 §3.1、D149，merge.impact_confirmations）。"
+          }
+        ]
+      },
+      {
+        "id": "01a276c4-aca6-7295-ab94-f9b44826695a",
+        "key": "invalidResult",
+        "then": {
+          "01a276c4-aca6-7289-b33c-d0f035a5159c": false
+        },
+        "when": {
+          "01a276c4-aca6-7288-9681-936e14d35ea7": false
+        },
+        "why": [
+          {
+            "text": "merge 後的結果沒有通過檢查（D81、D110，merge.invalid_result）。"
+          }
+        ]
+      },
+      {
+        "id": "01a276c4-aca6-7296-ae22-f7aeb0931147",
+        "key": "otherwise",
+        "then": {
+          "01a276c4-aca6-7289-b33c-d0f035a5159c": true
+        }
+      }
+    ],
+    "title": "合併前限制"
+  },
+  "id": "01a276c4-ac9c-7101-a117-147770393b5f",
+  "parent": "01a276c4-ac9c-70f4-8ab7-ddb8ba18e2e7",
+  "rank": "a3",
+  "statement": [
+    {
+      "text": "merge 時一次檢查全部的合併前限制，全部通過才 push；任何一項沒過就退回，變更集維持開啟（22 §3、§4，D127、D206）。"
+    }
+  ]
+}

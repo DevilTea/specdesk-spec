@@ -1,0 +1,133 @@
+{
+  "demonstrates": [
+    "01a276c4-ac9c-7101-a117-147770393b5f",
+    "01a276c4-ac9c-7102-9252-872432ae3cce"
+  ],
+  "eventPath": {
+    "events": [
+      "01a276c4-ac9d-7698-bc87-0137e521d0c2",
+      "01a276c4-ac9d-769c-af87-3c23d53f1296",
+      "01a276c4-ac9d-769e-954b-304480cb5cf4"
+    ],
+    "lifecycleId": "01a276c4-ac9c-70fd-87c9-77f4464ed568"
+  },
+  "examples": {
+    "expects": [
+      {
+        "id": "01a276c4-aca9-77d4-bc83-dfe1a6febd43",
+        "source": {
+          "predicate": "01a276c4-aca4-749c-b9b3-326df97c67c1"
+        }
+      }
+    ],
+    "inputs": [
+      {
+        "id": "01a276c4-aca9-77cc-ab2d-424bf0248ba0",
+        "source": {
+          "noun": "01a276c4-ac9c-70fc-9940-5aa2ce9f89db"
+        }
+      },
+      {
+        "id": "01a276c4-aca9-77cd-bb88-5897380a93cf",
+        "source": {
+          "noun": "01a276c4-ac9c-70fa-ae35-2e260038db31"
+        }
+      },
+      {
+        "id": "01a276c4-aca9-77ce-b648-024cc300bd53",
+        "source": {
+          "noun": "01a276c4-ac9c-70fb-a18a-f3647645ffee"
+        }
+      },
+      {
+        "id": "01a276c4-aca9-77cf-af3a-ed7771111127",
+        "source": {
+          "noun": "01a276c4-ac9c-70f5-9b48-60755a406160"
+        }
+      },
+      {
+        "id": "01a276c4-aca9-77d0-a867-6a284d14e905",
+        "source": {
+          "noun": "01a276c4-ac9c-70f6-b93d-2df3fd1d8472"
+        }
+      },
+      {
+        "id": "01a276c4-aca9-77d1-9829-58b7cb8d2e31",
+        "source": {
+          "noun": "01a276c4-ac9c-70f7-a823-6aa6d93aaa04"
+        }
+      },
+      {
+        "id": "01a276c4-aca9-77d2-b2c3-7afa07d09de6",
+        "source": {
+          "noun": "01a276c4-ac9c-70f8-917c-d51c158920b1"
+        }
+      },
+      {
+        "id": "01a276c4-aca9-77d3-98bf-edf395a72817",
+        "source": {
+          "noun": "01a276c4-ac9c-70f9-8dd3-d2950c7a0499"
+        }
+      }
+    ],
+    "rows": [
+      {
+        "expect": {
+          "01a276c4-aca9-77d4-bc83-dfe1a6febd43": true
+        },
+        "id": "01a276c4-aca9-77d5-ba86-0eefebaf9a43",
+        "source": "requirement",
+        "title": "一位核准",
+        "values": {
+          "01a276c4-aca9-77cc-ab2d-424bf0248ba0": true,
+          "01a276c4-aca9-77cd-bb88-5897380a93cf": true,
+          "01a276c4-aca9-77ce-b648-024cc300bd53": false,
+          "01a276c4-aca9-77cf-af3a-ed7771111127": "1",
+          "01a276c4-aca9-77d0-a867-6a284d14e905": "1",
+          "01a276c4-aca9-77d1-9829-58b7cb8d2e31": "0",
+          "01a276c4-aca9-77d2-b2c3-7afa07d09de6": "0",
+          "01a276c4-aca9-77d3-98bf-edf395a72817": true
+        }
+      },
+      {
+        "expect": {
+          "01a276c4-aca9-77d4-bc83-dfe1a6febd43": true
+        },
+        "id": "01a276c4-aca9-77d6-a94b-4662fb7e1edf",
+        "source": "requirement",
+        "title": "不需要核准的分類",
+        "values": {
+          "01a276c4-aca9-77cc-ab2d-424bf0248ba0": true,
+          "01a276c4-aca9-77cd-bb88-5897380a93cf": true,
+          "01a276c4-aca9-77ce-b648-024cc300bd53": false,
+          "01a276c4-aca9-77cf-af3a-ed7771111127": "0",
+          "01a276c4-aca9-77d0-a867-6a284d14e905": "0",
+          "01a276c4-aca9-77d1-9829-58b7cb8d2e31": "0",
+          "01a276c4-aca9-77d2-b2c3-7afa07d09de6": "0",
+          "01a276c4-aca9-77d3-98bf-edf395a72817": true
+        }
+      }
+    ]
+  },
+  "given": [],
+  "id": "01a276c4-ac9c-7105-84dc-b5f21632d439",
+  "then": [
+    {
+      "text": [
+        {
+          "text": "變更集變成已 merge"
+        }
+      ]
+    }
+  ],
+  "title": "標成可以審查、限制都通過、push 成功",
+  "when": [
+    {
+      "text": [
+        {
+          "text": "作者標成可以審查，核准人核准之後有權限的人 merge"
+        }
+      ]
+    }
+  ]
+}

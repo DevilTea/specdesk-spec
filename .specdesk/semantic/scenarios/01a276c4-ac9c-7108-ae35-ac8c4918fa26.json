@@ -1,0 +1,109 @@
+{
+  "demonstrates": [
+    "01a276c4-ac9c-7100-9364-abafcc4231c7",
+    "01a276c4-ac9c-7101-a117-147770393b5f"
+  ],
+  "eventPath": {
+    "events": [
+      "01a276c4-ac9d-7698-bc87-0137e521d0c2",
+      "01a276c4-ac9d-769a-befc-bb67061cd882",
+      "01a276c4-ac9d-769d-b145-1fba0143b176",
+      "01a276c4-ac9d-769b-b5e6-41cb76bbfe07",
+      "01a276c4-ac9d-769c-af87-3c23d53f1296",
+      "01a276c4-ac9d-769e-954b-304480cb5cf4"
+    ],
+    "lifecycleId": "01a276c4-ac9c-70fd-87c9-77f4464ed568"
+  },
+  "examples": {
+    "expects": [],
+    "inputs": [
+      {
+        "id": "01a276c4-aca9-77ef-9f24-ec74b52615e4",
+        "source": {
+          "noun": "01a276c4-ac9c-70fc-9940-5aa2ce9f89db"
+        }
+      },
+      {
+        "id": "01a276c4-aca9-77f0-ad36-0584fd57bd5a",
+        "source": {
+          "noun": "01a276c4-ac9c-70fa-ae35-2e260038db31"
+        }
+      },
+      {
+        "id": "01a276c4-aca9-77f1-a872-81a60fb18783",
+        "source": {
+          "noun": "01a276c4-ac9c-70fb-a18a-f3647645ffee"
+        }
+      },
+      {
+        "id": "01a276c4-aca9-77f2-93f5-0245aeb92337",
+        "source": {
+          "noun": "01a276c4-ac9c-70f5-9b48-60755a406160"
+        }
+      },
+      {
+        "id": "01a276c4-aca9-77f3-a70f-8d94add954c6",
+        "source": {
+          "noun": "01a276c4-ac9c-70f6-b93d-2df3fd1d8472"
+        }
+      },
+      {
+        "id": "01a276c4-aca9-77f4-80f3-36006f5332e2",
+        "source": {
+          "noun": "01a276c4-ac9c-70f7-a823-6aa6d93aaa04"
+        }
+      },
+      {
+        "id": "01a276c4-aca9-77f5-9e35-d0aa01e635f8",
+        "source": {
+          "noun": "01a276c4-ac9c-70f8-917c-d51c158920b1"
+        }
+      },
+      {
+        "id": "01a276c4-aca9-77f6-9dc2-301cabc38e7f",
+        "source": {
+          "noun": "01a276c4-ac9c-70f9-8dd3-d2950c7a0499"
+        }
+      }
+    ],
+    "rows": [
+      {
+        "expect": {},
+        "id": "01a276c4-aca9-77f7-8d47-b5728cf0f0dc",
+        "source": "requirement",
+        "title": "核准齊全",
+        "values": {
+          "01a276c4-aca9-77ef-9f24-ec74b52615e4": true,
+          "01a276c4-aca9-77f0-ad36-0584fd57bd5a": true,
+          "01a276c4-aca9-77f1-a872-81a60fb18783": false,
+          "01a276c4-aca9-77f2-93f5-0245aeb92337": "1",
+          "01a276c4-aca9-77f3-a70f-8d94add954c6": "1",
+          "01a276c4-aca9-77f4-80f3-36006f5332e2": "0",
+          "01a276c4-aca9-77f5-9e35-d0aa01e635f8": "0",
+          "01a276c4-aca9-77f6-9dc2-301cabc38e7f": true
+        }
+      }
+    ]
+  },
+  "given": [],
+  "id": "01a276c4-ac9c-7108-ae35-ac8c4918fa26",
+  "then": [
+    {
+      "text": [
+        {
+          "text": "第一次被退回，第二次 merge 成功"
+        }
+      ]
+    }
+  ],
+  "title": "有衝突時 merge 被退回，解完才能 merge",
+  "when": [
+    {
+      "text": [
+        {
+          "text": "同步時出現衝突，有人按 merge，之後作者解完衝突、核准人重新核准、再按 merge"
+        }
+      ]
+    }
+  ]
+}
