@@ -343,6 +343,7 @@
       "states": {
         "01a276c4-ac9d-76ad-a7a2-d3fd8ef473e6": {
           "key": "draft",
+          "title": "草稿",
           "narrative": "開啟中、草稿（open 加上草稿旗標）。",
           "on": {
             "01a276c4-ac9d-76b4-9e8f-6fb6aabd3091": "01a276c4-ac9d-76ae-a398-835cb40b028c",
@@ -354,6 +355,7 @@
         },
         "01a276c4-ac9d-76ae-a398-835cb40b028c": {
           "key": "ready",
+          "title": "可以審查",
           "narrative": "開啟中、可以審查（open，草稿旗標已拿掉）。",
           "on": {
             "01a276c4-ac9d-76b5-a77b-d27edb7629bb": "01a276c4-ac9d-76ae-a398-835cb40b028c",
@@ -365,6 +367,7 @@
         },
         "01a276c4-ac9d-76af-9c23-0a300504fda5": {
           "key": "pushing",
+          "title": "正在 push",
           "narrative": "合併前限制已通過，squash 成一個 commit 正在 push 到目標分支。",
           "on": {
             "01a276c4-ac9d-76b9-865c-52d2dd015f10": "01a276c4-ac9d-76b2-8957-6cc9a883c56c",
@@ -374,6 +377,7 @@
         },
         "01a276c4-ac9d-76b0-96a5-8295da2b64a0": {
           "key": "resultUnknown",
+          "title": "merge 結果不明",
           "narrative": "push 的結果不明，等 fetch 判定；重按 merge 再推同一個 commit，不重新檢查限制、不重新計算核准，落地與否仍由 fetch 判定（23 §5 第 5 點）。",
           "on": {
             "01a276c4-ac9d-76bc-a7e2-2dee0350214f": "01a276c4-ac9d-76b0-96a5-8295da2b64a0",
@@ -384,6 +388,7 @@
         },
         "01a276c4-ac9d-76b1-ad84-0b323a092355": {
           "key": "abandonedPending",
+          "title": "已放棄、結果不明",
           "narrative": "已放棄，但帶著 merge 結果不明的紀錄；確認落地就改成已 merge，確認沒有落地就是一般的已放棄（D219、D245）。",
           "on": {
             "01a276c4-ac9d-76bd-964b-3de5e899deef": "01a276c4-ac9d-76b2-8957-6cc9a883c56c",
@@ -393,11 +398,13 @@
         "01a276c4-ac9d-76b2-8957-6cc9a883c56c": {
           "final": true,
           "key": "merged",
+          "title": "已 merge",
           "narrative": "已經 merge 進長期分支。"
         },
         "01a276c4-ac9d-76b3-96cd-4f59cab68d04": {
           "final": true,
           "key": "abandoned",
+          "title": "已放棄",
           "narrative": "已放棄。"
         }
       },
@@ -418,6 +425,7 @@
       "states": {
         "01a276c4-ac9d-76c1-b587-f1d2d6184ec5": {
           "key": "inSync",
+          "title": "沒有衝突",
           "narrative": "沒有未解的衝突。",
           "on": {
             "01a276c4-ac9d-76c3-8656-0eb5bcd12b43": "01a276c4-ac9d-76c2-b7a0-fd026b02dce9"
@@ -425,6 +433,7 @@
         },
         "01a276c4-ac9d-76c2-b7a0-fd026b02dce9": {
           "key": "conflicted",
+          "title": "衝突中",
           "narrative": "有資源標成衝突中。",
           "on": {
             "01a276c4-ac9d-76c3-8656-0eb5bcd12b43": "01a276c4-ac9d-76c2-b7a0-fd026b02dce9",
