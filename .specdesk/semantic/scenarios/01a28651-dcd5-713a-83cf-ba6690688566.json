@@ -1,0 +1,123 @@
+{
+  "demonstrates": [
+    "01a28650-37f7-70f3-af3e-a81fc8848963"
+  ],
+  "examples": {
+    "expects": [
+      {
+        "id": "01a28651-de33-7263-9e79-91570924bc85",
+        "source": {
+          "predicate": "01a28650-3a7b-753a-8c13-a255a9d6d90a"
+        }
+      }
+    ],
+    "inputs": [
+      {
+        "id": "01a28651-de33-7261-8b3b-32cba34954ac",
+        "source": {
+          "noun": "01a28650-37f7-70c8-afe4-e16f45a8bfa9"
+        }
+      },
+      {
+        "id": "01a28651-de33-7262-a74d-25351a51bf99",
+        "source": {
+          "noun": "01a28650-37f7-70c9-b64f-524dda1de190"
+        }
+      }
+    ],
+    "rows": [
+      {
+        "expect": {
+          "01a28651-de33-7263-9e79-91570924bc85": true
+        },
+        "id": "01a28651-de33-7264-bdea-3f4e045d28fe",
+        "source": "requirement",
+        "title": "兩項都通過",
+        "values": {
+          "01a28651-de33-7261-8b3b-32cba34954ac": true,
+          "01a28651-de33-7262-a74d-25351a51bf99": true
+        }
+      },
+      {
+        "expect": {
+          "01a28651-de33-7263-9e79-91570924bc85": false
+        },
+        "id": "01a28651-de33-7265-98ef-03aa21b89f90",
+        "source": "requirement",
+        "title": "有範例渲染失敗",
+        "values": {
+          "01a28651-de33-7261-8b3b-32cba34954ac": true,
+          "01a28651-de33-7262-a74d-25351a51bf99": false
+        }
+      },
+      {
+        "expect": {
+          "01a28651-de33-7263-9e79-91570924bc85": false
+        },
+        "id": "01a28651-de33-7266-9af1-b2e4cc5c5d15",
+        "source": "requirement",
+        "title": "manifest 驗證沒過",
+        "values": {
+          "01a28651-de33-7261-8b3b-32cba34954ac": false,
+          "01a28651-de33-7262-a74d-25351a51bf99": true
+        }
+      },
+      {
+        "expect": {
+          "01a28651-de33-7263-9e79-91570924bc85": false
+        },
+        "id": "01a28651-de33-7267-8957-10f915641ea2",
+        "source": "requirement",
+        "title": "兩項都沒過",
+        "values": {
+          "01a28651-de33-7261-8b3b-32cba34954ac": false,
+          "01a28651-de33-7262-a74d-25351a51bf99": false
+        }
+      }
+    ]
+  },
+  "given": [
+    {
+      "text": [
+        {
+          "ref": "01a28650-37f7-70bd-a515-bf1c35c4ca8d"
+        },
+        {
+          "text": " 目前的版本：manifest 驗證通過是 "
+        },
+        {
+          "value": "01a28651-de33-7261-8b3b-32cba34954ac"
+        },
+        {
+          "text": "，所有範例都能渲染是 "
+        },
+        {
+          "value": "01a28651-de33-7262-a74d-25351a51bf99"
+        }
+      ]
+    }
+  ],
+  "id": "01a28651-dcd5-713a-83cf-ba6690688566",
+  "then": [
+    {
+      "text": [
+        {
+          "text": "可用："
+        },
+        {
+          "value": "01a28651-de33-7263-9e79-91570924bc85"
+        }
+      ]
+    }
+  ],
+  "title": "Design System 版本可不可用",
+  "when": [
+    {
+      "text": [
+        {
+          "text": "判斷這個版本有沒有通過 G1 的可用條件"
+        }
+      ]
+    }
+  ]
+}

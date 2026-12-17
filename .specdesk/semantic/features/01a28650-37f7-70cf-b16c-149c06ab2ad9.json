@@ -1,0 +1,7 @@
+{
+  "id": "01a28650-37f7-70cf-b16c-149c06ab2ad9",
+  "mainScenario": "01a28651-dcd5-713e-8ea8-a4ac990d822a",
+  "notes": "出處：RFC 13 §1、§4 第 4 點、§6 G1 條件（D38、D52、D81、D446）；research/p2-ds-manifest §4、§6（D448）；01 §3 的 G1 那一列。G1 在變更集裡只產生診斷、merge 時才擋（D81），merge 那一側是 Rule「merge 時一次檢查全部的合併前限制，全部通過才 push；任何一項沒過就退回，變更集維持開啟。」（01a276c4-ac9c-7101-a117-147770393b5f）讀的名詞「merge 後的結果通過檢查」，所以這裡的兩條 G1 Rule constrains 那一條。草圖不受 G1 限制已經寫在 Rule「草圖 widget 在每個 Partition 都能用，不受 G1 限制…」（01a284fa-7287-716d-96ca-854cb21c255c）。沒有寫的：(1) G1 要不要要求每個 widget 都有實作參照，D448 留到實作時看 dogfood。(2) 大小上限的數值（D116）。(3) 載入時發現內容和 hash 不符要怎麼處理，RFC 沒有寫。",
+  "summary": "上傳的套件只做靜態檢查，不執行程式碼；檢查沒過的版本照樣存進變更集，只在驗證報告列出問題。G1 以 Partition 為單位：正式 View 只能用所屬 Partition 的 Design System 的 widget，而且那個 Design System 目前的版本要通過 manifest 驗證、所有範例都能渲染。",
+  "title": "套件驗證和 G1"
+}

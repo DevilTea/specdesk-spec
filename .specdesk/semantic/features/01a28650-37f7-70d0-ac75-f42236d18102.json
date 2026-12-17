@@ -1,0 +1,7 @@
+{
+  "id": "01a28650-37f7-70d0-ac75-f42236d18102",
+  "mainScenario": "01a28651-dcd5-7140-85bc-750aba0589de",
+  "notes": "出處：RFC 13 §1、§2、§3.4、§4 第 4 點、§6（D42、D51、D52、D81、D124、D157、D161、D172、D446）；20 §3、§5；21 §5（D95、D147）；01 §3（D81）。沒有寫的：(1) Design System 的狀態沒有寫成 Lifecycle：02 §2 的「建立中 → 可用 → 演進」裡「可用」是 G1 檢查的結果，版本的進出由變更集的 Lifecycle 管（authoring §12）。(2) 影響確認串怎麼開、由誰確認一次就好（D148、D151），是 27 的通用規則；這裡只寫哪些資源受影響、屬於哪個分類。(3) 切換版本讓那些 View 的證據過期（D159）是 14 §4 的規則。(4) 修好的 View 算這個變更集改到的資源（D149）是 22 §3 的通用規則。(5) Partition 怎麼指定 Design System、正式證據的 Locale 集合（D170），隨 20、14、15 寫。(6) Partition、View 還沒有名詞，留給 20、14 定義；這裡用文字。(7) Workspace 檔案的路徑（design-systems/sha256/<hash>）是內部格式（D54），只寫在 notes。",
+  "summary": "Design System 是具名資源，一個 Workspace 可以有多個，每個 Partition 最多指定一個。每個 Design System 記錄目前使用的版本；版本以套件內容的 hash 識別，套件檔存在 Workspace 裡、隨變更集 merge。切換版本是變更集裡的一次變更：審查時列出新舊 manifest 的差異，指定它的 Partition 底下所有正式 View 和那些 Partition 都算受影響，新版本刪掉的 widget 要在同一個變更集修好才能 merge。",
+  "title": "Design System 的版本和切換"
+}

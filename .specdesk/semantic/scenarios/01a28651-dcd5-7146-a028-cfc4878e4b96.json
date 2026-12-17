@@ -1,0 +1,41 @@
+{
+  "demonstrates": [
+    "01a28650-37f7-7106-a12f-fc07070a174b"
+  ],
+  "given": [
+    {
+      "text": [
+        {
+          "text": "有人複製了一份預覽文件的網址"
+        }
+      ]
+    }
+  ],
+  "id": "01a28651-dcd5-7146-a028-cfc4878e4b96",
+  "then": [
+    {
+      "text": [
+        {
+          "text": "HTTP 回應帶 Content-Security-Policy: sandbox allow-scripts"
+        }
+      ]
+    },
+    {
+      "text": [
+        {
+          "text": "頁面同樣在 opaque origin 裡執行，讀不到 specdesk 的 cookie"
+        }
+      ]
+    }
+  ],
+  "title": "直接在分頁開啟預覽網址也一樣隔離",
+  "when": [
+    {
+      "text": [
+        {
+          "text": "他在瀏覽器的新分頁直接開啟這個網址"
+        }
+      ]
+    }
+  ]
+}

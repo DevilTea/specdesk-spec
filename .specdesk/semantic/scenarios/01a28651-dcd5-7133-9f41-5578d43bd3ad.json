@@ -1,0 +1,68 @@
+{
+  "demonstrates": [
+    "01a28650-37f7-70e5-a7cc-e31589f4404d",
+    "01a28650-37f7-70e6-8ccf-8c4abe493f85",
+    "01a28650-37f7-70e7-9638-dc87005b6fb2",
+    "01a28650-37f8-70a6-a364-2bdaa0dab550"
+  ],
+  "given": [
+    {
+      "text": [
+        {
+          "text": "Partition「前台」的字典有 en 和 zh-TW，預設 Locale 是 en；Partition「後台」用另一份字典"
+        }
+      ]
+    },
+    {
+      "text": [
+        {
+          "ref": "01a28650-37f7-70c1-bcae-ed4b612ed86b"
+        },
+        {
+          "text": " 宣告會回報 missing 事件"
+        }
+      ]
+    },
+    {
+      "text": [
+        {
+          "text": "套件的 Dialog 內建「關閉」按鈕"
+        }
+      ]
+    }
+  ],
+  "id": "01a28651-dcd5-7133-9f41-5578d43bd3ad",
+  "then": [
+    {
+      "text": [
+        {
+          "text": "renderer 收到 locale zh-TW、defaultLocale en，以及「前台」字典裡 en 和 zh-TW 的原始資料，沒有「後台」的字典"
+        }
+      ]
+    },
+    {
+      "text": [
+        {
+          "text": "畫面用到字典裡沒有的 key 時，renderer 回報 missing 事件"
+        }
+      ]
+    },
+    {
+      "text": [
+        {
+          "text": "「關閉」按鈕的文字由套件自己的翻譯處理，不在「前台」的字典裡"
+        }
+      ]
+    }
+  ],
+  "title": "renderer 收到所屬 Partition 那份字典的所有 Locale",
+  "when": [
+    {
+      "text": [
+        {
+          "text": "specdesk 以 Locale zh-TW 渲染「前台」的正式 View「訂單列表」"
+        }
+      ]
+    }
+  ]
+}

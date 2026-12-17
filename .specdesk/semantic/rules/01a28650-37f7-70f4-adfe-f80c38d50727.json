@@ -1,0 +1,73 @@
+{
+  "constrains": [
+    "01a276c4-ac9c-7101-a117-147770393b5f"
+  ],
+  "expression": {
+    "predicates": {
+      "01a28650-3a7b-753b-81e5-e465bf406e99": {
+        "key": "formalViewMeetsG1",
+        "predicate": {
+          "args": [
+            {
+              "args": [
+                {
+                  "noun": "01a28650-37f7-70ca-8555-1645626ade7f"
+                },
+                {
+                  "literal": {
+                    "type": "boolean",
+                    "value": true
+                  }
+                }
+              ],
+              "op": "eq"
+            },
+            {
+              "args": [
+                {
+                  "noun": "01a284fa-7287-7161-87dc-27584dbc794e"
+                },
+                {
+                  "literal": {
+                    "type": "boolean",
+                    "value": true
+                  }
+                }
+              ],
+              "op": "eq"
+            }
+          ],
+          "op": "all"
+        },
+        "title": "正式 View 符合 G1"
+      }
+    }
+  },
+  "id": "01a28650-37f7-70f4-adfe-f80c38d50727",
+  "notes": "出處：13 §1（2026-11-18 共識：畫正式 UI 之前必須先建立 Design System，它是 G1）、§6 G1 條件（D38、D52）；01 §3（D81）；14 §2 第 1 點。G1 以 Partition 為單位：只看 View 所屬 Partition 指定的 Design System。違反時寫入照樣進行、只產生診斷，merge 時必須沒有任何 G1 違反（D81），由名詞「merge 後的結果通過檢查」帶進合併前限制，所以 constrains Rule「merge 時一次檢查全部的合併前限制…」（01a276c4-ac9c-7101-a117-147770393b5f）。草圖不受 G1 限制，見 Rule 01a284fa-7287-716d-96ca-854cb21c255c。RFC 不清楚的地方（已回報）：根節點是 specdesk 內建的 View widget（D107），字面上不是「所屬 Partition 的 Design System 的 widget」；這裡讀成根 widget 不算在內，名詞「View 的 widget 都來自所屬 Partition 的 Design System」沒有寫明這一點。",
+  "parent": "01a28650-37f7-70cf-b16c-149c06ab2ad9",
+  "rank": "a8",
+  "statement": [
+    {
+      "text": "正式 View 符合 "
+    },
+    {
+      "plain": "G1"
+    },
+    {
+      "text": "："
+    },
+    {
+      "ref": "01a28650-37f7-70ca-8555-1645626ade7f"
+    },
+    {
+      "text": "，而且 "
+    },
+    {
+      "ref": "01a284fa-7287-7161-87dc-27584dbc794e"
+    },
+    {
+      "text": "。"
+    }
+  ]
+}

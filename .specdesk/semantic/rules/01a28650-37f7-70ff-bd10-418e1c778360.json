@@ -1,0 +1,129 @@
+{
+  "decisionTable": {
+    "hitPolicy": "unique",
+    "id": "01a28650-3b21-72af-b431-b34a29f8276b",
+    "inputs": [
+      {
+        "id": "01a28650-3b22-772a-9e08-2071d8b5f78e",
+        "source": {
+          "noun": "01a28650-37f7-70cb-9232-915899850eb5"
+        }
+      },
+      {
+        "id": "01a28650-3b22-772b-8ceb-419a3d9b2bc8",
+        "source": {
+          "noun": "01a28650-37f7-70cc-afcf-07d490451169"
+        }
+      }
+    ],
+    "key": "designSystemSwitchImpact",
+    "outputs": [
+      {
+        "id": "01a28650-3b22-772c-8581-6486788cbd60",
+        "key": "impact",
+        "title": "受影響的分類",
+        "type": {
+          "type": "enum",
+          "values": [
+            {
+              "id": "01a28650-3b22-772d-abd5-e525ab9512c8",
+              "title": "受影響，ui 分類",
+              "value": "ui"
+            },
+            {
+              "id": "01a28650-3b22-772e-9a40-db9f0869f5ba",
+              "title": "受影響，config 分類",
+              "value": "config"
+            },
+            {
+              "id": "01a28650-3b22-772f-9c05-d95876a177c8",
+              "title": "不受影響",
+              "value": "none"
+            }
+          ]
+        }
+      }
+    ],
+    "rules": [
+      {
+        "id": "01a28650-3b22-7730-9a9e-1709ca1405a3",
+        "key": "formalViewUnder",
+        "then": {
+          "01a28650-3b22-772c-8581-6486788cbd60": "01a28650-3b22-772d-abd5-e525ab9512c8"
+        },
+        "when": {
+          "01a28650-3b22-772a-9e08-2071d8b5f78e": "01a28650-37fe-737d-a661-eb8e8968c341",
+          "01a28650-3b22-772b-8ceb-419a3d9b2bc8": true
+        },
+        "why": [
+          {
+            "text": "套件是整包程式碼，從 manifest 看不出哪個 widget 的實作改了，指定它的 Partition 底下所有正式 View 都算受影響（13 §6，D161）。"
+          }
+        ]
+      },
+      {
+        "id": "01a28650-3b22-7731-8a3f-6e957e45fdbf",
+        "key": "sketchUnder",
+        "then": {
+          "01a28650-3b22-772c-8581-6486788cbd60": "01a28650-3b22-772f-9c05-d95876a177c8"
+        },
+        "when": {
+          "01a28650-3b22-772a-9e08-2071d8b5f78e": "01a28650-37fe-737e-9575-6b17a5d22830",
+          "01a28650-3b22-772b-8ceb-419a3d9b2bc8": true
+        },
+        "why": [
+          {
+            "text": "草圖用內建的草圖 widget，不受 G1 限制（13 §1，D52）；草圖不算受影響（21 §5，D147）。"
+          }
+        ]
+      },
+      {
+        "id": "01a28650-3b22-7732-bc16-9bbf268832bf",
+        "key": "partitionUnder",
+        "then": {
+          "01a28650-3b22-772c-8581-6486788cbd60": "01a28650-3b22-772e-9a40-db9f0869f5ba"
+        },
+        "when": {
+          "01a28650-3b22-772a-9e08-2071d8b5f78e": "01a28650-37fe-737f-807e-791b8fe344cb",
+          "01a28650-3b22-772b-8ceb-419a3d9b2bc8": true
+        },
+        "why": [
+          {
+            "text": "Partition 指定 Design System 是結構性引用，指定它的 Partition 算受影響，開 config 分類的影響確認串（13 §6，D172）。"
+          }
+        ]
+      },
+      {
+        "id": "01a28650-3b22-7733-ac55-fa144d1f47c9",
+        "key": "notUnder",
+        "then": {
+          "01a28650-3b22-772c-8581-6486788cbd60": "01a28650-3b22-772f-9c05-d95876a177c8"
+        },
+        "when": {
+          "01a28650-3b22-772b-8ceb-419a3d9b2bc8": false
+        },
+        "why": [
+          {
+            "text": "切換某個 Design System 的版本，只影響指定它的 Partition 底下的 View（13 §6 影響範圍）；沒有指定它的 Partition 沒有引用它。"
+          }
+        ]
+      }
+    ],
+    "title": "切換 Design System 版本時受不受影響"
+  },
+  "id": "01a28650-37f7-70ff-bd10-418e1c778360",
+  "notes": "出處：13 §6 影響範圍、演進時的影響（D161、D172）；21 §5（D95、D147：草圖不算受影響）。套件是整包程式碼，從 manifest 看不出哪個 widget 的實作改了，所以不照 widget 逐一判斷。每個受影響的分類開一串影響確認串、一位有定案權限的成員確認一次即可（D148、D151），是 27 的通用規則。",
+  "parent": "01a28650-37f7-70d0-ac75-f42236d18102",
+  "rank": "aA",
+  "statement": [
+    {
+      "text": "切換 "
+    },
+    {
+      "ref": "01a28650-37f7-70bd-a515-bf1c35c4ca8d"
+    },
+    {
+      "text": " 的版本時，指定它的 Partition 底下所有正式 View 都算受影響，屬於 ui 分類；指定它的 Partition 本身也算受影響，屬於 config 分類；草圖和其他 Partition 底下的 View 不受影響。"
+    }
+  ]
+}

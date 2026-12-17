@@ -1,0 +1,7 @@
+{
+  "id": "01a28650-37f7-70ce-99d5-cff49a56e7d5",
+  "mainScenario": "01a28651-dcd5-7127-b5af-f6d41a6739c1",
+  "notes": "出處：RFC 13 §1、§2、§3、§4（D14、D30、D33、D34、D35、D36、D39、D40、D41、D48、D102、D103、D105、D107、D157、D446、D448），manifest 的欄位見 research/p2-ds-manifest（D448 整份定案）。沒有寫的：(1) 13 §3.2「之後再加」的內容（草圖 widget 的對應建議、版面範本、使用指南、授權清單）不是第一版的要求。(2) 從 npm registry 直接安裝在 backlog。(3) 誰能上傳套件（design-system 分類的 write 權限，22 §1）、上傳的 MCP 工具名稱和輸入（24 §1 upload_design_system）、交接的 widgets[].implementationReferences（18），隨各自的章節寫。(4) Flow 的轉場和導覽只能引用 widget catalog 宣告過的事件、寫入時驗證（D105），是正式 UI 規格（14）的寫入規則；這裡只寫套件這一側要宣告事件。(5) 整套視覺系統的政策「不寫在各個 View」、widget 共通的語意「不寫在 View」（D103）是撰寫 View 的規則，隨 14 寫；這裡只寫 DESIGN.md 和 catalog 要放什麼。(6) 交給 renderer 的字典內容和退回策略的細節是 15 的範圍（D102、D15），這裡只寫 export interface 這一側。(7) manifest 的 export interface 版本「specdesk 拒絕不支援的 major，minor 只能加選用欄位」（p2-ds-manifest §2）沒有寫：「拒絕」是拒絕上傳還是不載入，RFC 沒有說清楚，已回報。",
+  "summary": "Design System 套件就是完整的 Design System：在 specdesk 之外建置的 npm tarball，靜態 manifest 描述 widget catalog、tokens、主題、viewport、DESIGN.md 和每個 widget 的範例；套件的 JS 依 export interface 提供 widget 的實作。specdesk 只讀取、驗證和瀏覽套件，不撰寫也不建置；人在 Workbench 或 Agent 透過 MCP 把套件上傳到變更集。",
+  "title": "Design System 套件"
+}

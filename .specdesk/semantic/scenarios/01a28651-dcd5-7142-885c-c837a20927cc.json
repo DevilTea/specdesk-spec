@@ -1,0 +1,91 @@
+{
+  "demonstrates": [
+    "01a28650-37f7-70ff-bd10-418e1c778360",
+    "01a28650-37f7-7100-88fe-d44ac6143c97",
+    "01a28650-37f7-7101-9118-eae1461b2553"
+  ],
+  "given": [
+    {
+      "text": [
+        {
+          "text": "Partition「前台」指定 "
+        },
+        {
+          "ref": "01a28650-37f7-70bd-a515-bf1c35c4ca8d"
+        },
+        {
+          "text": "「Acme Console」"
+        }
+      ]
+    },
+    {
+      "text": [
+        {
+          "text": "「前台」有三個正式 View：「訂單列表」和「訂單明細」用到 Badge，「首頁」沒有用到"
+        }
+      ]
+    },
+    {
+      "text": [
+        {
+          "text": "新版本的 manifest 刪掉了 Badge"
+        }
+      ]
+    }
+  ],
+  "id": "01a28651-dcd5-7142-885c-c837a20927cc",
+  "then": [
+    {
+      "text": [
+        {
+          "text": "切換照樣寫入"
+        }
+      ]
+    },
+    {
+      "text": [
+        {
+          "text": "受影響的清單有三個正式 View，標出 Badge 被刪除作為檢查重點"
+        }
+      ]
+    },
+    {
+      "text": [
+        {
+          "text": "驗證報告列出「訂單列表」和「訂單明細」違反 G1，第一次 merge 被退回"
+        }
+      ]
+    },
+    {
+      "text": [
+        {
+          "text": "換掉 Badge 之後 G1 這一項通過"
+        }
+      ]
+    }
+  ],
+  "title": "新版本刪掉 Badge，用到它的正式 View 要在同一個變更集修好",
+  "when": [
+    {
+      "text": [
+        {
+          "text": "Agent 在變更集把「Acme Console」切換到新版本"
+        }
+      ]
+    },
+    {
+      "text": [
+        {
+          "text": "有 merge 權限的人按 merge"
+        }
+      ]
+    },
+    {
+      "text": [
+        {
+          "text": "Agent 在同一個變更集把兩個 View 的 Badge 換成 Tag，再 merge"
+        }
+      ]
+    }
+  ]
+}

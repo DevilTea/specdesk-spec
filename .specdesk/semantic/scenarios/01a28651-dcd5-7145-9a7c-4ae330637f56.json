@@ -1,0 +1,58 @@
+{
+  "demonstrates": [
+    "01a28650-37f7-7104-8749-7531d34b08f4",
+    "01a28650-37f7-7105-9c69-f8e755a0ec51",
+    "01a28650-37f7-7107-8457-c1c0f038b881",
+    "01a28650-37f7-710a-8243-7f8bb787d1bf",
+    "01a28650-37f7-710b-b77f-7722004eca6a"
+  ],
+  "given": [
+    {
+      "text": [
+        {
+          "text": "一個 "
+        },
+        {
+          "ref": "01a28650-37f7-70be-9e82-5a4088eaecef"
+        },
+        {
+          "text": " 的 JS 會讀 document.cookie、呼叫 fetch(\"/api/projects\")，並對上層視窗送出一則自己編的導覽訊息"
+        }
+      ]
+    }
+  ],
+  "id": "01a28651-dcd5-7145-9a7c-4ae330637f56",
+  "then": [
+    {
+      "text": [
+        {
+          "text": "預覽 iframe 帶 sandbox=\"allow-scripts\"、沒有 allow-same-origin，套件讀不到 Workbench 的 cookie、localStorage 和 DOM"
+        }
+      ]
+    },
+    {
+      "text": [
+        {
+          "text": "fetch 被 CSP 的 connect-src none 擋下"
+        }
+      ]
+    },
+    {
+      "text": [
+        {
+          "text": "Workbench 不處理那則不是定義好的訊息"
+        }
+      ]
+    }
+  ],
+  "title": "惡意的套件碰不到 Workbench",
+  "when": [
+    {
+      "text": [
+        {
+          "text": "人在 Workbench 預覽這個套件的範例"
+        }
+      ]
+    }
+  ]
+}

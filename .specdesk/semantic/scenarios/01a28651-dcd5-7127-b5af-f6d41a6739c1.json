@@ -1,0 +1,87 @@
+{
+  "demonstrates": [
+    "01a28650-37f7-70d2-96dc-ad645c82b552",
+    "01a28650-37f7-70d3-919f-c922dfed3d75",
+    "01a28650-37f7-70d4-b846-e8e29a0d8ab3",
+    "01a28650-37f7-70d5-9474-c2856ee3ebe7",
+    "01a28650-37f7-70d6-968e-aca6418dc2bc",
+    "01a28650-37f7-70ec-aab7-241fc2aa93f5",
+    "01a28650-37f7-70f8-8ec6-3e7c82f21e33"
+  ],
+  "given": [
+    {
+      "text": [
+        {
+          "text": "產品 repo 裡有元件庫，Agent 在那個 repo 用 npm pack 打包出 console-ds-1.4.0.tgz"
+        }
+      ]
+    },
+    {
+      "text": [
+        {
+          "text": "package.json 的 name 是 @acme/console-ds、version 是 1.4.0，specdesk 欄位是 specdesk/manifest.json"
+        }
+      ]
+    },
+    {
+      "text": [
+        {
+          "text": "一個開著的變更集"
+        }
+      ]
+    }
+  ],
+  "id": "01a28651-dcd5-7127-b5af-f6d41a6739c1",
+  "then": [
+    {
+      "text": [
+        {
+          "text": "伺服器只讀了 "
+        },
+        {
+          "ref": "01a28650-37f7-70c1-bcae-ed4b612ed86b"
+        },
+        {
+          "text": "、tokens、DESIGN.md 和範例這些靜態檔，沒有執行套件裡的任何程式碼"
+        }
+      ]
+    },
+    {
+      "text": [
+        {
+          "text": "這個 "
+        },
+        {
+          "ref": "01a28650-37f7-70bf-8ca4-fe4c1cc018b1"
+        },
+        {
+          "text": " 以 tarball 內容的 sha256 hash 識別"
+        }
+      ]
+    },
+    {
+      "text": [
+        {
+          "text": "瀏覽畫面顯示套件名稱 @acme/console-ds、版本 1.4.0，這兩個值取自 package.json"
+        }
+      ]
+    },
+    {
+      "text": [
+        {
+          "text": "specdesk 沒有修改或重新建置這個套件"
+        }
+      ]
+    }
+  ],
+  "title": "UX 的 Agent 把產品的元件庫建置成套件，上傳到變更集",
+  "when": [
+    {
+      "text": [
+        {
+          "text": "Agent 透過 MCP 把這個 tarball 上傳到變更集"
+        }
+      ]
+    }
+  ]
+}

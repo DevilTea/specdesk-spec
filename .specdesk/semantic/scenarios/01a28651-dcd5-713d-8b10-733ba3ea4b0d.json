@@ -1,0 +1,132 @@
+{
+  "demonstrates": [
+    "01a28650-37f7-70f4-adfe-f80c38d50727"
+  ],
+  "examples": {
+    "expects": [
+      {
+        "id": "01a28651-de33-726a-9003-2207198b48f1",
+        "source": {
+          "predicate": "01a28650-3a7b-753b-81e5-e465bf406e99"
+        }
+      }
+    ],
+    "inputs": [
+      {
+        "id": "01a28651-de33-7268-b72e-99de5a484414",
+        "source": {
+          "noun": "01a28650-37f7-70ca-8555-1645626ade7f"
+        }
+      },
+      {
+        "id": "01a28651-de33-7269-a9fe-49b77eda3e01",
+        "source": {
+          "noun": "01a284fa-7287-7161-87dc-27584dbc794e"
+        }
+      }
+    ],
+    "rows": [
+      {
+        "expect": {
+          "01a28651-de33-726a-9003-2207198b48f1": true
+        },
+        "id": "01a28651-de33-726b-a8ee-02e2198a7afd",
+        "source": "requirement",
+        "title": "widget 都來自 Design System，版本可用",
+        "values": {
+          "01a28651-de33-7268-b72e-99de5a484414": true,
+          "01a28651-de33-7269-a9fe-49b77eda3e01": true
+        }
+      },
+      {
+        "expect": {
+          "01a28651-de33-726a-9003-2207198b48f1": false
+        },
+        "id": "01a28651-de33-726c-a580-2e611d80e5ae",
+        "source": "requirement",
+        "title": "還留著草圖 widget",
+        "values": {
+          "01a28651-de33-7268-b72e-99de5a484414": false,
+          "01a28651-de33-7269-a9fe-49b77eda3e01": true
+        }
+      },
+      {
+        "expect": {
+          "01a28651-de33-726a-9003-2207198b48f1": false
+        },
+        "id": "01a28651-de33-726d-9eb5-409cce24cd59",
+        "source": "requirement",
+        "title": "Design System 目前的版本不可用",
+        "values": {
+          "01a28651-de33-7268-b72e-99de5a484414": true,
+          "01a28651-de33-7269-a9fe-49b77eda3e01": false
+        }
+      },
+      {
+        "expect": {
+          "01a28651-de33-726a-9003-2207198b48f1": false
+        },
+        "id": "01a28651-de33-726e-86af-1bcfa3fa14a5",
+        "source": "requirement",
+        "title": "兩項都不成立",
+        "values": {
+          "01a28651-de33-7268-b72e-99de5a484414": false,
+          "01a28651-de33-7269-a9fe-49b77eda3e01": false
+        }
+      }
+    ]
+  },
+  "given": [
+    {
+      "text": [
+        {
+          "text": "正式 View「訂單列表」："
+        },
+        {
+          "ref": "01a28650-37f7-70ca-8555-1645626ade7f"
+        },
+        {
+          "text": " 是 "
+        },
+        {
+          "value": "01a28651-de33-7268-b72e-99de5a484414"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "ref": "01a284fa-7287-7161-87dc-27584dbc794e"
+        },
+        {
+          "text": " 是 "
+        },
+        {
+          "value": "01a28651-de33-7269-a9fe-49b77eda3e01"
+        }
+      ]
+    }
+  ],
+  "id": "01a28651-dcd5-713d-8b10-733ba3ea4b0d",
+  "then": [
+    {
+      "text": [
+        {
+          "text": "符合 G1："
+        },
+        {
+          "value": "01a28651-de33-726a-9003-2207198b48f1"
+        }
+      ]
+    }
+  ],
+  "title": "正式 View 符不符合 G1",
+  "when": [
+    {
+      "text": [
+        {
+          "text": "specdesk 檢查 G1"
+        }
+      ]
+    }
+  ]
+}

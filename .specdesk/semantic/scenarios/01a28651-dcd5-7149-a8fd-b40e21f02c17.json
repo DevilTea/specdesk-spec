@@ -1,0 +1,54 @@
+{
+  "demonstrates": [
+    "01a28650-37f7-710c-9162-0a34dce38b91",
+    "01a28650-37f7-710d-8add-351b5e836f39"
+  ],
+  "given": [
+    {
+      "text": [
+        {
+          "text": "一個 "
+        },
+        {
+          "ref": "01a28650-37f7-70be-9e82-5a4088eaecef"
+        },
+        {
+          "text": " 的 JS 會從 https://cdn.example.com/track.js 載入程式"
+        }
+      ]
+    }
+  ],
+  "id": "01a28651-dcd5-7149-a8fd-b40e21f02c17",
+  "then": [
+    {
+      "text": [
+        {
+          "text": "headless Chromium 在一個新的 browser context 裡載入同一份沙盒文件，沒有帶任何憑證"
+        }
+      ]
+    },
+    {
+      "text": [
+        {
+          "text": "對 cdn.example.com 的請求被擋下，只有 "
+        },
+        {
+          "ref": "01a28650-37f7-70c6-8299-4a716335fa48"
+        },
+        {
+          "text": " 的請求放行"
+        }
+      ]
+    }
+  ],
+  "title": "伺服器端擷取證據時，套件連不到外部網路",
+  "when": [
+    {
+      "text": [
+        {
+          "text": "specdesk 在伺服器端擷取一個正式 View 的證據"
+        }
+      ]
+    }
+  ]
+}

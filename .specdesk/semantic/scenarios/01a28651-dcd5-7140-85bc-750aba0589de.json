@@ -1,0 +1,98 @@
+{
+  "demonstrates": [
+    "01a28650-37f7-70f8-8ec6-3e7c82f21e33",
+    "01a28650-37f7-70f9-aca9-898e05ae576e",
+    "01a28650-37f7-70fa-98c2-51aa3910635d",
+    "01a28650-37f7-70fb-81f6-314da155ab8f",
+    "01a28650-37f7-70fd-8980-0fabc95a86e2",
+    "01a28650-37f7-70fe-846d-00b1e335bb72"
+  ],
+  "given": [
+    {
+      "text": [
+        {
+          "ref": "01a28650-37f7-70bd-a515-bf1c35c4ca8d"
+        },
+        {
+          "text": "「Acme Console」目前使用 1.4.0，hash 是 A；沒有其他 Design System 引用 A"
+        }
+      ]
+    },
+    {
+      "text": [
+        {
+          "text": "新版本 1.5.0 的 hash 是 B：加了 DatePicker、Table 多了 dense 這個 config、加了主題 high-contrast、改了 DESIGN.md 的字級"
+        }
+      ]
+    },
+    {
+      "text": [
+        {
+          "text": "一個開著的變更集"
+        }
+      ]
+    }
+  ],
+  "id": "01a28651-dcd5-7140-85bc-750aba0589de",
+  "then": [
+    {
+      "text": [
+        {
+          "text": "審查畫面列出 tokens、widget、主題、viewport 和 DESIGN.md 的差異：DatePicker 新增、Table 的 props 改變、high-contrast 新增、DESIGN.md 改變"
+        }
+      ]
+    },
+    {
+      "text": [
+        {
+          "text": "變更集同時刪掉 A 的套件檔，B 的套件檔存進 Workspace"
+        }
+      ]
+    },
+    {
+      "text": [
+        {
+          "text": "merge 之前「Acme Console」目前使用的仍是 A；merge 之後才是 B"
+        }
+      ]
+    },
+    {
+      "text": [
+        {
+          "text": "A 留在 Git 歷史裡"
+        }
+      ]
+    },
+    {
+      "text": [
+        {
+          "text": "之後載入 B 時，specdesk 驗證檔案內容和 B 相符"
+        }
+      ]
+    }
+  ],
+  "title": "切換 Acme Console 到新版本，審查差異之後 merge",
+  "when": [
+    {
+      "text": [
+        {
+          "text": "Agent 上傳 1.5.0，把「Acme Console」的版本切換成 B"
+        }
+      ]
+    },
+    {
+      "text": [
+        {
+          "text": "審查的人打開這個變更集"
+        }
+      ]
+    },
+    {
+      "text": [
+        {
+          "text": "變更集通過核准後 merge"
+        }
+      ]
+    }
+  ]
+}

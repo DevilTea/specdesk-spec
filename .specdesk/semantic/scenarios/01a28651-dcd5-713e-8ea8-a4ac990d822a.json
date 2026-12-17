@@ -1,0 +1,68 @@
+{
+  "demonstrates": [
+    "01a28650-37f7-70f4-adfe-f80c38d50727"
+  ],
+  "given": [
+    {
+      "text": [
+        {
+          "text": "Partition「前台」指定 "
+        },
+        {
+          "ref": "01a28650-37f7-70bd-a515-bf1c35c4ca8d"
+        },
+        {
+          "text": "「Acme Console」，目前的版本可用"
+        }
+      ]
+    },
+    {
+      "text": [
+        {
+          "text": "變更集裡的正式 View「訂單列表」還用著 sketch.Button"
+        }
+      ]
+    }
+  ],
+  "id": "01a28651-dcd5-713e-8ea8-a4ac990d822a",
+  "then": [
+    {
+      "text": [
+        {
+          "text": "寫入成功，驗證報告列出「訂單列表」違反 G1"
+        }
+      ]
+    },
+    {
+      "text": [
+        {
+          "text": "merge 被退回，變更集維持開啟"
+        }
+      ]
+    },
+    {
+      "text": [
+        {
+          "text": "Agent 把 sketch.Button 換成「Acme Console」的 Button 之後，G1 這一項通過"
+        }
+      ]
+    }
+  ],
+  "title": "違反 G1 的正式 View 照樣寫入，merge 時才擋",
+  "when": [
+    {
+      "text": [
+        {
+          "text": "Agent 再寫入「訂單列表」的其他修改"
+        }
+      ]
+    },
+    {
+      "text": [
+        {
+          "text": "有 merge 權限的人按 merge"
+        }
+      ]
+    }
+  ]
+}

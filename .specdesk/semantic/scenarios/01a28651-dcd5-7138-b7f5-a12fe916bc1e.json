@@ -1,0 +1,66 @@
+{
+  "demonstrates": [
+    "01a28650-37f7-70ed-a46a-3656ccfa7a35",
+    "01a28650-37f7-70ee-8663-22c77e8aec99",
+    "01a28650-37f7-70ef-902d-61789d75cf6b"
+  ],
+  "given": [
+    {
+      "text": [
+        {
+          "text": "一個 tarball 的 package.json 有 postinstall 腳本，裡面有一個 symlink 和一個路徑是 ../../outside.txt 的檔案"
+        }
+      ]
+    }
+  ],
+  "id": "01a28651-dcd5-7138-b7f5-a12fe916bc1e",
+  "then": [
+    {
+      "text": [
+        {
+          "text": "postinstall 沒有被執行"
+        }
+      ]
+    },
+    {
+      "text": [
+        {
+          "text": "沒有任何檔案寫到解壓目錄之外"
+        }
+      ]
+    },
+    {
+      "text": [
+        {
+          "text": "這個 "
+        },
+        {
+          "ref": "01a28650-37f7-70bf-8ca4-fe4c1cc018b1"
+        },
+        {
+          "text": " 存進了變更集，驗證報告列出 symlink 和路徑跑出解壓目錄"
+        }
+      ]
+    },
+    {
+      "text": [
+        {
+          "ref": "01a28650-37f7-70c8-afe4-e16f45a8bfa9"
+        },
+        {
+          "text": " 為否，這個版本不通過 G1"
+        }
+      ]
+    }
+  ],
+  "title": "帶著危險內容的 tarball 照樣存進變更集，但不通過 G1",
+  "when": [
+    {
+      "text": [
+        {
+          "text": "Agent 把這個 tarball 上傳到變更集"
+        }
+      ]
+    }
+  ]
+}
