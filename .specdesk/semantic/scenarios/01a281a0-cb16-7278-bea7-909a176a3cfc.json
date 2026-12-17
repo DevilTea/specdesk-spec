@@ -1,0 +1,90 @@
+{
+  "demonstrates": [
+    "01a281a0-0f54-73c7-9541-bebf5852be21"
+  ],
+  "eventPath": {
+    "events": [
+      "01a2819e-c66c-70bd-85e9-e2d80de96662"
+    ],
+    "lifecycleId": "01a2819e-c66b-7603-8f45-efbfae07dfb7"
+  },
+  "examples": {
+    "expects": [
+      {
+        "id": "01a283d9-7ad2-707e-b0d5-6f8f13f6773d",
+        "source": {
+          "predicate": "01a281a0-0f68-710b-94ba-11291d610011"
+        }
+      }
+    ],
+    "inputs": [
+      {
+        "id": "01a283d9-7ad2-707c-b8a8-2236cde7e4c1",
+        "source": {
+          "noun": "01a2819e-c66b-7601-8205-7dbe9068e67a"
+        }
+      },
+      {
+        "id": "01a283d9-7ad2-707d-8b79-82dd7f3742ca",
+        "source": {
+          "noun": "01a2819e-c66b-7602-b75b-9e3078588e57"
+        }
+      }
+    ],
+    "rows": [
+      {
+        "expect": {
+          "01a283d9-7ad2-707e-b0d5-6f8f13f6773d": false
+        },
+        "id": "01a283d9-7ad2-707f-9284-c951a522dadf",
+        "source": "requirement",
+        "title": "建立時效期 40 天、只剩 20 天，最長效期調成 30 天",
+        "values": {
+          "01a283d9-7ad2-707c-b8a8-2236cde7e4c1": "40",
+          "01a283d9-7ad2-707d-8b79-82dd7f3742ca": "30"
+        }
+      }
+    ]
+  },
+  "given": [
+    {
+      "text": [
+        {
+          "text": "一個有效的 token，"
+        },
+        {
+          "ref": "01a2819e-c66b-7601-8205-7dbe9068e67a"
+        },
+        {
+          "text": "超過平台調低之後的 "
+        },
+        {
+          "ref": "01a2819e-c66b-7602-b75b-9e3078588e57"
+        },
+        {
+          "text": "，即使剩下的天數沒有超過"
+        }
+      ]
+    }
+  ],
+  "id": "01a281a0-cb16-7278-bea7-909a176a3cfc",
+  "then": [
+    {
+      "text": [
+        {
+          "text": "token 已撤銷並記進操作紀錄，平台調回來也不會恢復"
+        }
+      ]
+    }
+  ],
+  "title": "平台調低最長效期",
+  "when": [
+    {
+      "text": [
+        {
+          "text": "平台調低最長效期之後，這個 token 送出請求"
+        }
+      ]
+    }
+  ]
+}

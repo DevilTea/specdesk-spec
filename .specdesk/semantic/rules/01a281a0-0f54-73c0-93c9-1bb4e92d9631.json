@@ -1,0 +1,41 @@
+{
+  "expression": {
+    "predicates": {
+      "01a281a0-0f68-710a-a697-4fb91fb70dfd": {
+        "key": "agentGrantable",
+        "predicate": {
+          "args": [
+            {
+              "noun": "01a2819e-c66b-75fc-bea2-fae7ae87ead5"
+            },
+            [
+              {
+                "literal": {
+                  "type": "enum",
+                  "value": "01a2819e-c66e-7060-8c29-bf2f359ea530"
+                }
+              },
+              {
+                "literal": {
+                  "type": "enum",
+                  "value": "01a2819e-c66e-7067-8003-a66b1093ce10"
+                }
+              }
+            ]
+          ],
+          "op": "in"
+        },
+        "title": "能授予 Agent token"
+      }
+    }
+  },
+  "id": "01a281a0-0f54-73c0-93c9-1bb4e92d9631",
+  "notes": "出處：22 §1.1 的動作表和流程類權限、§1.2；D85、D122、D123、D180。",
+  "parent": "01a2819e-c66b-75fa-bf00-b5395fd6cb00",
+  "rank": "a3",
+  "statement": [
+    {
+      "text": "Agent token 只能帶撰寫和正式交付：各分類的核准和定案、merge 變更集、分支合併、建立長期分支、建立 release tag、專案管理都不能授予 Agent token，建立時不出現這些選項。個人 token 可以帶，勾選時 Workbench 明確警告。"
+    }
+  ]
+}

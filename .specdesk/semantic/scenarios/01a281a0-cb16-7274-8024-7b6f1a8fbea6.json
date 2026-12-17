@@ -1,0 +1,111 @@
+{
+  "demonstrates": [
+    "01a281a0-0f54-73c6-8289-19c8e4387e78"
+  ],
+  "examples": {
+    "expects": [
+      {
+        "id": "01a281a0-cb2a-72af-864c-2d0bbe1da0bc",
+        "source": {
+          "predicate": "01a281a0-0f68-710b-94ba-11291d610011"
+        }
+      }
+    ],
+    "inputs": [
+      {
+        "id": "01a281a0-cb2a-72ad-835a-78184b131cf2",
+        "source": {
+          "noun": "01a2819e-c66b-7601-8205-7dbe9068e67a"
+        }
+      },
+      {
+        "id": "01a281a0-cb2a-72ae-be07-c3e7e1dddc1f",
+        "source": {
+          "noun": "01a2819e-c66b-7602-b75b-9e3078588e57"
+        }
+      }
+    ],
+    "rows": [
+      {
+        "expect": {
+          "01a281a0-cb2a-72af-864c-2d0bbe1da0bc": true
+        },
+        "id": "01a281a0-cb2a-72b0-acd6-2cad06f23681",
+        "source": "requirement",
+        "title": "剛好是預設的上限",
+        "values": {
+          "01a281a0-cb2a-72ad-835a-78184b131cf2": "365",
+          "01a281a0-cb2a-72ae-be07-c3e7e1dddc1f": "365"
+        }
+      },
+      {
+        "expect": {
+          "01a281a0-cb2a-72af-864c-2d0bbe1da0bc": false
+        },
+        "id": "01a281a0-cb2a-72b1-8ef5-72dd2cd2879a",
+        "source": "requirement",
+        "title": "比上限多一天",
+        "values": {
+          "01a281a0-cb2a-72ad-835a-78184b131cf2": "366",
+          "01a281a0-cb2a-72ae-be07-c3e7e1dddc1f": "365"
+        }
+      },
+      {
+        "expect": {
+          "01a281a0-cb2a-72af-864c-2d0bbe1da0bc": true
+        },
+        "id": "01a281a0-cb2a-72b2-897e-743f18ba9fa1",
+        "source": "requirement",
+        "title": "短期的 token",
+        "values": {
+          "01a281a0-cb2a-72ad-835a-78184b131cf2": "30",
+          "01a281a0-cb2a-72ae-be07-c3e7e1dddc1f": "365"
+        }
+      }
+    ]
+  },
+  "given": [
+    {
+      "text": [
+        {
+          "text": "平台的最長效期是 "
+        },
+        {
+          "value": "01a281a0-cb2a-72ae-be07-c3e7e1dddc1f"
+        },
+        {
+          "text": " 天"
+        }
+      ]
+    }
+  ],
+  "id": "01a281a0-cb16-7274-8024-7b6f1a8fbea6",
+  "then": [
+    {
+      "text": [
+        {
+          "text": "效期沒有超過最長效期："
+        },
+        {
+          "value": "01a281a0-cb2a-72af-864c-2d0bbe1da0bc"
+        }
+      ]
+    }
+  ],
+  "title": "建立時的效期不能超過最長效期",
+  "when": [
+    {
+      "text": [
+        {
+          "text": "本人建立效期 "
+        },
+        {
+          "value": "01a281a0-cb2a-72ad-835a-78184b131cf2"
+        },
+        {
+          "text": " 天的 token"
+        }
+      ]
+    }
+  ]
+}
