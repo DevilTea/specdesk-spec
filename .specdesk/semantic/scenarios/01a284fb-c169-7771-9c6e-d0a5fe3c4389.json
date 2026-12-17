@@ -1,0 +1,157 @@
+{
+  "demonstrates": [
+    "01a284fa-7287-7180-ac02-fd6364434ab2"
+  ],
+  "examples": {
+    "expects": [
+      {
+        "id": "01a284fb-c2b3-7739-ba31-93138ec814d7",
+        "source": {
+          "output": "01a284fa-75f4-7375-ad67-6ec3100edf67"
+        }
+      },
+      {
+        "id": "01a284fb-c2b3-773a-a0cb-12f7ed486090",
+        "source": {
+          "output": "01a284fa-75f4-7376-a4a9-f0c4d3a98f81"
+        }
+      },
+      {
+        "id": "01a284fb-c2b3-773b-898f-e2b8954366af",
+        "source": {
+          "output": "01a284fa-75f4-7377-a87a-3b5fa6b03d72"
+        }
+      }
+    ],
+    "inputs": [
+      {
+        "id": "01a284fb-c2b3-7738-b27d-16763c5fc108",
+        "source": {
+          "noun": "01a284fa-7287-715d-8bc9-d701fc71e62e"
+        }
+      }
+    ],
+    "rows": [
+      {
+        "expect": {
+          "01a284fb-c2b3-7739-ba31-93138ec814d7": true,
+          "01a284fb-c2b3-773a-a0cb-12f7ed486090": false,
+          "01a284fb-c2b3-773b-898f-e2b8954366af": false
+        },
+        "id": "01a284fb-c2b3-773c-aaa6-7dd2ceb4e0bb",
+        "source": "requirement",
+        "title": "換成一個 widget",
+        "values": {
+          "01a284fb-c2b3-7738-b27d-16763c5fc108": "01a284fa-7288-763a-8578-265cd1670184"
+        }
+      },
+      {
+        "expect": {
+          "01a284fb-c2b3-7739-ba31-93138ec814d7": true,
+          "01a284fb-c2b3-773a-a0cb-12f7ed486090": false,
+          "01a284fb-c2b3-773b-898f-e2b8954366af": false
+        },
+        "id": "01a284fb-c2b3-773d-82a9-737f7f440f24",
+        "source": "requirement",
+        "title": "換成一組子樹",
+        "values": {
+          "01a284fb-c2b3-7738-b27d-16763c5fc108": "01a284fa-7288-763b-8444-abd0cab552a6"
+        }
+      },
+      {
+        "expect": {
+          "01a284fb-c2b3-7739-ba31-93138ec814d7": false,
+          "01a284fb-c2b3-773a-a0cb-12f7ed486090": false,
+          "01a284fb-c2b3-773b-898f-e2b8954366af": false
+        },
+        "id": "01a284fb-c2b3-773e-bbd3-63be8685fa70",
+        "source": "requirement",
+        "title": "刪除註記",
+        "values": {
+          "01a284fb-c2b3-7738-b27d-16763c5fc108": "01a284fa-7288-763c-90cf-c001c2c5105c"
+        }
+      },
+      {
+        "expect": {
+          "01a284fb-c2b3-7739-ba31-93138ec814d7": true,
+          "01a284fb-c2b3-773a-a0cb-12f7ed486090": true,
+          "01a284fb-c2b3-773b-898f-e2b8954366af": true
+        },
+        "id": "01a284fb-c2b3-773f-b49c-2315b2e50cf1",
+        "source": "requirement",
+        "title": "先不指定",
+        "values": {
+          "01a284fb-c2b3-7738-b27d-16763c5fc108": "01a284fa-7288-763d-9d8b-5820bbc32544"
+        }
+      }
+    ]
+  },
+  "given": [
+    {
+      "text": [
+        {
+          "text": "一張要轉正的 "
+        },
+        {
+          "ref": "01a284fa-7286-752e-b328-6b5032959d4f"
+        },
+        {
+          "text": "，其中一個 "
+        },
+        {
+          "ref": "01a284fa-7287-715a-a525-2c9a428d1cd3"
+        },
+        {
+          "text": " 的 "
+        },
+        {
+          "ref": "01a284fa-7287-715d-8bc9-d701fc71e62e"
+        },
+        {
+          "text": " 是 "
+        },
+        {
+          "value": "01a284fb-c2b3-7738-b27d-16763c5fc108"
+        }
+      ]
+    }
+  ],
+  "id": "01a284fb-c169-7771-9c6e-d0a5fe3c4389",
+  "then": [
+    {
+      "text": [
+        {
+          "text": "那個 widget 的 Widget ID 保留："
+        },
+        {
+          "value": "01a284fb-c2b3-7739-ba31-93138ec814d7"
+        },
+        {
+          "text": "；仍然是草圖 widget："
+        },
+        {
+          "value": "01a284fb-c2b3-773a-a0cb-12f7ed486090"
+        },
+        {
+          "text": "；產生 G1 診斷："
+        },
+        {
+          "value": "01a284fb-c2b3-773b-898f-e2b8954366af"
+        }
+      ]
+    }
+  ],
+  "title": "每種草圖 widget 轉正處理的結果",
+  "when": [
+    {
+      "text": [
+        {
+          "text": "Agent 呼叫 "
+        },
+        {
+          "ref": "01a284fa-7287-715c-b3ef-60e1c0be25e3"
+        }
+      ]
+    }
+  ]
+}

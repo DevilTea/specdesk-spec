@@ -1,0 +1,117 @@
+{
+  "demonstrates": [
+    "01a284fa-7287-7188-84f6-ad2e7b31f3a5"
+  ],
+  "examples": {
+    "expects": [
+      {
+        "id": "01a284fb-c2b3-7750-b21e-39171a976cb2",
+        "source": {
+          "output": "01a284fa-75f4-7392-a210-65da09adb9d5"
+        }
+      }
+    ],
+    "inputs": [
+      {
+        "id": "01a284fb-c2b3-774e-85a7-2a13abee6acf",
+        "source": {
+          "noun": "01a284fa-7287-7162-96ab-173166e71bdc"
+        }
+      },
+      {
+        "id": "01a284fb-c2b3-774f-8167-dc869939da17",
+        "source": {
+          "noun": "01a284fa-7287-7163-bc1c-e57f32f37508"
+        }
+      }
+    ],
+    "rows": [
+      {
+        "expect": {
+          "01a284fb-c2b3-7750-b21e-39171a976cb2": true
+        },
+        "id": "01a284fb-c2b3-7751-b84c-d9fdd8002091",
+        "source": "requirement",
+        "title": "轉正了、留言串還開著",
+        "values": {
+          "01a284fb-c2b3-774e-85a7-2a13abee6acf": true,
+          "01a284fb-c2b3-774f-8167-dc869939da17": true
+        }
+      },
+      {
+        "expect": {
+          "01a284fb-c2b3-7750-b21e-39171a976cb2": false
+        },
+        "id": "01a284fb-c2b3-7752-b175-db93807da910",
+        "source": "requirement",
+        "title": "只修改草圖、留言串還開著",
+        "values": {
+          "01a284fb-c2b3-774e-85a7-2a13abee6acf": false,
+          "01a284fb-c2b3-774f-8167-dc869939da17": true
+        }
+      },
+      {
+        "expect": {
+          "01a284fb-c2b3-7750-b21e-39171a976cb2": false
+        },
+        "id": "01a284fb-c2b3-7753-956d-52f9343e7236",
+        "source": "derived",
+        "title": "轉正了、留言串已解決",
+        "values": {
+          "01a284fb-c2b3-774e-85a7-2a13abee6acf": true,
+          "01a284fb-c2b3-774f-8167-dc869939da17": false
+        }
+      }
+    ]
+  },
+  "given": [
+    {
+      "text": [
+        {
+          "ref": "01a284fa-7287-7162-96ab-173166e71bdc"
+        },
+        {
+          "text": "："
+        },
+        {
+          "value": "01a284fb-c2b3-774e-85a7-2a13abee6acf"
+        },
+        {
+          "text": "；"
+        },
+        {
+          "ref": "01a284fa-7287-7163-bc1c-e57f32f37508"
+        },
+        {
+          "text": "："
+        },
+        {
+          "value": "01a284fb-c2b3-774f-8167-dc869939da17"
+        }
+      ]
+    }
+  ],
+  "id": "01a284fb-c169-7775-9237-3af41a2b5e4d",
+  "then": [
+    {
+      "text": [
+        {
+          "text": "這個留言串擋 merge："
+        },
+        {
+          "value": "01a284fb-c2b3-7750-b21e-39171a976cb2"
+        }
+      ]
+    }
+  ],
+  "title": "草圖上的留言串什麼時候擋 merge",
+  "when": [
+    {
+      "text": [
+        {
+          "text": "有 merge 變更集權限的人要 merge 這個變更集"
+        }
+      ]
+    }
+  ]
+}

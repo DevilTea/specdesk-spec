@@ -1,0 +1,7 @@
+{
+  "id": "01a284fa-7287-7166-8782-6bae930942f9",
+  "mainScenario": "01a284fb-c169-7770-8425-c873a5c59fd0",
+  "notes": "出處：RFC 12 §3、§3.1（D49、D58、D63、D81、D94）；01 §3；22 §2.1（D143）；27 §3（D94）。沒有寫的：從草圖切一部分變成新的正式 View、把正式 View 退回草圖，第一版不做（D94），只寫了「大改時開新草圖用 derivedFrom 指向原本的 View」；另一個變更集也在改同一張草圖，RFC 說不需要新規則（23 §4 的提早提示和同步衝突照常）；Design System 有缺口時 Agent 可以在 widget 上開 Review thread 說明，是撰寫指引，不是產品行為。轉正後的 View 要遵守 G1 是 01 §3、13 的不變式，這裡只寫轉正操作自己怎麼處理不完整。轉正呼叫的權限（sketch.write 還是 ui.write）RFC 沒有寫，這裡不寫。",
+  "summary": "人用留言選定一版草圖後，Agent 在變更集裡呼叫原子的轉正操作：就地把草圖 widget 換成所屬 Partition 的 Design System 的 widget，啟用 i18n 模組時把文字抽成 key，並把 stage 改成 formal。轉正只在資料完整性出問題時拒絕，轉得不完整只產生診斷，merge 時由 G1 擋下；轉正後的 View 照正式 UI 的規則核准，權威來自 merge。",
+  "title": "草圖轉正"
+}

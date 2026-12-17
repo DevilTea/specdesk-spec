@@ -1,0 +1,136 @@
+{
+  "demonstrates": [
+    "01a284fa-7287-717f-a94e-39e82d3a292d",
+    "01a284fa-7287-7184-8feb-a5d58c76f157"
+  ],
+  "examples": {
+    "expects": [
+      {
+        "id": "01a284fb-c2b3-7749-8e1f-1d10b42d9360",
+        "source": {
+          "output": "01a284fa-75f4-7387-9927-12b41ff0379b"
+        }
+      }
+    ],
+    "inputs": [
+      {
+        "id": "01a284fb-c2b3-7747-a29a-79096e4bb06c",
+        "source": {
+          "noun": "01a284fa-7287-715e-b661-08ded0c65371"
+        }
+      },
+      {
+        "id": "01a284fb-c2b3-7748-9a19-c8a0bf964539",
+        "source": {
+          "noun": "01a284fa-7287-715f-8eae-f09915859855"
+        }
+      }
+    ],
+    "rows": [
+      {
+        "expect": {
+          "01a284fb-c2b3-7749-8e1f-1d10b42d9360": "01a284fa-75f4-7388-b262-b33bc0772078"
+        },
+        "id": "01a284fb-c2b3-774a-b382-f35e97e068ef",
+        "source": "requirement",
+        "title": "字典裡沒有這個 key",
+        "values": {
+          "01a284fb-c2b3-7747-a29a-79096e4bb06c": "01a284fa-7288-763e-8079-003b56bb93a4",
+          "01a284fb-c2b3-7748-9a19-c8a0bf964539": false
+        }
+      },
+      {
+        "expect": {
+          "01a284fb-c2b3-7749-8e1f-1d10b42d9360": "01a284fa-75f4-7389-8597-065ce379e31c"
+        },
+        "id": "01a284fb-c2b3-774b-a9ba-67bbc466d724",
+        "source": "requirement",
+        "title": "key 已存在、文字相同",
+        "values": {
+          "01a284fb-c2b3-7747-a29a-79096e4bb06c": "01a284fa-7288-763f-9601-87aba493eab4",
+          "01a284fb-c2b3-7748-9a19-c8a0bf964539": false
+        }
+      },
+      {
+        "expect": {
+          "01a284fb-c2b3-7749-8e1f-1d10b42d9360": "01a284fa-75f4-738a-b10b-96e3f846dba1"
+        },
+        "id": "01a284fb-c2b3-774c-a5ce-f0f0d3965cee",
+        "source": "requirement",
+        "title": "key 已存在、文字不同",
+        "values": {
+          "01a284fb-c2b3-7747-a29a-79096e4bb06c": "01a284fa-7288-7640-ad15-1ff901f25e12",
+          "01a284fb-c2b3-7748-9a19-c8a0bf964539": false
+        }
+      },
+      {
+        "expect": {
+          "01a284fb-c2b3-7749-8e1f-1d10b42d9360": "01a284fa-75f4-7389-8597-065ce379e31c"
+        },
+        "id": "01a284fb-c2b3-774d-8022-7dd2b84ad9da",
+        "source": "requirement",
+        "title": "文字不同、明確沿用字典的文字",
+        "values": {
+          "01a284fb-c2b3-7747-a29a-79096e4bb06c": "01a284fa-7288-7640-ad15-1ff901f25e12",
+          "01a284fb-c2b3-7748-9a19-c8a0bf964539": true
+        }
+      }
+    ]
+  },
+  "given": [
+    {
+      "text": [
+        {
+          "text": "Workspace 啟用 i18n 模組；"
+        },
+        {
+          "ref": "01a284fa-7287-715e-b661-08ded0c65371"
+        },
+        {
+          "text": " 是 "
+        },
+        {
+          "value": "01a284fb-c2b3-7747-a29a-79096e4bb06c"
+        },
+        {
+          "text": "；"
+        },
+        {
+          "ref": "01a284fa-7287-715f-8eae-f09915859855"
+        },
+        {
+          "text": "："
+        },
+        {
+          "value": "01a284fb-c2b3-7748-9a19-c8a0bf964539"
+        }
+      ]
+    }
+  ],
+  "id": "01a284fb-c169-7773-b39e-0b49be39b54d",
+  "then": [
+    {
+      "text": [
+        {
+          "text": "結果是 "
+        },
+        {
+          "value": "01a284fb-c2b3-7749-8e1f-1d10b42d9360"
+        }
+      ]
+    }
+  ],
+  "title": "抽出的 key 和字典比對的結果",
+  "when": [
+    {
+      "text": [
+        {
+          "text": "Agent 呼叫 "
+        },
+        {
+          "ref": "01a284fa-7287-715c-b3ef-60e1c0be25e3"
+        }
+      ]
+    }
+  ]
+}

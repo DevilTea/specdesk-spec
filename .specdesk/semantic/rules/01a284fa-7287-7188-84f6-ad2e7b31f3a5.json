@@ -1,0 +1,94 @@
+{
+  "constrains": [
+    "01a276c4-ac9c-7101-a117-147770393b5f"
+  ],
+  "decisionTable": {
+    "hitPolicy": "unique",
+    "id": "01a284fa-75f4-738f-b0d3-98bff5a1e79a",
+    "inputs": [
+      {
+        "id": "01a284fa-75f4-7390-b5ce-488d15f28143",
+        "source": {
+          "noun": "01a284fa-7287-7162-96ab-173166e71bdc"
+        }
+      },
+      {
+        "id": "01a284fa-75f4-7391-9a50-fa60e6140112",
+        "source": {
+          "noun": "01a284fa-7287-7163-bc1c-e57f32f37508"
+        }
+      }
+    ],
+    "key": "sketchThreadMergeBlock",
+    "outputs": [
+      {
+        "id": "01a284fa-75f4-7392-a210-65da09adb9d5",
+        "key": "blocksMerge",
+        "title": "擋 merge",
+        "type": {
+          "type": "boolean"
+        }
+      }
+    ],
+    "rules": [
+      {
+        "id": "01a284fa-75f4-7393-bfa2-6b77d506ebbb",
+        "key": "notPromoted",
+        "then": {
+          "01a284fa-75f4-7392-a210-65da09adb9d5": false
+        },
+        "when": {
+          "01a284fa-75f4-7390-b5ce-488d15f28143": false
+        },
+        "why": [
+          {
+            "text": "只修改草圖、沒有轉正的變更集不受影響（12 §3.1）。"
+          }
+        ]
+      },
+      {
+        "id": "01a284fa-75f4-7394-bdbb-ee13ba988578",
+        "key": "promotedOpen",
+        "then": {
+          "01a284fa-75f4-7392-a210-65da09adb9d5": true
+        },
+        "when": {
+          "01a284fa-75f4-7390-b5ce-488d15f28143": true,
+          "01a284fa-75f4-7391-9a50-fa60e6140112": true
+        },
+        "why": [
+          {
+            "text": "迫使人在轉正前處理掉（12 §3.1、27 §3）。"
+          }
+        ]
+      },
+      {
+        "id": "01a284fa-75f4-7395-8f52-f178a593750c",
+        "key": "promotedResolved",
+        "then": {
+          "01a284fa-75f4-7392-a210-65da09adb9d5": false
+        },
+        "when": {
+          "01a284fa-75f4-7390-b5ce-488d15f28143": true,
+          "01a284fa-75f4-7391-9a50-fa60e6140112": false
+        }
+      }
+    ],
+    "title": "草圖上的留言串擋不擋 merge"
+  },
+  "id": "01a284fa-7287-7188-84f6-ad2e7b31f3a5",
+  "notes": "出處：12 §3.1「草圖的留言串」（D94）；27 §3「擋 merge 的」。這些留言串算進既有的 Rule「merge 時一次檢查全部的合併前限制…」的開著的阻擋性留言串數。",
+  "parent": "01a284fa-7287-7166-8782-6bae930942f9",
+  "rank": "aC",
+  "statement": [
+    {
+      "text": "變更集轉正了一張 "
+    },
+    {
+      "ref": "01a284fa-7286-752e-b328-6b5032959d4f"
+    },
+    {
+      "text": " 時，那張草圖上還開著的留言串算阻擋性留言串，擋住 merge；只修改草圖、沒有轉正的變更集不受影響。"
+    }
+  ]
+}

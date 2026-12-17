@@ -1,0 +1,81 @@
+{
+  "demonstrates": [
+    "01a284fa-7287-717c-9bf1-53a4148520cc",
+    "01a284fa-7287-717d-8f3f-fdcf8d09d658",
+    "01a284fa-7287-717e-bdc8-beb2e164095c",
+    "01a284fa-7287-717f-a94e-39e82d3a292d",
+    "01a284fa-7287-7189-b0d0-c76892147c23"
+  ],
+  "given": [
+    {
+      "text": [
+        {
+          "text": "Workspace 啟用 UI 和 i18n 模組；Partition「前台」指定了 Design System「Graphite」和字典「前台字典」"
+        }
+      ]
+    },
+    {
+      "text": [
+        {
+          "ref": "01a284fa-7287-715b-95f6-52d045d95622"
+        },
+        {
+          "text": " 上有主題「離線閱讀」的三張 "
+        },
+        {
+          "ref": "01a284fa-7286-752e-b328-6b5032959d4f"
+        },
+        {
+          "text": "「列表版」「卡片版」「時間軸版」，都屬於「前台」"
+        }
+      ]
+    },
+    {
+      "text": [
+        {
+          "text": "人在「卡片版」留言「選這版」，Agent 回覆之後人解決了這個留言串"
+        }
+      ]
+    }
+  ],
+  "id": "01a284fb-c169-7770-8425-c873a5c59fd0",
+  "then": [
+    {
+      "text": [
+        {
+          "text": "同一個交易裡：「卡片版」的 widget 換成 Graphite 的 widget，文字抽成 key 寫進「前台字典」，stage 改成 formal"
+        }
+      ]
+    },
+    {
+      "text": [
+        {
+          "text": "「卡片版」的 View ID 和每個 Widget ID 都沒有變"
+        }
+      ]
+    },
+    {
+      "text": [
+        {
+          "text": "「列表版」和「時間軸版」被軟刪除，可以在變更集裡復原"
+        }
+      ]
+    }
+  ],
+  "title": "Agent 把選定的草圖轉正",
+  "when": [
+    {
+      "text": [
+        {
+          "text": "Agent 在變更集裡對「卡片版」呼叫 "
+        },
+        {
+          "ref": "01a284fa-7287-715c-b3ef-60e1c0be25e3"
+        },
+        {
+          "text": "，每個 sketch widget 都指定換成一個 Graphite 的 widget"
+        }
+      ]
+    }
+  ]
+}

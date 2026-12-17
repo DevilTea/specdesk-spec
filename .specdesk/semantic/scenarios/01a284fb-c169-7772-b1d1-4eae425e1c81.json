@@ -1,0 +1,138 @@
+{
+  "demonstrates": [
+    "01a284fa-7287-7181-bce1-b96063f7d35c",
+    "01a284fa-7287-7183-96b8-bf618928bc32"
+  ],
+  "examples": {
+    "expects": [
+      {
+        "id": "01a284fb-c2b3-7742-9259-7456208629f1",
+        "source": {
+          "output": "01a284fa-75f4-737f-925c-72f9b949d1d9"
+        }
+      },
+      {
+        "id": "01a284fb-c2b3-7743-b125-e355c65056ca",
+        "source": {
+          "output": "01a284fa-75f4-7380-bb22-592458479029"
+        }
+      }
+    ],
+    "inputs": [
+      {
+        "id": "01a284fb-c2b3-7740-befd-a86ef1d8840b",
+        "source": {
+          "noun": "01a284fa-7287-7160-8ae8-84b26dd33bd7"
+        }
+      },
+      {
+        "id": "01a284fb-c2b3-7741-89ef-b0ce5a2a1174",
+        "source": {
+          "noun": "01a284fa-7287-7161-87dc-27584dbc794e"
+        }
+      }
+    ],
+    "rows": [
+      {
+        "expect": {
+          "01a284fb-c2b3-7742-9259-7456208629f1": true
+        },
+        "id": "01a284fb-c2b3-7744-9775-4a8a2eadea3b",
+        "source": "requirement",
+        "title": "Partition 沒有指定 Design System",
+        "values": {
+          "01a284fb-c2b3-7740-befd-a86ef1d8840b": false,
+          "01a284fb-c2b3-7741-89ef-b0ce5a2a1174": false
+        }
+      },
+      {
+        "expect": {
+          "01a284fb-c2b3-7742-9259-7456208629f1": false,
+          "01a284fb-c2b3-7743-b125-e355c65056ca": true
+        },
+        "id": "01a284fb-c2b3-7745-b642-38ce8ff394f1",
+        "source": "requirement",
+        "title": "目前的版本沒通過可用條件",
+        "values": {
+          "01a284fb-c2b3-7740-befd-a86ef1d8840b": true,
+          "01a284fb-c2b3-7741-89ef-b0ce5a2a1174": false
+        }
+      },
+      {
+        "expect": {
+          "01a284fb-c2b3-7742-9259-7456208629f1": false,
+          "01a284fb-c2b3-7743-b125-e355c65056ca": false
+        },
+        "id": "01a284fb-c2b3-7746-bc66-07cfa6f4d31f",
+        "source": "derived",
+        "title": "Design System 可用",
+        "values": {
+          "01a284fb-c2b3-7740-befd-a86ef1d8840b": true,
+          "01a284fb-c2b3-7741-89ef-b0ce5a2a1174": true
+        }
+      }
+    ]
+  },
+  "given": [
+    {
+      "text": [
+        {
+          "text": "一張要轉正的 "
+        },
+        {
+          "ref": "01a284fa-7286-752e-b328-6b5032959d4f"
+        },
+        {
+          "text": "；"
+        },
+        {
+          "ref": "01a284fa-7287-7160-8ae8-84b26dd33bd7"
+        },
+        {
+          "text": "："
+        },
+        {
+          "value": "01a284fb-c2b3-7740-befd-a86ef1d8840b"
+        },
+        {
+          "text": "；"
+        },
+        {
+          "ref": "01a284fa-7287-7161-87dc-27584dbc794e"
+        },
+        {
+          "text": "："
+        },
+        {
+          "value": "01a284fb-c2b3-7741-89ef-b0ce5a2a1174"
+        }
+      ]
+    }
+  ],
+  "id": "01a284fb-c169-7772-b1d1-4eae425e1c81",
+  "then": [
+    {
+      "text": [
+        {
+          "text": "被拒絕："
+        },
+        {
+          "value": "01a284fb-c2b3-7742-9259-7456208629f1"
+        }
+      ]
+    }
+  ],
+  "title": "所屬 Partition 的 Design System 決定轉正會不會被拒絕",
+  "when": [
+    {
+      "text": [
+        {
+          "text": "Agent 呼叫 "
+        },
+        {
+          "ref": "01a284fa-7287-715c-b3ef-60e1c0be25e3"
+        }
+      ]
+    }
+  ]
+}

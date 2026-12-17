@@ -1,0 +1,7 @@
+{
+  "id": "01a284fa-7287-7165-9fbb-4620f107df92",
+  "mainScenario": "01a284fb-c169-7763-93dd-46ad8426cef2",
+  "notes": "出處：RFC 12 §1、§2（D8、D9、D52、D64、D68、D94、D153、D163）；10 §2 草圖那一列；13 §1；15 §5；20 §8；22 §2.1（D143）；27 §3。沒有寫的：(1) 修改草圖的寫法：§2 第 3 點 update_sketch 接受 SourcePatch（D163），但正式 View 已由 D445 改成以 ID 指定 widget 的操作，草圖要不要跟著改是〔待討論〕，所以只寫兩種寫法共通的「整批原子套用、帶 expectedRevision」。(2) 人工編輯草圖：第一版不做，列在 backlog（D9）。(3) 「config 寬鬆」：RFC 沒有說寬鬆到什麼程度（不檢查哪些欄位），只寫了備註放在 meta。(4) 草圖的權限 key（sketch.write 等，22 §1.1）、草圖不算 Impact 的受影響方（21 §5、D147）、Flow 在 G2 範圍內只能連到正式 View（01 §3）、草圖留言串的錨點和誰能 resolve（27），隨各自的章節寫。(5) 這一塊不寫 Lifecycle：stage 是資料欄位，exploration 到 formal 只有轉正一個事件，沒有退回（authoring §12）；02 §2 的「草圖 → 選定／放棄 → 轉正」裡的選定和放棄，在 12 是留言和軟刪除，不是草圖的狀態。View、Partition、Variant、Flow、Design System、字典還沒有名詞，留給 13、14、20 定義。",
+  "summary": "草圖是 Agent 用內建草圖 widget 畫的低保真線框圖，底層是 stage 為 exploration 的 View，屬於 UI 模組，也屬於某個 Partition；可以有 Variant，也可以接上 Flow 當可點的原型。人只用留言回饋，草圖由 Agent 透過 MCP 撰寫。草圖不是權威內容，可以隨時丟棄；草圖板把同一個主題的草圖並排比較。",
+  "title": "線框草圖"
+}

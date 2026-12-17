@@ -1,0 +1,142 @@
+{
+  "decisionTable": {
+    "hitPolicy": "unique",
+    "id": "01a284fa-75f3-72d6-a974-15736df8c97d",
+    "inputs": [
+      {
+        "id": "01a284fa-75f4-7374-9fd3-9b630e13ae2d",
+        "source": {
+          "noun": "01a284fa-7287-715d-8bc9-d701fc71e62e"
+        }
+      }
+    ],
+    "key": "widgetPromotionOutcome",
+    "outputs": [
+      {
+        "id": "01a284fa-75f4-7375-ad67-6ec3100edf67",
+        "key": "widgetIdKept",
+        "title": "Widget ID 保留（子樹時指根節點）",
+        "type": {
+          "type": "boolean"
+        }
+      },
+      {
+        "id": "01a284fa-75f4-7376-a4a9-f0c4d3a98f81",
+        "key": "staysSketchWidget",
+        "title": "仍然是草圖 widget",
+        "type": {
+          "type": "boolean"
+        }
+      },
+      {
+        "id": "01a284fa-75f4-7377-a87a-3b5fa6b03d72",
+        "key": "g1Diagnostic",
+        "title": "產生 G1 診斷",
+        "type": {
+          "type": "boolean"
+        }
+      }
+    ],
+    "rules": [
+      {
+        "id": "01a284fa-75f4-7378-bba9-c8ee0e39ec05",
+        "key": "replaceWithWidget",
+        "then": {
+          "01a284fa-75f4-7375-ad67-6ec3100edf67": true,
+          "01a284fa-75f4-7376-a4a9-f0c4d3a98f81": false,
+          "01a284fa-75f4-7377-a87a-3b5fa6b03d72": false
+        },
+        "when": {
+          "01a284fa-75f4-7374-9fd3-9b630e13ae2d": "01a284fa-7288-763a-8578-265cd1670184"
+        },
+        "why": [
+          {
+            "text": "最常見的情況：換成一個 Design System widget，Widget ID 保留（12 §3.1）。"
+          }
+        ]
+      },
+      {
+        "id": "01a284fa-75f4-7379-8a45-4b2404a9f7d8",
+        "key": "replaceWithSubtree",
+        "then": {
+          "01a284fa-75f4-7375-ad67-6ec3100edf67": true,
+          "01a284fa-75f4-7376-a4a9-f0c4d3a98f81": false,
+          "01a284fa-75f4-7377-a87a-3b5fa6b03d72": false
+        },
+        "when": {
+          "01a284fa-75f4-7374-9fd3-9b630e13ae2d": "01a284fa-7288-763b-8444-abd0cab552a6"
+        },
+        "why": [
+          {
+            "text": "一個草圖方塊對應到好幾個元件：根節點保留原 ID，子節點配新 ID（12 §3.1）。"
+          }
+        ]
+      },
+      {
+        "id": "01a284fa-75f4-737a-9be9-756892421baf",
+        "key": "remove",
+        "then": {
+          "01a284fa-75f4-7375-ad67-6ec3100edf67": false,
+          "01a284fa-75f4-7376-a4a9-f0c4d3a98f81": false,
+          "01a284fa-75f4-7377-a87a-3b5fa6b03d72": false
+        },
+        "when": {
+          "01a284fa-75f4-7374-9fd3-9b630e13ae2d": "01a284fa-7288-763c-90cf-c001c2c5105c"
+        },
+        "why": [
+          {
+            "text": "草圖上的註記、佔位直接刪除，Widget ID 消失（12 §3.1）。"
+          }
+        ]
+      },
+      {
+        "id": "01a284fa-75f4-737b-80e0-6bbf2640a808",
+        "key": "unspecified",
+        "then": {
+          "01a284fa-75f4-7375-ad67-6ec3100edf67": true,
+          "01a284fa-75f4-7376-a4a9-f0c4d3a98f81": true,
+          "01a284fa-75f4-7377-a87a-3b5fa6b03d72": true
+        },
+        "when": {
+          "01a284fa-75f4-7374-9fd3-9b630e13ae2d": "01a284fa-7288-763d-9d8b-5820bbc32544"
+        },
+        "why": [
+          {
+            "text": "保留成草圖 widget，產生 G1 診斷，merge 前要處理（12 §3.1）。"
+          }
+        ]
+      }
+    ],
+    "title": "草圖 widget 轉正後的結果"
+  },
+  "id": "01a284fa-7287-7180-ac02-fd6364434ab2",
+  "notes": "出處：12 §3.1 的「輸入」表（D94）。Design System 裡找不到對應的 widget 時就先不指定（§3.1 第 1 列）。",
+  "parent": "01a284fa-7287-7166-8782-6bae930942f9",
+  "rank": "a4",
+  "statement": [
+    {
+      "ref": "01a284fa-7287-715c-b3ef-60e1c0be25e3"
+    },
+    {
+      "text": " 照 Agent 替每個 "
+    },
+    {
+      "ref": "01a284fa-7287-715a-a525-2c9a428d1cd3"
+    },
+    {
+      "text": " 指定的 "
+    },
+    {
+      "ref": "01a284fa-7287-715d-8bc9-d701fc71e62e"
+    },
+    {
+      "text": " 處理：換成一個 widget 時保留 Widget ID；換成一組子樹時根節點保留 Widget ID、子節點配新的 ID；刪除時 widget 消失；不指定時保留成草圖 widget，產生 "
+    },
+    {
+      "plain": "G1"
+    },
+    {
+      "text": " 診斷。"
+    }
+  ]
+}

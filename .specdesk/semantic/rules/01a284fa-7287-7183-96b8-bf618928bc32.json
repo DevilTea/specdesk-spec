@@ -1,0 +1,108 @@
+{
+  "decisionTable": {
+    "hitPolicy": "unique",
+    "id": "01a284fa-75f4-737c-9106-49509af9e571",
+    "inputs": [
+      {
+        "id": "01a284fa-75f4-737d-9b62-3a5e7e7d6736",
+        "source": {
+          "noun": "01a284fa-7287-7160-8ae8-84b26dd33bd7"
+        }
+      },
+      {
+        "id": "01a284fa-75f4-737e-b9bd-0c34dad28105",
+        "source": {
+          "noun": "01a284fa-7287-7161-87dc-27584dbc794e"
+        }
+      }
+    ],
+    "key": "promotionDesignSystemOutcome",
+    "outputs": [
+      {
+        "id": "01a284fa-75f4-737f-925c-72f9b949d1d9",
+        "key": "refused",
+        "title": "拒絕轉正",
+        "type": {
+          "type": "boolean"
+        }
+      },
+      {
+        "id": "01a284fa-75f4-7380-bb22-592458479029",
+        "key": "diagnostic",
+        "title": "產生診斷",
+        "type": {
+          "type": "boolean"
+        }
+      }
+    ],
+    "rules": [
+      {
+        "id": "01a284fa-75f4-7381-90e9-267767dfcb34",
+        "key": "noDesignSystem",
+        "then": {
+          "01a284fa-75f4-737f-925c-72f9b949d1d9": true,
+          "01a284fa-75f4-7380-bb22-592458479029": false
+        },
+        "when": {
+          "01a284fa-75f4-737d-9b62-3a5e7e7d6736": false
+        },
+        "why": [
+          {
+            "text": "沒有可以對應的 widget，拒絕（12 §3.1）。"
+          }
+        ]
+      },
+      {
+        "id": "01a284fa-75f4-7382-894a-33555a206411",
+        "key": "versionUnusable",
+        "then": {
+          "01a284fa-75f4-737f-925c-72f9b949d1d9": false,
+          "01a284fa-75f4-7380-bb22-592458479029": true
+        },
+        "when": {
+          "01a284fa-75f4-737d-9b62-3a5e7e7d6736": true,
+          "01a284fa-75f4-737e-b9bd-0c34dad28105": false
+        },
+        "why": [
+          {
+            "text": "照 D81 只產生診斷（12 §3.1）。"
+          }
+        ]
+      },
+      {
+        "id": "01a284fa-75f4-7383-85e7-0f4d02ccb15e",
+        "key": "usable",
+        "then": {
+          "01a284fa-75f4-737f-925c-72f9b949d1d9": false,
+          "01a284fa-75f4-7380-bb22-592458479029": false
+        },
+        "when": {
+          "01a284fa-75f4-737d-9b62-3a5e7e7d6736": true,
+          "01a284fa-75f4-737e-b9bd-0c34dad28105": true
+        }
+      }
+    ],
+    "title": "轉正時所屬 Partition 的 Design System"
+  },
+  "id": "01a284fa-7287-7183-96b8-bf618928bc32",
+  "notes": "出處：12 §3.1「Partition 沒有指定 Design System」（D94、D81）。拒絕的理由：沒有可以對應的 widget。可以在同一個變更集裡先替 Partition 指定 Design System，再轉正。",
+  "parent": "01a284fa-7287-7166-8782-6bae930942f9",
+  "rank": "a7",
+  "statement": [
+    {
+      "text": "草圖所屬的 Partition 沒有指定 Design System 時，"
+    },
+    {
+      "ref": "01a284fa-7287-715c-b3ef-60e1c0be25e3"
+    },
+    {
+      "text": " 被拒絕；有指定、但目前的版本沒有通過 "
+    },
+    {
+      "plain": "G1"
+    },
+    {
+      "text": " 的可用條件時，照樣轉正，只產生診斷。"
+    }
+  ]
+}
