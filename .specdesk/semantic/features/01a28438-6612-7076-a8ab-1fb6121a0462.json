@@ -1,0 +1,6 @@
+{
+  "id": "01a28438-6612-7076-a8ab-1fb6121a0462",
+  "notes": "出處：RFC 11 §2「關係」「沿用 spec-tool 的結構驗證」「規則」「第 1 階段新增的欄位」，§3（D95、D165、D250、D336）；24 §1「批次裡的暫時代號」（D250）。constrains 的規則已寫在 Feature「語意節點的種類和欄位」（Rule 72bf、72c0、72c1）；關係的目標種類不對、重複和不存在時的處理在 Feature「寫入時拒絕和 validate 的分工」（Rule 7658、7659）。關係詞彙的全貌（realizes、verifies、derivedFrom）、關係和結構性引用的驗證和 Impact 屬於 RFC 21 §2–§5，隨 21 寫；governedBy 的目標和 API operation 的細節屬於 RFC 16、21。",
+  "summary": "Story 用 motivates 指向 Feature，Scenario 用 demonstrates 指向 Rule 或 Feature，Rule 用 constrains 指向其他 Feature 或 Rule，Rule 也可以用 governedBy 指向 API operation。錨點、決策表和 eventPath 是 Rule 或 Scenario 自己的內容，不是關係。同一批寫入裡新建的節點用暫時代號互相引用。",
+  "title": "語意節點之間的關係"
+}

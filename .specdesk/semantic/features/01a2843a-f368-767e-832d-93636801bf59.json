@@ -1,0 +1,6 @@
+{
+  "id": "01a2843a-f368-767e-832d-93636801bf59",
+  "notes": "出處：RFC 11 §2「例子表」（D312、D318、D321、D333、D354、D356、D358、D359、D377、D379、D380、D381）。已經寫在別的 Feature：例子列的輸入超出名詞的範圍（Rule 765e）、同一個名詞綁成兩個欄和列缺少輸入欄的值（Rule 765f）、引用存內部 ID（Rule 70d4）、元素 ID 的保留、格式和重複（Rule 70d7、70d8、768a）、值的佔位（Feature「Scenario 的步驟」）、每一列匯出成一個 Scenario（Feature「Gherkin 匯出」）。留給其他章：例子列的 Impact、pin 和依賴（D357、D330，RFC 21 §5）、錨在拿掉的列上的留言串歸檔（RFC 27 §4）、例子和公式、決策表、Lifecycle 不一致的檢查和 invariant 錨點的範圍（11 §6、§7，D312、D355，之後寫）。欄最多 64 個、列最多 200 列，RFC 寫明是實作的上限，不寫。",
+  "summary": "Scenario 可以帶例子表：輸入欄指向名詞或 Lifecycle 的 member，預期欄指向公式、Predicate 或決策表的輸出。每一列有自己的 ID、選填的 title、必填的來源、每個輸入欄的值和一部分預期。寫入只拒絕同一個 Scenario 裡就看得出來的錯誤，其餘由 validate 報出；validate 也檢查列有沒有落在決策表宣告的不可能的組合裡。",
+  "title": "例子表"
+}

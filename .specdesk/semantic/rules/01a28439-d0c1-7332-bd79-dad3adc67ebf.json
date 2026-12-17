@@ -1,0 +1,114 @@
+{
+  "decisionTable": {
+    "hitPolicy": "unique",
+    "id": "01a28439-d198-71d3-a9b9-40764664e5ba",
+    "inputs": [
+      {
+        "id": "01a28439-d198-71d4-85d0-e08493d4fc11",
+        "source": {
+          "noun": "01a28439-d0c0-71fe-8e6f-16e7198a99f6"
+        }
+      }
+    ],
+    "key": "stepReferenceExport",
+    "outputs": [
+      {
+        "id": "01a28439-d198-71d5-91cf-20ab67e372fc",
+        "key": "text",
+        "title": "匯出的文字",
+        "type": {
+          "type": "enum",
+          "values": [
+            {
+              "id": "01a28439-d198-71d6-bce5-593523789fbb",
+              "title": "名詞的 title",
+              "value": "nounTitle"
+            },
+            {
+              "id": "01a28439-d198-71d7-8df6-582bfd28b4ac",
+              "title": "目標的 ID",
+              "value": "targetId"
+            },
+            {
+              "id": "01a28439-d198-71d8-946b-5107be26e72f",
+              "title": "目標的顯示文字",
+              "value": "displayText"
+            }
+          ]
+        }
+      }
+    ],
+    "rules": [
+      {
+        "id": "01a28439-d198-71d9-b815-549614288a44",
+        "key": "liveNoun",
+        "then": {
+          "01a28439-d198-71d5-91cf-20ab67e372fc": "01a28439-d198-71d6-bce5-593523789fbb"
+        },
+        "when": {
+          "01a28439-d198-71d4-85d0-e08493d4fc11": "01a28439-d0c3-77d9-80ec-2d96875a9473"
+        },
+        "why": [
+          {
+            "text": "名詞的引用換成名詞的 title（11 §2）。"
+          }
+        ]
+      },
+      {
+        "id": "01a28439-d198-71da-af36-bbefa2d3e3d4",
+        "key": "deletedNoun",
+        "then": {
+          "01a28439-d198-71d5-91cf-20ab67e372fc": "01a28439-d198-71d6-bce5-593523789fbb"
+        },
+        "when": {
+          "01a28439-d198-71d4-85d0-e08493d4fc11": "01a28439-d0c3-77da-9a2f-442b1ad69003"
+        },
+        "why": [
+          {
+            "text": "已軟刪除的目標只警告（D110），照樣用它的 title。"
+          }
+        ]
+      },
+      {
+        "id": "01a28439-d198-71db-b81f-cadc1cd5e434",
+        "key": "missing",
+        "then": {
+          "01a28439-d198-71d5-91cf-20ab67e372fc": "01a28439-d198-71d7-8df6-582bfd28b4ac"
+        },
+        "when": {
+          "01a28439-d198-71d4-85d0-e08493d4fc11": "01a28439-d0c3-77db-8d8b-842744b78ec5"
+        },
+        "why": [
+          {
+            "text": "名詞不存在時寫 ID，和不存在的 demonstrates 目標照列一樣。"
+          }
+        ]
+      },
+      {
+        "id": "01a28439-d198-71dc-834c-41a0b7e2f11f",
+        "key": "wrongKind",
+        "then": {
+          "01a28439-d198-71d5-91cf-20ab67e372fc": "01a28439-d198-71d8-946b-5107be26e72f"
+        },
+        "when": {
+          "01a28439-d198-71d4-85d0-e08493d4fc11": "01a28439-d0c3-77dc-bd15-d8ac7af298e3"
+        },
+        "why": [
+          {
+            "text": "目標種類不對時寫它的顯示文字（D258）。"
+          }
+        ]
+      }
+    ],
+    "title": "匯出時步驟的引用"
+  },
+  "id": "01a28439-d0c1-7332-bd79-dad3adc67ebf",
+  "notes": "出處：11 §2「第 1 階段的最小匯出」〔推得：D110、D250、D258〕：照讀取的顯示（21 §2，D258）。不存在的目標和不存在的 demonstrates 目標一樣由 validate 標出。",
+  "parent": "01a28439-d0c1-732d-b487-2e4db0ff8ec2",
+  "rank": "a4",
+  "statement": [
+    {
+      "text": "匯出的步驟把文字片段原樣接成一行；引用依目標換成：名詞的 title（已軟刪除的名詞也是），目標不存在時寫 ID，目標不是名詞時寫它的顯示文字。"
+    }
+  ]
+}

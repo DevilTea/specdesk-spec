@@ -1,0 +1,110 @@
+{
+  "decisionTable": {
+    "hitPolicy": "unique",
+    "id": "01a2843a-f43e-7588-99fd-cd5403f00854",
+    "inputs": [
+      {
+        "id": "01a2843a-f43e-7589-9530-b897c4be83b2",
+        "source": {
+          "noun": "01a2843a-f368-767f-84dd-0d7750fc6913"
+        }
+      },
+      {
+        "id": "01a2843a-f43e-758a-a0a3-51dd71548018",
+        "source": {
+          "noun": "01a2843a-f368-7680-a061-c323b62a683b"
+        }
+      }
+    ],
+    "key": "infeasibleRowCheck",
+    "outputs": [
+      {
+        "id": "01a2843a-f43e-758b-90eb-cb669e7c5102",
+        "key": "result",
+        "title": "結果",
+        "type": {
+          "type": "enum",
+          "values": [
+            {
+              "id": "01a2843a-f43e-758c-8d05-0abc74871fcc",
+              "title": "已知矛盾",
+              "value": "knownContradiction"
+            },
+            {
+              "id": "01a2843a-f43e-758d-81f4-8493bace1fd0",
+              "title": "沒有診斷",
+              "value": "noFinding"
+            },
+            {
+              "id": "01a2843a-f43e-758e-82a9-1fc199fa8102",
+              "title": "不檢查",
+              "value": "notChecked"
+            }
+          ]
+        }
+      }
+    ],
+    "rules": [
+      {
+        "id": "01a2843a-f43e-758f-9d22-70fd0758da61",
+        "key": "allInInfeasible",
+        "then": {
+          "01a2843a-f43e-758b-90eb-cb669e7c5102": "01a2843a-f43e-758c-8d05-0abc74871fcc"
+        },
+        "when": {
+          "01a2843a-f43e-7589-9530-b897c4be83b2": "01a2843a-f36b-74eb-b90f-b99965f59275",
+          "01a2843a-f43e-758a-a0a3-51dd71548018": true
+        },
+        "why": [
+          {
+            "text": "列寫出的組合等於主張它會發生，和宣告不一致（D379）。"
+          }
+        ]
+      },
+      {
+        "id": "01a2843a-f43e-7590-9c16-925ce4bb1b52",
+        "key": "allFeasible",
+        "then": {
+          "01a2843a-f43e-758b-90eb-cb669e7c5102": "01a2843a-f43e-758d-81f4-8493bace1fd0"
+        },
+        "when": {
+          "01a2843a-f43e-7589-9530-b897c4be83b2": "01a2843a-f36b-74eb-b90f-b99965f59275",
+          "01a2843a-f43e-758a-a0a3-51dd71548018": false
+        },
+        "why": [
+          {
+            "text": "組合不在宣告的不可能的組合裡。"
+          }
+        ]
+      },
+      {
+        "id": "01a2843a-f43e-7591-986c-98a2554f3d35",
+        "key": "partial",
+        "then": {
+          "01a2843a-f43e-758b-90eb-cb669e7c5102": "01a2843a-f43e-758e-82a9-1fc199fa8102"
+        },
+        "when": {
+          "01a2843a-f43e-7589-9530-b897c4be83b2": "01a2843a-f36b-74ec-ab73-8c21be00743e"
+        },
+        "why": [
+          {
+            "text": "其餘的值不知道，判斷不了落不落在組合裡（D380）。"
+          }
+        ]
+      }
+    ],
+    "title": "例子列和不可能的組合"
+  },
+  "id": "01a2843a-f368-769a-8cba-5044f806af83",
+  "notes": "出處：11 §2「一致性檢查的範圍」〔共識：D379、D380〕：已知矛盾不擋 merge、擋交付、可以豁免（D265），附上列的來源提示（D345）。",
+  "parent": "01a2843a-f368-767e-832d-93636801bf59",
+  "rank": "aP",
+  "statement": [
+    {
+      "ref": "01a28439-d0c0-71fb-946c-cdbb9ae03c89"
+    },
+    {
+      "text": " 給齊一張決策表全部輸入欄的值、又落在那張表宣告的不可能的組合裡時，validate 報已知矛盾；只給了部分輸入的表不檢查。"
+    }
+  ]
+}

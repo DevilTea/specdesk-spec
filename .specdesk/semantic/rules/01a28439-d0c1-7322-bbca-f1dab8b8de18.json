@@ -1,0 +1,136 @@
+{
+  "decisionTable": {
+    "hitPolicy": "unique",
+    "id": "01a28439-d198-71c9-a42d-69ee88632774",
+    "inputs": [
+      {
+        "id": "01a28439-d198-71ca-acd3-c425e8900994",
+        "source": {
+          "noun": "01a28439-d0c0-71fd-bd3f-893cf367cd4d"
+        }
+      }
+    ],
+    "key": "valuePlaceholderCheck",
+    "outputs": [
+      {
+        "id": "01a28439-d198-71cb-970a-4a9fb9f58ab3",
+        "key": "result",
+        "title": "結果",
+        "type": {
+          "type": "enum",
+          "values": [
+            {
+              "id": "01a28439-d198-71cc-9757-224bcee7918d",
+              "title": "可以寫入",
+              "value": "accepted"
+            },
+            {
+              "id": "01a28439-d198-71cd-986f-de52d84e57aa",
+              "title": "寫入拒絕",
+              "value": "refusedOnWrite"
+            }
+          ]
+        }
+      }
+    ],
+    "rules": [
+      {
+        "id": "01a28439-d198-71ce-806f-c3992f32a793",
+        "key": "noExamples",
+        "then": {
+          "01a28439-d198-71cb-970a-4a9fb9f58ab3": "01a28439-d198-71cd-986f-de52d84e57aa"
+        },
+        "when": {
+          "01a28439-d198-71ca-acd3-c425e8900994": "01a28439-d0c3-77d4-bd35-ec8c2b12f68a"
+        },
+        "why": [
+          {
+            "text": "Scenario 沒有例子表，沒有值可以填（11 §2）。"
+          }
+        ]
+      },
+      {
+        "id": "01a28439-d198-71cf-8471-f1997446f2f8",
+        "key": "notColumn",
+        "then": {
+          "01a28439-d198-71cb-970a-4a9fb9f58ab3": "01a28439-d198-71cd-986f-de52d84e57aa"
+        },
+        "when": {
+          "01a28439-d198-71ca-acd3-c425e8900994": "01a28439-d0c3-77d5-a5ab-a9a234a84a57"
+        },
+        "why": [
+          {
+            "text": "只能指向這個例子表的欄，不能指向表外的公式（D328）。"
+          }
+        ]
+      },
+      {
+        "id": "01a28439-d198-71d0-8b79-6ee7baf86935",
+        "key": "inputColumn",
+        "then": {
+          "01a28439-d198-71cb-970a-4a9fb9f58ab3": "01a28439-d198-71cc-9757-224bcee7918d"
+        },
+        "when": {
+          "01a28439-d198-71ca-acd3-c425e8900994": "01a28439-d0c3-77d6-ab1b-1b93ec36a7f7"
+        },
+        "why": [
+          {
+            "text": "每一列都有每個輸入欄的值。"
+          }
+        ]
+      },
+      {
+        "id": "01a28439-d198-71d1-9562-6879ee3fbb63",
+        "key": "expectAllRows",
+        "then": {
+          "01a28439-d198-71cb-970a-4a9fb9f58ab3": "01a28439-d198-71cc-9757-224bcee7918d"
+        },
+        "when": {
+          "01a28439-d198-71ca-acd3-c425e8900994": "01a28439-d0c3-77d7-a90a-b15d6962e2d4"
+        },
+        "why": [
+          {
+            "text": "每一列都寫了這個預期，匯出不缺值。"
+          }
+        ]
+      },
+      {
+        "id": "01a28439-d198-71d2-bcef-1da43639da93",
+        "key": "expectSomeMissing",
+        "then": {
+          "01a28439-d198-71cb-970a-4a9fb9f58ab3": "01a28439-d198-71cd-986f-de52d84e57aa"
+        },
+        "when": {
+          "01a28439-d198-71ca-acd3-c425e8900994": "01a28439-d0c3-77d8-8ca0-1692e83d6ec9"
+        },
+        "why": [
+          {
+            "text": "有列沒寫這個預期，匯出會缺值（11 §2）。"
+          }
+        ]
+      }
+    ],
+    "title": "值的佔位的檢查"
+  },
+  "id": "01a28439-d0c1-7322-bbca-f1dab8b8de18",
+  "notes": "出處：11 §2「值的佔位」〔推得：D250、D328〕：步驟和例子表在同一個 Scenario，寫入時檢查。不能指向沒列在表裡的公式：匯出的值會被產品測試當成預期，預期值要從需求寫（D328 第 3 點）。指向欄的寫法（MCP 的欄名稱）是實作細節。",
+  "parent": "01a28439-d0c0-71f9-ac3c-b9f14048a576",
+  "rank": "a7",
+  "statement": [
+    {
+      "text": "Scenario 步驟裡的 "
+    },
+    {
+      "ref": "01a28439-d0c0-71fc-b4a9-621cd351f2f1"
+    },
+    {
+      "text": " 只能指向這個 Scenario 的 "
+    },
+    {
+      "ref": "01a28439-d0c0-71fa-9625-33d0e61d1795"
+    },
+    {
+      "text": " 的欄；指向預期欄時，每一列都要寫那個預期，否則寫入拒絕。"
+    }
+  ]
+}
