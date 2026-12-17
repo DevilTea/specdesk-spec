@@ -4,15 +4,30 @@
       "event": "01a2819e-c66c-70bc-9444-ca18da0e7383",
       "kind": "data",
       "lifecycleId": "01a2819e-c66b-7603-8f45-efbfae07dfb7"
+    },
+    {
+      "event": "01a2819e-c66c-70bd-85e9-e2d80de96662",
+      "kind": "data",
+      "lifecycleId": "01a2819e-c66b-7603-8f45-efbfae07dfb7"
+    },
+    {
+      "event": "01a2819e-c66c-70bf-9243-bd0e3764531f",
+      "kind": "data",
+      "lifecycleId": "01a2819e-c66b-7603-8f45-efbfae07dfb7"
+    },
+    {
+      "event": "01a2819e-c66c-70c0-a3a5-bc3a4d2eda35",
+      "kind": "data",
+      "lifecycleId": "01a2819e-c66b-7603-8f45-efbfae07dfb7"
     }
   ],
   "id": "01a283f0-5023-7427-a1b8-bbc10423b899",
-  "notes": "出處：22 §1.2、D200。副作用寫成錨在撤銷事件上的文字 Rule（D451 第 (4) 點）。RFC 明寫記進操作紀錄的是專案管理者撤銷（D200）和平台調低最長效期時的撤銷（D199，另一條 Rule）；本人撤銷和 CLI 撤銷記不記，RFC 沒有明寫。",
+  "notes": "出處：22 §1.2（撤銷記進操作紀錄並帶原因）；D193、D199、D200、D454 第 (1) 點；29 §2。每一種撤銷都記，不只管理者撤銷和調低最長效期的撤銷，和程式一致（src/platform/projects/token-revocation.ts）。副作用寫成錨在事件上的文字 Rule（D451 第 (4) 點）：撤銷、平台調低最長效期、擁有者被移出專案、擁有者的帳號被停用四個事件各一個 data 錨點。同一張 token 只記真的撤銷的那一次。",
   "parent": "01a2819e-c66b-75fa-bf00-b5395fd6cb00",
   "rank": "a8V",
   "statement": [
     {
-      "text": "專案管理者撤銷成員的 token 時，記進操作紀錄。"
+      "text": "token 每一次被撤銷，都記進操作紀錄並記下原因：本人撤銷（owner）、專案管理者撤銷（project_admin）、主機上的 CLI 撤銷（cli）、平台調低最長效期（max_lifetime）、擁有者被移出專案（member_removed）、擁有者的帳號被停用（account_deactivated）；後兩種是 token 跟著擁有者一併失效的時候。"
     }
   ]
 }

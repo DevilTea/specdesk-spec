@@ -19,7 +19,7 @@
     }
   },
   "id": "01a281a0-0f54-73c6-8289-19c8e4387e78",
-  "notes": "出處：22 §1.2 的到期日、29 §4；D186、D192。這條管的是建立 token：在 token 的 Lifecycle 初始狀態之前，還沒有可以錨定的地方，所以不錨定（D451 第 (3) 點）。過了到期日不能再用，另寫一條 Rule。",
+  "notes": "出處：22 §1.2 的到期日、29 §4；D186、D192。這條管的是建立 token：在 token 的 Lifecycle 初始狀態之前，還沒有可以錨定的地方，所以不錨定（D451 第 (3) 點）。過了到期日不能再用，另寫一條 Rule。單一 token 的效期沒有下限：到期時間只要在未來、不超過最長效期就可以，不到 1 天也可以（22 §1.2、29 §4；D186、D454 第 (4) 點；和程式一致：src/platform/projects/tokens.ts 建立 token 時的 token.invalid_expiry、token.expiry_too_long）。token 的效期 是整數天數，D454 的例子「最長效期 365 天時，可以建立 2 小時後到期的 token」在例子表裡寫不出來。",
   "parent": "01a2819e-c66b-75fa-bf00-b5395fd6cb00",
   "rank": "a9",
   "statement": [

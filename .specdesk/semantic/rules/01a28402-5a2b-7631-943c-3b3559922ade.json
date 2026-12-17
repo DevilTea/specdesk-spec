@@ -1,6 +1,6 @@
 {
   "id": "01a28402-5a2b-7631-943c-3b3559922ade",
-  "notes": "出處：10 §2「參考資料讀成兩部分」〔推得：D64、D153〕。連結不是 https 時怎麼處理（拒絕或其他），RFC 沒有寫，這裡不寫。",
+  "notes": "出處：10 §2「參考資料讀成兩部分」〔推得：D64、D153〕和它下面的連結檢查；D454 第 (7) 點。寫入拒絕時整次寫入不算。和程式一致（src/platform/topics/topic.ts 的 topic.invalid_link、topic.duplicate_link）。",
   "parent": "01a28402-5a2b-762f-ac43-d3216bb956c9",
   "rank": "a1",
   "statement": [
@@ -8,7 +8,7 @@
       "ref": "01a28402-5a2b-762b-9426-d2bb74ab3200"
     },
     {
-      "text": " 裡的連結是 https URL；截圖、手繪稿這類檔案用 Asset 存放。"
+      "text": " 裡的連結是 https URL；不是 https 的連結、帶帳號密碼的 URL，以及同一個主題裡重複的連結，寫入時拒絕。截圖、手繪稿這類檔案用 Asset 存放。"
     }
   ]
 }
