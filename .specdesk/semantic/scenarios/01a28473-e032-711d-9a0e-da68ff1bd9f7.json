@@ -1,0 +1,60 @@
+{
+  "demonstrates": [
+    "01a28473-e032-7111-a311-8e41f13d3889",
+    "01a28473-e032-7112-8296-f827c1f9cef1",
+    "01a28473-e032-7113-bec5-51611686ce8e"
+  ],
+  "given": [
+    {
+      "text": [
+        {
+          "text": "R 的 unique 表：信用卡 → accept，貨到付款且金額大於 20000 → reject，貨到付款且金額 20000 以下 → accept；另有兩條規則在「轉帳」上分別給 accept 和 reject"
+        }
+      ]
+    },
+    {
+      "text": [
+        {
+          "ref": "01a28471-820a-779a-a120-a89cd7841017"
+        },
+        {
+          "text": "：pay 的值是 accept"
+        }
+      ]
+    }
+  ],
+  "id": "01a28473-e032-711d-9a0e-da68ff1bd9f7",
+  "then": [
+    {
+      "text": [
+        {
+          "text": "decision 的 {accept} 組算產生 pay，{reject} 組算不產生"
+        }
+      ]
+    },
+    {
+      "text": [
+        {
+          "text": "「轉帳」在 {accept, reject} 組，兩邊都不算"
+        }
+      ]
+    },
+    {
+      "text": [
+        {
+          "text": "產生和不產生都有，pay 的 guard 沒有診斷"
+        }
+      ]
+    }
+  ],
+  "title": "guard 判斷產生和不產生",
+  "when": [
+    {
+      "text": [
+        {
+          "text": "執行檢查"
+        }
+      ]
+    }
+  ]
+}

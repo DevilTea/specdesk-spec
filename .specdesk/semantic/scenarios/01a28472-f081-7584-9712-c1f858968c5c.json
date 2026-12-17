@@ -1,0 +1,59 @@
+{
+  "demonstrates": [
+    "01a28472-f081-7575-9318-8180cf2c1dd5",
+    "01a28472-f081-7576-b4c8-ad307a6f49cf"
+  ],
+  "given": [
+    {
+      "text": [
+        {
+          "ref": "01a28471-820a-778d-83f9-96b05d8d5ae9"
+        },
+        {
+          "text": " 有欄 paymentMethod、total 和輸出 allowed、reason"
+        }
+      ]
+    }
+  ],
+  "id": "01a28472-f081-7584-9712-c1f858968c5c",
+  "then": [
+    {
+      "text": [
+        {
+          "text": "四次寫入都整批拒絕"
+        }
+      ]
+    }
+  ],
+  "title": "when、then 和區間寫錯",
+  "when": [
+    {
+      "text": [
+        {
+          "text": "Agent 寫入一條規則，then 只寫 allowed"
+        }
+      ]
+    },
+    {
+      "text": [
+        {
+          "text": "Agent 寫入一條規則，when 寫了不是欄的 currency"
+        }
+      ]
+    },
+    {
+      "text": [
+        {
+          "text": "Agent 寫入一條規則，total 寫 { gte: \"300\", lt: \"200\" }"
+        }
+      ]
+    },
+    {
+      "text": [
+        {
+          "text": "Agent 寫入一筆不可能的組合，理由是空的"
+        }
+      ]
+    }
+  ]
+}

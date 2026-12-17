@@ -1,0 +1,70 @@
+{
+  "demonstrates": [
+    "01a28471-820a-77a2-853d-d182c7811d02",
+    "01a28471-820a-77a3-a8ea-13eb5a64c418",
+    "01a28471-820a-77a4-9059-9264ece0ce23"
+  ],
+  "given": [
+    {
+      "text": [
+        {
+          "text": "Rule R 的 statement 寫「貨到付款的訂單金額超過 20000 時不接受付款」"
+        }
+      ]
+    },
+    {
+      "text": [
+        {
+          "text": "R 帶一張 "
+        },
+        {
+          "ref": "01a28471-820a-778d-83f9-96b05d8d5ae9"
+        },
+        {
+          "text": " paymentDecision，規則 codLimit 寫貨到付款、金額大於 10000 時不接受"
+        }
+      ]
+    }
+  ],
+  "id": "01a28471-820a-77ad-aad8-c18a322de3d3",
+  "then": [
+    {
+      "text": [
+        {
+          "text": "審查的人開一則 review finding：statement 寫 20000，表寫 10000"
+        }
+      ]
+    },
+    {
+      "text": [
+        {
+          "text": "作者修正之前，實作照 paymentDecision 的 10000"
+        }
+      ]
+    },
+    {
+      "text": [
+        {
+          "text": "validate 的診斷指回 codLimit 的 ID，不是編譯後的名稱"
+        }
+      ]
+    }
+  ],
+  "title": "付款決策表當 Rule 的內文",
+  "when": [
+    {
+      "text": [
+        {
+          "text": "審查的人比對 R 的 statement 和 paymentDecision"
+        }
+      ]
+    },
+    {
+      "text": [
+        {
+          "text": "執行 validate"
+        }
+      ]
+    }
+  ]
+}

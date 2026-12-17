@@ -1,0 +1,125 @@
+{
+  "decisionTable": {
+    "hitPolicy": "unique",
+    "id": "01a28472-f206-7561-8354-c724354b6b49",
+    "inputs": [
+      {
+        "id": "01a28472-f206-7562-8f80-adc29f695bee",
+        "source": {
+          "noun": "01a28471-820a-778f-b9ac-21dc59f58952"
+        }
+      },
+      {
+        "id": "01a28472-f206-7563-ab0b-ac691d973067",
+        "source": {
+          "noun": "01a28471-820a-779e-8d3c-ba45181d3d57"
+        }
+      }
+    ],
+    "key": "denyFieldCheck",
+    "outputs": [
+      {
+        "id": "01a28472-f206-7564-b55c-4e5ca6e69102",
+        "key": "writeRefused",
+        "title": "寫入拒絕",
+        "type": {
+          "type": "boolean"
+        }
+      }
+    ],
+    "rules": [
+      {
+        "id": "01a28472-f206-7565-911e-160411b305f2",
+        "key": "denyMissing",
+        "then": {
+          "01a28472-f206-7564-b55c-4e5ca6e69102": true
+        },
+        "when": {
+          "01a28472-f206-7562-8f80-adc29f695bee": "01a28471-820d-75af-88f9-01ff4983dd2c",
+          "01a28472-f206-7563-ab0b-ac691d973067": false
+        },
+        "why": [
+          {
+            "text": "deny-overrides 要知道哪些規則是 deny 規則。"
+          }
+        ]
+      },
+      {
+        "id": "01a28472-f207-77e0-a333-d4a703a154a3",
+        "key": "denyPresent",
+        "then": {
+          "01a28472-f206-7564-b55c-4e5ca6e69102": false
+        },
+        "when": {
+          "01a28472-f206-7562-8f80-adc29f695bee": "01a28471-820d-75af-88f9-01ff4983dd2c",
+          "01a28472-f206-7563-ab0b-ac691d973067": true
+        },
+        "why": [
+          {
+            "text": "deny-overrides 寫了 deny。"
+          }
+        ]
+      },
+      {
+        "id": "01a28472-f207-77e1-8869-71c6a62942d1",
+        "key": "denyNotAllowed",
+        "then": {
+          "01a28472-f206-7564-b55c-4e5ca6e69102": true
+        },
+        "when": {
+          "01a28472-f206-7562-8f80-adc29f695bee": [
+            "01a28471-820d-75ad-9b89-d9264a580a14",
+            "01a28471-820d-75ae-a3c4-b1e0593c8748"
+          ],
+          "01a28472-f206-7563-ab0b-ac691d973067": true
+        },
+        "why": [
+          {
+            "text": "其他 hit policy 沒有 deny 規則，寫了 deny 是格式錯誤。"
+          }
+        ]
+      },
+      {
+        "id": "01a28472-f207-77e2-9868-c9163a3d03a1",
+        "key": "noDeny",
+        "then": {
+          "01a28472-f206-7564-b55c-4e5ca6e69102": false
+        },
+        "when": {
+          "01a28472-f206-7562-8f80-adc29f695bee": [
+            "01a28471-820d-75ad-9b89-d9264a580a14",
+            "01a28471-820d-75ae-a3c4-b1e0593c8748"
+          ],
+          "01a28472-f206-7563-ab0b-ac691d973067": false
+        },
+        "why": [
+          {
+            "text": "其他 hit policy 不寫 deny。"
+          }
+        ]
+      }
+    ],
+    "title": "deny 欄位和 hit policy"
+  },
+  "id": "01a28472-f081-7577-a291-6bf3398289c2",
+  "notes": "出處：11 §8「寫入時拒絕」〔推得：D250、D326〕。",
+  "parent": "01a28472-f081-756f-be33-2c48181bbed8",
+  "rank": "a7",
+  "statement": [
+    {
+      "text": "deny-overrides 的 "
+    },
+    {
+      "ref": "01a28471-820a-778d-83f9-96b05d8d5ae9"
+    },
+    {
+      "text": " 沒有寫 deny，或其他 "
+    },
+    {
+      "ref": "01a28471-820a-778f-b9ac-21dc59f58952"
+    },
+    {
+      "text": " 的表寫了 deny 時，寫入拒絕。"
+    }
+  ]
+}

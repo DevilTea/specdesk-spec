@@ -1,0 +1,58 @@
+{
+  "demonstrates": [
+    "01a28472-362b-7470-a663-d9903beafc1d",
+    "01a28472-362b-7474-9515-0507339301eb",
+    "01a28472-362b-7475-8218-7cf8bec81a17",
+    "01a28472-362b-7476-9fdd-f17325cac6f7"
+  ],
+  "given": [
+    {
+      "text": [
+        {
+          "text": "名詞 paymentMethod 是 enum，有 CARD、COD"
+        }
+      ]
+    },
+    {
+      "text": [
+        {
+          "text": "名詞「總額」是 decimal、scale 是 2"
+        }
+      ]
+    }
+  ],
+  "id": "01a28472-362b-747d-a46f-de3e85274525",
+  "then": [
+    {
+      "text": [
+        {
+          "text": "檔案裡 CARD、COD 和 overLimit 存 enum 值的 ID"
+        }
+      ]
+    },
+    {
+      "text": [
+        {
+          "text": "「總額」的條件是 100 到 200.49 的格點，含 100、不含 200.50"
+        }
+      ]
+    },
+    {
+      "text": [
+        {
+          "text": "讀回時 MCP 寫 CARD、COD 和 overLimit"
+        }
+      ]
+    }
+  ],
+  "title": "enum 輸出和儲存格的寫法",
+  "when": [
+    {
+      "text": [
+        {
+          "text": "Agent 寫入一條規則：when 寫 paymentMethod 為 [CARD, COD]、「總額」為 { gte: \"100\", lt: \"200.50\" }，then 寫輸出 reason 為 overLimit"
+        }
+      ]
+    }
+  ]
+}

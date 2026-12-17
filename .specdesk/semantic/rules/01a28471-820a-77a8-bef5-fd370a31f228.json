@@ -1,0 +1,113 @@
+{
+  "decisionTable": {
+    "hitPolicy": "unique",
+    "id": "01a28471-83f9-76ba-bbd3-35835439183f",
+    "inputs": [
+      {
+        "id": "01a28471-83f9-76bb-bbf2-ec7a465e9d41",
+        "source": {
+          "noun": "01a28471-820a-779c-98ed-7a71637bf046"
+        }
+      },
+      {
+        "id": "01a28471-83f9-76bc-ab4b-c6c0fef8c9af",
+        "source": {
+          "noun": "01a28471-820a-779d-a343-c7a72ac563c6"
+        }
+      }
+    ],
+    "key": "decisionInputStatus",
+    "outputs": [
+      {
+        "id": "01a28471-83f9-76bd-b586-58754aee9e2b",
+        "key": "status",
+        "title": "結果",
+        "type": {
+          "type": "enum",
+          "values": [
+            {
+              "id": "01a28471-83f9-76be-87d0-c3c9b7c01c40",
+              "title": "缺口",
+              "value": "gap"
+            },
+            {
+              "id": "01a28471-83f9-76bf-accb-886f446806d5",
+              "title": "決定",
+              "value": "decided"
+            },
+            {
+              "id": "01a28471-83f9-76c0-b6ab-ea54f7f9fd19",
+              "title": "矛盾",
+              "value": "contradiction"
+            }
+          ]
+        }
+      }
+    ],
+    "rules": [
+      {
+        "id": "01a28471-83f9-76c1-b167-dd520b47861f",
+        "key": "gap",
+        "then": {
+          "01a28471-83f9-76bd-b586-58754aee9e2b": "01a28471-83f9-76be-87d0-c3c9b7c01c40"
+        },
+        "when": {
+          "01a28471-83f9-76bb-bbf2-ec7a465e9d41": false
+        },
+        "why": [
+          {
+            "text": "沒有規則命中，表沒有回答這組輸入。"
+          }
+        ]
+      },
+      {
+        "id": "01a28471-83f9-76c2-90b9-1016d90d3f42",
+        "key": "decided",
+        "then": {
+          "01a28471-83f9-76bd-b586-58754aee9e2b": "01a28471-83f9-76bf-accb-886f446806d5"
+        },
+        "when": {
+          "01a28471-83f9-76bb-bbf2-ec7a465e9d41": true,
+          "01a28471-83f9-76bc-ab4b-c6c0fef8c9af": true
+        },
+        "why": [
+          {
+            "text": "決定結果的那組規則給出同一組輸出。"
+          }
+        ]
+      },
+      {
+        "id": "01a28471-83f9-76c3-b81a-90689a2e925d",
+        "key": "contradiction",
+        "then": {
+          "01a28471-83f9-76bd-b586-58754aee9e2b": "01a28471-83f9-76c0-b6ab-ea54f7f9fd19"
+        },
+        "when": {
+          "01a28471-83f9-76bb-bbf2-ec7a465e9d41": true,
+          "01a28471-83f9-76bc-ab4b-c6c0fef8c9af": false
+        },
+        "why": [
+          {
+            "text": "同一組輸入有不只一個答案。"
+          }
+        ]
+      }
+    ],
+    "title": "一組輸入在決策表上的結果"
+  },
+  "id": "01a28471-820a-77a8-bef5-fd370a31f228",
+  "notes": "出處：11 §8「bedrock/decision 的決策表和 match」〔推得：D235、D326〕（unique 下命中多條、輸出全部相同時是「決定」）、〔推得：D235、D326、D369〕（deny-overrides 的「一致」比較全部的輸出，數值依數學上的值比較）；狀態照 table-format.md 的 gap、decided、contradiction。",
+  "parent": "01a28471-820a-77a1-bf10-ff551696734b",
+  "rank": "a6",
+  "statement": [
+    {
+      "text": "一組輸入沒有規則命中時是缺口；"
+    },
+    {
+      "ref": "01a28471-820a-7791-992c-79864c2cad67"
+    },
+    {
+      "text": " 的輸出全部相同時是決定；輸出不完全相同時是矛盾。"
+    }
+  ]
+}

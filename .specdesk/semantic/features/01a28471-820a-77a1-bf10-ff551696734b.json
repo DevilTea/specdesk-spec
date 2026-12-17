@@ -1,0 +1,6 @@
+{
+  "id": "01a28471-820a-77a1-bf10-ff551696734b",
+  "notes": "出處：RFC 11 §8 開頭到「bedrock/decision 的決策表和 match」〔共識：D235、D250、D261、D262、D326、D343、D344、D371〕，以及 hit policy 的意思（「重疊和矛盾照 hit policy 的意思判斷」〔推得：D235〕）。決定結果的那組規則和結果的狀態照 RFC §8 指向的 bedrock/decision 決策表格式（packages/bedrock/docs/decision/table-format.md「hit policy 和 match 的結果」）；D326 定這三種是 bedrock 的原生語意。決策表的名稱在名稱空間見 Rule 01a28416-f7d6-7362-a0a6-2dc6a3fdfc2d；數值寫入時的正規形式見 Rule 01a28415-5c01-744d-9f10-2ab7db4f9341。不寫：跨 Rule 的決策組合（backlog §11，D326 第 (4) 點）；編譯器放在 specdesk（程式的位置，不是產品行為）；開始用 bedrock/decision 之前先做 D315 的條件式工作（流程）。",
+  "summary": "Rule 可以用一張決策表當內文，依輸入欄的值組合由規則選出輸出。決策表是權威，statement 是一句摘要。hit policy 只有 unique、first、deny-overrides：它決定命中的規則裡哪些決定結果，結果是缺口、決定或矛盾。落在宣告的不可能的組合裡的輸入在值域之外。",
+  "title": "決策表的定位和 hit policy"
+}

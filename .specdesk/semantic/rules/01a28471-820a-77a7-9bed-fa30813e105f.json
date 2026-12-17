@@ -1,0 +1,160 @@
+{
+  "decisionTable": {
+    "hitPolicy": "unique",
+    "id": "01a28471-83f7-7107-97f7-d0e49e2e6492",
+    "infeasible": [
+      {
+        "id": "01a28471-83f9-76b9-88d6-2807e8952c44",
+        "when": {
+          "01a28471-83f8-7570-b1f5-dc1a01c73445": [
+            "01a28471-820d-75ad-9b89-d9264a580a14",
+            "01a28471-820d-75ae-a3c4-b1e0593c8748"
+          ],
+          "01a28471-83f8-7571-8e4c-103f01c6e227": true
+        },
+        "why": [
+          {
+            "text": "只有 deny-overrides 的表寫 deny，其他 hit policy 沒有 deny 規則。"
+          }
+        ]
+      }
+    ],
+    "inputs": [
+      {
+        "id": "01a28471-83f8-7570-b1f5-dc1a01c73445",
+        "source": {
+          "noun": "01a28471-820a-778f-b9ac-21dc59f58952"
+        }
+      },
+      {
+        "id": "01a28471-83f8-7571-8e4c-103f01c6e227",
+        "source": {
+          "noun": "01a28471-820a-779b-8ce4-a06d81848084"
+        }
+      }
+    ],
+    "key": "decidingRuleSelection",
+    "outputs": [
+      {
+        "id": "01a28471-83f8-7572-8993-db82d15f7145",
+        "key": "decidingSet",
+        "title": "決定結果的那組規則",
+        "type": {
+          "type": "enum",
+          "values": [
+            {
+              "id": "01a28471-83f8-7573-8ee2-fc4a873ea15d",
+              "title": "全部命中的規則",
+              "value": "allMatched"
+            },
+            {
+              "id": "01a28471-83f8-7574-845d-2bab25a44c3b",
+              "title": "第一條命中的規則",
+              "value": "firstMatched"
+            },
+            {
+              "id": "01a28471-83f8-7575-9002-8882408b5e55",
+              "title": "命中的 deny 規則",
+              "value": "matchedDenyRules"
+            }
+          ]
+        }
+      }
+    ],
+    "rules": [
+      {
+        "id": "01a28471-83f8-7576-9fc3-141bdc694dfb",
+        "key": "unique",
+        "then": {
+          "01a28471-83f8-7572-8993-db82d15f7145": "01a28471-83f8-7573-8ee2-fc4a873ea15d"
+        },
+        "when": {
+          "01a28471-83f8-7570-b1f5-dc1a01c73445": "01a28471-820d-75ad-9b89-d9264a580a14"
+        },
+        "why": [
+          {
+            "text": "unique 看全部命中的規則。"
+          }
+        ]
+      },
+      {
+        "id": "01a28471-83f9-76b6-9514-0a07586b6d14",
+        "key": "first",
+        "then": {
+          "01a28471-83f8-7572-8993-db82d15f7145": "01a28471-83f8-7574-845d-2bab25a44c3b"
+        },
+        "when": {
+          "01a28471-83f8-7570-b1f5-dc1a01c73445": "01a28471-820d-75ae-a3c4-b1e0593c8748"
+        },
+        "why": [
+          {
+            "text": "first 只看第一條命中的規則。"
+          }
+        ]
+      },
+      {
+        "id": "01a28471-83f9-76b7-989a-2fbb999e82b0",
+        "key": "denyMatched",
+        "then": {
+          "01a28471-83f8-7572-8993-db82d15f7145": "01a28471-83f8-7575-9002-8882408b5e55"
+        },
+        "when": {
+          "01a28471-83f8-7570-b1f5-dc1a01c73445": "01a28471-820d-75af-88f9-01ff4983dd2c",
+          "01a28471-83f8-7571-8e4c-103f01c6e227": true
+        },
+        "why": [
+          {
+            "text": "命中 deny 規則時由命中的 deny 規則決定。"
+          }
+        ]
+      },
+      {
+        "id": "01a28471-83f9-76b8-94a8-1af08b143c13",
+        "key": "noDenyMatched",
+        "then": {
+          "01a28471-83f8-7572-8993-db82d15f7145": "01a28471-83f8-7573-8ee2-fc4a873ea15d"
+        },
+        "when": {
+          "01a28471-83f8-7570-b1f5-dc1a01c73445": "01a28471-820d-75af-88f9-01ff4983dd2c",
+          "01a28471-83f8-7571-8e4c-103f01c6e227": false
+        },
+        "why": [
+          {
+            "text": "沒有命中 deny 規則時看全部命中的規則。"
+          }
+        ]
+      }
+    ],
+    "title": "決定結果的那組規則"
+  },
+  "id": "01a28471-820a-77a7-9bed-fa30813e105f",
+  "notes": "出處：11 §8「重疊和矛盾照 hit policy 的意思判斷」〔推得：D235〕、D326 第 (3) 點（三種是 bedrock 決策表的原生語意）；deny-overrides 的那組規則照 RFC §8 指向的 table-format.md「hit policy 和 match 的結果」。只有 deny-overrides 的表有 deny 規則，所以其他 hit policy 下「命中 deny 規則」宣告成不可能的組合。",
+  "parent": "01a28471-820a-77a1-bf10-ff551696734b",
+  "rank": "a5",
+  "statement": [
+    {
+      "ref": "01a28471-820a-7791-992c-79864c2cad67"
+    },
+    {
+      "text": " 依 "
+    },
+    {
+      "ref": "01a28471-820a-778f-b9ac-21dc59f58952"
+    },
+    {
+      "text": " 選出：unique 是全部 "
+    },
+    {
+      "ref": "01a28471-820a-7790-b2f7-13e2892724db"
+    },
+    {
+      "text": "，first 是第一條命中的規則，deny-overrides 在命中的規則裡有 "
+    },
+    {
+      "ref": "01a28471-820a-7792-a077-16e8b4a83ce5"
+    },
+    {
+      "text": " 時是命中的 deny 規則，沒有時是全部命中的規則。"
+    }
+  ]
+}

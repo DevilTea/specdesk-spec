@@ -1,0 +1,144 @@
+{
+  "demonstrates": [
+    "01a28472-f081-7577-a291-6bf3398289c2"
+  ],
+  "examples": {
+    "expects": [
+      {
+        "id": "01a28472-f277-7308-b4b0-c04c68cd4ebb",
+        "source": {
+          "output": "01a28472-f206-7564-b55c-4e5ca6e69102"
+        }
+      }
+    ],
+    "inputs": [
+      {
+        "id": "01a28472-f277-7306-8299-d55d3b98619c",
+        "source": {
+          "noun": "01a28471-820a-778f-b9ac-21dc59f58952"
+        }
+      },
+      {
+        "id": "01a28472-f277-7307-811f-9d5620e45d01",
+        "source": {
+          "noun": "01a28471-820a-779e-8d3c-ba45181d3d57"
+        }
+      }
+    ],
+    "rows": [
+      {
+        "expect": {
+          "01a28472-f277-7308-b4b0-c04c68cd4ebb": true
+        },
+        "id": "01a28472-f278-76a4-9976-4077434ad966",
+        "source": "requirement",
+        "title": "deny-overrides 沒寫 deny",
+        "values": {
+          "01a28472-f277-7306-8299-d55d3b98619c": "01a28471-820d-75af-88f9-01ff4983dd2c",
+          "01a28472-f277-7307-811f-9d5620e45d01": false
+        }
+      },
+      {
+        "expect": {
+          "01a28472-f277-7308-b4b0-c04c68cd4ebb": false
+        },
+        "id": "01a28472-f278-76a5-9768-f7c0b32e2107",
+        "source": "requirement",
+        "title": "deny-overrides 寫了 deny",
+        "values": {
+          "01a28472-f277-7306-8299-d55d3b98619c": "01a28471-820d-75af-88f9-01ff4983dd2c",
+          "01a28472-f277-7307-811f-9d5620e45d01": true
+        }
+      },
+      {
+        "expect": {
+          "01a28472-f277-7308-b4b0-c04c68cd4ebb": true
+        },
+        "id": "01a28472-f278-76a6-8bd7-b5d809cd9a73",
+        "source": "requirement",
+        "title": "unique 寫了 deny",
+        "values": {
+          "01a28472-f277-7306-8299-d55d3b98619c": "01a28471-820d-75ad-9b89-d9264a580a14",
+          "01a28472-f277-7307-811f-9d5620e45d01": true
+        }
+      },
+      {
+        "expect": {
+          "01a28472-f277-7308-b4b0-c04c68cd4ebb": true
+        },
+        "id": "01a28472-f278-76a7-b5dd-e614680ff303",
+        "source": "requirement",
+        "title": "first 寫了 deny",
+        "values": {
+          "01a28472-f277-7306-8299-d55d3b98619c": "01a28471-820d-75ae-a3c4-b1e0593c8748",
+          "01a28472-f277-7307-811f-9d5620e45d01": true
+        }
+      },
+      {
+        "expect": {
+          "01a28472-f277-7308-b4b0-c04c68cd4ebb": false
+        },
+        "id": "01a28472-f278-76a8-ac2f-1fd4f99e5685",
+        "source": "requirement",
+        "title": "first 沒寫 deny",
+        "values": {
+          "01a28472-f277-7306-8299-d55d3b98619c": "01a28471-820d-75ae-a3c4-b1e0593c8748",
+          "01a28472-f277-7307-811f-9d5620e45d01": false
+        }
+      }
+    ]
+  },
+  "given": [
+    {
+      "text": [
+        {
+          "text": "Agent 寫入一張 "
+        },
+        {
+          "ref": "01a28471-820a-778d-83f9-96b05d8d5ae9"
+        },
+        {
+          "text": "，"
+        },
+        {
+          "ref": "01a28471-820a-778f-b9ac-21dc59f58952"
+        },
+        {
+          "text": " 是 "
+        },
+        {
+          "value": "01a28472-f277-7306-8299-d55d3b98619c"
+        },
+        {
+          "text": "，寫了 deny 是 "
+        },
+        {
+          "value": "01a28472-f277-7307-811f-9d5620e45d01"
+        }
+      ]
+    }
+  ],
+  "id": "01a28472-f081-7585-8569-37af1dbd2583",
+  "then": [
+    {
+      "text": [
+        {
+          "text": "寫入拒絕是 "
+        },
+        {
+          "value": "01a28472-f277-7308-b4b0-c04c68cd4ebb"
+        }
+      ]
+    }
+  ],
+  "title": "deny 欄位和 hit policy",
+  "when": [
+    {
+      "text": [
+        {
+          "text": "寫入"
+        }
+      ]
+    }
+  ]
+}

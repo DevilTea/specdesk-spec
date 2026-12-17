@@ -1,0 +1,63 @@
+{
+  "demonstrates": [
+    "01a28472-f081-7578-a771-f2599f217680",
+    "01a28472-f081-7579-8d5b-d4b88ee492e7",
+    "01a28472-f081-757a-8b4d-dd957110e937"
+  ],
+  "given": [
+    {
+      "text": [
+        {
+          "text": "condition Rule R 錨定條件事件 pay，"
+        },
+        {
+          "ref": "01a28471-820a-778d-83f9-96b05d8d5ae9"
+        },
+        {
+          "text": " 有 enum 輸出 decision，值是 accept、reject"
+        }
+      ]
+    }
+  ],
+  "id": "01a28472-f081-7586-9119-dad3d3939405",
+  "then": [
+    {
+      "text": [
+        {
+          "text": "四次寫入都整批拒絕"
+        }
+      ]
+    }
+  ],
+  "title": "hit policy、deny 和 guard 指錯",
+  "when": [
+    {
+      "text": [
+        {
+          "text": "Agent 寫入 hitPolicy 為 priority 的表"
+        }
+      ]
+    },
+    {
+      "text": [
+        {
+          "text": "Agent 寫入 deny 指定輸出 reason 的 deny-overrides 表，表裡沒有 reason"
+        }
+      ]
+    },
+    {
+      "text": [
+        {
+          "text": "Agent 寫入 guard 指定輸出 reason 的表"
+        }
+      ]
+    },
+    {
+      "text": [
+        {
+          "text": "Agent 寫入一條規則，then 寫 decision 為 hold"
+        }
+      ]
+    }
+  ]
+}

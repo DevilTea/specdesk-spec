@@ -1,0 +1,80 @@
+{
+  "demonstrates": [
+    "01a28472-362b-746b-afc9-31d7015018f8",
+    "01a28472-362b-746c-ab0b-216da56f70ee",
+    "01a28472-362b-746e-936f-294d04883296",
+    "01a28472-362b-746f-aa83-2355bf878bf3",
+    "01a28472-362b-7471-afb8-521a290cb1ec",
+    "01a28472-362b-7472-996a-69b35342a31c"
+  ],
+  "given": [
+    {
+      "text": [
+        {
+          "text": "Rule R 的 "
+        },
+        {
+          "ref": "01a28471-820a-778d-83f9-96b05d8d5ae9"
+        },
+        {
+          "text": " paymentDecision 讀 Predicate amountMatchesTotal、名詞 paymentMethod、公式 total 和「訂單」Lifecycle 的 member payment"
+        }
+      ]
+    },
+    {
+      "text": [
+        {
+          "text": "paymentDecision 有輸出 allowed、三條規則和一筆不可能的組合「貨到付款 × 金額超過 20000」，理由「貨到付款的上限由收款規則擋下」"
+        }
+      ]
+    }
+  ],
+  "id": "01a28472-362b-747b-befe-0acd0ea8eb17",
+  "then": [
+    {
+      "text": [
+        {
+          "text": "讀到 key、hitPolicy、inputs、outputs、rules、infeasible，規則照寫入的順序"
+        }
+      ]
+    },
+    {
+      "text": [
+        {
+          "text": "MCP 讀到的欄寫名稱和 payment 的 key"
+        }
+      ]
+    },
+    {
+      "text": [
+        {
+          "text": "檔案裡的欄存三個定義的 ID、lifecycleId 和 member 的 ID"
+        }
+      ]
+    },
+    {
+      "text": [
+        {
+          "text": "allowed 不在名稱空間裡，例子表用 paymentDecision.allowed 引用它"
+        }
+      ]
+    }
+  ],
+  "title": "讀取決策表的格式",
+  "when": [
+    {
+      "text": [
+        {
+          "text": "Agent 讀取 R"
+        }
+      ]
+    },
+    {
+      "text": [
+        {
+          "text": "作者打開 R 的檔案"
+        }
+      ]
+    }
+  ]
+}

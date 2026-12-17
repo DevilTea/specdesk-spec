@@ -1,0 +1,122 @@
+{
+  "decisionTable": {
+    "hitPolicy": "unique",
+    "id": "01a28473-e1bb-71f6-8b2b-4b088a9814e5",
+    "inputs": [
+      {
+        "id": "01a28473-e1bb-71f7-9717-6dac34f7565c",
+        "source": {
+          "noun": "01a28471-820a-779f-a8be-eca2d760ce86"
+        }
+      },
+      {
+        "id": "01a28473-e1bb-71f8-9938-9d1977b557c4",
+        "source": {
+          "noun": "01a28471-820a-77a0-8871-2f383187f6e0"
+        }
+      }
+    ],
+    "key": "tableGuardFinding",
+    "outputs": [
+      {
+        "id": "01a28473-e1bb-71f9-ab56-684b0824d0d3",
+        "key": "finding",
+        "title": "診斷",
+        "type": {
+          "type": "enum",
+          "values": [
+            {
+              "id": "01a28473-e1bb-71fa-9cfd-1421f27bf1d5",
+              "title": "已知矛盾",
+              "value": "knownContradiction"
+            },
+            {
+              "id": "01a28473-e1bb-71fb-bcbd-71808f77ee9a",
+              "title": "未完成",
+              "value": "unfinished"
+            },
+            {
+              "id": "01a28473-e1bb-71fc-8d74-49ddb151d80d",
+              "title": "沒有 guard 的診斷",
+              "value": "noFinding"
+            }
+          ]
+        }
+      }
+    ],
+    "rules": [
+      {
+        "id": "01a28473-e1bb-71fd-9d7f-4d89c7d3c55e",
+        "key": "completeTable",
+        "then": {
+          "01a28473-e1bb-71f9-ab56-684b0824d0d3": "01a28473-e1bb-71fa-9cfd-1421f27bf1d5"
+        },
+        "when": {
+          "01a28473-e1bb-71f7-9717-6dac34f7565c": [
+            "01a28471-820d-75b0-9131-d17f2dd20f21",
+            "01a28471-820d-75b1-b51c-011db171565d"
+          ],
+          "01a28473-e1bb-71f8-9938-9d1977b557c4": false
+        },
+        "why": [
+          {
+            "text": "表已經完整，guard 在任何快照上都永遠不產生或永遠產生（D388、D276）。"
+          }
+        ]
+      },
+      {
+        "id": "01a28473-e1bb-71fe-9065-28e4f2a02471",
+        "key": "unfinishedTable",
+        "then": {
+          "01a28473-e1bb-71f9-ab56-684b0824d0d3": "01a28473-e1bb-71fb-bcbd-71808f77ee9a"
+        },
+        "when": {
+          "01a28473-e1bb-71f7-9717-6dac34f7565c": [
+            "01a28471-820d-75b0-9131-d17f2dd20f21",
+            "01a28471-820d-75b1-b51c-011db171565d"
+          ],
+          "01a28473-e1bb-71f8-9938-9d1977b557c4": true
+        },
+        "why": [
+          {
+            "text": "缺口和矛盾的輸入兩邊都不算，作者補完之後結果會變（D388）。"
+          }
+        ]
+      },
+      {
+        "id": "01a28473-e1bb-71ff-8846-c6513bb7f0a0",
+        "key": "bothOccur",
+        "then": {
+          "01a28473-e1bb-71f9-ab56-684b0824d0d3": "01a28473-e1bb-71fc-8d74-49ddb151d80d"
+        },
+        "when": {
+          "01a28473-e1bb-71f7-9717-6dac34f7565c": "01a28471-820d-75b2-af9f-d67610c3ea6b"
+        },
+        "why": [
+          {
+            "text": "有組合產生、也有組合不產生，guard 的檢查通過（D235、D250）。"
+          }
+        ]
+      }
+    ],
+    "title": "表本身的 guard 診斷"
+  },
+  "id": "01a28473-e032-7114-b07a-450dfd1a6f4b",
+  "notes": "出處：11 §7.4「決策表本身的 guard 診斷」〔共識：D388〕：不看 Lifecycle 的可達快照。表已經完整時，在任何可達快照上結果都相同；表還有缺口或矛盾時，那些輸入兩邊都不算，作者補完之後結果會變。表本身的診斷成立時，可達快照上的 guard 診斷不重複回報（§7 變更集的 Rule 01a28467-08b4-760f-b404-369d75a8b6d1）。",
+  "parent": "01a28473-e032-710e-985c-1f22ec35b261",
+  "rank": "a5",
+  "statement": [
+    {
+      "ref": "01a28471-820a-779a-a120-a89cd7841017"
+    },
+    {
+      "text": " 在 "
+    },
+    {
+      "ref": "01a28471-820a-778d-83f9-96b05d8d5ae9"
+    },
+    {
+      "text": " 本身就沒有組合產生、或沒有組合不產生條件事件時：表沒有缺口也沒有矛盾算已知矛盾，還有缺口或矛盾算未完成。"
+    }
+  ]
+}
