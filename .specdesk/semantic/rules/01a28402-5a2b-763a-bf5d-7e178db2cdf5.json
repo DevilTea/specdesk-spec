@@ -1,0 +1,30 @@
+{
+  "anchors": [
+    {
+      "kind": "invariant",
+      "lifecycleId": "01a276c4-ac9c-70fd-87c9-77f4464ed568",
+      "member": [
+        "01a276c4-ac9d-7696-85f3-925208f354d9"
+      ],
+      "state": "01a276c4-ac9d-76b3-96cd-4f59cab68d04"
+    }
+  ],
+  "constrains": [
+    "01a276c4-ac9c-70f4-8ab7-ddb8ba18e2e7"
+  ],
+  "id": "01a28402-5a2b-763a-bf5d-7e178db2cdf5",
+  "notes": "出處：10 §4「先保留主題」（D132、D144）。錨在「變更集」Lifecycle 的 abandoned 狀態，不錨在放棄事件：merge 結果不明時放棄的變更集，之後確認已經落地就改成已 merge（D219），主題也就留下來。先開只含主題的變更集 merge 掉、再讓各變更集用 derivedFrom 指向它，是寫進 skill 的撰寫指引（D144），不是產品行為，所以不另寫 Rule；Scenario「先 merge 的主題不受放棄影響」示範它的效果。",
+  "parent": "01a28402-5a2b-762f-ac43-d3216bb956c9",
+  "rank": "aA",
+  "statement": [
+    {
+      "text": "變更集已放棄時，只存在這個變更集裡的"
+    },
+    {
+      "ref": "01a28402-5a2b-7628-8e21-109732ea95cd"
+    },
+    {
+      "text": "跟著刪除；已經 merge 進長期分支的主題不受影響。"
+    }
+  ]
+}
