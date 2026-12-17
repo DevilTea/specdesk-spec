@@ -1,0 +1,49 @@
+{
+  "demonstrates": [
+    "01a281a0-0f54-73c1-9a2e-304c8dc3bb3c"
+  ],
+  "given": [
+    {
+      "text": [
+        {
+          "text": "王小明有 QA 和後端兩個職責：QA 給 test.write 和 fixture.write，後端給 fixture.write，沒有給 test.write"
+        }
+      ]
+    },
+    {
+      "text": [
+        {
+          "text": "他的一張有效 Agent token 限定 QA 和後端，選定了 test.write 和 fixture.write"
+        }
+      ]
+    }
+  ],
+  "id": "01a283f0-4263-74c1-aace-df0028c59e9e",
+  "notes": "出處：22 §1.2 限定職責的例子；D179、D450 第 (2) 點。Scenario「每次請求重新計算 token 能用的權限」的決策表把限定職責的聯集折成一個布林值（D451 第 (2) 點），分辨不出這個讀法，所以這個例子寫成文字。",
+  "then": [
+    {
+      "text": [
+        {
+          "text": "test.write 不能用：只有 QA 給"
+        }
+      ]
+    },
+    {
+      "text": [
+        {
+          "text": "fixture.write 照樣能用：王小明仍然擁有的後端也給"
+        }
+      ]
+    }
+  ],
+  "title": "限定 QA 和後端的 Agent token，擁有者失去 QA",
+  "when": [
+    {
+      "text": [
+        {
+          "text": "王小明失去 QA 職責之後，用這張 token 送出請求"
+        }
+      ]
+    }
+  ]
+}
