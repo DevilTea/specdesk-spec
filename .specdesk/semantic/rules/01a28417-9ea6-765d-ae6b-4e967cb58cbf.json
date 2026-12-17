@@ -1,11 +1,11 @@
 {
   "id": "01a28417-9ea6-765d-ae6b-4e967cb58cbf",
-  "notes": "出處：11 §2「寫入時就拒絕的錯誤」的例外〔推得：D110、D323〕：牽涉另一個資源，算目標不存在，照 D110 處理。D323 之後引用存元素的內部 ID。MCP 用 key 寫 Lifecycle 引用、key 解析不到時的處理不在 11 §2，這裡不寫（見回報）。",
+  "notes": "出處：11 §2「寫入時就拒絕的錯誤」的例外〔推得：D110、D323〕和「寫成 key 和寫成 ID 的分別」〔共識：D453〕：寫成 ID、但那個 ID 不存在時，照 D110 寫入成功，validate 報 error、擋 merge。寫成 key、解析不到的情形是下一條。",
   "parent": "01a28417-9ea6-7654-beab-931ef4bfb31a",
   "rank": "a6",
   "statement": [
     {
-      "text": "錨點或決策表的條件引用的 Lifecycle 元素不存在時，寫入照樣成功，validate 報 error、擋 merge。"
+      "text": "錨點或決策表的條件用 ID 引用的 Lifecycle 元素不存在時，寫入照樣成功，validate 報 error、擋 merge。"
     }
   ]
 }

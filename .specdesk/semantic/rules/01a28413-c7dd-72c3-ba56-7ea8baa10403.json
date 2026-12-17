@@ -50,7 +50,7 @@
         },
         "why": [
           {
-            "text": "目標存在卻不是 Scenario，同一筆寫入就看得出來，和 11 §2 的關聯一樣寫入拒絕（D439 第 (4) 點）。"
+            "text": "目標存在卻不是 Scenario（包括已軟刪除的），同一筆寫入就看得出來，寫入拒絕（D439 第 (4) 點、D453）。"
           }
         ]
       },
@@ -92,7 +92,7 @@
     "title": "主情境的目標的檢查"
   },
   "id": "01a28413-c7dd-72c3-ba56-7ea8baa10403",
-  "notes": "出處：11 §2「Feature 的主情境」細節〔推得：D439〕；D439 第 (4) 點。",
+  "notes": "出處：11 §2「Feature 的主情境」細節〔推得：D439〕；D439 第 (4) 點；目標已軟刪除、而且不是 Scenario 時寫入拒絕，給 warning 的「已軟刪除」指已軟刪除的 Scenario〔共識：D453〕。2026-12-17 13:30:59Z 試寫確認：同一批刪掉一條 Rule 再把主情境指向它，寫入拒絕（semantic.main_scenario_kind）。",
   "parent": "01a28413-c7dd-72a7-87d3-9c16e5e30d62",
   "rank": "aJ",
   "statement": [
@@ -100,7 +100,7 @@
       "ref": "01a28413-c7dd-72aa-9208-c39bda24b50f"
     },
     {
-      "text": " 的目標存在卻不是 Scenario 時，寫入拒絕；目標不存在、已軟刪除，或不是示範這個 Feature 或它的 Rule 的 Scenario 時，validate 給 warning、不擋 merge，閱讀模式改用後備。"
+      "text": " 的目標存在卻不是 Scenario 時（包括已軟刪除的），寫入拒絕；目標不存在、是已軟刪除的 Scenario，或是沒有示範這個 Feature 或它的 Rule 的 Scenario 時，validate 給 warning、不擋 merge，閱讀模式改用後備。"
     }
   ]
 }

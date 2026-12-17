@@ -1,11 +1,11 @@
 {
   "id": "01a28413-c7dd-72c1-9f99-12e14437b442",
-  "notes": "出處：11 §2「只有 Feature 和 Rule」〔共識：D336〕：有寫就不能是空的；「寫入時就拒絕的錯誤」〔共識：D250〕：資源本身就看得出來的錯誤寫入拒絕。拿掉最後一個目標時要拒絕、還是把 constrains 欄位拿掉，RFC 沒有寫，這裡不寫（review 01a28424-42de，回報 owner）。",
+  "notes": "出處：11 §2「只有 Feature 和 Rule」〔共識：D336〕：有寫就不能是空的；「寫入時就拒絕的錯誤」〔共識：D250〕：資源本身就看得出來的錯誤寫入拒絕。所以不需要 constrains 時就不寫這個欄位；RFC 已經有答案（D453 第 7 點不改 RFC）。",
   "parent": "01a28413-c7dd-72a7-87d3-9c16e5e30d62",
   "rank": "aH",
   "statement": [
     {
-      "text": "Rule 的 constrains 寫成空的時，寫入拒絕。"
+      "text": "Rule 的 constrains 寫成空的時，寫入拒絕；不需要 constrains 時不寫這個欄位。"
     }
   ]
 }
