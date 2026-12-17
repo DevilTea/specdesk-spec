@@ -1,6 +1,6 @@
 {
   "id": "01a28439-d0c1-732d-b487-2e4db0ff8ec2",
-  "notes": "出處：RFC 11 §2「Gherkin 限制」「第 1 階段的最小匯出」（D59、D66、D250、D253、D258、D285、D321、D331）。需要 .feature 檔的測試工具透過 API 匯出（Rule 7598）。從長期分支匯出等交接（P1-16）需要讀 Git 物件時一起做，RFC 沒寫成需求，這裡不寫。衍生 Scenario 的 tag（@spec:lifecycle:、@spec:path:）在 11 §7.5，之後寫。例子列匯出的 Scenario 標題格式 RFC 寫明是實作細節，不寫。",
+  "notes": "出處：RFC 11 §2「Gherkin 限制」「第 1 階段的最小匯出」（D59、D66、D250、D253、D258、D285、D321、D331）。需要 .feature 檔的測試工具透過 API 匯出（Rule 01a28428-8e7e-7598-b104-38a2fa56b5b9）。從長期分支匯出等交接（P1-16）需要讀 Git 物件時一起做，RFC 沒寫成需求，這裡不寫。衍生 Scenario 的 tag（@spec:lifecycle:、@spec:path:）寫在 Feature「Lifecycle 的衍生物」（Rule 01a28467-08b4-7642-abd9-9030bd4f351e 到 01a28467-08b4-7645-be1e-88be1202f85f）。例子列匯出的 Scenario 標題格式 RFC 寫明是實作細節，不寫。 11 §2「第 1 階段的最小匯出」講步驟不是一行的那一句還有兩件事，這裡沒有寫成 Rule：(1)「和範圍內的 Scenario 不合法時一樣」暗示範圍內有不合法的 Scenario 時整個匯出也拒絕，但 RFC 沒有說什麼算不合法（validate 的 error，或別的條件），也沒有另外一條寫這件事；(2)「寫出來會被讀成另一個關鍵字的檢查也看接起來的文字」提到的檢查，RFC 本身沒有定義（只有 research/f00-foundation.md 寫了 gherkin.ambiguous_step，那不是權威）。兩點都等 owner 補 RFC（D442）。",
   "summary": "透過 API 把一個 Feature 的手寫 Scenario 匯出成一個 .feature 檔，帶 @spec: tag；例子表的每一列匯出成自己的 Scenario。匯出結果是標準 Gherkin 的子集：沒有 Background、Outline 和表格，每一步一行。也可以另外要求每份 Lifecycle 一個衍生 Scenario 檔。",
   "title": "Gherkin 匯出"
 }

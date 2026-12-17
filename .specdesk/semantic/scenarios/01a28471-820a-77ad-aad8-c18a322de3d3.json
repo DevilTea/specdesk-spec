@@ -1,8 +1,7 @@
 {
   "demonstrates": [
     "01a28471-820a-77a2-853d-d182c7811d02",
-    "01a28471-820a-77a3-a8ea-13eb5a64c418",
-    "01a28471-820a-77a4-9059-9264ece0ce23"
+    "01a28471-820a-77a3-a8ea-13eb5a64c418"
   ],
   "given": [
     {
@@ -27,6 +26,7 @@
     }
   ],
   "id": "01a28471-820a-77ad-aad8-c18a322de3d3",
+  "notes": "原本的「執行 validate」和「診斷指回 codLimit 的 ID」兩步拿掉：這張表沒有會產生診斷的地方，statement 和表不一致是 review finding，不是 validate 的診斷。診斷指回規則 ID 改由 Scenario「決策表的診斷指回規則的 ID」示範。",
   "then": [
     {
       "text": [
@@ -41,13 +41,6 @@
           "text": "作者修正之前，實作照 paymentDecision 的 10000"
         }
       ]
-    },
-    {
-      "text": [
-        {
-          "text": "validate 的診斷指回 codLimit 的 ID，不是編譯後的名稱"
-        }
-      ]
     }
   ],
   "title": "付款決策表當 Rule 的內文",
@@ -56,13 +49,6 @@
       "text": [
         {
           "text": "審查的人比對 R 的 statement 和 paymentDecision"
-        }
-      ]
-    },
-    {
-      "text": [
-        {
-          "text": "執行 validate"
         }
       ]
     }

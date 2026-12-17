@@ -1,11 +1,12 @@
 {
   "definition": [
     {
-      "text": "一個被改到的分類的核准規則要求的人數 N：預設 1，topic、sketch 預設 0、團隊可以調高（22 §2.1、D124、D143）；Asset 不是分類，固定不需要核准（D249）。0 表示不需要核准，但 merge 仍然要有權限。"
+      "text": "一個被改到的分類的核准規則要求的有效核准人數 N（22 §2.1、D124）；0 表示這個分類不需要核准，但 merge 仍然要有權限。Asset 不是分類，固定不需要核准（D249）。"
     }
   ],
   "id": "01a276c4-ac9c-70f5-9b48-60755a406160",
   "key": "approvalsRequired",
+  "notes": "各分類的預設值是需求，寫在 Rule：主題分類在 Feature「想法與主題」的 Rule「主題分類的…預設是 0」（01a28402-5a2b-7639-b6c3-b09b43c011e1），草圖分類在 Feature「線框草圖」的 Rule 01a284fa-7287-717b-bd92-12f34d80bca2，其他分類在 Feature「變更集從草稿到 merge」的 Rule 01a284fc-23f7-729e-b3f1-562fa464c1be（authoring §13：名詞只放定義）。",
   "title": "這個分類需要的核准數",
   "type": {
     "min": "0",

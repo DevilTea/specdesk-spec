@@ -1,0 +1,62 @@
+{
+  "demonstrates": [
+    "01a28471-820a-77a4-9059-9264ece0ce23",
+    "01a284ff-c531-7486-b77b-dda83800da56"
+  ],
+  "given": [
+    {
+      "text": [
+        {
+          "text": "Rule R 帶一張 unique 的 "
+        },
+        {
+          "ref": "01a28471-820a-778d-83f9-96b05d8d5ae9"
+        },
+        {
+          "text": " paymentDecision"
+        }
+      ]
+    },
+    {
+      "text": [
+        {
+          "text": "規則 codLimit 寫貨到付款、金額大於 10000 時不接受，規則 codAccepted 寫貨到付款時接受"
+        }
+      ]
+    }
+  ],
+  "id": "01a284ff-c531-7487-a339-7cced8072b46",
+  "notes": "從 Scenario「付款決策表當 Rule 的內文」拆出（review 留言串 01a2847d-9f2a-7538-9d7a-bed7e00546db）：Given 放一個真的會產生診斷的矛盾。",
+  "then": [
+    {
+      "text": [
+        {
+          "text": "validate 在 R 上報 "
+        },
+        {
+          "ref": "01a28471-820a-7797-b1e4-c63cbbaa9d96"
+        },
+        {
+          "text": "：貨到付款、金額大於 10000 時 codLimit 和 codAccepted 給的輸出不同"
+        }
+      ]
+    },
+    {
+      "text": [
+        {
+          "text": "診斷指回 codLimit、codAccepted 的規則 ID 和兩個欄的 ID，不是編譯後的名稱"
+        }
+      ]
+    }
+  ],
+  "title": "決策表的診斷指回規則的 ID",
+  "when": [
+    {
+      "text": [
+        {
+          "text": "執行 validate"
+        }
+      ]
+    }
+  ]
+}

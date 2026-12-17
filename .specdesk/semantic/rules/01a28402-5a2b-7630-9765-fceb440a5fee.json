@@ -1,6 +1,6 @@
 {
   "id": "01a28402-5a2b-7630-9765-fceb440a5fee",
-  "notes": "出處：10 §2 的表（D153，補上標題）和「必填的欄位」；D64、D454 第 (6) 點。標題是簡短的名稱。只有標題必填，狀態有預設值（進行中，見「主題的狀態由 Agent 設定」那條 Rule），其他內容可以省略，但有給就不能是空的：想法簡述不能是空白，user story 草稿、連結和 Asset 的列表至少一項，每一項不能是空的。和程式一致（src/platform/topics/topic.ts 的 validateTopicData）。程式另外要求標題只有一行，RFC 沒有寫（D253 只管 Feature 和 Contract 的 title），這裡不寫。草圖那一列另寫一條 Rule。",
+  "notes": "出處：10 §2 的表（D153，補上標題）和「必填的欄位」；D64、D454 第 (6) 點。標題是簡短的名稱。狀態的預設值是進行中，見「主題的狀態由 Agent 設定」那條 Rule。連結和 Asset 是 參考資料 的兩部分（10 §2）。和程式一致（src/platform/topics/topic.ts 的 validateTopicData）。程式另外要求標題只有一行，RFC 沒有寫（D253 只管 Feature 和 Contract 的 title），這裡不寫。草圖那一列另寫一條 Rule。",
   "parent": "01a28402-5a2b-762f-ac43-d3216bb956c9",
   "rank": "a0",
   "statement": [
@@ -26,7 +26,19 @@
       "ref": "01a28402-5a2b-762b-9426-d2bb74ab3200"
     },
     {
-      "text": "。只有標題必填，其他內容可以不給，但給了就不能是空的；"
+      "text": "。只有標題必填；"
+    },
+    {
+      "ref": "01a28402-5a2b-7629-b0ed-c59a16e8715a"
+    },
+    {
+      "text": " 可以不給，給了就不能是空白；"
+    },
+    {
+      "ref": "01a28402-5a2b-762a-b17f-ed0bf4dc9829"
+    },
+    {
+      "text": "、連結和 Asset 的列表可以不給，給了至少要有一項，每一項不能是空的；"
     },
     {
       "ref": "01a28402-5a2b-762c-b1fd-4d6aec7e00fd"
