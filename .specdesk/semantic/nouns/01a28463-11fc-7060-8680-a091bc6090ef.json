@@ -1,0 +1,61 @@
+{
+  "definition": [
+    {
+      "text": "寫入 "
+    },
+    {
+      "ref": "01a28461-30fd-7342-9c0a-d5f6d65238e1"
+    },
+    {
+      "text": " 時，一個元素帶的 id 和它的 key 屬於哪一種情況。"
+    }
+  ],
+  "id": "01a28463-11fc-7060-8680-a091bc6090ef",
+  "key": "keyViewIdCase",
+  "title": "寫入 key 檢視時元素帶的 id",
+  "type": {
+    "type": "enum",
+    "values": [
+      {
+        "id": "01a28463-11ff-7488-b75e-7e67aa59910f",
+        "title": "沒帶 id，同一個範圍有同 key 的既有元素",
+        "value": "NO_ID_KEY_MATCHES"
+      },
+      {
+        "id": "01a28463-11ff-7489-9d34-6aa6bee2b718",
+        "title": "沒帶 id，同一個範圍沒有同 key 的既有元素",
+        "value": "NO_ID_NEW_KEY"
+      },
+      {
+        "id": "01a28463-11ff-748a-8b9b-b0c9ddeefc8b",
+        "title": "沒帶 id，照 key 沿用的 ID 在同一次寫入被另一個元素用 id 明寫",
+        "value": "NO_ID_KEY_ID_TAKEN"
+      },
+      {
+        "id": "01a28463-11ff-748b-bb00-139284a08045",
+        "title": "帶的 id 是這份 Lifecycle 既有、同一種元素的 ID",
+        "value": "ID_EXISTING_SAME_KIND"
+      },
+      {
+        "id": "01a28463-11ff-748c-bf04-591e480dc9a0",
+        "title": "帶的 id 格式正確，這份 Lifecycle 沒有元素使用",
+        "value": "ID_UNKNOWN_FREE"
+      },
+      {
+        "id": "01a28463-11ff-748d-8335-bda34353cf42",
+        "title": "帶的 id 是別種元素正在使用的 ID",
+        "value": "ID_OTHER_KIND"
+      },
+      {
+        "id": "01a28463-11ff-748e-887f-b9a90e2ebca4",
+        "title": "同一次寫入裡前面的元素已經明寫這個 id",
+        "value": "ID_REPEATED_IN_WRITE"
+      },
+      {
+        "id": "01a28463-11ff-748f-8155-bcf43eaa0f6a",
+        "title": "帶的 id 不是小寫的 UUIDv7",
+        "value": "ID_MALFORMED"
+      }
+    ]
+  }
+}

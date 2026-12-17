@@ -1,0 +1,61 @@
+{
+  "demonstrates": [
+    "01a28463-11fd-7535-8be6-7a960bc651ee",
+    "01a28463-11fd-7536-9e02-2e7c646899cc"
+  ],
+  "given": [],
+  "id": "01a28463-11fd-754b-b028-9dcc0b30fa72",
+  "then": [
+    {
+      "text": [
+        {
+          "text": "R 寫入成功，錨點存 pay 的元素 ID"
+        }
+      ]
+    },
+    {
+      "text": [
+        {
+          "text": "Q 那一批整批拒絕"
+        }
+      ]
+    },
+    {
+      "text": [
+        {
+          "text": "P 寫入成功，validate 報 error"
+        }
+      ]
+    }
+  ],
+  "title": "同一批新建 Lifecycle 再錨定",
+  "when": [
+    {
+      "text": [
+        {
+          "text": "Agent 在同一批新建 "
+        },
+        {
+          "ref": "01a28461-30fd-733a-8beb-3c96a044f965"
+        },
+        {
+          "text": "「訂單」和 Rule R，R 的錨點用 key pay"
+        }
+      ]
+    },
+    {
+      "text": [
+        {
+          "text": "Agent 另一批寫 Rule Q，錨點用 key 指向不存在的 Lifecycle"
+        }
+      ]
+    },
+    {
+      "text": [
+        {
+          "text": "Agent 再寫 Rule P，錨點直接寫一個不存在的元素 ID"
+        }
+      ]
+    }
+  ]
+}

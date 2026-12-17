@@ -1,0 +1,60 @@
+{
+  "demonstrates": [
+    "01a28461-30fd-7358-881b-806deb41c290",
+    "01a28461-30fd-7359-8339-95ec5d4e360e",
+    "01a28461-30fd-735c-a91b-5308ccfeaaa9"
+  ],
+  "given": [
+    {
+      "text": [
+        {
+          "ref": "01a28461-30fd-733a-8beb-3c96a044f965"
+        },
+        {
+          "text": "「推送」是合成：推送的 member 和計數器 retries（c0 到 c3，c3 標 final）"
+        }
+      ]
+    },
+    {
+      "text": [
+        {
+          "text": "公開事件「重試」同時送給推送的 retry 和 retries 的 inc"
+        }
+      ]
+    }
+  ],
+  "id": "01a28461-30fd-7367-b5b6-8a8591fe99ee",
+  "then": [
+    {
+      "text": [
+        {
+          "text": "retries 在 c3"
+        }
+      ]
+    },
+    {
+      "text": [
+        {
+          "text": "「重試」不可用，只剩「放棄」"
+        }
+      ]
+    },
+    {
+      "text": [
+        {
+          "text": "沒有 dead end 的診斷"
+        }
+      ]
+    }
+  ],
+  "title": "重試最多三次",
+  "when": [
+    {
+      "text": [
+        {
+          "text": "重試三次之後檢查可用事件"
+        }
+      ]
+    }
+  ]
+}

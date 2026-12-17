@@ -1,0 +1,138 @@
+{
+  "decisionTable": {
+    "hitPolicy": "unique",
+    "id": "01a28465-1a5a-76e7-88b3-5253c5c9dbd2",
+    "inputs": [
+      {
+        "id": "01a28465-1a5a-76e8-85d2-3c2f42485b7c",
+        "source": {
+          "noun": "01a28465-18fb-714b-9d7d-804d25f9bd49"
+        }
+      }
+    ],
+    "key": "diagnosticGate",
+    "outputs": [
+      {
+        "id": "01a28465-1a5a-76e9-9fb9-dfb3882ac931",
+        "key": "blocksMerge",
+        "title": "擋 merge",
+        "type": {
+          "type": "boolean"
+        }
+      },
+      {
+        "id": "01a28465-1a5a-76ea-9ec7-e582523b9c44",
+        "key": "atG2",
+        "title": "在 G2",
+        "type": {
+          "type": "enum",
+          "values": [
+            {
+              "id": "01a28465-1a5a-76eb-8c6e-e96a82bfd98b",
+              "title": "列進 advisory",
+              "value": "advisory"
+            },
+            {
+              "id": "01a28465-1a5a-76ec-a47e-0374255c07dc",
+              "title": "擋正式交付，可以豁免",
+              "value": "blocksUnlessWaived"
+            },
+            {
+              "id": "01a28465-1a5a-76ed-8cac-92d6b9714ad1",
+              "title": "由 Workspace 設定決定，預設不擋",
+              "value": "bySetting"
+            }
+          ]
+        }
+      }
+    ],
+    "rules": [
+      {
+        "id": "01a28465-1a5a-76ee-adee-4befdf4ea586",
+        "key": "incomplete",
+        "then": {
+          "01a28465-1a5a-76e9-9fb9-dfb3882ac931": false,
+          "01a28465-1a5a-76ea-9ec7-e582523b9c44": "01a28465-1a5a-76eb-8c6e-e96a82bfd98b"
+        },
+        "when": {
+          "01a28465-1a5a-76e8-85d2-3c2f42485b7c": "01a28465-18fd-729d-9737-0e8ab77c8e66"
+        },
+        "why": [
+          {
+            "text": "未完成永遠不擋 merge，理由同 D81；在 G2 照 D241 列進 advisory（D265）。"
+          }
+        ]
+      },
+      {
+        "id": "01a28465-1a5a-76ef-b20e-f973c0e1149f",
+        "key": "checkIncomplete",
+        "then": {
+          "01a28465-1a5a-76e9-9fb9-dfb3882ac931": false,
+          "01a28465-1a5a-76ea-9ec7-e582523b9c44": "01a28465-1a5a-76eb-8c6e-e96a82bfd98b"
+        },
+        "when": {
+          "01a28465-1a5a-76e8-85d2-3c2f42485b7c": "01a28465-18fd-729e-9009-a84b9d3eb486"
+        },
+        "why": [
+          {
+            "text": "檢查沒有完成永遠不擋 merge；在 G2 列進 advisory（D265）。"
+          }
+        ]
+      },
+      {
+        "id": "01a28465-1a5a-76f0-adc6-eb15b045ef35",
+        "key": "knownContradiction",
+        "then": {
+          "01a28465-1a5a-76e9-9fb9-dfb3882ac931": false,
+          "01a28465-1a5a-76ea-9ec7-e582523b9c44": "01a28465-1a5a-76ec-a47e-0374255c07dc"
+        },
+        "when": {
+          "01a28465-1a5a-76e8-85d2-3c2f42485b7c": "01a28465-18fd-729f-b858-52fc29e0f83c"
+        },
+        "why": [
+          {
+            "text": "已知矛盾不擋 merge，擋正式交付，可以由人豁免（D265）。"
+          }
+        ]
+      },
+      {
+        "id": "01a28465-1a5a-76f1-b623-9a73d1826be9",
+        "key": "coverageGap",
+        "then": {
+          "01a28465-1a5a-76e9-9fb9-dfb3882ac931": false,
+          "01a28465-1a5a-76ea-9ec7-e582523b9c44": "01a28465-1a5a-76ed-8cac-92d6b9714ad1"
+        },
+        "when": {
+          "01a28465-1a5a-76e8-85d2-3c2f42485b7c": "01a28465-18fd-72a0-ba22-3eb024075e75"
+        },
+        "why": [
+          {
+            "text": "覆蓋缺口不擋 merge，G2 由 Workspace 設定決定，預設不擋（D90、D265）。"
+          }
+        ]
+      }
+    ],
+    "title": "四種診斷在 merge 和 G2 的處理"
+  },
+  "id": "01a28465-18fb-715f-a06d-e7a0c194c2a7",
+  "notes": "出處：11 §7.4 的表〔共識：D265〕，D241、D90。",
+  "parent": "01a28465-18fb-715d-91f9-b4ed06a2da5e",
+  "rank": "a1",
+  "statement": [
+    {
+      "text": "四種 "
+    },
+    {
+      "ref": "01a28465-18fb-714b-9d7d-804d25f9bd49"
+    },
+    {
+      "text": " 都不擋 merge；在 "
+    },
+    {
+      "plain": "G2"
+    },
+    {
+      "text": "，未完成和檢查沒有完成列進 advisory，已知矛盾擋正式交付、可以由人豁免，覆蓋缺口由 Workspace 設定決定。"
+    }
+  ]
+}

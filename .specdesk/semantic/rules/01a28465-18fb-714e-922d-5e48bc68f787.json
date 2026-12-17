@@ -1,0 +1,307 @@
+{
+  "decisionTable": {
+    "hitPolicy": "unique",
+    "id": "01a28465-1a59-72e1-8eef-ad88312519b1",
+    "inputs": [
+      {
+        "id": "01a28465-1a59-72e2-949a-78e0dba74500",
+        "source": {
+          "noun": "01a28465-18fb-714a-bd29-b47f5584243a"
+        }
+      }
+    ],
+    "key": "lifecycleFindingHandling",
+    "outputs": [
+      {
+        "id": "01a28465-1a59-72e3-8bdc-abaabfef49c6",
+        "key": "handling",
+        "title": "處理",
+        "type": {
+          "type": "enum",
+          "values": [
+            {
+              "id": "01a28465-1a59-72e4-b83e-6be4a32ff849",
+              "title": "寫入拒絕",
+              "value": "refusedOnWrite"
+            },
+            {
+              "id": "01a28465-1a59-72e5-b362-55512f8a9344",
+              "title": "未完成",
+              "value": "incomplete"
+            },
+            {
+              "id": "01a28465-1a59-72e6-bd08-f2258b06f25d",
+              "title": "檢查沒有完成",
+              "value": "checkIncomplete"
+            },
+            {
+              "id": "01a28465-1a5a-76d5-a251-e0352286d0f1",
+              "title": "已知矛盾",
+              "value": "knownContradiction"
+            },
+            {
+              "id": "01a28465-1a5a-76d6-8f32-dd6f67387066",
+              "title": "資訊，不屬於四種",
+              "value": "information"
+            }
+          ]
+        }
+      }
+    ],
+    "rules": [
+      {
+        "id": "01a28465-1a5a-76d7-9590-dcd4267a396f",
+        "key": "modelInvalid",
+        "then": {
+          "01a28465-1a59-72e3-8bdc-abaabfef49c6": "01a28465-1a59-72e4-b83e-6be4a32ff849"
+        },
+        "when": {
+          "01a28465-1a59-72e2-949a-78e0dba74500": "01a28465-18fc-7088-b502-5f71e841e0d8"
+        },
+        "why": [
+          {
+            "text": "模型無效擋寫入，和 schema 錯誤一樣（11 §7.4 的表，D241）。"
+          }
+        ]
+      },
+      {
+        "id": "01a28465-1a5a-76d8-9f2c-09df8a8bb724",
+        "key": "notCompiledInLimit",
+        "then": {
+          "01a28465-1a59-72e3-8bdc-abaabfef49c6": "01a28465-1a59-72e4-b83e-6be4a32ff849"
+        },
+        "when": {
+          "01a28465-1a59-72e2-949a-78e0dba74500": "01a28465-18fc-7089-a5c4-a0cf15f56607"
+        },
+        "why": [
+          {
+            "text": "有效性根本沒有檢查（11 §7.2〔推得：D250〕）。"
+          }
+        ]
+      },
+      {
+        "id": "01a28465-1a5a-76d9-ac74-be2576ded85a",
+        "key": "checkOverLimit",
+        "then": {
+          "01a28465-1a59-72e3-8bdc-abaabfef49c6": "01a28465-1a59-72e6-bd08-f2258b06f25d"
+        },
+        "when": {
+          "01a28465-1a59-72e2-949a-78e0dba74500": "01a28465-18fc-708a-bdb4-1b11bd506182"
+        },
+        "why": [
+          {
+            "text": "寫入照樣成功（11 §7.2〔共識：D250〕），歸屬照 D276。"
+          }
+        ]
+      },
+      {
+        "id": "01a28465-1a5a-76da-8e1a-69d575d98ca5",
+        "key": "deadEnd",
+        "then": {
+          "01a28465-1a59-72e3-8bdc-abaabfef49c6": "01a28465-1a59-72e5-b362-55512f8a9344"
+        },
+        "when": {
+          "01a28465-1a59-72e2-949a-78e0dba74500": "01a28465-18fc-708b-b4f6-802a2654130d"
+        },
+        "why": [
+          {
+            "text": "D276 列的未完成。"
+          }
+        ]
+      },
+      {
+        "id": "01a28465-1a5a-76db-b54b-e57b3dd61899",
+        "key": "otherDefineWarning",
+        "then": {
+          "01a28465-1a59-72e3-8bdc-abaabfef49c6": "01a28465-1a59-72e5-b362-55512f8a9344"
+        },
+        "when": {
+          "01a28465-1a59-72e2-949a-78e0dba74500": "01a28465-18fc-708c-a82e-e6214a64e7bb"
+        },
+        "why": [
+          {
+            "text": "比照到不了的規則（11 §7.4〔推得：D276〕）。"
+          }
+        ]
+      },
+      {
+        "id": "01a28465-1a5a-76dc-8aab-14755c641414",
+        "key": "necessaryAssertionFail",
+        "then": {
+          "01a28465-1a59-72e3-8bdc-abaabfef49c6": "01a28465-1a5a-76d5-a251-e0352286d0f1"
+        },
+        "when": {
+          "01a28465-1a59-72e2-949a-78e0dba74500": "01a28465-18fc-708d-967a-ff4c4fb62d20"
+        },
+        "why": [
+          {
+            "text": "只有必要 assertion 的 FAIL 算已知矛盾（D265）。"
+          }
+        ]
+      },
+      {
+        "id": "01a28465-1a5a-76dd-bfad-ff4fcff0968d",
+        "key": "exploratoryAssertionFail",
+        "then": {
+          "01a28465-1a59-72e3-8bdc-abaabfef49c6": "01a28465-1a5a-76d6-8f32-dd6f67387066"
+        },
+        "when": {
+          "01a28465-1a59-72e2-949a-78e0dba74500": "01a28465-18fc-708e-9d79-d0961013a391"
+        },
+        "why": [
+          {
+            "text": "不屬於四種（11 §7.4〔推得：D265、D277〕）。"
+          }
+        ]
+      },
+      {
+        "id": "01a28465-1a5a-76de-8b93-d5786603100e",
+        "key": "conditionEventUnanchored",
+        "then": {
+          "01a28465-1a59-72e3-8bdc-abaabfef49c6": "01a28465-1a59-72e5-b362-55512f8a9344"
+        },
+        "when": {
+          "01a28465-1a59-72e2-949a-78e0dba74500": "01a28465-18fc-708f-a562-bd0d2b16c8ed"
+        },
+        "why": [
+          {
+            "text": "D276 列的未完成。"
+          }
+        ]
+      },
+      {
+        "id": "01a28465-1a5a-76df-98a8-22e1a64255d4",
+        "key": "wordingMissing",
+        "then": {
+          "01a28465-1a59-72e3-8bdc-abaabfef49c6": "01a28465-1a59-72e5-b362-55512f8a9344"
+        },
+        "when": {
+          "01a28465-1a59-72e2-949a-78e0dba74500": "01a28465-18fc-7090-9b79-440c7fb3c049"
+        },
+        "why": [
+          {
+            "text": "作者還沒寫完（11 §7.4〔推得：D276〕）。"
+          }
+        ]
+      },
+      {
+        "id": "01a28465-1a5a-76e0-bd77-9cf1c23e0840",
+        "key": "emptyMachine",
+        "then": {
+          "01a28465-1a59-72e3-8bdc-abaabfef49c6": "01a28465-1a59-72e5-b362-55512f8a9344"
+        },
+        "when": {
+          "01a28465-1a59-72e2-949a-78e0dba74500": "01a28465-18fc-7091-a585-427a780b976b"
+        },
+        "why": [
+          {
+            "text": "D276 列的未完成（D260）。"
+          }
+        ]
+      },
+      {
+        "id": "01a28465-1a5a-76e1-ab36-389e9f128601",
+        "key": "singleOutcomeStep",
+        "then": {
+          "01a28465-1a59-72e3-8bdc-abaabfef49c6": "01a28465-1a59-72e5-b362-55512f8a9344"
+        },
+        "when": {
+          "01a28465-1a59-72e2-949a-78e0dba74500": "01a28465-18fc-7092-8674-66b145bad4cd"
+        },
+        "why": [
+          {
+            "text": "D276 列的未完成。"
+          }
+        ]
+      },
+      {
+        "id": "01a28465-1a5a-76e2-9358-3094e0424833",
+        "key": "interruptOnlyStep",
+        "then": {
+          "01a28465-1a59-72e3-8bdc-abaabfef49c6": "01a28465-1a59-72e5-b362-55512f8a9344"
+        },
+        "when": {
+          "01a28465-1a59-72e2-949a-78e0dba74500": "01a28465-18fc-7093-8597-cd6ec12dd59a"
+        },
+        "why": [
+          {
+            "text": "11 §7.4〔推得：D276、D300〕。"
+          }
+        ]
+      },
+      {
+        "id": "01a28465-1a5a-76e3-8112-18ee8e0d5faa",
+        "key": "foldChain",
+        "then": {
+          "01a28465-1a59-72e3-8bdc-abaabfef49c6": "01a28465-1a59-72e5-b362-55512f8a9344"
+        },
+        "when": {
+          "01a28465-1a59-72e2-949a-78e0dba74500": "01a28465-18fc-7094-a213-68b66c63d6ca"
+        },
+        "why": [
+          {
+            "text": "D301：提醒作者改寫。"
+          }
+        ]
+      },
+      {
+        "id": "01a28465-1a5a-76e4-9a21-bd99d466a4de",
+        "key": "stateOperationUnanswered",
+        "then": {
+          "01a28465-1a59-72e3-8bdc-abaabfef49c6": "01a28465-1a59-72e5-b362-55512f8a9344"
+        },
+        "when": {
+          "01a28465-1a59-72e2-949a-78e0dba74500": "01a28465-18fc-7095-8648-a8405cac2a03"
+        },
+        "why": [
+          {
+            "text": "D241、D276 列的未完成。"
+          }
+        ]
+      },
+      {
+        "id": "01a28465-1a5a-76e5-89fb-841f13cf2e8a",
+        "key": "userCannotFinish",
+        "then": {
+          "01a28465-1a59-72e3-8bdc-abaabfef49c6": "01a28465-1a5a-76d6-8f32-dd6f67387066"
+        },
+        "when": {
+          "01a28465-1a59-72e2-949a-78e0dba74500": "01a28465-18fc-7096-8e41-fc710f6c04fd"
+        },
+        "why": [
+          {
+            "text": "很多模型本來就要靠系統事件或有條件的事件才走得到 final（D296）。"
+          }
+        ]
+      },
+      {
+        "id": "01a28465-1a5a-76e6-989a-31db765eab26",
+        "key": "foldNondeterminism",
+        "then": {
+          "01a28465-1a59-72e3-8bdc-abaabfef49c6": "01a28465-1a5a-76d6-8f32-dd6f67387066"
+        },
+        "when": {
+          "01a28465-1a59-72e2-949a-78e0dba74500": "01a28465-18fc-7097-b895-1f3ce0e05994"
+        },
+        "why": [
+          {
+            "text": "D276：只列成資訊。"
+          }
+        ]
+      }
+    ],
+    "title": "Lifecycle 檢查結果的處理"
+  },
+  "id": "01a28465-18fb-714e-922d-5e48bc68f787",
+  "notes": "出處：11 §7.4 的檢查表和「各診斷的歸屬」〔共識：D241、D265、D276、D296〕及推得的各條；每一條規則的出處寫在 why。四種診斷擋不擋 merge 和 G2 在 Feature「四種診斷」。",
+  "parent": "01a28465-18fb-714d-9bbd-c12af5e2c597",
+  "rank": "a0",
+  "statement": [
+    {
+      "ref": "01a28461-30fd-733a-8beb-3c96a044f965"
+    },
+    {
+      "text": " 檢查得到的每一種結果，照表處理：寫入拒絕，或歸成未完成、檢查沒有完成、已知矛盾，或只列成資訊。"
+    }
+  ]
+}

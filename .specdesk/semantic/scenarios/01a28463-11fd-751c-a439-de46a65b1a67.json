@@ -1,0 +1,55 @@
+{
+  "demonstrates": [
+    "01a28463-11fc-7068-a301-e8f56687a701",
+    "01a28463-11fd-7512-baa0-e3f108233bd7"
+  ],
+  "given": [
+    {
+      "text": [
+        {
+          "text": "Rule R 錨定 "
+        },
+        {
+          "ref": "01a28461-30fd-733a-8beb-3c96a044f965"
+        },
+        {
+          "text": "「訂單」的事件 pay"
+        }
+      ]
+    }
+  ],
+  "id": "01a28463-11fd-751c-a439-de46a65b1a67",
+  "then": [
+    {
+      "text": [
+        {
+          "text": "pay 被移除，settle 是新元素"
+        }
+      ]
+    },
+    {
+      "text": [
+        {
+          "text": "「訂單」的行為差異列出 pay 移除和 settle 新增"
+        }
+      ]
+    },
+    {
+      "text": [
+        {
+          "text": "validate 報 R 的錨點目標不存在"
+        }
+      ]
+    }
+  ],
+  "title": "沒帶 id 換 key",
+  "when": [
+    {
+      "text": [
+        {
+          "text": "Agent 寫回時 pay 沒有帶 id，key 寫成 settle"
+        }
+      ]
+    }
+  ]
+}

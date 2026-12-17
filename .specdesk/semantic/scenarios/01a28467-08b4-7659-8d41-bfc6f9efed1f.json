@@ -1,0 +1,84 @@
+{
+  "demonstrates": [
+    "01a28467-08b4-764a-8426-3a07cdda3fd1",
+    "01a28467-08b4-764b-b42f-4b2df8d2eaa6",
+    "01a28467-08b4-764d-9dd9-50de7d5a82f6"
+  ],
+  "given": [
+    {
+      "text": [
+        {
+          "text": "Scenario X 的 eventPath 指向不存在的事件 ID"
+        }
+      ]
+    },
+    {
+      "text": [
+        {
+          "text": "Scenario Y 的 eventPath 用的 "
+        },
+        {
+          "ref": "01a28461-30fd-733a-8beb-3c96a044f965"
+        },
+        {
+          "text": " 已軟刪除"
+        }
+      ]
+    }
+  ],
+  "id": "01a28467-08b4-7659-8d41-bfc6f9efed1f",
+  "then": [
+    {
+      "text": [
+        {
+          "text": "X 是 error，擋 merge"
+        }
+      ]
+    },
+    {
+      "text": [
+        {
+          "text": "Y 只有 warning"
+        }
+      ]
+    },
+    {
+      "text": [
+        {
+          "text": "Z 整批拒絕"
+        }
+      ]
+    },
+    {
+      "text": [
+        {
+          "text": "重放照常回傳結果"
+        }
+      ]
+    }
+  ],
+  "title": "eventPath 的引用",
+  "when": [
+    {
+      "text": [
+        {
+          "text": "執行 validate"
+        }
+      ]
+    },
+    {
+      "text": [
+        {
+          "text": "Agent 寫入 Scenario Z，eventPath 的事件序列是空的"
+        }
+      ]
+    },
+    {
+      "text": [
+        {
+          "text": "Agent 用 key 和元素 ID 混寫，要求不儲存的重放"
+        }
+      ]
+    }
+  ]
+}

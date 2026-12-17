@@ -1,0 +1,60 @@
+{
+  "demonstrates": [
+    "01a28463-11fc-7066-a468-495d28287149",
+    "01a28463-11fc-7067-972e-9a80324e6a49",
+    "01a28463-11fc-7068-a301-e8f56687a701"
+  ],
+  "given": [
+    {
+      "text": [
+        {
+          "ref": "01a28461-30fd-733a-8beb-3c96a044f965"
+        },
+        {
+          "text": "「訂單」有狀態 draft、paid 和 cancelled"
+        }
+      ]
+    }
+  ],
+  "id": "01a28463-11fd-7519-b7bb-94bc4db79a12",
+  "then": [
+    {
+      "text": [
+        {
+          "text": "讀到的狀態以 draft、paid、cancelled 為屬性名稱，每個裡面有 id，沒有 key 欄位"
+        }
+      ]
+    },
+    {
+      "text": [
+        {
+          "text": "同一個讀取有以 key 為名稱的 Config 檢視"
+        }
+      ]
+    },
+    {
+      "text": [
+        {
+          "text": "寫回之後 cancelled 被移除"
+        }
+      ]
+    }
+  ],
+  "title": "讀取和寫回 key 檢視",
+  "when": [
+    {
+      "text": [
+        {
+          "text": "Agent 讀取「訂單」"
+        }
+      ]
+    },
+    {
+      "text": [
+        {
+          "text": "Agent 拿掉 cancelled，其他元素帶原本的 id 整份寫回"
+        }
+      ]
+    }
+  ]
+}

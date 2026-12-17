@@ -1,0 +1,71 @@
+{
+  "demonstrates": [
+    "01a28463-11fd-7540-90a3-11062e02fc5a",
+    "01a28463-11fd-7541-b211-c6e2208ed3fc",
+    "01a28463-11fd-7542-b3b9-fc556734fc73"
+  ],
+  "given": [
+    {
+      "text": [
+        {
+          "text": "Rule Q 有 Predicate couponWithinSubtotal"
+        }
+      ]
+    }
+  ],
+  "id": "01a28463-11fd-7553-8608-2565674858da",
+  "then": [
+    {
+      "text": [
+        {
+          "text": "R 寫入成功，錨點存 couponWithinSubtotal 的 ID"
+        }
+      ]
+    },
+    {
+      "text": [
+        {
+          "text": "S 整批拒絕"
+        }
+      ]
+    },
+    {
+      "text": [
+        {
+          "text": "T 寫入成功，validate 報 error、擋 merge"
+        }
+      ]
+    }
+  ],
+  "title": "錨點連到 Predicate",
+  "when": [
+    {
+      "text": [
+        {
+          "text": "Agent 寫入 Rule R，paid 的 invariant 錨點的 predicate 寫 couponWithinSubtotal"
+        }
+      ]
+    },
+    {
+      "text": [
+        {
+          "text": "Agent 寫入 Rule S，pay 的 data 錨點寫了 predicate"
+        }
+      ]
+    },
+    {
+      "text": [
+        {
+          "text": "Agent 寫入 Rule T，invariant 錨點的 predicate 寫一個不存在的 Predicate ID"
+        }
+      ]
+    },
+    {
+      "text": [
+        {
+          "text": "執行 validate"
+        }
+      ]
+    }
+  ]
+}

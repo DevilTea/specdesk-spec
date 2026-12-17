@@ -1,0 +1,6 @@
+{
+  "id": "01a28465-18fb-715d-91f9-b4ed06a2da5e",
+  "notes": "出處：RFC 11 §7.4「診斷的種類」〔共識：D265〕、「各診斷的歸屬」〔共識：D276、D312、D314、D327、D388、D392〕和 W-03 新增的診斷（2026-12-09）的推得。已經寫在別處的不重寫：Lifecycle 的檢查結果（Feature「Lifecycle 的檢查和診斷的歸屬」）、eventPath 走不通（Feature「Lifecycle 的衍生物」）、guard 的檢查（Feature「guard 的跨模型檢查和 guard 抽象」）、例子落在不可能的組合（Rule 01a2843a-f368-769a-8cba-5044f806af83）和 guard 缺輸入（Rule 01a2843a-f368-769e-847b-e4ee0bdc4c8e）、invariant 錨點範圍的歸類和 assume 的反例（§6 的 Feature「連到 Predicate 的 invariant 錨點」）、性質檢查和 PBT 的歸類、證不出時只標層級（§6 的 Feature「公式的 property-based testing」）；證明的上限在 Feature「Lifecycle 檢查和公式證明的預算」、沒有例子的邊界和存活的 mutant（§6 的 Feature「例子的邊界、強度和來源提示」）、「抽樣通過」是證據層級（§6）。決策表本身的 guard 診斷（D388）隨 11 §8 寫。G2 的閘門本身在第 6 階段實作（第 1 階段只在 readiness 呈現），不寫。診斷碼的名稱是實作細節（W-03 設計第三版 §3.9），不寫。",
+  "summary": "readiness 的診斷分成未完成、檢查沒有完成、已知矛盾和覆蓋缺口四種。四種都不擋 merge；在 G2，未完成和檢查沒有完成列進 advisory，已知矛盾擋正式交付、可以由人豁免，覆蓋缺口照 Workspace 設定。規格自己打架（決策表矛盾、例子和結構不一致、公式超出範圍）是已知矛盾；作者還沒寫完的是未完成；預算用完是檢查沒有完成。",
+  "title": "四種診斷"
+}

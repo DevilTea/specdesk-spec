@@ -1,0 +1,6 @@
+{
+  "id": "01a28463-11fd-752f-9883-4bc4cfd35ab4",
+  "notes": "出處：RFC 11 §7.3〔共識：D231、D232、D250、D261、D312、D323、D386〕及推得的各條。已經在規格裡的：種類和目標的組合不允許時寫入拒絕（Rule 01a28417-9ea6-765b-bc8e-9b30b84ef737）、用 ID 引用的元素不存在時 validate 擋 merge（Rule 01a28417-9ea6-765d-ae6b-4e967cb58cbf）、用 key 寫的引用解析不到時寫入拒絕（Rule 01a28433-d60f-7678-8ae9-2f480f6b09b0）、錨點不是關係（Rule 01a28438-6612-707d-8a40-9fe1537465fa），這裡不重寫。連到 Predicate 的錨點算不算驗證依據、範圍和 assume 在 §6 的 Feature「連到 Predicate 的 invariant 錨點」；覆蓋在 §6 的 Feature「測試依據覆蓋」。錨點在 Impact 的處理屬於 RFC 21 §5。「條件事件沒有 condition Rule」的診斷歸屬在 Feature「Lifecycle 的檢查和診斷的歸屬」。",
+  "summary": "Rule 用錨點指向 Lifecycle 的公開事件或狀態，種類是 condition、data、permission 或 invariant，種類決定允許的目標。錨點存元素 ID，MCP 可以寫 key。每個條件事件都要有 condition Rule。invariant 錨點可以連到一個 Predicate。模型裡被引用的元素可以刪掉，引用照 D110 擋 merge。",
+  "title": "Lifecycle 錨點"
+}

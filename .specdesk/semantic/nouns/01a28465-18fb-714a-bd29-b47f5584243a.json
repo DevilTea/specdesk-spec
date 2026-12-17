@@ -1,0 +1,101 @@
+{
+  "definition": [
+    {
+      "text": "檢查一份 "
+    },
+    {
+      "ref": "01a28461-30fd-733a-8beb-3c96a044f965"
+    },
+    {
+      "text": " 時得到的一種結果。"
+    }
+  ],
+  "id": "01a28465-18fb-714a-bd29-b47f5584243a",
+  "key": "lifecycleFinding",
+  "title": "Lifecycle 的檢查結果",
+  "type": {
+    "type": "enum",
+    "values": [
+      {
+        "id": "01a28465-18fc-7088-b502-5f71e841e0d8",
+        "title": "define() 的 error：模型無效",
+        "value": "MODEL_INVALID"
+      },
+      {
+        "id": "01a28465-18fc-7089-a5c4-a0cf15f56607",
+        "title": "編譯完成之前就用完上限",
+        "value": "NOT_COMPILED_IN_LIMIT"
+      },
+      {
+        "id": "01a28465-18fc-708a-bdb4-1b11bd506182",
+        "title": "模型有效，探索可達狀態時用完上限",
+        "value": "CHECK_OVER_LIMIT"
+      },
+      {
+        "id": "01a28465-18fc-708b-b4f6-802a2654130d",
+        "title": "define() 的 warning：dead end",
+        "value": "DEAD_END"
+      },
+      {
+        "id": "01a28465-18fc-708c-a82e-e6214a64e7bb",
+        "title": "define() 的其他 warning：到不了的狀態、不會發生的事件、沒有用到的宣告",
+        "value": "OTHER_DEFINE_WARNING"
+      },
+      {
+        "id": "01a28465-18fc-708d-967a-ff4c4fb62d20",
+        "title": "必要 assertion FAIL",
+        "value": "NECESSARY_ASSERTION_FAIL"
+      },
+      {
+        "id": "01a28465-18fc-708e-9d79-d0961013a391",
+        "title": "探索性 assertion FAIL",
+        "value": "EXPLORATORY_ASSERTION_FAIL"
+      },
+      {
+        "id": "01a28465-18fc-708f-a562-bd0d2b16c8ed",
+        "title": "條件事件沒有 condition Rule",
+        "value": "CONDITION_EVENT_UNANCHORED"
+      },
+      {
+        "id": "01a28465-18fc-7090-9b79-440c7fb3c049",
+        "title": "事件沒有 title 或發動者、狀態沒有敘述",
+        "value": "WORDING_MISSING"
+      },
+      {
+        "id": "01a28465-18fc-7091-a585-427a780b976b",
+        "title": "空的狀態機",
+        "value": "EMPTY_MACHINE"
+      },
+      {
+        "id": "01a28465-18fc-7092-8674-66b145bad4cd",
+        "title": "過渡步驟只有一種結果",
+        "value": "SINGLE_OUTCOME_STEP"
+      },
+      {
+        "id": "01a28465-18fc-7093-8597-cd6ec12dd59a",
+        "title": "過渡步驟的出口全部是中斷事件",
+        "value": "INTERRUPT_ONLY_STEP"
+      },
+      {
+        "id": "01a28465-18fc-7094-a213-68b66c63d6ca",
+        "title": "fold 寫成鏈",
+        "value": "FOLD_CHAIN"
+      },
+      {
+        "id": "01a28465-18fc-7095-8648-a8405cac2a03",
+        "title": "狀態 × 操作表沒有答案的格子",
+        "value": "STATE_OPERATION_UNANSWERED"
+      },
+      {
+        "id": "01a28465-18fc-7096-8e41-fc710f6c04fd",
+        "title": "只用使用者能無條件發動的事件走不到 final",
+        "value": "USER_CANNOT_FINISH"
+      },
+      {
+        "id": "01a28465-18fc-7097-b895-1f3ce0e05994",
+        "title": "折疊檢視的非決定性",
+        "value": "FOLD_NONDETERMINISM"
+      }
+    ]
+  }
+}

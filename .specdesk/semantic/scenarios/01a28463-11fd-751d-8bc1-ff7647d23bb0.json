@@ -1,0 +1,70 @@
+{
+  "demonstrates": [
+    "01a28463-11fd-7514-b995-baa96750fe8d",
+    "01a28463-11fd-7515-b3bd-635bf463c96e",
+    "01a28463-11fd-7516-b98c-1216961f3240"
+  ],
+  "given": [
+    {
+      "text": [
+        {
+          "ref": "01a28461-30fd-733a-8beb-3c96a044f965"
+        },
+        {
+          "text": "「訂單」的狀態 paid 是 dead end"
+        }
+      ]
+    }
+  ],
+  "id": "01a28463-11fd-751d-8bc1-ff7647d23bb0",
+  "then": [
+    {
+      "text": [
+        {
+          "text": "寫入回應的診斷位置寫 paid 的名稱位置"
+        }
+      ]
+    },
+    {
+      "text": [
+        {
+          "text": "validate 的位置寫 /machines/<order 的 ID>/… 的元素 ID 位置，訊息寫 paid"
+        }
+      ]
+    },
+    {
+      "text": [
+        {
+          "text": "讀不懂的那份，validation 用檔案裡的位置"
+        }
+      ]
+    }
+  ],
+  "title": "診斷的位置",
+  "when": [
+    {
+      "text": [
+        {
+          "text": "Agent 寫入「訂單」，讀寫入回應"
+        }
+      ]
+    },
+    {
+      "text": [
+        {
+          "text": "執行 validate_change_set"
+        }
+      ]
+    },
+    {
+      "text": [
+        {
+          "text": "Agent 再寫入一份讀不懂的 "
+        },
+        {
+          "ref": "01a28461-30fd-733a-8beb-3c96a044f965"
+        }
+      ]
+    }
+  ]
+}

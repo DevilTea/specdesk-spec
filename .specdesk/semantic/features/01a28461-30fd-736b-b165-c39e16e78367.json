@@ -1,0 +1,6 @@
+{
+  "id": "01a28461-30fd-736b-b165-c39e16e78367",
+  "notes": "出處：RFC 11 §7.2〔共識：D323、D337、D339、D349、D350、D437〕及推得的各條（照 F-00 設計提案 §4 定下的 2026-12-08 各條）；§7.3「名稱」〔共識：D250〕。不寫的：編譯器放在 specdesk、fold 正規化交給 bedrock 的做法（〔推得：D325、D337、D343、D344〕，是套件的分工，屬於 RFC 26 §9.1）；兩種命名的比對範圍（D351，是第 1 階段結束條件的等價測試）；檢查的預算在 Feature「Lifecycle 檢查的預算」；MCP 的 key 檢視在 Feature「Lifecycle 的 key 檢視和改名」。只加狀態 title 也讓錨定它的 Rule 受影響（〔推得：D439〕）屬於 RFC 21 §5 的 Impact，隨那章寫。",
+  "summary": "Lifecycle 用 specdesk 自己的格式儲存：機器、member、狀態、事件、signal、observable、assertion 各是一個元素，帶元素 ID 和 key，說明和旗標只寫一次，引用一律用元素 ID。分析時編譯成 bedrock/lifecycle 的 Config，名稱用 ID 衍生，改 key 不改變分析結果。行為 digest 不含說明和 key。",
+  "title": "Lifecycle 的元素和格式"
+}

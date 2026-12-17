@@ -1,0 +1,64 @@
+{
+  "demonstrates": [
+    "01a28463-11fd-753c-a754-7a31b08a1cc6",
+    "01a28463-11fd-753d-9141-8d9fed2482e8",
+    "01a28463-11fd-753e-8d3b-515032338448"
+  ],
+  "given": [
+    {
+      "text": [
+        {
+          "text": "Rule R 有錨點 A（pay 的 data）和 B（paid 的 invariant，連到 Predicate p1）"
+        }
+      ]
+    }
+  ],
+  "id": "01a28463-11fd-7551-aa99-30b8ba93261c",
+  "then": [
+    {
+      "text": [
+        {
+          "text": "第一次寫入成功，R 沒有被修改"
+        }
+      ]
+    },
+    {
+      "text": [
+        {
+          "text": "第二次和第三次整批拒絕"
+        }
+      ]
+    },
+    {
+      "text": [
+        {
+          "text": "第三次的錯誤訊息提示用 all 合併"
+        }
+      ]
+    }
+  ],
+  "title": "重複的錨點和換順序",
+  "when": [
+    {
+      "text": [
+        {
+          "text": "Agent 把 R 寫成 B、A 的順序"
+        }
+      ]
+    },
+    {
+      "text": [
+        {
+          "text": "Agent 在 R 加一筆和 A 相同的錨點"
+        }
+      ]
+    },
+    {
+      "text": [
+        {
+          "text": "Agent 在 R 加一筆 paid 的 invariant 錨點，連到 Predicate p2"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "demonstrates": [
+    "01a28463-11fd-7530-a091-fa26f0851f12",
+    "01a28463-11fd-7531-9760-6b6e93333e32",
+    "01a28463-11fd-7532-a15b-a37bfa05a62d",
+    "01a28463-11fd-7534-a2ac-e685ccfbc977"
+  ],
+  "given": [
+    {
+      "text": [
+        {
+          "ref": "01a28461-30fd-733a-8beb-3c96a044f965"
+        },
+        {
+          "text": "「訂單」的根是 FSM，事件 pay、狀態 paid"
+        }
+      ]
+    },
+    {
+      "text": [
+        {
+          "ref": "01a28461-30fd-733a-8beb-3c96a044f965"
+        },
+        {
+          "text": "「審查」的根是合成，member reviewer 的狀態 approved"
+        }
+      ]
+    }
+  ],
+  "id": "01a28463-11fd-7549-a68b-73163c29ca55",
+  "then": [
+    {
+      "text": [
+        {
+          "text": "R 存 pay、approved 和 reviewer 的元素 ID"
+        }
+      ]
+    },
+    {
+      "text": [
+        {
+          "text": "訂單的錨點沒有 member"
+        }
+      ]
+    },
+    {
+      "text": [
+        {
+          "text": "讀出的每個位置是 { id, key }，另有顯示用的 reviewer=approved"
+        }
+      ]
+    }
+  ],
+  "title": "事件錨點和狀態錨點",
+  "when": [
+    {
+      "text": [
+        {
+          "text": "Agent 寫入 Rule R，錨點寫 { lifecycleId: 訂單, event: \"pay\", kind: \"data\" } 和 { lifecycleId: 審查, state: \"approved\", member: [\"reviewer\"], kind: \"invariant\" }"
+        }
+      ]
+    },
+    {
+      "text": [
+        {
+          "text": "讀取 R"
+        }
+      ]
+    }
+  ]
+}

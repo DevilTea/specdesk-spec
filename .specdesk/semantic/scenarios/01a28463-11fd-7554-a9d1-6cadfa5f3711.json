@@ -1,0 +1,56 @@
+{
+  "demonstrates": [
+    "01a28463-11fd-7546-a0cb-da659476ed2f",
+    "01a28463-11fd-7547-a054-c3455789baac"
+  ],
+  "given": [
+    {
+      "text": [
+        {
+          "text": "Rule R 錨定「訂單」的狀態 cancelled"
+        }
+      ]
+    }
+  ],
+  "id": "01a28463-11fd-7554-a9d1-6cadfa5f3711",
+  "then": [
+    {
+      "text": [
+        {
+          "text": "C1 的寫入成功，validate 報 R 和 Q 的錨點目標不存在"
+        }
+      ]
+    },
+    {
+      "text": [
+        {
+          "text": "C1 的 merge 被擋，要先在 C1 修正引用"
+        }
+      ]
+    }
+  ],
+  "title": "刪掉還被錨定的狀態",
+  "when": [
+    {
+      "text": [
+        {
+          "text": "變更集 C1 從「訂單」刪掉 cancelled"
+        }
+      ]
+    },
+    {
+      "text": [
+        {
+          "text": "變更集 C2 新增 Rule Q，也錨定 cancelled"
+        }
+      ]
+    },
+    {
+      "text": [
+        {
+          "text": "C2 先 merge，C1 再 merge"
+        }
+      ]
+    }
+  ]
+}
