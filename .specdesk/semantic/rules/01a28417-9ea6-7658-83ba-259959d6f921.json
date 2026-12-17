@@ -1,0 +1,142 @@
+{
+  "decisionTable": {
+    "hitPolicy": "unique",
+    "id": "01a28417-9f2b-7369-b252-e3a46ea6ace9",
+    "inputs": [
+      {
+        "id": "01a28417-9f2b-736a-a0e5-270546b1fefc",
+        "source": {
+          "noun": "01a28417-9ea6-7655-8bd2-2e57076a27f3"
+        }
+      },
+      {
+        "id": "01a28417-9f2b-736b-bac4-a48a4efb6a15",
+        "source": {
+          "noun": "01a28417-9ea6-7656-bf4b-1cc0fd3178fb"
+        }
+      }
+    ],
+    "key": "relationTargetCheck",
+    "outputs": [
+      {
+        "id": "01a28417-9f2b-736c-b959-a50005d7562b",
+        "key": "result",
+        "title": "結果",
+        "type": {
+          "type": "enum",
+          "values": [
+            {
+              "id": "01a28417-9f2b-736d-81f4-20dd271262c1",
+              "title": "寫入拒絕",
+              "value": "refusedOnWrite"
+            },
+            {
+              "id": "01a28417-9f2b-736e-a50d-befdb26779bb",
+              "title": "validate 報 error，擋 merge",
+              "value": "validateError"
+            },
+            {
+              "id": "01a28417-9f2b-736f-8ffb-a7b217d2fb4d",
+              "title": "validate 報 warning，不擋 merge",
+              "value": "validateWarning"
+            },
+            {
+              "id": "01a28417-9f2b-7370-b702-0120a4cbabe3",
+              "title": "沒有診斷",
+              "value": "accepted"
+            }
+          ]
+        }
+      }
+    ],
+    "rules": [
+      {
+        "id": "01a28417-9f2b-7371-abd9-8881003432be",
+        "key": "newWrongKind",
+        "then": {
+          "01a28417-9f2b-736c-b959-a50005d7562b": "01a28417-9f2b-736d-81f4-20dd271262c1"
+        },
+        "when": {
+          "01a28417-9f2b-736a-a0e5-270546b1fefc": true,
+          "01a28417-9f2b-736b-bac4-a48a4efb6a15": "01a28417-9ea8-70f1-94bf-a950fb80ff2c"
+        },
+        "why": [
+          {
+            "text": "目標存在，這次寫入本身就看得出種類不對（D250）。"
+          }
+        ]
+      },
+      {
+        "id": "01a28417-9f2b-7372-aef3-8baeed2dcb33",
+        "key": "existingWrongKind",
+        "then": {
+          "01a28417-9f2b-736c-b959-a50005d7562b": "01a28417-9f2b-736e-a50d-befdb26779bb"
+        },
+        "when": {
+          "01a28417-9f2b-736a-a0e5-270546b1fefc": false,
+          "01a28417-9f2b-736b-bac4-a48a4efb6a15": "01a28417-9ea8-70f1-94bf-a950fb80ff2c"
+        },
+        "why": [
+          {
+            "text": "原本就有的關係，牽涉其他資源，只產生診斷；種類不對擋 merge（D110、21 §4）。"
+          }
+        ]
+      },
+      {
+        "id": "01a28417-9f2b-7373-81f7-872f9373f25c",
+        "key": "missing",
+        "then": {
+          "01a28417-9f2b-736c-b959-a50005d7562b": "01a28417-9f2b-736e-a50d-befdb26779bb"
+        },
+        "when": {
+          "01a28417-9f2b-736b-bac4-a48a4efb6a15": "01a28417-9ea8-70f2-ba83-48469e926c4f"
+        },
+        "why": [
+          {
+            "text": "目標不存在不擋寫入、擋 merge（D110）。"
+          }
+        ]
+      },
+      {
+        "id": "01a28417-9f2b-7374-976b-170690567c01",
+        "key": "deleted",
+        "then": {
+          "01a28417-9f2b-736c-b959-a50005d7562b": "01a28417-9f2b-736f-8ffb-a7b217d2fb4d"
+        },
+        "when": {
+          "01a28417-9f2b-736b-bac4-a48a4efb6a15": "01a28417-9ea8-70f3-b8a3-6eefc4aec737"
+        },
+        "why": [
+          {
+            "text": "目標已軟刪除只警告（D58、D110）。"
+          }
+        ]
+      },
+      {
+        "id": "01a28417-9f2b-7375-9c74-2f02f62f0708",
+        "key": "allowed",
+        "then": {
+          "01a28417-9f2b-736c-b959-a50005d7562b": "01a28417-9f2b-7370-b702-0120a4cbabe3"
+        },
+        "when": {
+          "01a28417-9f2b-736b-bac4-a48a4efb6a15": "01a28417-9ea8-70f0-8664-354c61042e24"
+        },
+        "why": [
+          {
+            "text": "目標存在、種類允許。"
+          }
+        ]
+      }
+    ],
+    "title": "關係的目標的檢查"
+  },
+  "id": "01a28417-9ea6-7658-83ba-259959d6f921",
+  "notes": "出處：11 §2「寫入時就拒絕的錯誤」〔推得：D110、D250〕；D110；21 §4。原本就有的關係因為目標改變或繞過服務而變成種類不對，牽涉其他資源，只產生診斷。搬移 Rule 時原本的關係不算新加（11 §2「Rule、Clause 的 ID 和刪除」，之後寫）。",
+  "parent": "01a28417-9ea6-7654-beab-931ef4bfb31a",
+  "rank": "a1",
+  "statement": [
+    {
+      "text": "關係的目標存在、種類卻不在允許範圍內時，只有這次寫入新加的關係寫入拒絕；原本就有的關係種類不對，或目標不存在時，validate 報 error、擋 merge；目標已軟刪除時，validate 報 warning。"
+    }
+  ]
+}

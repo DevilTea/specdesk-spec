@@ -1,0 +1,52 @@
+{
+  "expression": {
+    "predicates": {
+      "01a28413-c812-70a0-be22-94b0403093be": {
+        "key": "ruleCountsDeleted",
+        "predicate": {
+          "args": [
+            {
+              "args": [
+                {
+                  "noun": "01a28413-c7dd-72ae-a3e8-9e1b596df859"
+                },
+                {
+                  "literal": {
+                    "type": "boolean",
+                    "value": true
+                  }
+                }
+              ],
+              "op": "eq"
+            },
+            {
+              "args": [
+                {
+                  "noun": "01a28413-c7dd-72af-98cd-b02f46e07175"
+                },
+                {
+                  "literal": {
+                    "type": "boolean",
+                    "value": true
+                  }
+                }
+              ],
+              "op": "eq"
+            }
+          ],
+          "op": "any"
+        },
+        "title": "Rule 算已刪除"
+      }
+    }
+  },
+  "id": "01a28413-c7dd-72bc-83da-5625f6dfe81e",
+  "notes": "出處：11 §2「實際上已刪除」〔推得：D58、D321〕。延續內嵌時「所在的資源已軟刪除就算已刪除」的規則。Predicate ruleCountsDeleted 是判斷「算已刪除」的唯一定義，其他 Rule 用名稱引用它。 所以復原 Feature 時，沒有自己帶刪除標記的 Rule 就不再算已刪除（Scenario「復原 Feature 時 Rule 跟著回來」）。",
+  "parent": "01a28413-c7dd-72a7-87d3-9c16e5e30d62",
+  "rank": "aC",
+  "statement": [
+    {
+      "text": "Rule 自己帶刪除標記，或所屬的 Feature 已軟刪除時，這條 Rule 算已刪除。"
+    }
+  ]
+}

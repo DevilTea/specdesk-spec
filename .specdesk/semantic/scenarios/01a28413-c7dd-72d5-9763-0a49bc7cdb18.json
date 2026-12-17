@@ -1,0 +1,120 @@
+{
+  "demonstrates": [
+    "01a28413-c7dd-72bc-83da-5625f6dfe81e"
+  ],
+  "examples": {
+    "expects": [
+      {
+        "id": "01a28413-c832-7611-abaa-7f82052aa8bc",
+        "source": {
+          "predicate": "01a28413-c812-70a0-be22-94b0403093be"
+        }
+      }
+    ],
+    "inputs": [
+      {
+        "id": "01a28413-c832-760f-9f09-fb8eaa0ef8a8",
+        "source": {
+          "noun": "01a28413-c7dd-72ae-a3e8-9e1b596df859"
+        }
+      },
+      {
+        "id": "01a28413-c832-7610-9c68-cb0e7f752f9f",
+        "source": {
+          "noun": "01a28413-c7dd-72af-98cd-b02f46e07175"
+        }
+      }
+    ],
+    "rows": [
+      {
+        "expect": {
+          "01a28413-c832-7611-abaa-7f82052aa8bc": false
+        },
+        "id": "01a28413-c832-7612-bd92-0189b5ea5aed",
+        "source": "requirement",
+        "title": "兩者都沒有",
+        "values": {
+          "01a28413-c832-760f-9f09-fb8eaa0ef8a8": false,
+          "01a28413-c832-7610-9c68-cb0e7f752f9f": false
+        }
+      },
+      {
+        "expect": {
+          "01a28413-c832-7611-abaa-7f82052aa8bc": true
+        },
+        "id": "01a28413-c832-7613-af83-e04a904c630a",
+        "source": "requirement",
+        "title": "只有 Rule 自己刪除",
+        "values": {
+          "01a28413-c832-760f-9f09-fb8eaa0ef8a8": true,
+          "01a28413-c832-7610-9c68-cb0e7f752f9f": false
+        }
+      },
+      {
+        "expect": {
+          "01a28413-c832-7611-abaa-7f82052aa8bc": true
+        },
+        "id": "01a28413-c832-7614-a851-9ff0cec4b900",
+        "source": "requirement",
+        "title": "只有 Feature 軟刪除",
+        "values": {
+          "01a28413-c832-760f-9f09-fb8eaa0ef8a8": false,
+          "01a28413-c832-7610-9c68-cb0e7f752f9f": true
+        }
+      },
+      {
+        "expect": {
+          "01a28413-c832-7611-abaa-7f82052aa8bc": true
+        },
+        "id": "01a28413-c832-7615-b9ff-07570130bd92",
+        "source": "requirement",
+        "title": "兩者都刪除",
+        "values": {
+          "01a28413-c832-760f-9f09-fb8eaa0ef8a8": true,
+          "01a28413-c832-7610-9c68-cb0e7f752f9f": true
+        }
+      }
+    ]
+  },
+  "given": [
+    {
+      "text": [
+        {
+          "text": "一條 Rule，自己帶刪除標記："
+        },
+        {
+          "value": "01a28413-c832-760f-9f09-fb8eaa0ef8a8"
+        },
+        {
+          "text": "；所屬的 Feature 已軟刪除："
+        },
+        {
+          "value": "01a28413-c832-7610-9c68-cb0e7f752f9f"
+        }
+      ]
+    }
+  ],
+  "id": "01a28413-c7dd-72d5-9763-0a49bc7cdb18",
+  "then": [
+    {
+      "text": [
+        {
+          "text": "算已刪除："
+        },
+        {
+          "value": "01a28413-c832-7611-abaa-7f82052aa8bc"
+        }
+      ]
+    }
+  ],
+  "title": "Rule 算不算已刪除",
+  "when": [
+    {
+      "text": [
+        {
+          "text": "判斷這條 Rule 算不算已刪除"
+        }
+      ]
+    }
+  ]
+}

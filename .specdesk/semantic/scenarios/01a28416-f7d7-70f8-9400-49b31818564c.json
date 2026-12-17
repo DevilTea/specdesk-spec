@@ -1,0 +1,136 @@
+{
+  "demonstrates": [
+    "01a28416-f7d7-70dc-9b7d-7cfdd9fbf05a"
+  ],
+  "examples": {
+    "expects": [
+      {
+        "id": "01a28416-f871-74aa-af52-f908bb9e15db",
+        "source": {
+          "output": "01a28416-f856-7051-a935-c8ec03ee626b"
+        }
+      }
+    ],
+    "inputs": [
+      {
+        "id": "01a28416-f871-74a7-bd53-dc882cdf9adf",
+        "source": {
+          "noun": "01a28416-f7d6-7361-acdf-613b10638246"
+        }
+      },
+      {
+        "id": "01a28416-f871-74a8-b5ed-0ba49c54e196",
+        "source": {
+          "noun": "01a28413-c7dd-72ae-a3e8-9e1b596df859"
+        }
+      },
+      {
+        "id": "01a28416-f871-74a9-90dd-063c705edeb3",
+        "source": {
+          "noun": "01a28413-c7dd-72af-98cd-b02f46e07175"
+        }
+      }
+    ],
+    "rows": [
+      {
+        "expect": {
+          "01a28416-f871-74aa-af52-f908bb9e15db": "01a28416-f856-7052-8d34-fe2f15d934aa"
+        },
+        "id": "01a28416-f871-74ab-b09f-57d3a4a9b142",
+        "source": "requirement",
+        "title": "同一條 Rule 裡 kg 加 g",
+        "values": {
+          "01a28416-f871-74a7-bd53-dc882cdf9adf": true,
+          "01a28416-f871-74a8-b5ed-0ba49c54e196": false,
+          "01a28416-f871-74a9-90dd-063c705edeb3": false
+        }
+      },
+      {
+        "expect": {
+          "01a28416-f871-74aa-af52-f908bb9e15db": "01a28416-f856-7053-b8cf-ee3db6cd56b3"
+        },
+        "id": "01a28416-f871-74ac-bda9-b616014eac1c",
+        "source": "requirement",
+        "title": "別的名詞改了單位",
+        "values": {
+          "01a28416-f871-74a7-bd53-dc882cdf9adf": false,
+          "01a28416-f871-74a8-b5ed-0ba49c54e196": false,
+          "01a28416-f871-74a9-90dd-063c705edeb3": false
+        }
+      },
+      {
+        "expect": {
+          "01a28416-f871-74aa-af52-f908bb9e15db": "01a28416-f856-7054-bacc-4d621b299d2c"
+        },
+        "id": "01a28416-f871-74ad-8dde-6ce6abfaf78c",
+        "source": "requirement",
+        "title": "已刪除的舊運費 Rule",
+        "values": {
+          "01a28416-f871-74a7-bd53-dc882cdf9adf": false,
+          "01a28416-f871-74a8-b5ed-0ba49c54e196": true,
+          "01a28416-f871-74a9-90dd-063c705edeb3": false
+        }
+      },
+      {
+        "expect": {
+          "01a28416-f871-74aa-af52-f908bb9e15db": "01a28416-f856-7054-bacc-4d621b299d2c"
+        },
+        "id": "01a28416-f871-74ae-9428-71da08a5507c",
+        "source": "requirement",
+        "title": "所屬 Feature 已刪除",
+        "values": {
+          "01a28416-f871-74a7-bd53-dc882cdf9adf": false,
+          "01a28416-f871-74a8-b5ed-0ba49c54e196": false,
+          "01a28416-f871-74a9-90dd-063c705edeb3": true
+        }
+      }
+    ]
+  },
+  "given": [
+    {
+      "text": [
+        {
+          "text": "一個單位錯誤，牽涉的定義都在這條 Rule 裡："
+        },
+        {
+          "value": "01a28416-f871-74a7-bd53-dc882cdf9adf"
+        },
+        {
+          "text": "；Rule 自己帶刪除標記："
+        },
+        {
+          "value": "01a28416-f871-74a8-b5ed-0ba49c54e196"
+        },
+        {
+          "text": "；所屬的 Feature 已軟刪除："
+        },
+        {
+          "value": "01a28416-f871-74a9-90dd-063c705edeb3"
+        }
+      ]
+    }
+  ],
+  "id": "01a28416-f7d7-70f8-9400-49b31818564c",
+  "then": [
+    {
+      "text": [
+        {
+          "text": "結果："
+        },
+        {
+          "value": "01a28416-f871-74aa-af52-f908bb9e15db"
+        }
+      ]
+    }
+  ],
+  "title": "公式組合錯誤報在哪裡",
+  "when": [
+    {
+      "text": [
+        {
+          "text": "寫入，再執行 validate"
+        }
+      ]
+    }
+  ]
+}

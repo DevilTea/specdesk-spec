@@ -1,0 +1,6 @@
+{
+  "id": "01a28415-5c01-7437-8d95-1099be1442da",
+  "notes": "出處：RFC 11 §2「名詞」和「type 的寫法」（D321、D340、D341、D358、D359、D366、D367、D369、D370、D374）。單位在公式裡怎麼算、幣別的運算見 Feature「名稱空間、公式和 Predicate」。名詞的資料夾 semantic/nouns/ 屬於 20 §2；key 的長度上限 64 字元 RFC 寫明是實作的上限、不是規格，不寫。bedrock 內部的行為（decision 的 decimal 輸出值域收到 integer 時的型別、單位不進 bedrock 決策表、bedrock/expression 只收正規的存放形式、單位存放成物件）是套件內部或儲存的寫法，不寫成 specdesk 的 Rule。",
+  "summary": "名詞是自己的語意節點，定義一個領域用詞：key、title、文字定義，可以帶型別（boolean、integer、decimal、money、enum、record 的 list），數值可以帶範圍和單位。名詞不分組、不是需求；它的 key、欄位的 key 和 enum 的 value 是資料契約，改了會讓引用它的一方受影響。",
+  "title": "名詞和型別"
+}

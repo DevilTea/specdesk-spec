@@ -1,0 +1,114 @@
+{
+  "decisionTable": {
+    "hitPolicy": "unique",
+    "id": "01a28413-c821-71d8-a513-d314451d5509",
+    "inputs": [
+      {
+        "id": "01a28413-c822-71a9-a488-003e1cdb5313",
+        "source": {
+          "noun": "01a28413-c7dd-72ad-a462-59b6e9ed69f1"
+        }
+      }
+    ],
+    "key": "ruleParentCheck",
+    "outputs": [
+      {
+        "id": "01a28413-c822-71aa-aee2-38e42abf626c",
+        "key": "validateLevel",
+        "title": "validate 的結果",
+        "type": {
+          "type": "enum",
+          "values": [
+            {
+              "id": "01a28413-c822-71ab-8329-83c28366c2ef",
+              "title": "沒有診斷",
+              "value": "none"
+            },
+            {
+              "id": "01a28413-c822-71ac-ad85-61e70ca92150",
+              "title": "warning，不擋 merge",
+              "value": "warning"
+            },
+            {
+              "id": "01a28413-c822-71ad-9307-a4008ce3fbd9",
+              "title": "error，擋 merge",
+              "value": "error"
+            }
+          ]
+        }
+      }
+    ],
+    "rules": [
+      {
+        "id": "01a28413-c822-71ae-94fe-022d14b354dd",
+        "key": "liveFeature",
+        "then": {
+          "01a28413-c822-71aa-aee2-38e42abf626c": "01a28413-c822-71ab-8329-83c28366c2ef"
+        },
+        "when": {
+          "01a28413-c822-71a9-a488-003e1cdb5313": "01a28413-c7df-7164-b4a4-f6ba4304c6f0"
+        },
+        "why": [
+          {
+            "text": "指向沒刪除的 Feature 是正常的 parent。"
+          }
+        ]
+      },
+      {
+        "id": "01a28413-c822-71af-8e27-41b5c8c882e9",
+        "key": "deletedFeature",
+        "then": {
+          "01a28413-c822-71aa-aee2-38e42abf626c": "01a28413-c822-71ac-ad85-61e70ca92150"
+        },
+        "when": {
+          "01a28413-c822-71a9-a488-003e1cdb5313": "01a28413-c7df-7165-a65b-99b9cd42db04"
+        },
+        "why": [
+          {
+            "text": "目標已軟刪除只警告（D110）；這條 Rule 算已刪除（D58）。"
+          }
+        ]
+      },
+      {
+        "id": "01a28413-c822-71b0-a638-79a58dffeba2",
+        "key": "missing",
+        "then": {
+          "01a28413-c822-71aa-aee2-38e42abf626c": "01a28413-c822-71ad-9307-a4008ce3fbd9"
+        },
+        "when": {
+          "01a28413-c822-71a9-a488-003e1cdb5313": "01a28413-c7df-7166-a958-1ede4697d86a"
+        },
+        "why": [
+          {
+            "text": "目標不存在是資料損壞，擋 merge（D110）。"
+          }
+        ]
+      },
+      {
+        "id": "01a28413-c822-71b1-87a2-6bc9d00faab3",
+        "key": "notFeature",
+        "then": {
+          "01a28413-c822-71aa-aee2-38e42abf626c": "01a28413-c822-71ad-9307-a4008ce3fbd9"
+        },
+        "when": {
+          "01a28413-c822-71a9-a488-003e1cdb5313": "01a28413-c7df-7167-8fd6-61e57426079d"
+        },
+        "why": [
+          {
+            "text": "目標是別種資源是種類不對，擋 merge（21 §4）。"
+          }
+        ]
+      }
+    ],
+    "title": "Rule 的 parent 在 validate 時的結果"
+  },
+  "id": "01a28413-c7dd-72bb-86e4-b9cd7b5dfc6f",
+  "notes": "出處：11 §2「parent」〔推得：D110、D321、D336〕；21 §4。在已軟刪除的 Feature 底下建立或復原 Rule 寫入成功，那條 Rule 算已刪除（下一條），merge 只警告〔推得：D58、D110〕。",
+  "parent": "01a28413-c7dd-72a7-87d3-9c16e5e30d62",
+  "rank": "aB",
+  "statement": [
+    {
+      "text": "寫入時不檢查 Rule 的 parent；validate 依 parent 的目標判斷：沒刪除的 Feature 沒有診斷，已軟刪除的 Feature 是 warning，不存在或不是 Feature 是 error、擋 merge。"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "definition": [
+    {
+      "text": "一次寫入對某個定義的 key 做了什麼。"
+    }
+  ],
+  "id": "01a28416-f7d6-735d-a384-06558546e755",
+  "key": "nameChange",
+  "title": "這次寫入對定義名稱的改動",
+  "type": {
+    "type": "enum",
+    "values": [
+      {
+        "id": "01a28416-f7d9-766d-a85c-f79e65bffbba",
+        "title": "新建這個定義，或把 key 改成另一個名稱（不只是大小寫）",
+        "value": "ADDED"
+      },
+      {
+        "id": "01a28428-8ec6-7375-a03f-fb0c2d57f64d",
+        "title": "復原一個已軟刪除的定義（key 沒改）",
+        "value": "RESTORED"
+      },
+      {
+        "id": "01a28416-f7d9-766e-97ed-9df4a9dfe2fb",
+        "title": "只改 key 的大小寫",
+        "value": "CASE_ONLY"
+      },
+      {
+        "id": "01a28416-f7d9-766f-8466-0da6d9427452",
+        "title": "沒有改 key，也不是復原（例如只改其他欄位，或沒有寫到這個定義）",
+        "value": "UNCHANGED"
+      }
+    ]
+  }
+}

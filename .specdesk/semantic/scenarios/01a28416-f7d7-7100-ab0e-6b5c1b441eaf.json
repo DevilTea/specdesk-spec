@@ -1,0 +1,34 @@
+{
+  "demonstrates": [
+    "01a28416-f7d7-70e1-a9a1-926733b72edd"
+  ],
+  "given": [
+    {
+      "text": [
+        {
+          "text": "enum 名詞 orderStatus 有 PENDING、PAID，enum 名詞 color 有 RED、BLUE，boolean 名詞 urgent"
+        }
+      ]
+    }
+  ],
+  "id": "01a28416-f7d7-7100-ab0e-6b5c1b441eaf",
+  "then": [
+    {
+      "text": [
+        {
+          "text": "整批寫入拒絕，原因是 TYPE_MISMATCH"
+        }
+      ]
+    }
+  ],
+  "title": "if 的一支和比較的另一邊沒有交集",
+  "when": [
+    {
+      "text": [
+        {
+          "text": "Agent 在同一條 Rule 寫 Predicate：（urgent 時是 orderStatus，否則是 color 的 RED）= orderStatus"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,132 @@
+{
+  "demonstrates": [
+    "01a28417-9ea6-7658-83ba-259959d6f921"
+  ],
+  "examples": {
+    "expects": [
+      {
+        "id": "01a28417-9f5e-7037-b6e1-bbd577ba8f76",
+        "source": {
+          "output": "01a28417-9f2b-736c-b959-a50005d7562b"
+        }
+      }
+    ],
+    "inputs": [
+      {
+        "id": "01a28417-9f5e-7035-a20d-3a489c1f15b2",
+        "source": {
+          "noun": "01a28417-9ea6-7655-8bd2-2e57076a27f3"
+        }
+      },
+      {
+        "id": "01a28417-9f5e-7036-ba0e-d1758a461e6a",
+        "source": {
+          "noun": "01a28417-9ea6-7656-bf4b-1cc0fd3178fb"
+        }
+      }
+    ],
+    "rows": [
+      {
+        "expect": {
+          "01a28417-9f5e-7037-b6e1-bbd577ba8f76": "01a28417-9f2b-736d-81f4-20dd271262c1"
+        },
+        "id": "01a28417-9f5e-7038-866b-12af36e52254",
+        "source": "requirement",
+        "title": "新加的 demonstrates 指向名詞",
+        "values": {
+          "01a28417-9f5e-7035-a20d-3a489c1f15b2": true,
+          "01a28417-9f5e-7036-ba0e-d1758a461e6a": "01a28417-9ea8-70f1-94bf-a950fb80ff2c"
+        }
+      },
+      {
+        "expect": {
+          "01a28417-9f5e-7037-b6e1-bbd577ba8f76": "01a28417-9f2b-736e-a50d-befdb26779bb"
+        },
+        "id": "01a28417-9f5e-7039-884f-a9ac774355ac",
+        "source": "requirement",
+        "title": "原本就有、目標改成別種",
+        "values": {
+          "01a28417-9f5e-7035-a20d-3a489c1f15b2": false,
+          "01a28417-9f5e-7036-ba0e-d1758a461e6a": "01a28417-9ea8-70f1-94bf-a950fb80ff2c"
+        }
+      },
+      {
+        "expect": {
+          "01a28417-9f5e-7037-b6e1-bbd577ba8f76": "01a28417-9f2b-736e-a50d-befdb26779bb"
+        },
+        "id": "01a28417-9f5e-703a-a852-d99442db3e34",
+        "source": "requirement",
+        "title": "新加的指向不存在的 ID",
+        "values": {
+          "01a28417-9f5e-7035-a20d-3a489c1f15b2": true,
+          "01a28417-9f5e-7036-ba0e-d1758a461e6a": "01a28417-9ea8-70f2-ba83-48469e926c4f"
+        }
+      },
+      {
+        "expect": {
+          "01a28417-9f5e-7037-b6e1-bbd577ba8f76": "01a28417-9f2b-736f-8ffb-a7b217d2fb4d"
+        },
+        "id": "01a28417-9f5e-703b-82df-acbd34490768",
+        "source": "requirement",
+        "title": "目標已軟刪除",
+        "values": {
+          "01a28417-9f5e-7035-a20d-3a489c1f15b2": false,
+          "01a28417-9f5e-7036-ba0e-d1758a461e6a": "01a28417-9ea8-70f3-b8a3-6eefc4aec737"
+        }
+      },
+      {
+        "expect": {
+          "01a28417-9f5e-7037-b6e1-bbd577ba8f76": "01a28417-9f2b-7370-b702-0120a4cbabe3"
+        },
+        "id": "01a28417-9f5e-703c-a47f-29a4f9cd4cd7",
+        "source": "requirement",
+        "title": "指向沒刪除的 Rule",
+        "values": {
+          "01a28417-9f5e-7035-a20d-3a489c1f15b2": true,
+          "01a28417-9f5e-7036-ba0e-d1758a461e6a": "01a28417-9ea8-70f0-8664-354c61042e24"
+        }
+      }
+    ]
+  },
+  "given": [
+    {
+      "text": [
+        {
+          "text": "一個 Scenario 的 demonstrates，這次寫入新加的："
+        },
+        {
+          "value": "01a28417-9f5e-7035-a20d-3a489c1f15b2"
+        },
+        {
+          "text": "；目標："
+        },
+        {
+          "value": "01a28417-9f5e-7036-ba0e-d1758a461e6a"
+        }
+      ]
+    }
+  ],
+  "id": "01a28417-9ea6-7662-a62e-229032b222ab",
+  "then": [
+    {
+      "text": [
+        {
+          "text": "結果："
+        },
+        {
+          "value": "01a28417-9f5e-7037-b6e1-bbd577ba8f76"
+        }
+      ]
+    }
+  ],
+  "title": "關係的目標各種情形",
+  "when": [
+    {
+      "text": [
+        {
+          "text": "寫入這個 Scenario，再執行 validate"
+        }
+      ]
+    }
+  ]
+}

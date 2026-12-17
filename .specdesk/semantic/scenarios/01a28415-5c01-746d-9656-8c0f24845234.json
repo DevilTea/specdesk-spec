@@ -1,0 +1,63 @@
+{
+  "demonstrates": [
+    "01a28415-5c01-744c-8261-1bea9deba594",
+    "01a28415-5c01-744d-9f10-2ab7db4f9341"
+  ],
+  "given": [
+    {
+      "text": [
+        {
+          "text": "decimal 名詞 unitPrice 的 scale 是 2"
+        }
+      ]
+    },
+    {
+      "text": [
+        {
+          "text": "integer 名詞 quantity"
+        }
+      ]
+    }
+  ],
+  "id": "01a28415-5c01-746d-9656-8c0f24845234",
+  "then": [
+    {
+      "text": [
+        {
+          "text": "前兩次寫入成功，讀回的 min 是 1.25、max 是 2"
+        }
+      ]
+    },
+    {
+      "text": [
+        {
+          "text": "第三次寫入拒絕，1.255 不在格點上"
+        }
+      ]
+    }
+  ],
+  "title": "數值在格點上的判斷",
+  "when": [
+    {
+      "text": [
+        {
+          "text": "Agent 把 unitPrice 的 min 寫成 1.250"
+        }
+      ]
+    },
+    {
+      "text": [
+        {
+          "text": "Agent 把 quantity 的 max 寫成 2.0"
+        }
+      ]
+    },
+    {
+      "text": [
+        {
+          "text": "Agent 把 unitPrice 的 max 寫成 1.255"
+        }
+      ]
+    }
+  ]
+}

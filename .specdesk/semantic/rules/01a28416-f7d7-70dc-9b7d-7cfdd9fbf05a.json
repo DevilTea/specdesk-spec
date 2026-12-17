@@ -1,0 +1,111 @@
+{
+  "decisionTable": {
+    "hitPolicy": "first",
+    "id": "01a28416-f855-7747-941b-fc89ffc7a791",
+    "inputs": [
+      {
+        "id": "01a28416-f855-7748-bd18-0a97b0afa442",
+        "source": {
+          "noun": "01a28416-f7d6-7361-acdf-613b10638246"
+        }
+      },
+      {
+        "id": "01a28416-f855-7749-b2e2-2de9b1f6987a",
+        "source": {
+          "predicate": "01a28413-c812-70a0-be22-94b0403093be"
+        }
+      }
+    ],
+    "key": "compositionErrorCheck",
+    "outputs": [
+      {
+        "id": "01a28416-f856-7051-a935-c8ec03ee626b",
+        "key": "result",
+        "title": "結果",
+        "type": {
+          "type": "enum",
+          "values": [
+            {
+              "id": "01a28416-f856-7052-8d34-fe2f15d934aa",
+              "title": "寫入拒絕",
+              "value": "refusedOnWrite"
+            },
+            {
+              "id": "01a28416-f856-7053-b8cf-ee3db6cd56b3",
+              "title": "validate 報 error，擋 merge",
+              "value": "validateError"
+            },
+            {
+              "id": "01a28416-f856-7054-bacc-4d621b299d2c",
+              "title": "validate 報 warning，不擋 merge",
+              "value": "validateWarning"
+            }
+          ]
+        }
+      }
+    ],
+    "rules": [
+      {
+        "id": "01a28416-f856-7055-9d25-47bea77b6688",
+        "key": "withinRule",
+        "then": {
+          "01a28416-f856-7051-a935-c8ec03ee626b": "01a28416-f856-7052-8d34-fe2f15d934aa"
+        },
+        "when": {
+          "01a28416-f855-7748-bd18-0a97b0afa442": true
+        },
+        "why": [
+          {
+            "text": "同一個資源本身就看得出來，寫入拒絕（D250）。"
+          }
+        ]
+      },
+      {
+        "id": "01a28416-f856-7056-99dc-8f3ae07915c8",
+        "key": "deletedRule",
+        "then": {
+          "01a28416-f856-7051-a935-c8ec03ee626b": "01a28416-f856-7054-bacc-4d621b299d2c"
+        },
+        "when": {
+          "01a28416-f855-7749-b2e2-2de9b1f6987a": true
+        },
+        "why": [
+          {
+            "text": "已刪除的內容不交付，只警告（D376）。"
+          }
+        ]
+      },
+      {
+        "id": "01a28416-f856-7057-a81d-981db5344e8b",
+        "key": "otherResources",
+        "then": {
+          "01a28416-f856-7051-a935-c8ec03ee626b": "01a28416-f856-7053-b8cf-ee3db6cd56b3"
+        },
+        "why": [
+          {
+            "text": "牽涉別的資源，寫入不擋，validate 報 error（D110）。"
+          }
+        ]
+      }
+    ],
+    "title": "公式組合錯誤報在哪裡"
+  },
+  "id": "01a28416-f7d7-70dc-9b7d-7cfdd9fbf05a",
+  "notes": "出處：11 §2 公式的「寫入時拒絕」〔推得：D250〕；〔共識：D376〕；單位的錯誤〔推得：D110、D250、D359〕；enum 比較的錯誤歸屬（D375）。「算已刪除」用 Predicate ruleCountsDeleted（Feature「語意節點的種類和欄位」）。",
+  "parent": "01a28416-f7d6-7359-8f52-696598ae82f9",
+  "rank": "aE",
+  "statement": [
+    {
+      "ref": "01a28416-f7d6-735b-ad76-2d75100fe99a"
+    },
+    {
+      "text": " 和 "
+    },
+    {
+      "ref": "01a28416-f7d6-735c-905c-84621cccb125"
+    },
+    {
+      "text": " 的型別、幣別、單位、scale 和循環錯誤：牽涉的定義都在這條 Rule 裡時寫入拒絕；牽涉別的資源時 validate 報 error、擋 merge；這條 Rule 算已刪除時 validate 只報 warning，復原之後回到 error。"
+    }
+  ]
+}

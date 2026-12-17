@@ -1,0 +1,106 @@
+{
+  "decisionTable": {
+    "hitPolicy": "unique",
+    "id": "01a28413-c822-71b2-a4bd-9461f895ed4f",
+    "inputs": [
+      {
+        "id": "01a28413-c822-71b3-8ef3-d511598d8813",
+        "source": {
+          "noun": "01a28413-c7dd-72ac-a0c3-8958ea5fab5e"
+        }
+      }
+    ],
+    "key": "mainScenarioCheck",
+    "outputs": [
+      {
+        "id": "01a28413-c822-71b4-872f-61108362c460",
+        "key": "result",
+        "title": "結果",
+        "type": {
+          "type": "enum",
+          "values": [
+            {
+              "id": "01a28413-c822-71b5-8c58-1bba57ed7405",
+              "title": "寫入拒絕",
+              "value": "refusedOnWrite"
+            },
+            {
+              "id": "01a28413-c822-71b6-8ff2-ae69a68677cc",
+              "title": "validate 給 warning，閱讀模式用後備",
+              "value": "warningUseFallback"
+            },
+            {
+              "id": "01a28413-c822-71b7-8a68-f57211245f37",
+              "title": "閱讀模式用它",
+              "value": "used"
+            }
+          ]
+        }
+      }
+    ],
+    "rules": [
+      {
+        "id": "01a28413-c822-71b8-b602-42e25c0c926c",
+        "key": "notScenario",
+        "then": {
+          "01a28413-c822-71b4-872f-61108362c460": "01a28413-c822-71b5-8c58-1bba57ed7405"
+        },
+        "when": {
+          "01a28413-c822-71b3-8ef3-d511598d8813": "01a28413-c7df-7163-b450-4439c5e1e148"
+        },
+        "why": [
+          {
+            "text": "目標存在卻不是 Scenario，同一筆寫入就看得出來，和 11 §2 的關聯一樣寫入拒絕（D439 第 (4) 點）。"
+          }
+        ]
+      },
+      {
+        "id": "01a28413-c822-71b9-970e-fab577008db0",
+        "key": "unusable",
+        "then": {
+          "01a28413-c822-71b4-872f-61108362c460": "01a28413-c822-71b6-8ff2-ae69a68677cc"
+        },
+        "when": {
+          "01a28413-c822-71b3-8ef3-d511598d8813": [
+            "01a28413-c7df-7162-8b04-f5c4f38e3c51",
+            "01a28413-c7df-7161-93a9-c1c998cc84f3",
+            "01a28413-c7df-7160-be1f-69b39779c842"
+          ]
+        },
+        "why": [
+          {
+            "text": "牽涉別的資源，只警告、不擋 merge（D439 第 (4) 點）。"
+          }
+        ]
+      },
+      {
+        "id": "01a28413-c822-71ba-aa45-dabeb3df242a",
+        "key": "usable",
+        "then": {
+          "01a28413-c822-71b4-872f-61108362c460": "01a28413-c822-71b7-8a68-f57211245f37"
+        },
+        "when": {
+          "01a28413-c822-71b3-8ef3-d511598d8813": "01a28413-c7df-715f-af48-9bee705a990e"
+        },
+        "why": [
+          {
+            "text": "作者指定、示範這個 Feature 或它的 Rule 的 Scenario（D436）。"
+          }
+        ]
+      }
+    ],
+    "title": "主情境的目標的檢查"
+  },
+  "id": "01a28413-c7dd-72c3-ba56-7ea8baa10403",
+  "notes": "出處：11 §2「Feature 的主情境」細節〔推得：D439〕；D439 第 (4) 點。",
+  "parent": "01a28413-c7dd-72a7-87d3-9c16e5e30d62",
+  "rank": "aJ",
+  "statement": [
+    {
+      "ref": "01a28413-c7dd-72aa-9208-c39bda24b50f"
+    },
+    {
+      "text": " 的目標存在卻不是 Scenario 時，寫入拒絕；目標不存在、已軟刪除，或不是示範這個 Feature 或它的 Rule 的 Scenario 時，validate 給 warning、不擋 merge，閱讀模式改用後備。"
+    }
+  ]
+}

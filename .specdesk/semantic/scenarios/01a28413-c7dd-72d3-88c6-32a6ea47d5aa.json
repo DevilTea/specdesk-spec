@@ -1,0 +1,111 @@
+{
+  "demonstrates": [
+    "01a28413-c7dd-72bb-86e4-b9cd7b5dfc6f"
+  ],
+  "examples": {
+    "expects": [
+      {
+        "id": "01a28413-c832-760a-8c9d-4826abe7aea9",
+        "source": {
+          "output": "01a28413-c822-71aa-aee2-38e42abf626c"
+        }
+      }
+    ],
+    "inputs": [
+      {
+        "id": "01a28413-c832-7609-9047-9772a34c4d36",
+        "source": {
+          "noun": "01a28413-c7dd-72ad-a462-59b6e9ed69f1"
+        }
+      }
+    ],
+    "rows": [
+      {
+        "expect": {
+          "01a28413-c832-760a-8c9d-4826abe7aea9": "01a28413-c822-71ab-8329-83c28366c2ef"
+        },
+        "id": "01a28413-c832-760b-856a-253122b24b83",
+        "source": "requirement",
+        "title": "沒刪除的 Feature",
+        "values": {
+          "01a28413-c832-7609-9047-9772a34c4d36": "01a28413-c7df-7164-b4a4-f6ba4304c6f0"
+        }
+      },
+      {
+        "expect": {
+          "01a28413-c832-760a-8c9d-4826abe7aea9": "01a28413-c822-71ac-ad85-61e70ca92150"
+        },
+        "id": "01a28413-c832-760c-a8aa-2fc42f05e1fe",
+        "source": "requirement",
+        "title": "已軟刪除的 Feature",
+        "values": {
+          "01a28413-c832-7609-9047-9772a34c4d36": "01a28413-c7df-7165-a65b-99b9cd42db04"
+        }
+      },
+      {
+        "expect": {
+          "01a28413-c832-760a-8c9d-4826abe7aea9": "01a28413-c822-71ad-9307-a4008ce3fbd9"
+        },
+        "id": "01a28413-c832-760d-bb53-d0e4e67b6ca7",
+        "source": "requirement",
+        "title": "不存在",
+        "values": {
+          "01a28413-c832-7609-9047-9772a34c4d36": "01a28413-c7df-7166-a958-1ede4697d86a"
+        }
+      },
+      {
+        "expect": {
+          "01a28413-c832-760a-8c9d-4826abe7aea9": "01a28413-c822-71ad-9307-a4008ce3fbd9"
+        },
+        "id": "01a28413-c832-760e-a9eb-785e7573d08a",
+        "source": "requirement",
+        "title": "指向一個名詞",
+        "values": {
+          "01a28413-c832-7609-9047-9772a34c4d36": "01a28413-c7df-7167-8fd6-61e57426079d"
+        }
+      }
+    ]
+  },
+  "given": [
+    {
+      "text": [
+        {
+          "text": "一條 Rule，parent 指向的目標："
+        },
+        {
+          "value": "01a28413-c832-7609-9047-9772a34c4d36"
+        }
+      ]
+    }
+  ],
+  "id": "01a28413-c7dd-72d3-88c6-32a6ea47d5aa",
+  "then": [
+    {
+      "text": [
+        {
+          "text": "寫入成功"
+        }
+      ]
+    },
+    {
+      "text": [
+        {
+          "text": "validate 的結果："
+        },
+        {
+          "value": "01a28413-c832-760a-8c9d-4826abe7aea9"
+        }
+      ]
+    }
+  ],
+  "title": "Rule 的 parent 指向各種目標時的 validate 結果",
+  "when": [
+    {
+      "text": [
+        {
+          "text": "寫入這條 Rule，再執行 validate"
+        }
+      ]
+    }
+  ]
+}
