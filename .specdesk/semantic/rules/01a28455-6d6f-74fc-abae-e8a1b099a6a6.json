@@ -1,0 +1,153 @@
+{
+  "decisionTable": {
+    "hitPolicy": "first",
+    "id": "01a28455-6f15-7033-a23c-ea9ad496869a",
+    "infeasible": [
+      {
+        "id": "01a28455-6f15-703e-9521-2e8f6298bf63",
+        "when": {
+          "01a28455-6f15-7035-9fe4-ccdf12165fe8": false,
+          "01a28455-6f15-7037-acbf-3037f2e01a8f": true
+        },
+        "why": [
+          {
+            "text": "沒有數值片段，就沒有沒被檢查到的數值片段。"
+          }
+        ]
+      }
+    ],
+    "inputs": [
+      {
+        "id": "01a28455-6f15-7034-bb70-c90d5bb3f92e",
+        "source": {
+          "noun": "01a28455-6d6f-74f4-ace0-3a735ca91dfa"
+        }
+      },
+      {
+        "id": "01a28455-6f15-7035-9fe4-ccdf12165fe8",
+        "source": {
+          "noun": "01a28455-6d6f-74f5-8145-1606a07168f2"
+        }
+      },
+      {
+        "id": "01a28455-6f15-7036-b2ce-f0b1b3d2f9ce",
+        "source": {
+          "noun": "01a28455-6d6f-74f6-8ed0-b0ae211a1996"
+        }
+      },
+      {
+        "id": "01a28455-6f15-7037-acbf-3037f2e01a8f",
+        "source": {
+          "noun": "01a28455-6d6f-74f7-952d-d62ab3bc298e"
+        }
+      }
+    ],
+    "key": "normalizationHint",
+    "outputs": [
+      {
+        "id": "01a28455-6f15-7038-9b81-4b87373593f2",
+        "key": "hint",
+        "title": "給提示",
+        "type": {
+          "type": "boolean"
+        }
+      }
+    ],
+    "rules": [
+      {
+        "id": "01a28455-6f15-7039-9ae2-75c75b12fcd2",
+        "key": "notNeeded",
+        "then": {
+          "01a28455-6f15-7038-9b81-4b87373593f2": false
+        },
+        "when": {
+          "01a28455-6f15-7034-bb70-c90d5bb3f92e": true
+        },
+        "why": [
+          {
+            "text": "標了不需要正規化就不進分母、也不提示（D402）。"
+          }
+        ]
+      },
+      {
+        "id": "01a28455-6f15-703a-82dc-1c9b8cccac1d",
+        "key": "noNumber",
+        "then": {
+          "01a28455-6f15-7038-9b81-4b87373593f2": false
+        },
+        "when": {
+          "01a28455-6f15-7035-9fe4-ccdf12165fe8": false
+        },
+        "why": [
+          {
+            "text": "沒有數值片段的 Rule 不提示，文字裡的數字再多也一樣（D413）。"
+          }
+        ]
+      },
+      {
+        "id": "01a28455-6f15-703b-96f9-f0a9a516bdb0",
+        "key": "checkable",
+        "then": {
+          "01a28455-6f15-7038-9b81-4b87373593f2": false
+        },
+        "when": {
+          "01a28455-6f15-7036-b2ce-f0b1b3d2f9ce": true
+        },
+        "why": [
+          {
+            "text": "有決策表、公式或 Predicate 的 Rule 不提示（D413）。"
+          }
+        ]
+      },
+      {
+        "id": "01a28455-6f15-703c-afad-cfae0d401da5",
+        "key": "allInPredicate",
+        "then": {
+          "01a28455-6f15-7038-9b81-4b87373593f2": false
+        },
+        "when": {
+          "01a28455-6f15-7037-acbf-3037f2e01a8f": false
+        },
+        "why": [
+          {
+            "text": "每個數值都出現在 invariant 錨點連到的 Predicate 裡（D413）。"
+          }
+        ]
+      },
+      {
+        "id": "01a28455-6f15-703d-ab5b-dc67888f76dd",
+        "key": "unchecked",
+        "then": {
+          "01a28455-6f15-7038-9b81-4b87373593f2": true
+        },
+        "why": [
+          {
+            "text": "有數值片段沒有東西檢查。"
+          }
+        ]
+      }
+    ],
+    "title": "Rule 要不要給正規化的提示"
+  },
+  "id": "01a28455-6d6f-74fc-abae-e8a1b099a6a6",
+  "notes": "出處：11 §6「提示的條件」〔共識：D413〕（修訂 D402 第 3 點）、分母〔共識：D402〕。",
+  "parent": "01a28455-6d6f-74f8-9528-be5a6dd9dd8d",
+  "rank": "a3",
+  "statement": [
+    {
+      "text": "有 "
+    },
+    {
+      "ref": "01a28455-6d6f-74f1-ad13-a8f63ff710ae"
+    },
+    {
+      "text": "、卻沒有決策表、公式或 Predicate 的 Rule 給正規化的提示；只有錨點的 Rule 照樣提示，但出現在 invariant 錨點連到的 Predicate 裡的數值不算；沒有 "
+    },
+    {
+      "ref": "01a28455-6d6f-74f1-ad13-a8f63ff710ae"
+    },
+    {
+      "text": " 或標了「不需要正規化」的 Rule 不提示。"
+    }
+  ]
+}

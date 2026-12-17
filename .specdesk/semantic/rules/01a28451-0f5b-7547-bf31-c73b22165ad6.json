@@ -1,0 +1,148 @@
+{
+  "decisionTable": {
+    "hitPolicy": "first",
+    "id": "01a28451-1085-7483-a984-1906c87f828c",
+    "inputs": [
+      {
+        "id": "01a28451-1085-7484-9331-6859e99ef312",
+        "source": {
+          "noun": "01a28451-0f5b-753d-9b91-2421455fa4aa"
+        }
+      },
+      {
+        "id": "01a28451-1085-7485-8384-934306bfbf44",
+        "source": {
+          "noun": "01a28451-0f5b-753e-98fc-5a11e68ad7db"
+        }
+      },
+      {
+        "id": "01a28451-1085-7486-a1c3-edf6460817dc",
+        "source": {
+          "noun": "01a28451-0f5b-753f-acbc-1a4407ae56eb"
+        }
+      },
+      {
+        "id": "01a28451-1085-7487-b47f-3bd447ab5aed",
+        "source": {
+          "noun": "01a28451-0f5b-7540-8dcf-445507c9ede0"
+        }
+      }
+    ],
+    "key": "invariantAnchorEvidence",
+    "outputs": [
+      {
+        "id": "01a28451-1085-7488-922d-afb3297feed3",
+        "key": "countsAsBasis",
+        "title": "算驗證依據",
+        "type": {
+          "type": "boolean"
+        }
+      }
+    ],
+    "rules": [
+      {
+        "id": "01a28451-1085-7489-b5d7-469443dceb7b",
+        "key": "lifecycleDeleted",
+        "then": {
+          "01a28451-1085-7488-922d-afb3297feed3": false
+        },
+        "when": {
+          "01a28451-1085-7484-9331-6859e99ef312": true
+        },
+        "why": [
+          {
+            "text": "錨點所在的 Lifecycle 已軟刪除時不算驗證依據（11 §6，D264、D257）。"
+          }
+        ]
+      },
+      {
+        "id": "01a28451-1085-748a-835a-2b8c0e9b6fbe",
+        "key": "notOnPath",
+        "then": {
+          "01a28451-1085-7488-922d-afb3297feed3": false
+        },
+        "when": {
+          "01a28451-1085-7485-8384-934306bfbf44": "01a28451-0f60-718f-8e48-9c45c536b2e9"
+        },
+        "why": [
+          {
+            "text": "第一個條件：錨定的事件或狀態要出現在衍生路徑上（D279）。"
+          }
+        ]
+      },
+      {
+        "id": "01a28451-1085-748b-b323-5e9216490ab8",
+        "key": "truncated",
+        "then": {
+          "01a28451-1085-7488-922d-afb3297feed3": false
+        },
+        "when": {
+          "01a28451-1085-7485-8384-934306bfbf44": "01a28451-0f60-7190-859c-065cd6f53800"
+        },
+        "why": [
+          {
+            "text": "衍生路徑被截斷、不在列出的路徑上的錨點算檢查沒有完成（D264、D276）。"
+          }
+        ]
+      },
+      {
+        "id": "01a28451-1086-7777-8db0-123b73dfc343",
+        "key": "checkIncomplete",
+        "then": {
+          "01a28451-1085-7488-922d-afb3297feed3": false
+        },
+        "when": {
+          "01a28451-1085-7486-a1c3-edf6460817dc": false
+        },
+        "why": [
+          {
+            "text": "第二個條件：那份 Lifecycle 的檢查要有完成（D279）。"
+          }
+        ]
+      },
+      {
+        "id": "01a28451-1086-7778-9e8d-b49c9cadec58",
+        "key": "assertionFail",
+        "then": {
+          "01a28451-1085-7488-922d-afb3297feed3": false
+        },
+        "when": {
+          "01a28451-1085-7487-b47f-3bd447ab5aed": true
+        },
+        "why": [
+          {
+            "text": "第三個條件：沒有未豁免的必要 assertion FAIL（D279）。"
+          }
+        ]
+      },
+      {
+        "id": "01a28451-1086-7779-ae99-043511abd86a",
+        "key": "passed",
+        "then": {
+          "01a28451-1085-7488-922d-afb3297feed3": true
+        },
+        "why": [
+          {
+            "text": "三個條件都滿足，Lifecycle 也沒有刪除。"
+          }
+        ]
+      }
+    ],
+    "title": "沒有連到 Predicate 的 invariant 錨點算不算驗證依據"
+  },
+  "id": "01a28451-0f5b-7547-bf31-c73b22165ad6",
+  "notes": "出處：11 §6 的表〔共識：D264、D279〕：三個條件同時滿足才算「檢查通過」。和 merifold assertion 的精確連結照 D261 的時機決定，在那之前只對錨定在狀態或事件上的 invariant Rule。決策表也寫了 Lifecycle 已軟刪除（Rule tmp:c9）和衍生路徑被截斷（Rule tmp:c11）的情形。連到 Predicate 時見 Feature「連到 Predicate 的 invariant 錨點」。",
+  "parent": "01a28451-0f5b-7541-b28f-0f60a41fed0f",
+  "rank": "a5",
+  "statement": [
+    {
+      "text": "沒有連到 Predicate 的 invariant 錨點，在錨定的狀態或事件出現在衍生路徑上、那份 Lifecycle 的檢查有完成、而且沒有沒豁免的必要 assertion FAIL 時，是這條 Rule 的 "
+    },
+    {
+      "ref": "01a28451-0f5b-7539-aab4-c3758d123942"
+    },
+    {
+      "text": "，種類是 invariant 錨點。"
+    }
+  ]
+}

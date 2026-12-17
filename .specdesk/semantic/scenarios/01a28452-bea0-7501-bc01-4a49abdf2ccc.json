@@ -1,0 +1,139 @@
+{
+  "demonstrates": [
+    "01a28452-bea0-74ef-9e6e-1b38d91060d6"
+  ],
+  "examples": {
+    "expects": [
+      {
+        "id": "01a28452-c03f-758c-9d76-f805cc7967f6",
+        "source": {
+          "output": "01a28452-bfee-751a-a105-32969a776e60"
+        }
+      }
+    ],
+    "inputs": [
+      {
+        "id": "01a28452-c03f-758a-8338-ae6e53a2de0a",
+        "source": {
+          "noun": "01a28452-bea0-74e7-a29a-7e36f80cd771"
+        }
+      },
+      {
+        "id": "01a28452-c03f-758b-87fb-2e3beeedc826",
+        "source": {
+          "noun": "01a28452-bea0-74e8-8b73-5005f65c4b08"
+        }
+      }
+    ],
+    "rows": [
+      {
+        "expect": {
+          "01a28452-c03f-758c-9d76-f805cc7967f6": "01a28452-bfee-751b-9faa-640ca86ed2c0"
+        },
+        "id": "01a28452-c03f-758d-b61f-a98921344542",
+        "source": "requirement",
+        "title": "落在 paid、成立",
+        "values": {
+          "01a28452-c03f-758a-8338-ae6e53a2de0a": "01a28452-bea2-7529-b998-af8f8d9ceb6c",
+          "01a28452-c03f-758b-87fb-2e3beeedc826": "01a28452-bea2-752b-87c3-522e72c61b95"
+        }
+      },
+      {
+        "expect": {
+          "01a28452-c03f-758c-9d76-f805cc7967f6": "01a28452-bfee-751c-9a12-27353adb7dff"
+        },
+        "id": "01a28452-c03f-758e-8f1b-97a02ffac6d5",
+        "source": "requirement",
+        "title": "落在 paid、不成立",
+        "values": {
+          "01a28452-c03f-758a-8338-ae6e53a2de0a": "01a28452-bea2-7529-b998-af8f8d9ceb6c",
+          "01a28452-c03f-758b-87fb-2e3beeedc826": "01a28452-bea2-752c-8d30-7cbecf292cd7"
+        }
+      },
+      {
+        "expect": {
+          "01a28452-c03f-758c-9d76-f805cc7967f6": "01a28452-bfee-751e-8cb5-17f445da3552"
+        },
+        "id": "01a28452-c03f-758f-8d3d-76c5111d16de",
+        "source": "requirement",
+        "title": "落在 paid、求不出",
+        "values": {
+          "01a28452-c03f-758a-8338-ae6e53a2de0a": "01a28452-bea2-7529-b998-af8f8d9ceb6c",
+          "01a28452-c03f-758b-87fb-2e3beeedc826": "01a28452-bea2-752d-a5db-fc0d6c48e111"
+        }
+      },
+      {
+        "expect": {
+          "01a28452-c03f-758c-9d76-f805cc7967f6": "01a28452-bfee-751c-9a12-27353adb7dff"
+        },
+        "id": "01a28452-c03f-7590-8d5b-77bce4ede445",
+        "source": "requirement",
+        "title": "示範的列、不成立",
+        "values": {
+          "01a28452-c03f-758a-8338-ae6e53a2de0a": "01a28452-bea2-752a-baf3-d540cf0357d3",
+          "01a28452-c03f-758b-87fb-2e3beeedc826": "01a28452-bea2-752c-8d30-7cbecf292cd7"
+        }
+      },
+      {
+        "expect": {
+          "01a28452-c03f-758c-9d76-f805cc7967f6": "01a28452-bfee-751d-93c6-a4b3ce5aa85b"
+        },
+        "id": "01a28452-c03f-7591-9926-f4c029b03659",
+        "source": "requirement",
+        "title": "示範的列、求不出",
+        "values": {
+          "01a28452-c03f-758a-8338-ae6e53a2de0a": "01a28452-bea2-752a-baf3-d540cf0357d3",
+          "01a28452-c03f-758b-87fb-2e3beeedc826": "01a28452-bea2-752d-a5db-fc0d6c48e111"
+        }
+      }
+    ]
+  },
+  "given": [
+    {
+      "text": [
+        {
+          "text": "Rule R 的 invariant 錨點錨在 paid，連到 Predicate paidEqualsTotal"
+        }
+      ]
+    },
+    {
+      "text": [
+        {
+          "text": "一列例子 "
+        },
+        {
+          "value": "01a28452-c03f-758a-8338-ae6e53a2de0a"
+        },
+        {
+          "text": "，在 paidEqualsTotal 上的結果是 "
+        },
+        {
+          "value": "01a28452-c03f-758b-87fb-2e3beeedc826"
+        }
+      ]
+    }
+  ],
+  "id": "01a28452-bea0-7501-bc01-4a49abdf2ccc",
+  "then": [
+    {
+      "text": [
+        {
+          "text": "這一列的結果是 "
+        },
+        {
+          "value": "01a28452-c03f-758c-9d76-f805cc7967f6"
+        }
+      ]
+    }
+  ],
+  "title": "範圍裡一列的結果",
+  "when": [
+    {
+      "text": [
+        {
+          "text": "執行 validate 和讀取 R 的覆蓋"
+        }
+      ]
+    }
+  ]
+}

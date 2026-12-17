@@ -1,0 +1,130 @@
+{
+  "decisionTable": {
+    "hitPolicy": "unique",
+    "id": "01a28452-bfee-7517-b7a5-73ae6cc6f7f2",
+    "inputs": [
+      {
+        "id": "01a28452-bfee-7518-b81a-3269b0bfadba",
+        "source": {
+          "noun": "01a28452-bea0-74e7-a29a-7e36f80cd771"
+        }
+      },
+      {
+        "id": "01a28452-bfee-7519-8c6e-c7ccee8d3188",
+        "source": {
+          "noun": "01a28452-bea0-74e8-8b73-5005f65c4b08"
+        }
+      }
+    ],
+    "key": "anchorScopeRowFinding",
+    "outputs": [
+      {
+        "id": "01a28452-bfee-751a-a105-32969a776e60",
+        "key": "finding",
+        "title": "結果",
+        "type": {
+          "type": "enum",
+          "values": [
+            {
+              "id": "01a28452-bfee-751b-9faa-640ca86ed2c0",
+              "title": "沒有診斷",
+              "value": "noFinding"
+            },
+            {
+              "id": "01a28452-bfee-751c-9a12-27353adb7dff",
+              "title": "已知矛盾",
+              "value": "knownContradiction"
+            },
+            {
+              "id": "01a28452-bfee-751d-93c6-a4b3ce5aa85b",
+              "title": "未完成",
+              "value": "unfinished"
+            },
+            {
+              "id": "01a28452-bfee-751e-8cb5-17f445da3552",
+              "title": "排除，列成資訊",
+              "value": "excludedInformation"
+            }
+          ]
+        }
+      }
+    ],
+    "rules": [
+      {
+        "id": "01a28452-bfee-751f-aff0-c5b3ba62f81c",
+        "key": "holds",
+        "then": {
+          "01a28452-bfee-751a-a105-32969a776e60": "01a28452-bfee-751b-9faa-640ca86ed2c0"
+        },
+        "when": {
+          "01a28452-bfee-7519-8c6e-c7ccee8d3188": "01a28452-bea2-752b-87c3-522e72c61b95"
+        },
+        "why": [
+          {
+            "text": "Predicate 在這一列成立。"
+          }
+        ]
+      },
+      {
+        "id": "01a28452-bfee-7520-b9ff-22a8d5ef9abd",
+        "key": "fails",
+        "then": {
+          "01a28452-bfee-751a-a105-32969a776e60": "01a28452-bfee-751c-9a12-27353adb7dff"
+        },
+        "when": {
+          "01a28452-bfee-7519-8c6e-c7ccee8d3188": "01a28452-bea2-752c-8d30-7cbecf292cd7"
+        },
+        "why": [
+          {
+            "text": "列落在錨定處或示範這條 Rule，Predicate 卻不成立：規格自己打架（D327、D276）。"
+          }
+        ]
+      },
+      {
+        "id": "01a28452-bfee-7521-9a2c-ecc41bbaa601",
+        "key": "positionNotEvaluable",
+        "then": {
+          "01a28452-bfee-751a-a105-32969a776e60": "01a28452-bfee-751e-8cb5-17f445da3552"
+        },
+        "when": {
+          "01a28452-bfee-7518-b81a-3269b0bfadba": "01a28452-bea2-7529-b998-af8f8d9ceb6c",
+          "01a28452-bfee-7519-8c6e-c7ccee8d3188": "01a28452-bea2-752d-a5db-fc0d6c48e111"
+        },
+        "why": [
+          {
+            "text": "依位置進來、求不出 Predicate 的列排除，列成資訊（D355）。"
+          }
+        ]
+      },
+      {
+        "id": "01a28452-bfee-7522-b4f7-753ca420b38f",
+        "key": "demonstratesNotEvaluable",
+        "then": {
+          "01a28452-bfee-751a-a105-32969a776e60": "01a28452-bfee-751d-93c6-a4b3ce5aa85b"
+        },
+        "when": {
+          "01a28452-bfee-7518-b81a-3269b0bfadba": "01a28452-bea2-752a-baf3-d540cf0357d3",
+          "01a28452-bfee-7519-8c6e-c7ccee8d3188": "01a28452-bea2-752d-a5db-fc0d6c48e111"
+        },
+        "why": [
+          {
+            "text": "作者用 demonstrates 主張這一列示範這條 Rule，卻求不出 Predicate：還沒寫完（D355）。"
+          }
+        ]
+      }
+    ],
+    "title": "invariant 錨點範圍裡一列例子的結果"
+  },
+  "id": "01a28452-bea0-74ef-9e6e-1b38d91060d6",
+  "notes": "出處：11 §6「求不出 Predicate 的列」〔共識：D355〕，列落在錨定處、Predicate 不成立是已知矛盾〔共識：D327〕，依 demonstrates 進來的列不成立也是已知矛盾〔推得：D327〕。",
+  "parent": "01a28452-bea0-74e9-ba56-2098d453a8cf",
+  "rank": "a5",
+  "statement": [
+    {
+      "ref": "01a28452-bea0-74e1-ba99-53536ba68463"
+    },
+    {
+      "text": " 裡的每一列依進範圍的方式和 Predicate 的結果歸類：Predicate 成立沒有診斷，不成立是已知矛盾；求不出值時，依位置進來的列排除、列成資訊，依 demonstrates 進來的列算未完成。"
+    }
+  ]
+}

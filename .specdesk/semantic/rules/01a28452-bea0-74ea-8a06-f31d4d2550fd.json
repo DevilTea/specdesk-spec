@@ -1,0 +1,246 @@
+{
+  "decisionTable": {
+    "hitPolicy": "first",
+    "id": "01a28452-bfed-7236-aaa7-a5c655dffb32",
+    "infeasible": [
+      {
+        "id": "01a28452-bfee-7516-b9f7-8c8e9ead0501",
+        "when": {
+          "01a28452-bfee-7507-9c24-272222a26c2e": false,
+          "01a28452-bfee-7508-a2bb-2036fa46da3b": true
+        },
+        "why": [
+          {
+            "text": "範圍裡沒有列，就沒有依 demonstrates 進來、求不出 Predicate 的列。"
+          }
+        ]
+      }
+    ],
+    "inputs": [
+      {
+        "id": "01a28452-bfee-7503-9694-3abb2fa26394",
+        "source": {
+          "noun": "01a28451-0f5b-753d-9b91-2421455fa4aa"
+        }
+      },
+      {
+        "id": "01a28452-bfee-7504-b546-ecb49c83eabe",
+        "source": {
+          "noun": "01a28452-bea0-74e2-8e1f-acffb5cc4f30"
+        }
+      },
+      {
+        "id": "01a28452-bfee-7505-bc02-f1da4e42113c",
+        "source": {
+          "noun": "01a28451-0f5b-753e-98fc-5a11e68ad7db"
+        }
+      },
+      {
+        "id": "01a28452-bfee-7506-ad95-120158866c21",
+        "source": {
+          "noun": "01a28451-0f5b-7540-8dcf-445507c9ede0"
+        }
+      },
+      {
+        "id": "01a28452-bfee-7507-9c24-272222a26c2e",
+        "source": {
+          "noun": "01a28452-bea0-74e3-b9dd-87d8669b072c"
+        }
+      },
+      {
+        "id": "01a28452-bfee-7508-a2bb-2036fa46da3b",
+        "source": {
+          "noun": "01a28452-bea0-74e4-a175-4e505be91c13"
+        }
+      },
+      {
+        "id": "01a28452-bfee-7509-bfec-5d53d35570ff",
+        "source": {
+          "noun": "01a28452-bea0-74e5-a520-f48c590f29ed"
+        }
+      },
+      {
+        "id": "01a28452-bfee-750a-acff-cd10096dbe71",
+        "source": {
+          "noun": "01a28452-bea0-74e6-b6da-b32b3ae89d7b"
+        }
+      }
+    ],
+    "key": "predicateAnchorEvidence",
+    "outputs": [
+      {
+        "id": "01a28452-bfee-750b-8946-bff4b8b9f26d",
+        "key": "countsAsBasis",
+        "title": "算驗證依據",
+        "type": {
+          "type": "boolean"
+        }
+      }
+    ],
+    "rules": [
+      {
+        "id": "01a28452-bfee-750c-83a0-3a6e4c880620",
+        "key": "lifecycleDeleted",
+        "then": {
+          "01a28452-bfee-750b-8946-bff4b8b9f26d": false
+        },
+        "when": {
+          "01a28452-bfee-7503-9694-3abb2fa26394": true
+        },
+        "why": [
+          {
+            "text": "錨點所在的 Lifecycle 已軟刪除時不算驗證依據（D264、D257）。"
+          }
+        ]
+      },
+      {
+        "id": "01a28452-bfee-750d-a7af-528562568096",
+        "key": "predicateDeleted",
+        "then": {
+          "01a28452-bfee-750b-8946-bff4b8b9f26d": false
+        },
+        "when": {
+          "01a28452-bfee-7504-b546-ecb49c83eabe": true
+        },
+        "why": [
+          {
+            "text": "Predicate 所在的 Rule 實際上已軟刪除時不算驗證依據（D384）。"
+          }
+        ]
+      },
+      {
+        "id": "01a28452-bfee-750e-9473-0d017c0ba6e6",
+        "key": "notOnPath",
+        "then": {
+          "01a28452-bfee-750b-8946-bff4b8b9f26d": false
+        },
+        "when": {
+          "01a28452-bfee-7505-bc02-f1da4e42113c": "01a28451-0f60-718f-8e48-9c45c536b2e9"
+        },
+        "why": [
+          {
+            "text": "第一個條件照舊：錨定處要出現在衍生路徑上（D279、D312）。"
+          }
+        ]
+      },
+      {
+        "id": "01a28452-bfee-750f-8ad5-3aaa9e66351c",
+        "key": "truncated",
+        "then": {
+          "01a28452-bfee-750b-8946-bff4b8b9f26d": false
+        },
+        "when": {
+          "01a28452-bfee-7505-bc02-f1da4e42113c": "01a28451-0f60-7190-859c-065cd6f53800"
+        },
+        "why": [
+          {
+            "text": "衍生路徑被截斷、不在列出的路徑上的錨點算檢查沒有完成（D264、D276）。"
+          }
+        ]
+      },
+      {
+        "id": "01a28452-bfee-7510-9d24-3128df53773c",
+        "key": "assertionFail",
+        "then": {
+          "01a28452-bfee-750b-8946-bff4b8b9f26d": false
+        },
+        "when": {
+          "01a28452-bfee-7506-ad95-120158866c21": true
+        },
+        "why": [
+          {
+            "text": "第三個條件照舊：沒有未豁免的必要 assertion FAIL（D279、D312）。"
+          }
+        ]
+      },
+      {
+        "id": "01a28452-bfee-7511-9bfc-f1dcd7995db4",
+        "key": "emptyScope",
+        "then": {
+          "01a28452-bfee-750b-8946-bff4b8b9f26d": false
+        },
+        "when": {
+          "01a28452-bfee-7507-9c24-272222a26c2e": false
+        },
+        "why": [
+          {
+            "text": "範圍至少要有一列；空的範圍算未完成（D327、D276）。"
+          }
+        ]
+      },
+      {
+        "id": "01a28452-bfee-7512-85b6-a12dcd08b146",
+        "key": "demonstratesNotEvaluable",
+        "then": {
+          "01a28452-bfee-750b-8946-bff4b8b9f26d": false
+        },
+        "when": {
+          "01a28452-bfee-7508-a2bb-2036fa46da3b": true
+        },
+        "why": [
+          {
+            "text": "依 demonstrates 進來的列求不出 Predicate 算未完成（D355）。"
+          }
+        ]
+      },
+      {
+        "id": "01a28452-bfee-7513-af9f-2690b8c49934",
+        "key": "budgetExhausted",
+        "then": {
+          "01a28452-bfee-750b-8946-bff4b8b9f26d": false
+        },
+        "when": {
+          "01a28452-bfee-7509-bfec-5d53d35570ff": false
+        },
+        "why": [
+          {
+            "text": "預算用完、範圍裡有列沒檢查完，算檢查沒有完成（D276）。"
+          }
+        ]
+      },
+      {
+        "id": "01a28452-bfee-7514-b111-91e2f1e2a173",
+        "key": "contradiction",
+        "then": {
+          "01a28452-bfee-750b-8946-bff4b8b9f26d": false
+        },
+        "when": {
+          "01a28452-bfee-750a-acff-cd10096dbe71": true
+        },
+        "why": [
+          {
+            "text": "替換後的條件要求沒有已知矛盾（D312、D355）。"
+          }
+        ]
+      },
+      {
+        "id": "01a28452-bfee-7515-87ee-e5adbcef31af",
+        "key": "passed",
+        "then": {
+          "01a28452-bfee-750b-8946-bff4b8b9f26d": true
+        },
+        "why": [
+          {
+            "text": "範圍裡的列都檢查完、Predicate 都成立，也沒有已知矛盾。"
+          }
+        ]
+      }
+    ],
+    "title": "連到 Predicate 的 invariant 錨點算不算驗證依據"
+  },
+  "id": "01a28452-bea0-74ea-8a06-f31d4d2550fd",
+  "notes": "出處：11 §6〔共識：D312〕。範圍裡有列 Predicate 不成立時，那就是已知矛盾（Rule tmp:p6），所以決策表只看「有沒有已知矛盾」。決策表也寫了 Predicate 已軟刪除（Rule tmp:p14）、範圍是空的（Rule tmp:p8）、預算用完（Rule tmp:p12）的情形。",
+  "parent": "01a28452-bea0-74e9-ba56-2098d453a8cf",
+  "rank": "a0",
+  "statement": [
+    {
+      "text": "invariant 錨點連到 Predicate 時，「那份 Lifecycle 的檢查有完成」這個條件換成「Predicate 在 "
+    },
+    {
+      "ref": "01a28452-bea0-74e1-ba99-53536ba68463"
+    },
+    {
+      "text": " 的列上都成立，而且沒有已知矛盾」；錨定處出現在衍生路徑上、沒有未豁免的必要 assertion FAIL 這兩個條件照舊。"
+    }
+  ]
+}

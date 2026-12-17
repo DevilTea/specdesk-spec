@@ -1,0 +1,70 @@
+{
+  "definition": [
+    {
+      "text": "一個自動推出的性質或作者撰寫的性質檢查之後得到的結果。"
+    }
+  ],
+  "id": "01a28454-36c5-77e8-a0e3-dd8b2e597357",
+  "key": "propertyCheckOutcome",
+  "title": "性質檢查的結果",
+  "type": {
+    "type": "enum",
+    "values": [
+      {
+        "id": "01a28454-36c6-7652-9173-6fd1dd97b9a8",
+        "title": "證明成立",
+        "value": "proved"
+      },
+      {
+        "id": "01a28454-36c6-7653-a307-96d8d9503be6",
+        "title": "證不出、抽樣也沒有反例",
+        "value": "notProvedNoCounterexample"
+      },
+      {
+        "id": "01a28454-36c6-7654-93f4-e70205cfb588",
+        "title": "結果超出宣告範圍的反例",
+        "value": "rangeCounterexample"
+      },
+      {
+        "id": "01a28454-36c6-7655-9b07-3a3b286faf37",
+        "title": "找到除以零的合法輸入",
+        "value": "divisionByZero"
+      },
+      {
+        "id": "01a28454-36c6-7656-90d2-aaeaf540f29b",
+        "title": "求值超過位數上限",
+        "value": "digitLimitExceeded"
+      },
+      {
+        "id": "01a28454-36c6-7657-a714-ed4a96e472b8",
+        "title": "證明 if 分支走不到",
+        "value": "branchProvedUnreachable"
+      },
+      {
+        "id": "01a28454-36c6-7658-a908-f214c2af24e1",
+        "title": "抽樣沒走到 if 分支",
+        "value": "branchNotSampled"
+      },
+      {
+        "id": "01a28454-36c6-7659-b206-3bded16d7200",
+        "title": "作者撰寫的性質有反例",
+        "value": "authoredCounterexample"
+      },
+      {
+        "id": "01a28454-36c6-765a-8fbf-03280b294eee",
+        "title": "證明 assume 永遠不成立",
+        "value": "assumeNeverHolds"
+      },
+      {
+        "id": "01a28454-36c6-765b-bf99-11ee977d1c43",
+        "title": "第二組輸入全部超出範圍、樣本全部捨棄",
+        "value": "followUpAllDiscarded"
+      },
+      {
+        "id": "01a28454-36c6-765c-bbab-3394092b6f25",
+        "title": "證明沒有合法輸入檢查得到 holds",
+        "value": "holdsNeverCheckable"
+      }
+    ]
+  }
+}
