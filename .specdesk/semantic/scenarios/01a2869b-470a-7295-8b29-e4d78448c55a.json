@@ -1,0 +1,157 @@
+{
+  "demonstrates": [
+    "01a2869b-470a-728c-87e3-e3d77b8fe227"
+  ],
+  "examples": {
+    "expects": [
+      {
+        "id": "01a2869b-4adc-71ee-811e-e949188e613d",
+        "source": {
+          "output": "01a2869b-4a0e-72bd-972f-3ed016eebf08"
+        }
+      }
+    ],
+    "inputs": [
+      {
+        "id": "01a2869b-4adc-71ec-810a-1688028510aa",
+        "source": {
+          "noun": "01a2869b-470a-7285-9244-4e5214c54c97"
+        }
+      },
+      {
+        "id": "01a2869b-4adc-71ed-97f8-74b1ff5ba863",
+        "source": {
+          "noun": "01a2869b-470a-7286-891a-779dc6130f98"
+        }
+      }
+    ],
+    "rows": [
+      {
+        "expect": {
+          "01a2869b-4adc-71ee-811e-e949188e613d": "01a2869b-4a0e-72be-b8ea-f10e89da814b"
+        },
+        "id": "01a2869b-4adc-71ef-a58f-a4a440ad93fd",
+        "source": "requirement",
+        "title": "命中別的規則、輸出碰巧相同",
+        "values": {
+          "01a2869b-4adc-71ec-810a-1688028510aa": false,
+          "01a2869b-4adc-71ed-97f8-74b1ff5ba863": "01a2869b-470c-72d7-b418-c0690aac0fbd"
+        }
+      },
+      {
+        "expect": {
+          "01a2869b-4adc-71ee-811e-e949188e613d": "01a2869b-4a0e-72bf-ae76-ad2d26d03eec"
+        },
+        "id": "01a2869b-4add-7578-853e-7e13b3b3ce7e",
+        "source": "requirement",
+        "title": "不填預期值",
+        "values": {
+          "01a2869b-4adc-71ec-810a-1688028510aa": true,
+          "01a2869b-4adc-71ed-97f8-74b1ff5ba863": "01a2869b-470c-72d4-96b3-b6d10fcdbcbe"
+        }
+      },
+      {
+        "expect": {
+          "01a2869b-4adc-71ee-811e-e949188e613d": "01a2869b-4a0e-72c0-8fda-98bfc029a7cf"
+        },
+        "id": "01a2869b-4add-7579-b402-4ff242dfe41e",
+        "source": "requirement",
+        "title": "有預期值但求不出值",
+        "values": {
+          "01a2869b-4adc-71ec-810a-1688028510aa": true,
+          "01a2869b-4adc-71ed-97f8-74b1ff5ba863": "01a2869b-470c-72d5-abf4-9feea33f61b6"
+        }
+      },
+      {
+        "expect": {
+          "01a2869b-4adc-71ee-811e-e949188e613d": "01a2869b-4a0e-72c1-9f3a-9cddd78d5b7e"
+        },
+        "id": "01a2869b-4add-757a-95c9-eae1266f6058",
+        "source": "requirement",
+        "title": "填錯",
+        "values": {
+          "01a2869b-4adc-71ec-810a-1688028510aa": true,
+          "01a2869b-4adc-71ed-97f8-74b1ff5ba863": "01a2869b-470c-72d6-acc3-348136f30386"
+        }
+      },
+      {
+        "expect": {
+          "01a2869b-4adc-71ee-811e-e949188e613d": "01a2869b-4a0e-72c2-ba1d-aec5e884057b"
+        },
+        "id": "01a2869b-4add-757b-92f9-2f6cce5cb709",
+        "source": "requirement",
+        "title": "填對",
+        "values": {
+          "01a2869b-4adc-71ec-810a-1688028510aa": true,
+          "01a2869b-4adc-71ed-97f8-74b1ff5ba863": "01a2869b-470c-72d7-b418-c0690aac0fbd"
+        }
+      }
+    ]
+  },
+  "given": [
+    {
+      "text": [
+        {
+          "text": "Rule R 的決策表有「允許」和「拒絕」兩條 "
+        },
+        {
+          "ref": "01a28471-820a-778e-9dcc-279edb21c877"
+        },
+        {
+          "text": "，「拒絕」的輸出是一個 "
+        },
+        {
+          "ref": "01a2869b-470a-7284-8e6f-1e21fdcd061b"
+        }
+      ]
+    },
+    {
+      "text": [
+        {
+          "text": "一列 "
+        },
+        {
+          "ref": "01a28439-d0c0-71fb-946c-cdbb9ae03c89"
+        },
+        {
+          "text": " 命中「拒絕」是 "
+        },
+        {
+          "value": "01a2869b-4adc-71ec-810a-1688028510aa"
+        },
+        {
+          "text": "，比對是 "
+        },
+        {
+          "value": "01a2869b-4adc-71ed-97f8-74b1ff5ba863"
+        }
+      ]
+    }
+  ],
+  "id": "01a2869b-470a-7295-8b29-e4d78448c55a",
+  "then": [
+    {
+      "text": [
+        {
+          "text": "這一列在「拒絕」上的結果是 "
+        },
+        {
+          "value": "01a2869b-4adc-71ee-811e-e949188e613d"
+        }
+      ]
+    }
+  ],
+  "title": "一列在主張目標上的結果",
+  "when": [
+    {
+      "text": [
+        {
+          "text": "讀取 R 的 "
+        },
+        {
+          "ref": "01a28451-0f5b-753a-9f49-6dbfd2a919a1"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,158 @@
+{
+  "decisionTable": {
+    "hitPolicy": "unique",
+    "id": "01a2869b-4a0c-744f-88cf-66a875f6a3bf",
+    "inputs": [
+      {
+        "id": "01a2869b-4a0e-72bb-adc4-799d2b13e89c",
+        "source": {
+          "noun": "01a2869b-470a-7285-9244-4e5214c54c97"
+        }
+      },
+      {
+        "id": "01a2869b-4a0e-72bc-b5f7-b61e5c614973",
+        "source": {
+          "noun": "01a2869b-470a-7286-891a-779dc6130f98"
+        }
+      }
+    ],
+    "key": "claimTargetRowResult",
+    "outputs": [
+      {
+        "id": "01a2869b-4a0e-72bd-972f-3ed016eebf08",
+        "key": "result",
+        "title": "結果",
+        "type": {
+          "type": "enum",
+          "values": [
+            {
+              "id": "01a2869b-4a0e-72be-b8ea-f10e89da814b",
+              "title": "沒命中",
+              "value": "notHit"
+            },
+            {
+              "id": "01a2869b-4a0e-72bf-ae76-ad2d26d03eec",
+              "title": "命中了但缺對應的預期值",
+              "value": "noExpectation"
+            },
+            {
+              "id": "01a2869b-4a0e-72c0-8fda-98bfc029a7cf",
+              "title": "有預期值但求不出值或分析沒有完成",
+              "value": "notComputed"
+            },
+            {
+              "id": "01a2869b-4a0e-72c1-9f3a-9cddd78d5b7e",
+              "title": "不符",
+              "value": "mismatch"
+            },
+            {
+              "id": "01a2869b-4a0e-72c2-ba1d-aec5e884057b",
+              "title": "通過",
+              "value": "pass"
+            }
+          ]
+        }
+      }
+    ],
+    "rules": [
+      {
+        "id": "01a2869b-4a0e-72c3-aadb-5460360406a1",
+        "key": "notHit",
+        "then": {
+          "01a2869b-4a0e-72bd-972f-3ed016eebf08": "01a2869b-4a0e-72be-b8ea-f10e89da814b"
+        },
+        "when": {
+          "01a2869b-4a0e-72bb-adc4-799d2b13e89c": false
+        },
+        "why": [
+          {
+            "text": "這一列沒有走到這個目標；預期值和輸出碰巧相同也不算命中（D455）。"
+          }
+        ]
+      },
+      {
+        "id": "01a2869b-4a0e-72c4-9612-aacf7517cd91",
+        "key": "noExpectation",
+        "then": {
+          "01a2869b-4a0e-72bd-972f-3ed016eebf08": "01a2869b-4a0e-72bf-ae76-ad2d26d03eec"
+        },
+        "when": {
+          "01a2869b-4a0e-72bb-adc4-799d2b13e89c": true,
+          "01a2869b-4a0e-72bc-b5f7-b61e5c614973": "01a2869b-470c-72d4-96b3-b6d10fcdbcbe"
+        },
+        "why": [
+          {
+            "text": "走到了目標，卻沒有斷言它的預期值（D455）。"
+          }
+        ]
+      },
+      {
+        "id": "01a2869b-4a0e-72c5-9359-5812049aea09",
+        "key": "notComputed",
+        "then": {
+          "01a2869b-4a0e-72bd-972f-3ed016eebf08": "01a2869b-4a0e-72c0-8fda-98bfc029a7cf"
+        },
+        "when": {
+          "01a2869b-4a0e-72bb-adc4-799d2b13e89c": true,
+          "01a2869b-4a0e-72bc-b5f7-b61e5c614973": "01a2869b-470c-72d5-abf4-9feea33f61b6"
+        },
+        "why": [
+          {
+            "text": "有預期值，但求不出值或分析沒有完成，不知道對不對（D455）。"
+          }
+        ]
+      },
+      {
+        "id": "01a2869b-4a0e-72c6-8a37-9f7b44d93456",
+        "key": "mismatch",
+        "then": {
+          "01a2869b-4a0e-72bd-972f-3ed016eebf08": "01a2869b-4a0e-72c1-9f3a-9cddd78d5b7e"
+        },
+        "when": {
+          "01a2869b-4a0e-72bb-adc4-799d2b13e89c": true,
+          "01a2869b-4a0e-72bc-b5f7-b61e5c614973": "01a2869b-470c-72d6-acc3-348136f30386"
+        },
+        "why": [
+          {
+            "text": "預期值和求出的值不同；比對結果沿用既有的（D455）。"
+          }
+        ]
+      },
+      {
+        "id": "01a2869b-4a0e-72c7-ac16-96bbd7877da8",
+        "key": "pass",
+        "then": {
+          "01a2869b-4a0e-72bd-972f-3ed016eebf08": "01a2869b-4a0e-72c2-ba1d-aec5e884057b"
+        },
+        "when": {
+          "01a2869b-4a0e-72bb-adc4-799d2b13e89c": true,
+          "01a2869b-4a0e-72bc-b5f7-b61e5c614973": "01a2869b-470c-72d7-b418-c0690aac0fbd"
+        },
+        "why": [
+          {
+            "text": "命中、有預期值，而且和求出的值相同（D455）。"
+          }
+        ]
+      }
+    ],
+    "title": "一列例子在主張目標上的結果"
+  },
+  "id": "01a2869b-470a-728c-87e3-e3d77b8fe227",
+  "notes": "出處：11 §6「範例的目標、命中和斷言」「結果」〔共識：D455〕。RFC 寫「每個目標分得出五種」；決策表寫的是一列在一個目標上的結果，依序看命中、預期值、求值和比對（RFC 列五種的順序）。一個目標有好幾列、結果不同時整個目標算哪一種，RFC 只寫了「一列通過不會蓋掉另一列的不符」（Rule 見下一條），沒有寫彙總規則，這裡不寫。",
+  "parent": "01a28451-0f5b-755d-a24a-7f50ee6cce5d",
+  "rank": "a5z",
+  "statement": [
+    {
+      "ref": "01a28439-d0c0-71fb-946c-cdbb9ae03c89"
+    },
+    {
+      "text": " 在一個 "
+    },
+    {
+      "ref": "01a2869b-470a-7284-8e6f-1e21fdcd061b"
+    },
+    {
+      "text": " 上的結果分成五種：沒命中、命中了但缺對應的預期值、有預期值但求不出值或分析沒有完成、不符、通過。"
+    }
+  ]
+}
