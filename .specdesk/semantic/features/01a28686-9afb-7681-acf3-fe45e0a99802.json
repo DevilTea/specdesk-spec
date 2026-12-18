@@ -1,0 +1,6 @@
+{
+  "id": "01a28686-9afb-7681-acf3-fe45e0a99802",
+  "notes": "出處：RFC 15 §2.1 第 3 點（D53）、§4（D15、D48、D53、D160）、§5（D49）；01 §3 G2 的兩列 i18n 檢查（D49、D53、D160）；14 §2 第 6 點（D49、D51、D53）。沒有寫的：(1) 不檢查 placeholder、複數和語法，寫在 Rule「字典的值是不透明的字串…」。(2) 草圖可以直接寫文字已經寫在 Rule 01a284fa-7287-7175-895f-b4660d8ac776；轉正時把文字抽成 key 寫在 Rule 01a284fa-7287-717f-a94e-39e82d3a292d。(3) G2 有阻擋項目時拒絕正式交付是 01 §3 的通用規則，隨 01 寫。",
+  "summary": "靜態檢查只比對 key 集合，以字典為單位計算。同時啟用 UI 和 i18n 模組時：View 引用的 key 不在所屬 Partition 字典的預設 Locale 裡是錯誤、擋 G2；其他 Locale 缺翻譯預設只提示，Workspace 設定可以改成擋 G2；正式 View 的 i18n 欄位必須用 key。有 View 使用的字典裡，沒有 View 用到的 key 只提示。各 Locale 的覆蓋率要顯示。renderer 可以回報框架的 missing 事件，顯示在 Checks。",
+  "title": "i18n 的檢查"
+}

@@ -1,0 +1,293 @@
+{
+  "constrains": [
+    "01a28667-ae25-7538-9ab2-112bd10a9047",
+    "01a28686-9afb-7680-b710-43f803783640"
+  ],
+  "decisionTable": {
+    "hitPolicy": "unique",
+    "id": "01a28686-9e60-7417-a80e-35a3dcedd2cc",
+    "infeasible": [
+      {
+        "id": "01a28692-13ff-70fb-9e1b-fd06e678e347",
+        "when": {
+          "01a28686-9e60-7419-bdba-c341e36117be": true,
+          "01a28692-13fe-758b-9eea-cb1f70e848a7": false
+        },
+        "why": [
+          {
+            "text": "Partition 沒有指定字典，就沒有任何 Locale 有這個 key。"
+          }
+        ]
+      },
+      {
+        "id": "01a28692-13ff-70fc-9ebe-2405316f6705",
+        "when": {
+          "01a28686-9e60-7418-b143-edc263d74d03": false,
+          "01a28692-13fe-758b-9eea-cb1f70e848a7": false
+        },
+        "why": [
+          {
+            "text": "Partition 沒有指定字典，就沒有「其他 Locale」可以比對；這時只判斷一次，記成比對預設 Locale 的位置。"
+          }
+        ]
+      }
+    ],
+    "inputs": [
+      {
+        "id": "01a28692-13fe-7589-bc2f-abfce3de2ae9",
+        "source": {
+          "noun": "01a28686-9afb-7675-86aa-bf7759f1105e"
+        }
+      },
+      {
+        "id": "01a28692-13fe-758a-b8c3-59fd1be58f85",
+        "source": {
+          "noun": "01a28686-9afb-7676-b81c-a3860b5416cc"
+        }
+      },
+      {
+        "id": "01a28692-13fe-758b-9eea-cb1f70e848a7",
+        "source": {
+          "noun": "01a28667-ae25-750e-b35e-d8b3fb794442"
+        }
+      },
+      {
+        "id": "01a28686-9e60-7418-b143-edc263d74d03",
+        "source": {
+          "noun": "01a28686-9afb-7678-8b44-a82bc4d39e8d"
+        }
+      },
+      {
+        "id": "01a28686-9e60-7419-bdba-c341e36117be",
+        "source": {
+          "noun": "01a28686-9afb-7679-b870-afe568d88530"
+        }
+      },
+      {
+        "id": "01a28686-9e60-741a-8674-445c83d98775",
+        "source": {
+          "noun": "01a28686-9afb-767a-b1d6-d6ec31d1b025"
+        }
+      }
+    ],
+    "key": "i18nKeyCheck",
+    "outputs": [
+      {
+        "id": "01a28686-9e60-741b-babb-effd444caf45",
+        "key": "outcome",
+        "title": "檢查結果",
+        "type": {
+          "type": "enum",
+          "values": [
+            {
+              "id": "01a28686-9e60-741c-b1ad-a955bb5d25ff",
+              "title": "沒有問題",
+              "value": "none"
+            },
+            {
+              "id": "01a28686-9e60-741d-af93-aa87e8965625",
+              "title": "錯誤，擋 G2",
+              "value": "errorBlocksG2"
+            },
+            {
+              "id": "01a28686-9e60-741e-8f16-b26ae7256096",
+              "title": "只提示",
+              "value": "hintOnly"
+            },
+            {
+              "id": "01a28686-9e60-741f-a546-7cafc5aa3fb8",
+              "title": "擋 G2",
+              "value": "blocksG2"
+            },
+            {
+              "id": "01a28692-13ff-70f7-8a09-13629b63cc33",
+              "title": "不適用（UI 和 i18n 模組沒有同時啟用）",
+              "value": "notApplicable"
+            }
+          ]
+        }
+      }
+    ],
+    "rules": [
+      {
+        "id": "01a28692-13ff-70f8-bc7b-4f3ee9547d35",
+        "key": "uiOff",
+        "then": {
+          "01a28686-9e60-741b-babb-effd444caf45": "01a28692-13ff-70f7-8a09-13629b63cc33"
+        },
+        "when": {
+          "01a28692-13fe-7589-bc2f-abfce3de2ae9": false
+        },
+        "why": [
+          {
+            "text": "這兩項 G2 檢查只在 UI 加 i18n 時適用（01 §3）；停用的模組資料保留但不驗證（D46、D82）。"
+          }
+        ]
+      },
+      {
+        "id": "01a28692-13ff-70f9-9e8e-cf5b66dd91d7",
+        "key": "i18nOff",
+        "then": {
+          "01a28686-9e60-741b-babb-effd444caf45": "01a28692-13ff-70f7-8a09-13629b63cc33"
+        },
+        "when": {
+          "01a28692-13fe-7589-bc2f-abfce3de2ae9": true,
+          "01a28692-13fe-758a-b8c3-59fd1be58f85": false
+        },
+        "why": [
+          {
+            "text": "沒有啟用 i18n 模組時相關關卡不適用（01 §3、D46）；停用 i18n 之後留在正式 View 裡的 key 綁定不檢查（D82）。"
+          }
+        ]
+      },
+      {
+        "id": "01a28692-13ff-70fa-a56e-29aaad126af3",
+        "key": "noDictionary",
+        "then": {
+          "01a28686-9e60-741b-babb-effd444caf45": "01a28686-9e60-741d-af93-aa87e8965625"
+        },
+        "when": {
+          "01a28686-9e60-7418-b143-edc263d74d03": true,
+          "01a28686-9e60-7419-bdba-c341e36117be": false,
+          "01a28692-13fe-7589-bc2f-abfce3de2ae9": true,
+          "01a28692-13fe-758a-b8c3-59fd1be58f85": true,
+          "01a28692-13fe-758b-9eea-cb1f70e848a7": false
+        },
+        "why": [
+          {
+            "text": "View 引用的 key 必須在所屬 Partition 的字典裡（15 §2.1 第 3 點，D53）；Partition 沒有指定字典，key 就不在字典裡（推論）。"
+          }
+        ]
+      },
+      {
+        "id": "01a28686-9e60-7420-8936-e62e0bdc3080",
+        "key": "present",
+        "then": {
+          "01a28686-9e60-741b-babb-effd444caf45": "01a28686-9e60-741c-b1ad-a955bb5d25ff"
+        },
+        "when": {
+          "01a28686-9e60-7419-bdba-c341e36117be": true,
+          "01a28692-13fe-7589-bc2f-abfce3de2ae9": true,
+          "01a28692-13fe-758a-b8c3-59fd1be58f85": true,
+          "01a28692-13fe-758b-9eea-cb1f70e848a7": true
+        },
+        "why": [
+          {
+            "text": "這個 Locale 有這個 key，沒有缺漏（15 §4 只比對 key 集合）。"
+          }
+        ]
+      },
+      {
+        "id": "01a28686-9e60-7421-b246-4430f0a4a302",
+        "key": "defaultMissing",
+        "then": {
+          "01a28686-9e60-741b-babb-effd444caf45": "01a28686-9e60-741d-af93-aa87e8965625"
+        },
+        "when": {
+          "01a28686-9e60-7418-b143-edc263d74d03": true,
+          "01a28686-9e60-7419-bdba-c341e36117be": false,
+          "01a28692-13fe-7589-bc2f-abfce3de2ae9": true,
+          "01a28692-13fe-758a-b8c3-59fd1be58f85": true,
+          "01a28692-13fe-758b-9eea-cb1f70e848a7": true
+        },
+        "why": [
+          {
+            "text": "「在字典裡」指字典的預設 Locale 有這個 key；View 引用的 key 不在所屬 Partition 的字典裡是錯誤，擋 G2（15 §2.1 第 3 點、§4，D53、D160）。"
+          }
+        ]
+      },
+      {
+        "id": "01a28686-9e60-7422-bfc0-ece31bf3909b",
+        "key": "otherMissingHint",
+        "then": {
+          "01a28686-9e60-741b-babb-effd444caf45": "01a28686-9e60-741e-8f16-b26ae7256096"
+        },
+        "when": {
+          "01a28686-9e60-7418-b143-edc263d74d03": false,
+          "01a28686-9e60-7419-bdba-c341e36117be": false,
+          "01a28686-9e60-741a-8674-445c83d98775": false,
+          "01a28692-13fe-7589-bc2f-abfce3de2ae9": true,
+          "01a28692-13fe-758a-b8c3-59fd1be58f85": true,
+          "01a28692-13fe-758b-9eea-cb1f70e848a7": true
+        },
+        "why": [
+          {
+            "text": "翻譯常常比較晚補上，其他 Locale 缺翻譯預設只提示（15 §4，D160）。"
+          }
+        ]
+      },
+      {
+        "id": "01a28686-9e60-7423-a5f1-3052c4f71878",
+        "key": "otherMissingBlocks",
+        "then": {
+          "01a28686-9e60-741b-babb-effd444caf45": "01a28686-9e60-741f-a546-7cafc5aa3fb8"
+        },
+        "when": {
+          "01a28686-9e60-7418-b143-edc263d74d03": false,
+          "01a28686-9e60-7419-bdba-c341e36117be": false,
+          "01a28686-9e60-741a-8674-445c83d98775": true,
+          "01a28692-13fe-7589-bc2f-abfce3de2ae9": true,
+          "01a28692-13fe-758a-b8c3-59fd1be58f85": true,
+          "01a28692-13fe-758b-9eea-cb1f70e848a7": true
+        },
+        "why": [
+          {
+            "text": "Workspace 設定可以把其他 Locale 缺翻譯改成擋 G2（15 §4，D160；01 §3）。"
+          }
+        ]
+      }
+    ],
+    "title": "View 引用的 key 在一個 Locale 的檢查結果"
+  },
+  "id": "01a28686-9afb-7691-a78a-e03cb1dd49aa",
+  "notes": "出處：15 §2.1 第 3 點（D53）、§4 表的前兩列（D160）；01 §3 G2 的兩列 i18n 檢查，適用的模組是「UI 加 i18n」（D46、D82：沒啟用的模組相關關卡不適用，停用時資料保留但不驗證）。「在字典裡」指字典的預設 Locale 有這個 key。決策表對 View 用到的每個 key × 所屬字典的每個 Locale 各判斷一次；Partition 沒有指定字典時只判斷一次（比對預設 Locale 的位置）。「沒有指定字典也算不在字典裡」是從 §2.1 第 3 點讀出的推論，例子列標 derived。RFC 沒有寫清楚、這條沒有寫的（已回報）：(1) 這個錯誤除了擋 G2，是不是也擋 merge（22 §3 的合併前限制沒有列出它）；(2) 預設 Locale 已經缺少這個 key 時，其他 Locale 缺少是否也要提示，決策表照 RFC 的表逐列判斷；(3) 值是空字串算不算缺少翻譯。",
+  "parent": "01a28686-9afb-7681-acf3-fe45e0a99802",
+  "rank": "a0",
+  "statement": [
+    {
+      "text": "同時啟用 UI 和 "
+    },
+    {
+      "plain": "i18n"
+    },
+    {
+      "text": " 模組時，"
+    },
+    {
+      "ref": "01a28667-ae24-74a3-958c-f70cf252cea8"
+    },
+    {
+      "text": " 引用的 "
+    },
+    {
+      "ref": "01a28686-9afb-7673-a856-7ca1e5d6ae82"
+    },
+    {
+      "text": " 不在所屬 Partition 字典的 "
+    },
+    {
+      "ref": "01a28686-9afb-7672-adf7-978e18239fa9"
+    },
+    {
+      "text": " 裡（包括 Partition 沒有指定字典）是錯誤、擋 "
+    },
+    {
+      "plain": "G2"
+    },
+    {
+      "text": "；其他 "
+    },
+    {
+      "ref": "01a28686-9afb-7671-9eaa-336f6a8f1c81"
+    },
+    {
+      "text": " 缺少這個 key 的翻譯時預設只提示，Workspace 設定可以改成擋 "
+    },
+    {
+      "plain": "G2"
+    },
+    {
+      "text": "。"
+    }
+  ]
+}

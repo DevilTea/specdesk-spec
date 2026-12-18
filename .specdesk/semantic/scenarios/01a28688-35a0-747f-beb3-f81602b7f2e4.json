@@ -1,0 +1,67 @@
+{
+  "demonstrates": [
+    "01a28686-9afb-768c-bb90-0bc0303e6ae3"
+  ],
+  "given": [
+    {
+      "text": [
+        {
+          "ref": "01a28686-9afa-7358-b762-d5c850177111"
+        },
+        {
+          "text": "「Web 文案」的 en 和 zh-TW 都有 "
+        },
+        {
+          "ref": "01a28686-9afb-7673-a856-7ca1e5d6ae82"
+        },
+        {
+          "text": " orders.export"
+        }
+      ]
+    },
+    {
+      "text": [
+        {
+          "ref": "01a28667-ae24-74a4-93b2-5084c6913c58"
+        },
+        {
+          "text": "「訂單列表」和「訂單明細」的按鈕都綁定 orders.export"
+        }
+      ]
+    }
+  ],
+  "id": "01a28688-35a0-747f-beb3-f81602b7f2e4",
+  "then": [
+    {
+      "text": [
+        {
+          "text": "同一個交易裡，字典 en 和 zh-TW 的 key 都變成 orders.exportCsv"
+        }
+      ]
+    },
+    {
+      "text": [
+        {
+          "text": "兩個 View 的綁定也都變成 orders.exportCsv"
+        }
+      ]
+    },
+    {
+      "text": [
+        {
+          "text": "沒有任何 View 還引用 orders.export"
+        }
+      ]
+    }
+  ],
+  "title": "改 key 的名稱同時更新引用它的 View",
+  "when": [
+    {
+      "text": [
+        {
+          "text": "Agent 透過 MCP 的原子改名操作，把 orders.export 改成 orders.exportCsv"
+        }
+      ]
+    }
+  ]
+}

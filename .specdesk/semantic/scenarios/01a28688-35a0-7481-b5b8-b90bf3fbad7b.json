@@ -1,0 +1,75 @@
+{
+  "demonstrates": [
+    "01a28686-9afb-768f-b808-ad48f4dbffbd",
+    "01a28686-9afb-7690-b938-098431b259e7"
+  ],
+  "given": [
+    {
+      "text": [
+        {
+          "text": "Workspace 啟用了 UI 和 i18n 模組"
+        }
+      ]
+    },
+    {
+      "text": [
+        {
+          "text": "Partition 前台和後台都指定 "
+        },
+        {
+          "ref": "01a28686-9afa-7358-b762-d5c850177111"
+        },
+        {
+          "text": "「Web 文案」，Partition 後端指定「API 錯誤」"
+        }
+      ]
+    },
+    {
+      "text": [
+        {
+          "text": "後台的 "
+        },
+        {
+          "ref": "01a28667-ae24-74a4-93b2-5084c6913c58"
+        },
+        {
+          "text": "「訂單列表」的按鈕寫成 { \"$i18n\": \"orders.export\" }"
+        }
+      ]
+    }
+  ],
+  "id": "01a28688-35a0-7481-b5b8-b90bf3fbad7b",
+  "then": [
+    {
+      "text": [
+        {
+          "text": "orders.export 在「Web 文案」裡找，綁定裡沒有寫字典名稱"
+        }
+      ]
+    },
+    {
+      "text": [
+        {
+          "text": "前台和後台看到的是「Web 文案」同一組 Locale 和內容"
+        }
+      ]
+    },
+    {
+      "text": [
+        {
+          "text": "「API 錯誤」的 key 不會和「Web 文案」合併給後台使用"
+        }
+      ]
+    }
+  ],
+  "title": "前台和後台共用一份字典，後端用自己的字典",
+  "when": [
+    {
+      "text": [
+        {
+          "text": "specdesk 解析「訂單列表」引用的 key"
+        }
+      ]
+    }
+  ]
+}

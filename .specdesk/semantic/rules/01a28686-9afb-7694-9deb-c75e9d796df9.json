@@ -1,0 +1,126 @@
+{
+  "decisionTable": {
+    "hitPolicy": "unique",
+    "id": "01a28686-9e61-71a7-bb83-7fda8fa5ef9f",
+    "infeasible": [
+      {
+        "id": "01a28686-9e61-71ae-b4d1-172afe3a15db",
+        "when": {
+          "01a28686-9e61-71a8-8ed0-0c78a29872a0": false,
+          "01a28686-9e61-71a9-86b2-969ec6df1e52": true
+        },
+        "why": [
+          {
+            "text": "有 View 用到這個 key，就表示那個 View 所屬的 Partition 指定了這份字典，字典就有 View 使用（兩個名詞的定義）。"
+          }
+        ]
+      }
+    ],
+    "inputs": [
+      {
+        "id": "01a28686-9e61-71a8-8ed0-0c78a29872a0",
+        "source": {
+          "noun": "01a28686-9afb-767b-bba0-bfc3eec5fec1"
+        }
+      },
+      {
+        "id": "01a28686-9e61-71a9-86b2-969ec6df1e52",
+        "source": {
+          "noun": "01a28686-9afb-767c-b567-227f8bc93d79"
+        }
+      }
+    ],
+    "key": "unusedKeyHint",
+    "outputs": [
+      {
+        "id": "01a28686-9e61-71aa-9496-e833da7019e2",
+        "key": "hinted",
+        "title": "提示",
+        "type": {
+          "type": "boolean"
+        }
+      }
+    ],
+    "rules": [
+      {
+        "id": "01a28686-9e61-71ab-b738-b472121b4979",
+        "key": "unusedInViewDictionary",
+        "then": {
+          "01a28686-9e61-71aa-9496-e833da7019e2": true
+        },
+        "when": {
+          "01a28686-9e61-71a8-8ed0-0c78a29872a0": true,
+          "01a28686-9e61-71a9-86b2-969ec6df1e52": false
+        },
+        "why": [
+          {
+            "text": "有 View 使用的字典裡，沒有 View 用到的 key 只提示（15 §4，D160）。"
+          }
+        ]
+      },
+      {
+        "id": "01a28686-9e61-71ac-9903-535822cca927",
+        "key": "used",
+        "then": {
+          "01a28686-9e61-71aa-9496-e833da7019e2": false
+        },
+        "when": {
+          "01a28686-9e61-71a8-8ed0-0c78a29872a0": true,
+          "01a28686-9e61-71a9-86b2-969ec6df1e52": true
+        },
+        "why": [
+          {
+            "text": "有 View 用到這個 key，不是沒有用到的 key。"
+          }
+        ]
+      },
+      {
+        "id": "01a28686-9e61-71ad-b1b1-8eea75cba1cf",
+        "key": "noViewDictionary",
+        "then": {
+          "01a28686-9e61-71aa-9496-e833da7019e2": false
+        },
+        "when": {
+          "01a28686-9e61-71a8-8ed0-0c78a29872a0": false,
+          "01a28686-9e61-71a9-86b2-969ec6df1e52": false
+        },
+        "why": [
+          {
+            "text": "沒有 View 使用的字典（例如只給後端用，或只啟用 i18n 模組），key 的使用位置在產品程式碼裡，交給 x18n 這類外部工具（15 §4）。"
+          }
+        ]
+      }
+    ],
+    "title": "沒有 View 用到的 key 要不要提示"
+  },
+  "id": "01a28686-9afb-7694-9deb-c75e9d796df9",
+  "notes": "出處：15 §4 表的第 4 列（D160）。「不做這項提示」是從「只對有 View 使用的字典有意義；只給後端使用的字典，以及只啟用 i18n 模組的情況，key 的使用位置在產品程式碼裡，交給 x18n 這類外部工具」讀出來的。",
+  "parent": "01a28686-9afb-7681-acf3-fe45e0a99802",
+  "rank": "a3",
+  "statement": [
+    {
+      "ref": "01a28686-9afa-7358-b762-d5c850177111"
+    },
+    {
+      "text": " 有 "
+    },
+    {
+      "ref": "01a28667-ae24-74a3-958c-f70cf252cea8"
+    },
+    {
+      "text": " 使用時，沒有任何 View 用到的 "
+    },
+    {
+      "ref": "01a28686-9afb-7673-a856-7ca1e5d6ae82"
+    },
+    {
+      "text": " 只提示、不擋 "
+    },
+    {
+      "plain": "G2"
+    },
+    {
+      "text": "；沒有 View 使用的字典不做這項提示。"
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "demonstrates": [
+    "01a28686-9afb-7686-9b83-f6a1f9f8eb46",
+    "01a28686-9afb-7697-addc-b9e0f48d2ea4",
+    "01a28686-9afb-769a-b9c7-2adb7995928e"
+  ],
+  "given": [
+    {
+      "text": [
+        {
+          "text": "產品 repo 的 CI 裝了 x18n"
+        }
+      ]
+    },
+    {
+      "text": [
+        {
+          "ref": "01a28686-9afa-7358-b762-d5c850177111"
+        },
+        {
+          "text": "「Web 文案」已經 merge 進 main"
+        }
+      ]
+    }
+  ],
+  "id": "01a28688-35a0-748a-9d1b-d540e4befa00",
+  "then": [
+    {
+      "text": [
+        {
+          "text": "specdesk 只輸出原始資料，格式轉換在產品的 CI 裡完成"
+        }
+      ]
+    },
+    {
+      "text": [
+        {
+          "text": "specdesk 服務本身沒有安裝也沒有執行 x18n"
+        }
+      ]
+    },
+    {
+      "text": [
+        {
+          "text": "CI 沒有讀規格 repo 裡 Workspace 的檔案"
+        }
+      ]
+    }
+  ],
+  "title": "產品的建置流程用 x18n 把字典轉成 vue-i18n 的檔案",
+  "when": [
+    {
+      "text": [
+        {
+          "text": "CI 透過 API 取得整包「Web 文案」，用 x18n 轉成 vue-i18n 的 JSON，寫進產品 repo"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "demonstrates": [
+    "01a28686-9afb-7685-a43f-97c4012fa48b",
+    "01a28686-9afb-768b-8134-c733b9052a9c"
+  ],
+  "given": [
+    {
+      "text": [
+        {
+          "ref": "01a28686-9afa-7358-b762-d5c850177111"
+        },
+        {
+          "text": "「Web 文案」支援 en 和 zh-TW"
+        }
+      ]
+    }
+  ],
+  "id": "01a28688-35a0-747d-8772-7832d49cea79",
+  "then": [
+    {
+      "text": [
+        {
+          "text": "兩個值原樣存進字典"
+        }
+      ]
+    },
+    {
+      "text": [
+        {
+          "text": "兩個 Locale 的參數名稱不同、zh-TW 沒有複數形式，specdesk 都不報任何問題"
+        }
+      ]
+    },
+    {
+      "text": [
+        {
+          "text": "複數和參數怎麼套用由 renderer 選用的 i18n 框架決定"
+        }
+      ]
+    }
+  ],
+  "title": "值裡的 ICU 語法原樣保存，specdesk 不檢查",
+  "when": [
+    {
+      "text": [
+        {
+          "text": "Agent 把 orders.count 的 en 寫成「{count, plural, one {# order} other {# orders}}」，zh-TW 寫成「共 {total} 筆」"
+        }
+      ]
+    }
+  ]
+}

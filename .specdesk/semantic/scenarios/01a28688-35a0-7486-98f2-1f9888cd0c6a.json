@@ -1,0 +1,121 @@
+{
+  "demonstrates": [
+    "01a28686-9afb-7694-9deb-c75e9d796df9"
+  ],
+  "examples": {
+    "expects": [
+      {
+        "id": "01a28688-370a-72c2-8f35-0af2f90e7040",
+        "source": {
+          "output": "01a28686-9e61-71aa-9496-e833da7019e2"
+        }
+      }
+    ],
+    "inputs": [
+      {
+        "id": "01a28688-370a-72c0-ace7-51898b2e3bcf",
+        "source": {
+          "noun": "01a28686-9afb-767b-bba0-bfc3eec5fec1"
+        }
+      },
+      {
+        "id": "01a28688-370a-72c1-b7d2-2cd3a81baee0",
+        "source": {
+          "noun": "01a28686-9afb-767c-b567-227f8bc93d79"
+        }
+      }
+    ],
+    "rows": [
+      {
+        "expect": {
+          "01a28688-370a-72c2-8f35-0af2f90e7040": true
+        },
+        "id": "01a28688-370a-72c3-8bb4-ae86fe89f6c0",
+        "source": "requirement",
+        "title": "「Web 文案」裡沒人用的 orders.legacy",
+        "values": {
+          "01a28688-370a-72c0-ace7-51898b2e3bcf": true,
+          "01a28688-370a-72c1-b7d2-2cd3a81baee0": false
+        }
+      },
+      {
+        "expect": {
+          "01a28688-370a-72c2-8f35-0af2f90e7040": false
+        },
+        "id": "01a28688-370a-72c4-958a-fe0595ca519f",
+        "source": "requirement",
+        "title": "「Web 文案」裡有 View 用的 orders.export",
+        "values": {
+          "01a28688-370a-72c0-ace7-51898b2e3bcf": true,
+          "01a28688-370a-72c1-b7d2-2cd3a81baee0": true
+        }
+      },
+      {
+        "expect": {
+          "01a28688-370a-72c2-8f35-0af2f90e7040": false
+        },
+        "id": "01a28688-370a-72c5-9ed6-1e855c22e8f0",
+        "source": "requirement",
+        "title": "只給後端用的「API 錯誤」裡的 errors.notFound",
+        "values": {
+          "01a28688-370a-72c0-ace7-51898b2e3bcf": false,
+          "01a28688-370a-72c1-b7d2-2cd3a81baee0": false
+        }
+      }
+    ]
+  },
+  "given": [
+    {
+      "text": [
+        {
+          "text": "Partition 前台和後台指定 "
+        },
+        {
+          "ref": "01a28686-9afa-7358-b762-d5c850177111"
+        },
+        {
+          "text": "「Web 文案」，Partition 後端指定「API 錯誤」，後端沒有 View"
+        }
+      ]
+    },
+    {
+      "text": [
+        {
+          "text": "字典有 View 使用："
+        },
+        {
+          "value": "01a28688-370a-72c0-ace7-51898b2e3bcf"
+        },
+        {
+          "text": "；這個 key 有 View 用到："
+        },
+        {
+          "value": "01a28688-370a-72c1-b7d2-2cd3a81baee0"
+        }
+      ]
+    }
+  ],
+  "id": "01a28688-35a0-7486-98f2-1f9888cd0c6a",
+  "then": [
+    {
+      "text": [
+        {
+          "text": "這個 key 列為提示："
+        },
+        {
+          "value": "01a28688-370a-72c2-8f35-0af2f90e7040"
+        }
+      ]
+    }
+  ],
+  "title": "沒有 View 用到的 key 要不要提示",
+  "when": [
+    {
+      "text": [
+        {
+          "text": "specdesk 檢查字典裡的 key"
+        }
+      ]
+    }
+  ]
+}

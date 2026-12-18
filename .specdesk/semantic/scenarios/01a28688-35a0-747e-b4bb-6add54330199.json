@@ -1,0 +1,96 @@
+{
+  "demonstrates": [
+    "01a28686-9afb-7685-a43f-97c4012fa48b"
+  ],
+  "given": [
+    {
+      "text": [
+        {
+          "ref": "01a28686-9afa-7358-b762-d5c850177111"
+        },
+        {
+          "text": "「Web 文案」支援 en、zh 和 zh-TW，"
+        },
+        {
+          "ref": "01a28686-9afb-7672-adf7-978e18239fa9"
+        },
+        {
+          "text": " 是 en"
+        }
+      ]
+    },
+    {
+      "text": [
+        {
+          "text": "orders.export 只有 en 和 zh 的翻譯"
+        }
+      ]
+    },
+    {
+      "text": [
+        {
+          "text": "Partition 前台指定「Web 文案」和 "
+        },
+        {
+          "ref": "01a28650-37f7-70bd-a515-bf1c35c4ca8d"
+        },
+        {
+          "text": "「Acme Console」，它的 renderer 用 vue-i18n，退回順序設成 zh-TW → zh → en"
+        }
+      ]
+    },
+    {
+      "text": [
+        {
+          "text": "前台的 "
+        },
+        {
+          "ref": "01a28667-ae24-74a4-93b2-5084c6913c58"
+        },
+        {
+          "text": "「訂單列表」的按鈕綁定 orders.export"
+        }
+      ]
+    }
+  ],
+  "id": "01a28688-35a0-747e-b4bb-6add54330199",
+  "then": [
+    {
+      "text": [
+        {
+          "text": "specdesk 交給 renderer 的是三個 Locale 的原始資料，加上目前的 Locale zh-TW 和預設 Locale en"
+        }
+      ]
+    },
+    {
+      "text": [
+        {
+          "text": "按鈕顯示 zh 的文字，這是 vue-i18n 的退回結果"
+        }
+      ]
+    },
+    {
+      "text": [
+        {
+          "text": "specdesk 沒有自己補上或選擇翻譯"
+        }
+      ]
+    }
+  ],
+  "title": "缺翻譯時退回哪個 Locale 由 renderer 的 i18n 框架決定",
+  "when": [
+    {
+      "text": [
+        {
+          "text": "人用 zh-TW 預覽前台的 "
+        },
+        {
+          "ref": "01a28667-ae24-74a4-93b2-5084c6913c58"
+        },
+        {
+          "text": "「訂單列表」"
+        }
+      ]
+    }
+  ]
+}

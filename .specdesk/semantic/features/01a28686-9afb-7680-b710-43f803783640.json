@@ -1,0 +1,6 @@
+{
+  "id": "01a28686-9afb-7680-b710-43f803783640",
+  "notes": "出處：RFC 15 §1、§2.1（D51、D53）；20 §5（D51）。Partition 本身（核心概念、default、名稱和刪除）屬於 20，這裡寫成文字，等 20 有 Partition 的名詞再改成引用。沒有寫的：(1) 每個 View 屬於一個 Partition 已經寫在 Rule 01a28667-ae25-752c-96fd-e35f3116a074。(2) View 引用的 key 必須在所屬 Partition 的字典裡，連同檢查的層級寫在 Feature「i18n 的檢查」的 Rule「View 引用的每個 i18n key…」。(3) 渲染時只交給 renderer 所屬 Partition 的字典，已經寫在 Rule 01a28650-37f7-70e5-a7cc-e31589f4404d 和 01a28650-37f8-70a6-a364-2bdaa0dab550；Preview 也走同一條路。(4) 後端這類沒有畫面的 Partition 用不到字典（15 §2.1 第 4 點）是推論，不另外寫。(5) 產品端防止混用由產品自己的工具處理（15 §2.1 第 7 點），不是 specdesk 的需求。(6) Partition 指定字典是結構性引用、修改字典時指定它的 Partition 算受影響（D172）隨 21 寫。",
+  "summary": "每個 Partition 最多指定一份字典，多個 Partition 可以整份共用同一份，想要嚴格隔離就各自指定自己的字典。每個 View 屬於一個 Partition，只能用那份字典裡的 key，所以引用 key 時不帶字典名稱；交給 renderer 的也只有那份字典。",
+  "title": "Partition 和字典"
+}

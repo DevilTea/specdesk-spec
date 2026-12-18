@@ -1,0 +1,6 @@
+{
+  "id": "01a28686-9afb-767e-a16b-04124e93d1e9",
+  "notes": "出處：RFC 15 §1（D15、D44、D46）、§3（D15、D102、D157）、§8（D44）；02 §3 模組（D46、D82）；24 §1 依模組列出工具（D46）。沒有寫的：(1) widget 只帶 key、翻譯交給 renderer 的綁定寫法已經寫在 Rule 01a28667-ae25-7538-9ab2-112bd10a9047；交給 renderer 的 { locale, defaultLocale, messages } 寫在 Rule 01a28650-37f7-70e5-a7cc-e31589f4404d；套件元件內建的文字由套件自己翻譯，寫在 Rule 01a28650-37f7-70e7-9638-dc87005b6fb2。(2) 「widget-core 不知道 i18n：key 只是 config 裡的資料」是 widget-core 套件的內部設計，不另外寫成 Rule。(3) 切換 Locale 不必重新載入字典，是把所有 Locale 一起交給 renderer 的結果；不重新載入 iframe 已經寫在 Rule 01a28667-ae25-7551-b094-28575fe8d55e。(4) 外部唯讀來源（15 §7）是〔未來〕，不寫。(5) 15 §9 是 uiux 的現況〔實作〕，不是需求。(6) 停用模組時資料保留但隱藏、唯讀、不驗證（D82）是所有模組共通的規則，隨 02 寫。",
+  "summary": "i18n 是可以單獨啟用的選配模組，例如 JS library 的錯誤訊息也可能需要多語系。specdesk 只儲存字典、靜態檢查 key，並把字典交給 renderer 和透過 MCP、API 輸出；翻譯本身，包括訊息語法、複數、格式和退回策略，由 renderer 選用的 i18n 框架處理。x18n 是建議在產品端搭配的外部工具，不內嵌在 specdesk 裡。",
+  "title": "i18n 模組的範圍和責任分工"
+}

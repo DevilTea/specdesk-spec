@@ -1,0 +1,60 @@
+{
+  "demonstrates": [
+    "01a28686-9afb-7696-9583-39a053ea96bb"
+  ],
+  "given": [
+    {
+      "text": [
+        {
+          "ref": "01a28650-37f7-70bd-a515-bf1c35c4ca8d"
+        },
+        {
+          "text": "「Acme Console」的 "
+        },
+        {
+          "ref": "01a28650-37f7-70c1-bcae-ed4b612ed86b"
+        },
+        {
+          "text": " 宣告它的 renderer 會回報 i18n 框架的 missing 事件"
+        }
+      ]
+    },
+    {
+      "text": [
+        {
+          "ref": "01a28667-ae24-74a4-93b2-5084c6913c58"
+        },
+        {
+          "text": "「訂單列表」的標題綁定 orders.count，沒有給 count 參數"
+        }
+      ]
+    }
+  ],
+  "id": "01a28688-35a0-7488-8a31-923a48bb11a0",
+  "then": [
+    {
+      "text": [
+        {
+          "text": "renderer 透過 sandbox iframe 的訊息通道回報這個事件"
+        }
+      ]
+    },
+    {
+      "text": [
+        {
+          "text": "Checks 顯示 orders.count 缺少參數 count"
+        }
+      ]
+    }
+  ],
+  "title": "renderer 回報缺少參數，顯示在 Checks",
+  "when": [
+    {
+      "text": [
+        {
+          "text": "人預覽「訂單列表」，renderer 的 i18n 框架在翻譯 orders.count 時發現缺少參數 count"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,192 @@
+{
+  "demonstrates": [
+    "01a28686-9afb-7693-8605-133b03f48af9"
+  ],
+  "examples": {
+    "expects": [
+      {
+        "id": "01a28688-370a-72ba-ad9f-26591beca4b1",
+        "source": {
+          "output": "01a28686-9e60-7429-9d6d-d76a4581d80c"
+        }
+      }
+    ],
+    "inputs": [
+      {
+        "id": "01a28688-370a-72b6-88cb-7ef3403af79f",
+        "source": {
+          "noun": "01a28686-9afb-7675-86aa-bf7759f1105e"
+        }
+      },
+      {
+        "id": "01a28688-370a-72b7-80e8-e7923354f4d6",
+        "source": {
+          "noun": "01a28686-9afb-7676-b81c-a3860b5416cc"
+        }
+      },
+      {
+        "id": "01a28688-370a-72b8-9930-f74c7fdfec35",
+        "source": {
+          "noun": "01a28667-ae24-74a5-a0a7-dc72951ddfff"
+        }
+      },
+      {
+        "id": "01a28688-370a-72b9-bd68-2b69efe5c67b",
+        "source": {
+          "noun": "01a28686-9afb-7677-a6bc-eb13eeefba9c"
+        }
+      }
+    ],
+    "rows": [
+      {
+        "expect": {
+          "01a28688-370a-72ba-ad9f-26591beca4b1": true
+        },
+        "id": "01a28688-370a-72bb-96b7-1a369e8f56ec",
+        "source": "requirement",
+        "title": "正式 View 直接寫文字",
+        "values": {
+          "01a28688-370a-72b6-88cb-7ef3403af79f": true,
+          "01a28688-370a-72b7-80e8-e7923354f4d6": true,
+          "01a28688-370a-72b8-9930-f74c7fdfec35": "01a28667-ae26-74e7-a71c-099246a1b603",
+          "01a28688-370a-72b9-bd68-2b69efe5c67b": false
+        }
+      },
+      {
+        "expect": {
+          "01a28688-370a-72ba-ad9f-26591beca4b1": false
+        },
+        "id": "01a28688-370a-72bc-ab0c-e342bdac395c",
+        "source": "requirement",
+        "title": "正式 View 用 key",
+        "values": {
+          "01a28688-370a-72b6-88cb-7ef3403af79f": true,
+          "01a28688-370a-72b7-80e8-e7923354f4d6": true,
+          "01a28688-370a-72b8-9930-f74c7fdfec35": "01a28667-ae26-74e7-a71c-099246a1b603",
+          "01a28688-370a-72b9-bd68-2b69efe5c67b": true
+        }
+      },
+      {
+        "expect": {
+          "01a28688-370a-72ba-ad9f-26591beca4b1": false
+        },
+        "id": "01a28688-370a-72bd-92f3-c8faed843dd0",
+        "source": "requirement",
+        "title": "草圖直接寫文字",
+        "values": {
+          "01a28688-370a-72b6-88cb-7ef3403af79f": true,
+          "01a28688-370a-72b7-80e8-e7923354f4d6": true,
+          "01a28688-370a-72b8-9930-f74c7fdfec35": "01a28667-ae26-74e6-ac01-05df5153b9db",
+          "01a28688-370a-72b9-bd68-2b69efe5c67b": false
+        }
+      },
+      {
+        "expect": {
+          "01a28688-370a-72ba-ad9f-26591beca4b1": false
+        },
+        "id": "01a28688-370a-72be-bf70-74d88a8faa6f",
+        "source": "requirement",
+        "title": "沒有啟用 i18n 模組",
+        "values": {
+          "01a28688-370a-72b6-88cb-7ef3403af79f": true,
+          "01a28688-370a-72b7-80e8-e7923354f4d6": false,
+          "01a28688-370a-72b8-9930-f74c7fdfec35": "01a28667-ae26-74e7-a71c-099246a1b603",
+          "01a28688-370a-72b9-bd68-2b69efe5c67b": false
+        }
+      },
+      {
+        "expect": {
+          "01a28688-370a-72ba-ad9f-26591beca4b1": false
+        },
+        "id": "01a28688-370a-72bf-b2ba-342e39300d55",
+        "source": "requirement",
+        "title": "停用了 UI 模組",
+        "values": {
+          "01a28688-370a-72b6-88cb-7ef3403af79f": false,
+          "01a28688-370a-72b7-80e8-e7923354f4d6": true,
+          "01a28688-370a-72b8-9930-f74c7fdfec35": "01a28667-ae26-74e7-a71c-099246a1b603",
+          "01a28688-370a-72b9-bd68-2b69efe5c67b": false
+        }
+      }
+    ]
+  },
+  "given": [
+    {
+      "text": [
+        {
+          "text": "UI 模組啟用："
+        },
+        {
+          "value": "01a28688-370a-72b6-88cb-7ef3403af79f"
+        },
+        {
+          "text": "；i18n 模組啟用："
+        },
+        {
+          "value": "01a28688-370a-72b7-80e8-e7923354f4d6"
+        }
+      ]
+    },
+    {
+      "text": [
+        {
+          "ref": "01a28667-ae24-74a3-958c-f70cf252cea8"
+        },
+        {
+          "text": "「訂單列表」的 "
+        },
+        {
+          "ref": "01a28667-ae24-74a5-a0a7-dc72951ddfff"
+        },
+        {
+          "text": " 是 "
+        },
+        {
+          "value": "01a28688-370a-72b8-9930-f74c7fdfec35"
+        }
+      ]
+    },
+    {
+      "text": [
+        {
+          "text": "匯出按鈕的 label 是 widget catalog 標示的 "
+        },
+        {
+          "ref": "01a28686-9afb-7674-bdbe-7d22e2645db4"
+        },
+        {
+          "text": "，用 key 綁定："
+        },
+        {
+          "value": "01a28688-370a-72b9-bd68-2b69efe5c67b"
+        },
+        {
+          "text": "，沒有用 key 時直接寫「匯出」"
+        }
+      ]
+    }
+  ],
+  "id": "01a28688-35a0-7485-8fe1-17077220ee80",
+  "then": [
+    {
+      "text": [
+        {
+          "text": "label 列為違反："
+        },
+        {
+          "value": "01a28688-370a-72ba-ad9f-26591beca4b1"
+        }
+      ]
+    }
+  ],
+  "title": "正式 View 的 i18n 欄位有沒有用 key",
+  "when": [
+    {
+      "text": [
+        {
+          "text": "specdesk 驗證「訂單列表」"
+        }
+      ]
+    }
+  ]
+}

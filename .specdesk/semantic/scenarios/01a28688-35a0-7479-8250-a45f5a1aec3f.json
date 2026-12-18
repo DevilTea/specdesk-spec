@@ -1,0 +1,105 @@
+{
+  "demonstrates": [
+    "01a28686-9afb-7683-bfa6-df67cf87daca",
+    "01a28686-9afb-7687-b8df-e3902fccfcfa",
+    "01a28686-9afb-7688-a6f9-8e921086b379",
+    "01a28686-9afb-7689-97e4-54234b733105",
+    "01a28686-9afb-768e-800d-084b9f3c2a1b",
+    "01a28686-9afb-7698-a4d7-b9b764a2688e"
+  ],
+  "given": [
+    {
+      "text": [
+        {
+          "text": "Workspace 只啟用了核心和 i18n 模組，沒有啟用 UI 模組"
+        }
+      ]
+    },
+    {
+      "text": [
+        {
+          "text": "Partition default 還沒有指定字典"
+        }
+      ]
+    },
+    {
+      "text": [
+        {
+          "text": "一個開著的變更集"
+        }
+      ]
+    }
+  ],
+  "id": "01a28688-35a0-7479-8250-a45f5a1aec3f",
+  "then": [
+    {
+      "text": [
+        {
+          "text": "「錯誤訊息」有系統配發的內部 ID"
+        }
+      ]
+    },
+    {
+      "text": [
+        {
+          "text": "「錯誤訊息」的內容是 en 和 zh-TW 各一份 key → 文字的對照，沒有 key 層級的說明或字數上限"
+        }
+      ]
+    },
+    {
+      "text": [
+        {
+          "text": "這個變更集 merge 進 main 之前，main 上沒有「錯誤訊息」"
+        }
+      ]
+    }
+  ],
+  "title": "只啟用 i18n 模組的 JS library 管理錯誤訊息字典",
+  "when": [
+    {
+      "text": [
+        {
+          "text": "Agent 透過 MCP 在變更集裡建立 "
+        },
+        {
+          "ref": "01a28686-9afa-7358-b762-d5c850177111"
+        },
+        {
+          "text": "「錯誤訊息」，支援的 "
+        },
+        {
+          "ref": "01a28686-9afb-7671-9eaa-336f6a8f1c81"
+        },
+        {
+          "text": " 是 en 和 zh-TW，"
+        },
+        {
+          "ref": "01a28686-9afb-7672-adf7-978e18239fa9"
+        },
+        {
+          "text": " 是 en"
+        }
+      ]
+    },
+    {
+      "text": [
+        {
+          "text": "Agent 寫入 "
+        },
+        {
+          "ref": "01a28686-9afb-7673-a856-7ca1e5d6ae82"
+        },
+        {
+          "text": " errors.notFound：en 是「Not found」，zh-TW 是「找不到」"
+        }
+      ]
+    },
+    {
+      "text": [
+        {
+          "text": "Agent 讓 Partition default 指定「錯誤訊息」"
+        }
+      ]
+    }
+  ]
+}
