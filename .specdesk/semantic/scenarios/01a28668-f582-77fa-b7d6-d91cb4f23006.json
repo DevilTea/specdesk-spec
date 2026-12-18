@@ -1,0 +1,77 @@
+{
+  "demonstrates": [
+    "01a28667-ae25-753b-9c33-7dcac7be8226",
+    "01a28667-ae25-753c-80c0-6003aabaadb4",
+    "01a28667-ae25-753d-a734-e88d9d6ba5ef",
+    "01a28667-ae25-7544-9795-694f72ba6caf"
+  ],
+  "given": [
+    {
+      "text": [
+        {
+          "ref": "01a28667-ae25-7506-b822-138f705b0c6b"
+        },
+        {
+          "text": "「修正 Email」有一步指向 "
+        },
+        {
+          "ref": "01a28667-ae25-7504-9c49-bbee249bba2d"
+        },
+        {
+          "text": " edit-dialog/validation-error"
+        }
+      ]
+    },
+    {
+      "text": [
+        {
+          "text": "這個 Variant 有已擷取的 "
+        },
+        {
+          "ref": "01a28667-ae25-7509-986b-3ed701943e70"
+        }
+      ]
+    },
+    {
+      "text": [
+        {
+          "text": "有一串留言錨定在 { viewId: 訂單列表, widgetId: emailInput } 並帶這個 Variant 的 ID"
+        }
+      ]
+    }
+  ],
+  "id": "01a28668-f582-77fa-b7d6-d91cb4f23006",
+  "then": [
+    {
+      "text": [
+        {
+          "text": "Flow 的步驟、證據和留言錨點都還指向同一個 Variant"
+        }
+      ]
+    },
+    {
+      "text": [
+        {
+          "text": "新路徑是 forms/edit-dialog/invalid-email"
+        }
+      ]
+    },
+    {
+      "text": [
+        {
+          "text": "invalid-email 只有 forms/edit-dialog 一個父節點"
+        }
+      ]
+    }
+  ],
+  "title": "搬移和改名 Variant 不會讓引用斷掉",
+  "when": [
+    {
+      "text": [
+        {
+          "text": "Agent 把 validation-error 改名成 invalid-email，並搬到新的父節點 forms/edit-dialog 底下"
+        }
+      ]
+    }
+  ]
+}

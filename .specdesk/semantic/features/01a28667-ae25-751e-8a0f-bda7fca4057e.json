@@ -1,0 +1,6 @@
+{
+  "id": "01a28667-ae25-751e-8a0f-bda7fca4057e",
+  "notes": "出處：RFC 14 §1 的 D445 第 (2) 點、§2 第 2 點、§2.1 導覽和 widget 事件（D105）、§2.2（D108）；21 §2、§3（D95）；02 §2 的 Flow。沒有寫的：(1) 依 payload 條件分流的轉場第一版不做（D105，backlog）。(2) 導覽不新增關係詞彙（D95），屬於 21 的結構性引用。(3) Flow 沒有 stage、可以同時連到草圖和正式 View 已經寫在 Rule 01a284fa-7287-7173-a59f-350d7ee5f98d；G2 範圍內的 Flow 只能連到正式 View（D94）是 01 §3 的關卡，隨 01 寫。(4) D105 說事件「寫入時驗證」，沒有說引用了沒有宣告的事件時是拒絕寫入還是只報診斷（轉正時事件對不上是診斷，D94），已回報；Rule 只寫「只能引用宣告過的事件」。草圖 widget 和內建的 View widget 的事件 RFC 沒有寫，Rule 只限定在 Design System 的 widget，已回報。(5) invokes 目標的寫法（D80）屬於 16、21。",
+  "summary": "Flow 描述使用者在畫面上怎麼走：步驟指向 View 或 Variant，轉場綁在 widget 的事件上，用 illustrates 對應 Scenario，也可以用 realizes 對應它實現的 Rule。畫面之間的導覽是 View 裡的結構性引用：widget 的事件指向目標 View 或 Variant，寫法和轉場一樣；指向同一個 View 的另一個 Variant，就是 View 內的狀態轉換。轉場、導覽和 behaviors 引用 Design System 的 widget 的事件時，只能引用 widget catalog 宣告過的事件。",
+  "title": "導覽和 Flow"
+}

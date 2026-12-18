@@ -1,0 +1,6 @@
+{
+  "id": "01a28667-ae25-7521-8e27-166da3ceb66d",
+  "notes": "出處：RFC 14 §4（D32、D33、D52、D61、D157、D159、D170）；01 §3 G2 那一列（D84、D159）；13 §3.4、§6（D52、D161）；15 §6（D157）。沒有寫的：(1) 自動擷取在 backlog（D170）。(2) 證據擴充到語意規格在 backlog（D114）。(3) release 需要凍結時由快照指令當場渲染（D61）隨 28 寫；證據的快取放在服務的資料目錄（20 §2，D134）隨 20 寫。(4) viewport 和主題由套件宣告、Partition 只能從 Design System 宣告的集合裡選，已經寫在 Rule 01a28650-37f7-7102-aefc-0cea4796c1b4。(5) 切換 Design System 版本讓那些 View 的證據過期（13 §6），是 Rule「正式證據 記錄擷取時的 渲染輸入的摘要…」裡「Design System 版本改了」那一項，所以那條 constrains Feature「Design System 的版本和切換」。(6) G2 有阻擋項目時拒絕正式交付是 01 §3 的通用規則，隨 01 寫；這裡只寫這一項檢查成立的條件。(7) 伺服器端怎麼渲染（headless Chromium、沙盒）已經寫在 Feature「執行套件程式碼的隔離」。",
+  "summary": "每個正式 View 必須擷取的正式證據，是 capture 沒有關掉的 Variant × 所屬 Partition 選用的 viewport、主題和 Locale 集合的每一個組合。證據是衍生資料、不進 Git，記錄擷取時所有渲染輸入的摘要：任何一項改變就過期，並列出是哪一項。有 ui.write 的人或 Agent token 可以觸發擷取；擷取不算內容寫入，輸入沒變就沿用。G2 的「正式證據是最新的」要求必須擷取的每一張都存在而且沒有過期。",
+  "title": "正式證據"
+}

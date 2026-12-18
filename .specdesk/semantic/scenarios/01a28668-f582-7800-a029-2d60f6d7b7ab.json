@@ -1,0 +1,88 @@
+{
+  "demonstrates": [
+    "01a28667-ae25-754e-adbc-519ba089ef9e",
+    "01a28667-ae25-754f-bc6e-7c45b9256552",
+    "01a28667-ae25-7550-aea2-33b1d3151c16",
+    "01a28667-ae25-7551-b094-28575fe8d55e"
+  ],
+  "given": [
+    {
+      "text": [
+        {
+          "text": "人在 Workbench 預覽 "
+        },
+        {
+          "ref": "01a28667-ae24-74a3-958c-f70cf252cea8"
+        },
+        {
+          "text": "「訂單列表」，預覽 iframe 掛載的是 "
+        },
+        {
+          "ref": "01a28667-ae25-7500-af6c-28424bfcd335"
+        }
+      ]
+    },
+    {
+      "text": [
+        {
+          "text": "Partition「後台」的字典有 zh-TW 和 en"
+        }
+      ]
+    }
+  ],
+  "id": "01a28668-f582-7800-a029-2d60f6d7b7ab",
+  "then": [
+    {
+      "text": [
+        {
+          "text": "每次切換都透過訊息通道送給內建的 View widget，iframe 文件沒有重新載入"
+        }
+      ]
+    },
+    {
+      "text": [
+        {
+          "text": "內建的 View widget 收到新的渲染情境和字典，套用 edit-dialog 的狀態，畫面改成英文、mobile 和 dark"
+        }
+      ]
+    },
+    {
+      "text": [
+        {
+          "text": "exportButton 的 press 事件由內建的 View widget 轉給 specdesk，specdesk 照導覽切到 export-dialog"
+        }
+      ]
+    },
+    {
+      "text": [
+        {
+          "text": "點選的位置由內建的 View widget 回報給 specdesk，當作留言的釘選位置"
+        }
+      ]
+    }
+  ],
+  "title": "預覽時切換 Variant 和 Locale 不重新載入",
+  "when": [
+    {
+      "text": [
+        {
+          "text": "人把 Variant 切到 edit-dialog，再把 Locale 切到 en、viewport 切到 mobile、主題切到 dark"
+        }
+      ]
+    },
+    {
+      "text": [
+        {
+          "text": "人在預覽裡按下 exportButton"
+        }
+      ]
+    },
+    {
+      "text": [
+        {
+          "text": "人在預覽裡點選 Table，要在那裡留言"
+        }
+      ]
+    }
+  ]
+}

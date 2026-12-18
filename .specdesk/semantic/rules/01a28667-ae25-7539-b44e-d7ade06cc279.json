@@ -1,0 +1,58 @@
+{
+  "expression": {
+    "predicates": {
+      "01a28667-b055-72cc-9631-79b0dccd7614": {
+        "key": "ruleUiCovered",
+        "predicate": {
+          "args": [
+            {
+              "args": [
+                {
+                  "noun": "01a28667-ae25-7518-b536-2c4d74a25454"
+                },
+                {
+                  "literal": {
+                    "type": "boolean",
+                    "value": true
+                  }
+                }
+              ],
+              "op": "eq"
+            },
+            {
+              "args": [
+                {
+                  "noun": "01a28667-ae25-7519-9d1d-bc4907813923"
+                },
+                {
+                  "literal": {
+                    "type": "boolean",
+                    "value": true
+                  }
+                }
+              ],
+              "op": "eq"
+            }
+          ],
+          "op": "any"
+        },
+        "title": "Rule 算 UI 需求覆蓋"
+      }
+    }
+  },
+  "id": "01a28667-ae25-7539-b44e-d7ade06cc279",
+  "notes": "出處：01 §3 G2 的需求覆蓋（D84）；14 §2 第 2 點的 realizes；「不需要 UI」是 Rule 上的欄位（Rule 01a28413-c7dd-72b6-b648-bdf851de5c9d），由 Agent 設定、merge 時由人審查（D84）。G2 怎麼用這一項（是否阻擋）隨 01 寫。RFC 沒有寫清楚、這條沒有寫的（已回報）：Flow 的 realizes 算不算；realizes 指向 Feature 時，它底下的 Rule 算不算；草圖的 realizes 算不算；只限定在某些 Variant 或 widget 的 realizes 算不算。多個 Partition 時改成由 Feature 宣告需要 UI 的 Partition、每個 Partition 都要有 View 實現（D407 第 (1) 點），需要 Partition 的名詞，留給 20。",
+  "parent": "01a28667-ae25-751c-a29d-8459e034836c",
+  "rank": "aD",
+  "statement": [
+    {
+      "text": "啟用 UI 模組時，一條 Rule 有 "
+    },
+    {
+      "ref": "01a28667-ae24-74a3-958c-f70cf252cea8"
+    },
+    {
+      "text": " 用 realizes 實現它，或標了「不需要 UI」，才算 UI 需求覆蓋。"
+    }
+  ]
+}

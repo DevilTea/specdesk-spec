@@ -1,0 +1,82 @@
+{
+  "demonstrates": [
+    "01a28667-ae25-7545-8ba7-fe4a278634f5",
+    "01a28667-ae25-7546-8bed-eb3427e51e7c",
+    "01a28667-ae25-7547-be30-7a871ebbcbfb",
+    "01a28667-ae25-7548-b8c8-b9b8efb3489d",
+    "01a28667-ae25-754c-b5e6-f82574559689"
+  ],
+  "given": [
+    {
+      "text": [
+        {
+          "text": "Scenario「刪除一筆訂單」和 Rule「刪除訂單前要確認」"
+        }
+      ]
+    },
+    {
+      "text": [
+        {
+          "ref": "01a28650-37f7-70c2-9d35-21cbfcc74ebe"
+        },
+        {
+          "text": " 替 Table 宣告事件 rowDelete，payload 是 rowKey；Button 宣告 press"
+        }
+      ]
+    },
+    {
+      "text": [
+        {
+          "text": "API 文件有 operation DELETE /orders/{id}"
+        }
+      ]
+    }
+  ],
+  "id": "01a28668-f582-77fc-bffa-649015c211ac",
+  "then": [
+    {
+      "text": [
+        {
+          "text": "Flow 的每一步指向一個 View 或 Variant"
+        }
+      ]
+    },
+    {
+      "text": [
+        {
+          "text": "每個轉場存成 (Widget ID, 事件)"
+        }
+      ]
+    },
+    {
+      "text": [
+        {
+          "text": "兩個轉場用的都是 catalog 宣告過的事件"
+        }
+      ]
+    }
+  ],
+  "title": "用 Flow 串起刪除一筆訂單的旅程",
+  "when": [
+    {
+      "text": [
+        {
+          "text": "Agent 建立 "
+        },
+        {
+          "ref": "01a28667-ae25-7506-b822-138f705b0c6b"
+        },
+        {
+          "text": "「刪除一筆訂單」：第一步是「訂單列表」，第二步是「訂單列表」的 delete-confirm，第三步是「訂單列表」的 empty；第一個轉場由 orderTable 的 rowDelete 觸發，第二個由 confirmButton 的 press 觸發"
+        }
+      ]
+    },
+    {
+      "text": [
+        {
+          "text": "Flow 用 illustrates 指向 Scenario「刪除一筆訂單」，用 realizes 指向 Rule「刪除訂單前要確認」，第二個轉場用 invokes 指向 DELETE /orders/{id}"
+        }
+      ]
+    }
+  ]
+}

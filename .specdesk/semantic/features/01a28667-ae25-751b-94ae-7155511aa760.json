@@ -1,0 +1,6 @@
+{
+  "id": "01a28667-ae25-751b-94ae-7155511aa760",
+  "notes": "出處：RFC 14 §1 的 D445 各點（2026-12-17 定案，查證見 research/p2-widget-core-check）、§2 第 5 點（D158 由 D445 修訂）；20 §3（D57 的 Widget ID 部分由 D445 修訂）。沒有寫的：(1) 14 §1 的表是 uiux 的現況〔實作〕，不是需求。(2) 以 ID 指定 widget 的操作的名稱和欄位，D445 說等試寫規格有結果再定。(3) 草圖的寫法要不要改用同一組操作是 12 §2 第 3 點的〔待討論〕，所以「以 ID 指定 widget 的操作」「整批原子套用」「MCP 可以寫 ID 或 key」三條的主詞都是正式 View；草圖這一側只寫在 Rule「修改 草圖 的一次呼叫整批原子套用…」（01a284fa-7287-7176-82d2-8904c600ed79）。(4) View 和 Flow 本身用內部 ID 建立關聯、顯示名稱可以隨時改（D57）是 20 的通用規則，隨 20 寫。(5) MCP 用 key 指定、但那個 key 在 View 裡不存在時怎麼處理，RFC 沒有寫，已回報。",
+  "summary": "View 的 widget 樹沿用 widget-core 的巢狀 WidgetSource，草圖和正式 View 用同一種格式。每個 widget 有系統配發的 Widget ID 和可以改的 key；引用 widget 的地方都存 Widget ID，改 key 不會斷。修改正式 View 用以 ID 指定 widget 的操作，整批原子套用並帶 expectedRevision；specdesk 依 widget catalog 自己驗證和套用，不執行套件的程式碼。",
+  "title": "View 的格式和 widget 的識別"
+}

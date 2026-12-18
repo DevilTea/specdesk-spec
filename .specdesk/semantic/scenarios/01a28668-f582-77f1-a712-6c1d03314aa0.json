@@ -1,0 +1,96 @@
+{
+  "demonstrates": [
+    "01a28667-ae25-7526-aecc-039cef504880"
+  ],
+  "given": [
+    {
+      "text": [
+        {
+          "ref": "01a28667-ae24-74a3-958c-f70cf252cea8"
+        },
+        {
+          "text": "「訂單列表」的 Table 的 "
+        },
+        {
+          "ref": "01a28667-ae25-74ff-b8c4-b2efee7643ff"
+        },
+        {
+          "text": " 是 orderTable"
+        }
+      ]
+    },
+    {
+      "text": [
+        {
+          "ref": "01a28667-ae25-7504-9c49-bbee249bba2d"
+        },
+        {
+          "text": " delete-confirm 覆寫了這個 Table 的狀態"
+        }
+      ]
+    },
+    {
+      "text": [
+        {
+          "ref": "01a28667-ae25-7506-b822-138f705b0c6b"
+        },
+        {
+          "text": "「刪除一筆訂單」有一個轉場由這個 Table 的 rowDelete 觸發"
+        }
+      ]
+    },
+    {
+      "text": [
+        {
+          "text": "這個 Table 的 rowOpen 有一筆 "
+        },
+        {
+          "ref": "01a28667-ae25-7507-b717-467a801ad1ae"
+        },
+        {
+          "text": " 指向 View「訂單詳情」"
+        }
+      ]
+    },
+    {
+      "text": [
+        {
+          "text": "有一串留言錨定在這個 Table 上"
+        }
+      ]
+    }
+  ],
+  "id": "01a28668-f582-77f1-a712-6c1d03314aa0",
+  "then": [
+    {
+      "text": [
+        {
+          "text": "Variant、Flow 的轉場、導覽和留言錨點存的都是這個 Table 的 "
+        },
+        {
+          "ref": "01a28667-ae24-74a7-ae06-18d714a8cb02"
+        },
+        {
+          "text": "，照樣指向它"
+        }
+      ]
+    },
+    {
+      "text": [
+        {
+          "text": "這次寫入只改了「訂單列表」，Flow「刪除一筆訂單」沒有被改到"
+        }
+      ]
+    }
+  ],
+  "title": "改 widget 的 key 不改到引用它的一方",
+  "when": [
+    {
+      "text": [
+        {
+          "text": "Agent 把這個 Table 的 key 改成 ordersTable"
+        }
+      ]
+    }
+  ]
+}

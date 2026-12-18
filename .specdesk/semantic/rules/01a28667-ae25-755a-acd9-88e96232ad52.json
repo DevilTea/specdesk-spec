@@ -1,0 +1,116 @@
+{
+  "expression": {
+    "formulas": {
+      "01a28667-b055-72d0-a023-f6c397f9cd17": {
+        "expression": {
+          "condition": {
+            "args": [
+              {
+                "noun": "01a28667-ae25-750e-b35e-d8b3fb794442"
+              },
+              {
+                "literal": {
+                  "type": "boolean",
+                  "value": true
+                }
+              }
+            ],
+            "op": "eq"
+          },
+          "else": {
+            "literal": {
+              "type": "integer",
+              "value": "1"
+            }
+          },
+          "op": "if",
+          "then": {
+            "args": [
+              {
+                "literal": {
+                  "type": "integer",
+                  "value": "1"
+                }
+              },
+              {
+                "noun": "01a28667-ae25-750f-b301-dd86da1f0bd9"
+              }
+            ],
+            "op": "add"
+          }
+        },
+        "key": "evidenceLocaleCount",
+        "title": "正式證據的 Locale 數",
+        "type": {
+          "min": "1",
+          "type": "integer"
+        }
+      }
+    },
+    "properties": {
+      "01a28667-b055-72cf-aa01-31a8637fa536": {
+        "assume": {
+          "args": [
+            {
+              "noun": "01a28667-ae25-750e-b35e-d8b3fb794442"
+            },
+            {
+              "literal": {
+                "type": "boolean",
+                "value": false
+              }
+            }
+          ],
+          "op": "eq"
+        },
+        "followUp": {
+          "01a28667-ae25-750f-b301-dd86da1f0bd9": {
+            "args": [
+              {
+                "noun": "01a28667-ae25-750f-b301-dd86da1f0bd9"
+              },
+              {
+                "literal": {
+                  "type": "integer",
+                  "value": "1"
+                }
+              }
+            ],
+            "op": "add"
+          }
+        },
+        "holds": {
+          "args": [
+            {
+              "formula": "01a28667-b055-72d0-a023-f6c397f9cd17",
+              "run": "followUp"
+            },
+            {
+              "formula": "01a28667-b055-72d0-a023-f6c397f9cd17"
+            }
+          ],
+          "op": "eq"
+        },
+        "key": "noDictionaryIgnoresExtraLocales"
+      }
+    }
+  },
+  "id": "01a28667-ae25-755a-acd9-88e96232ad52",
+  "notes": "出處：14 §4 第 1 點（D170）；13 §3.4。Partition 怎麼記錄加選的 Locale 隨 20、15 寫。",
+  "parent": "01a28667-ae25-7521-8e27-166da3ceb66d",
+  "rank": "a1",
+  "statement": [
+    {
+      "ref": "01a28667-ae25-7509-986b-3ed701943e70"
+    },
+    {
+      "text": " 的 Locale 集合預設只有字典的預設 Locale，所屬 Partition 可以加選字典裡的其他 Locale；Partition 沒有指定字典時，只用一個不帶 Locale 的 "
+    },
+    {
+      "ref": "01a28667-ae25-7508-a303-24d431465a3a"
+    },
+    {
+      "text": "。"
+    }
+  ]
+}

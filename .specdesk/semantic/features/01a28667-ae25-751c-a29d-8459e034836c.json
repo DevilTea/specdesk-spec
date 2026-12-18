@@ -1,0 +1,6 @@
+{
+  "id": "01a28667-ae25-751c-a29d-8459e034836c",
+  "notes": "出處：RFC 14 §2（D51、D63、D76、D104、D157、D158）、§2.1 結構（D104）、§3（D157）；21 §3（D95）；01 §2 第 4 階段、§3 G2 的需求覆蓋（D84）、§5（D137）。沒有寫的：(1) 14 §2.1 的「移除的欄位」（intent、entryConditions、interactionRules、constraints、accessibility、references、requirements、decisions）是和 uiux 的對照，不是 specdesk 另外的需求；新結構見 Rule「View Spec 由 purpose、realizes、behaviors 和 notes 組成」。Decision 跟著留言串歸檔（D76）是 27 的規則。(2) 同時啟用 i18n 模組時，正式 View 的 i18n 欄位必須用 key（D49），而且只能引用所屬 Partition 字典的 key（D51、D53）：15 §4、§5 有完整的檢查層級，隨 15 寫，這裡只寫綁定的寫法。(3) G1 本身寫在 Rule 01a28650-37f7-70f4-adfe-f80c38d50727。(4) View 沒有指定 Partition 時屬於 default（12 §2、20 §4）、View 引用實際產品的截圖（20 §8，D137），隨 20 寫。(5) 不寫 Lifecycle：stage 是資料欄位，審查不是 View 的狀態（14 §3），沿用 Feature「線框草圖」的判斷（authoring §12）。(6) 多個 Partition 時把需求分配到 Partition（D407 第 (1) 點）需要 Partition 的名詞，留給 20；這裡的需求覆蓋只寫 D84 的形式，RFC 沒有寫清楚的地方見 Rule「啟用 UI 模組時，一條 Rule 有 View 用 realizes 實現它…」的 notes。",
+  "summary": "每個 View 屬於一個 Partition，stage 是 exploration 或 formal：formal 只表示這個 View 必須遵守 G1，權威來自 merge。View Spec 由 purpose、realizes、behaviors 和 notes 組成：realizes 指向 View 實現的 Rule 或 Feature，behaviors 寫只屬於這個 View 的呈現斷言，notes 是不進交接的建模說明。文字用 i18n key 綁定，翻譯交給 renderer。啟用 UI 模組時，每條 Rule 要有 View 實現，或標示不需要 UI。",
+  "title": "View 的規格內容"
+}

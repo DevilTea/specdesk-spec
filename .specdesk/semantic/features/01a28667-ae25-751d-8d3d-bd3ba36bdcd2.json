@@ -1,0 +1,6 @@
+{
+  "id": "01a28667-ae25-751d-8d3d-bd3ba36bdcd2",
+  "notes": "出處：RFC 14 §2 第 7 點（D91）、§2.1（D104 的 description）、§2.2 Variant 樹（D108，修訂 D57 的 Variant 名稱）；20 §3；27 §3（D108）。沒有寫的：(1) 同時繼承多個 Variant、View 嵌入另一個 View 在 backlog。(2) 草圖的 Variant 用同樣的結構已經寫在 Rule 01a284fa-7287-7171-b4c1-bba1c06d8364。(3) 兄弟節點同名時是拒絕寫入還是報診斷，RFC 沒有寫。(4) 正式證據的數量在 Feature「正式證據」。",
+  "summary": "Variant 是 View 裡的狀態，組成每個節點最多一個父節點的樹：根節點是 View 的預設狀態，子節點只寫和父節點不同的狀態，實際狀態從根節點一路合併下來。每個 Variant 有內部 ID、在兄弟節點之間唯一的名稱、description、可以繼承的範例資料和 capture 旗標；Flow、證據和留言錨點用內部 ID 引用它。",
+  "title": "Variant 樹"
+}

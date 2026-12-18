@@ -1,0 +1,92 @@
+{
+  "demonstrates": [
+    "01a28667-ae25-753a-a2da-c70e062b0378",
+    "01a28667-ae25-753d-a734-e88d9d6ba5ef",
+    "01a28667-ae25-753e-96d4-69376f03d235",
+    "01a28667-ae25-753f-a421-72a058b0fb0c",
+    "01a28667-ae25-7540-b300-fd5026183a47",
+    "01a28667-ae25-7541-852f-0d55f67337a5",
+    "01a28667-ae25-7542-a347-3d801eda5123"
+  ],
+  "given": [
+    {
+      "text": [
+        {
+          "ref": "01a28667-ae24-74a3-958c-f70cf252cea8"
+        },
+        {
+          "text": "「訂單列表」的根節點是預設狀態，引用範例資料 orders-20"
+        }
+      ]
+    },
+    {
+      "text": [
+        {
+          "text": "根節點底下有 edit-dialog（編輯對話框打開），edit-dialog 底下有 validation-error（Email 欄顯示錯誤）"
+        }
+      ]
+    },
+    {
+      "text": [
+        {
+          "text": "根節點底下另有沒有狀態差異的 states，它底下的 empty 把範例資料換成 orders-empty"
+        }
+      ]
+    },
+    {
+      "text": [
+        {
+          "text": "每個 Variant 都有 description，例如 validation-error 是「Email 格式錯誤時，欄位下方顯示錯誤訊息」"
+        }
+      ]
+    }
+  ],
+  "id": "01a28668-f582-77f9-8567-ddd5569e9a1d",
+  "then": [
+    {
+      "text": [
+        {
+          "text": "畫面是根節點、edit-dialog 和 validation-error 的狀態依序合併的結果"
+        }
+      ]
+    },
+    {
+      "text": [
+        {
+          "text": "畫面裡的列表用從根節點沿用下來的 orders-20"
+        }
+      ]
+    },
+    {
+      "text": [
+        {
+          "text": "empty 的列表用 orders-empty"
+        }
+      ]
+    },
+    {
+      "text": [
+        {
+          "text": "states 只用來分組"
+        }
+      ]
+    },
+    {
+      "text": [
+        {
+          "text": "CLI 用路徑 edit-dialog/validation-error 指這個 Variant"
+        }
+      ]
+    }
+  ],
+  "title": "Variant 只寫和父節點不同的狀態",
+  "when": [
+    {
+      "text": [
+        {
+          "text": "人在 Workbench 預覽 edit-dialog/validation-error"
+        }
+      ]
+    }
+  ]
+}

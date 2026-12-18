@@ -1,0 +1,6 @@
+{
+  "id": "01a28667-ae25-751f-92b0-d51cfd1e761b",
+  "notes": "出處：RFC 14 §2.2 內建的根 widget（D107，沿用 uiux 的做法）；13 §2（D41、D107）；D101 的訊息通道。根節點是內建的 View widget、套件只提供根層級的樣式，已經寫在 Rule 01a28650-37f7-70e1-9661-cb0b69d8b253；這裡寫它負責的事。訊息通道的檢查（來源、格式、大小）寫在 Feature「執行套件程式碼的隔離」。View 嵌入另一個 View 第一版不做（D107，backlog）。",
+  "summary": "widget 樹的根節點固定是 specdesk 內建的 View widget，預覽 iframe 掛載的就是它：它接收渲染情境和所屬 Partition 的字典、套用 Variant 的狀態，並把 widget 事件轉給 specdesk。切換 Variant、Locale、viewport 和主題都透過訊息通道傳送，不重新載入 iframe 文件。",
+  "title": "內建的根 View widget"
+}

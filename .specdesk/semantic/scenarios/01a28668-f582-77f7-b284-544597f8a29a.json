@@ -1,0 +1,48 @@
+{
+  "demonstrates": [
+    "01a28667-ae25-7538-9ab2-112bd10a9047"
+  ],
+  "given": [
+    {
+      "text": [
+        {
+          "text": "Partition「後台」的字典有 key orders.export：zh-TW 是「匯出」，en 是「Export」"
+        }
+      ]
+    }
+  ],
+  "id": "01a28668-f582-77f7-b284-544597f8a29a",
+  "then": [
+    {
+      "text": [
+        {
+          "text": "exportButton 顯示「Export」，由 renderer 依 Locale 翻譯"
+        }
+      ]
+    },
+    {
+      "text": [
+        {
+          "text": "View 裡沒有存翻譯後的文字"
+        }
+      ]
+    }
+  ],
+  "title": "按鈕文字用 i18n key 綁定",
+  "when": [
+    {
+      "text": [
+        {
+          "text": "Agent 把 exportButton 的 label 寫成 { \"$i18n\": \"orders.export\" }"
+        }
+      ]
+    },
+    {
+      "text": [
+        {
+          "text": "人用 en 預覽「訂單列表」"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,115 @@
+{
+  "demonstrates": [
+    "01a28667-ae25-7539-b44e-d7ade06cc279"
+  ],
+  "examples": {
+    "expects": [
+      {
+        "id": "01a28668-f736-71ff-8f85-8e10551b83b5",
+        "source": {
+          "predicate": "01a28667-b055-72cc-9631-79b0dccd7614"
+        }
+      }
+    ],
+    "inputs": [
+      {
+        "id": "01a28668-f736-71fd-9004-feec27605a75",
+        "source": {
+          "noun": "01a28667-ae25-7518-b536-2c4d74a25454"
+        }
+      },
+      {
+        "id": "01a28668-f736-71fe-baca-e311c26273fd",
+        "source": {
+          "noun": "01a28667-ae25-7519-9d1d-bc4907813923"
+        }
+      }
+    ],
+    "rows": [
+      {
+        "expect": {
+          "01a28668-f736-71ff-8f85-8e10551b83b5": true
+        },
+        "id": "01a28668-f736-7200-abaf-19b514d2fecd",
+        "source": "requirement",
+        "title": "有 View 實現",
+        "values": {
+          "01a28668-f736-71fd-9004-feec27605a75": true,
+          "01a28668-f736-71fe-baca-e311c26273fd": false
+        }
+      },
+      {
+        "expect": {
+          "01a28668-f736-71ff-8f85-8e10551b83b5": true
+        },
+        "id": "01a28668-f737-723e-adfc-f55c17018864",
+        "source": "requirement",
+        "title": "標了不需要 UI",
+        "values": {
+          "01a28668-f736-71fd-9004-feec27605a75": false,
+          "01a28668-f736-71fe-baca-e311c26273fd": true
+        }
+      },
+      {
+        "expect": {
+          "01a28668-f736-71ff-8f85-8e10551b83b5": false
+        },
+        "id": "01a28668-f737-723f-a650-ac0b4d3b0ec1",
+        "source": "requirement",
+        "title": "兩者都沒有",
+        "values": {
+          "01a28668-f736-71fd-9004-feec27605a75": false,
+          "01a28668-f736-71fe-baca-e311c26273fd": false
+        }
+      }
+    ]
+  },
+  "given": [
+    {
+      "text": [
+        {
+          "text": "Workspace 啟用了 UI 模組"
+        }
+      ]
+    },
+    {
+      "text": [
+        {
+          "text": "一條 Rule：有沒有 View 用 realizes 實現它是 "
+        },
+        {
+          "value": "01a28668-f736-71fd-9004-feec27605a75"
+        },
+        {
+          "text": "，「不需要 UI」標示是 "
+        },
+        {
+          "value": "01a28668-f736-71fe-baca-e311c26273fd"
+        }
+      ]
+    }
+  ],
+  "id": "01a28668-f582-77f8-9036-67b31be78dd6",
+  "then": [
+    {
+      "text": [
+        {
+          "text": "這條 Rule 算 UI 需求覆蓋的結果是 "
+        },
+        {
+          "value": "01a28668-f736-71ff-8f85-8e10551b83b5"
+        }
+      ]
+    }
+  ],
+  "title": "一條 Rule 算不算 UI 需求覆蓋",
+  "when": [
+    {
+      "text": [
+        {
+          "text": "specdesk 計算這條 Rule 的 UI 需求覆蓋"
+        }
+      ]
+    }
+  ]
+}

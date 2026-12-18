@@ -1,0 +1,101 @@
+{
+  "expression": {
+    "formulas": {
+      "01a28667-b055-72ce-9f35-4ac0c4844876": {
+        "expression": {
+          "args": [
+            {
+              "args": [
+                {
+                  "args": [
+                    {
+                      "noun": "01a28667-ae25-750b-9731-c28fd00fd415"
+                    },
+                    {
+                      "noun": "01a28667-ae25-750c-a846-043e167dd1a5"
+                    }
+                  ],
+                  "op": "mul"
+                },
+                {
+                  "noun": "01a28667-ae25-750d-add1-4555ff1b7fc7"
+                }
+              ],
+              "op": "mul"
+            },
+            {
+              "formula": "01a28667-b055-72d0-a023-f6c397f9cd17"
+            }
+          ],
+          "op": "mul"
+        },
+        "key": "requiredEvidenceCount",
+        "title": "必須擷取的正式證據數",
+        "type": {
+          "min": "0",
+          "type": "integer"
+        }
+      }
+    },
+    "properties": {
+      "01a28667-b055-72cd-aa16-c55083e16106": {
+        "assume": {
+          "args": [
+            {
+              "noun": "01a28667-ae25-750b-9731-c28fd00fd415"
+            },
+            {
+              "literal": {
+                "type": "integer",
+                "value": "0"
+              }
+            }
+          ],
+          "op": "eq"
+        },
+        "holds": {
+          "args": [
+            {
+              "formula": "01a28667-b055-72ce-9f35-4ac0c4844876"
+            },
+            {
+              "literal": {
+                "type": "integer",
+                "value": "0"
+              }
+            }
+          ],
+          "op": "eq"
+        },
+        "key": "noCapturedVariantNoEvidence"
+      }
+    }
+  },
+  "id": "01a28667-ae25-7559-a062-8f7582cd0bfb",
+  "notes": "出處：14 §4 第 1 點（D170，修訂 #491 的「每個 View 只要求一組」）。公式只算組合的個數；組合本身是這四個集合的笛卡兒積。Locale 集合見 Rule「正式證據 的 Locale 集合…」。",
+  "parent": "01a28667-ae25-7521-8e27-166da3ceb66d",
+  "rank": "a0",
+  "statement": [
+    {
+      "text": "每個 "
+    },
+    {
+      "ref": "01a28667-ae24-74a4-93b2-5084c6913c58"
+    },
+    {
+      "text": " 必須擷取的 "
+    },
+    {
+      "ref": "01a28667-ae25-7509-986b-3ed701943e70"
+    },
+    {
+      "text": "，是 capture 沒有關掉的 "
+    },
+    {
+      "ref": "01a28667-ae25-7504-9c49-bbee249bba2d"
+    },
+    {
+      "text": " × 所屬 Partition 選用的 viewport 集合 × 主題集合 × Locale 集合的每一個組合。"
+    }
+  ]
+}

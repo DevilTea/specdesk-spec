@@ -1,0 +1,124 @@
+{
+  "demonstrates": [
+    "01a28667-ae25-7522-bb30-8e187b1c717b",
+    "01a28667-ae25-7524-80da-9160263ff606",
+    "01a28667-ae25-7525-96af-882540e8e138",
+    "01a28667-ae25-752c-96fd-e35f3116a074",
+    "01a28667-ae25-752d-b536-5a8e823fad81",
+    "01a28667-ae25-752e-95c0-dd88dd6b38a2",
+    "01a28667-ae25-752f-8418-2b9a8a90bdba"
+  ],
+  "given": [
+    {
+      "text": [
+        {
+          "text": "既有產品已經有訂單列表頁"
+        }
+      ]
+    },
+    {
+      "text": [
+        {
+          "text": "Partition「後台」指定了 "
+        },
+        {
+          "ref": "01a28650-37f7-70bd-a515-bf1c35c4ca8d"
+        },
+        {
+          "text": "「Acme Console」"
+        }
+      ]
+    },
+    {
+      "text": [
+        {
+          "text": "一個開著的變更集"
+        }
+      ]
+    }
+  ],
+  "id": "01a28668-f582-77ef-926a-950c7d60bfd8",
+  "then": [
+    {
+      "text": [
+        {
+          "text": "「訂單列表」直接成為 "
+        },
+        {
+          "ref": "01a28667-ae24-74a4-93b2-5084c6913c58"
+        },
+        {
+          "text": "，不經過草圖"
+        }
+      ]
+    },
+    {
+      "text": [
+        {
+          "text": "每個 widget 的 "
+        },
+        {
+          "ref": "01a28667-ae24-74a7-ae06-18d714a8cb02"
+        },
+        {
+          "text": " 由系統配發，是 UUIDv7，存在節點的 id"
+        }
+      ]
+    },
+    {
+      "text": [
+        {
+          "text": "orderTable 和 exportButton 這兩個 "
+        },
+        {
+          "ref": "01a28667-ae25-74ff-b8c4-b2efee7643ff"
+        },
+        {
+          "text": " 存在各自節點的 meta"
+        }
+      ]
+    },
+    {
+      "text": [
+        {
+          "ref": "01a28667-ae24-74a6-8b37-915d0de24fd6"
+        },
+        {
+          "text": " 的每個節點只有 id、type、config、slots 和 meta"
+        }
+      ]
+    },
+    {
+      "text": [
+        {
+          "text": "變更集 merge 進 main 之前，「訂單列表」還不是權威"
+        }
+      ]
+    }
+  ],
+  "title": "Agent 把既有的訂單列表頁直接建成正式 View",
+  "when": [
+    {
+      "text": [
+        {
+          "text": "Agent 透過 MCP 在變更集裡建立 "
+        },
+        {
+          "ref": "01a28667-ae24-74a3-958c-f70cf252cea8"
+        },
+        {
+          "text": "「訂單列表」："
+        },
+        {
+          "ref": "01a28667-ae24-74a5-a0a7-dc72951ddfff"
+        },
+        {
+          "text": " 是 formal，屬於 Partition「後台」，widget 樹裡有 key 為 orderTable 的 Table 和 key 為 exportButton 的 Button，沒有給 "
+        },
+        {
+          "ref": "01a28667-ae24-74a7-ae06-18d714a8cb02"
+        }
+      ]
+    }
+  ]
+}

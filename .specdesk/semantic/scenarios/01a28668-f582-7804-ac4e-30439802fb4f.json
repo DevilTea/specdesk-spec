@@ -1,0 +1,124 @@
+{
+  "demonstrates": [
+    "01a28667-ae25-755b-a338-d58e12c351c7"
+  ],
+  "examples": {
+    "expects": [
+      {
+        "id": "01a28668-f737-724d-858c-f8c10ead485c",
+        "source": {
+          "predicate": "01a28667-b055-72d1-8b2a-96acadc98e47"
+        }
+      }
+    ],
+    "inputs": [
+      {
+        "id": "01a28668-f737-724b-a1a3-9e5615e50e80",
+        "source": {
+          "noun": "01a28667-ae25-7510-83df-6a3658aea727"
+        }
+      },
+      {
+        "id": "01a28668-f737-724c-b25e-478aa3becc7a",
+        "source": {
+          "noun": "01a28667-ae25-7511-83c4-8cbd887358e4"
+        }
+      }
+    ],
+    "rows": [
+      {
+        "expect": {
+          "01a28668-f737-724d-858c-f8c10ead485c": true
+        },
+        "id": "01a28668-f737-724e-9b90-3771d0f35f50",
+        "source": "requirement",
+        "title": "每一張都有而且沒過期",
+        "values": {
+          "01a28668-f737-724b-a1a3-9e5615e50e80": "0",
+          "01a28668-f737-724c-b25e-478aa3becc7a": "0"
+        }
+      },
+      {
+        "expect": {
+          "01a28668-f737-724d-858c-f8c10ead485c": false
+        },
+        "id": "01a28668-f737-724f-9eec-9764d833157b",
+        "source": "requirement",
+        "title": "缺一張",
+        "values": {
+          "01a28668-f737-724b-a1a3-9e5615e50e80": "1",
+          "01a28668-f737-724c-b25e-478aa3becc7a": "0"
+        }
+      },
+      {
+        "expect": {
+          "01a28668-f737-724d-858c-f8c10ead485c": false
+        },
+        "id": "01a28668-f737-7250-8fc3-c982863de002",
+        "source": "requirement",
+        "title": "一張過期",
+        "values": {
+          "01a28668-f737-724b-a1a3-9e5615e50e80": "0",
+          "01a28668-f737-724c-b25e-478aa3becc7a": "1"
+        }
+      }
+    ]
+  },
+  "given": [
+    {
+      "text": [
+        {
+          "text": "Workspace 啟用了 UI 模組"
+        }
+      ]
+    },
+    {
+      "text": [
+        {
+          "text": "交接範圍內的 "
+        },
+        {
+          "ref": "01a28667-ae24-74a4-93b2-5084c6913c58"
+        },
+        {
+          "text": "「訂單列表」必須擷取的組合裡，有 "
+        },
+        {
+          "value": "01a28668-f737-724b-a1a3-9e5615e50e80"
+        },
+        {
+          "text": " 個還沒有證據，"
+        },
+        {
+          "value": "01a28668-f737-724c-b25e-478aa3becc7a"
+        },
+        {
+          "text": " 個的證據已經過期"
+        }
+      ]
+    }
+  ],
+  "id": "01a28668-f582-7804-ac4e-30439802fb4f",
+  "then": [
+    {
+      "text": [
+        {
+          "text": "「正式證據是最新的」這一項的結果是 "
+        },
+        {
+          "value": "01a28668-f737-724d-858c-f8c10ead485c"
+        }
+      ]
+    }
+  ],
+  "title": "G2 檢查正式證據是不是最新的",
+  "when": [
+    {
+      "text": [
+        {
+          "text": "產生 main 的 Implementation Context"
+        }
+      ]
+    }
+  ]
+}
