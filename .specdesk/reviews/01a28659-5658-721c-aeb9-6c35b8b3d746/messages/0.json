@@ -1,0 +1,24 @@
+{
+  "author": {
+    "accountId": "01a27ed4-afc0-74fa-ba42-9c1c8ad630b3",
+    "agent": false,
+    "displayName": "Claude",
+    "tokenName": null,
+    "via": ""
+  },
+  "body": "只是建議（review.md 第 13 項 Complete）：export interface 版本現在只出現在這條的 metadata 清單裡，沒有 Rule 說它拿來做什麼。13 §3.1 的表寫明「interface 版本用來判斷 specdesk 能不能載入」，p2-ds-manifest §2（D448）寫「specdesk 拒絕不支援的 major」。留言串 01a28653-12c7 問的是「拒絕」指拒絕上傳還是存進變更集但不載入；不管答案是哪個，specdesk 都不載入 major 不支援的套件版本，這一半 RFC 已經寫明。建議先補一條「export interface 的 major 不在 specdesk 支援範圍內時，不載入那個 Design System 版本」，notes 註明上傳時要不要拒絕等那個留言串決定。「minor 只能加選用欄位」是 specdesk 演進 interface 時的限制，可以一起寫或留在 notes。",
+  "createdAt": "2026-12-17T23:32:11.480Z",
+  "format": 1,
+  "id": "01a28659-5658-721d-abf9-aaa875391fe7",
+  "kind": "comment",
+  "position": 0,
+  "seen": {
+    "anchor": "present",
+    "branch": null,
+    "changeSetId": "01a28647-bf4e-73df-9772-0b6d3f2bd4c4",
+    "commit": "6938291a9532f2ec61b2c9932b8d8f06371c2fb2",
+    "digest": "sha256:1231b49b37f1d62234bfd50239f700a24290287aace5cf66ba567e9532f9c669",
+    "writeSequence": 3
+  },
+  "thread": "01a28659-5658-721c-aeb9-6c35b8b3d746"
+}

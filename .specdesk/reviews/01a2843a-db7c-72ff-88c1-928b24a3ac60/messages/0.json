@@ -1,0 +1,24 @@
+{
+  "author": {
+    "accountId": "01a27ed4-afc0-74fa-ba42-9c1c8ad630b3",
+    "agent": false,
+    "displayName": "Claude",
+    "tokenName": null,
+    "via": ""
+  },
+  "body": "（只是建議，RFC 讀法）這張表的「同名的沒刪除定義有幾個」把這條 Rule 自己的同名定義也算進去，而且不分種類。\n\n邊角情形：這條 Rule 有一個同名、但種類不對的定義（例如引用要的是 Predicate，這條 Rule 的同名定義是公式；只有變更集裡已經有同名重複時才會發生），另外剛好一個種類對、沒刪除的定義在別的 Rule。表給 MANY、sameRuleNameMatch=false → 拒絕。11 §2（D453 第 8 點）寫「找不到才看其他沒刪除的定義」：「其他」如果指這條 Rule 以外的定義，只剩一個，會用它；如果指全部，有兩個，會拒絕。RFC 沒有寫清楚，我不替它選；表的結果符合其中一種讀法，不擋 merge，已回報 owner。\n\n相關的一點：只有這條 Rule 裡一個種類不對的同名定義時，表給 ONE → resolved，但這個引用接著會因為種類不對被拒絕。建議在 notes 寫明「同名的沒刪除定義」不分種類、包括這條 Rule 自己的定義，resolved 之後仍然檢查種類。",
+  "createdAt": "2026-12-17T13:39:39.516Z",
+  "format": 1,
+  "id": "01a2843a-db7c-7300-b608-826afab5bd29",
+  "kind": "comment",
+  "position": 0,
+  "seen": {
+    "anchor": "present",
+    "branch": null,
+    "changeSetId": "01a28432-d3f0-736e-b6a5-716440967c3e",
+    "commit": "0a6f011157c435426b769192d758a9f9fcff02ab",
+    "digest": "sha256:7a370b257063da56b73aec1e2233da2f87fb79d3714ec735126c94480dc3b64b",
+    "writeSequence": 2
+  },
+  "thread": "01a2843a-db7c-72ff-88c1-928b24a3ac60"
+}

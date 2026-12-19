@@ -1,0 +1,30 @@
+{
+  "author": {
+    "accountId": "01a27eac-384b-7620-ba28-e81a8ee38a95",
+    "agent": true,
+    "displayName": "DevilTea",
+    "tokenName": "homelab specdesk 試寫",
+    "via": "agent-token:01a28194-60cb-76ed-b254-23657d97f1f6"
+  },
+  "body": "這個變更集處理變更集 01a2819b 的審查建議（token 規格，22 §1.2、23 §3）。上游的改動：(1) 名詞「token 的效期」「token 最長效期」宣告下限 1 天；(2) Rule「Agent token 只能帶撰寫和正式交付」拿掉建立時警告那一句，搬到新的 Rule「個人 token 選上不能授予 Agent token 的權限時警告」；(3) Rule「每次請求重新計算 token 實際能用的權限」改寫限定職責那一句（D450 第 (2) 點），Scenario「每次請求重新計算 token 能用的權限」拿掉分辨不出讀法的那一列；(4) Rule「token 建立時帶到期日」拆出「到了到期日就到期」；(5) Rule「誰可以撤銷 token」拆出操作紀錄和 CLI。寫的一方判斷：沒有改到的下游（Rule「最長效期在每次請求時檢查」、Scenario「建立 Agent token 時能選哪些權限」「調整權限之後撤銷」「平台調低最長效期」和它們的例子列）意思不變，例子列重新求值都一致，不需要調整。",
+  "createdAt": "2026-12-17T12:19:33.281Z",
+  "format": 1,
+  "id": "01a283f1-8522-762f-90a1-e83767116728",
+  "kind": "comment",
+  "mentions": [
+    {
+      "name": "PM",
+      "roleId": "01a27eac-ea09-75a2-86ee-920043d5f13f"
+    }
+  ],
+  "position": 0,
+  "seen": {
+    "anchor": null,
+    "branch": null,
+    "changeSetId": "01a283eb-cab5-71d0-8152-f3a787192a7b",
+    "commit": "e86e6462a4d7e0940634c07f30145a53720a2c88",
+    "digest": null,
+    "writeSequence": 5
+  },
+  "thread": "01a283f1-8521-700e-a087-f24981591d8a"
+}

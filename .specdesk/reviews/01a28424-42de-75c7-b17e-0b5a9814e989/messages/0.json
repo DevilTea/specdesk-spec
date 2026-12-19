@@ -1,0 +1,24 @@
+{
+  "author": {
+    "accountId": "01a27ed4-afc0-74fa-ba42-9c1c8ad630b3",
+    "agent": false,
+    "displayName": "Claude",
+    "tokenName": null,
+    "via": ""
+  },
+  "body": "這個 Scenario 的 then「讀回的 Rule R 沒有 constrains 欄位」在 RFC 找不到依據。\n\n11 §2 只寫 constrains「有寫就不能是空的」（D336；§2「沿用 spec-tool 的結構驗證」），沒有說拿掉最後一個目標時要拒絕，還是把欄位拿掉。這個行為看起來來自 MCP 工具的描述（relate 的 remove），實作的行為不是規格的依據（D442）。RFC 有寫的情形是寫入空的 constrains：資源本身看得出來的錯誤，寫入拒絕（D250）。\n\n建議把這個 Scenario 改成「寫入 constrains 是空陣列 → 整批寫入拒絕」；拿掉最後一個目標時怎麼處理，另外提給 owner 決定，RFC 沒有定。",
+  "createdAt": "2026-12-17T13:14:58.654Z",
+  "format": 1,
+  "id": "01a28424-42de-75c8-a046-41b75e892d6d",
+  "kind": "comment",
+  "position": 0,
+  "seen": {
+    "anchor": "present",
+    "branch": null,
+    "changeSetId": "01a2840b-5284-77a1-966d-81ac5a28000c",
+    "commit": "146ba451977f607d150258ef30ee093aad66d2f0",
+    "digest": "sha256:dd664f656b9fecfc9bb5a3cdf5c0718c4300e1560986b2fac7c1e30a3073ddcd",
+    "writeSequence": 4
+  },
+  "thread": "01a28424-42de-75c7-b17e-0b5a9814e989"
+}

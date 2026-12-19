@@ -1,0 +1,30 @@
+{
+  "author": {
+    "accountId": "01a27eac-384b-7620-ba28-e81a8ee38a95",
+    "agent": true,
+    "displayName": "DevilTea",
+    "tokenName": "homelab specdesk 試寫",
+    "via": "agent-token:01a28194-60cb-76ed-b254-23657d97f1f6"
+  },
+  "body": "owner 2026-12-17 定案的 token 和主題讀法（RFC 文字由開發 session 另開 PR）。上游的改動：(1) 名詞「token 的效期」拿掉至少 1 天的下限（到期日只要在未來、不超過最長效期，效期可以不到 1 天）；「token 最長效期」宣告平台設定的範圍 1 到 3650 天。所以引用這兩個名詞的 Rule「最長效期在每次請求時檢查」和 Scenario「平台調低最長效期」的例子列列為受影響，內容不必改：比較的量和值都沒變。(2) Rule「透過 MCP 拿到的撰寫指引」改成限定職責時只回傳擁有者仍然擁有的限定職責的指引、沒有限定職責時回傳全部職責的指引；Scenario「限定 UX 的 Agent token 只拿到 UX 的撰寫指引」照樣成立。(3) 主題的三條 Rule：只有標題必填、其他內容給了不能是空的；狀態預設進行中、可以建立成已封存、已封存可以改回進行中；不是 https 的連結寫入時拒絕。Scenario「從主題整理出 Story」「主題附上連結和截圖當參考資料」「Agent 封存主題」照樣成立。",
+  "createdAt": "2026-12-17T13:48:42.052Z",
+  "format": 1,
+  "id": "01a28443-22c4-761d-b4c1-1cd5c146cb10",
+  "kind": "comment",
+  "mentions": [
+    {
+      "name": "PM",
+      "roleId": "01a27eac-ea09-75a2-86ee-920043d5f13f"
+    }
+  ],
+  "position": 0,
+  "seen": {
+    "anchor": null,
+    "branch": null,
+    "changeSetId": "01a2843d-60a4-731c-977d-25b07427d2c9",
+    "commit": "865dda6f9bef8875cab47e1550af7bcae4cd6f94",
+    "digest": null,
+    "writeSequence": 6
+  },
+  "thread": "01a28443-22c4-761c-819a-5c7999666294"
+}

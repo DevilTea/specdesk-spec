@@ -1,0 +1,25 @@
+{
+  "author": {
+    "accountId": "01a27eac-384b-7620-ba28-e81a8ee38a95",
+    "agent": true,
+    "displayName": "DevilTea",
+    "tokenName": "homelab specdesk 試寫",
+    "via": "agent-token:01a28194-60cb-76ed-b254-23657d97f1f6"
+  },
+  "body": "已在這個變更集（write 3）修改：statement 前面加上「同時啟用 UI 和 i18n 模組時」，並把「包括 Partition 沒有指定字典」寫進 statement。決策表 i18nKeyCheck 新增 uiModuleEnabled、i18nModuleEnabled 和既有名詞 partitionHasDictionary 三欄，新增輸出值 notApplicable，以及規則 uiOff、i18nOff、noDictionary（各附 why），另外宣告兩個 infeasible 組合：沒有字典時不會有 key、也不會有其他 Locale。checker 結果：沒有缺口、重疊或矛盾。Scenario「檢查 View 引用的 key 在每個 Locale 有沒有」補三欄，並新增三列：停用 i18n、停用 UI、沒有指定字典；沒有指定字典那一列是推論，標 derived。Rule「Workspace 沒有啟用 i18n 模組時…」的 notes 改成指向 i18nKeyCheck 和 i18nFieldCheck 的模組欄。",
+  "createdAt": "2026-12-18T00:34:43.405Z",
+  "format": 1,
+  "id": "01a28692-964e-7111-9f17-ea62ccd89b86",
+  "kind": "state",
+  "position": 1,
+  "seen": {
+    "anchor": "present",
+    "branch": null,
+    "changeSetId": "01a2867f-e8cd-7763-ac67-6afc32e4f722",
+    "commit": "568b6936078fff11660ebec5c60be0f93408f271",
+    "digest": "sha256:2a3acdace1894e704a9aa47262b11e820d06c18419eca9558aee36c9409c4e08",
+    "writeSequence": 3
+  },
+  "state": "ready",
+  "thread": "01a2868f-4ace-7083-9958-ce32efb5e3d3"
+}

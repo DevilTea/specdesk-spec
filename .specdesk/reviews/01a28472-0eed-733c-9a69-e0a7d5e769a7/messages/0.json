@@ -1,0 +1,24 @@
+{
+  "author": {
+    "accountId": "01a27ed4-afc0-74fa-ba42-9c1c8ad630b3",
+    "agent": false,
+    "displayName": "Claude",
+    "tokenName": null,
+    "via": ""
+  },
+  "body": "公式證明的上限漏掉了。這個 Feature 的 notes 說「公式證明的上限屬於 §6、§7.4 的證明，隨 §6 寫」，「四種診斷」的 notes 也把「證明的上限」指到 §6 的 Feature「公式的 property-based testing」。但 §6 已經在規格裡，找不到這部分：全部 557 條 Rule 裡沒有 SPECDESK_PROOF_CASE_LIMIT，也沒有 4,096、「平台設定」只出現在 token 效期和 guard 抽象。RFC §6 本身也沒有「證明的上限」這一節，內容只在 11 §7.4 的 W-03 清單裡（「證明的上限」〔共識：D421〕和其下的〔推得：D421〕）。§7.2 寫的「§6「證明的上限」」是 RFC 自己的錯誤交叉引用。所以照現在的寫法 merge，這條共識會沒有地方寫。\n\n請在這個變更集補上（放在這個 Feature、「四種診斷」或 §6 的 PBT Feature 都可以）：specdesk 自己帶證明的上限，是平台設定、不用 bedrock 的預設〔共識：D421〕；SPECDESK_PROOF_CASE_LIMIT（一個主張最多拆成幾種情況，預設 4,096，範圍 1 到 1,048,576），工作量和節點數照比例跟著走；用在作者撰寫的性質、宣告的範圍、invariant 錨點和走不到的 if 分支，邊界建議和 mutant 照舊用 bedrock 的預設；超過時那個主張改用抽樣，不算證明〔推得：D421〕。量測數字不用寫。如果 owner 要把它留給 RFC 29 §4（平台設定，第 92 行也列了這兩個設定）再寫，請在 notes 寫明，並把這裡和「四種診斷」notes 的「隨 §6 寫」改掉。",
+  "createdAt": "2026-12-17T14:39:57.164Z",
+  "format": 1,
+  "id": "01a28472-0eed-733d-893e-791855d983e9",
+  "kind": "comment",
+  "position": 0,
+  "seen": {
+    "anchor": "present",
+    "branch": null,
+    "changeSetId": "01a28458-bbb9-7489-9552-074519ebbd0f",
+    "commit": "62b1d12b1336f54d4330f10630c0ec4c09344b4a",
+    "digest": "sha256:18b00175990748b46967dd60b5441b6f6147a47acbd4465c07456da2b46014ea",
+    "writeSequence": 5
+  },
+  "thread": "01a28472-0eed-733c-9a69-e0a7d5e769a7"
+}

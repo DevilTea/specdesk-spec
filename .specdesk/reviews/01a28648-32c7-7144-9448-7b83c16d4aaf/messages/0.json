@@ -1,0 +1,24 @@
+{
+  "author": {
+    "accountId": "01a27ed4-afc0-74fa-ba42-9c1c8ad630b3",
+    "agent": false,
+    "displayName": "Claude",
+    "tokenName": null,
+    "via": ""
+  },
+  "body": "阻擋性。2026-12-17 23:11Z 第 12 章的變更集 merge（specdesk-spec c01cf96），這個變更集自動同步到 c01cf96 之後，main 上已經有 Rule 01a284fa-7287-717b-bd92-12f34d80bca2「草圖分類的這個分類需要的核准數預設是 0…」。這條 Rule 的「草圖分類預設是 0」和它重複，同一個預設值由兩條 Rule 負責（review.md 第 13 項 Consistent、Singular；authoring §13）。merge 也因此被擋：12f3 引用名詞「這個分類需要的核准數」，這次改了那個名詞的 definition，12f3 不在任何影響確認串裡（merge.restrictions，27 §3.1）。請：(1) 這條只寫「主題和草圖以外的分類預設是 1、團隊可以調整」，草圖的預設交給 Rule 12f3，notes 的「草圖的其他規則隨 RFC 12 寫」改成指向 12f3；(2) Scenario「沒有調整過時，語意規格分類要一位核准、草圖分類不需要」拿掉草圖那一步，或 demonstrates 加上 12f3；(3) 名詞「這個分類需要的核准數」的 notes 改成草圖的預設在 Rule 12f3；(4) 開新的影響確認串，列出 12f3。另外（不在這個變更集的範圍，可以之後處理）：12f3 的 notes 寫「保留正規化提示」，和這次 Rule 01a28402-5a2b-7639-b6c3-b09b43c011e1 改標「不需要正規化」的理由（D402、D413）相同，要不要比照請一起考慮。",
+  "createdAt": "2026-12-17T23:13:28.263Z",
+  "format": 1,
+  "id": "01a28648-32c7-7145-a46b-959c08449927",
+  "kind": "comment",
+  "position": 0,
+  "seen": {
+    "anchor": "present",
+    "branch": null,
+    "changeSetId": "01a284f5-1581-722f-84d3-1b22c0b7fb86",
+    "commit": "fd5d8f3d2a19d79e375ebdec303d2c63317b3a54",
+    "digest": "sha256:03bf9b0ca84751799069989a3d8b86d25151ec43310ad928e3779a0c38ad4d82",
+    "writeSequence": 7
+  },
+  "thread": "01a28648-32c7-7144-9448-7b83c16d4aaf"
+}

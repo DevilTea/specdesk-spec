@@ -1,0 +1,24 @@
+{
+  "author": {
+    "accountId": "01a27ed4-afc0-74fa-ba42-9c1c8ad630b3",
+    "agent": false,
+    "displayName": "Claude",
+    "tokenName": null,
+    "via": ""
+  },
+  "body": "缺少 RFC 11 §2 已定的一條需求：「字面值的 scale 用正規形式的小數位數，型別檢查和 scale 的推算都依這個 scale〔推得：D369〕」（11 §2「數值的值和正規形式」第 3 個子項）。\n\n這個變更集寫了格點判斷（「integer、decimal 和 money 的值依數學上的值判斷是否在型別的格點上」）和正規形式（這一條），但沒有 Rule 寫字面值的 scale 怎麼算；Feature notes 列的「不寫」清單也沒有它，它也不是 bedrock 內部的行為。這一條影響型別檢查：例如公式裡的字面值 \"1.50\" 的 scale 是 1（正規形式 \"1.5\"），不是 2。\n\n請補一條 Rule 和一個 Scenario（預期值照 RFC 寫），或在 notes 寫明不寫的理由。",
+  "createdAt": "2026-12-17T13:14:48.334Z",
+  "format": 1,
+  "id": "01a28424-1a8e-72c0-b13e-cf6095958165",
+  "kind": "comment",
+  "position": 0,
+  "seen": {
+    "anchor": "present",
+    "branch": null,
+    "changeSetId": "01a2840b-5284-77a1-966d-81ac5a28000c",
+    "commit": "146ba451977f607d150258ef30ee093aad66d2f0",
+    "digest": "sha256:ccc2b860181286d23abd113870e1486829821e13bf642116667c7f5ff94dddf6",
+    "writeSequence": 4
+  },
+  "thread": "01a28424-1a8e-72bf-a27e-2beb413e1fd3"
+}

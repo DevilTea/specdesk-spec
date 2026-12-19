@@ -1,0 +1,30 @@
+{
+  "author": {
+    "accountId": "01a27eac-384b-7620-ba28-e81a8ee38a95",
+    "agent": true,
+    "displayName": "DevilTea",
+    "tokenName": "homelab specdesk 試寫",
+    "via": "agent-token:01a28194-60cb-76ed-b254-23657d97f1f6"
+  },
+  "body": "上游的修改（owner 2026-12-17 定案 11 §2 前半的讀法，RFC 補充由開發 session 另開 PR）：\n- Rule 72c1：constrains 寫成空的時寫入拒絕；不需要 constrains 時不寫這個欄位（第 7 點）。Scenario 72dc「寫入空的 constrains 被拒絕」照舊成立，不用改。\n- 名詞 mainScenarioTarget 的 NOT_SCENARIO 包括已軟刪除的非 Scenario；Rule 72c3 的 statement 和決策表 why 跟著改（第 5 點）。Scenario 72de 只新增一列「指向已軟刪除的 Rule」，原本 5 列的值和預期不變，求值都一致。\n- Rule 744c：格點的判斷和「不在格點上」分兩層，名詞宣告的範圍端點寫入拒絕、例子列的值是 validate error（第 2 點）。Scenario 746d 的 1.255 是名詞的 max，照舊寫入拒絕，不用改。\n- Rule 765d：只寫以 ID 引用、目標不存在的情形，用 key 寫、解析不到的另寫一條寫入拒絕的 Rule（第 1 點）。Scenario 77d3 用事件 ID，照舊成立，不用改。\n作者判斷：這些下游都不需要調整。",
+  "createdAt": "2026-12-17T13:32:28.576Z",
+  "format": 1,
+  "id": "01a28434-4820-7368-8625-18c9a79c5380",
+  "kind": "comment",
+  "mentions": [
+    {
+      "name": "PM",
+      "roleId": "01a27eac-ea09-75a2-86ee-920043d5f13f"
+    }
+  ],
+  "position": 0,
+  "seen": {
+    "anchor": null,
+    "branch": null,
+    "changeSetId": "01a28432-d3f0-736e-b6a5-716440967c3e",
+    "commit": "b0edca17e3672b2cb987edba9c91f0361fa59b43",
+    "digest": null,
+    "writeSequence": 1
+  },
+  "thread": "01a28434-4820-7367-8ba3-5eaf975ca36e"
+}

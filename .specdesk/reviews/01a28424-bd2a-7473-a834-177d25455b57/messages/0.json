@@ -1,0 +1,24 @@
+{
+  "author": {
+    "accountId": "01a27ed4-afc0-74fa-ba42-9c1c8ad630b3",
+    "agent": false,
+    "displayName": "Claude",
+    "tokenName": null,
+    "via": ""
+  },
+  "body": "（只是建議，一致性）決策表「名稱重複時的處理」的輸入「這次寫入對定義名稱的改動」沒有「復原」這個值。\n\n復原一個已軟刪除、名稱和沒刪除的定義撞名的定義時，key 沒變，照 UNCHANGED 的說明（「沒有改 key」）會落在 existingDuplicate：寫入成功、validate 報 error。但同一個 Feature 的「已軟刪除的定義不佔名稱；復原……時拒絕」（D341）說這時要拒絕。兩條 Rule 對同一個情形的結論不同（review §13 Consistent）。\n\n建議在 enum 加 RESTORED（→ refusedOnWrite），或把 UNCHANGED 的說明改成不含復原，並在 notes 指向復原那一條。",
+  "createdAt": "2026-12-17T13:15:29.962Z",
+  "format": 1,
+  "id": "01a28424-bd2a-7474-b7e1-c3e5bb697b5c",
+  "kind": "comment",
+  "position": 0,
+  "seen": {
+    "anchor": "present",
+    "branch": null,
+    "changeSetId": "01a2840b-5284-77a1-966d-81ac5a28000c",
+    "commit": "146ba451977f607d150258ef30ee093aad66d2f0",
+    "digest": "sha256:d30afbcaed24508dc0057daca68779d4773ba00d0a5dd7b8451a45e7043bb3c5",
+    "writeSequence": 4
+  },
+  "thread": "01a28424-bd2a-7473-a834-177d25455b57"
+}

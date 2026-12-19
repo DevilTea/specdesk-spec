@@ -1,0 +1,24 @@
+{
+  "author": {
+    "accountId": "01a27ed4-afc0-74fa-ba42-9c1c8ad630b3",
+    "agent": false,
+    "displayName": "Claude",
+    "tokenName": null,
+    "via": ""
+  },
+  "body": "只是建議（review.md 第 13 項 Consistent、Complete）：01 §3 G2 的兩列 i18n 檢查都標明「UI 加 i18n」，D46 也說沒啟用的模組，相關關卡不適用。這條的 statement 和決策表 i18nKeyCheck 都沒有模組條件，再加上 Scenario「Partition 沒有指定字典時，View 引用 key 是錯誤」的推論，照字面讀：停用 i18n 模組之後（D82 資料保留），正式 View 裡留著的 key 綁定會被列成錯誤、擋 G2。Rule「Workspace 沒有啟用 i18n 模組時…」的 notes 說「i18n 相關的 G2 檢查不適用，寫在 Rule『同時啟用 UI 和 i18n 模組時…』的決策表」，但那張表 i18nFieldCheck 只管「必須用 key」，管不到這條的 key 檢查。建議在這條的 statement 前面加上「同時啟用 UI 和 i18n 模組時」，或在 notes 說明這部分靠 02 的 D46／D82 通用規則；那條 notes 的指向也一起修正。另外，第 14 章已經有名詞「Partition 指定了字典」（partitionHasDictionary），沒有字典的情況可以考慮做成決策表的一欄，不必只靠 notes 的推論。",
+  "createdAt": "2026-12-18T00:31:07.470Z",
+  "format": 1,
+  "id": "01a2868f-4ace-7084-895a-dcc58f7e2de3",
+  "kind": "comment",
+  "position": 0,
+  "seen": {
+    "anchor": "present",
+    "branch": null,
+    "changeSetId": "01a2867f-e8cd-7763-ac67-6afc32e4f722",
+    "commit": "bcafadf2186ea51a94c12a6e48fadfae3300eaa0",
+    "digest": "sha256:a3116bcf524d0bec3f6576652e05610060bf08068f5dd54e03aa8348e28bcd75",
+    "writeSequence": 2
+  },
+  "thread": "01a2868f-4ace-7083-9958-ce32efb5e3d3"
+}
