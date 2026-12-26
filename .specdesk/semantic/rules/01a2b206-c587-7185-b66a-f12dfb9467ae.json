@@ -1,0 +1,159 @@
+{
+  "anchors": [
+    {
+      "kind": "effect",
+      "operationId": "01a2b206-c587-7181-8932-7f62ce733273",
+      "outcome": "01a2b206-c589-76ad-8103-727f5eebad7f"
+    }
+  ],
+  "decisionTable": {
+    "hitPolicy": "unique",
+    "id": "01a2b206-c901-7741-a5bf-b0e0190a74f2",
+    "inputs": [
+      {
+        "id": "01a2b206-c901-7742-90b8-c67b260ac4e4",
+        "source": {
+          "noun": "01a2b206-c587-717d-8f12-01e63d99d22c"
+        }
+      },
+      {
+        "id": "01a2b206-c901-7743-a60f-1582a0e1d640",
+        "source": {
+          "noun": "01a2b206-c587-717e-9def-0c1859cc2b5a"
+        }
+      },
+      {
+        "id": "01a2b206-c901-7744-ace9-7b7d9a6ecfed",
+        "source": {
+          "noun": "01a2b206-c586-7662-9a29-4cb4d9a77b0f"
+        }
+      },
+      {
+        "id": "01a2b206-c901-7745-9a7b-c419e1aa49b8",
+        "source": {
+          "noun": "01a2b206-c586-7663-b780-fc830076b9f8"
+        }
+      }
+    ],
+    "key": "mergeBlockedDecision",
+    "outputs": [
+      {
+        "id": "01a2b206-c901-7746-8aa5-274a4a4f382e",
+        "key": "answer",
+        "title": "mergeBlocked",
+        "type": {
+          "noun": "01a2b206-c587-717f-be2e-32c8a2c05643"
+        }
+      },
+      {
+        "id": "01a2b217-e5da-704f-9342-1e377585503c",
+        "key": "listsMergeUnknown",
+        "title": "另外列一筆 validation.merge_unknown",
+        "type": {
+          "type": "boolean"
+        }
+      }
+    ],
+    "rules": [
+      {
+        "id": "01a2b206-c901-774a-b7c8-d6c14e818f40",
+        "key": "noBase",
+        "then": {
+          "01a2b206-c901-7746-8aa5-274a4a4f382e": "01a2b206-c588-7599-b4ba-4b9ff766704c",
+          "01a2b217-e5da-704f-9342-1e377585503c": false
+        },
+        "when": {
+          "01a2b206-c901-7742-90b8-c67b260ac4e4": false,
+          "01a2b206-c901-7743-a60f-1582a0e1d640": true
+        },
+        "why": [
+          {
+            "text": "沒有 base 就比不出哪些是新造成的（22 §3）。"
+          }
+        ]
+      },
+      {
+        "id": "01a2b206-c901-774b-bc9e-f5de8690a637",
+        "key": "checksUnreadable",
+        "then": {
+          "01a2b206-c901-7746-8aa5-274a4a4f382e": "01a2b206-c588-7599-b4ba-4b9ff766704c",
+          "01a2b217-e5da-704f-9342-1e377585503c": true
+        },
+        "when": {
+          "01a2b206-c901-7743-a60f-1582a0e1d640": false
+        },
+        "why": [
+          {
+            "text": "另外列一筆 validation.merge_unknown 說明原因（22 §3）。"
+          }
+        ]
+      },
+      {
+        "id": "01a2b206-c901-774c-a419-035a282ed049",
+        "key": "blocked",
+        "then": {
+          "01a2b206-c901-7746-8aa5-274a4a4f382e": "01a2b206-c588-7597-abca-17e3ac8d1fb3",
+          "01a2b217-e5da-704f-9342-1e377585503c": false
+        },
+        "when": {
+          "01a2b206-c901-7742-90b8-c67b260ac4e4": true,
+          "01a2b206-c901-7743-a60f-1582a0e1d640": true,
+          "01a2b206-c901-7744-ace9-7b7d9a6ecfed": {
+            "gt": "0"
+          }
+        }
+      },
+      {
+        "id": "01a2b206-c901-774d-816d-a3f166bd0dec",
+        "key": "waiting",
+        "then": {
+          "01a2b206-c901-7746-8aa5-274a4a4f382e": "01a2b206-c588-7599-b4ba-4b9ff766704c",
+          "01a2b217-e5da-704f-9342-1e377585503c": false
+        },
+        "when": {
+          "01a2b206-c901-7742-90b8-c67b260ac4e4": true,
+          "01a2b206-c901-7743-a60f-1582a0e1d640": true,
+          "01a2b206-c901-7744-ace9-7b7d9a6ecfed": "0",
+          "01a2b206-c901-7745-9a7b-c419e1aa49b8": {
+            "gt": "0"
+          }
+        },
+        "why": [
+          {
+            "text": "merge 這時也不會執行（checksPending、checks_unavailable；D499）。"
+          }
+        ]
+      },
+      {
+        "id": "01a2b206-c901-774e-8137-af0ed0b07b3f",
+        "key": "clear",
+        "then": {
+          "01a2b206-c901-7746-8aa5-274a4a4f382e": "01a2b206-c588-7598-b35c-cc5aaca84f98",
+          "01a2b217-e5da-704f-9342-1e377585503c": false
+        },
+        "when": {
+          "01a2b206-c901-7742-90b8-c67b260ac4e4": true,
+          "01a2b206-c901-7743-a60f-1582a0e1d640": true,
+          "01a2b206-c901-7744-ace9-7b7d9a6ecfed": "0",
+          "01a2b206-c901-7745-9a7b-c419e1aa49b8": "0"
+        }
+      }
+    ],
+    "title": "mergeBlocked 是什麼"
+  },
+  "id": "01a2b206-c587-7185-b66a-f12dfb9467ae",
+  "notes": "出處：22 §3「三個值」；D472、D499。讀不到 base，同時又有確定會擋的驗證錯誤時，22 §3 的兩句話會給不同的答案（「有會擋的是 true」「讀不到 base 時是 null」），這裡照「讀不到 base 時是 null，不能是 false」寫成 null，見討論串。",
+  "parent": "01a2b206-c587-7182-80f2-f1baa75acee4",
+  "rank": "a2",
+  "statement": [
+    {
+      "text": "驗證回報 "
+    },
+    {
+      "ref": "01a2b206-c587-717f-be2e-32c8a2c05643"
+    },
+    {
+      "text": "：有會擋的診斷是 true；沒有會擋的，而且 merge 要看的都有結果，才是 false；merge 要等的主張還沒有結果，或讀不到 base、讀不到 merge 的檢查時是 null。讀不到 merge 的檢查時另外列一筆 validation.merge_unknown 說明原因。只有 false 表示內容不會擋。"
+    }
+  ]
+}

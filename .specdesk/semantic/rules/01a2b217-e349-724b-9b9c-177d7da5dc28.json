@@ -1,0 +1,101 @@
+{
+  "expression": {
+    "formulas": {
+      "01a2b217-e5d2-7626-921d-1e75b34fe750": {
+        "expression": {
+          "condition": {
+            "args": [
+              {
+                "noun": "01a2b206-c586-765d-b707-3d38d58defc3"
+              },
+              {
+                "literal": {
+                  "type": "enum",
+                  "value": "01a2b206-c588-7589-a758-4e66d274f482"
+                }
+              }
+            ],
+            "op": "eq"
+          },
+          "else": {
+            "literal": {
+              "type": "enum",
+              "value": "01a2b217-e5d2-7629-8ab0-051236a0efdb"
+            }
+          },
+          "op": "if",
+          "then": {
+            "literal": {
+              "type": "enum",
+              "value": "01a2b217-e5d2-762a-8498-e8bbcbc3d51d"
+            }
+          }
+        },
+        "key": "levelOfBlockingFinding",
+        "title": "會擋的那一筆的等級",
+        "type": {
+          "type": "enum",
+          "values": [
+            {
+              "id": "01a2b217-e5d2-7629-8ab0-051236a0efdb",
+              "title": "error",
+              "value": "error"
+            },
+            {
+              "id": "01a2b217-e5d2-762a-8498-e8bbcbc3d51d",
+              "title": "advisory",
+              "value": "advisory"
+            }
+          ]
+        }
+      }
+    },
+    "predicates": {
+      "01a2b217-e5d2-7627-aebd-a408c0411ef1": {
+        "key": "markedBlocksMerge",
+        "predicate": {
+          "args": [
+            {
+              "output": "01a2b206-c900-701b-8093-37dab5b3f7c8"
+            },
+            {
+              "literal": {
+                "type": "boolean",
+                "value": true
+              }
+            }
+          ],
+          "op": "eq"
+        },
+        "title": "標 blocksMerge"
+      },
+      "01a2b217-e5d2-7628-b12b-1ad8ddaa7bfd": {
+        "key": "markedUncommitted",
+        "predicate": {
+          "args": [
+            {
+              "noun": "01a2b206-c586-7660-a4db-a9913f95740c"
+            },
+            {
+              "literal": {
+                "type": "boolean",
+                "value": true
+              }
+            }
+          ],
+          "op": "eq"
+        },
+        "title": "標 uncommitted"
+      }
+    }
+  },
+  "id": "01a2b217-e349-724b-9b9c-177d7da5dc28",
+  "notes": "出處：22 §3「事先看 merge 會不會被內容擋下」；D472。等級只對會擋的診斷有意義；不擋的各級是 warning、advisory 或資訊，屬於 21 §4。preExisting 怎麼比對見名詞「這個 merge 新造成的」，這裡沒有另外寫條件。",
+  "parent": "01a2b206-c587-7182-80f2-f1baa75acee4",
+  "rank": "a8",
+  "statement": [
+    {
+      "text": "回應裡會擋 merge 的每一筆診斷標 blocksMerge: true；等級照舊，已知矛盾是 advisory，其他會擋的都是 error，所以不能只看等級。base 上就有的標 preExisting: true。只在還沒 commit 的檔案裡的診斷照樣列出，標 uncommitted: true，不標 blocksMerge。"
+    }
+  ]
+}

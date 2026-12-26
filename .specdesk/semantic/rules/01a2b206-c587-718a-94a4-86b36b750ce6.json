@@ -1,0 +1,65 @@
+{
+  "anchors": [
+    {
+      "kind": "condition",
+      "operationId": "01a2b206-c587-7181-8932-7f62ce733273",
+      "outcome": "01a2b206-c589-76ab-ab0e-cbaa2d93cbca",
+      "predicate": "01a2b206-c8fb-75b6-bc8a-9507ac761a50"
+    },
+    {
+      "kind": "condition",
+      "operationId": "01a2b206-c587-7181-8932-7f62ce733273",
+      "outcome": "01a2b206-c589-76ac-834e-0122e3828633",
+      "predicate": "01a2b206-c8fb-75b7-b4c4-aa13fc41c9e3"
+    }
+  ],
+  "expression": {
+    "predicates": {
+      "01a2b206-c8fb-75b6-bc8a-9507ac761a50": {
+        "key": "manifestExists",
+        "predicate": {
+          "args": [
+            {
+              "noun": "01a2b206-c587-7180-8e2e-4b35721e9a89"
+            },
+            {
+              "literal": {
+                "type": "enum",
+                "value": "01a2b206-c588-759c-ae49-04147f904838"
+              }
+            }
+          ],
+          "op": "neq"
+        },
+        "title": "manifest 還在"
+      },
+      "01a2b206-c8fb-75b7-b4c4-aa13fc41c9e3": {
+        "key": "manifestVersionIsSupported",
+        "predicate": {
+          "args": [
+            {
+              "noun": "01a2b206-c587-7180-8e2e-4b35721e9a89"
+            },
+            {
+              "literal": {
+                "type": "enum",
+                "value": "01a2b206-c588-759b-a57a-0295e9645780"
+              }
+            }
+          ],
+          "op": "eq"
+        },
+        "title": "manifest 是目前的版本"
+      }
+    }
+  },
+  "id": "01a2b206-c587-718a-94a4-86b36b750ce6",
+  "notes": "出處：22 §3；D62。22 §3 只列了兩個代碼，沒有寫哪一種情況回哪一個；不見了回 workspace.manifest_missing，其他三種回 workspace.schema_unsupported，照程式現在的做法。",
+  "parent": "01a2b206-c587-7182-80f2-f1baa75acee4",
+  "rank": "a7",
+  "statement": [
+    {
+      "text": "Workspace 的 manifest 不見、不是 JSON、沒有 schemaVersion 或是別的版本時，規格讀不了，驗證直接回錯誤，不回報 mergeBlocked；merge 同樣會擋。"
+    }
+  ]
+}

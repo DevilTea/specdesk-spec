@@ -1,0 +1,60 @@
+{
+  "definition": [
+    {
+      "text": "只看變更集的內容和它的 base（合併變更集加上來源 commit）就知道、會擋 merge 的問題（22 §3；D70、D208、D220、D472）。"
+    }
+  ],
+  "id": "01a2b206-c586-7661-99b2-3cfbac5afa8c",
+  "key": "contentProblem",
+  "title": "擋 merge 的內容問題",
+  "type": {
+    "type": "enum",
+    "values": [
+      {
+        "id": "01a2b206-c588-758e-9172-294c951c1185",
+        "title": "結果沒有通過驗證，包括目標分支上的資源檔不見了",
+        "value": "invalidResult"
+      },
+      {
+        "id": "01a2b206-c588-758f-b799-f19cc514c1cd",
+        "title": "這個 merge 新造成、沒有豁免的已知矛盾",
+        "value": "newContradiction"
+      },
+      {
+        "id": "01a2b206-c588-7590-83cf-3b244897d3c4",
+        "title": "結果的 Workspace 設定不合法，不論是不是這個變更集改壞的",
+        "value": "invalidSettings"
+      },
+      {
+        "id": "01a2b206-c588-7591-87fd-886792112c62",
+        "title": "改到不屬於任何內容分類的檔案",
+        "value": "unclassifiedFile"
+      },
+      {
+        "id": "01a2b206-c588-7592-81ed-a9c27f824205",
+        "title": "改到 Workspace 以外的檔案",
+        "value": "outsideWorkspace"
+      },
+      {
+        "id": "01a2b206-c588-7593-8999-7c35f93a0ef7",
+        "title": "沒有改任何東西",
+        "value": "noChange"
+      },
+      {
+        "id": "01a2b206-c588-7594-a225-f20dec45085c",
+        "title": "合併變更集：目的分支已經含有來源",
+        "value": "sourceMerged"
+      },
+      {
+        "id": "01a2b206-c588-7595-9979-95260aa5b6e7",
+        "title": "合併變更集：Workspace 以外的檔案有衝突",
+        "value": "outsideConflict"
+      },
+      {
+        "id": "01a2b206-c588-7596-970b-b3339d244979",
+        "title": "合併變更集：內容在資料目錄遺失時不見了",
+        "value": "contentLost"
+      }
+    ]
+  }
+}

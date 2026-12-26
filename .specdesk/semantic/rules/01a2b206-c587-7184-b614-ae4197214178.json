@@ -1,0 +1,186 @@
+{
+  "decisionTable": {
+    "hitPolicy": "unique",
+    "id": "01a2b206-c901-772c-b0d9-3345750a5072",
+    "inputs": [
+      {
+        "id": "01a2b206-c901-772d-9a4f-57449c0d9122",
+        "source": {
+          "noun": "01a2b206-c586-7661-99b2-3cfbac5afa8c"
+        }
+      }
+    ],
+    "key": "contentProblemReport",
+    "outputs": [
+      {
+        "id": "01a2b206-c901-772e-b227-9b4e03431cf7",
+        "key": "code",
+        "title": "診斷碼",
+        "type": {
+          "type": "enum",
+          "values": [
+            {
+              "id": "01a2b206-c901-772f-b096-ba915b8ee8eb",
+              "title": "那個問題自己的診斷碼",
+              "value": "own"
+            },
+            {
+              "id": "01a2b206-c901-7730-bd91-a0b961bfd75b",
+              "title": "workspace.* 的每一筆",
+              "value": "workspace"
+            },
+            {
+              "id": "01a2b206-c901-7731-8c60-a051d0dc3c02",
+              "title": "對不到分類",
+              "value": "approval.unknown_resource"
+            },
+            {
+              "id": "01a2b206-c901-7732-b702-2ae3d4e6dc09",
+              "title": "改到 Workspace 以外",
+              "value": "merge.outside_workspace"
+            },
+            {
+              "id": "01a2b206-c901-7733-8782-0eefd80b05fe",
+              "title": "沒有改任何東西",
+              "value": "merge.empty"
+            },
+            {
+              "id": "01a2b206-c901-7734-abab-193d1bdeecd7",
+              "title": "來源已經合併過",
+              "value": "merge.source_merged"
+            },
+            {
+              "id": "01a2b206-c901-7735-9695-fc0a57656b8e",
+              "title": "Workspace 以外有衝突",
+              "value": "merge.outside_conflict"
+            },
+            {
+              "id": "01a2b206-c901-7736-8e8b-bba94fd0b12d",
+              "title": "內容已經遺失",
+              "value": "merge.content_lost"
+            }
+          ]
+        }
+      },
+      {
+        "id": "01a2b206-c901-7737-9109-4b521e8b71f6",
+        "key": "perItem",
+        "title": "有幾個就列幾筆",
+        "type": {
+          "type": "boolean"
+        }
+      }
+    ],
+    "rules": [
+      {
+        "id": "01a2b206-c901-7738-9f1f-acfd0f71bdb8",
+        "key": "invalidResult",
+        "then": {
+          "01a2b206-c901-772e-b227-9b4e03431cf7": "01a2b206-c901-772f-b096-ba915b8ee8eb",
+          "01a2b206-c901-7737-9109-4b521e8b71f6": true
+        },
+        "when": {
+          "01a2b206-c901-772d-9a4f-57449c0d9122": "01a2b206-c588-758e-9172-294c951c1185"
+        }
+      },
+      {
+        "id": "01a2b206-c901-7739-ac82-6d591728fc02",
+        "key": "newContradiction",
+        "then": {
+          "01a2b206-c901-772e-b227-9b4e03431cf7": "01a2b206-c901-772f-b096-ba915b8ee8eb",
+          "01a2b206-c901-7737-9109-4b521e8b71f6": true
+        },
+        "when": {
+          "01a2b206-c901-772d-9a4f-57449c0d9122": "01a2b206-c588-758f-b799-f19cc514c1cd"
+        }
+      },
+      {
+        "id": "01a2b206-c901-773a-9c82-a71e49a0f926",
+        "key": "invalidSettings",
+        "then": {
+          "01a2b206-c901-772e-b227-9b4e03431cf7": "01a2b206-c901-7730-bd91-a0b961bfd75b",
+          "01a2b206-c901-7737-9109-4b521e8b71f6": true
+        },
+        "when": {
+          "01a2b206-c901-772d-9a4f-57449c0d9122": "01a2b206-c588-7590-83cf-3b244897d3c4"
+        }
+      },
+      {
+        "id": "01a2b206-c901-773b-aa12-149f6bc64c92",
+        "key": "unclassifiedFile",
+        "then": {
+          "01a2b206-c901-772e-b227-9b4e03431cf7": "01a2b206-c901-7731-8c60-a051d0dc3c02",
+          "01a2b206-c901-7737-9109-4b521e8b71f6": true
+        },
+        "when": {
+          "01a2b206-c901-772d-9a4f-57449c0d9122": "01a2b206-c588-7591-87fd-886792112c62"
+        }
+      },
+      {
+        "id": "01a2b206-c901-773c-b3f0-7731389eb2f0",
+        "key": "outsideWorkspace",
+        "then": {
+          "01a2b206-c901-772e-b227-9b4e03431cf7": "01a2b206-c901-7732-b702-2ae3d4e6dc09",
+          "01a2b206-c901-7737-9109-4b521e8b71f6": false
+        },
+        "when": {
+          "01a2b206-c901-772d-9a4f-57449c0d9122": "01a2b206-c588-7592-81ed-a9c27f824205"
+        }
+      },
+      {
+        "id": "01a2b206-c901-773d-82ac-6c590d1a5c8b",
+        "key": "noChange",
+        "then": {
+          "01a2b206-c901-772e-b227-9b4e03431cf7": "01a2b206-c901-7733-8782-0eefd80b05fe",
+          "01a2b206-c901-7737-9109-4b521e8b71f6": false
+        },
+        "when": {
+          "01a2b206-c901-772d-9a4f-57449c0d9122": "01a2b206-c588-7593-8999-7c35f93a0ef7"
+        }
+      },
+      {
+        "id": "01a2b206-c901-773e-9205-efe4f1fa37da",
+        "key": "sourceMerged",
+        "then": {
+          "01a2b206-c901-772e-b227-9b4e03431cf7": "01a2b206-c901-7734-abab-193d1bdeecd7",
+          "01a2b206-c901-7737-9109-4b521e8b71f6": false
+        },
+        "when": {
+          "01a2b206-c901-772d-9a4f-57449c0d9122": "01a2b206-c588-7594-a225-f20dec45085c"
+        }
+      },
+      {
+        "id": "01a2b206-c901-773f-9d5e-bc171b6ba09f",
+        "key": "outsideConflict",
+        "then": {
+          "01a2b206-c901-772e-b227-9b4e03431cf7": "01a2b206-c901-7735-9695-fc0a57656b8e",
+          "01a2b206-c901-7737-9109-4b521e8b71f6": false
+        },
+        "when": {
+          "01a2b206-c901-772d-9a4f-57449c0d9122": "01a2b206-c588-7595-9979-95260aa5b6e7"
+        }
+      },
+      {
+        "id": "01a2b206-c901-7740-8803-3975ad5128a5",
+        "key": "contentLost",
+        "then": {
+          "01a2b206-c901-772e-b227-9b4e03431cf7": "01a2b206-c901-7736-8e8b-bba94fd0b12d",
+          "01a2b206-c901-7737-9109-4b521e8b71f6": false
+        },
+        "when": {
+          "01a2b206-c901-772d-9a4f-57449c0d9122": "01a2b206-c588-7596-970b-b3339d244979"
+        }
+      }
+    ],
+    "title": "為什麼擋，列出哪些診斷"
+  },
+  "id": "01a2b206-c587-7184-b614-ae4197214178",
+  "notes": "出處：22 §3「為什麼擋」的表；D70、D124、D208、D220、D472。「其他各一筆」照那張表只有 approval.unknown_resource 寫了每個檔案一筆讀出來的。對不到分類的檔案會擋，是因為沒有核准規則涵蓋得到它。",
+  "parent": "01a2b206-c587-7182-80f2-f1baa75acee4",
+  "rank": "a1",
+  "statement": [
+    {
+      "text": "內容會擋 merge 的每一種原因，驗證都列出診斷：結果的驗證錯誤、已知矛盾和 Workspace 設定的問題逐筆列；對不到分類的檔案一個檔案一筆；其他各一筆，用固定的診斷碼。"
+    }
+  ]
+}

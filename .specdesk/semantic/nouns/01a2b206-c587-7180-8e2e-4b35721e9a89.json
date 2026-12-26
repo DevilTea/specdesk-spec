@@ -1,0 +1,40 @@
+{
+  "definition": [
+    {
+      "text": "變更集裡 Workspace 的 manifest 讀不讀得了（22 §3；D62）。"
+    }
+  ],
+  "id": "01a2b206-c587-7180-8e2e-4b35721e9a89",
+  "key": "workspaceManifestState",
+  "title": "Workspace manifest 的情況",
+  "type": {
+    "type": "enum",
+    "values": [
+      {
+        "id": "01a2b206-c588-759b-a57a-0295e9645780",
+        "title": "可以讀",
+        "value": "readable"
+      },
+      {
+        "id": "01a2b206-c588-759c-ae49-04147f904838",
+        "title": "不見了",
+        "value": "missing"
+      },
+      {
+        "id": "01a2b206-c588-759d-9dae-2e4049c449cd",
+        "title": "不是 JSON",
+        "value": "notJson"
+      },
+      {
+        "id": "01a2b206-c588-759e-bc6b-773bc8e799c5",
+        "title": "沒有 schemaVersion",
+        "value": "versionMissing"
+      },
+      {
+        "id": "01a2b206-c588-759f-8bd3-75ff93e4bc4f",
+        "title": "schemaVersion 是別的版本",
+        "value": "otherVersion"
+      }
+    ]
+  }
+}

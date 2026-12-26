@@ -1,0 +1,52 @@
+{
+  "expression": {
+    "predicates": {
+      "01a2b206-c8fb-75b5-9ff8-39258409255c": {
+        "key": "validationChecksComplete",
+        "predicate": {
+          "args": [
+            {
+              "args": [
+                {
+                  "noun": "01a2b206-c586-7663-b780-fc830076b9f8"
+                },
+                {
+                  "literal": {
+                    "type": "integer",
+                    "value": "0"
+                  }
+                }
+              ],
+              "op": "eq"
+            },
+            {
+              "args": [
+                {
+                  "noun": "01a2b206-c587-717c-9dfb-dbd421486b7b"
+                },
+                {
+                  "literal": {
+                    "type": "integer",
+                    "value": "0"
+                  }
+                }
+              ],
+              "op": "eq"
+            }
+          ],
+          "op": "all"
+        },
+        "title": "全部主張都有結果（checks.complete）"
+      }
+    }
+  },
+  "id": "01a2b206-c587-7186-800b-e0e13201bacd",
+  "notes": "出處：22 §3；D499。merge 不等沒有影響到的主張，見 Rule「驗證回報 mergeBlocked」：那張表只看 merge 要等的主張數。",
+  "parent": "01a2b206-c587-7182-80f2-f1baa75acee4",
+  "rank": "a3",
+  "statement": [
+    {
+      "text": "這個變更集沒有影響到的主張還沒算完時，驗證的 checks.complete 是 false，但不影響 mergeBlocked。"
+    }
+  ]
+}
