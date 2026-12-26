@@ -2,13 +2,58 @@
   "demonstrates": [
     "01a28415-5c01-743d-9ceb-7339c9d7bd23"
   ],
+  "examples": {
+    "expects": [
+      {
+        "id": "01a2b21d-7dfc-7303-ad82-b6eaddbd420b",
+        "source": {
+          "outcome": true
+        }
+      }
+    ],
+    "inputs": [
+      {
+        "id": "01a2b21d-7dfc-7301-bcad-bb68d4d52551",
+        "source": {
+          "noun": "01a2b21d-76e9-72f4-94b7-8e695e76b891"
+        }
+      },
+      {
+        "id": "01a2b21d-7dfc-7302-ab5c-f2c25a4f2acc",
+        "source": {
+          "noun": "01a2b21d-76e9-72f5-a5a0-49101c7f10dc"
+        }
+      }
+    ],
+    "rows": [
+      {
+        "expect": {
+          "01a2b21d-7dfc-7303-ad82-b6eaddbd420b": "01a2b21d-770b-726b-8d1c-35d29d5b1304"
+        },
+        "id": "01a2b21d-7dfc-7304-ae67-150875b33e06",
+        "source": "requirement",
+        "title": "title 有換行",
+        "values": {
+          "01a2b21d-7dfc-7301-bcad-bb68d4d52551": {
+            "01a2b21d-770a-7250-ad6d-a6f319075924": "orderTotal",
+            "01a2b21d-770a-7251-8d1b-07f0ac2964fb": true,
+            "01a2b21d-770a-7252-96a8-e07399b7153a": "訂單上全部項目的金額加總。"
+          },
+          "01a2b21d-7dfc-7302-ab5c-f2c25a4f2acc": null
+        }
+      }
+    ]
+  },
   "given": [],
   "id": "01a28428-8e7f-7690-b509-ff2ef9577786",
   "then": [
     {
       "text": [
         {
-          "text": "整批寫入拒絕"
+          "text": "結果是 "
+        },
+        {
+          "value": "01a2b21d-7dfc-7303-ad82-b6eaddbd420b"
         }
       ]
     }
@@ -18,7 +63,13 @@
     {
       "text": [
         {
-          "text": "Agent 建立一個名詞，title 有換行"
+          "text": "Agent 用 "
+        },
+        {
+          "ref": "01a2b21d-76e9-7301-891e-f597c2dada53"
+        },
+        {
+          "text": " 寫入一個名詞，title 是兩行"
         }
       ]
     }

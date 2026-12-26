@@ -1,6 +1,121 @@
 {
+  "anchors": [
+    {
+      "kind": "condition",
+      "operationId": "01a2b21d-76e9-7301-891e-f597c2dada53",
+      "outcome": "01a2b21d-770b-726b-8d1c-35d29d5b1304",
+      "predicate": "01a2b21d-79e4-74f8-a09d-8729f84b6257"
+    }
+  ],
+  "expression": {
+    "predicates": {
+      "01a2b21d-79e4-74f8-a09d-8729f84b6257": {
+        "key": "typeIsWellFormed",
+        "predicate": {
+          "args": [
+            {
+              "args": [
+                {
+                  "args": [
+                    {
+                      "noun": "01a2b21d-76e9-72f5-a5a0-49101c7f10dc"
+                    }
+                  ],
+                  "op": "isPresent"
+                }
+              ],
+              "op": "not"
+            },
+            {
+              "args": [
+                {
+                  "args": [
+                    {
+                      "follow": [
+                        "01a2b21d-770a-7260-a1c4-601e10f99581"
+                      ],
+                      "noun": "01a2b21d-76e9-72f5-a5a0-49101c7f10dc"
+                    },
+                    {
+                      "literal": {
+                        "type": "boolean",
+                        "value": false
+                      }
+                    }
+                  ],
+                  "op": "eq"
+                },
+                {
+                  "args": [
+                    {
+                      "args": [
+                        {
+                          "args": [
+                            {
+                              "follow": [
+                                "01a2b21d-770a-7253-9d54-e28d28237bb3"
+                              ],
+                              "noun": "01a2b21d-76e9-72f5-a5a0-49101c7f10dc"
+                            },
+                            [
+                              {
+                                "literal": {
+                                  "type": "enum",
+                                  "value": "01a2b21d-7709-72cb-be91-77754b6f0dda"
+                                }
+                              },
+                              {
+                                "literal": {
+                                  "type": "enum",
+                                  "value": "01a2b21d-7709-72cc-9724-5ffd9117a235"
+                                }
+                              }
+                            ]
+                          ],
+                          "op": "in"
+                        }
+                      ],
+                      "op": "not"
+                    },
+                    {
+                      "args": [
+                        {
+                          "args": [
+                            {
+                              "list": {
+                                "follow": [
+                                  "01a2b21d-770a-725a-9904-30838ed02edb"
+                                ],
+                                "noun": "01a2b21d-76e9-72f5-a5a0-49101c7f10dc"
+                              },
+                              "op": "count"
+                            },
+                            {
+                              "literal": {
+                                "type": "integer",
+                                "value": "0"
+                              }
+                            }
+                          ],
+                          "op": "eq"
+                        }
+                      ],
+                      "op": "not"
+                    }
+                  ],
+                  "op": "any"
+                }
+              ],
+              "op": "all"
+            }
+          ],
+          "op": "any"
+        }
+      }
+    }
+  },
   "id": "01a28415-5c01-744e-b77a-5ba01b7eb549",
-  "notes": "出處：11 §2 型別的「寫入時拒絕」〔推得：D250、D358〕。F-02 的 semantic.noun_type_not_supported 拿掉。重複的比較方式見「同一個名詞裡…不能重複」那一條（D374）。範圍的端點不在格點上是名詞自己的錯誤，寫入拒絕；例子列的值不在格點上是 validate 的 error（「例子列的值不在名詞型別的格點上」那一條）。",
+  "notes": "出處：11 §2型別的「寫入時拒絕」〔推得：D250、D358〕；2026-12-18 由 D472 修訂：形狀、重複和元素 ID 是 A 級，照舊寫入拒絕；min 大於 max、端點不在格點上、enum 沒有值改成 validate 的 error，見「型別自己矛盾」那一條。形狀對不對拆不開來檢查，寫成是或否；欄位的 key 和 enum 的 value 重複見 Rule 01a28415-5c01-7449-abda-e523ebd77f92。",
   "parent": "01a28415-5c01-7437-8d95-1099be1442da",
   "rank": "aI",
   "statement": [
@@ -8,13 +123,7 @@
       "ref": "01a28415-5c01-7439-a737-274db774e71f"
     },
     {
-      "text": " 的形狀不對、min 大於 max、範圍的端點不在 "
-    },
-    {
-      "ref": "01a28415-5c01-743b-a383-75201bacbc7f"
-    },
-    {
-      "text": " 上、enum 沒有值、欄位的 key 或 enum 的 value 在同一個名詞裡重複，或元素 ID 重複、格式不對時，寫入拒絕。"
+      "text": " 的形狀不對（有不認得的欄位、值的寫法不對，或 list、record 沒有欄位），或元素 ID 重複、格式不對時，寫入拒絕。"
     }
   ]
 }

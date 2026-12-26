@@ -1,0 +1,99 @@
+{
+  "decisionTable": {
+    "hitPolicy": "unique",
+    "id": "01a2b21d-79ed-7769-b71c-ac08bfeca502",
+    "inputs": [
+      {
+        "id": "01a2b21d-79ee-715c-8df1-0a8f45b51955",
+        "source": {
+          "noun": "01a2b21d-76e9-72f7-a074-3ad9b0250d3d"
+        }
+      }
+    ],
+    "key": "typeTargetCheck",
+    "outputs": [
+      {
+        "id": "01a2b21d-79ee-715d-bad3-01cbcfda13ff",
+        "key": "finding",
+        "type": {
+          "noun": "01a2b21d-76e9-72f8-a000-277c10f73fc8"
+        }
+      }
+    ],
+    "rules": [
+      {
+        "id": "01a2b21d-79ee-715e-aa93-3aa15cbc04c2",
+        "key": "noReference",
+        "then": {
+          "01a2b21d-79ee-715d-bad3-01cbcfda13ff": "01a2b21d-770b-725a-a50a-619fbd7b3aec"
+        },
+        "when": {
+          "01a2b21d-79ee-715c-8df1-0a8f45b51955": {
+            "absent": true
+          }
+        }
+      },
+      {
+        "id": "01a2b21d-79ee-715f-8133-9d5e5de49af4",
+        "key": "usable",
+        "then": {
+          "01a2b21d-79ee-715d-bad3-01cbcfda13ff": "01a2b21d-770b-725a-a50a-619fbd7b3aec"
+        },
+        "when": {
+          "01a2b21d-79ee-715c-8df1-0a8f45b51955": "01a2b21d-770a-7264-8f59-0a01ecf99dd0"
+        }
+      },
+      {
+        "id": "01a2b21d-79ee-7160-bab0-f415522ba729",
+        "key": "deleted",
+        "then": {
+          "01a2b21d-79ee-715d-bad3-01cbcfda13ff": "01a2b21d-770b-725b-9e9a-3e43979ecbc6"
+        },
+        "when": {
+          "01a2b21d-79ee-715c-8df1-0a8f45b51955": "01a2b21d-770a-7265-9086-8eef8f06e60e"
+        },
+        "why": [
+          {
+            "text": "引用已軟刪除的目標只警告（D110）。"
+          }
+        ]
+      },
+      {
+        "id": "01a2b21d-79ee-7161-8ebf-4c2b2b2917ce",
+        "key": "broken",
+        "then": {
+          "01a2b21d-79ee-715d-bad3-01cbcfda13ff": "01a2b21d-770b-725c-b2f0-b828803b4845"
+        },
+        "when": {
+          "01a2b21d-79ee-715c-8df1-0a8f45b51955": [
+            "01a2b21d-770a-7266-b5d8-6d3ed14c9710",
+            "01a2b21d-770b-7259-a656-93a1f0053af9"
+          ]
+        },
+        "why": [
+          {
+            "text": "目標不存在或種類不對是資料不一致（D472 的 B 級）。"
+          }
+        ]
+      }
+    ]
+  },
+  "id": "01a2b21d-76e9-7303-8b42-cfbb5340a248",
+  "notes": "出處：21 §4（D110、D472）；集合的 of（D466）、ref 的 list（D467）、欄位沿用的名詞（11 §2「record」〔共識：D498 (3)〕〔推得：D472〕）。用名稱寫、解析不到時存不成 ID，是寫入拒絕，寫在 Feature「名稱空間、公式和 Predicate」。引用有問題的名詞在公式裡當成沒有型別，見 Rule 01a28415-5c01-7445-83b9-e3b07488ab22。",
+  "parent": "01a28415-5c01-7437-8d95-1099be1442da",
+  "rank": "aIl",
+  "statement": [
+    {
+      "ref": "01a28415-5c01-7439-a737-274db774e71f"
+    },
+    {
+      "text": " 引用另一個名詞時，指到的東西不影響寫入；validate 依 "
+    },
+    {
+      "ref": "01a2b21d-76e9-72f7-a074-3ad9b0250d3d"
+    },
+    {
+      "text": " 判斷：不存在或種類不對是 error、擋 merge，已軟刪除只是 warning。"
+    }
+  ]
+}

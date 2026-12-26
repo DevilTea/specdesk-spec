@@ -1,11 +1,64 @@
 {
+  "anchors": [
+    {
+      "kind": "condition",
+      "operationId": "01a2b21d-76e9-7301-891e-f597c2dada53",
+      "outcome": "01a2b21d-770b-726b-8d1c-35d29d5b1304",
+      "predicate": "01a2b21d-79e4-74f6-a8cf-47148601e8aa"
+    }
+  ],
+  "expression": {
+    "predicates": {
+      "01a2b21d-79e4-74f6-a8cf-47148601e8aa": {
+        "key": "enumValuesAreNotBlank",
+        "predicate": {
+          "args": [
+            {
+              "args": [
+                {
+                  "args": [
+                    {
+                      "noun": "01a2b21d-76e9-72f5-a5a0-49101c7f10dc"
+                    }
+                  ],
+                  "op": "isPresent"
+                }
+              ],
+              "op": "not"
+            },
+            {
+              "as": "v",
+              "holds": {
+                "args": [
+                  {
+                    "field": "01a2b21d-770a-7259-a5d5-71afe624d6d0",
+                    "of": "v"
+                  }
+                ],
+                "op": "matches",
+                "pattern": ".*[^\\s　 ].*"
+              },
+              "list": {
+                "follow": [
+                  "01a2b21d-770a-7258-931c-3a312a1e830f"
+                ],
+                "noun": "01a2b21d-76e9-72f5-a5a0-49101c7f10dc"
+              },
+              "op": "forall"
+            }
+          ],
+          "op": "any"
+        }
+      }
+    }
+  },
   "id": "01a28415-5c01-7448-addc-4fa678703e73",
-  "notes": "出處：11 §2「欄位和 enum 值」〔共識：D358〕；D370（去掉前後空白之後不能是空的）。",
+  "notes": "出處：11 §2「欄位和 enum 值」〔共識：D358〕；去掉前後的空白之後不能是空的〔共識：D370〕，寫入拒絕〔推得：D250、D472〕。空白在 Predicate 裡認 ASCII 的空白、全形空白和不換行空白；其他 Unicode 空白沒有檢查。",
   "parent": "01a28415-5c01-7437-8d95-1099be1442da",
   "rank": "aC",
   "statement": [
     {
-      "text": "enum 的值只有一個傳輸值 value，是去掉前後空白之後不空的一行字串；MCP、決策表的儲存格和由名詞產生的 JSON Schema 都用這個 value。"
+      "text": "enum 的值只有一個傳輸值 value，是去掉前後空白之後不空的一行字串；是空的時寫入拒絕。MCP、決策表的儲存格和由名詞產生的 JSON Schema 都用這個 value。"
     }
   ]
 }

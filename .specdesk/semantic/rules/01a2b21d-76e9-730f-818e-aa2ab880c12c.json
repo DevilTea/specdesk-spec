@@ -1,0 +1,105 @@
+{
+  "anchors": [
+    {
+      "kind": "condition",
+      "operationId": "01a2b21d-76e9-7301-891e-f597c2dada53",
+      "outcome": "01a2b21d-770b-726b-8d1c-35d29d5b1304",
+      "predicate": "01a2b21d-79e4-74fe-a91f-bca4ed368de7"
+    }
+  ],
+  "expression": {
+    "predicates": {
+      "01a2b21d-79e4-74fe-a91f-bca4ed368de7": {
+        "key": "patternIsAccepted",
+        "predicate": {
+          "args": [
+            {
+              "args": [
+                {
+                  "args": [
+                    {
+                      "noun": "01a2b21d-76e9-72f5-a5a0-49101c7f10dc"
+                    }
+                  ],
+                  "op": "isPresent"
+                }
+              ],
+              "op": "not"
+            },
+            {
+              "args": [
+                {
+                  "args": [
+                    {
+                      "follow": [
+                        "01a2b21d-770a-725d-b36f-490604127735"
+                      ],
+                      "noun": "01a2b21d-76e9-72f5-a5a0-49101c7f10dc"
+                    },
+                    {
+                      "literal": {
+                        "type": "set",
+                        "values": [
+                          "01a2b21d-7709-72db-8e9c-81c0dfb8acb4",
+                          "01a2b21d-7709-72dc-b9ef-a806383f5eac",
+                          "01a2b21d-7709-72dd-ab9e-14ce770c589d",
+                          "01a2b21d-7709-72de-8066-cda1a5976bab"
+                        ]
+                      }
+                    }
+                  ],
+                  "op": "subset"
+                },
+                {
+                  "args": [
+                    {
+                      "args": [
+                        {
+                          "follow": [
+                            "01a2b21d-770a-725e-b522-68c1b12c3ef1"
+                          ],
+                          "noun": "01a2b21d-76e9-72f5-a5a0-49101c7f10dc"
+                        },
+                        {
+                          "literal": {
+                            "type": "integer",
+                            "value": "0"
+                          }
+                        }
+                      ],
+                      "op": "coalesce"
+                    },
+                    {
+                      "literal": {
+                        "type": "integer",
+                        "value": "100"
+                      }
+                    }
+                  ],
+                  "op": "lte"
+                }
+              ],
+              "op": "all"
+            }
+          ],
+          "op": "any"
+        }
+      }
+    }
+  },
+  "id": "01a2b21d-76e9-730f-818e-aa2ab880c12c",
+  "notes": "出處：11 §2「文字的樣式、不分大小寫和先後」〔推得：D497〕；分級〔推得：D472、D497〕。Predicate 裡的 pattern 照同樣的寫法。",
+  "parent": "01a2b21d-76e9-7304-8c8b-0be69c95e811",
+  "rank": "aA",
+  "statement": [
+    {
+      "text": "pattern 收字元類別、重複、選擇和命名的一段，寫明次數的重複最多 "
+    },
+    {
+      "number": "100"
+    },
+    {
+      "text": " 次；不收往前看、往後看和反向引用。用了不收的寫法時，寫入拒絕。"
+    }
+  ]
+}

@@ -1,0 +1,228 @@
+{
+  "expression": {
+    "formulas": {
+      "01a2b21d-79e4-74f9-9ae0-1b383d165e1a": {
+        "expression": {
+          "condition": {
+            "predicate": "01a2b21d-79e4-74fa-be7d-e5a00b15efd3"
+          },
+          "else": {
+            "literal": {
+              "type": "enum",
+              "value": "01a2b21d-770a-7262-8bfe-4875e6a571e3"
+            }
+          },
+          "op": "if",
+          "then": {
+            "literal": {
+              "type": "enum",
+              "value": "01a2b21d-770a-7261-9e03-d27b2f63fd88"
+            }
+          }
+        },
+        "key": "typeConsistencyResult",
+        "type": {
+          "noun": "01a2b21d-76e9-72f6-ab46-0fb341c7e016"
+        }
+      }
+    },
+    "predicates": {
+      "01a2b21d-79e4-74fa-be7d-e5a00b15efd3": {
+        "key": "typeIsConsistent",
+        "predicate": {
+          "args": [
+            {
+              "args": [
+                {
+                  "args": [
+                    {
+                      "noun": "01a2b21d-76e9-72f5-a5a0-49101c7f10dc"
+                    }
+                  ],
+                  "op": "isPresent"
+                }
+              ],
+              "op": "not"
+            },
+            {
+              "args": [
+                {
+                  "args": [
+                    {
+                      "args": [
+                        {
+                          "args": [
+                            {
+                              "follow": [
+                                "01a2b21d-770a-7255-9ca7-593a33228255"
+                              ],
+                              "noun": "01a2b21d-76e9-72f5-a5a0-49101c7f10dc"
+                            }
+                          ],
+                          "op": "isPresent"
+                        }
+                      ],
+                      "op": "not"
+                    },
+                    {
+                      "args": [
+                        {
+                          "args": [
+                            {
+                              "follow": [
+                                "01a2b21d-770a-7256-abd1-f69ab5aec2e5"
+                              ],
+                              "noun": "01a2b21d-76e9-72f5-a5a0-49101c7f10dc"
+                            }
+                          ],
+                          "op": "isPresent"
+                        }
+                      ],
+                      "op": "not"
+                    },
+                    {
+                      "args": [
+                        {
+                          "follow": [
+                            "01a2b21d-770a-7255-9ca7-593a33228255"
+                          ],
+                          "noun": "01a2b21d-76e9-72f5-a5a0-49101c7f10dc"
+                        },
+                        {
+                          "follow": [
+                            "01a2b21d-770a-7256-abd1-f69ab5aec2e5"
+                          ],
+                          "noun": "01a2b21d-76e9-72f5-a5a0-49101c7f10dc"
+                        }
+                      ],
+                      "op": "lte"
+                    }
+                  ],
+                  "op": "any"
+                },
+                {
+                  "args": [
+                    {
+                      "follow": [
+                        "01a2b21d-770a-7257-8d43-93a608e09fe1"
+                      ],
+                      "noun": "01a2b21d-76e9-72f5-a5a0-49101c7f10dc"
+                    },
+                    {
+                      "literal": {
+                        "type": "boolean",
+                        "value": false
+                      }
+                    }
+                  ],
+                  "op": "eq"
+                },
+                {
+                  "args": [
+                    {
+                      "args": [
+                        {
+                          "follow": [
+                            "01a2b21d-770a-7253-9d54-e28d28237bb3"
+                          ],
+                          "noun": "01a2b21d-76e9-72f5-a5a0-49101c7f10dc"
+                        },
+                        {
+                          "literal": {
+                            "type": "enum",
+                            "value": "01a2b21d-7709-72c6-bcc6-c05030303e0f"
+                          }
+                        }
+                      ],
+                      "op": "neq"
+                    },
+                    {
+                      "args": [
+                        {
+                          "args": [
+                            {
+                              "list": {
+                                "follow": [
+                                  "01a2b21d-770a-7258-931c-3a312a1e830f"
+                                ],
+                                "noun": "01a2b21d-76e9-72f5-a5a0-49101c7f10dc"
+                              },
+                              "op": "count"
+                            },
+                            {
+                              "literal": {
+                                "type": "integer",
+                                "value": "0"
+                              }
+                            }
+                          ],
+                          "op": "eq"
+                        }
+                      ],
+                      "op": "not"
+                    }
+                  ],
+                  "op": "any"
+                },
+                {
+                  "args": [
+                    {
+                      "follow": [
+                        "01a2b21d-770a-725f-bd53-524a46d03a38"
+                      ],
+                      "noun": "01a2b21d-76e9-72f5-a5a0-49101c7f10dc"
+                    },
+                    {
+                      "literal": {
+                        "type": "boolean",
+                        "value": false
+                      }
+                    }
+                  ],
+                  "op": "eq"
+                },
+                {
+                  "args": [
+                    {
+                      "follow": [
+                        "01a2b229-9bc1-747f-9ead-d46cb8ab0bb2"
+                      ],
+                      "noun": "01a2b21d-76e9-72f5-a5a0-49101c7f10dc"
+                    },
+                    {
+                      "literal": {
+                        "type": "boolean",
+                        "value": false
+                      }
+                    }
+                  ],
+                  "op": "eq"
+                }
+              ],
+              "op": "all"
+            }
+          ],
+          "op": "any"
+        }
+      }
+    }
+  },
+  "id": "01a2b21d-76e9-7302-96ec-87ee37894867",
+  "notes": "出處：11 §2型別的「寫入時拒絕」2026-12-18 的修訂〔共識：D472〕：型別定義自己矛盾是 B 級，級別不看錯誤是不是同一個資源就看得出來；pattern 和 maxLength 沒有交集和 min 大於 max 相同〔推得：D472、D484、D497〕。集合的元素沒有值放得進範圍，例如元素是整數而 min 大於 max〔推得：D472、D514〕。名詞本身已刪除時只警告（D483 (1)），寫在 Rule 01a2b206-c587-7183-8574-6dea8de736c6。",
+  "parent": "01a28415-5c01-7437-8d95-1099be1442da",
+  "rank": "aIV",
+  "statement": [
+    {
+      "ref": "01a28415-5c01-7439-a737-274db774e71f"
+    },
+    {
+      "text": " 自己矛盾時，寫入照樣成功、回應附診斷，validate 報 error、擋 merge：min 大於 max、範圍的端點不在 "
+    },
+    {
+      "ref": "01a28415-5c01-743b-a383-75201bacbc7f"
+    },
+    {
+      "text": " 上、enum 沒有值，沒有文字同時符合 pattern 和 maxLength，或集合的元素沒有值放得進範圍。"
+    }
+  ]
+}

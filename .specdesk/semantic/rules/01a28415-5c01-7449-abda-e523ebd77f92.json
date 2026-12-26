@@ -1,11 +1,160 @@
 {
+  "anchors": [
+    {
+      "kind": "condition",
+      "operationId": "01a2b21d-76e9-7301-891e-f597c2dada53",
+      "outcome": "01a2b21d-770b-726b-8d1c-35d29d5b1304",
+      "predicate": "01a2b21d-79e4-74f7-8dcb-4e9ab9569698"
+    }
+  ],
+  "expression": {
+    "predicates": {
+      "01a2b21d-79e4-74f7-8dcb-4e9ab9569698": {
+        "key": "typeElementNamesAreValid",
+        "predicate": {
+          "args": [
+            {
+              "args": [
+                {
+                  "args": [
+                    {
+                      "noun": "01a2b21d-76e9-72f5-a5a0-49101c7f10dc"
+                    }
+                  ],
+                  "op": "isPresent"
+                }
+              ],
+              "op": "not"
+            },
+            {
+              "args": [
+                {
+                  "as": "v",
+                  "holds": {
+                    "args": [
+                      {
+                        "as": "w",
+                        "list": {
+                          "follow": [
+                            "01a2b21d-770a-7258-931c-3a312a1e830f"
+                          ],
+                          "noun": "01a2b21d-76e9-72f5-a5a0-49101c7f10dc"
+                        },
+                        "op": "count",
+                        "where": {
+                          "args": [
+                            {
+                              "field": "01a2b21d-770a-7259-a5d5-71afe624d6d0",
+                              "of": "w"
+                            },
+                            {
+                              "field": "01a2b21d-770a-7259-a5d5-71afe624d6d0",
+                              "of": "v"
+                            }
+                          ],
+                          "op": "eq"
+                        }
+                      },
+                      {
+                        "literal": {
+                          "type": "integer",
+                          "value": "1"
+                        }
+                      }
+                    ],
+                    "op": "eq"
+                  },
+                  "list": {
+                    "follow": [
+                      "01a2b21d-770a-7258-931c-3a312a1e830f"
+                    ],
+                    "noun": "01a2b21d-76e9-72f5-a5a0-49101c7f10dc"
+                  },
+                  "op": "forall"
+                },
+                {
+                  "as": "k",
+                  "holds": {
+                    "args": [
+                      {
+                        "args": [
+                          {
+                            "field": "01a2b21d-770a-725b-b483-ffe2957dc76b",
+                            "of": "k"
+                          }
+                        ],
+                        "op": "matches",
+                        "pattern": "[a-z][A-Za-z0-9]*"
+                      },
+                      {
+                        "args": [
+                          {
+                            "as": "j",
+                            "list": {
+                              "follow": [
+                                "01a2b21d-770a-725a-9904-30838ed02edb"
+                              ],
+                              "noun": "01a2b21d-76e9-72f5-a5a0-49101c7f10dc"
+                            },
+                            "op": "count",
+                            "where": {
+                              "args": [
+                                {
+                                  "arg": {
+                                    "field": "01a2b21d-770a-725b-b483-ffe2957dc76b",
+                                    "of": "j"
+                                  },
+                                  "letters": "ascii",
+                                  "op": "foldCase"
+                                },
+                                {
+                                  "arg": {
+                                    "field": "01a2b21d-770a-725b-b483-ffe2957dc76b",
+                                    "of": "k"
+                                  },
+                                  "letters": "ascii",
+                                  "op": "foldCase"
+                                }
+                              ],
+                              "op": "eq"
+                            }
+                          },
+                          {
+                            "literal": {
+                              "type": "integer",
+                              "value": "1"
+                            }
+                          }
+                        ],
+                        "op": "eq"
+                      }
+                    ],
+                    "op": "all"
+                  },
+                  "list": {
+                    "follow": [
+                      "01a2b21d-770a-725a-9904-30838ed02edb"
+                    ],
+                    "noun": "01a2b21d-76e9-72f5-a5a0-49101c7f10dc"
+                  },
+                  "op": "forall"
+                }
+              ],
+              "op": "all"
+            }
+          ],
+          "op": "any"
+        }
+      }
+    }
+  },
   "id": "01a28415-5c01-7449-abda-e523ebd77f92",
-  "notes": "出處：11 §2「欄位和 enum 值」〔共識：D358〕；「寫入時拒絕」的補充〔共識：D374〕。例子：orderId 和 orderID 不能同時是欄位；OPEN 和 open 是兩個 enum 值。",
+  "notes": "出處：11 §2「欄位和 enum 值」〔共識：D358〕；「寫入時拒絕」的補充〔共識：D374〕；record 的欄位照同樣的規則〔推得：D472、D498 (3)〕。例子：orderId 和 orderID 不能同時是欄位；OPEN 和 open 是兩個 enum 值。裡面還有 record 或清單時，每一份欄位各自看。兩個變更集各自加的重複見 Rule 01a28415-5c01-744b-92a6-1282379a3f4a。",
   "parent": "01a28415-5c01-7437-8d95-1099be1442da",
   "rank": "aD",
   "statement": [
     {
-      "text": "同一個名詞裡，list 欄位的 key 不分大小寫不能重複，enum 的 value 分大小寫不能重複；list 欄位的 key 照名詞 key 的寫法。"
+      "text": "list 和 record 的欄位的 key 照名詞 key 的寫法，同一份欄位裡不分大小寫不能重複；enum 的 value 在同一個名詞裡分大小寫不能重複。不合的寫入拒絕。"
     }
   ]
 }

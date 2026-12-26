@@ -1,0 +1,176 @@
+{
+  "anchors": [
+    {
+      "kind": "condition",
+      "operationId": "01a2b21d-76e9-7301-891e-f597c2dada53",
+      "outcome": "01a2b21d-770b-726b-8d1c-35d29d5b1304",
+      "predicate": "01a2b21d-79e4-74ff-82d9-ea0c4f0d2622"
+    }
+  ],
+  "expression": {
+    "predicates": {
+      "01a2b21d-79e4-74ff-82d9-ea0c4f0d2622": {
+        "key": "setElementIsAllowed",
+        "predicate": {
+          "args": [
+            {
+              "args": [
+                {
+                  "args": [
+                    {
+                      "noun": "01a2b21d-76e9-72f5-a5a0-49101c7f10dc"
+                    }
+                  ],
+                  "op": "isPresent"
+                }
+              ],
+              "op": "not"
+            },
+            {
+              "args": [
+                {
+                  "args": [
+                    {
+                      "follow": [
+                        "01a2b21d-770a-7253-9d54-e28d28237bb3"
+                      ],
+                      "noun": "01a2b21d-76e9-72f5-a5a0-49101c7f10dc"
+                    },
+                    {
+                      "literal": {
+                        "type": "enum",
+                        "value": "01a2b21d-7709-72ca-9768-d26a0e914382"
+                      }
+                    }
+                  ],
+                  "op": "neq"
+                },
+                {
+                  "args": [
+                    {
+                      "args": [
+                        {
+                          "follow": [
+                            "01a2b21d-770a-725c-bcf8-5c7d05986283"
+                          ],
+                          "noun": "01a2b21d-76e9-72f5-a5a0-49101c7f10dc"
+                        }
+                      ],
+                      "op": "isPresent"
+                    }
+                  ],
+                  "op": "not"
+                }
+              ],
+              "op": "all"
+            },
+            {
+              "args": [
+                {
+                  "args": [
+                    {
+                      "follow": [
+                        "01a2b21d-770a-7253-9d54-e28d28237bb3"
+                      ],
+                      "noun": "01a2b21d-76e9-72f5-a5a0-49101c7f10dc"
+                    },
+                    {
+                      "literal": {
+                        "type": "enum",
+                        "value": "01a2b21d-7709-72ca-9768-d26a0e914382"
+                      }
+                    }
+                  ],
+                  "op": "eq"
+                },
+                {
+                  "args": [
+                    {
+                      "follow": [
+                        "01a2b21d-770a-725c-bcf8-5c7d05986283"
+                      ],
+                      "noun": "01a2b21d-76e9-72f5-a5a0-49101c7f10dc"
+                    }
+                  ],
+                  "op": "isPresent"
+                },
+                {
+                  "args": [
+                    {
+                      "follow": [
+                        "01a2b21d-770a-725c-bcf8-5c7d05986283"
+                      ],
+                      "noun": "01a2b21d-76e9-72f5-a5a0-49101c7f10dc"
+                    },
+                    {
+                      "literal": {
+                        "type": "enum",
+                        "value": "01a2b21d-7709-72da-b3ef-268b1715dc6e"
+                      }
+                    }
+                  ],
+                  "op": "neq"
+                },
+                {
+                  "args": [
+                    {
+                      "args": [
+                        {
+                          "follow": [
+                            "01a2b21d-770a-725c-bcf8-5c7d05986283"
+                          ],
+                          "noun": "01a2b21d-76e9-72f5-a5a0-49101c7f10dc"
+                        },
+                        {
+                          "literal": {
+                            "type": "enum",
+                            "value": "01a2b21d-7709-72d6-883c-feb48dd80e7c"
+                          }
+                        }
+                      ],
+                      "op": "neq"
+                    },
+                    {
+                      "args": [
+                        {
+                          "args": [
+                            {
+                              "follow": [
+                                "01a2b21d-770a-7254-a2ef-1402531db118"
+                              ],
+                              "noun": "01a2b21d-76e9-72f5-a5a0-49101c7f10dc"
+                            },
+                            {
+                              "literal": {
+                                "type": "enum",
+                                "value": "01a2b21d-7709-72d2-9f73-941c65ef1f88"
+                              }
+                            }
+                          ],
+                          "op": "contains"
+                        }
+                      ],
+                      "op": "not"
+                    }
+                  ],
+                  "op": "any"
+                }
+              ],
+              "op": "all"
+            }
+          ],
+          "op": "any"
+        }
+      }
+    }
+  },
+  "id": "01a2b21d-76e9-7310-be5e-32df29bd79c0",
+  "notes": "出處：11 §2「enum 值的集合」〔共識：D466〕、「文字、整數、識別值的集合」〔共識：D514〕〔推得：D466、D467、D472、D497 (1)〕。optional 和 onlyIf 寫在集合上，不寫在 of 裡。of 指到的名詞有問題時見 Feature「名詞和型別」的「型別引用另一個名詞」那一條。",
+  "parent": "01a2b21d-76e9-7304-8c8b-0be69c95e811",
+  "rank": "aB",
+  "statement": [
+    {
+      "text": "set 的元素是一個 enum 名詞的值、文字、整數或某份 list 名詞的識別值；元素是 enum 名詞的值時不能寫 maxItems，因為個數本來就不會超過 enum 的值。不合的寫入拒絕。"
+    }
+  ]
+}

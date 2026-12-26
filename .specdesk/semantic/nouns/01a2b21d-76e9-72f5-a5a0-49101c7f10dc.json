@@ -1,0 +1,156 @@
+{
+  "definition": [
+    {
+      "text": "呼叫端這次替名詞寫的"
+    },
+    {
+      "ref": "01a28415-5c01-7439-a737-274db774e71f"
+    },
+    {
+      "text": "。沒有寫型別時沒有值。可能不合規則。"
+    }
+  ],
+  "id": "01a2b21d-76e9-72f5-a5a0-49101c7f10dc",
+  "key": "writtenNounType",
+  "notes": "出處：11 §2「type 的寫法」。端點在不在格點上照 Rule 01a28415-5c01-744c-8261-1bea9deba594 判斷；形狀和樣式的內容拆不開來檢查，寫成是或否。",
+  "title": "寫入的名詞的型別",
+  "type": {
+    "fields": [
+      {
+        "id": "01a2b21d-770a-7253-9d54-e28d28237bb3",
+        "key": "kind",
+        "title": "種類",
+        "type": {
+          "noun": "01a2b21d-76e9-72f0-8d16-8518210ebd02"
+        }
+      },
+      {
+        "id": "01a2b21d-770a-7254-a2ef-1402531db118",
+        "key": "settings",
+        "title": "寫了哪些設定",
+        "type": {
+          "of": "01a2b21d-76e9-72f1-854d-af3c37ce10cb",
+          "type": "set"
+        }
+      },
+      {
+        "id": "01a2b21d-770a-7255-9ca7-593a33228255",
+        "key": "min",
+        "title": "範圍的下端；時間換算成秒",
+        "type": {
+          "optional": true,
+          "scale": 3,
+          "type": "decimal"
+        }
+      },
+      {
+        "id": "01a2b21d-770a-7256-abd1-f69ab5aec2e5",
+        "key": "max",
+        "title": "範圍的上端；時間換算成秒",
+        "type": {
+          "optional": true,
+          "scale": 3,
+          "type": "decimal"
+        }
+      },
+      {
+        "id": "01a2b21d-770a-7257-8d43-93a608e09fe1",
+        "key": "endpointOffGrid",
+        "title": "有一個端點不在格點上",
+        "type": {
+          "type": "boolean"
+        }
+      },
+      {
+        "id": "01a2b21d-770a-7258-931c-3a312a1e830f",
+        "key": "values",
+        "title": "enum 的值",
+        "type": {
+          "fields": [
+            {
+              "id": "01a2b21d-770a-7259-a5d5-71afe624d6d0",
+              "key": "value",
+              "title": "傳輸值",
+              "type": {
+                "type": "text"
+              }
+            }
+          ],
+          "type": "list"
+        }
+      },
+      {
+        "id": "01a2b21d-770a-725a-9904-30838ed02edb",
+        "key": "fieldKeys",
+        "title": "list 或 record 的欄位",
+        "type": {
+          "fields": [
+            {
+              "id": "01a2b21d-770a-725b-b483-ffe2957dc76b",
+              "key": "key",
+              "title": "欄位的 key",
+              "type": {
+                "type": "text"
+              }
+            }
+          ],
+          "type": "list"
+        }
+      },
+      {
+        "id": "01a2b21d-770a-725c-bcf8-5c7d05986283",
+        "key": "setElement",
+        "title": "集合的元素；不是集合時沒有值",
+        "type": {
+          "noun": "01a2b21d-76e9-72f2-bf7b-4edd41428e11",
+          "optional": true
+        }
+      },
+      {
+        "id": "01a2b21d-770a-725d-b36f-490604127735",
+        "key": "patternConstructs",
+        "title": "樣式用到的寫法",
+        "type": {
+          "of": "01a2b21d-76e9-72f3-a1ea-29d40cd84b87",
+          "type": "set"
+        }
+      },
+      {
+        "id": "01a2b21d-770a-725e-b522-68c1b12c3ef1",
+        "key": "patternMaxRepeat",
+        "title": "樣式裡寫明的重複次數最大是幾次；沒有重複，或只用 *、+ 這種沒寫次數的重複時沒有值",
+        "type": {
+          "min": "0",
+          "optional": true,
+          "type": "integer"
+        }
+      },
+      {
+        "id": "01a2b21d-770a-725f-bd53-524a46d03a38",
+        "key": "patternUnmatchable",
+        "title": "沒有文字同時符合 pattern 和 maxLength",
+        "type": {
+          "type": "boolean"
+        }
+      },
+      {
+        "id": "01a2b229-9bc1-747f-9ead-d46cb8ab0bb2",
+        "key": "setElementUnmatchable",
+        "title": "集合的元素沒有值放得進範圍",
+        "type": {
+          "type": "boolean"
+        }
+      },
+      {
+        "id": "01a2b21d-770a-7260-a1c4-601e10f99581",
+        "key": "malformed",
+        "title": "形狀不對：有不認得的欄位、值的寫法不對，或元素 ID 重複、格式不對",
+        "type": {
+          "type": "boolean"
+        }
+      }
+    ],
+    "optional": true,
+    "type": "record"
+  }
+}

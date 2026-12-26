@@ -1,0 +1,48 @@
+{
+  "demonstrates": [
+    "01a2b21d-76e9-730b-b892-174c5d1041c3"
+  ],
+  "given": [
+    {
+      "text": [
+        {
+          "text": "duration 名詞 maxAge，min 是 PT1S、max 是 PT12H"
+        }
+      ]
+    }
+  ],
+  "id": "01a2b21d-76e9-7320-9c4d-e6b4aea2eddb",
+  "then": [
+    {
+      "text": [
+        {
+          "text": "schema 有 x-bedrock-min PT1S 和 x-bedrock-max PT12H，description 寫明標準的驗證器不檢查範圍"
+        }
+      ]
+    },
+    {
+      "text": [
+        {
+          "text": "標準的驗證器收下 PT13H，specdesk 檢查範例資料時報 error"
+        }
+      ]
+    }
+  ],
+  "title": "時間的範圍寫在 x-bedrock-min、x-bedrock-max",
+  "when": [
+    {
+      "text": [
+        {
+          "text": "產生 maxAge 的 JSON Schema"
+        }
+      ]
+    },
+    {
+      "text": [
+        {
+          "text": "Agent 寫一份範例資料，maxAge 是 PT13H"
+        }
+      ]
+    }
+  ]
+}

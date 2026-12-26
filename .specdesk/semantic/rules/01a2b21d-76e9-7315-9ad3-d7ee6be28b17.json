@@ -1,0 +1,164 @@
+{
+  "decisionTable": {
+    "hitPolicy": "unique",
+    "id": "01a2b21d-79ee-7168-877d-84f58c788790",
+    "inputs": [
+      {
+        "id": "01a2b21d-79ee-7169-acad-4111ffe88f62",
+        "source": {
+          "noun": "01a2b21d-76e9-72fe-91ea-e8751ed47f31"
+        }
+      },
+      {
+        "id": "01a2b21d-79ee-716a-b17c-4aaa0840e9a1",
+        "source": {
+          "noun": "01a2b21d-76e9-72ff-98f9-b841d6301c87"
+        }
+      },
+      {
+        "id": "01a2b21d-79ee-716b-9af6-0b4d5c1c2c8c",
+        "source": {
+          "noun": "01a2b21d-76e9-7300-9527-d741e93a31b4"
+        }
+      }
+    ],
+    "key": "absentValueReading",
+    "outputs": [
+      {
+        "id": "01a2b21d-79ee-716c-bc76-cfbadea1fdfa",
+        "key": "reading",
+        "type": {
+          "type": "enum",
+          "values": [
+            {
+              "id": "01a2b21d-79ee-716d-92b9-8ea8646d483f",
+              "title": "有值",
+              "value": "given"
+            },
+            {
+              "id": "01a2b21d-79ee-716e-b26b-52712b109da6",
+              "title": "沒有值",
+              "value": "noValue"
+            },
+            {
+              "id": "01a2b21d-79ee-716f-a8f4-66f3273050a3",
+              "title": "錯誤：漏寫或寫錯",
+              "value": "error"
+            }
+          ]
+        }
+      }
+    ],
+    "rules": [
+      {
+        "id": "01a2b21d-79ee-7170-b4a3-e5dedbc33c43",
+        "key": "value",
+        "then": {
+          "01a2b21d-79ee-716c-bc76-cfbadea1fdfa": "01a2b21d-79ee-716d-92b9-8ea8646d483f"
+        },
+        "when": {
+          "01a2b21d-79ee-716a-b17c-4aaa0840e9a1": "01a2b21d-770b-7268-98b4-ca13d1335b59"
+        }
+      },
+      {
+        "id": "01a2b21d-79ee-7171-82c5-0ba97358d2bd",
+        "key": "columnNull",
+        "then": {
+          "01a2b21d-79ee-716c-bc76-cfbadea1fdfa": "01a2b21d-79ee-716e-b26b-52712b109da6"
+        },
+        "when": {
+          "01a2b21d-79ee-7169-acad-4111ffe88f62": "01a2b21d-770b-7266-b2b5-cf9860dd1247",
+          "01a2b21d-79ee-716a-b17c-4aaa0840e9a1": "01a2b21d-770b-7269-a78a-1a69933aa691",
+          "01a2b21d-79ee-716b-9af6-0b4d5c1c2c8c": true
+        }
+      },
+      {
+        "id": "01a2b21d-79ee-7172-a0a1-e2226f3b6dcb",
+        "key": "columnNullRequired",
+        "then": {
+          "01a2b21d-79ee-716c-bc76-cfbadea1fdfa": "01a2b21d-79ee-716f-a8f4-66f3273050a3"
+        },
+        "when": {
+          "01a2b21d-79ee-7169-acad-4111ffe88f62": "01a2b21d-770b-7266-b2b5-cf9860dd1247",
+          "01a2b21d-79ee-716a-b17c-4aaa0840e9a1": "01a2b21d-770b-7269-a78a-1a69933aa691",
+          "01a2b21d-79ee-716b-9af6-0b4d5c1c2c8c": false
+        },
+        "why": [
+          {
+            "text": "一定有值的欄寫了 null。"
+          }
+        ]
+      },
+      {
+        "id": "01a2b21d-79ee-7173-bcef-c3eb331cf985",
+        "key": "columnOmitted",
+        "then": {
+          "01a2b21d-79ee-716c-bc76-cfbadea1fdfa": "01a2b21d-79ee-716f-a8f4-66f3273050a3"
+        },
+        "when": {
+          "01a2b21d-79ee-7169-acad-4111ffe88f62": "01a2b21d-770b-7266-b2b5-cf9860dd1247",
+          "01a2b21d-79ee-716a-b17c-4aaa0840e9a1": "01a2b21d-770b-726a-b854-53bfc441a3fa"
+        },
+        "why": [
+          {
+            "text": "省略是漏寫，不管可不可以沒有值。"
+          }
+        ]
+      },
+      {
+        "id": "01a2b21d-79ee-7174-a95d-2cbe176f85bd",
+        "key": "itemOmitted",
+        "then": {
+          "01a2b21d-79ee-716c-bc76-cfbadea1fdfa": "01a2b21d-79ee-716e-b26b-52712b109da6"
+        },
+        "when": {
+          "01a2b21d-79ee-7169-acad-4111ffe88f62": "01a2b21d-770b-7267-baf9-9d2602c39df2",
+          "01a2b21d-79ee-716a-b17c-4aaa0840e9a1": "01a2b21d-770b-726a-b854-53bfc441a3fa",
+          "01a2b21d-79ee-716b-9af6-0b4d5c1c2c8c": true
+        }
+      },
+      {
+        "id": "01a2b21d-79ee-7175-8bbb-f815bb5357d4",
+        "key": "itemOmittedRequired",
+        "then": {
+          "01a2b21d-79ee-716c-bc76-cfbadea1fdfa": "01a2b21d-79ee-716f-a8f4-66f3273050a3"
+        },
+        "when": {
+          "01a2b21d-79ee-7169-acad-4111ffe88f62": "01a2b21d-770b-7267-baf9-9d2602c39df2",
+          "01a2b21d-79ee-716a-b17c-4aaa0840e9a1": "01a2b21d-770b-726a-b854-53bfc441a3fa",
+          "01a2b21d-79ee-716b-9af6-0b4d5c1c2c8c": false
+        },
+        "why": [
+          {
+            "text": "少了必填的欄位。"
+          }
+        ]
+      },
+      {
+        "id": "01a2b21d-79ee-7176-bc31-4a4be15cbca6",
+        "key": "itemNull",
+        "then": {
+          "01a2b21d-79ee-716c-bc76-cfbadea1fdfa": "01a2b21d-79ee-716f-a8f4-66f3273050a3"
+        },
+        "when": {
+          "01a2b21d-79ee-7169-acad-4111ffe88f62": "01a2b21d-770b-7267-baf9-9d2602c39df2",
+          "01a2b21d-79ee-716a-b17c-4aaa0840e9a1": "01a2b21d-770b-7269-a78a-1a69933aa691"
+        },
+        "why": [
+          {
+            "text": "裡面的欄位沒有值就省略，null 是寫錯。"
+          }
+        ]
+      }
+    ]
+  },
+  "id": "01a2b21d-76e9-7315-9ad3-d7ee6be28b17",
+  "notes": "出處：11 §2「沒給的值」的寫法〔推得：D498 (1)〕，分級〔推得：D472〕：例子列在一定有值的欄寫 null 是 B 級。試算的漏寫和寫錯是一樣的判斷，但是不經過 validate；那次試算怎麼回應，RFC 只寫在〔實作〕段落，沒有寫成需求。運算式和決策表的儲存格另外用 { absent: true } 表示沒有值。",
+  "parent": "01a2b21d-76e9-7312-8dc1-2db4207398f7",
+  "rank": "a2",
+  "statement": [
+    {
+      "text": "例子列和試算的一整個輸入欄用 null 表示沒有值，省略這一欄是漏寫；清單的一筆、record 和範例資料裡的欄位用省略表示沒有值，寫 null 是寫錯。那個位置一定要有值時，兩種表示法都是錯。例子列和範例資料漏寫或寫錯時照樣寫入，由 validate 報 error、擋 merge。"
+    }
+  ]
+}

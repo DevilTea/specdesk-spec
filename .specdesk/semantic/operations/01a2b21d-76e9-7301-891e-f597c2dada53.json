@@ -1,0 +1,32 @@
+{
+  "id": "01a2b21d-76e9-7301-891e-f597c2dada53",
+  "key": "writeNoun",
+  "notes": "出處：11 §2「名詞」、「寫入時就拒絕的錯誤」（D250、D472）。一次批次寫入裡建立或整份取代一個名詞的那一個操作；整批全部寫或全部不寫，屬於「寫入時拒絕和 validate 的分工」。代碼照程式，RFC 沒有定。名稱和別的定義重複、用名稱寫的引用解析不到也會拒絕，寫在 Feature「名稱空間、公式和 Predicate」，這裡沒有算進來；裡面的清單、ref、onlyIf 和 loosen 的寫入規則另外寫。存下來的內容（正規形式、元素 ID）沒有寫成 effect：名詞的項目帶清單，還不能加進清單。",
+  "outcomes": [
+    {
+      "changes": [],
+      "code": "semantic.invalid_node",
+      "id": "01a2b21d-770b-726b-8d1c-35d29d5b1304",
+      "key": "refused",
+      "kind": "failure",
+      "title": "寫入拒絕，什麼都沒有寫"
+    },
+    {
+      "changes": [],
+      "code": "written",
+      "id": "01a2b21d-770b-726c-81d8-5b421fe5fef4",
+      "key": "written",
+      "kind": "success",
+      "returns": [
+        "01a2b21d-76e9-72f6-ab46-0fb341c7e016",
+        "01a2b21d-76e9-72f8-a000-277c10f73fc8"
+      ],
+      "title": "寫入成功"
+    }
+  ],
+  "params": [
+    "01a2b21d-76e9-72f4-94b7-8e695e76b891",
+    "01a2b21d-76e9-72f5-a5a0-49101c7f10dc"
+  ],
+  "title": "寫入名詞"
+}

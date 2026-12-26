@@ -1,6 +1,38 @@
 {
+  "anchors": [
+    {
+      "kind": "condition",
+      "operationId": "01a2b21d-76e9-7301-891e-f597c2dada53",
+      "outcome": "01a2b21d-770b-726b-8d1c-35d29d5b1304",
+      "predicate": "01a2b21d-79e4-74f2-bec5-4577b3d258d1"
+    }
+  ],
+  "expression": {
+    "predicates": {
+      "01a2b21d-79e4-74f2-bec5-4577b3d258d1": {
+        "key": "nounTitleIsOneLine",
+        "predicate": {
+          "args": [
+            {
+              "follow": [
+                "01a2b21d-770a-7251-8d1b-07f0ac2964fb"
+              ],
+              "noun": "01a2b21d-76e9-72f4-94b7-8e695e76b891"
+            },
+            {
+              "literal": {
+                "type": "boolean",
+                "value": false
+              }
+            }
+          ],
+          "op": "eq"
+        }
+      }
+    }
+  },
   "id": "01a28415-5c01-743d-9ceb-7339c9d7bd23",
-  "notes": "出處：11 §2「欄位」〔共識：D340〕。有換行的 title 是同一個資源就看得出來的錯誤，寫入拒絕（D250）。",
+  "notes": "出處：11 §2「欄位」〔共識：D340〕。同一個資源裡的形狀錯誤，寫入拒絕（D250、D472 的 A 級）。文字型別放不進換行，所以有沒有換行是一個是或否的值，換行字元有哪些見 Rule 01a28439-d0c1-731b-983e-b2075e8e79b2。",
   "parent": "01a28415-5c01-7437-8d95-1099be1442da",
   "rank": "a1",
   "statement": [
@@ -8,7 +40,7 @@
       "ref": "01a28415-5c01-7438-a1b9-f89154edc6ab"
     },
     {
-      "text": " 的 title 只有一行。"
+      "text": " 的 title 只能一行：有換行字元時，寫入拒絕。"
     }
   ]
 }

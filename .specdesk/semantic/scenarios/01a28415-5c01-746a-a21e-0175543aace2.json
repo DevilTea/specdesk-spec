@@ -1,22 +1,241 @@
 {
   "demonstrates": [
-    "01a28415-5c01-7449-abda-e523ebd77f92",
-    "01a28415-5c01-744e-b77a-5ba01b7eb549"
+    "01a28415-5c01-7449-abda-e523ebd77f92"
   ],
+  "examples": {
+    "expects": [
+      {
+        "id": "01a2b21d-7dfd-769c-82c0-33a0258a7184",
+        "source": {
+          "outcome": true
+        }
+      }
+    ],
+    "inputs": [
+      {
+        "id": "01a2b21d-7dfd-769a-8825-a13d41548033",
+        "source": {
+          "noun": "01a2b21d-76e9-72f4-94b7-8e695e76b891"
+        }
+      },
+      {
+        "id": "01a2b21d-7dfd-769b-9fba-30200646f292",
+        "source": {
+          "noun": "01a2b21d-76e9-72f5-a5a0-49101c7f10dc"
+        }
+      }
+    ],
+    "rows": [
+      {
+        "expect": {
+          "01a2b21d-7dfd-769c-82c0-33a0258a7184": "01a2b21d-770b-726b-8d1c-35d29d5b1304"
+        },
+        "id": "01a2b21d-7dfd-769d-8253-2fb0e4ea9fea",
+        "source": "requirement",
+        "title": "欄位是 orderId 和 orderID",
+        "values": {
+          "01a2b21d-7dfd-769a-8825-a13d41548033": {
+            "01a2b21d-770a-7250-ad6d-a6f319075924": "orderTotal",
+            "01a2b21d-770a-7251-8d1b-07f0ac2964fb": false,
+            "01a2b21d-770a-7252-96a8-e07399b7153a": "訂單上全部項目的金額加總。"
+          },
+          "01a2b21d-7dfd-769b-9fba-30200646f292": {
+            "01a2b21d-770a-7253-9d54-e28d28237bb3": "01a2b21d-7709-72cb-be91-77754b6f0dda",
+            "01a2b21d-770a-7254-a2ef-1402531db118": [],
+            "01a2b21d-770a-7257-8d43-93a608e09fe1": false,
+            "01a2b21d-770a-7258-931c-3a312a1e830f": [],
+            "01a2b21d-770a-725a-9904-30838ed02edb": [
+              {
+                "01a2b21d-770a-725b-b483-ffe2957dc76b": "orderId"
+              },
+              {
+                "01a2b21d-770a-725b-b483-ffe2957dc76b": "orderID"
+              }
+            ],
+            "01a2b21d-770a-725d-b36f-490604127735": [],
+            "01a2b21d-770a-725f-bd53-524a46d03a38": false,
+            "01a2b21d-770a-7260-a1c4-601e10f99581": false,
+            "01a2b229-9bc1-747f-9ead-d46cb8ab0bb2": false
+          }
+        }
+      },
+      {
+        "expect": {
+          "01a2b21d-7dfd-769c-82c0-33a0258a7184": "01a2b21d-770b-726b-8d1c-35d29d5b1304"
+        },
+        "id": "01a2b21d-7dfd-769e-bc11-cde7af1d06be",
+        "source": "derived",
+        "title": "record 的欄位只差大小寫",
+        "values": {
+          "01a2b21d-7dfd-769a-8825-a13d41548033": {
+            "01a2b21d-770a-7250-ad6d-a6f319075924": "orderTotal",
+            "01a2b21d-770a-7251-8d1b-07f0ac2964fb": false,
+            "01a2b21d-770a-7252-96a8-e07399b7153a": "訂單上全部項目的金額加總。"
+          },
+          "01a2b21d-7dfd-769b-9fba-30200646f292": {
+            "01a2b21d-770a-7253-9d54-e28d28237bb3": "01a2b21d-7709-72cc-9724-5ffd9117a235",
+            "01a2b21d-770a-7254-a2ef-1402531db118": [],
+            "01a2b21d-770a-7257-8d43-93a608e09fe1": false,
+            "01a2b21d-770a-7258-931c-3a312a1e830f": [],
+            "01a2b21d-770a-725a-9904-30838ed02edb": [
+              {
+                "01a2b21d-770a-725b-b483-ffe2957dc76b": "orderId"
+              },
+              {
+                "01a2b21d-770a-725b-b483-ffe2957dc76b": "orderID"
+              }
+            ],
+            "01a2b21d-770a-725d-b36f-490604127735": [],
+            "01a2b21d-770a-725f-bd53-524a46d03a38": false,
+            "01a2b21d-770a-7260-a1c4-601e10f99581": false,
+            "01a2b229-9bc1-747f-9ead-d46cb8ab0bb2": false
+          }
+        }
+      },
+      {
+        "expect": {
+          "01a2b21d-7dfd-769c-82c0-33a0258a7184": "01a2b21d-770b-726c-81d8-5b421fe5fef4"
+        },
+        "id": "01a2b21d-7dfd-769f-a7c8-840816c5f6e8",
+        "source": "requirement",
+        "title": "欄位不重複",
+        "values": {
+          "01a2b21d-7dfd-769a-8825-a13d41548033": {
+            "01a2b21d-770a-7250-ad6d-a6f319075924": "orderTotal",
+            "01a2b21d-770a-7251-8d1b-07f0ac2964fb": false,
+            "01a2b21d-770a-7252-96a8-e07399b7153a": "訂單上全部項目的金額加總。"
+          },
+          "01a2b21d-7dfd-769b-9fba-30200646f292": {
+            "01a2b21d-770a-7253-9d54-e28d28237bb3": "01a2b21d-7709-72cb-be91-77754b6f0dda",
+            "01a2b21d-770a-7254-a2ef-1402531db118": [],
+            "01a2b21d-770a-7257-8d43-93a608e09fe1": false,
+            "01a2b21d-770a-7258-931c-3a312a1e830f": [],
+            "01a2b21d-770a-725a-9904-30838ed02edb": [
+              {
+                "01a2b21d-770a-725b-b483-ffe2957dc76b": "orderId"
+              },
+              {
+                "01a2b21d-770a-725b-b483-ffe2957dc76b": "amount"
+              }
+            ],
+            "01a2b21d-770a-725d-b36f-490604127735": [],
+            "01a2b21d-770a-725f-bd53-524a46d03a38": false,
+            "01a2b21d-770a-7260-a1c4-601e10f99581": false,
+            "01a2b229-9bc1-747f-9ead-d46cb8ab0bb2": false
+          }
+        }
+      },
+      {
+        "expect": {
+          "01a2b21d-7dfd-769c-82c0-33a0258a7184": "01a2b21d-770b-726b-8d1c-35d29d5b1304"
+        },
+        "id": "01a2b21d-7dfd-76a0-9f20-5100f4f4120a",
+        "source": "requirement",
+        "title": "欄位的 key 大寫開頭",
+        "values": {
+          "01a2b21d-7dfd-769a-8825-a13d41548033": {
+            "01a2b21d-770a-7250-ad6d-a6f319075924": "orderTotal",
+            "01a2b21d-770a-7251-8d1b-07f0ac2964fb": false,
+            "01a2b21d-770a-7252-96a8-e07399b7153a": "訂單上全部項目的金額加總。"
+          },
+          "01a2b21d-7dfd-769b-9fba-30200646f292": {
+            "01a2b21d-770a-7253-9d54-e28d28237bb3": "01a2b21d-7709-72cb-be91-77754b6f0dda",
+            "01a2b21d-770a-7254-a2ef-1402531db118": [],
+            "01a2b21d-770a-7257-8d43-93a608e09fe1": false,
+            "01a2b21d-770a-7258-931c-3a312a1e830f": [],
+            "01a2b21d-770a-725a-9904-30838ed02edb": [
+              {
+                "01a2b21d-770a-725b-b483-ffe2957dc76b": "OrderId"
+              }
+            ],
+            "01a2b21d-770a-725d-b36f-490604127735": [],
+            "01a2b21d-770a-725f-bd53-524a46d03a38": false,
+            "01a2b21d-770a-7260-a1c4-601e10f99581": false,
+            "01a2b229-9bc1-747f-9ead-d46cb8ab0bb2": false
+          }
+        }
+      },
+      {
+        "expect": {
+          "01a2b21d-7dfd-769c-82c0-33a0258a7184": "01a2b21d-770b-726c-81d8-5b421fe5fef4"
+        },
+        "id": "01a2b21d-7dfd-76a1-a277-b430a45a4db8",
+        "source": "requirement",
+        "title": "enum 的值是 OPEN 和 open",
+        "values": {
+          "01a2b21d-7dfd-769a-8825-a13d41548033": {
+            "01a2b21d-770a-7250-ad6d-a6f319075924": "orderTotal",
+            "01a2b21d-770a-7251-8d1b-07f0ac2964fb": false,
+            "01a2b21d-770a-7252-96a8-e07399b7153a": "訂單上全部項目的金額加總。"
+          },
+          "01a2b21d-7dfd-769b-9fba-30200646f292": {
+            "01a2b21d-770a-7253-9d54-e28d28237bb3": "01a2b21d-7709-72c6-bcc6-c05030303e0f",
+            "01a2b21d-770a-7254-a2ef-1402531db118": [],
+            "01a2b21d-770a-7257-8d43-93a608e09fe1": false,
+            "01a2b21d-770a-7258-931c-3a312a1e830f": [
+              {
+                "01a2b21d-770a-7259-a5d5-71afe624d6d0": "OPEN"
+              },
+              {
+                "01a2b21d-770a-7259-a5d5-71afe624d6d0": "open"
+              }
+            ],
+            "01a2b21d-770a-725a-9904-30838ed02edb": [],
+            "01a2b21d-770a-725d-b36f-490604127735": [],
+            "01a2b21d-770a-725f-bd53-524a46d03a38": false,
+            "01a2b21d-770a-7260-a1c4-601e10f99581": false,
+            "01a2b229-9bc1-747f-9ead-d46cb8ab0bb2": false
+          }
+        }
+      },
+      {
+        "expect": {
+          "01a2b21d-7dfd-769c-82c0-33a0258a7184": "01a2b21d-770b-726b-8d1c-35d29d5b1304"
+        },
+        "id": "01a2b21d-7dfd-76a2-b138-3471c38c4ef1",
+        "source": "requirement",
+        "title": "enum 的值寫了兩次 OPEN",
+        "values": {
+          "01a2b21d-7dfd-769a-8825-a13d41548033": {
+            "01a2b21d-770a-7250-ad6d-a6f319075924": "orderTotal",
+            "01a2b21d-770a-7251-8d1b-07f0ac2964fb": false,
+            "01a2b21d-770a-7252-96a8-e07399b7153a": "訂單上全部項目的金額加總。"
+          },
+          "01a2b21d-7dfd-769b-9fba-30200646f292": {
+            "01a2b21d-770a-7253-9d54-e28d28237bb3": "01a2b21d-7709-72c6-bcc6-c05030303e0f",
+            "01a2b21d-770a-7254-a2ef-1402531db118": [],
+            "01a2b21d-770a-7257-8d43-93a608e09fe1": false,
+            "01a2b21d-770a-7258-931c-3a312a1e830f": [
+              {
+                "01a2b21d-770a-7259-a5d5-71afe624d6d0": "OPEN"
+              },
+              {
+                "01a2b21d-770a-7259-a5d5-71afe624d6d0": "CLOSED"
+              },
+              {
+                "01a2b21d-770a-7259-a5d5-71afe624d6d0": "OPEN"
+              }
+            ],
+            "01a2b21d-770a-725a-9904-30838ed02edb": [],
+            "01a2b21d-770a-725d-b36f-490604127735": [],
+            "01a2b21d-770a-725f-bd53-524a46d03a38": false,
+            "01a2b21d-770a-7260-a1c4-601e10f99581": false,
+            "01a2b229-9bc1-747f-9ead-d46cb8ab0bb2": false
+          }
+        }
+      }
+    ]
+  },
   "given": [],
   "id": "01a28415-5c01-746a-a21e-0175543aace2",
   "then": [
     {
       "text": [
         {
-          "text": "list 名詞寫入拒絕"
-        }
-      ]
-    },
-    {
-      "text": [
+          "text": "結果是 "
+        },
         {
-          "text": "enum 名詞寫入成功，有兩個值"
+          "value": "01a2b21d-7dfd-769c-82c0-33a0258a7184"
         }
       ]
     }
@@ -26,14 +245,16 @@
     {
       "text": [
         {
-          "text": "Agent 建立 list 名詞，欄位是 orderId 和 orderID"
-        }
-      ]
-    },
-    {
-      "text": [
+          "text": "Agent 用 "
+        },
         {
-          "text": "Agent 建立 enum 名詞，值是 OPEN 和 open"
+          "ref": "01a2b21d-76e9-7301-891e-f597c2dada53"
+        },
+        {
+          "text": " 寫入 key 是 orderTotal 的名詞，型別是 "
+        },
+        {
+          "value": "01a2b21d-7dfd-769b-9fba-30200646f292"
         }
       ]
     }

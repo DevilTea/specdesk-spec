@@ -1,0 +1,40 @@
+{
+  "definition": [
+    {
+      "ref": "01a28415-5c01-7439-a737-274db774e71f"
+    },
+    {
+      "text": "引用另一個名詞時（集合的 of、ref 的 list、欄位沿用的名詞），引用指到的東西是哪一種情形。型別沒有引用別的名詞時沒有值。"
+    }
+  ],
+  "id": "01a2b21d-76e9-72f7-a074-3ad9b0250d3d",
+  "key": "typeReferenceTarget",
+  "notes": "出處：11 §2；集合的 of 要 enum 名詞（D466），ref 的 list 要有識別欄位的 list 名詞（D467），欄位沿用的名詞要有型別（D498）。",
+  "title": "型別引用的名詞",
+  "type": {
+    "optional": true,
+    "type": "enum",
+    "values": [
+      {
+        "id": "01a2b21d-770a-7264-8f59-0a01ecf99dd0",
+        "title": "沒刪除，而且是那個位置要的型別",
+        "value": "usable"
+      },
+      {
+        "id": "01a2b21d-770a-7265-9086-8eef8f06e60e",
+        "title": "已軟刪除的名詞",
+        "value": "deletedNoun"
+      },
+      {
+        "id": "01a2b21d-770a-7266-b5d8-6d3ed14c9710",
+        "title": "種類不對：不是名詞、沒有型別，或不是那個位置要的型別",
+        "value": "wrongKind"
+      },
+      {
+        "id": "01a2b21d-770b-7259-a656-93a1f0053af9",
+        "title": "不存在",
+        "value": "missing"
+      }
+    ]
+  }
+}

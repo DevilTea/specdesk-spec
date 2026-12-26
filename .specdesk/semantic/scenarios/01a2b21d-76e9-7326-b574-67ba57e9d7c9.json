@@ -1,0 +1,120 @@
+{
+  "demonstrates": [
+    "01a2b21d-76e9-7311-9398-2c5cb4cb6c40"
+  ],
+  "examples": {
+    "expects": [
+      {
+        "id": "01a2b21d-7dfe-7063-be63-e310caa8a059",
+        "source": {
+          "predicate": "01a2b21d-79e4-7500-af3a-0718008c98f4"
+        }
+      }
+    ],
+    "inputs": [
+      {
+        "id": "01a2b21d-7dfe-7062-833a-cc522dde0eac",
+        "source": {
+          "noun": "01a2b21d-76e9-72fc-8f97-5bc544ebf57b"
+        }
+      }
+    ],
+    "rows": [
+      {
+        "expect": {
+          "01a2b21d-7dfe-7063-be63-e310caa8a059": true
+        },
+        "id": "01a2b21d-7dfe-7064-87c6-898a7e51ef52",
+        "source": "requirement",
+        "title": "空的集合",
+        "values": {
+          "01a2b21d-7dfe-7062-833a-cc522dde0eac": []
+        }
+      },
+      {
+        "expect": {
+          "01a2b21d-7dfe-7063-be63-e310caa8a059": true
+        },
+        "id": "01a2b21d-7dfe-7065-9f15-04d06646bce2",
+        "source": "requirement",
+        "title": "兩個不同的值",
+        "values": {
+          "01a2b21d-7dfe-7062-833a-cc522dde0eac": [
+            {
+              "01a2b21d-770b-725e-a2e8-6c0b0bbd1c51": "urgent"
+            },
+            {
+              "01a2b21d-770b-725e-a2e8-6c0b0bbd1c51": "gift"
+            }
+          ]
+        }
+      },
+      {
+        "expect": {
+          "01a2b21d-7dfe-7063-be63-e310caa8a059": false
+        },
+        "id": "01a2b21d-7dfe-7066-8ae1-f92c64c11b2e",
+        "source": "requirement",
+        "title": "同一個值寫了兩次",
+        "values": {
+          "01a2b21d-7dfe-7062-833a-cc522dde0eac": [
+            {
+              "01a2b21d-770b-725e-a2e8-6c0b0bbd1c51": "urgent"
+            },
+            {
+              "01a2b21d-770b-725e-a2e8-6c0b0bbd1c51": "gift"
+            },
+            {
+              "01a2b21d-770b-725e-a2e8-6c0b0bbd1c51": "urgent"
+            }
+          ]
+        }
+      },
+      {
+        "expect": {
+          "01a2b21d-7dfe-7063-be63-e310caa8a059": true
+        },
+        "id": "01a2b21d-7dfe-7067-986f-7a5330f6f739",
+        "source": "derived",
+        "title": "只差大小寫是不同的值",
+        "values": {
+          "01a2b21d-7dfe-7062-833a-cc522dde0eac": [
+            {
+              "01a2b21d-770b-725e-a2e8-6c0b0bbd1c51": "urgent"
+            },
+            {
+              "01a2b21d-770b-725e-a2e8-6c0b0bbd1c51": "Urgent"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "given": [],
+  "id": "01a2b21d-76e9-7326-b574-67ba57e9d7c9",
+  "then": [
+    {
+      "text": [
+        {
+          "text": "沒有重複的值："
+        },
+        {
+          "value": "01a2b21d-7dfe-7063-be63-e310caa8a059"
+        }
+      ]
+    }
+  ],
+  "title": "集合的值寫成不重複的陣列",
+  "when": [
+    {
+      "text": [
+        {
+          "text": "Agent 在例子列替一個集合欄寫 "
+        },
+        {
+          "value": "01a2b21d-7dfe-7062-833a-cc522dde0eac"
+        }
+      ]
+    }
+  ]
+}

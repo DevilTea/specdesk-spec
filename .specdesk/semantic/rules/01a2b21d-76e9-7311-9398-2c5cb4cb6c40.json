@@ -1,0 +1,64 @@
+{
+  "expression": {
+    "predicates": {
+      "01a2b21d-79e4-7500-af3a-0718008c98f4": {
+        "key": "setValuesAreDistinct",
+        "predicate": {
+          "as": "v",
+          "holds": {
+            "args": [
+              {
+                "as": "w",
+                "list": "01a2b21d-76e9-72fc-8f97-5bc544ebf57b",
+                "op": "count",
+                "where": {
+                  "args": [
+                    {
+                      "field": "01a2b21d-770b-725e-a2e8-6c0b0bbd1c51",
+                      "of": "w"
+                    },
+                    {
+                      "field": "01a2b21d-770b-725e-a2e8-6c0b0bbd1c51",
+                      "of": "v"
+                    }
+                  ],
+                  "op": "eq"
+                }
+              },
+              {
+                "literal": {
+                  "type": "integer",
+                  "value": "1"
+                }
+              }
+            ],
+            "op": "eq"
+          },
+          "list": "01a2b21d-76e9-72fc-8f97-5bc544ebf57b",
+          "op": "forall"
+        }
+      }
+    }
+  },
+  "id": "01a2b21d-76e9-7311-9398-2c5cb4cb6c40",
+  "notes": "出處：11 §2「文字、整數、識別值的集合」〔共識：D514〕〔推得：D466〕。不重複的陣列是型別的一部分，所以重複是 B 級〔推得：D472〕。Predicate 只檢查重複，整數先照名詞的定義換成正規形式；順序沒有意義是比較兩個集合的方式，寫在公式和 Predicate。",
+  "parent": "01a2b21d-76e9-7304-8c8b-0be69c95e811",
+  "rank": "aC",
+  "statement": [
+    {
+      "text": "集合的值在例子列、範例資料、試算和 JSON Schema 都寫成陣列：同一個值只能出現一次，順序沒有意義；整數依數學上的值比，"
+    },
+    {
+      "plain": "1"
+    },
+    {
+      "text": " 和 "
+    },
+    {
+      "plain": "1.0"
+    },
+    {
+      "text": " 是同一個值。例子列和範例資料裡重複時，值不合型別，validate 報 error、擋 merge。"
+    }
+  ]
+}

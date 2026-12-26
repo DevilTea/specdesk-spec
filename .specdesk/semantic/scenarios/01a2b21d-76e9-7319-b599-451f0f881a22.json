@@ -1,0 +1,184 @@
+{
+  "demonstrates": [
+    "01a2b21d-76e9-7305-8d2d-c376a47eb82d"
+  ],
+  "examples": {
+    "expects": [
+      {
+        "id": "01a2b21d-7dfd-76ba-b6b1-1779fe3f3244",
+        "source": {
+          "predicate": "01a2b21d-79e4-74fb-8c40-ade581e6539c"
+        }
+      }
+    ],
+    "inputs": [
+      {
+        "id": "01a2b21d-7dfd-76b9-9579-7d5f4dd72a0d",
+        "source": {
+          "noun": "01a2b21d-76e9-72f9-a6fd-ed201ab6c3c2"
+        }
+      }
+    ],
+    "rows": [
+      {
+        "expect": {
+          "01a2b21d-7dfd-76ba-b6b1-1779fe3f3244": true
+        },
+        "id": "01a2b21d-7dfd-76bb-850f-7e9c7ce26e92",
+        "source": "requirement",
+        "title": "只有日",
+        "values": {
+          "01a2b21d-7dfd-76b9-9579-7d5f4dd72a0d": "P30D"
+        }
+      },
+      {
+        "expect": {
+          "01a2b21d-7dfd-76ba-b6b1-1779fe3f3244": true
+        },
+        "id": "01a2b21d-7dfd-76bc-be40-137403586f14",
+        "source": "requirement",
+        "title": "只有時",
+        "values": {
+          "01a2b21d-7dfd-76b9-9579-7d5f4dd72a0d": "PT12H"
+        }
+      },
+      {
+        "expect": {
+          "01a2b21d-7dfd-76ba-b6b1-1779fe3f3244": true
+        },
+        "id": "01a2b21d-7dfd-76bd-81c4-32924263906e",
+        "source": "derived",
+        "title": "日、時、分",
+        "values": {
+          "01a2b21d-7dfd-76b9-9579-7d5f4dd72a0d": "P1DT2H30M"
+        }
+      },
+      {
+        "expect": {
+          "01a2b21d-7dfd-76ba-b6b1-1779fe3f3244": true
+        },
+        "id": "01a2b21d-7dfd-76be-bea4-5ba663585cb4",
+        "source": "requirement",
+        "title": "秒有小數",
+        "values": {
+          "01a2b21d-7dfd-76b9-9579-7d5f4dd72a0d": "PT0.5S"
+        }
+      },
+      {
+        "expect": {
+          "01a2b21d-7dfd-76ba-b6b1-1779fe3f3244": true
+        },
+        "id": "01a2b21d-7dfd-76bf-8cbf-f61d0fb52cac",
+        "source": "requirement",
+        "title": "負的期間",
+        "values": {
+          "01a2b21d-7dfd-76b9-9579-7d5f4dd72a0d": "-P1D"
+        }
+      },
+      {
+        "expect": {
+          "01a2b21d-7dfd-76ba-b6b1-1779fe3f3244": true
+        },
+        "id": "01a2b21d-7dfd-76c0-b6cf-4f3af9a52ca5",
+        "source": "derived",
+        "title": "只有分",
+        "values": {
+          "01a2b21d-7dfd-76b9-9579-7d5f4dd72a0d": "PT45M"
+        }
+      },
+      {
+        "expect": {
+          "01a2b21d-7dfd-76ba-b6b1-1779fe3f3244": false
+        },
+        "id": "01a2b21d-7dfd-76c1-b475-e21a1066f0ad",
+        "source": "requirement",
+        "title": "一個月",
+        "values": {
+          "01a2b21d-7dfd-76b9-9579-7d5f4dd72a0d": "P1M"
+        }
+      },
+      {
+        "expect": {
+          "01a2b21d-7dfd-76ba-b6b1-1779fe3f3244": false
+        },
+        "id": "01a2b21d-7dfd-76c2-ad13-c570644ae5ab",
+        "source": "requirement",
+        "title": "一年",
+        "values": {
+          "01a2b21d-7dfd-76b9-9579-7d5f4dd72a0d": "P1Y"
+        }
+      },
+      {
+        "expect": {
+          "01a2b21d-7dfd-76ba-b6b1-1779fe3f3244": false
+        },
+        "id": "01a2b21d-7dfd-76c3-8ebf-23f1c68cf3c7",
+        "source": "requirement",
+        "title": "一週",
+        "values": {
+          "01a2b21d-7dfd-76b9-9579-7d5f4dd72a0d": "P1W"
+        }
+      },
+      {
+        "expect": {
+          "01a2b21d-7dfd-76ba-b6b1-1779fe3f3244": false
+        },
+        "id": "01a2b21d-7dfd-76c4-b27b-785cf3c82d28",
+        "source": "derived",
+        "title": "T 後面沒有東西",
+        "values": {
+          "01a2b21d-7dfd-76b9-9579-7d5f4dd72a0d": "P1DT"
+        }
+      },
+      {
+        "expect": {
+          "01a2b21d-7dfd-76ba-b6b1-1779fe3f3244": false
+        },
+        "id": "01a2b21d-7dfd-76c5-9603-8b8265083462",
+        "source": "derived",
+        "title": "只有 P",
+        "values": {
+          "01a2b21d-7dfd-76b9-9579-7d5f4dd72a0d": "P"
+        }
+      },
+      {
+        "expect": {
+          "01a2b21d-7dfd-76ba-b6b1-1779fe3f3244": false
+        },
+        "id": "01a2b21d-7dfd-76c6-86bd-e0d06d560f97",
+        "source": "derived",
+        "title": "沒有 P",
+        "values": {
+          "01a2b21d-7dfd-76b9-9579-7d5f4dd72a0d": "30D"
+        }
+      }
+    ]
+  },
+  "given": [],
+  "id": "01a2b21d-76e9-7319-b599-451f0f881a22",
+  "then": [
+    {
+      "text": [
+        {
+          "text": "寫法合格："
+        },
+        {
+          "value": "01a2b21d-7dfd-76ba-b6b1-1779fe3f3244"
+        }
+      ]
+    }
+  ],
+  "title": "期間的寫法",
+  "when": [
+    {
+      "text": [
+        {
+          "text": "Agent 替一個 duration 名詞寫範圍的端點 "
+        },
+        {
+          "value": "01a2b21d-7dfd-76b9-9579-7d5f4dd72a0d"
+        }
+      ]
+    }
+  ]
+}

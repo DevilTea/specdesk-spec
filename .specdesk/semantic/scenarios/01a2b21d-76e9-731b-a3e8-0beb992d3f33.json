@@ -1,0 +1,118 @@
+{
+  "demonstrates": [
+    "01a2b21d-76e9-7307-af3b-1d5854d0fd11"
+  ],
+  "examples": {
+    "expects": [
+      {
+        "id": "01a2b21d-7dfd-76cd-994c-002f3b80e7aa",
+        "source": {
+          "predicate": "01a2b21d-79e4-74fd-8d74-8547a9d15a4a"
+        }
+      }
+    ],
+    "inputs": [
+      {
+        "id": "01a2b21d-7dfd-76cc-b664-a0b19ee9d02c",
+        "source": {
+          "noun": "01a2b21d-76e9-72fa-a0df-0c96d4c87289"
+        }
+      }
+    ],
+    "rows": [
+      {
+        "expect": {
+          "01a2b21d-7dfd-76cd-994c-002f3b80e7aa": true
+        },
+        "id": "01a2b21d-7dfd-76ce-852c-7b56c955fcff",
+        "source": "requirement",
+        "title": "UTC 的整數秒",
+        "values": {
+          "01a2b21d-7dfd-76cc-b664-a0b19ee9d02c": "2026-03-01T00:00:00Z"
+        }
+      },
+      {
+        "expect": {
+          "01a2b21d-7dfd-76cd-994c-002f3b80e7aa": true
+        },
+        "id": "01a2b21d-7dfe-7048-9252-62a599e36bf1",
+        "source": "derived",
+        "title": "一年的最後一秒",
+        "values": {
+          "01a2b21d-7dfd-76cc-b664-a0b19ee9d02c": "2026-12-31T23:59:59Z"
+        }
+      },
+      {
+        "expect": {
+          "01a2b21d-7dfd-76cd-994c-002f3b80e7aa": false
+        },
+        "id": "01a2b21d-7dfe-7049-ad5e-fb289b31ef7f",
+        "source": "requirement",
+        "title": "不是 UTC",
+        "values": {
+          "01a2b21d-7dfd-76cc-b664-a0b19ee9d02c": "2026-03-01T00:00:00+08:00"
+        }
+      },
+      {
+        "expect": {
+          "01a2b21d-7dfd-76cd-994c-002f3b80e7aa": false
+        },
+        "id": "01a2b21d-7dfe-704a-a62a-88b18acc93fb",
+        "source": "requirement",
+        "title": "秒有小數",
+        "values": {
+          "01a2b21d-7dfd-76cc-b664-a0b19ee9d02c": "2026-03-01T00:00:00.5Z"
+        }
+      },
+      {
+        "expect": {
+          "01a2b21d-7dfd-76cd-994c-002f3b80e7aa": false
+        },
+        "id": "01a2b21d-7dfe-704b-a165-70b979637d89",
+        "source": "derived",
+        "title": "只有日期",
+        "values": {
+          "01a2b21d-7dfd-76cc-b664-a0b19ee9d02c": "2026-03-01"
+        }
+      },
+      {
+        "expect": {
+          "01a2b21d-7dfd-76cd-994c-002f3b80e7aa": false
+        },
+        "id": "01a2b21d-7dfe-704c-b017-d6534b31fbb7",
+        "source": "derived",
+        "title": "沒有第 13 個月",
+        "values": {
+          "01a2b21d-7dfd-76cc-b664-a0b19ee9d02c": "2026-13-01T00:00:00Z"
+        }
+      }
+    ]
+  },
+  "given": [],
+  "id": "01a2b21d-76e9-731b-a3e8-0beb992d3f33",
+  "then": [
+    {
+      "text": [
+        {
+          "text": "寫法合格："
+        },
+        {
+          "value": "01a2b21d-7dfd-76cd-994c-002f3b80e7aa"
+        }
+      ]
+    }
+  ],
+  "title": "時間點的寫法",
+  "when": [
+    {
+      "text": [
+        {
+          "text": "Agent 替一個 instant 名詞寫範圍的端點 "
+        },
+        {
+          "value": "01a2b21d-7dfd-76cc-b664-a0b19ee9d02c"
+        }
+      ]
+    }
+  ]
+}
