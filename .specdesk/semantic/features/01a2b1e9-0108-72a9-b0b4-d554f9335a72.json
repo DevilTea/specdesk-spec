@@ -1,0 +1,11 @@
+{
+  "id": "01a2b1e9-0108-72a9-b0b4-d554f9335a72",
+  "keyScenarios": [
+    "01a2b1e9-0108-72b2-9c3a-0dc53491e9ab",
+    "01a2b1e9-0108-72b3-b339-ee822e49d059"
+  ],
+  "notes": "出處：RFC 15 §2.2、§4（D470，修訂 D53、D157、D160）；01 §3 G2 的變數那一列；21 §4 的分級（D472）。i18n 模組第 2 階段才實作（D473）。哪些寫法會解析，寫在 Rule 01a28686-9afb-768b-8134-c733b9052a9c；manifest 宣告語法，寫在 Rule 01a2b1e9-0108-7297-9e02-ce258428c67d。已知矛盾的豁免、什麼算這次新造成的，是 21 §4 的通用規則。RFC 沒有寫的：{n, number} 綁非數值的名詞、select 綁不是 enum 的名詞怎麼算，這裡不寫。",
+  "rank": "av",
+  "summary": "字典的 key 可以宣告文字裡用到的變數，每個變數指向一個名詞，所有 Locale 共用。Design System 的 manifest 宣告訊息語法是 ICU MessageFormat 時，specdesk 比對每個 Locale 解析得出來的文字和宣告：用了沒宣告的變數、分支或型別對不上是資料不一致，漏了變數或分支是已知矛盾，都擋 G2。widget 綁定 key 時要給齊宣告的變數。",
+  "title": "i18n 的變數"
+}

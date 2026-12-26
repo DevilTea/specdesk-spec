@@ -1,6 +1,71 @@
 {
+  "constrains": [
+    "01a276c4-ac9c-7101-a117-147770393b5f"
+  ],
+  "expression": {
+    "predicates": {
+      "01a2b1ee-d5a8-7496-878e-4237bc665236": {
+        "key": "referencedEventsAreDeclared",
+        "predicate": {
+          "as": "r",
+          "holds": {
+            "as": "e",
+            "holds": {
+              "args": [
+                {
+                  "args": [
+                    {
+                      "field": "01a2b207-740d-71a7-b793-ce7375c322bf",
+                      "of": "e"
+                    },
+                    {
+                      "field": "01a2b207-740d-71a6-933f-746c1e4fb732",
+                      "of": "r"
+                    }
+                  ],
+                  "op": "eq"
+                },
+                {
+                  "args": [
+                    {
+                      "field": "01a2b1ee-d2d8-7585-b1da-56653715cfdd",
+                      "of": "e"
+                    },
+                    {
+                      "field": "01a2b1ee-d2d8-7583-be2c-ccd54051d899",
+                      "of": "r"
+                    }
+                  ],
+                  "op": "eq"
+                },
+                {
+                  "args": [
+                    {
+                      "field": "01a2b1ee-d2d8-7586-aaba-4960741e7f43",
+                      "of": "e"
+                    },
+                    {
+                      "field": "01a2b1ee-d2d8-7584-a3a9-fa63e8808403",
+                      "of": "r"
+                    }
+                  ],
+                  "op": "eq"
+                }
+              ],
+              "op": "all"
+            },
+            "list": "01a2b1ee-d2c7-7413-8ee9-4758507df3c7",
+            "op": "exists"
+          },
+          "list": "01a2b1ee-d2c7-7412-899c-c562f648754c",
+          "op": "forall"
+        },
+        "title": "引用的事件都有宣告"
+      }
+    }
+  },
   "id": "01a28667-ae25-754c-b5e6-f82574559689",
-  "notes": "出處：14 §2.1（D105：widget 是最小單位，寫入時驗證）。套件這一側（複合 widget 宣告事件）寫在 Rule 01a28650-37f7-70db-8b5c-fa094398056e。範圍限定在 Design System 的 widget：14 §2.1 字面上說「只能引用 catalog 宣告過的事件」，沒有區分 widget 的來源；草圖 widget 的事件是內建的（button 的 press，Rule 01a284fa-7287-7172-b309-a20769def704），Flow 可以接上它（Rule 01a284fa-7287-7173-a59f-350d7ee5f98d）。草圖 widget 和內建的 View widget 有哪些事件、轉場引用它們時怎麼檢查，RFC 沒有寫，這條不替它決定，已回報。違反時是拒絕寫入還是只產生診斷，RFC 也沒有寫清楚，已回報。",
+  "notes": "出處：14 §2.1（D105：widget 是最小單位；2026-12-18 由 D472 修訂：引用沒有宣告的事件是目標不存在，B 級，不擋寫入、擋 merge）；21 §4。擋 merge 是由 merge 後的結果要通過檢查帶進合併前限制，所以 constrains Rule 01a276c4-ac9c-7101-a117-147770393b5f。套件這一側（複合 widget 宣告事件）寫在 Rule 01a28650-37f7-70db-8b5c-fa094398056e。範圍限定在 Design System 的 widget：草圖 widget 的事件是內建的（button 的 press，Rule 01a284fa-7287-7172-b309-a20769def704），草圖 widget 和內建的 View widget 有哪些事件、轉場引用它們時怎麼檢查，RFC 沒有寫，這條不替它決定，已回報。",
   "parent": "01a28667-ae25-751e-8a0f-bda7fca4057e",
   "rank": "a7",
   "statement": [
@@ -32,7 +97,7 @@
       "ref": "01a28650-37f7-70c2-9d35-21cbfcc74ebe"
     },
     {
-      "text": " 宣告過的事件。"
+      "text": " 宣告過的事件；引用了沒有宣告的事件時照樣寫入、回應附診斷，validate 報 error，擋 merge。"
     }
   ]
 }

@@ -1,6 +1,88 @@
 {
+  "expression": {
+    "predicates": {
+      "01a2b1ee-d5a8-7495-b457-d0a4647d61a9": {
+        "key": "siblingNamesAreUnique",
+        "predicate": {
+          "as": "a",
+          "holds": {
+            "args": [
+              {
+                "as": "b",
+                "list": "01a2b1ee-d2c7-7416-9ae2-fef8d3622846",
+                "op": "count",
+                "where": {
+                  "args": [
+                    {
+                      "args": [
+                        {
+                          "args": [
+                            {
+                              "field": "01a2b1ee-d2d9-7418-83fd-f36088180a92",
+                              "of": "b"
+                            },
+                            {
+                              "literal": {
+                                "type": "text",
+                                "value": ""
+                              }
+                            }
+                          ],
+                          "op": "coalesce"
+                        },
+                        {
+                          "args": [
+                            {
+                              "field": "01a2b1ee-d2d9-7418-83fd-f36088180a92",
+                              "of": "a"
+                            },
+                            {
+                              "literal": {
+                                "type": "text",
+                                "value": ""
+                              }
+                            }
+                          ],
+                          "op": "coalesce"
+                        }
+                      ],
+                      "op": "eq"
+                    },
+                    {
+                      "args": [
+                        {
+                          "field": "01a2b1ee-d2d9-7419-bf31-4e84ff667934",
+                          "of": "b"
+                        },
+                        {
+                          "field": "01a2b1ee-d2d9-7419-bf31-4e84ff667934",
+                          "of": "a"
+                        }
+                      ],
+                      "op": "eq"
+                    }
+                  ],
+                  "op": "all"
+                }
+              },
+              {
+                "literal": {
+                  "type": "integer",
+                  "value": "1"
+                }
+              }
+            ],
+            "op": "eq"
+          },
+          "list": "01a2b1ee-d2c7-7416-9ae2-fef8d3622846",
+          "op": "forall"
+        },
+        "title": "兄弟節點的名稱不重複"
+      }
+    }
+  },
   "id": "01a28667-ae25-753d-a734-e88d9d6ba5ef",
-  "notes": "出處：14 §2.2 的表（D108）；20 §3（D57 的 Variant 名稱部分由 D108 修訂）。",
+  "notes": "出處：14 §2.2 的表（D108）；20 §3（D57 的 Variant 名稱部分由 D108 修訂）；D472 的 A 級（21 §4）：同一個資源內部的重複，寫入拒絕。 「寫入被拒絕」只有文字，理由和 Rule 01a28667-ae25-7525-96af-882540e8e138 相同。",
   "parent": "01a28667-ae25-751d-8d3d-bd3ba36bdcd2",
   "rank": "a3",
   "statement": [
@@ -8,7 +90,7 @@
       "ref": "01a28667-ae25-7504-9c49-bbee249bba2d"
     },
     {
-      "text": " 的名稱在兄弟節點之間唯一、可以自由修改；CLI 等地方用從根節點開始的路徑表示，例如 edit-dialog/validation-error。"
+      "text": " 的名稱在兄弟節點之間唯一、可以自由修改，會讓兄弟節點同名的寫入被拒絕；CLI 等地方用從根節點開始的路徑表示，例如 edit-dialog/validation-error。"
     }
   ]
 }

@@ -1,0 +1,96 @@
+{
+  "expression": {
+    "predicates": {
+      "01a2b1e9-31c7-7311-bd2c-6cde0d0bdd33": {
+        "key": "calledOutcomesAreShown",
+        "predicate": {
+          "as": "o",
+          "holds": {
+            "args": [
+              {
+                "args": [
+                  {
+                    "noun": "01a2b1e9-0108-7284-963d-cef50b72c1b5"
+                  },
+                  {
+                    "field": "01a2b1e9-097b-754f-b9e0-e69815367ee4",
+                    "of": "o"
+                  }
+                ],
+                "op": "contains"
+              },
+              {
+                "as": "r",
+                "holds": {
+                  "args": [
+                    {
+                      "args": [
+                        {
+                          "field": "01a2b1e9-097b-754e-88b5-134294783e48",
+                          "follow": [
+                            "01a2b1e9-097a-761d-9982-7faebc9001c0"
+                          ],
+                          "of": "r"
+                        },
+                        [
+                          {
+                            "literal": {
+                              "type": "enum",
+                              "value": "01a2b1e9-097a-7620-baf2-1d4460bfd8fc"
+                            }
+                          }
+                        ]
+                      ],
+                      "op": "in"
+                    },
+                    {
+                      "args": [
+                        {
+                          "field": "01a2b1e9-097b-754e-88b5-134294783e48",
+                          "follow": [
+                            "01a2b1e9-097a-7626-9cf0-85993d9f06da"
+                          ],
+                          "of": "r"
+                        },
+                        {
+                          "field": "01a2b1e9-097b-754f-b9e0-e69815367ee4",
+                          "of": "o"
+                        }
+                      ],
+                      "op": "eq"
+                    }
+                  ],
+                  "op": "all"
+                },
+                "list": "01a2b1e9-0108-7280-a0e9-db32a6a5ea43",
+                "op": "exists"
+              }
+            ],
+            "op": "any"
+          },
+          "list": "01a2b1e9-0108-7283-920f-b5834483842a",
+          "op": "forall"
+        },
+        "title": "操作的結果都有畫面"
+      }
+    }
+  },
+  "id": "01a2b1e9-0108-72a4-98a2-306ce5cfa4d9",
+  "notes": "出處：14 §2.3 檢查第 3 點（D469，E 級）。轉場沒有依結果分流時怎麼算，見留言串 01a2b1f0-e0a9-77b9-a54e-3268b3fd857d。",
+  "parent": "01a2b1e9-0108-729e-bd6c-0c9de0b4c77c",
+  "rank": "a5",
+  "statement": [
+    {
+      "ref": "01a28667-ae24-74a3-958c-f70cf252cea8"
+    },
+    {
+      "text": " 裡呼叫的操作，每個結果都要有轉場的去處，或有 "
+    },
+    {
+      "ref": "01a28667-ae25-7504-9c49-bbee249bba2d"
+    },
+    {
+      "text": " 的 represents 呈現它；沒有的是覆蓋缺口。"
+    }
+  ]
+}

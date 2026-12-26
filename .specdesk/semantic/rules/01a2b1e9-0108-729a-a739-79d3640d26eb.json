@@ -1,0 +1,64 @@
+{
+  "expression": {
+    "predicates": {
+      "01a2b1e9-31c7-730d-bed9-cc1fbca4c056": {
+        "key": "appNamesAreUnique",
+        "predicate": {
+          "as": "a",
+          "holds": {
+            "args": [
+              {
+                "as": "b",
+                "list": "01a2b1e9-0108-726c-8477-8245ec5652f2",
+                "op": "count",
+                "where": {
+                  "args": [
+                    {
+                      "arg": {
+                        "field": "01a2b1e9-0978-7360-961b-9578f3a35aa4",
+                        "of": "b"
+                      },
+                      "letters": "unicode",
+                      "op": "foldCase"
+                    },
+                    {
+                      "arg": {
+                        "field": "01a2b1e9-0978-7360-961b-9578f3a35aa4",
+                        "of": "a"
+                      },
+                      "letters": "unicode",
+                      "op": "foldCase"
+                    }
+                  ],
+                  "op": "eq"
+                }
+              },
+              {
+                "literal": {
+                  "type": "integer",
+                  "value": "1"
+                }
+              }
+            ],
+            "op": "eq"
+          },
+          "list": "01a2b1e9-0108-726c-8477-8245ec5652f2",
+          "op": "forall"
+        },
+        "title": "應用的名稱不重複"
+      }
+    }
+  },
+  "id": "01a2b1e9-0108-729a-a739-79d3640d26eb",
+  "notes": "出處：14 §2 第 0 點（D475）；D213、D238。Predicate 比對的是已經做過 NFKC 正規化的名稱：運算式沒有正規化的運算，這一步沒有檢查。名稱重複時怎麼處理，RFC 沒有寫，見留言串 01a2b1f0-e5a0-75a6-bf38-ea324ce6fedd。",
+  "parent": "01a2b1e9-0108-7298-a7b5-21cfd32261a0",
+  "rank": "a1",
+  "statement": [
+    {
+      "ref": "01a2b1e9-0108-726c-8477-8245ec5652f2"
+    },
+    {
+      "text": " 的名稱在 Workspace 內不重複；比對前先做 NFKC 正規化，不分大小寫。"
+    }
+  ]
+}

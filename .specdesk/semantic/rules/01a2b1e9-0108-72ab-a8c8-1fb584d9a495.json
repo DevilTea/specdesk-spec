@@ -1,0 +1,226 @@
+{
+  "constrains": [
+    "01a276c4-ac9c-7101-a117-147770393b5f"
+  ],
+  "expression": {
+    "predicates": {
+      "01a2b1e9-31c7-7318-b88f-0b02e9d481a0": {
+        "key": "usedVariablesAreDeclared",
+        "predicate": {
+          "as": "v",
+          "holds": {
+            "as": "p",
+            "holds": {
+              "args": [
+                {
+                  "field": "01a2b1e9-097c-7767-83e0-120d0c3bb9f6",
+                  "of": "p"
+                },
+                {
+                  "field": "01a2b1e9-097c-776f-8e9e-a080c900496a",
+                  "of": "v"
+                }
+              ],
+              "op": "eq"
+            },
+            "list": "01a2b1e9-0108-7294-b057-3b3fc5d4eef3",
+            "op": "exists"
+          },
+          "list": "01a2b1e9-0108-7295-a8aa-544c363bd64e",
+          "op": "forall"
+        },
+        "title": "用到的變數都有宣告"
+      },
+      "01a2b1e9-31c7-7319-9fae-90a6da5d8bf5": {
+        "key": "selectBranchesAreEnumValues",
+        "predicate": {
+          "as": "v",
+          "holds": {
+            "as": "p",
+            "holds": {
+              "args": [
+                {
+                  "args": [
+                    {
+                      "field": "01a2b1e9-097c-776f-8e9e-a080c900496a",
+                      "of": "v"
+                    },
+                    {
+                      "field": "01a2b1e9-097c-7767-83e0-120d0c3bb9f6",
+                      "of": "p"
+                    }
+                  ],
+                  "op": "neq"
+                },
+                {
+                  "args": [
+                    {
+                      "args": [
+                        {
+                          "field": "01a2b1e9-097c-7770-8551-7814b6f91407",
+                          "of": "v"
+                        },
+                        {
+                          "literal": {
+                            "type": "enum",
+                            "value": "01a2b1e9-097c-7774-a354-e2221b0aa8e8"
+                          }
+                        }
+                      ],
+                      "op": "neq"
+                    },
+                    {
+                      "args": [
+                        {
+                          "field": "01a2b1e9-097c-7768-962a-c3dd6a3f2dfa",
+                          "of": "p"
+                        },
+                        {
+                          "literal": {
+                            "type": "enum",
+                            "value": "01a2b1e9-097c-776b-ba15-01a91158b11b"
+                          }
+                        }
+                      ],
+                      "op": "neq"
+                    },
+                    {
+                      "args": [
+                        {
+                          "args": [
+                            {
+                              "field": "01a2b1e9-097c-7775-9b8d-3e95971a9159",
+                              "of": "v"
+                            },
+                            {
+                              "literal": {
+                                "of": "text",
+                                "type": "set",
+                                "values": [
+                                  "other"
+                                ]
+                              }
+                            }
+                          ],
+                          "op": "difference"
+                        },
+                        {
+                          "field": "01a2b1e9-097c-776e-9721-bc7c677ebdda",
+                          "of": "p"
+                        }
+                      ],
+                      "op": "subset"
+                    }
+                  ],
+                  "op": "any"
+                }
+              ],
+              "op": "any"
+            },
+            "list": "01a2b1e9-0108-7294-b057-3b3fc5d4eef3",
+            "op": "forall"
+          },
+          "list": "01a2b1e9-0108-7295-a8aa-544c363bd64e",
+          "op": "forall"
+        },
+        "title": "select 的分支都是 enum 的值"
+      },
+      "01a2b1e9-31c7-731a-b96c-0e909fb4866e": {
+        "key": "pluralVariablesAreNumeric",
+        "predicate": {
+          "as": "v",
+          "holds": {
+            "as": "p",
+            "holds": {
+              "args": [
+                {
+                  "args": [
+                    {
+                      "field": "01a2b1e9-097c-776f-8e9e-a080c900496a",
+                      "of": "v"
+                    },
+                    {
+                      "field": "01a2b1e9-097c-7767-83e0-120d0c3bb9f6",
+                      "of": "p"
+                    }
+                  ],
+                  "op": "neq"
+                },
+                {
+                  "args": [
+                    {
+                      "args": [
+                        {
+                          "field": "01a2b1e9-097c-7770-8551-7814b6f91407",
+                          "of": "v"
+                        },
+                        {
+                          "literal": {
+                            "type": "enum",
+                            "value": "01a2b1e9-097c-7773-b189-0e91177b1560"
+                          }
+                        }
+                      ],
+                      "op": "neq"
+                    },
+                    {
+                      "args": [
+                        {
+                          "field": "01a2b1e9-097c-7768-962a-c3dd6a3f2dfa",
+                          "of": "p"
+                        },
+                        [
+                          {
+                            "literal": {
+                              "type": "enum",
+                              "value": "01a2b1e9-097c-7769-801a-f9a083bf9fa9"
+                            }
+                          },
+                          {
+                            "literal": {
+                              "type": "enum",
+                              "value": "01a2b1e9-097c-776a-b357-3fdd722e6d5d"
+                            }
+                          }
+                        ]
+                      ],
+                      "op": "in"
+                    }
+                  ],
+                  "op": "any"
+                }
+              ],
+              "op": "any"
+            },
+            "list": "01a2b1e9-0108-7294-b057-3b3fc5d4eef3",
+            "op": "forall"
+          },
+          "list": "01a2b1e9-0108-7295-a8aa-544c363bd64e",
+          "op": "forall"
+        },
+        "title": "plural 的變數是數值"
+      }
+    }
+  },
+  "id": "01a2b1e9-0108-72ab-a8c8-1fb584d9a495",
+  "notes": "出處：15 §2.2 檢查（D470）；21 §4 的 B 級（D472）。沒有解析的文字不檢查變數（Rule 01a28686-9afb-768b-8134-c733b9052a9c）：名詞 messageVariables 只列解析出來的，沒有解析時是空的，三個 Predicate 都成立。名稱拼錯就是用了沒有宣告的變數。other 是 ICU 的預設分支，不算 enum 的值，也不算錯（15 §2.2 允許用 other 涵蓋其餘的值）。擋 merge 由 merge 後的結果要通過檢查帶進合併前限制，所以 constrains Rule 01a276c4-ac9c-7101-a117-147770393b5f。select 綁不是 enum 的名詞怎麼算，RFC 沒有寫，Predicate 不把它算成違反，見留言串 01a2b1f0-dd2a-75d4-96f9-7ca58cb3afcc。",
+  "parent": "01a2b1e9-0108-72a9-b0b4-d554f9335a72",
+  "rank": "a1",
+  "statement": [
+    {
+      "text": "specdesk 解析出來的寫法裡，一個 "
+    },
+    {
+      "ref": "01a28686-9afb-7671-9eaa-336f6a8f1c81"
+    },
+    {
+      "text": " 的文字用了沒有宣告的變數、select 的分支不是那個 enum 名詞的值，或 plural 的變數指向的名詞不是 integer 或 decimal 時，是資料不一致：不擋寫入，擋 merge 和 "
+    },
+    {
+      "plain": "G2"
+    },
+    {
+      "text": "。"
+    }
+  ]
+}

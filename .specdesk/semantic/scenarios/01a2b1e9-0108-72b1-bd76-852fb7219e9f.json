@@ -1,0 +1,208 @@
+{
+  "demonstrates": [
+    "01a2b1e9-0108-72a4-98a2-306ce5cfa4d9"
+  ],
+  "examples": {
+    "expects": [
+      {
+        "id": "01a2b1e9-57bc-7082-811c-a89a66c0081c",
+        "source": {
+          "predicate": "01a2b1e9-31c7-7311-bd2c-6cde0d0bdd33"
+        }
+      }
+    ],
+    "inputs": [
+      {
+        "id": "01a2b1e9-57bc-707f-8316-8f82ea3acdbb",
+        "source": {
+          "noun": "01a2b1e9-0108-7283-920f-b5834483842a"
+        }
+      },
+      {
+        "id": "01a2b1e9-57bc-7080-9c03-d8aff2a5f29d",
+        "source": {
+          "noun": "01a2b1e9-0108-7284-963d-cef50b72c1b5"
+        }
+      },
+      {
+        "id": "01a2b1e9-57bc-7081-8500-aebe96aabe5f",
+        "source": {
+          "noun": "01a2b1e9-0108-7280-a0e9-db32a6a5ea43"
+        }
+      }
+    ],
+    "rows": [
+      {
+        "expect": {
+          "01a2b1e9-57bc-7082-811c-a89a66c0081c": true
+        },
+        "id": "01a2b1e9-57bc-7083-adcb-885738d2b2e5",
+        "source": "requirement",
+        "title": "一個有轉場，一個有 Variant 呈現",
+        "values": {
+          "01a2b1e9-57bc-707f-8316-8f82ea3acdbb": [
+            {
+              "01a2b1e9-097b-754f-b9e0-e69815367ee4": "deleted",
+              "01a2b1e9-097b-7550-bc57-d5f61a6e37a7": "刪除訂單"
+            },
+            {
+              "01a2b1e9-097b-754f-b9e0-e69815367ee4": "forbidden",
+              "01a2b1e9-097b-7550-bc57-d5f61a6e37a7": "刪除訂單"
+            }
+          ],
+          "01a2b1e9-57bc-7080-9c03-d8aff2a5f29d": [
+            "deleted"
+          ],
+          "01a2b1e9-57bc-7081-8500-aebe96aabe5f": [
+            {
+              "01a2b1e9-097b-754d-974c-77236738a518": "no-permission",
+              "01a2b1e9-097b-754e-88b5-134294783e48": {
+                "01a2b1e9-097a-761d-9982-7faebc9001c0": "01a2b1e9-097a-7620-baf2-1d4460bfd8fc",
+                "01a2b1e9-097a-7625-a6dd-3771bfd1dc34": "刪除訂單",
+                "01a2b1e9-097a-7626-9cf0-85993d9f06da": "forbidden"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "expect": {
+          "01a2b1e9-57bc-7082-811c-a89a66c0081c": false
+        },
+        "id": "01a2b1e9-57bc-7084-9ba9-f12d0f3556f1",
+        "source": "requirement",
+        "title": "沒有權限時沒有畫面",
+        "values": {
+          "01a2b1e9-57bc-707f-8316-8f82ea3acdbb": [
+            {
+              "01a2b1e9-097b-754f-b9e0-e69815367ee4": "deleted",
+              "01a2b1e9-097b-7550-bc57-d5f61a6e37a7": "刪除訂單"
+            },
+            {
+              "01a2b1e9-097b-754f-b9e0-e69815367ee4": "forbidden",
+              "01a2b1e9-097b-7550-bc57-d5f61a6e37a7": "刪除訂單"
+            }
+          ],
+          "01a2b1e9-57bc-7080-9c03-d8aff2a5f29d": [
+            "deleted"
+          ],
+          "01a2b1e9-57bc-7081-8500-aebe96aabe5f": []
+        }
+      },
+      {
+        "expect": {
+          "01a2b1e9-57bc-7082-811c-a89a66c0081c": false
+        },
+        "id": "01a2b1e9-57bc-7085-a6ba-218cd28b6e5c",
+        "source": "requirement",
+        "title": "Variant 呈現的是別的結果",
+        "values": {
+          "01a2b1e9-57bc-707f-8316-8f82ea3acdbb": [
+            {
+              "01a2b1e9-097b-754f-b9e0-e69815367ee4": "deleted",
+              "01a2b1e9-097b-7550-bc57-d5f61a6e37a7": "刪除訂單"
+            },
+            {
+              "01a2b1e9-097b-754f-b9e0-e69815367ee4": "forbidden",
+              "01a2b1e9-097b-7550-bc57-d5f61a6e37a7": "刪除訂單"
+            }
+          ],
+          "01a2b1e9-57bc-7080-9c03-d8aff2a5f29d": [],
+          "01a2b1e9-57bc-7081-8500-aebe96aabe5f": [
+            {
+              "01a2b1e9-097b-754d-974c-77236738a518": "done",
+              "01a2b1e9-097b-754e-88b5-134294783e48": {
+                "01a2b1e9-097a-761d-9982-7faebc9001c0": "01a2b1e9-097a-7620-baf2-1d4460bfd8fc",
+                "01a2b1e9-097a-7625-a6dd-3771bfd1dc34": "刪除訂單",
+                "01a2b1e9-097a-7626-9cf0-85993d9f06da": "deleted"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "expect": {
+          "01a2b1e9-57bc-7082-811c-a89a66c0081c": true
+        },
+        "id": "01a2b1e9-57bc-7086-a403-abd13ffbe6fd",
+        "source": "requirement",
+        "title": "兩個結果都有轉場",
+        "values": {
+          "01a2b1e9-57bc-707f-8316-8f82ea3acdbb": [
+            {
+              "01a2b1e9-097b-754f-b9e0-e69815367ee4": "deleted",
+              "01a2b1e9-097b-7550-bc57-d5f61a6e37a7": "刪除訂單"
+            },
+            {
+              "01a2b1e9-097b-754f-b9e0-e69815367ee4": "forbidden",
+              "01a2b1e9-097b-7550-bc57-d5f61a6e37a7": "刪除訂單"
+            }
+          ],
+          "01a2b1e9-57bc-7080-9c03-d8aff2a5f29d": [
+            "deleted",
+            "forbidden"
+          ],
+          "01a2b1e9-57bc-7081-8500-aebe96aabe5f": []
+        }
+      },
+      {
+        "expect": {
+          "01a2b1e9-57bc-7082-811c-a89a66c0081c": true
+        },
+        "id": "01a2b1e9-57bc-7087-aef7-4f3ab7948d3a",
+        "source": "derived",
+        "title": "沒有呼叫任何操作",
+        "values": {
+          "01a2b1e9-57bc-707f-8316-8f82ea3acdbb": [],
+          "01a2b1e9-57bc-7080-9c03-d8aff2a5f29d": [],
+          "01a2b1e9-57bc-7081-8500-aebe96aabe5f": []
+        }
+      }
+    ]
+  },
+  "given": [
+    {
+      "text": [
+        {
+          "ref": "01a28667-ae24-74a3-958c-f70cf252cea8"
+        },
+        {
+          "text": "「訂單列表」呼叫操作「刪除訂單」，結果是 deleted 和 forbidden"
+        }
+      ]
+    },
+    {
+      "text": [
+        {
+          "text": "有轉場去處的結果是 "
+        },
+        {
+          "value": "01a2b1e9-57bc-7080-9c03-d8aff2a5f29d"
+        }
+      ]
+    }
+  ],
+  "id": "01a2b1e9-0108-72b1-bd76-852fb7219e9f",
+  "then": [
+    {
+      "text": [
+        {
+          "text": "操作的結果都有畫面："
+        },
+        {
+          "value": "01a2b1e9-57bc-7082-811c-a89a66c0081c"
+        }
+      ]
+    }
+  ],
+  "title": "操作的每個結果有沒有畫面",
+  "when": [
+    {
+      "text": [
+        {
+          "text": "specdesk 檢查「訂單列表」的 UI 覆蓋"
+        }
+      ]
+    }
+  ]
+}

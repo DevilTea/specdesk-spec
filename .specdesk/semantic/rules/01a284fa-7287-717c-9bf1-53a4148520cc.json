@@ -1,6 +1,49 @@
 {
+  "anchors": [
+    {
+      "kind": "effect",
+      "operationId": "01a2b1e9-0108-727d-8c32-0d66e37602c6",
+      "outcome": "01a2b1e9-097a-761c-bf3d-26af5bf1ee22"
+    }
+  ],
+  "expression": {
+    "effects": [
+      {
+        "outcome": "01a2b1e9-097a-761c-bf3d-26af5bf1ee22",
+        "set": {
+          "01a2b1e9-0108-726f-a6bb-cd520352ffc3": {
+            "edit": {
+              "change": {
+                "as": "v",
+                "set": {
+                  "01a2b1e9-0978-736e-8375-cd81f341c221": {
+                    "literal": {
+                      "type": "enum",
+                      "value": "01a28667-ae26-74e7-a71c-099246a1b603"
+                    }
+                  }
+                },
+                "where": {
+                  "args": [
+                    {
+                      "field": "01a2b1e9-0978-736c-afbb-4e8af4ab62ba",
+                      "of": "v"
+                    },
+                    {
+                      "noun": "01a2b1e9-0108-7276-b33a-ba83fa67c7ff"
+                    }
+                  ],
+                  "op": "eq"
+                }
+              }
+            }
+          }
+        }
+      }
+    ]
+  },
   "id": "01a284fa-7287-717c-9bf1-53a4148520cc",
-  "notes": "出處：12 §3（D63）；22 §5 不使用 Proposal；20 §7 跨資源寫入（例如草圖轉正）走交易日誌。人用留言告訴自己的 Agent 選哪一版；不再限制只有人能把 stage 改成 formal，權威來自 merge（D63）。語意節點和關聯由 Agent 另外在同一個變更集裡建立或調整，不是轉正的一部分。",
+  "notes": "出處：12 §3（D63）；22 §5 不使用 Proposal；20 §7 跨資源寫入（例如草圖轉正）走交易日誌。人用留言告訴自己的 Agent 選哪一版；不再限制只有人能把 stage 改成 formal，權威來自 merge（D63）。語意節點和關聯由 Agent 另外在同一個變更集裡建立或調整，不是轉正的一部分。effect 只算 stage 的改變；「在同一個交易裡」由操作表達：操作的結果要嘛全部發生，要嘛都不發生。widget 怎麼變寫在 Rule 01a284fa-7287-7180-ac02-fd6364434ab2，抽出的 key 寫在 Rule 01a284fa-7287-7184-8feb-a5d58c76f157。",
   "parent": "01a284fa-7287-7166-8782-6bae930942f9",
   "rank": "a0",
   "statement": [

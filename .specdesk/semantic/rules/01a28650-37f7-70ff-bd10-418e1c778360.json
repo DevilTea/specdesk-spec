@@ -1,118 +1,164 @@
 {
-  "decisionTable": {
-    "hitPolicy": "unique",
-    "id": "01a28650-3b21-72af-b431-b34a29f8276b",
-    "inputs": [
-      {
-        "id": "01a28650-3b22-772a-9e08-2071d8b5f78e",
-        "source": {
-          "noun": "01a28650-37f7-70cb-9232-915899850eb5"
-        }
-      },
-      {
-        "id": "01a28650-3b22-772b-8ceb-419a3d9b2bc8",
-        "source": {
-          "noun": "01a28650-37f7-70cc-afcf-07d490451169"
-        }
-      }
-    ],
-    "key": "designSystemSwitchImpact",
-    "outputs": [
-      {
-        "id": "01a28650-3b22-772c-8581-6486788cbd60",
-        "key": "impact",
-        "title": "受影響的分類",
+  "expression": {
+    "formulas": {
+      "01a2b1e9-31c7-730a-a61d-19a7d26366da": {
+        "expression": {
+          "as": "v",
+          "list": "01a2b1e9-0108-726f-a6bb-cd520352ffc3",
+          "op": "collect",
+          "where": {
+            "args": [
+              {
+                "args": [
+                  {
+                    "field": "01a2b1e9-0978-736e-8375-cd81f341c221",
+                    "of": "v"
+                  },
+                  {
+                    "literal": {
+                      "type": "enum",
+                      "value": "01a28667-ae26-74e7-a71c-099246a1b603"
+                    }
+                  }
+                ],
+                "op": "eq"
+              },
+              {
+                "args": [
+                  {
+                    "args": [
+                      {
+                        "field": "01a2b1e9-0978-736d-a68c-64972dc33a25",
+                        "follow": [
+                          "01a2b1e9-0978-7361-b3ea-634df969357c"
+                        ],
+                        "of": "v"
+                      }
+                    ],
+                    "op": "isPresent"
+                  },
+                  {
+                    "args": [
+                      {
+                        "field": "01a2b1e9-0978-736d-a68c-64972dc33a25",
+                        "follow": [
+                          "01a2b1e9-0978-7361-b3ea-634df969357c"
+                        ],
+                        "of": "v"
+                      },
+                      {
+                        "noun": "01a2b1e9-0108-7273-b56f-4af62a78f9de"
+                      }
+                    ],
+                    "op": "eq"
+                  }
+                ],
+                "op": "all"
+              }
+            ],
+            "op": "all"
+          }
+        },
+        "key": "viewsAffectedBySwitch",
+        "title": "切換版本時受影響的 View（ui 分類）",
         "type": {
-          "type": "enum",
-          "values": [
-            {
-              "id": "01a28650-3b22-772d-abd5-e525ab9512c8",
-              "title": "受影響，ui 分類",
-              "value": "ui"
-            },
-            {
-              "id": "01a28650-3b22-772e-9a40-db9f0869f5ba",
-              "title": "受影響，config 分類",
-              "value": "config"
-            },
-            {
-              "id": "01a28650-3b22-772f-9c05-d95876a177c8",
-              "title": "不受影響",
-              "value": "none"
+          "noun": "01a2b1e9-0108-726f-a6bb-cd520352ffc3"
+        }
+      },
+      "01a2b1e9-31c7-730b-8577-c72825b716af": {
+        "expression": {
+          "as": "a",
+          "list": "01a2b1e9-0108-726c-8477-8245ec5652f2",
+          "of": {
+            "record": {
+              "01a2b1e9-31c8-70ef-87b8-cc360f96d4b1": {
+                "field": "01a2b1e9-0978-735f-942a-b36bf8f52409",
+                "of": "a"
+              }
             }
-          ]
+          },
+          "op": "collect",
+          "where": {
+            "args": [
+              {
+                "args": [
+                  {
+                    "field": "01a2b1e9-0978-7361-b3ea-634df969357c",
+                    "of": "a"
+                  }
+                ],
+                "op": "isPresent"
+              },
+              {
+                "args": [
+                  {
+                    "field": "01a2b1e9-0978-7361-b3ea-634df969357c",
+                    "of": "a"
+                  },
+                  {
+                    "noun": "01a2b1e9-0108-7273-b56f-4af62a78f9de"
+                  }
+                ],
+                "op": "eq"
+              }
+            ],
+            "op": "all"
+          }
+        },
+        "key": "appsAffectedBySwitch",
+        "title": "切換版本時受影響的應用（config 分類）",
+        "type": {
+          "fields": [
+            {
+              "id": "01a2b1e9-31c8-70ef-87b8-cc360f96d4b1",
+              "key": "id",
+              "title": "應用",
+              "type": {
+                "type": "text"
+              }
+            }
+          ],
+          "identity": "01a2b1e9-31c8-70ef-87b8-cc360f96d4b1",
+          "type": "list"
         }
       }
-    ],
-    "rules": [
-      {
-        "id": "01a28650-3b22-7730-9a9e-1709ca1405a3",
-        "key": "formalViewUnder",
-        "then": {
-          "01a28650-3b22-772c-8581-6486788cbd60": "01a28650-3b22-772d-abd5-e525ab9512c8"
+    },
+    "properties": {
+      "01a2b1e9-31c7-7309-aba6-0952d865bc19": {
+        "holds": {
+          "args": [
+            {
+              "as": "v",
+              "holds": {
+                "args": [
+                  {
+                    "field": "01a2b1e9-0978-736e-8375-cd81f341c221",
+                    "of": "v"
+                  },
+                  {
+                    "literal": {
+                      "type": "enum",
+                      "value": "01a28667-ae26-74e6-ac01-05df5153b9db"
+                    }
+                  }
+                ],
+                "op": "eq"
+              },
+              "list": {
+                "formula": "01a2b1e9-31c7-730a-a61d-19a7d26366da"
+              },
+              "op": "exists"
+            }
+          ],
+          "op": "not"
         },
-        "when": {
-          "01a28650-3b22-772a-9e08-2071d8b5f78e": "01a28650-37fe-737d-a661-eb8e8968c341",
-          "01a28650-3b22-772b-8ceb-419a3d9b2bc8": true
-        },
-        "why": [
-          {
-            "text": "套件是整包程式碼，從 manifest 看不出哪個 widget 的實作改了，指定它的 Partition 底下所有正式 View 都算受影響（13 §6，D161）。"
-          }
-        ]
-      },
-      {
-        "id": "01a28650-3b22-7731-8a3f-6e957e45fdbf",
-        "key": "sketchUnder",
-        "then": {
-          "01a28650-3b22-772c-8581-6486788cbd60": "01a28650-3b22-772f-9c05-d95876a177c8"
-        },
-        "when": {
-          "01a28650-3b22-772a-9e08-2071d8b5f78e": "01a28650-37fe-737e-9575-6b17a5d22830",
-          "01a28650-3b22-772b-8ceb-419a3d9b2bc8": true
-        },
-        "why": [
-          {
-            "text": "草圖用內建的草圖 widget，不受 G1 限制（13 §1，D52）；草圖不算受影響（21 §5，D147）。"
-          }
-        ]
-      },
-      {
-        "id": "01a28650-3b22-7732-bc16-9bbf268832bf",
-        "key": "partitionUnder",
-        "then": {
-          "01a28650-3b22-772c-8581-6486788cbd60": "01a28650-3b22-772e-9a40-db9f0869f5ba"
-        },
-        "when": {
-          "01a28650-3b22-772a-9e08-2071d8b5f78e": "01a28650-37fe-737f-807e-791b8fe344cb",
-          "01a28650-3b22-772b-8ceb-419a3d9b2bc8": true
-        },
-        "why": [
-          {
-            "text": "Partition 指定 Design System 是結構性引用，指定它的 Partition 算受影響，開 config 分類的影響確認串（13 §6，D172）。"
-          }
-        ]
-      },
-      {
-        "id": "01a28650-3b22-7733-ac55-fa144d1f47c9",
-        "key": "notUnder",
-        "then": {
-          "01a28650-3b22-772c-8581-6486788cbd60": "01a28650-3b22-772f-9c05-d95876a177c8"
-        },
-        "when": {
-          "01a28650-3b22-772b-8ceb-419a3d9b2bc8": false
-        },
-        "why": [
-          {
-            "text": "切換某個 Design System 的版本，只影響指定它的 Partition 底下的 View（13 §6 影響範圍）；沒有指定它的 Partition 沒有引用它。"
-          }
-        ]
+        "key": "sketchesAreNeverAffected",
+        "title": "草圖不受影響"
       }
-    ],
-    "title": "切換 Design System 版本時受不受影響"
+    }
   },
   "id": "01a28650-37f7-70ff-bd10-418e1c778360",
-  "notes": "出處：13 §6 影響範圍、演進時的影響（D161、D172）；21 §5（D95、D147：草圖不算受影響）。套件是整包程式碼，從 manifest 看不出哪個 widget 的實作改了，所以不照 widget 逐一判斷。每個受影響的分類開一串影響確認串、一位有定案權限的成員確認一次即可（D148、D151），是 27 的通用規則。",
+  "notes": "出處：13 §6 影響範圍、演進時的影響（D161、D172、D475）；21 §5（D95、D147：草圖不算受影響）。套件是整包程式碼，從 manifest 看不出哪個 widget 的實作改了，所以不照 widget 逐一判斷。D475 只把 Partition 換成應用，應用那一串照舊用 config 分類；應用本身的寫入屬於哪個權限分類是 14 §2 的〔待討論〕。每個受影響的分類開一串影響確認串、一位有定案權限的成員確認一次即可（D148、D151），是 27 的通用規則。",
   "parent": "01a28650-37f7-70d0-ac75-f42236d18102",
   "rank": "aA",
   "statement": [
@@ -123,19 +169,25 @@
       "ref": "01a28650-37f7-70bd-a515-bf1c35c4ca8d"
     },
     {
-      "text": " 的版本時，指定它的 Partition 底下所有 "
+      "text": " 的版本時，指定它的 "
+    },
+    {
+      "ref": "01a2b1e9-0108-726c-8477-8245ec5652f2"
+    },
+    {
+      "text": " 底下所有 "
     },
     {
       "ref": "01a28667-ae24-74a4-93b2-5084c6913c58"
     },
     {
-      "text": " 都算受影響，屬於 ui 分類；指定它的 Partition 本身也算受影響，屬於 config 分類；"
+      "text": " 都算受影響，屬於 ui 分類；指定它的應用本身也算受影響，屬於 config 分類；"
     },
     {
       "ref": "01a284fa-7286-752e-b328-6b5032959d4f"
     },
     {
-      "text": " 和其他 Partition 底下的 "
+      "text": " 和其他應用底下的 "
     },
     {
       "ref": "01a28667-ae24-74a3-958c-f70cf252cea8"

@@ -1,0 +1,77 @@
+{
+  "definition": [
+    {
+      "text": "UI 模組的具名資源，代表一個有畫面的前端，例如前台、後台管理介面。"
+    }
+  ],
+  "id": "01a2b1e9-0108-726c-8477-8245ec5652f2",
+  "key": "apps",
+  "notes": "出處：14 §2 第 0 點（D475 第 (2) 點，識別名稱 app）；13 §3.4。欄位是模型讀的部分：應用存在哪裡、用哪個 MCP 工具寫、屬於哪個權限分類是第 2 階段設計時才定的〔待討論〕，欄位的名稱不是儲存格式。沒有放 Locale：應用的 Locale 集合（包括預設 Locale）怎麼由多份字典組成還沒定（D475 第 (3) 點）。",
+  "title": "應用",
+  "type": {
+    "fields": [
+      {
+        "id": "01a2b1e9-0978-735f-942a-b36bf8f52409",
+        "key": "id",
+        "title": "內部 ID",
+        "type": {
+          "type": "text"
+        }
+      },
+      {
+        "id": "01a2b1e9-0978-7360-961b-9578f3a35aa4",
+        "key": "name",
+        "title": "名稱",
+        "type": {
+          "type": "text"
+        }
+      },
+      {
+        "id": "01a2b1e9-0978-7361-b3ea-634df969357c",
+        "key": "designSystem",
+        "title": "指定的 Design System",
+        "type": {
+          "list": "01a2b1e9-0108-726d-835d-b5152082da55",
+          "optional": true,
+          "type": "ref"
+        }
+      },
+      {
+        "id": "01a2b1e9-0978-7362-8369-49d87c465faa",
+        "key": "dictionaries",
+        "title": "使用的字典",
+        "type": {
+          "of": {
+            "list": "01a2b1e9-0108-7271-bf06-74db1e25a566",
+            "type": "ref"
+          },
+          "type": "set"
+        }
+      },
+      {
+        "id": "01a2b1e9-0978-7363-9271-480175318ce1",
+        "key": "evidenceViewports",
+        "title": "正式證據選用的 viewport",
+        "type": {
+          "of": {
+            "type": "text"
+          },
+          "type": "set"
+        }
+      },
+      {
+        "id": "01a2b1e9-0978-7364-8ae2-0dd96ef7f558",
+        "key": "evidenceThemes",
+        "title": "正式證據選用的主題",
+        "type": {
+          "of": {
+            "type": "text"
+          },
+          "type": "set"
+        }
+      }
+    ],
+    "identity": "01a2b1e9-0978-735f-942a-b36bf8f52409",
+    "type": "list"
+  }
+}

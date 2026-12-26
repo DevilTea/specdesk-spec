@@ -1,4 +1,23 @@
 {
+  "anchors": [
+    {
+      "kind": "effect",
+      "operationId": "01a2b1e9-0108-727d-8c32-0d66e37602c6",
+      "outcome": "01a2b1e9-097a-761c-bf3d-26af5bf1ee22"
+    },
+    {
+      "kind": "choice",
+      "operationId": "01a2b1e9-0108-727d-8c32-0d66e37602c6",
+      "outcome": "01a2b1e9-097a-761c-bf3d-26af5bf1ee22",
+      "predicate": "01a2b1e9-31c7-7303-90ef-14c450b634de"
+    },
+    {
+      "kind": "invariant",
+      "operationId": "01a2b1e9-0108-727d-8c32-0d66e37602c6",
+      "outcome": "01a2b1e9-097a-761c-bf3d-26af5bf1ee22",
+      "predicate": "01a2b1ec-90b0-7177-8b89-019fcb9d3f0a"
+    }
+  ],
   "decisionTable": {
     "hitPolicy": "unique",
     "id": "01a284fa-75f3-72d6-a974-15736df8c97d",
@@ -109,8 +128,397 @@
     ],
     "title": "草圖 widget 轉正後的結果"
   },
+  "expression": {
+    "effects": [
+      {
+        "outcome": "01a2b1e9-097a-761c-bf3d-26af5bf1ee22",
+        "set": {
+          "01a2b1e9-0108-7270-8ca5-c485608ad59c": {
+            "formula": "01a2b1e9-31c7-7302-ad95-c900deb9795e"
+          }
+        }
+      }
+    ],
+    "formulas": {
+      "01a2b1e9-31c7-7302-ad95-c900deb9795e": {
+        "expression": {
+          "args": [
+            {
+              "as": "w",
+              "list": "01a2b1e9-0108-7270-8ca5-c485608ad59c",
+              "of": {
+                "record": {
+                  "01a2b1e9-0979-7323-9da6-dff653ba7970": {
+                    "field": "01a2b1e9-0979-7323-9da6-dff653ba7970",
+                    "of": "w"
+                  },
+                  "01a2b1e9-0979-7324-82c8-3c1dfb415513": {
+                    "field": "01a2b1e9-0979-7324-82c8-3c1dfb415513",
+                    "of": "w"
+                  },
+                  "01a2b1e9-0979-7325-a542-1b9087184217": {
+                    "condition": {
+                      "args": [
+                        {
+                          "field": "01a2b1e9-0979-7324-82c8-3c1dfb415513",
+                          "of": "w"
+                        },
+                        {
+                          "noun": "01a2b1e9-0108-7276-b33a-ba83fa67c7ff"
+                        }
+                      ],
+                      "op": "eq"
+                    },
+                    "else": {
+                      "field": "01a2b1e9-0979-7325-a542-1b9087184217",
+                      "of": "w"
+                    },
+                    "op": "if",
+                    "then": {
+                      "args": [
+                        {
+                          "as": "p",
+                          "first": true,
+                          "list": "01a2b1e9-0108-7277-87b6-608f53cdc440",
+                          "of": {
+                            "field": "01a2b1e9-0979-7330-acdf-b51c3177ba60",
+                            "of": "p"
+                          },
+                          "op": "collect",
+                          "orderBy": [
+                            {
+                              "by": {
+                                "field": "01a2b1e9-0979-732e-9209-7b1ec2240b9a",
+                                "of": "p"
+                              }
+                            }
+                          ],
+                          "where": {
+                            "args": [
+                              {
+                                "args": [
+                                  {
+                                    "field": "01a2b1e9-0979-732e-9209-7b1ec2240b9a",
+                                    "of": "p"
+                                  },
+                                  {
+                                    "field": "01a2b1e9-0979-7323-9da6-dff653ba7970",
+                                    "of": "w"
+                                  }
+                                ],
+                                "op": "eq"
+                              },
+                              {
+                                "args": [
+                                  {
+                                    "field": "01a2b1e9-0979-732f-b00f-9ceb1cc682cc",
+                                    "of": "p"
+                                  },
+                                  [
+                                    {
+                                      "literal": {
+                                        "type": "enum",
+                                        "value": "01a284fa-7288-763a-8578-265cd1670184"
+                                      }
+                                    },
+                                    {
+                                      "literal": {
+                                        "type": "enum",
+                                        "value": "01a284fa-7288-763b-8444-abd0cab552a6"
+                                      }
+                                    }
+                                  ]
+                                ],
+                                "op": "in"
+                              }
+                            ],
+                            "op": "all"
+                          }
+                        },
+                        {
+                          "field": "01a2b1e9-0979-7325-a542-1b9087184217",
+                          "of": "w"
+                        }
+                      ],
+                      "op": "coalesce"
+                    }
+                  }
+                }
+              },
+              "op": "collect",
+              "where": {
+                "args": [
+                  {
+                    "args": [
+                      {
+                        "args": [
+                          {
+                            "field": "01a2b1e9-0979-7324-82c8-3c1dfb415513",
+                            "of": "w"
+                          },
+                          {
+                            "noun": "01a2b1e9-0108-7276-b33a-ba83fa67c7ff"
+                          }
+                        ],
+                        "op": "eq"
+                      },
+                      {
+                        "as": "p",
+                        "holds": {
+                          "args": [
+                            {
+                              "args": [
+                                {
+                                  "field": "01a2b1e9-0979-732e-9209-7b1ec2240b9a",
+                                  "of": "p"
+                                },
+                                {
+                                  "field": "01a2b1e9-0979-7323-9da6-dff653ba7970",
+                                  "of": "w"
+                                }
+                              ],
+                              "op": "eq"
+                            },
+                            {
+                              "args": [
+                                {
+                                  "field": "01a2b1e9-0979-732f-b00f-9ceb1cc682cc",
+                                  "of": "p"
+                                },
+                                [
+                                  {
+                                    "literal": {
+                                      "type": "enum",
+                                      "value": "01a284fa-7288-763c-90cf-c001c2c5105c"
+                                    }
+                                  }
+                                ]
+                              ],
+                              "op": "in"
+                            }
+                          ],
+                          "op": "all"
+                        },
+                        "list": "01a2b1e9-0108-7277-87b6-608f53cdc440",
+                        "op": "exists"
+                      }
+                    ],
+                    "op": "all"
+                  }
+                ],
+                "op": "not"
+              }
+            },
+            {
+              "as": "c",
+              "list": "01a2b1e9-0108-7278-b8d0-a021af1d9608",
+              "of": {
+                "record": {
+                  "01a2b1e9-0979-7323-9da6-dff653ba7970": {
+                    "args": [
+                      {
+                        "as": "n",
+                        "first": true,
+                        "list": "01a2b1e9-0108-7279-af4b-9edd5dc0e177",
+                        "of": {
+                          "field": "01a2b1e9-097a-7612-8613-c39fd84d105a",
+                          "of": "n"
+                        },
+                        "op": "collect",
+                        "orderBy": [
+                          {
+                            "by": {
+                              "field": "01a2b1e9-097a-7611-babb-10c018ccfae7",
+                              "of": "n"
+                            }
+                          }
+                        ],
+                        "where": {
+                          "args": [
+                            {
+                              "field": "01a2b1e9-097a-7611-babb-10c018ccfae7",
+                              "of": "n"
+                            },
+                            {
+                              "field": "01a2b1e9-0979-7333-bf31-21c8ac3f6049",
+                              "of": "c"
+                            }
+                          ],
+                          "op": "eq"
+                        }
+                      },
+                      {
+                        "field": "01a2b1e9-0979-7333-bf31-21c8ac3f6049",
+                        "of": "c"
+                      }
+                    ],
+                    "op": "coalesce"
+                  },
+                  "01a2b1e9-0979-7324-82c8-3c1dfb415513": {
+                    "noun": "01a2b1e9-0108-7276-b33a-ba83fa67c7ff"
+                  },
+                  "01a2b1e9-0979-7325-a542-1b9087184217": {
+                    "field": "01a2b1e9-0979-7334-9d66-6b344a586247",
+                    "of": "c"
+                  }
+                }
+              },
+              "op": "collect"
+            }
+          ],
+          "op": "concat"
+        },
+        "key": "widgetsAfterPromotion",
+        "title": "轉正之後的 widget",
+        "type": {
+          "noun": "01a2b1e9-0108-7270-8ca5-c485608ad59c"
+        }
+      }
+    },
+    "predicates": {
+      "01a2b1e9-31c7-7303-90ef-14c450b634de": {
+        "key": "newSubtreeWidgetIdsFit",
+        "predicate": {
+          "args": [
+            {
+              "as": "c",
+              "holds": {
+                "as": "n",
+                "holds": {
+                  "args": [
+                    {
+                      "field": "01a2b1e9-097a-7611-babb-10c018ccfae7",
+                      "of": "n"
+                    },
+                    {
+                      "field": "01a2b1e9-0979-7333-bf31-21c8ac3f6049",
+                      "of": "c"
+                    }
+                  ],
+                  "op": "eq"
+                },
+                "list": "01a2b1e9-0108-7279-af4b-9edd5dc0e177",
+                "op": "exists"
+              },
+              "list": "01a2b1e9-0108-7278-b8d0-a021af1d9608",
+              "op": "forall"
+            },
+            {
+              "as": "n",
+              "holds": {
+                "args": [
+                  {
+                    "args": [
+                      {
+                        "as": "w",
+                        "holds": {
+                          "args": [
+                            {
+                              "field": "01a2b1e9-0979-7323-9da6-dff653ba7970",
+                              "of": "w"
+                            },
+                            {
+                              "field": "01a2b1e9-097a-7612-8613-c39fd84d105a",
+                              "of": "n"
+                            }
+                          ],
+                          "op": "eq"
+                        },
+                        "list": "01a2b1e9-0108-7270-8ca5-c485608ad59c",
+                        "op": "exists"
+                      }
+                    ],
+                    "op": "not"
+                  },
+                  {
+                    "as": "m",
+                    "holds": {
+                      "args": [
+                        {
+                          "args": [
+                            {
+                              "field": "01a2b1e9-097a-7611-babb-10c018ccfae7",
+                              "of": "m"
+                            },
+                            {
+                              "field": "01a2b1e9-097a-7611-babb-10c018ccfae7",
+                              "of": "n"
+                            }
+                          ],
+                          "op": "eq"
+                        },
+                        {
+                          "args": [
+                            {
+                              "field": "01a2b1e9-097a-7612-8613-c39fd84d105a",
+                              "of": "m"
+                            },
+                            {
+                              "field": "01a2b1e9-097a-7612-8613-c39fd84d105a",
+                              "of": "n"
+                            }
+                          ],
+                          "op": "neq"
+                        }
+                      ],
+                      "op": "any"
+                    },
+                    "list": "01a2b1e9-0108-7279-af4b-9edd5dc0e177",
+                    "op": "forall"
+                  }
+                ],
+                "op": "all"
+              },
+              "list": "01a2b1e9-0108-7279-af4b-9edd5dc0e177",
+              "op": "forall"
+            }
+          ],
+          "op": "all"
+        },
+        "title": "子節點的 Widget ID 都是新的"
+      },
+      "01a2b1ec-90b0-7177-8b89-019fcb9d3f0a": {
+        "key": "widgetIdsAreUnique",
+        "predicate": {
+          "as": "a",
+          "holds": {
+            "args": [
+              {
+                "as": "b",
+                "list": "01a2b1e9-0108-7270-8ca5-c485608ad59c",
+                "op": "count",
+                "where": {
+                  "args": [
+                    {
+                      "field": "01a2b1e9-0979-7323-9da6-dff653ba7970",
+                      "of": "b"
+                    },
+                    {
+                      "field": "01a2b1e9-0979-7323-9da6-dff653ba7970",
+                      "of": "a"
+                    }
+                  ],
+                  "op": "eq"
+                }
+              },
+              {
+                "literal": {
+                  "type": "integer",
+                  "value": "1"
+                }
+              }
+            ],
+            "op": "eq"
+          },
+          "list": "01a2b1e9-0108-7270-8ca5-c485608ad59c",
+          "op": "forall"
+        },
+        "title": "Widget ID 不重複"
+      }
+    }
+  },
   "id": "01a284fa-7287-7180-ac02-fd6364434ab2",
-  "notes": "出處：12 §3.1 的「輸入」表（D94）。Design System 裡找不到對應的 widget 時就先不指定（§3.1 第 1 列）。",
+  "notes": "出處：12 §3.1 的「輸入」表（D94）。Design System 裡找不到對應的 widget 時就先不指定（§3.1 第 1 列）。決策表判斷一個草圖 widget 的結果；公式 widgetsAfterPromotion 算整張草圖轉正之後有哪些 widget。子節點沒有配到 ID 的情況由 choice 的 Predicate 排除，公式裡的 coalesce 只是讓它在任何輸入下都有值。沒有查完的部分：系統對每一種輸入是不是都挑得到一組新的 ID（operation.choice_check_incomplete）。檢查器只能替單一的文字或整數挑新值，還不能替清單的每一項各挑一個，所以這一點只有例子列檢查。連帶沒有查完的：轉正之後 Widget ID 不重複（widgetIdsAreUnique）只在假設挑得到的前提下成立，沒有證明，報成 anchor.invariant_proof_incomplete，目前只有例子列支持；Rule 01a284fa-7287-7183-96b8-bf618928bc32 的 effect 也一樣。",
   "parent": "01a284fa-7287-7166-8782-6bae930942f9",
   "rank": "a4",
   "statement": [

@@ -1,117 +1,464 @@
 {
-  "decisionTable": {
-    "hitPolicy": "unique",
-    "id": "01a284fa-75f4-7384-9e91-fa8e0f084370",
-    "inputs": [
+  "anchors": [
+    {
+      "kind": "condition",
+      "operationId": "01a2b1e9-0108-727d-8c32-0d66e37602c6",
+      "outcome": "01a2b1e9-097a-761b-bf22-9e899590372a",
+      "predicate": "01a2b1e9-31c7-7308-90ff-c76948010045"
+    },
+    {
+      "kind": "effect",
+      "operationId": "01a2b1e9-0108-727d-8c32-0d66e37602c6",
+      "outcome": "01a2b1e9-097a-761b-bf22-9e899590372a"
+    }
+  ],
+  "expression": {
+    "effects": [
       {
-        "id": "01a284fa-75f4-7385-9047-ba248692b85f",
-        "source": {
-          "noun": "01a284fa-7287-715e-b661-08ded0c65371"
-        }
-      },
-      {
-        "id": "01a284fa-75f4-7386-b28e-f1a461f274f9",
-        "source": {
-          "noun": "01a284fa-7287-715f-8eae-f09915859855"
+        "outcome": "01a2b1e9-097a-761b-bf22-9e899590372a",
+        "set": {
+          "01a2b1e9-0108-727b-87a1-148a508cc4a1": {
+            "formula": "01a2b1e9-31c7-7306-8356-8ffb9c39ca39"
+          }
         }
       }
     ],
-    "key": "promotionKeyConflictOutcome",
-    "outputs": [
-      {
-        "id": "01a284fa-75f4-7387-9927-12b41ff0379b",
-        "key": "result",
-        "title": "結果",
-        "type": {
-          "type": "enum",
-          "values": [
-            {
-              "id": "01a284fa-75f4-7388-b262-b33bc0772078",
-              "title": "新增 key",
-              "value": "addKey"
-            },
-            {
-              "id": "01a284fa-75f4-7389-8597-065ce379e31c",
-              "title": "重用既有的 key",
-              "value": "reuseKey"
-            },
-            {
-              "id": "01a284fa-75f4-738a-b10b-96e3f846dba1",
-              "title": "拒絕整個轉正",
-              "value": "refusePromotion"
+    "formulas": {
+      "01a2b1e9-31c7-7306-8356-8ffb9c39ca39": {
+        "expression": {
+          "as": "t",
+          "list": "01a2b1e9-0108-727a-892f-65e0ea99c79a",
+          "of": {
+            "record": {
+              "01a2b1e9-097a-7616-96dd-b68c4e5fa41a": {
+                "field": "01a2b1e9-097a-7613-ac8b-e1c6616c1106",
+                "of": "t"
+              },
+              "01a2b1e9-097a-7617-ada5-e8f0b1fdaed3": {
+                "field": "01a2b1e9-097a-7614-9fb1-6d157aab9ab7",
+                "of": "t"
+              }
             }
-          ]
+          },
+          "op": "collect",
+          "where": {
+            "args": [
+              {
+                "args": [
+                  {
+                    "noun": "01a28686-9afb-7676-b81c-a3860b5416cc"
+                  },
+                  {
+                    "literal": {
+                      "type": "boolean",
+                      "value": true
+                    }
+                  }
+                ],
+                "op": "eq"
+              },
+              {
+                "args": [
+                  {
+                    "field": "01a2b1e9-097a-7615-b90f-f98ac9a70c53",
+                    "of": "t"
+                  },
+                  {
+                    "literal": {
+                      "type": "boolean",
+                      "value": false
+                    }
+                  }
+                ],
+                "op": "eq"
+              },
+              {
+                "as": "e",
+                "holds": {
+                  "args": [
+                    {
+                      "args": [
+                        {
+                          "field": "01a2b1e9-0979-732b-b70d-a767003ed7e7",
+                          "of": "e"
+                        },
+                        {
+                          "field": "01a2b1e9-097a-7613-ac8b-e1c6616c1106",
+                          "of": "t"
+                        }
+                      ],
+                      "op": "eq"
+                    },
+                    {
+                      "args": [
+                        {
+                          "field": "01a2b1e9-0979-732a-a2c1-943075bedefd",
+                          "of": "e"
+                        },
+                        {
+                          "field": "01a2b1e9-0979-7329-b4d6-a679e7679373",
+                          "follow": [
+                            "01a2b1e9-0979-7327-8f94-57e0bb01447d"
+                          ],
+                          "of": "e"
+                        }
+                      ],
+                      "op": "eq"
+                    },
+                    {
+                      "args": [
+                        {
+                          "field": "01a2b1e9-0979-732c-842e-723c713586b6",
+                          "of": "e"
+                        },
+                        {
+                          "field": "01a2b1e9-097a-7614-9fb1-6d157aab9ab7",
+                          "of": "t"
+                        }
+                      ],
+                      "op": "neq"
+                    },
+                    {
+                      "as": "v",
+                      "holds": {
+                        "args": [
+                          {
+                            "args": [
+                              {
+                                "field": "01a2b1e9-0978-736c-afbb-4e8af4ab62ba",
+                                "of": "v"
+                              },
+                              {
+                                "noun": "01a2b1e9-0108-7276-b33a-ba83fa67c7ff"
+                              }
+                            ],
+                            "op": "eq"
+                          },
+                          {
+                            "args": [
+                              {
+                                "field": "01a2b1e9-0978-736d-a68c-64972dc33a25",
+                                "follow": [
+                                  "01a2b1e9-0978-7362-8369-49d87c465faa"
+                                ],
+                                "of": "v"
+                              },
+                              {
+                                "field": "01a2b1e9-0979-7329-b4d6-a679e7679373",
+                                "of": "e"
+                              }
+                            ],
+                            "op": "contains"
+                          }
+                        ],
+                        "op": "all"
+                      },
+                      "list": "01a2b1e9-0108-726f-a6bb-cd520352ffc3",
+                      "op": "exists"
+                    }
+                  ],
+                  "op": "all"
+                },
+                "list": "01a2b1e9-0108-7272-aca0-8b281881293c",
+                "op": "exists"
+              }
+            ],
+            "op": "all"
+          }
+        },
+        "key": "conflictingTexts",
+        "title": "文字衝突的 key",
+        "type": {
+          "noun": "01a2b1e9-0108-727b-87a1-148a508cc4a1"
+        }
+      },
+      "01a2b1e9-31c7-7307-b694-a4c3b8281dce": {
+        "expression": {
+          "as": "t",
+          "list": "01a2b1e9-0108-727a-892f-65e0ea99c79a",
+          "of": {
+            "record": {
+              "01a2b1e9-31c8-70ed-a6a4-af3f40fae437": {
+                "field": "01a2b1e9-097a-7613-ac8b-e1c6616c1106",
+                "of": "t"
+              },
+              "01a2b1e9-31c8-70ee-a078-b4d212054371": {
+                "field": "01a2b1e9-097a-7614-9fb1-6d157aab9ab7",
+                "of": "t"
+              }
+            }
+          },
+          "op": "collect",
+          "where": {
+            "args": [
+              {
+                "args": [
+                  {
+                    "noun": "01a28686-9afb-7676-b81c-a3860b5416cc"
+                  },
+                  {
+                    "literal": {
+                      "type": "boolean",
+                      "value": true
+                    }
+                  }
+                ],
+                "op": "eq"
+              },
+              {
+                "args": [
+                  {
+                    "as": "e",
+                    "holds": {
+                      "args": [
+                        {
+                          "args": [
+                            {
+                              "field": "01a2b1e9-0979-732b-b70d-a767003ed7e7",
+                              "of": "e"
+                            },
+                            {
+                              "field": "01a2b1e9-097a-7613-ac8b-e1c6616c1106",
+                              "of": "t"
+                            }
+                          ],
+                          "op": "eq"
+                        },
+                        {
+                          "args": [
+                            {
+                              "field": "01a2b1e9-0979-732a-a2c1-943075bedefd",
+                              "of": "e"
+                            },
+                            {
+                              "field": "01a2b1e9-0979-7329-b4d6-a679e7679373",
+                              "follow": [
+                                "01a2b1e9-0979-7327-8f94-57e0bb01447d"
+                              ],
+                              "of": "e"
+                            }
+                          ],
+                          "op": "eq"
+                        },
+                        {
+                          "as": "v",
+                          "holds": {
+                            "args": [
+                              {
+                                "args": [
+                                  {
+                                    "field": "01a2b1e9-0978-736c-afbb-4e8af4ab62ba",
+                                    "of": "v"
+                                  },
+                                  {
+                                    "noun": "01a2b1e9-0108-7276-b33a-ba83fa67c7ff"
+                                  }
+                                ],
+                                "op": "eq"
+                              },
+                              {
+                                "args": [
+                                  {
+                                    "field": "01a2b1e9-0978-736d-a68c-64972dc33a25",
+                                    "follow": [
+                                      "01a2b1e9-0978-7362-8369-49d87c465faa"
+                                    ],
+                                    "of": "v"
+                                  },
+                                  {
+                                    "field": "01a2b1e9-0979-7329-b4d6-a679e7679373",
+                                    "of": "e"
+                                  }
+                                ],
+                                "op": "contains"
+                              }
+                            ],
+                            "op": "all"
+                          },
+                          "list": "01a2b1e9-0108-726f-a6bb-cd520352ffc3",
+                          "op": "exists"
+                        }
+                      ],
+                      "op": "all"
+                    },
+                    "list": "01a2b1e9-0108-7272-aca0-8b281881293c",
+                    "op": "exists"
+                  }
+                ],
+                "op": "not"
+              }
+            ],
+            "op": "all"
+          }
+        },
+        "key": "textsToAddOnPromotion",
+        "title": "要新增到字典的 key",
+        "type": {
+          "fields": [
+            {
+              "id": "01a2b1e9-31c8-70ed-a6a4-af3f40fae437",
+              "key": "key",
+              "title": "i18n key",
+              "type": {
+                "type": "text"
+              }
+            },
+            {
+              "id": "01a2b1e9-31c8-70ee-a078-b4d212054371",
+              "key": "text",
+              "title": "文字",
+              "type": {
+                "type": "text"
+              }
+            }
+          ],
+          "type": "list"
         }
       }
-    ],
-    "rules": [
-      {
-        "id": "01a284fa-75f4-738b-b3ed-d014133e5a3d",
-        "key": "absent",
-        "then": {
-          "01a284fa-75f4-7387-9927-12b41ff0379b": "01a284fa-75f4-7388-b262-b33bc0772078"
+    },
+    "predicates": {
+      "01a2b1e9-31c7-7308-90ff-c76948010045": {
+        "key": "noKeyTextConflict",
+        "predicate": {
+          "args": [
+            {
+              "as": "t",
+              "holds": {
+                "args": [
+                  {
+                    "args": [
+                      {
+                        "noun": "01a28686-9afb-7676-b81c-a3860b5416cc"
+                      },
+                      {
+                        "literal": {
+                          "type": "boolean",
+                          "value": true
+                        }
+                      }
+                    ],
+                    "op": "eq"
+                  },
+                  {
+                    "args": [
+                      {
+                        "field": "01a2b1e9-097a-7615-b90f-f98ac9a70c53",
+                        "of": "t"
+                      },
+                      {
+                        "literal": {
+                          "type": "boolean",
+                          "value": false
+                        }
+                      }
+                    ],
+                    "op": "eq"
+                  },
+                  {
+                    "as": "e",
+                    "holds": {
+                      "args": [
+                        {
+                          "args": [
+                            {
+                              "field": "01a2b1e9-0979-732b-b70d-a767003ed7e7",
+                              "of": "e"
+                            },
+                            {
+                              "field": "01a2b1e9-097a-7613-ac8b-e1c6616c1106",
+                              "of": "t"
+                            }
+                          ],
+                          "op": "eq"
+                        },
+                        {
+                          "args": [
+                            {
+                              "field": "01a2b1e9-0979-732a-a2c1-943075bedefd",
+                              "of": "e"
+                            },
+                            {
+                              "field": "01a2b1e9-0979-7329-b4d6-a679e7679373",
+                              "follow": [
+                                "01a2b1e9-0979-7327-8f94-57e0bb01447d"
+                              ],
+                              "of": "e"
+                            }
+                          ],
+                          "op": "eq"
+                        },
+                        {
+                          "args": [
+                            {
+                              "field": "01a2b1e9-0979-732c-842e-723c713586b6",
+                              "of": "e"
+                            },
+                            {
+                              "field": "01a2b1e9-097a-7614-9fb1-6d157aab9ab7",
+                              "of": "t"
+                            }
+                          ],
+                          "op": "neq"
+                        },
+                        {
+                          "as": "v",
+                          "holds": {
+                            "args": [
+                              {
+                                "args": [
+                                  {
+                                    "field": "01a2b1e9-0978-736c-afbb-4e8af4ab62ba",
+                                    "of": "v"
+                                  },
+                                  {
+                                    "noun": "01a2b1e9-0108-7276-b33a-ba83fa67c7ff"
+                                  }
+                                ],
+                                "op": "eq"
+                              },
+                              {
+                                "args": [
+                                  {
+                                    "field": "01a2b1e9-0978-736d-a68c-64972dc33a25",
+                                    "follow": [
+                                      "01a2b1e9-0978-7362-8369-49d87c465faa"
+                                    ],
+                                    "of": "v"
+                                  },
+                                  {
+                                    "field": "01a2b1e9-0979-7329-b4d6-a679e7679373",
+                                    "of": "e"
+                                  }
+                                ],
+                                "op": "contains"
+                              }
+                            ],
+                            "op": "all"
+                          },
+                          "list": "01a2b1e9-0108-726f-a6bb-cd520352ffc3",
+                          "op": "exists"
+                        }
+                      ],
+                      "op": "all"
+                    },
+                    "list": "01a2b1e9-0108-7272-aca0-8b281881293c",
+                    "op": "exists"
+                  }
+                ],
+                "op": "all"
+              },
+              "list": "01a2b1e9-0108-727a-892f-65e0ea99c79a",
+              "op": "exists"
+            }
+          ],
+          "op": "not"
         },
-        "when": {
-          "01a284fa-75f4-7385-9047-ba248692b85f": "01a284fa-7288-763e-8079-003b56bb93a4"
-        },
-        "why": [
-          {
-            "text": "把文字抽成 key 寫進字典（12 §3、D49）。"
-          }
-        ]
-      },
-      {
-        "id": "01a284fa-75f4-738c-8f1b-cccb61eee9f9",
-        "key": "sameText",
-        "then": {
-          "01a284fa-75f4-7387-9927-12b41ff0379b": "01a284fa-75f4-7389-8597-065ce379e31c"
-        },
-        "when": {
-          "01a284fa-75f4-7385-9047-ba248692b85f": "01a284fa-7288-763f-9601-87aba493eab4"
-        },
-        "why": [
-          {
-            "text": "文字相同時重用那個 key（12 §3.1）。"
-          }
-        ]
-      },
-      {
-        "id": "01a284fa-75f4-738d-bc51-ea12510db9bc",
-        "key": "differentTextRefused",
-        "then": {
-          "01a284fa-75f4-7387-9927-12b41ff0379b": "01a284fa-75f4-738a-b10b-96e3f846dba1"
-        },
-        "when": {
-          "01a284fa-75f4-7385-9047-ba248692b85f": "01a284fa-7288-7640-ad15-1ff901f25e12",
-          "01a284fa-75f4-7386-b28e-f1a461f274f9": false
-        },
-        "why": [
-          {
-            "text": "文字不同時拒絕整個轉正操作，列出所有衝突（12 §3.1）。"
-          }
-        ]
-      },
-      {
-        "id": "01a284fa-75f4-738e-9ad7-c8056ca2c67a",
-        "key": "differentTextKept",
-        "then": {
-          "01a284fa-75f4-7387-9927-12b41ff0379b": "01a284fa-75f4-7389-8597-065ce379e31c"
-        },
-        "when": {
-          "01a284fa-75f4-7385-9047-ba248692b85f": "01a284fa-7288-7640-ad15-1ff901f25e12",
-          "01a284fa-75f4-7386-b28e-f1a461f274f9": true
-        },
-        "why": [
-          {
-            "text": "Agent 明確選擇沿用字典裡既有的文字（12 §3.1）。"
-          }
-        ]
+        "title": "抽出的 key 沒有文字衝突"
       }
-    ],
-    "title": "抽出的 key 和字典的比對"
+    }
   },
   "id": "01a284fa-7287-7184-8feb-a5d58c76f157",
-  "notes": "出處：12 §3.1「抽出的 key 已經存在」（D94）。整個拒絕是為了避免改到其他 View 的文案；被拒絕後 Agent 改用別的 key，或明確選擇沿用字典裡既有的文字。字典裡沒有這個 key 時新增它（12 §3、D49）；這時「沿用字典裡既有的文字」沒有對象，表格不看它。",
+  "notes": "出處：12 §3.1「抽出的 key 已經存在」（D94）；應用可以使用多份字典，照 15 §2.1（D475）看所屬應用使用的每一份。整個拒絕是為了避免改到其他 View 的文案；被拒絕後 Agent 改用別的 key，或明確選擇沿用字典裡既有的文字。「在字典裡」指字典的預設 Locale 有這個 key（15 §4）。字典裡沒有這個 key 時新增它（12 §3、D49）；寫進哪一份字典是〔待討論〕，見 Rule 01a284fa-7287-717f-a94e-39e82d3a292d。原本的決策表改成對每一筆抽出的文字判斷的公式和條件。",
   "parent": "01a284fa-7287-7166-8782-6bae930942f9",
   "rank": "a8",
   "statement": [
@@ -122,7 +469,13 @@
       "plain": "i18n"
     },
     {
-      "text": " 模組時，轉正抽出的 key 不在字典裡就新增；已經在字典裡時，預設 Locale 的文字相同就重用那個 key；文字不同時拒絕整個 "
+      "text": " 模組時，轉正抽出的 key 不在草圖所屬 "
+    },
+    {
+      "ref": "01a2b1e9-0108-726c-8477-8245ec5652f2"
+    },
+    {
+      "text": " 使用的字典裡就新增；已經在字典裡時，預設 Locale 的文字相同就重用那個 key；文字不同時拒絕整個 "
     },
     {
       "ref": "01a284fa-7287-715c-b3ef-60e1c0be25e3"

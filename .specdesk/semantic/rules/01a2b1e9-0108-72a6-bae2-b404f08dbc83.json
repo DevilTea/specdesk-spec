@@ -1,0 +1,67 @@
+{
+  "expression": {
+    "predicates": {
+      "01a2b1e9-31c7-7313-b21a-0404f9e9f601": {
+        "key": "coverageGapBlocksG2",
+        "predicate": {
+          "args": [
+            {
+              "args": [
+                {
+                  "noun": "01a2b1e9-0108-7288-9070-9baadc710fdc"
+                },
+                {
+                  "literal": {
+                    "type": "boolean",
+                    "value": true
+                  }
+                }
+              ],
+              "op": "eq"
+            },
+            {
+              "args": [
+                {
+                  "noun": "01a2b1e9-0108-7287-88f0-f7b85b00e73a"
+                },
+                {
+                  "noun": "01a2b1e9-0108-7286-a430-56ee1374c1b7"
+                }
+              ],
+              "op": "contains"
+            }
+          ],
+          "op": "all"
+        },
+        "title": "覆蓋缺口擋 G2"
+      }
+    }
+  },
+  "id": "01a2b1e9-0108-72a6-bae2-b404f08dbc83",
+  "notes": "出處：14 §2.3 檢查第 3 點（D469）、§4 第 5 點（D472）；01 §3 G2 的三列；21 §4 的 E 級；設定的名稱 handoff.blockingCoverageGaps 和種類見 D482 第 (1) 點。coverageGapKind 是整個設定的種類，這條只講 UI 模組的三種（uiRequirements、uiOutcomes、staleEvidence）；測試依據、範例的目標屬於核心，其他 Locale 的翻譯見 Rule 01a28686-9afb-7691-a78a-e03cb1dd49aa。「不擋寫入和 merge」沒有 Predicate：merge 的檢查只看 error 和新造成的已知矛盾（21 §4）。必須擷取的證據根本還沒有擷取時算不算這一種，RFC 只寫「過期」，見留言串 01a2b1f0-e240-7120-a185-942b311710ae。",
+  "parent": "01a2b1e9-0108-729e-bd6c-0c9de0b4c77c",
+  "rank": "a7",
+  "statement": [
+    {
+      "text": "UI 需求沒有覆蓋、操作的結果或 Lifecycle 的狀態沒有畫面、"
+    },
+    {
+      "ref": "01a28667-ae25-7509-986b-3ed701943e70"
+    },
+    {
+      "text": " 過期，都是覆蓋缺口：只報告，不擋寫入和 merge，預設也不擋 "
+    },
+    {
+      "plain": "G2"
+    },
+    {
+      "text": "；Workspace 設定列出那一種時才擋 "
+    },
+    {
+      "plain": "G2"
+    },
+    {
+      "text": "。"
+    }
+  ]
+}

@@ -8,7 +8,7 @@
             {
               "args": [
                 {
-                  "noun": "01a28667-ae25-7518-b536-2c4d74a25454"
+                  "noun": "01a28667-ae25-7519-9d1d-bc4907813923"
                 },
                 {
                   "literal": {
@@ -22,16 +22,92 @@
             {
               "args": [
                 {
-                  "noun": "01a28667-ae25-7519-9d1d-bc4907813923"
+                  "args": [
+                    {
+                      "noun": "01a2b1e9-0108-728c-88a0-daf5540e1c77"
+                    },
+                    {
+                      "literal": {
+                        "type": "boolean",
+                        "value": true
+                      }
+                    }
+                  ],
+                  "op": "eq"
                 },
                 {
-                  "literal": {
-                    "type": "boolean",
-                    "value": true
-                  }
+                  "args": [
+                    {
+                      "noun": "01a2b1e9-0108-728d-9937-2797807ebf1b"
+                    }
+                  ],
+                  "op": "isEmpty"
                 }
               ],
-              "op": "eq"
+              "op": "all"
+            },
+            {
+              "args": [
+                {
+                  "args": [
+                    {
+                      "args": [
+                        {
+                          "formula": "01a2b1e9-31c7-730e-a40d-2d07af46653c"
+                        }
+                      ],
+                      "op": "isEmpty"
+                    }
+                  ],
+                  "op": "not"
+                },
+                {
+                  "as": "a",
+                  "holds": {
+                    "args": [
+                      {
+                        "args": [
+                          {
+                            "args": [
+                              {
+                                "formula": "01a2b1e9-31c7-730e-a40d-2d07af46653c"
+                              },
+                              {
+                                "field": "01a2b1e9-0978-735f-942a-b36bf8f52409",
+                                "of": "a"
+                              }
+                            ],
+                            "op": "contains"
+                          }
+                        ],
+                        "op": "not"
+                      },
+                      {
+                        "as": "v",
+                        "holds": {
+                          "args": [
+                            {
+                              "field": "01a2b1e9-097b-7560-9762-786f0ba78214",
+                              "of": "v"
+                            },
+                            {
+                              "field": "01a2b1e9-0978-735f-942a-b36bf8f52409",
+                              "of": "a"
+                            }
+                          ],
+                          "op": "eq"
+                        },
+                        "list": "01a2b1e9-0108-728e-befe-541fb799a2ea",
+                        "op": "exists"
+                      }
+                    ],
+                    "op": "any"
+                  },
+                  "list": "01a2b1e9-0108-726c-8477-8245ec5652f2",
+                  "op": "forall"
+                }
+              ],
+              "op": "all"
             }
           ],
           "op": "any"
@@ -41,18 +117,24 @@
     }
   },
   "id": "01a28667-ae25-7539-b44e-d7ade06cc279",
-  "notes": "出處：01 §3 G2 的需求覆蓋（D84）；14 §2 第 2 點的 realizes；「不需要 UI」是 Rule 上的欄位（Rule 01a28413-c7dd-72b6-b648-bdf851de5c9d），由 Agent 設定、merge 時由人審查（D84）。G2 怎麼用這一項（是否阻擋）隨 01 寫。RFC 沒有寫清楚、這條沒有寫的（已回報）：Flow 的 realizes 算不算；realizes 指向 Feature 時，它底下的 Rule 算不算；草圖的 realizes 算不算；只限定在某些 Variant 或 widget 的 realizes 算不算。多個 Partition 時改成由 Feature 宣告需要 UI 的 Partition、每個 Partition 都要有 View 實現（D407 第 (1) 點），需要 Partition 的名詞，留給 20。",
+  "notes": "出處：01 §3 G2 的需求覆蓋（D84、D407 第 (1) 點、D475 第 (5) 點）；14 §2 第 2 點的 realizes。「不需要 UI」是 Rule 上的欄位（Rule 01a28413-c7dd-72b6-b648-bdf851de5c9d）。沒有覆蓋是覆蓋缺口，擋不擋 G2 見 Rule 01a2b1e9-0108-72a6-bae2-b404f08dbc83。RFC 沒有寫清楚、這條沒有寫的（留言串 01a2866a-7bec-7727-91bc-abcb4e36889f）：Flow 的 realizes 算不算；realizes 指向 Feature 時，它底下的 Rule 算不算；草圖的 realizes 算不算；只限定在某些 Variant 或 widget 的 realizes 算不算。改寫成空的算覆蓋，是 D407「包括都不需要」的字面。Feature 沒有宣告任何應用、Rule 也沒有改寫或標示時算成沒有覆蓋，是〔推論〕：沿用這條原本的寫法（沒有 View 實現、也沒有標示就不算），RFC 沒有寫，見留言串 01a2b1f0-def8-773d-b03d-aaa7f4625615。",
   "parent": "01a28667-ae25-751c-a29d-8459e034836c",
   "rank": "aD",
   "statement": [
     {
-      "text": "啟用 UI 模組時，一條 Rule 有 "
+      "text": "啟用 UI 模組時，一條 Rule 改寫成都不需要 UI、或標了「不需要 UI」，就算 UI 需求覆蓋；其他的 Rule 至少要有一個需要 UI 的 "
+    },
+    {
+      "ref": "01a2b1e9-0108-726c-8477-8245ec5652f2"
+    },
+    {
+      "text": "，而且每個需要的應用都有屬於那個應用的 "
     },
     {
       "ref": "01a28667-ae24-74a3-958c-f70cf252cea8"
     },
     {
-      "text": " 用 realizes 實現它，或標了「不需要 UI」，才算 UI 需求覆蓋。"
+      "text": " 用 realizes 實現它，才算覆蓋。"
     }
   ]
 }

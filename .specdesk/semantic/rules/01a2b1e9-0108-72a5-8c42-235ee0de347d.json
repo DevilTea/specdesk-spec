@@ -1,0 +1,99 @@
+{
+  "expression": {
+    "predicates": {
+      "01a2b1e9-31c7-7312-9327-10dcfe3a04fb": {
+        "key": "mentionedStatesAreShown",
+        "predicate": {
+          "as": "s",
+          "holds": {
+            "args": [
+              {
+                "args": [
+                  {
+                    "field": "01a2b1e9-097b-7552-aef2-db8ac8ca7fd8",
+                    "of": "s"
+                  },
+                  {
+                    "literal": {
+                      "type": "boolean",
+                      "value": false
+                    }
+                  }
+                ],
+                "op": "eq"
+              },
+              {
+                "as": "r",
+                "holds": {
+                  "args": [
+                    {
+                      "args": [
+                        {
+                          "field": "01a2b1e9-097b-754e-88b5-134294783e48",
+                          "follow": [
+                            "01a2b1e9-097a-761d-9982-7faebc9001c0"
+                          ],
+                          "of": "r"
+                        },
+                        [
+                          {
+                            "literal": {
+                              "type": "enum",
+                              "value": "01a2b1e9-097a-761e-96d5-d3f829570adf"
+                            }
+                          },
+                          {
+                            "literal": {
+                              "type": "enum",
+                              "value": "01a2b1e9-097a-761f-8407-826eaf9c1d8e"
+                            }
+                          }
+                        ]
+                      ],
+                      "op": "in"
+                    },
+                    {
+                      "args": [
+                        {
+                          "field": "01a2b1e9-097b-754e-88b5-134294783e48",
+                          "follow": [
+                            "01a2b1e9-097a-7624-b90e-2a63a66433f7"
+                          ],
+                          "of": "r"
+                        },
+                        {
+                          "field": "01a2b1e9-097b-7551-9cf6-c01003f91d55",
+                          "of": "s"
+                        }
+                      ],
+                      "op": "eq"
+                    }
+                  ],
+                  "op": "all"
+                },
+                "list": "01a2b1e9-0108-7280-a0e9-db32a6a5ea43",
+                "op": "exists"
+              }
+            ],
+            "op": "any"
+          },
+          "list": "01a2b1e9-0108-7285-ba23-b60adc6f6403",
+          "op": "forall"
+        },
+        "title": "提到的 member 的狀態都有畫面"
+      }
+    }
+  },
+  "id": "01a2b1e9-0108-72a5-8c42-235ee0de347d",
+  "notes": "出處：14 §2.3 檢查第 3 點（D469，E 級）。狀態用內部 ID 比對，ID 在不同 Lifecycle 之間不重複。這裡的 Variant 指同一個 View 裡的：RFC 沒有寫別的 View 的 Variant 算不算，見留言串 01a2b1f0-e0a9-77b9-a54e-3268b3fd857d。",
+  "parent": "01a2b1e9-0108-729e-bd6c-0c9de0b4c77c",
+  "rank": "a6",
+  "statement": [
+    {
+      "ref": "01a28667-ae25-7504-9c49-bbee249bba2d"
+    },
+    {
+      "text": " 的 represents 提到某份 Lifecycle 的一個 member 時，那個 member 可達的每個狀態都要有 Variant 呈現；沒有的是覆蓋缺口。"
+    }
+  ]
+}

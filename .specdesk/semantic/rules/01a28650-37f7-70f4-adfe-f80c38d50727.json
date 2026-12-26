@@ -5,66 +5,168 @@
   "expression": {
     "predicates": {
       "01a28650-3a7b-753b-81e5-e465bf406e99": {
-        "key": "formalViewMeetsG1",
+        "key": "formalViewsMeetG1",
         "predicate": {
-          "args": [
-            {
-              "args": [
-                {
-                  "noun": "01a28650-37f7-70ca-8555-1645626ade7f"
-                },
-                {
-                  "literal": {
-                    "type": "boolean",
-                    "value": true
+          "as": "v",
+          "holds": {
+            "args": [
+              {
+                "args": [
+                  {
+                    "field": "01a2b1e9-0978-736e-8375-cd81f341c221",
+                    "of": "v"
+                  },
+                  {
+                    "literal": {
+                      "type": "enum",
+                      "value": "01a28667-ae26-74e7-a71c-099246a1b603"
+                    }
                   }
-                }
-              ],
-              "op": "eq"
-            },
-            {
-              "args": [
-                {
-                  "noun": "01a284fa-7287-7161-87dc-27584dbc794e"
-                },
-                {
-                  "literal": {
-                    "type": "boolean",
-                    "value": true
+                ],
+                "op": "neq"
+              },
+              {
+                "args": [
+                  {
+                    "args": [
+                      {
+                        "field": "01a2b1e9-0978-736d-a68c-64972dc33a25",
+                        "follow": [
+                          "01a2b1e9-0978-7361-b3ea-634df969357c"
+                        ],
+                        "of": "v"
+                      }
+                    ],
+                    "op": "isPresent"
+                  },
+                  {
+                    "as": "s",
+                    "holds": {
+                      "args": [
+                        {
+                          "args": [
+                            {
+                              "field": "01a2b1e9-0978-7367-8c76-2fe3b524a495",
+                              "of": "s"
+                            },
+                            {
+                              "field": "01a2b1e9-0978-736d-a68c-64972dc33a25",
+                              "follow": [
+                                "01a2b1e9-0978-7361-b3ea-634df969357c",
+                                "01a2b1e9-0978-7366-9f4f-ccf974bd212f"
+                              ],
+                              "of": "v"
+                            }
+                          ],
+                          "op": "eq"
+                        },
+                        {
+                          "args": [
+                            {
+                              "field": "01a2b1e9-0978-7368-816b-44dd5daccf87",
+                              "of": "s"
+                            },
+                            {
+                              "literal": {
+                                "type": "boolean",
+                                "value": true
+                              }
+                            }
+                          ],
+                          "op": "eq"
+                        },
+                        {
+                          "as": "w",
+                          "holds": {
+                            "args": [
+                              {
+                                "args": [
+                                  {
+                                    "field": "01a2b1e9-0979-7324-82c8-3c1dfb415513",
+                                    "of": "w"
+                                  },
+                                  {
+                                    "field": "01a2b1e9-0978-736c-afbb-4e8af4ab62ba",
+                                    "of": "v"
+                                  }
+                                ],
+                                "op": "neq"
+                              },
+                              {
+                                "args": [
+                                  {
+                                    "field": "01a2b1e9-0978-7369-a22b-d20ccf1cd23c",
+                                    "of": "s"
+                                  },
+                                  {
+                                    "field": "01a2b1e9-0979-7325-a542-1b9087184217",
+                                    "of": "w"
+                                  }
+                                ],
+                                "op": "contains"
+                              }
+                            ],
+                            "op": "any"
+                          },
+                          "list": "01a2b1e9-0108-7270-8ca5-c485608ad59c",
+                          "op": "forall"
+                        }
+                      ],
+                      "op": "all"
+                    },
+                    "list": "01a2b1e9-0108-726e-b408-f57f9a0509c4",
+                    "op": "exists"
                   }
-                }
-              ],
-              "op": "eq"
-            }
-          ],
-          "op": "all"
+                ],
+                "op": "all"
+              }
+            ],
+            "op": "any"
+          },
+          "list": "01a2b1e9-0108-726f-a6bb-cd520352ffc3",
+          "op": "forall"
         },
-        "title": "正式 View 符合 G1"
+        "title": "正式 View 都符合 G1"
       }
     }
   },
   "id": "01a28650-37f7-70f4-adfe-f80c38d50727",
-  "notes": "出處：13 §1（2026-11-18 共識：畫正式 UI 之前必須先建立 Design System，它是 G1）、§6 G1 條件（D38、D52）；01 §3（D81）；14 §2 第 1 點。G1 以 Partition 為單位：只看 View 所屬 Partition 指定的 Design System。違反時寫入照樣進行、只產生診斷，merge 時必須沒有任何 G1 違反（D81），由名詞「merge 後的結果通過檢查」帶進合併前限制，所以 constrains Rule「merge 時一次檢查全部的合併前限制…」（01a276c4-ac9c-7101-a117-147770393b5f）。草圖不受 G1 限制，見 Rule 01a284fa-7287-716d-96ca-854cb21c255c。RFC 不清楚的地方（已回報）：根節點是 specdesk 內建的 View widget（D107），字面上不是「所屬 Partition 的 Design System 的 widget」；這裡讀成根 widget 不算在內，名詞「View 的 widget 都來自所屬 Partition 的 Design System」沒有寫明這一點。 根 widget 是名詞「內建的 View widget」（rootViewWidget，14 §2.2、D107）；它算不算在 G1 裡，仍是留言串 01a28653-117b 等 owner 回答的問題，這條和名詞「View 的 widget 都來自所屬 Partition 的 Design System」都不替它決定。",
+  "notes": "出處：13 §1（2026-11-18 共識：畫正式 UI 之前必須先建立 Design System，它是 G1）、§6 G1 條件（D38、D52、D475）；01 §3（D81）；14 §2 第 1 點。G1 以應用為單位：只看 View 所屬應用指定的 Design System；應用沒有指定 Design System 時，正式 View 沒有 widget 可以用，不符合 G1。違反時寫入照樣進行、只產生診斷，merge 時必須沒有任何 G1 違反（D81），由名詞「merge 後的結果通過檢查」帶進合併前限制，所以 constrains Rule「merge 時一次檢查全部的合併前限制…」（01a276c4-ac9c-7101-a117-147770393b5f）。草圖不受 G1 限制，見 Rule 01a284fa-7287-716d-96ca-854cb21c255c。根 widget（名詞 rootViewWidget，14 §2.2、D107）算不算在 G1 裡，是留言串 01a28653-117b-7369-953e-7dce84cce2f9 等 owner 回答的問題，這條不替它決定；同一串的另一題：應用指定的版本不可用、底下沒有正式 View 時算不算違反 G1，這條只講正式 View，也不決定。",
   "parent": "01a28650-37f7-70cf-b16c-149c06ab2ad9",
   "rank": "a8",
   "statement": [
     {
+      "text": "每個 "
+    },
+    {
       "ref": "01a28667-ae24-74a4-93b2-5084c6913c58"
     },
     {
-      "text": " 符合 "
+      "text": " 都要符合 "
     },
     {
       "plain": "G1"
     },
     {
-      "text": "："
+      "text": "：它的每個 widget 的類型都在所屬 "
     },
     {
-      "ref": "01a28650-37f7-70ca-8555-1645626ade7f"
+      "ref": "01a2b1e9-0108-726c-8477-8245ec5652f2"
     },
     {
-      "text": "，而且 "
+      "text": " 指定的 "
+    },
+    {
+      "ref": "01a28650-37f7-70bd-a515-bf1c35c4ca8d"
+    },
+    {
+      "text": " 目前版本的 "
+    },
+    {
+      "ref": "01a28650-37f7-70c2-9d35-21cbfcc74ebe"
+    },
+    {
+      "text": " 裡，而且 "
     },
     {
       "ref": "01a284fa-7287-7161-87dc-27584dbc794e"

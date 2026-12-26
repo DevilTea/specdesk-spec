@@ -1,0 +1,130 @@
+{
+  "demonstrates": [
+    "01a2b1e9-0108-72a2-a6ab-7b6cd662bd7d"
+  ],
+  "examples": {
+    "expects": [
+      {
+        "id": "01a2b1e9-89f5-71c9-bfce-92847b6da301",
+        "source": {
+          "predicate": "01a2b1e9-31c7-7310-82fd-abd9f119279f"
+        }
+      }
+    ],
+    "inputs": [
+      {
+        "id": "01a2b1e9-89f5-71c7-a8ca-40ddb901d189",
+        "source": {
+          "noun": "01a2b1e9-0108-7281-a276-0a5bf2f39f72"
+        }
+      },
+      {
+        "id": "01a2b1e9-89f5-71c8-a963-0010fb998609",
+        "source": {
+          "noun": "01a2b1e9-0108-7282-afee-3bc163f966c4"
+        }
+      }
+    ],
+    "rows": [
+      {
+        "expect": {
+          "01a2b1e9-89f5-71c9-bfce-92847b6da301": true
+        },
+        "id": "01a2b1e9-89f5-71ca-b680-34db01dabd44",
+        "source": "requirement",
+        "title": "都成立",
+        "values": {
+          "01a2b1e9-89f5-71c7-a8ca-40ddb901d189": true,
+          "01a2b1e9-89f5-71c8-a963-0010fb998609": true
+        }
+      },
+      {
+        "expect": {
+          "01a2b1e9-89f5-71c9-bfce-92847b6da301": false
+        },
+        "id": "01a2b1e9-89f5-71cb-91b9-eb74cc74bafb",
+        "source": "requirement",
+        "title": "寫成立，資料算出不成立",
+        "values": {
+          "01a2b1e9-89f5-71c7-a8ca-40ddb901d189": true,
+          "01a2b1e9-89f5-71c8-a963-0010fb998609": false
+        }
+      },
+      {
+        "expect": {
+          "01a2b1e9-89f5-71c9-bfce-92847b6da301": false
+        },
+        "id": "01a2b1e9-89f5-71cc-9b47-15e822656883",
+        "source": "requirement",
+        "title": "寫不成立，資料算出成立",
+        "values": {
+          "01a2b1e9-89f5-71c7-a8ca-40ddb901d189": false,
+          "01a2b1e9-89f5-71c8-a963-0010fb998609": true
+        }
+      },
+      {
+        "expect": {
+          "01a2b1e9-89f5-71c9-bfce-92847b6da301": true
+        },
+        "id": "01a2b1e9-89f5-71cd-b373-8a490017bce0",
+        "source": "requirement",
+        "title": "都不成立",
+        "values": {
+          "01a2b1e9-89f5-71c7-a8ca-40ddb901d189": false,
+          "01a2b1e9-89f5-71c8-a963-0010fb998609": false
+        }
+      }
+    ]
+  },
+  "given": [
+    {
+      "text": [
+        {
+          "ref": "01a28667-ae25-7504-9c49-bbee249bba2d"
+        },
+        {
+          "text": " refundable 的 represents 寫 Predicate「可以退款」是 "
+        },
+        {
+          "value": "01a2b1e9-89f5-71c7-a8ca-40ddb901d189"
+        }
+      ]
+    },
+    {
+      "text": [
+        {
+          "text": "拿它的範例資料求值，「可以退款」是 "
+        },
+        {
+          "value": "01a2b1e9-89f5-71c8-a963-0010fb998609"
+        }
+      ]
+    }
+  ],
+  "id": "01a2b1e9-859f-7076-8d5d-a4fb7770e322",
+  "then": [
+    {
+      "text": [
+        {
+          "text": "範例資料符合 represents："
+        },
+        {
+          "value": "01a2b1e9-89f5-71c9-bfce-92847b6da301"
+        },
+        {
+          "text": "；不符合時報成已知矛盾"
+        }
+      ]
+    }
+  ],
+  "title": "範例資料和 represents 寫的值不同",
+  "when": [
+    {
+      "text": [
+        {
+          "text": "specdesk 檢查這個 Variant"
+        }
+      ]
+    }
+  ]
+}

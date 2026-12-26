@@ -1,0 +1,79 @@
+{
+  "expression": {
+    "formulas": {
+      "01a2b1e9-31c7-730e-a40d-2d07af46653c": {
+        "expression": {
+          "condition": {
+            "args": [
+              {
+                "noun": "01a28667-ae25-7519-9d1d-bc4907813923"
+              },
+              {
+                "literal": {
+                  "type": "boolean",
+                  "value": true
+                }
+              }
+            ],
+            "op": "eq"
+          },
+          "else": {
+            "condition": {
+              "args": [
+                {
+                  "noun": "01a2b1e9-0108-728c-88a0-daf5540e1c77"
+                },
+                {
+                  "literal": {
+                    "type": "boolean",
+                    "value": true
+                  }
+                }
+              ],
+              "op": "eq"
+            },
+            "else": {
+              "noun": "01a2b1e9-0108-728b-93ae-d46ed7e45e9e"
+            },
+            "op": "if",
+            "then": {
+              "noun": "01a2b1e9-0108-728d-9937-2797807ebf1b"
+            }
+          },
+          "op": "if",
+          "then": {
+            "literal": {
+              "of": "text",
+              "type": "set",
+              "values": []
+            }
+          }
+        },
+        "key": "effectiveUiApps",
+        "title": "這條 Rule 需要 UI 的應用",
+        "type": {
+          "of": {
+            "list": "01a2b1e9-0108-726c-8477-8245ec5652f2",
+            "type": "ref"
+          },
+          "type": "set"
+        }
+      }
+    }
+  },
+  "id": "01a2b1e9-0108-729c-ba98-05df95ab601b",
+  "notes": "出處：01 §3「不需要 UI」、D407 第 (1) 點、D475 第 (5) 點。由 Agent 設定，merge 時由人審查（D84）。「都不需要」有兩種寫法：改寫成空的（D407 的字面），或既有的「不需要 UI」標示（D84）；兩種等價是〔推得：D84、D407〕，見留言串 01a2b1f0-def8-773d-b03d-aaa7f4625615。欄位的名稱和存放的地方 RFC 沒有寫。",
+  "parent": "01a28667-ae25-751c-a29d-8459e034836c",
+  "rank": "aCV",
+  "statement": [
+    {
+      "text": "Feature 宣告它在哪些 "
+    },
+    {
+      "ref": "01a2b1e9-0108-726c-8477-8245ec5652f2"
+    },
+    {
+      "text": " 需要 UI，底下的 Rule 沿用；個別 Rule 可以改寫成別的應用，也可以改寫成都不需要；標了「不需要 UI」的 Rule 也是都不需要。"
+    }
+  ]
+}

@@ -1,0 +1,82 @@
+{
+  "definition": [
+    {
+      "text": "一個 "
+    },
+    {
+      "ref": "01a28686-9afb-7673-a856-7ca1e5d6ae82"
+    },
+    {
+      "text": " 在一個 "
+    },
+    {
+      "ref": "01a28686-9afb-7671-9eaa-336f6a8f1c81"
+    },
+    {
+      "text": " 的文字裡，specdesk 解析出來的、用到變數的每一處。"
+    }
+  ],
+  "id": "01a2b1e9-0108-7295-a8aa-544c363bd64e",
+  "key": "messageVariables",
+  "notes": "出處：15 §2.2（D470）。只列 specdesk 解析出來的：manifest 沒有宣告 ICU MessageFormat、或這個 Locale 沒有文字時是空的。同一個值混用子集內和子集外的寫法時，子集內的那幾段算不算在內，RFC 沒有寫，見留言串 01a2b206-3cff-703e-87a7-30f4107f802a。",
+  "title": "文字用到的變數",
+  "type": {
+    "fields": [
+      {
+        "id": "01a2b1e9-097c-776f-8e9e-a080c900496a",
+        "key": "name",
+        "title": "變數名稱",
+        "type": {
+          "type": "text"
+        }
+      },
+      {
+        "id": "01a2b1e9-097c-7770-8551-7814b6f91407",
+        "key": "form",
+        "title": "寫法",
+        "type": {
+          "type": "enum",
+          "values": [
+            {
+              "id": "01a2b1e9-097c-7771-bbaf-872780395d79",
+              "title": "簡單變數",
+              "value": "simple"
+            },
+            {
+              "id": "01a2b1e9-097c-7772-aaf1-925387d225a0",
+              "title": "number",
+              "value": "number"
+            },
+            {
+              "id": "01a2b1e9-097c-7773-b189-0e91177b1560",
+              "title": "plural",
+              "value": "plural"
+            },
+            {
+              "id": "01a2b1e9-097c-7774-a354-e2221b0aa8e8",
+              "title": "select",
+              "value": "select"
+            }
+          ]
+        }
+      },
+      {
+        "id": "01a2b1e9-097c-7775-9b8d-3e95971a9159",
+        "key": "branches",
+        "title": "select 的分支",
+        "type": {
+          "of": {
+            "type": "text"
+          },
+          "onlyIf": {
+            "01a2b1e9-097c-7770-8551-7814b6f91407": [
+              "01a2b1e9-097c-7774-a354-e2221b0aa8e8"
+            ]
+          },
+          "type": "set"
+        }
+      }
+    ],
+    "type": "list"
+  }
+}

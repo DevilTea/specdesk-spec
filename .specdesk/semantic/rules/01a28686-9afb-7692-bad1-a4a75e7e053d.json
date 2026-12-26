@@ -1,6 +1,28 @@
 {
+  "expression": {
+    "predicates": {
+      "01a2b207-75d6-7665-9d51-f73a3b9c7a12": {
+        "key": "otherLocaleGapsBlockG2",
+        "predicate": {
+          "args": [
+            {
+              "noun": "01a2b1e9-0108-7287-88f0-f7b85b00e73a"
+            },
+            {
+              "literal": {
+                "type": "enum",
+                "value": "01a2b1e9-097b-7557-becd-8573c600a2ff"
+              }
+            }
+          ],
+          "op": "contains"
+        },
+        "title": "設定列出其他 Locale 的翻譯"
+      }
+    }
+  },
   "id": "01a28686-9afb-7692-bad1-a4a75e7e053d",
-  "notes": "出處：15 §4「只提示；…Workspace 設定可以改成擋 G2」（D160）；01 §3「預設只提示」。設定的效果寫在 Rule「View 引用的 i18n key 不在所屬 Partition 字典的 預設 Locale 裡是錯誤…」的決策表。",
+  "notes": "出處：15 §4「只提示；…Workspace 設定可以改成擋 G2」（D160）；01 §3「預設只提示」。設定的效果寫在 Rule 01a28686-9afb-7691-a78a-e03cb1dd49aa 的決策表。設定實際上是 handoff.blockingCoverageGaps 列出 otherLocales（D482 第 (1) 點，名詞 blockingCoverageGaps），沒有寫時是空的，所以預設是關的。",
   "parent": "01a28686-9afb-7681-acf3-fe45e0a99802",
   "rank": "a1",
   "statement": [
@@ -11,7 +33,7 @@
       "ref": "01a28686-9afb-767a-b1d6-d6ec31d1b025"
     },
     {
-      "text": " 預設是關的。"
+      "text": " 在設定列出「其他 Locale 的翻譯」這種覆蓋缺口時是開的；預設沒有列出，是關的。"
     }
   ]
 }

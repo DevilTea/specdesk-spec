@@ -1,0 +1,218 @@
+{
+  "expression": {
+    "predicates": {
+      "01a2b1e9-31c7-731b-afb8-9ed0fe28a05c": {
+        "key": "declaredVariablesAreUsed",
+        "predicate": {
+          "args": [
+            {
+              "args": [
+                {
+                  "predicate": "01a2b207-75d6-7666-bca5-411139975b96"
+                }
+              ],
+              "op": "not"
+            },
+            {
+              "as": "p",
+              "holds": {
+                "as": "v",
+                "holds": {
+                  "args": [
+                    {
+                      "field": "01a2b1e9-097c-776f-8e9e-a080c900496a",
+                      "of": "v"
+                    },
+                    {
+                      "field": "01a2b1e9-097c-7767-83e0-120d0c3bb9f6",
+                      "of": "p"
+                    }
+                  ],
+                  "op": "eq"
+                },
+                "list": "01a2b1e9-0108-7295-a8aa-544c363bd64e",
+                "op": "exists"
+              },
+              "list": "01a2b1e9-0108-7294-b057-3b3fc5d4eef3",
+              "op": "forall"
+            }
+          ],
+          "op": "any"
+        },
+        "title": "沒有漏掉宣告的變數"
+      },
+      "01a2b1e9-31c7-731c-8902-1d5d04c04109": {
+        "key": "selectCoversEnumValues",
+        "predicate": {
+          "as": "v",
+          "holds": {
+            "as": "p",
+            "holds": {
+              "args": [
+                {
+                  "args": [
+                    {
+                      "field": "01a2b1e9-097c-776f-8e9e-a080c900496a",
+                      "of": "v"
+                    },
+                    {
+                      "field": "01a2b1e9-097c-7767-83e0-120d0c3bb9f6",
+                      "of": "p"
+                    }
+                  ],
+                  "op": "neq"
+                },
+                {
+                  "args": [
+                    {
+                      "args": [
+                        {
+                          "field": "01a2b1e9-097c-7770-8551-7814b6f91407",
+                          "of": "v"
+                        },
+                        {
+                          "literal": {
+                            "type": "enum",
+                            "value": "01a2b1e9-097c-7774-a354-e2221b0aa8e8"
+                          }
+                        }
+                      ],
+                      "op": "neq"
+                    },
+                    {
+                      "args": [
+                        {
+                          "field": "01a2b1e9-097c-7768-962a-c3dd6a3f2dfa",
+                          "of": "p"
+                        },
+                        {
+                          "literal": {
+                            "type": "enum",
+                            "value": "01a2b1e9-097c-776b-ba15-01a91158b11b"
+                          }
+                        }
+                      ],
+                      "op": "neq"
+                    },
+                    {
+                      "args": [
+                        {
+                          "field": "01a2b1e9-097c-7775-9b8d-3e95971a9159",
+                          "of": "v"
+                        },
+                        {
+                          "literal": {
+                            "type": "text",
+                            "value": "other"
+                          }
+                        }
+                      ],
+                      "op": "contains"
+                    },
+                    {
+                      "args": [
+                        {
+                          "field": "01a2b1e9-097c-776e-9721-bc7c677ebdda",
+                          "of": "p"
+                        },
+                        {
+                          "field": "01a2b1e9-097c-7775-9b8d-3e95971a9159",
+                          "of": "v"
+                        }
+                      ],
+                      "op": "subset"
+                    }
+                  ],
+                  "op": "any"
+                }
+              ],
+              "op": "any"
+            },
+            "list": "01a2b1e9-0108-7294-b057-3b3fc5d4eef3",
+            "op": "forall"
+          },
+          "list": "01a2b1e9-0108-7295-a8aa-544c363bd64e",
+          "op": "forall"
+        },
+        "title": "select 涵蓋 enum 的所有值"
+      },
+      "01a2b207-75d6-7666-bca5-411139975b96": {
+        "key": "wholeMessageIsParsed",
+        "predicate": {
+          "args": [
+            {
+              "args": [
+                {
+                  "noun": "01a2b207-73e2-7619-985f-e62359aec339"
+                },
+                {
+                  "literal": {
+                    "type": "boolean",
+                    "value": true
+                  }
+                }
+              ],
+              "op": "eq"
+            },
+            {
+              "args": [
+                {
+                  "noun": "01a2b1e9-0108-7292-a29f-f53d3cac78ea"
+                },
+                {
+                  "literal": {
+                    "type": "enum",
+                    "value": "01a2b1e9-097c-775f-83f3-c84ca82faebb"
+                  }
+                }
+              ],
+              "op": "eq"
+            },
+            {
+              "args": [
+                {
+                  "args": [
+                    {
+                      "noun": "01a2b207-73e2-7618-8a06-c79303358e07"
+                    },
+                    {
+                      "literal": {
+                        "type": "enum",
+                        "value": "01a2b1e9-097c-7766-8907-ac7980bd3fb9"
+                      }
+                    }
+                  ],
+                  "op": "contains"
+                }
+              ],
+              "op": "not"
+            }
+          ],
+          "op": "all"
+        },
+        "title": "文字整個都解析得出來"
+      }
+    }
+  },
+  "id": "01a2b1e9-0108-72ac-9648-abf8a39edf15",
+  "notes": "出處：15 §2.2 檢查（D470）；21 §4 的 C 級（D472）：不擋寫入，擋這次 merge 新造成的，擋 G2，可以豁免；這些是已知矛盾的通用規則，隨 21 寫。這個 Locale 沒有這個 key 的文字時是缺少翻譯，照 Rule 01a28686-9afb-7691-a78a-e03cb1dd49aa，不算漏了變數。沒有宣告 ICU MessageFormat 時不做變數檢查（15 §2.2）。有子集外的寫法時不判斷漏變數〔推得：D470〕：那一段不透明，看不出它用了哪些變數，例如 {d, date, short} 其實用到 d。同一個值裡解析得出來的 select 還檢不檢查，見留言串 01a2b206-3cff-703e-87a7-30f4107f802a。",
+  "parent": "01a2b1e9-0108-72a9-b0b4-d554f9335a72",
+  "rank": "a2",
+  "statement": [
+    {
+      "text": "一個 "
+    },
+    {
+      "ref": "01a28686-9afb-7671-9eaa-336f6a8f1c81"
+    },
+    {
+      "text": " 的文字整個都解析得出來，卻漏了宣告的變數，或解析出來的 select 沒有涵蓋那個 enum 名詞的所有值、又沒有 other 分支時，是已知矛盾：擋 "
+    },
+    {
+      "plain": "G2"
+    },
+    {
+      "text": "。這個 Locale 沒有文字，或文字有任何一段不透明時，不判斷有沒有漏變數。"
+    }
+  ]
+}

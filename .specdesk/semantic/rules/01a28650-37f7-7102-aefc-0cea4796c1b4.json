@@ -1,17 +1,135 @@
 {
+  "expression": {
+    "predicates": {
+      "01a2b1e9-31c7-730c-8a66-df651af3aa11": {
+        "key": "evidenceSelectionsAreDeclared",
+        "predicate": {
+          "as": "a",
+          "holds": {
+            "args": [
+              {
+                "args": [
+                  {
+                    "args": [
+                      {
+                        "field": "01a2b1e9-0978-7363-9271-480175318ce1",
+                        "of": "a"
+                      }
+                    ],
+                    "op": "isEmpty"
+                  },
+                  {
+                    "args": [
+                      {
+                        "field": "01a2b1e9-0978-7364-8ae2-0dd96ef7f558",
+                        "of": "a"
+                      }
+                    ],
+                    "op": "isEmpty"
+                  }
+                ],
+                "op": "all"
+              },
+              {
+                "args": [
+                  {
+                    "args": [
+                      {
+                        "field": "01a2b1e9-0978-7361-b3ea-634df969357c",
+                        "of": "a"
+                      }
+                    ],
+                    "op": "isPresent"
+                  },
+                  {
+                    "as": "s",
+                    "holds": {
+                      "args": [
+                        {
+                          "args": [
+                            {
+                              "field": "01a2b1e9-0978-7367-8c76-2fe3b524a495",
+                              "of": "s"
+                            },
+                            {
+                              "field": "01a2b1e9-0978-7361-b3ea-634df969357c",
+                              "follow": [
+                                "01a2b1e9-0978-7366-9f4f-ccf974bd212f"
+                              ],
+                              "of": "a"
+                            }
+                          ],
+                          "op": "eq"
+                        },
+                        {
+                          "args": [
+                            {
+                              "args": [
+                                {
+                                  "field": "01a2b1e9-0978-7363-9271-480175318ce1",
+                                  "of": "a"
+                                },
+                                {
+                                  "field": "01a2b1e9-0978-736a-a0d8-8de5e47ba306",
+                                  "of": "s"
+                                }
+                              ],
+                              "op": "subset"
+                            },
+                            {
+                              "args": [
+                                {
+                                  "field": "01a2b1e9-0978-7364-8ae2-0dd96ef7f558",
+                                  "of": "a"
+                                },
+                                {
+                                  "field": "01a2b1e9-0978-736b-acd6-57c014b2c1e0",
+                                  "of": "s"
+                                }
+                              ],
+                              "op": "subset"
+                            }
+                          ],
+                          "op": "all"
+                        }
+                      ],
+                      "op": "all"
+                    },
+                    "list": "01a2b1e9-0108-726e-b408-f57f9a0509c4",
+                    "op": "exists"
+                  }
+                ],
+                "op": "all"
+              }
+            ],
+            "op": "any"
+          },
+          "list": "01a2b1e9-0108-726c-8477-8245ec5652f2",
+          "op": "forall"
+        },
+        "title": "應用選用的 viewport 和主題都有宣告"
+      }
+    }
+  },
   "id": "01a28650-37f7-7102-aefc-0cea4796c1b4",
-  "notes": "出處：13 §3.4（D52）；14 §4 第 3 點（D33、D52）。Locale 集合從 Partition 的字典選、預設只有預設 Locale（D170），隨 14、15 寫。選了沒有宣告的 viewport 或主題時怎麼處理，RFC 沒有寫。",
+  "notes": "出處：13 §3.4（D52、D475）；14 §4 第 3 點（D33、D52）。Locale 集合從應用使用的字典選（Rule 01a28667-ae25-755a-acd9-88e96232ad52）。選了沒有宣告的 viewport 或主題時怎麼處理，包括切換版本之後原本選用的不再有宣告，RFC 沒有寫；Predicate 只寫成立的條件，見留言串 01a2b1f0-e756-73f2-b2fb-648633ffa19c。",
   "parent": "01a28650-37f7-70d0-ac75-f42236d18102",
   "rank": "aD",
   "statement": [
     {
-      "text": "每個 Partition 只能從它指定的 "
+      "text": "每個 "
+    },
+    {
+      "ref": "01a2b1e9-0108-726c-8477-8245ec5652f2"
+    },
+    {
+      "text": " 只能從它指定的 "
     },
     {
       "ref": "01a28650-37f7-70bd-a515-bf1c35c4ca8d"
     },
     {
-      "text": " 宣告支援的 viewport 和主題裡，選出 "
+      "text": " 目前版本宣告支援的 viewport 和主題裡，選出 "
     },
     {
       "ref": "01a28667-ae25-7509-986b-3ed701943e70"

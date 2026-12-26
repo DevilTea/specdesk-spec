@@ -1,37 +1,12 @@
 {
   "constrains": [
+    "01a276c4-ac9c-7101-a117-147770393b5f",
     "01a28667-ae25-7538-9ab2-112bd10a9047",
     "01a28686-9afb-7680-b710-43f803783640"
   ],
   "decisionTable": {
     "hitPolicy": "unique",
     "id": "01a28686-9e60-7417-a80e-35a3dcedd2cc",
-    "infeasible": [
-      {
-        "id": "01a28692-13ff-70fb-9e1b-fd06e678e347",
-        "when": {
-          "01a28686-9e60-7419-bdba-c341e36117be": true,
-          "01a28692-13fe-758b-9eea-cb1f70e848a7": false
-        },
-        "why": [
-          {
-            "text": "Partition 沒有指定字典，就沒有任何 Locale 有這個 key。"
-          }
-        ]
-      },
-      {
-        "id": "01a28692-13ff-70fc-9ebe-2405316f6705",
-        "when": {
-          "01a28686-9e60-7418-b143-edc263d74d03": false,
-          "01a28692-13fe-758b-9eea-cb1f70e848a7": false
-        },
-        "why": [
-          {
-            "text": "Partition 沒有指定字典，就沒有「其他 Locale」可以比對；這時只判斷一次，記成比對預設 Locale 的位置。"
-          }
-        ]
-      }
-    ],
     "inputs": [
       {
         "id": "01a28692-13fe-7589-bc2f-abfce3de2ae9",
@@ -46,21 +21,21 @@
         }
       },
       {
-        "id": "01a28692-13fe-758b-9eea-cb1f70e848a7",
+        "id": "01a2b1e9-31d3-7386-8b72-8989824c1c4e",
         "source": {
-          "noun": "01a28667-ae25-750e-b35e-d8b3fb794442"
+          "predicate": "01a2b1e9-31c7-7316-bcbe-c2e42f272c0c"
         }
       },
       {
-        "id": "01a28686-9e60-7418-b143-edc263d74d03",
+        "id": "01a2b207-75df-729c-930e-da68c00c057e",
         "source": {
-          "noun": "01a28686-9afb-7678-8b44-a82bc4d39e8d"
+          "predicate": "01a2b207-75d6-7663-bea3-e957c9301019"
         }
       },
       {
-        "id": "01a28686-9e60-7419-bdba-c341e36117be",
+        "id": "01a2b207-75df-729d-b02c-2f9fe21b63a4",
         "source": {
-          "noun": "01a28686-9afb-7679-b870-afe568d88530"
+          "predicate": "01a2b207-75d6-7664-b43a-fb57fedc827c"
         }
       },
       {
@@ -86,8 +61,8 @@
             },
             {
               "id": "01a28686-9e60-741d-af93-aa87e8965625",
-              "title": "錯誤，擋 G2",
-              "value": "errorBlocksG2"
+              "title": "錯誤，擋 merge 和 G2",
+              "value": "errorBlocksMergeAndG2"
             },
             {
               "id": "01a28686-9e60-741e-8f16-b26ae7256096",
@@ -141,21 +116,20 @@
         ]
       },
       {
-        "id": "01a28692-13ff-70fa-a56e-29aaad126af3",
-        "key": "noDictionary",
+        "id": "01a28686-9e60-7421-b246-4430f0a4a302",
+        "key": "defaultMissing",
         "then": {
           "01a28686-9e60-741b-babb-effd444caf45": "01a28686-9e60-741d-af93-aa87e8965625"
         },
         "when": {
-          "01a28686-9e60-7418-b143-edc263d74d03": true,
-          "01a28686-9e60-7419-bdba-c341e36117be": false,
           "01a28692-13fe-7589-bc2f-abfce3de2ae9": true,
           "01a28692-13fe-758a-b8c3-59fd1be58f85": true,
-          "01a28692-13fe-758b-9eea-cb1f70e848a7": false
+          "01a2b1e9-31d3-7386-8b72-8989824c1c4e": false,
+          "01a2b207-75df-729c-930e-da68c00c057e": false
         },
         "why": [
           {
-            "text": "View 引用的 key 必須在所屬 Partition 的字典裡（15 §2.1 第 3 點，D53）；Partition 沒有指定字典，key 就不在字典裡（推論）。"
+            "text": "「在字典裡」指字典的預設 Locale 有這個 key；不在所屬應用使用的任何一份字典裡是目標不存在，B 級，擋 merge 和 G2（15 §2.1 第 3 點、§4，D53、D160、D472、D475）。"
           }
         ]
       },
@@ -166,33 +140,32 @@
           "01a28686-9e60-741b-babb-effd444caf45": "01a28686-9e60-741c-b1ad-a955bb5d25ff"
         },
         "when": {
-          "01a28686-9e60-7419-bdba-c341e36117be": true,
           "01a28692-13fe-7589-bc2f-abfce3de2ae9": true,
           "01a28692-13fe-758a-b8c3-59fd1be58f85": true,
-          "01a28692-13fe-758b-9eea-cb1f70e848a7": true
+          "01a2b1e9-31d3-7386-8b72-8989824c1c4e": true,
+          "01a2b207-75df-729c-930e-da68c00c057e": false
         },
         "why": [
           {
-            "text": "這個 Locale 有這個 key，沒有缺漏（15 §4 只比對 key 集合）。"
+            "text": "應用使用的某一份字典在預設 Locale 有這個 key，沒有缺漏（15 §4 只比對 key 集合，D475）。"
           }
         ]
       },
       {
-        "id": "01a28686-9e60-7421-b246-4430f0a4a302",
-        "key": "defaultMissing",
+        "id": "01a2b207-75df-729e-8b66-5cb642d38601",
+        "key": "otherPresent",
         "then": {
-          "01a28686-9e60-741b-babb-effd444caf45": "01a28686-9e60-741d-af93-aa87e8965625"
+          "01a28686-9e60-741b-babb-effd444caf45": "01a28686-9e60-741c-b1ad-a955bb5d25ff"
         },
         "when": {
-          "01a28686-9e60-7418-b143-edc263d74d03": true,
-          "01a28686-9e60-7419-bdba-c341e36117be": false,
           "01a28692-13fe-7589-bc2f-abfce3de2ae9": true,
           "01a28692-13fe-758a-b8c3-59fd1be58f85": true,
-          "01a28692-13fe-758b-9eea-cb1f70e848a7": true
+          "01a2b207-75df-729c-930e-da68c00c057e": true,
+          "01a2b207-75df-729d-b02c-2f9fe21b63a4": false
         },
         "why": [
           {
-            "text": "「在字典裡」指字典的預設 Locale 有這個 key；View 引用的 key 不在所屬 Partition 的字典裡是錯誤，擋 G2（15 §2.1 第 3 點、§4，D53、D160）。"
+            "text": "這個 Locale 有翻譯，或這個 key 在應用的另一份字典裡，這份字典不用有（15 §4，D475）。"
           }
         ]
       },
@@ -203,16 +176,15 @@
           "01a28686-9e60-741b-babb-effd444caf45": "01a28686-9e60-741e-8f16-b26ae7256096"
         },
         "when": {
-          "01a28686-9e60-7418-b143-edc263d74d03": false,
-          "01a28686-9e60-7419-bdba-c341e36117be": false,
           "01a28686-9e60-741a-8674-445c83d98775": false,
           "01a28692-13fe-7589-bc2f-abfce3de2ae9": true,
           "01a28692-13fe-758a-b8c3-59fd1be58f85": true,
-          "01a28692-13fe-758b-9eea-cb1f70e848a7": true
+          "01a2b207-75df-729c-930e-da68c00c057e": true,
+          "01a2b207-75df-729d-b02c-2f9fe21b63a4": true
         },
         "why": [
           {
-            "text": "翻譯常常比較晚補上，其他 Locale 缺翻譯預設只提示（15 §4，D160）。"
+            "text": "翻譯常常比較晚補上，其他 Locale 缺翻譯預設只提示（15 §4，D160；E 級，D472）。"
           }
         ]
       },
@@ -223,12 +195,11 @@
           "01a28686-9e60-741b-babb-effd444caf45": "01a28686-9e60-741f-a546-7cafc5aa3fb8"
         },
         "when": {
-          "01a28686-9e60-7418-b143-edc263d74d03": false,
-          "01a28686-9e60-7419-bdba-c341e36117be": false,
           "01a28686-9e60-741a-8674-445c83d98775": true,
           "01a28692-13fe-7589-bc2f-abfce3de2ae9": true,
           "01a28692-13fe-758a-b8c3-59fd1be58f85": true,
-          "01a28692-13fe-758b-9eea-cb1f70e848a7": true
+          "01a2b207-75df-729c-930e-da68c00c057e": true,
+          "01a2b207-75df-729d-b02c-2f9fe21b63a4": true
         },
         "why": [
           {
@@ -239,8 +210,331 @@
     ],
     "title": "View 引用的 key 在一個 Locale 的檢查結果"
   },
+  "expression": {
+    "predicates": {
+      "01a2b1e9-31c7-7316-bcbe-c2e42f272c0c": {
+        "key": "viewKeyIsInAppDictionaries",
+        "predicate": {
+          "as": "t",
+          "holds": {
+            "args": [
+              {
+                "args": [
+                  {
+                    "noun": "01a2b1e9-0108-728f-a803-0503e2963ec6"
+                  },
+                  {
+                    "field": "01a2b1e9-0979-7329-b4d6-a679e7679373",
+                    "of": "t"
+                  }
+                ],
+                "op": "contains"
+              },
+              {
+                "args": [
+                  {
+                    "field": "01a2b1e9-0979-732b-b70d-a767003ed7e7",
+                    "of": "t"
+                  },
+                  {
+                    "noun": "01a2b1e9-0108-7290-b5b4-272120b7f51c"
+                  }
+                ],
+                "op": "eq"
+              },
+              {
+                "args": [
+                  {
+                    "field": "01a2b1e9-0979-732a-a2c1-943075bedefd",
+                    "of": "t"
+                  },
+                  {
+                    "field": "01a2b1e9-0979-7329-b4d6-a679e7679373",
+                    "follow": [
+                      "01a2b1e9-0979-7327-8f94-57e0bb01447d"
+                    ],
+                    "of": "t"
+                  }
+                ],
+                "op": "eq"
+              }
+            ],
+            "op": "all"
+          },
+          "list": "01a2b1e9-0108-7272-aca0-8b281881293c",
+          "op": "exists"
+        },
+        "title": "key 在應用使用的字典裡"
+      },
+      "01a2b207-75d6-7663-bea3-e957c9301019": {
+        "key": "checksOtherLocale",
+        "predicate": {
+          "args": [
+            {
+              "args": [
+                {
+                  "noun": "01a2b207-73e2-7617-a586-12ffcef2ef9c"
+                }
+              ],
+              "op": "isPresent"
+            },
+            {
+              "as": "d",
+              "holds": {
+                "args": [
+                  {
+                    "args": [
+                      {
+                        "field": "01a2b1e9-0979-7326-bda9-c9461961b7de",
+                        "of": "d"
+                      },
+                      {
+                        "noun": "01a2b207-73e2-7617-a586-12ffcef2ef9c"
+                      }
+                    ],
+                    "op": "eq"
+                  },
+                  {
+                    "args": [
+                      {
+                        "noun": "01a2b1e9-0108-728f-a803-0503e2963ec6"
+                      },
+                      {
+                        "field": "01a2b1e9-0979-7326-bda9-c9461961b7de",
+                        "of": "d"
+                      }
+                    ],
+                    "op": "contains"
+                  },
+                  {
+                    "args": [
+                      {
+                        "field": "01a2b1e9-0979-7328-898e-c46e2402e001",
+                        "of": "d"
+                      },
+                      {
+                        "noun": "01a2b1e9-0108-7291-bb7e-f8c304f7a004"
+                      }
+                    ],
+                    "op": "contains"
+                  },
+                  {
+                    "args": [
+                      {
+                        "field": "01a2b1e9-0979-7327-8f94-57e0bb01447d",
+                        "of": "d"
+                      },
+                      {
+                        "noun": "01a2b1e9-0108-7291-bb7e-f8c304f7a004"
+                      }
+                    ],
+                    "op": "neq"
+                  }
+                ],
+                "op": "all"
+              },
+              "list": "01a2b1e9-0108-7271-bf06-74db1e25a566",
+              "op": "exists"
+            }
+          ],
+          "op": "all"
+        },
+        "title": "檢查的是預設以外的 Locale"
+      },
+      "01a2b207-75d6-7664-b43a-fb57fedc827c": {
+        "key": "translationIsMissing",
+        "predicate": {
+          "args": [
+            {
+              "args": [
+                {
+                  "noun": "01a2b207-73e2-7617-a586-12ffcef2ef9c"
+                }
+              ],
+              "op": "isPresent"
+            },
+            {
+              "args": [
+                {
+                  "as": "u",
+                  "holds": {
+                    "args": [
+                      {
+                        "args": [
+                          {
+                            "field": "01a2b1e9-0979-7329-b4d6-a679e7679373",
+                            "of": "u"
+                          },
+                          {
+                            "noun": "01a2b207-73e2-7617-a586-12ffcef2ef9c"
+                          }
+                        ],
+                        "op": "eq"
+                      },
+                      {
+                        "args": [
+                          {
+                            "field": "01a2b1e9-0979-732b-b70d-a767003ed7e7",
+                            "of": "u"
+                          },
+                          {
+                            "noun": "01a2b1e9-0108-7290-b5b4-272120b7f51c"
+                          }
+                        ],
+                        "op": "eq"
+                      },
+                      {
+                        "args": [
+                          {
+                            "field": "01a2b1e9-0979-732a-a2c1-943075bedefd",
+                            "of": "u"
+                          },
+                          {
+                            "noun": "01a2b1e9-0108-7291-bb7e-f8c304f7a004"
+                          }
+                        ],
+                        "op": "eq"
+                      }
+                    ],
+                    "op": "all"
+                  },
+                  "list": "01a2b1e9-0108-7272-aca0-8b281881293c",
+                  "op": "exists"
+                }
+              ],
+              "op": "not"
+            },
+            {
+              "args": [
+                {
+                  "as": "t",
+                  "holds": {
+                    "args": [
+                      {
+                        "args": [
+                          {
+                            "noun": "01a2b1e9-0108-728f-a803-0503e2963ec6"
+                          },
+                          {
+                            "field": "01a2b1e9-0979-7329-b4d6-a679e7679373",
+                            "of": "t"
+                          }
+                        ],
+                        "op": "contains"
+                      },
+                      {
+                        "args": [
+                          {
+                            "field": "01a2b1e9-0979-732b-b70d-a767003ed7e7",
+                            "of": "t"
+                          },
+                          {
+                            "noun": "01a2b1e9-0108-7290-b5b4-272120b7f51c"
+                          }
+                        ],
+                        "op": "eq"
+                      },
+                      {
+                        "args": [
+                          {
+                            "field": "01a2b1e9-0979-732a-a2c1-943075bedefd",
+                            "of": "t"
+                          },
+                          {
+                            "field": "01a2b1e9-0979-7329-b4d6-a679e7679373",
+                            "follow": [
+                              "01a2b1e9-0979-7327-8f94-57e0bb01447d"
+                            ],
+                            "of": "t"
+                          }
+                        ],
+                        "op": "eq"
+                      },
+                      {
+                        "args": [
+                          {
+                            "field": "01a2b1e9-0979-7329-b4d6-a679e7679373",
+                            "of": "t"
+                          },
+                          {
+                            "noun": "01a2b207-73e2-7617-a586-12ffcef2ef9c"
+                          }
+                        ],
+                        "op": "eq"
+                      }
+                    ],
+                    "op": "all"
+                  },
+                  "list": "01a2b1e9-0108-7272-aca0-8b281881293c",
+                  "op": "exists"
+                },
+                {
+                  "args": [
+                    {
+                      "as": "w",
+                      "holds": {
+                        "args": [
+                          {
+                            "args": [
+                              {
+                                "noun": "01a2b1e9-0108-728f-a803-0503e2963ec6"
+                              },
+                              {
+                                "field": "01a2b1e9-0979-7329-b4d6-a679e7679373",
+                                "of": "w"
+                              }
+                            ],
+                            "op": "contains"
+                          },
+                          {
+                            "args": [
+                              {
+                                "field": "01a2b1e9-0979-732b-b70d-a767003ed7e7",
+                                "of": "w"
+                              },
+                              {
+                                "noun": "01a2b1e9-0108-7290-b5b4-272120b7f51c"
+                              }
+                            ],
+                            "op": "eq"
+                          },
+                          {
+                            "args": [
+                              {
+                                "field": "01a2b1e9-0979-732a-a2c1-943075bedefd",
+                                "of": "w"
+                              },
+                              {
+                                "field": "01a2b1e9-0979-7329-b4d6-a679e7679373",
+                                "follow": [
+                                  "01a2b1e9-0979-7327-8f94-57e0bb01447d"
+                                ],
+                                "of": "w"
+                              }
+                            ],
+                            "op": "eq"
+                          }
+                        ],
+                        "op": "all"
+                      },
+                      "list": "01a2b1e9-0108-7272-aca0-8b281881293c",
+                      "op": "exists"
+                    }
+                  ],
+                  "op": "not"
+                }
+              ],
+              "op": "any"
+            }
+          ],
+          "op": "all"
+        },
+        "title": "檢查的 Locale 缺少這個 key 的翻譯"
+      }
+    }
+  },
   "id": "01a28686-9afb-7691-a78a-e03cb1dd49aa",
-  "notes": "出處：15 §2.1 第 3 點（D53）、§4 表的前兩列（D160）；01 §3 G2 的兩列 i18n 檢查，適用的模組是「UI 加 i18n」（D46、D82：沒啟用的模組相關關卡不適用，停用時資料保留但不驗證）。「在字典裡」指字典的預設 Locale 有這個 key。決策表對 View 用到的每個 key × 所屬字典的每個 Locale 各判斷一次；Partition 沒有指定字典時只判斷一次（比對預設 Locale 的位置）。「沒有指定字典也算不在字典裡」是從 §2.1 第 3 點讀出的推論，例子列標 derived。RFC 沒有寫清楚、這條沒有寫的（已回報）：(1) 這個錯誤除了擋 G2，是不是也擋 merge（22 §3 的合併前限制沒有列出它）；(2) 預設 Locale 已經缺少這個 key 時，其他 Locale 缺少是否也要提示，決策表照 RFC 的表逐列判斷；(3) 值是空字串算不算缺少翻譯。",
+  "notes": "出處：15 §2.1 第 3 點（D53、D475）、§4 表的第 1、3 列（D160、D472）；01 §3 G2 的 i18n 檢查，適用的模組是「UI 加 i18n」（D46、D82：沒啟用的模組相關關卡不適用，停用時資料保留但不驗證）。擋 merge 由 merge 後的結果要通過檢查帶進合併前限制，所以 constrains Rule 01a276c4-ac9c-7101-a117-147770393b5f。決策表對 View 用到的每個 key × 所屬應用使用的每份字典 × 那份字典的每個 Locale 各判斷一次，照 RFC 的表逐列判斷；應用沒有使用任何字典時只判斷一次，key 就不在字典裡〔推論〕，例子列標 derived。預設 Locale 已經缺少這個 key 時，其他 Locale 缺少照樣提示；應用使用多份字典、每一份都沒有這個 key 時，每一份的其他 Locale 都這樣判斷〔推得〕。這一點，和值是空字串算不算缺少翻譯，RFC 沒有寫清楚，見留言串 01a2b206-3ed4-71d3-912c-cc5f99698e3c。",
   "parent": "01a28686-9afb-7681-acf3-fe45e0a99802",
   "rank": "a0",
   "statement": [
@@ -263,13 +557,19 @@
       "ref": "01a28686-9afb-7673-a856-7ca1e5d6ae82"
     },
     {
-      "text": " 不在所屬 Partition 字典的 "
+      "text": " 不在所屬 "
+    },
+    {
+      "ref": "01a2b1e9-0108-726c-8477-8245ec5652f2"
+    },
+    {
+      "text": " 使用的任何一份字典的 "
     },
     {
       "ref": "01a28686-9afb-7672-adf7-978e18239fa9"
     },
     {
-      "text": " 裡（包括 Partition 沒有指定字典）是錯誤、擋 "
+      "text": " 裡是錯誤，擋 merge 和 "
     },
     {
       "plain": "G2"

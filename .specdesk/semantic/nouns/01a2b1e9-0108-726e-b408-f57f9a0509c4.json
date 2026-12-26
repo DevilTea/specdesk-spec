@@ -1,0 +1,78 @@
+{
+  "definition": [
+    {
+      "text": "每個上傳過的 "
+    },
+    {
+      "ref": "01a28650-37f7-70bf-8ca4-fe4c1cc018b1"
+    },
+    {
+      "text": " 和 "
+    },
+    {
+      "ref": "01a28650-37f7-70c1-bcae-ed4b612ed86b"
+    },
+    {
+      "text": " 宣告的內容，包括套件檔已經刪掉、只留在 Git 歷史裡的版本。"
+    }
+  ],
+  "id": "01a2b1e9-0108-726e-b408-f57f9a0509c4",
+  "key": "designSystemVersions",
+  "notes": "出處：13 §2（D30、D42）、§3.1（D34）、§3.4。usable 怎麼判斷見 Rule 01a28650-37f7-70f3-af3e-a81fc8848963。",
+  "title": "上傳過的 Design System 版本",
+  "type": {
+    "fields": [
+      {
+        "id": "01a2b1e9-0978-7367-8c76-2fe3b524a495",
+        "key": "hash",
+        "title": "內容的 hash",
+        "type": {
+          "type": "text"
+        }
+      },
+      {
+        "id": "01a2b1e9-0978-7368-816b-44dd5daccf87",
+        "key": "usable",
+        "title": "通過 G1 的可用條件",
+        "type": {
+          "type": "boolean"
+        }
+      },
+      {
+        "id": "01a2b1e9-0978-7369-a22b-d20ccf1cd23c",
+        "key": "widgetTypes",
+        "title": "widget catalog 裡的 widget 類型",
+        "type": {
+          "of": {
+            "type": "text"
+          },
+          "type": "set"
+        }
+      },
+      {
+        "id": "01a2b1e9-0978-736a-a0d8-8de5e47ba306",
+        "key": "viewports",
+        "title": "宣告支援的 viewport",
+        "type": {
+          "of": {
+            "type": "text"
+          },
+          "type": "set"
+        }
+      },
+      {
+        "id": "01a2b1e9-0978-736b-acd6-57c014b2c1e0",
+        "key": "themes",
+        "title": "宣告支援的主題",
+        "type": {
+          "of": {
+            "type": "text"
+          },
+          "type": "set"
+        }
+      }
+    ],
+    "identity": "01a2b1e9-0978-7367-8c76-2fe3b524a495",
+    "type": "list"
+  }
+}

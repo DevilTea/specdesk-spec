@@ -1,0 +1,194 @@
+{
+  "demonstrates": [
+    "01a2b1e9-0108-72a5-8c42-235ee0de347d"
+  ],
+  "examples": {
+    "expects": [
+      {
+        "id": "01a2b1e9-89f5-71d0-bd90-0dec97c09ec3",
+        "source": {
+          "predicate": "01a2b1e9-31c7-7312-9327-10dcfe3a04fb"
+        }
+      }
+    ],
+    "inputs": [
+      {
+        "id": "01a2b1e9-89f5-71ce-b8b1-d07c77ff7ca0",
+        "source": {
+          "noun": "01a2b1e9-0108-7285-ba23-b60adc6f6403"
+        }
+      },
+      {
+        "id": "01a2b1e9-89f5-71cf-bb97-db59310cd649",
+        "source": {
+          "noun": "01a2b1e9-0108-7280-a0e9-db32a6a5ea43"
+        }
+      }
+    ],
+    "rows": [
+      {
+        "expect": {
+          "01a2b1e9-89f5-71d0-bd90-0dec97c09ec3": true
+        },
+        "id": "01a2b1e9-89f5-71d1-bfad-490167c0407a",
+        "source": "requirement",
+        "title": "兩個可達的狀態都有 Variant",
+        "values": {
+          "01a2b1e9-89f5-71ce-b8b1-d07c77ff7ca0": [
+            {
+              "01a2b1e9-097b-7551-9cf6-c01003f91d55": "unpaid",
+              "01a2b1e9-097b-7552-aef2-db8ac8ca7fd8": true
+            },
+            {
+              "01a2b1e9-097b-7551-9cf6-c01003f91d55": "paid",
+              "01a2b1e9-097b-7552-aef2-db8ac8ca7fd8": true
+            },
+            {
+              "01a2b1e9-097b-7551-9cf6-c01003f91d55": "legacy",
+              "01a2b1e9-097b-7552-aef2-db8ac8ca7fd8": false
+            }
+          ],
+          "01a2b1e9-89f5-71cf-bb97-db59310cd649": [
+            {
+              "01a2b1e9-097b-754d-974c-77236738a518": "a",
+              "01a2b1e9-097b-754e-88b5-134294783e48": {
+                "01a2b1e9-097a-761d-9982-7faebc9001c0": "01a2b1e9-097a-761e-96d5-d3f829570adf",
+                "01a2b1e9-097a-7622-a230-594cd4902ae7": "訂單",
+                "01a2b1e9-097a-7624-b90e-2a63a66433f7": "unpaid"
+              }
+            },
+            {
+              "01a2b1e9-097b-754d-974c-77236738a518": "b",
+              "01a2b1e9-097b-754e-88b5-134294783e48": {
+                "01a2b1e9-097a-761d-9982-7faebc9001c0": "01a2b1e9-097a-761e-96d5-d3f829570adf",
+                "01a2b1e9-097a-7622-a230-594cd4902ae7": "訂單",
+                "01a2b1e9-097a-7624-b90e-2a63a66433f7": "paid"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "expect": {
+          "01a2b1e9-89f5-71d0-bd90-0dec97c09ec3": false
+        },
+        "id": "01a2b1e9-89f5-71d2-8469-a397f4211927",
+        "source": "requirement",
+        "title": "只有 unpaid 有 Variant",
+        "values": {
+          "01a2b1e9-89f5-71ce-b8b1-d07c77ff7ca0": [
+            {
+              "01a2b1e9-097b-7551-9cf6-c01003f91d55": "unpaid",
+              "01a2b1e9-097b-7552-aef2-db8ac8ca7fd8": true
+            },
+            {
+              "01a2b1e9-097b-7551-9cf6-c01003f91d55": "paid",
+              "01a2b1e9-097b-7552-aef2-db8ac8ca7fd8": true
+            },
+            {
+              "01a2b1e9-097b-7551-9cf6-c01003f91d55": "legacy",
+              "01a2b1e9-097b-7552-aef2-db8ac8ca7fd8": false
+            }
+          ],
+          "01a2b1e9-89f5-71cf-bb97-db59310cd649": [
+            {
+              "01a2b1e9-097b-754d-974c-77236738a518": "a",
+              "01a2b1e9-097b-754e-88b5-134294783e48": {
+                "01a2b1e9-097a-761d-9982-7faebc9001c0": "01a2b1e9-097a-761e-96d5-d3f829570adf",
+                "01a2b1e9-097a-7622-a230-594cd4902ae7": "訂單",
+                "01a2b1e9-097a-7624-b90e-2a63a66433f7": "unpaid"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "expect": {
+          "01a2b1e9-89f5-71d0-bd90-0dec97c09ec3": true
+        },
+        "id": "01a2b1e9-89f5-71d3-95ad-628566dec374",
+        "source": "requirement",
+        "title": "member 的狀態也算",
+        "values": {
+          "01a2b1e9-89f5-71ce-b8b1-d07c77ff7ca0": [
+            {
+              "01a2b1e9-097b-7551-9cf6-c01003f91d55": "packing",
+              "01a2b1e9-097b-7552-aef2-db8ac8ca7fd8": true
+            }
+          ],
+          "01a2b1e9-89f5-71cf-bb97-db59310cd649": [
+            {
+              "01a2b1e9-097b-754d-974c-77236738a518": "a",
+              "01a2b1e9-097b-754e-88b5-134294783e48": {
+                "01a2b1e9-097a-761d-9982-7faebc9001c0": "01a2b1e9-097a-761f-8407-826eaf9c1d8e",
+                "01a2b1e9-097a-7622-a230-594cd4902ae7": "出貨",
+                "01a2b1e9-097a-7623-8410-7f669ed9fc4b": "包裝",
+                "01a2b1e9-097a-7624-b90e-2a63a66433f7": "packing"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "expect": {
+          "01a2b1e9-89f5-71d0-bd90-0dec97c09ec3": true
+        },
+        "id": "01a2b1e9-89f5-71d4-96d9-0cb286488b54",
+        "source": "requirement",
+        "title": "沒有提到任何 Lifecycle",
+        "values": {
+          "01a2b1e9-89f5-71ce-b8b1-d07c77ff7ca0": [],
+          "01a2b1e9-89f5-71cf-bb97-db59310cd649": []
+        }
+      }
+    ]
+  },
+  "given": [
+    {
+      "text": [
+        {
+          "ref": "01a28667-ae24-74a3-958c-f70cf252cea8"
+        },
+        {
+          "text": "「訂單詳情」有 "
+        },
+        {
+          "ref": "01a28667-ae25-7504-9c49-bbee249bba2d"
+        },
+        {
+          "text": " 的 represents 提到 Lifecycle「訂單」"
+        }
+      ]
+    },
+    {
+      "text": [
+        {
+          "text": "「訂單」可達的狀態是 unpaid 和 paid，legacy 走不到"
+        }
+      ]
+    }
+  ],
+  "id": "01a2b1e9-859f-7078-9f67-fe8e8812133c",
+  "then": [
+    {
+      "text": [
+        {
+          "text": "可達的狀態都有畫面："
+        },
+        {
+          "value": "01a2b1e9-89f5-71d0-bd90-0dec97c09ec3"
+        }
+      ]
+    }
+  ],
+  "title": "提到的 Lifecycle 的狀態有沒有畫面",
+  "when": [
+    {
+      "text": [
+        {
+          "text": "specdesk 檢查「訂單詳情」的 UI 覆蓋"
+        }
+      ]
+    }
+  ]
+}

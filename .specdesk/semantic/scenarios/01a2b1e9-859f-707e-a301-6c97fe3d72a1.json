@@ -1,0 +1,136 @@
+{
+  "demonstrates": [
+    "01a2b1e9-0108-72ad-b047-4f4c6f4664cf"
+  ],
+  "examples": {
+    "expects": [
+      {
+        "id": "01a2b1e9-89f6-73f5-b423-abff80179366",
+        "source": {
+          "predicate": "01a2b1e9-31c7-731d-be66-d9b2177928ed"
+        }
+      }
+    ],
+    "inputs": [
+      {
+        "id": "01a2b1e9-89f6-73f3-af78-953d5e40e79e",
+        "source": {
+          "noun": "01a2b1e9-0108-7294-b057-3b3fc5d4eef3"
+        }
+      },
+      {
+        "id": "01a2b1e9-89f6-73f4-b9fd-e7083b5fe63d",
+        "source": {
+          "noun": "01a2b1e9-0108-7296-988d-ac457bdaf0ce"
+        }
+      }
+    ],
+    "rows": [
+      {
+        "expect": {
+          "01a2b1e9-89f6-73f5-b423-abff80179366": true
+        },
+        "id": "01a2b1e9-89f6-73f6-9eb7-dc58c5884d01",
+        "source": "requirement",
+        "title": "兩個都給",
+        "values": {
+          "01a2b1e9-89f6-73f3-af78-953d5e40e79e": [
+            {
+              "01a2b1e9-097c-7767-83e0-120d0c3bb9f6": "count",
+              "01a2b1e9-097c-7768-962a-c3dd6a3f2dfa": "01a2b1e9-097c-7769-801a-f9a083bf9fa9"
+            },
+            {
+              "01a2b1e9-097c-7767-83e0-120d0c3bb9f6": "status",
+              "01a2b1e9-097c-7768-962a-c3dd6a3f2dfa": "01a2b1e9-097c-776b-ba15-01a91158b11b",
+              "01a2b1e9-097c-776e-9721-bc7c677ebdda": [
+                "PAID",
+                "UNPAID"
+              ]
+            }
+          ],
+          "01a2b1e9-89f6-73f4-b9fd-e7083b5fe63d": [
+            "count",
+            "status"
+          ]
+        }
+      },
+      {
+        "expect": {
+          "01a2b1e9-89f6-73f5-b423-abff80179366": false
+        },
+        "id": "01a2b1e9-89f6-73f7-8c55-9cbd74247ecc",
+        "source": "requirement",
+        "title": "少給 status",
+        "values": {
+          "01a2b1e9-89f6-73f3-af78-953d5e40e79e": [
+            {
+              "01a2b1e9-097c-7767-83e0-120d0c3bb9f6": "count",
+              "01a2b1e9-097c-7768-962a-c3dd6a3f2dfa": "01a2b1e9-097c-7769-801a-f9a083bf9fa9"
+            },
+            {
+              "01a2b1e9-097c-7767-83e0-120d0c3bb9f6": "status",
+              "01a2b1e9-097c-7768-962a-c3dd6a3f2dfa": "01a2b1e9-097c-776b-ba15-01a91158b11b",
+              "01a2b1e9-097c-776e-9721-bc7c677ebdda": [
+                "PAID",
+                "UNPAID"
+              ]
+            }
+          ],
+          "01a2b1e9-89f6-73f4-b9fd-e7083b5fe63d": [
+            "count"
+          ]
+        }
+      },
+      {
+        "expect": {
+          "01a2b1e9-89f6-73f5-b423-abff80179366": true
+        },
+        "id": "01a2b1e9-89f6-73f8-a301-dd3a3177b3bc",
+        "source": "derived",
+        "title": "key 沒有宣告變數",
+        "values": {
+          "01a2b1e9-89f6-73f3-af78-953d5e40e79e": [],
+          "01a2b1e9-89f6-73f4-b9fd-e7083b5fe63d": []
+        }
+      }
+    ]
+  },
+  "given": [
+    {
+      "text": [
+        {
+          "text": "key orders.count 宣告的變數是 "
+        },
+        {
+          "value": "01a2b1e9-89f6-73f3-af78-953d5e40e79e"
+        }
+      ]
+    }
+  ],
+  "id": "01a2b1e9-859f-707e-a301-6c97fe3d72a1",
+  "then": [
+    {
+      "text": [
+        {
+          "text": "綁定給齊宣告的變數："
+        },
+        {
+          "value": "01a2b1e9-89f6-73f5-b423-abff80179366"
+        }
+      ]
+    }
+  ],
+  "title": "widget 的綁定有沒有給齊變數",
+  "when": [
+    {
+      "text": [
+        {
+          "text": "按鈕的 label 綁定 orders.count，params 給了 "
+        },
+        {
+          "value": "01a2b1e9-89f6-73f4-b9fd-e7083b5fe63d"
+        }
+      ]
+    }
+  ]
+}

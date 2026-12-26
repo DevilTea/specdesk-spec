@@ -4,7 +4,8 @@
     "01a28667-ae25-7546-8bed-eb3427e51e7c",
     "01a28667-ae25-7547-be30-7a871ebbcbfb",
     "01a28667-ae25-7548-b8c8-b9b8efb3489d",
-    "01a28667-ae25-754c-b5e6-f82574559689"
+    "01a28667-ae25-754c-b5e6-f82574559689",
+    "01a2b1e9-0108-729d-b2a7-9945d937f98e"
   ],
   "given": [
     {
@@ -27,7 +28,7 @@
     {
       "text": [
         {
-          "text": "API 文件有 operation DELETE /orders/{id}"
+          "text": "語意規格有操作「刪除訂單」，結果是「已刪除」和「沒有權限」"
         }
       ]
     }
@@ -54,6 +55,13 @@
           "text": "兩個轉場用的都是 catalog 宣告過的事件"
         }
       ]
+    },
+    {
+      "text": [
+        {
+          "text": "第二個轉場依「刪除訂單」的結果走到不同的步驟"
+        }
+      ]
     }
   ],
   "title": "用 Flow 串起刪除一筆訂單的旅程",
@@ -74,7 +82,7 @@
     {
       "text": [
         {
-          "text": "Flow 用 illustrates 指向 Scenario「刪除一筆訂單」，用 realizes 指向 Rule「刪除訂單前要確認」，第二個轉場用 invokes 指向 DELETE /orders/{id}"
+          "text": "Flow 用 illustrates 指向 Scenario「刪除一筆訂單」，用 realizes 指向 Rule「刪除訂單前要確認」，第二個轉場用 operation 指向操作「刪除訂單」，「已刪除」走到第三步，「沒有權限」走到「訂單列表」的 no-permission"
         }
       ]
     }

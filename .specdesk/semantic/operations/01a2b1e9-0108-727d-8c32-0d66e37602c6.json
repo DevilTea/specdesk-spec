@@ -1,0 +1,53 @@
+{
+  "id": "01a2b1e9-0108-727d-8c32-0d66e37602c6",
+  "key": "promoteSketch",
+  "notes": "出處：12 §3（D63）、§3.1（D94）。代碼和兩個失敗的先後不是需求，RFC 沒有寫。只列 RFC 明寫的拒絕；指定的草圖不存在、沒有權限、expectedRevision 不符時的結果是寫入工具的通用規則，隨 22、24 寫。沒有算進模型的：Variant 和 Flow 的對應（各自的 Rule）；沒被選中的其他草圖版本的軟刪除（哪些算「其他版本」等留言串 01a284fc-82eb-7003-9aea-4e67dd7d4d3b）；新 key 寫進應用的哪一份字典（12 §3〔待討論〕），所以字典裡的文字沒有寫怎麼變。",
+  "outcomes": [
+    {
+      "changes": [],
+      "code": "APP_WITHOUT_DESIGN_SYSTEM",
+      "id": "01a2b1e9-097a-761a-8d36-bb6238f1713c",
+      "key": "appWithoutDesignSystem",
+      "kind": "failure",
+      "title": "所屬應用沒有指定 Design System"
+    },
+    {
+      "changes": [],
+      "code": "KEY_TEXT_CONFLICT",
+      "id": "01a2b1e9-097a-761b-bf22-9e899590372a",
+      "key": "keyTextConflict",
+      "kind": "failure",
+      "returns": [
+        "01a2b1e9-0108-727b-87a1-148a508cc4a1"
+      ],
+      "title": "抽出的 key 在字典裡的文字不同"
+    },
+    {
+      "changes": [
+        "01a2b1e9-0108-726f-a6bb-cd520352ffc3",
+        "01a2b1e9-0108-7270-8ca5-c485608ad59c",
+        "01a2b1e9-0108-7272-aca0-8b281881293c"
+      ],
+      "choices": [
+        {
+          "noun": "01a2b1e9-0108-7279-af4b-9edd5dc0e177"
+        }
+      ],
+      "code": "PROMOTED",
+      "id": "01a2b1e9-097a-761c-bf3d-26af5bf1ee22",
+      "key": "promoted",
+      "kind": "success",
+      "returns": [
+        "01a2b1e9-0108-727c-bbe1-df7d728d1879"
+      ],
+      "title": "已轉正"
+    }
+  ],
+  "params": [
+    "01a2b1e9-0108-7276-b33a-ba83fa67c7ff",
+    "01a2b1e9-0108-7277-87b6-608f53cdc440",
+    "01a2b1e9-0108-7278-b8d0-a021af1d9608",
+    "01a2b1e9-0108-727a-892f-65e0ea99c79a"
+  ],
+  "title": "轉正草圖"
+}

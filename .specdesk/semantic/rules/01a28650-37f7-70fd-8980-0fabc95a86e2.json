@@ -9,10 +9,48 @@
       "event": "01a276c4-ac9d-76a2-9e20-a2ec291fc23a",
       "kind": "data",
       "lifecycleId": "01a276c4-ac9c-70fd-87c9-77f4464ed568"
+    },
+    {
+      "kind": "effect",
+      "operationId": "01a2b1e9-0108-7275-8645-6b0e14ba52a1",
+      "outcome": "01a2b1e9-0979-732d-b11e-cd13b481a03a"
     }
   ],
+  "expression": {
+    "effects": [
+      {
+        "outcome": "01a2b1e9-0979-732d-b11e-cd13b481a03a",
+        "set": {
+          "01a2b1e9-0108-726d-835d-b5152082da55": {
+            "edit": {
+              "change": {
+                "as": "d",
+                "set": {
+                  "01a2b1e9-0978-7366-9f4f-ccf974bd212f": {
+                    "noun": "01a2b1e9-0108-7274-8db0-6e4a3649290d"
+                  }
+                },
+                "where": {
+                  "args": [
+                    {
+                      "field": "01a2b1e9-0978-7365-afd6-ae5391cbaef2",
+                      "of": "d"
+                    },
+                    {
+                      "noun": "01a2b1e9-0108-7273-b56f-4af62a78f9de"
+                    }
+                  ],
+                  "op": "eq"
+                }
+              }
+            }
+          }
+        }
+      }
+    ]
+  },
   "id": "01a28650-37f7-70fd-8980-0fabc95a86e2",
-  "notes": "出處：13 §6 生命週期「在 specdesk 之外建置 → 上傳到變更集 → 驗證 → 核准（D124）→ merge，成為目前使用的版本」、審查（D157）；01 §2 第 3 階段「權威（切換 Design System 版本的變更集 merge 進長期分支後）」。錨在 Lifecycle「變更集」的 pushLanded 和 confirmedLanded（兩種成為已 merge 的事件）。核准照一般的核准規則（D124，design-system 分類）。",
+  "notes": "出處：13 §6 生命週期「在 specdesk 之外建置 → 上傳到變更集 → 驗證 → 核准（D124）→ merge，成為目前使用的版本」、審查（D157）；01 §2 第 3 階段「權威（切換 Design System 版本的變更集 merge 進長期分支後）」。錨在 Lifecycle「變更集」的 pushLanded 和 confirmedLanded（兩種成為已 merge 的事件）。核准照一般的核准規則（D124，design-system 分類）。 effect 算的是變更集裡的內容：操作在變更集裡換掉那個 Design System 記錄的版本；長期分支的內容要等 merge（兩個 Lifecycle 事件）才改變，這一半沒有寫成可以檢查的形式，因為 merge 還不是操作。",
   "parent": "01a28650-37f7-70d0-ac75-f42236d18102",
   "rank": "a8",
   "statement": [

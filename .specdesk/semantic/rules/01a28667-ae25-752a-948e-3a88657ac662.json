@@ -1,6 +1,37 @@
 {
+  "expression": {
+    "predicates": {
+      "01a2b1ee-d5a8-7494-9225-5ca5eaf10e6d": {
+        "key": "namedWidgetKeysExist",
+        "predicate": {
+          "as": "n",
+          "holds": {
+            "as": "w",
+            "holds": {
+              "args": [
+                {
+                  "field": "01a2b1ee-d2d8-7588-accb-b6d800f609ec",
+                  "of": "w"
+                },
+                {
+                  "field": "01a2b1ee-f5c9-76ad-b86a-92605776d93a",
+                  "of": "n"
+                }
+              ],
+              "op": "eq"
+            },
+            "list": "01a2b1ee-d2c7-7414-b351-886f30df8d13",
+            "op": "exists"
+          },
+          "list": "01a2b1ee-d2c7-7415-b432-b71119f9eaff",
+          "op": "forall"
+        },
+        "title": "指定的 key 都找得到"
+      }
+    }
+  },
   "id": "01a28667-ae25-752a-948e-3a88657ac662",
-  "notes": "出處：14 §1（D445 第 (3) 點）。key 在這個 View 裡找不到時怎麼處理，RFC 沒有寫，已回報（Lifecycle 的 key 解析不到時整批拒絕，D453 第 (1) 點，但沒有說 View 比照）。 主詞是正式 View：草圖的寫法要不要改用同一組操作是 12 §2 第 3 點的〔待討論〕，這條不替它決定。",
+  "notes": "出處：14 §1（D445 第 (3) 點）；D472 的 A 級（21 §4）：key 解析不到 ID，寫入拒絕。 主詞是正式 View：草圖的寫法要不要改用同一組操作是 12 §2 第 3 點的〔待討論〕，這條不替它決定。 「寫入被拒絕」只有文字，理由和 Rule 01a28667-ae25-7525-96af-882540e8e138 相同。",
   "parent": "01a28667-ae25-751b-94ae-7155511aa760",
   "rank": "a8",
   "statement": [
@@ -23,7 +54,7 @@
       "ref": "01a28667-ae25-74ff-b8c4-b2efee7643ff"
     },
     {
-      "text": " 指定 widget；寫入時一律換成 Widget ID 存。"
+      "text": " 指定 widget，寫入時一律換成 Widget ID 存；key 在這個 View 裡找不到時，寫入被拒絕。"
     }
   ]
 }

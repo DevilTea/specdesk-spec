@@ -1,0 +1,106 @@
+{
+  "demonstrates": [
+    "01a28686-9afb-7692-bad1-a4a75e7e053d"
+  ],
+  "examples": {
+    "expects": [
+      {
+        "id": "01a2b207-793f-7237-8e50-3539c984c840",
+        "source": {
+          "predicate": "01a2b207-75d6-7665-9d51-f73a3b9c7a12"
+        }
+      },
+      {
+        "id": "01a2b207-793f-7238-af23-fc8ee1fe00bf",
+        "source": {
+          "noun": "01a28686-9afb-767a-b1d6-d6ec31d1b025"
+        }
+      }
+    ],
+    "inputs": [
+      {
+        "id": "01a2b207-793f-7236-942a-a129366cdd41",
+        "source": {
+          "noun": "01a2b1e9-0108-7287-88f0-f7b85b00e73a"
+        }
+      }
+    ],
+    "rows": [
+      {
+        "expect": {
+          "01a2b207-793f-7237-8e50-3539c984c840": false,
+          "01a2b207-793f-7238-af23-fc8ee1fe00bf": false
+        },
+        "id": "01a2b207-793f-7239-883a-688dc188e8c2",
+        "source": "requirement",
+        "title": "沒有寫設定",
+        "values": {
+          "01a2b207-793f-7236-942a-a129366cdd41": []
+        }
+      },
+      {
+        "expect": {
+          "01a2b207-793f-7237-8e50-3539c984c840": true,
+          "01a2b207-793f-7238-af23-fc8ee1fe00bf": true
+        },
+        "id": "01a2b207-793f-723a-8aa7-e6aca6be7dcf",
+        "source": "requirement",
+        "title": "列出其他 Locale 的翻譯",
+        "values": {
+          "01a2b207-793f-7236-942a-a129366cdd41": [
+            "01a2b1e9-097b-7557-becd-8573c600a2ff"
+          ]
+        }
+      },
+      {
+        "expect": {
+          "01a2b207-793f-7237-8e50-3539c984c840": false,
+          "01a2b207-793f-7238-af23-fc8ee1fe00bf": false
+        },
+        "id": "01a2b207-793f-723b-b149-7c8382f96342",
+        "source": "derived",
+        "title": "只列出別的種類",
+        "values": {
+          "01a2b207-793f-7236-942a-a129366cdd41": [
+            "01a2b1e9-097b-7558-9d51-9397788e0fb1"
+          ]
+        }
+      }
+    ]
+  },
+  "given": [
+    {
+      "text": [
+        {
+          "text": "Workspace 設定改成擋 G2 的覆蓋缺口是 "
+        },
+        {
+          "value": "01a2b207-793f-7236-942a-a129366cdd41"
+        }
+      ]
+    }
+  ],
+  "id": "01a2b207-73e2-761a-8c00-61d4d8d244a0",
+  "then": [
+    {
+      "text": [
+        {
+          "text": "其他 Locale 缺翻譯時擋 G2："
+        },
+        {
+          "value": "01a2b207-793f-7238-af23-fc8ee1fe00bf"
+        }
+      ]
+    }
+  ],
+  "title": "設定列出其他 Locale 的翻譯時才擋 G2",
+  "when": [
+    {
+      "text": [
+        {
+          "text": "讀這個 Workspace 的設定"
+        }
+      ]
+    }
+  ]
+}

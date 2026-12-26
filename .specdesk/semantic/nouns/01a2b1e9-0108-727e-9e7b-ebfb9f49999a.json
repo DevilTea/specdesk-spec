@@ -1,0 +1,142 @@
+{
+  "definition": [
+    {
+      "ref": "01a28667-ae25-7504-9c49-bbee249bba2d"
+    },
+    {
+      "text": " 的 represents 裡的一項：這個 Variant 呈現的一個 Lifecycle 狀態、操作結果或 Predicate 的值。"
+    }
+  ],
+  "id": "01a2b1e9-0108-727e-9e7b-ebfb9f49999a",
+  "key": "representsItem",
+  "notes": "出處：14 §2.3（D469）：{ lifecycleId, member?, state }、{ operationId, outcome }、{ predicate, value }。kind 是模型用來分辨三種寫法的欄位，不是 RFC 定的欄位；有沒有 member 分成兩種。",
+  "title": "represents 的一項",
+  "type": {
+    "fields": [
+      {
+        "id": "01a2b1e9-097a-761d-9982-7faebc9001c0",
+        "key": "kind",
+        "title": "哪一種",
+        "type": {
+          "type": "enum",
+          "values": [
+            {
+              "id": "01a2b1e9-097a-761e-96d5-d3f829570adf",
+              "title": "單一狀態機的狀態",
+              "value": "lifecycleState"
+            },
+            {
+              "id": "01a2b1e9-097a-761f-8407-826eaf9c1d8e",
+              "title": "Lifecycle 某個 member 的狀態",
+              "value": "memberState"
+            },
+            {
+              "id": "01a2b1e9-097a-7620-baf2-1d4460bfd8fc",
+              "title": "操作的結果",
+              "value": "operationOutcome"
+            },
+            {
+              "id": "01a2b1e9-097a-7621-b738-cddf9aa539e3",
+              "title": "Predicate 的值",
+              "value": "predicateValue"
+            }
+          ]
+        }
+      },
+      {
+        "id": "01a2b1e9-097a-7622-a230-594cd4902ae7",
+        "key": "lifecycleId",
+        "title": "Lifecycle",
+        "type": {
+          "onlyIf": {
+            "01a2b1e9-097a-761d-9982-7faebc9001c0": [
+              "01a2b1e9-097a-761e-96d5-d3f829570adf",
+              "01a2b1e9-097a-761f-8407-826eaf9c1d8e"
+            ]
+          },
+          "type": "text"
+        }
+      },
+      {
+        "id": "01a2b1e9-097a-7623-8410-7f669ed9fc4b",
+        "key": "member",
+        "title": "Lifecycle 的 member",
+        "type": {
+          "onlyIf": {
+            "01a2b1e9-097a-761d-9982-7faebc9001c0": [
+              "01a2b1e9-097a-761f-8407-826eaf9c1d8e"
+            ]
+          },
+          "type": "text"
+        }
+      },
+      {
+        "id": "01a2b1e9-097a-7624-b90e-2a63a66433f7",
+        "key": "state",
+        "title": "狀態",
+        "type": {
+          "onlyIf": {
+            "01a2b1e9-097a-761d-9982-7faebc9001c0": [
+              "01a2b1e9-097a-761e-96d5-d3f829570adf",
+              "01a2b1e9-097a-761f-8407-826eaf9c1d8e"
+            ]
+          },
+          "type": "text"
+        }
+      },
+      {
+        "id": "01a2b1e9-097a-7625-a6dd-3771bfd1dc34",
+        "key": "operationId",
+        "title": "操作",
+        "type": {
+          "onlyIf": {
+            "01a2b1e9-097a-761d-9982-7faebc9001c0": [
+              "01a2b1e9-097a-7620-baf2-1d4460bfd8fc"
+            ]
+          },
+          "type": "text"
+        }
+      },
+      {
+        "id": "01a2b1e9-097a-7626-9cf0-85993d9f06da",
+        "key": "outcome",
+        "title": "結果",
+        "type": {
+          "onlyIf": {
+            "01a2b1e9-097a-761d-9982-7faebc9001c0": [
+              "01a2b1e9-097a-7620-baf2-1d4460bfd8fc"
+            ]
+          },
+          "type": "text"
+        }
+      },
+      {
+        "id": "01a2b1e9-097a-7627-bae6-9e5b07bc009f",
+        "key": "predicate",
+        "title": "Predicate",
+        "type": {
+          "onlyIf": {
+            "01a2b1e9-097a-761d-9982-7faebc9001c0": [
+              "01a2b1e9-097a-7621-b738-cddf9aa539e3"
+            ]
+          },
+          "type": "text"
+        }
+      },
+      {
+        "id": "01a2b1e9-097a-7628-bcdb-cde0695b16c7",
+        "key": "value",
+        "title": "Predicate 的值",
+        "type": {
+          "onlyIf": {
+            "01a2b1e9-097a-761d-9982-7faebc9001c0": [
+              "01a2b1e9-097a-7621-b738-cddf9aa539e3"
+            ]
+          },
+          "type": "boolean"
+        }
+      }
+    ],
+    "type": "record"
+  }
+}

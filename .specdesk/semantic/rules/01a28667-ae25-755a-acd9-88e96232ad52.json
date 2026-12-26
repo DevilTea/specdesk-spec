@@ -6,16 +6,15 @@
           "condition": {
             "args": [
               {
-                "noun": "01a28667-ae25-750e-b35e-d8b3fb794442"
-              },
-              {
-                "literal": {
-                  "type": "boolean",
-                  "value": true
-                }
+                "args": [
+                  {
+                    "noun": "01a2b1e9-0108-728f-a803-0503e2963ec6"
+                  }
+                ],
+                "op": "isEmpty"
               }
             ],
-            "op": "eq"
+            "op": "not"
           },
           "else": {
             "literal": {
@@ -52,16 +51,10 @@
         "assume": {
           "args": [
             {
-              "noun": "01a28667-ae25-750e-b35e-d8b3fb794442"
-            },
-            {
-              "literal": {
-                "type": "boolean",
-                "value": false
-              }
+              "noun": "01a2b1e9-0108-728f-a803-0503e2963ec6"
             }
           ],
-          "op": "eq"
+          "op": "isEmpty"
         },
         "followUp": {
           "01a28667-ae25-750f-b301-dd86da1f0bd9": {
@@ -96,7 +89,7 @@
     }
   },
   "id": "01a28667-ae25-755a-acd9-88e96232ad52",
-  "notes": "出處：14 §4 第 1 點（D170）；13 §3.4。Partition 怎麼記錄加選的 Locale 隨 20、15 寫。",
+  "notes": "出處：13 §3.4（D170、D475）「從它用的字典裡選出 Locale 集合，預設只有預設 Locale」；14 §4 第 1 點〔推得：D170、D475〕（沒有用任何字典的情況）。應用使用多份字典時，Locale 集合和預設 Locale 怎麼由各份字典組成，第 2 階段 i18n 設計時定〔時機已定：D475〕，這條不寫；公式只算個數。14 §4 把「預設只有預設 Locale」劃掉、13 §3.4 留著，見留言串 01a2b1f0-e407-7340-a51c-5f39b1b23977。",
   "parent": "01a28667-ae25-7521-8e27-166da3ceb66d",
   "rank": "a1",
   "statement": [
@@ -104,7 +97,13 @@
       "ref": "01a28667-ae25-7509-986b-3ed701943e70"
     },
     {
-      "text": " 的 Locale 集合預設只有字典的預設 Locale，所屬 Partition 可以加選字典裡的其他 Locale；Partition 沒有指定字典時，只用一個不帶 Locale 的 "
+      "text": " 的 Locale 集合從所屬 "
+    },
+    {
+      "ref": "01a2b1e9-0108-726c-8477-8245ec5652f2"
+    },
+    {
+      "text": " 使用的字典裡選，預設只有預設 Locale；應用沒有使用任何字典時，只用一個不帶 Locale 的 "
     },
     {
       "ref": "01a28667-ae25-7508-a303-24d431465a3a"
