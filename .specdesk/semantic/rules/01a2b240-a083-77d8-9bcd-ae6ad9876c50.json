@@ -18,42 +18,21 @@
       "kind": "effect",
       "operationId": "01a2b240-a083-77d0-9da4-20f1003bf2a1",
       "outcome": "01a2b240-a2bd-7652-9c46-585897331f71"
+    },
+    {
+      "kind": "effect",
+      "operationId": "01a2b240-a083-77d0-9da4-20f1003bf2a1",
+      "outcome": "01a2b2e0-9456-73bf-a9e9-5118bec71721"
     }
   ],
   "decisionTable": {
     "hitPolicy": "unique",
     "id": "01a2b240-cfdd-7379-888c-c717a7d07102",
-    "infeasible": [
-      {
-        "id": "01a2b240-cfdd-7383-a087-fe3e6a75c254",
-        "when": {
-          "01a2b240-cfdd-737b-a86d-310a5e2fee8f": false,
-          "01a2b240-cfdd-737c-9055-f4c59dbc8899": true
-        },
-        "why": [
-          {
-            "text": "只有自己的備份才比較新舊。"
-          }
-        ]
-      }
-    ],
     "inputs": [
       {
-        "id": "01a2b240-cfdd-737a-8bfb-bd395fcf7afd",
+        "id": "01a2b2f8-47b5-7756-9d48-aca976bfb480",
         "source": {
-          "noun": "01a2b240-a083-77c7-ba71-3cdafb302b8b"
-        }
-      },
-      {
-        "id": "01a2b240-cfdd-737b-a86d-310a5e2fee8f",
-        "source": {
-          "predicate": "01a2b240-cf92-72ce-ac65-33fea424efc6"
-        }
-      },
-      {
-        "id": "01a2b240-cfdd-737c-9055-f4c59dbc8899",
-        "source": {
-          "predicate": "01a2b240-cf92-72d1-8ec3-b2d372197b61"
+          "formula": "01a2b2f8-47a3-741c-b59d-4f75e0f74a8a"
         }
       },
       {
@@ -82,29 +61,11 @@
           "01a2b240-cfdd-737d-b1b6-df792159e763": "01a2b240-a2bd-764f-a472-9b2c0497bc42"
         },
         "when": {
-          "01a2b240-cfdd-737a-8bfb-bd395fcf7afd": false,
-          "01a2b240-cfdd-737b-a86d-310a5e2fee8f": false,
-          "01a2b240-cfdd-737c-9055-f4c59dbc8899": false
+          "01a2b2f8-47b5-7756-9d48-aca976bfb480": "01a2b2f8-47a3-741d-b99a-b9083972a4c6"
         },
         "why": [
           {
             "text": "可能只是連不上，不能當成沒有備份（D87）。"
-          }
-        ]
-      },
-      {
-        "id": "01a2b240-cfdd-737f-a70b-5a068139a35b",
-        "key": "unreadableOurs",
-        "then": {
-          "01a2b240-cfdd-737d-b1b6-df792159e763": "01a2b240-a2bd-764f-a472-9b2c0497bc42"
-        },
-        "when": {
-          "01a2b240-cfdd-737a-8bfb-bd395fcf7afd": false,
-          "01a2b240-cfdd-737b-a86d-310a5e2fee8f": true
-        },
-        "why": [
-          {
-            "text": "遠端有自己的備份，只是這次讀不到。"
           }
         ]
       },
@@ -115,10 +76,8 @@
           "01a2b240-cfdd-737d-b1b6-df792159e763": "01a2b240-a2bd-7650-b84b-d22baa9b381b"
         },
         "when": {
-          "01a2b240-cfdd-737a-8bfb-bd395fcf7afd": true,
-          "01a2b240-cfdd-737b-a86d-310a5e2fee8f": true,
-          "01a2b240-cfdd-737c-9055-f4c59dbc8899": false,
-          "01a2b26b-ab79-72f8-9826-5c9ab96f7159": false
+          "01a2b26b-ab79-72f8-9826-5c9ab96f7159": false,
+          "01a2b2f8-47b5-7756-9d48-aca976bfb480": "01a2b2f8-47a3-741e-a525-caf638c407d2"
         }
       },
       {
@@ -128,10 +87,8 @@
           "01a2b240-cfdd-737d-b1b6-df792159e763": "01a2b26b-a5b4-72c4-a38c-548a8db6b979"
         },
         "when": {
-          "01a2b240-cfdd-737a-8bfb-bd395fcf7afd": true,
-          "01a2b240-cfdd-737b-a86d-310a5e2fee8f": true,
-          "01a2b240-cfdd-737c-9055-f4c59dbc8899": false,
-          "01a2b26b-ab79-72f8-9826-5c9ab96f7159": true
+          "01a2b26b-ab79-72f8-9826-5c9ab96f7159": true,
+          "01a2b2f8-47b5-7756-9d48-aca976bfb480": "01a2b2f8-47a3-741e-a525-caf638c407d2"
         }
       },
       {
@@ -141,10 +98,8 @@
           "01a2b240-cfdd-737d-b1b6-df792159e763": "01a2b240-a2bd-7651-a0d7-3c4c94fd4c29"
         },
         "when": {
-          "01a2b240-cfdd-737a-8bfb-bd395fcf7afd": true,
-          "01a2b240-cfdd-737b-a86d-310a5e2fee8f": true,
-          "01a2b240-cfdd-737c-9055-f4c59dbc8899": true,
-          "01a2b26b-ab79-72f8-9826-5c9ab96f7159": false
+          "01a2b26b-ab79-72f8-9826-5c9ab96f7159": false,
+          "01a2b2f8-47b5-7756-9d48-aca976bfb480": "01a2b2f8-47a3-741f-94a6-815a29670a02"
         }
       },
       {
@@ -154,10 +109,8 @@
           "01a2b240-cfdd-737d-b1b6-df792159e763": "01a2b26b-a5b4-72c5-a9ca-4157eb67869d"
         },
         "when": {
-          "01a2b240-cfdd-737a-8bfb-bd395fcf7afd": true,
-          "01a2b240-cfdd-737b-a86d-310a5e2fee8f": true,
-          "01a2b240-cfdd-737c-9055-f4c59dbc8899": true,
-          "01a2b26b-ab79-72f8-9826-5c9ab96f7159": true
+          "01a2b26b-ab79-72f8-9826-5c9ab96f7159": true,
+          "01a2b2f8-47b5-7756-9d48-aca976bfb480": "01a2b2f8-47a3-741f-94a6-815a29670a02"
         }
       },
       {
@@ -167,13 +120,26 @@
           "01a2b240-cfdd-737d-b1b6-df792159e763": "01a2b240-a2bd-7652-9c46-585897331f71"
         },
         "when": {
-          "01a2b240-cfdd-737a-8bfb-bd395fcf7afd": true,
-          "01a2b240-cfdd-737b-a86d-310a5e2fee8f": false,
-          "01a2b240-cfdd-737c-9055-f4c59dbc8899": false
+          "01a2b2f8-47b5-7756-9d48-aca976bfb480": "01a2b2f8-47a3-7420-96ff-eb0e72dab8bd"
         },
         "why": [
           {
             "text": "沒有備份或是外來的（D208、D209）。"
+          }
+        ]
+      },
+      {
+        "id": "01a2b2e4-10ae-7747-82c8-3e41aafea46b",
+        "key": "neverWritten",
+        "then": {
+          "01a2b240-cfdd-737d-b1b6-df792159e763": "01a2b2e0-9456-73bf-a9e9-5118bec71721"
+        },
+        "when": {
+          "01a2b2f8-47b5-7756-9d48-aca976bfb480": "01a2b2f8-47a3-7421-9d33-8520fc85396d"
+        },
+        "why": [
+          {
+            "text": "沒有東西可以丟，警告只會誤導。合併變更集不算，它的內容從來源來。"
           }
         ]
       }
@@ -292,8 +258,144 @@
             }
           }
         }
+      },
+      {
+        "outcome": "01a2b2e0-9456-73bf-a9e9-5118bec71721",
+        "set": {
+          "01a2b231-b7e6-70d8-a206-21c3d74aa51f": {
+            "literal": {
+              "type": "integer",
+              "value": "0"
+            }
+          },
+          "01a2b240-a082-7519-bef3-c6508aa20256": {
+            "condition": {
+              "args": [
+                {
+                  "noun": "01a2b240-a082-7517-af70-c8d47a5d7171"
+                }
+              ],
+              "op": "isPresent"
+            },
+            "else": {
+              "absent": true
+            },
+            "op": "if",
+            "then": {
+              "record": {
+                "01a2b240-a2bb-72d7-8477-44151a24111b": {
+                  "follow": [
+                    "01a2b240-a2ba-727e-ad7e-38b24285f8db"
+                  ],
+                  "noun": "01a2b240-a082-7517-af70-c8d47a5d7171"
+                }
+              }
+            }
+          }
+        }
       }
     ],
+    "formulas": {
+      "01a2b2f8-47a3-741c-b59d-4f75e0f74a8a": {
+        "expression": {
+          "condition": {
+            "args": [
+              {
+                "noun": "01a2b240-a083-77c7-ba71-3cdafb302b8b"
+              },
+              {
+                "literal": {
+                  "type": "boolean",
+                  "value": false
+                }
+              }
+            ],
+            "op": "eq"
+          },
+          "else": {
+            "condition": {
+              "predicate": "01a2b240-cf92-72ce-ac65-33fea424efc6"
+            },
+            "else": {
+              "condition": {
+                "predicate": "01a2b2e4-1099-77f7-88b5-3e4a2a5f6eab"
+              },
+              "else": {
+                "literal": {
+                  "type": "enum",
+                  "value": "01a2b2f8-47a3-7420-96ff-eb0e72dab8bd"
+                }
+              },
+              "op": "if",
+              "then": {
+                "literal": {
+                  "type": "enum",
+                  "value": "01a2b2f8-47a3-7421-9d33-8520fc85396d"
+                }
+              }
+            },
+            "op": "if",
+            "then": {
+              "condition": {
+                "predicate": "01a2b240-cf92-72d1-8ec3-b2d372197b61"
+              },
+              "else": {
+                "literal": {
+                  "type": "enum",
+                  "value": "01a2b2f8-47a3-741e-a525-caf638c407d2"
+                }
+              },
+              "op": "if",
+              "then": {
+                "literal": {
+                  "type": "enum",
+                  "value": "01a2b2f8-47a3-741f-94a6-815a29670a02"
+                }
+              }
+            }
+          },
+          "op": "if",
+          "then": {
+            "literal": {
+              "type": "enum",
+              "value": "01a2b2f8-47a3-741d-b99a-b9083972a4c6"
+            }
+          }
+        },
+        "key": "rebuildSource",
+        "title": "可以從什麼重建",
+        "type": {
+          "type": "enum",
+          "values": [
+            {
+              "id": "01a2b2f8-47a3-741d-b99a-b9083972a4c6",
+              "title": "讀不到遠端的備份",
+              "value": "unreadable"
+            },
+            {
+              "id": "01a2b2f8-47a3-741e-a525-caf638c407d2",
+              "title": "自己的備份，內容完整",
+              "value": "complete"
+            },
+            {
+              "id": "01a2b2f8-47a3-741f-94a6-815a29670a02",
+              "title": "自己的備份，缺了最後的寫入",
+              "value": "older"
+            },
+            {
+              "id": "01a2b2f8-47a3-7420-96ff-eb0e72dab8bd",
+              "title": "沒有可用的備份",
+              "value": "none"
+            },
+            {
+              "id": "01a2b2f8-47a3-7421-9d33-8520fc85396d",
+              "title": "沒有可用的備份，但是從來沒有寫入過",
+              "value": "nothingWritten"
+            }
+          ]
+        }
+      }
+    },
     "predicates": {
       "01a2b240-cf92-72d1-8ec3-b2d372197b61": {
         "key": "backupMissesLastWrites",
@@ -320,16 +422,58 @@
           "op": "all"
         },
         "title": "備份比服務記得的內容舊"
+      },
+      "01a2b2e4-1099-77f7-88b5-3e4a2a5f6eab": {
+        "key": "nothingWasWritten",
+        "predicate": {
+          "args": [
+            {
+              "args": [
+                {
+                  "noun": "01a2b1fd-d11b-731a-8a58-3e0fc6783179"
+                },
+                {
+                  "literal": {
+                    "type": "enum",
+                    "value": "01a2b1fd-d682-75cb-bfcd-c0d02014801d"
+                  }
+                }
+              ],
+              "op": "eq"
+            },
+            {
+              "args": [
+                {
+                  "as": "w",
+                  "holds": {
+                    "args": [
+                      {
+                        "field": "01a2b1fd-d681-7098-ba4a-c1a394c5d2b7",
+                        "of": "w"
+                      }
+                    ],
+                    "op": "isPresent"
+                  },
+                  "list": "01a2b1fd-d11b-730b-9a55-426942ab5d32",
+                  "op": "exists"
+                }
+              ],
+              "op": "not"
+            }
+          ],
+          "op": "all"
+        },
+        "title": "一般的變更集，從來沒有人寫入過"
       }
     }
   },
   "id": "01a2b240-a083-77d8-9bcd-ae6ad9876c50",
-  "notes": "出處：23 §3 第 7 點「讀不到備份時不重建」「沒有備份時」「備份的來源」；D87、D208、D209。標題、建立者和目標分支記在資料庫，照樣保留。外來的備份標成分歧，和沒有備份一樣處理內容。回到草稿由事件 rebuilt、rebuiltWithConflicts 和 contentReset 表示。RFC 只寫兩種情況回到草稿：在新的服務還原（D184）和內容回到目標分支的版本（D208）；從自己的備份重建也回到草稿是推得的，見討論串。有沒有丟失比的是內容，不比寫入序號：重建本身也讓序號加一。\n還沒有決定的兩件事，見討論串 01a2b246-918d-7105-9162-2f126bbbb7e7：採用的備份比資料庫新時，寫入紀錄要不要加上備份記的寫入者（現在不加，所以設定成「核准人必須不是作者」時，那個人核准自己的變更照樣算數）；從來沒有寫入過的變更集要不要標內容丟失（現在照 D208 的字面標）。",
+  "notes": "出處：23 §3 第 7 點「讀不到備份時不重建」「沒有備份時」「備份的來源」；D87、D208、D209。標題、建立者和目標分支記在資料庫，照樣保留。外來的備份標成分歧，和沒有備份一樣處理內容。回到草稿由事件 rebuilt、rebuiltWithConflicts 和 contentReset 表示。從自己的備份重建也回到草稿，讓作者先看過一次（owner 2026-12-26 決定（specdesk#347）；和 D184、D208 一致）。有沒有丟失比的是內容，不比寫入序號：重建本身也讓序號加一。\n從來沒有寫入過的不標內容丟失、內容整個丟失之後寫入過的人仍然算作者、merge 結果不明時等有結論才重建，都是 owner 2026-12-26 決定（specdesk#347）。備份比資料庫新時怎麼補寫入者，在 Rule「從自己的備份重建時，備份記的寫入者」。\n〔缺口 #347-5｜只檢查一部分〕補好後：把「重建之後都回到草稿」寫成這個操作的 invariant。",
   "parent": "01a2b240-a083-77d1-bf9d-0d790b60d7a3",
   "rank": "a6",
   "statement": [
     {
-      "text": "資料目錄遺失後，開啟中的變更集從自己的備份重建；備份比服務記得的內容舊時，標明最後的寫入丟失。沒有備份，或遠端的是外來的時，內容回到目標分支的版本，標明內容丟失，由人決定重寫或放棄。重建之後都回到草稿；內容丟失記進操作紀錄。讀不到備份時不重建，維持暫時無法使用並重試，不當成沒有備份。"
+      "text": "資料目錄遺失後，開啟中的變更集從自己的備份重建；備份比服務記得的內容舊時，標明最後的寫入丟失。沒有備份，或遠端的是外來的時，內容回到目標分支的版本，標明內容丟失，由人決定重寫或放棄；從來沒有寫入過的一般變更集沒有東西可以丟，不標。重建之後都回到草稿；內容丟失記進操作紀錄，寫入過的人仍然是作者。merge 結果不明時先不重建，等有結論，這段時間變更集不能用。讀不到備份時不重建，維持暫時無法使用並重試，不當成沒有備份。"
     }
   ]
 }

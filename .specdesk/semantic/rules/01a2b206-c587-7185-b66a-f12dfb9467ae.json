@@ -142,7 +142,7 @@
     "title": "mergeBlocked 是什麼"
   },
   "id": "01a2b206-c587-7185-b66a-f12dfb9467ae",
-  "notes": "出處：22 §3「三個值」；D472、D499。讀不到 base，同時又有確定會擋的驗證錯誤時，22 §3 的兩句話會給不同的答案（「有會擋的是 true」「讀不到 base 時是 null」），這裡照「讀不到 base 時是 null，不能是 false」寫成 null，見討論串。",
+  "notes": "出處：22 §3「三個值」；D472、D499。讀不到 base，同時又有確定會擋的驗證錯誤時是 null：先處理讀不到的問題，那時本來就不能 merge（owner 2026-12-26 決定（specdesk#347）；22 §3 原本有兩句不同的話）。",
   "parent": "01a2b206-c587-7182-80f2-f1baa75acee4",
   "rank": "a2",
   "statement": [
@@ -153,7 +153,7 @@
       "ref": "01a2b206-c587-717f-be2e-32c8a2c05643"
     },
     {
-      "text": "：有會擋的診斷是 true；沒有會擋的，而且 merge 要看的都有結果，才是 false；merge 要等的主張還沒有結果，或讀不到 base、讀不到 merge 的檢查時是 null。讀不到 merge 的檢查時另外列一筆 validation.merge_unknown 說明原因。只有 false 表示內容不會擋。"
+      "text": "：有會擋的診斷是 true；沒有會擋的，而且 merge 要看的都有結果，才是 false；merge 要等的主張還沒有結果，或讀不到 base、讀不到 merge 的檢查時是 null。讀不到 merge 的檢查時另外列一筆 validation.merge_unknown 說明原因。只有 false 表示內容不會擋。讀不到 base、又已經知道有會擋的錯誤時也是 null，那個錯誤照樣列出來，並標明會擋。"
     }
   ]
 }

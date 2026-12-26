@@ -73,7 +73,7 @@
     }
   },
   "id": "01a276c4-ac9c-7103-83dd-8f648b66529f",
-  "notes": "出處：23 §3 第 1、7 點、§5 第 5 點；D132、D209、D218、D219、D454 第 (2) 點。\n答案和原本的規格不同：原本由名詞「本人可以對這個變更集做這個動作」（01a2b1cc-9914-7211-ad97-4f826fbb9fc9）決定，透過 token 時看擁有者的職責有沒有 merge 變更集權限；現在看這次請求能用的權限。差別的例子：擁有者有 merge 變更集的職責、不是建立者，他的 Agent token 只帶撰寫權限，原本可以放棄別人的變更集，現在不行。依據是 22 §1.2：能使用 merge 變更集這類權限的，只有登入的人和帶著它的個人 token。RFC 沒有逐字寫，等 owner 決定，見討論串。\n終點由 Lifecycle 的 assertion mergedIsFinal、abandonedIsFinal、landedIsMerged、notLandedStaysAbandoned 檢查。放棄後刪除遠端的備份、外來的不刪（D87、D209），怎麼算在 Rule「變更集 merge 或放棄之後，刪掉遠端的備份」。改成已 merge 時的操作紀錄沒有檢查：那是環境的事件，寫不了 effect（D219）。",
+  "notes": "出處：23 §3 第 1、7 點、§5 第 5 點；D132、D209、D218、D219、D454 第 (2) 點。\n答案和原本的規格不同：原本由名詞「本人可以對這個變更集做這個動作」（01a2b1cc-9914-7211-ad97-4f826fbb9fc9）決定，透過 token 時看擁有者的職責有沒有 merge 變更集權限；現在看這次請求能用的權限。差別的例子：擁有者有 merge 變更集的職責、不是建立者，他的 Agent token 只帶撰寫權限，原本可以放棄別人的變更集，現在不行。依據是 22 §1.2：能使用 merge 變更集這類權限的，只有登入的人和帶著它的個人 token。Agent 只能處理擁有者建立的變更集，改標題也包括擁有者寫入過的（owner 2026-12-26 決定（specdesk#347））。\n終點由 Lifecycle 的 assertion mergedIsFinal、abandonedIsFinal、landedIsMerged、notLandedStaysAbandoned 檢查。放棄後刪除遠端的備份、外來的不刪（D87、D209），怎麼算在 Rule「變更集 merge 或放棄之後，刪掉遠端的備份」。改成已 merge 時的操作紀錄沒有檢查：那是環境的事件，寫不了 effect（D219）。\n〔缺口 #347-43｜只檢查一部分〕補好後：替「放棄之後確認已經落地」寫上在操作紀錄加一筆的 effect，補一列例子。\n〔缺口 #347-5｜只檢查一部分〕補好後：把終點和落地的說法直接連到 assertion mergedIsFinal、abandonedIsFinal、landedIsMerged、notLandedStaysAbandoned。",
   "parent": "01a276c4-ac9c-70f4-8ab7-ddb8ba18e2e7",
   "rank": "a5",
   "statement": [

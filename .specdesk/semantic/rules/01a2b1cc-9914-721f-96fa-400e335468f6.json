@@ -5,6 +5,12 @@
       "operationId": "01a2b1cc-9914-7212-a7e7-bbfc9a5b3456",
       "outcome": "01a2b1cc-9940-778b-8ba4-87dd8862115f",
       "predicate": "01a2b1cc-9b3d-7073-b921-205d7af7ea0b"
+    },
+    {
+      "kind": "condition",
+      "operationId": "01a2b1cc-9914-7213-ad0d-6d35c6c152f7",
+      "outcome": "01a2b2f0-bc2d-777b-896c-00bb32183f34",
+      "predicate": "01a2b2f1-d6b7-722a-8a28-3d476ec8dc26"
     }
   ],
   "expression": {
@@ -31,16 +37,111 @@
           "op": "not"
         },
         "title": "專案沒有封存"
+      },
+      "01a2b2f1-d6b7-722a-8a28-3d476ec8dc26": {
+        "key": "archivedOnlyReduces",
+        "predicate": {
+          "args": [
+            {
+              "args": [
+                {
+                  "args": [
+                    {
+                      "noun": "01a2b1cc-9914-71fc-bb18-2464d0e43cdc"
+                    },
+                    {
+                      "literal": {
+                        "type": "boolean",
+                        "value": true
+                      }
+                    }
+                  ],
+                  "op": "eq"
+                }
+              ],
+              "op": "not"
+            },
+            {
+              "args": [
+                {
+                  "args": [
+                    {
+                      "follow": [
+                        "01a2b1cc-993f-7198-9c67-ad55e9b4a6bc"
+                      ],
+                      "noun": "01a2b1cc-9914-7208-bda6-b34885329ef3"
+                    },
+                    {
+                      "noun": "01a2819e-c66b-75fd-b5a0-a0e8379c8f0d"
+                    }
+                  ],
+                  "op": "subset"
+                },
+                {
+                  "args": [
+                    {
+                      "args": [
+                        {
+                          "args": [
+                            {
+                              "noun": "01a2b1cc-9914-7201-b3c0-63c90ed7247a"
+                            }
+                          ],
+                          "op": "isPresent"
+                        }
+                      ],
+                      "op": "not"
+                    },
+                    {
+                      "args": [
+                        {
+                          "args": [
+                            {
+                              "follow": [
+                                "01a2b1cc-993f-7199-a7b4-c7c5de7b6398"
+                              ],
+                              "noun": "01a2b1cc-9914-7208-bda6-b34885329ef3"
+                            }
+                          ],
+                          "op": "isPresent"
+                        },
+                        {
+                          "args": [
+                            {
+                              "follow": [
+                                "01a2b1cc-993f-7199-a7b4-c7c5de7b6398"
+                              ],
+                              "noun": "01a2b1cc-9914-7208-bda6-b34885329ef3"
+                            },
+                            {
+                              "noun": "01a2b1cc-9914-7201-b3c0-63c90ed7247a"
+                            }
+                          ],
+                          "op": "subset"
+                        }
+                      ],
+                      "op": "all"
+                    }
+                  ],
+                  "op": "any"
+                }
+              ],
+              "op": "all"
+            }
+          ],
+          "op": "any"
+        },
+        "title": "專案沒有封存，或只改名稱和縮小"
       }
     }
   },
   "id": "01a2b1cc-9914-721f-96fa-400e335468f6",
-  "notes": "出處：29 §8、22 §1.2；D197。封存中仍然可以撤銷 token，見誰可以撤銷的那條 Rule。封存中能不能調整 token，RFC 沒有寫清楚，見這條 Rule 的討論串。",
+  "notes": "出處：29 §8、22 §1.2；D197。封存中仍然可以撤銷 token，見誰可以撤銷的那條 Rule。封存中可以改名稱和縮小 token 是 owner 2026-12-26 決定（specdesk#347），和「封存中只能縮減存取」一致；沒有限定職責的 token 改成限定，是縮小。",
   "parent": "01a2819e-c66b-75fa-bf00-b5395fd6cb00",
   "rank": "a1V",
   "statement": [
     {
-      "text": "封存中的專案不能發 token。"
+      "text": "封存中的專案不能發 token。既有的 token 只能改名稱和縮小：不能加權限，也不能放寬限定的職責。"
     }
   ]
 }

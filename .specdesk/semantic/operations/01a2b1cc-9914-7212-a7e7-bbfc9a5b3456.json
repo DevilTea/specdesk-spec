@@ -1,7 +1,7 @@
 {
   "id": "01a2b1cc-9914-7212-a7e7-bbfc9a5b3456",
   "key": "createToken",
-  "notes": "出處：22 §1.2、29 §4；D85、D123、D179、D186、D197、D198、D454。結果的代碼：RFC 只在 D463 的例子寫過 forbidden，其他代碼 RFC 沒有定，取程式現在回的代碼（src/platform/projects/tokens.ts）；程式不是需求的出處，代碼要改時以 RFC 為準。好幾個失敗同時成立時先回哪一個，RFC 也沒有寫；操作的結果一定要有順序，這裡照程式檢查的順序排，不是需求。token 要叫什麼、有沒有重複的名稱，都不影響能不能建立：成員可以在同一個專案建立多個 token，沒有哪一個失敗的結果是因為已經有別的 token。",
+  "notes": "出處：22 §1.2、29 §4；D85、D123、D179、D186、D197、D198、D454。結果的代碼：RFC 只在 D463 的例子寫過 forbidden，其他代碼 RFC 沒有定，取程式現在回的代碼（src/platform/projects/tokens.ts）；程式不是需求的出處，代碼要改時以 RFC 為準。好幾個失敗同時成立時先回哪一個，RFC 也沒有寫；操作的結果一定要有順序，這裡照程式檢查的順序排。代碼和順序都不是需求，等寫 API 契約那一章時再一起定（owner 2026-12-26 決定（specdesk#347））。token 要叫什麼、有沒有重複的名稱，都不影響能不能建立：成員可以在同一個專案建立多個 token，沒有哪一個失敗的結果是因為已經有別的 token。\n〔缺口 #347-8｜換了寫法〕補好後：把這個操作的失敗標成「先後沒有規定」，拿掉說明裡講順序的那一句。",
   "outcomes": [
     {
       "changes": [],
@@ -58,6 +58,14 @@
       "key": "agentCannotCarry",
       "kind": "failure",
       "title": "選了不能授予 Agent token 的權限"
+    },
+    {
+      "changes": [],
+      "code": "token.policy_forbids",
+      "id": "01a2b2f0-bc2d-777a-a69f-a64d956745c8",
+      "key": "policyForbids",
+      "kind": "failure",
+      "title": "政策不允許個人 token 帶這些權限"
     },
     {
       "changes": [],

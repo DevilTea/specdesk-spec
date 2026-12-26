@@ -93,12 +93,12 @@
     }
   },
   "id": "01a2b231-b7e6-7106-96b6-a42dfce6642c",
-  "notes": "出處：23 §5 第 7 點；D218、D506。可以透過 token 取消嗎，RFC 沒有寫；這裡照同樣的三種人判斷，見討論串。透過 token 時，token 至少要有一個撰寫權限或 merge 變更集權限，寫在 Rule 01a281a0-0f54-73c3-a0ac-a714027f65a8；沒有選定任何權限的 token 只能讀（22 §1.2；D198）。",
+  "notes": "出處：23 §5 第 7 點；D218、D506。透過 token 也看同樣的三種人，按的人和建立者看 token 的擁有者，merge 變更集權限要 token 自己帶著（owner 2026-12-26 決定（specdesk#347））：取消只會少做一次 merge，Agent 可以及時停下來。透過 token 時，token 至少要有一個撰寫權限或 merge 變更集權限，寫在 Rule 01a281a0-0f54-73c3-a0ac-a714027f65a8；沒有選定任何權限的 token 只能讀（22 §1.2；D198）。",
   "parent": "01a2b231-b7e6-7100-a73e-ada7a1a37c0f",
   "rank": "a5",
   "statement": [
     {
-      "text": "按的人、變更集的建立者和有「merge 變更集」權限的人都能取消等待，取消之後不會再 merge。"
+      "text": "按的人、變更集的建立者和有「merge 變更集」權限的人都能取消等待，在 Workbench 或透過 token 都可以，包括 Agent token；取消之後不會再 merge。"
     }
   ]
 }

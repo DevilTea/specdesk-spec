@@ -1,7 +1,7 @@
 {
   "id": "01a2b1cc-9914-7213-ad0d-6d35c6c152f7",
   "key": "adjustToken",
-  "notes": "出處：22 §1.2；D198、D200。tokenType 不在 changes 裡，所以調整之後類型一定不變。結果的代碼和失敗的順序：見操作「建立 token」的說明。封存中能不能調整，RFC 沒有寫清楚：D197 只寫封存中不能發 token、可以縮減存取，所以這裡沒有寫。",
+  "notes": "出處：22 §1.2；D198、D200。tokenType 不在 changes 裡，所以調整之後類型一定不變。結果的代碼和失敗的順序：見操作「建立 token」的說明。封存中只能改名稱和縮小（owner 2026-12-26 決定（specdesk#347））。\n〔缺口 #347-8｜換了寫法〕補好後：把這個操作的失敗標成「先後沒有規定」，拿掉說明裡講順序的那一句。",
   "outcomes": [
     {
       "changes": [],
@@ -10,6 +10,14 @@
       "key": "forbidden",
       "kind": "failure",
       "title": "這個呼叫者不能調整這張 token"
+    },
+    {
+      "changes": [],
+      "code": "project.archived",
+      "id": "01a2b2f0-bc2d-777b-896c-00bb32183f34",
+      "key": "projectArchived",
+      "kind": "failure",
+      "title": "專案封存中，只能改名稱和縮小"
     },
     {
       "changes": [],
@@ -50,6 +58,14 @@
       "key": "agentCannotCarry",
       "kind": "failure",
       "title": "選了不能授予 Agent token 的權限"
+    },
+    {
+      "changes": [],
+      "code": "token.policy_forbids",
+      "id": "01a2b2f0-bc2d-777c-9777-9a1b99c9ac3b",
+      "key": "policyForbids",
+      "kind": "failure",
+      "title": "政策不允許個人 token 加上這些權限"
     },
     {
       "changes": [],

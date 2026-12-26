@@ -1,0 +1,196 @@
+{
+  "anchors": [
+    {
+      "kind": "condition",
+      "operationId": "01a2b1cc-9914-7212-a7e7-bbfc9a5b3456",
+      "outcome": "01a2b2f0-bc2d-777a-a69f-a64d956745c8",
+      "predicate": "01a2b2f1-d6b7-7228-944b-6264260c2d67"
+    },
+    {
+      "kind": "condition",
+      "operationId": "01a2b1cc-9914-7213-ad0d-6d35c6c152f7",
+      "outcome": "01a2b2f0-bc2d-777c-9777-9a1b99c9ac3b",
+      "predicate": "01a2b2f1-d6b7-7229-aa5c-1a6e5ddb8fe6"
+    }
+  ],
+  "constrains": [
+    "01a281a0-0f54-73c2-943d-45821371f811"
+  ],
+  "expression": {
+    "predicates": {
+      "01a2b2f1-d6b7-7228-944b-6264260c2d67": {
+        "key": "requestFitsPolicy",
+        "predicate": {
+          "args": [
+            {
+              "args": [
+                {
+                  "follow": [
+                    "01a2b1cc-993f-7197-836d-8206acfee92a"
+                  ],
+                  "noun": "01a2b1cc-9914-7208-bda6-b34885329ef3"
+                },
+                {
+                  "literal": {
+                    "type": "enum",
+                    "value": "01a2819e-c66e-705e-81db-70072955c424"
+                  }
+                }
+              ],
+              "op": "eq"
+            },
+            {
+              "args": [
+                {
+                  "args": [
+                    {
+                      "args": [
+                        {
+                          "noun": "01a2819e-c66b-75ff-97d5-3c4b0d1d011e"
+                        },
+                        {
+                          "literal": {
+                            "type": "boolean",
+                            "value": true
+                          }
+                        }
+                      ],
+                      "op": "eq"
+                    },
+                    {
+                      "args": [
+                        {
+                          "noun": "01a2819e-c66b-7600-8b2f-0bd78d6b865c"
+                        },
+                        {
+                          "literal": {
+                            "type": "boolean",
+                            "value": true
+                          }
+                        }
+                      ],
+                      "op": "eq"
+                    }
+                  ],
+                  "op": "all"
+                },
+                {
+                  "args": [
+                    {
+                      "follow": [
+                        "01a2b1cc-993f-7198-9c67-ad55e9b4a6bc"
+                      ],
+                      "noun": "01a2b1cc-9914-7208-bda6-b34885329ef3"
+                    },
+                    {
+                      "formula": "01a2b1cc-9b3d-7076-b8c0-0933b93cc082"
+                    }
+                  ],
+                  "op": "subset"
+                }
+              ],
+              "op": "any"
+            }
+          ],
+          "op": "any"
+        },
+        "title": "選的權限政策允許"
+      },
+      "01a2b2f1-d6b7-7229-aa5c-1a6e5ddb8fe6": {
+        "key": "addedFitsPolicy",
+        "predicate": {
+          "args": [
+            {
+              "args": [
+                {
+                  "follow": [
+                    "01a2b1cc-993f-7197-836d-8206acfee92a"
+                  ],
+                  "noun": "01a2b1cc-9914-7208-bda6-b34885329ef3"
+                },
+                {
+                  "literal": {
+                    "type": "enum",
+                    "value": "01a2819e-c66e-705e-81db-70072955c424"
+                  }
+                }
+              ],
+              "op": "eq"
+            },
+            {
+              "args": [
+                {
+                  "args": [
+                    {
+                      "args": [
+                        {
+                          "noun": "01a2819e-c66b-75ff-97d5-3c4b0d1d011e"
+                        },
+                        {
+                          "literal": {
+                            "type": "boolean",
+                            "value": true
+                          }
+                        }
+                      ],
+                      "op": "eq"
+                    },
+                    {
+                      "args": [
+                        {
+                          "noun": "01a2819e-c66b-7600-8b2f-0bd78d6b865c"
+                        },
+                        {
+                          "literal": {
+                            "type": "boolean",
+                            "value": true
+                          }
+                        }
+                      ],
+                      "op": "eq"
+                    }
+                  ],
+                  "op": "all"
+                },
+                {
+                  "args": [
+                    {
+                      "args": [
+                        {
+                          "follow": [
+                            "01a2b1cc-993f-7198-9c67-ad55e9b4a6bc"
+                          ],
+                          "noun": "01a2b1cc-9914-7208-bda6-b34885329ef3"
+                        },
+                        {
+                          "noun": "01a2819e-c66b-75fd-b5a0-a0e8379c8f0d"
+                        }
+                      ],
+                      "op": "difference"
+                    },
+                    {
+                      "formula": "01a2b1cc-9b3d-7076-b8c0-0933b93cc082"
+                    }
+                  ],
+                  "op": "subset"
+                }
+              ],
+              "op": "any"
+            }
+          ],
+          "op": "any"
+        },
+        "title": "加上的權限政策允許"
+      }
+    }
+  },
+  "id": "01a2b2f0-b997-7522-bf50-c4b197da103f",
+  "notes": "出處：owner 2026-12-26 決定（specdesk#347）；22 §1.2 的政策；D85、D239。選了也用不到，當場拒絕比較清楚。Agent token 本來就帶不了這些權限，由 Rule 01a281a0-0f54-73c0-93c9-1bb4e92d9631 拒絕。政策改回允許之後，要自己再調整 token 加上去。",
+  "parent": "01a2819e-c66b-75fa-bf00-b5395fd6cb00",
+  "rank": "a5V",
+  "statement": [
+    {
+      "text": "平台或 Workspace 的政策禁止個人 token 帶不能授予 Agent token 的權限時，建立個人 token 不能選這些權限，調整時也加不上，當場拒絕。原本就選定的留著，政策改回允許之後照常生效。"
+    }
+  ]
+}

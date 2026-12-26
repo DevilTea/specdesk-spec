@@ -110,6 +110,40 @@
             "text": "別人的 token 只有專案管理者和 CLI 可以撤銷（22 §1.2）。"
           }
         ]
+      },
+      {
+        "id": "01a2b2f1-d6cf-710d-91e2-d2112dc249aa",
+        "key": "adminToken",
+        "then": {
+          "01a2b1cc-9b43-7357-bab3-6f13ff98e354": "01a2b1cc-9940-779b-b79a-e6269419a277"
+        },
+        "when": {
+          "01a2b1cc-9b43-7354-9ff7-39f77ff1b6a7": "01a2b1cc-993f-7193-941a-402dbefab04a",
+          "01a2b1cc-9b43-7355-9dbf-ae3ef2c4f5e0": true,
+          "01a2b1cc-9b43-7356-b45b-83f88ea0fcff": true
+        },
+        "why": [
+          {
+            "text": "那張 token 有專案管理權限，和撤銷別人的 token 用的是同一個權限（owner 2026-12-26 決定（specdesk#347））。"
+          }
+        ]
+      },
+      {
+        "id": "01a2b2f1-d6cf-710e-9c8f-24ff4a4d1038",
+        "key": "ownersPlainToken",
+        "then": {
+          "01a2b1cc-9b43-7357-bab3-6f13ff98e354": "01a2b1cc-9940-7799-b9c4-9b6fc7a8c7e4"
+        },
+        "when": {
+          "01a2b1cc-9b43-7354-9ff7-39f77ff1b6a7": "01a2b1cc-993f-7193-941a-402dbefab04a",
+          "01a2b1cc-9b43-7355-9dbf-ae3ef2c4f5e0": true,
+          "01a2b1cc-9b43-7356-b45b-83f88ea0fcff": false
+        },
+        "why": [
+          {
+            "text": "外洩的一般 token 不能撤銷同一個人的其他 token（owner 2026-12-26 決定（specdesk#347））。"
+          }
+        ]
       }
     ],
     "title": "誰可以撤銷 token"
@@ -147,12 +181,12 @@
     }
   },
   "id": "01a281a0-0f54-73c5-bf46-1ccf3271df99",
-  "notes": "出處：22 §1.2；D85、D193、D197、D200。撤銷是縮減存取，所以封存中也可以（D197）：操作「撤銷 token」沒有封存的條件，例子裡專案管理者在封存中撤銷。專案管理者只能撤銷，不能建立或調整別人的 token。撤銷的 token 不會恢復，由 Lifecycle「token」的終點「已撤銷」表達。決策表有一個缺口，是刻意留著的：本人透過 token（不是在 Workbench 登入）撤銷自己的 token 可不可以，RFC 沒有寫，見這條 Rule 的討論串。CLI 那一列的需求在「CLI 可以列出和撤銷 token」那條 Rule。",
+  "notes": "出處：22 §1.2；D85、D193、D197、D200。撤銷是縮減存取，所以封存中也可以（D197）：操作「撤銷 token」沒有封存的條件，例子裡專案管理者在封存中撤銷。專案管理者只能撤銷，不能建立或調整別人的 token。撤銷的 token 不會恢復，由 Lifecycle「token」的終點「已撤銷」表達。透過 token 撤銷要有專案管理權限是 owner 2026-12-26 決定（specdesk#347）：建立和調整 token 都要登入，撤銷比照，可以限制外洩的範圍。CLI 那一列的需求在「CLI 可以列出和撤銷 token」那條 Rule。",
   "parent": "01a2819e-c66b-75fa-bf00-b5395fd6cb00",
   "rank": "a8",
   "statement": [
     {
-      "text": "本人可以隨時撤銷自己的 token，不必經過專案管理者；專案管理者可以撤銷成員的 token，用在 token 外洩而本人聯絡不上的時候，專案封存中也可以。"
+      "text": "本人可以隨時撤銷自己的 token，不必經過專案管理者，但是要登入 Workbench；專案管理者可以撤銷成員的 token，用在 token 外洩而本人聯絡不上的時候，專案封存中也可以。透過 token 撤銷時，不論是誰的 token，那張 token 都要有專案管理權限。"
     }
   ]
 }

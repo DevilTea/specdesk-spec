@@ -1,49 +1,23 @@
 {
   "id": "01a2b1fd-d11b-732b-a668-5a62cc3911b8",
   "key": "mergeChangeSet",
-  "notes": "出處：23 §5 第 1、2、5 點、22 §3；D127、D183、D206、D244、D472、D499。這是人按一次 merge 到開始 push 為止；push 的結果是 Lifecycle 的環境事件，見 Rule「push 的結果」。結果不明的時候按 merge 也是這個操作：限制和核准不重新檢查，直接再推同一個 commit，結果照樣由之後的 fetch 判定，所以對呼叫者仍然是「結果不明」。產品一次回答到 push 有結果為止，所以沒有 push_started 這個代碼；project.not_ready、merge.not_allowed 也是這裡取的名稱，產品照專案狀態回不同的 project.* 代碼，沒有權限時不論變更集的狀態都回同一個代碼。沒有權限和專案不能 merge 各分成兩個結果，是因為只有開啟中的變更集被擋下才算退回（22 §4；D206），而一個操作的兩個結果不能共用代碼。",
+  "notes": "出處：23 §5 第 1、2、5 點、22 §3；D127、D183、D206、D244、D472、D499。這是人按一次 merge 到開始 push 為止；push 的結果是 Lifecycle 的環境事件，見 Rule「push 的結果」。結果不明的時候按 merge 也是這個操作：限制和核准不重新檢查，直接再推同一個 commit，結果照樣由之後的 fetch 判定，所以對呼叫者仍然是「結果不明」。產品一次回答到 push 有結果為止，所以沒有 push_started 這個代碼；project.not_ready 也是這裡取的名稱，產品照專案狀態回不同的 project.* 代碼。沒有權限和專案不能 merge 不算退回，也不記進操作紀錄（owner 2026-12-26 決定（specdesk#347））。\n〔缺口 #347-8｜換了寫法〕補好後：把這個操作的失敗標成「先後沒有規定」，拿掉說明裡講順序的那一句。\n〔缺口 #347-6｜換了寫法〕補好後：讓不同的結果共用對外的代碼。\n〔缺口 #347-59｜只檢查一部分〕補好後：補一列 fetch 失敗的例子：核准保留、變更集不變、沒有退回的紀錄。\n〔缺口 #347-25｜換了寫法〕補好後：「已關閉」「正在 push」「結果不明」照變更集的狀態各回各的結果。\n〔缺口 #347-58｜換了寫法〕補好後：一次寫到 push 有結果為止，把 push_started 換成產品真正回的「已 merge」「退回」「結果不明」。",
   "outcomes": [
     {
-      "changes": [
-        "01a2b1fd-d11b-7313-b247-99ed041d216f"
-      ],
+      "changes": [],
       "code": "auth.scope_denied",
-      "events": [
-        {
-          "event": "01a276c4-ac9d-769d-b145-1fba0143b176",
-          "lifecycleId": "01a276c4-ac9c-70fd-87c9-77f4464ed568",
-          "whenUnavailable": "01a2b216-df8a-75af-b9a3-3abe4b578088"
-        }
-      ],
       "id": "01a2b1fd-d74e-7022-8c54-15a9476b0d12",
       "key": "forbidden",
       "kind": "failure",
       "title": "不能做這個動作"
     },
     {
-      "changes": [
-        "01a2b1fd-d11b-7313-b247-99ed041d216f"
-      ],
+      "changes": [],
       "code": "project.not_ready",
-      "events": [
-        {
-          "event": "01a276c4-ac9d-769d-b145-1fba0143b176",
-          "lifecycleId": "01a276c4-ac9c-70fd-87c9-77f4464ed568",
-          "whenUnavailable": "01a2b216-df8a-75af-b9a3-3abe4b578088"
-        }
-      ],
       "id": "01a2b1fd-d74e-7023-815a-d2b7b41c3609",
       "key": "projectNotReady",
       "kind": "failure",
       "title": "專案現在不能 merge"
-    },
-    {
-      "changes": [],
-      "code": "merge.not_allowed",
-      "id": "01a2b216-df8a-75af-b9a3-3abe4b578088",
-      "key": "refusedUnrecorded",
-      "kind": "failure",
-      "title": "不能 merge，變更集已經關閉或前一次 merge 還沒有結果，不算退回"
     },
     {
       "changes": [],
@@ -77,11 +51,15 @@
       "id": "01a2b1fd-d74e-7025-8993-8e7a7cd0ab90",
       "key": "conflicts",
       "kind": "failure",
+      "returns": [
+        "01a2b1fd-d11b-731c-a7c0-3a1ab7de23a5"
+      ],
       "title": "同步到最新的目標分支時有衝突"
     },
     {
       "changes": [
-        "01a2b1fd-d11b-7313-b247-99ed041d216f"
+        "01a2b1fd-d11b-7313-b247-99ed041d216f",
+        "01a2b231-b7e6-70d8-a206-21c3d74aa51f"
       ],
       "code": "merge.restrictions",
       "events": [
@@ -100,7 +78,9 @@
       "title": "合併前的限制沒有通過"
     },
     {
-      "changes": [],
+      "changes": [
+        "01a2b231-b7e6-70d8-a206-21c3d74aa51f"
+      ],
       "code": "merge.checks_pending",
       "events": [
         {
@@ -115,7 +95,9 @@
       "title": "影響到的主張還沒算完，沒有 merge"
     },
     {
-      "changes": [],
+      "changes": [
+        "01a2b231-b7e6-70d8-a206-21c3d74aa51f"
+      ],
       "code": "merge.checks_unavailable",
       "events": [
         {
@@ -155,7 +137,8 @@
     {
       "changes": [
         "01a2b1fd-d11b-7323-a919-5902fe671825",
-        "01a2b1fe-4f53-7274-b02e-1f1dd5a56916"
+        "01a2b1fe-4f53-7274-b02e-1f1dd5a56916",
+        "01a2b231-b7e6-70d8-a206-21c3d74aa51f"
       ],
       "code": "push_started",
       "events": [

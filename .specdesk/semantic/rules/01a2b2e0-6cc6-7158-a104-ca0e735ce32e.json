@@ -1,0 +1,111 @@
+{
+  "constrains": [
+    "01a2b261-3879-7815-9ded-6d887719cd2c"
+  ],
+  "expression": {
+    "predicates": {
+      "01a2b2f1-d6b7-7227-bde2-85464a058e91": {
+        "key": "contentDiffersFromAutoMerge",
+        "predicate": {
+          "args": [
+            {
+              "args": [
+                {
+                  "args": [
+                    {
+                      "noun": "01a2b2f0-b997-751f-bb76-c0be655d44b1"
+                    }
+                  ],
+                  "op": "isPresent"
+                },
+                {
+                  "args": [
+                    {
+                      "args": [
+                        {
+                          "noun": "01a2b2f0-b997-7520-8d21-8034ba899322"
+                        }
+                      ],
+                      "op": "isPresent"
+                    }
+                  ],
+                  "op": "not"
+                }
+              ],
+              "op": "all"
+            },
+            {
+              "args": [
+                {
+                  "args": [
+                    {
+                      "args": [
+                        {
+                          "noun": "01a2b2f0-b997-751f-bb76-c0be655d44b1"
+                        }
+                      ],
+                      "op": "isPresent"
+                    }
+                  ],
+                  "op": "not"
+                },
+                {
+                  "args": [
+                    {
+                      "noun": "01a2b2f0-b997-7520-8d21-8034ba899322"
+                    }
+                  ],
+                  "op": "isPresent"
+                }
+              ],
+              "op": "all"
+            },
+            {
+              "args": [
+                {
+                  "args": [
+                    {
+                      "noun": "01a2b2f0-b997-751f-bb76-c0be655d44b1"
+                    }
+                  ],
+                  "op": "isPresent"
+                },
+                {
+                  "args": [
+                    {
+                      "noun": "01a2b2f0-b997-7520-8d21-8034ba899322"
+                    }
+                  ],
+                  "op": "isPresent"
+                },
+                {
+                  "args": [
+                    {
+                      "noun": "01a2b2f0-b997-751f-bb76-c0be655d44b1"
+                    },
+                    {
+                      "noun": "01a2b2f0-b997-7520-8d21-8034ba899322"
+                    }
+                  ],
+                  "op": "neq"
+                }
+              ],
+              "op": "all"
+            }
+          ],
+          "op": "any"
+        },
+        "title": "和自動合併的結果不同"
+      }
+    }
+  },
+  "id": "01a2b2e0-6cc6-7158-a104-ca0e735ce32e",
+  "notes": "出處：owner 2026-12-26 決定（specdesk#347）；23 §5.1「核准範圍」；D127、D180。備份的格式不用改，也不會因為漏記而少核准。名詞「在合併變更集寫入過這個資源」由這裡算出，要核准的範圍由決策表 mergeChangeSetApproval 判斷。衝突的資源自動合併的結果是目的分支的版本，所以採用目的分支的版本不算寫入過。",
+  "parent": "01a2b240-a083-77d1-bf9d-0d790b60d7a3",
+  "rank": "aM",
+  "statement": [
+    {
+      "text": "合併變更集裡寫入過的資源從內容判斷：和「以資源為單位合併來源和目的」的結果不同的，就算在裡面寫入過，要核准。從備份還原之後也一樣，不靠備份記。"
+    }
+  ]
+}

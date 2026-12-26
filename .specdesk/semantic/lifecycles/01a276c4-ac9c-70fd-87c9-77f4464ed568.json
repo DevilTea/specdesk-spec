@@ -106,24 +106,6 @@
             ]
           }
         },
-        "01a276c4-ac9d-76ab-96ca-f91d58076825": {
-          "assert": {
-            "kind": "not",
-            "of": {
-              "event": "01a276c4-ac9d-769c-af87-3c23d53f1296",
-              "kind": "enabled"
-            }
-          },
-          "key": "conflictBlocksMerge",
-          "kind": "invariant",
-          "necessary": true,
-          "title": "有未解的衝突時不能 merge",
-          "when": {
-            "is": "01a276c4-ac9d-76c2-b7a0-fd026b02dce9",
-            "kind": "state",
-            "member": "01a276c4-ac9d-7697-bb05-999333311bc1"
-          }
-        },
         "01a2b1fd-d369-753c-affe-1887783d8432": {
           "assert": {
             "kind": "not",
@@ -214,21 +196,11 @@
           "key": "draftIsNotHeld",
           "kind": "invariant",
           "necessary": true,
-          "title": "草稿或有衝突時，不會只回報檢查還沒算完",
+          "title": "草稿時，不會只回報檢查還沒算完",
           "when": {
-            "kind": "any",
-            "of": [
-              {
-                "is": "01a276c4-ac9d-76ad-a7a2-d3fd8ef473e6",
-                "kind": "state",
-                "member": "01a276c4-ac9d-7696-85f3-925208f354d9"
-              },
-              {
-                "is": "01a276c4-ac9d-76c2-b7a0-fd026b02dce9",
-                "kind": "state",
-                "member": "01a276c4-ac9d-7697-bb05-999333311bc1"
-              }
-            ]
+            "is": "01a276c4-ac9d-76ad-a7a2-d3fd8ef473e6",
+            "kind": "state",
+            "member": "01a276c4-ac9d-7696-85f3-925208f354d9"
           }
         },
         "01a2b25a-593f-7722-b78a-d3239d5046ea": {
@@ -349,6 +321,18 @@
             "kind": "state",
             "member": "01a276c4-ac9d-7696-85f3-925208f354d9"
           }
+        },
+        "01a2b2e0-7316-74da-97f2-cdefc17e2b94": {
+          "assert": {
+            "is": "01a276c4-ac9d-76c1-b587-f1d2d6184ec5",
+            "kind": "state",
+            "member": "01a276c4-ac9d-7697-bb05-999333311bc1"
+          },
+          "event": "01a276c4-ac9d-769c-af87-3c23d53f1296",
+          "key": "pushHasNoConflict",
+          "kind": "transition",
+          "necessary": true,
+          "title": "開始 push 之後一定沒有未解的衝突"
         }
       },
       "events": {
@@ -422,6 +406,10 @@
             {
               "event": "01a276c4-ac9d-76b8-b86b-c2a1c8fd1bab",
               "member": "01a276c4-ac9d-7696-85f3-925208f354d9"
+            },
+            {
+              "event": "01a2b25a-593f-772b-83c0-ba6eff24997a",
+              "member": "01a276c4-ac9d-7697-bb05-999333311bc1"
             }
           ],
           "initiator": "user",
@@ -538,6 +526,10 @@
             {
               "event": "01a276c4-ac9d-76b6-ab5e-939274dc9b8e",
               "member": "01a276c4-ac9d-7696-85f3-925208f354d9"
+            },
+            {
+              "event": "01a2b25a-593f-772b-83c0-ba6eff24997a",
+              "member": "01a276c4-ac9d-7697-bb05-999333311bc1"
             }
           ],
           "initiator": "service",
@@ -809,6 +801,7 @@
           "on": {
             "01a276c4-ac9d-76c3-8656-0eb5bcd12b43": "01a276c4-ac9d-76c2-b7a0-fd026b02dce9",
             "01a276c4-ac9d-76c4-b93b-d1cb50830fef": "01a276c4-ac9d-76c1-b587-f1d2d6184ec5",
+            "01a2b1fd-d36a-715e-b318-d4de30ed4c4d": "01a276c4-ac9d-76c1-b587-f1d2d6184ec5",
             "01a2b25a-593f-772b-83c0-ba6eff24997a": "01a276c4-ac9d-76c1-b587-f1d2d6184ec5"
           },
           "title": "衝突中"
@@ -817,7 +810,7 @@
       "title": "和目標分支的同步"
     }
   },
-  "notes": "出處：23 §3 第 1、6、8 點、§4、§5 第 2、5 點；D132、D133、D145、D182、D183、D219、D245。\n這裡只寫先後順序。markReady、write、abandon、mergeAccepted、mergeRefused、mergeHeld、mergeFetchFailed、mergeAgain、synced、syncConflicted、resolveConflicts、retargeted、rebuilt、rebuiltWithConflicts、restoredWithConflicts、contentReset、recognizedMerged 由操作觸發，誰能做、什麼時候被拒絕寫在錨在那些操作上的 Rule；push 的結果和 fetch 的判定是環境或服務的事件。\nmember sync 的狀態和名詞「衝突中的資源數」說的是同一件事：是 0 就是沒有衝突。操作的條件不能讀它觸發的狀態，所以條件讀這個數；兩邊一致由例子列的 Predicate conflictsFitSyncState 核對。\n資訊 lifecycle.user_cannot_finish 是事實，不是缺口：正在 push、結果不明和「已放棄、結果不明」都要等遠端或之後的 fetch 才有結論（D183、D219），使用者不能自己結束。\n資訊 lifecycle.guard_value_changed_by_operation 列的名詞（核准、寫入紀錄、寫入序號、目標世代、衝突中的資源數）：guard 的檢查假設它們沿著路徑不變，實際上開變更集、寫入、同步、改目標、核准和撤回會改。沒有查到的是「前一步改了值，使後一步變得可以或不可以」，例如寫入讓核准作廢之後不能 merge；這一部分由操作的 effect、invariant 和各 Scenario 的列檢查。例子的事件序列也用同一組值走完全程。",
+  "notes": "出處：23 §3 第 1、6、8 點、§4、§5 第 2、5 點；D132、D133、D145、D182、D183、D219、D245。\n這裡只寫先後順序。markReady、write、abandon、mergeAccepted、mergeRefused、mergeHeld、mergeFetchFailed、mergeAgain、synced、syncConflicted、resolveConflicts、retargeted、rebuilt、rebuiltWithConflicts、restoredWithConflicts、contentReset、recognizedMerged 由操作觸發，誰能做、什麼時候被拒絕寫在錨在那些操作上的 Rule；push 的結果和 fetch 的判定是環境或服務的事件。\nmember sync 的狀態和名詞「衝突中的資源數」說的是同一件事：是 0 就是沒有衝突。操作的條件不能讀它觸發的狀態，所以條件讀這個數；兩邊一致由例子列的 Predicate conflictsFitSyncState 核對。\n資訊 lifecycle.user_cannot_finish 是事實，不是缺口：正在 push、結果不明和「已放棄、結果不明」都要等遠端或之後的 fetch 才有結論（D183、D219），使用者不能自己結束。\n資訊 lifecycle.guard_value_changed_by_operation 列的名詞（核准、寫入紀錄、寫入序號、目標世代、衝突中的資源數）：guard 的檢查假設它們沿著路徑不變，實際上開變更集、寫入、同步、改目標、核准和撤回會改。沒有查到的是「前一步改了值，使後一步變得可以或不可以」，例如寫入讓核准作廢之後不能 merge；這一部分由操作的 effect、invariant 和各 Scenario 的列檢查。例子的事件序列也用同一組值走完全程。\n〔缺口 #347-25｜換了寫法〕補好後：讓操作的條件直接讀 member sync 的狀態，不用名詞「衝突中的資源數」代替。\n〔缺口 #347-60｜只檢查一部分〕補好後：讓檢查算進操作改掉的核准、寫入序號和衝突數，例如寫入讓核准作廢之後不能 merge。\n〔缺口 #347-32｜只檢查一部分〕補好後：例子的事件序列在中間給新的值，例如先標成可以審查、再核准。\n〔缺口 #347-38｜換了寫法〕補好後：還原直接建立成「衝突中」，拿掉事件 restoredWithConflicts。",
   "root": "01a276c4-ac9d-7695-acaf-f88825374c6a",
   "subject": {
     "summary": "一份變更集從開啟（草稿）、標成可以審查、merge 到長期分支或放棄的過程。RFC 的狀態是 open／merged／abandoned 加上草稿旗標（23 §3 第 1 點、D132）；這裡把 open 依草稿旗標分成 draft、ready，加上 merge 進行中（pushing）和結果不明（resultUnknown）兩個過程中的狀態（23 §5 第 2、5 點），以及「已放棄、帶著結果不明的紀錄」（abandonedPending，D219、D245）。",

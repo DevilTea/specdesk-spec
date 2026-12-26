@@ -184,13 +184,41 @@
     ],
     "title": "push 的結果怎麼處理"
   },
+  "expression": {
+    "predicates": {
+      "01a2b2e4-1099-77f5-b716-4598bc530d41": {
+        "key": "pushMayBeRetried",
+        "predicate": {
+          "args": [
+            {
+              "noun": "01a2b2e0-6cc6-7155-a380-7df0701fb038"
+            },
+            {
+              "literal": {
+                "type": "integer",
+                "value": "3"
+              }
+            }
+          ],
+          "op": "lt"
+        },
+        "title": "還沒有 push 滿 3 次"
+      }
+    }
+  },
   "id": "01a2b1fd-d11b-7347-9ccb-5e9d51ceeb42",
-  "notes": "出處：23 §5 第 2、5 點；D183、D206、D227、D237。事件 pushLanded 對應已 merge，pushRejected 對應退回，pushUnknown 對應結果不明；重試在服務裡做，狀態維持正在 push。次數上限是幾次，RFC 沒有定（程式是 3 次），所以寫成「還可以再試」，不寫數字，見討論串。認證失敗照 23 §7。",
+  "notes": "出處：23 §5 第 2、5 點；D183、D206、D227、D237。事件 pushLanded 對應已 merge，pushRejected 對應退回，pushUnknown 對應結果不明；重試在服務裡做，狀態維持正在 push。次數上限 3 次是 owner 2026-12-26 決定（specdesk#347）。認證失敗照 23 §7。\n〔缺口 #347-43｜只檢查一部分〕補好後：替「用完就退回」寫上在操作紀錄加一筆退回的 effect。",
   "parent": "01a276c4-ac9c-70f4-8ab7-ddb8ba18e2e7",
   "rank": "a3x",
   "statement": [
     {
-      "text": "push 的結果照遠端的回答處理：成功就是已 merge。目標分支已經前進、租約過時或 ref 被鎖住是暫時性的拒絕，重新 fetch、從同步那一步再做一次，用完次數上限就退回。沒有權限或分支保護拒絕時停止，不重試，回傳診斷碼和設定指引。沒有明確回答就是結果不明；重推同一個 commit 時被拒絕，也仍然是結果不明。"
+      "text": "push 的結果照遠端的回答處理：成功就是已 merge。目標分支已經前進、租約過時或 ref 被鎖住是暫時性的拒絕，重新 fetch、從同步那一步再做一次；一共最多 push "
+    },
+    {
+      "number": "3"
+    },
+    {
+      "text": " 次，用完就退回，由人再按一次。沒有權限或分支保護拒絕時停止，不重試，回傳診斷碼和設定指引。沒有明確回答就是結果不明；重推同一個 commit 時被拒絕，也仍然是結果不明。"
     }
   ]
 }
