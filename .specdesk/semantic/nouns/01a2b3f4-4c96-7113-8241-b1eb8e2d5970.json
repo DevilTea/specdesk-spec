@@ -1,0 +1,41 @@
+{
+  "definition": [
+    {
+      "text": "一列的一個預期欄，拿填的值和模型算出的值比的結論。"
+    }
+  ],
+  "id": "01a2b3f4-4c96-7113-8241-b1eb8e2d5970",
+  "key": "expectedColumnFinding",
+  "notes": "出處：11 §2、§7.4〔共識：D455 (3)、D464 (1)、D472〕。後兩種都是未完成，原因不同：一種缺輸入或定義沒有答案，一種是規格沒有把這件事寫成模型算得出的內容。",
+  "title": "預期欄比對的結論",
+  "type": {
+    "type": "enum",
+    "values": [
+      {
+        "id": "01a2b3f4-4ef1-720b-9278-e0973450e095",
+        "title": "沒有填，不比",
+        "value": "notCompared"
+      },
+      {
+        "id": "01a2b3f4-4ef1-720c-ac20-c226f6deea05",
+        "title": "相符",
+        "value": "matches"
+      },
+      {
+        "id": "01a2b3f4-4ef1-720d-84cb-8ec65d6a618a",
+        "title": "不符，是已知矛盾",
+        "value": "knownContradiction"
+      },
+      {
+        "id": "01a2b3f4-4ef1-720e-bf87-b74dc529318b",
+        "title": "求不出值，是未完成",
+        "value": "notEvaluable"
+      },
+      {
+        "id": "01a2b3f4-4ef1-720f-9438-df68d82fa3b5",
+        "title": "已表達、模型不可驗，是未完成",
+        "value": "notModelled"
+      }
+    ]
+  }
+}

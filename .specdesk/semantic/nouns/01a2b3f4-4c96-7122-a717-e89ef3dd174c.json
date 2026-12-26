@@ -1,0 +1,49 @@
+{
+  "definition": [
+    {
+      "text": "這個結果挑這個名詞的每一條限制（choice 的 Predicate，或 fresh），和這一列寫的值比的結果。"
+    }
+  ],
+  "id": "01a2b3f4-4c96-7122-a717-e89ef3dd174c",
+  "key": "choiceLimitResults",
+  "notes": "出處：11 §2、§7.3〔共識：D524 (7)〕。限制怎麼寫見 Feature「錨在操作上的 Rule」。〔缺口 #347-55｜由例子直接給〕補好後：result 改成拿每一條限制的 Predicate，用這一列的值算出來。",
+  "title": "挑到的值合不合每一條限制",
+  "type": {
+    "fields": [
+      {
+        "id": "01a2b3f4-4ef3-718a-a28d-c83b040d36a4",
+        "key": "limit",
+        "title": "哪一條限制",
+        "type": {
+          "type": "text"
+        }
+      },
+      {
+        "id": "01a2b3f4-4ef3-718b-8346-4ec6ef6ed3ed",
+        "key": "result",
+        "title": "結果",
+        "type": {
+          "type": "enum",
+          "values": [
+            {
+              "id": "01a2b3f4-4ef3-718c-8dc5-ee3a010f98b8",
+              "title": "符合",
+              "value": "holds"
+            },
+            {
+              "id": "01a2b3f4-4ef3-718d-977e-0861be01462d",
+              "title": "不符合",
+              "value": "broken"
+            },
+            {
+              "id": "01a2b3f4-4ef3-718e-ba22-aaf231df4c21",
+              "title": "求不出",
+              "value": "notEvaluable"
+            }
+          ]
+        }
+      }
+    ],
+    "type": "list"
+  }
+}

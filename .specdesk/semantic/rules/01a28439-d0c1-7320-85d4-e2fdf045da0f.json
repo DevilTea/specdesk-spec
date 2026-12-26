@@ -1,11 +1,108 @@
 {
+  "decisionTable": {
+    "hitPolicy": "unique",
+    "id": "01a2b3f4-5260-76d6-addc-38b27016d219",
+    "inputs": [
+      {
+        "id": "01a2b3f4-5261-77e9-bc1f-27edd7103b36",
+        "source": {
+          "noun": "01a2b3f4-4c96-7105-ab83-2591a4888841"
+        }
+      },
+      {
+        "id": "01a2b3f4-5261-77ea-a743-24c6f29582bd",
+        "source": {
+          "noun": "01a2b3f4-4c96-7104-8233-679747470b0d"
+        }
+      }
+    ],
+    "key": "stepReferenceCheck",
+    "outputs": [
+      {
+        "id": "01a2b3f4-5261-77eb-8b07-4dffa6281ee0",
+        "key": "allowed",
+        "title": "可以",
+        "type": {
+          "type": "boolean"
+        }
+      }
+    ],
+    "rules": [
+      {
+        "id": "01a2b3f4-5261-77ec-ad8b-27e5b96a641a",
+        "key": "noun",
+        "then": {
+          "01a2b3f4-5261-77eb-8b07-4dffa6281ee0": true
+        },
+        "when": {
+          "01a2b3f4-5261-77ea-a743-24c6f29582bd": "01a2b3f4-4d8f-76f2-9f1a-db62cd9ff5b5"
+        }
+      },
+      {
+        "id": "01a2b3f4-5262-716e-8458-a022e489e734",
+        "key": "testedOperation",
+        "then": {
+          "01a2b3f4-5261-77eb-8b07-4dffa6281ee0": true
+        },
+        "when": {
+          "01a2b3f4-5261-77e9-bc1f-27edd7103b36": "01a2b3f4-4d8f-76f6-9acd-6892c5a87c31",
+          "01a2b3f4-5261-77ea-a743-24c6f29582bd": "01a2b3f4-4d8f-76f3-809f-488c5ad8704a"
+        },
+        "why": [
+          {
+            "text": "例子表測的就是它。"
+          }
+        ]
+      },
+      {
+        "id": "01a2b3f4-5262-716f-b0eb-1dc9e84f5d21",
+        "key": "operationElsewhere",
+        "then": {
+          "01a2b3f4-5261-77eb-8b07-4dffa6281ee0": false
+        },
+        "when": {
+          "01a2b3f4-5261-77e9-bc1f-27edd7103b36": [
+            "01a2b3f4-4d8f-76f5-af68-dddff9aad29d",
+            "01a2b3f4-4d8f-76f7-b17e-fa4401c946af"
+          ],
+          "01a2b3f4-5261-77ea-a743-24c6f29582bd": "01a2b3f4-4d8f-76f3-809f-488c5ad8704a"
+        }
+      },
+      {
+        "id": "01a2b3f4-5262-7170-8ef3-44aeb2dfab69",
+        "key": "other",
+        "then": {
+          "01a2b3f4-5261-77eb-8b07-4dffa6281ee0": false
+        },
+        "when": {
+          "01a2b3f4-5261-77ea-a743-24c6f29582bd": "01a2b3f4-4d8f-76f4-9ac4-631d73e5c8d8"
+        }
+      },
+      {
+        "id": "01a2b430-fc06-750b-ad83-d15df1c5318f",
+        "key": "missing",
+        "then": {
+          "01a2b3f4-5261-77eb-8b07-4dffa6281ee0": false
+        },
+        "when": {
+          "01a2b3f4-5261-77ea-a743-24c6f29582bd": "01a2b430-d555-7642-bc7a-5fc32cdcaaac"
+        },
+        "why": [
+          {
+            "text": "目標不存在，在哪一段都一樣；照樣寫入，validate 報 error。"
+          }
+        ]
+      }
+    ],
+    "title": "步驟能不能引用這種節點"
+  },
   "id": "01a28439-d0c1-7320-85d4-e2fdf045da0f",
-  "notes": "出處：11 §2「步驟文字是片段陣列」〔推得：D110、D324、D331〕：步驟只能引用名詞，不能引用 Rule；種類不對是 21 §2「Scenario 步驟的引用 → 名詞」的一般規則，擋 merge。目標不存在擋 merge、已軟刪除只警告，同屬 21 §2 的一般規則。",
+  "notes": "出處：11 §2「步驟文字是片段陣列」〔推得：D110、D324、D331〕：步驟不能引用 Rule；when 可以引用受測的操作，given、then 引用操作是種類不對〔共識：D490 (1)〕。種類不對是 21 §2「Scenario 步驟的引用」的一般規則，寫入時不檢查。目標不存在擋 merge、已軟刪除只警告，同屬 21 §2 的一般規則〔推得：D110〕。",
   "parent": "01a28439-d0c0-71f9-ac3c-b9f14048a576",
   "rank": "a5",
   "statement": [
     {
-      "text": "Scenario 步驟的引用指向名詞以外的節點時，validate 報 error、擋 merge。"
+      "text": "Scenario 的 given 和 then 只能引用名詞，when 可以引用名詞或操作。引用別種節點，或引用的目標不存在時，照樣寫入，validate 報 error、擋 merge。"
     }
   ]
 }

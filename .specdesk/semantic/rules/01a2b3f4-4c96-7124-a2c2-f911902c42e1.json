@@ -1,0 +1,229 @@
+{
+  "expression": {
+    "formulas": {
+      "01a2b3f4-5247-703f-b94f-c9d9b7006011": {
+        "expression": {
+          "condition": {
+            "predicate": "01a2b3f4-5247-703b-9439-e820312f8484"
+          },
+          "else": {
+            "noun": "01a2b3f4-4c96-7111-95f6-b6e1a2109bb1"
+          },
+          "op": "if",
+          "then": {
+            "noun": "01a2b3f4-4c96-710f-9fd9-f04516a740a1"
+          }
+        },
+        "key": "outcomeForPicks",
+        "title": "看哪個結果的 choices",
+        "type": {
+          "optional": true,
+          "type": "text"
+        }
+      },
+      "01a2b3f4-5247-7040-811e-62c9a691af8c": {
+        "expression": {
+          "condition": {
+            "args": [
+              {
+                "args": [
+                  {
+                    "formula": "01a2b3f4-5247-703f-b94f-c9d9b7006011"
+                  }
+                ],
+                "op": "isPresent"
+              }
+            ],
+            "op": "not"
+          },
+          "else": {
+            "condition": {
+              "args": [
+                {
+                  "args": [
+                    {
+                      "noun": "01a2b3f4-4c96-711f-98d2-05ab6d514a3d"
+                    },
+                    {
+                      "args": [
+                        {
+                          "formula": "01a2b3f4-5247-703f-b94f-c9d9b7006011"
+                        },
+                        {
+                          "literal": {
+                            "type": "text",
+                            "value": ""
+                          }
+                        }
+                      ],
+                      "op": "coalesce"
+                    }
+                  ],
+                  "op": "contains"
+                }
+              ],
+              "op": "not"
+            },
+            "else": {
+              "condition": {
+                "args": [
+                  {
+                    "args": [
+                      {
+                        "noun": "01a2b3f4-4c96-7120-b164-a5e3591dc319"
+                      },
+                      {
+                        "literal": {
+                          "type": "enum",
+                          "value": "01a2b3f4-4ef3-7189-8b34-c2d9b40d54a1"
+                        }
+                      }
+                    ],
+                    "op": "eq"
+                  },
+                  {
+                    "args": [
+                      {
+                        "noun": "01a2b3f4-4c96-7121-aa69-21ab4f6def21"
+                      },
+                      {
+                        "literal": {
+                          "type": "boolean",
+                          "value": false
+                        }
+                      }
+                    ],
+                    "op": "eq"
+                  }
+                ],
+                "op": "all"
+              },
+              "else": {
+                "condition": {
+                  "as": "c",
+                  "holds": {
+                    "args": [
+                      {
+                        "field": "01a2b3f4-4ef3-718b-8346-4ec6ef6ed3ed",
+                        "of": "c"
+                      },
+                      {
+                        "literal": {
+                          "type": "enum",
+                          "value": "01a2b3f4-4ef3-718d-977e-0861be01462d"
+                        }
+                      }
+                    ],
+                    "op": "eq"
+                  },
+                  "list": "01a2b3f4-4c96-7122-a717-e89ef3dd174c",
+                  "op": "exists"
+                },
+                "else": {
+                  "condition": {
+                    "as": "c",
+                    "holds": {
+                      "args": [
+                        {
+                          "field": "01a2b3f4-4ef3-718b-8346-4ec6ef6ed3ed",
+                          "of": "c"
+                        },
+                        {
+                          "literal": {
+                            "type": "enum",
+                            "value": "01a2b3f4-4ef3-718e-ba22-aaf231df4c21"
+                          }
+                        }
+                      ],
+                      "op": "eq"
+                    },
+                    "list": "01a2b3f4-4c96-7122-a717-e89ef3dd174c",
+                    "op": "exists"
+                  },
+                  "else": {
+                    "literal": {
+                      "type": "enum",
+                      "value": "01a2b3f4-4ef3-7190-ba12-d31ad4f4b222"
+                    }
+                  },
+                  "op": "if",
+                  "then": {
+                    "literal": {
+                      "type": "enum",
+                      "value": "01a2b3f4-4ef3-7192-ad8b-4c46ac4b800f"
+                    }
+                  }
+                },
+                "op": "if",
+                "then": {
+                  "literal": {
+                    "type": "enum",
+                    "value": "01a2b3f4-4ef3-7191-ac58-b3940a1955e2"
+                  }
+                }
+              },
+              "op": "if",
+              "then": {
+                "literal": {
+                  "type": "enum",
+                  "value": "01a2b3f4-4ef3-7191-ac58-b3940a1955e2"
+                }
+              }
+            },
+            "op": "if",
+            "then": {
+              "condition": {
+                "args": [
+                  {
+                    "noun": "01a2b3f4-4c96-7120-b164-a5e3591dc319"
+                  },
+                  {
+                    "literal": {
+                      "type": "enum",
+                      "value": "01a2b3f4-4ef3-7189-8b34-c2d9b40d54a1"
+                    }
+                  }
+                ],
+                "op": "eq"
+              },
+              "else": {
+                "literal": {
+                  "type": "enum",
+                  "value": "01a2b3f4-4ef3-7191-ac58-b3940a1955e2"
+                }
+              },
+              "op": "if",
+              "then": {
+                "literal": {
+                  "type": "enum",
+                  "value": "01a2b3f4-4ef3-7190-ba12-d31ad4f4b222"
+                }
+              }
+            }
+          },
+          "op": "if",
+          "then": {
+            "literal": {
+              "type": "enum",
+              "value": "01a2b3f4-4ef3-718f-8973-23b64a6bd794"
+            }
+          }
+        },
+        "key": "pickedValueFinding",
+        "title": "挑到的值的結論",
+        "type": {
+          "noun": "01a2b3f4-4c96-7123-b7f6-1415e3f2a254"
+        }
+      }
+    }
+  },
+  "id": "01a2b3f4-4c96-7124-a2c2-f911902c42e1",
+  "notes": "出處：11 §2「受測的操作和結果」「系統自己挑的名詞」〔共識：D524 (7)〕、不判斷和外部系統〔推得：D489 (3)、D524 (7)〕、求不出值〔推得：D312、D524〕。型別可以沒有值、結果挑了它時，null 也是挑到的值，照限制看〔推得：D524 (7)〕。有一條確定不合、另一條求不出時算不符：不論另一條如何都不合。沒有挑它時一定寫 null，是因為寫了值，讀的人會以為它有作用。",
+  "parent": "01a2b3f4-4c96-7103-b271-5c41b806b728",
+  "rank": "aA",
+  "statement": [
+    {
+      "text": "系統挑的名詞是一般的輸入欄，列寫這次實際挑到的值。結果沒有挑它時一定寫 null，型別一定有值也一樣；寫了值是不符。結果挑了它時，寫 null 而型別一定有值，或寫的值不合任何一條限制，都是不符。限制求不出值時是未完成，不知道是哪個結果時不判斷。預期的結果由外部系統決定時，看列填的那個結果。"
+    }
+  ]
+}

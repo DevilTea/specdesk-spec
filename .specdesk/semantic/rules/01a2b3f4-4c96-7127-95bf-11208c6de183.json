@@ -1,0 +1,106 @@
+{
+  "expression": {
+    "formulas": {
+      "01a2b3f4-5247-7041-8d14-b3957144f7aa": {
+        "expression": {
+          "as": "p",
+          "list": "01a2b3f4-4c96-7125-b99f-dfa3c4742ccf",
+          "of": {
+            "record": {
+              "01a2b3f4-5248-7244-8a4b-3e699a597323": {
+                "field": "01a2b3f4-4ef3-7194-9dcb-14da1dc9f580",
+                "of": "p"
+              }
+            }
+          },
+          "op": "collect",
+          "where": {
+            "args": [
+              {
+                "args": [
+                  {
+                    "args": [
+                      {
+                        "noun": "01a2b3f4-4c96-7126-b800-be77f598a443"
+                      },
+                      {
+                        "field": "01a2b3f4-4ef3-7194-9dcb-14da1dc9f580",
+                        "of": "p"
+                      }
+                    ],
+                    "op": "contains"
+                  }
+                ],
+                "op": "not"
+              },
+              {
+                "args": [
+                  {
+                    "as": "e",
+                    "holds": {
+                      "args": [
+                        {
+                          "args": [
+                            {
+                              "position": "e"
+                            },
+                            {
+                              "position": "p"
+                            }
+                          ],
+                          "op": "lt"
+                        },
+                        {
+                          "args": [
+                            {
+                              "field": "01a2b3f4-4ef3-7194-9dcb-14da1dc9f580",
+                              "of": "e"
+                            },
+                            {
+                              "field": "01a2b3f4-4ef3-7194-9dcb-14da1dc9f580",
+                              "of": "p"
+                            }
+                          ],
+                          "op": "eq"
+                        }
+                      ],
+                      "op": "all"
+                    },
+                    "list": "01a2b3f4-4c96-7125-b99f-dfa3c4742ccf",
+                    "op": "exists"
+                  }
+                ],
+                "op": "not"
+              }
+            ],
+            "op": "all"
+          }
+        },
+        "key": "pickedNounsWithoutColumn",
+        "title": "缺輸入欄的名詞",
+        "type": {
+          "fields": [
+            {
+              "id": "01a2b3f4-5248-7244-8a4b-3e699a597323",
+              "key": "noun",
+              "title": "哪個名詞",
+              "type": {
+                "type": "text"
+              }
+            }
+          ],
+          "type": "list"
+        }
+      }
+    }
+  },
+  "id": "01a2b3f4-4c96-7127-95bf-11208c6de183",
+  "notes": "出處：11 §2「受測的操作和結果」「系統自己挑的名詞」〔推得：D312、D524〕。",
+  "parent": "01a2b3f4-4c96-7103-b271-5c41b806b728",
+  "rank": "aB",
+  "statement": [
+    {
+      "text": "有列的結果挑了一個名詞、例子表卻沒有它的輸入欄時，validate 報未完成，每個名詞一筆，不是每一列一筆。"
+    }
+  ]
+}

@@ -1,0 +1,295 @@
+{
+  "demonstrates": [
+    "01a2b3f4-4c96-7118-892f-620af2f07c48"
+  ],
+  "examples": {
+    "expects": [
+      {
+        "id": "01a2b3f4-55ca-7642-aecf-482327c2f0ed",
+        "source": {
+          "formula": "01a2b3f4-5247-703d-b441-ae5928917a04"
+        }
+      }
+    ],
+    "inputs": [
+      {
+        "id": "01a2b3f4-55ca-763e-91e7-e20006cae246",
+        "source": {
+          "noun": "01a2b253-86ba-7356-989b-0c70d8bf4def"
+        }
+      },
+      {
+        "id": "01a2b3f4-55ca-763f-a378-ac7258c6dd29",
+        "source": {
+          "noun": "01a2b3f4-4c96-7116-bc8b-01c399c1a066"
+        }
+      },
+      {
+        "id": "01a2b3f4-55ca-7640-a0cd-db3e1c73506c",
+        "source": {
+          "noun": "01a2b3f4-4c96-7111-95f6-b6e1a2109bb1"
+        }
+      },
+      {
+        "id": "01a2b3f4-55ca-7641-b487-eb1fcee99af3",
+        "source": {
+          "noun": "01a2b3f4-4c96-7112-9334-02c4416af353"
+        }
+      }
+    ],
+    "rows": [
+      {
+        "expect": {
+          "01a2b3f4-55ca-7642-aecf-482327c2f0ed": "01a2b3f4-4ef2-7440-be7b-bab20994b9e4"
+        },
+        "id": "01a2b3f4-55ca-7643-9836-850f0f5f93b4",
+        "source": "requirement",
+        "title": "合併成功把草稿清空，有 effect",
+        "values": {
+          "01a2b3f4-55ca-763e-91e7-e20006cae246": false,
+          "01a2b3f4-55ca-763f-a378-ac7258c6dd29": [
+            {
+              "01a2b3f4-4ef2-743a-8473-039999c61816": "merged",
+              "01a2b3f4-4ef2-743b-a9ce-f5e3cacec447": "01a2b3f4-4ef2-743c-8188-5dcfd07db32e",
+              "01a2b3f4-4ef2-743e-a7a3-74bc4b39ca21": true
+            }
+          ],
+          "01a2b3f4-55ca-7640-a0cd-db3e1c73506c": "merged",
+          "01a2b3f4-55ca-7641-b487-eb1fcee99af3": false
+        }
+      },
+      {
+        "expect": {
+          "01a2b3f4-55ca-7642-aecf-482327c2f0ed": "01a2b3f4-4ef2-7443-9f47-c58d1cf33225"
+        },
+        "id": "01a2b3f4-55ca-7644-8b42-3ce08eba4429",
+        "source": "requirement",
+        "title": "合併成功會改草稿，還沒有寫 effect",
+        "values": {
+          "01a2b3f4-55ca-763e-91e7-e20006cae246": false,
+          "01a2b3f4-55ca-763f-a378-ac7258c6dd29": [
+            {
+              "01a2b3f4-4ef2-743a-8473-039999c61816": "merged",
+              "01a2b3f4-4ef2-743b-a9ce-f5e3cacec447": "01a2b3f4-4ef2-743c-8188-5dcfd07db32e",
+              "01a2b3f4-4ef2-743e-a7a3-74bc4b39ca21": false
+            }
+          ],
+          "01a2b3f4-55ca-7640-a0cd-db3e1c73506c": "merged",
+          "01a2b3f4-55ca-7641-b487-eb1fcee99af3": false
+        }
+      },
+      {
+        "expect": {
+          "01a2b3f4-55ca-7642-aecf-482327c2f0ed": "01a2b3f4-4ef2-7441-bb6c-fbcd171489b7"
+        },
+        "id": "01a2b3f4-55ca-7645-a3d7-e1a4172ce8ff",
+        "source": "requirement",
+        "title": "遇到衝突，草稿只有成功時才改",
+        "values": {
+          "01a2b3f4-55ca-763e-91e7-e20006cae246": false,
+          "01a2b3f4-55ca-763f-a378-ac7258c6dd29": [
+            {
+              "01a2b3f4-4ef2-743a-8473-039999c61816": "merged",
+              "01a2b3f4-4ef2-743b-a9ce-f5e3cacec447": "01a2b3f4-4ef2-743c-8188-5dcfd07db32e",
+              "01a2b3f4-4ef2-743e-a7a3-74bc4b39ca21": true
+            }
+          ],
+          "01a2b3f4-55ca-7640-a0cd-db3e1c73506c": "conflict",
+          "01a2b3f4-55ca-7641-b487-eb1fcee99af3": false
+        }
+      },
+      {
+        "expect": {
+          "01a2b3f4-55ca-7642-aecf-482327c2f0ed": "01a2b3f4-4ef2-7441-bb6c-fbcd171489b7"
+        },
+        "id": "01a2b3f4-55ca-7646-bce6-dbff8f0499f7",
+        "source": "requirement",
+        "title": "沒有結果會改使用者名稱",
+        "values": {
+          "01a2b3f4-55ca-763e-91e7-e20006cae246": false,
+          "01a2b3f4-55ca-763f-a378-ac7258c6dd29": [],
+          "01a2b3f4-55ca-7640-a0cd-db3e1c73506c": "merged",
+          "01a2b3f4-55ca-7641-b487-eb1fcee99af3": false
+        }
+      },
+      {
+        "expect": {
+          "01a2b3f4-55ca-7642-aecf-482327c2f0ed": "01a2b3f4-4ef2-7441-bb6c-fbcd171489b7"
+        },
+        "id": "01a2b3f4-55ca-7647-8693-d768ef89ff5f",
+        "source": "derived",
+        "title": "不知道是哪個結果，沒有結果會改使用者名稱",
+        "values": {
+          "01a2b3f4-55ca-763e-91e7-e20006cae246": false,
+          "01a2b3f4-55ca-763f-a378-ac7258c6dd29": [],
+          "01a2b3f4-55ca-7640-a0cd-db3e1c73506c": null,
+          "01a2b3f4-55ca-7641-b487-eb1fcee99af3": false
+        }
+      },
+      {
+        "expect": {
+          "01a2b3f4-55ca-7642-aecf-482327c2f0ed": "01a2b3f4-4ef2-7444-adee-94075ea931dd"
+        },
+        "id": "01a2b3f4-55cb-7716-9caf-041d0657d414",
+        "source": "requirement",
+        "title": "不知道是哪個結果，成功時會改草稿",
+        "values": {
+          "01a2b3f4-55ca-763e-91e7-e20006cae246": false,
+          "01a2b3f4-55ca-763f-a378-ac7258c6dd29": [
+            {
+              "01a2b3f4-4ef2-743a-8473-039999c61816": "merged",
+              "01a2b3f4-4ef2-743b-a9ce-f5e3cacec447": "01a2b3f4-4ef2-743c-8188-5dcfd07db32e",
+              "01a2b3f4-4ef2-743e-a7a3-74bc4b39ca21": true
+            }
+          ],
+          "01a2b3f4-55ca-7640-a0cd-db3e1c73506c": null,
+          "01a2b3f4-55ca-7641-b487-eb1fcee99af3": false
+        }
+      },
+      {
+        "expect": {
+          "01a2b3f4-55ca-7642-aecf-482327c2f0ed": "01a2b3f4-4ef2-7443-9f47-c58d1cf33225"
+        },
+        "id": "01a2b3f4-55cb-7717-992d-50cc59e03cd5",
+        "source": "derived",
+        "title": "只被文字的條件擋住",
+        "values": {
+          "01a2b3f4-55ca-763e-91e7-e20006cae246": false,
+          "01a2b3f4-55ca-763f-a378-ac7258c6dd29": [
+            {
+              "01a2b3f4-4ef2-743a-8473-039999c61816": "merged",
+              "01a2b3f4-4ef2-743b-a9ce-f5e3cacec447": "01a2b3f4-4ef2-743c-8188-5dcfd07db32e",
+              "01a2b3f4-4ef2-743e-a7a3-74bc4b39ca21": true
+            }
+          ],
+          "01a2b3f4-55ca-7640-a0cd-db3e1c73506c": null,
+          "01a2b3f4-55ca-7641-b487-eb1fcee99af3": true
+        }
+      },
+      {
+        "expect": {
+          "01a2b3f4-55ca-7642-aecf-482327c2f0ed": "01a2b3f4-4ef2-743f-9ff2-fc125562be82"
+        },
+        "id": "01a2b3f4-55cb-7718-83df-58c2b9e89cd1",
+        "source": "requirement",
+        "title": "剩餘額度由上限和已用算出",
+        "values": {
+          "01a2b3f4-55ca-763e-91e7-e20006cae246": true,
+          "01a2b3f4-55ca-763f-a378-ac7258c6dd29": [],
+          "01a2b3f4-55ca-7640-a0cd-db3e1c73506c": "merged",
+          "01a2b3f4-55ca-7641-b487-eb1fcee99af3": false
+        }
+      },
+      {
+        "expect": {
+          "01a2b3f4-55ca-7642-aecf-482327c2f0ed": "01a2b3f4-4ef2-743f-9ff2-fc125562be82"
+        },
+        "id": "01a2b3f4-55cb-7719-81a7-5d84a572524d",
+        "source": "requirement",
+        "title": "回傳的剩餘額度有定義，算出的是別的結果",
+        "values": {
+          "01a2b3f4-55ca-763e-91e7-e20006cae246": true,
+          "01a2b3f4-55ca-763f-a378-ac7258c6dd29": [
+            {
+              "01a2b3f4-4ef2-743a-8473-039999c61816": "merged",
+              "01a2b3f4-4ef2-743b-a9ce-f5e3cacec447": "01a2b3f4-4ef2-743d-aee5-8db10e6f460e",
+              "01a2b3f4-4ef2-743e-a7a3-74bc4b39ca21": false
+            }
+          ],
+          "01a2b3f4-55ca-7640-a0cd-db3e1c73506c": "conflict",
+          "01a2b3f4-55ca-7641-b487-eb1fcee99af3": false
+        }
+      },
+      {
+        "expect": {
+          "01a2b3f4-55ca-7642-aecf-482327c2f0ed": "01a2b3f4-4ef2-7440-be7b-bab20994b9e4"
+        },
+        "id": "01a2b3f4-55cb-771a-816b-45eb814b7514",
+        "source": "requirement",
+        "title": "成功時回傳下載代碼，有 effect",
+        "values": {
+          "01a2b3f4-55ca-763e-91e7-e20006cae246": false,
+          "01a2b3f4-55ca-763f-a378-ac7258c6dd29": [
+            {
+              "01a2b3f4-4ef2-743a-8473-039999c61816": "merged",
+              "01a2b3f4-4ef2-743b-a9ce-f5e3cacec447": "01a2b3f4-4ef2-743d-aee5-8db10e6f460e",
+              "01a2b3f4-4ef2-743e-a7a3-74bc4b39ca21": true
+            }
+          ],
+          "01a2b3f4-55ca-7640-a0cd-db3e1c73506c": "merged",
+          "01a2b3f4-55ca-7641-b487-eb1fcee99af3": false
+        }
+      },
+      {
+        "expect": {
+          "01a2b3f4-55ca-7642-aecf-482327c2f0ed": "01a2b3f4-4ef2-7442-b7be-a67b2b55256f"
+        },
+        "id": "01a2b3f4-55cb-771b-bb56-4b3bf71a07f9",
+        "source": "requirement",
+        "title": "失敗時沒有回傳下載代碼",
+        "values": {
+          "01a2b3f4-55ca-763e-91e7-e20006cae246": false,
+          "01a2b3f4-55ca-763f-a378-ac7258c6dd29": [
+            {
+              "01a2b3f4-4ef2-743a-8473-039999c61816": "merged",
+              "01a2b3f4-4ef2-743b-a9ce-f5e3cacec447": "01a2b3f4-4ef2-743d-aee5-8db10e6f460e",
+              "01a2b3f4-4ef2-743e-a7a3-74bc4b39ca21": true
+            }
+          ],
+          "01a2b3f4-55ca-7640-a0cd-db3e1c73506c": "conflict",
+          "01a2b3f4-55ca-7641-b487-eb1fcee99af3": false
+        }
+      }
+    ]
+  },
+  "given": [
+    {
+      "text": [
+        {
+          "text": "名詞由定義算出："
+        },
+        {
+          "value": "01a2b3f4-55ca-763e-91e7-e20006cae246"
+        },
+        {
+          "text": "；會設它的結果是 "
+        },
+        {
+          "value": "01a2b3f4-55ca-763f-a378-ac7258c6dd29"
+        }
+      ]
+    }
+  ],
+  "id": "01a2b3f4-4c96-712f-83b8-a743dfa8f5c2",
+  "then": [
+    {
+      "text": [
+        {
+          "text": "操作之後的值："
+        },
+        {
+          "value": "01a2b3f4-55ca-7642-aecf-482327c2f0ed"
+        }
+      ]
+    }
+  ],
+  "title": "操作之後的值從哪裡來",
+  "when": [
+    {
+      "text": [
+        {
+          "text": "模型算出的結果是 "
+        },
+        {
+          "value": "01a2b3f4-55ca-7640-a0cd-db3e1c73506c"
+        },
+        {
+          "text": "；算不出時只被文字的條件擋住："
+        },
+        {
+          "value": "01a2b3f4-55ca-7641-b487-eb1fcee99af3"
+        }
+      ]
+    }
+  ]
+}

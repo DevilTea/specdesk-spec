@@ -1,11 +1,101 @@
 {
+  "expression": {
+    "predicates": {
+      "01a2b3f4-5247-7039-94c6-ddc7b2d4ed8b": {
+        "key": "columnNamesAreClear",
+        "predicate": {
+          "args": [
+            {
+              "as": "a",
+              "holds": {
+                "as": "b",
+                "holds": {
+                  "args": [
+                    {
+                      "args": [
+                        {
+                          "position": "a"
+                        },
+                        {
+                          "position": "b"
+                        }
+                      ],
+                      "op": "neq"
+                    },
+                    {
+                      "args": [
+                        {
+                          "field": "01a2b3f4-4ef0-71f4-a5d7-7aa8ba9b4001",
+                          "of": "a"
+                        },
+                        {
+                          "literal": {
+                            "type": "enum",
+                            "value": "01a2b2bc-9224-7268-bac4-2bc84e6ec375"
+                          }
+                        }
+                      ],
+                      "op": "eq"
+                    },
+                    {
+                      "args": [
+                        {
+                          "field": "01a2b3f4-4ef0-71f3-b5f3-8f129c314393",
+                          "of": "a"
+                        },
+                        {
+                          "literal": {
+                            "type": "enum",
+                            "value": "01a2b3f4-4ef1-720a-9fc6-bd1c02d22af8"
+                          }
+                        }
+                      ],
+                      "op": "neq"
+                    },
+                    {
+                      "args": [
+                        {
+                          "arg": {
+                            "field": "01a2b3f4-4ef0-71f1-ae47-4b840b48c84e",
+                            "of": "a"
+                          },
+                          "letters": "ascii",
+                          "op": "foldCase"
+                        },
+                        {
+                          "arg": {
+                            "field": "01a2b3f4-4ef0-71f1-ae47-4b840b48c84e",
+                            "of": "b"
+                          },
+                          "letters": "ascii",
+                          "op": "foldCase"
+                        }
+                      ],
+                      "op": "eq"
+                    }
+                  ],
+                  "op": "all"
+                },
+                "list": "01a2b3f4-4c96-710c-bc7d-9877a8a2a52e",
+                "op": "exists"
+              },
+              "list": "01a2b3f4-4c96-710c-bc7d-9877a8a2a52e",
+              "op": "exists"
+            }
+          ],
+          "op": "not"
+        },
+        "title": "用名稱寫的欄沒有撞名"
+      }
+    }
+  },
   "id": "01a2843a-f368-7694-b388-f17457eae150",
-  "notes": "出處：11 §2「寫入時拒絕」〔推得：D377〕：比照決策表的欄。顯示名稱來自別的資源。",
+  "notes": "出處：11 §2「寫入時拒絕」〔推得：D377〕：比照決策表的欄。顯示名稱來自別的資源。 結果欄〔推得：D377、D490 (2)〕：例如有名詞叫 outcome。after 欄撞名時照一般的欄，用 ID 寫。",
   "parent": "01a2843a-f368-767e-832d-93636801bf59",
   "rank": "aJ",
   "statement": [
     {
-      "text": "用名稱寫的欄和另一個欄的顯示名稱相同（ASCII 小寫比較）時，寫入拒絕；兩個欄都用 ID 寫時可以寫入。"
+      "text": "用名稱寫的欄和另一個欄的顯示名稱相同（ASCII 小寫比較）時，寫入拒絕；兩個欄都用 ID 寫時可以寫入。結果欄沒有 ID 的寫法，和它撞名時只看另一個欄：另一個欄用 ID 寫就可以寫入。"
     }
   ]
 }

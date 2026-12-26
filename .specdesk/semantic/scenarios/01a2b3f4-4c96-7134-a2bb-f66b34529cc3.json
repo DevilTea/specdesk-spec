@@ -1,0 +1,163 @@
+{
+  "demonstrates": [
+    "01a2b3f4-4c96-7127-95bf-11208c6de183"
+  ],
+  "examples": {
+    "expects": [
+      {
+        "id": "01a2b3f4-55cc-72c0-9fc4-96b8adad0494",
+        "source": {
+          "formula": "01a2b3f4-5247-7041-8d14-b3957144f7aa"
+        }
+      }
+    ],
+    "inputs": [
+      {
+        "id": "01a2b3f4-55cc-72be-b500-d1f8bb76a374",
+        "source": {
+          "noun": "01a2b3f4-4c96-7126-b800-be77f598a443"
+        }
+      },
+      {
+        "id": "01a2b3f4-55cc-72bf-9d76-95a6dee77364",
+        "source": {
+          "noun": "01a2b3f4-4c96-7125-b99f-dfa3c4742ccf"
+        }
+      }
+    ],
+    "rows": [
+      {
+        "expect": {
+          "01a2b3f4-55cc-72c0-9fc4-96b8adad0494": []
+        },
+        "id": "01a2b3f4-55cc-72c1-8ca7-aeeccee6b07b",
+        "source": "requirement",
+        "title": "有輸入欄",
+        "values": {
+          "01a2b3f4-55cc-72be-b500-d1f8bb76a374": [
+            "pickedHost"
+          ],
+          "01a2b3f4-55cc-72bf-9d76-95a6dee77364": [
+            {
+              "01a2b3f4-4ef3-7193-b60e-8436e2a49241": "1",
+              "01a2b3f4-4ef3-7194-9dcb-14da1dc9f580": "pickedHost"
+            }
+          ]
+        }
+      },
+      {
+        "expect": {
+          "01a2b3f4-55cc-72c0-9fc4-96b8adad0494": [
+            {
+              "01a2b3f4-5248-7244-8a4b-3e699a597323": "pickedHost"
+            }
+          ]
+        },
+        "id": "01a2b3f4-55cc-72c2-80d6-310a8c57d5ce",
+        "source": "requirement",
+        "title": "沒有輸入欄，兩列都挑了",
+        "values": {
+          "01a2b3f4-55cc-72be-b500-d1f8bb76a374": [
+            "people"
+          ],
+          "01a2b3f4-55cc-72bf-9d76-95a6dee77364": [
+            {
+              "01a2b3f4-4ef3-7193-b60e-8436e2a49241": "1",
+              "01a2b3f4-4ef3-7194-9dcb-14da1dc9f580": "pickedHost"
+            },
+            {
+              "01a2b3f4-4ef3-7193-b60e-8436e2a49241": "2",
+              "01a2b3f4-4ef3-7194-9dcb-14da1dc9f580": "pickedHost"
+            }
+          ]
+        }
+      },
+      {
+        "expect": {
+          "01a2b3f4-55cc-72c0-9fc4-96b8adad0494": [
+            {
+              "01a2b3f4-5248-7244-8a4b-3e699a597323": "pickedRoom"
+            }
+          ]
+        },
+        "id": "01a2b3f4-55cc-72c3-8945-2047605e3763",
+        "source": "requirement",
+        "title": "挑了兩個名詞，缺一個欄",
+        "values": {
+          "01a2b3f4-55cc-72be-b500-d1f8bb76a374": [
+            "pickedHost"
+          ],
+          "01a2b3f4-55cc-72bf-9d76-95a6dee77364": [
+            {
+              "01a2b3f4-4ef3-7193-b60e-8436e2a49241": "1",
+              "01a2b3f4-4ef3-7194-9dcb-14da1dc9f580": "pickedHost"
+            },
+            {
+              "01a2b3f4-4ef3-7193-b60e-8436e2a49241": "1",
+              "01a2b3f4-4ef3-7194-9dcb-14da1dc9f580": "pickedRoom"
+            }
+          ]
+        }
+      },
+      {
+        "expect": {
+          "01a2b3f4-55cc-72c0-9fc4-96b8adad0494": []
+        },
+        "id": "01a2b3f4-55cc-72c4-a482-97c15e07aa7c",
+        "source": "requirement",
+        "title": "沒有列挑它",
+        "values": {
+          "01a2b3f4-55cc-72be-b500-d1f8bb76a374": [
+            "people"
+          ],
+          "01a2b3f4-55cc-72bf-9d76-95a6dee77364": []
+        }
+      }
+    ]
+  },
+  "given": [
+    {
+      "text": [
+        {
+          "text": "例子表的輸入欄是 "
+        },
+        {
+          "value": "01a2b3f4-55cc-72be-b500-d1f8bb76a374"
+        }
+      ]
+    }
+  ],
+  "id": "01a2b3f4-4c96-7134-a2bb-f66b34529cc3",
+  "then": [
+    {
+      "text": [
+        {
+          "text": "報未完成的名詞："
+        },
+        {
+          "value": "01a2b3f4-55cc-72c0-9fc4-96b8adad0494"
+        }
+      ]
+    }
+  ],
+  "title": "挑到的名詞沒有輸入欄",
+  "when": [
+    {
+      "text": [
+        {
+          "text": "各列的結果挑的名詞是 "
+        },
+        {
+          "value": "01a2b3f4-55cc-72bf-9d76-95a6dee77364"
+        }
+      ]
+    },
+    {
+      "text": [
+        {
+          "text": "執行 validate"
+        }
+      ]
+    }
+  ]
+}

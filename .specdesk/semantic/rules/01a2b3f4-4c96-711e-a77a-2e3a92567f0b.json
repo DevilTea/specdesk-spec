@@ -1,0 +1,63 @@
+{
+  "expression": {
+    "predicates": {
+      "01a2b3f4-5247-703e-8727-7e8a3cdea08c": {
+        "key": "hasValueBeforeOperation",
+        "predicate": {
+          "args": [
+            {
+              "args": [
+                {
+                  "noun": "01a2b253-86ba-7356-989b-0c70d8bf4def"
+                },
+                {
+                  "literal": {
+                    "type": "boolean",
+                    "value": false
+                  }
+                }
+              ],
+              "op": "eq"
+            },
+            {
+              "args": [
+                {
+                  "as": "t",
+                  "holds": {
+                    "args": [
+                      {
+                        "field": "01a2b3f4-4ef2-743b-a9ce-f5e3cacec447",
+                        "of": "t"
+                      },
+                      {
+                        "literal": {
+                          "type": "enum",
+                          "value": "01a2b3f4-4ef2-743d-aee5-8db10e6f460e"
+                        }
+                      }
+                    ],
+                    "op": "eq"
+                  },
+                  "list": "01a2b3f4-4c96-7116-bc8b-01c399c1a066",
+                  "op": "exists"
+                }
+              ],
+              "op": "not"
+            }
+          ],
+          "op": "all"
+        },
+        "title": "操作之前有值，可以當輸入欄"
+      }
+    }
+  },
+  "id": "01a2b3f4-4c96-711e-a77a-2e3a92567f0b",
+  "notes": "出處：11 §2「操作」的 returns〔推得：D515〕。有 definedBy 的名詞操作之前也讀得到，但它是算出來的，本來就不能當輸入欄（Rule 01a2843a-f368-7682-88af-00ae5eb82346），所以這個 Predicate 也不成立。",
+  "parent": "01a2b3f4-4c96-7103-b271-5c41b806b728",
+  "rank": "a9",
+  "statement": [
+    {
+      "text": "受測的操作回傳的名詞，操作之前沒有值，不能當輸入欄；寫了照樣寫入，validate 報 error、擋 merge。"
+    }
+  ]
+}

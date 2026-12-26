@@ -1,0 +1,268 @@
+{
+  "demonstrates": [
+    "01a2843a-f368-7683-bcde-9d63bd2254d8",
+    "01a2843a-f368-7694-b388-f17457eae150"
+  ],
+  "examples": {
+    "expects": [
+      {
+        "id": "01a2b3f4-55ca-7620-a566-dd52e3d3bf98",
+        "source": {
+          "predicate": "01a2b3f4-5247-7038-a8db-92777e48ff64"
+        }
+      },
+      {
+        "id": "01a2b3f4-55ca-7621-87c8-23e8ecab0a5f",
+        "source": {
+          "predicate": "01a2b3f4-5247-7039-94c6-ddc7b2d4ed8b"
+        }
+      }
+    ],
+    "inputs": [
+      {
+        "id": "01a2b3f4-55ca-761f-9541-42b262f5c8ef",
+        "source": {
+          "noun": "01a2b3f4-4c96-710c-bc7d-9877a8a2a52e"
+        }
+      }
+    ],
+    "rows": [
+      {
+        "expect": {
+          "01a2b3f4-55ca-7620-a566-dd52e3d3bf98": true,
+          "01a2b3f4-55ca-7621-87c8-23e8ecab0a5f": true
+        },
+        "id": "01a2b3f4-55ca-7622-873d-5b73b511d685",
+        "source": "requirement",
+        "title": "草稿是輸入欄，也預期它操作後的值",
+        "values": {
+          "01a2b3f4-55ca-761f-9541-42b262f5c8ef": [
+            {
+              "01a2b3f4-4ef0-71f1-ae47-4b840b48c84e": "draft",
+              "01a2b3f4-4ef0-71f2-94ac-dcad1f3294cc": "draft-id",
+              "01a2b3f4-4ef0-71f3-b5f3-8f129c314393": "01a2b3f4-4ef1-7208-acef-00434703e6d0",
+              "01a2b3f4-4ef0-71f4-a5d7-7aa8ba9b4001": "01a2b2bc-9224-7268-bac4-2bc84e6ec375"
+            },
+            {
+              "01a2b3f4-4ef0-71f1-ae47-4b840b48c84e": "after.draft",
+              "01a2b3f4-4ef0-71f2-94ac-dcad1f3294cc": "draft-id",
+              "01a2b3f4-4ef0-71f3-b5f3-8f129c314393": "01a2b3f4-4ef1-7209-b924-5b4f8deffcd9",
+              "01a2b3f4-4ef0-71f4-a5d7-7aa8ba9b4001": "01a2b2bc-9224-7268-bac4-2bc84e6ec375"
+            }
+          ]
+        }
+      },
+      {
+        "expect": {
+          "01a2b3f4-55ca-7620-a566-dd52e3d3bf98": false,
+          "01a2b3f4-55ca-7621-87c8-23e8ecab0a5f": false
+        },
+        "id": "01a2b3f4-55ca-7623-9b3a-98e9bbcce068",
+        "source": "requirement",
+        "title": "同一個名詞當兩個輸入欄",
+        "values": {
+          "01a2b3f4-55ca-761f-9541-42b262f5c8ef": [
+            {
+              "01a2b3f4-4ef0-71f1-ae47-4b840b48c84e": "draft",
+              "01a2b3f4-4ef0-71f2-94ac-dcad1f3294cc": "draft-id",
+              "01a2b3f4-4ef0-71f3-b5f3-8f129c314393": "01a2b3f4-4ef1-7208-acef-00434703e6d0",
+              "01a2b3f4-4ef0-71f4-a5d7-7aa8ba9b4001": "01a2b2bc-9224-7268-bac4-2bc84e6ec375"
+            },
+            {
+              "01a2b3f4-4ef0-71f1-ae47-4b840b48c84e": "draft",
+              "01a2b3f4-4ef0-71f2-94ac-dcad1f3294cc": "draft-id",
+              "01a2b3f4-4ef0-71f3-b5f3-8f129c314393": "01a2b3f4-4ef1-7208-acef-00434703e6d0",
+              "01a2b3f4-4ef0-71f4-a5d7-7aa8ba9b4001": "01a2b2bc-9224-7268-bac4-2bc84e6ec375"
+            }
+          ]
+        }
+      },
+      {
+        "expect": {
+          "01a2b3f4-55ca-7620-a566-dd52e3d3bf98": false,
+          "01a2b3f4-55ca-7621-87c8-23e8ecab0a5f": true
+        },
+        "id": "01a2b3f4-55ca-7624-adc2-b1c4fec4eb72",
+        "source": "derived",
+        "title": "同一個名詞有兩個 after 欄，都用 ID 寫",
+        "values": {
+          "01a2b3f4-55ca-761f-9541-42b262f5c8ef": [
+            {
+              "01a2b3f4-4ef0-71f1-ae47-4b840b48c84e": "after.draft",
+              "01a2b3f4-4ef0-71f2-94ac-dcad1f3294cc": "draft-id",
+              "01a2b3f4-4ef0-71f3-b5f3-8f129c314393": "01a2b3f4-4ef1-7209-b924-5b4f8deffcd9",
+              "01a2b3f4-4ef0-71f4-a5d7-7aa8ba9b4001": "01a2b2bc-9224-7267-b069-dc50e4490667"
+            },
+            {
+              "01a2b3f4-4ef0-71f1-ae47-4b840b48c84e": "after.draft",
+              "01a2b3f4-4ef0-71f2-94ac-dcad1f3294cc": "draft-id",
+              "01a2b3f4-4ef0-71f3-b5f3-8f129c314393": "01a2b3f4-4ef1-7209-b924-5b4f8deffcd9",
+              "01a2b3f4-4ef0-71f4-a5d7-7aa8ba9b4001": "01a2b2bc-9224-7267-b069-dc50e4490667"
+            }
+          ]
+        }
+      },
+      {
+        "expect": {
+          "01a2b3f4-55ca-7620-a566-dd52e3d3bf98": false,
+          "01a2b3f4-55ca-7621-87c8-23e8ecab0a5f": true
+        },
+        "id": "01a2b3f4-55ca-7625-8f73-fa76fb0f05e7",
+        "source": "derived",
+        "title": "兩個結果欄",
+        "values": {
+          "01a2b3f4-55ca-761f-9541-42b262f5c8ef": [
+            {
+              "01a2b3f4-4ef0-71f1-ae47-4b840b48c84e": "outcome",
+              "01a2b3f4-4ef0-71f2-94ac-dcad1f3294cc": "merge-id",
+              "01a2b3f4-4ef0-71f3-b5f3-8f129c314393": "01a2b3f4-4ef1-720a-9fc6-bd1c02d22af8",
+              "01a2b3f4-4ef0-71f4-a5d7-7aa8ba9b4001": "01a2b2bc-9224-7268-bac4-2bc84e6ec375"
+            },
+            {
+              "01a2b3f4-4ef0-71f1-ae47-4b840b48c84e": "outcome",
+              "01a2b3f4-4ef0-71f2-94ac-dcad1f3294cc": "merge-id",
+              "01a2b3f4-4ef0-71f3-b5f3-8f129c314393": "01a2b3f4-4ef1-720a-9fc6-bd1c02d22af8",
+              "01a2b3f4-4ef0-71f4-a5d7-7aa8ba9b4001": "01a2b2bc-9224-7268-bac4-2bc84e6ec375"
+            }
+          ]
+        }
+      },
+      {
+        "expect": {
+          "01a2b3f4-55ca-7620-a566-dd52e3d3bf98": true,
+          "01a2b3f4-55ca-7621-87c8-23e8ecab0a5f": false
+        },
+        "id": "01a2b3f4-55ca-7626-91e2-237b9041963d",
+        "source": "requirement",
+        "title": "名詞叫 outcome，用名稱寫，也有結果欄",
+        "values": {
+          "01a2b3f4-55ca-761f-9541-42b262f5c8ef": [
+            {
+              "01a2b3f4-4ef0-71f1-ae47-4b840b48c84e": "outcome",
+              "01a2b3f4-4ef0-71f2-94ac-dcad1f3294cc": "noun-id",
+              "01a2b3f4-4ef0-71f3-b5f3-8f129c314393": "01a2b3f4-4ef1-7208-acef-00434703e6d0",
+              "01a2b3f4-4ef0-71f4-a5d7-7aa8ba9b4001": "01a2b2bc-9224-7268-bac4-2bc84e6ec375"
+            },
+            {
+              "01a2b3f4-4ef0-71f1-ae47-4b840b48c84e": "outcome",
+              "01a2b3f4-4ef0-71f2-94ac-dcad1f3294cc": "merge-id",
+              "01a2b3f4-4ef0-71f3-b5f3-8f129c314393": "01a2b3f4-4ef1-720a-9fc6-bd1c02d22af8",
+              "01a2b3f4-4ef0-71f4-a5d7-7aa8ba9b4001": "01a2b2bc-9224-7268-bac4-2bc84e6ec375"
+            }
+          ]
+        }
+      },
+      {
+        "expect": {
+          "01a2b3f4-55ca-7620-a566-dd52e3d3bf98": true,
+          "01a2b3f4-55ca-7621-87c8-23e8ecab0a5f": true
+        },
+        "id": "01a2b3f4-55ca-7627-88cf-79d264929341",
+        "source": "requirement",
+        "title": "名詞叫 outcome，用 ID 寫，也有結果欄",
+        "values": {
+          "01a2b3f4-55ca-761f-9541-42b262f5c8ef": [
+            {
+              "01a2b3f4-4ef0-71f1-ae47-4b840b48c84e": "outcome",
+              "01a2b3f4-4ef0-71f2-94ac-dcad1f3294cc": "noun-id",
+              "01a2b3f4-4ef0-71f3-b5f3-8f129c314393": "01a2b3f4-4ef1-7208-acef-00434703e6d0",
+              "01a2b3f4-4ef0-71f4-a5d7-7aa8ba9b4001": "01a2b2bc-9224-7267-b069-dc50e4490667"
+            },
+            {
+              "01a2b3f4-4ef0-71f1-ae47-4b840b48c84e": "outcome",
+              "01a2b3f4-4ef0-71f2-94ac-dcad1f3294cc": "merge-id",
+              "01a2b3f4-4ef0-71f3-b5f3-8f129c314393": "01a2b3f4-4ef1-720a-9fc6-bd1c02d22af8",
+              "01a2b3f4-4ef0-71f4-a5d7-7aa8ba9b4001": "01a2b2bc-9224-7268-bac4-2bc84e6ec375"
+            }
+          ]
+        }
+      },
+      {
+        "expect": {
+          "01a2b3f4-55ca-7620-a566-dd52e3d3bf98": true,
+          "01a2b3f4-55ca-7621-87c8-23e8ecab0a5f": false
+        },
+        "id": "01a2b3f4-55ca-7628-9f91-999e3ba22154",
+        "source": "requirement",
+        "title": "兩個來源的名稱只差大小寫",
+        "values": {
+          "01a2b3f4-55ca-761f-9541-42b262f5c8ef": [
+            {
+              "01a2b3f4-4ef0-71f1-ae47-4b840b48c84e": "Setup",
+              "01a2b3f4-4ef0-71f2-94ac-dcad1f3294cc": "noun-id",
+              "01a2b3f4-4ef0-71f3-b5f3-8f129c314393": "01a2b3f4-4ef1-7208-acef-00434703e6d0",
+              "01a2b3f4-4ef0-71f4-a5d7-7aa8ba9b4001": "01a2b2bc-9224-7268-bac4-2bc84e6ec375"
+            },
+            {
+              "01a2b3f4-4ef0-71f1-ae47-4b840b48c84e": "setup",
+              "01a2b3f4-4ef0-71f2-94ac-dcad1f3294cc": "member-id",
+              "01a2b3f4-4ef0-71f3-b5f3-8f129c314393": "01a2b3f4-4ef1-7208-acef-00434703e6d0",
+              "01a2b3f4-4ef0-71f4-a5d7-7aa8ba9b4001": "01a2b2bc-9224-7268-bac4-2bc84e6ec375"
+            }
+          ]
+        }
+      },
+      {
+        "expect": {
+          "01a2b3f4-55ca-7620-a566-dd52e3d3bf98": true,
+          "01a2b3f4-55ca-7621-87c8-23e8ecab0a5f": true
+        },
+        "id": "01a2b3f4-55ca-7629-a978-eb4c627284a0",
+        "source": "requirement",
+        "title": "名稱相同，兩個欄都用 ID 寫",
+        "values": {
+          "01a2b3f4-55ca-761f-9541-42b262f5c8ef": [
+            {
+              "01a2b3f4-4ef0-71f1-ae47-4b840b48c84e": "setup",
+              "01a2b3f4-4ef0-71f2-94ac-dcad1f3294cc": "noun-id",
+              "01a2b3f4-4ef0-71f3-b5f3-8f129c314393": "01a2b3f4-4ef1-7208-acef-00434703e6d0",
+              "01a2b3f4-4ef0-71f4-a5d7-7aa8ba9b4001": "01a2b2bc-9224-7267-b069-dc50e4490667"
+            },
+            {
+              "01a2b3f4-4ef0-71f1-ae47-4b840b48c84e": "setup",
+              "01a2b3f4-4ef0-71f2-94ac-dcad1f3294cc": "member-id",
+              "01a2b3f4-4ef0-71f3-b5f3-8f129c314393": "01a2b3f4-4ef1-7208-acef-00434703e6d0",
+              "01a2b3f4-4ef0-71f4-a5d7-7aa8ba9b4001": "01a2b2bc-9224-7267-b069-dc50e4490667"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "given": [],
+  "id": "01a2b3f4-4c96-712b-b01c-49c7bc58acec",
+  "then": [
+    {
+      "text": [
+        {
+          "text": "沒有重複的欄："
+        },
+        {
+          "value": "01a2b3f4-55ca-7620-a566-dd52e3d3bf98"
+        },
+        {
+          "text": "；用名稱寫的欄沒有撞名："
+        },
+        {
+          "value": "01a2b3f4-55ca-7621-87c8-23e8ecab0a5f"
+        },
+        {
+          "text": "；有一項不成立就寫入拒絕"
+        }
+      ]
+    }
+  ],
+  "title": "欄重複和撞名",
+  "when": [
+    {
+      "text": [
+        {
+          "text": "Agent 寫入一張例子表，欄是 "
+        },
+        {
+          "value": "01a2b3f4-55ca-761f-9541-42b262f5c8ef"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,113 @@
+{
+  "expression": {
+    "predicates": {
+      "01a2b3f4-5247-703b-9439-e820312f8484": {
+        "key": "expectedOutcomeIsExternal",
+        "predicate": {
+          "args": [
+            {
+              "args": [
+                {
+                  "noun": "01a2b3f4-4c96-710f-9fd9-f04516a740a1"
+                }
+              ],
+              "op": "isPresent"
+            },
+            {
+              "as": "o",
+              "holds": {
+                "args": [
+                  {
+                    "args": [
+                      {
+                        "field": "01a2b253-8dac-7380-add6-daefcf6808c6",
+                        "of": "o"
+                      },
+                      {
+                        "args": [
+                          {
+                            "noun": "01a2b3f4-4c96-710f-9fd9-f04516a740a1"
+                          },
+                          {
+                            "literal": {
+                              "type": "text",
+                              "value": ""
+                            }
+                          }
+                        ],
+                        "op": "coalesce"
+                      }
+                    ],
+                    "op": "eq"
+                  },
+                  {
+                    "args": [
+                      {
+                        "field": "01a2b253-8dac-7383-9fd5-4ed28f4723c9",
+                        "of": "o"
+                      },
+                      {
+                        "literal": {
+                          "type": "boolean",
+                          "value": true
+                        }
+                      }
+                    ],
+                    "op": "eq"
+                  }
+                ],
+                "op": "all"
+              },
+              "list": "01a2b253-86ba-733d-961e-60318599b365",
+              "op": "exists"
+            },
+            {
+              "args": [
+                {
+                  "args": [
+                    {
+                      "noun": "01a2b3f4-4c96-7111-95f6-b6e1a2109bb1"
+                    },
+                    {
+                      "literal": {
+                        "type": "text",
+                        "value": ""
+                      }
+                    }
+                  ],
+                  "op": "coalesce"
+                },
+                {
+                  "args": [
+                    {
+                      "noun": "01a2b3f4-4c96-710f-9fd9-f04516a740a1"
+                    },
+                    {
+                      "literal": {
+                        "type": "text",
+                        "value": ""
+                      }
+                    }
+                  ],
+                  "op": "coalesce"
+                }
+              ],
+              "op": "neq"
+            }
+          ],
+          "op": "all"
+        },
+        "title": "預期的是外部系統決定、模型沒有算出的結果"
+      }
+    }
+  },
+  "id": "01a2b3f4-4c96-7114-85a0-d0f6be9527b2",
+  "notes": "出處：11 §2「受測的操作和結果」〔推得：D314、D455 (3)、D463 (1)(3)、D464〕。模型算不出結果時也算不是它〔推得：D455 (3)、D464〕：那時同樣說不出對錯，兩種寫法都是未完成。whenUnavailable 指到的結果由模型算，不在此限〔共識：D463 (3)、D493 (2)〕。例子列不能指定外部系統這次回了什麼，RFC 沒有說要能指定，見留言串。",
+  "parent": "01a2b3f4-4c96-7103-b271-5c41b806b728",
+  "rank": "a4",
+  "statement": [
+    {
+      "text": "預期的結果由外部系統決定，而模型算出的不是它時，模型不能說這一列對或錯：結果欄和同一列的 after 欄都是「已表達、模型不可驗」，不報不符。"
+    }
+  ]
+}

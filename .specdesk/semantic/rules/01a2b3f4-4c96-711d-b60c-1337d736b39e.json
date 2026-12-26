@@ -1,0 +1,93 @@
+{
+  "decisionTable": {
+    "hitPolicy": "unique",
+    "id": "01a2b3f4-5262-717d-abbf-905e12446fc0",
+    "inputs": [
+      {
+        "id": "01a2b3f4-5262-717e-959d-19850d7fcf3b",
+        "source": {
+          "noun": "01a2b3f4-4c96-711c-9dd5-7ae63768dc45"
+        }
+      },
+      {
+        "id": "01a2b3f4-5262-717f-87b7-4f918821471e",
+        "source": {
+          "noun": "01a2b3f4-4c96-711b-8b69-f77bc9a64bc5"
+        }
+      }
+    ],
+    "key": "rowEffectValueCheck",
+    "outputs": [
+      {
+        "id": "01a2b3f4-5262-7180-b2df-02e3ddb56d58",
+        "key": "contradiction",
+        "title": "報已知矛盾",
+        "type": {
+          "type": "boolean"
+        }
+      }
+    ],
+    "rules": [
+      {
+        "id": "01a2b3f4-5262-7181-9786-c6735252bad6",
+        "key": "fits",
+        "then": {
+          "01a2b3f4-5262-7180-b2df-02e3ddb56d58": false
+        },
+        "when": {
+          "01a2b3f4-5262-717f-87b7-4f918821471e": "01a2b3f4-4ef3-7184-8c70-9e5905ac8d99"
+        }
+      },
+      {
+        "id": "01a2b3f4-5262-7182-8e4a-fece9bfea974",
+        "key": "modelIsWrong",
+        "then": {
+          "01a2b3f4-5262-7180-b2df-02e3ddb56d58": true
+        },
+        "when": {
+          "01a2b3f4-5262-717e-959d-19850d7fcf3b": true,
+          "01a2b3f4-5262-717f-87b7-4f918821471e": [
+            "01a2b3f4-4ef3-7185-a334-7461e7154c20",
+            "01a2b3f4-4ef3-7186-9e15-be2be6a04d3e",
+            "01a2b3f4-4ef3-7187-ad6c-1e04df1317a2"
+          ]
+        },
+        "why": [
+          {
+            "text": "算出的值是模型的行為，不是例子寫錯。"
+          }
+        ]
+      },
+      {
+        "id": "01a2b3f4-5262-7183-b9a7-a8cfa904187e",
+        "key": "rowIsWrong",
+        "then": {
+          "01a2b3f4-5262-7180-b2df-02e3ddb56d58": false
+        },
+        "when": {
+          "01a2b3f4-5262-717e-959d-19850d7fcf3b": false,
+          "01a2b3f4-5262-717f-87b7-4f918821471e": [
+            "01a2b3f4-4ef3-7185-a334-7461e7154c20",
+            "01a2b3f4-4ef3-7186-9e15-be2be6a04d3e",
+            "01a2b3f4-4ef3-7187-ad6c-1e04df1317a2"
+          ]
+        },
+        "why": [
+          {
+            "text": "輸入本身就超出範圍，先改例子列。"
+          }
+        ]
+      }
+    ],
+    "title": "例子列裡 effect 算出的值"
+  },
+  "id": "01a2b3f4-4c96-711d-b60c-1337d736b39e",
+  "notes": "出處：11 §2「受測的操作和結果」〔推得：D314、D464、D487〕，比照公式算出超出範圍的結果（Rule 01a28465-18fb-7165-b62b-f809a6666a63）。輸入超出範圍見 Rule 01a28417-9ea6-765e-8a21-8a71d13d3ffb。不靠例子列、在模型上找這種輸入（D519）屬於 effect 的檢查。",
+  "parent": "01a2b3f4-4c96-7103-b271-5c41b806b728",
+  "rank": "a8",
+  "statement": [
+    {
+      "text": "一列操作之前的值都在宣告的範圍內，effect 卻算出名詞不收的值時，是已知矛盾，不論列有沒有填這個名詞的 after：超出範圍、清單的識別值重複，或 ref 指不到。"
+    }
+  ]
+}

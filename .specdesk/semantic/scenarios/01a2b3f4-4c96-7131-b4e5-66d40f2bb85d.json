@@ -1,0 +1,129 @@
+{
+  "demonstrates": [
+    "01a2b3f4-4c96-711d-b60c-1337d736b39e"
+  ],
+  "examples": {
+    "expects": [
+      {
+        "id": "01a2b3f4-55cb-772e-b9a3-4f61be9f265f",
+        "source": {
+          "output": "01a2b3f4-5262-7180-b2df-02e3ddb56d58"
+        }
+      }
+    ],
+    "inputs": [
+      {
+        "id": "01a2b3f4-55cb-772c-af49-1c322494d796",
+        "source": {
+          "noun": "01a2b3f4-4c96-711c-9dd5-7ae63768dc45"
+        }
+      },
+      {
+        "id": "01a2b3f4-55cb-772d-a0bf-ddf45e58dc9f",
+        "source": {
+          "noun": "01a2b3f4-4c96-711b-8b69-f77bc9a64bc5"
+        }
+      }
+    ],
+    "rows": [
+      {
+        "expect": {
+          "01a2b3f4-55cb-772e-b9a3-4f61be9f265f": false
+        },
+        "id": "01a2b3f4-55cb-772f-bdbe-e6ce26921f31",
+        "source": "requirement",
+        "title": "算出的庫存在範圍內",
+        "values": {
+          "01a2b3f4-55cb-772c-af49-1c322494d796": true,
+          "01a2b3f4-55cb-772d-a0bf-ddf45e58dc9f": "01a2b3f4-4ef3-7184-8c70-9e5905ac8d99"
+        }
+      },
+      {
+        "expect": {
+          "01a2b3f4-55cb-772e-b9a3-4f61be9f265f": true
+        },
+        "id": "01a2b3f4-55cb-7730-b70a-a3c3b2fe45e7",
+        "source": "requirement",
+        "title": "庫存 3 扣掉 5，低於下限 0",
+        "values": {
+          "01a2b3f4-55cb-772c-af49-1c322494d796": true,
+          "01a2b3f4-55cb-772d-a0bf-ddf45e58dc9f": "01a2b3f4-4ef3-7185-a334-7461e7154c20"
+        }
+      },
+      {
+        "expect": {
+          "01a2b3f4-55cb-772e-b9a3-4f61be9f265f": true
+        },
+        "id": "01a2b3f4-55cb-7731-9ad9-9a339984b9e3",
+        "source": "requirement",
+        "title": "新增的一筆編號和原本的相同",
+        "values": {
+          "01a2b3f4-55cb-772c-af49-1c322494d796": true,
+          "01a2b3f4-55cb-772d-a0bf-ddf45e58dc9f": "01a2b3f4-4ef3-7186-9e15-be2be6a04d3e"
+        }
+      },
+      {
+        "expect": {
+          "01a2b3f4-55cb-772e-b9a3-4f61be9f265f": true
+        },
+        "id": "01a2b3f4-55cb-7732-9106-416ad82eff20",
+        "source": "requirement",
+        "title": "負責人指到被移除的人",
+        "values": {
+          "01a2b3f4-55cb-772c-af49-1c322494d796": true,
+          "01a2b3f4-55cb-772d-a0bf-ddf45e58dc9f": "01a2b3f4-4ef3-7187-ad6c-1e04df1317a2"
+        }
+      },
+      {
+        "expect": {
+          "01a2b3f4-55cb-772e-b9a3-4f61be9f265f": false
+        },
+        "id": "01a2b3f4-55cb-7733-a104-0af6e36a80c4",
+        "source": "derived",
+        "title": "操作前的庫存就低於 0",
+        "values": {
+          "01a2b3f4-55cb-772c-af49-1c322494d796": false,
+          "01a2b3f4-55cb-772d-a0bf-ddf45e58dc9f": "01a2b3f4-4ef3-7185-a334-7461e7154c20"
+        }
+      }
+    ]
+  },
+  "given": [
+    {
+      "text": [
+        {
+          "text": "操作之前的值都在範圍內："
+        },
+        {
+          "value": "01a2b3f4-55cb-772c-af49-1c322494d796"
+        }
+      ]
+    }
+  ],
+  "id": "01a2b3f4-4c96-7131-b4e5-66d40f2bb85d",
+  "then": [
+    {
+      "text": [
+        {
+          "text": "報已知矛盾："
+        },
+        {
+          "value": "01a2b3f4-55cb-772e-b9a3-4f61be9f265f"
+        }
+      ]
+    }
+  ],
+  "title": "effect 算出名詞不收的值",
+  "when": [
+    {
+      "text": [
+        {
+          "text": "effect 算出的值："
+        },
+        {
+          "value": "01a2b3f4-55cb-772d-a0bf-ddf45e58dc9f"
+        }
+      ]
+    }
+  ]
+}

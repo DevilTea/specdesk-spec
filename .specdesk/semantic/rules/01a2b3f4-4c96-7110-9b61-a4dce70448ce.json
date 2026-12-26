@@ -1,0 +1,73 @@
+{
+  "expression": {
+    "predicates": {
+      "01a2b3f4-5247-703a-bb6a-f1fa62c94e07": {
+        "key": "expectedOutcomeExists",
+        "predicate": {
+          "args": [
+            {
+              "args": [
+                {
+                  "args": [
+                    {
+                      "noun": "01a2b430-d09a-7780-a98e-ff0d7d76431b"
+                    }
+                  ],
+                  "op": "isPresent"
+                }
+              ],
+              "op": "not"
+            },
+            {
+              "as": "o",
+              "holds": {
+                "args": [
+                  {
+                    "arg": {
+                      "field": "01a2b253-8dac-7380-add6-daefcf6808c6",
+                      "of": "o"
+                    },
+                    "letters": "ascii",
+                    "op": "foldCase"
+                  },
+                  {
+                    "arg": {
+                      "args": [
+                        {
+                          "noun": "01a2b430-d09a-7780-a98e-ff0d7d76431b"
+                        },
+                        {
+                          "literal": {
+                            "type": "text",
+                            "value": ""
+                          }
+                        }
+                      ],
+                      "op": "coalesce"
+                    },
+                    "letters": "ascii",
+                    "op": "foldCase"
+                  }
+                ],
+                "op": "eq"
+              },
+              "list": "01a2b253-86ba-733d-961e-60318599b365",
+              "op": "exists"
+            }
+          ],
+          "op": "any"
+        },
+        "title": "填的結果找得到，或沒有填"
+      }
+    }
+  },
+  "id": "01a2b3f4-4c96-7110-9b61-a4dce70448ce",
+  "notes": "出處：11 §2「受測的操作和結果」〔共識：D490 (2)〕。不分大小寫（ASCII）和結果的 key 不重複是同一套比對〔推得：D341、D374〕，見 Rule 01a2b253-86ba-734b-950b-0c8b4b73125e。找不到時寫入拒絕是 key 解析不到 ID 的一般規則〔推得：D472〕。寫入之後結果才被拿掉時是引用的目標不存在，見 Rule 01a2843a-f368-7696-96b0-61e34b209883。after 欄的值照那個名詞的型別寫。",
+  "parent": "01a2b3f4-4c96-7103-b271-5c41b806b728",
+  "rank": "a3",
+  "statement": [
+    {
+      "text": "結果欄填受測的操作的一個結果的 key，存的是那個結果的 ID；受測的操作沒有這個 key 的結果時，寫入拒絕。key 不分大小寫比對。"
+    }
+  ]
+}

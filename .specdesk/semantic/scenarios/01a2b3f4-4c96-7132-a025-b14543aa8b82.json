@@ -1,0 +1,139 @@
+{
+  "demonstrates": [
+    "01a2b3f4-4c96-711e-a77a-2e3a92567f0b"
+  ],
+  "examples": {
+    "expects": [
+      {
+        "id": "01a2b3f4-55cb-7736-af42-29d3a7e363a1",
+        "source": {
+          "predicate": "01a2b3f4-5247-703e-8727-7e8a3cdea08c"
+        }
+      }
+    ],
+    "inputs": [
+      {
+        "id": "01a2b3f4-55cb-7734-9d90-962398690276",
+        "source": {
+          "noun": "01a2b253-86ba-7356-989b-0c70d8bf4def"
+        }
+      },
+      {
+        "id": "01a2b3f4-55cb-7735-b6c4-8862ba9dd332",
+        "source": {
+          "noun": "01a2b3f4-4c96-7116-bc8b-01c399c1a066"
+        }
+      }
+    ],
+    "rows": [
+      {
+        "expect": {
+          "01a2b3f4-55cb-7736-af42-29d3a7e363a1": true
+        },
+        "id": "01a2b3f4-55cb-7737-986b-62223a23007d",
+        "source": "requirement",
+        "title": "操作會改的草稿",
+        "values": {
+          "01a2b3f4-55cb-7734-9d90-962398690276": false,
+          "01a2b3f4-55cb-7735-b6c4-8862ba9dd332": [
+            {
+              "01a2b3f4-4ef2-743a-8473-039999c61816": "merged",
+              "01a2b3f4-4ef2-743b-a9ce-f5e3cacec447": "01a2b3f4-4ef2-743c-8188-5dcfd07db32e",
+              "01a2b3f4-4ef2-743e-a7a3-74bc4b39ca21": true
+            }
+          ]
+        }
+      },
+      {
+        "expect": {
+          "01a2b3f4-55cb-7736-af42-29d3a7e363a1": true
+        },
+        "id": "01a2b3f4-55cb-7738-be86-ecf71412f267",
+        "source": "requirement",
+        "title": "操作不會改的使用者名稱",
+        "values": {
+          "01a2b3f4-55cb-7734-9d90-962398690276": false,
+          "01a2b3f4-55cb-7735-b6c4-8862ba9dd332": []
+        }
+      },
+      {
+        "expect": {
+          "01a2b3f4-55cb-7736-af42-29d3a7e363a1": false
+        },
+        "id": "01a2b3f4-55cb-7739-ac2f-a3ef6ca3f4d8",
+        "source": "requirement",
+        "title": "操作回傳的下載代碼",
+        "values": {
+          "01a2b3f4-55cb-7734-9d90-962398690276": false,
+          "01a2b3f4-55cb-7735-b6c4-8862ba9dd332": [
+            {
+              "01a2b3f4-4ef2-743a-8473-039999c61816": "merged",
+              "01a2b3f4-4ef2-743b-a9ce-f5e3cacec447": "01a2b3f4-4ef2-743d-aee5-8db10e6f460e",
+              "01a2b3f4-4ef2-743e-a7a3-74bc4b39ca21": true
+            }
+          ]
+        }
+      },
+      {
+        "expect": {
+          "01a2b3f4-55cb-7736-af42-29d3a7e363a1": false
+        },
+        "id": "01a2b3f4-55cb-773a-b45b-75c71a256a3b",
+        "source": "requirement",
+        "title": "由定義算出的剩餘額度",
+        "values": {
+          "01a2b3f4-55cb-7734-9d90-962398690276": true,
+          "01a2b3f4-55cb-7735-b6c4-8862ba9dd332": []
+        }
+      }
+    ]
+  },
+  "given": [
+    {
+      "text": [
+        {
+          "text": "名詞由定義算出："
+        },
+        {
+          "value": "01a2b3f4-55cb-7734-9d90-962398690276"
+        },
+        {
+          "text": "；會設它的結果是 "
+        },
+        {
+          "value": "01a2b3f4-55cb-7735-b6c4-8862ba9dd332"
+        }
+      ]
+    }
+  ],
+  "id": "01a2b3f4-4c96-7132-a025-b14543aa8b82",
+  "then": [
+    {
+      "text": [
+        {
+          "text": "操作之前有值，可以當輸入欄："
+        },
+        {
+          "value": "01a2b3f4-55cb-7736-af42-29d3a7e363a1"
+        }
+      ]
+    }
+  ],
+  "title": "回傳的名詞當輸入欄",
+  "when": [
+    {
+      "text": [
+        {
+          "text": "例子表測試這個操作，輸入欄指到這個名詞"
+        }
+      ]
+    },
+    {
+      "text": [
+        {
+          "text": "執行 validate"
+        }
+      ]
+    }
+  ]
+}

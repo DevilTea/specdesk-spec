@@ -1,0 +1,271 @@
+{
+  "demonstrates": [
+    "01a2b3f4-4c96-710a-bde2-457a1f4a029a"
+  ],
+  "examples": {
+    "expects": [
+      {
+        "id": "01a2b3f4-55ca-7615-9cd7-448a5641ac07",
+        "source": {
+          "formula": "01a2b3f4-5247-7037-a946-ddedf085b8fe"
+        }
+      }
+    ],
+    "inputs": [
+      {
+        "id": "01a2b3f4-55c9-7611-bca2-006cf7a384c4",
+        "source": {
+          "noun": "01a2b3f4-4c96-7107-9fb7-39d0e4aa81fb"
+        }
+      },
+      {
+        "id": "01a2b3f4-55c9-7612-ac46-0b6c5cc2c2bf",
+        "source": {
+          "noun": "01a2b3f4-4c96-7108-9bd4-c088469c4686"
+        }
+      },
+      {
+        "id": "01a2b3f4-55ca-7614-84a2-c50cf222c94f",
+        "source": {
+          "noun": "01a2b3f4-4c96-7106-9fd3-facd6d4d96a8"
+        }
+      }
+    ],
+    "rows": [
+      {
+        "expect": {
+          "01a2b3f4-55ca-7615-9cd7-448a5641ac07": "01a2b3f4-4d90-75ec-8206-9487b8aa89e7"
+        },
+        "id": "01a2b3f4-55ca-7616-a1c9-8954285b736a",
+        "source": "requirement",
+        "title": "引用一個操作，預期它的結果",
+        "values": {
+          "01a2b3f4-55c9-7611-bca2-006cf7a384c4": true,
+          "01a2b3f4-55c9-7612-ac46-0b6c5cc2c2bf": true,
+          "01a2b3f4-55ca-7614-84a2-c50cf222c94f": [
+            {
+              "01a2b3f4-4d8f-76f8-bccf-9c2b566478a8": "mergeChangeSet",
+              "01a2b3f4-4d8f-76f9-b4bc-16c7dee98327": "01a2b3f4-4d8f-76f3-809f-488c5ad8704a"
+            }
+          ]
+        }
+      },
+      {
+        "expect": {
+          "01a2b3f4-55ca-7615-9cd7-448a5641ac07": "01a2b3f4-4d90-75ec-8206-9487b8aa89e7"
+        },
+        "id": "01a2b3f4-55ca-7617-b47d-dd5118ff6a27",
+        "source": "requirement",
+        "title": "同時引用名詞",
+        "values": {
+          "01a2b3f4-55c9-7611-bca2-006cf7a384c4": true,
+          "01a2b3f4-55c9-7612-ac46-0b6c5cc2c2bf": true,
+          "01a2b3f4-55ca-7614-84a2-c50cf222c94f": [
+            {
+              "01a2b3f4-4d8f-76f8-bccf-9c2b566478a8": "draft",
+              "01a2b3f4-4d8f-76f9-b4bc-16c7dee98327": "01a2b3f4-4d8f-76f2-9f1a-db62cd9ff5b5"
+            },
+            {
+              "01a2b3f4-4d8f-76f8-bccf-9c2b566478a8": "mergeChangeSet",
+              "01a2b3f4-4d8f-76f9-b4bc-16c7dee98327": "01a2b3f4-4d8f-76f3-809f-488c5ad8704a"
+            }
+          ]
+        }
+      },
+      {
+        "expect": {
+          "01a2b3f4-55ca-7615-9cd7-448a5641ac07": "01a2b3f4-4d90-75ec-8206-9487b8aa89e7"
+        },
+        "id": "01a2b3f4-55ca-7618-b813-eed550262a5d",
+        "source": "derived",
+        "title": "同一個操作引用兩次",
+        "values": {
+          "01a2b3f4-55c9-7611-bca2-006cf7a384c4": true,
+          "01a2b3f4-55c9-7612-ac46-0b6c5cc2c2bf": true,
+          "01a2b3f4-55ca-7614-84a2-c50cf222c94f": [
+            {
+              "01a2b3f4-4d8f-76f8-bccf-9c2b566478a8": "mergeChangeSet",
+              "01a2b3f4-4d8f-76f9-b4bc-16c7dee98327": "01a2b3f4-4d8f-76f3-809f-488c5ad8704a"
+            },
+            {
+              "01a2b3f4-4d8f-76f8-bccf-9c2b566478a8": "mergeChangeSet",
+              "01a2b3f4-4d8f-76f9-b4bc-16c7dee98327": "01a2b3f4-4d8f-76f3-809f-488c5ad8704a"
+            }
+          ]
+        }
+      },
+      {
+        "expect": {
+          "01a2b3f4-55ca-7615-9cd7-448a5641ac07": "01a2b3f4-4d90-75ee-bdbd-31b8abb4c6a2"
+        },
+        "id": "01a2b3f4-55ca-7619-b4d0-3618e8d49165",
+        "source": "requirement",
+        "title": "先核准再 merge，寫在同一個情境",
+        "values": {
+          "01a2b3f4-55c9-7611-bca2-006cf7a384c4": true,
+          "01a2b3f4-55c9-7612-ac46-0b6c5cc2c2bf": true,
+          "01a2b3f4-55ca-7614-84a2-c50cf222c94f": [
+            {
+              "01a2b3f4-4d8f-76f8-bccf-9c2b566478a8": "approveChangeSet",
+              "01a2b3f4-4d8f-76f9-b4bc-16c7dee98327": "01a2b3f4-4d8f-76f3-809f-488c5ad8704a"
+            },
+            {
+              "01a2b3f4-4d8f-76f8-bccf-9c2b566478a8": "mergeChangeSet",
+              "01a2b3f4-4d8f-76f9-b4bc-16c7dee98327": "01a2b3f4-4d8f-76f3-809f-488c5ad8704a"
+            }
+          ]
+        }
+      },
+      {
+        "expect": {
+          "01a2b3f4-55ca-7615-9cd7-448a5641ac07": "01a2b3f4-4d90-75ee-bdbd-31b8abb4c6a2"
+        },
+        "id": "01a2b3f4-55ca-761a-b70a-ee295b4deb0a",
+        "source": "requirement",
+        "title": "兩個操作，只預期公式的值",
+        "values": {
+          "01a2b3f4-55c9-7611-bca2-006cf7a384c4": true,
+          "01a2b3f4-55c9-7612-ac46-0b6c5cc2c2bf": false,
+          "01a2b3f4-55ca-7614-84a2-c50cf222c94f": [
+            {
+              "01a2b3f4-4d8f-76f8-bccf-9c2b566478a8": "approveChangeSet",
+              "01a2b3f4-4d8f-76f9-b4bc-16c7dee98327": "01a2b3f4-4d8f-76f3-809f-488c5ad8704a"
+            },
+            {
+              "01a2b3f4-4d8f-76f8-bccf-9c2b566478a8": "mergeChangeSet",
+              "01a2b3f4-4d8f-76f9-b4bc-16c7dee98327": "01a2b3f4-4d8f-76f3-809f-488c5ad8704a"
+            }
+          ]
+        }
+      },
+      {
+        "expect": {
+          "01a2b3f4-55ca-7615-9cd7-448a5641ac07": "01a2b3f4-4d90-75ec-8206-9487b8aa89e7"
+        },
+        "id": "01a2b3f4-55ca-761b-b90c-89fa9197c664",
+        "source": "requirement",
+        "title": "兩個操作，沒有例子表",
+        "values": {
+          "01a2b3f4-55c9-7611-bca2-006cf7a384c4": false,
+          "01a2b3f4-55c9-7612-ac46-0b6c5cc2c2bf": false,
+          "01a2b3f4-55ca-7614-84a2-c50cf222c94f": [
+            {
+              "01a2b3f4-4d8f-76f8-bccf-9c2b566478a8": "approveChangeSet",
+              "01a2b3f4-4d8f-76f9-b4bc-16c7dee98327": "01a2b3f4-4d8f-76f3-809f-488c5ad8704a"
+            },
+            {
+              "01a2b3f4-4d8f-76f8-bccf-9c2b566478a8": "mergeChangeSet",
+              "01a2b3f4-4d8f-76f9-b4bc-16c7dee98327": "01a2b3f4-4d8f-76f3-809f-488c5ad8704a"
+            }
+          ]
+        }
+      },
+      {
+        "expect": {
+          "01a2b3f4-55ca-7615-9cd7-448a5641ac07": "01a2b3f4-4d90-75ed-be0b-0481626f8737"
+        },
+        "id": "01a2b3f4-55ca-761c-a84f-6d97c38bdeec",
+        "source": "requirement",
+        "title": "有結果欄，when 沒有引用",
+        "values": {
+          "01a2b3f4-55c9-7611-bca2-006cf7a384c4": true,
+          "01a2b3f4-55c9-7612-ac46-0b6c5cc2c2bf": true,
+          "01a2b3f4-55ca-7614-84a2-c50cf222c94f": []
+        }
+      },
+      {
+        "expect": {
+          "01a2b3f4-55ca-7615-9cd7-448a5641ac07": "01a2b3f4-4d90-75ee-bdbd-31b8abb4c6a2"
+        },
+        "id": "01a2b3f4-55ca-761d-be29-3529ca7b1c01",
+        "source": "derived",
+        "title": "有結果欄，when 只引用名詞",
+        "values": {
+          "01a2b3f4-55c9-7611-bca2-006cf7a384c4": true,
+          "01a2b3f4-55c9-7612-ac46-0b6c5cc2c2bf": true,
+          "01a2b3f4-55ca-7614-84a2-c50cf222c94f": [
+            {
+              "01a2b3f4-4d8f-76f8-bccf-9c2b566478a8": "draft",
+              "01a2b3f4-4d8f-76f9-b4bc-16c7dee98327": "01a2b3f4-4d8f-76f2-9f1a-db62cd9ff5b5"
+            }
+          ]
+        }
+      },
+      {
+        "expect": {
+          "01a2b3f4-55ca-7615-9cd7-448a5641ac07": "01a2b3f4-4d90-75ee-bdbd-31b8abb4c6a2"
+        },
+        "id": "01a2b430-fe42-7132-8aa6-2d7e1390028d",
+        "source": "requirement",
+        "title": "有結果欄，when 只引用一個不存在的節點",
+        "values": {
+          "01a2b3f4-55c9-7611-bca2-006cf7a384c4": true,
+          "01a2b3f4-55c9-7612-ac46-0b6c5cc2c2bf": true,
+          "01a2b3f4-55ca-7614-84a2-c50cf222c94f": [
+            {
+              "01a2b3f4-4d8f-76f8-bccf-9c2b566478a8": "mergeChangeSet",
+              "01a2b3f4-4d8f-76f9-b4bc-16c7dee98327": "01a2b430-d555-7642-bc7a-5fc32cdcaaac"
+            }
+          ]
+        }
+      },
+      {
+        "expect": {
+          "01a2b3f4-55ca-7615-9cd7-448a5641ac07": "01a2b3f4-4d90-75ec-8206-9487b8aa89e7"
+        },
+        "id": "01a2b3f4-55ca-761e-a1aa-8b4617820fb3",
+        "source": "requirement",
+        "title": "沒有這兩種欄，when 沒有引用",
+        "values": {
+          "01a2b3f4-55c9-7611-bca2-006cf7a384c4": true,
+          "01a2b3f4-55c9-7612-ac46-0b6c5cc2c2bf": false,
+          "01a2b3f4-55ca-7614-84a2-c50cf222c94f": []
+        }
+      }
+    ]
+  },
+  "given": [
+    {
+      "text": [
+        {
+          "text": "Scenario 有例子表："
+        },
+        {
+          "value": "01a2b3f4-55c9-7611-bca2-006cf7a384c4"
+        },
+        {
+          "text": "；例子表有結果欄或 after 欄："
+        },
+        {
+          "value": "01a2b3f4-55c9-7612-ac46-0b6c5cc2c2bf"
+        }
+      ]
+    }
+  ],
+  "id": "01a2b3f4-4c96-7129-a481-25dc08d5a563",
+  "then": [
+    {
+      "text": [
+        {
+          "text": "結論："
+        },
+        {
+          "value": "01a2b3f4-55ca-7615-9cd7-448a5641ac07"
+        }
+      ]
+    }
+  ],
+  "title": "受測的操作",
+  "when": [
+    {
+      "text": [
+        {
+          "text": "when 引用的是 "
+        },
+        {
+          "value": "01a2b3f4-55ca-7614-84a2-c50cf222c94f"
+        }
+      ]
+    }
+  ]
+}

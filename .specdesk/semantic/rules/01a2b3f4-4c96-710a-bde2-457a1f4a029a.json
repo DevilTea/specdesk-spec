@@ -1,0 +1,195 @@
+{
+  "expression": {
+    "formulas": {
+      "01a2b3f4-5247-7037-a946-ddedf085b8fe": {
+        "expression": {
+          "condition": {
+            "args": [
+              {
+                "noun": "01a2b3f4-4c96-7107-9fb7-39d0e4aa81fb"
+              },
+              {
+                "literal": {
+                  "type": "boolean",
+                  "value": false
+                }
+              }
+            ],
+            "op": "eq"
+          },
+          "else": {
+            "condition": {
+              "as": "a",
+              "holds": {
+                "args": [
+                  {
+                    "args": [
+                      {
+                        "field": "01a2b3f4-4d8f-76f9-b4bc-16c7dee98327",
+                        "of": "a"
+                      },
+                      {
+                        "literal": {
+                          "type": "enum",
+                          "value": "01a2b3f4-4d8f-76f3-809f-488c5ad8704a"
+                        }
+                      }
+                    ],
+                    "op": "eq"
+                  },
+                  {
+                    "as": "b",
+                    "holds": {
+                      "args": [
+                        {
+                          "args": [
+                            {
+                              "field": "01a2b3f4-4d8f-76f9-b4bc-16c7dee98327",
+                              "of": "b"
+                            },
+                            {
+                              "literal": {
+                                "type": "enum",
+                                "value": "01a2b3f4-4d8f-76f3-809f-488c5ad8704a"
+                              }
+                            }
+                          ],
+                          "op": "eq"
+                        },
+                        {
+                          "args": [
+                            {
+                              "field": "01a2b3f4-4d8f-76f8-bccf-9c2b566478a8",
+                              "of": "a"
+                            },
+                            {
+                              "field": "01a2b3f4-4d8f-76f8-bccf-9c2b566478a8",
+                              "of": "b"
+                            }
+                          ],
+                          "op": "neq"
+                        }
+                      ],
+                      "op": "all"
+                    },
+                    "list": "01a2b3f4-4c96-7106-9fd3-facd6d4d96a8",
+                    "op": "exists"
+                  }
+                ],
+                "op": "all"
+              },
+              "list": "01a2b3f4-4c96-7106-9fd3-facd6d4d96a8",
+              "op": "exists"
+            },
+            "else": {
+              "condition": {
+                "args": [
+                  {
+                    "args": [
+                      {
+                        "noun": "01a2b3f4-4c96-7108-9bd4-c088469c4686"
+                      },
+                      {
+                        "literal": {
+                          "type": "boolean",
+                          "value": false
+                        }
+                      }
+                    ],
+                    "op": "eq"
+                  },
+                  {
+                    "as": "a",
+                    "holds": {
+                      "args": [
+                        {
+                          "field": "01a2b3f4-4d8f-76f9-b4bc-16c7dee98327",
+                          "of": "a"
+                        },
+                        {
+                          "literal": {
+                            "type": "enum",
+                            "value": "01a2b3f4-4d8f-76f3-809f-488c5ad8704a"
+                          }
+                        }
+                      ],
+                      "op": "eq"
+                    },
+                    "list": "01a2b3f4-4c96-7106-9fd3-facd6d4d96a8",
+                    "op": "exists"
+                  }
+                ],
+                "op": "any"
+              },
+              "else": {
+                "condition": {
+                  "args": [
+                    {
+                      "list": "01a2b3f4-4c96-7106-9fd3-facd6d4d96a8",
+                      "op": "count"
+                    },
+                    {
+                      "literal": {
+                        "type": "integer",
+                        "value": "0"
+                      }
+                    }
+                  ],
+                  "op": "eq"
+                },
+                "else": {
+                  "literal": {
+                    "type": "enum",
+                    "value": "01a2b3f4-4d90-75ee-bdbd-31b8abb4c6a2"
+                  }
+                },
+                "op": "if",
+                "then": {
+                  "literal": {
+                    "type": "enum",
+                    "value": "01a2b3f4-4d90-75ed-be0b-0481626f8737"
+                  }
+                }
+              },
+              "op": "if",
+              "then": {
+                "literal": {
+                  "type": "enum",
+                  "value": "01a2b3f4-4d90-75ec-8206-9487b8aa89e7"
+                }
+              }
+            },
+            "op": "if",
+            "then": {
+              "literal": {
+                "type": "enum",
+                "value": "01a2b3f4-4d90-75ee-bdbd-31b8abb4c6a2"
+              }
+            }
+          },
+          "op": "if",
+          "then": {
+            "literal": {
+              "type": "enum",
+              "value": "01a2b3f4-4d90-75ec-8206-9487b8aa89e7"
+            }
+          }
+        },
+        "key": "testedOperationCheck",
+        "title": "受測的操作對不對",
+        "type": {
+          "noun": "01a2b3f4-4c96-7109-8f1e-0fa3993e610b"
+        }
+      }
+    }
+  },
+  "id": "01a2b3f4-4c96-710a-bde2-457a1f4a029a",
+  "notes": "出處：11 §2「受測的操作和結果」〔共識：D464 (1)、D490 (1)〕、沒有引用時寫入拒絕〔推得：D464、D472〕。有引用、但是都不是操作的情形，RFC 只寫在〔實作〕段落；要看目標的種類才知道，照 D472 的分法是資料不一致〔推得：D472〕。同一個操作引用兩次還是一個。引用的目標不存在也是有引用：寫入不擋〔推得：D110、D472〕，否則操作被拿掉之後，連改這個情境的其他地方都寫不進去。",
+  "parent": "01a2b3f4-4c96-7103-b271-5c41b806b728",
+  "rank": "a0",
+  "statement": [
+    {
+      "text": "when 引用的操作就是受測的操作，有例子表的 Scenario 最多一個；引用了兩個不同的操作時，照樣寫入，validate 報 error、擋 merge。一連串的操作寫成好幾個 Scenario。結果欄和 after 欄要有受測的操作：when 沒有任何引用卻寫了這兩種欄時，寫入拒絕；有引用、但沒有一個是操作時，照樣寫入，validate 報 error、擋 merge。"
+    }
+  ]
+}

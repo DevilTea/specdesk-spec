@@ -1,0 +1,30 @@
+{
+  "definition": [
+    {
+      "text": "檢查 Scenario 有沒有剛好指到一個受測的操作的結論。"
+    }
+  ],
+  "id": "01a2b3f4-4c96-7109-8f1e-0fa3993e610b",
+  "key": "testedOperationCheckResult",
+  "title": "受測的操作對不對",
+  "type": {
+    "type": "enum",
+    "values": [
+      {
+        "id": "01a2b3f4-4d90-75ec-8206-9487b8aa89e7",
+        "title": "可以",
+        "value": "accepted"
+      },
+      {
+        "id": "01a2b3f4-4d90-75ed-be0b-0481626f8737",
+        "title": "寫入拒絕",
+        "value": "refused"
+      },
+      {
+        "id": "01a2b3f4-4d90-75ee-bdbd-31b8abb4c6a2",
+        "title": "照樣寫入，validate 報 error、擋 merge",
+        "value": "validateError"
+      }
+    ]
+  }
+}

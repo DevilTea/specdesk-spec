@@ -1,0 +1,52 @@
+{
+  "definition": [
+    {
+      "text": "受測的操作裡，changes 或 returns 列了這個名詞的每個結果，和有沒有 effect 寫它變成什麼。"
+    }
+  ],
+  "id": "01a2b3f4-4c96-7116-bc8b-01c399c1a066",
+  "key": "outcomesSettingNoun",
+  "notes": "出處：11 §2「操作」〔共識：D463、D515〕。同一個操作裡，一個名詞不能又在 changes、又在 returns（Rule「回傳的名詞只屬於這一次呼叫」）。",
+  "title": "會設這個名詞的結果",
+  "type": {
+    "fields": [
+      {
+        "id": "01a2b3f4-4ef2-743a-8473-039999c61816",
+        "key": "outcomeKey",
+        "title": "結果的 key",
+        "type": {
+          "type": "text"
+        }
+      },
+      {
+        "id": "01a2b3f4-4ef2-743b-a9ce-f5e3cacec447",
+        "key": "place",
+        "title": "列在哪裡",
+        "type": {
+          "type": "enum",
+          "values": [
+            {
+              "id": "01a2b3f4-4ef2-743c-8188-5dcfd07db32e",
+              "title": "changes",
+              "value": "changes"
+            },
+            {
+              "id": "01a2b3f4-4ef2-743d-aee5-8db10e6f460e",
+              "title": "returns",
+              "value": "returns"
+            }
+          ]
+        }
+      },
+      {
+        "id": "01a2b3f4-4ef2-743e-a7a3-74bc4b39ca21",
+        "key": "hasEffect",
+        "title": "有 effect 寫它的值",
+        "type": {
+          "type": "boolean"
+        }
+      }
+    ],
+    "type": "list"
+  }
+}
