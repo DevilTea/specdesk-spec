@@ -1,0 +1,98 @@
+{
+  "constrains": [
+    "01a276c4-ac9c-7101-a117-147770393b5f"
+  ],
+  "decisionTable": {
+    "hitPolicy": "unique",
+    "id": "01a2b3fc-2c3d-72e0-adc7-7e9d5c876902",
+    "inputs": [
+      {
+        "id": "01a2b3fc-2c3d-72e1-8d8f-2709eb5212f6",
+        "source": {
+          "noun": "01a2b3fb-ac9c-761e-8e52-e5e9552a9bcd"
+        }
+      },
+      {
+        "id": "01a2b432-75af-7479-9d07-875f092df368",
+        "source": {
+          "noun": "01a2b432-6eed-7191-89c2-b0a0c528dacf"
+        }
+      }
+    ],
+    "key": "workspaceEntryCheck",
+    "outputs": [
+      {
+        "id": "01a2b3fc-2c3d-72e2-ab50-6808faf227f7",
+        "key": "blocksMerge",
+        "title": "擋 merge",
+        "type": {
+          "type": "boolean"
+        }
+      }
+    ],
+    "rules": [
+      {
+        "id": "01a2b3fc-2c3d-72e3-aac6-34c7bfde05ba",
+        "key": "valid",
+        "then": {
+          "01a2b3fc-2c3d-72e2-ab50-6808faf227f7": false
+        },
+        "when": {
+          "01a2b3fc-2c3d-72e1-8d8f-2709eb5212f6": "01a2b3fb-dbfa-7215-be7e-8bc40af8ffe7"
+        }
+      },
+      {
+        "id": "01a2b432-75af-747a-b73c-9191f83b2c1b",
+        "key": "moduleOff",
+        "then": {
+          "01a2b3fc-2c3d-72e2-ab50-6808faf227f7": false
+        },
+        "when": {
+          "01a2b3fc-2c3d-72e1-8d8f-2709eb5212f6": [
+            "01a2b3fb-dbfa-7216-962e-e8e49707d17c",
+            "01a2b3fb-dbfa-7217-91b0-9283fe84187c",
+            "01a2b3fb-dbfa-7218-a473-839ae7a751c7",
+            "01a2b3fb-dbfa-7219-901a-d47f5dc51690"
+          ],
+          "01a2b432-75af-7479-9d07-875f092df368": true
+        },
+        "why": [
+          {
+            "text": "停用的模組不驗證；那時也沒辦法透過服務修。"
+          }
+        ]
+      },
+      {
+        "id": "01a2b3fc-2c3d-72e4-9388-373560056d57",
+        "key": "others",
+        "then": {
+          "01a2b3fc-2c3d-72e2-ab50-6808faf227f7": true
+        },
+        "when": {
+          "01a2b3fc-2c3d-72e1-8d8f-2709eb5212f6": [
+            "01a2b3fb-dbfa-7216-962e-e8e49707d17c",
+            "01a2b3fb-dbfa-7217-91b0-9283fe84187c",
+            "01a2b3fb-dbfa-7218-a473-839ae7a751c7",
+            "01a2b3fb-dbfa-7219-901a-d47f5dc51690"
+          ],
+          "01a2b432-75af-7479-9d07-875f092df368": false
+        },
+        "why": [
+          {
+            "text": "merge 的結果要通過全部的驗證。"
+          }
+        ]
+      }
+    ],
+    "title": "資源資料夾裡的項目可不可以"
+  },
+  "id": "01a2b3fb-ac9c-761f-be3f-84867094b1e1",
+  "notes": "出處：21 §4〔推得：D250、22 §3〕。正常的寫入都經過服務，這裡處理繞過服務寫進 Git 的內容（Rule 01a2b231-b7e6-70ef-ba06-64ca898e27d7）。驗證不會因為內容太大或太深而當掉，是對實作的要求，由測試驗證。擋 merge 由 merge 後的結果要通過檢查帶進合併前限制。沒有啟用的模組不檢查，但是資源整個不見照樣擋（Rule「目標分支上的資源，在 merge 的結果裡一定還在」）：owner 2026-12-26 的原則（specdesk#347），由協調者定。這幾種問題是哪一級在 Rule 01a2b23a-272d-7393-ba78-d15ae1f5deea。",
+  "parent": "01a2b3fb-ac9c-7610-8522-6bd050dca5fc",
+  "rank": "a6",
+  "statement": [
+    {
+      "text": "資源的資料夾裡只能有讀得懂的資源檔。出現別的檔案、讀不懂的檔案，或超過上限的檔案時，驗證照樣做完、報 error，擋 merge。沒有啟用的模組的資料夾不檢查。"
+    }
+  ]
+}

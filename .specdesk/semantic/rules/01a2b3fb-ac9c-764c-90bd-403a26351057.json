@@ -1,0 +1,100 @@
+{
+  "decisionTable": {
+    "hitPolicy": "unique",
+    "id": "01a2b3fc-2c3d-72f1-8e8e-96d5076a0cfe",
+    "inputs": [
+      {
+        "id": "01a2b3fc-2c3d-72f2-ba9d-d45518087800",
+        "source": {
+          "noun": "01a2b3fb-ac9c-764a-8b0a-2b18ae03a154"
+        }
+      },
+      {
+        "id": "01a2b3fc-2c3d-72f3-b9c4-3570abaa7820",
+        "source": {
+          "noun": "01a2b3fb-ac9c-764b-9bf4-cee5db860bd4"
+        }
+      }
+    ],
+    "key": "acceptedRequestBody",
+    "outputs": [
+      {
+        "id": "01a2b3fc-2c3d-72f4-984f-970c34888026",
+        "key": "accepted",
+        "title": "收",
+        "type": {
+          "type": "boolean"
+        }
+      }
+    ],
+    "rules": [
+      {
+        "id": "01a2b3fc-2c3d-72f5-99cf-5495b4190f07",
+        "key": "assetBytes",
+        "then": {
+          "01a2b3fc-2c3d-72f4-984f-970c34888026": true
+        },
+        "when": {
+          "01a2b3fc-2c3d-72f2-ba9d-d45518087800": "01a2b3fb-dc00-71f4-bce7-b86b6505c970",
+          "01a2b3fc-2c3d-72f3-b9c4-3570abaa7820": "01a2b3fb-dc00-71f7-983b-38df35f6d689"
+        }
+      },
+      {
+        "id": "01a2b3fc-2c3d-72f6-855c-2cc5d3289ed1",
+        "key": "otherAsset",
+        "then": {
+          "01a2b3fc-2c3d-72f4-984f-970c34888026": false
+        },
+        "when": {
+          "01a2b3fc-2c3d-72f2-ba9d-d45518087800": "01a2b3fb-dc00-71f4-bce7-b86b6505c970",
+          "01a2b3fc-2c3d-72f3-b9c4-3570abaa7820": [
+            "01a2b3fb-dc00-71f6-8c2b-17ea1880c111",
+            "01a2b3fb-dc00-71f8-a2a4-877736c4a58b",
+            "01a2b3fb-dc00-71f9-8953-92ff47e98f6b"
+          ]
+        }
+      },
+      {
+        "id": "01a2b3fc-2c3d-72f7-87f2-ab797fc45c7b",
+        "key": "json",
+        "then": {
+          "01a2b3fc-2c3d-72f4-984f-970c34888026": true
+        },
+        "when": {
+          "01a2b3fc-2c3d-72f2-ba9d-d45518087800": "01a2b3fb-dc00-71f5-9e59-a7c721e1c150",
+          "01a2b3fc-2c3d-72f3-b9c4-3570abaa7820": "01a2b3fb-dc00-71f6-8c2b-17ea1880c111"
+        }
+      },
+      {
+        "id": "01a2b3fc-2c3d-72f8-8cac-60b986dc4f73",
+        "key": "otherTypes",
+        "then": {
+          "01a2b3fc-2c3d-72f4-984f-970c34888026": false
+        },
+        "when": {
+          "01a2b3fc-2c3d-72f2-ba9d-d45518087800": "01a2b3fb-dc00-71f5-9e59-a7c721e1c150",
+          "01a2b3fc-2c3d-72f3-b9c4-3570abaa7820": [
+            "01a2b3fb-dc00-71f7-983b-38df35f6d689",
+            "01a2b3fb-dc00-71f8-a2a4-877736c4a58b",
+            "01a2b3fb-dc00-71f9-8953-92ff47e98f6b"
+          ]
+        },
+        "why": [
+          {
+            "text": "表單送得出的類型不用 preflight，不能收。"
+          }
+        ]
+      }
+    ],
+    "title": "收不收這個請求的內容類型"
+  },
+  "id": "01a2b3fb-ac9c-764c-90bd-403a26351057",
+  "notes": "出處：20 §8〔推得：D251〕。application/octet-stream 不在瀏覽器免 preflight 的清單裡，跨站送出一定要先詢問，所以防護不變。上傳的請求帶 application/json 時不收，因為檔案不是用 JSON 送的，這一格從「直接送原始位元組」推得。",
+  "parent": "01a2b3fb-ac9c-763e-9458-d908513dead3",
+  "rank": "a6",
+  "statement": [
+    {
+      "text": "改變狀態的 HTTP 請求只收 application/json，擋掉別的網站不用先詢問就送得出的請求。只有 Asset 的上傳和替換改收檔案原本的位元組，類型是 application/octet-stream。"
+    }
+  ]
+}

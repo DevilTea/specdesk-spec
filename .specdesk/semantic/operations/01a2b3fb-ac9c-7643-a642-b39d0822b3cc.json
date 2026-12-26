@@ -1,0 +1,53 @@
+{
+  "id": "01a2b3fb-ac9c-7643-a642-b39d0822b3cc",
+  "key": "uploadAsset",
+  "notes": "出處：20 §8（D154、D249、D251）。人在 Workbench 上傳和 Agent 透過 MCP 上傳是同一個操作。一次寫入共同的部分（權限、revision、寫入序號、變更集要開著）在操作 01a2b1fd-d11b-7328-b3eb-82dc26fd8ac1。代碼和失敗的先後不是需求，RFC 沒有寫。〔缺口 #347-8｜換了寫法〕補好後：標明失敗之間沒有規定先後。",
+  "outcomes": [
+    {
+      "changes": [],
+      "code": "EMPTY",
+      "id": "01a2b432-704f-704e-bab3-67d0515a80bf",
+      "key": "empty",
+      "kind": "failure",
+      "title": "檔案是空的"
+    },
+    {
+      "changes": [],
+      "code": "TOO_LARGE",
+      "id": "01a2b3fb-dbff-74d2-b529-461f9a51b252",
+      "key": "tooLarge",
+      "kind": "failure",
+      "title": "檔案超過大小上限"
+    },
+    {
+      "changes": [],
+      "code": "TYPE_MISMATCH",
+      "id": "01a2b3fb-dbff-74d3-b84e-88540ed6c58a",
+      "key": "typeMismatch",
+      "kind": "failure",
+      "title": "內容和宣告的類型不同"
+    },
+    {
+      "changes": [
+        "01a2b3fb-ac9c-762b-bfb1-f3515a90a50b",
+        "01a2b3fb-ac9c-763f-a569-2b5be2eb805f"
+      ],
+      "choices": [
+        {
+          "fresh": true,
+          "noun": "01a2b3fb-ac9c-7622-9a30-fa5302c2d972"
+        }
+      ],
+      "code": "UPLOADED",
+      "id": "01a2b3fb-dbff-74d4-8b6b-8a438c3d3eea",
+      "key": "uploaded",
+      "kind": "success",
+      "title": "已存進變更集"
+    }
+  ],
+  "params": [
+    "01a2b3fb-ac9c-7640-a023-8992749fb9b6",
+    "01a2b3fb-ac9c-762d-8a78-8f7fdb3907be"
+  ],
+  "title": "上傳 Asset"
+}

@@ -1,0 +1,53 @@
+{
+  "anchors": [
+    {
+      "kind": "condition",
+      "operationId": "01a2b3fb-ac9c-7643-a642-b39d0822b3cc",
+      "outcome": "01a2b432-704f-704e-bab3-67d0515a80bf",
+      "predicate": "01a2b432-758a-763a-9e63-43b348689621"
+    },
+    {
+      "kind": "condition",
+      "operationId": "01a2b3fb-ac9c-7644-bc21-90d29ce43f14",
+      "outcome": "01a2b432-704f-704f-9983-1b3c4f6341b2",
+      "predicate": "01a2b432-758a-763a-9e63-43b348689621"
+    }
+  ],
+  "expression": {
+    "predicates": {
+      "01a2b432-758a-763a-9e63-43b348689621": {
+        "key": "uploadedFileHasContent",
+        "predicate": {
+          "args": [
+            {
+              "follow": [
+                "01a2b3fb-dbfe-7703-8cac-dcad65e1a115"
+              ],
+              "noun": "01a2b3fb-ac9c-7640-a023-8992749fb9b6"
+            },
+            {
+              "literal": {
+                "type": "integer",
+                "unit": {
+                  "B": 1
+                },
+                "value": "1"
+              }
+            }
+          ],
+          "op": "gte"
+        },
+        "title": "檔案不是空的"
+      }
+    }
+  },
+  "id": "01a2b432-6eed-7193-9f9f-aaffffbb24f0",
+  "notes": "出處：owner 2026-12-26 的原則（specdesk#347），由協調者定；RFC 沒有寫。",
+  "parent": "01a2b3fb-ac9c-763e-9458-d908513dead3",
+  "rank": "aB",
+  "statement": [
+    {
+      "text": "上傳或替換的檔案是空的時候拒絕。"
+    }
+  ]
+}

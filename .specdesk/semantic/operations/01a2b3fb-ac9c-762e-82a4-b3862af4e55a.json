@@ -1,0 +1,45 @@
+{
+  "id": "01a2b3fb-ac9c-762e-82a4-b3862af4e55a",
+  "key": "deleteResource",
+  "notes": "出處：20 §4（D58）。一次寫入共同的部分（權限、revision、寫入序號、變更集要開著）在操作 01a2b1fd-d11b-7328-b3eb-82dc26fd8ac1。代碼和失敗的先後不是需求，RFC 沒有寫。〔缺口 #347-8｜換了寫法〕補好後：標明失敗之間沒有規定先後。",
+  "outcomes": [
+    {
+      "changes": [],
+      "code": "NOT_FOUND",
+      "id": "01a2b3fb-dbfc-7773-a04f-390a71290b62",
+      "key": "notFound",
+      "kind": "failure",
+      "title": "沒有這個資源"
+    },
+    {
+      "changes": [],
+      "code": "ALREADY_DELETED",
+      "id": "01a2b3fb-dbfc-7774-923f-7e457fb488c0",
+      "key": "alreadyDeleted",
+      "kind": "failure",
+      "title": "已經刪除了"
+    },
+    {
+      "changes": [],
+      "code": "MODULE_OFF",
+      "id": "01a2b432-6f32-766c-a636-242b3d059a7d",
+      "key": "moduleOff",
+      "kind": "failure",
+      "title": "資源屬於沒有啟用的模組"
+    },
+    {
+      "changes": [
+        "01a2b3fb-ac9c-762b-bfb1-f3515a90a50b"
+      ],
+      "code": "DELETED",
+      "id": "01a2b3fb-dbfc-7775-a1dc-f4b28164d3ae",
+      "key": "deleted",
+      "kind": "success",
+      "title": "已加上刪除標記"
+    }
+  ],
+  "params": [
+    "01a2b3fb-ac9c-762c-9dc7-9b6f9d5177c0"
+  ],
+  "title": "刪除資源"
+}

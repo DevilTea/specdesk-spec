@@ -1,0 +1,129 @@
+{
+  "anchors": [
+    {
+      "kind": "effect",
+      "operationId": "01a2b3fb-ac9c-765e-9823-86f86b04e8a4",
+      "outcome": "01a2b3fb-dc02-7499-b41d-f184e768e645"
+    },
+    {
+      "kind": "condition",
+      "operationId": "01a2b3fb-ac9c-765e-9823-86f86b04e8a4",
+      "outcome": "01a2b432-7050-7430-8b76-468823d8763c",
+      "predicate": "01a2b432-758a-763b-9e65-662a6f5accd9"
+    },
+    {
+      "kind": "condition",
+      "operationId": "01a2b3fb-ac9c-765e-9823-86f86b04e8a4",
+      "outcome": "01a2b3fb-dc02-7498-a061-077764a9a124",
+      "predicate": "01a2b3fc-2c1f-737a-ab31-79412b2e4920"
+    },
+    {
+      "kind": "condition",
+      "operationId": "01a2b3fb-ac9c-765e-9823-86f86b04e8a4",
+      "outcome": "01a2b432-7050-7431-8dba-122624db8f2a",
+      "predicate": "01a2b432-758a-763c-9cbb-7411a69e31c3"
+    }
+  ],
+  "expression": {
+    "effects": [
+      {
+        "outcome": "01a2b3fb-dc02-7499-b41d-f184e768e645",
+        "set": {
+          "01a2b3fb-ac9c-765b-8da0-7d5335960e3e": {
+            "noun": "01a2b3fb-ac9c-765c-bc97-48013cd5ccba"
+          },
+          "01a2b3fb-ac9c-765d-80a8-1283df1c00eb": {
+            "literal": {
+              "type": "boolean",
+              "value": true
+            }
+          }
+        }
+      }
+    ],
+    "predicates": {
+      "01a2b3fc-2c1f-737a-ab31-79412b2e4920": {
+        "key": "workspaceIsNotInitialized",
+        "predicate": {
+          "args": [
+            {
+              "noun": "01a2b3fb-ac9c-765d-80a8-1283df1c00eb"
+            },
+            {
+              "literal": {
+                "type": "boolean",
+                "value": false
+              }
+            }
+          ],
+          "op": "eq"
+        },
+        "title": "還沒有初始化"
+      },
+      "01a2b432-758a-763b-9e65-662a6f5accd9": {
+        "key": "initTargetIsDefault",
+        "predicate": {
+          "args": [
+            {
+              "noun": "01a2b432-6eed-7194-857e-c2323912e169"
+            },
+            {
+              "literal": {
+                "type": "boolean",
+                "value": true
+              }
+            }
+          ],
+          "op": "eq"
+        },
+        "title": "目標是預設分支"
+      },
+      "01a2b432-758a-763c-9cbb-7411a69e31c3": {
+        "key": "workspaceNeverExisted",
+        "predicate": {
+          "args": [
+            {
+              "args": [
+                {
+                  "noun": "01a2b3fb-ac9c-765d-80a8-1283df1c00eb"
+                },
+                {
+                  "literal": {
+                    "type": "boolean",
+                    "value": true
+                  }
+                }
+              ],
+              "op": "eq"
+            },
+            {
+              "args": [
+                {
+                  "noun": "01a2b432-6eed-7195-b84c-200cca5c438d"
+                },
+                {
+                  "literal": {
+                    "type": "boolean",
+                    "value": false
+                  }
+                }
+              ],
+              "op": "eq"
+            }
+          ],
+          "op": "any"
+        },
+        "title": "不是後來不見的"
+      }
+    }
+  },
+  "id": "01a2b3fb-ac9c-7660-b411-25e017a9dab5",
+  "notes": "出處：20 §6〔共識：D56、D117、D131〕。之後每一項設定都可以再改。Design System 和字典可以在同一個變更集建立，也可以之後由別人另外開變更集處理。模型只有模組這一項設定；分支政策和核准政策的內容在各自的 Feature。只走初始化變更集、目標是預設分支：23 §2 第 1 點〔共識：D214〕；Workspace 後來不見時維持擋下，不走初始化〔推得：D181、D225〕，要從 Git 把它找回來。建立者預設有「專案設定」職責，所以一個人就能做完（22 §1.1）。",
+  "parent": "01a2b3fb-ac9c-7659-a2c7-f700364752bc",
+  "rank": "a0",
+  "statement": [
+    {
+      "text": "初始化把 Workspace 的設定寫進一個變更集：分支政策、能不能核准自己的變更，和選的模組。這是第一個變更集，照一般的規則核准和 merge，沒有特例。目標只能是 repo 的預設分支。已經有 Workspace，或以前有過、後來不見的，都不能再初始化。"
+    }
+  ]
+}

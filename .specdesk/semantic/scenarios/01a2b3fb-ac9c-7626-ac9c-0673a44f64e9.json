@@ -1,0 +1,127 @@
+{
+  "demonstrates": [
+    "01a2b3fb-ac9c-7625-b38e-bd21038f7616"
+  ],
+  "examples": {
+    "expects": [
+      {
+        "id": "01a2b3fc-4b5a-73da-9d54-60985fa91290",
+        "source": {
+          "predicate": "01a2b3fc-2c1f-736c-9594-4f9f420a7761"
+        }
+      }
+    ],
+    "inputs": [
+      {
+        "id": "01a2b3fc-4b5a-73d9-a225-96d7eb6fb0ff",
+        "source": {
+          "noun": "01a2b3fb-ac9c-7624-a038-77f3497a91ef"
+        }
+      }
+    ],
+    "rows": [
+      {
+        "expect": {
+          "01a2b3fc-4b5a-73da-9d54-60985fa91290": false
+        },
+        "id": "01a2b3fc-4b5a-73db-9e7a-5fb244597b5d",
+        "source": "requirement",
+        "title": "R 在兩個檔案",
+        "values": {
+          "01a2b3fc-4b5a-73d9-a225-96d7eb6fb0ff": [
+            {
+              "01a2b3fb-dbfb-73e4-9d3d-89eb2427d34b": "S1",
+              "01a2b3fb-dbfb-73e5-b67a-7cfc04943b34": "S1"
+            },
+            {
+              "01a2b3fb-dbfb-73e4-9d3d-89eb2427d34b": "S1",
+              "01a2b3fb-dbfb-73e5-b67a-7cfc04943b34": "R"
+            },
+            {
+              "01a2b3fb-dbfb-73e4-9d3d-89eb2427d34b": "S2",
+              "01a2b3fb-dbfb-73e5-b67a-7cfc04943b34": "S2"
+            },
+            {
+              "01a2b3fb-dbfb-73e4-9d3d-89eb2427d34b": "S2",
+              "01a2b3fb-dbfb-73e5-b67a-7cfc04943b34": "R"
+            }
+          ]
+        }
+      },
+      {
+        "expect": {
+          "01a2b3fc-4b5a-73da-9d54-60985fa91290": true
+        },
+        "id": "01a2b3fc-4b5a-73dc-ba40-1577d5f4d85f",
+        "source": "requirement",
+        "title": "每一列的 ID 都不同",
+        "values": {
+          "01a2b3fc-4b5a-73d9-a225-96d7eb6fb0ff": [
+            {
+              "01a2b3fb-dbfb-73e4-9d3d-89eb2427d34b": "S1",
+              "01a2b3fb-dbfb-73e5-b67a-7cfc04943b34": "S1"
+            },
+            {
+              "01a2b3fb-dbfb-73e4-9d3d-89eb2427d34b": "S1",
+              "01a2b3fb-dbfb-73e5-b67a-7cfc04943b34": "R"
+            },
+            {
+              "01a2b3fb-dbfb-73e4-9d3d-89eb2427d34b": "S2",
+              "01a2b3fb-dbfb-73e5-b67a-7cfc04943b34": "S2"
+            },
+            {
+              "01a2b3fb-dbfb-73e4-9d3d-89eb2427d34b": "S2",
+              "01a2b3fb-dbfb-73e5-b67a-7cfc04943b34": "Q"
+            }
+          ]
+        }
+      },
+      {
+        "expect": {
+          "01a2b3fc-4b5a-73da-9d54-60985fa91290": true
+        },
+        "id": "01a2b3fc-4b5a-73dd-a5bf-4563b6fcfad8",
+        "source": "derived",
+        "title": "還沒有資源",
+        "values": {
+          "01a2b3fc-4b5a-73d9-a225-96d7eb6fb0ff": []
+        }
+      }
+    ]
+  },
+  "given": [
+    {
+      "text": [
+        {
+          "text": "變更集甲和乙各自把例子列 R 加進不同的 Scenario"
+        }
+      ]
+    }
+  ],
+  "id": "01a2b3fb-ac9c-7626-ac9c-0673a44f64e9",
+  "then": [
+    {
+      "text": [
+        {
+          "text": "ID 都沒有重複："
+        },
+        {
+          "value": "01a2b3fc-4b5a-73da-9d54-60985fa91290"
+        }
+      ]
+    }
+  ],
+  "title": "兩個變更集把同一個例子列 ID 帶進不同的 Scenario",
+  "when": [
+    {
+      "text": [
+        {
+          "text": "兩個都進到同一條分支，Workspace 裡有 "
+        },
+        {
+          "value": "01a2b3fc-4b5a-73d9-a225-96d7eb6fb0ff"
+        }
+      ]
+    }
+  ]
+}

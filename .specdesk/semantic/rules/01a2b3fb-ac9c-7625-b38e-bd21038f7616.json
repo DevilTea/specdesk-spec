@@ -1,0 +1,68 @@
+{
+  "constrains": [
+    "01a276c4-ac9c-7101-a117-147770393b5f"
+  ],
+  "expression": {
+    "predicates": {
+      "01a2b3fc-2c1f-736c-9594-4f9f420a7761": {
+        "key": "idsAreUniqueAcrossFiles",
+        "predicate": {
+          "as": "a",
+          "holds": {
+            "args": [
+              {
+                "as": "b",
+                "holds": {
+                  "args": [
+                    {
+                      "args": [
+                        {
+                          "field": "01a2b3fb-dbfb-73e5-b67a-7cfc04943b34",
+                          "of": "b"
+                        },
+                        {
+                          "field": "01a2b3fb-dbfb-73e5-b67a-7cfc04943b34",
+                          "of": "a"
+                        }
+                      ],
+                      "op": "eq"
+                    },
+                    {
+                      "args": [
+                        {
+                          "field": "01a2b3fb-dbfb-73e4-9d3d-89eb2427d34b",
+                          "of": "b"
+                        },
+                        {
+                          "field": "01a2b3fb-dbfb-73e4-9d3d-89eb2427d34b",
+                          "of": "a"
+                        }
+                      ],
+                      "op": "neq"
+                    }
+                  ],
+                  "op": "all"
+                },
+                "list": "01a2b3fb-ac9c-7624-a038-77f3497a91ef",
+                "op": "exists"
+              }
+            ],
+            "op": "not"
+          },
+          "list": "01a2b3fb-ac9c-7624-a038-77f3497a91ef",
+          "op": "forall"
+        },
+        "title": "沒有 ID 出現在兩個檔案"
+      }
+    }
+  },
+  "id": "01a2b3fb-ac9c-7625-b38e-bd21038f7616",
+  "notes": "出處：20 §3〔共識：D134〕、§2、§7〔推得：D57、D321、D352、D356〕。繞過服務改檔案，或兩個變更集各自把同一個元素 ID 帶進不同的檔案時會發生。同一個檔案裡的重複在寫入時就拒絕，是各種資源自己的規則。擋 merge 由 merge 後的結果要通過檢查帶進合併前限制。",
+  "parent": "01a2b3fb-ac9c-7621-9c15-723defdbcb3a",
+  "rank": "a1",
+  "statement": [
+    {
+      "text": "所有資源和裡面的元素共用一個 ID 空間：同一個內部 ID 出現在兩個檔案時，validate 報 error、擋 merge。"
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "constrains": [
+    "01a276c4-ac9c-7101-a117-147770393b5f"
+  ],
+  "expression": {
+    "predicates": {
+      "01a2b3fc-2c1f-7379-97a9-5630d7f8ef83": {
+        "key": "assetFileIsIntact",
+        "predicate": {
+          "args": [
+            {
+              "args": [
+                {
+                  "follow": [
+                    "01a2b3fb-dc01-723f-b256-cb09746e403a"
+                  ],
+                  "noun": "01a2b3fb-ac9c-7650-8fbe-a2a9a3828643"
+                },
+                {
+                  "follow": [
+                    "01a2b3fb-dc01-7241-9957-79cb2f7cad08"
+                  ],
+                  "noun": "01a2b3fb-ac9c-7650-8fbe-a2a9a3828643"
+                }
+              ],
+              "op": "eq"
+            },
+            {
+              "args": [
+                {
+                  "follow": [
+                    "01a2b3fb-dc01-7240-9ecf-2e9118f9fd39"
+                  ],
+                  "noun": "01a2b3fb-ac9c-7650-8fbe-a2a9a3828643"
+                },
+                {
+                  "follow": [
+                    "01a2b3fb-dc01-7242-b43f-0c74048ab215"
+                  ],
+                  "noun": "01a2b3fb-ac9c-7650-8fbe-a2a9a3828643"
+                }
+              ],
+              "op": "eq"
+            }
+          ],
+          "op": "all"
+        },
+        "title": "中繼資料和內容一致"
+      }
+    }
+  },
+  "id": "01a2b3fb-ac9c-7651-abf0-f8cb416b79e2",
+  "notes": "出處：20 §8「Asset 的大小和存放」〔推得：D59、D249〕。外部 commit 帶進來的壞檔案也由這個驗證擋下。擋 merge 由 merge 後的結果要通過檢查帶進合併前限制，所以 constrains Rule 01a276c4-ac9c-7101-a117-147770393b5f。「不受 repo 設定影響」是對實作的要求，由測試驗證：受影響時 digest 就會對不上。",
+  "parent": "01a2b3fb-ac9c-763e-9458-d908513dead3",
+  "rank": "a9",
+  "statement": [
+    {
+      "text": "Asset 的位元組原樣進 Git，不受規格 repo 的換行和 filter 設定影響。中繼資料記的大小或 digest 和 Git 裡的內容不同時，validate 報 error、擋 merge。"
+    }
+  ]
+}

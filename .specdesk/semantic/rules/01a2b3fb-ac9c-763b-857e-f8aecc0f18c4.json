@@ -1,0 +1,105 @@
+{
+  "expression": {
+    "formulas": {
+      "01a2b3fc-2c1f-7373-a5b5-e15da3c2745d": {
+        "expression": {
+          "condition": {
+            "args": [
+              {
+                "as": "r",
+                "holds": {
+                  "args": [
+                    {
+                      "field": "01a2b3fb-dbfc-776b-b141-32c211c7c206",
+                      "of": "r"
+                    },
+                    {
+                      "noun": "01a2b3fb-ac9c-763a-af3e-7c594b553978"
+                    }
+                  ],
+                  "op": "eq"
+                },
+                "list": "01a2b3fb-ac9c-762b-bfb1-f3515a90a50b",
+                "op": "exists"
+              }
+            ],
+            "op": "not"
+          },
+          "else": {
+            "condition": {
+              "as": "r",
+              "holds": {
+                "args": [
+                  {
+                    "args": [
+                      {
+                        "field": "01a2b3fb-dbfc-776b-b141-32c211c7c206",
+                        "of": "r"
+                      },
+                      {
+                        "noun": "01a2b3fb-ac9c-763a-af3e-7c594b553978"
+                      }
+                    ],
+                    "op": "eq"
+                  },
+                  {
+                    "args": [
+                      {
+                        "field": "01a2b3fb-dbfc-7772-a7b8-62bf45b9786f",
+                        "of": "r"
+                      },
+                      {
+                        "literal": {
+                          "type": "boolean",
+                          "value": true
+                        }
+                      }
+                    ],
+                    "op": "eq"
+                  }
+                ],
+                "op": "all"
+              },
+              "list": "01a2b3fb-ac9c-762b-bfb1-f3515a90a50b",
+              "op": "exists"
+            },
+            "else": {
+              "literal": {
+                "type": "enum",
+                "value": "01a28417-9ea8-70f0-8664-354c61042e24"
+              }
+            },
+            "op": "if",
+            "then": {
+              "literal": {
+                "type": "enum",
+                "value": "01a28417-9ea8-70f3-b8a3-6eefc4aec737"
+              }
+            }
+          },
+          "op": "if",
+          "then": {
+            "literal": {
+              "type": "enum",
+              "value": "01a28417-9ea8-70f2-ba83-48469e926c4f"
+            }
+          }
+        },
+        "key": "referencedTargetState",
+        "title": "被引用的資源現在的情形",
+        "type": {
+          "noun": "01a28417-9ea6-7656-bf4b-1cc0fd3178fb"
+        }
+      }
+    }
+  },
+  "id": "01a2b3fb-ac9c-763b-857e-f8aecc0f18c4",
+  "notes": "出處：20 §4〔共識：D58、D110〕。已刪除只警告、不存在才擋 merge，在 Rule 01a28417-9ea6-7658-83ba-259959d6f921；在交接範圍內引用已刪除的目標擋 G2，級別在 Rule 01a2b23a-272d-7393-ba78-d15ae1f5deea。這裡不看種類對不對，種類不對在同一條 Rule。",
+  "parent": "01a2b3fb-ac9c-762a-8f9f-5d70a555f415",
+  "rank": "a3",
+  "statement": [
+    {
+      "text": "引用指到已刪除的資源時，看得出目標是「已刪除」，不會變成「不存在」。"
+    }
+  ]
+}

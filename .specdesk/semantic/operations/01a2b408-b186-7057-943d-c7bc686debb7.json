@@ -1,0 +1,32 @@
+{
+  "id": "01a2b408-b186-7057-943d-c7bc686debb7",
+  "key": "renewLease",
+  "notes": "出處：29 §5（D194）。由執行中的實例自己定期做，沒有人呼叫；間隔是實作細節。代碼和失敗的先後不是需求，RFC 沒有寫。",
+  "outcomes": [
+    {
+      "changes": [
+        "01a2b3fb-ac9c-766a-a409-d851d9548ae7"
+      ],
+      "code": "LEASE_LOST",
+      "id": "01a2b408-b18c-744b-86ef-a855ea5e160c",
+      "key": "leaseLost",
+      "kind": "failure",
+      "title": "失去租約，自己停下來"
+    },
+    {
+      "changes": [
+        "01a2b3fb-ac9c-766b-b491-cd1157220737"
+      ],
+      "code": "RENEWED",
+      "id": "01a2b408-b18d-758b-b740-1b57b7cb79ea",
+      "key": "renewed",
+      "kind": "success",
+      "title": "已更新心跳"
+    }
+  ],
+  "params": [
+    "01a2b408-b186-7056-a01d-b8cf6bc0c51c",
+    "01a2b1cc-9914-71f8-92b0-bc9b59149f0b"
+  ],
+  "title": "更新租約的心跳"
+}

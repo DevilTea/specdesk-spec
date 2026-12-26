@@ -1,0 +1,80 @@
+{
+  "definition": [
+    {
+      "text": "變更集裡的每個資源：內部 ID、顯示名稱，和有沒有刪除的標記。"
+    }
+  ],
+  "id": "01a2b3fb-ac9c-762b-bfb1-f3515a90a50b",
+  "key": "workspaceResources",
+  "notes": "出處：20 §3、§4、§8（D57、D58）。種類只分出這一章的規則用得到的幾種。Asset 的內容另外在 assetContents。",
+  "title": "Workspace 的資源",
+  "type": {
+    "fields": [
+      {
+        "id": "01a2b3fb-dbfc-776b-b141-32c211c7c206",
+        "key": "id",
+        "title": "內部 ID",
+        "type": {
+          "type": "text"
+        }
+      },
+      {
+        "id": "01a2b3fb-dbfc-776c-8e24-50be249c8812",
+        "key": "kind",
+        "title": "種類",
+        "type": {
+          "type": "enum",
+          "values": [
+            {
+              "id": "01a2b3fb-dbfc-776d-8584-859a9d43c53b",
+              "title": "Asset",
+              "value": "asset"
+            },
+            {
+              "id": "01a2b3fb-dbfc-776e-8d24-3f58174a02be",
+              "title": "主題",
+              "value": "topic"
+            },
+            {
+              "id": "01a2b3fb-dbfc-776f-a3a2-089f08b79cf2",
+              "title": "草圖",
+              "value": "sketch"
+            },
+            {
+              "id": "01a2b3fb-dbfc-7770-bd74-4b45ee8d573d",
+              "title": "其他資源",
+              "value": "other"
+            }
+          ]
+        }
+      },
+      {
+        "id": "01a2b3fb-dbfc-7771-bd01-1d5f2bf30593",
+        "key": "name",
+        "title": "顯示名稱",
+        "type": {
+          "type": "text"
+        }
+      },
+      {
+        "id": "01a2b3fb-dbfc-7772-a7b8-62bf45b9786f",
+        "key": "deleted",
+        "title": "已軟刪除",
+        "type": {
+          "type": "boolean"
+        }
+      },
+      {
+        "id": "01a2b432-6f32-766b-8dd8-31173646c646",
+        "key": "module",
+        "title": "屬於哪個選配模組；核心的資源沒有值",
+        "type": {
+          "noun": "01a2b3fb-ac9c-765a-9dcd-292cbb7704e3",
+          "optional": true
+        }
+      }
+    ],
+    "identity": "01a2b3fb-dbfc-776b-b141-32c211c7c206",
+    "type": "list"
+  }
+}

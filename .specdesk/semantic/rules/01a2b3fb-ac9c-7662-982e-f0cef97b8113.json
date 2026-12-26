@@ -1,0 +1,111 @@
+{
+  "decisionTable": {
+    "hitPolicy": "unique",
+    "id": "01a2b3fc-2c3d-72f9-b0d9-fd79f59beb0a",
+    "inputs": [
+      {
+        "id": "01a2b3fc-2c3d-72fa-a52c-d03091c08feb",
+        "source": {
+          "predicate": "01a2b3fc-2c1f-737b-9daf-06a87bd06dbc"
+        }
+      }
+    ],
+    "key": "moduleHandling",
+    "outputs": [
+      {
+        "id": "01a2b3fc-2c3d-72fb-991c-dbe5c1f63583",
+        "key": "shown",
+        "title": "顯示畫面、列 MCP 工具、進交接",
+        "type": {
+          "type": "boolean"
+        }
+      },
+      {
+        "id": "01a2b3fc-2c3e-736b-b81e-95c110238739",
+        "key": "editable",
+        "title": "資料可以改",
+        "type": {
+          "type": "boolean"
+        }
+      },
+      {
+        "id": "01a2b3fc-2c3e-736c-ad29-2d3c41382ecc",
+        "key": "checked",
+        "title": "驗證和關卡適用",
+        "type": {
+          "type": "boolean"
+        }
+      },
+      {
+        "id": "01a2b3fc-2c3e-736d-ac21-e50d517367be",
+        "key": "kept",
+        "title": "資料留著",
+        "type": {
+          "type": "boolean"
+        }
+      }
+    ],
+    "rules": [
+      {
+        "id": "01a2b3fc-2c3e-736e-ba06-0e36dde6133d",
+        "key": "on",
+        "then": {
+          "01a2b3fc-2c3d-72fb-991c-dbe5c1f63583": true,
+          "01a2b3fc-2c3e-736b-b81e-95c110238739": true,
+          "01a2b3fc-2c3e-736c-ad29-2d3c41382ecc": true,
+          "01a2b3fc-2c3e-736d-ac21-e50d517367be": true
+        },
+        "when": {
+          "01a2b3fc-2c3d-72fa-a52c-d03091c08feb": true
+        }
+      },
+      {
+        "id": "01a2b3fc-2c3e-736f-8e8f-60aa8680df4f",
+        "key": "off",
+        "then": {
+          "01a2b3fc-2c3d-72fb-991c-dbe5c1f63583": false,
+          "01a2b3fc-2c3e-736b-b81e-95c110238739": false,
+          "01a2b3fc-2c3e-736c-ad29-2d3c41382ecc": false,
+          "01a2b3fc-2c3e-736d-ac21-e50d517367be": true
+        },
+        "when": {
+          "01a2b3fc-2c3d-72fa-a52c-d03091c08feb": false
+        },
+        "why": [
+          {
+            "text": "停用只是藏起來，不丟資料。"
+          }
+        ]
+      }
+    ],
+    "title": "模組啟用和沒有啟用時"
+  },
+  "expression": {
+    "predicates": {
+      "01a2b3fc-2c1f-737b-9daf-06a87bd06dbc": {
+        "key": "moduleIsOn",
+        "predicate": {
+          "args": [
+            {
+              "noun": "01a2b3fb-ac9c-765b-8da0-7d5335960e3e"
+            },
+            {
+              "noun": "01a2b3fb-ac9c-765a-9dcd-292cbb7704e3"
+            }
+          ],
+          "op": "contains"
+        },
+        "title": "這個模組是啟用的"
+      }
+    }
+  },
+  "id": "01a2b3fb-ac9c-7662-982e-f0cef97b8113",
+  "notes": "出處：02 §2〔共識：D46、D82〕；20 §6。從來沒有啟用過和停用是同一種處理。清除停用模組的資料第一版不做（D82）。「恢復原狀」由資料留著推得：停用只改設定，不改資料。",
+  "parent": "01a2b3fb-ac9c-7659-a2c7-f700364752bc",
+  "rank": "a2",
+  "statement": [
+    {
+      "text": "沒有啟用的模組不顯示畫面、不列 MCP 工具、不進交接，它的資料不能改、不驗證，相關的關卡也不適用。停用時資料留著，重新啟用就恢復原狀。"
+    }
+  ]
+}

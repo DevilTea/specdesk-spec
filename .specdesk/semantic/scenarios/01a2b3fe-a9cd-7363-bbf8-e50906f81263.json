@@ -1,0 +1,107 @@
+{
+  "demonstrates": [
+    "01a2b3fb-ac9c-7623-b633-82987bf3b8f4"
+  ],
+  "examples": {
+    "expects": [
+      {
+        "id": "01a2b3ff-2037-715e-99f4-eb65568feb70",
+        "source": {
+          "predicate": "01a2b3fc-2c1f-736b-bf6c-d2c87f515e5a"
+        }
+      }
+    ],
+    "inputs": [
+      {
+        "id": "01a2b3ff-2037-715d-a825-d66a0d026cfe",
+        "source": {
+          "noun": "01a2b3fb-ac9c-7622-9a30-fa5302c2d972"
+        }
+      }
+    ],
+    "rows": [
+      {
+        "expect": {
+          "01a2b3ff-2037-715e-99f4-eb65568feb70": true
+        },
+        "id": "01a2b3ff-2037-715f-ac67-7680e2e43c1b",
+        "source": "requirement",
+        "title": "UUIDv7",
+        "values": {
+          "01a2b3ff-2037-715d-a825-d66a0d026cfe": "01a2b3f7-7835-722c-b28d-83046ec39911"
+        }
+      },
+      {
+        "expect": {
+          "01a2b3ff-2037-715e-99f4-eb65568feb70": false
+        },
+        "id": "01a2b3ff-2038-71ac-a1ad-9a5fc61d4407",
+        "source": "requirement",
+        "title": "大寫",
+        "values": {
+          "01a2b3ff-2037-715d-a825-d66a0d026cfe": "01A2B3F7-7835-722C-B28D-83046EC39911"
+        }
+      },
+      {
+        "expect": {
+          "01a2b3ff-2037-715e-99f4-eb65568feb70": false
+        },
+        "id": "01a2b3ff-2038-71ad-8420-8b5ef7fee990",
+        "source": "requirement",
+        "title": "版本 4",
+        "values": {
+          "01a2b3ff-2037-715d-a825-d66a0d026cfe": "9b2f6c1e-3d4a-4c5b-8e7f-0123456789ab"
+        }
+      },
+      {
+        "expect": {
+          "01a2b3ff-2037-715e-99f4-eb65568feb70": false
+        },
+        "id": "01a2b3ff-2038-71ae-af30-01f280a592cc",
+        "source": "requirement",
+        "title": "少了連字號",
+        "values": {
+          "01a2b3ff-2037-715d-a825-d66a0d026cfe": "01a2b3f77835722cb28d83046ec39911"
+        }
+      },
+      {
+        "expect": {
+          "01a2b3ff-2037-715e-99f4-eb65568feb70": false
+        },
+        "id": "01a2b3ff-2038-71af-ab86-bbf770f7bdbf",
+        "source": "requirement",
+        "title": "呼叫端自己取的名稱",
+        "values": {
+          "01a2b3ff-2037-715d-a825-d66a0d026cfe": "logo"
+        }
+      }
+    ]
+  },
+  "given": [],
+  "id": "01a2b3fe-a9cd-7363-bbf8-e50906f81263",
+  "then": [
+    {
+      "text": [
+        {
+          "text": "是小寫的 {{plain:UUIDv7}}："
+        },
+        {
+          "value": "01a2b3ff-2037-715e-99f4-eb65568feb70"
+        }
+      ]
+    }
+  ],
+  "title": "ID 的格式",
+  "when": [
+    {
+      "text": [
+        {
+          "text": "工具替新資源配發 "
+        },
+        {
+          "value": "01a2b3ff-2037-715d-a825-d66a0d026cfe"
+        }
+      ]
+    }
+  ]
+}

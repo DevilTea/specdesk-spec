@@ -1,0 +1,114 @@
+{
+  "expression": {
+    "formulas": {
+      "01a2b3fc-2c1f-7377-a115-32e2dd30291f": {
+        "expression": {
+          "as": "r",
+          "list": "01a2b3fb-ac9c-762b-bfb1-f3515a90a50b",
+          "of": {
+            "record": {
+              "01a2b3fc-2c22-7360-b014-91bd90673725": {
+                "field": "01a2b3fb-dbfc-776b-b141-32c211c7c206",
+                "of": "r"
+              }
+            }
+          },
+          "op": "collect",
+          "where": {
+            "args": [
+              {
+                "args": [
+                  {
+                    "args": [
+                      {
+                        "field": "01a2b3fb-dbfc-776c-8e24-50be249c8812",
+                        "of": "r"
+                      },
+                      [
+                        {
+                          "literal": {
+                            "type": "enum",
+                            "value": "01a2b3fb-dbfc-776e-8d24-3f58174a02be"
+                          }
+                        },
+                        {
+                          "literal": {
+                            "type": "enum",
+                            "value": "01a2b3fb-dbfc-776f-a3a2-089f08b79cf2"
+                          }
+                        }
+                      ]
+                    ],
+                    "op": "in"
+                  }
+                ],
+                "op": "not"
+              },
+              {
+                "as": "x",
+                "holds": {
+                  "args": [
+                    {
+                      "args": [
+                        {
+                          "field": "01a2b3fb-dc01-723d-9353-2569337f84e0",
+                          "of": "x"
+                        },
+                        {
+                          "field": "01a2b3fb-dbfc-776b-b141-32c211c7c206",
+                          "of": "r"
+                        }
+                      ],
+                      "op": "eq"
+                    },
+                    {
+                      "args": [
+                        {
+                          "field": "01a2b3fb-dc01-723e-95de-6d597db57813",
+                          "of": "x"
+                        },
+                        {
+                          "noun": "01a2b3fb-ac9c-762c-9dc7-9b6f9d5177c0"
+                        }
+                      ],
+                      "op": "eq"
+                    }
+                  ],
+                  "op": "all"
+                },
+                "list": "01a2b3fb-ac9c-764d-8139-f0c80f0718ca",
+                "op": "exists"
+              }
+            ],
+            "op": "all"
+          }
+        },
+        "key": "resourcesAffectedByAsset",
+        "title": "因為 Asset 改變而受影響的資源",
+        "type": {
+          "fields": [
+            {
+              "id": "01a2b3fc-2c22-7360-b014-91bd90673725",
+              "key": "id",
+              "title": "內部 ID",
+              "type": {
+                "type": "text"
+              }
+            }
+          ],
+          "identity": "01a2b3fc-2c22-7360-b014-91bd90673725",
+          "type": "list"
+        }
+      }
+    }
+  },
+  "id": "01a2b3fb-ac9c-764e-a01a-8834e1a70381",
+  "notes": "出處：20 §8「撰寫」〔共識：D147、D154〕；21 §5〔共識：D147〕、「Asset 只改名稱算修改」「已軟刪除的引用方照樣列出」〔推得：D147、D254〕。確認在影響確認串做，隨第 27 章寫。",
+  "parent": "01a2b3fb-ac9c-763e-9458-d908513dead3",
+  "rank": "a7",
+  "statement": [
+    {
+      "text": "改到 Asset 時，不論是替換、改名、刪除還是復原，引用它的資源都算受影響，要由人確認；主題和草圖不算。Asset 本身不用核准。"
+    }
+  ]
+}

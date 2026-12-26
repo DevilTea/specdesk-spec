@@ -1,0 +1,41 @@
+{
+  "definition": [
+    {
+      "text": "Workspace 放資源的資料夾裡，一個檔案或資料夾是哪一種情形。"
+    }
+  ],
+  "id": "01a2b3fb-ac9c-761e-8e52-e5e9552a9bcd",
+  "key": "workspaceEntry",
+  "notes": "出處：21 §4〔推得：D250、22 §3〕。上限的數值在實作時決定。",
+  "title": "資源資料夾裡的項目",
+  "type": {
+    "type": "enum",
+    "values": [
+      {
+        "id": "01a2b3fb-dbfa-7215-be7e-8bc40af8ffe7",
+        "title": "位置對、讀得懂",
+        "value": "valid"
+      },
+      {
+        "id": "01a2b3fb-dbfa-7216-962e-e8e49707d17c",
+        "title": "不符合配置的檔案或資料夾，例如 README",
+        "value": "misplaced"
+      },
+      {
+        "id": "01a2b3fb-dbfa-7217-91b0-9283fe84187c",
+        "title": "資源的資料夾變成檔案或符號連結",
+        "value": "folderReplaced"
+      },
+      {
+        "id": "01a2b3fb-dbfa-7218-a473-839ae7a751c7",
+        "title": "位置對，但是讀不懂",
+        "value": "unreadable"
+      },
+      {
+        "id": "01a2b3fb-dbfa-7219-901a-d47f5dc51690",
+        "title": "超過單檔大小、巢狀深度或一次驗證的總量上限",
+        "value": "overLimit"
+      }
+    ]
+  }
+}

@@ -1,0 +1,97 @@
+{
+  "expression": {
+    "formulas": {
+      "01a2b3fc-2c1f-7372-8189-c90a5e845a42": {
+        "expression": {
+          "as": "r",
+          "list": "01a2b3fb-ac9c-762b-bfb1-f3515a90a50b",
+          "op": "collect",
+          "where": {
+            "args": [
+              {
+                "args": [
+                  {
+                    "args": [
+                      {
+                        "noun": "01a2b3fb-ac9c-7637-9787-af126875192c"
+                      },
+                      {
+                        "literal": {
+                          "type": "boolean",
+                          "value": true
+                        }
+                      }
+                    ],
+                    "op": "eq"
+                  },
+                  {
+                    "args": [
+                      {
+                        "field": "01a2b3fb-dbfc-7772-a7b8-62bf45b9786f",
+                        "of": "r"
+                      },
+                      {
+                        "literal": {
+                          "type": "boolean",
+                          "value": false
+                        }
+                      }
+                    ],
+                    "op": "eq"
+                  }
+                ],
+                "op": "any"
+              },
+              {
+                "args": [
+                  {
+                    "args": [
+                      {
+                        "args": [
+                          {
+                            "field": "01a2b432-6f32-766b-8dd8-31173646c646",
+                            "of": "r"
+                          }
+                        ],
+                        "op": "isPresent"
+                      }
+                    ],
+                    "op": "not"
+                  },
+                  {
+                    "args": [
+                      {
+                        "noun": "01a2b3fb-ac9c-765b-8da0-7d5335960e3e"
+                      },
+                      {
+                        "field": "01a2b432-6f32-766b-8dd8-31173646c646",
+                        "of": "r"
+                      }
+                    ],
+                    "op": "contains"
+                  }
+                ],
+                "op": "any"
+              }
+            ],
+            "op": "all"
+          }
+        },
+        "key": "listedResources",
+        "title": "列出的資源",
+        "type": {
+          "noun": "01a2b3fb-ac9c-762b-bfb1-f3515a90a50b"
+        }
+      }
+    }
+  },
+  "id": "01a2b3fb-ac9c-7638-ba45-2f166f993ac2",
+  "notes": "出處：20 §4〔共識：D58〕。公式算的是列表；交接要帶哪些資源屬於 18，Rule 01a28428-8e7e-759c-8472-75153211e9c3 是同一件事在 Rule 上的規定。「要求時才列」是從「預設」推得的。沒有啟用的模組不顯示〔共識：D46、D82〕（02 §2）。",
+  "parent": "01a2b3fb-ac9c-762a-8f9f-5d70a555f415",
+  "rank": "a2",
+  "statement": [
+    {
+      "text": "已刪除的資源預設不出現在列表和交接裡，要求列出時才列。沒有啟用的模組的資源一律不列，要求列出已刪除的也一樣。"
+    }
+  ]
+}

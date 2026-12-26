@@ -1,0 +1,92 @@
+{
+  "anchors": [
+    {
+      "kind": "condition",
+      "operationId": "01a2b3fb-ac9c-762e-82a4-b3862af4e55a",
+      "outcome": "01a2b432-6f32-766c-a636-242b3d059a7d",
+      "predicate": "01a2b432-758a-763e-bdf7-0c2b0e88f85e"
+    },
+    {
+      "kind": "condition",
+      "operationId": "01a2b3fb-ac9c-762f-ad6d-ca701fb124e5",
+      "outcome": "01a2b432-6f33-7405-904b-3a4bc07ea2da",
+      "predicate": "01a2b432-758a-763e-bdf7-0c2b0e88f85e"
+    },
+    {
+      "kind": "condition",
+      "operationId": "01a2b3fb-ac9c-7630-a0d6-abf3b3e8a7e3",
+      "outcome": "01a2b432-6f33-7406-9ba2-5012c0d24507",
+      "predicate": "01a2b432-758a-763e-bdf7-0c2b0e88f85e"
+    }
+  ],
+  "expression": {
+    "predicates": {
+      "01a2b432-758a-763e-bdf7-0c2b0e88f85e": {
+        "key": "resourceModuleIsOn",
+        "predicate": {
+          "as": "r",
+          "holds": {
+            "args": [
+              {
+                "args": [
+                  {
+                    "field": "01a2b3fb-dbfc-776b-b141-32c211c7c206",
+                    "of": "r"
+                  },
+                  {
+                    "noun": "01a2b3fb-ac9c-762c-9dc7-9b6f9d5177c0"
+                  }
+                ],
+                "op": "eq"
+              },
+              {
+                "args": [
+                  {
+                    "args": [
+                      {
+                        "args": [
+                          {
+                            "field": "01a2b432-6f32-766b-8dd8-31173646c646",
+                            "of": "r"
+                          }
+                        ],
+                        "op": "isPresent"
+                      }
+                    ],
+                    "op": "not"
+                  },
+                  {
+                    "args": [
+                      {
+                        "noun": "01a2b3fb-ac9c-765b-8da0-7d5335960e3e"
+                      },
+                      {
+                        "field": "01a2b432-6f32-766b-8dd8-31173646c646",
+                        "of": "r"
+                      }
+                    ],
+                    "op": "contains"
+                  }
+                ],
+                "op": "any"
+              }
+            ],
+            "op": "all"
+          },
+          "list": "01a2b3fb-ac9c-762b-bfb1-f3515a90a50b",
+          "op": "exists"
+        },
+        "title": "資源屬於核心，或模組啟用中"
+      }
+    }
+  },
+  "id": "01a2b432-6eed-7196-8316-b74493e64c5c",
+  "notes": "出處：02 §2「停用」〔共識：D82〕：資料隱藏、唯讀。Asset 屬於核心，上傳和替換不受影響。改資源的內容也一樣要拒絕，那是操作 01a2b1fd-d11b-7328-b3eb-82dc26fd8ac1，這裡還沒有接上，沒有檢查，留給之後的變更集。列表在 Rule「已刪除的資源預設不出現在列表和交接裡」。決策表 moduleHandling 的 editable 說的是同一件事；〔缺口 #347-36｜換了寫法〕補好後：Predicate 改成對每一個資源讀 moduleHandling 的 editable，不再自己比對啟用的模組。",
+  "parent": "01a2b3fb-ac9c-7659-a2c7-f700364752bc",
+  "rank": "a5",
+  "statement": [
+    {
+      "text": "資源屬於沒有啟用的模組時，刪除、復原和改名都拒絕；核心的資源不受影響。重新啟用之後就可以。"
+    }
+  ]
+}

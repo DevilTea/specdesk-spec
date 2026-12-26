@@ -1,0 +1,59 @@
+{
+  "anchors": [
+    {
+      "kind": "condition",
+      "operationId": "01a2b3fb-ac9c-766e-8178-02d400334a6e",
+      "outcome": "01a2b3fb-dc04-7172-b266-6eec0ab68fd0",
+      "predicate": "01a2b3fc-2c1f-737c-8b6a-5b8453bfc461"
+    },
+    {
+      "kind": "effect",
+      "operationId": "01a2b3fb-ac9c-766e-8178-02d400334a6e",
+      "outcome": "01a2b3fb-dc04-7174-8e41-398cdcf4500b"
+    }
+  ],
+  "expression": {
+    "effects": [
+      {
+        "outcome": "01a2b3fb-dc04-7174-8e41-398cdcf4500b",
+        "set": {
+          "01a2b3fb-ac9c-766a-a409-d851d9548ae7": {
+            "literal": {
+              "type": "boolean",
+              "value": true
+            }
+          }
+        }
+      }
+    ],
+    "predicates": {
+      "01a2b3fc-2c1f-737c-8b6a-5b8453bfc461": {
+        "key": "dataDirectoryIsFree",
+        "predicate": {
+          "args": [
+            {
+              "noun": "01a2b3fb-ac9c-766a-a409-d851d9548ae7"
+            },
+            {
+              "literal": {
+                "type": "boolean",
+                "value": false
+              }
+            }
+          ],
+          "op": "eq"
+        },
+        "title": "資料目錄沒有人在用"
+      }
+    }
+  },
+  "id": "01a2b3fb-ac9c-7670-b66b-7db6c8d1d0dc",
+  "notes": "出處：20 §7「實例守衛」〔共識：D191〕。",
+  "parent": "01a2b3fb-ac9c-7669-9ae9-bfae8e9ef5f7",
+  "rank": "a0",
+  "statement": [
+    {
+      "text": "服務啟動時獨占資料目錄；已經有實例在用同一個資料目錄時，拒絕啟動。"
+    }
+  ]
+}

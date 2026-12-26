@@ -1,0 +1,150 @@
+{
+  "demonstrates": [
+    "01a2b3fb-ac9c-7672-ba2c-eff247266a1c"
+  ],
+  "examples": {
+    "expects": [
+      {
+        "id": "01a2b3fc-4b5d-76d2-a105-cb047738f561",
+        "source": {
+          "outcome": true
+        }
+      },
+      {
+        "id": "01a2b3fc-4b5d-76d3-866e-34d0519e1c28",
+        "source": {
+          "after": "01a2b3fb-ac9c-766a-a409-d851d9548ae7"
+        }
+      },
+      {
+        "id": "01a2b3fc-4b5d-76d4-a021-a36312b4bac9",
+        "source": {
+          "after": "01a2b3fb-ac9c-766b-b491-cd1157220737"
+        }
+      }
+    ],
+    "inputs": [
+      {
+        "id": "01a2b432-7a00-73a0-a96c-a82e46b007fa",
+        "source": {
+          "noun": "01a2b408-b186-7056-a01d-b8cf6bc0c51c"
+        }
+      },
+      {
+        "id": "01a2b3fc-4b5d-76d0-91de-1eaf3c34804a",
+        "source": {
+          "noun": "01a2b3fb-ac9c-766a-a409-d851d9548ae7"
+        }
+      },
+      {
+        "id": "01a2b3fc-4b5d-76d1-9fe2-debb338d68c4",
+        "source": {
+          "noun": "01a2b3fb-ac9c-766b-b491-cd1157220737"
+        }
+      }
+    ],
+    "rows": [
+      {
+        "expect": {
+          "01a2b3fc-4b5d-76d2-a105-cb047738f561": "01a2b3fb-dc04-7175-ba6f-3e3a2afb2279",
+          "01a2b3fc-4b5d-76d3-866e-34d0519e1c28": false,
+          "01a2b3fc-4b5d-76d4-a021-a36312b4bac9": null
+        },
+        "id": "01a2b3fc-4b5d-76d5-9136-eafa502bef89",
+        "source": "requirement",
+        "title": "甲正常停止",
+        "values": {
+          "01a2b3fc-4b5d-76d0-91de-1eaf3c34804a": true,
+          "01a2b3fc-4b5d-76d1-9fe2-debb338d68c4": {
+            "01a2b3fb-dc03-76e6-b91c-5e2ddea5f2e4": "甲",
+            "01a2b3fb-dc03-76e7-97d0-ebf8f55e1987": "2026-03-02T10:00:00Z"
+          },
+          "01a2b432-7a00-73a0-a96c-a82e46b007fa": "甲"
+        }
+      },
+      {
+        "expect": {
+          "01a2b3fc-4b5d-76d2-a105-cb047738f561": "01a2b3fb-dc04-7175-ba6f-3e3a2afb2279",
+          "01a2b3fc-4b5d-76d3-866e-34d0519e1c28": false,
+          "01a2b3fc-4b5d-76d4-a021-a36312b4bac9": {
+            "01a2b3fb-dc03-76e6-b91c-5e2ddea5f2e4": "乙",
+            "01a2b3fb-dc03-76e7-97d0-ebf8f55e1987": "2026-03-02T10:00:00Z"
+          }
+        },
+        "id": "01a2b432-7a00-73a1-bb41-b85dbc7a357e",
+        "source": "requirement",
+        "title": "租約已經是乙的，不動它",
+        "values": {
+          "01a2b3fc-4b5d-76d0-91de-1eaf3c34804a": true,
+          "01a2b3fc-4b5d-76d1-9fe2-debb338d68c4": {
+            "01a2b3fb-dc03-76e6-b91c-5e2ddea5f2e4": "乙",
+            "01a2b3fb-dc03-76e7-97d0-ebf8f55e1987": "2026-03-02T10:00:00Z"
+          },
+          "01a2b432-7a00-73a0-a96c-a82e46b007fa": "甲"
+        }
+      },
+      {
+        "expect": {
+          "01a2b3fc-4b5d-76d2-a105-cb047738f561": "01a2b3fb-dc04-7175-ba6f-3e3a2afb2279",
+          "01a2b3fc-4b5d-76d3-866e-34d0519e1c28": false,
+          "01a2b3fc-4b5d-76d4-a021-a36312b4bac9": null
+        },
+        "id": "01a2b432-7a00-73a2-915a-617572c1ef10",
+        "source": "derived",
+        "title": "租約已經不在",
+        "values": {
+          "01a2b3fc-4b5d-76d0-91de-1eaf3c34804a": true,
+          "01a2b3fc-4b5d-76d1-9fe2-debb338d68c4": null,
+          "01a2b432-7a00-73a0-a96c-a82e46b007fa": "甲"
+        }
+      }
+    ]
+  },
+  "given": [
+    {
+      "text": [
+        {
+          "text": "實例 "
+        },
+        {
+          "value": "01a2b432-7a00-73a0-a96c-a82e46b007fa"
+        },
+        {
+          "text": " 正在執行，租約是 "
+        },
+        {
+          "value": "01a2b3fc-4b5d-76d1-9fe2-debb338d68c4"
+        }
+      ]
+    }
+  ],
+  "id": "01a2b3fb-ac9c-7674-aa80-037425891ca5",
+  "then": [
+    {
+      "text": [
+        {
+          "text": "結果是 "
+        },
+        {
+          "value": "01a2b3fc-4b5d-76d2-a105-cb047738f561"
+        },
+        {
+          "text": "，自己的租約拿掉了"
+        }
+      ]
+    }
+  ],
+  "title": "正常停止之後馬上可以啟動",
+  "when": [
+    {
+      "text": [
+        {
+          "text": "主機的管理者 "
+        },
+        {
+          "ref": "01a2b3fb-ac9c-766f-a1f0-922076103cca"
+        }
+      ]
+    }
+  ]
+}

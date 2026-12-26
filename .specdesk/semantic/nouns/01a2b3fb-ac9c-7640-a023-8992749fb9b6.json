@@ -1,0 +1,53 @@
+{
+  "definition": [
+    {
+      "text": "上傳或替換 Asset 時送來的檔案。大小、digest 和認得出的類型由服務照收到的位元組算，不是呼叫者說的。"
+    }
+  ],
+  "id": "01a2b3fb-ac9c-7640-a023-8992749fb9b6",
+  "key": "uploadedFile",
+  "notes": "出處：20 §8（D249、D251）。",
+  "title": "送來的檔案",
+  "type": {
+    "fields": [
+      {
+        "id": "01a2b3fb-dbfe-7701-a968-0025adc7f31a",
+        "key": "mediaType",
+        "title": "呼叫者宣告的類型",
+        "type": {
+          "type": "text"
+        }
+      },
+      {
+        "id": "01a2b3fb-dbfe-7702-a778-e5bf08fd4e0f",
+        "key": "recognizedType",
+        "title": "服務從內容認出的類型；認不出時沒有值",
+        "type": {
+          "optional": true,
+          "type": "text"
+        }
+      },
+      {
+        "id": "01a2b3fb-dbfe-7703-8cac-dcad65e1a115",
+        "key": "size",
+        "title": "大小",
+        "type": {
+          "min": "0",
+          "type": "integer",
+          "unit": {
+            "B": 1
+          }
+        }
+      },
+      {
+        "id": "01a2b3fb-dbfe-7704-b35c-3bbde7fc22ea",
+        "key": "digest",
+        "title": "內容的 digest",
+        "type": {
+          "type": "text"
+        }
+      }
+    ],
+    "type": "record"
+  }
+}

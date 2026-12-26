@@ -1,0 +1,56 @@
+{
+  "definition": [
+    {
+      "text": "Asset 的中繼資料記的大小和 digest，和照 Git 裡實際的位元組重算的。"
+    }
+  ],
+  "id": "01a2b3fb-ac9c-7650-8fbe-a2a9a3828643",
+  "key": "storedAssetFile",
+  "notes": "出處：20 §8〔推得：D59、D249〕。",
+  "title": "Git 裡的 Asset 檔案",
+  "type": {
+    "fields": [
+      {
+        "id": "01a2b3fb-dc01-723f-b256-cb09746e403a",
+        "key": "recordedSize",
+        "title": "記的大小",
+        "type": {
+          "min": "0",
+          "type": "integer",
+          "unit": {
+            "B": 1
+          }
+        }
+      },
+      {
+        "id": "01a2b3fb-dc01-7240-9ecf-2e9118f9fd39",
+        "key": "recordedDigest",
+        "title": "記的 digest",
+        "type": {
+          "type": "text"
+        }
+      },
+      {
+        "id": "01a2b3fb-dc01-7241-9957-79cb2f7cad08",
+        "key": "actualSize",
+        "title": "實際的大小",
+        "type": {
+          "min": "0",
+          "type": "integer",
+          "unit": {
+            "B": 1
+          }
+        }
+      },
+      {
+        "id": "01a2b3fb-dc01-7242-b43f-0c74048ab215",
+        "key": "actualDigest",
+        "title": "實際的 digest",
+        "type": {
+          "type": "text"
+        }
+      }
+    ],
+    "type": "record"
+  }
+}

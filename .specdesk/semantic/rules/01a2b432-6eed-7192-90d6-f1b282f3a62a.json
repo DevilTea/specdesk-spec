@@ -1,0 +1,41 @@
+{
+  "anchors": [
+    {
+      "kind": "condition",
+      "operationId": "01a2b3fb-ac9c-762f-ad6d-ca701fb124e5",
+      "outcome": "01a2b432-6f33-7404-b694-4562db2c1105",
+      "predicate": "01a2b432-758a-7639-bc03-faa2b98997ca"
+    }
+  ],
+  "expression": {
+    "predicates": {
+      "01a2b432-758a-7639-bc03-faa2b98997ca": {
+        "key": "restoredNameIsFree",
+        "predicate": {
+          "args": [
+            {
+              "noun": "01a28416-f7d6-735e-bfc6-585aa1432b3a"
+            },
+            {
+              "literal": {
+                "type": "boolean",
+                "value": false
+              }
+            }
+          ],
+          "op": "eq"
+        },
+        "title": "復原的名稱沒有人用"
+      }
+    }
+  },
+  "id": "01a2b432-6eed-7192-90d6-f1b282f3a62a",
+  "notes": "出處：11 §2〔共識：D341〕，完整的規定在 Rule 01a28416-f7d7-70d2-b57d-4f815558baf4；一般的顯示名稱可以重複，不檢查。復原應用時名稱和別的應用重複怎麼辦，照應用自己的規定（Rule 01a2b1e9-0108-729a-a739-79d3640d26eb），這裡沒有檢查。",
+  "parent": "01a2b3fb-ac9c-762a-8f9f-5d70a555f415",
+  "rank": "a5",
+  "statement": [
+    {
+      "text": "復原名詞、公式這類有 key 的定義時，它的名稱已經被另一個沒刪除的定義用了，就拒絕，要先把那個定義改名。"
+    }
+  ]
+}

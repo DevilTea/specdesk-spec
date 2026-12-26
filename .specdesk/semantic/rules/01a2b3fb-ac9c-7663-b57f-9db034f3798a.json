@@ -1,0 +1,108 @@
+{
+  "decisionTable": {
+    "hitPolicy": "unique",
+    "id": "01a2b3fc-2c3e-7370-b0ea-7e3de9590e7a",
+    "inputs": [
+      {
+        "id": "01a2b3fc-2c3e-7371-b9b9-d92b6d660799",
+        "source": {
+          "predicate": "01a2b3fc-2c1f-737b-9daf-06a87bd06dbc"
+        }
+      },
+      {
+        "id": "01a2b3fc-2c3e-7372-bd90-1513cd5d6fc4",
+        "source": {
+          "output": "01a28417-9f2b-736c-b959-a50005d7562b"
+        }
+      }
+    ],
+    "key": "moduleReferenceCheck",
+    "outputs": [
+      {
+        "id": "01a2b3fc-2c3e-7373-ad57-a753d7129c3b",
+        "key": "result",
+        "title": "結果",
+        "type": {
+          "type": "enum",
+          "values": [
+            {
+              "id": "01a2b3fc-2c3e-7374-8c59-b1eebc635f4e",
+              "title": "沒有問題",
+              "value": "fine"
+            },
+            {
+              "id": "01a2b3fc-2c3e-7375-a9be-05f15b905444",
+              "title": "報 warning，不擋 merge",
+              "value": "warning"
+            },
+            {
+              "id": "01a2b3fc-2c3e-7376-bc00-ed8d10278260",
+              "title": "報 error，擋 merge",
+              "value": "error"
+            },
+            {
+              "id": "01a2b3fc-2c3e-7377-8d69-3935fb593b73",
+              "title": "標示模組已停用，不報問題",
+              "value": "moduleOff"
+            }
+          ]
+        }
+      }
+    ],
+    "rules": [
+      {
+        "id": "01a2b3fc-2c3e-7378-96cd-f3025e2e35d4",
+        "key": "moduleOff",
+        "then": {
+          "01a2b3fc-2c3e-7373-ad57-a753d7129c3b": "01a2b3fc-2c3e-7377-8d69-3935fb593b73"
+        },
+        "when": {
+          "01a2b3fc-2c3e-7371-b9b9-d92b6d660799": false
+        }
+      },
+      {
+        "id": "01a2b3fc-2c3e-7379-b166-a396cb4445f7",
+        "key": "accepted",
+        "then": {
+          "01a2b3fc-2c3e-7373-ad57-a753d7129c3b": "01a2b3fc-2c3e-7374-8c59-b1eebc635f4e"
+        },
+        "when": {
+          "01a2b3fc-2c3e-7371-b9b9-d92b6d660799": true,
+          "01a2b3fc-2c3e-7372-bd90-1513cd5d6fc4": "01a28417-9f2b-7370-b702-0120a4cbabe3"
+        }
+      },
+      {
+        "id": "01a2b3fc-2c3e-737a-a713-da570819bff7",
+        "key": "warning",
+        "then": {
+          "01a2b3fc-2c3e-7373-ad57-a753d7129c3b": "01a2b3fc-2c3e-7375-a9be-05f15b905444"
+        },
+        "when": {
+          "01a2b3fc-2c3e-7371-b9b9-d92b6d660799": true,
+          "01a2b3fc-2c3e-7372-bd90-1513cd5d6fc4": "01a28417-9f2b-736f-8ffb-a7b217d2fb4d"
+        }
+      },
+      {
+        "id": "01a2b3fc-2c3e-737b-8aa9-245d201018ba",
+        "key": "error",
+        "then": {
+          "01a2b3fc-2c3e-7373-ad57-a753d7129c3b": "01a2b3fc-2c3e-7376-bc00-ed8d10278260"
+        },
+        "when": {
+          "01a2b3fc-2c3e-7371-b9b9-d92b6d660799": true,
+          "01a2b3fc-2c3e-7372-bd90-1513cd5d6fc4": "01a28417-9f2b-736e-a50d-befdb26779bb"
+        }
+      }
+    ],
+    "title": "指到選配模組的資源的引用"
+  },
+  "id": "01a2b3fb-ac9c-7663-b57f-9db034f3798a",
+  "notes": "出處：02 §2「停用」〔共識：D82〕。目標已經不存在或已刪除時也只標示模組已停用，因為停用的模組不驗證〔推得：D82〕。模組啟用時照 Rule 01a28417-9ea6-7658-83ba-259959d6f921。",
+  "parent": "01a2b3fb-ac9c-7659-a2c7-f700364752bc",
+  "rank": "a3",
+  "statement": [
+    {
+      "text": "引用指到沒有啟用的模組的資源時，引用留著，標示「模組已停用」，不算失效，也不報問題。"
+    }
+  ]
+}

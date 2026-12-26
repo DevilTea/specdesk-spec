@@ -1,0 +1,59 @@
+{
+  "definition": [
+    {
+      "text": "每個 Asset 目前的內容：類型、大小和 digest。名稱和刪除標記在 "
+    },
+    {
+      "ref": "01a2b3fb-ac9c-762b-bfb1-f3515a90a50b"
+    },
+    {
+      "text": "。"
+    }
+  ],
+  "id": "01a2b3fb-ac9c-763f-a569-2b5be2eb805f",
+  "key": "assetContents",
+  "notes": "出處：20 §8（D249）。",
+  "title": "Asset 的內容",
+  "type": {
+    "fields": [
+      {
+        "id": "01a2b3fb-dbfe-76fd-8c6a-bc9b70391001",
+        "key": "id",
+        "title": "內部 ID",
+        "type": {
+          "type": "text"
+        }
+      },
+      {
+        "id": "01a2b3fb-dbfe-76fe-b736-b02dcc475dcc",
+        "key": "mediaType",
+        "title": "類型，例如 image/png",
+        "type": {
+          "type": "text"
+        }
+      },
+      {
+        "id": "01a2b3fb-dbfe-76ff-a894-79da80dce981",
+        "key": "size",
+        "title": "大小",
+        "type": {
+          "min": "0",
+          "type": "integer",
+          "unit": {
+            "B": 1
+          }
+        }
+      },
+      {
+        "id": "01a2b3fb-dbfe-7700-a3b8-e1e87ec2baf7",
+        "key": "digest",
+        "title": "內容的 digest",
+        "type": {
+          "type": "text"
+        }
+      }
+    ],
+    "identity": "01a2b3fb-dbfe-76fd-8c6a-bc9b70391001",
+    "type": "list"
+  }
+}

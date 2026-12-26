@@ -1,0 +1,147 @@
+{
+  "anchors": [
+    {
+      "kind": "effect",
+      "operationId": "01a2b3fb-ac9c-7643-a642-b39d0822b3cc",
+      "outcome": "01a2b3fb-dbff-74d4-8b6b-8a438c3d3eea"
+    },
+    {
+      "kind": "invariant",
+      "operationId": "01a2b3fb-ac9c-7643-a642-b39d0822b3cc",
+      "outcome": "01a2b3fb-dbff-74d4-8b6b-8a438c3d3eea",
+      "predicate": "01a2b3fc-2c1f-7376-b1a8-4277e79abaf3"
+    },
+    {
+      "kind": "invariant",
+      "operationId": "01a2b3fb-ac9c-7644-bc21-90d29ce43f14",
+      "outcome": "01a2b3fb-dbff-74d9-8e31-a05a1da03344",
+      "predicate": "01a2b3fc-2c1f-7376-b1a8-4277e79abaf3"
+    }
+  ],
+  "expression": {
+    "effects": [
+      {
+        "outcome": "01a2b3fb-dbff-74d4-8b6b-8a438c3d3eea",
+        "set": {
+          "01a2b3fb-ac9c-762b-bfb1-f3515a90a50b": {
+            "edit": {
+              "add": [
+                {
+                  "record": {
+                    "01a2b3fb-dbfc-776b-b141-32c211c7c206": {
+                      "noun": "01a2b3fb-ac9c-7622-9a30-fa5302c2d972"
+                    },
+                    "01a2b3fb-dbfc-776c-8e24-50be249c8812": {
+                      "literal": {
+                        "type": "enum",
+                        "value": "01a2b3fb-dbfc-776d-8584-859a9d43c53b"
+                      }
+                    },
+                    "01a2b3fb-dbfc-7771-bd01-1d5f2bf30593": {
+                      "noun": "01a2b3fb-ac9c-762d-8a78-8f7fdb3907be"
+                    },
+                    "01a2b3fb-dbfc-7772-a7b8-62bf45b9786f": {
+                      "literal": {
+                        "type": "boolean",
+                        "value": false
+                      }
+                    }
+                  }
+                }
+              ]
+            }
+          },
+          "01a2b3fb-ac9c-763f-a569-2b5be2eb805f": {
+            "edit": {
+              "add": [
+                {
+                  "record": {
+                    "01a2b3fb-dbfe-76fd-8c6a-bc9b70391001": {
+                      "noun": "01a2b3fb-ac9c-7622-9a30-fa5302c2d972"
+                    },
+                    "01a2b3fb-dbfe-76fe-b736-b02dcc475dcc": {
+                      "follow": [
+                        "01a2b3fb-dbfe-7701-a968-0025adc7f31a"
+                      ],
+                      "noun": "01a2b3fb-ac9c-7640-a023-8992749fb9b6"
+                    },
+                    "01a2b3fb-dbfe-76ff-a894-79da80dce981": {
+                      "follow": [
+                        "01a2b3fb-dbfe-7703-8cac-dcad65e1a115"
+                      ],
+                      "noun": "01a2b3fb-ac9c-7640-a023-8992749fb9b6"
+                    },
+                    "01a2b3fb-dbfe-7700-a3b8-e1e87ec2baf7": {
+                      "follow": [
+                        "01a2b3fb-dbfe-7704-b35c-3bbde7fc22ea"
+                      ],
+                      "noun": "01a2b3fb-ac9c-7640-a023-8992749fb9b6"
+                    }
+                  }
+                }
+              ]
+            }
+          }
+        }
+      }
+    ],
+    "predicates": {
+      "01a2b3fc-2c1f-7376-b1a8-4277e79abaf3": {
+        "key": "everyContentHasItsAsset",
+        "predicate": {
+          "as": "c",
+          "holds": {
+            "as": "r",
+            "holds": {
+              "args": [
+                {
+                  "args": [
+                    {
+                      "field": "01a2b3fb-dbfc-776b-b141-32c211c7c206",
+                      "of": "r"
+                    },
+                    {
+                      "field": "01a2b3fb-dbfe-76fd-8c6a-bc9b70391001",
+                      "of": "c"
+                    }
+                  ],
+                  "op": "eq"
+                },
+                {
+                  "args": [
+                    {
+                      "field": "01a2b3fb-dbfc-776c-8e24-50be249c8812",
+                      "of": "r"
+                    },
+                    {
+                      "literal": {
+                        "type": "enum",
+                        "value": "01a2b3fb-dbfc-776d-8584-859a9d43c53b"
+                      }
+                    }
+                  ],
+                  "op": "eq"
+                }
+              ],
+              "op": "all"
+            },
+            "list": "01a2b3fb-ac9c-762b-bfb1-f3515a90a50b",
+            "op": "exists"
+          },
+          "list": "01a2b3fb-ac9c-763f-a569-2b5be2eb805f",
+          "op": "forall"
+        },
+        "title": "每份內容都有對應的 Asset 資源"
+      }
+    }
+  },
+  "id": "01a2b3fb-ac9c-7647-808b-cca9236427da",
+  "notes": "出處：20 §8「撰寫」〔共識：D154、D251〕、§3（D134）。",
+  "parent": "01a2b3fb-ac9c-763e-9458-d908513dead3",
+  "rank": "a3",
+  "statement": [
+    {
+      "text": "上傳成功時，變更集多一個 Asset，有新的內部 ID 和給的名稱，內容是送來的檔案。"
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "id": "01a2b3fb-ac9c-7644-bc21-90d29ce43f14",
+  "key": "replaceAsset",
+  "notes": "出處：20 §8（D154、D249、D251）。人在 Workbench 替換和 Agent 透過 MCP 替換是同一個操作。一次寫入共同的部分（權限、revision、寫入序號、變更集要開著）在操作 01a2b1fd-d11b-7328-b3eb-82dc26fd8ac1。代碼和失敗的先後不是需求，RFC 沒有寫。〔缺口 #347-8｜換了寫法〕補好後：標明失敗之間沒有規定先後。",
+  "outcomes": [
+    {
+      "changes": [],
+      "code": "NOT_FOUND",
+      "id": "01a2b3fb-dbff-74d5-8e3f-1a3e8f373644",
+      "key": "notFound",
+      "kind": "failure",
+      "title": "沒有這個 Asset"
+    },
+    {
+      "changes": [],
+      "code": "IS_DELETED",
+      "id": "01a2b3fb-dbff-74d6-b56a-fd65611ef741",
+      "key": "isDeleted",
+      "kind": "failure",
+      "title": "已經刪除，要先復原"
+    },
+    {
+      "changes": [],
+      "code": "EMPTY",
+      "id": "01a2b432-704f-704f-9983-1b3c4f6341b2",
+      "key": "empty",
+      "kind": "failure",
+      "title": "檔案是空的"
+    },
+    {
+      "changes": [],
+      "code": "TOO_LARGE",
+      "id": "01a2b3fb-dbff-74d7-aa5e-72f443747f1f",
+      "key": "tooLarge",
+      "kind": "failure",
+      "title": "檔案超過大小上限"
+    },
+    {
+      "changes": [],
+      "code": "TYPE_MISMATCH",
+      "id": "01a2b3fb-dbff-74d8-9de1-52c850959eee",
+      "key": "typeMismatch",
+      "kind": "failure",
+      "title": "內容和宣告的類型不同"
+    },
+    {
+      "changes": [
+        "01a2b3fb-ac9c-763f-a569-2b5be2eb805f"
+      ],
+      "code": "REPLACED",
+      "id": "01a2b3fb-dbff-74d9-8e31-a05a1da03344",
+      "key": "replaced",
+      "kind": "success",
+      "title": "已換成新的內容"
+    }
+  ],
+  "params": [
+    "01a2b3fb-ac9c-762c-9dc7-9b6f9d5177c0",
+    "01a2b3fb-ac9c-7640-a023-8992749fb9b6"
+  ],
+  "title": "替換 Asset 的內容"
+}

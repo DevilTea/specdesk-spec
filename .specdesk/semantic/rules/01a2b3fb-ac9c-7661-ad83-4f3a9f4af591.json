@@ -1,0 +1,56 @@
+{
+  "anchors": [
+    {
+      "kind": "effect",
+      "operationId": "01a2b3fb-ac9c-765f-9327-52c9bb9bb9fd",
+      "outcome": "01a2b3fb-dc02-749a-83fc-4a59f4eb1f33"
+    },
+    {
+      "kind": "condition",
+      "operationId": "01a2b3fb-ac9c-765f-9327-52c9bb9bb9fd",
+      "outcome": "01a2b432-7050-7432-851f-fc8c89076b57",
+      "predicate": "01a2b432-758a-763d-94ca-306197da65ac"
+    }
+  ],
+  "expression": {
+    "effects": [
+      {
+        "outcome": "01a2b3fb-dc02-749a-83fc-4a59f4eb1f33",
+        "set": {
+          "01a2b3fb-ac9c-765b-8da0-7d5335960e3e": {
+            "noun": "01a2b3fb-ac9c-765c-bc97-48013cd5ccba"
+          }
+        }
+      }
+    ],
+    "predicates": {
+      "01a2b432-758a-763d-94ca-306197da65ac": {
+        "key": "workspaceIsInitialized",
+        "predicate": {
+          "args": [
+            {
+              "noun": "01a2b3fb-ac9c-765d-80a8-1283df1c00eb"
+            },
+            {
+              "literal": {
+                "type": "boolean",
+                "value": true
+              }
+            }
+          ],
+          "op": "eq"
+        },
+        "title": "已經初始化"
+      }
+    }
+  },
+  "id": "01a2b3fb-ac9c-7661-ad83-4f3a9f4af591",
+  "notes": "出處：02 §2「啟用、依賴和停用」〔共識：D46、D82〕。設定精靈列出常見的組合讓人快選，例如有畫面的產品是 UI 加 i18n、library 是 API，是畫面的建議，不是限制。只有兩個模組都啟用才適用的規則，寫在那條規則自己身上（例如 Rule 01a28686-9afb-7693-8605-133b03f48af9）。",
+  "parent": "01a2b3fb-ac9c-7659-a2c7-f700364752bc",
+  "rank": "a1",
+  "statement": [
+    {
+      "text": "初始化時沒有選模組，就只有核心。之後可以隨時改成任何一種組合，模組之間沒有誰一定要搭配誰；改模組和其他設定一樣，要核准和 merge；還沒有初始化時不能改。"
+    }
+  ]
+}

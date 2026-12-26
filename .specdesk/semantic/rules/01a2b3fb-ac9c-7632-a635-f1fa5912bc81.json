@@ -1,0 +1,214 @@
+{
+  "anchors": [
+    {
+      "kind": "condition",
+      "operationId": "01a2b3fb-ac9c-762e-82a4-b3862af4e55a",
+      "outcome": "01a2b3fb-dbfc-7773-a04f-390a71290b62",
+      "predicate": "01a2b3fc-2c1f-736e-bb03-b4e8c8f42108"
+    },
+    {
+      "kind": "condition",
+      "operationId": "01a2b3fb-ac9c-762f-ad6d-ca701fb124e5",
+      "outcome": "01a2b3fb-dbfc-7776-96b8-4a3210e309ef",
+      "predicate": "01a2b3fc-2c1f-736e-bb03-b4e8c8f42108"
+    },
+    {
+      "kind": "condition",
+      "operationId": "01a2b3fb-ac9c-7630-a0d6-abf3b3e8a7e3",
+      "outcome": "01a2b3fb-dbfc-7779-99ee-14402f513d3c",
+      "predicate": "01a2b3fc-2c1f-736e-bb03-b4e8c8f42108"
+    },
+    {
+      "kind": "condition",
+      "operationId": "01a2b3fb-ac9c-7644-bc21-90d29ce43f14",
+      "outcome": "01a2b3fb-dbff-74d5-8e3f-1a3e8f373644",
+      "predicate": "01a2b3fc-2c1f-736f-9e0d-094679f9055b"
+    },
+    {
+      "kind": "condition",
+      "operationId": "01a2b3fb-ac9c-762e-82a4-b3862af4e55a",
+      "outcome": "01a2b3fb-dbfc-7774-923f-7e457fb488c0",
+      "predicate": "01a2b3fc-2c1f-7370-9f72-78c028472963"
+    },
+    {
+      "kind": "condition",
+      "operationId": "01a2b3fb-ac9c-7630-a0d6-abf3b3e8a7e3",
+      "outcome": "01a2b3fb-dbfc-777a-b8bb-034ceba9c376",
+      "predicate": "01a2b3fc-2c1f-7370-9f72-78c028472963"
+    },
+    {
+      "kind": "condition",
+      "operationId": "01a2b3fb-ac9c-7644-bc21-90d29ce43f14",
+      "outcome": "01a2b3fb-dbff-74d6-b56a-fd65611ef741",
+      "predicate": "01a2b3fc-2c1f-7370-9f72-78c028472963"
+    },
+    {
+      "kind": "condition",
+      "operationId": "01a2b3fb-ac9c-762f-ad6d-ca701fb124e5",
+      "outcome": "01a2b3fb-dbfc-7777-9799-d3451b3e38b6",
+      "predicate": "01a2b3fc-2c1f-7371-b6b3-4fc86a677ee9"
+    }
+  ],
+  "expression": {
+    "predicates": {
+      "01a2b3fc-2c1f-736e-bb03-b4e8c8f42108": {
+        "key": "changedResourceExists",
+        "predicate": {
+          "as": "r",
+          "holds": {
+            "args": [
+              {
+                "args": [
+                  {
+                    "field": "01a2b3fb-dbfc-776b-b141-32c211c7c206",
+                    "of": "r"
+                  },
+                  {
+                    "noun": "01a2b3fb-ac9c-762c-9dc7-9b6f9d5177c0"
+                  }
+                ],
+                "op": "eq"
+              }
+            ],
+            "op": "all"
+          },
+          "list": "01a2b3fb-ac9c-762b-bfb1-f3515a90a50b",
+          "op": "exists"
+        },
+        "title": "有這個資源"
+      },
+      "01a2b3fc-2c1f-736f-9e0d-094679f9055b": {
+        "key": "changedAssetExists",
+        "predicate": {
+          "as": "r",
+          "holds": {
+            "args": [
+              {
+                "args": [
+                  {
+                    "field": "01a2b3fb-dbfc-776b-b141-32c211c7c206",
+                    "of": "r"
+                  },
+                  {
+                    "noun": "01a2b3fb-ac9c-762c-9dc7-9b6f9d5177c0"
+                  }
+                ],
+                "op": "eq"
+              },
+              {
+                "args": [
+                  {
+                    "field": "01a2b3fb-dbfc-776c-8e24-50be249c8812",
+                    "of": "r"
+                  },
+                  {
+                    "literal": {
+                      "type": "enum",
+                      "value": "01a2b3fb-dbfc-776d-8584-859a9d43c53b"
+                    }
+                  }
+                ],
+                "op": "eq"
+              }
+            ],
+            "op": "all"
+          },
+          "list": "01a2b3fb-ac9c-762b-bfb1-f3515a90a50b",
+          "op": "exists"
+        },
+        "title": "有這個 Asset"
+      },
+      "01a2b3fc-2c1f-7370-9f72-78c028472963": {
+        "key": "changedResourceIsLive",
+        "predicate": {
+          "as": "r",
+          "holds": {
+            "args": [
+              {
+                "args": [
+                  {
+                    "field": "01a2b3fb-dbfc-776b-b141-32c211c7c206",
+                    "of": "r"
+                  },
+                  {
+                    "noun": "01a2b3fb-ac9c-762c-9dc7-9b6f9d5177c0"
+                  }
+                ],
+                "op": "eq"
+              },
+              {
+                "args": [
+                  {
+                    "field": "01a2b3fb-dbfc-7772-a7b8-62bf45b9786f",
+                    "of": "r"
+                  },
+                  {
+                    "literal": {
+                      "type": "boolean",
+                      "value": false
+                    }
+                  }
+                ],
+                "op": "eq"
+              }
+            ],
+            "op": "all"
+          },
+          "list": "01a2b3fb-ac9c-762b-bfb1-f3515a90a50b",
+          "op": "exists"
+        },
+        "title": "這個資源沒有刪除"
+      },
+      "01a2b3fc-2c1f-7371-b6b3-4fc86a677ee9": {
+        "key": "changedResourceIsDeleted",
+        "predicate": {
+          "as": "r",
+          "holds": {
+            "args": [
+              {
+                "args": [
+                  {
+                    "field": "01a2b3fb-dbfc-776b-b141-32c211c7c206",
+                    "of": "r"
+                  },
+                  {
+                    "noun": "01a2b3fb-ac9c-762c-9dc7-9b6f9d5177c0"
+                  }
+                ],
+                "op": "eq"
+              },
+              {
+                "args": [
+                  {
+                    "field": "01a2b3fb-dbfc-7772-a7b8-62bf45b9786f",
+                    "of": "r"
+                  },
+                  {
+                    "literal": {
+                      "type": "boolean",
+                      "value": true
+                    }
+                  }
+                ],
+                "op": "eq"
+              }
+            ],
+            "op": "all"
+          },
+          "list": "01a2b3fb-ac9c-762b-bfb1-f3515a90a50b",
+          "op": "exists"
+        },
+        "title": "這個資源已經刪除"
+      }
+    }
+  },
+  "id": "01a2b3fb-ac9c-7632-a635-f1fa5912bc81",
+  "notes": "出處：20 §4（D58）〔推得〕：標記只有加上和拿掉兩種動作。狀態不對時拒絕，不當成沒有事：owner 2026-12-26 的原則（specdesk#347），由協調者定。",
+  "parent": "01a2b3fb-ac9c-762a-8f9f-5d70a555f415",
+  "rank": "a1",
+  "statement": [
+    {
+      "text": "要處理的資源不存在時拒絕。已經刪除的不能再刪除一次，也不能改名或替換內容，要先復原；沒有刪除的不能復原。"
+    }
+  ]
+}

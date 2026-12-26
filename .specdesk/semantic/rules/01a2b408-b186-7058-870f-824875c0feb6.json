@@ -1,0 +1,110 @@
+{
+  "anchors": [
+    {
+      "kind": "condition",
+      "operationId": "01a2b408-b186-7057-943d-c7bc686debb7",
+      "outcome": "01a2b408-b18c-744b-86ef-a855ea5e160c",
+      "predicate": "01a2b432-758a-763f-ad16-1597db64d065"
+    },
+    {
+      "kind": "effect",
+      "operationId": "01a2b408-b186-7057-943d-c7bc686debb7",
+      "outcome": "01a2b408-b18d-758b-b740-1b57b7cb79ea"
+    }
+  ],
+  "expression": {
+    "effects": [
+      {
+        "outcome": "01a2b408-b18d-758b-b740-1b57b7cb79ea",
+        "set": {
+          "01a2b3fb-ac9c-766b-b491-cd1157220737": {
+            "record": {
+              "01a2b3fb-dc03-76e6-b91c-5e2ddea5f2e4": {
+                "noun": "01a2b408-b186-7056-a01d-b8cf6bc0c51c"
+              },
+              "01a2b3fb-dc03-76e7-97d0-ebf8f55e1987": {
+                "noun": "01a2b1cc-9914-71f8-92b0-bc9b59149f0b"
+              }
+            }
+          }
+        }
+      }
+    ],
+    "predicates": {
+      "01a2b408-d176-7259-91f2-568c6b3ac392": {
+        "key": "leaseIsOwn",
+        "predicate": {
+          "args": [
+            {
+              "args": [
+                {
+                  "noun": "01a2b3fb-ac9c-766b-b491-cd1157220737"
+                }
+              ],
+              "op": "isPresent"
+            },
+            {
+              "args": [
+                {
+                  "follow": [
+                    "01a2b3fb-dc03-76e6-b91c-5e2ddea5f2e4"
+                  ],
+                  "noun": "01a2b3fb-ac9c-766b-b491-cd1157220737"
+                },
+                {
+                  "noun": "01a2b408-b186-7056-a01d-b8cf6bc0c51c"
+                }
+              ],
+              "op": "eq"
+            }
+          ],
+          "op": "all"
+        },
+        "title": "租約是自己的"
+      },
+      "01a2b432-758a-763f-ad16-1597db64d065": {
+        "key": "leaseIsHeld",
+        "predicate": {
+          "args": [
+            {
+              "predicate": "01a2b408-d176-7259-91f2-568c6b3ac392"
+            },
+            {
+              "args": [
+                {
+                  "args": [
+                    {
+                      "noun": "01a2b1cc-9914-71f8-92b0-bc9b59149f0b"
+                    },
+                    {
+                      "follow": [
+                        "01a2b3fb-dc03-76e7-97d0-ebf8f55e1987"
+                      ],
+                      "noun": "01a2b3fb-ac9c-766b-b491-cd1157220737"
+                    }
+                  ],
+                  "op": "sub"
+                },
+                {
+                  "noun": "01a2b3fb-ac9c-766c-9f85-713e517ec6b2"
+                }
+              ],
+              "op": "lt"
+            }
+          ],
+          "op": "all"
+        },
+        "title": "租約是自己的，還沒過期"
+      }
+    }
+  },
+  "id": "01a2b408-b186-7058-870f-824875c0feb6",
+  "notes": "出處：20 §7、29 §5〔共識：D194〕；只更新自己的租約〔推得：D194〕；過期的不能更新：owner 2026-12-26 的原則（specdesk#347），由協調者定。「定期」只寫文字：間隔是實作細節。",
+  "parent": "01a2b3fb-ac9c-7669-9ae9-bfae8e9ef5f7",
+  "rank": "a3",
+  "statement": [
+    {
+      "text": "執行中的實例定期把自己的租約的心跳時間更新成現在。租約已經過期、是別的實例的，或已經不在時，不能更新，即使還沒有人接手。"
+    }
+  ]
+}

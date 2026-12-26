@@ -1,0 +1,63 @@
+{
+  "constrains": [
+    "01a276c4-ac9c-7101-a117-147770393b5f"
+  ],
+  "expression": {
+    "predicates": {
+      "01a2b3fc-2c1f-736a-92b5-c54c0f6592c2": {
+        "key": "noResourceDisappears",
+        "predicate": {
+          "as": "t",
+          "holds": {
+            "as": "m",
+            "holds": {
+              "args": [
+                {
+                  "args": [
+                    {
+                      "field": "01a2b3fb-dbfa-7213-8297-af39f091fc39",
+                      "of": "m"
+                    },
+                    {
+                      "field": "01a2b3fb-dbfa-7211-bd32-97b942f52b7b",
+                      "of": "t"
+                    }
+                  ],
+                  "op": "eq"
+                },
+                {
+                  "args": [
+                    {
+                      "field": "01a2b3fb-dbfa-7214-b2fe-7d4a8a3099f9",
+                      "of": "m"
+                    },
+                    {
+                      "field": "01a2b3fb-dbfa-7212-b936-1be9f104744a",
+                      "of": "t"
+                    }
+                  ],
+                  "op": "eq"
+                }
+              ],
+              "op": "all"
+            },
+            "list": "01a2b3fb-ac9c-761b-9e89-71dd56eaebea",
+            "op": "exists"
+          },
+          "list": "01a2b3fb-ac9c-761a-844d-747c09172302",
+          "op": "forall"
+        },
+        "title": "沒有資源不見"
+      }
+    }
+  },
+  "id": "01a2b3fb-ac9c-761c-bc3d-6c2add3f4256",
+  "notes": "出處：21 §4〔共識：D58、D321〕：這種情形是有人繞過服務直接刪檔。種類不會改變，因為 ID 由工具配發（D134）；Rule 換 Feature 不算換種類〔推得：D321、D336〕。屬於沒有啟用的模組的資源也一樣，因為停用時資料要留著（D82）：owner 2026-12-26 的原則（specdesk#347），由協調者定。擋 merge 由 merge 後的結果要通過檢查帶進合併前限制，所以 constrains Rule 01a276c4-ac9c-7101-a117-147770393b5f。",
+  "parent": "01a2b3fb-ac9c-7610-8522-6bd050dca5fc",
+  "rank": "a5",
+  "statement": [
+    {
+      "text": "目標分支上的資源，在 merge 的結果裡一定還在，軟刪除的也算在；整個不見，或同一個 ID 變成另一種資源時，不能 merge。"
+    }
+  ]
+}

@@ -1,0 +1,156 @@
+{
+  "demonstrates": [
+    "01a2b3fb-ac9c-761f-be3f-84867094b1e1"
+  ],
+  "examples": {
+    "expects": [
+      {
+        "id": "01a2b3fc-4b5a-73d3-b829-5eb6ce62ba29",
+        "source": {
+          "output": "01a2b3fc-2c3d-72e2-ab50-6808faf227f7"
+        }
+      }
+    ],
+    "inputs": [
+      {
+        "id": "01a2b3fc-4b5a-73d2-a0b0-37e12cc9a2f7",
+        "source": {
+          "noun": "01a2b3fb-ac9c-761e-8e52-e5e9552a9bcd"
+        }
+      },
+      {
+        "id": "01a2b432-79f9-745d-97c3-e48f1e5b4c9e",
+        "source": {
+          "noun": "01a2b432-6eed-7191-89c2-b0a0c528dacf"
+        }
+      }
+    ],
+    "rows": [
+      {
+        "expect": {
+          "01a2b3fc-4b5a-73d3-b829-5eb6ce62ba29": false
+        },
+        "id": "01a2b3fc-4b5a-73d4-8da6-7264eee07e89",
+        "source": "requirement",
+        "title": "正常的資源檔",
+        "values": {
+          "01a2b3fc-4b5a-73d2-a0b0-37e12cc9a2f7": "01a2b3fb-dbfa-7215-be7e-8bc40af8ffe7",
+          "01a2b432-79f9-745d-97c3-e48f1e5b4c9e": false
+        }
+      },
+      {
+        "expect": {
+          "01a2b3fc-4b5a-73d3-b829-5eb6ce62ba29": true
+        },
+        "id": "01a2b3fc-4b5a-73d5-bc9d-eed7ba0b53b0",
+        "source": "requirement",
+        "title": "多了一個 README",
+        "values": {
+          "01a2b3fc-4b5a-73d2-a0b0-37e12cc9a2f7": "01a2b3fb-dbfa-7216-962e-e8e49707d17c",
+          "01a2b432-79f9-745d-97c3-e48f1e5b4c9e": false
+        }
+      },
+      {
+        "expect": {
+          "01a2b3fc-4b5a-73d3-b829-5eb6ce62ba29": true
+        },
+        "id": "01a2b3fc-4b5a-73d6-8f5e-3836c94d093a",
+        "source": "requirement",
+        "title": "資料夾換成符號連結",
+        "values": {
+          "01a2b3fc-4b5a-73d2-a0b0-37e12cc9a2f7": "01a2b3fb-dbfa-7217-91b0-9283fe84187c",
+          "01a2b432-79f9-745d-97c3-e48f1e5b4c9e": false
+        }
+      },
+      {
+        "expect": {
+          "01a2b3fc-4b5a-73d3-b829-5eb6ce62ba29": true
+        },
+        "id": "01a2b3fc-4b5a-73d7-8a65-c1adc9a7f4d9",
+        "source": "requirement",
+        "title": "檔案讀不懂",
+        "values": {
+          "01a2b3fc-4b5a-73d2-a0b0-37e12cc9a2f7": "01a2b3fb-dbfa-7218-a473-839ae7a751c7",
+          "01a2b432-79f9-745d-97c3-e48f1e5b4c9e": false
+        }
+      },
+      {
+        "expect": {
+          "01a2b3fc-4b5a-73d3-b829-5eb6ce62ba29": true
+        },
+        "id": "01a2b3fc-4b5a-73d8-a2d8-e2ab02862be0",
+        "source": "requirement",
+        "title": "檔案太大",
+        "values": {
+          "01a2b3fc-4b5a-73d2-a0b0-37e12cc9a2f7": "01a2b3fb-dbfa-7219-901a-d47f5dc51690",
+          "01a2b432-79f9-745d-97c3-e48f1e5b4c9e": false
+        }
+      },
+      {
+        "expect": {
+          "01a2b3fc-4b5a-73d3-b829-5eb6ce62ba29": false
+        },
+        "id": "01a2b432-79fa-738b-bc71-bf23123968f3",
+        "source": "requirement",
+        "title": "UI 停用，有一個 View 檔讀不懂",
+        "values": {
+          "01a2b3fc-4b5a-73d2-a0b0-37e12cc9a2f7": "01a2b3fb-dbfa-7218-a473-839ae7a751c7",
+          "01a2b432-79f9-745d-97c3-e48f1e5b4c9e": true
+        }
+      },
+      {
+        "expect": {
+          "01a2b3fc-4b5a-73d3-b829-5eb6ce62ba29": false
+        },
+        "id": "01a2b432-79fa-738c-a661-4ffee7a7f1d8",
+        "source": "requirement",
+        "title": "UI 停用，檔案都正常",
+        "values": {
+          "01a2b3fc-4b5a-73d2-a0b0-37e12cc9a2f7": "01a2b3fb-dbfa-7215-be7e-8bc40af8ffe7",
+          "01a2b432-79f9-745d-97c3-e48f1e5b4c9e": true
+        }
+      }
+    ]
+  },
+  "given": [
+    {
+      "text": [
+        {
+          "text": "Workspace 的資源資料夾裡有一個項目："
+        },
+        {
+          "value": "01a2b3fc-4b5a-73d2-a0b0-37e12cc9a2f7"
+        },
+        {
+          "text": "，這個資料夾屬於沒有啟用的模組："
+        },
+        {
+          "value": "01a2b432-79f9-745d-97c3-e48f1e5b4c9e"
+        }
+      ]
+    }
+  ],
+  "id": "01a2b3fb-ac9c-7620-bd04-48edec29688f",
+  "then": [
+    {
+      "text": [
+        {
+          "text": "擋 merge："
+        },
+        {
+          "value": "01a2b3fc-4b5a-73d3-b829-5eb6ce62ba29"
+        }
+      ]
+    }
+  ],
+  "title": "資源資料夾裡多了別的檔案",
+  "when": [
+    {
+      "text": [
+        {
+          "text": "服務驗證 Workspace"
+        }
+      ]
+    }
+  ]
+}

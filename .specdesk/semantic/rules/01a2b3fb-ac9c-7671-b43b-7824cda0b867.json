@@ -1,0 +1,89 @@
+{
+  "anchors": [
+    {
+      "kind": "condition",
+      "operationId": "01a2b3fb-ac9c-766e-8178-02d400334a6e",
+      "outcome": "01a2b3fb-dc04-7173-8b21-4fa6430c8f97",
+      "predicate": "01a2b3fc-2c1f-737d-8d35-9989a752f388"
+    },
+    {
+      "kind": "effect",
+      "operationId": "01a2b3fb-ac9c-766e-8178-02d400334a6e",
+      "outcome": "01a2b3fb-dc04-7174-8e41-398cdcf4500b"
+    }
+  ],
+  "expression": {
+    "effects": [
+      {
+        "outcome": "01a2b3fb-dc04-7174-8e41-398cdcf4500b",
+        "set": {
+          "01a2b3fb-ac9c-766b-b491-cd1157220737": {
+            "record": {
+              "01a2b3fb-dc03-76e6-b91c-5e2ddea5f2e4": {
+                "noun": "01a2b3fb-ac9c-766d-b029-c692ff847e31"
+              },
+              "01a2b3fb-dc03-76e7-97d0-ebf8f55e1987": {
+                "noun": "01a2b1cc-9914-71f8-92b0-bc9b59149f0b"
+              }
+            }
+          }
+        }
+      }
+    ],
+    "predicates": {
+      "01a2b3fc-2c1f-737d-8d35-9989a752f388": {
+        "key": "databaseIsFree",
+        "predicate": {
+          "args": [
+            {
+              "args": [
+                {
+                  "args": [
+                    {
+                      "noun": "01a2b3fb-ac9c-766b-b491-cd1157220737"
+                    }
+                  ],
+                  "op": "isPresent"
+                }
+              ],
+              "op": "not"
+            },
+            {
+              "args": [
+                {
+                  "args": [
+                    {
+                      "noun": "01a2b1cc-9914-71f8-92b0-bc9b59149f0b"
+                    },
+                    {
+                      "follow": [
+                        "01a2b3fb-dc03-76e7-97d0-ebf8f55e1987"
+                      ],
+                      "noun": "01a2b3fb-ac9c-766b-b491-cd1157220737"
+                    }
+                  ],
+                  "op": "sub"
+                },
+                {
+                  "noun": "01a2b3fb-ac9c-766c-9f85-713e517ec6b2"
+                }
+              ],
+              "op": "gte"
+            }
+          ],
+          "op": "any"
+        },
+        "title": "資料庫沒有還有效的租約"
+      }
+    }
+  },
+  "id": "01a2b3fb-ac9c-7671-b43b-7824cda0b867",
+  "notes": "出處：20 §7、29 §5〔共識：D194〕。這擋住不同資料目錄的實例共用同一個資料庫；代價是當掉之後，要等租約過期才能重新啟動。剛好到有效時間算過期：owner 2026-12-26 的原則（specdesk#347），由協調者定。",
+  "parent": "01a2b3fb-ac9c-7669-9ae9-bfae8e9ef5f7",
+  "rank": "a1",
+  "statement": [
+    {
+      "text": "資料庫裡有別的實例的租約、而且還沒過期時，拒絕啟動，即使資料目錄不同也一樣；過期之後才能接手，換成自己的租約。"
+    }
+  ]
+}

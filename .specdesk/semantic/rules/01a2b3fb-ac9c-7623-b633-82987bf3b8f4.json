@@ -1,0 +1,34 @@
+{
+  "expression": {
+    "predicates": {
+      "01a2b3fc-2c1f-736b-bf6c-d2c87f515e5a": {
+        "key": "newResourceIdIsUuidV7",
+        "predicate": {
+          "args": [
+            {
+              "noun": "01a2b3fb-ac9c-7622-9a30-fa5302c2d972"
+            }
+          ],
+          "op": "matches",
+          "pattern": "[0-9a-f]{8}-[0-9a-f]{4}-7[0-9a-f]{3}-[89ab][0-9a-f]{3}-[0-9a-f]{12}"
+        },
+        "title": "配發的 ID 是小寫的 UUIDv7"
+      }
+    }
+  },
+  "id": "01a2b3fb-ac9c-7623-b633-82987bf3b8f4",
+  "notes": "出處：20 §3〔共識：D57、D134、D165〕。「和已有的都不同」由操作 uploadAsset 挑的 ID（fresh）檢查，其他資源的建立也一樣。Rule 不能指定 ID 在 Rule 01a28438-6612-708f-a321-794d2e564b47。資源裡面的元素另外有規定：帶回原本的 ID 可以保留身分（Rule 01a28416-f7d7-70d8-8011-827dc786bfb2）。〔缺口 #347-68｜只檢查一部分〕補好後：把 newResourceIdIsUuidV7 錨成 uploadAsset 結果 uploaded 的 choice，工具挑的 ID 才一定是 UUIDv7；現在這個 Predicate 只有例子列檢查。",
+  "parent": "01a2b3fb-ac9c-7621-9c15-723defdbcb3a",
+  "rank": "a0",
+  "statement": [
+    {
+      "text": "每個資源的內部 ID 由工具在建立時配發，是小寫的 "
+    },
+    {
+      "plain": "UUIDv7"
+    },
+    {
+      "text": "，和 Workspace 裡已有的都不同；呼叫端不能指定。"
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "anchors": [
+    {
+      "kind": "condition",
+      "operationId": "01a2b3fb-ac9c-7643-a642-b39d0822b3cc",
+      "outcome": "01a2b3fb-dbff-74d3-b84e-88540ed6c58a",
+      "predicate": "01a2b3fc-2c1f-7375-a971-349db94326d1"
+    },
+    {
+      "kind": "condition",
+      "operationId": "01a2b3fb-ac9c-7644-bc21-90d29ce43f14",
+      "outcome": "01a2b3fb-dbff-74d8-9de1-52c850959eee",
+      "predicate": "01a2b3fc-2c1f-7375-a971-349db94326d1"
+    }
+  ],
+  "expression": {
+    "predicates": {
+      "01a2b3fc-2c1f-7375-a971-349db94326d1": {
+        "key": "declaredTypeMatches",
+        "predicate": {
+          "args": [
+            {
+              "args": [
+                {
+                  "args": [
+                    {
+                      "follow": [
+                        "01a2b3fb-dbfe-7702-a778-e5bf08fd4e0f"
+                      ],
+                      "noun": "01a2b3fb-ac9c-7640-a023-8992749fb9b6"
+                    }
+                  ],
+                  "op": "isPresent"
+                }
+              ],
+              "op": "not"
+            },
+            {
+              "args": [
+                {
+                  "follow": [
+                    "01a2b3fb-dbfe-7702-a778-e5bf08fd4e0f"
+                  ],
+                  "noun": "01a2b3fb-ac9c-7640-a023-8992749fb9b6"
+                },
+                {
+                  "follow": [
+                    "01a2b3fb-dbfe-7701-a968-0025adc7f31a"
+                  ],
+                  "noun": "01a2b3fb-ac9c-7640-a023-8992749fb9b6"
+                }
+              ],
+              "op": "eq"
+            }
+          ],
+          "op": "any"
+        },
+        "title": "宣告的類型和內容相符"
+      }
+    }
+  },
+  "id": "01a2b3fb-ac9c-7646-9dba-9a4dd8f26272",
+  "notes": "出處：20 §8〔共識：D251〕只寫要有類型檢查，沒有寫檢查什麼；檢查內容：owner 2026-12-26 的原則（specdesk#347），由協調者定。認得出哪些類型是實作細節。",
+  "parent": "01a2b3fb-ac9c-763e-9458-d908513dead3",
+  "rank": "a2",
+  "statement": [
+    {
+      "text": "服務從內容認得出類型，而且和宣告的類型不同時，拒絕上傳和替換；認不出時照宣告的類型存。"
+    }
+  ]
+}

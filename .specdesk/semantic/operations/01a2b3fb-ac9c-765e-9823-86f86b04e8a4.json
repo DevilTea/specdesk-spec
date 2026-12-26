@@ -1,0 +1,46 @@
+{
+  "id": "01a2b3fb-ac9c-765e-9823-86f86b04e8a4",
+  "key": "initializeWorkspace",
+  "notes": "出處：20 §6（D56、D131）。一次寫入共同的部分（權限、revision、寫入序號、變更集要開著）在操作 01a2b1fd-d11b-7328-b3eb-82dc26fd8ac1。代碼和失敗的先後不是需求，RFC 沒有寫。〔缺口 #347-8｜換了寫法〕補好後：標明失敗之間沒有規定先後。",
+  "outcomes": [
+    {
+      "changes": [],
+      "code": "NOT_DEFAULT_BRANCH",
+      "id": "01a2b432-7050-7430-8b76-468823d8763c",
+      "key": "notDefaultBranch",
+      "kind": "failure",
+      "title": "目標不是預設分支"
+    },
+    {
+      "changes": [],
+      "code": "ALREADY_INITIALIZED",
+      "id": "01a2b3fb-dc02-7498-a061-077764a9a124",
+      "key": "alreadyInitialized",
+      "kind": "failure",
+      "title": "已經有 Workspace 了"
+    },
+    {
+      "changes": [],
+      "code": "WORKSPACE_GONE",
+      "id": "01a2b432-7050-7431-8dba-122624db8f2a",
+      "key": "workspaceGone",
+      "kind": "failure",
+      "title": "以前有過 Workspace，現在不見了"
+    },
+    {
+      "changes": [
+        "01a2b3fb-ac9c-765d-80a8-1283df1c00eb",
+        "01a2b3fb-ac9c-765b-8da0-7d5335960e3e"
+      ],
+      "code": "INITIALIZED",
+      "id": "01a2b3fb-dc02-7499-b41d-f184e768e645",
+      "key": "initialized",
+      "kind": "success",
+      "title": "已寫入 Workspace 的設定"
+    }
+  ],
+  "params": [
+    "01a2b3fb-ac9c-765c-bc97-48013cd5ccba"
+  ],
+  "title": "初始化 Workspace"
+}

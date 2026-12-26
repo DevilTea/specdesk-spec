@@ -1,0 +1,107 @@
+{
+  "decisionTable": {
+    "hitPolicy": "unique",
+    "id": "01a2b3fc-2c3c-76d7-9cb7-7540fc3cf29f",
+    "inputs": [
+      {
+        "id": "01a2b3fc-2c3d-72da-b424-3ccb93c74b47",
+        "source": {
+          "noun": "01a2b3fb-ac9c-7616-9290-7840bbc32f9f"
+        }
+      }
+    ],
+    "key": "dataPlacement",
+    "outputs": [
+      {
+        "id": "01a2b3fc-2c3d-72db-8aca-3c858400d0bc",
+        "key": "inGit",
+        "title": "存在 Git",
+        "type": {
+          "type": "boolean"
+        }
+      },
+      {
+        "id": "01a2b3fc-2c3d-72dc-86b1-dbe94505e0a0",
+        "key": "recomputable",
+        "title": "遺失之後可以重新算",
+        "type": {
+          "type": "boolean"
+        }
+      }
+    ],
+    "rules": [
+      {
+        "id": "01a2b3fc-2c3d-72dd-9786-8cc09f8d34dc",
+        "key": "authoritative",
+        "then": {
+          "01a2b3fc-2c3d-72db-8aca-3c858400d0bc": true,
+          "01a2b3fc-2c3d-72dc-86b1-dbe94505e0a0": false
+        },
+        "when": {
+          "01a2b3fc-2c3d-72da-b424-3ccb93c74b47": [
+            "01a2b3fb-dbf9-75a3-90cf-74a4592addb3",
+            "01a2b3fb-dbf9-75a4-b793-71c9cf9be21a"
+          ]
+        },
+        "why": [
+          {
+            "text": "已經定案的內容，Git 是唯一的權威來源。"
+          }
+        ]
+      },
+      {
+        "id": "01a2b3fc-2c3d-72de-a558-9815187c4511",
+        "key": "platformOwned",
+        "then": {
+          "01a2b3fc-2c3d-72db-8aca-3c858400d0bc": false,
+          "01a2b3fc-2c3d-72dc-86b1-dbe94505e0a0": false
+        },
+        "when": {
+          "01a2b3fc-2c3d-72da-b424-3ccb93c74b47": [
+            "01a2b3fb-dbf9-75a5-ba8a-67393867f7c3",
+            "01a2b3fb-dbf9-75a6-a8e2-21b777adde8d",
+            "01a2b3fb-dbf9-75a7-8e3f-6cb1de71349c",
+            "01a2b3fb-dbf9-75a8-9d01-922f8a199596",
+            "01a2b3fb-dbf9-75a9-b9bf-a5c696c59f9b",
+            "01a2b3fb-dbf9-75aa-a401-b3a88b079775"
+          ]
+        },
+        "why": [
+          {
+            "text": "營運用、機密或還在進行中的資料，不進 Git。"
+          }
+        ]
+      },
+      {
+        "id": "01a2b3fc-2c3d-72df-a3c6-0d5b0f9d2bfa",
+        "key": "derived",
+        "then": {
+          "01a2b3fc-2c3d-72db-8aca-3c858400d0bc": false,
+          "01a2b3fc-2c3d-72dc-86b1-dbe94505e0a0": true
+        },
+        "when": {
+          "01a2b3fc-2c3d-72da-b424-3ccb93c74b47": [
+            "01a2b3fb-dbf9-75ab-897b-205957cf01fa",
+            "01a2b3fb-dbf9-75ac-8e1b-5f6b7cce8c41",
+            "01a2b3fb-dbf9-75ad-aeea-e5f05e554b3e"
+          ]
+        },
+        "why": [
+          {
+            "text": "從規格算出來的，不是權威。"
+          }
+        ]
+      }
+    ],
+    "title": "每種資料放哪裡"
+  },
+  "id": "01a2b3fb-ac9c-7617-aa0c-920269d64069",
+  "notes": "出處：20 §1「Git-native」「兩層儲存」、§2.1〔共識：D72、D115、D120〕；證據不進 Git〔共識：D61〕；證明的結果只放在記憶體〔推得：D72、D499〕。資料庫由平台全部的專案共用，用專案 ID 區分，不放在 repo 的工作目錄裡（D120）。20 §2.1 說資料庫遺失時只失去進行中的討論和操作紀錄；帳號、token 和 Git 認證沒有別的來源，25 §2 要求備份資料庫，所以這裡也算重新算不出來：owner 2026-12-26 的原則（specdesk#347），由協調者定。職責不進 Git 在 Rule 01a2b2ce-ac9f-73c8-8a76-0450f1b4a861；資料庫和 Git 不一致時以 Git 為準在 Rule 01a2b2ac-0655-77b6-a877-86b89d362d1b。",
+  "parent": "01a2b3fb-ac9c-7610-8522-6bd050dca5fc",
+  "rank": "a4",
+  "statement": [
+    {
+      "text": "規格內容和已經歸檔的留言串一律在 Git，資料庫不是它們的權威來源。平台自己的資料不進 Git：進行中的協作、帳號和機密、操作紀錄和交易日誌遺失就沒有了，從規格算出來的資料可以重新算。"
+    }
+  ]
+}

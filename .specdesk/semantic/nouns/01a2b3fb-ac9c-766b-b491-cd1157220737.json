@@ -1,0 +1,33 @@
+{
+  "definition": [
+    {
+      "text": "資料庫裡記的一筆：哪一個實例在用這個資料庫，和它上一次心跳的時間。沒有實例在用時沒有值。"
+    }
+  ],
+  "id": "01a2b3fb-ac9c-766b-b491-cd1157220737",
+  "key": "instanceLease",
+  "notes": "出處：20 §7、29 §5（D194）。",
+  "title": "實例租約",
+  "type": {
+    "fields": [
+      {
+        "id": "01a2b3fb-dc03-76e6-b91c-5e2ddea5f2e4",
+        "key": "instance",
+        "title": "實例 ID",
+        "type": {
+          "type": "text"
+        }
+      },
+      {
+        "id": "01a2b3fb-dc03-76e7-97d0-ebf8f55e1987",
+        "key": "heartbeatAt",
+        "title": "上一次心跳的時間",
+        "type": {
+          "type": "instant"
+        }
+      }
+    ],
+    "optional": true,
+    "type": "record"
+  }
+}

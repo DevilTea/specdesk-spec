@@ -1,0 +1,133 @@
+{
+  "decisionTable": {
+    "hitPolicy": "unique",
+    "id": "01a2b3fc-2c3d-72e5-9418-6e5e5b6126ab",
+    "inputs": [
+      {
+        "id": "01a2b3fc-2c3d-72e6-b034-aa7b2f9a78e1",
+        "source": {
+          "noun": "01a2b3fb-ac9c-7627-82b6-ef01349d7e24"
+        }
+      }
+    ],
+    "key": "nameHandling",
+    "outputs": [
+      {
+        "id": "01a2b3fc-2c3d-72e7-9637-2808e591910b",
+        "key": "referredBy",
+        "title": "引用存什麼",
+        "type": {
+          "type": "enum",
+          "values": [
+            {
+              "id": "01a2b3fc-2c3d-72e8-93f0-9f8111f59394",
+              "title": "內部 ID",
+              "value": "internalId"
+            },
+            {
+              "id": "01a2b3fc-2c3d-72e9-b8c6-c3468fc30b8e",
+              "title": "名稱",
+              "value": "name"
+            }
+          ]
+        }
+      },
+      {
+        "id": "01a2b3fc-2c3d-72ea-ae7b-c6a96d95141a",
+        "key": "renamedBy",
+        "title": "怎麼改名",
+        "type": {
+          "type": "enum",
+          "values": [
+            {
+              "id": "01a2b3fc-2c3d-72eb-b4fa-7ac396b57724",
+              "title": "直接改",
+              "value": "plainEdit"
+            },
+            {
+              "id": "01a2b3fc-2c3d-72ec-8528-e55c8e0cded8",
+              "title": "原子的改名操作",
+              "value": "atomicRename"
+            },
+            {
+              "id": "01a2b3fc-2c3d-72ed-b6bd-c62cad4b8eb0",
+              "title": "specdesk 改不了",
+              "value": "notInSpecdesk"
+            }
+          ]
+        }
+      }
+    ],
+    "rules": [
+      {
+        "id": "01a2b3fc-2c3d-72ee-aeff-a877ba09757a",
+        "key": "ownNames",
+        "then": {
+          "01a2b3fc-2c3d-72e7-9637-2808e591910b": "01a2b3fc-2c3d-72e8-93f0-9f8111f59394",
+          "01a2b3fc-2c3d-72ea-ae7b-c6a96d95141a": "01a2b3fc-2c3d-72eb-b4fa-7ac396b57724"
+        },
+        "when": {
+          "01a2b3fc-2c3d-72e6-b034-aa7b2f9a78e1": [
+            "01a2b3fb-dbfb-73e6-b6e9-6343adf2167c",
+            "01a2b3fb-dbfb-73e7-98a4-285f3f8bef62",
+            "01a2b3fb-dbfb-73e8-bd4d-2d23b14ca2df",
+            "01a2b3fb-dbfb-73e9-867c-ad73896598ae",
+            "01a2b3fb-dbfb-73ea-b29b-5b907175f31c"
+          ]
+        }
+      },
+      {
+        "id": "01a2b3fc-2c3d-72ef-ae68-44c7a4125088",
+        "key": "contractNames",
+        "then": {
+          "01a2b3fc-2c3d-72e7-9637-2808e591910b": "01a2b3fc-2c3d-72e9-b8c6-c3468fc30b8e",
+          "01a2b3fc-2c3d-72ea-ae7b-c6a96d95141a": "01a2b3fc-2c3d-72ec-8528-e55c8e0cded8"
+        },
+        "when": {
+          "01a2b3fc-2c3d-72e6-b034-aa7b2f9a78e1": [
+            "01a2b3fb-dbfb-73eb-84ee-d06a9bb1866c",
+            "01a2b3fb-dbfb-73ec-9576-84ec026306db",
+            "01a2b3fb-dbfb-73ed-b8cd-aa2caeb5aee6"
+          ]
+        },
+        "why": [
+          {
+            "text": "產品的程式碼用的就是這個名稱。"
+          }
+        ]
+      },
+      {
+        "id": "01a2b3fc-2c3d-72f0-8984-1a216d723132",
+        "key": "packageNames",
+        "then": {
+          "01a2b3fc-2c3d-72e7-9637-2808e591910b": "01a2b3fc-2c3d-72e9-b8c6-c3468fc30b8e",
+          "01a2b3fc-2c3d-72ea-ae7b-c6a96d95141a": "01a2b3fc-2c3d-72ed-b6bd-c62cad4b8eb0"
+        },
+        "when": {
+          "01a2b3fc-2c3d-72e6-b034-aa7b2f9a78e1": "01a2b3fb-dbfb-73ee-b1dd-d408fe4247cb"
+        },
+        "why": [
+          {
+            "text": "由外部的套件定義。"
+          }
+        ]
+      }
+    ],
+    "title": "名稱怎麼引用、怎麼改"
+  },
+  "id": "01a2b3fb-ac9c-7628-a351-8b965afc2dae",
+  "notes": "出處：20 §3〔共識：D57、D79、D108、D323、D324、D445、D475〕；操作的 key〔推得：D324、D463〕。各自的改名在 Rule 01a28686-9afb-768c-bb90-0bc0303e6ae3（i18n key）、01a28686-9afb-768d-a2ea-9f49a93ba7e9（Locale）、01a2b2d9-2632-7324-a7c5-dc1dfc009528（operationId）、01a28416-f7d7-70d4-834c-6aa09d331647（定義的 key）。套件換版本時靠影響分析找出受影響的地方（Rule 01a28650-37f7-70ff-bd10-418e1c778360）。引用 operationId 時另外帶文件的內部 ID（Rule 01a2b2d9-2632-731f-8602-bb5b22515859）。〔缺口 #347-67｜沒有寫〕補好後：加上性質「引用存名稱時，不能直接改名」，讀 nameHandling 的兩個輸出；現在由例子列檢查每一種名稱。",
+  "parent": "01a2b3fb-ac9c-7621-9c15-723defdbcb3a",
+  "rank": "a2",
+  "statement": [
+    {
+      "text": "引用存內部 ID 的東西，名稱可以直接改，引用方不用動。名稱本身就是契約的只有 "
+    },
+    {
+      "plain": "i18n"
+    },
+    {
+      "text": " key、Locale 標籤和 API 的 operationId：引用存名稱，只能用原子的改名操作，同時更新所有內部引用。Design System 套件宣告的名稱由套件決定，specdesk 改不了。"
+    }
+  ]
+}

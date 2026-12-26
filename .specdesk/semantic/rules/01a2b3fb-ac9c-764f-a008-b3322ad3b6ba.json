@@ -1,0 +1,128 @@
+{
+  "expression": {
+    "formulas": {
+      "01a2b3fc-2c1f-7378-8c14-8efc51770e21": {
+        "expression": {
+          "as": "r",
+          "list": "01a2b3fb-ac9c-762b-bfb1-f3515a90a50b",
+          "op": "collect",
+          "where": {
+            "args": [
+              {
+                "args": [
+                  {
+                    "field": "01a2b3fb-dbfc-776c-8e24-50be249c8812",
+                    "of": "r"
+                  },
+                  {
+                    "literal": {
+                      "type": "enum",
+                      "value": "01a2b3fb-dbfc-776d-8584-859a9d43c53b"
+                    }
+                  }
+                ],
+                "op": "eq"
+              },
+              {
+                "args": [
+                  {
+                    "field": "01a2b3fb-dbfc-7772-a7b8-62bf45b9786f",
+                    "of": "r"
+                  },
+                  {
+                    "literal": {
+                      "type": "boolean",
+                      "value": false
+                    }
+                  }
+                ],
+                "op": "eq"
+              },
+              {
+                "args": [
+                  {
+                    "as": "x",
+                    "holds": {
+                      "args": [
+                        {
+                          "args": [
+                            {
+                              "field": "01a2b3fb-dc01-723e-95de-6d597db57813",
+                              "of": "x"
+                            },
+                            {
+                              "field": "01a2b3fb-dbfc-776b-b141-32c211c7c206",
+                              "of": "r"
+                            }
+                          ],
+                          "op": "eq"
+                        },
+                        {
+                          "as": "s",
+                          "holds": {
+                            "args": [
+                              {
+                                "args": [
+                                  {
+                                    "field": "01a2b3fb-dbfc-776b-b141-32c211c7c206",
+                                    "of": "s"
+                                  },
+                                  {
+                                    "field": "01a2b3fb-dc01-723d-9353-2569337f84e0",
+                                    "of": "x"
+                                  }
+                                ],
+                                "op": "eq"
+                              },
+                              {
+                                "args": [
+                                  {
+                                    "field": "01a2b3fb-dbfc-7772-a7b8-62bf45b9786f",
+                                    "of": "s"
+                                  },
+                                  {
+                                    "literal": {
+                                      "type": "boolean",
+                                      "value": false
+                                    }
+                                  }
+                                ],
+                                "op": "eq"
+                              }
+                            ],
+                            "op": "all"
+                          },
+                          "list": "01a2b3fb-ac9c-762b-bfb1-f3515a90a50b",
+                          "op": "exists"
+                        }
+                      ],
+                      "op": "all"
+                    },
+                    "list": "01a2b3fb-ac9c-764d-8139-f0c80f0718ca",
+                    "op": "exists"
+                  }
+                ],
+                "op": "not"
+              }
+            ],
+            "op": "all"
+          }
+        },
+        "key": "unreferencedAssets",
+        "title": "沒有引用的 Asset",
+        "type": {
+          "noun": "01a2b3fb-ac9c-762b-bfb1-f3515a90a50b"
+        }
+      }
+    }
+  },
+  "id": "01a2b3fb-ac9c-764f-a008-b3322ad3b6ba",
+  "notes": "出處：20 §8「沒有引用的 Asset」〔共識：D115〕。主題和草圖的引用也算。已軟刪除的資源還留著引用時算不算，不算：owner 2026-12-26 的原則（specdesk#347），由協調者定。「不會自動清掉」只寫文字：沒有這樣的操作。",
+  "parent": "01a2b3fb-ac9c-763e-9458-d908513dead3",
+  "rank": "a8",
+  "statement": [
+    {
+      "text": "沒有任何資源引用的 Asset 不會自動清掉；Workbench 把它們列出來，要刪除時走軟刪除。"
+    }
+  ]
+}

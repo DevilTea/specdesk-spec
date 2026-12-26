@@ -1,0 +1,130 @@
+{
+  "demonstrates": [
+    "01a28417-9ea6-7658-83ba-259959d6f921",
+    "01a2b3fb-ac9c-763b-857e-f8aecc0f18c4"
+  ],
+  "examples": {
+    "expects": [
+      {
+        "id": "01a2b3fc-4b5b-7316-917f-e9d87008ffcf",
+        "source": {
+          "formula": "01a2b3fc-2c1f-7373-a5b5-e15da3c2745d"
+        }
+      }
+    ],
+    "inputs": [
+      {
+        "id": "01a2b3fc-4b5b-7314-9deb-91f51737466b",
+        "source": {
+          "noun": "01a2b3fb-ac9c-763a-af3e-7c594b553978"
+        }
+      },
+      {
+        "id": "01a2b3fc-4b5b-7315-806e-dcd3a56141ec",
+        "source": {
+          "noun": "01a2b3fb-ac9c-762b-bfb1-f3515a90a50b"
+        }
+      }
+    ],
+    "rows": [
+      {
+        "expect": {
+          "01a2b3fc-4b5b-7316-917f-e9d87008ffcf": "01a28417-9ea8-70f3-b8a3-6eefc4aec737"
+        },
+        "id": "01a2b3fc-4b5b-7317-ac3f-ce253089520e",
+        "source": "requirement",
+        "title": "X 已刪除",
+        "values": {
+          "01a2b3fc-4b5b-7314-9deb-91f51737466b": "X",
+          "01a2b3fc-4b5b-7315-806e-dcd3a56141ec": [
+            {
+              "01a2b3fb-dbfc-776b-b141-32c211c7c206": "X",
+              "01a2b3fb-dbfc-776c-8e24-50be249c8812": "01a2b3fb-dbfc-7770-bd74-4b45ee8d573d",
+              "01a2b3fb-dbfc-7771-bd01-1d5f2bf30593": "舊的流程",
+              "01a2b3fb-dbfc-7772-a7b8-62bf45b9786f": true
+            }
+          ]
+        }
+      },
+      {
+        "expect": {
+          "01a2b3fc-4b5b-7316-917f-e9d87008ffcf": "01a28417-9ea8-70f0-8664-354c61042e24"
+        },
+        "id": "01a2b3fc-4b5b-7318-afe3-f199c91b2759",
+        "source": "requirement",
+        "title": "甲還沒有 merge",
+        "values": {
+          "01a2b3fc-4b5b-7314-9deb-91f51737466b": "X",
+          "01a2b3fc-4b5b-7315-806e-dcd3a56141ec": [
+            {
+              "01a2b3fb-dbfc-776b-b141-32c211c7c206": "X",
+              "01a2b3fb-dbfc-776c-8e24-50be249c8812": "01a2b3fb-dbfc-7770-bd74-4b45ee8d573d",
+              "01a2b3fb-dbfc-7771-bd01-1d5f2bf30593": "舊的流程",
+              "01a2b3fb-dbfc-7772-a7b8-62bf45b9786f": false
+            }
+          ]
+        }
+      },
+      {
+        "expect": {
+          "01a2b3fc-4b5b-7316-917f-e9d87008ffcf": "01a28417-9ea8-70f2-ba83-48469e926c4f"
+        },
+        "id": "01a2b3fc-4b5b-7319-b6a7-01a274fae774",
+        "source": "requirement",
+        "title": "X 的檔案被直接刪掉",
+        "values": {
+          "01a2b3fc-4b5b-7314-9deb-91f51737466b": "X",
+          "01a2b3fc-4b5b-7315-806e-dcd3a56141ec": [
+            {
+              "01a2b3fb-dbfc-776b-b141-32c211c7c206": "A",
+              "01a2b3fb-dbfc-776c-8e24-50be249c8812": "01a2b3fb-dbfc-7770-bd74-4b45ee8d573d",
+              "01a2b3fb-dbfc-7771-bd01-1d5f2bf30593": "首頁",
+              "01a2b3fb-dbfc-7772-a7b8-62bf45b9786f": false
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "given": [
+    {
+      "text": [
+        {
+          "text": "變更集甲刪除 X，變更集乙新增指到 "
+        },
+        {
+          "value": "01a2b3fc-4b5b-7314-9deb-91f51737466b"
+        },
+        {
+          "text": " 的引用"
+        }
+      ]
+    }
+  ],
+  "id": "01a2b3fb-ac9c-763c-b7ae-b0f8cc485c19",
+  "then": [
+    {
+      "text": [
+        {
+          "text": "目標的情形是 "
+        },
+        {
+          "value": "01a2b3fc-4b5b-7316-917f-e9d87008ffcf"
+        }
+      ]
+    }
+  ],
+  "title": "一個變更集刪掉 X，另一個新增指到 X 的引用",
+  "when": [
+    {
+      "text": [
+        {
+          "text": "甲先 merge，乙同步之後看到的資源是 "
+        },
+        {
+          "value": "01a2b3fc-4b5b-7315-806e-dcd3a56141ec"
+        }
+      ]
+    }
+  ]
+}

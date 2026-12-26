@@ -1,0 +1,140 @@
+{
+  "demonstrates": [
+    "01a2b3fb-ac9c-7651-abf0-f8cb416b79e2"
+  ],
+  "examples": {
+    "expects": [
+      {
+        "id": "01a2b3fc-4b5c-7570-b2c4-35ad746dca6b",
+        "source": {
+          "predicate": "01a2b3fc-2c1f-7379-97a9-5630d7f8ef83"
+        }
+      }
+    ],
+    "inputs": [
+      {
+        "id": "01a2b3fc-4b5c-756f-b394-1de33c8cb29d",
+        "source": {
+          "noun": "01a2b3fb-ac9c-7650-8fbe-a2a9a3828643"
+        }
+      }
+    ],
+    "rows": [
+      {
+        "expect": {
+          "01a2b3fc-4b5c-7570-b2c4-35ad746dca6b": true
+        },
+        "id": "01a2b3fc-4b5c-7571-b72f-17f1d2985c15",
+        "source": "requirement",
+        "title": "沒有改過",
+        "values": {
+          "01a2b3fc-4b5c-756f-b394-1de33c8cb29d": {
+            "01a2b3fb-dc01-723f-b256-cb09746e403a": "500",
+            "01a2b3fb-dc01-7240-9ecf-2e9118f9fd39": "d1",
+            "01a2b3fb-dc01-7241-9957-79cb2f7cad08": "500",
+            "01a2b3fb-dc01-7242-b43f-0c74048ab215": "d1"
+          }
+        }
+      },
+      {
+        "expect": {
+          "01a2b3fc-4b5c-7570-b2c4-35ad746dca6b": false
+        },
+        "id": "01a2b3fc-4b5c-7572-a10f-715463af0ccc",
+        "source": "requirement",
+        "title": "換行被轉換，大小和 digest 都不同",
+        "values": {
+          "01a2b3fc-4b5c-756f-b394-1de33c8cb29d": {
+            "01a2b3fb-dc01-723f-b256-cb09746e403a": "500",
+            "01a2b3fb-dc01-7240-9ecf-2e9118f9fd39": "d1",
+            "01a2b3fb-dc01-7241-9957-79cb2f7cad08": "512",
+            "01a2b3fb-dc01-7242-b43f-0c74048ab215": "d2"
+          }
+        }
+      },
+      {
+        "expect": {
+          "01a2b3fc-4b5c-7570-b2c4-35ad746dca6b": false
+        },
+        "id": "01a2b3fc-4b5c-7573-b642-8a6c6e8bfbb9",
+        "source": "requirement",
+        "title": "大小相同，內容不同",
+        "values": {
+          "01a2b3fc-4b5c-756f-b394-1de33c8cb29d": {
+            "01a2b3fb-dc01-723f-b256-cb09746e403a": "500",
+            "01a2b3fb-dc01-7240-9ecf-2e9118f9fd39": "d1",
+            "01a2b3fb-dc01-7241-9957-79cb2f7cad08": "500",
+            "01a2b3fb-dc01-7242-b43f-0c74048ab215": "d2"
+          }
+        }
+      },
+      {
+        "expect": {
+          "01a2b3fc-4b5c-7570-b2c4-35ad746dca6b": false
+        },
+        "id": "01a2b401-5103-76f0-9b49-8d0f5a710295",
+        "source": "requirement",
+        "title": "只有記的大小寫錯，多一個位元組",
+        "values": {
+          "01a2b3fc-4b5c-756f-b394-1de33c8cb29d": {
+            "01a2b3fb-dc01-723f-b256-cb09746e403a": "501",
+            "01a2b3fb-dc01-7240-9ecf-2e9118f9fd39": "d1",
+            "01a2b3fb-dc01-7241-9957-79cb2f7cad08": "500",
+            "01a2b3fb-dc01-7242-b43f-0c74048ab215": "d1"
+          }
+        }
+      },
+      {
+        "expect": {
+          "01a2b3fc-4b5c-7570-b2c4-35ad746dca6b": false
+        },
+        "id": "01a2b401-5103-76f1-8eda-92a1150147d1",
+        "source": "requirement",
+        "title": "只有記的大小寫錯，少一個位元組",
+        "values": {
+          "01a2b3fc-4b5c-756f-b394-1de33c8cb29d": {
+            "01a2b3fb-dc01-723f-b256-cb09746e403a": "499",
+            "01a2b3fb-dc01-7240-9ecf-2e9118f9fd39": "d1",
+            "01a2b3fb-dc01-7241-9957-79cb2f7cad08": "500",
+            "01a2b3fb-dc01-7242-b43f-0c74048ab215": "d1"
+          }
+        }
+      }
+    ]
+  },
+  "given": [
+    {
+      "text": [
+        {
+          "text": "規格 repo 的設定會轉換換行，有人在 specdesk 以外 commit 了 Asset 的檔案"
+        }
+      ]
+    }
+  ],
+  "id": "01a2b3fb-ac9c-7658-be51-2f4ccdbeb4bd",
+  "then": [
+    {
+      "text": [
+        {
+          "text": "中繼資料和內容一致："
+        },
+        {
+          "value": "01a2b3fc-4b5c-7570-b2c4-35ad746dca6b"
+        }
+      ]
+    }
+  ],
+  "title": "Git 裡的檔案被換行設定改過",
+  "when": [
+    {
+      "text": [
+        {
+          "text": "服務驗證 merge 的結果，Asset 的檔案是 "
+        },
+        {
+          "value": "01a2b3fc-4b5c-756f-b394-1de33c8cb29d"
+        }
+      ]
+    }
+  ]
+}
