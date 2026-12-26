@@ -1,0 +1,151 @@
+{
+  "demonstrates": [
+    "01a2b262-d3c1-723d-a9c7-07303921d77a"
+  ],
+  "examples": {
+    "expects": [
+      {
+        "id": "01a2b272-ead3-744f-af4b-515fc8f0866a",
+        "source": {
+          "output": "01a2b263-3172-7140-90b3-981614385dea"
+        }
+      },
+      {
+        "id": "01a2b272-ead3-7450-a901-9baacf4a2e55",
+        "source": {
+          "formula": "01a2b263-315e-751e-8fdc-12e7cabff785"
+        }
+      }
+    ],
+    "inputs": [
+      {
+        "id": "01a2b272-ead3-744c-b642-16affe4704c1",
+        "source": {
+          "noun": "01a2b262-d3c1-7235-bc7e-f6322a0ffb34"
+        }
+      },
+      {
+        "id": "01a2b272-ead3-744d-893a-7712a4715a5c",
+        "source": {
+          "noun": "01a2b262-d3c1-7236-b8da-bedceb9fabb1"
+        }
+      },
+      {
+        "id": "01a2b272-ead3-744e-a25b-26bf58fa09da",
+        "source": {
+          "noun": "01a2b262-d3c1-7237-8d6c-cbb4e3e623d5"
+        }
+      }
+    ],
+    "rows": [
+      {
+        "expect": {
+          "01a2b272-ead3-744f-af4b-515fc8f0866a": true,
+          "01a2b272-ead3-7450-a901-9baacf4a2e55": "01a2b21d-770a-7262-8bfe-4875e6a571e3"
+        },
+        "id": "01a2b272-ead3-7451-b22c-e968a7bc2127",
+        "source": "requirement",
+        "title": "範例資料單獨存在，找不到",
+        "values": {
+          "01a2b272-ead3-744c-b642-16affe4704c1": "01a2b263-0801-76b2-9dca-6e978c2d6feb",
+          "01a2b272-ead3-744d-893a-7712a4715a5c": "w9",
+          "01a2b272-ead3-744e-a25b-26bf58fa09da": [
+            "w1",
+            "w2"
+          ]
+        }
+      },
+      {
+        "expect": {
+          "01a2b272-ead3-744f-af4b-515fc8f0866a": true,
+          "01a2b272-ead3-7450-a901-9baacf4a2e55": "01a2b21d-770a-7261-9e03-d27b2f63fd88"
+        },
+        "id": "01a2b272-ead3-7452-b4c7-3e0cedf45b5a",
+        "source": "derived",
+        "title": "範例資料單獨存在，找得到",
+        "values": {
+          "01a2b272-ead3-744c-b642-16affe4704c1": "01a2b263-0801-76b2-9dca-6e978c2d6feb",
+          "01a2b272-ead3-744d-893a-7712a4715a5c": "w1",
+          "01a2b272-ead3-744e-a25b-26bf58fa09da": [
+            "w1",
+            "w2"
+          ]
+        }
+      },
+      {
+        "expect": {
+          "01a2b272-ead3-744f-af4b-515fc8f0866a": true,
+          "01a2b272-ead3-7450-a901-9baacf4a2e55": "01a2b21d-770a-7262-8bfe-4875e6a571e3"
+        },
+        "id": "01a2b272-ead3-7453-9055-bb7b07ab2d57",
+        "source": "derived",
+        "title": "例子列，找不到",
+        "values": {
+          "01a2b272-ead3-744c-b642-16affe4704c1": "01a2b263-0801-76b0-8922-bc7f425271bd",
+          "01a2b272-ead3-744d-893a-7712a4715a5c": "w9",
+          "01a2b272-ead3-744e-a25b-26bf58fa09da": [
+            "w1",
+            "w2"
+          ]
+        }
+      }
+    ]
+  },
+  "given": [
+    {
+      "text": [
+        {
+          "text": "widgets 的 ref 欄位 parent 指到 widgets 自己；這份 widgets 的識別值有 "
+        },
+        {
+          "value": "01a2b272-ead3-744e-a25b-26bf58fa09da"
+        }
+      ]
+    }
+  ],
+  "id": "01a2b272-9b06-7201-a7ee-d9c7986e50ae",
+  "then": [
+    {
+      "text": [
+        {
+          "text": "檢查這個 ref："
+        },
+        {
+          "value": "01a2b272-ead3-744f-af4b-515fc8f0866a"
+        },
+        {
+          "text": "；診斷："
+        },
+        {
+          "value": "01a2b272-ead3-7450-a901-9baacf4a2e55"
+        }
+      ]
+    }
+  ],
+  "title": "指向自己這份清單的 ref",
+  "when": [
+    {
+      "text": [
+        {
+          "text": "其中一筆的 parent 寫 "
+        },
+        {
+          "value": "01a2b272-ead3-744d-893a-7712a4715a5c"
+        },
+        {
+          "text": "，情形是 "
+        },
+        {
+          "value": "01a2b272-ead3-744c-b642-16affe4704c1"
+        }
+      ]
+    },
+    {
+      "text": [
+        {
+          "text": "執行 validate"
+        }
+      ]
+    }
+  ]
+}

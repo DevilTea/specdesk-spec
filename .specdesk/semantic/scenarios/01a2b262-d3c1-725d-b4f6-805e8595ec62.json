@@ -1,0 +1,108 @@
+{
+  "demonstrates": [
+    "01a2b262-d3c1-7231-8321-159e2bbbd220"
+  ],
+  "examples": {
+    "expects": [
+      {
+        "id": "01a2b263-404f-77a2-84ce-61cf95b1d12d",
+        "source": {
+          "output": "01a2b263-3172-7130-9381-7d78b489d232"
+        }
+      },
+      {
+        "id": "01a2b263-404f-77a3-9a56-3d31165f2c99",
+        "source": {
+          "output": "01a2b263-3172-7131-aa36-4d4ca9baed3e"
+        }
+      }
+    ],
+    "inputs": [
+      {
+        "id": "01a2b263-404f-77a1-83a5-ea73fef9a105",
+        "source": {
+          "noun": "01a2b262-d3c1-722b-b2bd-20ba7c8bb0f0"
+        }
+      }
+    ],
+    "rows": [
+      {
+        "expect": {
+          "01a2b263-404f-77a2-84ce-61cf95b1d12d": "01a2b21d-770a-7261-9e03-d27b2f63fd88",
+          "01a2b263-404f-77a3-9a56-3d31165f2c99": true
+        },
+        "id": "01a2b263-404f-77a4-b7fd-b4bb9acf4d19",
+        "source": "requirement",
+        "title": "欄位還在",
+        "values": {
+          "01a2b263-404f-77a1-83a5-ea73fef9a105": "01a2b263-0800-7598-8563-7985e7c3a884"
+        }
+      },
+      {
+        "expect": {
+          "01a2b263-404f-77a2-84ce-61cf95b1d12d": "01a2b21d-770a-7262-8bfe-4875e6a571e3",
+          "01a2b263-404f-77a3-9a56-3d31165f2c99": false
+        },
+        "id": "01a2b263-404f-77a5-bd9d-b1b0eec724c6",
+        "source": "requirement",
+        "title": "decisionTableFile 拿掉了那個欄位",
+        "values": {
+          "01a2b263-404f-77a1-83a5-ea73fef9a105": "01a2b263-0800-7599-b3e8-4b2f9b274881"
+        }
+      },
+      {
+        "expect": {
+          "01a2b263-404f-77a2-84ce-61cf95b1d12d": "01a2b21d-770a-7262-8bfe-4875e6a571e3",
+          "01a2b263-404f-77a3-9a56-3d31165f2c99": false
+        },
+        "id": "01a2b263-404f-77a6-a984-a06d3a25ae0a",
+        "source": "requirement",
+        "title": "放寬的是清單的識別欄位",
+        "values": {
+          "01a2b263-404f-77a1-83a5-ea73fef9a105": "01a2b263-0800-759a-bba6-3de87d184bfc"
+        }
+      }
+    ]
+  },
+  "given": [
+    {
+      "text": [
+        {
+          "text": "存下的 writtenTable 放寬了 decisionTableFile 的一個欄位，那個欄位現在的情形是 "
+        },
+        {
+          "value": "01a2b263-404f-77a1-83a5-ea73fef9a105"
+        }
+      ]
+    }
+  ],
+  "id": "01a2b262-d3c1-725d-b4f6-805e8595ec62",
+  "then": [
+    {
+      "text": [
+        {
+          "text": "診斷："
+        },
+        {
+          "value": "01a2b263-404f-77a2-84ce-61cf95b1d12d"
+        },
+        {
+          "text": "；還放寬這個欄位："
+        },
+        {
+          "value": "01a2b263-404f-77a3-9a56-3d31165f2c99"
+        }
+      ]
+    }
+  ],
+  "title": "loosen 的一項之後不能用了",
+  "when": [
+    {
+      "text": [
+        {
+          "text": "執行 validate"
+        }
+      ]
+    }
+  ]
+}

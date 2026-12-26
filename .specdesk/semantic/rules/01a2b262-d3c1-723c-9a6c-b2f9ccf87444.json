@@ -1,0 +1,97 @@
+{
+  "expression": {
+    "predicates": {
+      "01a2b263-315e-751d-8d41-72a157b71ee2": {
+        "key": "identitiesAreUnique",
+        "predicate": {
+          "as": "i",
+          "holds": {
+            "args": [
+              {
+                "args": [
+                  {
+                    "as": "j",
+                    "list": "01a2b262-d3c1-7234-8d0d-7441bfecbcea",
+                    "op": "count",
+                    "where": {
+                      "args": [
+                        {
+                          "field": "01a2b263-0801-76ad-948b-b4321a71246e",
+                          "of": "j"
+                        },
+                        {
+                          "field": "01a2b263-0801-76ad-948b-b4321a71246e",
+                          "of": "i"
+                        }
+                      ],
+                      "op": "eq"
+                    }
+                  },
+                  {
+                    "literal": {
+                      "type": "integer",
+                      "value": "1"
+                    }
+                  }
+                ],
+                "op": "eq"
+              },
+              {
+                "as": "a",
+                "holds": {
+                  "args": [
+                    {
+                      "as": "b",
+                      "list": {
+                        "field": "01a2b263-0801-76ae-9b8e-c7f327a50251",
+                        "of": "i"
+                      },
+                      "op": "count",
+                      "where": {
+                        "args": [
+                          {
+                            "field": "01a2b263-0801-76af-b5db-693daa18740b",
+                            "of": "b"
+                          },
+                          {
+                            "field": "01a2b263-0801-76af-b5db-693daa18740b",
+                            "of": "a"
+                          }
+                        ],
+                        "op": "eq"
+                      }
+                    },
+                    {
+                      "literal": {
+                        "type": "integer",
+                        "value": "1"
+                      }
+                    }
+                  ],
+                  "op": "eq"
+                },
+                "list": {
+                  "field": "01a2b263-0801-76ae-9b8e-c7f327a50251",
+                  "of": "i"
+                },
+                "op": "forall"
+              }
+            ],
+            "op": "all"
+          },
+          "list": "01a2b262-d3c1-7234-8d0d-7441bfecbcea",
+          "op": "forall"
+        }
+      }
+    }
+  },
+  "id": "01a2b262-d3c1-723c-9a6c-b2f9ccf87444",
+  "notes": "出處：11 §2「識別欄位和 ref」〔共識：D467〕、「裡面的清單」〔共識：D508〕、範例資料單獨存在時也檢查重複〔共識：D487 (1)〕；值不合型別是資料不一致〔推得：D472〕。整數依數學上的值比（D369），1 和 1.0 相同。公式算出的清單識別值重複，寫在清單公式。",
+  "parent": "01a2b262-d3c1-71fe-8bd6-8123b6ddf3d2",
+  "rank": "a3",
+  "statement": [
+    {
+      "text": "識別值在它那一份清單裡不能重複；裡面的清單每一份各自看，兩張訂單可以有同樣的明細編號。例子列和範例資料重複時照樣寫入，validate 報 error、擋 merge。"
+    }
+  ]
+}

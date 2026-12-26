@@ -1,0 +1,258 @@
+{
+  "anchors": [
+    {
+      "kind": "condition",
+      "operationId": "01a2b21d-76e9-7301-891e-f597c2dada53",
+      "outcome": "01a2b21d-770b-726b-8d1c-35d29d5b1304",
+      "predicate": "01a2b263-315e-7512-a085-2cd7ca8fbc91"
+    }
+  ],
+  "expression": {
+    "predicates": {
+      "01a2b263-315e-7512-a085-2cd7ca8fbc91": {
+        "key": "onlyIfIsWellFormed",
+        "predicate": {
+          "args": [
+            {
+              "args": [
+                {
+                  "args": [
+                    {
+                      "noun": "01a2b21d-76e9-72f5-a5a0-49101c7f10dc"
+                    }
+                  ],
+                  "op": "isPresent"
+                }
+              ],
+              "op": "not"
+            },
+            {
+              "as": "f",
+              "holds": {
+                "args": [
+                  {
+                    "args": [
+                      {
+                        "args": [
+                          {
+                            "field": "01a2b262-dec4-7746-add4-c8fb9e617ffd",
+                            "of": "f"
+                          }
+                        ],
+                        "op": "isPresent"
+                      }
+                    ],
+                    "op": "not"
+                  },
+                  {
+                    "args": [
+                      {
+                        "args": [
+                          {
+                            "list": {
+                              "field": "01a2b262-dec4-7746-add4-c8fb9e617ffd",
+                              "follow": [
+                                "01a2b262-dec4-7747-b552-91b5ffd5df85"
+                              ],
+                              "of": "f"
+                            },
+                            "op": "count"
+                          },
+                          {
+                            "literal": {
+                              "type": "integer",
+                              "value": "1"
+                            }
+                          }
+                        ],
+                        "op": "eq"
+                      },
+                      {
+                        "as": "w",
+                        "holds": {
+                          "args": [
+                            {
+                              "args": [
+                                {
+                                  "field": "01a2b262-dec4-7748-b205-fda6ccedaa9d",
+                                  "of": "w"
+                                },
+                                {
+                                  "field": "01a2b21d-770a-725b-b483-ffe2957dc76b",
+                                  "of": "f"
+                                }
+                              ],
+                              "op": "neq"
+                            },
+                            {
+                              "as": "g",
+                              "holds": {
+                                "args": [
+                                  {
+                                    "args": [
+                                      {
+                                        "field": "01a2b21d-770a-725b-b483-ffe2957dc76b",
+                                        "of": "g"
+                                      },
+                                      {
+                                        "field": "01a2b262-dec4-7748-b205-fda6ccedaa9d",
+                                        "of": "w"
+                                      }
+                                    ],
+                                    "op": "eq"
+                                  },
+                                  {
+                                    "args": [
+                                      {
+                                        "args": [
+                                          {
+                                            "field": "01a2b262-dec4-7743-9f85-9e0453ec96d1",
+                                            "of": "g"
+                                          }
+                                        ],
+                                        "op": "isPresent"
+                                      },
+                                      {
+                                        "args": [
+                                          {
+                                            "args": [
+                                              {
+                                                "field": "01a2b262-dec4-7744-b6ab-5cda35aef542",
+                                                "of": "g"
+                                              }
+                                            ],
+                                            "op": "isPresent"
+                                          }
+                                        ],
+                                        "op": "not"
+                                      },
+                                      {
+                                        "args": [
+                                          {
+                                            "field": "01a2b262-dec4-7749-b405-5fbd9223484e",
+                                            "of": "w"
+                                          },
+                                          {
+                                            "field": "01a2b262-dec4-7744-b6ab-5cda35aef542",
+                                            "of": "g"
+                                          }
+                                        ],
+                                        "op": "subset"
+                                      }
+                                    ],
+                                    "op": "any"
+                                  },
+                                  {
+                                    "args": [
+                                      {
+                                        "args": [
+                                          {
+                                            "args": [
+                                              {
+                                                "field": "01a2b262-dec4-7746-add4-c8fb9e617ffd",
+                                                "of": "g"
+                                              }
+                                            ],
+                                            "op": "isPresent"
+                                          }
+                                        ],
+                                        "op": "not"
+                                      },
+                                      {
+                                        "as": "x",
+                                        "holds": {
+                                          "args": [
+                                            {
+                                              "field": "01a2b262-dec4-7748-b205-fda6ccedaa9d",
+                                              "of": "x"
+                                            },
+                                            {
+                                              "field": "01a2b21d-770a-725b-b483-ffe2957dc76b",
+                                              "of": "f"
+                                            }
+                                          ],
+                                          "op": "neq"
+                                        },
+                                        "list": {
+                                          "field": "01a2b262-dec4-7746-add4-c8fb9e617ffd",
+                                          "follow": [
+                                            "01a2b262-dec4-7747-b552-91b5ffd5df85"
+                                          ],
+                                          "of": "g"
+                                        },
+                                        "op": "forall"
+                                      }
+                                    ],
+                                    "op": "any"
+                                  }
+                                ],
+                                "op": "all"
+                              },
+                              "list": {
+                                "follow": [
+                                  "01a2b21d-770a-725a-9904-30838ed02edb"
+                                ],
+                                "noun": "01a2b21d-76e9-72f5-a5a0-49101c7f10dc"
+                              },
+                              "op": "exists"
+                            }
+                          ],
+                          "op": "all"
+                        },
+                        "list": {
+                          "field": "01a2b262-dec4-7746-add4-c8fb9e617ffd",
+                          "follow": [
+                            "01a2b262-dec4-7747-b552-91b5ffd5df85"
+                          ],
+                          "of": "f"
+                        },
+                        "op": "forall"
+                      },
+                      {
+                        "args": [
+                          {
+                            "field": "01a2b262-dec4-7746-add4-c8fb9e617ffd",
+                            "follow": [
+                              "01a2b262-dec4-774a-9020-5e44a38d32a7"
+                            ],
+                            "of": "f"
+                          },
+                          {
+                            "literal": {
+                              "type": "boolean",
+                              "value": false
+                            }
+                          }
+                        ],
+                        "op": "eq"
+                      }
+                    ],
+                    "op": "all"
+                  }
+                ],
+                "op": "any"
+              },
+              "list": {
+                "follow": [
+                  "01a2b21d-770a-725a-9904-30838ed02edb"
+                ],
+                "noun": "01a2b21d-76e9-72f5-a5a0-49101c7f10dc"
+              },
+              "op": "forall"
+            }
+          ],
+          "op": "any"
+        }
+      }
+    }
+  },
+  "id": "01a2b262-d3c1-7221-827c-12862a879282",
+  "notes": "出處：11 §2「onlyIf」的寫法和分級〔推得：D472、D498、D509〕：形狀不對、引用同一個資源裡不存在的元素都是無法存放。繞回自己是欄位之間的形狀，不是定義互相引用的循環，所以不是 Rule 01a2b23a-272d-7393-ba78-d15ae1f5deea 的「定義互相引用成循環」。onlyIf 沒有列任何值時收不收，RFC 沒有寫，見留言串。Predicate 自己看得出一個和兩個欄位繞圈；三個以上由名詞的 longLoop 記下，沿著引用一直走還沒有寫法。存的是欄位和 enum 值的 ID，改名不影響，見 Rule 01a28415-5c01-7447-92cb-e107617f8b98。",
+  "parent": "01a2b262-d3c1-71fc-be24-3d00953bec67",
+  "rank": "a1",
+  "statement": [
+    {
+      "text": "onlyIf 剛好看同一筆的一個欄位。看的欄位不在同一筆、直接寫的 enum 沒有列出的值，或沿著 onlyIf 一個接一個看會繞回自己時，寫入拒絕。"
+    }
+  ]
+}

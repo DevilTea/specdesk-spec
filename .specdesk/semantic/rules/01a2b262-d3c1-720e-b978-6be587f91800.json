@@ -1,0 +1,131 @@
+{
+  "decisionTable": {
+    "hitPolicy": "unique",
+    "id": "01a2b263-3170-7007-8e55-2363fa0ea39b",
+    "infeasible": [
+      {
+        "id": "01a2b263-3172-70fc-9fc2-e2b6df9256a0",
+        "when": {
+          "01a2b263-3171-771a-9ee7-c1fec3e8af6b": true,
+          "01a2b263-3171-771b-a020-a1bcd50cbab0": true
+        },
+        "why": [
+          {
+            "text": "onlyIf 和 optional 一起寫是寫入拒絕，存下的型別不會有。"
+          }
+        ]
+      }
+    ],
+    "inputs": [
+      {
+        "id": "01a2b263-3171-771a-9ee7-c1fec3e8af6b",
+        "source": {
+          "noun": "01a2b262-d3c1-71ff-a69d-9d739531f647"
+        }
+      },
+      {
+        "id": "01a2b263-3171-771b-a020-a1bcd50cbab0",
+        "source": {
+          "noun": "01a2b262-d3c1-7200-83c7-d2d0a8d9d70d"
+        }
+      },
+      {
+        "id": "01a2b263-3171-771c-961c-61d2ff51783d",
+        "source": {
+          "noun": "01a2b262-d3c1-7201-9460-83b0ed7b600b"
+        }
+      }
+    ],
+    "key": "fieldPresence",
+    "outputs": [
+      {
+        "id": "01a2b263-3171-771d-8825-f0dcfbf012bc",
+        "key": "presence",
+        "title": "什麼時候有值",
+        "type": {
+          "type": "enum",
+          "values": [
+            {
+              "id": "01a2b263-3171-771e-b9ac-d4a226574331",
+              "title": "照 onlyIf 的條件",
+              "value": "byCondition"
+            },
+            {
+              "id": "01a2b263-3171-771f-89c6-533571875b1f",
+              "title": "可以沒有值",
+              "value": "mayBeAbsent"
+            },
+            {
+              "id": "01a2b263-3171-7720-842f-98156b709065",
+              "title": "一定有值",
+              "value": "always"
+            }
+          ]
+        }
+      }
+    ],
+    "rules": [
+      {
+        "id": "01a2b263-3171-7721-bd73-c9e5f1f23ec7",
+        "key": "byCondition",
+        "then": {
+          "01a2b263-3171-771d-8825-f0dcfbf012bc": "01a2b263-3171-771e-b9ac-d4a226574331"
+        },
+        "when": {
+          "01a2b263-3171-771a-9ee7-c1fec3e8af6b": true,
+          "01a2b263-3171-771b-a020-a1bcd50cbab0": false
+        },
+        "why": [
+          {
+            "text": "onlyIf 自己說明什麼時候有，沿用的名詞可不可以沒有值都一樣。"
+          }
+        ]
+      },
+      {
+        "id": "01a2b263-3171-7722-aa2c-760fa312c248",
+        "key": "ownOptional",
+        "then": {
+          "01a2b263-3171-771d-8825-f0dcfbf012bc": "01a2b263-3171-771f-89c6-533571875b1f"
+        },
+        "when": {
+          "01a2b263-3171-771a-9ee7-c1fec3e8af6b": false,
+          "01a2b263-3171-771b-a020-a1bcd50cbab0": true
+        }
+      },
+      {
+        "id": "01a2b263-3171-7723-88c6-1fae5d3dde88",
+        "key": "nounOptional",
+        "then": {
+          "01a2b263-3171-771d-8825-f0dcfbf012bc": "01a2b263-3171-771f-89c6-533571875b1f"
+        },
+        "when": {
+          "01a2b263-3171-771a-9ee7-c1fec3e8af6b": false,
+          "01a2b263-3171-771b-a020-a1bcd50cbab0": false,
+          "01a2b263-3171-771c-961c-61d2ff51783d": true
+        }
+      },
+      {
+        "id": "01a2b263-3172-70fb-8634-e02912432361",
+        "key": "always",
+        "then": {
+          "01a2b263-3171-771d-8825-f0dcfbf012bc": "01a2b263-3171-7720-842f-98156b709065"
+        },
+        "when": {
+          "01a2b263-3171-771a-9ee7-c1fec3e8af6b": false,
+          "01a2b263-3171-771b-a020-a1bcd50cbab0": false,
+          "01a2b263-3171-771c-961c-61d2ff51783d": false
+        }
+      }
+    ],
+    "title": "欄位什麼時候有值"
+  },
+  "id": "01a2b262-d3c1-720e-b978-6be587f91800",
+  "notes": "出處：11 §2「record」的 { noun }〔推得：D498 (3)、D313〕、「onlyIf」的寫法〔推得：D498、D509〕。存的是名詞的 ID，所以跟著改；決策表只檢查有沒有值，「跟著改」只有情境。清單名詞自己不能寫 optional，所以沿用清單名詞時只看欄位自己。",
+  "parent": "01a2b262-d3c1-71fb-8554-3bc8c2656ad3",
+  "rank": "a1",
+  "statement": [
+    {
+      "text": "list 和 record 的欄位可以沿用另一個純量、集合、record 或清單名詞的型別，那個名詞的型別改了就跟著改。欄位沒有寫 onlyIf 時，自己寫了 optional，或沿用的名詞可以沒有值，欄位就可以沒有值；寫了 onlyIf 就只照 onlyIf。"
+    }
+  ]
+}

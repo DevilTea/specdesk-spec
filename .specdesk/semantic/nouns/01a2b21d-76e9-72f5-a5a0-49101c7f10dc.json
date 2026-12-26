@@ -12,7 +12,7 @@
   ],
   "id": "01a2b21d-76e9-72f5-a5a0-49101c7f10dc",
   "key": "writtenNounType",
-  "notes": "出處：11 §2「type 的寫法」。端點在不在格點上照 Rule 01a28415-5c01-744c-8261-1bea9deba594 判斷；形狀和樣式的內容拆不開來檢查，寫成是或否。",
+  "notes": "出處：11 §2「type 的寫法」。端點在不在格點上照 Rule 01a28415-5c01-744c-8261-1bea9deba594 判斷；形狀和樣式的內容拆不開來檢查，寫成是或否。 欄位的 kind、enumValues、onlyIf 等只有用得到的情境才寫（D467、D498、D509）；裡面的 record 和清單的每一份欄位照同樣的規則，這裡只列最外面一份。loosen 的路徑寫成用點連起來的 key。",
   "title": "寫入的名詞的型別",
   "type": {
     "fields": [
@@ -82,7 +82,7 @@
       {
         "id": "01a2b21d-770a-725a-9904-30838ed02edb",
         "key": "fieldKeys",
-        "title": "list 或 record 的欄位",
+        "title": "list 或 record 的欄位；放寬另一個名詞時是那個名詞的欄位",
         "type": {
           "fields": [
             {
@@ -91,6 +91,102 @@
               "title": "欄位的 key",
               "type": {
                 "type": "text"
+              }
+            },
+            {
+              "id": "01a2b262-dec4-7742-8f07-f3791d0f2dca",
+              "key": "kind",
+              "title": "種類；沿用另一個名詞時是那個名詞的種類。是 ref、解析不出種類，或情境用不到時沒有值",
+              "type": {
+                "noun": "01a2b21d-76e9-72f0-8d16-8518210ebd02",
+                "optional": true
+              }
+            },
+            {
+              "id": "01a2b265-052f-7254-9ee4-823886e1d42c",
+              "key": "isRef",
+              "title": "型別是 ref；不是就沒有值",
+              "type": {
+                "optional": true,
+                "type": "boolean"
+              }
+            },
+            {
+              "id": "01a2b262-dec4-7743-9f85-9e0453ec96d1",
+              "key": "takesNounType",
+              "title": "型別沿用另一個名詞（{ noun }）；沒有寫就沒有值",
+              "type": {
+                "optional": true,
+                "type": "boolean"
+              }
+            },
+            {
+              "id": "01a2b262-dec4-7744-b6ab-5cda35aef542",
+              "key": "enumValues",
+              "title": "enum 能用的值，直接寫的或沿用的名詞裡的；不是 enum，或情境用不到時沒有值",
+              "type": {
+                "of": {
+                  "type": "text"
+                },
+                "optional": true,
+                "type": "set"
+              }
+            },
+            {
+              "id": "01a2b262-dec4-7745-9999-bf97a0986b31",
+              "key": "optional",
+              "title": "寫了 optional；沒有寫就沒有值",
+              "type": {
+                "optional": true,
+                "type": "boolean"
+              }
+            },
+            {
+              "id": "01a2b262-dec4-7746-add4-c8fb9e617ffd",
+              "key": "onlyIf",
+              "title": "寫了 onlyIf；沒有寫就沒有值",
+              "type": {
+                "fields": [
+                  {
+                    "id": "01a2b262-dec4-7747-b552-91b5ffd5df85",
+                    "key": "watches",
+                    "title": "看哪些欄位，各要哪幾個值",
+                    "type": {
+                      "fields": [
+                        {
+                          "id": "01a2b262-dec4-7748-b205-fda6ccedaa9d",
+                          "key": "field",
+                          "title": "看的欄位的 key",
+                          "type": {
+                            "type": "text"
+                          }
+                        },
+                        {
+                          "id": "01a2b262-dec4-7749-b405-5fbd9223484e",
+                          "key": "values",
+                          "title": "是這幾個值時才有",
+                          "type": {
+                            "of": {
+                              "type": "text"
+                            },
+                            "type": "set"
+                          }
+                        }
+                      ],
+                      "type": "list"
+                    }
+                  },
+                  {
+                    "id": "01a2b262-dec4-774a-9020-5e44a38d32a7",
+                    "key": "longLoop",
+                    "title": "沿著 onlyIf 一個接一個看，經過三個以上的欄位繞回自己",
+                    "type": {
+                      "type": "boolean"
+                    }
+                  }
+                ],
+                "optional": true,
+                "type": "record"
               }
             }
           ],
@@ -147,6 +243,57 @@
         "title": "形狀不對：有不認得的欄位、值的寫法不對，或元素 ID 重複、格式不對",
         "type": {
           "type": "boolean"
+        }
+      },
+      {
+        "id": "01a2b262-dec4-774b-8450-e5120491ce25",
+        "key": "identityKey",
+        "title": "identity 寫的欄位的 key；沒有宣告識別欄位時沒有值",
+        "type": {
+          "optional": true,
+          "type": "text"
+        }
+      },
+      {
+        "id": "01a2b262-dec4-774c-a0f6-45a2e95d301d",
+        "key": "outermostOnlyIf",
+        "title": "名詞的型別自己寫了 onlyIf，不是寫在欄位上；沒有寫就沒有值",
+        "type": {
+          "optional": true,
+          "type": "boolean"
+        }
+      },
+      {
+        "id": "01a2b262-dec4-774d-9191-026b0310a589",
+        "key": "loosening",
+        "title": "型別寫成 { noun, loosen } 或只有 { noun } 時，放寬了什麼；不是這種寫法就沒有值",
+        "type": {
+          "fields": [
+            {
+              "id": "01a2b262-dec4-774e-b964-33e84624ba8c",
+              "key": "paths",
+              "title": "loosen 列的欄位路徑；沒有寫 loosen 時是空的",
+              "type": {
+                "of": {
+                  "type": "text"
+                },
+                "type": "set"
+              }
+            },
+            {
+              "id": "01a2b262-dec4-774f-aa17-ff11338054f9",
+              "key": "knownPaths",
+              "title": "那個名詞往下有的欄位路徑",
+              "type": {
+                "of": {
+                  "type": "text"
+                },
+                "type": "set"
+              }
+            }
+          ],
+          "optional": true,
+          "type": "record"
         }
       }
     ],

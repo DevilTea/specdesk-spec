@@ -1,0 +1,221 @@
+{
+  "demonstrates": [
+    "01a2b262-d3c1-7211-830a-ef915cae9fde",
+    "01a2b262-d3c1-7212-a029-e6546c6099a6"
+  ],
+  "examples": {
+    "expects": [
+      {
+        "id": "01a2b263-404d-75ed-9053-c9d1fc856d35",
+        "source": {
+          "predicate": "01a2b263-315e-750c-9286-5912fbe74bb8"
+        }
+      },
+      {
+        "id": "01a2b263-404d-75ee-9ff3-18974b18e120",
+        "source": {
+          "predicate": "01a2b263-315e-750d-9189-4baedd047647"
+        }
+      }
+    ],
+    "inputs": [
+      {
+        "id": "01a2b263-404d-75eb-a33d-47ff7ceb3f85",
+        "source": {
+          "noun": "01a2b262-d3c1-7204-9474-38dbf67b22a7"
+        }
+      },
+      {
+        "id": "01a2b263-404d-75ec-a814-a95fe7ce42bb",
+        "source": {
+          "noun": "01a2b262-d3c1-7205-bd29-ceb01c70d301"
+        }
+      }
+    ],
+    "rows": [
+      {
+        "expect": {
+          "01a2b263-404d-75ed-9053-c9d1fc856d35": true,
+          "01a2b263-404d-75ee-9ff3-18974b18e120": true
+        },
+        "id": "01a2b263-404d-75ef-82f0-436947549dd1",
+        "source": "requirement",
+        "title": "兩個欄位都寫",
+        "values": {
+          "01a2b263-404d-75eb-a33d-47ff7ceb3f85": [
+            {
+              "01a2b262-e5b7-7546-a316-44c3fdc9f0f0": "status",
+              "01a2b262-e5b7-7547-a7f8-e9e9fc7d43ed": false
+            },
+            {
+              "01a2b262-e5b7-7546-a316-44c3fdc9f0f0": "body",
+              "01a2b262-e5b7-7547-a7f8-e9e9fc7d43ed": true
+            }
+          ],
+          "01a2b263-404d-75ec-a814-a95fe7ce42bb": [
+            {
+              "01a2b262-e5b7-7548-bbb6-131399dc2bf2": "status",
+              "01a2b262-e5b7-7549-a9b2-00fe692ffc61": true
+            },
+            {
+              "01a2b262-e5b7-7548-bbb6-131399dc2bf2": "body",
+              "01a2b262-e5b7-7549-a9b2-00fe692ffc61": true
+            }
+          ]
+        }
+      },
+      {
+        "expect": {
+          "01a2b263-404d-75ed-9053-c9d1fc856d35": true,
+          "01a2b263-404d-75ee-9ff3-18974b18e120": true
+        },
+        "id": "01a2b263-404d-75f0-bf12-1af47331f7cf",
+        "source": "requirement",
+        "title": "省略可以不給的 body，它就沒有值",
+        "values": {
+          "01a2b263-404d-75eb-a33d-47ff7ceb3f85": [
+            {
+              "01a2b262-e5b7-7546-a316-44c3fdc9f0f0": "status",
+              "01a2b262-e5b7-7547-a7f8-e9e9fc7d43ed": false
+            },
+            {
+              "01a2b262-e5b7-7546-a316-44c3fdc9f0f0": "body",
+              "01a2b262-e5b7-7547-a7f8-e9e9fc7d43ed": true
+            }
+          ],
+          "01a2b263-404d-75ec-a814-a95fe7ce42bb": [
+            {
+              "01a2b262-e5b7-7548-bbb6-131399dc2bf2": "status",
+              "01a2b262-e5b7-7549-a9b2-00fe692ffc61": true
+            }
+          ]
+        }
+      },
+      {
+        "expect": {
+          "01a2b263-404d-75ed-9053-c9d1fc856d35": false
+        },
+        "id": "01a2b263-404d-75f1-8dfd-baeaff1378f4",
+        "source": "requirement",
+        "title": "少了必填的 status",
+        "values": {
+          "01a2b263-404d-75eb-a33d-47ff7ceb3f85": [
+            {
+              "01a2b262-e5b7-7546-a316-44c3fdc9f0f0": "status",
+              "01a2b262-e5b7-7547-a7f8-e9e9fc7d43ed": false
+            },
+            {
+              "01a2b262-e5b7-7546-a316-44c3fdc9f0f0": "body",
+              "01a2b262-e5b7-7547-a7f8-e9e9fc7d43ed": true
+            }
+          ],
+          "01a2b263-404d-75ec-a814-a95fe7ce42bb": [
+            {
+              "01a2b262-e5b7-7548-bbb6-131399dc2bf2": "body",
+              "01a2b262-e5b7-7549-a9b2-00fe692ffc61": true
+            }
+          ]
+        }
+      },
+      {
+        "expect": {
+          "01a2b263-404d-75ed-9053-c9d1fc856d35": false
+        },
+        "id": "01a2b263-404d-75f2-8b70-e54167d59650",
+        "source": "requirement",
+        "title": "寫了不存在的欄位 note",
+        "values": {
+          "01a2b263-404d-75eb-a33d-47ff7ceb3f85": [
+            {
+              "01a2b262-e5b7-7546-a316-44c3fdc9f0f0": "status",
+              "01a2b262-e5b7-7547-a7f8-e9e9fc7d43ed": false
+            },
+            {
+              "01a2b262-e5b7-7546-a316-44c3fdc9f0f0": "body",
+              "01a2b262-e5b7-7547-a7f8-e9e9fc7d43ed": true
+            }
+          ],
+          "01a2b263-404d-75ec-a814-a95fe7ce42bb": [
+            {
+              "01a2b262-e5b7-7548-bbb6-131399dc2bf2": "status",
+              "01a2b262-e5b7-7549-a9b2-00fe692ffc61": true
+            },
+            {
+              "01a2b262-e5b7-7548-bbb6-131399dc2bf2": "note",
+              "01a2b262-e5b7-7549-a9b2-00fe692ffc61": true
+            }
+          ]
+        }
+      },
+      {
+        "expect": {
+          "01a2b263-404d-75ed-9053-c9d1fc856d35": true,
+          "01a2b263-404d-75ee-9ff3-18974b18e120": false
+        },
+        "id": "01a2b263-404d-75f3-b683-ba9d9eadeace",
+        "source": "requirement",
+        "title": "status 求不出值，整筆求不出值，讀 body 也是",
+        "values": {
+          "01a2b263-404d-75eb-a33d-47ff7ceb3f85": [
+            {
+              "01a2b262-e5b7-7546-a316-44c3fdc9f0f0": "status",
+              "01a2b262-e5b7-7547-a7f8-e9e9fc7d43ed": false
+            },
+            {
+              "01a2b262-e5b7-7546-a316-44c3fdc9f0f0": "body",
+              "01a2b262-e5b7-7547-a7f8-e9e9fc7d43ed": true
+            }
+          ],
+          "01a2b263-404d-75ec-a814-a95fe7ce42bb": [
+            {
+              "01a2b262-e5b7-7548-bbb6-131399dc2bf2": "status",
+              "01a2b262-e5b7-7549-a9b2-00fe692ffc61": false
+            },
+            {
+              "01a2b262-e5b7-7548-bbb6-131399dc2bf2": "body",
+              "01a2b262-e5b7-7549-a9b2-00fe692ffc61": true
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "given": [
+    {
+      "text": [
+        {
+          "text": "要組的一筆有這些欄位："
+        },
+        {
+          "value": "01a2b263-404d-75eb-a33d-47ff7ceb3f85"
+        }
+      ]
+    }
+  ],
+  "id": "01a2b262-d3c1-7244-9c7c-d7789d782e3b",
+  "then": [
+    {
+      "text": [
+        {
+          "text": "型別合格："
+        },
+        {
+          "value": "01a2b263-404d-75ed-9053-c9d1fc856d35"
+        }
+      ]
+    }
+  ],
+  "title": "組一筆 record",
+  "when": [
+    {
+      "text": [
+        {
+          "text": "運算式組一筆，寫了 "
+        },
+        {
+          "value": "01a2b263-404d-75ec-a814-a95fe7ce42bb"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "decisionTable": {
+    "hitPolicy": "unique",
+    "id": "01a2b263-3172-7114-95a0-a12457e49322",
+    "inputs": [
+      {
+        "id": "01a2b263-3172-7115-81b5-41fc1a23ceb7",
+        "source": {
+          "noun": "01a2b262-d3c1-720b-8314-0df3f41fe502"
+        }
+      }
+    ],
+    "key": "wholeListUse",
+    "outputs": [
+      {
+        "id": "01a2b263-3172-7116-a808-b3db7205e206",
+        "key": "allowed",
+        "title": "可以",
+        "type": {
+          "type": "boolean"
+        }
+      }
+    ],
+    "rules": [
+      {
+        "id": "01a2b263-3172-7117-bae8-ee3a3485a732",
+        "key": "placed",
+        "then": {
+          "01a2b263-3172-7116-a808-b3db7205e206": true
+        },
+        "when": {
+          "01a2b263-3172-7115-81b5-41fc1a23ceb7": [
+            "01a2b262-e5b8-7074-baed-4d806c2b6abd",
+            "01a2b262-e5b8-7075-b842-60be3d9df2ea",
+            "01a2b262-e5b8-7076-937e-c24825f013aa",
+            "01a2b262-e5b8-7077-975a-2c5e4701a99d"
+          ]
+        }
+      },
+      {
+        "id": "01a2b263-3172-7118-b7db-cfb7557c8cb7",
+        "key": "elsewhere",
+        "then": {
+          "01a2b263-3172-7116-a808-b3db7205e206": false
+        },
+        "when": {
+          "01a2b263-3172-7115-81b5-41fc1a23ceb7": "01a2b262-e5b8-7078-97c2-5bcd92af59ab"
+        }
+      }
+    ],
+    "title": "整份清單能放在哪裡"
+  },
+  "id": "01a2b262-d3c1-721a-8e0b-fdaa8e7be862",
+  "notes": "出處：11 §2「裡面的清單」的組一筆〔推得：D508〕。放進清單欄位的要是同一種型別，見「同一種型別」那一條。放錯地方是哪一級，RFC 沒有寫，這裡只寫能不能放，見留言串。這一條只管運算式裡的運算元；effect 的 set 把整個 list 名詞換成一個清單公式（D515）是另一種寫法，不在這裡。",
+  "parent": "01a2b262-d3c1-71fb-8554-3bc8c2656ad3",
+  "rank": "aD",
+  "statement": [
+    {
+      "text": "整份清單只能放在四個地方：組一筆 record 時的清單欄位、包在那個欄位裡的 if 或 coalesce、eq 和 neq 的一邊，和 isPresent 問的對象。"
+    }
+  ]
+}

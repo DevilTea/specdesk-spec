@@ -1,0 +1,115 @@
+{
+  "demonstrates": [
+    "01a2b262-d3c1-7219-b90c-00297cec2023"
+  ],
+  "examples": {
+    "expects": [
+      {
+        "id": "01a2b263-404d-760c-a4ee-4fb14cfbdac6",
+        "source": {
+          "output": "01a2b263-3172-710d-b543-964c301e388b"
+        }
+      }
+    ],
+    "inputs": [
+      {
+        "id": "01a2b263-404d-760b-a819-bd36c373b147",
+        "source": {
+          "noun": "01a2b262-d3c1-720a-b2ae-4cc199eed51c"
+        }
+      }
+    ],
+    "rows": [
+      {
+        "expect": {
+          "01a2b263-404d-760c-a4ee-4fb14cfbdac6": "01a2b263-3172-710e-9841-8e2c3da557b7"
+        },
+        "id": "01a2b263-404d-760d-b9ab-93cb00d06671",
+        "source": "requirement",
+        "title": "有三筆明細",
+        "values": {
+          "01a2b263-404d-760b-a819-bd36c373b147": "01a2b262-e5b8-706f-92be-bb81fee68cb6"
+        }
+      },
+      {
+        "expect": {
+          "01a2b263-404d-760c-a4ee-4fb14cfbdac6": "01a2b263-3172-710e-9841-8e2c3da557b7"
+        },
+        "id": "01a2b263-404d-760e-b3ad-6945757db9ea",
+        "source": "requirement",
+        "title": "明細是空的清單",
+        "values": {
+          "01a2b263-404d-760b-a819-bd36c373b147": "01a2b262-e5b8-7070-b052-997004fc22ac"
+        }
+      },
+      {
+        "expect": {
+          "01a2b263-404d-760c-a4ee-4fb14cfbdac6": "01a2b263-3172-710f-aab8-44f0cadce89a"
+        },
+        "id": "01a2b263-404d-760f-b3dc-898a84315a29",
+        "source": "requirement",
+        "title": "清單沒有值",
+        "values": {
+          "01a2b263-404d-760b-a819-bd36c373b147": "01a2b262-e5b8-7071-be9f-afaa7115d5ce"
+        }
+      },
+      {
+        "expect": {
+          "01a2b263-404d-760c-a4ee-4fb14cfbdac6": "01a2b263-3172-7110-8583-759715784356"
+        },
+        "id": "01a2b263-404d-7610-869a-2a1957f457a2",
+        "source": "requirement",
+        "title": "order 由公式算出",
+        "values": {
+          "01a2b263-404d-760b-a819-bd36c373b147": "01a2b262-e5b8-7073-953d-822b1df95d67"
+        }
+      },
+      {
+        "expect": {
+          "01a2b263-404d-760c-a4ee-4fb14cfbdac6": "01a2b263-3172-7110-8583-759715784356"
+        },
+        "id": "01a2b263-404d-7611-bbf9-30bf7ad9eb50",
+        "source": "derived",
+        "title": "走到的欄位是總額，不是清單",
+        "values": {
+          "01a2b263-404d-760b-a819-bd36c373b147": "01a2b262-e5b8-7072-8949-4f608879ce72"
+        }
+      }
+    ]
+  },
+  "given": [
+    {
+      "text": [
+        {
+          "text": "record 名詞 order 有明細的清單"
+        }
+      ]
+    }
+  ],
+  "id": "01a2b262-d3c1-724d-9128-499bf0e603cf",
+  "then": [
+    {
+      "text": [
+        {
+          "text": "結果："
+        },
+        {
+          "value": "01a2b263-404d-760c-a4ee-4fb14cfbdac6"
+        }
+      ]
+    }
+  ],
+  "title": "逐筆讀 record 裡面的清單",
+  "when": [
+    {
+      "text": [
+        {
+          "text": "Predicate 用 forall 讀裡面的清單，走到的是："
+        },
+        {
+          "value": "01a2b263-404d-760b-a819-bd36c373b147"
+        }
+      ]
+    }
+  ]
+}

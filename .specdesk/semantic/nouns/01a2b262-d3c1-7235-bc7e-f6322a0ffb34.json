@@ -1,0 +1,41 @@
+{
+  "definition": [
+    {
+      "text": "一個 ref 的值寫在例子列還是範例資料，那裡看不看得到目標清單。"
+    }
+  ],
+  "id": "01a2b262-d3c1-7235-bc7e-f6322a0ffb34",
+  "key": "refSituation",
+  "notes": "出處：11 §2「例子列和範例資料的 ref 檢查」〔共識：D487 (1)〕；沒有值的 ref 不查〔推得：D498 (1)〕。目標的值直接寫或引用範例資料都算給了。例子列引用的範例資料，在那一列照例子列檢查。是哪一種情形由例子直接給，規格沒有從例子列或型別計算。",
+  "title": "ref 的值寫在哪裡",
+  "type": {
+    "type": "enum",
+    "values": [
+      {
+        "id": "01a2b263-0801-76b0-8922-bc7f425271bd",
+        "title": "例子列，同一列給了目標清單的值",
+        "value": "rowWithTarget"
+      },
+      {
+        "id": "01a2b263-0801-76b1-950c-0043c166242e",
+        "title": "例子列，同一列沒有給目標清單的值",
+        "value": "rowWithoutTarget"
+      },
+      {
+        "id": "01a2b263-0801-76b2-9dca-6e978c2d6feb",
+        "title": "單獨存在的範例資料，ref 指向自己這份清單",
+        "value": "fixtureOwnList"
+      },
+      {
+        "id": "01a2b263-0801-76b3-ad62-df664d82494b",
+        "title": "單獨存在的範例資料，ref 指向別的清單",
+        "value": "fixtureOtherList"
+      },
+      {
+        "id": "01a2b263-0801-76b4-a055-9563ed59bc67",
+        "title": "ref 可以沒有值，這一筆沒有給",
+        "value": "noValue"
+      }
+    ]
+  }
+}

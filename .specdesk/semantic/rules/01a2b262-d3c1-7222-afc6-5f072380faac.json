@@ -1,0 +1,132 @@
+{
+  "anchors": [
+    {
+      "kind": "condition",
+      "operationId": "01a2b21d-76e9-7301-891e-f597c2dada53",
+      "outcome": "01a2b21d-770b-726b-8d1c-35d29d5b1304",
+      "predicate": "01a2b263-315e-7513-9744-79b306d7e946"
+    }
+  ],
+  "expression": {
+    "predicates": {
+      "01a2b263-315e-7513-9744-79b306d7e946": {
+        "key": "onlyIfIsPlacedRight",
+        "predicate": {
+          "args": [
+            {
+              "args": [
+                {
+                  "args": [
+                    {
+                      "noun": "01a2b21d-76e9-72f5-a5a0-49101c7f10dc"
+                    }
+                  ],
+                  "op": "isPresent"
+                }
+              ],
+              "op": "not"
+            },
+            {
+              "args": [
+                {
+                  "args": [
+                    {
+                      "args": [
+                        {
+                          "follow": [
+                            "01a2b262-dec4-774c-a0f6-45a2e95d301d"
+                          ],
+                          "noun": "01a2b21d-76e9-72f5-a5a0-49101c7f10dc"
+                        },
+                        {
+                          "literal": {
+                            "type": "boolean",
+                            "value": false
+                          }
+                        }
+                      ],
+                      "op": "coalesce"
+                    },
+                    {
+                      "literal": {
+                        "type": "boolean",
+                        "value": false
+                      }
+                    }
+                  ],
+                  "op": "eq"
+                },
+                {
+                  "as": "f",
+                  "holds": {
+                    "args": [
+                      {
+                        "args": [
+                          {
+                            "args": [
+                              {
+                                "field": "01a2b262-dec4-7746-add4-c8fb9e617ffd",
+                                "of": "f"
+                              }
+                            ],
+                            "op": "isPresent"
+                          }
+                        ],
+                        "op": "not"
+                      },
+                      {
+                        "args": [
+                          {
+                            "args": [
+                              {
+                                "field": "01a2b262-dec4-7745-9999-bf97a0986b31",
+                                "of": "f"
+                              },
+                              {
+                                "literal": {
+                                  "type": "boolean",
+                                  "value": false
+                                }
+                              }
+                            ],
+                            "op": "coalesce"
+                          },
+                          {
+                            "literal": {
+                              "type": "boolean",
+                              "value": false
+                            }
+                          }
+                        ],
+                        "op": "eq"
+                      }
+                    ],
+                    "op": "any"
+                  },
+                  "list": {
+                    "follow": [
+                      "01a2b21d-770a-725a-9904-30838ed02edb"
+                    ],
+                    "noun": "01a2b21d-76e9-72f5-a5a0-49101c7f10dc"
+                  },
+                  "op": "forall"
+                }
+              ],
+              "op": "all"
+            }
+          ],
+          "op": "any"
+        }
+      }
+    }
+  },
+  "id": "01a2b262-d3c1-7222-afc6-5f072380faac",
+  "notes": "出處：11 §2「onlyIf」的分級〔推得：D472、D498、D509〕。寫在識別欄位也是寫入拒絕，見 Feature「識別欄位和 ref」。Predicate 只看寫入名詞；公式型別的最外層沒有檢查。",
+  "parent": "01a2b262-d3c1-71fc-be24-3d00953bec67",
+  "rank": "a2",
+  "statement": [
+    {
+      "text": "onlyIf 寫在 list 或 record 的欄位上，不能寫在名詞或公式型別的最外層，也不能和 optional 一起寫；不合的寫入拒絕。"
+    }
+  ]
+}

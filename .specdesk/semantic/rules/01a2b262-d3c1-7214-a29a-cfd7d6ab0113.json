@@ -1,0 +1,71 @@
+{
+  "decisionTable": {
+    "hitPolicy": "unique",
+    "id": "01a2b263-3172-7106-ac23-ce33ee4e7043",
+    "inputs": [
+      {
+        "id": "01a2b263-3172-7107-83f7-a00440884843",
+        "source": {
+          "noun": "01a2b262-d3c1-7207-aa92-d6bc0e15747b"
+        }
+      }
+    ],
+    "key": "recordComparison",
+    "outputs": [
+      {
+        "id": "01a2b263-3172-7108-bc70-17e8073b656e",
+        "key": "allowed",
+        "title": "可以",
+        "type": {
+          "type": "boolean"
+        }
+      }
+    ],
+    "rules": [
+      {
+        "id": "01a2b263-3172-7109-8504-57ae2a59c9a6",
+        "key": "equality",
+        "then": {
+          "01a2b263-3172-7108-bc70-17e8073b656e": true
+        },
+        "when": {
+          "01a2b263-3172-7107-83f7-a00440884843": [
+            "01a2b262-e5b7-754d-a13b-caa84e0bd047",
+            "01a2b262-e5b7-754e-ac12-663259633dde"
+          ]
+        }
+      },
+      {
+        "id": "01a2b263-3172-710a-99df-f26c114d2ce2",
+        "key": "others",
+        "then": {
+          "01a2b263-3172-7108-bc70-17e8073b656e": false
+        },
+        "when": {
+          "01a2b263-3172-7107-83f7-a00440884843": [
+            "01a2b262-e5b7-754f-8e2f-5ed83d5c5aab",
+            "01a2b262-e5b7-7550-8786-02fd990f1195",
+            "01a2b262-e5b7-7551-bfce-7f4b88efafbe",
+            "01a2b262-e5b8-706d-b840-b15a70e24e93",
+            "01a2b262-e5b8-706e-99d1-5df2185cbb51"
+          ]
+        },
+        "why": [
+          {
+            "text": "一筆資料沒有大小；in 只收純量。"
+          }
+        ]
+      }
+    ],
+    "title": "record 能用哪些比較"
+  },
+  "id": "01a2b262-d3c1-7214-a29a-cfd7d6ab0113",
+  "notes": "出處：11 §2「record」的比較〔推得：D472、D498 (3)〕。",
+  "parent": "01a2b262-d3c1-71fb-8554-3bc8c2656ad3",
+  "rank": "a7",
+  "statement": [
+    {
+      "text": "record 只能用 eq 和 neq 比較，不能排大小，也不能用 in；用了是型別錯誤，validate 報 error、擋 merge。"
+    }
+  ]
+}

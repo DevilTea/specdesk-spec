@@ -1,0 +1,104 @@
+{
+  "demonstrates": [
+    "01a2b262-d3c1-7210-9ed7-3046d595dddd"
+  ],
+  "examples": {
+    "expects": [
+      {
+        "id": "01a2b263-404d-75e6-ad3b-527dcb28551c",
+        "source": {
+          "output": "01a2b263-3172-70ff-b70f-77c476666955"
+        }
+      }
+    ],
+    "inputs": [
+      {
+        "id": "01a2b263-404d-75e5-b66c-d22d372ca1b0",
+        "source": {
+          "noun": "01a2b262-d3c1-7203-b9ce-6f51ac64076d"
+        }
+      }
+    ],
+    "rows": [
+      {
+        "expect": {
+          "01a2b263-404d-75e6-ad3b-527dcb28551c": "01a2b263-3172-7100-a866-09b5289feaf3"
+        },
+        "id": "01a2b263-404d-75e7-aff7-3ab89ba21287",
+        "source": "requirement",
+        "title": "site 有值，city 是 Taipei",
+        "values": {
+          "01a2b263-404d-75e5-b66c-d22d372ca1b0": "01a2b262-e5b7-7542-ac31-09c1b999865b"
+        }
+      },
+      {
+        "expect": {
+          "01a2b263-404d-75e6-ad3b-527dcb28551c": "01a2b263-3172-7101-bf8d-076cd50514e5"
+        },
+        "id": "01a2b263-404d-75e8-84c1-0ad0b0bc9c7e",
+        "source": "derived",
+        "title": "site 有值，沒有 city",
+        "values": {
+          "01a2b263-404d-75e5-b66c-d22d372ca1b0": "01a2b262-e5b7-7543-aaf6-e06e0d2bcdfe"
+        }
+      },
+      {
+        "expect": {
+          "01a2b263-404d-75e6-ad3b-527dcb28551c": "01a2b263-3172-7102-a1cd-dc241c89bed8"
+        },
+        "id": "01a2b263-404d-75e9-85d5-21e1bc146a0c",
+        "source": "requirement",
+        "title": "整個 site 沒有值",
+        "values": {
+          "01a2b263-404d-75e5-b66c-d22d372ca1b0": "01a2b262-e5b7-7544-ba42-61dd26c747d5"
+        }
+      },
+      {
+        "expect": {
+          "01a2b263-404d-75e6-ad3b-527dcb28551c": "01a2b263-3172-7102-a1cd-dc241c89bed8"
+        },
+        "id": "01a2b263-404d-75ea-8d03-fa215d3dd52e",
+        "source": "requirement",
+        "title": "沿著走的 ref 沒有值",
+        "values": {
+          "01a2b263-404d-75e5-b66c-d22d372ca1b0": "01a2b262-e5b7-7545-9f19-4b22489f39e0"
+        }
+      }
+    ]
+  },
+  "given": [
+    {
+      "text": [
+        {
+          "text": "record 名詞 job 有可以沒有值的 record 欄位 site，site 有可以沒有值的欄位 city"
+        }
+      ]
+    }
+  ],
+  "id": "01a2b262-d3c1-7243-af5e-fadcdc3483f2",
+  "then": [
+    {
+      "text": [
+        {
+          "text": "答案是 "
+        },
+        {
+          "value": "01a2b263-404d-75e6-ad3b-527dcb28551c"
+        }
+      ]
+    }
+  ],
+  "title": "讀裡面的欄位",
+  "when": [
+    {
+      "text": [
+        {
+          "text": "運算式用 isPresent 問要讀的欄位，資料是這種情形："
+        },
+        {
+          "value": "01a2b263-404d-75e5-b66c-d22d372ca1b0"
+        }
+      ]
+    }
+  ]
+}

@@ -1,11 +1,11 @@
 {
   "id": "01a28416-f7d7-70e2-aee5-cbbe8493444a",
-  "notes": "出處：11 §2〔共識：D313〕、S-01 之後不變〔共識：D420〕。單一 list 的「每一筆都符合」「至少一筆符合」寫成筆數和 0 的比較（sum 加 where），是 skill 的撰寫方法，不是產品行為。跨 aggregate 的 ref、forall 等 dogfood 出現需要時再加，要 owner 確認（D345）。",
+  "notes": "出處：11 §2「識別欄位和 ref」〔共識：D467 (3)〕；sum 也可以沿 ref 讀〔共識：D487 (2)〕。2026-12-18 之前的規則是只在單一 aggregate 裡運算，沒有 ref 和 forall（D313、D420），由 D467 修訂。ref 能寫在哪裡、什麼時候檢查，見 Feature「識別欄位和 ref」。只有宣告：有哪些運算是格式的定義。unionOver 等其他逐筆的運算、巢狀和代號寫在清單的運算。",
   "parent": "01a28416-f7d6-7359-8f52-696598ae82f9",
   "rank": "aK",
   "statement": [
     {
-      "text": "運算式只在單一 aggregate 裡運算，沒有跨 aggregate 的 ref 和 forall。"
+      "text": "運算式可以用 forall 問一份清單是不是每一筆都符合，用 exists 問有沒有一筆符合，用有條件的 count 算幾筆符合；這三種和 sum 的每一筆裡，都可以沿 ref 欄位讀它指到的那一筆的欄位。"
     }
   ]
 }

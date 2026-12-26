@@ -1,0 +1,305 @@
+{
+  "demonstrates": [
+    "01a2b262-d3c1-722e-a1df-ec87b1513369"
+  ],
+  "examples": {
+    "expects": [
+      {
+        "id": "01a2b263-404f-7786-9061-d625d74f3677",
+        "source": {
+          "predicate": "01a2b263-315e-7518-b414-a51e2e4796e6"
+        }
+      },
+      {
+        "id": "01a2b263-404f-7787-9a52-3d8b7a1424b2",
+        "source": {
+          "output": "01a2b263-3172-7125-a1b5-82781175a70d"
+        }
+      }
+    ],
+    "inputs": [
+      {
+        "id": "01a2b263-404f-7783-8e45-f3983b997790",
+        "source": {
+          "noun": "01a2b262-d3c1-7228-a1a2-55c5bee26b10"
+        }
+      },
+      {
+        "id": "01a2b263-404f-7784-8cab-a42e2e05556b",
+        "source": {
+          "noun": "01a2b262-d3c1-7229-ab1b-39c3fd21cb7e"
+        }
+      },
+      {
+        "id": "01a2b263-404f-7785-95ff-9d26039e2ee4",
+        "source": {
+          "noun": "01a2b262-d3c1-722a-8e20-0a241c9823e8"
+        }
+      }
+    ],
+    "rows": [
+      {
+        "expect": {
+          "01a2b263-404f-7786-9061-d625d74f3677": true,
+          "01a2b263-404f-7787-9a52-3d8b7a1424b2": false
+        },
+        "id": "01a2b263-404f-7788-9bd8-76ebe35ffdfd",
+        "source": "requirement",
+        "title": "why 可以不給",
+        "values": {
+          "01a2b263-404f-7783-8e45-f3983b997790": [
+            "infeasible.why"
+          ],
+          "01a2b263-404f-7784-8cab-a42e2e05556b": "infeasible.why",
+          "01a2b263-404f-7785-95ff-9d26039e2ee4": "01a2b263-0800-758e-8216-17b63820a869"
+        }
+      },
+      {
+        "expect": {
+          "01a2b263-404f-7786-9061-d625d74f3677": true,
+          "01a2b263-404f-7787-9a52-3d8b7a1424b2": false
+        },
+        "id": "01a2b263-404f-7789-9937-aa8dd0d27b79",
+        "source": "requirement",
+        "title": "why 有 onlyIf 也不看條件",
+        "values": {
+          "01a2b263-404f-7783-8e45-f3983b997790": [
+            "infeasible.why"
+          ],
+          "01a2b263-404f-7784-8cab-a42e2e05556b": "infeasible.why",
+          "01a2b263-404f-7785-95ff-9d26039e2ee4": "01a2b263-0800-758f-a15d-990620f05054"
+        }
+      },
+      {
+        "expect": {
+          "01a2b263-404f-7786-9061-d625d74f3677": true,
+          "01a2b263-404f-7787-9a52-3d8b7a1424b2": false
+        },
+        "id": "01a2b263-404f-778a-8b06-80708d22983e",
+        "source": "requirement",
+        "title": "why 不看樣式",
+        "values": {
+          "01a2b263-404f-7783-8e45-f3983b997790": [
+            "infeasible.why"
+          ],
+          "01a2b263-404f-7784-8cab-a42e2e05556b": "infeasible.why",
+          "01a2b263-404f-7785-95ff-9d26039e2ee4": "01a2b263-0800-7590-8bd0-f3afc41eaf52"
+        }
+      },
+      {
+        "expect": {
+          "01a2b263-404f-7786-9061-d625d74f3677": true,
+          "01a2b263-404f-7787-9a52-3d8b7a1424b2": false
+        },
+        "id": "01a2b263-404f-778b-91f2-b3af186813a4",
+        "source": "requirement",
+        "title": "why 不看長度",
+        "values": {
+          "01a2b263-404f-7783-8e45-f3983b997790": [
+            "infeasible.why"
+          ],
+          "01a2b263-404f-7784-8cab-a42e2e05556b": "infeasible.why",
+          "01a2b263-404f-7785-95ff-9d26039e2ee4": "01a2b263-0800-7592-9888-a09f4b896248"
+        }
+      },
+      {
+        "expect": {
+          "01a2b263-404f-7786-9061-d625d74f3677": true,
+          "01a2b263-404f-7787-9a52-3d8b7a1424b2": false
+        },
+        "id": "01a2b263-404f-778c-9781-28c2aa657fb4",
+        "source": "requirement",
+        "title": "數量不看 min 和 max",
+        "values": {
+          "01a2b263-404f-7783-8e45-f3983b997790": [
+            "quantity"
+          ],
+          "01a2b263-404f-7784-8cab-a42e2e05556b": "quantity",
+          "01a2b263-404f-7785-95ff-9d26039e2ee4": "01a2b263-0800-7591-920a-7a8602efda5d"
+        }
+      },
+      {
+        "expect": {
+          "01a2b263-404f-7786-9061-d625d74f3677": true,
+          "01a2b263-404f-7787-9a52-3d8b7a1424b2": false
+        },
+        "id": "01a2b263-404f-778d-a12d-96e0a574190a",
+        "source": "requirement",
+        "title": "清單不看筆數上限",
+        "values": {
+          "01a2b263-404f-7783-8e45-f3983b997790": [
+            "infeasible"
+          ],
+          "01a2b263-404f-7784-8cab-a42e2e05556b": "infeasible",
+          "01a2b263-404f-7785-95ff-9d26039e2ee4": "01a2b263-0800-7593-9a1a-d9b07956004d"
+        }
+      },
+      {
+        "expect": {
+          "01a2b263-404f-7786-9061-d625d74f3677": true,
+          "01a2b263-404f-7787-9a52-3d8b7a1424b2": true
+        },
+        "id": "01a2b263-404f-778e-83ac-804786c3c311",
+        "source": "requirement",
+        "title": "型別的種類照舊",
+        "values": {
+          "01a2b263-404f-7783-8e45-f3983b997790": [
+            "quantity"
+          ],
+          "01a2b263-404f-7784-8cab-a42e2e05556b": "quantity",
+          "01a2b263-404f-7785-95ff-9d26039e2ee4": "01a2b263-0800-7594-8a8f-1b9a85b05978"
+        }
+      },
+      {
+        "expect": {
+          "01a2b263-404f-7786-9061-d625d74f3677": true,
+          "01a2b263-404f-7787-9a52-3d8b7a1424b2": true
+        },
+        "id": "01a2b263-404f-778f-bcfd-8fedfbe9e102",
+        "source": "requirement",
+        "title": "scale 照舊",
+        "values": {
+          "01a2b263-404f-7783-8e45-f3983b997790": [
+            "quantity"
+          ],
+          "01a2b263-404f-7784-8cab-a42e2e05556b": "quantity",
+          "01a2b263-404f-7785-95ff-9d26039e2ee4": "01a2b263-0800-7595-87dc-f6cc587fc4b7"
+        }
+      },
+      {
+        "expect": {
+          "01a2b263-404f-7786-9061-d625d74f3677": true,
+          "01a2b263-404f-7787-9a52-3d8b7a1424b2": true
+        },
+        "id": "01a2b263-404f-7790-b22e-4090dbe2fb34",
+        "source": "requirement",
+        "title": "單位照舊",
+        "values": {
+          "01a2b263-404f-7783-8e45-f3983b997790": [
+            "quantity"
+          ],
+          "01a2b263-404f-7784-8cab-a42e2e05556b": "quantity",
+          "01a2b263-404f-7785-95ff-9d26039e2ee4": "01a2b263-0800-7596-88c0-0c3736ca1b22"
+        }
+      },
+      {
+        "expect": {
+          "01a2b263-404f-7786-9061-d625d74f3677": true,
+          "01a2b263-404f-7787-9a52-3d8b7a1424b2": true
+        },
+        "id": "01a2b263-404f-7791-86af-e990edf82c7b",
+        "source": "requirement",
+        "title": "enum 的值照舊",
+        "values": {
+          "01a2b263-404f-7783-8e45-f3983b997790": [
+            "status"
+          ],
+          "01a2b263-404f-7784-8cab-a42e2e05556b": "status",
+          "01a2b263-404f-7785-95ff-9d26039e2ee4": "01a2b263-0800-7597-ad8b-8819b88f479b"
+        }
+      },
+      {
+        "expect": {
+          "01a2b263-404f-7786-9061-d625d74f3677": false,
+          "01a2b263-404f-7787-9a52-3d8b7a1424b2": true
+        },
+        "id": "01a2b263-404f-7792-a910-f633353a4c49",
+        "source": "requirement",
+        "title": "沒有列的欄位一定要給",
+        "values": {
+          "01a2b263-404f-7783-8e45-f3983b997790": [
+            "infeasible.why"
+          ],
+          "01a2b263-404f-7784-8cab-a42e2e05556b": "infeasible.when",
+          "01a2b263-404f-7785-95ff-9d26039e2ee4": "01a2b263-0800-758e-8216-17b63820a869"
+        }
+      },
+      {
+        "expect": {
+          "01a2b263-404f-7786-9061-d625d74f3677": false,
+          "01a2b263-404f-7787-9a52-3d8b7a1424b2": true
+        },
+        "id": "01a2b263-404f-7793-a511-fe11f38aa094",
+        "source": "requirement",
+        "title": "只放寬清單，裡面的 why 照樣一定要給",
+        "values": {
+          "01a2b263-404f-7783-8e45-f3983b997790": [
+            "infeasible"
+          ],
+          "01a2b263-404f-7784-8cab-a42e2e05556b": "infeasible.why",
+          "01a2b263-404f-7785-95ff-9d26039e2ee4": "01a2b263-0800-758e-8216-17b63820a869"
+        }
+      },
+      {
+        "expect": {
+          "01a2b263-404f-7786-9061-d625d74f3677": false,
+          "01a2b263-404f-7787-9a52-3d8b7a1424b2": true
+        },
+        "id": "01a2b263-404f-7794-9a56-7b730e8287af",
+        "source": "derived",
+        "title": "只放寬 why，清單照樣看筆數",
+        "values": {
+          "01a2b263-404f-7783-8e45-f3983b997790": [
+            "infeasible.why"
+          ],
+          "01a2b263-404f-7784-8cab-a42e2e05556b": "infeasible",
+          "01a2b263-404f-7785-95ff-9d26039e2ee4": "01a2b263-0800-7593-9a1a-d9b07956004d"
+        }
+      }
+    ]
+  },
+  "given": [
+    {
+      "text": [
+        {
+          "text": "名詞 writtenTable 放寬 decisionTableFile，loosen 列了 "
+        },
+        {
+          "value": "01a2b263-404f-7783-8e45-f3983b997790"
+        }
+      ]
+    }
+  ],
+  "id": "01a2b262-d3c1-725a-89e0-b0fbdfc75c35",
+  "then": [
+    {
+      "text": [
+        {
+          "text": "這個欄位有放寬："
+        },
+        {
+          "value": "01a2b263-404f-7786-9061-d625d74f3677"
+        }
+      ]
+    },
+    {
+      "text": [
+        {
+          "text": "照樣檢查："
+        },
+        {
+          "value": "01a2b263-404f-7787-9a52-3d8b7a1424b2"
+        }
+      ]
+    }
+  ],
+  "title": "放寬之後還檢查什麼",
+  "when": [
+    {
+      "text": [
+        {
+          "text": "檢查欄位 "
+        },
+        {
+          "value": "01a2b263-404f-7784-8cab-a42e2e05556b"
+        },
+        {
+          "text": " 的 "
+        },
+        {
+          "value": "01a2b263-404f-7785-95ff-9d26039e2ee4"
+        }
+      ]
+    }
+  ]
+}

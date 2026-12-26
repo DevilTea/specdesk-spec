@@ -1,0 +1,130 @@
+{
+  "anchors": [
+    {
+      "kind": "condition",
+      "operationId": "01a2b21d-76e9-7301-891e-f597c2dada53",
+      "outcome": "01a2b21d-770b-726b-8d1c-35d29d5b1304",
+      "predicate": "01a2b263-315e-751c-aacf-b5b5458f0b0b"
+    }
+  ],
+  "expression": {
+    "predicates": {
+      "01a2b263-315e-751c-aacf-b5b5458f0b0b": {
+        "key": "identityNamesUsableField",
+        "predicate": {
+          "args": [
+            {
+              "args": [
+                {
+                  "args": [
+                    {
+                      "noun": "01a2b21d-76e9-72f5-a5a0-49101c7f10dc"
+                    }
+                  ],
+                  "op": "isPresent"
+                }
+              ],
+              "op": "not"
+            },
+            {
+              "args": [
+                {
+                  "args": [
+                    {
+                      "follow": [
+                        "01a2b262-dec4-774b-8450-e5120491ce25"
+                      ],
+                      "noun": "01a2b21d-76e9-72f5-a5a0-49101c7f10dc"
+                    }
+                  ],
+                  "op": "isPresent"
+                }
+              ],
+              "op": "not"
+            },
+            {
+              "as": "f",
+              "holds": {
+                "args": [
+                  {
+                    "args": [
+                      {
+                        "field": "01a2b21d-770a-725b-b483-ffe2957dc76b",
+                        "of": "f"
+                      },
+                      {
+                        "follow": [
+                          "01a2b262-dec4-774b-8450-e5120491ce25"
+                        ],
+                        "noun": "01a2b21d-76e9-72f5-a5a0-49101c7f10dc"
+                      }
+                    ],
+                    "op": "eq"
+                  },
+                  {
+                    "args": [
+                      {
+                        "args": [
+                          {
+                            "field": "01a2b262-dec4-7745-9999-bf97a0986b31",
+                            "of": "f"
+                          },
+                          {
+                            "literal": {
+                              "type": "boolean",
+                              "value": false
+                            }
+                          }
+                        ],
+                        "op": "coalesce"
+                      },
+                      {
+                        "literal": {
+                          "type": "boolean",
+                          "value": false
+                        }
+                      }
+                    ],
+                    "op": "eq"
+                  },
+                  {
+                    "args": [
+                      {
+                        "args": [
+                          {
+                            "field": "01a2b262-dec4-7746-add4-c8fb9e617ffd",
+                            "of": "f"
+                          }
+                        ],
+                        "op": "isPresent"
+                      }
+                    ],
+                    "op": "not"
+                  }
+                ],
+                "op": "all"
+              },
+              "list": {
+                "follow": [
+                  "01a2b21d-770a-725a-9904-30838ed02edb"
+                ],
+                "noun": "01a2b21d-76e9-72f5-a5a0-49101c7f10dc"
+              },
+              "op": "exists"
+            }
+          ],
+          "op": "any"
+        }
+      }
+    }
+  },
+  "id": "01a2b262-d3c1-723a-8229-ea835ecfc438",
+  "notes": "出處：11 §2：引用同一個資源裡不存在的元素是無法存放〔共識：D472〕〔推得：D467〕；識別欄位可以不給〔推得：D472、D498 (1)〕、識別欄位寫 onlyIf〔推得：D472、D509〕是寫入拒絕。沒有檢查：識別欄位沿用的名詞可以沒有值時，欄位也可以沒有值，這時算哪一級 RFC 沒有寫，見留言串。",
+  "parent": "01a2b262-d3c1-71fe-8bd6-8123b6ddf3d2",
+  "rank": "a1",
+  "statement": [
+    {
+      "text": "identity 要寫這份清單自己的一個欄位，那個欄位一定有值：指到不存在的欄位，或那個欄位寫了 optional 或 onlyIf 時，寫入拒絕。"
+    }
+  ]
+}

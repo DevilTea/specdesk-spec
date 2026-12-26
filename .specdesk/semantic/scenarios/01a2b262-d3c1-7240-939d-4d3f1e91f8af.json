@@ -1,0 +1,162 @@
+{
+  "demonstrates": [
+    "01a2b262-d3c1-720e-b978-6be587f91800"
+  ],
+  "examples": {
+    "expects": [
+      {
+        "id": "01a2b263-404d-75d7-9984-62d639cd5029",
+        "source": {
+          "output": "01a2b263-3171-771d-8825-f0dcfbf012bc"
+        }
+      }
+    ],
+    "inputs": [
+      {
+        "id": "01a2b263-404c-7010-9797-43b0891066e2",
+        "source": {
+          "noun": "01a2b262-d3c1-71ff-a69d-9d739531f647"
+        }
+      },
+      {
+        "id": "01a2b263-404c-7011-9dce-e48752e477ca",
+        "source": {
+          "noun": "01a2b262-d3c1-7200-83c7-d2d0a8d9d70d"
+        }
+      },
+      {
+        "id": "01a2b263-404c-7012-a36c-a69ce4d055bc",
+        "source": {
+          "noun": "01a2b262-d3c1-7201-9460-83b0ed7b600b"
+        }
+      }
+    ],
+    "rows": [
+      {
+        "expect": {
+          "01a2b263-404d-75d7-9984-62d639cd5029": "01a2b263-3171-7720-842f-98156b709065"
+        },
+        "id": "01a2b263-404d-75d8-aa40-261d952d8718",
+        "source": "requirement",
+        "title": "都沒有寫",
+        "values": {
+          "01a2b263-404c-7010-9797-43b0891066e2": false,
+          "01a2b263-404c-7011-9dce-e48752e477ca": false,
+          "01a2b263-404c-7012-a36c-a69ce4d055bc": false
+        }
+      },
+      {
+        "expect": {
+          "01a2b263-404d-75d7-9984-62d639cd5029": "01a2b263-3171-771f-89c6-533571875b1f"
+        },
+        "id": "01a2b263-404d-75d9-a794-9b077dd9f48b",
+        "source": "requirement",
+        "title": "「地址」可以沒有值",
+        "values": {
+          "01a2b263-404c-7010-9797-43b0891066e2": false,
+          "01a2b263-404c-7011-9dce-e48752e477ca": false,
+          "01a2b263-404c-7012-a36c-a69ce4d055bc": true
+        }
+      },
+      {
+        "expect": {
+          "01a2b263-404d-75d7-9984-62d639cd5029": "01a2b263-3171-771f-89c6-533571875b1f"
+        },
+        "id": "01a2b263-404d-75da-923f-d7acd3a4e2f5",
+        "source": "requirement",
+        "title": "欄位自己寫 optional",
+        "values": {
+          "01a2b263-404c-7010-9797-43b0891066e2": false,
+          "01a2b263-404c-7011-9dce-e48752e477ca": true,
+          "01a2b263-404c-7012-a36c-a69ce4d055bc": false
+        }
+      },
+      {
+        "expect": {
+          "01a2b263-404d-75d7-9984-62d639cd5029": "01a2b263-3171-771f-89c6-533571875b1f"
+        },
+        "id": "01a2b263-404d-75db-a18f-e01ca8837f57",
+        "source": "derived",
+        "title": "兩邊都可以沒有值",
+        "values": {
+          "01a2b263-404c-7010-9797-43b0891066e2": false,
+          "01a2b263-404c-7011-9dce-e48752e477ca": true,
+          "01a2b263-404c-7012-a36c-a69ce4d055bc": true
+        }
+      },
+      {
+        "expect": {
+          "01a2b263-404d-75d7-9984-62d639cd5029": "01a2b263-3171-771e-b9ac-d4a226574331"
+        },
+        "id": "01a2b263-404d-75dc-a9ea-eba13ae6c0ab",
+        "source": "requirement",
+        "title": "「地址」可以沒有值，欄位寫了 onlyIf",
+        "values": {
+          "01a2b263-404c-7010-9797-43b0891066e2": true,
+          "01a2b263-404c-7011-9dce-e48752e477ca": false,
+          "01a2b263-404c-7012-a36c-a69ce4d055bc": true
+        }
+      },
+      {
+        "expect": {
+          "01a2b263-404d-75d7-9984-62d639cd5029": "01a2b263-3171-771e-b9ac-d4a226574331"
+        },
+        "id": "01a2b263-404d-75dd-a35a-5f1460b3264d",
+        "source": "requirement",
+        "title": "欄位只寫了 onlyIf",
+        "values": {
+          "01a2b263-404c-7010-9797-43b0891066e2": true,
+          "01a2b263-404c-7011-9dce-e48752e477ca": false,
+          "01a2b263-404c-7012-a36c-a69ce4d055bc": false
+        }
+      }
+    ]
+  },
+  "given": [
+    {
+      "text": [
+        {
+          "text": "record 名詞 order 的欄位 address 沿用名詞「地址」"
+        }
+      ]
+    }
+  ],
+  "id": "01a2b262-d3c1-7240-939d-4d3f1e91f8af",
+  "then": [
+    {
+      "text": [
+        {
+          "text": "address "
+        },
+        {
+          "value": "01a2b263-404d-75d7-9984-62d639cd5029"
+        }
+      ]
+    }
+  ],
+  "title": "欄位什麼時候有值",
+  "when": [
+    {
+      "text": [
+        {
+          "text": "address 寫了 onlyIf："
+        },
+        {
+          "value": "01a2b263-404c-7010-9797-43b0891066e2"
+        },
+        {
+          "text": "；寫了 optional："
+        },
+        {
+          "value": "01a2b263-404c-7011-9dce-e48752e477ca"
+        },
+        {
+          "text": "；「地址」可以沒有值："
+        },
+        {
+          "value": "01a2b263-404c-7012-a36c-a69ce4d055bc"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,154 @@
+{
+  "decisionTable": {
+    "hitPolicy": "unique",
+    "id": "01a2b263-3172-713e-ae64-5745e684a549",
+    "inputs": [
+      {
+        "id": "01a2b263-3172-713f-83af-7aa95d372d85",
+        "source": {
+          "noun": "01a2b262-d3c1-7235-bc7e-f6322a0ffb34"
+        }
+      }
+    ],
+    "key": "refCheckScope",
+    "outputs": [
+      {
+        "id": "01a2b263-3172-7140-90b3-981614385dea",
+        "key": "checked",
+        "title": "檢查",
+        "type": {
+          "type": "boolean"
+        }
+      }
+    ],
+    "rules": [
+      {
+        "id": "01a2b263-3172-7141-a85d-fcb8f2f7be42",
+        "key": "checked",
+        "then": {
+          "01a2b263-3172-7140-90b3-981614385dea": true
+        },
+        "when": {
+          "01a2b263-3172-713f-83af-7aa95d372d85": [
+            "01a2b263-0801-76b0-8922-bc7f425271bd",
+            "01a2b263-0801-76b2-9dca-6e978c2d6feb"
+          ]
+        }
+      },
+      {
+        "id": "01a2b263-3172-7142-909b-ce71fe71f9c7",
+        "key": "notChecked",
+        "then": {
+          "01a2b263-3172-7140-90b3-981614385dea": false
+        },
+        "when": {
+          "01a2b263-3172-713f-83af-7aa95d372d85": [
+            "01a2b263-0801-76b1-950c-0043c166242e",
+            "01a2b263-0801-76b3-ad62-df664d82494b"
+          ]
+        },
+        "why": [
+          {
+            "text": "那裡沒有目標清單的資料可以比。"
+          }
+        ]
+      },
+      {
+        "id": "01a2b263-3172-7143-821f-c52bac5440d6",
+        "key": "noValue",
+        "then": {
+          "01a2b263-3172-7140-90b3-981614385dea": false
+        },
+        "when": {
+          "01a2b263-3172-713f-83af-7aa95d372d85": "01a2b263-0801-76b4-a055-9563ed59bc67"
+        }
+      }
+    ],
+    "title": "這個 ref 現在檢查嗎"
+  },
+  "expression": {
+    "formulas": {
+      "01a2b263-315e-751e-8fdc-12e7cabff785": {
+        "expression": {
+          "condition": {
+            "args": [
+              {
+                "predicate": "01a2b263-315e-751f-8526-4f7a64254041"
+              },
+              {
+                "args": [
+                  {
+                    "noun": "01a2b262-d3c1-7236-b8da-bedceb9fabb1"
+                  }
+                ],
+                "op": "isPresent"
+              },
+              {
+                "args": [
+                  {
+                    "args": [
+                      {
+                        "noun": "01a2b262-d3c1-7237-8d6c-cbb4e3e623d5"
+                      },
+                      {
+                        "noun": "01a2b262-d3c1-7236-b8da-bedceb9fabb1"
+                      }
+                    ],
+                    "op": "contains"
+                  }
+                ],
+                "op": "not"
+              }
+            ],
+            "op": "all"
+          },
+          "else": {
+            "literal": {
+              "type": "enum",
+              "value": "01a2b21d-770a-7261-9e03-d27b2f63fd88"
+            }
+          },
+          "op": "if",
+          "then": {
+            "literal": {
+              "type": "enum",
+              "value": "01a2b21d-770a-7262-8bfe-4875e6a571e3"
+            }
+          }
+        },
+        "key": "refValueFinding",
+        "type": {
+          "noun": "01a2b21d-76e9-72f6-ab46-0fb341c7e016"
+        }
+      }
+    },
+    "predicates": {
+      "01a2b263-315e-751f-8526-4f7a64254041": {
+        "key": "refIsChecked",
+        "predicate": {
+          "args": [
+            {
+              "output": "01a2b263-3172-7140-90b3-981614385dea"
+            },
+            {
+              "literal": {
+                "type": "boolean",
+                "value": true
+              }
+            }
+          ],
+          "op": "eq"
+        }
+      }
+    }
+  },
+  "id": "01a2b262-d3c1-723d-a9c7-07303921d77a",
+  "notes": "出處：11 §2「識別欄位和 ref」〔共識：D467 (2)、(3)〕、「例子列和範例資料的 ref 檢查」〔共識：D487 (1)〕；沒有值的 ref 不查參照完整性〔推得：D498 (1)〕。ref 的情形由例子直接給，規格沒有計算；檢查的是給了情形之後怎麼判斷。不加持久欄位：範例資料不會因為少了目標清單而多記什麼（D487）。",
+  "parent": "01a2b262-d3c1-71fe-8bd6-8123b6ddf3d2",
+  "rank": "a4",
+  "statement": [
+    {
+      "text": "ref 的值要是目標清單某一筆的識別值，否則 validate 報 error、擋 merge。例子列裡的 ref 對同一列目標清單的值檢查，這一列沒有給目標清單時不檢查；範例資料單獨存在時只檢查指向自己這份清單的 ref，指向別的清單的等被例子列引用時，才在那一列檢查。沒有值的 ref 不檢查。"
+    }
+  ]
+}

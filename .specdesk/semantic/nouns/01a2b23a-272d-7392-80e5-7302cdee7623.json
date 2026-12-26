@@ -6,7 +6,7 @@
   ],
   "id": "01a2b23a-272d-7392-80e5-7302cdee7623",
   "key": "specProblemKind",
-  "notes": "出處：21 §4「問題的分級」的性質欄、11 §2「寫入時就拒絕的錯誤」（D472）；顯示提示見 21 §4。RFC 的性質欄最後寫「等」，沒有列到的問題照性質歸類。公式算出的結果超出範圍不是 valueDoesNotFitType，是 definitionsConflict（D314，Rule 01a28465-18fb-7165-b62b-f809a6666a63）。顯示提示的目標已軟刪除時屬於哪一級，RFC 沒有寫，只寫了 validate 給 warning（11 §2「Feature 的關鍵情境」），這裡沒有列。 和操作有關的三種出自 11 §2「操作」（D515、D524、D528）：名詞在不同操作裡的用法衝突（系統挑的名詞由定義算出也算）、讀到還沒有值的名詞、系統挑的名詞沒有限制，RFC 都寫明是 B 級。同一個操作裡的衝突（例如同一個名詞又在 returns、又在 changes）是 fieldsNotAllowedTogether，寫入拒絕。",
+  "notes": "出處：21 §4「問題的分級」的性質欄、11 §2「寫入時就拒絕的錯誤」（D472）；顯示提示見 21 §4。RFC 的性質欄最後寫「等」，沒有列到的問題照性質歸類。公式算出的結果超出範圍不是 valueDoesNotFitType，是 definitionsConflict（D314，Rule 01a28465-18fb-7165-b62b-f809a6666a63）。顯示提示的目標已軟刪除時屬於哪一級，RFC 沒有寫，只寫了 validate 給 warning（11 §2「Feature 的關鍵情境」），這裡沒有列。 和操作有關的三種出自 11 §2「操作」（D515、D524、D528）：名詞在不同操作裡的用法衝突（系統挑的名詞由定義算出也算）、讀到還沒有值的名詞、系統挑的名詞沒有限制，RFC 都寫明是 B 級。同一個操作裡的衝突（例如同一個名詞又在 returns、又在 changes）是 fieldsNotAllowedTogether，寫入拒絕。 expandedTypeTooLarge 出自 11 §2「record」的分級和「裡面的清單」的大小〔推得：D472、D498、D508〕：存得下，展開才太大，所以是 B 級，和 tooLargeToStore 不同。型別的 onlyIf 繞回自己是形狀不對，不是 definitionCycle。",
   "title": "問題是什麼",
   "type": {
     "type": "enum",
@@ -90,6 +90,11 @@
         "id": "01a2b23a-2791-77b3-9ebc-d8cb9a18eb2e",
         "title": "型別自己矛盾",
         "value": "typeContradictsItself"
+      },
+      {
+        "id": "01a2b268-ef54-73f3-9891-dd96f0a60c65",
+        "title": "沿用名詞的型別展開之後，欄位或層數太多",
+        "value": "expandedTypeTooLarge"
       },
       {
         "id": "01a2b23a-2791-77b4-92b1-2343ab9f2aac",

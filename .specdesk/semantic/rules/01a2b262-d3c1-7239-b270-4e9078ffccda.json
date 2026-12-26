@@ -1,0 +1,146 @@
+{
+  "expression": {
+    "formulas": {
+      "01a2b263-315e-751a-b402-41b60ad61173": {
+        "expression": {
+          "condition": {
+            "predicate": "01a2b263-315e-751b-aa63-6c5409cd64cf"
+          },
+          "else": {
+            "literal": {
+              "type": "enum",
+              "value": "01a2b21d-770a-7262-8bfe-4875e6a571e3"
+            }
+          },
+          "op": "if",
+          "then": {
+            "literal": {
+              "type": "enum",
+              "value": "01a2b21d-770a-7261-9e03-d27b2f63fd88"
+            }
+          }
+        },
+        "key": "identityKindFinding",
+        "type": {
+          "noun": "01a2b21d-76e9-72f6-ab46-0fb341c7e016"
+        }
+      }
+    },
+    "predicates": {
+      "01a2b263-315e-751b-aa63-6c5409cd64cf": {
+        "key": "identityKindIsUsable",
+        "predicate": {
+          "args": [
+            {
+              "args": [
+                {
+                  "args": [
+                    {
+                      "noun": "01a2b21d-76e9-72f5-a5a0-49101c7f10dc"
+                    }
+                  ],
+                  "op": "isPresent"
+                }
+              ],
+              "op": "not"
+            },
+            {
+              "args": [
+                {
+                  "args": [
+                    {
+                      "follow": [
+                        "01a2b262-dec4-774b-8450-e5120491ce25"
+                      ],
+                      "noun": "01a2b21d-76e9-72f5-a5a0-49101c7f10dc"
+                    }
+                  ],
+                  "op": "isPresent"
+                }
+              ],
+              "op": "not"
+            },
+            {
+              "as": "f",
+              "holds": {
+                "args": [
+                  {
+                    "args": [
+                      {
+                        "field": "01a2b21d-770a-725b-b483-ffe2957dc76b",
+                        "of": "f"
+                      },
+                      {
+                        "follow": [
+                          "01a2b262-dec4-774b-8450-e5120491ce25"
+                        ],
+                        "noun": "01a2b21d-76e9-72f5-a5a0-49101c7f10dc"
+                      }
+                    ],
+                    "op": "eq"
+                  },
+                  {
+                    "args": [
+                      {
+                        "field": "01a2b262-dec4-7742-8f07-f3791d0f2dca",
+                        "of": "f"
+                      }
+                    ],
+                    "op": "isPresent"
+                  },
+                  {
+                    "args": [
+                      {
+                        "field": "01a2b262-dec4-7742-8f07-f3791d0f2dca",
+                        "of": "f"
+                      },
+                      [
+                        {
+                          "literal": {
+                            "type": "enum",
+                            "value": "01a2b21d-7709-72c9-bb18-3beba6f937d8"
+                          }
+                        },
+                        {
+                          "literal": {
+                            "type": "enum",
+                            "value": "01a2b21d-7709-72c3-a8ea-0c67a4ef2d2b"
+                          }
+                        },
+                        {
+                          "literal": {
+                            "type": "enum",
+                            "value": "01a2b21d-7709-72c6-bcc6-c05030303e0f"
+                          }
+                        }
+                      ]
+                    ],
+                    "op": "in"
+                  }
+                ],
+                "op": "all"
+              },
+              "list": {
+                "follow": [
+                  "01a2b21d-770a-725a-9904-30838ed02edb"
+                ],
+                "noun": "01a2b21d-76e9-72f5-a5a0-49101c7f10dc"
+              },
+              "op": "exists"
+            }
+          ],
+          "op": "any"
+        }
+      }
+    }
+  },
+  "id": "01a2b262-d3c1-7239-b270-4e9078ffccda",
+  "notes": "出處：11 §2「識別欄位和 ref」〔共識：D467 (2)〕、「裡面的清單」〔共識：D508〕；型別不對是資料不一致〔推得：D472〕。只看寫得進去的型別。修好之前這份清單算不算有識別欄位，RFC 只寫在實作段落，這裡沒有寫。ref 要指到有識別欄位的 list 名詞，見 Rule 01a2b21d-76e9-7303-8b42-cfbb5340a248。",
+  "parent": "01a2b262-d3c1-71fe-8bd6-8123b6ddf3d2",
+  "rank": "a0",
+  "statement": [
+    {
+      "text": "list 名詞和裡面的清單可以宣告一個識別欄位，型別是 text、integer 或 enum。指到其他型別的欄位時照樣寫入，validate 報 error、擋 merge。"
+    }
+  ]
+}

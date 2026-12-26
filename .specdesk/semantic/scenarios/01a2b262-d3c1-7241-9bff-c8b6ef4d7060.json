@@ -1,0 +1,55 @@
+{
+  "demonstrates": [
+    "01a2b262-d3c1-720e-b978-6be587f91800"
+  ],
+  "given": [
+    {
+      "text": [
+        {
+          "text": "record 名詞 address 有欄位 city"
+        }
+      ]
+    },
+    {
+      "text": [
+        {
+          "text": "record 名詞 order 的欄位 shipTo 寫 { noun: address }"
+        }
+      ]
+    }
+  ],
+  "id": "01a2b262-d3c1-7241-9bff-c8b6ef4d7060",
+  "then": [
+    {
+      "text": [
+        {
+          "text": "order 的 shipTo 也要有 zip"
+        }
+      ]
+    },
+    {
+      "text": [
+        {
+          "text": "例子列的 order 裡 shipTo 少了 zip 時，validate 報 error"
+        }
+      ]
+    }
+  ],
+  "title": "沿用的名詞改了，欄位跟著改",
+  "when": [
+    {
+      "text": [
+        {
+          "text": "變更集替 address 加上必填的欄位 zip，沒有改 order"
+        }
+      ]
+    },
+    {
+      "text": [
+        {
+          "text": "執行 validate"
+        }
+      ]
+    }
+  ]
+}

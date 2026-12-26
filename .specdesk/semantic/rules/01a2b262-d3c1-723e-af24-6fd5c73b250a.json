@@ -1,0 +1,89 @@
+{
+  "decisionTable": {
+    "hitPolicy": "unique",
+    "id": "01a2b263-3172-7144-a3c6-aa1bbb57243b",
+    "inputs": [
+      {
+        "id": "01a2b263-3172-7145-bc46-76559bebbfc3",
+        "source": {
+          "noun": "01a2b262-d3c1-7238-b21a-f00d5c85c5ab"
+        }
+      }
+    ],
+    "key": "followTargetCheck",
+    "outputs": [
+      {
+        "id": "01a2b263-3172-7146-8b92-52515739bfe0",
+        "key": "result",
+        "title": "結果",
+        "type": {
+          "type": "enum",
+          "values": [
+            {
+              "id": "01a2b263-3172-7147-bddd-27c1401c62cb",
+              "title": "照常求值",
+              "value": "evaluated"
+            },
+            {
+              "id": "01a2b263-3172-7148-8ccf-a197427fec61",
+              "title": "缺少欄位要的值，是資料不一致",
+              "value": "rowValueMissing"
+            },
+            {
+              "id": "01a2b263-3172-7149-a798-04c470cc8e88",
+              "title": "算不出來，是未完成",
+              "value": "unfinished"
+            }
+          ]
+        }
+      }
+    ],
+    "rules": [
+      {
+        "id": "01a2b263-3172-714a-a6ab-798aa3cb668e",
+        "key": "given",
+        "then": {
+          "01a2b263-3172-7146-8b92-52515739bfe0": "01a2b263-3172-7147-bddd-27c1401c62cb"
+        },
+        "when": {
+          "01a2b263-3172-7145-bc46-76559bebbfc3": "01a2b263-0801-76b5-8ab4-02a09efa9858"
+        }
+      },
+      {
+        "id": "01a2b263-3172-714b-af51-1039df980af9",
+        "key": "valueMissing",
+        "then": {
+          "01a2b263-3172-7146-8b92-52515739bfe0": "01a2b263-3172-7148-8ccf-a197427fec61"
+        },
+        "when": {
+          "01a2b263-3172-7145-bc46-76559bebbfc3": "01a2b263-0801-76b6-b331-d3e6b96e493b"
+        }
+      },
+      {
+        "id": "01a2b263-3172-714c-94c7-c52568096510",
+        "key": "notAColumn",
+        "then": {
+          "01a2b263-3172-7146-8b92-52515739bfe0": "01a2b263-3172-7149-a798-04c470cc8e88"
+        },
+        "when": {
+          "01a2b263-3172-7145-bc46-76559bebbfc3": "01a2b263-0801-76b7-b9d4-fe06ee4704d8"
+        },
+        "why": [
+          {
+            "text": "和用到其他不是輸入欄的名詞一樣。"
+          }
+        ]
+      }
+    ],
+    "title": "沿 ref 讀時目標沒給"
+  },
+  "id": "01a2b262-d3c1-723e-af24-6fd5c73b250a",
+  "notes": "出處：11 §2「例子列和範例資料的 ref 檢查」〔共識：D487 (1)〕、「沿 ref 讀時目標沒給」〔推得：D312、D487〕。",
+  "parent": "01a2b262-d3c1-71fe-8bd6-8123b6ddf3d2",
+  "rank": "a5",
+  "statement": [
+    {
+      "text": "例子列的運算式沿 ref 讀對方的欄位時，要用到目標清單：目標清單是輸入欄而這一列沒有值時，是例子列缺少欄位要的值，validate 報 error、擋 merge；不是這張例子表的欄時，這一列算不出來，是未完成。"
+    }
+  ]
+}

@@ -1,0 +1,156 @@
+{
+  "anchors": [
+    {
+      "kind": "condition",
+      "operationId": "01a2b21d-76e9-7301-891e-f597c2dada53",
+      "outcome": "01a2b21d-770b-726b-8d1c-35d29d5b1304",
+      "predicate": "01a2b265-07e5-77a2-8a59-e34aaac64fc4"
+    }
+  ],
+  "decisionTable": {
+    "hitPolicy": "unique",
+    "id": "01a2b263-3172-7139-aa7e-98573f4a9c6e",
+    "inputs": [
+      {
+        "id": "01a2b263-3172-713a-896e-180ab98103f9",
+        "source": {
+          "noun": "01a2b262-d3c1-7233-89b3-e0e7e9882378"
+        }
+      }
+    ],
+    "key": "refUse",
+    "outputs": [
+      {
+        "id": "01a2b263-3172-713b-82bd-5526e80bd90b",
+        "key": "allowed",
+        "title": "可以",
+        "type": {
+          "type": "boolean"
+        }
+      }
+    ],
+    "rules": [
+      {
+        "id": "01a2b263-3172-713c-a3bc-1c60bbdca5d1",
+        "key": "insideItem",
+        "then": {
+          "01a2b263-3172-713b-82bd-5526e80bd90b": true
+        },
+        "when": {
+          "01a2b263-3172-713a-896e-180ab98103f9": [
+            "01a2b263-0801-76a7-8cb3-950cfed1b288",
+            "01a2b263-0801-76a8-ae4d-7675d6e1cd5b",
+            "01a2b263-0801-76a9-85b9-3760d7694f4e"
+          ]
+        }
+      },
+      {
+        "id": "01a2b263-3172-713d-b916-2b0dc763d6f3",
+        "key": "outside",
+        "then": {
+          "01a2b263-3172-713b-82bd-5526e80bd90b": false
+        },
+        "when": {
+          "01a2b263-3172-713a-896e-180ab98103f9": [
+            "01a2b263-0801-76aa-a13b-4b17eb315180",
+            "01a2b263-0801-76ab-9413-5291dc3cbc1c",
+            "01a2b263-0801-76ac-8bde-eca62dea3d3a"
+          ]
+        },
+        "why": [
+          {
+            "text": "只有清單的一筆才有「指到另一筆」的關係。"
+          }
+        ]
+      }
+    ],
+    "title": "哪裡可以寫 ref"
+  },
+  "expression": {
+    "predicates": {
+      "01a2b265-07e5-77a2-8a59-e34aaac64fc4": {
+        "key": "refIsInsideList",
+        "predicate": {
+          "args": [
+            {
+              "args": [
+                {
+                  "args": [
+                    {
+                      "noun": "01a2b21d-76e9-72f5-a5a0-49101c7f10dc"
+                    }
+                  ],
+                  "op": "isPresent"
+                }
+              ],
+              "op": "not"
+            },
+            {
+              "args": [
+                {
+                  "follow": [
+                    "01a2b21d-770a-7253-9d54-e28d28237bb3"
+                  ],
+                  "noun": "01a2b21d-76e9-72f5-a5a0-49101c7f10dc"
+                },
+                {
+                  "literal": {
+                    "type": "enum",
+                    "value": "01a2b21d-7709-72cb-be91-77754b6f0dda"
+                  }
+                }
+              ],
+              "op": "eq"
+            },
+            {
+              "as": "f",
+              "holds": {
+                "args": [
+                  {
+                    "args": [
+                      {
+                        "field": "01a2b265-052f-7254-9ee4-823886e1d42c",
+                        "of": "f"
+                      },
+                      {
+                        "literal": {
+                          "type": "boolean",
+                          "value": false
+                        }
+                      }
+                    ],
+                    "op": "coalesce"
+                  },
+                  {
+                    "literal": {
+                      "type": "boolean",
+                      "value": false
+                    }
+                  }
+                ],
+                "op": "eq"
+              },
+              "list": {
+                "follow": [
+                  "01a2b21d-770a-725a-9904-30838ed02edb"
+                ],
+                "noun": "01a2b21d-76e9-72f5-a5a0-49101c7f10dc"
+              },
+              "op": "forall"
+            }
+          ],
+          "op": "any"
+        }
+      }
+    }
+  },
+  "id": "01a2b262-d3c1-723b-adf6-57e70b3b0c2e",
+  "notes": "出處：11 §2「識別欄位和 ref」〔共識：D467 (2)〕、「record」的「ref 只能是 list 每一筆裡面的欄位」〔推得：D498 (3)〕、裡面的清單的欄位可以有 ref〔共識：D508〕。寫入拒絕照「欄位的組合不允許」推得〔推得：D472〕，RFC 只在實作段落寫了名詞自己是 ref 的情形，見留言串。Predicate 只看名詞最外面一份欄位；名詞自己是 ref、公式的型別和更裡面的欄位只有決策表。",
+  "parent": "01a2b262-d3c1-71fe-8bd6-8123b6ddf3d2",
+  "rank": "a2",
+  "statement": [
+    {
+      "text": "ref 欄位的值是另一份 list 名詞某一筆的識別值，只能是清單每一筆裡面的欄位，包括那一筆裡的 record 和裡面的清單。寫在名詞自己、不在清單裡的 record，或公式的型別上時，寫入拒絕。"
+    }
+  ]
+}

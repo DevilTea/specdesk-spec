@@ -6,7 +6,14 @@
     {
       "text": [
         {
-          "text": "list 名詞 lineItems 和 list 名詞 payments"
+          "text": "list 名詞 payments 有識別欄位 id 和欄位 settled"
+        }
+      ]
+    },
+    {
+      "text": [
+        {
+          "text": "list 名詞 lineItems 有 ref 欄位 payment，指到 payments"
         }
       ]
     }
@@ -16,24 +23,38 @@
     {
       "text": [
         {
-          "text": "寫不出來，運算式沒有 ref 和 forall"
+          "text": "兩次都寫入成功"
         }
       ]
     },
     {
       "text": [
         {
-          "text": "單一 list 的「每一筆都符合」改寫成不符合的筆數等於 0"
+          "text": "這一列的 Predicate 不成立，公式算出 1 筆"
         }
       ]
     }
   ],
-  "title": "運算式沒有跨 aggregate 的引用",
+  "title": "沿 ref 讀別的清單",
   "when": [
     {
       "text": [
         {
-          "text": "Agent 寫 Predicate：每一筆 lineItems 都對得到 payments 的某一筆"
+          "text": "Agent 寫 Predicate：每一筆 lineItems 指到的那一筆 payments，settled 都是 true"
+        }
+      ]
+    },
+    {
+      "text": [
+        {
+          "text": "Agent 寫公式：用 count 算 lineItems 裡有幾筆指到的 payments，settled 是 false"
+        }
+      ]
+    },
+    {
+      "text": [
+        {
+          "text": "例子列寫兩筆 lineItems，指到的 payments 一筆 settled 是 true，一筆是 false"
         }
       ]
     }

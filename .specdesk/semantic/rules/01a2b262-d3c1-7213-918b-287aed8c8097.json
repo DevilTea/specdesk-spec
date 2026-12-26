@@ -1,0 +1,97 @@
+{
+  "expression": {
+    "predicates": {
+      "01a2b263-315e-750e-99aa-8a879f52c68c": {
+        "key": "recordsAreEqual",
+        "predicate": {
+          "as": "c",
+          "holds": {
+            "args": [
+              {
+                "args": [
+                  {
+                    "args": [
+                      {
+                        "args": [
+                          {
+                            "field": "01a2b262-e5b7-754b-9cd6-5ce776fe2eeb",
+                            "of": "c"
+                          }
+                        ],
+                        "op": "isPresent"
+                      }
+                    ],
+                    "op": "not"
+                  },
+                  {
+                    "args": [
+                      {
+                        "args": [
+                          {
+                            "field": "01a2b262-e5b7-754c-84fb-684c9392150d",
+                            "of": "c"
+                          }
+                        ],
+                        "op": "isPresent"
+                      }
+                    ],
+                    "op": "not"
+                  }
+                ],
+                "op": "all"
+              },
+              {
+                "args": [
+                  {
+                    "args": [
+                      {
+                        "field": "01a2b262-e5b7-754b-9cd6-5ce776fe2eeb",
+                        "of": "c"
+                      }
+                    ],
+                    "op": "isPresent"
+                  },
+                  {
+                    "args": [
+                      {
+                        "field": "01a2b262-e5b7-754c-84fb-684c9392150d",
+                        "of": "c"
+                      }
+                    ],
+                    "op": "isPresent"
+                  },
+                  {
+                    "args": [
+                      {
+                        "field": "01a2b262-e5b7-754b-9cd6-5ce776fe2eeb",
+                        "of": "c"
+                      },
+                      {
+                        "field": "01a2b262-e5b7-754c-84fb-684c9392150d",
+                        "of": "c"
+                      }
+                    ],
+                    "op": "eq"
+                  }
+                ],
+                "op": "all"
+              }
+            ],
+            "op": "any"
+          },
+          "list": "01a2b262-d3c1-7206-bd6e-a807aab16789",
+          "op": "forall"
+        }
+      }
+    }
+  },
+  "id": "01a2b262-d3c1-7213-918b-287aed8c8097",
+  "notes": "出處：11 §2「record」的比較〔推得：D498 (3)〕。整筆沒有值時求不出值沒有寫進 Predicate：名詞 comparedRecordFields 只說兩筆都有值的情形，另外有情境。裡面有清單時清單怎麼比（D508 (2)）寫在清單的運算。",
+  "parent": "01a2b262-d3c1-71fb-8554-3bc8c2656ad3",
+  "rank": "a6",
+  "statement": [
+    {
+      "text": "兩筆 record 都有值時，每個欄位都相同才相等，兩邊都沒有值的欄位算相同；兩筆整筆都沒有值時求不出值。"
+    }
+  ]
+}

@@ -1,0 +1,101 @@
+{
+  "anchors": [
+    {
+      "kind": "condition",
+      "operationId": "01a2b21d-76e9-7301-891e-f597c2dada53",
+      "outcome": "01a2b21d-770b-726b-8d1c-35d29d5b1304",
+      "predicate": "01a2b263-315e-7519-8e00-bb4dba00f19d"
+    }
+  ],
+  "expression": {
+    "predicates": {
+      "01a2b263-315e-7519-8e00-bb4dba00f19d": {
+        "key": "looseningIsWellFormed",
+        "predicate": {
+          "args": [
+            {
+              "args": [
+                {
+                  "args": [
+                    {
+                      "noun": "01a2b21d-76e9-72f5-a5a0-49101c7f10dc"
+                    }
+                  ],
+                  "op": "isPresent"
+                }
+              ],
+              "op": "not"
+            },
+            {
+              "args": [
+                {
+                  "args": [
+                    {
+                      "follow": [
+                        "01a2b262-dec4-774d-9191-026b0310a589"
+                      ],
+                      "noun": "01a2b21d-76e9-72f5-a5a0-49101c7f10dc"
+                    }
+                  ],
+                  "op": "isPresent"
+                }
+              ],
+              "op": "not"
+            },
+            {
+              "args": [
+                {
+                  "args": [
+                    {
+                      "args": [
+                        {
+                          "follow": [
+                            "01a2b262-dec4-774d-9191-026b0310a589",
+                            "01a2b262-dec4-774e-b964-33e84624ba8c"
+                          ],
+                          "noun": "01a2b21d-76e9-72f5-a5a0-49101c7f10dc"
+                        }
+                      ],
+                      "op": "isEmpty"
+                    }
+                  ],
+                  "op": "not"
+                },
+                {
+                  "args": [
+                    {
+                      "follow": [
+                        "01a2b262-dec4-774d-9191-026b0310a589",
+                        "01a2b262-dec4-774e-b964-33e84624ba8c"
+                      ],
+                      "noun": "01a2b21d-76e9-72f5-a5a0-49101c7f10dc"
+                    },
+                    {
+                      "follow": [
+                        "01a2b262-dec4-774d-9191-026b0310a589",
+                        "01a2b262-dec4-774f-aa17-ff11338054f9"
+                      ],
+                      "noun": "01a2b21d-76e9-72f5-a5a0-49101c7f10dc"
+                    }
+                  ],
+                  "op": "subset"
+                }
+              ],
+              "op": "all"
+            }
+          ],
+          "op": "any"
+        }
+      }
+    }
+  },
+  "id": "01a2b262-d3c1-722f-87a3-739724ff9fbd",
+  "notes": "出處：11 §2「loosen」的寫法和分級〔推得：D472、D498 (4)〕：形狀不對和解析不到的 key 是無法存放。路徑的寫法和存法與 shape 錨點的 fields 相同，存的是欄位 ID，改名不影響。{ noun } 指到的名詞有問題或繞回自己時照欄位沿用名詞的規則：Rule 01a2b21d-76e9-7303-8b42-cfbb5340a248 和 Feature「record 和裡面的清單」。「只寫 { noun } 不收」是寫入拒絕，照形狀不對推得〔推得：D472〕。",
+  "parent": "01a2b262-d3c1-71fd-8e97-98fda12bdef2",
+  "rank": "a2",
+  "statement": [
+    {
+      "text": "loosen 至少列一個欄位，每一個都是從那個名詞往下找得到的路徑；一個都沒列，或寫入時找不到時，寫入拒絕。名詞的型別只寫 { noun }、沒有 loosen 也不收：直接用那個名詞。"
+    }
+  ]
+}

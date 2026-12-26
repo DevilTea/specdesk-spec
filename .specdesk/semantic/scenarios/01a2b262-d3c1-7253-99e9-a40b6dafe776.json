@@ -1,0 +1,55 @@
+{
+  "demonstrates": [
+    "01a2b262-d3c1-7223-b014-44ab875bfe60"
+  ],
+  "given": [
+    {
+      "text": [
+        {
+          "text": "record 名詞 discount 的欄位 percent 寫了 onlyIf，看沿用 enum 名詞的欄位 kind 是不是 PERCENT"
+        }
+      ]
+    },
+    {
+      "text": [
+        {
+          "text": "另一個變更集已經把那個 enum 名詞的 PERCENT 拿掉"
+        }
+      ]
+    }
+  ],
+  "id": "01a2b262-d3c1-7253-99e9-a40b6dafe776",
+  "then": [
+    {
+      "text": [
+        {
+          "text": "validate 報 onlyIf 的 error，擋 merge"
+        }
+      ]
+    },
+    {
+      "text": [
+        {
+          "text": "兩列都不因為有沒有 percent 而報 error"
+        }
+      ]
+    }
+  ],
+  "title": "修好之前當成可以沒有值",
+  "when": [
+    {
+      "text": [
+        {
+          "text": "執行 validate"
+        }
+      ]
+    },
+    {
+      "text": [
+        {
+          "text": "例子列寫一筆沒有 percent 的 discount，另一列寫一筆有 percent 的"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,70 @@
+{
+  "decisionTable": {
+    "hitPolicy": "unique",
+    "id": "01a2b263-3172-712e-9f9d-b84ab9aa350b",
+    "inputs": [
+      {
+        "id": "01a2b263-3172-712f-827f-c9d6e35432bd",
+        "source": {
+          "noun": "01a2b262-d3c1-722b-b2bd-20ba7c8bb0f0"
+        }
+      }
+    ],
+    "key": "loosenedPathCheck",
+    "outputs": [
+      {
+        "id": "01a2b263-3172-7130-9381-7d78b489d232",
+        "key": "finding",
+        "title": "validate 的診斷",
+        "type": {
+          "noun": "01a2b21d-76e9-72f6-ab46-0fb341c7e016"
+        }
+      },
+      {
+        "id": "01a2b263-3172-7131-aa36-4d4ca9baed3e",
+        "key": "loosens",
+        "title": "放寬這個欄位",
+        "type": {
+          "type": "boolean"
+        }
+      }
+    ],
+    "rules": [
+      {
+        "id": "01a2b263-3172-7132-b8ba-e17f1574cba0",
+        "key": "usable",
+        "then": {
+          "01a2b263-3172-7130-9381-7d78b489d232": "01a2b21d-770a-7261-9e03-d27b2f63fd88",
+          "01a2b263-3172-7131-aa36-4d4ca9baed3e": true
+        },
+        "when": {
+          "01a2b263-3172-712f-827f-c9d6e35432bd": "01a2b263-0800-7598-8563-7985e7c3a884"
+        }
+      },
+      {
+        "id": "01a2b263-3172-7133-a028-9537b5464084",
+        "key": "broken",
+        "then": {
+          "01a2b263-3172-7130-9381-7d78b489d232": "01a2b21d-770a-7262-8bfe-4875e6a571e3",
+          "01a2b263-3172-7131-aa36-4d4ca9baed3e": false
+        },
+        "when": {
+          "01a2b263-3172-712f-827f-c9d6e35432bd": [
+            "01a2b263-0800-7599-b3e8-4b2f9b274881",
+            "01a2b263-0800-759a-bba6-3de87d184bfc"
+          ]
+        }
+      }
+    ],
+    "title": "loosen 的一項還能不能用"
+  },
+  "id": "01a2b262-d3c1-7231-8321-159e2bbbd220",
+  "notes": "出處：11 §2「loosen」的分級〔推得：D472、D498 (4)〕。放寬識別欄位照樣寫得進去，寫入時找不到的欄位才拒絕。",
+  "parent": "01a2b262-d3c1-71fd-8e97-98fda12bdef2",
+  "rank": "a4",
+  "statement": [
+    {
+      "text": "存下之後，loosen 列的欄位從那個名詞拿掉，或列的是清單的識別欄位時，validate 報 error、擋 merge；修好之前，那一項不放寬。"
+    }
+  ]
+}

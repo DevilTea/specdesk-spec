@@ -1,0 +1,93 @@
+{
+  "demonstrates": [
+    "01a2b262-d3c1-7232-bde9-978a2c762061"
+  ],
+  "examples": {
+    "expects": [
+      {
+        "id": "01a2b263-404f-77a8-b771-8b1536766dd7",
+        "source": {
+          "output": "01a2b263-3172-7136-bcd9-6d60a4892051"
+        }
+      }
+    ],
+    "inputs": [
+      {
+        "id": "01a2b263-404f-77a7-92ec-3da354435004",
+        "source": {
+          "noun": "01a2b262-d3c1-722c-ae21-96e73ed6716b"
+        }
+      }
+    ],
+    "rows": [
+      {
+        "expect": {
+          "01a2b263-404f-77a8-b771-8b1536766dd7": true
+        },
+        "id": "01a2b263-404f-77a9-9a96-f8b7345ad90a",
+        "source": "requirement",
+        "title": "一個純量欄位",
+        "values": {
+          "01a2b263-404f-77a7-92ec-3da354435004": "01a2b263-0800-759b-b6c3-d81d44062f86"
+        }
+      },
+      {
+        "expect": {
+          "01a2b263-404f-77a8-b771-8b1536766dd7": false
+        },
+        "id": "01a2b263-404f-77aa-8518-fc0383bb5471",
+        "source": "requirement",
+        "title": "infeasible 的 why 放寬過，拿整份 infeasible",
+        "values": {
+          "01a2b263-404f-77a7-92ec-3da354435004": "01a2b263-0800-759d-9d3d-d05c87d32c34"
+        }
+      },
+      {
+        "expect": {
+          "01a2b263-404f-77a8-b771-8b1536766dd7": true
+        },
+        "id": "01a2b263-404f-77ab-8ebe-f9d375ecfa6f",
+        "source": "derived",
+        "title": "整份沒有放寬過的清單",
+        "values": {
+          "01a2b263-404f-77a7-92ec-3da354435004": "01a2b263-0800-759c-92be-04be4d4ea544"
+        }
+      }
+    ]
+  },
+  "given": [
+    {
+      "text": [
+        {
+          "text": "名詞 writtenTable 放寬了 decisionTableFile"
+        }
+      ]
+    }
+  ],
+  "id": "01a2b262-d3c1-725e-aafe-d1c0b1febbf7",
+  "then": [
+    {
+      "text": [
+        {
+          "text": "可以："
+        },
+        {
+          "value": "01a2b263-404f-77a8-b771-8b1536766dd7"
+        }
+      ]
+    }
+  ],
+  "title": "放寬過的能不能當成嚴格的",
+  "when": [
+    {
+      "text": [
+        {
+          "text": "運算式把放寬過的值拿去和嚴格的比較或代入，那個值是："
+        },
+        {
+          "value": "01a2b263-404f-77a7-92ec-3da354435004"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "expression": {
+    "formulas": {
+      "01a2b263-315e-7516-a133-025c2d514c27": {
+        "expression": {
+          "condition": {
+            "args": [
+              {
+                "noun": "01a2b262-d3c1-721f-af42-2dd7909701d7"
+              },
+              {
+                "literal": {
+                  "type": "boolean",
+                  "value": true
+                }
+              }
+            ],
+            "op": "eq"
+          },
+          "else": {
+            "literal": {
+              "type": "enum",
+              "value": "01a2b263-315f-7784-bdf7-f7df2ed5ce15"
+            }
+          },
+          "op": "if",
+          "then": {
+            "literal": {
+              "type": "enum",
+              "value": "01a2b263-315f-7783-ba5c-d92cd7465654"
+            }
+          }
+        },
+        "key": "onlyIfReadResult",
+        "type": {
+          "type": "enum",
+          "values": [
+            {
+              "id": "01a2b263-315f-7783-ba5c-d92cd7465654",
+              "title": "一定有值",
+              "value": "alwaysGiven"
+            },
+            {
+              "id": "01a2b263-315f-7784-bdf7-f7df2ed5ce15",
+              "title": "可能沒有值，是未完成",
+              "value": "mayBeAbsent"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "id": "01a2b262-d3c1-7224-a6ed-c7af08c5f413",
+  "notes": "出處：11 §2「onlyIf」的讀〔推得：D472、D498〕。未完成的提醒附一組會讀到沒有的值的輸入，見「沒給的值」的求值。",
+  "parent": "01a2b262-d3c1-71fc-be24-3d00953bec67",
+  "rank": "a4",
+  "statement": [
+    {
+      "text": "運算式先問過條件再讀寫了 onlyIf 的欄位時，一定有值；沒有問過就讀，和讀其他可以沒有值的欄位一樣，是未完成。"
+    }
+  ]
+}

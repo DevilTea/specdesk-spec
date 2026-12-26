@@ -1,0 +1,213 @@
+{
+  "demonstrates": [
+    "01a2b262-d3c1-7220-8c92-e4b5d1163da0"
+  ],
+  "examples": {
+    "expects": [
+      {
+        "id": "01a2b263-404e-75e6-ba47-15c3286741b2",
+        "source": {
+          "predicate": "01a2b263-315e-7510-8818-96b0b1a5ae3b"
+        }
+      },
+      {
+        "id": "01a2b263-404e-75e7-bc07-42476515d118",
+        "source": {
+          "predicate": "01a2b263-315e-7511-87b6-87c4c27b80d9"
+        }
+      }
+    ],
+    "inputs": [
+      {
+        "id": "01a2b263-404e-75e3-915a-71489655b91c",
+        "source": {
+          "noun": "01a2b262-d3c1-721c-a80c-c84d33063a34"
+        }
+      },
+      {
+        "id": "01a2b263-404e-75e4-8a9c-5701b37af703",
+        "source": {
+          "noun": "01a2b262-d3c1-721d-90bc-699dcd5dfb07"
+        }
+      },
+      {
+        "id": "01a2b263-404e-75e5-bfd2-533e5eb0581d",
+        "source": {
+          "noun": "01a2b262-d3c1-721e-8f90-2ad20cc69e01"
+        }
+      }
+    ],
+    "rows": [
+      {
+        "expect": {
+          "01a2b263-404e-75e6-ba47-15c3286741b2": true,
+          "01a2b263-404e-75e7-bc07-42476515d118": true
+        },
+        "id": "01a2b263-404e-75e8-b811-5aa583f22e5f",
+        "source": "requirement",
+        "title": "百分比，有 percent",
+        "values": {
+          "01a2b263-404e-75e3-915a-71489655b91c": "PERCENT",
+          "01a2b263-404e-75e4-8a9c-5701b37af703": [
+            "PERCENT"
+          ],
+          "01a2b263-404e-75e5-bfd2-533e5eb0581d": true
+        }
+      },
+      {
+        "expect": {
+          "01a2b263-404e-75e6-ba47-15c3286741b2": true,
+          "01a2b263-404e-75e7-bc07-42476515d118": false
+        },
+        "id": "01a2b263-404e-75e9-92bf-e991830ebcd6",
+        "source": "requirement",
+        "title": "百分比，少了 percent",
+        "values": {
+          "01a2b263-404e-75e3-915a-71489655b91c": "PERCENT",
+          "01a2b263-404e-75e4-8a9c-5701b37af703": [
+            "PERCENT"
+          ],
+          "01a2b263-404e-75e5-bfd2-533e5eb0581d": false
+        }
+      },
+      {
+        "expect": {
+          "01a2b263-404e-75e6-ba47-15c3286741b2": false,
+          "01a2b263-404e-75e7-bc07-42476515d118": true
+        },
+        "id": "01a2b263-404e-75ea-a387-e7f2fd49b887",
+        "source": "requirement",
+        "title": "定額，沒有 percent",
+        "values": {
+          "01a2b263-404e-75e3-915a-71489655b91c": "FIXED",
+          "01a2b263-404e-75e4-8a9c-5701b37af703": [
+            "PERCENT"
+          ],
+          "01a2b263-404e-75e5-bfd2-533e5eb0581d": false
+        }
+      },
+      {
+        "expect": {
+          "01a2b263-404e-75e6-ba47-15c3286741b2": false,
+          "01a2b263-404e-75e7-bc07-42476515d118": false
+        },
+        "id": "01a2b263-404e-75eb-8c5e-425cb011614f",
+        "source": "requirement",
+        "title": "定額，卻給了 percent",
+        "values": {
+          "01a2b263-404e-75e3-915a-71489655b91c": "FIXED",
+          "01a2b263-404e-75e4-8a9c-5701b37af703": [
+            "PERCENT"
+          ],
+          "01a2b263-404e-75e5-bfd2-533e5eb0581d": true
+        }
+      },
+      {
+        "expect": {
+          "01a2b263-404e-75e6-ba47-15c3286741b2": false,
+          "01a2b263-404e-75e7-bc07-42476515d118": true
+        },
+        "id": "01a2b263-404e-75ec-a335-b82ab1e3f3ee",
+        "source": "requirement",
+        "title": "沒有填 kind，沒有 percent",
+        "values": {
+          "01a2b263-404e-75e3-915a-71489655b91c": null,
+          "01a2b263-404e-75e4-8a9c-5701b37af703": [
+            "PERCENT"
+          ],
+          "01a2b263-404e-75e5-bfd2-533e5eb0581d": false
+        }
+      },
+      {
+        "expect": {
+          "01a2b263-404e-75e6-ba47-15c3286741b2": false,
+          "01a2b263-404e-75e7-bc07-42476515d118": false
+        },
+        "id": "01a2b263-404e-75ed-8d43-11044489a64d",
+        "source": "requirement",
+        "title": "沒有填 kind，卻給了 percent",
+        "values": {
+          "01a2b263-404e-75e3-915a-71489655b91c": null,
+          "01a2b263-404e-75e4-8a9c-5701b37af703": [
+            "PERCENT"
+          ],
+          "01a2b263-404e-75e5-bfd2-533e5eb0581d": true
+        }
+      },
+      {
+        "expect": {
+          "01a2b263-404e-75e6-ba47-15c3286741b2": true,
+          "01a2b263-404e-75e7-bc07-42476515d118": true
+        },
+        "id": "01a2b263-404e-75ee-a32d-d7767e0fbb20",
+        "source": "derived",
+        "title": "列兩個值，kind 是第二個",
+        "values": {
+          "01a2b263-404e-75e3-915a-71489655b91c": "MIXED",
+          "01a2b263-404e-75e4-8a9c-5701b37af703": [
+            "PERCENT",
+            "MIXED"
+          ],
+          "01a2b263-404e-75e5-bfd2-533e5eb0581d": true
+        }
+      }
+    ]
+  },
+  "given": [
+    {
+      "text": [
+        {
+          "text": "折扣的欄位 percent 寫了 onlyIf：kind 是 "
+        },
+        {
+          "value": "01a2b263-404e-75e4-8a9c-5701b37af703"
+        },
+        {
+          "text": " 時才有"
+        }
+      ]
+    }
+  ],
+  "id": "01a2b262-d3c1-7250-9455-ffb8fe165621",
+  "then": [
+    {
+      "text": [
+        {
+          "text": "條件成立："
+        },
+        {
+          "value": "01a2b263-404e-75e6-ba47-15c3286741b2"
+        }
+      ]
+    },
+    {
+      "text": [
+        {
+          "text": "這一筆合型別："
+        },
+        {
+          "value": "01a2b263-404e-75e7-bc07-42476515d118"
+        }
+      ]
+    }
+  ],
+  "title": "百分比折扣才有 percent",
+  "when": [
+    {
+      "text": [
+        {
+          "text": "一筆折扣的 kind 是 "
+        },
+        {
+          "value": "01a2b263-404e-75e3-915a-71489655b91c"
+        },
+        {
+          "text": "，給了 percent："
+        },
+        {
+          "value": "01a2b263-404e-75e5-bfd2-533e5eb0581d"
+        }
+      ]
+    }
+  ]
+}

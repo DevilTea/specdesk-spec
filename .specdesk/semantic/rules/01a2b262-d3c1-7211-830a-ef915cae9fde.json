@@ -1,0 +1,89 @@
+{
+  "expression": {
+    "predicates": {
+      "01a2b263-315e-750c-9286-5912fbe74bb8": {
+        "key": "builtRecordFits",
+        "predicate": {
+          "args": [
+            {
+              "as": "t",
+              "holds": {
+                "args": [
+                  {
+                    "args": [
+                      {
+                        "field": "01a2b262-e5b7-7547-a7f8-e9e9fc7d43ed",
+                        "of": "t"
+                      },
+                      {
+                        "literal": {
+                          "type": "boolean",
+                          "value": true
+                        }
+                      }
+                    ],
+                    "op": "eq"
+                  },
+                  {
+                    "as": "b",
+                    "holds": {
+                      "args": [
+                        {
+                          "field": "01a2b262-e5b7-7548-bbb6-131399dc2bf2",
+                          "of": "b"
+                        },
+                        {
+                          "field": "01a2b262-e5b7-7546-a316-44c3fdc9f0f0",
+                          "of": "t"
+                        }
+                      ],
+                      "op": "eq"
+                    },
+                    "list": "01a2b262-d3c1-7205-bd29-ceb01c70d301",
+                    "op": "exists"
+                  }
+                ],
+                "op": "any"
+              },
+              "list": "01a2b262-d3c1-7204-9474-38dbf67b22a7",
+              "op": "forall"
+            },
+            {
+              "as": "b",
+              "holds": {
+                "as": "t",
+                "holds": {
+                  "args": [
+                    {
+                      "field": "01a2b262-e5b7-7546-a316-44c3fdc9f0f0",
+                      "of": "t"
+                    },
+                    {
+                      "field": "01a2b262-e5b7-7548-bbb6-131399dc2bf2",
+                      "of": "b"
+                    }
+                  ],
+                  "op": "eq"
+                },
+                "list": "01a2b262-d3c1-7204-9474-38dbf67b22a7",
+                "op": "exists"
+              },
+              "list": "01a2b262-d3c1-7205-bd29-ceb01c70d301",
+              "op": "forall"
+            }
+          ],
+          "op": "all"
+        }
+      }
+    }
+  },
+  "id": "01a2b262-d3c1-7211-830a-ef915cae9fde",
+  "notes": "出處：11 §2「record」的讀和寫〔推得：D472、D498 (3)〕。型別錯誤是資料不一致。寫了欄位、但運算式可能沒有值，見「沒給的值」的求值；有 onlyIf 的欄位見 Feature「只在某種情況才有的欄位」。",
+  "parent": "01a2b262-d3c1-71fb-8554-3bc8c2656ad3",
+  "rank": "a4",
+  "statement": [
+    {
+      "text": "運算式組一筆 record 時，沒有寫可以不給的欄位就是沒有值；少了必填的欄位，或寫了不存在的欄位是型別錯誤，validate 報 error、擋 merge。操作的 effect 改一筆 record 是設成整筆，沒有變的欄位也要寫。"
+    }
+  ]
+}

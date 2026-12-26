@@ -1,0 +1,60 @@
+{
+  "decisionTable": {
+    "hitPolicy": "unique",
+    "id": "01a2b263-3172-7129-a2c4-30b491a615e6",
+    "inputs": [
+      {
+        "id": "01a2b263-3172-712a-8672-a744e8057a85",
+        "source": {
+          "noun": "01a2b262-d3c1-7227-8ef6-cbebcbebb932"
+        }
+      }
+    ],
+    "key": "loosenUse",
+    "outputs": [
+      {
+        "id": "01a2b263-3172-712b-87d5-fc896d12335f",
+        "key": "allowed",
+        "title": "可以",
+        "type": {
+          "type": "boolean"
+        }
+      }
+    ],
+    "rules": [
+      {
+        "id": "01a2b263-3172-712c-8b29-3a47ec4e73ab",
+        "key": "declared",
+        "then": {
+          "01a2b263-3172-712b-87d5-fc896d12335f": true
+        },
+        "when": {
+          "01a2b263-3172-712a-8672-a744e8057a85": [
+            "01a2b263-07ff-7505-a870-5aac17403b40",
+            "01a2b263-07ff-7506-9947-66ea1e56d52b"
+          ]
+        }
+      },
+      {
+        "id": "01a2b263-3172-712d-afdd-0a4806b819e1",
+        "key": "formula",
+        "then": {
+          "01a2b263-3172-712b-87d5-fc896d12335f": false
+        },
+        "when": {
+          "01a2b263-3172-712a-8672-a744e8057a85": "01a2b263-07ff-7507-8dd6-c3615e494376"
+        }
+      }
+    ],
+    "title": "哪裡可以寫 loosen"
+  },
+  "id": "01a2b262-d3c1-7230-8069-c5319599fad6",
+  "notes": "出處：11 §2「loosen」的寫法〔推得：D498 (4)〕。寫在欄位上時可以再加 optional。公式的型別直接寫了是哪一級，RFC 沒有另外寫；照同一段「形狀不對是寫入拒絕」推得是寫入拒絕〔推得：D472〕。",
+  "parent": "01a2b262-d3c1-71fd-8e97-98fda12bdef2",
+  "rank": "a3",
+  "statement": [
+    {
+      "text": "名詞的型別和 list、record 的欄位可以直接寫 loosen；公式的型別不能，要先把放寬的寫成名詞再引用。"
+    }
+  ]
+}

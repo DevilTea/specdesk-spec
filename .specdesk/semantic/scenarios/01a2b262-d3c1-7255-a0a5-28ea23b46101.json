@@ -1,0 +1,159 @@
+{
+  "demonstrates": [
+    "01a2b262-d3c1-7225-b8d1-c682316b9f08"
+  ],
+  "examples": {
+    "expects": [
+      {
+        "id": "01a2b263-404f-777d-8f6f-670850399a48",
+        "source": {
+          "formula": "01a2b263-315e-7517-82d7-f48fda93a8e4"
+        }
+      }
+    ],
+    "inputs": [
+      {
+        "id": "01a2b263-404f-777a-b9f4-2711667a3bee",
+        "source": {
+          "noun": "01a2b262-d3c1-721c-a80c-c84d33063a34"
+        }
+      },
+      {
+        "id": "01a2b263-404f-777b-8282-b4bd7431b9dc",
+        "source": {
+          "noun": "01a2b262-d3c1-721d-90bc-699dcd5dfb07"
+        }
+      },
+      {
+        "id": "01a2b263-404f-777c-9926-7cd39c41cc2c",
+        "source": {
+          "noun": "01a2b262-d3c1-721e-8f90-2ad20cc69e01"
+        }
+      }
+    ],
+    "rows": [
+      {
+        "expect": {
+          "01a2b263-404f-777d-8f6f-670850399a48": "01a2b263-3160-7031-9b34-37808d5f4565"
+        },
+        "id": "01a2b263-404f-777e-9091-7aee50838ad9",
+        "source": "requirement",
+        "title": "百分比，有 percent",
+        "values": {
+          "01a2b263-404f-777a-b9f4-2711667a3bee": "PERCENT",
+          "01a2b263-404f-777b-8282-b4bd7431b9dc": [
+            "PERCENT"
+          ],
+          "01a2b263-404f-777c-9926-7cd39c41cc2c": true
+        }
+      },
+      {
+        "expect": {
+          "01a2b263-404f-777d-8f6f-670850399a48": "01a2b263-3160-7031-9b34-37808d5f4565"
+        },
+        "id": "01a2b263-404f-777f-9b62-b509286d0b19",
+        "source": "requirement",
+        "title": "定額，沒有 percent",
+        "values": {
+          "01a2b263-404f-777a-b9f4-2711667a3bee": "FIXED",
+          "01a2b263-404f-777b-8282-b4bd7431b9dc": [
+            "PERCENT"
+          ],
+          "01a2b263-404f-777c-9926-7cd39c41cc2c": false
+        }
+      },
+      {
+        "expect": {
+          "01a2b263-404f-777d-8f6f-670850399a48": "01a2b263-3160-7032-b06d-1a90f3515fc1"
+        },
+        "id": "01a2b263-404f-7780-8527-857391b8a9c6",
+        "source": "requirement",
+        "title": "百分比，少了 percent",
+        "values": {
+          "01a2b263-404f-777a-b9f4-2711667a3bee": "PERCENT",
+          "01a2b263-404f-777b-8282-b4bd7431b9dc": [
+            "PERCENT"
+          ],
+          "01a2b263-404f-777c-9926-7cd39c41cc2c": false
+        }
+      },
+      {
+        "expect": {
+          "01a2b263-404f-777d-8f6f-670850399a48": "01a2b263-3160-7033-a4ce-6222cdfac903"
+        },
+        "id": "01a2b263-404f-7781-9f5c-3775e7731aa6",
+        "source": "requirement",
+        "title": "定額，有 percent",
+        "values": {
+          "01a2b263-404f-777a-b9f4-2711667a3bee": "FIXED",
+          "01a2b263-404f-777b-8282-b4bd7431b9dc": [
+            "PERCENT"
+          ],
+          "01a2b263-404f-777c-9926-7cd39c41cc2c": true
+        }
+      },
+      {
+        "expect": {
+          "01a2b263-404f-777d-8f6f-670850399a48": "01a2b263-3160-7033-a4ce-6222cdfac903"
+        },
+        "id": "01a2b263-404f-7782-9583-dded7dd22a16",
+        "source": "derived",
+        "title": "沒有 kind，有 percent",
+        "values": {
+          "01a2b263-404f-777a-b9f4-2711667a3bee": null,
+          "01a2b263-404f-777b-8282-b4bd7431b9dc": [
+            "PERCENT"
+          ],
+          "01a2b263-404f-777c-9926-7cd39c41cc2c": true
+        }
+      }
+    ]
+  },
+  "given": [
+    {
+      "text": [
+        {
+          "text": "公式的型別是「折扣」，percent 在 kind 是 "
+        },
+        {
+          "value": "01a2b263-404f-777b-8282-b4bd7431b9dc"
+        },
+        {
+          "text": " 時才有"
+        }
+      ]
+    }
+  ],
+  "id": "01a2b262-d3c1-7255-a0a5-28ea23b46101",
+  "then": [
+    {
+      "text": [
+        {
+          "text": "結果："
+        },
+        {
+          "value": "01a2b263-404f-777d-8f6f-670850399a48"
+        }
+      ]
+    }
+  ],
+  "title": "公式算出的一筆不合條件",
+  "when": [
+    {
+      "text": [
+        {
+          "text": "算出的一筆 kind 是 "
+        },
+        {
+          "value": "01a2b263-404f-777a-b9f4-2711667a3bee"
+        },
+        {
+          "text": "，有 percent："
+        },
+        {
+          "value": "01a2b263-404f-777c-9926-7cd39c41cc2c"
+        }
+      ]
+    }
+  ]
+}

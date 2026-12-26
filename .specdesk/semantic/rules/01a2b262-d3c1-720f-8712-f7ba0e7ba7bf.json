@@ -1,0 +1,103 @@
+{
+  "expression": {
+    "formulas": {
+      "01a2b263-315e-750a-b552-f0f78fb464f1": {
+        "expression": {
+          "condition": {
+            "predicate": "01a2b263-315e-750b-b3cb-6f7e870644a0"
+          },
+          "else": {
+            "literal": {
+              "type": "enum",
+              "value": "01a2b21d-770a-7262-8bfe-4875e6a571e3"
+            }
+          },
+          "op": "if",
+          "then": {
+            "literal": {
+              "type": "enum",
+              "value": "01a2b21d-770a-7261-9e03-d27b2f63fd88"
+            }
+          }
+        },
+        "key": "expandedTypeFinding",
+        "type": {
+          "noun": "01a2b21d-76e9-72f6-ab46-0fb341c7e016"
+        }
+      }
+    },
+    "predicates": {
+      "01a2b263-315e-750b-b3cb-6f7e870644a0": {
+        "key": "expandedTypeIsUsable",
+        "predicate": {
+          "args": [
+            {
+              "args": [
+                {
+                  "noun": "01a2b262-d3c1-7202-999f-01118630d38a"
+                }
+              ],
+              "op": "isPresent"
+            },
+            {
+              "args": [
+                {
+                  "follow": [
+                    "01a2b262-e5b7-7540-9470-3aaf5b9b021b"
+                  ],
+                  "noun": "01a2b262-d3c1-7202-999f-01118630d38a"
+                },
+                {
+                  "literal": {
+                    "type": "integer",
+                    "value": "1000"
+                  }
+                }
+              ],
+              "op": "lte"
+            },
+            {
+              "args": [
+                {
+                  "follow": [
+                    "01a2b262-e5b7-7541-8a24-45a0576b6c40"
+                  ],
+                  "noun": "01a2b262-d3c1-7202-999f-01118630d38a"
+                },
+                {
+                  "literal": {
+                    "type": "integer",
+                    "value": "16"
+                  }
+                }
+              ],
+              "op": "lte"
+            }
+          ],
+          "op": "all"
+        }
+      }
+    }
+  },
+  "id": "01a2b262-d3c1-720f-8712-f7ba0e7ba7bf",
+  "notes": "出處：11 §2「record」的分級〔推得：D472、D498 (3)〕、「裡面的清單」的大小〔推得：D472、D508〕。沿用的名詞不存在、不是名詞、沒有型別或已刪除，見 Rule 01a2b21d-76e9-7303-8b42-cfbb5340a248。一層怎麼算見留言串。展開之後的大小由例子直接給，規格沒有從型別計算。",
+  "parent": "01a2b262-d3c1-71fb-8554-3bc8c2656ad3",
+  "rank": "a2",
+  "statement": [
+    {
+      "text": "沿用的型別繞回自己，或展開之後 record 和裡面的清單超過 "
+    },
+    {
+      "number": "1,000"
+    },
+    {
+      "text": " 個欄位或 "
+    },
+    {
+      "number": "16"
+    },
+    {
+      "text": " 層時，照樣寫入，validate 報 error、擋 merge。"
+    }
+  ]
+}

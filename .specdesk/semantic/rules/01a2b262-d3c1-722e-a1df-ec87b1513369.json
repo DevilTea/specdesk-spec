@@ -1,0 +1,115 @@
+{
+  "decisionTable": {
+    "hitPolicy": "unique",
+    "id": "01a2b263-3172-7122-b72d-f5c09cff1f11",
+    "inputs": [
+      {
+        "id": "01a2b263-3172-7123-935f-e604ecaded98",
+        "source": {
+          "predicate": "01a2b263-315e-7518-b414-a51e2e4796e6"
+        }
+      },
+      {
+        "id": "01a2b263-3172-7124-9e25-4ab3b2a816ac",
+        "source": {
+          "noun": "01a2b262-d3c1-722a-8e20-0a241c9823e8"
+        }
+      }
+    ],
+    "key": "loosenedCheck",
+    "outputs": [
+      {
+        "id": "01a2b263-3172-7125-a1b5-82781175a70d",
+        "key": "stillChecked",
+        "title": "照樣檢查",
+        "type": {
+          "type": "boolean"
+        }
+      }
+    ],
+    "rules": [
+      {
+        "id": "01a2b263-3172-7126-8a18-34a37c1641fc",
+        "key": "loosened",
+        "then": {
+          "01a2b263-3172-7125-a1b5-82781175a70d": false
+        },
+        "when": {
+          "01a2b263-3172-7123-935f-e604ecaded98": true,
+          "01a2b263-3172-7124-9e25-4ab3b2a816ac": [
+            "01a2b263-0800-758e-8216-17b63820a869",
+            "01a2b263-0800-758f-a15d-990620f05054",
+            "01a2b263-0800-7590-8bd0-f3afc41eaf52",
+            "01a2b263-0800-7591-920a-7a8602efda5d",
+            "01a2b263-0800-7592-9888-a09f4b896248",
+            "01a2b263-0800-7593-9a1a-d9b07956004d"
+          ]
+        }
+      },
+      {
+        "id": "01a2b263-3172-7127-a4ff-28c31361926c",
+        "key": "alwaysChecked",
+        "then": {
+          "01a2b263-3172-7125-a1b5-82781175a70d": true
+        },
+        "when": {
+          "01a2b263-3172-7123-935f-e604ecaded98": true,
+          "01a2b263-3172-7124-9e25-4ab3b2a816ac": [
+            "01a2b263-0800-7594-8a8f-1b9a85b05978",
+            "01a2b263-0800-7595-87dc-f6cc587fc4b7",
+            "01a2b263-0800-7596-88c0-0c3736ca1b22",
+            "01a2b263-0800-7597-ad8b-8819b88f479b"
+          ]
+        },
+        "why": [
+          {
+            "text": "放寬的是少了或超出範圍，資料的種類沒有變。"
+          }
+        ]
+      },
+      {
+        "id": "01a2b263-3172-7128-b857-c83732de1737",
+        "key": "notListed",
+        "then": {
+          "01a2b263-3172-7125-a1b5-82781175a70d": true
+        },
+        "when": {
+          "01a2b263-3172-7123-935f-e604ecaded98": false
+        },
+        "why": [
+          {
+            "text": "沒有列出的欄位和嚴格的相同。"
+          }
+        ]
+      }
+    ],
+    "title": "放寬之後還檢查什麼"
+  },
+  "expression": {
+    "predicates": {
+      "01a2b263-315e-7518-b414-a51e2e4796e6": {
+        "key": "fieldIsLoosened",
+        "predicate": {
+          "args": [
+            {
+              "noun": "01a2b262-d3c1-7228-a1a2-55c5bee26b10"
+            },
+            {
+              "noun": "01a2b262-d3c1-7229-ab1b-39c3fd21cb7e"
+            }
+          ],
+          "op": "contains"
+        }
+      }
+    }
+  },
+  "id": "01a2b262-d3c1-722e-a1df-ec87b1513369",
+  "notes": "出處：11 §2「loosen」的放寬什麼〔推得：D498 (4)、D509〕。列出外面的 record 不會放寬裡面的欄位，所以只看路徑完全相同。",
+  "parent": "01a2b262-d3c1-71fd-8e97-98fda12bdef2",
+  "rank": "a1",
+  "statement": [
+    {
+      "text": "欄位列在 loosen 時，什麼時候都可以給或不給，有 onlyIf 也一樣，也不檢查它的 pattern、min、max、maxLength 和 maxItems；型別的種類、scale、單位和 enum 的值照樣檢查。放寬 record 或清單只放寬它自己，裡面的欄位要另外列。"
+    }
+  ]
+}

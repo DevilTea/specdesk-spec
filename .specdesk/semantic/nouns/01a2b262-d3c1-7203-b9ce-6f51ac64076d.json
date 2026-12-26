@@ -1,0 +1,36 @@
+{
+  "definition": [
+    {
+      "text": "運算式讀 record 裡的欄位，或沿 ref 讀對方的欄位時，資料裡是哪一種情形。"
+    }
+  ],
+  "id": "01a2b262-d3c1-7203-b9ce-6f51ac64076d",
+  "key": "fieldReadState",
+  "notes": "出處：11 §2「record」的求不出值、「沒給的值」〔推得：D498 (1)〕。",
+  "title": "要讀的欄位的情形",
+  "type": {
+    "type": "enum",
+    "values": [
+      {
+        "id": "01a2b262-e5b7-7542-ac31-09c1b999865b",
+        "title": "欄位有值",
+        "value": "given"
+      },
+      {
+        "id": "01a2b262-e5b7-7543-aaf6-e06e0d2bcdfe",
+        "title": "那一筆有值，欄位沒有值",
+        "value": "fieldAbsent"
+      },
+      {
+        "id": "01a2b262-e5b7-7544-ba42-61dd26c747d5",
+        "title": "外面的 record 沒有值",
+        "value": "holderAbsent"
+      },
+      {
+        "id": "01a2b262-e5b7-7545-9f19-4b22489f39e0",
+        "title": "要沿著走的 ref 沒有值",
+        "value": "refAbsent"
+      }
+    ]
+  }
+}
