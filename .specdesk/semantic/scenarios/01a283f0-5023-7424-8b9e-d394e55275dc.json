@@ -2,11 +2,117 @@
   "demonstrates": [
     "01a283f0-5023-7423-9188-65eaeeaf4ba7"
   ],
+  "examples": {
+    "expects": [
+      {
+        "id": "01a2b1cf-d2e7-748f-a9c0-fef557784fe0",
+        "source": {
+          "predicate": "01a2b1cc-9b3d-707a-84df-ea9e0dbb77b5"
+        }
+      }
+    ],
+    "inputs": [
+      {
+        "id": "01a2b1cf-d2e7-748c-9cef-56dfb9260feb",
+        "source": {
+          "noun": "01a2819e-c66b-75fb-a070-a3f3af33d069"
+        }
+      },
+      {
+        "id": "01a2b1cf-d2e7-748d-bcdf-22570759e7a6",
+        "source": {
+          "noun": "01a2819e-c66b-75fd-b5a0-a0e8379c8f0d"
+        }
+      },
+      {
+        "id": "01a2b1cf-d2e7-748e-8ed8-c3a3904c4a9d",
+        "source": {
+          "noun": "01a2b1cc-9914-7208-bda6-b34885329ef3"
+        }
+      }
+    ],
+    "rows": [
+      {
+        "expect": {
+          "01a2b1cf-d2e7-748f-a9c0-fef557784fe0": true
+        },
+        "id": "01a2b1cf-d2e7-7490-9260-7576c3184bd5",
+        "source": "requirement",
+        "title": "勾上語意規格的核准權限",
+        "values": {
+          "01a2b1cf-d2e7-748c-9cef-56dfb9260feb": "01a2819e-c66e-705f-8315-7c3536fecde8",
+          "01a2b1cf-d2e7-748d-bcdf-22570759e7a6": [
+            "01a2b1cc-993e-75cf-a648-cf40bd6139ab"
+          ],
+          "01a2b1cf-d2e7-748e-8ed8-c3a3904c4a9d": {
+            "01a2b1cc-993f-7196-b632-a01680d7fe86": "CI",
+            "01a2b1cc-993f-7197-836d-8206acfee92a": "01a2819e-c66e-705f-8315-7c3536fecde8",
+            "01a2b1cc-993f-7198-9c67-ad55e9b4a6bc": [
+              "01a2b1cc-993e-75cf-a648-cf40bd6139ab",
+              "01a2b1cc-993e-75d0-a767-17afe614902b"
+            ]
+          }
+        }
+      },
+      {
+        "expect": {
+          "01a2b1cf-d2e7-748f-a9c0-fef557784fe0": false
+        },
+        "id": "01a2b1cf-d2e7-7491-bcf5-cc7aa8582c7c",
+        "source": "derived",
+        "title": "原本就有核准，這次只改名稱",
+        "values": {
+          "01a2b1cf-d2e7-748c-9cef-56dfb9260feb": "01a2819e-c66e-705f-8315-7c3536fecde8",
+          "01a2b1cf-d2e7-748d-bcdf-22570759e7a6": [
+            "01a2b1cc-993e-75d0-a767-17afe614902b"
+          ],
+          "01a2b1cf-d2e7-748e-8ed8-c3a3904c4a9d": {
+            "01a2b1cc-993f-7196-b632-a01680d7fe86": "CI 2",
+            "01a2b1cc-993f-7197-836d-8206acfee92a": "01a2819e-c66e-705f-8315-7c3536fecde8",
+            "01a2b1cc-993f-7198-9c67-ad55e9b4a6bc": [
+              "01a2b1cc-993e-75d0-a767-17afe614902b"
+            ]
+          }
+        }
+      },
+      {
+        "expect": {
+          "01a2b1cf-d2e7-748f-a9c0-fef557784fe0": false
+        },
+        "id": "01a2b1cf-d2e7-7492-ae1a-f07c9d8a06bb",
+        "source": "derived",
+        "title": "加上正式交付",
+        "values": {
+          "01a2b1cf-d2e7-748c-9cef-56dfb9260feb": "01a2819e-c66e-705f-8315-7c3536fecde8",
+          "01a2b1cf-d2e7-748d-bcdf-22570759e7a6": [
+            "01a2b1cc-993e-75cf-a648-cf40bd6139ab"
+          ],
+          "01a2b1cf-d2e7-748e-8ed8-c3a3904c4a9d": {
+            "01a2b1cc-993f-7196-b632-a01680d7fe86": "CI",
+            "01a2b1cc-993f-7197-836d-8206acfee92a": "01a2819e-c66e-705f-8315-7c3536fecde8",
+            "01a2b1cc-993f-7198-9c67-ad55e9b4a6bc": [
+              "01a2b1cc-993e-75cf-a648-cf40bd6139ab",
+              "01a2819e-c66e-7067-8003-a66b1093ce10"
+            ]
+          }
+        }
+      }
+    ]
+  },
   "given": [
     {
       "text": [
         {
-          "text": "王小明有 PM 職責，有語意規格的核准權限；他的一張有效個人 token 沒有選這個權限"
+          "text": "王小明有 PM 職責，有語意規格的核准權限；他的一張有效 "
+        },
+        {
+          "value": "01a2b1cf-d2e7-748c-9cef-56dfb9260feb"
+        },
+        {
+          "text": " token 選定了 "
+        },
+        {
+          "value": "01a2b1cf-d2e7-748d-bcdf-22570759e7a6"
         }
       ]
     }
@@ -16,7 +122,10 @@
     {
       "text": [
         {
-          "text": "Workbench 明確警告風險"
+          "text": "Workbench 警告風險："
+        },
+        {
+          "value": "01a2b1cf-d2e7-748f-a9c0-fef557784fe0"
         }
       ]
     }
@@ -26,7 +135,10 @@
     {
       "text": [
         {
-          "text": "王小明在 Workbench 調整這張 token，勾上語意規格的核准權限"
+          "text": "王小明在 Workbench 把這張 token 調整成 "
+        },
+        {
+          "value": "01a2b1cf-d2e7-748e-8ed8-c3a3904c4a9d"
         }
       ]
     }

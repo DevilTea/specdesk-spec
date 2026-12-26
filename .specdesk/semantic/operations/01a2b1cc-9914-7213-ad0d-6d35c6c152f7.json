@@ -1,0 +1,88 @@
+{
+  "id": "01a2b1cc-9914-7213-ad0d-6d35c6c152f7",
+  "key": "adjustToken",
+  "notes": "出處：22 §1.2；D198、D200。tokenType 不在 changes 裡，所以調整之後類型一定不變。結果的代碼和失敗的順序：見操作「建立 token」的說明。封存中能不能調整，RFC 沒有寫清楚：D197 只寫封存中不能發 token、可以縮減存取，所以這裡沒有寫。",
+  "outcomes": [
+    {
+      "changes": [],
+      "code": "forbidden",
+      "id": "01a2b1cc-9940-7792-a9d5-ff7f4cfffb68",
+      "key": "forbidden",
+      "kind": "failure",
+      "title": "這個呼叫者不能調整這張 token"
+    },
+    {
+      "changes": [],
+      "code": "token.not_active",
+      "id": "01a2b1cc-9940-7793-bd6e-84b9c2a6090e",
+      "key": "notActive",
+      "kind": "failure",
+      "title": "token 已經不能用"
+    },
+    {
+      "changes": [],
+      "code": "token.type_immutable",
+      "id": "01a2b1cc-9940-7794-afe9-c23e7197c2b7",
+      "key": "typeFixed",
+      "kind": "failure",
+      "title": "類型不能改"
+    },
+    {
+      "changes": [],
+      "code": "token.invalid_roles",
+      "id": "01a2b1df-20a2-74b0-a7ea-602faadc50d5",
+      "key": "personalCannotScope",
+      "kind": "failure",
+      "title": "個人 token 不能限定職責"
+    },
+    {
+      "changes": [],
+      "code": "token.role_not_held",
+      "id": "01a2b1cc-9940-7795-b305-210ddcabd014",
+      "key": "roleNotHeld",
+      "kind": "failure",
+      "title": "限定了本人沒有的職責"
+    },
+    {
+      "changes": [],
+      "code": "token.agent_ungrantable",
+      "id": "01a2b1cc-9940-7796-9212-9b2a8b7f8223",
+      "key": "agentCannotCarry",
+      "kind": "failure",
+      "title": "選了不能授予 Agent token 的權限"
+    },
+    {
+      "changes": [],
+      "code": "token.permission_exceeds_cap",
+      "id": "01a2b1cc-9940-7797-b4bf-ab5847a4cd46",
+      "key": "beyondCeiling",
+      "kind": "failure",
+      "title": "加上了超過上限的權限"
+    },
+    {
+      "changes": [
+        "01a2b1cc-9914-7200-b97c-aa62228ef73f",
+        "01a2819e-c66b-75fd-b5a0-a0e8379c8f0d",
+        "01a2b1cc-9914-7201-b3c0-63c90ed7247a"
+      ],
+      "code": "adjusted",
+      "events": [
+        {
+          "event": "01a2819e-c66c-70bb-ba84-8245e6463bd4",
+          "lifecycleId": "01a2819e-c66b-7603-8f45-efbfae07dfb7",
+          "whenUnavailable": "01a2b1cc-9940-7793-bd6e-84b9c2a6090e"
+        }
+      ],
+      "id": "01a2b1cc-9940-7798-b62b-6c0fcca3642a",
+      "key": "adjusted",
+      "kind": "success",
+      "title": "已調整 token"
+    }
+  ],
+  "params": [
+    "01a2b1cc-9914-71f9-92f3-d545942af6e5",
+    "01a2b1cc-9914-71fa-9704-69e0e22ae658",
+    "01a2b1cc-9914-7208-bda6-b34885329ef3"
+  ],
+  "title": "調整 token"
+}

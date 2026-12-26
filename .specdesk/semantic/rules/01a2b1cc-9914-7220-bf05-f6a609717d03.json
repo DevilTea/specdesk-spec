@@ -1,0 +1,315 @@
+{
+  "anchors": [
+    {
+      "kind": "condition",
+      "operationId": "01a2b1cc-9914-7212-a7e7-bbfc9a5b3456",
+      "outcome": "01a2b1cc-9940-778e-bac6-9721666eb1d8",
+      "predicate": "01a2b1cc-9b3d-707c-bdf8-093362188875"
+    },
+    {
+      "kind": "condition",
+      "operationId": "01a2b1cc-9914-7212-a7e7-bbfc9a5b3456",
+      "outcome": "01a2b1cc-9940-7790-b69a-041efe3b0d35",
+      "predicate": "01a2b1cc-9b3d-707d-ab94-b00328ec57d3"
+    },
+    {
+      "kind": "condition",
+      "operationId": "01a2b1cc-9914-7213-ad0d-6d35c6c152f7",
+      "outcome": "01a2b1cc-9940-7795-b305-210ddcabd014",
+      "predicate": "01a2b1cc-9b3d-707e-8acb-04bda3828007"
+    },
+    {
+      "kind": "condition",
+      "operationId": "01a2b1cc-9914-7213-ad0d-6d35c6c152f7",
+      "outcome": "01a2b1cc-9940-7797-b4bf-ab5847a4cd46",
+      "predicate": "01a2b1cc-9b3d-707f-961a-992d521d2776"
+    },
+    {
+      "kind": "effect",
+      "operationId": "01a2b1cc-9914-7212-a7e7-bbfc9a5b3456",
+      "outcome": "01a2b1cc-9940-7791-8cb5-dd8811fde373"
+    }
+  ],
+  "expression": {
+    "effects": [
+      {
+        "outcome": "01a2b1cc-9940-7791-8cb5-dd8811fde373",
+        "set": {
+          "01a2b1cc-9914-7201-b3c0-63c90ed7247a": {
+            "follow": [
+              "01a2b1cc-993f-7199-a7b4-c7c5de7b6398"
+            ],
+            "noun": "01a2b1cc-9914-7208-bda6-b34885329ef3"
+          }
+        }
+      }
+    ],
+    "formulas": {
+      "01a2b1cc-9b3d-707b-9ecb-307ee43a119d": {
+        "expression": {
+          "as": "r",
+          "list": "01a2b1cc-9914-71f6-984f-9b7a4b363da3",
+          "of": {
+            "condition": {
+              "args": [
+                {
+                  "args": [
+                    {
+                      "noun": "01a2b1cc-9914-71f7-8320-ea3731d131e7"
+                    },
+                    {
+                      "field": "01a2b1cc-993e-75ea-921d-9e6533d0da50",
+                      "of": "r"
+                    }
+                  ],
+                  "op": "contains"
+                },
+                {
+                  "args": [
+                    {
+                      "args": [
+                        {
+                          "args": [
+                            {
+                              "follow": [
+                                "01a2b1cc-993f-7199-a7b4-c7c5de7b6398"
+                              ],
+                              "noun": "01a2b1cc-9914-7208-bda6-b34885329ef3"
+                            }
+                          ],
+                          "op": "isPresent"
+                        }
+                      ],
+                      "op": "not"
+                    },
+                    {
+                      "args": [
+                        {
+                          "follow": [
+                            "01a2b1cc-993f-7199-a7b4-c7c5de7b6398"
+                          ],
+                          "noun": "01a2b1cc-9914-7208-bda6-b34885329ef3"
+                        },
+                        {
+                          "field": "01a2b1cc-993e-75ea-921d-9e6533d0da50",
+                          "of": "r"
+                        }
+                      ],
+                      "op": "contains"
+                    }
+                  ],
+                  "op": "any"
+                }
+              ],
+              "op": "all"
+            },
+            "else": {
+              "literal": {
+                "type": "set",
+                "values": []
+              }
+            },
+            "op": "if",
+            "then": {
+              "field": "01a2b1cc-993e-75eb-99a6-fdbeb24085d4",
+              "of": "r"
+            }
+          },
+          "op": "unionOver"
+        },
+        "key": "ceilingOfRequest",
+        "title": "照要的內容算的權限上限",
+        "type": {
+          "of": "01a2819e-c66b-75fc-bea2-fae7ae87ead5",
+          "type": "set"
+        }
+      }
+    },
+    "predicates": {
+      "01a2b1cc-9b3d-707c-bdf8-093362188875": {
+        "key": "requestedRolesAreHeld",
+        "predicate": {
+          "args": [
+            {
+              "args": [
+                {
+                  "args": [
+                    {
+                      "follow": [
+                        "01a2b1cc-993f-7199-a7b4-c7c5de7b6398"
+                      ],
+                      "noun": "01a2b1cc-9914-7208-bda6-b34885329ef3"
+                    }
+                  ],
+                  "op": "isPresent"
+                }
+              ],
+              "op": "not"
+            },
+            {
+              "args": [
+                {
+                  "follow": [
+                    "01a2b1cc-993f-7199-a7b4-c7c5de7b6398"
+                  ],
+                  "noun": "01a2b1cc-9914-7208-bda6-b34885329ef3"
+                },
+                {
+                  "noun": "01a2b1cc-9914-71f7-8320-ea3731d131e7"
+                }
+              ],
+              "op": "subset"
+            }
+          ],
+          "op": "any"
+        },
+        "title": "限定的職責本人都有"
+      },
+      "01a2b1cc-9b3d-707d-ab94-b00328ec57d3": {
+        "key": "requestIsWithinCeiling",
+        "predicate": {
+          "args": [
+            {
+              "follow": [
+                "01a2b1cc-993f-7198-9c67-ad55e9b4a6bc"
+              ],
+              "noun": "01a2b1cc-9914-7208-bda6-b34885329ef3"
+            },
+            {
+              "formula": "01a2b1cc-9b3d-707b-9ecb-307ee43a119d"
+            }
+          ],
+          "op": "subset"
+        },
+        "title": "選的權限都在上限裡"
+      },
+      "01a2b1cc-9b3d-707e-8acb-04bda3828007": {
+        "key": "addedRolesAreHeld",
+        "predicate": {
+          "args": [
+            {
+              "args": [
+                {
+                  "args": [
+                    {
+                      "follow": [
+                        "01a2b1cc-993f-7199-a7b4-c7c5de7b6398"
+                      ],
+                      "noun": "01a2b1cc-9914-7208-bda6-b34885329ef3"
+                    }
+                  ],
+                  "op": "isPresent"
+                }
+              ],
+              "op": "not"
+            },
+            {
+              "args": [
+                {
+                  "args": [
+                    {
+                      "args": [
+                        {
+                          "noun": "01a2b1cc-9914-7201-b3c0-63c90ed7247a"
+                        }
+                      ],
+                      "op": "isPresent"
+                    }
+                  ],
+                  "op": "not"
+                },
+                {
+                  "args": [
+                    {
+                      "follow": [
+                        "01a2b1cc-993f-7199-a7b4-c7c5de7b6398"
+                      ],
+                      "noun": "01a2b1cc-9914-7208-bda6-b34885329ef3"
+                    },
+                    {
+                      "noun": "01a2b1cc-9914-71f7-8320-ea3731d131e7"
+                    }
+                  ],
+                  "op": "subset"
+                }
+              ],
+              "op": "all"
+            },
+            {
+              "args": [
+                {
+                  "args": [
+                    {
+                      "noun": "01a2b1cc-9914-7201-b3c0-63c90ed7247a"
+                    }
+                  ],
+                  "op": "isPresent"
+                },
+                {
+                  "args": [
+                    {
+                      "args": [
+                        {
+                          "follow": [
+                            "01a2b1cc-993f-7199-a7b4-c7c5de7b6398"
+                          ],
+                          "noun": "01a2b1cc-9914-7208-bda6-b34885329ef3"
+                        },
+                        {
+                          "noun": "01a2b1cc-9914-7201-b3c0-63c90ed7247a"
+                        }
+                      ],
+                      "op": "difference"
+                    },
+                    {
+                      "noun": "01a2b1cc-9914-71f7-8320-ea3731d131e7"
+                    }
+                  ],
+                  "op": "subset"
+                }
+              ],
+              "op": "all"
+            }
+          ],
+          "op": "any"
+        },
+        "title": "加上的職責本人都有"
+      },
+      "01a2b1cc-9b3d-707f-961a-992d521d2776": {
+        "key": "addedIsWithinCeiling",
+        "predicate": {
+          "args": [
+            {
+              "args": [
+                {
+                  "follow": [
+                    "01a2b1cc-993f-7198-9c67-ad55e9b4a6bc"
+                  ],
+                  "noun": "01a2b1cc-9914-7208-bda6-b34885329ef3"
+                },
+                {
+                  "noun": "01a2819e-c66b-75fd-b5a0-a0e8379c8f0d"
+                }
+              ],
+              "op": "difference"
+            },
+            {
+              "formula": "01a2b1cc-9b3d-707b-9ecb-307ee43a119d"
+            }
+          ],
+          "op": "subset"
+        },
+        "title": "加上的權限都在上限裡"
+      }
+    }
+  },
+  "id": "01a2b1cc-9914-7220-bf05-f6a609717d03",
+  "notes": "出處：22 §1.2 的「權限上限是本人在這個專案目前的職責，建立時可以再縮小」和「限定職責」；D85、D123、D179、D198。調整只檢查加上的部分：原本選定、後來因為失去職責而超過上限的權限可以留著，因為實際能用的權限每次請求都會重新和上限取交集。同樣的檢查也表示：把 token 改成限定某個職責時，那個職責沒有給、但原本已經選定的權限也可以留著。RFC 沒有逐字寫出這兩種情況，見這條 Rule 的討論串。",
+  "parent": "01a2819e-c66b-75fa-bf00-b5395fd6cb00",
+  "rank": "a3l",
+  "statement": [
+    {
+      "text": "建立 token 時，選的權限不能超過上限：只能選本人目前的職責給的權限，限定職責時只能選限定的職責給的；限定的職責只能選本人目前擁有的。調整時加上的權限和職責也一樣受上限限制。"
+    }
+  ]
+}

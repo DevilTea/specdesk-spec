@@ -1,0 +1,45 @@
+{
+  "definition": [
+    {
+      "text": "token 被撤銷時記進操作紀錄的原因，六種（22 §1.2、D454 第 (1) 點）。"
+    }
+  ],
+  "id": "01a2b1cc-9914-720c-8dae-d486e86b04fc",
+  "key": "tokenRevocationReason",
+  "title": "撤銷 token 的原因",
+  "type": {
+    "type": "enum",
+    "values": [
+      {
+        "id": "01a2b1cc-9940-7779-9f2e-56abec380e69",
+        "title": "本人撤銷",
+        "value": "owner"
+      },
+      {
+        "id": "01a2b1cc-9940-777a-8a55-8f84f12f6960",
+        "title": "專案管理者撤銷",
+        "value": "project_admin"
+      },
+      {
+        "id": "01a2b1cc-9940-777b-97bb-6c4cfb819365",
+        "title": "主機上的 CLI 撤銷",
+        "value": "cli"
+      },
+      {
+        "id": "01a2b1cc-9940-777c-8d19-282ffa615ddc",
+        "title": "平台調低最長效期",
+        "value": "max_lifetime"
+      },
+      {
+        "id": "01a2b1cc-9940-777d-be99-61bacf2452cc",
+        "title": "擁有者被移出專案",
+        "value": "member_removed"
+      },
+      {
+        "id": "01a2b1cc-9940-777e-9e68-3444cf3a470a",
+        "title": "擁有者的帳號被停用",
+        "value": "account_deactivated"
+      }
+    ]
+  }
+}

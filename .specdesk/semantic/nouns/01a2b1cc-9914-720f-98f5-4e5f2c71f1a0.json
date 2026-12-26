@@ -1,0 +1,54 @@
+{
+  "definedBy": {
+    "formula": "01a2b1cc-9b3d-7075-96f8-45ce7fd389e1"
+  },
+  "definition": [
+    {
+      "text": "token 在留言和操作紀錄裡怎麼顯示（22 §1.2 類型表的「歸屬」）。form 是哪一種寫法，owner 是擁有者，tokenName 是 token 的名稱。"
+    }
+  ],
+  "id": "01a2b1cc-9914-720f-98f5-4e5f2c71f1a0",
+  "key": "tokenAttribution",
+  "title": "token 的署名",
+  "type": {
+    "fields": [
+      {
+        "id": "01a2b1cc-9940-7782-b60e-193dda20a57a",
+        "key": "form",
+        "title": "寫法",
+        "type": {
+          "type": "enum",
+          "values": [
+            {
+              "id": "01a2b1cc-9940-7783-abb1-c6c20aab1957",
+              "title": "某人的 Agent（token 名稱）",
+              "value": "agentOfOwner"
+            },
+            {
+              "id": "01a2b1cc-9940-7784-a37e-da8f614808ab",
+              "title": "某人本人，透過 token 名稱",
+              "value": "ownerThroughToken"
+            }
+          ]
+        }
+      },
+      {
+        "id": "01a2b1cc-9940-7785-bc99-5489a97988c9",
+        "key": "owner",
+        "title": "擁有者",
+        "type": {
+          "type": "text"
+        }
+      },
+      {
+        "id": "01a2b1cc-9940-7786-8df9-49d7fa2970b0",
+        "key": "tokenName",
+        "title": "token 名稱",
+        "type": {
+          "type": "text"
+        }
+      }
+    ],
+    "type": "record"
+  }
+}

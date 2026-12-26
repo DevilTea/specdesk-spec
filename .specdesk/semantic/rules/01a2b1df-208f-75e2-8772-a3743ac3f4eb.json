@@ -1,0 +1,119 @@
+{
+  "anchors": [
+    {
+      "kind": "condition",
+      "operationId": "01a2b1cc-9914-7212-a7e7-bbfc9a5b3456",
+      "outcome": "01a2b1df-20a1-778e-9ee0-99ee1efd8c17",
+      "predicate": "01a2b1df-22b7-7246-a2fe-618546b4a012"
+    },
+    {
+      "kind": "condition",
+      "operationId": "01a2b1cc-9914-7213-ad0d-6d35c6c152f7",
+      "outcome": "01a2b1df-20a2-74b0-a7ea-602faadc50d5",
+      "predicate": "01a2b1df-22b7-7246-a2fe-618546b4a012"
+    },
+    {
+      "kind": "invariant",
+      "operationId": "01a2b1cc-9914-7212-a7e7-bbfc9a5b3456",
+      "outcome": "01a2b1cc-9940-7791-8cb5-dd8811fde373",
+      "predicate": "01a2b1df-22b7-7247-9e39-1772f26005b6"
+    },
+    {
+      "kind": "invariant",
+      "operationId": "01a2b1cc-9914-7213-ad0d-6d35c6c152f7",
+      "outcome": "01a2b1cc-9940-7798-b62b-6c0fcca3642a",
+      "predicate": "01a2b1df-22b7-7247-9e39-1772f26005b6"
+    }
+  ],
+  "expression": {
+    "predicates": {
+      "01a2b1df-22b7-7246-a2fe-618546b4a012": {
+        "key": "onlyAgentTokenIsScoped",
+        "predicate": {
+          "args": [
+            {
+              "args": [
+                {
+                  "follow": [
+                    "01a2b1cc-993f-7197-836d-8206acfee92a"
+                  ],
+                  "noun": "01a2b1cc-9914-7208-bda6-b34885329ef3"
+                },
+                {
+                  "literal": {
+                    "type": "enum",
+                    "value": "01a2819e-c66e-705e-81db-70072955c424"
+                  }
+                }
+              ],
+              "op": "eq"
+            },
+            {
+              "args": [
+                {
+                  "args": [
+                    {
+                      "follow": [
+                        "01a2b1cc-993f-7199-a7b4-c7c5de7b6398"
+                      ],
+                      "noun": "01a2b1cc-9914-7208-bda6-b34885329ef3"
+                    }
+                  ],
+                  "op": "isPresent"
+                }
+              ],
+              "op": "not"
+            }
+          ],
+          "op": "any"
+        },
+        "title": "要限定職責的是 Agent token"
+      },
+      "01a2b1df-22b7-7247-9e39-1772f26005b6": {
+        "key": "personalTokenIsNotScoped",
+        "predicate": {
+          "args": [
+            {
+              "args": [
+                {
+                  "noun": "01a2819e-c66b-75fb-a070-a3f3af33d069"
+                },
+                {
+                  "literal": {
+                    "type": "enum",
+                    "value": "01a2819e-c66e-705e-81db-70072955c424"
+                  }
+                }
+              ],
+              "op": "eq"
+            },
+            {
+              "args": [
+                {
+                  "args": [
+                    {
+                      "noun": "01a2b1cc-9914-7201-b3c0-63c90ed7247a"
+                    }
+                  ],
+                  "op": "isPresent"
+                }
+              ],
+              "op": "not"
+            }
+          ],
+          "op": "any"
+        },
+        "title": "個人 token 沒有限定職責"
+      }
+    }
+  },
+  "id": "01a2b1df-208f-75e2-8772-a3743ac3f4eb",
+  "notes": "出處：22 §1.2 的「限定職責」（建立 Agent token 時可以選它代表哪些職責）和類型表的權限上限；D179、D454 第 (3) 點（沒有限定職責的 token 包括個人 token）。RFC 沒有寫要求被拒絕時的代碼，取程式現在回的 token.invalid_roles；這個失敗和其他失敗的先後順序不是需求。",
+  "parent": "01a2819e-c66b-75fa-bf00-b5395fd6cb00",
+  "rank": "a3t",
+  "statement": [
+    {
+      "text": "只有 Agent token 可以限定職責；個人 token 不能限定，上限是本人的全部權限。建立和調整都一樣。"
+    }
+  ]
+}

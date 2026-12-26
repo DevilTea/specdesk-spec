@@ -1,18 +1,131 @@
 {
   "anchors": [
     {
+      "kind": "condition",
+      "operationId": "01a2b1df-208f-75e1-b373-7d768447ad3d"
+    },
+    {
+      "kind": "condition",
+      "operationId": "01a2b1cc-9914-7215-a811-2473d92bd0b2"
+    },
+    {
       "kind": "invariant",
       "lifecycleId": "01a2819e-c66b-7603-8f45-efbfae07dfb7",
       "state": "01a2819e-c66c-70b8-b61a-6c38a0f2718e"
     }
   ],
+  "decisionTable": {
+    "hitPolicy": "unique",
+    "id": "01a2b1df-22bf-75b2-97e0-dc9db3e9208c",
+    "inputs": [
+      {
+        "id": "01a2b1df-22bf-75b3-af6e-5df1138207d8",
+        "source": {
+          "operation": true
+        }
+      },
+      {
+        "id": "01a2b1df-22bf-75b4-968b-787008351140",
+        "source": {
+          "predicate": "01a2b1d1-cf7c-7555-aa52-2352be03d40f"
+        }
+      }
+    ],
+    "key": "maxLifetimeCheck",
+    "outputs": [
+      {
+        "id": "01a2b1df-22c0-7606-a94b-4ff38957f601",
+        "key": "result",
+        "title": "結果",
+        "type": {
+          "outcome": true
+        }
+      }
+    ],
+    "rules": [
+      {
+        "id": "01a2b1df-22c0-7607-a9a8-8c0c64a67d73",
+        "key": "keptWhenLowered",
+        "then": {
+          "01a2b1df-22c0-7606-a94b-4ff38957f601": "01a2b1df-20a2-74b2-a3dd-90b1eac67dab"
+        },
+        "when": {
+          "01a2b1df-22bf-75b3-af6e-5df1138207d8": "01a2b1df-208f-75e1-b373-7d768447ad3d",
+          "01a2b1df-22bf-75b4-968b-787008351140": true
+        }
+      },
+      {
+        "id": "01a2b1df-22c0-7608-ba32-674f2818d597",
+        "key": "revokedWhenLowered",
+        "then": {
+          "01a2b1df-22c0-7606-a94b-4ff38957f601": "01a2b1df-20a2-74b3-bb80-c2dfc3ea37e6"
+        },
+        "when": {
+          "01a2b1df-22bf-75b3-af6e-5df1138207d8": "01a2b1df-208f-75e1-b373-7d768447ad3d",
+          "01a2b1df-22bf-75b4-968b-787008351140": false
+        },
+        "why": [
+          {
+            "text": "平台調低最長效期時，超過的既有 token 撤銷（D199）。"
+          }
+        ]
+      },
+      {
+        "id": "01a2b1df-22c0-7609-84a3-493ec9a048a7",
+        "key": "usable",
+        "then": {
+          "01a2b1df-22c0-7606-a94b-4ff38957f601": "01a2b1cc-9940-779f-8dd4-3e8cd6f775a3"
+        },
+        "when": {
+          "01a2b1df-22bf-75b3-af6e-5df1138207d8": "01a2b1cc-9914-7215-a811-2473d92bd0b2",
+          "01a2b1df-22bf-75b4-968b-787008351140": true
+        }
+      },
+      {
+        "id": "01a2b1df-22c0-760a-9ce1-1f52c24f0fa0",
+        "key": "revokedOnRequest",
+        "then": {
+          "01a2b1df-22c0-7606-a94b-4ff38957f601": "01a2b1cc-9940-779e-9a50-27e02d6064d4"
+        },
+        "when": {
+          "01a2b1df-22bf-75b3-af6e-5df1138207d8": "01a2b1cc-9914-7215-a811-2473d92bd0b2",
+          "01a2b1df-22bf-75b4-968b-787008351140": false
+        },
+        "why": [
+          {
+            "text": "最長效期在每次請求時檢查（22 §1.2、D186）。"
+          }
+        ]
+      }
+    ],
+    "title": "超過最長效期的 token 會怎樣"
+  },
+  "expression": {
+    "predicates": {
+      "01a2b1d1-cf7c-7555-aa52-2352be03d40f": {
+        "key": "lifetimeWithinMax",
+        "predicate": {
+          "args": [
+            {
+              "noun": "01a2819e-c66b-7601-8205-7dbe9068e67a"
+            },
+            {
+              "formula": "01a2b1cc-9b3e-74e6-8c5f-136536f37519"
+            }
+          ],
+          "op": "lte"
+        },
+        "title": "效期沒有超過最長效期"
+      }
+    }
+  },
   "id": "01a281a0-0f54-73c7-9541-bebf5852be21",
-  "notes": "出處：22 §1.2 的到期日；D186、D199、D450。「超過」指總效期，和建立時「到期日不能超過最長效期」的檢查用同一個量（D450）。 撤銷記進操作紀錄、原因是 max_lifetime，由 Rule「token 每一次被撤銷，都記進操作紀錄並記下原因…」（01a283f0-5023-7427-a1b8-bbc10423b899）負責（D454 第 (1) 點），這裡不重複。",
+  "notes": "出處：22 §1.2 的到期日；D186、D199、D450。「超過」指總效期，和建立時「到期日不能超過最長效期」的檢查用同一個量（D450）。撤銷有兩個時機，兩個都是需求：平台調低時就撤銷（D199），不必等 token 送出請求，所以調低之後、調回來之前都沒有用過的 token 也不會恢復；每次請求時再檢查一次（22 §1.2），那次請求也不能用。「之後調回來也不會恢復」由 Lifecycle「token」的 assertion「撤銷、到期、失效之後不會回到有效」檢查，工具沒有辦法把 Rule 連到 assertion，所以錨在狀態「已撤銷」上。撤銷記進操作紀錄、原因是 max_lifetime，由寫撤銷紀錄的那條 Rule（01a283f0-5023-7427-a1b8-bbc10423b899）負責（D454 第 (1) 點）。",
   "parent": "01a2819e-c66b-75fa-bf00-b5395fd6cb00",
   "rank": "aA",
   "statement": [
     {
-      "text": "最長效期在每次請求時檢查：平台調低之後，"
+      "text": "平台調低最長效期之後，"
     },
     {
       "ref": "01a2819e-c66b-7601-8205-7dbe9068e67a"
@@ -24,7 +137,7 @@
       "ref": "01a2819e-c66b-7602-b75b-9e3078588e57"
     },
     {
-      "text": " 的既有 token 立即撤銷，即使剩下的天數沒有超過；之後調回來也不會恢復。"
+      "text": " 的既有 token 立即撤銷，即使剩下的時間沒有超過；之後調回來也不會恢復。最長效期在每次請求時也會檢查。"
     }
   ]
 }

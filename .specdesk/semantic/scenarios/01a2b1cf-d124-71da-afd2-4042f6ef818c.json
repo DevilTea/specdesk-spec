@@ -1,0 +1,81 @@
+{
+  "demonstrates": [
+    "01a283f0-52a3-7158-80b4-8ab1ea4b8418"
+  ],
+  "examples": {
+    "expects": [
+      {
+        "id": "01a2b1cf-d2ea-77f3-b951-7fdca8c01167",
+        "source": {
+          "output": "01a2b1cc-9b43-735e-ae56-d751841d3625"
+        }
+      }
+    ],
+    "inputs": [
+      {
+        "id": "01a2b1cf-d2ea-77f1-8bcc-d560e5d028dd",
+        "source": {
+          "noun": "01a2b1cc-9914-71f8-92b0-bc9b59149f0b"
+        }
+      },
+      {
+        "id": "01a2b1cf-d2ea-77f2-916a-31b8a84a815a",
+        "source": {
+          "noun": "01a2b1cc-9914-7203-97c1-351ce2c566bf"
+        }
+      }
+    ],
+    "rows": [
+      {
+        "expect": {
+          "01a2b1cf-d2ea-77f3-b951-7fdca8c01167": false
+        },
+        "id": "01a2b1cf-d2ea-77f4-9d64-6d58dad8f8b2",
+        "source": "requirement",
+        "title": "到期日前一秒",
+        "values": {
+          "01a2b1cf-d2ea-77f1-8bcc-d560e5d028dd": "2026-03-30T23:59:59Z",
+          "01a2b1cf-d2ea-77f2-916a-31b8a84a815a": "2026-03-31T00:00:00Z"
+        }
+      }
+    ]
+  },
+  "given": [
+    {
+      "text": [
+        {
+          "text": "一張有效的 token，到期日是 "
+        },
+        {
+          "value": "01a2b1cf-d2ea-77f2-916a-31b8a84a815a"
+        }
+      ]
+    }
+  ],
+  "id": "01a2b1cf-d124-71da-afd2-4042f6ef818c",
+  "then": [
+    {
+      "text": [
+        {
+          "text": "token 到期："
+        },
+        {
+          "value": "01a2b1cf-d2ea-77f3-b951-7fdca8c01167"
+        }
+      ]
+    }
+  ],
+  "title": "還沒到到期日的 token 不會到期",
+  "when": [
+    {
+      "text": [
+        {
+          "text": "時間是 "
+        },
+        {
+          "value": "01a2b1cf-d2ea-77f1-8bcc-d560e5d028dd"
+        }
+      ]
+    }
+  ]
+}

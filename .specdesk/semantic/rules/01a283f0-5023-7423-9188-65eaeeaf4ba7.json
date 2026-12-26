@@ -1,6 +1,115 @@
 {
+  "expression": {
+    "predicates": {
+      "01a2b1cc-9b3d-7079-83e4-38b3d7f2ea6b": {
+        "key": "creationNeedsWarning",
+        "predicate": {
+          "args": [
+            {
+              "args": [
+                {
+                  "follow": [
+                    "01a2b1cc-993f-7197-836d-8206acfee92a"
+                  ],
+                  "noun": "01a2b1cc-9914-7208-bda6-b34885329ef3"
+                },
+                {
+                  "literal": {
+                    "type": "enum",
+                    "value": "01a2819e-c66e-705f-8315-7c3536fecde8"
+                  }
+                }
+              ],
+              "op": "eq"
+            },
+            {
+              "args": [
+                {
+                  "args": [
+                    {
+                      "args": [
+                        {
+                          "follow": [
+                            "01a2b1cc-993f-7198-9c67-ad55e9b4a6bc"
+                          ],
+                          "noun": "01a2b1cc-9914-7208-bda6-b34885329ef3"
+                        },
+                        {
+                          "formula": "01a2b1cc-9b3d-7076-b8c0-0933b93cc082"
+                        }
+                      ],
+                      "op": "difference"
+                    }
+                  ],
+                  "op": "isEmpty"
+                }
+              ],
+              "op": "not"
+            }
+          ],
+          "op": "all"
+        },
+        "title": "建立時要警告"
+      },
+      "01a2b1cc-9b3d-707a-84df-ea9e0dbb77b5": {
+        "key": "adjustmentNeedsWarning",
+        "predicate": {
+          "args": [
+            {
+              "args": [
+                {
+                  "noun": "01a2819e-c66b-75fb-a070-a3f3af33d069"
+                },
+                {
+                  "literal": {
+                    "type": "enum",
+                    "value": "01a2819e-c66e-705f-8315-7c3536fecde8"
+                  }
+                }
+              ],
+              "op": "eq"
+            },
+            {
+              "args": [
+                {
+                  "args": [
+                    {
+                      "args": [
+                        {
+                          "args": [
+                            {
+                              "follow": [
+                                "01a2b1cc-993f-7198-9c67-ad55e9b4a6bc"
+                              ],
+                              "noun": "01a2b1cc-9914-7208-bda6-b34885329ef3"
+                            },
+                            {
+                              "noun": "01a2819e-c66b-75fd-b5a0-a0e8379c8f0d"
+                            }
+                          ],
+                          "op": "difference"
+                        },
+                        {
+                          "formula": "01a2b1cc-9b3d-7076-b8c0-0933b93cc082"
+                        }
+                      ],
+                      "op": "difference"
+                    }
+                  ],
+                  "op": "isEmpty"
+                }
+              ],
+              "op": "not"
+            }
+          ],
+          "op": "all"
+        },
+        "title": "調整時要警告"
+      }
+    }
+  },
   "id": "01a283f0-5023-7423-9188-65eaeeaf4ba7",
-  "notes": "出處：22 §1.2 的類型表「建立時」、D198 的「個人 token 加上不能授予 Agent token 的權限時，Workbench 同樣警告」；D85，比照 D27 匯入私鑰的警告。建立的部分在 token 的 Lifecycle 初始狀態之前，還沒有錨點，所以不錨定（D451 第 (3) 點）。警告的畫面屬於第 2 階段的 UI 規格（D451 第 (4) 點），這條只定什麼時候要警告。",
+  "notes": "出處：22 §1.2 的類型表「建立時」、D198 的「個人 token 加上不能授予 Agent token 的權限時，Workbench 同樣警告」；D85，比照 D27 匯入私鑰的警告。警告在送出之前出現，不是操作「建立 token」或「調整 token」的結果，所以沒有錨在操作上。兩個 Predicate 只定什麼時候要警告；警告的文字和畫面屬於第 2 階段的 UI 規格（D451 第 (4) 點），沒有檢查。",
   "parent": "01a2819e-c66b-75fa-bf00-b5395fd6cb00",
   "rank": "a3V",
   "statement": [

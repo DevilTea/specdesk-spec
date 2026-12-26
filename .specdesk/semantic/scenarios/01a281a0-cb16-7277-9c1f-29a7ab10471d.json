@@ -3,17 +3,95 @@
     "01a281a0-0f55-742b-9bef-e71b3e9b0038",
     "01a283f0-5023-7427-a1b8-bbc10423b899"
   ],
-  "eventPath": {
-    "events": [
-      "01a2819e-c66c-70c0-a3a5-bc3a4d2eda35"
+  "examples": {
+    "expects": [
+      {
+        "id": "01a2b1cf-d2ea-77e8-bf38-560eab2b0381",
+        "source": {
+          "outcome": true
+        }
+      },
+      {
+        "id": "01a2b1cf-d2ea-77e9-8680-6de0f5f6e2b6",
+        "source": {
+          "after": "01a2b1cc-9914-720d-bab6-08864b4cedd6"
+        }
+      }
     ],
-    "lifecycleId": "01a2819e-c66b-7603-8f45-efbfae07dfb7"
+    "inputs": [
+      {
+        "id": "01a2b1cf-d2ea-77e5-9f71-36a2f5d89e21",
+        "source": {
+          "lifecycleId": "01a2819e-c66b-7603-8f45-efbfae07dfb7"
+        }
+      },
+      {
+        "id": "01a2b1cf-d2ea-77e6-a03d-943183a46153",
+        "source": {
+          "noun": "01a2b1cc-9914-71fd-aa2b-0093d7ca1686"
+        }
+      },
+      {
+        "id": "01a2b1cf-d2ea-77e7-a778-55ce0889c25e",
+        "source": {
+          "noun": "01a2b1cc-9914-720d-bab6-08864b4cedd6"
+        }
+      }
+    ],
+    "rows": [
+      {
+        "expect": {
+          "01a2b1cf-d2ea-77e8-bf38-560eab2b0381": "01a2b1cc-9940-77a3-90af-bdc8174e00e7",
+          "01a2b1cf-d2ea-77e9-8680-6de0f5f6e2b6": [
+            {
+              "01a2b1cc-9940-777f-a83e-e77e0254b252": "t1",
+              "01a2b1cc-9940-7780-a9cb-2973add08183": "01a2b1cc-9940-777e-9e68-3444cf3a470a"
+            }
+          ]
+        },
+        "id": "01a2b1cf-d2ea-77ea-94dd-3067245e7453",
+        "source": "requirement",
+        "title": "有效的 token",
+        "values": {
+          "01a2b1cf-d2ea-77e5-9f71-36a2f5d89e21": "01a2819e-c66c-70b7-abe3-696c5981d057",
+          "01a2b1cf-d2ea-77e6-a03d-943183a46153": "t1",
+          "01a2b1cf-d2ea-77e7-a778-55ce0889c25e": []
+        }
+      },
+      {
+        "expect": {
+          "01a2b1cf-d2ea-77e8-bf38-560eab2b0381": "01a2b1cc-9940-77a2-8464-cf83be67b7b3",
+          "01a2b1cf-d2ea-77e9-8680-6de0f5f6e2b6": [
+            {
+              "01a2b1cc-9940-777f-a83e-e77e0254b252": "t1",
+              "01a2b1cc-9940-7780-a9cb-2973add08183": "01a2b1cc-9940-777d-be99-61bacf2452cc"
+            }
+          ]
+        },
+        "id": "01a2b1cf-d2ea-77eb-b8e9-d622e008ea47",
+        "source": "derived",
+        "title": "已經因為移出專案失效，不再記一次",
+        "values": {
+          "01a2b1cf-d2ea-77e5-9f71-36a2f5d89e21": "01a2819e-c66c-70ba-988b-3d59777c1220",
+          "01a2b1cf-d2ea-77e6-a03d-943183a46153": "t1",
+          "01a2b1cf-d2ea-77e7-a778-55ce0889c25e": [
+            {
+              "01a2b1cc-9940-777f-a83e-e77e0254b252": "t1",
+              "01a2b1cc-9940-7780-a9cb-2973add08183": "01a2b1cc-9940-777d-be99-61bacf2452cc"
+            }
+          ]
+        }
+      }
+    ]
   },
   "given": [
     {
       "text": [
         {
-          "text": "一個有效的 token"
+          "text": "一張 token，狀態是 "
+        },
+        {
+          "value": "01a2b1cf-d2ea-77e5-9f71-36a2f5d89e21"
         }
       ]
     }
@@ -23,14 +101,13 @@
     {
       "text": [
         {
-          "text": "token 一併失效，帳號恢復之後也不會回來"
-        }
-      ]
-    },
-    {
-      "text": [
+          "text": "結果是 "
+        },
         {
-          "text": "這次撤銷記進操作紀錄，原因是擁有者的帳號被停用"
+          "value": "01a2b1cf-d2ea-77e8-bf38-560eab2b0381"
+        },
+        {
+          "text": "；失效的 token 在帳號恢復之後也不會回來"
         }
       ]
     }
@@ -40,7 +117,13 @@
     {
       "text": [
         {
-          "text": "平台管理員停用它的擁有者的帳號"
+          "text": "平台管理員停用它的擁有者的帳號，平台對這張 token 執行「"
+        },
+        {
+          "ref": "01a2b1cc-9914-7217-a96d-3975c3996640"
+        },
+        {
+          "text": "」"
         }
       ]
     }

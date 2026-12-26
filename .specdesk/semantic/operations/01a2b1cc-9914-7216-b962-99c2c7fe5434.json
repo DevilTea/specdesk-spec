@@ -1,0 +1,33 @@
+{
+  "id": "01a2b1cc-9914-7216-b962-99c2c7fe5434",
+  "key": "revokeTokenOfRemovedMember",
+  "notes": "出處：22 §1.2；D85、D123、D454 第 (1) 點。平台在移出成員時，對他在這個專案的每一張 token 各做一次。移出成員本身（誰可以移出、還改了什麼）屬於 22 §1.1，寫那一節時另外寫成操作。沒有把這裡寫成那個操作的結果，是因為一次移出會影響好幾張 token，Lifecycle 只跟著一張；而且成員的 token 早就撤銷時，移出照樣成功，但事件不能發生只能換成失敗的結果。",
+  "outcomes": [
+    {
+      "changes": [],
+      "code": "not_active",
+      "id": "01a2b1cc-9940-77a0-8c9f-199b58b06690",
+      "key": "notActive",
+      "kind": "failure",
+      "title": "token 本來就已經不能用"
+    },
+    {
+      "changes": [
+        "01a2b1cc-9914-720d-bab6-08864b4cedd6"
+      ],
+      "code": "revoked",
+      "events": [
+        {
+          "event": "01a2819e-c66c-70bf-9243-bd0e3764531f",
+          "lifecycleId": "01a2819e-c66b-7603-8f45-efbfae07dfb7",
+          "whenUnavailable": "01a2b1cc-9940-77a0-8c9f-199b58b06690"
+        }
+      ],
+      "id": "01a2b1cc-9940-77a1-bbcf-4195889e70b9",
+      "key": "revokedWithMember",
+      "kind": "success",
+      "title": "token 已失效"
+    }
+  ],
+  "title": "擁有者被移出專案時讓 token 失效"
+}

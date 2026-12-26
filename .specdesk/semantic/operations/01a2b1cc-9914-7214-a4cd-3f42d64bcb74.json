@@ -1,0 +1,46 @@
+{
+  "id": "01a2b1cc-9914-7214-a4cd-3f42d64bcb74",
+  "key": "revokeToken",
+  "notes": "出處：22 §1.2；D85、D193、D197、D200。由本人、專案管理者或主機上的 CLI 發動；平台自己造成的撤銷在操作「用 token 送出請求」和兩個「讓 token 失效」的操作。撤銷一張已經撤銷、到期或失效的 token 會怎樣，RFC 沒有寫；Lifecycle「token」的終點不能再撤銷，所以回「token 已經不能用」。結果的代碼和失敗的順序：見操作「建立 token」的說明。",
+  "outcomes": [
+    {
+      "changes": [],
+      "code": "forbidden",
+      "id": "01a2b1cc-9940-7799-b9c4-9b6fc7a8c7e4",
+      "key": "forbidden",
+      "kind": "failure",
+      "title": "這個呼叫者不能撤銷這張 token"
+    },
+    {
+      "changes": [],
+      "code": "token.not_active",
+      "id": "01a2b1cc-9940-779a-a22d-a98ab8cc85f0",
+      "key": "notActive",
+      "kind": "failure",
+      "title": "token 已經不能用"
+    },
+    {
+      "changes": [
+        "01a2b1cc-9914-720d-bab6-08864b4cedd6"
+      ],
+      "code": "revoked",
+      "events": [
+        {
+          "event": "01a2819e-c66c-70bc-9444-ca18da0e7383",
+          "lifecycleId": "01a2819e-c66b-7603-8f45-efbfae07dfb7",
+          "whenUnavailable": "01a2b1cc-9940-779a-a22d-a98ab8cc85f0"
+        }
+      ],
+      "id": "01a2b1cc-9940-779b-b79a-e6269419a277",
+      "key": "revoked",
+      "kind": "success",
+      "title": "已撤銷 token"
+    }
+  ],
+  "params": [
+    "01a2b1cc-9914-71f9-92f3-d545942af6e5",
+    "01a2b1cc-9914-71fa-9704-69e0e22ae658",
+    "01a2b1cc-9914-71fb-8d60-2467fae4b635"
+  ],
+  "title": "撤銷 token"
+}

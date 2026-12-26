@@ -1,0 +1,245 @@
+{
+  "demonstrates": [
+    "01a281a0-0f54-73c7-9541-bebf5852be21",
+    "01a283f0-5023-7427-a1b8-bbc10423b899"
+  ],
+  "examples": {
+    "expects": [
+      {
+        "id": "01a2b1df-b965-760e-9a7c-07fe1e31a7cd",
+        "source": {
+          "outcome": true
+        }
+      },
+      {
+        "id": "01a2b1df-b965-760f-b82a-73a713a5b710",
+        "source": {
+          "after": "01a2b1cc-9914-720d-bab6-08864b4cedd6"
+        }
+      }
+    ],
+    "inputs": [
+      {
+        "id": "01a2b1df-b965-7608-a44c-ca1573fb85d8",
+        "source": {
+          "lifecycleId": "01a2819e-c66b-7603-8f45-efbfae07dfb7"
+        }
+      },
+      {
+        "id": "01a2b1df-b965-7609-86b0-e2bfde8a72cd",
+        "source": {
+          "noun": "01a2b1cc-9914-7202-a34e-c217742e0cb0"
+        }
+      },
+      {
+        "id": "01a2b1df-b965-760a-acb2-d9e5b977ef7b",
+        "source": {
+          "noun": "01a2b1cc-9914-7203-97c1-351ce2c566bf"
+        }
+      },
+      {
+        "id": "01a2b1df-b965-760b-911a-5b871ecd2bce",
+        "source": {
+          "noun": "01a2819e-c66b-7602-b75b-9e3078588e57"
+        }
+      },
+      {
+        "id": "01a2b1df-b965-760c-84e6-688f47f94d26",
+        "source": {
+          "noun": "01a2b1cc-9914-71fd-aa2b-0093d7ca1686"
+        }
+      },
+      {
+        "id": "01a2b1df-b965-760d-8c97-afce9f7dd3e3",
+        "source": {
+          "noun": "01a2b1cc-9914-720d-bab6-08864b4cedd6"
+        }
+      }
+    ],
+    "rows": [
+      {
+        "expect": {
+          "01a2b1df-b965-760e-9a7c-07fe1e31a7cd": "01a2b1df-20a2-74b3-bb80-c2dfc3ea37e6",
+          "01a2b1df-b965-760f-b82a-73a713a5b710": [
+            {
+              "01a2b1cc-9940-777f-a83e-e77e0254b252": "t1",
+              "01a2b1cc-9940-7780-a9cb-2973add08183": "01a2b1cc-9940-777c-8d19-282ffa615ddc"
+            }
+          ]
+        },
+        "id": "01a2b1df-b965-7610-84f5-75b4091353da",
+        "source": "requirement",
+        "title": "效期 40 天，調低成 30 天",
+        "values": {
+          "01a2b1df-b965-7608-a44c-ca1573fb85d8": "01a2819e-c66c-70b7-abe3-696c5981d057",
+          "01a2b1df-b965-7609-86b0-e2bfde8a72cd": "2026-03-01T00:00:00Z",
+          "01a2b1df-b965-760a-acb2-d9e5b977ef7b": "2026-04-10T00:00:00Z",
+          "01a2b1df-b965-760b-911a-5b871ecd2bce": "30",
+          "01a2b1df-b965-760c-84e6-688f47f94d26": "t1",
+          "01a2b1df-b965-760d-8c97-afce9f7dd3e3": []
+        }
+      },
+      {
+        "expect": {
+          "01a2b1df-b965-760e-9a7c-07fe1e31a7cd": "01a2b1df-20a2-74b2-a3dd-90b1eac67dab",
+          "01a2b1df-b965-760f-b82a-73a713a5b710": []
+        },
+        "id": "01a2b1df-b965-7611-bec3-99d040ed62ea",
+        "source": "requirement",
+        "title": "效期剛好是新的上限 30 天",
+        "values": {
+          "01a2b1df-b965-7608-a44c-ca1573fb85d8": "01a2819e-c66c-70b7-abe3-696c5981d057",
+          "01a2b1df-b965-7609-86b0-e2bfde8a72cd": "2026-03-01T00:00:00Z",
+          "01a2b1df-b965-760a-acb2-d9e5b977ef7b": "2026-03-31T00:00:00Z",
+          "01a2b1df-b965-760b-911a-5b871ecd2bce": "30",
+          "01a2b1df-b965-760c-84e6-688f47f94d26": "t1",
+          "01a2b1df-b965-760d-8c97-afce9f7dd3e3": []
+        }
+      },
+      {
+        "expect": {
+          "01a2b1df-b965-760e-9a7c-07fe1e31a7cd": "01a2b1df-20a2-74b3-bb80-c2dfc3ea37e6",
+          "01a2b1df-b965-760f-b82a-73a713a5b710": [
+            {
+              "01a2b1cc-9940-777f-a83e-e77e0254b252": "t1",
+              "01a2b1cc-9940-7780-a9cb-2973add08183": "01a2b1cc-9940-777c-8d19-282ffa615ddc"
+            }
+          ]
+        },
+        "id": "01a2b1df-b965-7612-af8e-cecfc1b5b878",
+        "source": "derived",
+        "title": "效期比新的上限多一秒",
+        "values": {
+          "01a2b1df-b965-7608-a44c-ca1573fb85d8": "01a2819e-c66c-70b7-abe3-696c5981d057",
+          "01a2b1df-b965-7609-86b0-e2bfde8a72cd": "2026-03-01T00:00:00Z",
+          "01a2b1df-b965-760a-acb2-d9e5b977ef7b": "2026-03-31T00:00:01Z",
+          "01a2b1df-b965-760b-911a-5b871ecd2bce": "30",
+          "01a2b1df-b965-760c-84e6-688f47f94d26": "t1",
+          "01a2b1df-b965-760d-8c97-afce9f7dd3e3": []
+        }
+      },
+      {
+        "expect": {
+          "01a2b1df-b965-760e-9a7c-07fe1e31a7cd": "01a2b1df-20a2-74b2-a3dd-90b1eac67dab",
+          "01a2b1df-b965-760f-b82a-73a713a5b710": [
+            {
+              "01a2b1cc-9940-777f-a83e-e77e0254b252": "t1",
+              "01a2b1cc-9940-7780-a9cb-2973add08183": "01a2b1cc-9940-777c-8d19-282ffa615ddc"
+            }
+          ]
+        },
+        "id": "01a2b1df-b965-7613-8d22-070833e17ded",
+        "source": "requirement",
+        "title": "已經因此撤銷，調回 365 天也不恢復",
+        "values": {
+          "01a2b1df-b965-7608-a44c-ca1573fb85d8": "01a2819e-c66c-70b8-b61a-6c38a0f2718e",
+          "01a2b1df-b965-7609-86b0-e2bfde8a72cd": "2026-03-01T00:00:00Z",
+          "01a2b1df-b965-760a-acb2-d9e5b977ef7b": "2026-04-10T00:00:00Z",
+          "01a2b1df-b965-760b-911a-5b871ecd2bce": "365",
+          "01a2b1df-b965-760c-84e6-688f47f94d26": "t1",
+          "01a2b1df-b965-760d-8c97-afce9f7dd3e3": [
+            {
+              "01a2b1cc-9940-777f-a83e-e77e0254b252": "t1",
+              "01a2b1cc-9940-7780-a9cb-2973add08183": "01a2b1cc-9940-777c-8d19-282ffa615ddc"
+            }
+          ]
+        }
+      },
+      {
+        "expect": {
+          "01a2b1df-b965-760e-9a7c-07fe1e31a7cd": "01a2b1df-20a2-74b1-852d-9e16a8bbf2d2",
+          "01a2b1df-b965-760f-b82a-73a713a5b710": [
+            {
+              "01a2b1cc-9940-777f-a83e-e77e0254b252": "t1",
+              "01a2b1cc-9940-7780-a9cb-2973add08183": "01a2b1cc-9940-7779-9f2e-56abec380e69"
+            }
+          ]
+        },
+        "id": "01a2b1df-b965-7614-8c40-75e1201a017c",
+        "source": "derived",
+        "title": "已經由本人撤銷，不再記一次",
+        "values": {
+          "01a2b1df-b965-7608-a44c-ca1573fb85d8": "01a2819e-c66c-70b8-b61a-6c38a0f2718e",
+          "01a2b1df-b965-7609-86b0-e2bfde8a72cd": "2026-03-01T00:00:00Z",
+          "01a2b1df-b965-760a-acb2-d9e5b977ef7b": "2026-04-10T00:00:00Z",
+          "01a2b1df-b965-760b-911a-5b871ecd2bce": "30",
+          "01a2b1df-b965-760c-84e6-688f47f94d26": "t1",
+          "01a2b1df-b965-760d-8c97-afce9f7dd3e3": [
+            {
+              "01a2b1cc-9940-777f-a83e-e77e0254b252": "t1",
+              "01a2b1cc-9940-7780-a9cb-2973add08183": "01a2b1cc-9940-7779-9f2e-56abec380e69"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "given": [
+    {
+      "text": [
+        {
+          "text": "一張 "
+        },
+        {
+          "value": "01a2b1df-b965-7609-86b0-e2bfde8a72cd"
+        },
+        {
+          "text": " 建立、"
+        },
+        {
+          "value": "01a2b1df-b965-760a-acb2-d9e5b977ef7b"
+        },
+        {
+          "text": " 到期的 token，狀態是 "
+        },
+        {
+          "value": "01a2b1df-b965-7608-a44c-ca1573fb85d8"
+        },
+        {
+          "text": "，之後一直沒有送出請求"
+        }
+      ]
+    }
+  ],
+  "id": "01a2b1df-b7d4-753f-84c6-7212da056d9f",
+  "then": [
+    {
+      "text": [
+        {
+          "text": "結果是 "
+        },
+        {
+          "value": "01a2b1df-b965-760e-9a7c-07fe1e31a7cd"
+        },
+        {
+          "text": "；之後操作紀錄裡的撤銷紀錄是 "
+        },
+        {
+          "value": "01a2b1df-b965-760f-b82a-73a713a5b710"
+        }
+      ]
+    }
+  ],
+  "title": "平台調低最長效期時，撤銷超過的 token",
+  "when": [
+    {
+      "text": [
+        {
+          "text": "平台把最長效期改成 "
+        },
+        {
+          "value": "01a2b1df-b965-760b-911a-5b871ecd2bce"
+        },
+        {
+          "text": " 天，對這張 token 執行「"
+        },
+        {
+          "ref": "01a2b1df-208f-75e1-b373-7d768447ad3d"
+        },
+        {
+          "text": "」"
+        }
+      ]
+    }
+  ]
+}

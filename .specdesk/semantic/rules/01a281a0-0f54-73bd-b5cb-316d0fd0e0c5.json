@@ -1,6 +1,61 @@
 {
+  "anchors": [
+    {
+      "kind": "condition",
+      "operationId": "01a2b1cc-9914-7215-a811-2473d92bd0b2",
+      "outcome": "01a2b1cc-9940-779c-86ee-ff2ed851b506",
+      "predicate": "01a2b1cc-9b3d-7071-a1f8-cb6248502d34"
+    },
+    {
+      "kind": "effect",
+      "operationId": "01a2b1cc-9914-7212-a7e7-bbfc9a5b3456",
+      "outcome": "01a2b1cc-9940-7791-8cb5-dd8811fde373"
+    }
+  ],
+  "expression": {
+    "effects": [
+      {
+        "outcome": "01a2b1cc-9940-7791-8cb5-dd8811fde373",
+        "set": {
+          "01a2b1cc-9914-71fe-b4b8-3052a1544010": {
+            "noun": "01a2b1cc-9914-7207-9118-4796a0d06e55"
+          }
+        }
+      }
+    ],
+    "predicates": {
+      "01a2b1cc-9b3d-7071-a1f8-cb6248502d34": {
+        "key": "requestIsForTokenProject",
+        "predicate": {
+          "args": [
+            {
+              "args": [
+                {
+                  "noun": "01a2b1cc-9914-720a-81d5-2fe5bf4ca979"
+                }
+              ],
+              "op": "isPresent"
+            },
+            {
+              "args": [
+                {
+                  "noun": "01a2b1cc-9914-720a-81d5-2fe5bf4ca979"
+                },
+                {
+                  "noun": "01a2b1cc-9914-71fe-b4b8-3052a1544010"
+                }
+              ],
+              "op": "eq"
+            }
+          ],
+          "op": "all"
+        },
+        "title": "請求送到 token 所屬專案的 MCP 或 API"
+      }
+    }
+  },
   "id": "01a281a0-0f54-73bd-b5cb-316d0fd0e0c5",
-  "notes": "出處：22 §1.2、29 §3 的憑證表；D123、D186。理由（22 §1.2）：外洩時只影響那個專案；同時處理多個專案的 script 要拿多個 token。平台層級的 API（session、專案清單、平台管理）只接受 session cookie（29 §3）。",
+  "notes": "出處：22 §1.2、29 §3 的憑證表；D123、D186。理由（22 §1.2）：外洩時只影響那個專案；同時處理多個專案的 script 要拿多個 token。平台層級的 API（session、專案清單、平台管理）只接受 session cookie（29 §3），在這裡是「請求送到哪個專案」沒有值。",
   "parent": "01a2819e-c66b-75fa-bf00-b5395fd6cb00",
   "rank": "a0",
   "statement": [

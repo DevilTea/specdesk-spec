@@ -1,9 +1,208 @@
 {
+  "anchors": [
+    {
+      "kind": "permission",
+      "operationId": "01a2b1cc-9914-721a-889a-0d0a15c5e383",
+      "outcome": "01a2b1cc-9940-77a6-949f-83126dd69631",
+      "predicate": "01a2b1cc-9b3e-74de-9f52-f2faa6f6afd9"
+    },
+    {
+      "kind": "permission",
+      "operationId": "01a2b1cc-9914-721c-8fb9-d1e3c3e32854",
+      "outcome": "01a2b1cc-9940-77aa-a0b5-befaab69d1d8",
+      "predicate": "01a2b1cc-9b3e-74de-9f52-f2faa6f6afd9"
+    },
+    {
+      "kind": "permission",
+      "operationId": "01a2b1cc-9914-721d-8f1f-8b34e4ff7375",
+      "outcome": "01a2b1cc-9940-77ac-8a1e-bf5a6394d2fb",
+      "predicate": "01a2b1cc-9b3e-74de-9f52-f2faa6f6afd9"
+    },
+    {
+      "kind": "permission",
+      "operationId": "01a2b1cc-9914-721e-b88a-922f7ae2a53f",
+      "outcome": "01a2b1cc-9940-77ae-9b6f-55ce87691a29",
+      "predicate": "01a2b1cc-9b3e-74de-9f52-f2faa6f6afd9"
+    },
+    {
+      "kind": "permission",
+      "operationId": "01a2b1cc-9914-721b-85c8-6a5228b48a2d",
+      "outcome": "01a2b1cc-9940-77a8-ae38-b0a466575217",
+      "predicate": "01a2b1cc-9b3e-74df-869e-ffc707838f78"
+    }
+  ],
   "constrains": [
     "01a276c4-ac9c-70f4-8ab7-ddb8ba18e2e7"
   ],
+  "expression": {
+    "formulas": {
+      "01a2b1cc-9b3e-74db-bf57-e476abf1c66a": {
+        "expression": {
+          "literal": {
+            "type": "set",
+            "values": [
+              "01a2b1cc-993e-75cc-a948-3461c58fedf9",
+              "01a2b1cc-993e-75cf-a648-cf40bd6139ab",
+              "01a2b1cc-993e-75d2-8f49-2a16e3498ace",
+              "01a2b1cc-993e-75d5-86ce-cdae16dfd48c",
+              "01a2b1cc-993e-75d8-a0fc-7d2cf0e1aa38",
+              "01a2b1cc-993e-75db-9052-9741ea5c12ff",
+              "01a2b1cc-993e-75de-ba2f-d81cde3a6972",
+              "01a2b1cc-993e-75e1-a0a5-1ace38f92927",
+              "01a2b1cc-993e-75e4-bb96-dc03aef17d74",
+              "01a2b1cc-993e-75e7-8927-9914a4de6901"
+            ]
+          }
+        },
+        "key": "writePermissions",
+        "title": "各分類的撰寫權限",
+        "type": {
+          "of": "01a2819e-c66b-75fc-bea2-fae7ae87ead5",
+          "type": "set"
+        }
+      }
+    },
+    "predicates": {
+      "01a2b1cc-9b3e-74dc-a168-6490ff728181": {
+        "key": "tokenHasUsableWrite",
+        "predicate": {
+          "args": [
+            {
+              "args": [
+                {
+                  "args": [
+                    {
+                      "noun": "01a2b1cc-9914-720b-a309-f42d262828fd"
+                    },
+                    {
+                      "formula": "01a2b1cc-9b3e-74db-bf57-e476abf1c66a"
+                    }
+                  ],
+                  "op": "intersect"
+                }
+              ],
+              "op": "isEmpty"
+            }
+          ],
+          "op": "not"
+        },
+        "title": "token 至少有一個目前有效的撰寫權限"
+      },
+      "01a2b1cc-9b3e-74dd-af00-4c273b74444f": {
+        "key": "tokenHasUsableMerge",
+        "predicate": {
+          "args": [
+            {
+              "noun": "01a2b1cc-9914-720b-a309-f42d262828fd"
+            },
+            {
+              "literal": {
+                "type": "enum",
+                "value": "01a2819e-c66e-7063-b2d2-fd16f8d3448b"
+              }
+            }
+          ],
+          "op": "contains"
+        },
+        "title": "token 目前可以 merge 變更集"
+      },
+      "01a2b1cc-9b3e-74de-9f52-f2faa6f6afd9": {
+        "key": "keylessActionIsAllowed",
+        "predicate": {
+          "args": [
+            {
+              "args": [
+                {
+                  "noun": "01a2b1cc-9914-7211-ad97-4f826fbb9fc9"
+                },
+                {
+                  "literal": {
+                    "type": "boolean",
+                    "value": true
+                  }
+                }
+              ],
+              "op": "eq"
+            },
+            {
+              "args": [
+                {
+                  "args": [
+                    {
+                      "noun": "01a2b1cc-9914-71f9-92f3-d545942af6e5"
+                    },
+                    {
+                      "literal": {
+                        "type": "enum",
+                        "value": "01a2b1cc-993f-7193-941a-402dbefab04a"
+                      }
+                    }
+                  ],
+                  "op": "neq"
+                },
+                {
+                  "predicate": "01a2b1cc-9b3e-74dc-a168-6490ff728181"
+                },
+                {
+                  "predicate": "01a2b1cc-9b3e-74dd-af00-4c273b74444f"
+                }
+              ],
+              "op": "any"
+            }
+          ],
+          "op": "all"
+        },
+        "title": "可以改標題、放棄、重新備份、解除標記"
+      },
+      "01a2b1cc-9b3e-74df-869e-ffc707838f78": {
+        "key": "markingReadyIsAllowed",
+        "predicate": {
+          "args": [
+            {
+              "args": [
+                {
+                  "noun": "01a2b1cc-9914-7211-ad97-4f826fbb9fc9"
+                },
+                {
+                  "literal": {
+                    "type": "boolean",
+                    "value": true
+                  }
+                }
+              ],
+              "op": "eq"
+            },
+            {
+              "args": [
+                {
+                  "args": [
+                    {
+                      "noun": "01a2b1cc-9914-71f9-92f3-d545942af6e5"
+                    },
+                    {
+                      "literal": {
+                        "type": "enum",
+                        "value": "01a2b1cc-993f-7193-941a-402dbefab04a"
+                      }
+                    }
+                  ],
+                  "op": "neq"
+                },
+                {
+                  "predicate": "01a2b1cc-9b3e-74dc-a168-6490ff728181"
+                }
+              ],
+              "op": "any"
+            }
+          ],
+          "op": "all"
+        },
+        "title": "可以標成可以審查"
+      }
+    }
+  },
   "id": "01a281a0-0f54-73c3-a0ac-a714027f65a8",
-  "notes": "出處：22 §1.2 的「沒有對應權限 key 的動作」；23 §3 第 1 點（改標題：建立者、寫入過的人或有 merge 變更集權限的人；標成可以審查：作者，也就是建立者和寫入過的人；放棄：建立者或有 merge 變更集權限的人）、第 7 點（重新備份：建立者或有 merge 變更集權限的人）；D198、D209、D218。「有效」是選定的權限和本人目前的上限、政策的交集（D198，見「實際權限」那條 Rule）。誰能放棄：照 D132，只限建立者和有 merge 變更集權限的人，只寫入過的人不能放棄（22 §1.2、23 §3 第 1 點；D454 第 (2) 點修訂了 22 §1.2 原本「建立者和寫入者都能放棄」的推得）；改標題照樣是建立者、寫入過的人或有 merge 變更集權限的人。和程式一致（src/server/projects/change-sets.ts 的 abandon），見 Feature「變更集從草稿到 merge」的放棄那條 Rule。",
+  "notes": "出處：22 §1.2 的「沒有對應權限 key 的動作」；23 §3 第 1 點（改標題：建立者、寫入過的人或有 merge 變更集權限的人；標成可以審查：作者，也就是建立者和寫入過的人；放棄：建立者或有 merge 變更集權限的人）、第 7 點（重新備份：建立者或有 merge 變更集權限的人）；D132、D198、D209、D218、D454 第 (2) 點。「有效」是選定的權限和本人目前的上限、政策的交集（D198）。擁有者本人可不可以做這個動作，這裡只讀一個布林值（名詞「本人可以對這個變更集做這個動作」），因為那是變更集自己的規則，見 Feature「變更集從草稿到 merge」；那一塊改寫成操作時，這個名詞再改成由那邊的 Rule 算出來。",
   "parent": "01a2819e-c66b-75fa-bf00-b5395fd6cb00",
   "rank": "a6",
   "statement": [

@@ -2,18 +2,242 @@
   "demonstrates": [
     "01a283f0-52a3-7159-a561-830abfbe085a"
   ],
+  "examples": {
+    "expects": [
+      {
+        "id": "01a2b1cf-d2ea-7806-a3f5-1559abffcc4a",
+        "source": {
+          "outcome": true
+        }
+      },
+      {
+        "id": "01a2b1cf-d2ea-7807-9168-8bd8d9a07487",
+        "source": {
+          "after": "01a2b1cc-9914-7210-8c84-1ebb2b60bf4b"
+        }
+      }
+    ],
+    "inputs": [
+      {
+        "id": "01a2b1cf-d2ea-7803-8908-63f8197c31fe",
+        "source": {
+          "noun": "01a2b1cc-9914-71f6-984f-9b7a4b363da3"
+        }
+      },
+      {
+        "id": "01a2b1cf-d2ea-7804-a57b-858fc2592955",
+        "source": {
+          "noun": "01a2b1cc-9914-71f7-8320-ea3731d131e7"
+        }
+      },
+      {
+        "id": "01a2b1cf-d2ea-7805-847f-7dde1f5625c0",
+        "source": {
+          "noun": "01a2b1cc-9914-7201-b3c0-63c90ed7247a"
+        }
+      }
+    ],
+    "rows": [
+      {
+        "expect": {
+          "01a2b1cf-d2ea-7806-a3f5-1559abffcc4a": "01a2b1cc-9940-77a5-b7a9-91a551143396",
+          "01a2b1cf-d2ea-7807-9168-8bd8d9a07487": [
+            {
+              "01a2b1cc-9940-7788-886d-e1caa2a94c0e": "UX",
+              "01a2b1cc-9940-7789-ad3c-fb977a27168a": "只改 UX 的規格。"
+            }
+          ]
+        },
+        "id": "01a2b1cf-d2ea-7808-aa20-d1d3a5877804",
+        "source": "requirement",
+        "title": "限定 UX",
+        "values": {
+          "01a2b1cf-d2ea-7803-8908-63f8197c31fe": [
+            {
+              "01a2b1cc-993e-75ea-921d-9e6533d0da50": "UX",
+              "01a2b1cc-993e-75eb-99a6-fdbeb24085d4": [
+                "01a2b1cc-993e-75d5-86ce-cdae16dfd48c"
+              ],
+              "01a2b1cc-993f-7191-bbf1-e5e8454de2da": "只改 UX 的規格。"
+            },
+            {
+              "01a2b1cc-993e-75ea-921d-9e6533d0da50": "後端",
+              "01a2b1cc-993e-75eb-99a6-fdbeb24085d4": [
+                "01a2b1cc-993e-75de-ba2f-d81cde3a6972"
+              ],
+              "01a2b1cc-993f-7191-bbf1-e5e8454de2da": "只改 API 契約。"
+            },
+            {
+              "01a2b1cc-993e-75ea-921d-9e6533d0da50": "QA",
+              "01a2b1cc-993e-75eb-99a6-fdbeb24085d4": [
+                "01a2b1cc-993e-75e1-a0a5-1ace38f92927"
+              ],
+              "01a2b1cc-993f-7191-bbf1-e5e8454de2da": "只改測試案例。"
+            }
+          ],
+          "01a2b1cf-d2ea-7804-a57b-858fc2592955": [
+            "UX",
+            "後端"
+          ],
+          "01a2b1cf-d2ea-7805-847f-7dde1f5625c0": [
+            "UX"
+          ]
+        }
+      },
+      {
+        "expect": {
+          "01a2b1cf-d2ea-7806-a3f5-1559abffcc4a": "01a2b1cc-9940-77a5-b7a9-91a551143396",
+          "01a2b1cf-d2ea-7807-9168-8bd8d9a07487": [
+            {
+              "01a2b1cc-9940-7788-886d-e1caa2a94c0e": "後端",
+              "01a2b1cc-9940-7789-ad3c-fb977a27168a": "只改 API 契約。"
+            }
+          ]
+        },
+        "id": "01a2b1cf-d2ea-7809-8f75-86c103c1378b",
+        "source": "requirement",
+        "title": "限定 UX 和後端，擁有者失去 UX",
+        "values": {
+          "01a2b1cf-d2ea-7803-8908-63f8197c31fe": [
+            {
+              "01a2b1cc-993e-75ea-921d-9e6533d0da50": "UX",
+              "01a2b1cc-993e-75eb-99a6-fdbeb24085d4": [
+                "01a2b1cc-993e-75d5-86ce-cdae16dfd48c"
+              ],
+              "01a2b1cc-993f-7191-bbf1-e5e8454de2da": "只改 UX 的規格。"
+            },
+            {
+              "01a2b1cc-993e-75ea-921d-9e6533d0da50": "後端",
+              "01a2b1cc-993e-75eb-99a6-fdbeb24085d4": [
+                "01a2b1cc-993e-75de-ba2f-d81cde3a6972"
+              ],
+              "01a2b1cc-993f-7191-bbf1-e5e8454de2da": "只改 API 契約。"
+            },
+            {
+              "01a2b1cc-993e-75ea-921d-9e6533d0da50": "QA",
+              "01a2b1cc-993e-75eb-99a6-fdbeb24085d4": [
+                "01a2b1cc-993e-75e1-a0a5-1ace38f92927"
+              ],
+              "01a2b1cc-993f-7191-bbf1-e5e8454de2da": "只改測試案例。"
+            }
+          ],
+          "01a2b1cf-d2ea-7804-a57b-858fc2592955": [
+            "後端"
+          ],
+          "01a2b1cf-d2ea-7805-847f-7dde1f5625c0": [
+            "UX",
+            "後端"
+          ]
+        }
+      },
+      {
+        "expect": {
+          "01a2b1cf-d2ea-7806-a3f5-1559abffcc4a": "01a2b1cc-9940-77a5-b7a9-91a551143396",
+          "01a2b1cf-d2ea-7807-9168-8bd8d9a07487": [
+            {
+              "01a2b1cc-9940-7788-886d-e1caa2a94c0e": "UX",
+              "01a2b1cc-9940-7789-ad3c-fb977a27168a": "只改 UX 的規格。"
+            },
+            {
+              "01a2b1cc-9940-7788-886d-e1caa2a94c0e": "後端",
+              "01a2b1cc-9940-7789-ad3c-fb977a27168a": "只改 API 契約。"
+            }
+          ]
+        },
+        "id": "01a2b1cf-d2eb-77d0-a7b7-282452c6174b",
+        "source": "requirement",
+        "title": "沒有限定職責",
+        "values": {
+          "01a2b1cf-d2ea-7803-8908-63f8197c31fe": [
+            {
+              "01a2b1cc-993e-75ea-921d-9e6533d0da50": "UX",
+              "01a2b1cc-993e-75eb-99a6-fdbeb24085d4": [
+                "01a2b1cc-993e-75d5-86ce-cdae16dfd48c"
+              ],
+              "01a2b1cc-993f-7191-bbf1-e5e8454de2da": "只改 UX 的規格。"
+            },
+            {
+              "01a2b1cc-993e-75ea-921d-9e6533d0da50": "後端",
+              "01a2b1cc-993e-75eb-99a6-fdbeb24085d4": [
+                "01a2b1cc-993e-75de-ba2f-d81cde3a6972"
+              ],
+              "01a2b1cc-993f-7191-bbf1-e5e8454de2da": "只改 API 契約。"
+            },
+            {
+              "01a2b1cc-993e-75ea-921d-9e6533d0da50": "QA",
+              "01a2b1cc-993e-75eb-99a6-fdbeb24085d4": [
+                "01a2b1cc-993e-75e1-a0a5-1ace38f92927"
+              ],
+              "01a2b1cc-993f-7191-bbf1-e5e8454de2da": "只改測試案例。"
+            }
+          ],
+          "01a2b1cf-d2ea-7804-a57b-858fc2592955": [
+            "UX",
+            "後端"
+          ],
+          "01a2b1cf-d2ea-7805-847f-7dde1f5625c0": null
+        }
+      },
+      {
+        "expect": {
+          "01a2b1cf-d2ea-7806-a3f5-1559abffcc4a": "01a2b1cc-9940-77a5-b7a9-91a551143396",
+          "01a2b1cf-d2ea-7807-9168-8bd8d9a07487": []
+        },
+        "id": "01a2b1cf-d2eb-77d1-8a3e-4b2ce9533544",
+        "source": "derived",
+        "title": "限定的職責全部失去",
+        "values": {
+          "01a2b1cf-d2ea-7803-8908-63f8197c31fe": [
+            {
+              "01a2b1cc-993e-75ea-921d-9e6533d0da50": "UX",
+              "01a2b1cc-993e-75eb-99a6-fdbeb24085d4": [
+                "01a2b1cc-993e-75d5-86ce-cdae16dfd48c"
+              ],
+              "01a2b1cc-993f-7191-bbf1-e5e8454de2da": "只改 UX 的規格。"
+            },
+            {
+              "01a2b1cc-993e-75ea-921d-9e6533d0da50": "後端",
+              "01a2b1cc-993e-75eb-99a6-fdbeb24085d4": [
+                "01a2b1cc-993e-75de-ba2f-d81cde3a6972"
+              ],
+              "01a2b1cc-993f-7191-bbf1-e5e8454de2da": "只改 API 契約。"
+            },
+            {
+              "01a2b1cc-993e-75ea-921d-9e6533d0da50": "QA",
+              "01a2b1cc-993e-75eb-99a6-fdbeb24085d4": [
+                "01a2b1cc-993e-75e1-a0a5-1ace38f92927"
+              ],
+              "01a2b1cc-993f-7191-bbf1-e5e8454de2da": "只改測試案例。"
+            }
+          ],
+          "01a2b1cf-d2ea-7804-a57b-858fc2592955": [
+            "後端"
+          ],
+          "01a2b1cf-d2ea-7805-847f-7dde1f5625c0": [
+            "UX"
+          ]
+        }
+      }
+    ]
+  },
   "given": [
     {
       "text": [
         {
-          "text": "王小明有 UX 和後端兩個職責，兩個職責都附有撰寫指引"
+          "text": "王小明目前的職責是 "
+        },
+        {
+          "value": "01a2b1cf-d2ea-7804-a57b-858fc2592955"
         }
       ]
     },
     {
       "text": [
         {
-          "text": "他的一張有效 Agent token 限定 UX"
+          "text": "他的一張有效 Agent token 限定的職責是 "
+        },
+        {
+          "value": "01a2b1cf-d2ea-7805-847f-7dde1f5625c0"
         }
       ]
     }
@@ -23,17 +247,26 @@
     {
       "text": [
         {
-          "text": "只拿到 UX 的撰寫指引，沒有後端的"
+          "text": "拿到的撰寫指引是 "
+        },
+        {
+          "value": "01a2b1cf-d2ea-7807-9168-8bd8d9a07487"
         }
       ]
     }
   ],
-  "title": "限定 UX 的 Agent token 只拿到 UX 的撰寫指引",
+  "title": "token 拿到哪些職責的撰寫指引",
   "when": [
     {
       "text": [
         {
-          "text": "Agent 用這張 token 透過 MCP 讀目前的身分和範圍"
+          "text": "Agent 用這張 token 呼叫「"
+        },
+        {
+          "ref": "01a2b1cc-9914-7219-9f02-1389789a8866"
+        },
+        {
+          "text": "」"
         }
       ]
     }

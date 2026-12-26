@@ -12,6 +12,42 @@
           "kind": "reachability",
           "necessary": true,
           "title": "有效的 token 走得到已撤銷"
+        },
+        "01a2b1cc-9928-77ea-8ce0-b9af2929822b": {
+          "assert": {
+            "kind": "not",
+            "of": {
+              "event": "01a2b1cc-9928-77e9-b825-32c177671814",
+              "kind": "enabled"
+            }
+          },
+          "key": "endedTokenIsNeverUsed",
+          "kind": "invariant",
+          "necessary": true,
+          "title": "不是有效的 token 不能再送出請求",
+          "when": {
+            "kind": "not",
+            "of": {
+              "is": "01a2819e-c66c-70b7-abe3-696c5981d057",
+              "kind": "state"
+            }
+          }
+        },
+        "01a2b1cc-9928-77eb-a416-8f1cc9caacb1": {
+          "assert": {
+            "kind": "final"
+          },
+          "key": "endedTokenNeverReturns",
+          "kind": "invariant",
+          "necessary": true,
+          "title": "撤銷、到期、失效之後不會回到有效",
+          "when": {
+            "kind": "not",
+            "of": {
+              "is": "01a2819e-c66c-70b7-abe3-696c5981d057",
+              "kind": "state"
+            }
+          }
         }
       },
       "events": {
@@ -31,6 +67,7 @@
           "title": "平台調低最長效期，這個 token 的總效期超過新的上限"
         },
         "01a2819e-c66c-70be-876d-e1d266215c54": {
+          "condition": true,
           "initiator": "environment",
           "key": "expire",
           "title": "到了到期日"
@@ -44,6 +81,11 @@
           "initiator": "user",
           "key": "ownerDisabled",
           "title": "擁有者的帳號被停用"
+        },
+        "01a2b1cc-9928-77e9-b825-32c177671814": {
+          "initiator": "user",
+          "key": "use",
+          "title": "用這張 token 送出請求"
         }
       },
       "initial": "01a2819e-c66c-70b7-abe3-696c5981d057",
@@ -59,7 +101,8 @@
             "01a2819e-c66c-70bd-85e9-e2d80de96662": "01a2819e-c66c-70b8-b61a-6c38a0f2718e",
             "01a2819e-c66c-70be-876d-e1d266215c54": "01a2819e-c66c-70b9-839b-b552b8913909",
             "01a2819e-c66c-70bf-9243-bd0e3764531f": "01a2819e-c66c-70ba-988b-3d59777c1220",
-            "01a2819e-c66c-70c0-a3a5-bc3a4d2eda35": "01a2819e-c66c-70ba-988b-3d59777c1220"
+            "01a2819e-c66c-70c0-a3a5-bc3a4d2eda35": "01a2819e-c66c-70ba-988b-3d59777c1220",
+            "01a2b1cc-9928-77e9-b825-32c177671814": "01a2819e-c66c-70b7-abe3-696c5981d057"
           },
           "title": "有效"
         },

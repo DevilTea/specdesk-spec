@@ -2,11 +2,92 @@
   "demonstrates": [
     "01a283f0-3365-772e-b5c0-5636a6f66e79"
   ],
+  "examples": {
+    "expects": [
+      {
+        "id": "01a2b1cf-d2ea-7800-b987-1da8032d852d",
+        "source": {
+          "noun": "01a2b1cc-9914-720f-98f5-4e5f2c71f1a0"
+        }
+      }
+    ],
+    "inputs": [
+      {
+        "id": "01a2b1cf-d2ea-77fd-8ed0-2ee3d55f64d5",
+        "source": {
+          "noun": "01a2819e-c66b-75fb-a070-a3f3af33d069"
+        }
+      },
+      {
+        "id": "01a2b1cf-d2ea-77fe-a414-7f97f4200173",
+        "source": {
+          "noun": "01a2b1cc-9914-71ff-8f49-311a3f622666"
+        }
+      },
+      {
+        "id": "01a2b1cf-d2ea-77ff-984c-d38cf176c082",
+        "source": {
+          "noun": "01a2b1cc-9914-7200-b97c-aa62228ef73f"
+        }
+      }
+    ],
+    "rows": [
+      {
+        "expect": {
+          "01a2b1cf-d2ea-7800-b987-1da8032d852d": {
+            "01a2b1cc-9940-7782-b60e-193dda20a57a": "01a2b1cc-9940-7783-abb1-c6c20aab1957",
+            "01a2b1cc-9940-7785-bc99-5489a97988c9": "王小明",
+            "01a2b1cc-9940-7786-8df9-49d7fa2970b0": "UX Agent"
+          }
+        },
+        "id": "01a2b1cf-d2ea-7801-ab2c-6dbd37f22f2f",
+        "source": "requirement",
+        "title": "Agent token",
+        "values": {
+          "01a2b1cf-d2ea-77fd-8ed0-2ee3d55f64d5": "01a2819e-c66e-705e-81db-70072955c424",
+          "01a2b1cf-d2ea-77fe-a414-7f97f4200173": "王小明",
+          "01a2b1cf-d2ea-77ff-984c-d38cf176c082": "UX Agent"
+        }
+      },
+      {
+        "expect": {
+          "01a2b1cf-d2ea-7800-b987-1da8032d852d": {
+            "01a2b1cc-9940-7782-b60e-193dda20a57a": "01a2b1cc-9940-7784-a37e-da8f614808ab",
+            "01a2b1cc-9940-7785-bc99-5489a97988c9": "王小明",
+            "01a2b1cc-9940-7786-8df9-49d7fa2970b0": "CI"
+          }
+        },
+        "id": "01a2b1cf-d2ea-7802-aeee-e8ecb95cbcad",
+        "source": "requirement",
+        "title": "個人 token",
+        "values": {
+          "01a2b1cf-d2ea-77fd-8ed0-2ee3d55f64d5": "01a2819e-c66e-705f-8315-7c3536fecde8",
+          "01a2b1cf-d2ea-77fe-a414-7f97f4200173": "王小明",
+          "01a2b1cf-d2ea-77ff-984c-d38cf176c082": "CI"
+        }
+      }
+    ]
+  },
   "given": [
     {
       "text": [
         {
-          "text": "王小明的一張有效 Agent token，名稱是「UX Agent」"
+          "value": "01a2b1cf-d2ea-77fe-a414-7f97f4200173"
+        },
+        {
+          "text": " 的一張有效 "
+        },
+        {
+          "value": "01a2b1cf-d2ea-77fd-8ed0-2ee3d55f64d5"
+        },
+        {
+          "text": " token，名稱是「"
+        },
+        {
+          "value": "01a2b1cf-d2ea-77ff-984c-d38cf176c082"
+        },
+        {
+          "text": "」"
         }
       ]
     }
@@ -16,17 +97,23 @@
     {
       "text": [
         {
-          "text": "留言串的作者顯示成「王小明的 Agent（UX Agent）」"
+          "text": "留言的作者照「"
+        },
+        {
+          "ref": "01a2b1cc-9914-720f-98f5-4e5f2c71f1a0"
+        },
+        {
+          "text": "」顯示：Agent token「UX Agent」顯示成「王小明的 Agent（UX Agent）」，個人 token「CI」顯示成「王小明本人，透過 CI」"
         }
       ]
     }
   ],
-  "title": "Agent token 留言時顯示成擁有者的 Agent",
+  "title": "用 token 留言時的署名",
   "when": [
     {
       "text": [
         {
-          "text": "用這張 token 透過 MCP 開一個留言串"
+          "text": "用這張 token 開一個留言串，或回覆一個留言串"
         }
       ]
     }

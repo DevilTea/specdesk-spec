@@ -1,41 +1,161 @@
 {
+  "anchors": [
+    {
+      "kind": "condition",
+      "operationId": "01a2b1cc-9914-7212-a7e7-bbfc9a5b3456",
+      "outcome": "01a2b1cc-9940-778f-859a-f95c9e5929eb",
+      "predicate": "01a2b1cc-9b3d-7077-b9b8-f7faa944e659"
+    },
+    {
+      "kind": "condition",
+      "operationId": "01a2b1cc-9914-7213-ad0d-6d35c6c152f7",
+      "outcome": "01a2b1cc-9940-7796-9212-9b2a8b7f8223",
+      "predicate": "01a2b1cc-9b3d-7077-b9b8-f7faa944e659"
+    },
+    {
+      "kind": "effect",
+      "operationId": "01a2b1cc-9914-7212-a7e7-bbfc9a5b3456",
+      "outcome": "01a2b1cc-9940-7791-8cb5-dd8811fde373"
+    },
+    {
+      "kind": "invariant",
+      "operationId": "01a2b1cc-9914-7212-a7e7-bbfc9a5b3456",
+      "outcome": "01a2b1cc-9940-7791-8cb5-dd8811fde373",
+      "predicate": "01a2b1cc-9b3d-7078-bfdc-8b3d00001e2b"
+    },
+    {
+      "kind": "invariant",
+      "operationId": "01a2b1cc-9914-7213-ad0d-6d35c6c152f7",
+      "outcome": "01a2b1cc-9940-7798-b62b-6c0fcca3642a",
+      "predicate": "01a2b1cc-9b3d-7078-bfdc-8b3d00001e2b"
+    }
+  ],
   "expression": {
+    "effects": [
+      {
+        "outcome": "01a2b1cc-9940-7791-8cb5-dd8811fde373",
+        "set": {
+          "01a2819e-c66b-75fd-b5a0-a0e8379c8f0d": {
+            "follow": [
+              "01a2b1cc-993f-7198-9c67-ad55e9b4a6bc"
+            ],
+            "noun": "01a2b1cc-9914-7208-bda6-b34885329ef3"
+          }
+        }
+      }
+    ],
+    "formulas": {
+      "01a2b1cc-9b3d-7076-b8c0-0933b93cc082": {
+        "expression": {
+          "literal": {
+            "type": "set",
+            "values": [
+              "01a2b1cc-993e-75cc-a948-3461c58fedf9",
+              "01a2b1cc-993e-75cf-a648-cf40bd6139ab",
+              "01a2b1cc-993e-75d2-8f49-2a16e3498ace",
+              "01a2b1cc-993e-75d5-86ce-cdae16dfd48c",
+              "01a2b1cc-993e-75d8-a0fc-7d2cf0e1aa38",
+              "01a2b1cc-993e-75db-9052-9741ea5c12ff",
+              "01a2b1cc-993e-75de-ba2f-d81cde3a6972",
+              "01a2b1cc-993e-75e1-a0a5-1ace38f92927",
+              "01a2b1cc-993e-75e4-bb96-dc03aef17d74",
+              "01a2b1cc-993e-75e7-8927-9914a4de6901",
+              "01a2819e-c66e-7067-8003-a66b1093ce10"
+            ]
+          }
+        },
+        "key": "agentGrantablePermissions",
+        "title": "能授予 Agent token 的權限",
+        "type": {
+          "of": "01a2819e-c66b-75fc-bea2-fae7ae87ead5",
+          "type": "set"
+        }
+      }
+    },
     "predicates": {
-      "01a281a0-0f68-710a-a697-4fb91fb70dfd": {
-        "key": "agentGrantable",
+      "01a2b1cc-9b3d-7077-b9b8-f7faa944e659": {
+        "key": "requestFitsTokenType",
         "predicate": {
           "args": [
             {
-              "noun": "01a2819e-c66b-75fc-bea2-fae7ae87ead5"
+              "args": [
+                {
+                  "follow": [
+                    "01a2b1cc-993f-7197-836d-8206acfee92a"
+                  ],
+                  "noun": "01a2b1cc-9914-7208-bda6-b34885329ef3"
+                },
+                {
+                  "literal": {
+                    "type": "enum",
+                    "value": "01a2819e-c66e-705f-8315-7c3536fecde8"
+                  }
+                }
+              ],
+              "op": "eq"
             },
-            [
-              {
-                "literal": {
-                  "type": "enum",
-                  "value": "01a2819e-c66e-7060-8c29-bf2f359ea530"
+            {
+              "args": [
+                {
+                  "follow": [
+                    "01a2b1cc-993f-7198-9c67-ad55e9b4a6bc"
+                  ],
+                  "noun": "01a2b1cc-9914-7208-bda6-b34885329ef3"
+                },
+                {
+                  "formula": "01a2b1cc-9b3d-7076-b8c0-0933b93cc082"
                 }
-              },
-              {
-                "literal": {
-                  "type": "enum",
-                  "value": "01a2819e-c66e-7067-8003-a66b1093ce10"
-                }
-              }
-            ]
+              ],
+              "op": "subset"
+            }
           ],
-          "op": "in"
+          "op": "any"
         },
-        "title": "能授予 Agent token"
+        "title": "要的權限這種 token 可以帶"
+      },
+      "01a2b1cc-9b3d-7078-bfdc-8b3d00001e2b": {
+        "key": "agentTokenCarriesOnlyGrantable",
+        "predicate": {
+          "args": [
+            {
+              "args": [
+                {
+                  "noun": "01a2819e-c66b-75fb-a070-a3f3af33d069"
+                },
+                {
+                  "literal": {
+                    "type": "enum",
+                    "value": "01a2819e-c66e-705f-8315-7c3536fecde8"
+                  }
+                }
+              ],
+              "op": "eq"
+            },
+            {
+              "args": [
+                {
+                  "noun": "01a2819e-c66b-75fd-b5a0-a0e8379c8f0d"
+                },
+                {
+                  "formula": "01a2b1cc-9b3d-7076-b8c0-0933b93cc082"
+                }
+              ],
+              "op": "subset"
+            }
+          ],
+          "op": "any"
+        },
+        "title": "Agent token 選定的都是能授予 Agent token 的權限"
       }
     }
   },
   "id": "01a281a0-0f54-73c0-93c9-1bb4e92d9631",
-  "notes": "出處：22 §1.1 的動作表和流程類權限、§1.2；D85、D122、D123、D180。個人 token 選上這些權限時的警告另寫一條 Rule。",
+  "notes": "出處：22 §1.1 的動作表和流程類權限、§1.2；D85、D122、D123、D180。畫面上不出現這些選項，在操作上就是帶著它們的要求一律被拒絕；選項怎麼顯示屬於第 2 階段的 UI 規格。政策禁止時，能不能替個人 token 選這些權限，RFC 沒有寫清楚，所以這裡沒有寫這個條件，見這條 Rule 的討論串。個人 token 選上這些權限時的警告另寫一條 Rule。",
   "parent": "01a2819e-c66b-75fa-bf00-b5395fd6cb00",
   "rank": "a3",
   "statement": [
     {
-      "text": "Agent token 只能帶撰寫和正式交付：各分類的核准和定案、merge 變更集、分支合併、建立長期分支、建立 release tag、專案管理都不能授予 Agent token，建立時不出現這些選項。個人 token 可以帶。"
+      "text": "Agent token 只能帶撰寫和正式交付：各分類的核准和定案、merge 變更集、分支合併、建立長期分支、建立 release tag、專案管理都不能授予 Agent token，建立時不出現這些選項，調整時也加不上。個人 token 可以帶。"
     }
   ]
 }

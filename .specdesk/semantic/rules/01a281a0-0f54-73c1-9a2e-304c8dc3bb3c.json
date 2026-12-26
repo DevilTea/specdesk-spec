@@ -1,189 +1,332 @@
 {
-  "decisionTable": {
-    "hitPolicy": "first",
-    "id": "01a281a0-0f71-70b0-8a88-03c93c8012d5",
-    "infeasible": [
-      {
-        "id": "01a283d9-7ac5-775f-b410-88806e45104a",
-        "when": {
-          "01a281a0-0f71-70b2-926a-b60a36ecc286": true,
-          "01a281a0-0f71-70b4-a6a8-6c92aa64162d": false,
-          "01a281a0-0f71-70b5-8efe-06da43b9f9dd": "01a2819e-c66e-705e-81db-70072955c424"
+  "anchors": [
+    {
+      "kind": "invariant",
+      "operationId": "01a2b1cc-9914-7215-a811-2473d92bd0b2",
+      "outcome": "01a2b1cc-9940-779f-8dd4-3e8cd6f775a3",
+      "predicate": "01a2b1cc-9b3d-7086-a65e-908c56dd29e2"
+    }
+  ],
+  "expression": {
+    "formulas": {
+      "01a2b1cc-9b3d-7083-94ba-b70f4a43a958": {
+        "expression": {
+          "as": "r",
+          "list": "01a2b1cc-9914-71f6-984f-9b7a4b363da3",
+          "of": {
+            "condition": {
+              "args": [
+                {
+                  "args": [
+                    {
+                      "noun": "01a2b1cc-9914-71f7-8320-ea3731d131e7"
+                    },
+                    {
+                      "field": "01a2b1cc-993e-75ea-921d-9e6533d0da50",
+                      "of": "r"
+                    }
+                  ],
+                  "op": "contains"
+                },
+                {
+                  "args": [
+                    {
+                      "args": [
+                        {
+                          "args": [
+                            {
+                              "noun": "01a2b1cc-9914-7201-b3c0-63c90ed7247a"
+                            }
+                          ],
+                          "op": "isPresent"
+                        }
+                      ],
+                      "op": "not"
+                    },
+                    {
+                      "args": [
+                        {
+                          "noun": "01a2b1cc-9914-7201-b3c0-63c90ed7247a"
+                        },
+                        {
+                          "field": "01a2b1cc-993e-75ea-921d-9e6533d0da50",
+                          "of": "r"
+                        }
+                      ],
+                      "op": "contains"
+                    }
+                  ],
+                  "op": "any"
+                }
+              ],
+              "op": "all"
+            },
+            "else": {
+              "literal": {
+                "type": "set",
+                "values": []
+              }
+            },
+            "op": "if",
+            "then": {
+              "field": "01a2b1cc-993e-75eb-99a6-fdbeb24085d4",
+              "of": "r"
+            }
+          },
+          "op": "unionOver"
         },
-        "why": [
-          {
-            "text": "建立 Agent token 時不出現不能授予 Agent token 的權限（例如核准）的選項，調整時同樣受上限限制，所以 Agent token 不會選定這些權限（22 §1.2、D451 第 (7) 點）。"
-          }
-        ]
-      }
-    ],
-    "inputs": [
-      {
-        "id": "01a281a0-0f71-70b1-b6ca-56ad8ac3637c",
-        "source": {
-          "lifecycleId": "01a2819e-c66b-7603-8f45-efbfae07dfb7"
-        }
-      },
-      {
-        "id": "01a281a0-0f71-70b2-926a-b60a36ecc286",
-        "source": {
-          "noun": "01a2819e-c66b-75fd-b5a0-a0e8379c8f0d"
-        }
-      },
-      {
-        "id": "01a281a0-0f71-70b3-87ec-08f0eff4ccb4",
-        "source": {
+        "key": "ceilingOfToken",
+        "title": "token 的權限上限",
+        "type": {
           "noun": "01a2819e-c66b-75fe-b421-ece4498e067a"
         }
       },
-      {
-        "id": "01a281a0-0f71-70b4-a6a8-6c92aa64162d",
-        "source": {
-          "predicate": "01a281a0-0f68-710a-a697-4fb91fb70dfd"
-        }
-      },
-      {
-        "id": "01a281a0-0f71-70b5-8efe-06da43b9f9dd",
-        "source": {
-          "noun": "01a2819e-c66b-75fb-a070-a3f3af33d069"
-        }
-      },
-      {
-        "id": "01a281a0-0f71-70b6-9c76-77201b1688aa",
-        "source": {
-          "noun": "01a2819e-c66b-75ff-97d5-3c4b0d1d011e"
-        }
-      },
-      {
-        "id": "01a281a0-0f71-70b7-b3cc-75c935086650",
-        "source": {
-          "noun": "01a2819e-c66b-7600-8b2f-0bd78d6b865c"
-        }
-      }
-    ],
-    "key": "tokenPermission",
-    "outputs": [
-      {
-        "id": "01a281a0-0f71-70b8-8c1a-191461b52f42",
-        "key": "usable",
-        "title": "可以用",
+      "01a2b1cc-9b3d-7084-bc68-5ab308bf6ca2": {
+        "expression": {
+          "condition": {
+            "predicate": "01a2b1cc-9b3d-7085-9b76-0af2dc3f84ef"
+          },
+          "else": {
+            "args": [
+              {
+                "args": [
+                  {
+                    "noun": "01a2819e-c66b-75fd-b5a0-a0e8379c8f0d"
+                  },
+                  {
+                    "noun": "01a2819e-c66b-75fe-b421-ece4498e067a"
+                  }
+                ],
+                "op": "intersect"
+              },
+              {
+                "formula": "01a2b1cc-9b3d-7076-b8c0-0933b93cc082"
+              }
+            ],
+            "op": "intersect"
+          },
+          "op": "if",
+          "then": {
+            "args": [
+              {
+                "noun": "01a2819e-c66b-75fd-b5a0-a0e8379c8f0d"
+              },
+              {
+                "noun": "01a2819e-c66b-75fe-b421-ece4498e067a"
+              }
+            ],
+            "op": "intersect"
+          }
+        },
+        "key": "permissionsOfThisRequest",
+        "title": "token 這次請求能用的權限",
         "type": {
-          "type": "boolean"
+          "noun": "01a2b1cc-9914-720b-a309-f42d262828fd"
         }
       }
-    ],
-    "rules": [
-      {
-        "id": "01a281a0-0f72-71b8-86d7-86a303208f74",
-        "key": "notActive",
-        "then": {
-          "01a281a0-0f71-70b8-8c1a-191461b52f42": false
+    },
+    "predicates": {
+      "01a2b1cc-9b3d-7085-9b76-0af2dc3f84ef": {
+        "key": "elevatedPermissionsAreUsable",
+        "predicate": {
+          "args": [
+            {
+              "args": [
+                {
+                  "noun": "01a2819e-c66b-75fb-a070-a3f3af33d069"
+                },
+                {
+                  "literal": {
+                    "type": "enum",
+                    "value": "01a2819e-c66e-705f-8315-7c3536fecde8"
+                  }
+                }
+              ],
+              "op": "eq"
+            },
+            {
+              "args": [
+                {
+                  "noun": "01a2819e-c66b-75ff-97d5-3c4b0d1d011e"
+                },
+                {
+                  "literal": {
+                    "type": "boolean",
+                    "value": true
+                  }
+                }
+              ],
+              "op": "eq"
+            },
+            {
+              "args": [
+                {
+                  "noun": "01a2819e-c66b-7600-8b2f-0bd78d6b865c"
+                },
+                {
+                  "literal": {
+                    "type": "boolean",
+                    "value": true
+                  }
+                }
+              ],
+              "op": "eq"
+            }
+          ],
+          "op": "all"
         },
-        "when": {
-          "01a281a0-0f71-70b1-b6ca-56ad8ac3637c": [
-            "01a2819e-c66c-70b8-b61a-6c38a0f2718e",
-            "01a2819e-c66c-70b9-839b-b552b8913909",
-            "01a2819e-c66c-70ba-988b-3d59777c1220"
-          ]
-        },
-        "why": [
-          {
-            "text": "撤銷、到期或擁有者不在專案的 token 不能用（D186、D199、D200）。"
-          }
-        ]
+        "title": "這張 token 這次可以用不能授予 Agent token 的權限"
       },
-      {
-        "id": "01a281a0-0f72-71b9-91c7-9271632d2f87",
-        "key": "notSelected",
-        "then": {
-          "01a281a0-0f71-70b8-8c1a-191461b52f42": false
+      "01a2b1cc-9b3d-7086-a65e-908c56dd29e2": {
+        "key": "usableStaysWithinLimits",
+        "predicate": {
+          "args": [
+            {
+              "args": [
+                {
+                  "noun": "01a2b1cc-9914-720b-a309-f42d262828fd"
+                },
+                {
+                  "noun": "01a2819e-c66b-75fd-b5a0-a0e8379c8f0d"
+                }
+              ],
+              "op": "subset"
+            },
+            {
+              "args": [
+                {
+                  "noun": "01a2b1cc-9914-720b-a309-f42d262828fd"
+                },
+                {
+                  "noun": "01a2819e-c66b-75fe-b421-ece4498e067a"
+                }
+              ],
+              "op": "subset"
+            }
+          ],
+          "op": "all"
         },
-        "when": {
-          "01a281a0-0f71-70b2-926a-b60a36ecc286": false
-        },
-        "why": [
-          {
-            "text": "只有選定的權限會生效；本人後來拿到的權限不會自動進到 token（D198）。"
-          }
-        ]
-      },
-      {
-        "id": "01a281a0-0f72-71ba-ad65-78636ca656e6",
-        "key": "ownerLacks",
-        "then": {
-          "01a281a0-0f71-70b8-8c1a-191461b52f42": false
-        },
-        "when": {
-          "01a281a0-0f71-70b3-87ec-08f0eff4ccb4": false
-        },
-        "why": [
-          {
-            "text": "上限是本人目前的職責，職責被拿掉時 token 跟著失去（D123、D198）。"
-          }
-        ]
-      },
-      {
-        "id": "01a281a0-0f72-71bb-bc56-4675a48b9118",
-        "key": "grantable",
-        "then": {
-          "01a281a0-0f71-70b8-8c1a-191461b52f42": true
-        },
-        "when": {
-          "01a281a0-0f71-70b4-a6a8-6c92aa64162d": true
-        },
-        "why": [
-          {
-            "text": "撰寫和正式交付兩種 token 都能帶，不受個人 token 政策影響。"
-          }
-        ]
-      },
-      {
-        "id": "01a281a0-0f72-71bd-a133-ce55c3d75a9f",
-        "key": "platformForbids",
-        "then": {
-          "01a281a0-0f71-70b8-8c1a-191461b52f42": false
-        },
-        "when": {
-          "01a281a0-0f71-70b6-9c76-77201b1688aa": false
-        },
-        "why": [
-          {
-            "text": "平台政策禁止個人 token 帶這些權限（29 §4、D239）。"
-          }
-        ]
-      },
-      {
-        "id": "01a281a0-0f72-71be-9580-6d079148e1d8",
-        "key": "workspaceForbids",
-        "then": {
-          "01a281a0-0f71-70b8-8c1a-191461b52f42": false
-        },
-        "when": {
-          "01a281a0-0f71-70b7-b3cc-75c935086650": false
-        },
-        "why": [
-          {
-            "text": "Workspace 政策禁止個人 token 帶這些權限，任何一邊禁止就生效（22 §1.2、D239）。"
-          }
-        ]
-      },
-      {
-        "id": "01a281a0-0f72-71bf-bab5-33df2ccce229",
-        "key": "otherwise",
-        "then": {
-          "01a281a0-0f71-70b8-8c1a-191461b52f42": true
-        },
-        "why": [
-          {
-            "text": "個人 token 選定、本人也有，兩邊政策都允許。"
-          }
-        ]
+        "title": "能用的權限沒有超過選定的權限和上限"
       }
-    ],
-    "title": "token 這次請求能不能用這個權限"
+    },
+    "properties": {
+      "01a2b1cc-9b3d-7080-8f86-f74927201877": {
+        "assume": {
+          "args": [
+            {
+              "noun": "01a2819e-c66b-75fb-a070-a3f3af33d069"
+            },
+            {
+              "literal": {
+                "type": "enum",
+                "value": "01a2819e-c66e-705e-81db-70072955c424"
+              }
+            }
+          ],
+          "op": "eq"
+        },
+        "holds": {
+          "args": [
+            {
+              "noun": "01a2b1cc-9914-720b-a309-f42d262828fd"
+            },
+            {
+              "formula": "01a2b1cc-9b3d-7076-b8c0-0933b93cc082"
+            }
+          ],
+          "op": "subset"
+        },
+        "key": "agentNeverUsesElevated",
+        "title": "Agent token 用不到不能授予 Agent token 的權限"
+      },
+      "01a2b1cc-9b3d-7081-8cf0-9a2da10d43ad": {
+        "holds": {
+          "args": [
+            {
+              "args": [
+                {
+                  "args": [
+                    {
+                      "noun": "01a2819e-c66b-75fd-b5a0-a0e8379c8f0d"
+                    },
+                    {
+                      "noun": "01a2819e-c66b-75fe-b421-ece4498e067a"
+                    }
+                  ],
+                  "op": "intersect"
+                },
+                {
+                  "formula": "01a2b1cc-9b3d-7076-b8c0-0933b93cc082"
+                }
+              ],
+              "op": "intersect"
+            },
+            {
+              "noun": "01a2b1cc-9914-720b-a309-f42d262828fd"
+            }
+          ],
+          "op": "subset"
+        },
+        "key": "policyNeverTouchesGrantable",
+        "title": "政策不影響撰寫和正式交付"
+      },
+      "01a2b1cc-9b3d-7082-89c4-d30da99bbeb4": {
+        "assume": {
+          "args": [
+            {
+              "args": [
+                {
+                  "args": [
+                    {
+                      "noun": "01a2819e-c66b-75ff-97d5-3c4b0d1d011e"
+                    },
+                    {
+                      "literal": {
+                        "type": "boolean",
+                        "value": true
+                      }
+                    }
+                  ],
+                  "op": "eq"
+                },
+                {
+                  "args": [
+                    {
+                      "noun": "01a2819e-c66b-7600-8b2f-0bd78d6b865c"
+                    },
+                    {
+                      "literal": {
+                        "type": "boolean",
+                        "value": true
+                      }
+                    }
+                  ],
+                  "op": "eq"
+                }
+              ],
+              "op": "all"
+            }
+          ],
+          "op": "not"
+        },
+        "holds": {
+          "args": [
+            {
+              "noun": "01a2b1cc-9914-720b-a309-f42d262828fd"
+            },
+            {
+              "formula": "01a2b1cc-9b3d-7076-b8c0-0933b93cc082"
+            }
+          ],
+          "op": "subset"
+        },
+        "key": "eitherSideForbids",
+        "title": "平台或 Workspace 任何一邊禁止，就用不到那些權限"
+      }
+    }
   },
   "id": "01a281a0-0f54-73c1-9a2e-304c8dc3bb3c",
-  "notes": "出處：22 §1.2；D85、D123、D179、D198、D239、D450、D451 第 (7) 點。決策表把「擁有者目前有這個權限」折成一個布林值（D451 第 (2) 點），限定職責的聯集怎麼算（D450 第 (2) 點）只寫在那個名詞的定義和 Scenario「限定 QA 和後端的 Agent token，擁有者失去 QA」，決策表不檢查這個讀法。",
+  "notes": "出處：22 §1.2；D85、D123、D179、D198、D239、D450。原本用決策表判斷「某一個權限」能不能用（D451 第 (2) 點），把選定、上限各折成一個布林值，看不出限定職責的聯集；現在用集合和職責的清單直接算（D466），聯集由公式檢查。撤銷、到期或失效的 token 不能用，由 Lifecycle「token」的事件「用這張 token 送出請求」表達：只有有效的 token 可以發生。",
   "parent": "01a2819e-c66b-75fa-bf00-b5395fd6cb00",
   "rank": "a4",
   "statement": [

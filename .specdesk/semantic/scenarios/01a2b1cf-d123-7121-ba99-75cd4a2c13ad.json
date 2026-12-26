@@ -1,0 +1,96 @@
+{
+  "demonstrates": [
+    "01a283f0-5023-7423-9188-65eaeeaf4ba7"
+  ],
+  "examples": {
+    "expects": [
+      {
+        "id": "01a2b1cf-d2e7-7489-aca6-7526479aced4",
+        "source": {
+          "predicate": "01a2b1cc-9b3d-7079-83e4-38b3d7f2ea6b"
+        }
+      }
+    ],
+    "inputs": [
+      {
+        "id": "01a2b1cf-d2e7-7488-b4ea-e0659d57a3fd",
+        "source": {
+          "noun": "01a2b1cc-9914-7208-bda6-b34885329ef3"
+        }
+      }
+    ],
+    "rows": [
+      {
+        "expect": {
+          "01a2b1cf-d2e7-7489-aca6-7526479aced4": true
+        },
+        "id": "01a2b1cf-d2e7-748a-be6b-e303f8b5ecc9",
+        "source": "requirement",
+        "title": "個人 token 勾選核准",
+        "values": {
+          "01a2b1cf-d2e7-7488-b4ea-e0659d57a3fd": {
+            "01a2b1cc-993f-7196-b632-a01680d7fe86": "CI",
+            "01a2b1cc-993f-7197-836d-8206acfee92a": "01a2819e-c66e-705f-8315-7c3536fecde8",
+            "01a2b1cc-993f-7198-9c67-ad55e9b4a6bc": [
+              "01a2b1cc-993e-75cf-a648-cf40bd6139ab",
+              "01a2b1cc-993e-75d0-a767-17afe614902b"
+            ]
+          }
+        }
+      },
+      {
+        "expect": {
+          "01a2b1cf-d2e7-7489-aca6-7526479aced4": false
+        },
+        "id": "01a2b1cf-d2e7-748b-9a95-abd911414a17",
+        "source": "requirement",
+        "title": "個人 token 只選撰寫和正式交付",
+        "values": {
+          "01a2b1cf-d2e7-7488-b4ea-e0659d57a3fd": {
+            "01a2b1cc-993f-7196-b632-a01680d7fe86": "CI",
+            "01a2b1cc-993f-7197-836d-8206acfee92a": "01a2819e-c66e-705f-8315-7c3536fecde8",
+            "01a2b1cc-993f-7198-9c67-ad55e9b4a6bc": [
+              "01a2b1cc-993e-75cf-a648-cf40bd6139ab",
+              "01a2819e-c66e-7067-8003-a66b1093ce10"
+            ]
+          }
+        }
+      }
+    ]
+  },
+  "given": [
+    {
+      "text": [
+        {
+          "text": "本人在 Workbench 建立 token"
+        }
+      ]
+    }
+  ],
+  "id": "01a2b1cf-d123-7121-ba99-75cd4a2c13ad",
+  "then": [
+    {
+      "text": [
+        {
+          "text": "Workbench 警告風險："
+        },
+        {
+          "value": "01a2b1cf-d2e7-7489-aca6-7526479aced4"
+        }
+      ]
+    }
+  ],
+  "title": "建立個人 token 時選上不能授予 Agent token 的權限，Workbench 警告",
+  "when": [
+    {
+      "text": [
+        {
+          "text": "填的內容是 "
+        },
+        {
+          "value": "01a2b1cf-d2e7-7488-b4ea-e0659d57a3fd"
+        }
+      ]
+    }
+  ]
+}

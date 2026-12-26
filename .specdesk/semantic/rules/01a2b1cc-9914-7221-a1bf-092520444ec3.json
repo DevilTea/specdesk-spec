@@ -1,0 +1,59 @@
+{
+  "anchors": [
+    {
+      "kind": "condition",
+      "operationId": "01a2b1cc-9914-7213-ad0d-6d35c6c152f7",
+      "outcome": "01a2b1cc-9940-7794-afe9-c23e7197c2b7",
+      "predicate": "01a2b1cc-9b3e-74e1-9ebf-dfe513a0a666"
+    },
+    {
+      "kind": "effect",
+      "operationId": "01a2b1cc-9914-7212-a7e7-bbfc9a5b3456",
+      "outcome": "01a2b1cc-9940-7791-8cb5-dd8811fde373"
+    }
+  ],
+  "expression": {
+    "effects": [
+      {
+        "outcome": "01a2b1cc-9940-7791-8cb5-dd8811fde373",
+        "set": {
+          "01a2819e-c66b-75fb-a070-a3f3af33d069": {
+            "follow": [
+              "01a2b1cc-993f-7197-836d-8206acfee92a"
+            ],
+            "noun": "01a2b1cc-9914-7208-bda6-b34885329ef3"
+          }
+        }
+      }
+    ],
+    "predicates": {
+      "01a2b1cc-9b3e-74e1-9ebf-dfe513a0a666": {
+        "key": "typeStaysTheSame",
+        "predicate": {
+          "args": [
+            {
+              "follow": [
+                "01a2b1cc-993f-7197-836d-8206acfee92a"
+              ],
+              "noun": "01a2b1cc-9914-7208-bda6-b34885329ef3"
+            },
+            {
+              "noun": "01a2819e-c66b-75fb-a070-a3f3af33d069"
+            }
+          ],
+          "op": "eq"
+        },
+        "title": "要的類型和 token 原本的一樣"
+      }
+    }
+  },
+  "id": "01a2b1cc-9914-7221-a1bf-092520444ec3",
+  "notes": "出處：22 §1.2 的「兩種類型」；D85、D198。理由（22 §1.2）：這樣 Agent token 不會因為一次誤操作就被提升權限。",
+  "parent": "01a2819e-c66b-75fa-bf00-b5395fd6cb00",
+  "rank": "a7V",
+  "statement": [
+    {
+      "text": "token 的類型在建立時決定，之後不能改；要別的類型就另外建立。"
+    }
+  ]
+}

@@ -1,11 +1,86 @@
 {
+  "anchors": [
+    {
+      "kind": "permission",
+      "operationId": "01a2b1cc-9914-7212-a7e7-bbfc9a5b3456",
+      "outcome": "01a2b1cc-9940-778a-a398-f29c1c32ba28",
+      "predicate": "01a2b1cc-9b3d-7072-8130-6eab54fc7024"
+    },
+    {
+      "kind": "effect",
+      "operationId": "01a2b1cc-9914-7212-a7e7-bbfc9a5b3456",
+      "outcome": "01a2b1cc-9940-7791-8cb5-dd8811fde373"
+    }
+  ],
+  "expression": {
+    "effects": [
+      {
+        "outcome": "01a2b1cc-9940-7791-8cb5-dd8811fde373",
+        "set": {
+          "01a2b1cc-9914-71ff-8f49-311a3f622666": {
+            "noun": "01a2b1cc-9914-7206-b5b9-1b18d71607cd"
+          },
+          "01a2b1cc-9914-7200-b97c-aa62228ef73f": {
+            "follow": [
+              "01a2b1cc-993f-7196-b632-a01680d7fe86"
+            ],
+            "noun": "01a2b1cc-9914-7208-bda6-b34885329ef3"
+          }
+        }
+      }
+    ],
+    "predicates": {
+      "01a2b1cc-9b3d-7072-8130-6eab54fc7024": {
+        "key": "callerCreatesOwnToken",
+        "predicate": {
+          "args": [
+            {
+              "args": [
+                {
+                  "noun": "01a2b1cc-9914-71f9-92f3-d545942af6e5"
+                },
+                {
+                  "literal": {
+                    "type": "enum",
+                    "value": "01a2b1cc-993f-7192-9ae5-ba2e0c4a0c99"
+                  }
+                }
+              ],
+              "op": "eq"
+            },
+            {
+              "args": [
+                {
+                  "noun": "01a2b1cc-9914-71fa-9704-69e0e22ae658"
+                }
+              ],
+              "op": "isPresent"
+            },
+            {
+              "args": [
+                {
+                  "noun": "01a2b1cc-9914-71fa-9704-69e0e22ae658"
+                },
+                {
+                  "noun": "01a2b1cc-9914-7206-b5b9-1b18d71607cd"
+                }
+              ],
+              "op": "eq"
+            }
+          ],
+          "op": "all"
+        },
+        "title": "本人在 Workbench 登入後替自己建立"
+      }
+    }
+  },
   "id": "01a281a0-0f54-73be-a839-b9c3a083402a",
-  "notes": "出處：22 §1.2；D85、D123、D193、D197、D200。這條管的是建立 token：在 token 的 Lifecycle 初始狀態之前，現在還沒有可以錨定的地方，所以不錨定；「建立」的錨點排在第 2 階段設計（D451 第 (3) 點）。",
+  "notes": "出處：22 §1.2；D85、D123、D193、D200。理由：token 寫的內容算擁有者寫的（D85），替別人發 token 等於冒用作者。「可以建立多個」沒有檢查：操作只描述一張 token，沒有哪個失敗的結果是因為本人已經有別的 token，所以沒有條件可以寫。專案管理者不能替別人調整，見調整 token 的那條 Rule；封存中不能發 token 另寫一條。",
   "parent": "01a2819e-c66b-75fa-bf00-b5395fd6cb00",
   "rank": "a1",
   "statement": [
     {
-      "text": "token 只能由本人在 Workbench 登入後替自己建立，可以建立多個、各自命名；不能用 token 建立 token，CLI 也不發 token，專案管理者不能替別人建立或調整。封存中的專案不能發 token。"
+      "text": "token 只能由本人在 Workbench 登入後替自己建立，可以建立多個、各自命名；不能用 token 建立 token，CLI 也不發 token，專案管理者不能替別人建立。"
     }
   ]
 }

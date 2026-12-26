@@ -1,0 +1,33 @@
+{
+  "id": "01a2b1cc-9914-7217-a96d-3975c3996640",
+  "key": "revokeTokenOfDeactivatedAccount",
+  "notes": "出處：22 §1.2、29 §2；D85、D454 第 (1) 點。平台在停用帳號時，對那個帳號在各專案的每一張 token 各做一次。停用帳號本身屬於 29 §2，寫那一節時另外寫成操作；沒有合在一起的理由見操作「擁有者被移出專案時讓 token 失效」的說明。",
+  "outcomes": [
+    {
+      "changes": [],
+      "code": "not_active",
+      "id": "01a2b1cc-9940-77a2-8464-cf83be67b7b3",
+      "key": "notActive",
+      "kind": "failure",
+      "title": "token 本來就已經不能用"
+    },
+    {
+      "changes": [
+        "01a2b1cc-9914-720d-bab6-08864b4cedd6"
+      ],
+      "code": "revoked",
+      "events": [
+        {
+          "event": "01a2819e-c66c-70c0-a3a5-bc3a4d2eda35",
+          "lifecycleId": "01a2819e-c66b-7603-8f45-efbfae07dfb7",
+          "whenUnavailable": "01a2b1cc-9940-77a2-8464-cf83be67b7b3"
+        }
+      ],
+      "id": "01a2b1cc-9940-77a3-90af-bdc8174e00e7",
+      "key": "revokedWithAccount",
+      "kind": "success",
+      "title": "token 已失效"
+    }
+  ],
+  "title": "擁有者的帳號被停用時讓 token 失效"
+}

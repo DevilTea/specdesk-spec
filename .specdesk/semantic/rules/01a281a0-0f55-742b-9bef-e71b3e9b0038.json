@@ -1,18 +1,28 @@
 {
   "anchors": [
     {
+      "kind": "effect",
+      "operationId": "01a2b1cc-9914-7216-b962-99c2c7fe5434",
+      "outcome": "01a2b1cc-9940-77a1-bbcf-4195889e70b9"
+    },
+    {
+      "kind": "effect",
+      "operationId": "01a2b1cc-9914-7217-a96d-3975c3996640",
+      "outcome": "01a2b1cc-9940-77a3-90af-bdc8174e00e7"
+    },
+    {
       "kind": "invariant",
       "lifecycleId": "01a2819e-c66b-7603-8f45-efbfae07dfb7",
       "state": "01a2819e-c66c-70ba-988b-3d59777c1220"
     }
   ],
   "id": "01a281a0-0f55-742b-9bef-e71b3e9b0038",
-  "notes": "出處：22 §1.2、29 §2；D85、D123、D187。",
+  "notes": "出處：22 §1.2、29 §2；D85、D123、D187。「一併失效」由兩個操作觸發的 Lifecycle 事件表達：做完之後 token 的狀態是「擁有者已不在專案」。「不會回來」由 Lifecycle「token」的 assertion「撤銷、到期、失效之後不會回到有效」檢查。這條 Rule 自己沒有 Predicate，所以證據只到 structure：操作後的狀態不能寫進操作的 invariant，工具也沒有辦法把 Rule 連到 assertion。一次移出成員或停用帳號會影響他的每一張 token；操作和 Lifecycle 只描述其中一張，「每一張都做」沒有檢查。",
   "parent": "01a2819e-c66b-75fa-bf00-b5395fd6cb00",
   "rank": "aB",
   "statement": [
     {
-      "text": "擁有者被移出專案或帳號被停用時，他在這個專案的 token 一併失效，移除或停用前 Workbench 列出受影響的 token；之後重新加入專案或恢復帳號，token 也不會回來，要另外建立。"
+      "text": "擁有者被移出專案或帳號被停用時，他在這個專案的 token 一併失效；之後重新加入專案或恢復帳號，token 也不會回來，要另外建立。"
     }
   ]
 }

@@ -1,0 +1,99 @@
+{
+  "id": "01a2b1cc-9914-7212-a7e7-bbfc9a5b3456",
+  "key": "createToken",
+  "notes": "出處：22 §1.2、29 §4；D85、D123、D179、D186、D197、D198、D454。結果的代碼：RFC 只在 D463 的例子寫過 forbidden，其他代碼 RFC 沒有定，取程式現在回的代碼（src/platform/projects/tokens.ts）；程式不是需求的出處，代碼要改時以 RFC 為準。好幾個失敗同時成立時先回哪一個，RFC 也沒有寫；操作的結果一定要有順序，這裡照程式檢查的順序排，不是需求。token 要叫什麼、有沒有重複的名稱，都不影響能不能建立：成員可以在同一個專案建立多個 token，沒有哪一個失敗的結果是因為已經有別的 token。",
+  "outcomes": [
+    {
+      "changes": [],
+      "code": "forbidden",
+      "id": "01a2b1cc-9940-778a-a398-f29c1c32ba28",
+      "key": "forbidden",
+      "kind": "failure",
+      "title": "這個呼叫者不能建立這張 token"
+    },
+    {
+      "changes": [],
+      "code": "project.archived",
+      "id": "01a2b1cc-9940-778b-8ba4-87dd8862115f",
+      "key": "projectArchived",
+      "kind": "failure",
+      "title": "專案封存中"
+    },
+    {
+      "changes": [],
+      "code": "token.invalid_expiry",
+      "id": "01a2b1cc-9940-778c-aa20-968406f252c1",
+      "key": "expiryNotInFuture",
+      "kind": "failure",
+      "title": "到期時間不在未來"
+    },
+    {
+      "changes": [],
+      "code": "token.expiry_too_long",
+      "id": "01a2b1cc-9940-778d-b4fa-1738710ca24a",
+      "key": "lifetimeTooLong",
+      "kind": "failure",
+      "title": "效期超過最長效期"
+    },
+    {
+      "changes": [],
+      "code": "token.invalid_roles",
+      "id": "01a2b1df-20a1-778e-9ee0-99ee1efd8c17",
+      "key": "personalCannotScope",
+      "kind": "failure",
+      "title": "個人 token 不能限定職責"
+    },
+    {
+      "changes": [],
+      "code": "token.role_not_held",
+      "id": "01a2b1cc-9940-778e-bac6-9721666eb1d8",
+      "key": "roleNotHeld",
+      "kind": "failure",
+      "title": "限定了本人沒有的職責"
+    },
+    {
+      "changes": [],
+      "code": "token.agent_ungrantable",
+      "id": "01a2b1cc-9940-778f-859a-f95c9e5929eb",
+      "key": "agentCannotCarry",
+      "kind": "failure",
+      "title": "選了不能授予 Agent token 的權限"
+    },
+    {
+      "changes": [],
+      "code": "token.permission_exceeds_cap",
+      "id": "01a2b1cc-9940-7790-b69a-041efe3b0d35",
+      "key": "beyondCeiling",
+      "kind": "failure",
+      "title": "選了超過上限的權限"
+    },
+    {
+      "changes": [
+        "01a2b1cc-9914-71fe-b4b8-3052a1544010",
+        "01a2b1cc-9914-71ff-8f49-311a3f622666",
+        "01a2b1cc-9914-7200-b97c-aa62228ef73f",
+        "01a2819e-c66b-75fb-a070-a3f3af33d069",
+        "01a2819e-c66b-75fd-b5a0-a0e8379c8f0d",
+        "01a2b1cc-9914-7201-b3c0-63c90ed7247a",
+        "01a2b1cc-9914-7202-a34e-c217742e0cb0",
+        "01a2b1cc-9914-7203-97c1-351ce2c566bf"
+      ],
+      "code": "created",
+      "creates": "01a2819e-c66b-7603-8f45-efbfae07dfb7",
+      "id": "01a2b1cc-9940-7791-8cb5-dd8811fde373",
+      "key": "created",
+      "kind": "success",
+      "title": "已建立 token"
+    }
+  ],
+  "params": [
+    "01a2b1cc-9914-71f9-92f3-d545942af6e5",
+    "01a2b1cc-9914-71fa-9704-69e0e22ae658",
+    "01a2b1cc-9914-7206-b5b9-1b18d71607cd",
+    "01a2b1cc-9914-7207-9118-4796a0d06e55",
+    "01a2b1cc-9914-7208-bda6-b34885329ef3",
+    "01a2b1cc-9914-7209-82ce-572fd7eb4d65",
+    "01a2b1cc-9914-71f8-92b0-bc9b59149f0b"
+  ],
+  "title": "建立 token"
+}

@@ -1,59 +1,194 @@
 {
   "definition": [
     {
-      "text": "一個權限 key 的動作部分（22 §1.1）：內容分類的撰寫、核准、定案（例如 api.write、api.approve、api.finalize），加上流程類和專案管理的權限（changeset.merge、branch.merge、branch.create、release.tag、handoff.deliver、project.admin）。"
+      "text": "專案裡的權限 key（22 §1.1；D122、D130、D169、D180）：十個內容分類各有撰寫、核准、定案三個動作，寫成「分類.動作」，例如 api.write、api.approve、api.finalize；另外有流程類和專案管理的 changeset.merge、branch.merge、branch.create、release.tag、handoff.deliver、project.admin。"
     }
   ],
   "id": "01a2819e-c66b-75fc-bea2-fae7ae87ead5",
-  "key": "permissionAction",
-  "title": "權限的動作",
+  "key": "projectPermission",
+  "title": "專案的權限",
   "type": {
     "type": "enum",
     "values": [
       {
-        "id": "01a2819e-c66e-7060-8c29-bf2f359ea530",
-        "title": "撰寫",
-        "value": "write"
+        "id": "01a2b1cc-993e-75cc-a948-3461c58fedf9",
+        "title": "主題：撰寫",
+        "value": "topic.write"
       },
       {
-        "id": "01a2819e-c66e-7061-ada6-9eba63bda66d",
-        "title": "核准",
-        "value": "approve"
+        "id": "01a2b1cc-993e-75cd-8b6d-bc486dd26b28",
+        "title": "主題：核准",
+        "value": "topic.approve"
       },
       {
-        "id": "01a2819e-c66e-7062-a351-5f508a92719d",
-        "title": "定案",
-        "value": "finalize"
+        "id": "01a2b1cc-993e-75ce-bf5e-f3220651f099",
+        "title": "主題：定案",
+        "value": "topic.finalize"
+      },
+      {
+        "id": "01a2b1cc-993e-75cf-a648-cf40bd6139ab",
+        "title": "語意規格：撰寫",
+        "value": "semantic.write"
+      },
+      {
+        "id": "01a2b1cc-993e-75d0-a767-17afe614902b",
+        "title": "語意規格：核准",
+        "value": "semantic.approve"
+      },
+      {
+        "id": "01a2b1cc-993e-75d1-ad86-76c12a19d841",
+        "title": "語意規格：定案",
+        "value": "semantic.finalize"
+      },
+      {
+        "id": "01a2b1cc-993e-75d2-8f49-2a16e3498ace",
+        "title": "草圖：撰寫",
+        "value": "sketch.write"
+      },
+      {
+        "id": "01a2b1cc-993e-75d3-852c-f6d7253f1070",
+        "title": "草圖：核准",
+        "value": "sketch.approve"
+      },
+      {
+        "id": "01a2b1cc-993e-75d4-89ac-49e537455a3b",
+        "title": "草圖：定案",
+        "value": "sketch.finalize"
+      },
+      {
+        "id": "01a2b1cc-993e-75d5-86ce-cdae16dfd48c",
+        "title": "正式 UI：撰寫",
+        "value": "ui.write"
+      },
+      {
+        "id": "01a2b1cc-993e-75d6-befb-b686f2436545",
+        "title": "正式 UI：核准",
+        "value": "ui.approve"
+      },
+      {
+        "id": "01a2b1cc-993e-75d7-9379-590929fa1309",
+        "title": "正式 UI：定案",
+        "value": "ui.finalize"
+      },
+      {
+        "id": "01a2b1cc-993e-75d8-a0fc-7d2cf0e1aa38",
+        "title": "Design System：撰寫",
+        "value": "design-system.write"
+      },
+      {
+        "id": "01a2b1cc-993e-75d9-a3f2-8677dadb4cfc",
+        "title": "Design System：核准",
+        "value": "design-system.approve"
+      },
+      {
+        "id": "01a2b1cc-993e-75da-9e6a-b95c68453ceb",
+        "title": "Design System：定案",
+        "value": "design-system.finalize"
+      },
+      {
+        "id": "01a2b1cc-993e-75db-9052-9741ea5c12ff",
+        "title": "字典：撰寫",
+        "value": "dictionary.write"
+      },
+      {
+        "id": "01a2b1cc-993e-75dc-b3a8-052447c86789",
+        "title": "字典：核准",
+        "value": "dictionary.approve"
+      },
+      {
+        "id": "01a2b1cc-993e-75dd-a240-ce537badaf92",
+        "title": "字典：定案",
+        "value": "dictionary.finalize"
+      },
+      {
+        "id": "01a2b1cc-993e-75de-ba2f-d81cde3a6972",
+        "title": "API 契約：撰寫",
+        "value": "api.write"
+      },
+      {
+        "id": "01a2b1cc-993e-75df-8e39-5de2f4f1465e",
+        "title": "API 契約：核准",
+        "value": "api.approve"
+      },
+      {
+        "id": "01a2b1cc-993e-75e0-9990-d52d887e9844",
+        "title": "API 契約：定案",
+        "value": "api.finalize"
+      },
+      {
+        "id": "01a2b1cc-993e-75e1-a0a5-1ace38f92927",
+        "title": "測試案例：撰寫",
+        "value": "test.write"
+      },
+      {
+        "id": "01a2b1cc-993e-75e2-b7d3-6aa2a45bc59d",
+        "title": "測試案例：核准",
+        "value": "test.approve"
+      },
+      {
+        "id": "01a2b1cc-993e-75e3-848e-b2ef3a0cf7ad",
+        "title": "測試案例：定案",
+        "value": "test.finalize"
+      },
+      {
+        "id": "01a2b1cc-993e-75e4-bb96-dc03aef17d74",
+        "title": "範例資料：撰寫",
+        "value": "fixture.write"
+      },
+      {
+        "id": "01a2b1cc-993e-75e5-b1ae-7278d912c164",
+        "title": "範例資料：核准",
+        "value": "fixture.approve"
+      },
+      {
+        "id": "01a2b1cc-993e-75e6-b514-e647bc2659e4",
+        "title": "範例資料：定案",
+        "value": "fixture.finalize"
+      },
+      {
+        "id": "01a2b1cc-993e-75e7-8927-9914a4de6901",
+        "title": "Workspace 配置：撰寫",
+        "value": "config.write"
+      },
+      {
+        "id": "01a2b1cc-993e-75e8-9572-1acbc94ee8be",
+        "title": "Workspace 配置：核准",
+        "value": "config.approve"
+      },
+      {
+        "id": "01a2b1cc-993e-75e9-944b-851a0aa7a1ab",
+        "title": "Workspace 配置：定案",
+        "value": "config.finalize"
       },
       {
         "id": "01a2819e-c66e-7063-b2d2-fd16f8d3448b",
         "title": "merge 變更集",
-        "value": "changesetMerge"
+        "value": "changeset.merge"
       },
       {
         "id": "01a2819e-c66e-7064-b299-3bd6883e23d6",
         "title": "分支合併",
-        "value": "branchMerge"
+        "value": "branch.merge"
       },
       {
         "id": "01a2819e-c66e-7065-aa06-322ba8d26ff7",
         "title": "建立長期分支",
-        "value": "branchCreate"
+        "value": "branch.create"
       },
       {
         "id": "01a2819e-c66e-7066-aad1-f09de81e1b37",
         "title": "建立 release tag",
-        "value": "releaseTag"
+        "value": "release.tag"
       },
       {
         "id": "01a2819e-c66e-7067-8003-a66b1093ce10",
         "title": "正式交付",
-        "value": "handoffDeliver"
+        "value": "handoff.deliver"
       },
       {
         "id": "01a2819e-c66e-7068-881c-c981b725be83",
         "title": "專案管理",
-        "value": "projectAdmin"
+        "value": "project.admin"
       }
     ]
   }

@@ -1,0 +1,41 @@
+{
+  "id": "01a2b1df-208f-75e1-b373-7d768447ad3d",
+  "key": "enforceMaxTokenLifetime",
+  "notes": "出處：22 §1.2 的到期日、29 §4；D186、D199、D450。平台設定的最長效期改變並生效時（改環境變數、重新啟動），平台對既有的每一張 token 各做一次，不等 token 送出請求；maxLifetimeDays 這時已經是新的值。改設定本身屬於 29 §4，沒有合在一起的理由見操作「擁有者被移出專案時讓 token 失效」的說明。請求時的檢查在操作「用 token 送出請求」。結果的代碼 RFC 沒有定。",
+  "outcomes": [
+    {
+      "changes": [],
+      "code": "not_active",
+      "id": "01a2b1df-20a2-74b1-852d-9e16a8bbf2d2",
+      "key": "notActive",
+      "kind": "failure",
+      "title": "token 本來就已經不能用"
+    },
+    {
+      "changes": [],
+      "code": "kept",
+      "id": "01a2b1df-20a2-74b2-a3dd-90b1eac67dab",
+      "key": "kept",
+      "kind": "success",
+      "title": "沒有超過，token 維持原樣"
+    },
+    {
+      "changes": [
+        "01a2b1cc-9914-720d-bab6-08864b4cedd6"
+      ],
+      "code": "revoked",
+      "events": [
+        {
+          "event": "01a2819e-c66c-70bd-85e9-e2d80de96662",
+          "lifecycleId": "01a2819e-c66b-7603-8f45-efbfae07dfb7",
+          "whenUnavailable": "01a2b1df-20a2-74b1-852d-9e16a8bbf2d2"
+        }
+      ],
+      "id": "01a2b1df-20a2-74b3-bb80-c2dfc3ea37e6",
+      "key": "revokedOverLimit",
+      "kind": "success",
+      "title": "超過新的最長效期，token 已撤銷"
+    }
+  ],
+  "title": "平台調低最長效期時檢查 token"
+}

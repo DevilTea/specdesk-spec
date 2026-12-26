@@ -1,25 +1,127 @@
 {
+  "anchors": [
+    {
+      "kind": "condition",
+      "operationId": "01a2b1cc-9914-7212-a7e7-bbfc9a5b3456",
+      "outcome": "01a2b1cc-9940-778c-aa20-968406f252c1",
+      "predicate": "01a2b1cc-9b3e-74e7-af4a-efe404d12f4a"
+    },
+    {
+      "kind": "condition",
+      "operationId": "01a2b1cc-9914-7212-a7e7-bbfc9a5b3456",
+      "outcome": "01a2b1cc-9940-778d-b4fa-1738710ca24a",
+      "predicate": "01a2b1cc-9b3e-74e8-b3cb-59a64628bdaf"
+    },
+    {
+      "kind": "effect",
+      "operationId": "01a2b1cc-9914-7212-a7e7-bbfc9a5b3456",
+      "outcome": "01a2b1cc-9940-7791-8cb5-dd8811fde373"
+    },
+    {
+      "kind": "invariant",
+      "operationId": "01a2b1cc-9914-7212-a7e7-bbfc9a5b3456",
+      "outcome": "01a2b1cc-9940-7791-8cb5-dd8811fde373",
+      "predicate": "01a2b1d1-cf7c-7555-aa52-2352be03d40f"
+    }
+  ],
   "expression": {
+    "effects": [
+      {
+        "outcome": "01a2b1cc-9940-7791-8cb5-dd8811fde373",
+        "set": {
+          "01a2b1cc-9914-7202-a34e-c217742e0cb0": {
+            "noun": "01a2b1cc-9914-71f8-92b0-bc9b59149f0b"
+          },
+          "01a2b1cc-9914-7203-97c1-351ce2c566bf": {
+            "noun": "01a2b1cc-9914-7209-82ce-572fd7eb4d65"
+          }
+        }
+      }
+    ],
+    "formulas": {
+      "01a2b1cc-9b3e-74e5-b7f9-1ba52b01c83c": {
+        "expression": {
+          "args": [
+            {
+              "noun": "01a2b1cc-9914-7203-97c1-351ce2c566bf"
+            },
+            {
+              "noun": "01a2b1cc-9914-7202-a34e-c217742e0cb0"
+            }
+          ],
+          "op": "sub"
+        },
+        "key": "totalLifetimeOfToken",
+        "title": "token 的總效期",
+        "type": {
+          "noun": "01a2819e-c66b-7601-8205-7dbe9068e67a"
+        }
+      },
+      "01a2b1cc-9b3e-74e6-8c5f-136536f37519": {
+        "expression": {
+          "args": [
+            {
+              "noun": "01a2819e-c66b-7602-b75b-9e3078588e57"
+            },
+            {
+              "literal": {
+                "type": "duration",
+                "value": "P1D"
+              }
+            }
+          ],
+          "op": "mul"
+        },
+        "key": "maxLifetime",
+        "title": "最長效期換成時間長度",
+        "type": {
+          "type": "duration"
+        }
+      }
+    },
     "predicates": {
-      "01a281a0-0f68-710b-94ba-11291d610011": {
-        "key": "lifetimeWithinMax",
+      "01a2b1cc-9b3e-74e7-af4a-efe404d12f4a": {
+        "key": "expiryIsInFuture",
         "predicate": {
           "args": [
             {
-              "noun": "01a2819e-c66b-7601-8205-7dbe9068e67a"
+              "noun": "01a2b1cc-9914-7209-82ce-572fd7eb4d65"
             },
             {
-              "noun": "01a2819e-c66b-7602-b75b-9e3078588e57"
+              "noun": "01a2b1cc-9914-71f8-92b0-bc9b59149f0b"
+            }
+          ],
+          "op": "gt"
+        },
+        "title": "到期時間在未來"
+      },
+      "01a2b1cc-9b3e-74e8-b3cb-59a64628bdaf": {
+        "key": "requestedLifetimeWithinMax",
+        "predicate": {
+          "args": [
+            {
+              "args": [
+                {
+                  "noun": "01a2b1cc-9914-7209-82ce-572fd7eb4d65"
+                },
+                {
+                  "noun": "01a2b1cc-9914-71f8-92b0-bc9b59149f0b"
+                }
+              ],
+              "op": "sub"
+            },
+            {
+              "formula": "01a2b1cc-9b3e-74e6-8c5f-136536f37519"
             }
           ],
           "op": "lte"
         },
-        "title": "效期沒有超過最長效期"
+        "title": "要的效期沒有超過最長效期"
       }
     }
   },
   "id": "01a281a0-0f54-73c6-8289-19c8e4387e78",
-  "notes": "出處：22 §1.2 的到期日、29 §4；D186、D192。這條管的是建立 token：在 token 的 Lifecycle 初始狀態之前，還沒有可以錨定的地方，所以不錨定（D451 第 (3) 點）。過了到期日不能再用，另寫一條 Rule。單一 token 的效期沒有下限：不到 1 天也可以；到期時間不在未來時建立被拒絕（22 §1.2、29 §4；D186、D454 第 (4) 點；和程式一致：src/platform/projects/tokens.ts 建立 token 時的 token.invalid_expiry、token.expiry_too_long）。token 的效期 是整數天數，D454 的例子「最長效期 365 天時，可以建立 2 小時後到期的 token」在例子表裡寫不出來。 「到期時間要在未來」只寫在 statement，沒有 Predicate：名詞是整數天數、沒有下限，0 和負數都在範圍內。要不要把名詞改成可以有小數的天數（min 0）另外決定。",
+  "notes": "出處：22 §1.2 的到期日、29 §4；D186、D192、D454 第 (4) 點。單一 token 的效期沒有下限，不到 1 天也可以。過了到期日不能再用，另寫一條 Rule。和程式一致：src/platform/projects/tokens.ts 建立 token 時的 token.invalid_expiry、token.expiry_too_long。",
   "parent": "01a2819e-c66b-75fa-bf00-b5395fd6cb00",
   "rank": "a9",
   "statement": [

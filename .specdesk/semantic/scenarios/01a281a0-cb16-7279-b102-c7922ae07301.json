@@ -8,11 +8,64 @@
     ],
     "lifecycleId": "01a2819e-c66b-7603-8f45-efbfae07dfb7"
   },
+  "examples": {
+    "expects": [
+      {
+        "id": "01a2b1cf-d2ea-77ee-9b71-1e1212b52152",
+        "source": {
+          "output": "01a2b1cc-9b43-735e-ae56-d751841d3625"
+        }
+      }
+    ],
+    "inputs": [
+      {
+        "id": "01a2b1cf-d2ea-77ec-94f0-4d0adb7cf61a",
+        "source": {
+          "noun": "01a2b1cc-9914-71f8-92b0-bc9b59149f0b"
+        }
+      },
+      {
+        "id": "01a2b1cf-d2ea-77ed-996e-0f4a4c1936ef",
+        "source": {
+          "noun": "01a2b1cc-9914-7203-97c1-351ce2c566bf"
+        }
+      }
+    ],
+    "rows": [
+      {
+        "expect": {
+          "01a2b1cf-d2ea-77ee-9b71-1e1212b52152": true
+        },
+        "id": "01a2b1cf-d2ea-77ef-8353-64c64a935f2c",
+        "source": "requirement",
+        "title": "剛好到期日",
+        "values": {
+          "01a2b1cf-d2ea-77ec-94f0-4d0adb7cf61a": "2026-03-31T00:00:00Z",
+          "01a2b1cf-d2ea-77ed-996e-0f4a4c1936ef": "2026-03-31T00:00:00Z"
+        }
+      },
+      {
+        "expect": {
+          "01a2b1cf-d2ea-77ee-9b71-1e1212b52152": true
+        },
+        "id": "01a2b1cf-d2ea-77f0-bd6c-2738cf5a2cba",
+        "source": "requirement",
+        "title": "過了到期日一天",
+        "values": {
+          "01a2b1cf-d2ea-77ec-94f0-4d0adb7cf61a": "2026-04-01T00:00:00Z",
+          "01a2b1cf-d2ea-77ed-996e-0f4a4c1936ef": "2026-03-31T00:00:00Z"
+        }
+      }
+    ]
+  },
   "given": [
     {
       "text": [
         {
-          "text": "一個有效的 token"
+          "text": "一張有效的 token，到期日是 "
+        },
+        {
+          "value": "01a2b1cf-d2ea-77ed-996e-0f4a4c1936ef"
         }
       ]
     }
@@ -32,7 +85,10 @@
     {
       "text": [
         {
-          "text": "到了建立時帶的到期日"
+          "text": "時間到了 "
+        },
+        {
+          "value": "01a2b1cf-d2ea-77ec-94f0-4d0adb7cf61a"
         }
       ]
     }

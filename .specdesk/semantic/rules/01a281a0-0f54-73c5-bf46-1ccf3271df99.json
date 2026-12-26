@@ -1,13 +1,153 @@
 {
   "anchors": [
     {
-      "event": "01a2819e-c66c-70bc-9444-ca18da0e7383",
       "kind": "permission",
-      "lifecycleId": "01a2819e-c66b-7603-8f45-efbfae07dfb7"
+      "operationId": "01a2b1cc-9914-7214-a4cd-3f42d64bcb74"
     }
   ],
+  "decisionTable": {
+    "hitPolicy": "unique",
+    "id": "01a2b1cc-9b42-7626-856a-848bce653400",
+    "inputs": [
+      {
+        "id": "01a2b1cc-9b43-7354-9ff7-39f77ff1b6a7",
+        "source": {
+          "noun": "01a2b1cc-9914-71f9-92f3-d545942af6e5"
+        }
+      },
+      {
+        "id": "01a2b1cc-9b43-7355-9dbf-ae3ef2c4f5e0",
+        "source": {
+          "predicate": "01a2b1cc-9b3e-74e2-811c-35589f73823b"
+        }
+      },
+      {
+        "id": "01a2b1cc-9b43-7356-b45b-83f88ea0fcff",
+        "source": {
+          "noun": "01a2b1cc-9914-71fb-8d60-2467fae4b635"
+        }
+      }
+    ],
+    "key": "tokenRevocationPermission",
+    "outputs": [
+      {
+        "id": "01a2b1cc-9b43-7357-bab3-6f13ff98e354",
+        "key": "result",
+        "title": "結果",
+        "type": {
+          "outcome": true
+        }
+      }
+    ],
+    "rules": [
+      {
+        "id": "01a2b1cc-9b43-7358-befa-8564a0e70c7b",
+        "key": "cli",
+        "then": {
+          "01a2b1cc-9b43-7357-bab3-6f13ff98e354": "01a2b1cc-9940-779b-b79a-e6269419a277"
+        },
+        "when": {
+          "01a2b1cc-9b43-7354-9ff7-39f77ff1b6a7": "01a2b1cc-993f-7194-b221-e72acb031050"
+        },
+        "why": [
+          {
+            "text": "CLI 可以撤銷 token（22 §1.2、D193）。"
+          }
+        ]
+      },
+      {
+        "id": "01a2b1cc-9b43-7359-8471-638c0a1ffb3e",
+        "key": "ownerInWorkbench",
+        "then": {
+          "01a2b1cc-9b43-7357-bab3-6f13ff98e354": "01a2b1cc-9940-779b-b79a-e6269419a277"
+        },
+        "when": {
+          "01a2b1cc-9b43-7354-9ff7-39f77ff1b6a7": "01a2b1cc-993f-7192-9ae5-ba2e0c4a0c99",
+          "01a2b1cc-9b43-7355-9dbf-ae3ef2c4f5e0": true
+        },
+        "why": [
+          {
+            "text": "本人不必經過專案管理者（22 §1.2、D85）。"
+          }
+        ]
+      },
+      {
+        "id": "01a2b1cc-9b43-735a-a4fa-2319ea123d7a",
+        "key": "projectAdmin",
+        "then": {
+          "01a2b1cc-9b43-7357-bab3-6f13ff98e354": "01a2b1cc-9940-779b-b79a-e6269419a277"
+        },
+        "when": {
+          "01a2b1cc-9b43-7354-9ff7-39f77ff1b6a7": [
+            "01a2b1cc-993f-7192-9ae5-ba2e0c4a0c99",
+            "01a2b1cc-993f-7193-941a-402dbefab04a"
+          ],
+          "01a2b1cc-9b43-7355-9dbf-ae3ef2c4f5e0": false,
+          "01a2b1cc-9b43-7356-b45b-83f88ea0fcff": true
+        },
+        "why": [
+          {
+            "text": "專案管理者可以撤銷成員的 token，也可以用帶有專案管理權限的個人 token 透過 API 撤銷（22 §1.2；D123、D200）。"
+          }
+        ]
+      },
+      {
+        "id": "01a2b1cc-9b43-735b-9abb-bcd25c36d184",
+        "key": "otherMember",
+        "then": {
+          "01a2b1cc-9b43-7357-bab3-6f13ff98e354": "01a2b1cc-9940-7799-b9c4-9b6fc7a8c7e4"
+        },
+        "when": {
+          "01a2b1cc-9b43-7354-9ff7-39f77ff1b6a7": [
+            "01a2b1cc-993f-7192-9ae5-ba2e0c4a0c99",
+            "01a2b1cc-993f-7193-941a-402dbefab04a"
+          ],
+          "01a2b1cc-9b43-7355-9dbf-ae3ef2c4f5e0": false,
+          "01a2b1cc-9b43-7356-b45b-83f88ea0fcff": false
+        },
+        "why": [
+          {
+            "text": "別人的 token 只有專案管理者和 CLI 可以撤銷（22 §1.2）。"
+          }
+        ]
+      }
+    ],
+    "title": "誰可以撤銷 token"
+  },
+  "expression": {
+    "predicates": {
+      "01a2b1cc-9b3e-74e2-811c-35589f73823b": {
+        "key": "callerIsTokenOwner",
+        "predicate": {
+          "args": [
+            {
+              "args": [
+                {
+                  "noun": "01a2b1cc-9914-71fa-9704-69e0e22ae658"
+                }
+              ],
+              "op": "isPresent"
+            },
+            {
+              "args": [
+                {
+                  "noun": "01a2b1cc-9914-71fa-9704-69e0e22ae658"
+                },
+                {
+                  "noun": "01a2b1cc-9914-71ff-8f49-311a3f622666"
+                }
+              ],
+              "op": "eq"
+            }
+          ],
+          "op": "all"
+        },
+        "title": "呼叫者就是 token 的擁有者"
+      }
+    }
+  },
   "id": "01a281a0-0f54-73c5-bf46-1ccf3271df99",
-  "notes": "出處：22 §1.2；D85、D197、D200。撤銷是縮減存取，所以封存中也可以（D197）。專案管理者只能撤銷，不能建立或調整別人的 token（見「token 只能由本人建立」那條 Rule）。撤銷的 token 不會恢復，由 Lifecycle「token」的終點「已撤銷」表達。",
+  "notes": "出處：22 §1.2；D85、D193、D197、D200。撤銷是縮減存取，所以封存中也可以（D197）：操作「撤銷 token」沒有封存的條件，例子裡專案管理者在封存中撤銷。專案管理者只能撤銷，不能建立或調整別人的 token。撤銷的 token 不會恢復，由 Lifecycle「token」的終點「已撤銷」表達。決策表有一個缺口，是刻意留著的：本人透過 token（不是在 Workbench 登入）撤銷自己的 token 可不可以，RFC 沒有寫，見這條 Rule 的討論串。CLI 那一列的需求在「CLI 可以列出和撤銷 token」那條 Rule。",
   "parent": "01a2819e-c66b-75fa-bf00-b5395fd6cb00",
   "rank": "a8",
   "statement": [

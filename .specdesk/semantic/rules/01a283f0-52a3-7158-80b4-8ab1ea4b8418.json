@@ -1,13 +1,92 @@
 {
   "anchors": [
     {
+      "event": "01a2819e-c66c-70be-876d-e1d266215c54",
+      "kind": "condition",
+      "lifecycleId": "01a2819e-c66b-7603-8f45-efbfae07dfb7"
+    },
+    {
       "kind": "invariant",
       "lifecycleId": "01a2819e-c66b-7603-8f45-efbfae07dfb7",
       "state": "01a2819e-c66c-70b9-839b-b552b8913909"
     }
   ],
+  "decisionTable": {
+    "guards": [
+      {
+        "event": "01a2819e-c66c-70be-876d-e1d266215c54",
+        "output": "01a2b1cc-9b43-735e-ae56-d751841d3625",
+        "values": [
+          true
+        ]
+      }
+    ],
+    "hitPolicy": "unique",
+    "id": "01a2b1cc-9b43-735c-a8a2-c3da69f3417e",
+    "inputs": [
+      {
+        "id": "01a2b1cc-9b43-735d-a088-2fb36a679324",
+        "source": {
+          "predicate": "01a2b1cc-9b3e-74e9-a3f6-ca1f84de08ae"
+        }
+      }
+    ],
+    "key": "tokenExpiry",
+    "outputs": [
+      {
+        "id": "01a2b1cc-9b43-735e-ae56-d751841d3625",
+        "key": "expires",
+        "title": "到期",
+        "type": {
+          "type": "boolean"
+        }
+      }
+    ],
+    "rules": [
+      {
+        "id": "01a2b1cc-9b43-735f-be0b-256fc24decdd",
+        "key": "reached",
+        "then": {
+          "01a2b1cc-9b43-735e-ae56-d751841d3625": true
+        },
+        "when": {
+          "01a2b1cc-9b43-735d-a088-2fb36a679324": true
+        }
+      },
+      {
+        "id": "01a2b1cc-9b43-7360-a7bd-234de71e56e9",
+        "key": "notYet",
+        "then": {
+          "01a2b1cc-9b43-735e-ae56-d751841d3625": false
+        },
+        "when": {
+          "01a2b1cc-9b43-735d-a088-2fb36a679324": false
+        }
+      }
+    ],
+    "title": "token 是不是到期"
+  },
+  "expression": {
+    "predicates": {
+      "01a2b1cc-9b3e-74e9-a3f6-ca1f84de08ae": {
+        "key": "expiryIsReached",
+        "predicate": {
+          "args": [
+            {
+              "noun": "01a2b1cc-9914-71f8-92b0-bc9b59149f0b"
+            },
+            {
+              "noun": "01a2b1cc-9914-7203-97c1-351ce2c566bf"
+            }
+          ],
+          "op": "gte"
+        },
+        "title": "到了到期日"
+      }
+    }
+  },
   "id": "01a283f0-52a3-7158-80b4-8ab1ea4b8418",
-  "notes": "出處：22 §1.2 的到期日；D186。到期是 Lifecycle「token」的具名事件「到了到期日」（時間的經過寫成具名事件，D243）；到期的 token 不能用，也在「實際權限」那條 Rule 的決策表。",
+  "notes": "出處：22 §1.2 的到期日；D186。到期是環境事件，沒有人發動，所以條件錨在 Lifecycle「token」的事件「到了到期日」上，寫成現在的時間不早於到期時間（D465）。「之後不能再用」由 Lifecycle 的 assertion「不是有效的 token 不能再送出請求」檢查，工具沒有辦法把 Rule 連到 assertion，所以錨在狀態「已到期」上。",
   "parent": "01a2819e-c66b-75fa-bf00-b5395fd6cb00",
   "rank": "a9V",
   "statement": [

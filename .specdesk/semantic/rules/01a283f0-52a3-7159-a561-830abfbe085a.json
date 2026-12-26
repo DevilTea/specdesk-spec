@@ -1,6 +1,98 @@
 {
+  "anchors": [
+    {
+      "kind": "effect",
+      "operationId": "01a2b1cc-9914-7219-9f02-1389789a8866",
+      "outcome": "01a2b1cc-9940-77a5-b7a9-91a551143396"
+    }
+  ],
+  "expression": {
+    "effects": [
+      {
+        "outcome": "01a2b1cc-9940-77a5-b7a9-91a551143396",
+        "set": {
+          "01a2b1cc-9914-7210-8c84-1ebb2b60bf4b": {
+            "formula": "01a2b1cc-9b3e-74da-9839-c0f4dfed66e1"
+          }
+        }
+      }
+    ],
+    "formulas": {
+      "01a2b1cc-9b3e-74da-9839-c0f4dfed66e1": {
+        "expression": {
+          "as": "r",
+          "list": "01a2b1cc-9914-71f6-984f-9b7a4b363da3",
+          "of": {
+            "record": {
+              "01a2b1cc-9940-7788-886d-e1caa2a94c0e": {
+                "field": "01a2b1cc-993e-75ea-921d-9e6533d0da50",
+                "of": "r"
+              },
+              "01a2b1cc-9940-7789-ad3c-fb977a27168a": {
+                "field": "01a2b1cc-993f-7191-bbf1-e5e8454de2da",
+                "of": "r"
+              }
+            }
+          },
+          "op": "collect",
+          "where": {
+            "args": [
+              {
+                "args": [
+                  {
+                    "noun": "01a2b1cc-9914-71f7-8320-ea3731d131e7"
+                  },
+                  {
+                    "field": "01a2b1cc-993e-75ea-921d-9e6533d0da50",
+                    "of": "r"
+                  }
+                ],
+                "op": "contains"
+              },
+              {
+                "args": [
+                  {
+                    "args": [
+                      {
+                        "args": [
+                          {
+                            "noun": "01a2b1cc-9914-7201-b3c0-63c90ed7247a"
+                          }
+                        ],
+                        "op": "isPresent"
+                      }
+                    ],
+                    "op": "not"
+                  },
+                  {
+                    "args": [
+                      {
+                        "noun": "01a2b1cc-9914-7201-b3c0-63c90ed7247a"
+                      },
+                      {
+                        "field": "01a2b1cc-993e-75ea-921d-9e6533d0da50",
+                        "of": "r"
+                      }
+                    ],
+                    "op": "contains"
+                  }
+                ],
+                "op": "any"
+              }
+            ],
+            "op": "all"
+          }
+        },
+        "key": "guidanceForToken",
+        "title": "token 拿到的撰寫指引",
+        "type": {
+          "noun": "01a2b1cc-9914-7210-8c84-1ebb2b60bf4b"
+        }
+      }
+    }
+  },
   "id": "01a283f0-52a3-7159-a561-830abfbe085a",
-  "notes": "出處：22 §1.1 的「職責是一組權限」、§1.2 的限定職責；24 §1 目前身分和範圍的讀取工具；D122、D179、D454 第 (3) 點（和 D450 第 (2) 點的權限上限同一套規則）。擁有者失去一個限定的職責之後，那個職責的指引不再回傳，限定的職責全部失去時不回傳任何指引；沒有限定職責的 token（包括個人 token）拿擁有者目前全部職責的指引。和程式一致（src/platform/projects/tokens.ts 的 authoringGuidance）。",
+  "notes": "出處：22 §1.1 的「職責是一組權限」、§1.2 的限定職責；24 §1 目前身分和範圍的讀取工具；D122、D179、D454 第 (3) 點（和 D450 第 (2) 點的權限上限同一套規則）。限定的職責全部失去時，不回傳任何指引。「指引只是軟約束」沒有另外檢查：算出能用的權限的公式不讀撰寫指引，所以指引不會改變 token 能做什麼。和程式一致（src/platform/projects/tokens.ts 的 authoringGuidance）。",
   "parent": "01a2819e-c66b-75fa-bf00-b5395fd6cb00",
   "rank": "a4V",
   "statement": [
