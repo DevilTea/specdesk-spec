@@ -1,11 +1,125 @@
 {
+  "decisionTable": {
+    "hitPolicy": "unique",
+    "id": "01a2b3e7-2041-7258-8f13-8536e38638ca",
+    "inputs": [
+      {
+        "id": "01a2b3e7-2041-7259-ba1b-142f34c8fa51",
+        "source": {
+          "noun": "01a2b3e6-37f0-7021-b2a9-5c4d9613b86a"
+        }
+      },
+      {
+        "id": "01a2b3e7-2041-725a-b51f-ca1a7137a170",
+        "source": {
+          "noun": "01a2b21d-76e9-72f0-8d16-8518210ebd02"
+        }
+      }
+    ],
+    "key": "tableTypeCheck",
+    "outputs": [
+      {
+        "id": "01a2b3e7-2041-725b-812a-3634ace69c55",
+        "key": "result",
+        "title": "結果",
+        "type": {
+          "type": "enum",
+          "values": [
+            {
+              "id": "01a2b3e7-2041-725c-af22-96d80facf5d0",
+              "title": "可以用",
+              "value": "accepted"
+            },
+            {
+              "id": "01a2b3e7-2041-725d-bf41-fc9ae7198f70",
+              "title": "照樣寫入，validate 報 error、擋 merge",
+              "value": "validateError"
+            },
+            {
+              "id": "01a2b3e7-2041-725e-bc91-9333f52862ef",
+              "title": "寫入拒絕",
+              "value": "writeRefused"
+            }
+          ]
+        }
+      }
+    ],
+    "rules": [
+      {
+        "id": "01a2b3e7-2041-725f-98da-26a34a2671d7",
+        "key": "fiveKinds",
+        "then": {
+          "01a2b3e7-2041-725b-812a-3634ace69c55": "01a2b3e7-2041-725c-af22-96d80facf5d0"
+        },
+        "when": {
+          "01a2b3e7-2041-725a-b51f-ca1a7137a170": [
+            "01a2b21d-7709-72c2-b17a-bc1642e20df8",
+            "01a2b21d-7709-72c3-a8ea-0c67a4ef2d2b",
+            "01a2b21d-7709-72c4-8f65-259af0e8db86",
+            "01a2b21d-7709-72c5-b365-6bd17562b49c",
+            "01a2b21d-7709-72c6-bcc6-c05030303e0f"
+          ]
+        }
+      },
+      {
+        "id": "01a2b3e7-2041-7260-8fb0-75d97214cd5f",
+        "key": "referenced",
+        "then": {
+          "01a2b3e7-2041-725b-812a-3634ace69c55": "01a2b3e7-2041-725d-bf41-fc9ae7198f70"
+        },
+        "when": {
+          "01a2b3e7-2041-7259-ba1b-142f34c8fa51": [
+            "01a2b3e6-7ea4-7520-829b-65a72f2943b7",
+            "01a2b3e6-7ea4-7521-bdaf-92fcdbf042f5"
+          ],
+          "01a2b3e7-2041-725a-b51f-ca1a7137a170": [
+            "01a2b21d-7709-72c7-a23b-b7ac69dc9ac6",
+            "01a2b21d-7709-72c8-8fc8-30f14217c141",
+            "01a2b21d-7709-72c9-bb18-3beba6f937d8",
+            "01a2b21d-7709-72ca-9768-d26a0e914382",
+            "01a2b21d-7709-72cb-be91-77754b6f0dda",
+            "01a2b21d-7709-72cc-9724-5ffd9117a235"
+          ]
+        },
+        "why": [
+          {
+            "text": "來源的種類不對，是資料不一致（D472）。"
+          }
+        ]
+      },
+      {
+        "id": "01a2b3e7-2041-7261-9826-2b5694bc7ed8",
+        "key": "written",
+        "then": {
+          "01a2b3e7-2041-725b-812a-3634ace69c55": "01a2b3e7-2041-725e-bc91-9333f52862ef"
+        },
+        "when": {
+          "01a2b3e7-2041-7259-ba1b-142f34c8fa51": "01a2b3e6-7ea4-7522-bbe4-7a71f711f14b",
+          "01a2b3e7-2041-725a-b51f-ca1a7137a170": [
+            "01a2b21d-7709-72c7-a23b-b7ac69dc9ac6",
+            "01a2b21d-7709-72c8-8fc8-30f14217c141",
+            "01a2b21d-7709-72c9-bb18-3beba6f937d8",
+            "01a2b21d-7709-72ca-9768-d26a0e914382",
+            "01a2b21d-7709-72cb-be91-77754b6f0dda",
+            "01a2b21d-7709-72cc-9724-5ffd9117a235"
+          ]
+        },
+        "why": [
+          {
+            "text": "輸出的型別沒有這種寫法，是形狀不對（D472）。"
+          }
+        ]
+      }
+    ],
+    "title": "決策表收不收這種型別"
+  },
   "id": "01a28472-f081-757f-bb7c-90867f1a052f",
-  "notes": "出處：11 §8「validate 的 error」〔推得：D110、D257〕。Lifecycle、member、狀態不存在見 Rule 01a28417-9ea6-765d-ae6b-4e967cb58cbf。",
+  "notes": "出處：11 §8「validate 的 error」〔推得：D110、D257〕；只收五種〔共識：D484 (4)〕，list 名詞原本就不收，record 也不收〔推得：D498 (3)〕。輸出直接寫別的種類是形狀不對，寫入拒絕〔推得：D472〕。Lifecycle、member、狀態不存在見 Rule 01a28417-9ea6-765d-ae6b-4e967cb58cbf。",
   "parent": "01a28472-f081-756f-be33-2c48181bbed8",
   "rank": "aF",
   "statement": [
     {
-      "text": "輸入欄或輸出型別的來源不存在，或種類不對（list 名詞、不是純量）時，寫入照樣成功，validate 報 error、擋 merge。"
+      "text": "決策表的輸入欄和輸出只收 boolean、integer、decimal、money 和 enum 這五種型別。來源不存在，或來源的型別是別的種類時，寫入照樣成功，validate 報 error、擋 merge；輸出直接寫了別的種類時，寫入拒絕。別的型別要先寫成公式或 Predicate，再拿它當欄。"
     }
   ]
 }

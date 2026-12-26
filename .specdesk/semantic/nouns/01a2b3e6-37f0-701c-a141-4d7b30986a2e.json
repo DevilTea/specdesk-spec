@@ -1,0 +1,88 @@
+{
+  "definition": [
+    {
+      "ref": "01a2b312-9968-7397-8716-d7dfe82aada2"
+    },
+    {
+      "text": "的每一列，在例子表的每一欄寫了什麼。"
+    }
+  ],
+  "id": "01a2b3e6-37f0-701c-a141-4d7b30986a2e",
+  "key": "exportCells",
+  "notes": "出處：11 §2「例子表」「值的佔位」〔推得：D250、D328〕〔共識：D472〕。",
+  "title": "要匯出的例子列的格子",
+  "type": {
+    "fields": [
+      {
+        "id": "01a2b3e6-7ea3-777c-a631-e41dc95e8bef",
+        "key": "row",
+        "title": "列",
+        "type": {
+          "type": "text"
+        }
+      },
+      {
+        "id": "01a2b3e6-7ea3-777d-b678-aa4f4570958e",
+        "key": "column",
+        "title": "欄",
+        "type": {
+          "type": "text"
+        }
+      },
+      {
+        "id": "01a2b3e6-7ea3-777e-baba-a530b8e92cb8",
+        "key": "kind",
+        "title": "哪一種欄",
+        "type": {
+          "type": "enum",
+          "values": [
+            {
+              "id": "01a2b3e6-7ea3-777f-98f7-973bcfc6ed27",
+              "title": "輸入欄",
+              "value": "input"
+            },
+            {
+              "id": "01a2b3e6-7ea3-7780-aec4-f884376ddf73",
+              "title": "預期欄",
+              "value": "expected"
+            }
+          ]
+        }
+      },
+      {
+        "id": "01a2b3e6-7ea3-7781-8016-c9aaac9eeaaa",
+        "key": "usedByStep",
+        "title": "有步驟引用這一欄",
+        "type": {
+          "type": "boolean"
+        }
+      },
+      {
+        "id": "01a2b3e6-7ea3-7782-803c-61ec92594317",
+        "key": "written",
+        "title": "這一格寫了什麼",
+        "type": {
+          "type": "enum",
+          "values": [
+            {
+              "id": "01a2b3e6-7ea3-7783-99f3-dc0f5fbf835e",
+              "title": "一個值",
+              "value": "value"
+            },
+            {
+              "id": "01a2b3e6-7ea3-7784-8642-234d2951ebf5",
+              "title": "寫明沒有值（null）",
+              "value": "explicitNone"
+            },
+            {
+              "id": "01a2b3e6-7ea3-7785-a103-8a00d5f373bc",
+              "title": "沒有寫",
+              "value": "nothing"
+            }
+          ]
+        }
+      }
+    ],
+    "type": "list"
+  }
+}

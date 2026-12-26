@@ -1,0 +1,512 @@
+{
+  "demonstrates": [
+    "01a28471-820a-77a6-b805-5c3b9238730b",
+    "01a28472-362b-7475-8218-7cf8bec81a17",
+    "01a2b3e6-37f0-702c-836b-caa18df954c2"
+  ],
+  "examples": {
+    "expects": [
+      {
+        "id": "01a2b3e9-6b7f-720d-9459-97d2d7892fe3",
+        "source": {
+          "predicate": "01a2b3e7-201e-75d4-ae5c-32b07fb28dba"
+        }
+      }
+    ],
+    "inputs": [
+      {
+        "id": "01a2b3e9-6b7f-720b-a282-1432d4d084cf",
+        "source": {
+          "noun": "01a2b3e6-37f0-7026-b6e7-b2e4e9fa9a1a"
+        }
+      },
+      {
+        "id": "01a2b3e9-6b7f-720c-a85f-8873e845b005",
+        "source": {
+          "noun": "01a2b3e6-37f0-7025-8693-82ae16c68399"
+        }
+      }
+    ],
+    "rows": [
+      {
+        "expect": {
+          "01a2b3e9-6b7f-720d-9459-97d2d7892fe3": true
+        },
+        "id": "01a2b3e9-6b80-708d-bc7c-dde591bb6851",
+        "source": "requirement",
+        "title": "沒有寫這一欄，有值",
+        "values": {
+          "01a2b3e9-6b7f-720b-a282-1432d4d084cf": [],
+          "01a2b3e9-6b7f-720c-a85f-8873e845b005": "5"
+        }
+      },
+      {
+        "expect": {
+          "01a2b3e9-6b7f-720d-9459-97d2d7892fe3": true
+        },
+        "id": "01a2b3e9-6b80-708e-98a6-20b1d291bf9e",
+        "source": "requirement",
+        "title": "沒有寫這一欄，沒有值",
+        "values": {
+          "01a2b3e9-6b7f-720b-a282-1432d4d084cf": [],
+          "01a2b3e9-6b7f-720c-a85f-8873e845b005": null
+        }
+      },
+      {
+        "expect": {
+          "01a2b3e9-6b7f-720d-9459-97d2d7892fe3": true
+        },
+        "id": "01a2b3e9-6b80-708f-8a54-7ca53bdb08d5",
+        "source": "requirement",
+        "title": "寫的就是那個值",
+        "values": {
+          "01a2b3e9-6b7f-720b-a282-1432d4d084cf": [
+            {
+              "01a2b3e6-7ea5-734d-ac29-491bda4ed90a": "01a2b3e6-7ea5-734e-987d-539d9e993aa0",
+              "01a2b3e6-7ea5-7352-920a-ac88fa0067f2": "5"
+            }
+          ],
+          "01a2b3e9-6b7f-720c-a85f-8873e845b005": "5"
+        }
+      },
+      {
+        "expect": {
+          "01a2b3e9-6b7f-720d-9459-97d2d7892fe3": false
+        },
+        "id": "01a2b3ee-d5f2-764d-8ce5-878aa2bae4a6",
+        "source": "requirement",
+        "title": "寫的是別的值，輸入比較大",
+        "values": {
+          "01a2b3e9-6b7f-720b-a282-1432d4d084cf": [
+            {
+              "01a2b3e6-7ea5-734d-ac29-491bda4ed90a": "01a2b3e6-7ea5-734e-987d-539d9e993aa0",
+              "01a2b3e6-7ea5-7352-920a-ac88fa0067f2": "5"
+            }
+          ],
+          "01a2b3e9-6b7f-720c-a85f-8873e845b005": "6"
+        }
+      },
+      {
+        "expect": {
+          "01a2b3e9-6b7f-720d-9459-97d2d7892fe3": false
+        },
+        "id": "01a2b3ee-d5f2-764e-bc1f-d95a110adf35",
+        "source": "requirement",
+        "title": "寫的是別的值，輸入比較小",
+        "values": {
+          "01a2b3e9-6b7f-720b-a282-1432d4d084cf": [
+            {
+              "01a2b3e6-7ea5-734d-ac29-491bda4ed90a": "01a2b3e6-7ea5-734e-987d-539d9e993aa0",
+              "01a2b3e6-7ea5-7352-920a-ac88fa0067f2": "5"
+            }
+          ],
+          "01a2b3e9-6b7f-720c-a85f-8873e845b005": "4"
+        }
+      },
+      {
+        "expect": {
+          "01a2b3e9-6b7f-720d-9459-97d2d7892fe3": false
+        },
+        "id": "01a2b3e9-6b80-7091-b19a-6bfcae9ceadf",
+        "source": "requirement",
+        "title": "寫一個值，輸入沒有值",
+        "values": {
+          "01a2b3e9-6b7f-720b-a282-1432d4d084cf": [
+            {
+              "01a2b3e6-7ea5-734d-ac29-491bda4ed90a": "01a2b3e6-7ea5-734e-987d-539d9e993aa0",
+              "01a2b3e6-7ea5-7352-920a-ac88fa0067f2": "5"
+            }
+          ],
+          "01a2b3e9-6b7f-720c-a85f-8873e845b005": null
+        }
+      },
+      {
+        "expect": {
+          "01a2b3e9-6b7f-720d-9459-97d2d7892fe3": true
+        },
+        "id": "01a2b3e9-6b80-7092-aaa8-ef636ac4fbc5",
+        "source": "requirement",
+        "title": "含端點的下界，剛好在上面",
+        "values": {
+          "01a2b3e9-6b7f-720b-a282-1432d4d084cf": [
+            {
+              "01a2b3e6-7ea5-734d-ac29-491bda4ed90a": "01a2b3e6-7ea5-734f-9cdd-5b74c6def576",
+              "01a2b3e6-7ea5-7353-a862-677e59a97873": {
+                "01a2b3e6-7ea5-7354-bc2f-9beda0b2b550": {
+                  "01a2b3e6-7ea5-7355-a9ca-7b91d331ca52": "10",
+                  "01a2b3e6-7ea5-7356-b587-12415c7a1e9d": true
+                }
+              }
+            }
+          ],
+          "01a2b3e9-6b7f-720c-a85f-8873e845b005": "10"
+        }
+      },
+      {
+        "expect": {
+          "01a2b3e9-6b7f-720d-9459-97d2d7892fe3": false
+        },
+        "id": "01a2b3e9-6b80-7093-b3dc-fd139b43c165",
+        "source": "requirement",
+        "title": "含端點的下界，差一",
+        "values": {
+          "01a2b3e9-6b7f-720b-a282-1432d4d084cf": [
+            {
+              "01a2b3e6-7ea5-734d-ac29-491bda4ed90a": "01a2b3e6-7ea5-734f-9cdd-5b74c6def576",
+              "01a2b3e6-7ea5-7353-a862-677e59a97873": {
+                "01a2b3e6-7ea5-7354-bc2f-9beda0b2b550": {
+                  "01a2b3e6-7ea5-7355-a9ca-7b91d331ca52": "10",
+                  "01a2b3e6-7ea5-7356-b587-12415c7a1e9d": true
+                }
+              }
+            }
+          ],
+          "01a2b3e9-6b7f-720c-a85f-8873e845b005": "9"
+        }
+      },
+      {
+        "expect": {
+          "01a2b3e9-6b7f-720d-9459-97d2d7892fe3": false
+        },
+        "id": "01a2b3e9-6b80-7094-a61f-12d8fd6fec72",
+        "source": "requirement",
+        "title": "不含端點的下界，剛好在上面",
+        "values": {
+          "01a2b3e9-6b7f-720b-a282-1432d4d084cf": [
+            {
+              "01a2b3e6-7ea5-734d-ac29-491bda4ed90a": "01a2b3e6-7ea5-734f-9cdd-5b74c6def576",
+              "01a2b3e6-7ea5-7353-a862-677e59a97873": {
+                "01a2b3e6-7ea5-7354-bc2f-9beda0b2b550": {
+                  "01a2b3e6-7ea5-7355-a9ca-7b91d331ca52": "10",
+                  "01a2b3e6-7ea5-7356-b587-12415c7a1e9d": false
+                }
+              }
+            }
+          ],
+          "01a2b3e9-6b7f-720c-a85f-8873e845b005": "10"
+        }
+      },
+      {
+        "expect": {
+          "01a2b3e9-6b7f-720d-9459-97d2d7892fe3": true
+        },
+        "id": "01a2b3e9-6b80-7095-bb7f-e7b569a0f933",
+        "source": "requirement",
+        "title": "不含端點的下界，多一",
+        "values": {
+          "01a2b3e9-6b7f-720b-a282-1432d4d084cf": [
+            {
+              "01a2b3e6-7ea5-734d-ac29-491bda4ed90a": "01a2b3e6-7ea5-734f-9cdd-5b74c6def576",
+              "01a2b3e6-7ea5-7353-a862-677e59a97873": {
+                "01a2b3e6-7ea5-7354-bc2f-9beda0b2b550": {
+                  "01a2b3e6-7ea5-7355-a9ca-7b91d331ca52": "10",
+                  "01a2b3e6-7ea5-7356-b587-12415c7a1e9d": false
+                }
+              }
+            }
+          ],
+          "01a2b3e9-6b7f-720c-a85f-8873e845b005": "11"
+        }
+      },
+      {
+        "expect": {
+          "01a2b3e9-6b7f-720d-9459-97d2d7892fe3": true
+        },
+        "id": "01a2b3e9-6b80-7096-a719-18d3ef3a9607",
+        "source": "requirement",
+        "title": "含端點的上界，剛好在上面",
+        "values": {
+          "01a2b3e9-6b7f-720b-a282-1432d4d084cf": [
+            {
+              "01a2b3e6-7ea5-734d-ac29-491bda4ed90a": "01a2b3e6-7ea5-734f-9cdd-5b74c6def576",
+              "01a2b3e6-7ea5-7353-a862-677e59a97873": {
+                "01a2b3e6-7ea5-7357-b218-a1abd3734a52": {
+                  "01a2b3e6-7ea5-7358-bc5d-b4bf31016c1a": "20",
+                  "01a2b3e6-7ea5-7359-adfb-c77d1f764f2d": true
+                }
+              }
+            }
+          ],
+          "01a2b3e9-6b7f-720c-a85f-8873e845b005": "20"
+        }
+      },
+      {
+        "expect": {
+          "01a2b3e9-6b7f-720d-9459-97d2d7892fe3": false
+        },
+        "id": "01a2b3e9-6b80-7097-81a1-a2a47b1538b1",
+        "source": "requirement",
+        "title": "含端點的上界，多一",
+        "values": {
+          "01a2b3e9-6b7f-720b-a282-1432d4d084cf": [
+            {
+              "01a2b3e6-7ea5-734d-ac29-491bda4ed90a": "01a2b3e6-7ea5-734f-9cdd-5b74c6def576",
+              "01a2b3e6-7ea5-7353-a862-677e59a97873": {
+                "01a2b3e6-7ea5-7357-b218-a1abd3734a52": {
+                  "01a2b3e6-7ea5-7358-bc5d-b4bf31016c1a": "20",
+                  "01a2b3e6-7ea5-7359-adfb-c77d1f764f2d": true
+                }
+              }
+            }
+          ],
+          "01a2b3e9-6b7f-720c-a85f-8873e845b005": "21"
+        }
+      },
+      {
+        "expect": {
+          "01a2b3e9-6b7f-720d-9459-97d2d7892fe3": false
+        },
+        "id": "01a2b3e9-6b80-7098-945b-8df4f349b290",
+        "source": "requirement",
+        "title": "不含端點的上界，剛好在上面",
+        "values": {
+          "01a2b3e9-6b7f-720b-a282-1432d4d084cf": [
+            {
+              "01a2b3e6-7ea5-734d-ac29-491bda4ed90a": "01a2b3e6-7ea5-734f-9cdd-5b74c6def576",
+              "01a2b3e6-7ea5-7353-a862-677e59a97873": {
+                "01a2b3e6-7ea5-7357-b218-a1abd3734a52": {
+                  "01a2b3e6-7ea5-7358-bc5d-b4bf31016c1a": "20",
+                  "01a2b3e6-7ea5-7359-adfb-c77d1f764f2d": false
+                }
+              }
+            }
+          ],
+          "01a2b3e9-6b7f-720c-a85f-8873e845b005": "20"
+        }
+      },
+      {
+        "expect": {
+          "01a2b3e9-6b7f-720d-9459-97d2d7892fe3": true
+        },
+        "id": "01a2b3e9-6b80-7099-b4ed-6bad8cab2001",
+        "source": "requirement",
+        "title": "不含端點的上界，差一",
+        "values": {
+          "01a2b3e9-6b7f-720b-a282-1432d4d084cf": [
+            {
+              "01a2b3e6-7ea5-734d-ac29-491bda4ed90a": "01a2b3e6-7ea5-734f-9cdd-5b74c6def576",
+              "01a2b3e6-7ea5-7353-a862-677e59a97873": {
+                "01a2b3e6-7ea5-7357-b218-a1abd3734a52": {
+                  "01a2b3e6-7ea5-7358-bc5d-b4bf31016c1a": "20",
+                  "01a2b3e6-7ea5-7359-adfb-c77d1f764f2d": false
+                }
+              }
+            }
+          ],
+          "01a2b3e9-6b7f-720c-a85f-8873e845b005": "19"
+        }
+      },
+      {
+        "expect": {
+          "01a2b3e9-6b7f-720d-9459-97d2d7892fe3": true
+        },
+        "id": "01a2b3e9-6b80-709a-9ad2-677ece8a6595",
+        "source": "requirement",
+        "title": "兩邊都寫，在裡面",
+        "values": {
+          "01a2b3e9-6b7f-720b-a282-1432d4d084cf": [
+            {
+              "01a2b3e6-7ea5-734d-ac29-491bda4ed90a": "01a2b3e6-7ea5-734f-9cdd-5b74c6def576",
+              "01a2b3e6-7ea5-7353-a862-677e59a97873": {
+                "01a2b3e6-7ea5-7354-bc2f-9beda0b2b550": {
+                  "01a2b3e6-7ea5-7355-a9ca-7b91d331ca52": "10",
+                  "01a2b3e6-7ea5-7356-b587-12415c7a1e9d": true
+                },
+                "01a2b3e6-7ea5-7357-b218-a1abd3734a52": {
+                  "01a2b3e6-7ea5-7358-bc5d-b4bf31016c1a": "20",
+                  "01a2b3e6-7ea5-7359-adfb-c77d1f764f2d": false
+                }
+              }
+            }
+          ],
+          "01a2b3e9-6b7f-720c-a85f-8873e845b005": "15"
+        }
+      },
+      {
+        "expect": {
+          "01a2b3e9-6b7f-720d-9459-97d2d7892fe3": false
+        },
+        "id": "01a2b3e9-6b80-709b-b7c9-6d2f6c1a5510",
+        "source": "requirement",
+        "title": "區間，輸入沒有值",
+        "values": {
+          "01a2b3e9-6b7f-720b-a282-1432d4d084cf": [
+            {
+              "01a2b3e6-7ea5-734d-ac29-491bda4ed90a": "01a2b3e6-7ea5-734f-9cdd-5b74c6def576",
+              "01a2b3e6-7ea5-7353-a862-677e59a97873": {
+                "01a2b3e6-7ea5-7354-bc2f-9beda0b2b550": {
+                  "01a2b3e6-7ea5-7355-a9ca-7b91d331ca52": "10",
+                  "01a2b3e6-7ea5-7356-b587-12415c7a1e9d": true
+                }
+              }
+            }
+          ],
+          "01a2b3e9-6b7f-720c-a85f-8873e845b005": null
+        }
+      },
+      {
+        "expect": {
+          "01a2b3e9-6b7f-720d-9459-97d2d7892fe3": true
+        },
+        "id": "01a2b3e9-6b80-709c-8313-083f42fd7e80",
+        "source": "requirement",
+        "title": "absent: true，沒有值",
+        "values": {
+          "01a2b3e9-6b7f-720b-a282-1432d4d084cf": [
+            {
+              "01a2b3e6-7ea5-734d-ac29-491bda4ed90a": "01a2b3e6-7ea5-7350-8a6d-a450edfc7410"
+            }
+          ],
+          "01a2b3e9-6b7f-720c-a85f-8873e845b005": null
+        }
+      },
+      {
+        "expect": {
+          "01a2b3e9-6b7f-720d-9459-97d2d7892fe3": false
+        },
+        "id": "01a2b3e9-6b80-709d-be49-3650ef05d536",
+        "source": "requirement",
+        "title": "absent: true，值是 0",
+        "values": {
+          "01a2b3e9-6b7f-720b-a282-1432d4d084cf": [
+            {
+              "01a2b3e6-7ea5-734d-ac29-491bda4ed90a": "01a2b3e6-7ea5-7350-8a6d-a450edfc7410"
+            }
+          ],
+          "01a2b3e9-6b7f-720c-a85f-8873e845b005": "0"
+        }
+      },
+      {
+        "expect": {
+          "01a2b3e9-6b7f-720d-9459-97d2d7892fe3": true
+        },
+        "id": "01a2b3e9-6b80-709e-8949-67a857b181ec",
+        "source": "requirement",
+        "title": "absent: false，值是 0",
+        "values": {
+          "01a2b3e9-6b7f-720b-a282-1432d4d084cf": [
+            {
+              "01a2b3e6-7ea5-734d-ac29-491bda4ed90a": "01a2b3e6-7ea5-7351-82ad-44e8f079e884"
+            }
+          ],
+          "01a2b3e9-6b7f-720c-a85f-8873e845b005": "0"
+        }
+      },
+      {
+        "expect": {
+          "01a2b3e9-6b7f-720d-9459-97d2d7892fe3": false
+        },
+        "id": "01a2b3e9-6b80-709f-b12f-c4764f90713f",
+        "source": "requirement",
+        "title": "absent: false，沒有值",
+        "values": {
+          "01a2b3e9-6b7f-720b-a282-1432d4d084cf": [
+            {
+              "01a2b3e6-7ea5-734d-ac29-491bda4ed90a": "01a2b3e6-7ea5-7351-82ad-44e8f079e884"
+            }
+          ],
+          "01a2b3e9-6b7f-720c-a85f-8873e845b005": null
+        }
+      },
+      {
+        "expect": {
+          "01a2b3e9-6b7f-720d-9459-97d2d7892fe3": true
+        },
+        "id": "01a2b3e9-6b80-70a0-8fb1-fbbd8cb335bb",
+        "source": "requirement",
+        "title": "聯集：沒有值或 5，輸入沒有值",
+        "values": {
+          "01a2b3e9-6b7f-720b-a282-1432d4d084cf": [
+            {
+              "01a2b3e6-7ea5-734d-ac29-491bda4ed90a": "01a2b3e6-7ea5-7350-8a6d-a450edfc7410"
+            },
+            {
+              "01a2b3e6-7ea5-734d-ac29-491bda4ed90a": "01a2b3e6-7ea5-734e-987d-539d9e993aa0",
+              "01a2b3e6-7ea5-7352-920a-ac88fa0067f2": "5"
+            }
+          ],
+          "01a2b3e9-6b7f-720c-a85f-8873e845b005": null
+        }
+      },
+      {
+        "expect": {
+          "01a2b3e9-6b7f-720d-9459-97d2d7892fe3": true
+        },
+        "id": "01a2b3e9-6b80-70a1-93a0-00b2e31683b8",
+        "source": "requirement",
+        "title": "聯集：沒有值或 5，輸入 5",
+        "values": {
+          "01a2b3e9-6b7f-720b-a282-1432d4d084cf": [
+            {
+              "01a2b3e6-7ea5-734d-ac29-491bda4ed90a": "01a2b3e6-7ea5-7350-8a6d-a450edfc7410"
+            },
+            {
+              "01a2b3e6-7ea5-734d-ac29-491bda4ed90a": "01a2b3e6-7ea5-734e-987d-539d9e993aa0",
+              "01a2b3e6-7ea5-7352-920a-ac88fa0067f2": "5"
+            }
+          ],
+          "01a2b3e9-6b7f-720c-a85f-8873e845b005": "5"
+        }
+      },
+      {
+        "expect": {
+          "01a2b3e9-6b7f-720d-9459-97d2d7892fe3": false
+        },
+        "id": "01a2b3e9-6b80-70a2-99ff-49a2d8e67c74",
+        "source": "requirement",
+        "title": "聯集：沒有值或 5，輸入 6",
+        "values": {
+          "01a2b3e9-6b7f-720b-a282-1432d4d084cf": [
+            {
+              "01a2b3e6-7ea5-734d-ac29-491bda4ed90a": "01a2b3e6-7ea5-7350-8a6d-a450edfc7410"
+            },
+            {
+              "01a2b3e6-7ea5-734d-ac29-491bda4ed90a": "01a2b3e6-7ea5-734e-987d-539d9e993aa0",
+              "01a2b3e6-7ea5-7352-920a-ac88fa0067f2": "5"
+            }
+          ],
+          "01a2b3e9-6b7f-720c-a85f-8873e845b005": "6"
+        }
+      }
+    ]
+  },
+  "given": [
+    {
+      "text": [
+        {
+          "text": "規則在「折價」這一欄寫的條件是 "
+        },
+        {
+          "value": "01a2b3e9-6b7f-720b-a282-1432d4d084cf"
+        }
+      ]
+    }
+  ],
+  "id": "01a2b3e6-37f0-702d-ac7f-e6c0afd2533b",
+  "notes": "期望值出自 11 §8「儲存格」（D326、D498 (1)）。",
+  "then": [
+    {
+      "text": [
+        {
+          "text": "這一格成立："
+        },
+        {
+          "value": "01a2b3e9-6b7f-720d-9459-97d2d7892fe3"
+        }
+      ]
+    }
+  ],
+  "title": "一格成不成立",
+  "when": [
+    {
+      "text": [
+        {
+          "text": "拿一組輸入求表，「折價」是 "
+        },
+        {
+          "value": "01a2b3e9-6b7f-720c-a85f-8873e845b005"
+        }
+      ]
+    }
+  ]
+}

@@ -1,11 +1,95 @@
 {
+  "expression": {
+    "predicates": {
+      "01a2b3e7-201f-7507-9a6d-5f19fea4a739": {
+        "key": "columnSourcesAllowed",
+        "predicate": {
+          "as": "a",
+          "holds": {
+            "args": [
+              {
+                "field": "01a2b3e6-7ea4-751c-a55a-518ee561057c",
+                "of": "a"
+              },
+              {
+                "literal": {
+                  "type": "enum",
+                  "value": "01a2b3e6-7ea4-751b-85bc-703739b7a734"
+                }
+              }
+            ],
+            "op": "neq"
+          },
+          "list": "01a2b3e6-37f0-7020-af41-e5c0483b6800",
+          "op": "forall"
+        },
+        "title": "每個欄的來源都是允許的種類"
+      },
+      "01a2b3e7-201f-7508-ac1c-79a63a6a5e78": {
+        "key": "columnSourcesDistinct",
+        "predicate": {
+          "as": "a",
+          "holds": {
+            "args": [
+              {
+                "as": "b",
+                "list": "01a2b3e6-37f0-7020-af41-e5c0483b6800",
+                "op": "count",
+                "where": {
+                  "args": [
+                    {
+                      "args": [
+                        {
+                          "field": "01a2b3e6-7ea4-751c-a55a-518ee561057c",
+                          "of": "b"
+                        },
+                        {
+                          "field": "01a2b3e6-7ea4-751c-a55a-518ee561057c",
+                          "of": "a"
+                        }
+                      ],
+                      "op": "eq"
+                    },
+                    {
+                      "args": [
+                        {
+                          "field": "01a2b3e6-7ea4-751d-b05c-b3aee3a21517",
+                          "of": "b"
+                        },
+                        {
+                          "field": "01a2b3e6-7ea4-751d-b05c-b3aee3a21517",
+                          "of": "a"
+                        }
+                      ],
+                      "op": "eq"
+                    }
+                  ],
+                  "op": "all"
+                }
+              },
+              {
+                "literal": {
+                  "type": "integer",
+                  "value": "1"
+                }
+              }
+            ],
+            "op": "eq"
+          },
+          "list": "01a2b3e6-37f0-7020-af41-e5c0483b6800",
+          "op": "forall"
+        },
+        "title": "沒有兩個欄指向同一個來源"
+      }
+    }
+  },
   "id": "01a28472-f081-7572-97b8-7d2df3906cf5",
-  "notes": "出處：11 §8「寫入時拒絕」〔推得：D250、D326〕、「欄位」（一張表不能有兩個欄指向同一個來源）。",
+  "notes": "出處：11 §8「寫入時拒絕」〔推得：D250、D326〕、「欄位」（一張表不能有兩個欄指向同一個來源）。決策表的輸出和操作是後來加的〔共識：D463、D468〕；操作欄都指向同一個來源，所以一張表最多一個。Predicate 沒有接到寫入的操作，只檢查表自己的欄。",
   "parent": "01a28472-f081-756f-be33-2c48181bbed8",
   "rank": "a2",
   "statement": [
     {
-      "text": "輸入欄的來源不是名詞、公式、Predicate 或 Lifecycle 的 member，或兩個欄指向同一個來源時，寫入拒絕。"
+      "text": "輸入欄的來源不是名詞、公式、Predicate、Lifecycle 的 member、決策表的輸出或錨定的操作，或兩個欄指向同一個來源時，寫入拒絕。"
     }
   ]
 }

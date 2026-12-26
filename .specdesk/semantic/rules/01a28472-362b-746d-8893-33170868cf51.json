@@ -1,11 +1,147 @@
 {
+  "decisionTable": {
+    "hitPolicy": "unique",
+    "id": "01a2b3e7-2041-7248-8619-316d9f61b7be",
+    "infeasible": [
+      {
+        "id": "01a2b3e7-2041-7257-8fa5-8466b0ac1f0b",
+        "when": {
+          "01a2b3e7-2041-7249-82df-0ba8533b74a6": "01a2b3e6-7ea4-751b-85bc-703739b7a734"
+        },
+        "why": [
+          {
+            "text": "別的來源寫不進去，沒有值域可以說。"
+          }
+        ]
+      }
+    ],
+    "inputs": [
+      {
+        "id": "01a2b3e7-2041-7249-82df-0ba8533b74a6",
+        "source": {
+          "noun": "01a2b3e6-37f0-701f-af52-7f13df5e67e8"
+        }
+      }
+    ],
+    "key": "columnDomain",
+    "outputs": [
+      {
+        "id": "01a2b3e7-2041-724a-81d3-849ec561bc8b",
+        "key": "domain",
+        "title": "值域",
+        "type": {
+          "type": "enum",
+          "values": [
+            {
+              "id": "01a2b3e7-2041-724b-aed0-59cc8ce5afba",
+              "title": "名詞的型別和範圍",
+              "value": "nounType"
+            },
+            {
+              "id": "01a2b3e7-2041-724c-9a92-0e52083eb64f",
+              "title": "真和假",
+              "value": "trueFalse"
+            },
+            {
+              "id": "01a2b3e7-2041-724d-8cc6-277d2b271c7d",
+              "title": "公式宣告的型別",
+              "value": "declaredType"
+            },
+            {
+              "id": "01a2b3e7-2041-724e-8e73-adfa20f1dae8",
+              "title": "那個 member 的狀態",
+              "value": "memberStates"
+            },
+            {
+              "id": "01a2b3e7-2041-724f-b6b4-fca149878fae",
+              "title": "那個輸出的型別",
+              "value": "outputType"
+            },
+            {
+              "id": "01a2b3e7-2041-7250-818c-3bc76cff09e4",
+              "title": "這條 Rule 錨定的操作",
+              "value": "anchoredOperations"
+            }
+          ]
+        }
+      }
+    ],
+    "rules": [
+      {
+        "id": "01a2b3e7-2041-7251-ae15-82b92815012e",
+        "key": "noun",
+        "then": {
+          "01a2b3e7-2041-724a-81d3-849ec561bc8b": "01a2b3e7-2041-724b-aed0-59cc8ce5afba"
+        },
+        "when": {
+          "01a2b3e7-2041-7249-82df-0ba8533b74a6": "01a2b3e6-7ea4-7515-b628-c5bdc6349eff"
+        }
+      },
+      {
+        "id": "01a2b3e7-2041-7252-bd29-95e62412633d",
+        "key": "predicate",
+        "then": {
+          "01a2b3e7-2041-724a-81d3-849ec561bc8b": "01a2b3e7-2041-724c-9a92-0e52083eb64f"
+        },
+        "when": {
+          "01a2b3e7-2041-7249-82df-0ba8533b74a6": "01a2b3e6-7ea4-7517-a12d-8b55e864d916"
+        }
+      },
+      {
+        "id": "01a2b3e7-2041-7253-9d5e-482926eb702c",
+        "key": "formula",
+        "then": {
+          "01a2b3e7-2041-724a-81d3-849ec561bc8b": "01a2b3e7-2041-724d-8cc6-277d2b271c7d"
+        },
+        "when": {
+          "01a2b3e7-2041-7249-82df-0ba8533b74a6": "01a2b3e6-7ea4-7516-9d45-03e1b017e406"
+        }
+      },
+      {
+        "id": "01a2b3e7-2041-7254-a978-83d256a72c51",
+        "key": "lifecycle",
+        "then": {
+          "01a2b3e7-2041-724a-81d3-849ec561bc8b": "01a2b3e7-2041-724e-8e73-adfa20f1dae8"
+        },
+        "when": {
+          "01a2b3e7-2041-7249-82df-0ba8533b74a6": "01a2b3e6-7ea4-7518-919f-bc3467f51c61"
+        }
+      },
+      {
+        "id": "01a2b3e7-2041-7255-84f0-84748e695c30",
+        "key": "output",
+        "then": {
+          "01a2b3e7-2041-724a-81d3-849ec561bc8b": "01a2b3e7-2041-724f-b6b4-fca149878fae"
+        },
+        "when": {
+          "01a2b3e7-2041-7249-82df-0ba8533b74a6": "01a2b3e6-7ea4-7519-993e-ce381c37922c"
+        },
+        "why": [
+          {
+            "text": "不看那張表實際給不給得出每個值（D468）。"
+          }
+        ]
+      },
+      {
+        "id": "01a2b3e7-2041-7256-bf40-4d031bb11754",
+        "key": "operation",
+        "then": {
+          "01a2b3e7-2041-724a-81d3-849ec561bc8b": "01a2b3e7-2041-7250-818c-3bc76cff09e4"
+        },
+        "when": {
+          "01a2b3e7-2041-7249-82df-0ba8533b74a6": "01a2b3e6-7ea4-751a-86d8-88e01b7308c8"
+        }
+      }
+    ],
+    "title": "輸入欄的值域"
+  },
   "id": "01a28472-362b-746d-8893-33170868cf51",
-  "notes": "出處：11 §8 編譯的結果是完全具體的 bedrock 輸入〔推得：D325、D343、D344〕（名詞的型別內嵌、Predicate 欄是 boolean、公式欄是公式宣告的型別、Lifecycle 欄是以狀態 ID 衍生名稱為值的 enum），數值欄的 min、max〔推得：D326、D343〕。",
+  "notes": "出處：11 §8 編譯的結果是完全具體的 bedrock 輸入〔推得：D325、D343、D344〕（名詞的型別內嵌、Predicate 欄是 boolean、公式欄是公式宣告的型別、Lifecycle 欄是以狀態 ID 衍生名稱為值的 enum），數值欄的 min、max〔推得：D326、D343〕。決策表的輸出〔共識：D468 (2)〕、操作〔共識：D489 (2)〕、沒有值〔推得：D498 (1)〕。",
   "parent": "01a28472-362b-746a-b839-00b3a82c1ce7",
   "rank": "a2",
   "statement": [
     {
-      "text": "輸入欄的值域來自它的來源：名詞照它的型別和範圍，Predicate 是真和假，公式照它宣告的型別，Lifecycle 欄是那個 member 的狀態；型別沒有寫 min 或 max 的一邊延伸到無限大。"
+      "text": "輸入欄的值域來自它的來源：名詞照它的型別和範圍，Predicate 是真和假，公式照它宣告的型別，Lifecycle 欄是那個 member 的狀態，決策表的輸出照那個輸出的型別，操作欄是這條 Rule 錨定的操作。來源可以沒有值時，值域多一個「沒有值」。型別沒有寫 min 或 max 的一邊延伸到無限大。"
     }
   ]
 }

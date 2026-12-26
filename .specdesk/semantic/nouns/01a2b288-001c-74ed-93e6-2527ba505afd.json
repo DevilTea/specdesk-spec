@@ -1,7 +1,7 @@
 {
   "definition": [
     {
-      "text": "整份改寫 Feature 時，data 裡寫的所屬的章；沒有寫這個欄位時沒有值。"
+      "text": "整份改寫 Feature 時，data 裡寫的 chapter 欄位。沒有寫這個欄位時整筆沒有值；寫了 null 時，裡面的章沒有值，意思是未分章。"
     }
   ],
   "id": "01a2b288-001c-74ed-93e6-2527ba505afd",
@@ -9,7 +9,18 @@
   "notes": "出處：11 §6「章」的 MCP〔共識：D460〕；owner 2026-12-26 決定（specdesk#347）。",
   "title": "data 裡寫的 chapter",
   "type": {
+    "fields": [
+      {
+        "id": "01a2b3e6-7ea4-7513-958e-84799f794664",
+        "key": "chapter",
+        "title": "寫的章的 ID；寫 null 時沒有值",
+        "type": {
+          "optional": true,
+          "type": "text"
+        }
+      }
+    ],
     "optional": true,
-    "type": "text"
+    "type": "record"
   }
 }

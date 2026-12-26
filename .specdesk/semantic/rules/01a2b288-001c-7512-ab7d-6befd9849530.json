@@ -37,6 +37,51 @@
                 {
                   "args": [
                     {
+                      "args": [
+                        {
+                          "follow": [
+                            "01a2b3e6-7ea4-7513-958e-84799f794664"
+                          ],
+                          "noun": "01a2b288-001c-74ed-93e6-2527ba505afd"
+                        }
+                      ],
+                      "op": "isPresent"
+                    }
+                  ],
+                  "op": "not"
+                },
+                {
+                  "args": [
+                    {
+                      "args": [
+                        {
+                          "noun": "01a2b312-9968-7388-ab84-671d9e2c7237"
+                        }
+                      ],
+                      "op": "isPresent"
+                    }
+                  ],
+                  "op": "not"
+                }
+              ],
+              "op": "all"
+            },
+            {
+              "args": [
+                {
+                  "args": [
+                    {
+                      "follow": [
+                        "01a2b3e6-7ea4-7513-958e-84799f794664"
+                      ],
+                      "noun": "01a2b288-001c-74ed-93e6-2527ba505afd"
+                    }
+                  ],
+                  "op": "isPresent"
+                },
+                {
+                  "args": [
+                    {
                       "noun": "01a2b312-9968-7388-ab84-671d9e2c7237"
                     }
                   ],
@@ -45,6 +90,9 @@
                 {
                   "args": [
                     {
+                      "follow": [
+                        "01a2b3e6-7ea4-7513-958e-84799f794664"
+                      ],
                       "noun": "01a2b288-001c-74ed-93e6-2527ba505afd"
                     },
                     {
@@ -64,12 +112,12 @@
     }
   },
   "id": "01a2b288-001c-7512-ab7d-6befd9849530",
-  "notes": "出處：11 §6「章」的 MCP〔共識：D460〕（比照 Rule 的 parent）；相同就接受、不同才拒絕：owner 2026-12-26 決定（specdesk#347）。讀出來的 Feature 帶著 chapter，改了別的欄位就能原樣寫回。Predicate 不成立時整批拒絕，和其他存不成的問題一樣，見 Rule 01a28417-9ea6-7657-bc78-f2b353a46510。",
+  "notes": "出處：11 §6「章」的 MCP〔共識：D460〕（比照 Rule 的 parent）；相同就接受、不同才拒絕：owner 2026-12-26 決定（specdesk#347）。讀出來的 Feature 帶著 chapter，改了別的欄位就能原樣寫回。寫 null 是說未分章，和沒有寫這個欄位不同。Predicate 不成立時整批拒絕，和其他存不成的問題一樣，見 Rule 01a28417-9ea6-7657-bc78-f2b353a46510。",
   "parent": "01a2b288-001c-7507-8877-22157bdfcb9d",
   "rank": "aA",
   "statement": [
     {
-      "text": "只有 move 能改 Feature 所屬的章：整份改寫 Feature 時保留原本的章和 rank；data 帶的 chapter 和現在的相同就接受，不同時寫入拒絕。"
+      "text": "只有 move 能改 Feature 所屬的章：整份改寫 Feature 時保留原本的章和 rank；data 帶的 chapter 和現在的相同就接受，不同時寫入拒絕，在某一章裡卻寫成 null 也是不同。"
     }
   ]
 }

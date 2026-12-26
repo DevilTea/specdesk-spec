@@ -148,16 +148,84 @@
           "op": "all"
         },
         "title": "Lifecycle 和選到的情境有關"
+      },
+      "01a2b3e7-201e-75d2-ab04-d93963046aa7": {
+        "key": "operationUsedBySelected",
+        "predicate": {
+          "args": [
+            {
+              "args": [
+                {
+                  "noun": "01a2b288-001c-74fb-9b9d-e934bd2d4b59"
+                }
+              ],
+              "op": "isPresent"
+            },
+            {
+              "as": "d",
+              "holds": {
+                "args": [
+                  {
+                    "args": [
+                      {
+                        "field": "01a2b288-07a2-71f4-ba5f-670c47786851",
+                        "of": "d"
+                      },
+                      {
+                        "noun": "01a2b288-001c-74fb-9b9d-e934bd2d4b59"
+                      }
+                    ],
+                    "op": "eq"
+                  },
+                  {
+                    "args": [
+                      {
+                        "field": "01a2b288-07a2-71f6-9382-c300f6bdf1ae",
+                        "of": "d"
+                      },
+                      {
+                        "noun": "01a2b288-001c-74fa-8894-127ab5acb9bf"
+                      }
+                    ],
+                    "op": "eq"
+                  },
+                  {
+                    "args": [
+                      {
+                        "field": "01a2b288-07a2-71f5-8f38-67b1b6928737",
+                        "of": "d"
+                      },
+                      [
+                        {
+                          "literal": {
+                            "type": "enum",
+                            "value": "01a2b3e6-7ea4-7514-9ebf-7663a1d0490f"
+                          }
+                        }
+                      ]
+                    ],
+                    "op": "in"
+                  }
+                ],
+                "op": "all"
+              },
+              "list": "01a2b288-001c-74f9-95eb-7da6175bb399",
+              "op": "exists"
+            }
+          ],
+          "op": "all"
+        },
+        "title": "操作和選到的情境有關"
       }
     }
   },
   "id": "01a2b288-001c-7530-98e9-9d89188bf1d5",
-  "notes": "出處：11 §6「Feature 頁」和情境有關的判斷〔共識：D457〕。Lifecycle 怎樣算有關，D457 只寫把情境走的路徑上色，這裡照它列在頁上的理由（eventPath 和例子表狀態欄，D460）〔推得：D457、D460〕。",
+  "notes": "出處：11 §6「Feature 頁」和情境有關的判斷〔共識：D457〕。Lifecycle 怎樣算有關，D457 只寫把情境走的路徑上色，這裡照它列在頁上的理由（eventPath 和例子表狀態欄，D460）〔推得：D457、D460〕。測試的操作：owner 2026-12-26 決定（specdesk#347）。",
   "parent": "01a2b288-001c-7526-b9b6-c99da920b8b2",
   "rank": "a9",
   "statement": [
     {
-      "text": "選了一個情境之後，它的步驟和例子表的欄引用的名詞算和它有關，它的 eventPath 和例子表狀態欄指到的 Lifecycle 算和它有關。"
+      "text": "選了一個情境之後，它的步驟和例子表的欄引用的名詞、它的 eventPath 和例子表狀態欄指到的 Lifecycle，和它測試的操作，算和它有關。"
     }
   ]
 }

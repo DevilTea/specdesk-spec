@@ -1,0 +1,152 @@
+{
+  "demonstrates": [
+    "01a2b3e6-37f0-702a-a213-f07201f9f886"
+  ],
+  "examples": {
+    "expects": [
+      {
+        "id": "01a2b3e9-6b7f-7206-9c57-0ce18a665ae1",
+        "source": {
+          "formula": "01a2b3e7-201e-75d3-ab26-69b082154b25"
+        }
+      }
+    ],
+    "inputs": [
+      {
+        "id": "01a2b3e9-6b7f-7204-9072-6a5c53df3619",
+        "source": {
+          "noun": "01a2b3e6-37f0-7027-815a-c506180148c2"
+        }
+      },
+      {
+        "id": "01a2b3e9-6b7f-7205-acfc-4e61795cd5ef",
+        "source": {
+          "noun": "01a2b3e6-37f0-7028-90c4-e0c8e89cf300"
+        }
+      }
+    ],
+    "rows": [
+      {
+        "expect": {
+          "01a2b3e9-6b7f-7206-9c57-0ce18a665ae1": []
+        },
+        "id": "01a2b3e9-6b7f-7207-b350-84626a7ea36e",
+        "source": "requirement",
+        "title": "每個值都有規則",
+        "values": {
+          "01a2b3e9-6b7f-7204-9072-6a5c53df3619": [
+            "low",
+            "high"
+          ],
+          "01a2b3e9-6b7f-7205-acfc-4e61795cd5ef": [
+            "low",
+            "high"
+          ]
+        }
+      },
+      {
+        "expect": {
+          "01a2b3e9-6b7f-7206-9c57-0ce18a665ae1": [
+            "none"
+          ]
+        },
+        "id": "01a2b3e9-6b7f-7208-ada7-c7aa3541ee82",
+        "source": "requirement",
+        "title": "上游沒有一條規則給 none，下游還是要回答",
+        "values": {
+          "01a2b3e9-6b7f-7204-9072-6a5c53df3619": [
+            "none",
+            "low",
+            "high"
+          ],
+          "01a2b3e9-6b7f-7205-acfc-4e61795cd5ef": [
+            "low",
+            "high"
+          ]
+        }
+      },
+      {
+        "expect": {
+          "01a2b3e9-6b7f-7206-9c57-0ce18a665ae1": []
+        },
+        "id": "01a2b3e9-6b7f-7209-9633-690c7e84c771",
+        "source": "requirement",
+        "title": "none 宣告成不可能的組合",
+        "values": {
+          "01a2b3e9-6b7f-7204-9072-6a5c53df3619": [
+            "none",
+            "low",
+            "high"
+          ],
+          "01a2b3e9-6b7f-7205-acfc-4e61795cd5ef": [
+            "none",
+            "low",
+            "high"
+          ]
+        }
+      },
+      {
+        "expect": {
+          "01a2b3e9-6b7f-7206-9c57-0ce18a665ae1": []
+        },
+        "id": "01a2b3e9-6b7f-720a-b53f-1807c8801fb9",
+        "source": "derived",
+        "title": "下游多寫了型別沒有的值，不影響缺口",
+        "values": {
+          "01a2b3e9-6b7f-7204-9072-6a5c53df3619": [
+            "low"
+          ],
+          "01a2b3e9-6b7f-7205-acfc-4e61795cd5ef": [
+            "low",
+            "high"
+          ]
+        }
+      }
+    ]
+  },
+  "given": [
+    {
+      "text": [
+        {
+          "text": "上游的輸出 level 的型別有 "
+        },
+        {
+          "value": "01a2b3e9-6b7f-7204-9072-6a5c53df3619"
+        },
+        {
+          "text": "，下游的表回答了 "
+        },
+        {
+          "value": "01a2b3e9-6b7f-7205-acfc-4e61795cd5ef"
+        }
+      ]
+    }
+  ],
+  "id": "01a2b3e6-37f0-702b-bfc5-3e65bcc290ab",
+  "notes": "期望值出自 11 §8〔共識：D468 (2)〕。",
+  "then": [
+    {
+      "text": [
+        {
+          "text": "沒有回答的值是 "
+        },
+        {
+          "value": "01a2b3e9-6b7f-7206-9c57-0ce18a665ae1"
+        },
+        {
+          "text": "，有的話是缺口"
+        }
+      ]
+    }
+  ],
+  "title": "下游的表要回答上游型別的每個值",
+  "when": [
+    {
+      "text": [
+        {
+          "text": "檢查下游的表"
+        }
+      ]
+    }
+  ]
+}

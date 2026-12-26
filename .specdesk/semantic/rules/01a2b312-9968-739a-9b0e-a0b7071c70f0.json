@@ -42,19 +42,82 @@
           },
           "op": "collect",
           "where": {
-            "args": [
-              {
-                "field": "01a2b312-b3ba-72be-bfe1-484c112ec95d",
-                "of": "r"
-              },
-              {
-                "literal": {
-                  "type": "boolean",
-                  "value": true
+            "as": "c",
+            "holds": {
+              "args": [
+                {
+                  "args": [
+                    {
+                      "field": "01a2b3e6-7ea3-777c-a631-e41dc95e8bef",
+                      "of": "c"
+                    },
+                    {
+                      "field": "01a2b312-b3ba-72bd-8c5f-3076d77a9639",
+                      "of": "r"
+                    }
+                  ],
+                  "op": "eq"
+                },
+                {
+                  "args": [
+                    {
+                      "args": [
+                        {
+                          "field": "01a2b3e6-7ea3-7782-803c-61ec92594317",
+                          "of": "c"
+                        },
+                        {
+                          "literal": {
+                            "type": "enum",
+                            "value": "01a2b3e6-7ea3-7785-a103-8a00d5f373bc"
+                          }
+                        }
+                      ],
+                      "op": "eq"
+                    },
+                    {
+                      "args": [
+                        {
+                          "args": [
+                            {
+                              "field": "01a2b3e6-7ea3-777e-baba-a530b8e92cb8",
+                              "of": "c"
+                            },
+                            {
+                              "literal": {
+                                "type": "enum",
+                                "value": "01a2b3e6-7ea3-777f-98f7-973bcfc6ed27"
+                              }
+                            }
+                          ],
+                          "op": "eq"
+                        },
+                        {
+                          "args": [
+                            {
+                              "field": "01a2b3e6-7ea3-7781-8016-c9aaac9eeaaa",
+                              "of": "c"
+                            },
+                            {
+                              "literal": {
+                                "type": "boolean",
+                                "value": true
+                              }
+                            }
+                          ],
+                          "op": "eq"
+                        }
+                      ],
+                      "op": "any"
+                    }
+                  ],
+                  "op": "all"
                 }
-              }
-            ],
-            "op": "eq"
+              ],
+              "op": "all"
+            },
+            "list": "01a2b3e6-37f0-701c-a141-4d7b30986a2e",
+            "op": "exists"
           }
         },
         "key": "exportRowsMissingValues",
@@ -70,23 +133,63 @@
         "predicate": {
           "args": [
             {
-              "as": "r",
+              "as": "c",
               "holds": {
                 "args": [
                   {
-                    "field": "01a2b312-b3ba-72be-bfe1-484c112ec95d",
-                    "of": "r"
+                    "args": [
+                      {
+                        "field": "01a2b3e6-7ea3-7782-803c-61ec92594317",
+                        "of": "c"
+                      },
+                      {
+                        "literal": {
+                          "type": "enum",
+                          "value": "01a2b3e6-7ea3-7785-a103-8a00d5f373bc"
+                        }
+                      }
+                    ],
+                    "op": "eq"
                   },
                   {
-                    "literal": {
-                      "type": "boolean",
-                      "value": true
-                    }
+                    "args": [
+                      {
+                        "args": [
+                          {
+                            "field": "01a2b3e6-7ea3-777e-baba-a530b8e92cb8",
+                            "of": "c"
+                          },
+                          {
+                            "literal": {
+                              "type": "enum",
+                              "value": "01a2b3e6-7ea3-777f-98f7-973bcfc6ed27"
+                            }
+                          }
+                        ],
+                        "op": "eq"
+                      },
+                      {
+                        "args": [
+                          {
+                            "field": "01a2b3e6-7ea3-7781-8016-c9aaac9eeaaa",
+                            "of": "c"
+                          },
+                          {
+                            "literal": {
+                              "type": "boolean",
+                              "value": true
+                            }
+                          }
+                        ],
+                        "op": "eq"
+                      }
+                    ],
+                    "op": "any"
                   }
                 ],
-                "op": "eq"
+                "op": "all"
               },
-              "list": "01a2b312-9968-7397-8716-d7dfe82aada2",
+              "list": "01a2b3e6-37f0-701c-a141-4d7b30986a2e",
               "op": "exists"
             }
           ],
@@ -97,12 +200,12 @@
     }
   },
   "id": "01a2b312-9968-739a-9b0e-a0b7071c70f0",
-  "notes": "出處：owner 2026-12-26 決定（specdesk#347）。缺值可以先存著，到 merge 才擋（D472），所以在變更集裡匯出會碰到。匯出的檔案會被當成完整的例子，少幾列不容易發現。因為別的原因拒絕時，缺值的列是空的。",
+  "notes": "出處：owner 2026-12-26 決定（specdesk#347）。缺值可以先存著，到 merge 才擋（D472），所以在變更集裡匯出會碰到。匯出的檔案會被當成完整的例子，少幾列不容易發現。輸入欄一定要有值，步驟引用的預期欄要拿來換掉佔位（Rule 01a28439-d0c1-7338-8d35-5de6e71747a6）；null 照寫成 null（Rule 01a2b21d-76e9-7317-9282-534475a0ac79）。因為別的原因拒絕時，缺值的列是空的。",
   "parent": "01a28439-d0c1-732d-b487-2e4db0ff8ec2",
   "rank": "a5V",
   "statement": [
     {
-      "text": "匯出範圍內有例子列缺少匯出要用的值時，整個匯出拒絕，不產生檔案，並列出缺值的列。"
+      "text": "匯出範圍內有例子列缺少匯出要用的值時，整個匯出拒絕，不產生檔案，並列出缺值的列。匯出要用的是輸入欄的值，和步驟引用的預期欄的值；寫明沒有值（null）的不算缺。"
     }
   ]
 }

@@ -1,4 +1,74 @@
 {
+  "expression": {
+    "predicates": {
+      "01a2b3e7-201f-7509-963e-f75c74b4e8b2": {
+        "key": "columnNamesClear",
+        "predicate": {
+          "as": "a",
+          "holds": {
+            "args": [
+              {
+                "args": [
+                  {
+                    "field": "01a2b3e6-7ea4-751f-80fb-e3e7606471bf",
+                    "of": "a"
+                  },
+                  {
+                    "literal": {
+                      "type": "boolean",
+                      "value": false
+                    }
+                  }
+                ],
+                "op": "eq"
+              },
+              {
+                "args": [
+                  {
+                    "as": "b",
+                    "list": "01a2b3e6-37f0-7020-af41-e5c0483b6800",
+                    "op": "count",
+                    "where": {
+                      "args": [
+                        {
+                          "arg": {
+                            "field": "01a2b3e6-7ea4-751e-9479-ef2e605464f1",
+                            "of": "b"
+                          },
+                          "letters": "ascii",
+                          "op": "foldCase"
+                        },
+                        {
+                          "arg": {
+                            "field": "01a2b3e6-7ea4-751e-9479-ef2e605464f1",
+                            "of": "a"
+                          },
+                          "letters": "ascii",
+                          "op": "foldCase"
+                        }
+                      ],
+                      "op": "eq"
+                    }
+                  },
+                  {
+                    "literal": {
+                      "type": "integer",
+                      "value": "1"
+                    }
+                  }
+                ],
+                "op": "eq"
+              }
+            ],
+            "op": "any"
+          },
+          "list": "01a2b3e6-37f0-7020-af41-e5c0483b6800",
+          "op": "forall"
+        },
+        "title": "用名稱寫的欄沒有和別的欄同名"
+      }
+    }
+  },
   "id": "01a28472-f081-7573-9272-95f0d04f13e5",
   "notes": "出處：11 §8「寫入時拒絕」〔共識：D377〕（修訂原本的「兩個欄同一個顯示名稱」）。例如名詞 setup 和 Lifecycle 的 member setup 都用名稱寫在同一張表時拒絕。例子表的欄照同一條（Rule 01a2843a-f368-7694-b388-f17457eae150）。",
   "parent": "01a28472-f081-756f-be33-2c48181bbed8",

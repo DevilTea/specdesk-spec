@@ -1,0 +1,134 @@
+{
+  "definition": [
+    {
+      "text": "一條"
+    },
+    {
+      "ref": "01a28471-820a-778e-9dcc-279edb21c877"
+    },
+    {
+      "text": "在一欄寫的條件；寫成陣列時有好幾項，符合一項就算。沒有寫這一欄時是空的。"
+    }
+  ],
+  "id": "01a2b3e6-37f0-7026-b6e7-b2e4e9fa9a1a",
+  "key": "cellAlternatives",
+  "notes": "出處：11 §8「儲存格」〔推得：D326、D358、D359、D498 (1)〕。空的陣列寫不進去（Rule 01a28472-f081-7576-b4c8-ad307a6f49cf），所以空的只表示沒有寫這一欄。",
+  "title": "儲存格寫的條件",
+  "type": {
+    "fields": [
+      {
+        "id": "01a2b3e6-7ea5-734d-ac29-491bda4ed90a",
+        "key": "form",
+        "title": "哪一種寫法",
+        "type": {
+          "type": "enum",
+          "values": [
+            {
+              "id": "01a2b3e6-7ea5-734e-987d-539d9e993aa0",
+              "title": "一個值",
+              "value": "value"
+            },
+            {
+              "id": "01a2b3e6-7ea5-734f-9cdd-5b74c6def576",
+              "title": "區間",
+              "value": "interval"
+            },
+            {
+              "id": "01a2b3e6-7ea5-7350-8a6d-a450edfc7410",
+              "title": "{ absent: true }：沒有值",
+              "value": "absent"
+            },
+            {
+              "id": "01a2b3e6-7ea5-7351-82ad-44e8f079e884",
+              "title": "{ absent: false }：有值，不管多少",
+              "value": "present"
+            }
+          ]
+        }
+      },
+      {
+        "id": "01a2b3e6-7ea5-7352-920a-ac88fa0067f2",
+        "key": "value",
+        "title": "寫的那個值",
+        "type": {
+          "onlyIf": {
+            "01a2b3e6-7ea5-734d-ac29-491bda4ed90a": [
+              "01a2b3e6-7ea5-734e-987d-539d9e993aa0"
+            ]
+          },
+          "type": "integer"
+        }
+      },
+      {
+        "id": "01a2b3e6-7ea5-7353-a862-677e59a97873",
+        "key": "interval",
+        "title": "寫的區間",
+        "type": {
+          "fields": [
+            {
+              "id": "01a2b3e6-7ea5-7354-bc2f-9beda0b2b550",
+              "key": "lower",
+              "title": "下界；沒有寫就沒有值",
+              "type": {
+                "fields": [
+                  {
+                    "id": "01a2b3e6-7ea5-7355-a9ca-7b91d331ca52",
+                    "key": "at",
+                    "title": "端點",
+                    "type": {
+                      "type": "integer"
+                    }
+                  },
+                  {
+                    "id": "01a2b3e6-7ea5-7356-b587-12415c7a1e9d",
+                    "key": "inclusive",
+                    "title": "含端點（gte 或 lte）",
+                    "type": {
+                      "type": "boolean"
+                    }
+                  }
+                ],
+                "optional": true,
+                "type": "record"
+              }
+            },
+            {
+              "id": "01a2b3e6-7ea5-7357-b218-a1abd3734a52",
+              "key": "upper",
+              "title": "上界；沒有寫就沒有值",
+              "type": {
+                "fields": [
+                  {
+                    "id": "01a2b3e6-7ea5-7358-bc5d-b4bf31016c1a",
+                    "key": "at",
+                    "title": "端點",
+                    "type": {
+                      "type": "integer"
+                    }
+                  },
+                  {
+                    "id": "01a2b3e6-7ea5-7359-adfb-c77d1f764f2d",
+                    "key": "inclusive",
+                    "title": "含端點（gte 或 lte）",
+                    "type": {
+                      "type": "boolean"
+                    }
+                  }
+                ],
+                "optional": true,
+                "type": "record"
+              }
+            }
+          ],
+          "onlyIf": {
+            "01a2b3e6-7ea5-734d-ac29-491bda4ed90a": [
+              "01a2b3e6-7ea5-734f-9cdd-5b74c6def576"
+            ]
+          },
+          "type": "record"
+        }
+      }
+    ],
+    "type": "list"
+  }
+}

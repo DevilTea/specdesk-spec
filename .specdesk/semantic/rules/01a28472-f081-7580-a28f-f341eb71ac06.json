@@ -1,11 +1,177 @@
 {
+  "decisionTable": {
+    "hitPolicy": "unique",
+    "id": "01a2b3e7-2041-7262-be04-d8452b04796b",
+    "inputs": [
+      {
+        "id": "01a2b3e7-2041-7263-bfc7-a1c2c761a97f",
+        "source": {
+          "noun": "01a2b3e6-37f0-7022-9471-10eb8320719d"
+        }
+      },
+      {
+        "id": "01a2b3e7-2041-7264-baab-4d5b14901520",
+        "source": {
+          "noun": "01a2b3e6-37f0-7024-860b-489bbb7e3f11"
+        }
+      },
+      {
+        "id": "01a2b3e7-2041-7265-9c62-6e6a856457ed",
+        "source": {
+          "noun": "01a2b3e6-37f0-7023-9887-c891809e8997"
+        }
+      }
+    ],
+    "key": "cellCheck",
+    "outputs": [
+      {
+        "id": "01a2b3e7-2041-7266-819e-3cb6df0da4f2",
+        "key": "result",
+        "title": "結果",
+        "type": {
+          "type": "enum",
+          "values": [
+            {
+              "id": "01a2b3e7-2041-7267-b8eb-5482e60a5ce9",
+              "title": "可以",
+              "value": "accepted"
+            },
+            {
+              "id": "01a2b3e7-2041-7268-b68b-d2e29d1cb50a",
+              "title": "照樣寫入，validate 報 error、擋 merge",
+              "value": "validateError"
+            }
+          ]
+        }
+      }
+    ],
+    "rules": [
+      {
+        "id": "01a2b3e7-2041-7269-a040-1ac876f735b6",
+        "key": "absentAllowed",
+        "then": {
+          "01a2b3e7-2041-7266-819e-3cb6df0da4f2": "01a2b3e7-2041-7267-b8eb-5482e60a5ce9"
+        },
+        "when": {
+          "01a2b3e7-2041-7264-baab-4d5b14901520": "01a2b3e6-7ea4-752d-b7e8-a6feafa49dfd",
+          "01a2b3e7-2041-7265-9c62-6e6a856457ed": true
+        }
+      },
+      {
+        "id": "01a2b3e7-2041-726a-ac66-bc2edacaea10",
+        "key": "absentNever",
+        "then": {
+          "01a2b3e7-2041-7266-819e-3cb6df0da4f2": "01a2b3e7-2041-7268-b68b-d2e29d1cb50a"
+        },
+        "when": {
+          "01a2b3e7-2041-7264-baab-4d5b14901520": "01a2b3e6-7ea4-752d-b7e8-a6feafa49dfd",
+          "01a2b3e7-2041-7265-9c62-6e6a856457ed": false
+        },
+        "why": [
+          {
+            "text": "來源一定有值，這個條件沒有意義（D498）。"
+          }
+        ]
+      },
+      {
+        "id": "01a2b3e7-2041-726b-bed6-d951f18998e3",
+        "key": "boolean",
+        "then": {
+          "01a2b3e7-2041-7266-819e-3cb6df0da4f2": "01a2b3e7-2041-7267-b8eb-5482e60a5ce9"
+        },
+        "when": {
+          "01a2b3e7-2041-7263-bfc7-a1c2c761a97f": "01a2b3e6-7ea4-7523-ab70-892d40a4a91e",
+          "01a2b3e7-2041-7264-baab-4d5b14901520": "01a2b3e6-7ea4-7526-9518-6ea83d5fda1f"
+        }
+      },
+      {
+        "id": "01a2b3e7-2041-726c-a199-ea0b8a4fdd31",
+        "key": "notBoolean",
+        "then": {
+          "01a2b3e7-2041-7266-819e-3cb6df0da4f2": "01a2b3e7-2041-7268-b68b-d2e29d1cb50a"
+        },
+        "when": {
+          "01a2b3e7-2041-7263-bfc7-a1c2c761a97f": "01a2b3e6-7ea4-7523-ab70-892d40a4a91e",
+          "01a2b3e7-2041-7264-baab-4d5b14901520": [
+            "01a2b3e6-7ea4-7527-bf52-bd260d829e2e",
+            "01a2b3e6-7ea4-7528-a80c-244c4797f701",
+            "01a2b3e6-7ea4-7529-933c-f8d8bd1b67e8",
+            "01a2b3e6-7ea4-752a-b467-123164094408",
+            "01a2b3e6-7ea4-752b-86e3-18c48176e528",
+            "01a2b3e6-7ea4-752c-b468-6f7e8aa590b8"
+          ]
+        }
+      },
+      {
+        "id": "01a2b3e7-2041-726d-a197-0d932f770f56",
+        "key": "choice",
+        "then": {
+          "01a2b3e7-2041-7266-819e-3cb6df0da4f2": "01a2b3e7-2041-7267-b8eb-5482e60a5ce9"
+        },
+        "when": {
+          "01a2b3e7-2041-7263-bfc7-a1c2c761a97f": "01a2b3e6-7ea4-7524-b1a9-b6b9ffb84e87",
+          "01a2b3e7-2041-7264-baab-4d5b14901520": "01a2b3e6-7ea4-7527-bf52-bd260d829e2e"
+        }
+      },
+      {
+        "id": "01a2b3e7-2041-726e-a7c6-d1816910a941",
+        "key": "notChoice",
+        "then": {
+          "01a2b3e7-2041-7266-819e-3cb6df0da4f2": "01a2b3e7-2041-7268-b68b-d2e29d1cb50a"
+        },
+        "when": {
+          "01a2b3e7-2041-7263-bfc7-a1c2c761a97f": "01a2b3e6-7ea4-7524-b1a9-b6b9ffb84e87",
+          "01a2b3e7-2041-7264-baab-4d5b14901520": [
+            "01a2b3e6-7ea4-7526-9518-6ea83d5fda1f",
+            "01a2b3e6-7ea4-7528-a80c-244c4797f701",
+            "01a2b3e6-7ea4-7529-933c-f8d8bd1b67e8",
+            "01a2b3e6-7ea4-752a-b467-123164094408",
+            "01a2b3e6-7ea4-752b-86e3-18c48176e528",
+            "01a2b3e6-7ea4-752c-b468-6f7e8aa590b8"
+          ]
+        }
+      },
+      {
+        "id": "01a2b3e7-2041-726f-883c-c9c880f14b9e",
+        "key": "number",
+        "then": {
+          "01a2b3e7-2041-7266-819e-3cb6df0da4f2": "01a2b3e7-2041-7267-b8eb-5482e60a5ce9"
+        },
+        "when": {
+          "01a2b3e7-2041-7263-bfc7-a1c2c761a97f": "01a2b3e6-7ea4-7525-95ec-c7c39e876b11",
+          "01a2b3e7-2041-7264-baab-4d5b14901520": [
+            "01a2b3e6-7ea4-7529-933c-f8d8bd1b67e8",
+            "01a2b3e6-7ea4-752b-86e3-18c48176e528"
+          ]
+        }
+      },
+      {
+        "id": "01a2b3e7-2041-7270-bfa3-3c33a8c0cf20",
+        "key": "notNumber",
+        "then": {
+          "01a2b3e7-2041-7266-819e-3cb6df0da4f2": "01a2b3e7-2041-7268-b68b-d2e29d1cb50a"
+        },
+        "when": {
+          "01a2b3e7-2041-7263-bfc7-a1c2c761a97f": "01a2b3e6-7ea4-7525-95ec-c7c39e876b11",
+          "01a2b3e7-2041-7264-baab-4d5b14901520": [
+            "01a2b3e6-7ea4-7526-9518-6ea83d5fda1f",
+            "01a2b3e6-7ea4-7527-bf52-bd260d829e2e",
+            "01a2b3e6-7ea4-7528-a80c-244c4797f701",
+            "01a2b3e6-7ea4-752a-b467-123164094408",
+            "01a2b3e6-7ea4-752c-b468-6f7e8aa590b8"
+          ]
+        }
+      }
+    ],
+    "title": "儲存格寫的東西合不合欄的來源"
+  },
   "id": "01a28472-f081-7580-a28f-f341eb71ac06",
-  "notes": "出處：11 §8「validate 的 error」〔推得：D110、D257〕。 不論來源的型別寫在哪裡都一樣（D472）；then、deny 和 guard 的值見 Rule 01a28472-f081-757a-8b4d-dd957110e937。",
+  "notes": "出處：11 §8「validate 的 error」〔推得：D110、D257〕。 不論來源的型別寫在哪裡都一樣（D472）；then、deny 和 guard 的值見 Rule 01a28472-f081-757a-8b4d-dd957110e937。absent〔推得：D498 (1)〕。真假的欄寫了別的東西沒有列在 RFC，照值不合型別算〔推得：D472〕。值超出來源的範圍不是錯誤（Rule 01a28472-362b-7477-9afe-4081a7dc4291）。",
   "parent": "01a28472-f081-756f-be33-2c48181bbed8",
   "rank": "aG",
   "statement": [
     {
-      "text": "儲存格的值不在來源的 enum 或狀態裡、數值欄寫了非數值、非數值欄寫了區間，或區間的端點和單一值不在格點上時，寫入照樣成功，validate 報 error、擋 merge。"
+      "text": "儲存格的值不在來源的 enum 或狀態裡、數值欄寫了非數值、非數值欄寫了區間、區間的端點和單一值不在格點上，或一定有值的欄寫了 absent 時，寫入照樣成功，validate 報 error、擋 merge。"
     }
   ]
 }
