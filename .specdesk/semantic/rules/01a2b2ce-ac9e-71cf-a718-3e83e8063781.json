@@ -1,0 +1,103 @@
+{
+  "expression": {
+    "properties": {
+      "01a2b2ce-f1de-7528-bd58-83f2fddf1c23": {
+        "assume": {
+          "args": [
+            {
+              "noun": "01a2b1fd-d11b-731a-8a58-3e0fc6783179"
+            },
+            {
+              "literal": {
+                "type": "enum",
+                "value": "01a2b1fd-d682-75ce-ab6a-4f05dadf4e12"
+              }
+            }
+          ],
+          "op": "eq"
+        },
+        "holds": {
+          "args": [
+            {
+              "args": [
+                {
+                  "formula": "01a2b1fd-db96-765a-8e64-42a1108dc157"
+                },
+                {
+                  "literal": {
+                    "type": "enum",
+                    "value": "01a2b1fd-d682-75d2-bb9c-e6a867c017e1"
+                  }
+                }
+              ],
+              "op": "contains"
+            }
+          ],
+          "op": "not"
+        },
+        "key": "archiveNeedsNoApproval",
+        "title": "系統歸檔不看核准規則"
+      },
+      "01a2b2ce-f1de-7529-a129-f181ca79db13": {
+        "assume": {
+          "args": [
+            {
+              "args": [
+                {
+                  "noun": "01a2b1fd-d11b-731a-8a58-3e0fc6783179"
+                },
+                {
+                  "literal": {
+                    "type": "enum",
+                    "value": "01a2b1fd-d682-75cb-bfcd-c0d02014801d"
+                  }
+                }
+              ],
+              "op": "eq"
+            },
+            {
+              "args": [
+                {
+                  "noun": "01a2b1fd-d11b-731a-8a58-3e0fc6783179"
+                },
+                {
+                  "literal": {
+                    "type": "enum",
+                    "value": "01a2b1fd-d682-75cd-897b-b79844e08ee5"
+                  }
+                }
+              ],
+              "op": "eq"
+            }
+          ],
+          "op": "any"
+        },
+        "holds": {
+          "args": [
+            {
+              "formula": "01a2b1fd-db96-765a-8e64-42a1108dc157"
+            },
+            {
+              "literal": {
+                "type": "enum",
+                "value": "01a2b1fd-d682-75d2-bb9c-e6a867c017e1"
+              }
+            }
+          ],
+          "op": "contains"
+        },
+        "key": "changeSetsAlwaysNeedApproval",
+        "title": "變更集和合併變更集一定看核准規則"
+      }
+    }
+  },
+  "id": "01a2b2ce-ac9e-71cf-a718-3e83e8063781",
+  "notes": "出處：22 §2「唯一的例外」；D74、D124。長期分支之間的分支合併不是變更集，內容在來源分支已經核准過，在 Feature「分支合併與合併變更集」。歸檔的變更集只能新增歸檔路徑下的檔案，寫在名詞「改到 Workspace 以外的檔案」；多久歸檔一次、歸檔什麼屬於 27 §4。",
+  "parent": "01a2b2ce-ac9e-71c4-920d-fc8f3d6108f2",
+  "rank": "a8",
+  "statement": [
+    {
+      "text": "變更集和合併變更集都要核准規則滿足才能 merge。唯一的例外是服務產生、只新增 Review 歸檔檔案的變更集：由服務定期自動 merge，不套用核准規則。"
+    }
+  ]
+}

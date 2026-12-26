@@ -1,0 +1,30 @@
+{
+  "id": "01a2b2ce-ac9f-73d2-acb4-559170357496",
+  "key": "dropApprovalsOfFormerMember",
+  "notes": "出處：22 §2.1「merge 時重新計算」；D123、D177。服務在移出成員或停用帳號時，對每個有他核准的變更集各做一次，寫法和「擁有者被移出專案時讓 token 失效」相同；「每一個都做」沒有檢查。結果的代碼是這裡取的名稱。\n〔缺口 #347-4｜只檢查一部分〕補好後：一次刪除他在每個變更集上的核准，併進「移出成員」和停用帳號的結果，不用對每個變更集各做一次。",
+  "outcomes": [
+    {
+      "changes": [],
+      "code": "no_approval",
+      "id": "01a2b2ce-cc73-77c8-9872-7ea30606878e",
+      "key": "noApproval",
+      "kind": "failure",
+      "title": "這個變更集上沒有他的核准"
+    },
+    {
+      "changes": [
+        "01a2b1fd-d11b-7314-9705-77fcfd5ae17d",
+        "01a2b1fd-d11b-7313-b247-99ed041d216f"
+      ],
+      "code": "approval_removed",
+      "id": "01a2b2ce-cc73-77c9-af71-2d2534f4872c",
+      "key": "dropped",
+      "kind": "success",
+      "title": "刪除了他的核准"
+    }
+  ],
+  "params": [
+    "01a2b2ce-ac9e-71bf-8f63-66ab1d01626b"
+  ],
+  "title": "核准人離開之後刪除他的核准"
+}

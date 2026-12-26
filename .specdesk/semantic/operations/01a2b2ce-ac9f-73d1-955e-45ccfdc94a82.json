@@ -1,0 +1,49 @@
+{
+  "id": "01a2b2ce-ac9f-73d1-955e-45ccfdc94a82",
+  "key": "deleteRole",
+  "notes": "出處：22 §1.1；D122。擁有它的成員跟著失去這個職責。限定它的 token 照「擁有者失去限定職責」處理（22 §1.2；D450）。失敗的順序和代碼照程式現在的做法，RFC 沒有定。\n〔缺口 #347-8｜換了寫法〕補好後：標明失敗的先後順序不是需求。",
+  "outcomes": [
+    {
+      "changes": [],
+      "code": "auth.scope_denied",
+      "id": "01a2b2ce-cc73-77c4-ade9-cac03b4da46b",
+      "key": "forbidden",
+      "kind": "failure",
+      "title": "不能管理這個專案的成員和職責"
+    },
+    {
+      "changes": [],
+      "code": "project.role_not_found",
+      "id": "01a2b2ce-cc73-77c5-984a-a91bb7180759",
+      "key": "roleMissing",
+      "kind": "failure",
+      "title": "沒有這個職責"
+    },
+    {
+      "changes": [],
+      "code": "project.last_admin",
+      "id": "01a2b2ce-cc73-77c6-ad1d-b995d3cee88c",
+      "key": "lastAdmin",
+      "kind": "failure",
+      "title": "專案會沒有任何專案管理"
+    },
+    {
+      "changes": [
+        "01a2b1cc-9914-71f6-984f-9b7a4b363da3",
+        "01a2b2ce-ac9e-71be-a769-d1699f9a72b5",
+        "01a2b2d2-23a3-722c-b8a1-bd1bb0a8be94"
+      ],
+      "code": "role_deleted",
+      "id": "01a2b2ce-cc73-77c7-b7b8-9f5845c2017f",
+      "key": "deleted",
+      "kind": "success",
+      "title": "刪除了職責"
+    }
+  ],
+  "params": [
+    "01a2b1cc-9914-71f9-92f3-d545942af6e5",
+    "01a2b1cc-9914-71fa-9704-69e0e22ae658",
+    "01a2b2ce-ac9e-71c0-8380-696138fca1e2"
+  ],
+  "title": "刪除職責"
+}

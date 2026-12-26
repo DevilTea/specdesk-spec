@@ -1,0 +1,139 @@
+{
+  "decisionTable": {
+    "hitPolicy": "unique",
+    "id": "01a2b2ce-f1f4-728f-b276-5b565ca943fc",
+    "inputs": [
+      {
+        "id": "01a2b2ce-f1f4-7290-b54c-a28c9588e9d7",
+        "source": {
+          "noun": "01a2b2ce-ac9e-71b7-9aca-5c09179bf1f0"
+        }
+      },
+      {
+        "id": "01a2b2ce-f1f4-7291-9e2d-780934b64959",
+        "source": {
+          "noun": "01a2b2ce-ac9e-71b8-86e0-52b173c2113d"
+        }
+      }
+    ],
+    "key": "contentActNeeds",
+    "outputs": [
+      {
+        "id": "01a2b2ce-f1f4-7292-b3dd-aa91f7d7bec7",
+        "key": "action",
+        "title": "要這個分類的哪一種權限",
+        "type": {
+          "type": "enum",
+          "values": [
+            {
+              "id": "01a2b2ce-f1f4-7293-9fde-69b98f7b63e6",
+              "title": "撰寫",
+              "value": "write"
+            },
+            {
+              "id": "01a2b2ce-f1f4-7294-af14-a7594e6d6a4f",
+              "title": "核准",
+              "value": "approve"
+            },
+            {
+              "id": "01a2b2ce-f1f4-7295-a170-7de0bbf6b976",
+              "title": "定案",
+              "value": "finalize"
+            },
+            {
+              "id": "01a2b2ce-f1f4-7296-a0ae-f01f793dce32",
+              "title": "不用權限，是成員就可以",
+              "value": "member"
+            }
+          ]
+        }
+      }
+    ],
+    "rules": [
+      {
+        "id": "01a2b2ce-f1f4-7297-8489-3395cfd00319",
+        "key": "write",
+        "then": {
+          "01a2b2ce-f1f4-7292-b3dd-aa91f7d7bec7": "01a2b2ce-f1f4-7293-9fde-69b98f7b63e6"
+        },
+        "when": {
+          "01a2b2ce-f1f4-7290-b54c-a28c9588e9d7": [
+            "01a2b2ce-ae80-72a8-b748-148ac04b13f0",
+            "01a2b2ce-ae80-72a9-9555-86aeeff0ad49"
+          ]
+        }
+      },
+      {
+        "id": "01a2b2ce-f1f4-7298-afc0-39850916fdac",
+        "key": "approve",
+        "then": {
+          "01a2b2ce-f1f4-7292-b3dd-aa91f7d7bec7": "01a2b2ce-f1f4-7294-af14-a7594e6d6a4f"
+        },
+        "when": {
+          "01a2b2ce-f1f4-7290-b54c-a28c9588e9d7": "01a2b2ce-ae80-72aa-bb33-aaf90a01ff0c"
+        }
+      },
+      {
+        "id": "01a2b2ce-f1f4-7299-8ea1-0fd1e919f57f",
+        "key": "resolveOwn",
+        "then": {
+          "01a2b2ce-f1f4-7292-b3dd-aa91f7d7bec7": "01a2b2ce-f1f4-7296-a0ae-f01f793dce32"
+        },
+        "when": {
+          "01a2b2ce-f1f4-7290-b54c-a28c9588e9d7": [
+            "01a2b2ce-ae80-72ab-885e-2a360b86b9ed",
+            "01a2b2ce-ae80-72ad-822e-9a99b03ce220"
+          ],
+          "01a2b2ce-f1f4-7291-9e2d-780934b64959": true
+        },
+        "why": [
+          {
+            "text": "例如問題得到解答之後，發起人自己收掉（D125）。接受 ready 就是 resolve 一串已經標成 ready 的留言串。"
+          }
+        ]
+      },
+      {
+        "id": "01a2b2ce-f1f4-729a-9e32-5f21d2e38cf1",
+        "key": "resolveOther",
+        "then": {
+          "01a2b2ce-f1f4-7292-b3dd-aa91f7d7bec7": "01a2b2ce-f1f4-7295-a170-7de0bbf6b976"
+        },
+        "when": {
+          "01a2b2ce-f1f4-7290-b54c-a28c9588e9d7": [
+            "01a2b2ce-ae80-72ab-885e-2a360b86b9ed",
+            "01a2b2ce-ae80-72ad-822e-9a99b03ce220"
+          ],
+          "01a2b2ce-f1f4-7291-9e2d-780934b64959": false
+        }
+      },
+      {
+        "id": "01a2b2ce-f1f4-729b-a918-c53fcce4943b",
+        "key": "finalize",
+        "then": {
+          "01a2b2ce-f1f4-7292-b3dd-aa91f7d7bec7": "01a2b2ce-f1f4-7295-a170-7de0bbf6b976"
+        },
+        "when": {
+          "01a2b2ce-f1f4-7290-b54c-a28c9588e9d7": [
+            "01a2b2ce-ae80-72ac-8262-a0b7826ba3ca",
+            "01a2b2ce-ae80-72ae-ba0f-3d68d0420793"
+          ]
+        },
+        "why": [
+          {
+            "text": "自己開的也一樣：例外只有 resolve，dismiss 和記錄 Decision 仍然要定案（27 §2；D125）。"
+          }
+        ]
+      }
+    ],
+    "title": "做這件事要哪一種權限"
+  },
+  "id": "01a2b2ce-ac9e-71d1-a098-b9cf04dd7d6c",
+  "notes": "出處：22 §1.1 的動作表和「所有成員的基本能力」、27 §2；D122、D125。權限看留言串錨定的資源屬於哪個分類。Agent 開的留言串不適用「自己開的」這個例外。影響確認串另有規則（D148），屬於 27。",
+  "parent": "01a2b2ce-ac9e-71c5-8334-8cf9e91d5170",
+  "rank": "a1",
+  "statement": [
+    {
+      "text": "寫入資源和上傳 Design System 套件要「撰寫」；核准變更集要「核准」；resolve 和 dismiss 留言串、接受 ready、記錄 Decision 要「定案」。人自己開的留言串，他不用定案權限就能 resolve，包括接受已經標成 ready 的；dismiss 和記錄 Decision 仍然要定案權限。"
+    }
+  ]
+}

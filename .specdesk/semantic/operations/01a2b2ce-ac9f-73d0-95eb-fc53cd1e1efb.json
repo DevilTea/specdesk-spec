@@ -1,0 +1,57 @@
+{
+  "id": "01a2b2ce-ac9f-73d0-95eb-fc53cd1e1efb",
+  "key": "changeRole",
+  "notes": "出處：22 §1.1；D122。改的是權限和撰寫指引；改名沒有另外寫：規格用名稱指出職責，沒有內部 ID 的名詞。失敗的順序和代碼照程式現在的做法，RFC 沒有定。\n〔缺口 #347-8｜換了寫法〕補好後：標明失敗的先後順序不是需求。",
+  "outcomes": [
+    {
+      "changes": [],
+      "code": "auth.scope_denied",
+      "id": "01a2b2ce-cc73-77c0-90c4-511eef7ed5f5",
+      "key": "forbidden",
+      "kind": "failure",
+      "title": "不能管理這個專案的成員和職責"
+    },
+    {
+      "changes": [],
+      "code": "project.role_not_found",
+      "id": "01a2b2ce-cc73-77c1-b2c3-b9927bac7d85",
+      "key": "roleMissing",
+      "kind": "failure",
+      "title": "沒有這個職責"
+    },
+    {
+      "changes": [],
+      "code": "project.archived",
+      "id": "01a2b2f5-d569-76b0-af54-a3362716c9d6",
+      "key": "archived",
+      "kind": "failure",
+      "title": "專案封存中，要先解除封存"
+    },
+    {
+      "changes": [],
+      "code": "project.last_admin",
+      "id": "01a2b2ce-cc73-77c2-9ec9-810292d17263",
+      "key": "lastAdmin",
+      "kind": "failure",
+      "title": "專案會沒有任何專案管理"
+    },
+    {
+      "changes": [
+        "01a2b1cc-9914-71f6-984f-9b7a4b363da3",
+        "01a2b2d2-23a3-722c-b8a1-bd1bb0a8be94"
+      ],
+      "code": "role_changed",
+      "id": "01a2b2ce-cc73-77c3-abcd-2d7a509e4e0c",
+      "key": "changed",
+      "kind": "success",
+      "title": "修改了職責"
+    }
+  ],
+  "params": [
+    "01a2b1cc-9914-71f9-92f3-d545942af6e5",
+    "01a2b1cc-9914-71fa-9704-69e0e22ae658",
+    "01a2b2ce-ac9e-71c0-8380-696138fca1e2",
+    "01a2b2ce-ac9e-71c1-bd92-98656372da8b"
+  ],
+  "title": "修改職責"
+}

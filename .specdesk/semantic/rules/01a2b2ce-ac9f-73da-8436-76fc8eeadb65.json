@@ -1,0 +1,164 @@
+{
+  "anchors": [
+    {
+      "kind": "condition",
+      "operationId": "01a2b2ce-ac9f-73cf-98b8-9090741c88cd",
+      "outcome": "01a2b2ce-cc73-77be-8075-7f09b313b334",
+      "predicate": "01a2b2ce-f1de-753c-b7e3-7c7d1b9e3443"
+    },
+    {
+      "kind": "effect",
+      "operationId": "01a2b2ce-ac9f-73cf-98b8-9090741c88cd",
+      "outcome": "01a2b2ce-cc73-77bf-b454-475501d17bb3"
+    },
+    {
+      "kind": "effect",
+      "operationId": "01a2b2ce-ac9f-73d0-95eb-fc53cd1e1efb",
+      "outcome": "01a2b2ce-cc73-77c3-abcd-2d7a509e4e0c"
+    },
+    {
+      "kind": "effect",
+      "operationId": "01a2b2ce-ac9f-73d1-955e-45ccfdc94a82",
+      "outcome": "01a2b2ce-cc73-77c7-b7b8-9f5845c2017f"
+    }
+  ],
+  "expression": {
+    "effects": [
+      {
+        "outcome": "01a2b2ce-cc73-77bf-b454-475501d17bb3",
+        "set": {
+          "01a2b1cc-9914-71f6-984f-9b7a4b363da3": {
+            "edit": {
+              "add": [
+                {
+                  "record": {
+                    "01a2b1cc-993e-75ea-921d-9e6533d0da50": {
+                      "follow": [
+                        "01a2b2ce-ae81-74d5-9f2b-5eff256cf875"
+                      ],
+                      "noun": "01a2b2ce-ac9e-71c1-bd92-98656372da8b"
+                    },
+                    "01a2b1cc-993e-75eb-99a6-fdbeb24085d4": {
+                      "follow": [
+                        "01a2b2ce-ae81-74d6-ba88-70137857b761"
+                      ],
+                      "noun": "01a2b2ce-ac9e-71c1-bd92-98656372da8b"
+                    },
+                    "01a2b1cc-993f-7191-bbf1-e5e8454de2da": {
+                      "follow": [
+                        "01a2b2ce-ae81-74d7-ba2d-d82bb1bbd8da"
+                      ],
+                      "noun": "01a2b2ce-ac9e-71c1-bd92-98656372da8b"
+                    }
+                  }
+                }
+              ]
+            }
+          }
+        }
+      },
+      {
+        "outcome": "01a2b2ce-cc73-77c3-abcd-2d7a509e4e0c",
+        "set": {
+          "01a2b1cc-9914-71f6-984f-9b7a4b363da3": {
+            "edit": {
+              "change": {
+                "as": "r",
+                "set": {
+                  "01a2b1cc-993e-75eb-99a6-fdbeb24085d4": {
+                    "follow": [
+                      "01a2b2ce-ae81-74d6-ba88-70137857b761"
+                    ],
+                    "noun": "01a2b2ce-ac9e-71c1-bd92-98656372da8b"
+                  },
+                  "01a2b1cc-993f-7191-bbf1-e5e8454de2da": {
+                    "follow": [
+                      "01a2b2ce-ae81-74d7-ba2d-d82bb1bbd8da"
+                    ],
+                    "noun": "01a2b2ce-ac9e-71c1-bd92-98656372da8b"
+                  }
+                },
+                "where": {
+                  "args": [
+                    {
+                      "field": "01a2b1cc-993e-75ea-921d-9e6533d0da50",
+                      "of": "r"
+                    },
+                    {
+                      "noun": "01a2b2ce-ac9e-71c0-8380-696138fca1e2"
+                    }
+                  ],
+                  "op": "eq"
+                }
+              }
+            }
+          }
+        }
+      },
+      {
+        "outcome": "01a2b2ce-cc73-77c7-b7b8-9f5845c2017f",
+        "set": {
+          "01a2b2ce-ac9e-71be-a769-d1699f9a72b5": {
+            "edit": {
+              "remove": {
+                "as": "m",
+                "where": {
+                  "args": [
+                    {
+                      "field": "01a2b2ce-ae81-74d4-b179-cc6b0aa5ae91",
+                      "of": "m"
+                    },
+                    {
+                      "noun": "01a2b2ce-ac9e-71c0-8380-696138fca1e2"
+                    }
+                  ],
+                  "op": "eq"
+                }
+              }
+            }
+          }
+        }
+      }
+    ],
+    "predicates": {
+      "01a2b2ce-f1de-753c-b7e3-7c7d1b9e3443": {
+        "key": "roleNameIsFree",
+        "predicate": {
+          "args": [
+            {
+              "as": "r",
+              "holds": {
+                "args": [
+                  {
+                    "field": "01a2b1cc-993e-75ea-921d-9e6533d0da50",
+                    "of": "r"
+                  },
+                  {
+                    "follow": [
+                      "01a2b2ce-ae81-74d5-9f2b-5eff256cf875"
+                    ],
+                    "noun": "01a2b2ce-ac9e-71c1-bd92-98656372da8b"
+                  }
+                ],
+                "op": "eq"
+              },
+              "list": "01a2b1cc-9914-71f6-984f-9b7a4b363da3",
+              "op": "exists"
+            }
+          ],
+          "op": "not"
+        },
+        "title": "還沒有同名的職責"
+      }
+    }
+  },
+  "id": "01a2b2ce-ac9f-73da-8436-76fc8eeadb65",
+  "notes": "出處：22 §1.1「職責是一組權限」；D122、D173。撰寫指引透過 MCP 交給這個人的 Agent，只是軟約束，在 Rule 01a283f0-52a3-7159-a561-830abfbe085a。名稱不能重複 RFC 沒有直接寫，是推得的：核准時勾選、操作紀錄和 trailer 的 as 都用名稱指出職責（22 §2.1、§4.1），重複就分不出是哪一個。刪除職責時，把它從「專案的職責」拿掉沒有寫成 effect：token 擁有者的職責和 token 限定的職責是一組職責的名稱，留著就會指到不存在的職責。成員失去它有檢查；token 照「擁有者失去限定職責」處理（22 §1.2；D450）。核准規則引用的職責被刪除時怎麼辦（D173）和「有某個職責的 N 位」一起等 owner 決定。\n〔缺口 #347-63｜只寫文字〕補好後：替操作「刪除職責」加 effect：從「專案的職責」移除那一個，也從「擁有者目前的職責」和「token 限定的職責」去掉它；例子列加上刪除之後的職責，並把「有一位啟用中的成員擁有專案管理」錨成這個結果的 invariant。",
+  "parent": "01a2b2ce-ac9e-71c6-9d49-fae3c31946e3",
+  "rank": "a7",
+  "statement": [
+    {
+      "text": "職責的名稱、權限和撰寫指引由專案自己定，同一個專案裡名稱不能重複。刪除職責時，擁有它的成員跟著失去它。"
+    }
+  ]
+}

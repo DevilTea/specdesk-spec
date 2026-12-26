@@ -55,6 +55,11 @@
               "id": "01a2b231-b826-73fd-85ba-34d6aa8eafcf",
               "title": "等檢查算完再 merge 停下來",
               "value": "mergeWaitStopped"
+            },
+            {
+              "id": "01a2b2ce-ae81-74d9-8ea9-d7dd69e91c68",
+              "title": "核准人離開專案或帳號停用，刪除他的核准",
+              "value": "approvalRemoved"
             }
           ]
         }
@@ -63,6 +68,15 @@
         "id": "01a2b1fd-d681-709f-bd74-78d9eeaa401d",
         "key": "actor",
         "title": "誰做的；主機上的 CLI 和服務自己做的沒有帳號，沒有值",
+        "type": {
+          "optional": true,
+          "type": "text"
+        }
+      },
+      {
+        "id": "01a2b2d2-23c6-72a8-b499-7b4cfc4ff816",
+        "key": "approver",
+        "title": "是誰的核准；只有刪除核准的紀錄才有值",
         "type": {
           "optional": true,
           "type": "text"

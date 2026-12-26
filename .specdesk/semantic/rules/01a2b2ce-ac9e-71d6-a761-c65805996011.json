@@ -1,0 +1,134 @@
+{
+  "expression": {
+    "formulas": {
+      "01a2b2ce-f1de-752a-a3d7-a7cad9765e9c": {
+        "expression": {
+          "as": "r",
+          "list": "01a2b1cc-9914-71f6-984f-9b7a4b363da3",
+          "of": {
+            "condition": {
+              "args": [
+                {
+                  "as": "p",
+                  "holds": {
+                    "args": [
+                      {
+                        "args": [
+                          {
+                            "noun": "01a2b1cc-9914-71fa-9704-69e0e22ae658"
+                          }
+                        ],
+                        "op": "isPresent"
+                      },
+                      {
+                        "args": [
+                          {
+                            "field": "01a2b2ce-ae80-72cc-a10d-dafa24af9828",
+                            "of": "p"
+                          },
+                          {
+                            "noun": "01a2b1cc-9914-71fa-9704-69e0e22ae658"
+                          }
+                        ],
+                        "op": "eq"
+                      },
+                      {
+                        "args": [
+                          {
+                            "field": "01a2b2ce-ae80-72cd-b4fa-18f0ca837041",
+                            "of": "p"
+                          },
+                          {
+                            "literal": {
+                              "type": "boolean",
+                              "value": true
+                            }
+                          }
+                        ],
+                        "op": "eq"
+                      }
+                    ],
+                    "op": "all"
+                  },
+                  "list": "01a2b2ce-ac9e-71bd-8975-15ba07a9841d",
+                  "op": "exists"
+                },
+                {
+                  "as": "m",
+                  "holds": {
+                    "args": [
+                      {
+                        "args": [
+                          {
+                            "noun": "01a2b1cc-9914-71fa-9704-69e0e22ae658"
+                          }
+                        ],
+                        "op": "isPresent"
+                      },
+                      {
+                        "args": [
+                          {
+                            "field": "01a2b2ce-ae81-74d3-89de-ef8819e6247e",
+                            "of": "m"
+                          },
+                          {
+                            "noun": "01a2b1cc-9914-71fa-9704-69e0e22ae658"
+                          }
+                        ],
+                        "op": "eq"
+                      },
+                      {
+                        "args": [
+                          {
+                            "field": "01a2b2ce-ae81-74d4-b179-cc6b0aa5ae91",
+                            "of": "m"
+                          },
+                          {
+                            "field": "01a2b1cc-993e-75ea-921d-9e6533d0da50",
+                            "of": "r"
+                          }
+                        ],
+                        "op": "eq"
+                      }
+                    ],
+                    "op": "all"
+                  },
+                  "list": "01a2b2ce-ac9e-71be-a769-d1699f9a72b5",
+                  "op": "exists"
+                }
+              ],
+              "op": "all"
+            },
+            "else": {
+              "literal": {
+                "type": "set",
+                "values": []
+              }
+            },
+            "op": "if",
+            "then": {
+              "field": "01a2b1cc-993e-75eb-99a6-fdbeb24085d4",
+              "of": "r"
+            }
+          },
+          "op": "unionOver"
+        },
+        "key": "permissionsOfMember",
+        "title": "本人的職責給的權限怎麼算",
+        "type": {
+          "of": "01a2819e-c66b-75fc-bea2-fae7ae87ead5",
+          "type": "set"
+        }
+      }
+    }
+  },
+  "id": "01a2b2ce-ac9e-71d6-a761-c65805996011",
+  "notes": "出處：22 §1.1、29 §2；D122。名詞「本人目前的職責給的權限」就是這樣算；透過 token 時另外和 token 選定的權限取交集，在 Feature「token 的權限和效期」。每次請求都用當下的職責，所以拿掉職責立即生效。",
+  "parent": "01a2b2ce-ac9e-71c5-8334-8cf9e91d5170",
+  "rank": "a6",
+  "statement": [
+    {
+      "text": "職責是一組權限，由每個專案自訂。成員可以同時擁有好幾個職責，實際的權限是這些職責給的權限的聯集；一個職責都沒有的成員只有基本能力。"
+    }
+  ]
+}

@@ -1,0 +1,170 @@
+{
+  "anchors": [
+    {
+      "kind": "condition",
+      "operationId": "01a2b2ce-ac9f-73cb-b976-b0b9bf1358bc",
+      "outcome": "01a2b2ce-cc73-77ad-9b62-f1b47ab56304",
+      "predicate": "01a2b1cc-9b3d-7073-b921-205d7af7ea0b"
+    },
+    {
+      "kind": "condition",
+      "operationId": "01a2b2ce-ac9f-73cd-a18e-ad6cd7d6a0fb",
+      "outcome": "01a2b2ce-cc73-77b5-832c-79a9b39221a1",
+      "predicate": "01a2b1cc-9b3d-7073-b921-205d7af7ea0b"
+    },
+    {
+      "kind": "condition",
+      "operationId": "01a2b2ce-ac9f-73cf-98b8-9090741c88cd",
+      "outcome": "01a2b2f5-d569-76af-b592-e541e8965151",
+      "predicate": "01a2b1cc-9b3d-7073-b921-205d7af7ea0b"
+    },
+    {
+      "kind": "condition",
+      "operationId": "01a2b2ce-ac9f-73d0-95eb-fc53cd1e1efb",
+      "outcome": "01a2b2f5-d569-76b0-af54-a3362716c9d6",
+      "predicate": "01a2b2f6-4420-734b-96c1-96203d5d8375"
+    }
+  ],
+  "expression": {
+    "predicates": {
+      "01a2b2f6-4420-734b-96c1-96203d5d8375": {
+        "key": "archivedRoleOnlyShrinks",
+        "predicate": {
+          "args": [
+            {
+              "predicate": "01a2b1cc-9b3d-7073-b921-205d7af7ea0b"
+            },
+            {
+              "as": "r",
+              "holds": {
+                "args": [
+                  {
+                    "args": [
+                      {
+                        "field": "01a2b1cc-993e-75ea-921d-9e6533d0da50",
+                        "of": "r"
+                      },
+                      {
+                        "noun": "01a2b2ce-ac9e-71c0-8380-696138fca1e2"
+                      }
+                    ],
+                    "op": "eq"
+                  },
+                  {
+                    "args": [
+                      {
+                        "follow": [
+                          "01a2b2ce-ae81-74d6-ba88-70137857b761"
+                        ],
+                        "noun": "01a2b2ce-ac9e-71c1-bd92-98656372da8b"
+                      },
+                      {
+                        "field": "01a2b1cc-993e-75eb-99a6-fdbeb24085d4",
+                        "of": "r"
+                      }
+                    ],
+                    "op": "subset"
+                  },
+                  {
+                    "args": [
+                      {
+                        "args": [
+                          {
+                            "args": [
+                              {
+                                "args": [
+                                  {
+                                    "field": "01a2b1cc-993f-7191-bbf1-e5e8454de2da",
+                                    "of": "r"
+                                  }
+                                ],
+                                "op": "isPresent"
+                              }
+                            ],
+                            "op": "not"
+                          },
+                          {
+                            "args": [
+                              {
+                                "args": [
+                                  {
+                                    "follow": [
+                                      "01a2b2ce-ae81-74d7-ba2d-d82bb1bbd8da"
+                                    ],
+                                    "noun": "01a2b2ce-ac9e-71c1-bd92-98656372da8b"
+                                  }
+                                ],
+                                "op": "isPresent"
+                              }
+                            ],
+                            "op": "not"
+                          }
+                        ],
+                        "op": "all"
+                      },
+                      {
+                        "args": [
+                          {
+                            "args": [
+                              {
+                                "field": "01a2b1cc-993f-7191-bbf1-e5e8454de2da",
+                                "of": "r"
+                              }
+                            ],
+                            "op": "isPresent"
+                          },
+                          {
+                            "args": [
+                              {
+                                "follow": [
+                                  "01a2b2ce-ae81-74d7-ba2d-d82bb1bbd8da"
+                                ],
+                                "noun": "01a2b2ce-ac9e-71c1-bd92-98656372da8b"
+                              }
+                            ],
+                            "op": "isPresent"
+                          },
+                          {
+                            "args": [
+                              {
+                                "field": "01a2b1cc-993f-7191-bbf1-e5e8454de2da",
+                                "of": "r"
+                              },
+                              {
+                                "follow": [
+                                  "01a2b2ce-ae81-74d7-ba2d-d82bb1bbd8da"
+                                ],
+                                "noun": "01a2b2ce-ac9e-71c1-bd92-98656372da8b"
+                              }
+                            ],
+                            "op": "eq"
+                          }
+                        ],
+                        "op": "all"
+                      }
+                    ],
+                    "op": "any"
+                  }
+                ],
+                "op": "all"
+              },
+              "list": "01a2b1cc-9914-71f6-984f-9b7a4b363da3",
+              "op": "exists"
+            }
+          ],
+          "op": "any"
+        },
+        "title": "專案沒有封存，或只拿掉權限"
+      }
+    }
+  },
+  "id": "01a2b2ce-ac9f-73d8-8c8b-142c7634e833",
+  "notes": "出處：29 §8；D197。縮減存取不受封存限制，和撤銷 token 一樣（22 §1.2；D200）。職責本身也只能縮減是照 owner 2026-12-26 決定（specdesk#347）的原則「只能縮減存取」定的，討論串 01a2b2d3-3ff3-77b6-8a4b-5b3a4179875a：替職責加權限，等於替擁有它的每個人加職責。",
+  "parent": "01a2b2ce-ac9e-71c6-9d49-fae3c31946e3",
+  "rank": "a5",
+  "statement": [
+    {
+      "text": "封存中的專案不能新增成員，也不能給成員職責，要先解除封存；仍然可以移出成員和拿掉職責。職責本身也只能縮減：可以刪除職責和從職責拿掉權限，不能建立職責、加權限或改撰寫指引。"
+    }
+  ]
+}

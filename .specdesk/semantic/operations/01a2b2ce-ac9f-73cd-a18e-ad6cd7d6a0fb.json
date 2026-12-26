@@ -1,0 +1,57 @@
+{
+  "id": "01a2b2ce-ac9f-73cd-a18e-ad6cd7d6a0fb",
+  "key": "grantRole",
+  "notes": "出處：22 §1.1；D122、29 §8；D197。給一個他已經有的職責，結果不變。失敗的順序和代碼照程式現在的做法，RFC 沒有定。\n〔缺口 #347-8｜換了寫法〕補好後：標明失敗的先後順序不是需求。",
+  "outcomes": [
+    {
+      "changes": [],
+      "code": "auth.scope_denied",
+      "id": "01a2b2ce-cc73-77b4-bf07-6557f7637db4",
+      "key": "forbidden",
+      "kind": "failure",
+      "title": "不能管理這個專案的成員和職責"
+    },
+    {
+      "changes": [],
+      "code": "project.archived",
+      "id": "01a2b2ce-cc73-77b5-832c-79a9b39221a1",
+      "key": "archived",
+      "kind": "failure",
+      "title": "專案封存中，要先解除封存"
+    },
+    {
+      "changes": [],
+      "code": "project.member_not_found",
+      "id": "01a2b2ce-cc73-77b6-bb34-ce7fc3d8af47",
+      "key": "notMember",
+      "kind": "failure",
+      "title": "這個帳號不是專案的成員"
+    },
+    {
+      "changes": [],
+      "code": "project.role_not_found",
+      "id": "01a2b2ce-cc73-77b7-babf-1ecf869f5655",
+      "key": "roleMissing",
+      "kind": "failure",
+      "title": "沒有這個職責"
+    },
+    {
+      "changes": [
+        "01a2b2ce-ac9e-71be-a769-d1699f9a72b5",
+        "01a2b2d2-23a3-722c-b8a1-bd1bb0a8be94"
+      ],
+      "code": "role_granted",
+      "id": "01a2b2ce-cc73-77b8-acbb-57a496f65df1",
+      "key": "granted",
+      "kind": "success",
+      "title": "給了職責"
+    }
+  ],
+  "params": [
+    "01a2b1cc-9914-71f9-92f3-d545942af6e5",
+    "01a2b1cc-9914-71fa-9704-69e0e22ae658",
+    "01a2b2ce-ac9e-71bf-8f63-66ab1d01626b",
+    "01a2b2ce-ac9e-71c0-8380-696138fca1e2"
+  ],
+  "title": "給成員職責"
+}

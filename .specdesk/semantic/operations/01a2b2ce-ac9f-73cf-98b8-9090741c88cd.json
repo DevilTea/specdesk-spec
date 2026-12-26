@@ -1,0 +1,48 @@
+{
+  "id": "01a2b2ce-ac9f-73cf-98b8-9090741c88cd",
+  "key": "createRole",
+  "notes": "出處：22 §1.1；D122。可以從範本複製權限，再修改。失敗的順序和代碼照程式現在的做法，RFC 沒有定。\n〔缺口 #347-8｜換了寫法〕補好後：標明失敗的先後順序不是需求。",
+  "outcomes": [
+    {
+      "changes": [],
+      "code": "auth.scope_denied",
+      "id": "01a2b2ce-cc73-77bd-9a5f-01418e4689b5",
+      "key": "forbidden",
+      "kind": "failure",
+      "title": "不能管理這個專案的成員和職責"
+    },
+    {
+      "changes": [],
+      "code": "project.archived",
+      "id": "01a2b2f5-d569-76af-b592-e541e8965151",
+      "key": "archived",
+      "kind": "failure",
+      "title": "專案封存中，要先解除封存"
+    },
+    {
+      "changes": [],
+      "code": "project.role_name_taken",
+      "id": "01a2b2ce-cc73-77be-8075-7f09b313b334",
+      "key": "roleNameTaken",
+      "kind": "failure",
+      "title": "已經有同名的職責"
+    },
+    {
+      "changes": [
+        "01a2b1cc-9914-71f6-984f-9b7a4b363da3",
+        "01a2b2d2-23a3-722c-b8a1-bd1bb0a8be94"
+      ],
+      "code": "role_created",
+      "id": "01a2b2ce-cc73-77bf-b454-475501d17bb3",
+      "key": "created",
+      "kind": "success",
+      "title": "建立了職責"
+    }
+  ],
+  "params": [
+    "01a2b1cc-9914-71f9-92f3-d545942af6e5",
+    "01a2b1cc-9914-71fa-9704-69e0e22ae658",
+    "01a2b2ce-ac9e-71c1-bd92-98656372da8b"
+  ],
+  "title": "建立職責"
+}

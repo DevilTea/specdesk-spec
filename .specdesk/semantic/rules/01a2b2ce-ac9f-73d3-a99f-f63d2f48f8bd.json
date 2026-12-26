@@ -1,0 +1,103 @@
+{
+  "anchors": [
+    {
+      "kind": "permission",
+      "operationId": "01a2b2ce-ac9f-73cb-b976-b0b9bf1358bc",
+      "outcome": "01a2b2ce-cc73-77ac-9f0a-b5024cfd6771",
+      "predicate": "01a2b2ce-f1de-7533-96bf-bcb2e33eb3e2"
+    },
+    {
+      "kind": "permission",
+      "operationId": "01a2b2ce-ac9f-73cc-aa14-9caee69dbe00",
+      "outcome": "01a2b2ce-cc73-77b0-938e-53e08d466e42",
+      "predicate": "01a2b2ce-f1de-7533-96bf-bcb2e33eb3e2"
+    },
+    {
+      "kind": "permission",
+      "operationId": "01a2b2ce-ac9f-73cd-a18e-ad6cd7d6a0fb",
+      "outcome": "01a2b2ce-cc73-77b4-bf07-6557f7637db4",
+      "predicate": "01a2b2ce-f1de-7533-96bf-bcb2e33eb3e2"
+    },
+    {
+      "kind": "permission",
+      "operationId": "01a2b2ce-ac9f-73ce-966f-d92d20301124",
+      "outcome": "01a2b2ce-cc73-77b9-a2b0-8e69669e7eef",
+      "predicate": "01a2b2ce-f1de-7533-96bf-bcb2e33eb3e2"
+    },
+    {
+      "kind": "permission",
+      "operationId": "01a2b2ce-ac9f-73cf-98b8-9090741c88cd",
+      "outcome": "01a2b2ce-cc73-77bd-9a5f-01418e4689b5",
+      "predicate": "01a2b2ce-f1de-7533-96bf-bcb2e33eb3e2"
+    },
+    {
+      "kind": "permission",
+      "operationId": "01a2b2ce-ac9f-73d0-95eb-fc53cd1e1efb",
+      "outcome": "01a2b2ce-cc73-77c0-90c4-511eef7ed5f5",
+      "predicate": "01a2b2ce-f1de-7533-96bf-bcb2e33eb3e2"
+    },
+    {
+      "kind": "permission",
+      "operationId": "01a2b2ce-ac9f-73d1-955e-45ccfdc94a82",
+      "outcome": "01a2b2ce-cc73-77c4-ade9-cac03b4da46b",
+      "predicate": "01a2b2ce-f1de-7533-96bf-bcb2e33eb3e2"
+    }
+  ],
+  "expression": {
+    "predicates": {
+      "01a2b2ce-f1de-7532-9cf3-8c8ab12c3133": {
+        "key": "callerHoldsProjectAdmin",
+        "predicate": {
+          "args": [
+            {
+              "noun": "01a2b1fd-d11b-7305-b0c7-3f92f6251e7f"
+            },
+            {
+              "literal": {
+                "type": "enum",
+                "value": "01a2819e-c66e-7068-881c-c981b725be83"
+              }
+            }
+          ],
+          "op": "contains"
+        },
+        "title": "這次請求有專案管理權限"
+      },
+      "01a2b2ce-f1de-7533-96bf-bcb2e33eb3e2": {
+        "key": "callerMayManageMembers",
+        "predicate": {
+          "args": [
+            {
+              "args": [
+                {
+                  "noun": "01a2b1cc-9914-71f9-92f3-d545942af6e5"
+                },
+                {
+                  "literal": {
+                    "type": "enum",
+                    "value": "01a2b1cc-993f-7194-b221-e72acb031050"
+                  }
+                }
+              ],
+              "op": "eq"
+            },
+            {
+              "predicate": "01a2b2ce-f1de-7532-9cf3-8c8ab12c3133"
+            }
+          ],
+          "op": "any"
+        },
+        "title": "有專案管理權限，或在主機上用 CLI"
+      }
+    }
+  },
+  "id": "01a2b2ce-ac9f-73d3-a99f-f63d2f48f8bd",
+  "notes": "出處：22 §1.1「存放位置」「專案管理」、§1.2、29 §5；D122、D123、D193。能用 CLI 就能存取資料目錄和資料庫，限制它沒有意義。平台管理員可以把自己或別人加進專案並給「專案管理」（29 §2），那是另一個動作，還沒有寫。",
+  "parent": "01a2b2ce-ac9e-71c6-9d49-fae3c31946e3",
+  "rank": "a0",
+  "statement": [
+    {
+      "text": "成員和職責只有「專案管理」權限的人能改：新增和移出成員、給和拿掉職責、建立、修改和刪除職責。透過 token 時，要是帶著這個權限的個人 token。主機上的 CLI 也可以改。"
+    }
+  ]
+}

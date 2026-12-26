@@ -1,0 +1,87 @@
+{
+  "definition": [
+    {
+      "text": "專案的操作紀錄裡，記下成員和職責改動的那些紀錄：做了什麼、對哪個帳號、哪個職責、誰做的（22 §1.1、§4；D122）。"
+    }
+  ],
+  "id": "01a2b2d2-23a3-722c-b8a1-bd1bb0a8be94",
+  "key": "memberLog",
+  "title": "操作紀錄裡成員和職責的紀錄",
+  "type": {
+    "fields": [
+      {
+        "id": "01a2b2d2-23c6-729d-a329-e86ed605d517",
+        "key": "action",
+        "title": "做了什麼",
+        "type": {
+          "type": "enum",
+          "values": [
+            {
+              "id": "01a2b2d2-23c6-729e-b5c8-daeda5dfd8fc",
+              "title": "新增成員",
+              "value": "memberAdded"
+            },
+            {
+              "id": "01a2b2d2-23c6-729f-8d2c-1773e5640700",
+              "title": "移出成員",
+              "value": "memberRemoved"
+            },
+            {
+              "id": "01a2b2d2-23c6-72a0-bf2c-14d3cefd7c9e",
+              "title": "給成員職責",
+              "value": "roleGranted"
+            },
+            {
+              "id": "01a2b2d2-23c6-72a1-99fd-845b4d153c35",
+              "title": "拿掉成員的職責",
+              "value": "roleTaken"
+            },
+            {
+              "id": "01a2b2d2-23c6-72a2-8aac-1c902fea2868",
+              "title": "建立職責",
+              "value": "roleCreated"
+            },
+            {
+              "id": "01a2b2d2-23c6-72a3-bdc5-3175961d5b1e",
+              "title": "修改職責",
+              "value": "roleChanged"
+            },
+            {
+              "id": "01a2b2d2-23c6-72a4-bca6-f26105b426be",
+              "title": "刪除職責",
+              "value": "roleDeleted"
+            }
+          ]
+        }
+      },
+      {
+        "id": "01a2b2d2-23c6-72a5-a76c-9798a380cc05",
+        "key": "account",
+        "title": "對哪個帳號；只改職責的定義時沒有值",
+        "type": {
+          "optional": true,
+          "type": "text"
+        }
+      },
+      {
+        "id": "01a2b2d2-23c6-72a6-bb10-c7f31049375b",
+        "key": "role",
+        "title": "哪個職責；新增和移出成員時沒有值",
+        "type": {
+          "optional": true,
+          "type": "text"
+        }
+      },
+      {
+        "id": "01a2b2d2-23c6-72a7-a4e4-1eb9e97ae063",
+        "key": "actor",
+        "title": "誰做的；主機上的 CLI 沒有帳號，沒有值",
+        "type": {
+          "optional": true,
+          "type": "text"
+        }
+      }
+    ],
+    "type": "list"
+  }
+}

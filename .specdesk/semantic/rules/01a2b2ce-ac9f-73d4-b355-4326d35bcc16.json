@@ -1,0 +1,80 @@
+{
+  "anchors": [
+    {
+      "kind": "condition",
+      "operationId": "01a2b2ce-ac9f-73cb-b976-b0b9bf1358bc",
+      "outcome": "01a2b2ce-cc73-77ae-841f-f6fc0c44986b",
+      "predicate": "01a2b2ce-f1de-7534-ac5a-1c40309f370a"
+    },
+    {
+      "kind": "effect",
+      "operationId": "01a2b2ce-ac9f-73cb-b976-b0b9bf1358bc",
+      "outcome": "01a2b2ce-cc73-77af-8a2d-f1d77615f07c"
+    }
+  ],
+  "expression": {
+    "effects": [
+      {
+        "outcome": "01a2b2ce-cc73-77af-8a2d-f1d77615f07c",
+        "set": {
+          "01a2b2ce-ac9e-71bd-8975-15ba07a9841d": {
+            "edit": {
+              "add": [
+                {
+                  "record": {
+                    "01a2b2ce-ae80-72cc-a10d-dafa24af9828": {
+                      "noun": "01a2b2ce-ac9e-71bf-8f63-66ab1d01626b"
+                    },
+                    "01a2b2ce-ae80-72cd-b4fa-18f0ca837041": {
+                      "literal": {
+                        "type": "boolean",
+                        "value": true
+                      }
+                    }
+                  }
+                }
+              ]
+            }
+          }
+        }
+      }
+    ],
+    "predicates": {
+      "01a2b2ce-f1de-7534-ac5a-1c40309f370a": {
+        "key": "targetIsNotMember",
+        "predicate": {
+          "args": [
+            {
+              "as": "p",
+              "holds": {
+                "args": [
+                  {
+                    "field": "01a2b2ce-ae80-72cc-a10d-dafa24af9828",
+                    "of": "p"
+                  },
+                  {
+                    "noun": "01a2b2ce-ac9e-71bf-8f63-66ab1d01626b"
+                  }
+                ],
+                "op": "eq"
+              },
+              "list": "01a2b2ce-ac9e-71bd-8975-15ba07a9841d",
+              "op": "exists"
+            }
+          ],
+          "op": "not"
+        },
+        "title": "對象還不是成員"
+      }
+    }
+  },
+  "id": "01a2b2ce-ac9f-73d4-b355-4326d35bcc16",
+  "notes": "出處：22 §1.1；D122。加的時候可以同時選職責，等於接著給職責。已經是成員時拒絕，RFC 沒有寫，是推得的。重新加入時 token 不會回來（22 §1.2），核准也不會（22 §2.1）：這個操作不動它們。",
+  "parent": "01a2b2ce-ac9e-71c6-9d49-fae3c31946e3",
+  "rank": "a1",
+  "statement": [
+    {
+      "text": "新增的成員一開始沒有任何職責，只有基本能力；已經是成員的不能再加一次。"
+    }
+  ]
+}

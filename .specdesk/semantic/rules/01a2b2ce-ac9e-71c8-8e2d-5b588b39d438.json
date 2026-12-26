@@ -1,0 +1,89 @@
+{
+  "decisionTable": {
+    "hitPolicy": "unique",
+    "id": "01a2b2ce-f1f3-7514-82f6-e016edfbbb3a",
+    "inputs": [
+      {
+        "id": "01a2b2ce-f1f4-7289-a5e4-2d48f46513e8",
+        "source": {
+          "noun": "01a2b2ce-ac9e-71ba-b39b-9c2eee132d04"
+        }
+      },
+      {
+        "id": "01a2b2ce-f1f4-728a-abd9-44c7916c3416",
+        "source": {
+          "noun": "01a2b2ce-ac9e-71bb-82cf-849bcd789e82"
+        }
+      }
+    ],
+    "key": "writeChannelAllowed",
+    "outputs": [
+      {
+        "id": "01a2b2ce-f1f4-728b-889f-add7b8a12053",
+        "key": "allowed",
+        "title": "可以寫",
+        "type": {
+          "type": "boolean"
+        }
+      }
+    ],
+    "rules": [
+      {
+        "id": "01a2b2ce-f1f4-728c-846f-15ae1afed687",
+        "key": "mcp",
+        "then": {
+          "01a2b2ce-f1f4-728b-889f-add7b8a12053": true
+        },
+        "when": {
+          "01a2b2ce-f1f4-728a-abd9-44c7916c3416": "01a2b2ce-ae80-72c3-8753-273f7a5449ea"
+        },
+        "why": [
+          {
+            "text": "每一種內容 Agent 都可以透過 MCP 寫。"
+          }
+        ]
+      },
+      {
+        "id": "01a2b2ce-f1f4-728d-88f7-05c949965d8e",
+        "key": "specInWorkbench",
+        "then": {
+          "01a2b2ce-f1f4-728b-889f-add7b8a12053": false
+        },
+        "when": {
+          "01a2b2ce-f1f4-7289-a5e4-2d48f46513e8": "01a2b2ce-ae80-72be-bac0-7ec067ec8854",
+          "01a2b2ce-f1f4-728a-abd9-44c7916c3416": "01a2b2ce-ae80-72c2-9470-0fea6e890c01"
+        },
+        "why": [
+          {
+            "text": "第一版規格撰寫只用 MCP（D9、D269）。"
+          }
+        ]
+      },
+      {
+        "id": "01a2b2ce-f1f4-728e-bafe-9eca31887ce3",
+        "key": "exceptions",
+        "then": {
+          "01a2b2ce-f1f4-728b-889f-add7b8a12053": true
+        },
+        "when": {
+          "01a2b2ce-f1f4-7289-a5e4-2d48f46513e8": [
+            "01a2b2ce-ae80-72bf-95d4-2c5aed8fcff0",
+            "01a2b2ce-ae80-72c0-a7a8-5e56c7f9d59c",
+            "01a2b2ce-ae80-72c1-be32-9ac7e1fef9cb"
+          ],
+          "01a2b2ce-f1f4-728a-abd9-44c7916c3416": "01a2b2ce-ae80-72c2-9470-0fea6e890c01"
+        }
+      }
+    ],
+    "title": "這種內容能不能從這裡寫"
+  },
+  "id": "01a2b2ce-ac9e-71c8-8e2d-5b588b39d438",
+  "notes": "出處：22 §1「編輯權分工」「D9 的兩個層次」「配置不受 D9 限制」；D9、D30、D56、D251、D269。從哪裡寫都要有那一類內容的撰寫權限（Asset 有任何一類的就可以，D154），也都要經過核准和 merge（Asset 需要 0 位核准，D249）。Asset 在 Workbench 可以上傳、替換和軟刪除。只用 MCP 撰寫規格是第一版的範圍選擇。",
+  "parent": "01a2b2ce-ac9e-71c4-920d-fc8f3d6108f2",
+  "rank": "a1",
+  "statement": [
+    {
+      "text": "規格內容只由 Agent 透過 MCP 撰寫，人用留言給回饋。例外是 Design System 套件、Asset 和 Workspace 配置：人也可以在 Workbench 上傳或修改。"
+    }
+  ]
+}
