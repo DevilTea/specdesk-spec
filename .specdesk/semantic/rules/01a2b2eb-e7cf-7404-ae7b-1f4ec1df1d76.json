@@ -1,0 +1,64 @@
+{
+  "expression": {
+    "predicates": {
+      "01a2b2f0-72f7-728d-8c2a-3ad32a364d9a": {
+        "key": "eachRowNamesOneOperation",
+        "predicate": {
+          "args": [
+            {
+              "args": [
+                {
+                  "arg": {
+                    "noun": "01a2b2eb-e7cf-7401-9381-7b0f377ccfa7"
+                  },
+                  "op": "count"
+                },
+                {
+                  "literal": {
+                    "type": "integer",
+                    "value": "1"
+                  }
+                }
+              ],
+              "op": "lte"
+            },
+            {
+              "as": "r",
+              "holds": {
+                "args": [
+                  {
+                    "arg": {
+                      "field": "01a2b2ed-f5bd-75f6-a7ed-c6bfb7a05e59",
+                      "of": "r"
+                    },
+                    "op": "count"
+                  },
+                  {
+                    "literal": {
+                      "type": "integer",
+                      "value": "1"
+                    }
+                  }
+                ],
+                "op": "eq"
+              },
+              "list": "01a2b2eb-e7cf-7402-9817-a9b0a2e03081",
+              "op": "forall"
+            }
+          ],
+          "op": "any"
+        },
+        "title": "每一條規則只對到一個操作"
+      }
+    }
+  },
+  "id": "01a2b2eb-e7cf-7404-ae7b-1f4ec1df1d76",
+  "notes": "出處：11 §7.3 的欄的值和輸出〔共識：D489 (2)〕；寫入拒絕〔推得：D472〕。只錨在一個操作上時可以沒有操作欄。用 ID 寫的結果不屬於那個操作時是資料不一致〔推得：D110、D472〕。",
+  "parent": "01a2b2eb-e7cf-73e8-b9d3-e53d49233809",
+  "rank": "aC",
+  "statement": [
+    {
+      "text": "決策表輸出操作的結果、又錨在好幾個操作上時，每一條規則的操作欄要剛好對到一個操作，結果的 key 才知道是哪個操作的；不是時，寫入拒絕。"
+    }
+  ]
+}

@@ -1,0 +1,212 @@
+{
+  "decisionTable": {
+    "hitPolicy": "unique",
+    "id": "01a2b2f0-730e-77de-a801-78e7cfcfa1a4",
+    "inputs": [
+      {
+        "id": "01a2b2f0-730e-77df-8ecd-31443078fcce",
+        "source": {
+          "noun": "01a2b2eb-e7cf-7419-962d-4f4fb30e2369"
+        }
+      },
+      {
+        "id": "01a2b2f0-730e-77e0-b1b8-f9c4a4755a6c",
+        "source": {
+          "noun": "01a2b2eb-e7cf-741a-9e42-e49ce529e9b8"
+        }
+      }
+    ],
+    "key": "effectFormCheck",
+    "outputs": [
+      {
+        "id": "01a2b2f0-730e-77e1-9279-7253707de342",
+        "key": "allowed",
+        "title": "可以",
+        "type": {
+          "type": "boolean"
+        }
+      }
+    ],
+    "rules": [
+      {
+        "id": "01a2b2f0-730e-77e2-ae04-68f9b13285a8",
+        "key": "value",
+        "then": {
+          "01a2b2f0-730e-77e1-9279-7253707de342": true
+        },
+        "when": {
+          "01a2b2f0-730e-77df-8ecd-31443078fcce": [
+            "01a2b2ed-f5c0-7688-aa62-66e5c22ec6cb",
+            "01a2b2ed-f5c0-7689-a6cc-2aa8904a69e7"
+          ],
+          "01a2b2f0-730e-77e0-b1b8-f9c4a4755a6c": "01a2b2ed-f5c0-768d-9c3b-2458cbb9522f"
+        }
+      },
+      {
+        "id": "01a2b2f0-730e-77e3-b216-e6b562a2076b",
+        "key": "clear",
+        "then": {
+          "01a2b2f0-730e-77e1-9279-7253707de342": true
+        },
+        "when": {
+          "01a2b2f0-730e-77df-8ecd-31443078fcce": "01a2b2ed-f5c0-7689-a6cc-2aa8904a69e7",
+          "01a2b2f0-730e-77e0-b1b8-f9c4a4755a6c": "01a2b2ed-f5c0-768e-a231-7c02fe3c87fc"
+        }
+      },
+      {
+        "id": "01a2b2f0-730e-77e4-87b1-efc789daa27d",
+        "key": "clearRequired",
+        "then": {
+          "01a2b2f0-730e-77e1-9279-7253707de342": false
+        },
+        "when": {
+          "01a2b2f0-730e-77df-8ecd-31443078fcce": "01a2b2ed-f5c0-7688-aa62-66e5c22ec6cb",
+          "01a2b2f0-730e-77e0-b1b8-f9c4a4755a6c": "01a2b2ed-f5c0-768e-a231-7c02fe3c87fc"
+        },
+        "why": [
+          {
+            "text": "一定要有值。"
+          }
+        ]
+      },
+      {
+        "id": "01a2b2f0-730e-77e5-836d-2b5c7f975517",
+        "key": "valueAsList",
+        "then": {
+          "01a2b2f0-730e-77e1-9279-7253707de342": false
+        },
+        "when": {
+          "01a2b2f0-730e-77df-8ecd-31443078fcce": [
+            "01a2b2ed-f5c0-7688-aa62-66e5c22ec6cb",
+            "01a2b2ed-f5c0-7689-a6cc-2aa8904a69e7"
+          ],
+          "01a2b2f0-730e-77e0-b1b8-f9c4a4755a6c": [
+            "01a2b2ed-f5c0-768f-8166-7a9ca43fd0e4",
+            "01a2b2ed-f5c0-7690-88d7-e79a71c8173c",
+            "01a2b2ed-f5c0-7691-9426-6f8b76907bda",
+            "01a2b2ed-f5c0-7692-ab11-c4d1ca6be672"
+          ]
+        },
+        "why": [
+          {
+            "text": "不是清單。"
+          }
+        ]
+      },
+      {
+        "id": "01a2b2f0-730e-77e6-ae0e-9b281f0edf23",
+        "key": "listItems",
+        "then": {
+          "01a2b2f0-730e-77e1-9279-7253707de342": true
+        },
+        "when": {
+          "01a2b2f0-730e-77df-8ecd-31443078fcce": [
+            "01a2b2ed-f5c0-768a-8e83-2a68a62a62fd",
+            "01a2b2ed-f5c0-768b-987d-432f14c56746"
+          ],
+          "01a2b2f0-730e-77e0-b1b8-f9c4a4755a6c": [
+            "01a2b2ed-f5c0-768f-8166-7a9ca43fd0e4",
+            "01a2b2ed-f5c0-7690-88d7-e79a71c8173c"
+          ]
+        }
+      },
+      {
+        "id": "01a2b2f0-730e-77e7-862c-023b068e068b",
+        "key": "listWhole",
+        "then": {
+          "01a2b2f0-730e-77e1-9279-7253707de342": true
+        },
+        "when": {
+          "01a2b2f0-730e-77df-8ecd-31443078fcce": "01a2b2ed-f5c0-768a-8e83-2a68a62a62fd",
+          "01a2b2f0-730e-77e0-b1b8-f9c4a4755a6c": [
+            "01a2b2ed-f5c0-7691-9426-6f8b76907bda",
+            "01a2b2ed-f5c0-7692-ab11-c4d1ca6be672"
+          ]
+        }
+      },
+      {
+        "id": "01a2b2f0-730e-77e8-b850-ff7e168d9cfd",
+        "key": "nestedWhole",
+        "then": {
+          "01a2b2f0-730e-77e1-9279-7253707de342": false
+        },
+        "when": {
+          "01a2b2f0-730e-77df-8ecd-31443078fcce": "01a2b2ed-f5c0-768b-987d-432f14c56746",
+          "01a2b2f0-730e-77e0-b1b8-f9c4a4755a6c": [
+            "01a2b2ed-f5c0-7691-9426-6f8b76907bda",
+            "01a2b2ed-f5c0-7692-ab11-c4d1ca6be672"
+          ]
+        },
+        "why": [
+          {
+            "text": "先收緊，之後開放不影響已經寫好的規格。"
+          }
+        ]
+      },
+      {
+        "id": "01a2b2f0-730e-77e9-9cc2-81236f81b2be",
+        "key": "returnedWhole",
+        "then": {
+          "01a2b2f0-730e-77e1-9279-7253707de342": true
+        },
+        "when": {
+          "01a2b2f0-730e-77df-8ecd-31443078fcce": "01a2b2ed-f5c0-768c-858f-77cc457516e6",
+          "01a2b2f0-730e-77e0-b1b8-f9c4a4755a6c": "01a2b2ed-f5c0-7692-ab11-c4d1ca6be672"
+        }
+      },
+      {
+        "id": "01a2b2f0-730e-77ea-824a-d293fc425fc7",
+        "key": "returnedEdit",
+        "then": {
+          "01a2b2f0-730e-77e1-9279-7253707de342": false
+        },
+        "when": {
+          "01a2b2f0-730e-77df-8ecd-31443078fcce": "01a2b2ed-f5c0-768c-858f-77cc457516e6",
+          "01a2b2f0-730e-77e0-b1b8-f9c4a4755a6c": [
+            "01a2b2ed-f5c0-768f-8166-7a9ca43fd0e4",
+            "01a2b2ed-f5c0-7690-88d7-e79a71c8173c",
+            "01a2b2ed-f5c0-7691-9426-6f8b76907bda"
+          ]
+        },
+        "why": [
+          {
+            "text": "map 和 edit 改的是原本的內容，操作前沒有。"
+          }
+        ]
+      },
+      {
+        "id": "01a2b2f0-730e-77eb-afad-c71f28ec5aa6",
+        "key": "listAsValue",
+        "then": {
+          "01a2b2f0-730e-77e1-9279-7253707de342": false
+        },
+        "when": {
+          "01a2b2f0-730e-77df-8ecd-31443078fcce": [
+            "01a2b2ed-f5c0-768a-8e83-2a68a62a62fd",
+            "01a2b2ed-f5c0-768b-987d-432f14c56746",
+            "01a2b2ed-f5c0-768c-858f-77cc457516e6"
+          ],
+          "01a2b2f0-730e-77e0-b1b8-f9c4a4755a6c": [
+            "01a2b2ed-f5c0-768d-9c3b-2458cbb9522f",
+            "01a2b2ed-f5c0-768e-a231-7c02fe3c87fc"
+          ]
+        },
+        "why": [
+          {
+            "text": "清單只有三種寫法，而且一定有值。"
+          }
+        ]
+      }
+    ],
+    "title": "這種名詞能不能這樣設"
+  },
+  "id": "01a2b2eb-e7cf-741b-a6b8-6763df412d3b",
+  "notes": "出處：11 §7.3〔共識：D463、D518 (1)(4)〕、回傳的清單〔推得：D515〕、設成沒有值〔推得：D498 (1)〕；清單用單一值的寫法、單一的值用清單的寫法，照「三種寫法」推得是型別錯誤〔推得：D472、D518 (1)〕。文字裡的副作用（寄信、記錄）也可以寫成加進清單的一筆。",
+  "parent": "01a2b2eb-e7cf-73e9-8215-96083ef4d825",
+  "rank": "a3",
+  "statement": [
+    {
+      "text": "單一的值用運算式設，可以沒有值的還能設成沒有值；清單用 map 改每一筆，用 edit 移除、改或新增，或整份換成清單公式。每一筆裡還有清單，或有文字、整數、識別值的集合時，先只能逐筆改。回傳的清單在操作前沒有內容，只能整份換掉。寫法不合時照樣寫入，validate 報 error、擋 merge。"
+    }
+  ]
+}

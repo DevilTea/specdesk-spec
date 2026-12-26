@@ -1,0 +1,103 @@
+{
+  "decisionTable": {
+    "hitPolicy": "unique",
+    "id": "01a2b2f0-730e-77c7-83fc-f3da67b0ee17",
+    "inputs": [
+      {
+        "id": "01a2b2f0-730e-77c8-a227-c234adfcf260",
+        "source": {
+          "noun": "01a2b2eb-e7cf-7407-8b39-410c5011d50a"
+        }
+      },
+      {
+        "id": "01a2b2f0-730e-77c9-8056-b421414e06ba",
+        "source": {
+          "noun": "01a2b2eb-e7cf-7408-8477-3a6636b57b69"
+        }
+      }
+    ],
+    "key": "lifecycleStateRead",
+    "outputs": [
+      {
+        "id": "01a2b2f0-730e-77ca-ba72-eb65f1c3aed1",
+        "key": "allowed",
+        "title": "可以",
+        "type": {
+          "type": "boolean"
+        }
+      }
+    ],
+    "rules": [
+      {
+        "id": "01a2b2f0-730e-77cb-b17f-dc0652f6ec8c",
+        "key": "free",
+        "then": {
+          "01a2b2f0-730e-77ca-ba72-eb65f1c3aed1": true
+        },
+        "when": {
+          "01a2b2f0-730e-77c9-8056-b421414e06ba": [
+            "01a2b2ed-f5be-7781-be17-e90d2a7ba258",
+            "01a2b2ed-f5be-7782-ac4a-945565ea126b"
+          ]
+        }
+      },
+      {
+        "id": "01a2b2f0-730e-77cc-8591-48709dd07a16",
+        "key": "triggered",
+        "then": {
+          "01a2b2f0-730e-77ca-ba72-eb65f1c3aed1": false
+        },
+        "when": {
+          "01a2b2f0-730e-77c8-a227-c234adfcf260": "01a2b2ed-f5be-777f-8f0a-46fdbc8ef741",
+          "01a2b2f0-730e-77c9-8056-b421414e06ba": "01a2b2ed-f5be-7783-a8bf-29e190292cb6"
+        },
+        "why": [
+          {
+            "text": "能不能從這個狀態走，由 Lifecycle 決定，Rule 不重複寫。"
+          }
+        ]
+      },
+      {
+        "id": "01a2b2f0-730e-77cd-87aa-f3c0502ed1ca",
+        "key": "before",
+        "then": {
+          "01a2b2f0-730e-77ca-ba72-eb65f1c3aed1": true
+        },
+        "when": {
+          "01a2b2f0-730e-77c8-a227-c234adfcf260": "01a2b2ed-f5be-7780-a34a-ec373400834a",
+          "01a2b2f0-730e-77c9-8056-b421414e06ba": "01a2b2ed-f5be-7783-a8bf-29e190292cb6"
+        },
+        "why": [
+          {
+            "text": "挑的時候事件還沒有發生，讀的是操作前的狀態。"
+          }
+        ]
+      },
+      {
+        "id": "01a2b2f0-730e-77ce-955d-d3f47a925892",
+        "key": "created",
+        "then": {
+          "01a2b2f0-730e-77ca-ba72-eb65f1c3aed1": false
+        },
+        "when": {
+          "01a2b2f0-730e-77c9-8056-b421414e06ba": "01a2b2ed-f5be-7784-9ac2-f740b69b9655"
+        },
+        "why": [
+          {
+            "text": "建立之前主體還不存在。"
+          }
+        ]
+      }
+    ],
+    "title": "操作的條件讀得到這個狀態嗎"
+  },
+  "id": "01a2b2eb-e7cf-7409-85a1-773e8480826b",
+  "notes": "出處：11 §7.3 的 { state, in }〔共識：D463 (2)、D493 (3)〕〔推得：D468、D524〕，不會改到的 member〔共識：D503 (3)〕；讀法不限，沿決策表的輸出或由定義算出的名詞讀到也算〔推得：D463、D468〕。effect 和 invariant 能不能讀，這一段沒有寫。D503 (3) 還沒有實作。例子列裡的狀態從哪裡來，寫在操作和 Lifecycle 的接合。",
+  "parent": "01a2b2eb-e7cf-73e8-b9d3-e53d49233809",
+  "rank": "aE",
+  "statement": [
+    {
+      "text": "運算式可以用 { state, in } 問一份 Lifecycle 現在是不是某些狀態。操作的 condition 和 permission 不能讀它自己會改到的狀態，也不能讀它建立的那份 Lifecycle；同一份 Lifecycle 裡它不會改到的 member 可以讀。choice 可以讀操作觸發之前的狀態，但是一樣不能讀建立的那份。讀了不能讀的照樣寫入，validate 報 error、擋 merge。"
+    }
+  ]
+}

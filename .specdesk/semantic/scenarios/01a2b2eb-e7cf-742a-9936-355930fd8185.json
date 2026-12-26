@@ -1,0 +1,55 @@
+{
+  "demonstrates": [
+    "01a2b2eb-e7cf-73f2-a7c5-d466cb84ee31"
+  ],
+  "given": [
+    {
+      "text": [
+        {
+          "text": "操作 createToken 和 revokeToken 都有失敗的結果 forbidden"
+        }
+      ]
+    },
+    {
+      "text": [
+        {
+          "text": "Predicate callerIsNotToken：呼叫端不是 token"
+        }
+      ]
+    }
+  ],
+  "id": "01a2b2eb-e7cf-742a-9936-355930fd8185",
+  "then": [
+    {
+      "text": [
+        {
+          "text": "兩個操作都回 forbidden"
+        }
+      ]
+    },
+    {
+      "text": [
+        {
+          "text": "條件只寫了一次"
+        }
+      ]
+    }
+  ],
+  "title": "同一個條件管兩個操作",
+  "when": [
+    {
+      "text": [
+        {
+          "text": "Agent 寫一條 Rule，兩筆 permission 錨點分別錨在兩個操作上，都連到 callerIsNotToken，outcome 都是 forbidden"
+        }
+      ]
+    },
+    {
+      "text": [
+        {
+          "text": "Agent 用 token 呼叫 createToken 和 revokeToken"
+        }
+      ]
+    }
+  ]
+}

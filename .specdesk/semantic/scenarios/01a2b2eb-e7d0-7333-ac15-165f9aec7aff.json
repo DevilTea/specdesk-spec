@@ -1,0 +1,127 @@
+{
+  "demonstrates": [
+    "01a2b2eb-e7cf-7411-b25d-7282442a8f70"
+  ],
+  "examples": {
+    "expects": [
+      {
+        "id": "01a2b2f0-8340-7369-8446-84d7617a0994",
+        "source": {
+          "output": "01a2b2f0-730e-77d7-b575-5e4dc267f614"
+        }
+      }
+    ],
+    "inputs": [
+      {
+        "id": "01a2b2f0-8340-7367-8480-da36a0b1742f",
+        "source": {
+          "noun": "01a2b2eb-e7cf-740f-92fe-204bf5fae400"
+        }
+      },
+      {
+        "id": "01a2b2f0-8340-7368-97f0-7aca5db96946",
+        "source": {
+          "noun": "01a2b2eb-e7cf-7410-9338-39ad98fef1a1"
+        }
+      }
+    ],
+    "rows": [
+      {
+        "expect": {
+          "01a2b2f0-8340-7369-8446-84d7617a0994": "01a2b2f0-730e-77d8-952e-6115ef6694ed"
+        },
+        "id": "01a2b2f0-8340-736a-bbc6-967601c2775d",
+        "source": "requirement",
+        "title": "欄位還在",
+        "values": {
+          "01a2b2f0-8340-7367-8480-da36a0b1742f": false,
+          "01a2b2f0-8340-7368-97f0-7aca5db96946": false
+        }
+      },
+      {
+        "expect": {
+          "01a2b2f0-8340-7369-8446-84d7617a0994": "01a2b2f0-730e-77d9-8229-9f5d780b2fed"
+        },
+        "id": "01a2b2f0-8340-736b-8279-cf979f6fa111",
+        "source": "requirement",
+        "title": "欄位被拿掉",
+        "values": {
+          "01a2b2f0-8340-7367-8480-da36a0b1742f": true,
+          "01a2b2f0-8340-7368-97f0-7aca5db96946": false
+        }
+      },
+      {
+        "expect": {
+          "01a2b2f0-8340-7369-8446-84d7617a0994": "01a2b2f0-730e-77da-a7ae-559ef9788883"
+        },
+        "id": "01a2b2f0-8340-736c-b01e-1d8294de3b80",
+        "source": "requirement",
+        "title": "欄位被拿掉，Rule 也已刪除",
+        "values": {
+          "01a2b2f0-8340-7367-8480-da36a0b1742f": true,
+          "01a2b2f0-8340-7368-97f0-7aca5db96946": true
+        }
+      },
+      {
+        "expect": {
+          "01a2b2f0-8340-7369-8446-84d7617a0994": "01a2b2f0-730e-77d8-952e-6115ef6694ed"
+        },
+        "id": "01a2b2f0-8340-736d-a0e7-96c79cb7e639",
+        "source": "derived",
+        "title": "Rule 已刪除，欄位還在",
+        "values": {
+          "01a2b2f0-8340-7367-8480-da36a0b1742f": false,
+          "01a2b2f0-8340-7368-97f0-7aca5db96946": true
+        }
+      }
+    ]
+  },
+  "given": [
+    {
+      "text": [
+        {
+          "text": "一條 Rule 用 shape 錨點指到 discount 的 percent"
+        }
+      ]
+    }
+  ],
+  "id": "01a2b2eb-e7d0-7333-ac15-165f9aec7aff",
+  "then": [
+    {
+      "text": [
+        {
+          "text": "欄位的診斷："
+        },
+        {
+          "value": "01a2b2f0-8340-7369-8446-84d7617a0994"
+        }
+      ]
+    }
+  ],
+  "title": "錨定的欄位被拿掉",
+  "when": [
+    {
+      "text": [
+        {
+          "text": "percent 已經從 discount 拿掉："
+        },
+        {
+          "value": "01a2b2f0-8340-7367-8480-da36a0b1742f"
+        },
+        {
+          "text": "；Rule 或 discount 已刪除："
+        },
+        {
+          "value": "01a2b2f0-8340-7368-97f0-7aca5db96946"
+        }
+      ]
+    },
+    {
+      "text": [
+        {
+          "text": "執行 validate"
+        }
+      ]
+    }
+  ]
+}

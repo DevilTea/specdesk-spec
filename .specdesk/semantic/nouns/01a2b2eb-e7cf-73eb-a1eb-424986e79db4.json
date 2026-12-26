@@ -1,0 +1,84 @@
+{
+  "definition": [
+    {
+      "text": "呼叫端這次替一條 Rule 寫的全部錨點。可能不合規則。"
+    }
+  ],
+  "id": "01a2b2eb-e7cf-73eb-a1eb-424986e79db4",
+  "key": "writtenAnchors",
+  "notes": "出處：11 §7.3〔共識：D250、D463〕〔推得：D323、D489 (1)〕。Lifecycle 錨點的 member 和元素 ID 的規則在 Feature「Lifecycle 錨點」，這裡沒有列。",
+  "title": "寫入的錨點",
+  "type": {
+    "fields": [
+      {
+        "id": "01a2b2ec-4c30-70a7-813c-456a63e767ee",
+        "key": "target",
+        "title": "錨在哪一種東西上",
+        "type": {
+          "noun": "01a28463-11fc-7064-bcda-045335ef453f"
+        }
+      },
+      {
+        "id": "01a2b2ec-4c30-70a8-9673-ecabd1fccd18",
+        "key": "targetId",
+        "title": "指到的那一個：Lifecycle 的哪個事件或狀態、哪個操作，或哪個名詞",
+        "type": {
+          "type": "text"
+        }
+      },
+      {
+        "id": "01a2b2ec-4c30-70a9-9a6e-0c5ce71ece44",
+        "key": "kind",
+        "title": "種類",
+        "type": {
+          "noun": "01a28463-11fc-7063-8e4a-aa06e737a9b4"
+        }
+      },
+      {
+        "id": "01a2b2ec-4c30-70aa-a068-67bd890a3901",
+        "key": "outcome",
+        "title": "操作的哪個結果的 key；沒有寫就沒有值",
+        "type": {
+          "optional": true,
+          "type": "text"
+        }
+      },
+      {
+        "id": "01a2b2ec-4c30-70ab-8070-879e62ddec42",
+        "key": "predicate",
+        "title": "連到的 Predicate；沒有寫就沒有值",
+        "type": {
+          "optional": true,
+          "type": "text"
+        }
+      },
+      {
+        "id": "01a2b2ec-4c30-70ac-9b97-c8f8c7fec0b5",
+        "key": "hasAssume",
+        "title": "寫了 assume",
+        "type": {
+          "type": "boolean"
+        }
+      },
+      {
+        "id": "01a2b2ec-4c30-70ad-a292-dbc32c4f1ef1",
+        "key": "fields",
+        "title": "shape 錨點指的欄位；沒有寫就是空的",
+        "type": {
+          "fields": [
+            {
+              "id": "01a2b2ec-4c30-70ae-a2e9-f7dfcc609b7d",
+              "key": "path",
+              "title": "從名詞往下的路徑，用點連起來",
+              "type": {
+                "type": "text"
+              }
+            }
+          ],
+          "type": "list"
+        }
+      }
+    ],
+    "type": "list"
+  }
+}

@@ -1,0 +1,100 @@
+{
+  "anchors": [
+    {
+      "kind": "condition",
+      "operationId": "01a2b2eb-e7cf-73f0-8f11-d7003f430811",
+      "outcome": "01a2b2ec-4c31-778c-b42a-12d439a286ac",
+      "predicate": "01a2b2f0-72f7-7287-9e11-656a6ec6cea6"
+    }
+  ],
+  "expression": {
+    "predicates": {
+      "01a2b2f0-72f7-7287-9e11-656a6ec6cea6": {
+        "key": "choiceAnchorsAreComplete",
+        "predicate": {
+          "as": "a",
+          "holds": {
+            "args": [
+              {
+                "args": [
+                  {
+                    "args": [
+                      {
+                        "args": [
+                          {
+                            "field": "01a2b2ec-4c30-70a7-813c-456a63e767ee",
+                            "of": "a"
+                          },
+                          {
+                            "literal": {
+                              "type": "enum",
+                              "value": "01a2b2ed-f5c2-740e-8855-350a64927729"
+                            }
+                          }
+                        ],
+                        "op": "eq"
+                      },
+                      {
+                        "args": [
+                          {
+                            "field": "01a2b2ec-4c30-70a9-9a6e-0c5ce71ece44",
+                            "of": "a"
+                          },
+                          {
+                            "literal": {
+                              "type": "enum",
+                              "value": "01a2b2ed-f5c1-771a-88f0-30cca10aebd2"
+                            }
+                          }
+                        ],
+                        "op": "eq"
+                      }
+                    ],
+                    "op": "all"
+                  }
+                ],
+                "op": "not"
+              },
+              {
+                "args": [
+                  {
+                    "args": [
+                      {
+                        "field": "01a2b2ec-4c30-70aa-a068-67bd890a3901",
+                        "of": "a"
+                      }
+                    ],
+                    "op": "isPresent"
+                  },
+                  {
+                    "args": [
+                      {
+                        "field": "01a2b2ec-4c30-70ab-8070-879e62ddec42",
+                        "of": "a"
+                      }
+                    ],
+                    "op": "isPresent"
+                  }
+                ],
+                "op": "all"
+              }
+            ],
+            "op": "any"
+          },
+          "list": "01a2b2eb-e7cf-73eb-a1eb-424986e79db4",
+          "op": "forall"
+        },
+        "title": "choice 的 outcome 和 predicate 都有"
+      }
+    }
+  },
+  "id": "01a2b2eb-e7cf-73f7-84a7-4fe90b44c3b8",
+  "notes": "出處：11 §7.3〔共識：D524 (3)〕。只寫「公平地選一個人」存不進去：限制查不了，系統挑什麼都算對。",
+  "parent": "01a2b2eb-e7cf-73e8-b9d3-e53d49233809",
+  "rank": "a5",
+  "statement": [
+    {
+      "text": "choice 說系統在一個結果挑的值要符合什麼，outcome 和 predicate 都要寫；少了一個時，寫入拒絕。"
+    }
+  ]
+}

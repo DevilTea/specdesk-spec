@@ -1,0 +1,95 @@
+{
+  "anchors": [
+    {
+      "kind": "condition",
+      "operationId": "01a2b2eb-e7cf-73f0-8f11-d7003f430811",
+      "outcome": "01a2b2ec-4c31-778c-b42a-12d439a286ac",
+      "predicate": "01a2b2f0-72f7-7288-ab87-6377cf551f86"
+    }
+  ],
+  "expression": {
+    "predicates": {
+      "01a2b2f0-72f7-7288-ab87-6377cf551f86": {
+        "key": "operationAnchorsHaveNoExtras",
+        "predicate": {
+          "as": "a",
+          "holds": {
+            "args": [
+              {
+                "args": [
+                  {
+                    "args": [
+                      {
+                        "field": "01a2b2ec-4c30-70a7-813c-456a63e767ee",
+                        "of": "a"
+                      },
+                      {
+                        "literal": {
+                          "type": "enum",
+                          "value": "01a2b2ed-f5c2-740e-8855-350a64927729"
+                        }
+                      }
+                    ],
+                    "op": "eq"
+                  }
+                ],
+                "op": "not"
+              },
+              {
+                "args": [
+                  {
+                    "args": [
+                      {
+                        "field": "01a2b2ec-4c30-70ac-9b97-c8f8c7fec0b5",
+                        "of": "a"
+                      },
+                      {
+                        "literal": {
+                          "type": "boolean",
+                          "value": false
+                        }
+                      }
+                    ],
+                    "op": "eq"
+                  },
+                  {
+                    "args": [
+                      {
+                        "list": {
+                          "field": "01a2b2ec-4c30-70ad-a292-dbc32c4f1ef1",
+                          "of": "a"
+                        },
+                        "op": "count"
+                      },
+                      {
+                        "literal": {
+                          "type": "integer",
+                          "value": "0"
+                        }
+                      }
+                    ],
+                    "op": "eq"
+                  }
+                ],
+                "op": "all"
+              }
+            ],
+            "op": "any"
+          },
+          "list": "01a2b2eb-e7cf-73eb-a1eb-424986e79db4",
+          "op": "forall"
+        },
+        "title": "操作的錨點沒有 assume 和 fields"
+      }
+    }
+  },
+  "id": "01a2b2eb-e7cf-73f8-b9fe-84e91b960e29",
+  "notes": "出處：11 §6 的 invariant 錨點〔共識：D491 (1)〕：操作上的 invariant 已經假設條件都通過，assume 沒有作用。fields 是別種錨點的欄位，組合不允許〔推得：D472、D489 (1)〕。",
+  "parent": "01a2b2eb-e7cf-73e8-b9d3-e53d49233809",
+  "rank": "a6",
+  "statement": [
+    {
+      "text": "錨在操作上的錨點不收 assume，也不收 shape 錨點的 fields；寫了時，寫入拒絕。"
+    }
+  ]
+}

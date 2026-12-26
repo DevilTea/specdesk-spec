@@ -1,0 +1,41 @@
+{
+  "definition": [
+    {
+      "text": "effect 設的名詞是哪一種。"
+    }
+  ],
+  "id": "01a2b2eb-e7cf-7419-962d-4f4fb30e2369",
+  "key": "effectTarget",
+  "notes": "出處：11 §7.3〔共識：D518 (1)(4)〕、§2「操作」的 returns〔推得：D515〕。回傳的、每一筆裡又有清單的，RFC 寫明目前還寫不出怎麼算，沒有列。",
+  "title": "effect 要設的名詞",
+  "type": {
+    "type": "enum",
+    "values": [
+      {
+        "id": "01a2b2ed-f5c0-7688-aa62-66e5c22ec6cb",
+        "title": "一定有值的純量、集合或 record",
+        "value": "requiredValue"
+      },
+      {
+        "id": "01a2b2ed-f5c0-7689-a6cc-2aa8904a69e7",
+        "title": "可以沒有值的純量、集合或 record",
+        "value": "optionalValue"
+      },
+      {
+        "id": "01a2b2ed-f5c0-768a-8e83-2a68a62a62fd",
+        "title": "存著的清單，每一筆沒有清單，也沒有文字、整數或識別值的集合",
+        "value": "plainList"
+      },
+      {
+        "id": "01a2b2ed-f5c0-768b-987d-432f14c56746",
+        "title": "存著的清單，每一筆裡有清單，或有文字、整數或識別值的集合",
+        "value": "nestedList"
+      },
+      {
+        "id": "01a2b2ed-f5c0-768c-858f-77cc457516e6",
+        "title": "這個操作回傳的清單，每一筆沒有清單，也沒有那種集合",
+        "value": "returnedList"
+      }
+    ]
+  }
+}

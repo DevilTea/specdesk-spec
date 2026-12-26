@@ -1,0 +1,146 @@
+{
+  "demonstrates": [
+    "01a2b2eb-e7cf-740b-8d82-bf6fe609e65c"
+  ],
+  "examples": {
+    "expects": [
+      {
+        "id": "01a2b2f0-833f-76cc-925b-24608e93da0c",
+        "source": {
+          "predicate": "01a2b2f0-72f7-7290-9fdd-ad917184fe48"
+        }
+      },
+      {
+        "id": "01a2b2f0-833f-76cd-9bf5-da2c83f4bf23",
+        "source": {
+          "formula": "01a2b2f0-72f7-728f-8e11-1b939e86e8ac"
+        }
+      }
+    ],
+    "inputs": [
+      {
+        "id": "01a2b2f0-833f-76cb-91f9-b6c833b2fe81",
+        "source": {
+          "noun": "01a2b2eb-e7cf-740a-aa3b-adcf299f2ea4"
+        }
+      }
+    ],
+    "rows": [
+      {
+        "expect": {
+          "01a2b2f0-833f-76cc-925b-24608e93da0c": true,
+          "01a2b2f0-833f-76cd-9bf5-da2c83f4bf23": "01a2b21d-770a-7261-9e03-d27b2f63fd88"
+        },
+        "id": "01a2b2f0-833f-76ce-9636-2e1eeee87a78",
+        "source": "requirement",
+        "title": "「推送已送達」由遠端回報，沒有操作觸發",
+        "values": {
+          "01a2b2f0-833f-76cb-91f9-b6c833b2fe81": []
+        }
+      },
+      {
+        "expect": {
+          "01a2b2f0-833f-76cc-925b-24608e93da0c": false,
+          "01a2b2f0-833f-76cd-9bf5-da2c83f4bf23": "01a2b21d-770a-7262-8bfe-4875e6a571e3"
+        },
+        "id": "01a2b2f0-833f-76cf-9ed9-708feaff2eb1",
+        "source": "requirement",
+        "title": "「使用者寫入變更集」由操作觸發",
+        "values": {
+          "01a2b2f0-833f-76cb-91f9-b6c833b2fe81": [
+            {
+              "01a2b2ed-f5be-7785-8950-f3ce0252354e": "寫入變更集",
+              "01a2b2ed-f5be-7786-8ed2-99f9c666787c": false
+            }
+          ]
+        }
+      },
+      {
+        "expect": {
+          "01a2b2f0-833f-76cc-925b-24608e93da0c": true,
+          "01a2b2f0-833f-76cd-9bf5-da2c83f4bf23": "01a2b21d-770a-7261-9e03-d27b2f63fd88"
+        },
+        "id": "01a2b2f0-833f-76d0-a00f-e54a39f4e693",
+        "source": "requirement",
+        "title": "觸發它的操作已軟刪除",
+        "values": {
+          "01a2b2f0-833f-76cb-91f9-b6c833b2fe81": [
+            {
+              "01a2b2ed-f5be-7785-8950-f3ce0252354e": "舊的寫入",
+              "01a2b2ed-f5be-7786-8ed2-99f9c666787c": true
+            }
+          ]
+        }
+      },
+      {
+        "expect": {
+          "01a2b2f0-833f-76cc-925b-24608e93da0c": false,
+          "01a2b2f0-833f-76cd-9bf5-da2c83f4bf23": "01a2b21d-770a-7262-8bfe-4875e6a571e3"
+        },
+        "id": "01a2b2f0-833f-76d1-a404-1f58d9c29f4e",
+        "source": "derived",
+        "title": "一個已軟刪除，另一個還在",
+        "values": {
+          "01a2b2f0-833f-76cb-91f9-b6c833b2fe81": [
+            {
+              "01a2b2ed-f5be-7785-8950-f3ce0252354e": "舊的寫入",
+              "01a2b2ed-f5be-7786-8ed2-99f9c666787c": true
+            },
+            {
+              "01a2b2ed-f5be-7785-8950-f3ce0252354e": "寫入變更集",
+              "01a2b2ed-f5be-7786-8ed2-99f9c666787c": false
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "given": [
+    {
+      "text": [
+        {
+          "text": "觸發事件的操作："
+        },
+        {
+          "value": "01a2b2f0-833f-76cb-91f9-b6c833b2fe81"
+        }
+      ]
+    }
+  ],
+  "id": "01a2b2eb-e7d0-732b-88e6-a81f40cc855a",
+  "then": [
+    {
+      "text": [
+        {
+          "text": "事件可以錨："
+        },
+        {
+          "value": "01a2b2f0-833f-76cc-925b-24608e93da0c"
+        },
+        {
+          "text": "；診斷："
+        },
+        {
+          "value": "01a2b2f0-833f-76cd-9bf5-da2c83f4bf23"
+        }
+      ]
+    }
+  ],
+  "title": "由操作觸發的事件不能錨",
+  "when": [
+    {
+      "text": [
+        {
+          "text": "一條 Rule 錨在這個事件上"
+        }
+      ]
+    },
+    {
+      "text": [
+        {
+          "text": "執行 validate"
+        }
+      ]
+    }
+  ]
+}

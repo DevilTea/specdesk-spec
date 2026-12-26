@@ -1,38 +1,50 @@
 {
   "definition": [
     {
-      "ref": "01a28463-11fc-7062-903b-7d41b4d5efdd"
-    },
-    {
-      "text": " 說明的是哪一種用途。"
+      "text": "一筆錨點說明的是哪一種用途。"
     }
   ],
   "id": "01a28463-11fc-7063-8e4a-aa06e737a9b4",
   "key": "anchorKind",
-  "notes": "出處：RFC 11 §7.3 的種類表〔共識：D250〕。",
+  "notes": "出處：RFC 11 §7.3 的種類表〔共識：D250、D463、D536〕、choice〔共識：D524〕、shape〔推得：D489 (1)、D496〕。",
   "title": "錨點的種類",
   "type": {
     "type": "enum",
     "values": [
       {
         "id": "01a28463-11ff-7490-a6b5-4a0b09b37436",
-        "title": "決定某個條件事件會不會發生",
+        "title": "條件：在操作上是資料允不允許，在 Lifecycle 上是決定條件事件會不會發生",
         "value": "condition"
       },
       {
         "id": "01a28463-11ff-7491-94f9-2541c6be87ea",
-        "title": "事件帶的資料，或資料上的後果",
+        "title": "事件帶的資料，或資料上的後果；只用在沒有操作觸發的事件",
         "value": "data"
       },
       {
         "id": "01a28463-11ff-7492-9ecf-0516eb7f9e6d",
-        "title": "誰能發動這個事件",
+        "title": "誰能做這個操作，或發動這個事件",
         "value": "permission"
       },
       {
         "id": "01a28463-11ff-7493-9787-626677ca8376",
-        "title": "某個狀態下、或某個事件之後一定成立",
+        "title": "某個結果之後、某個狀態下，或某個事件之後一定成立",
         "value": "invariant"
+      },
+      {
+        "id": "01a2b2ed-f5c1-7719-9fbd-61612fd32192",
+        "title": "操作的某個結果把名詞改成什麼，或有什麼副作用",
+        "value": "effect"
+      },
+      {
+        "id": "01a2b2ed-f5c1-771a-88f0-30cca10aebd2",
+        "title": "系統在操作的某個結果挑的值要符合什麼",
+        "value": "choice"
+      },
+      {
+        "id": "01a2b2ed-f5c1-771b-861b-656eb26d32ff",
+        "title": "這條 Rule 講的是名詞的哪些欄位",
+        "value": "shape"
       }
     ]
   }

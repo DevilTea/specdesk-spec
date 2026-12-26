@@ -1,0 +1,31 @@
+{
+  "id": "01a2b2eb-e7cf-73f0-8f11-d7003f430811",
+  "key": "writeRuleAnchors",
+  "notes": "出處：11 §7.3（D463、D489）、「寫入時就拒絕的錯誤」（D472）。一次批次寫入裡，建立或整份取代一條 Rule 時檢查它的錨點和 expression.effects 的那一步；整批全部寫或全部不寫，在操作 writeSemanticNodes。代碼照程式，RFC 沒有定。種類和目標合不合由決策表 anchorTargetCheck 一筆一筆判斷，沒有算進這裡的條件。〔缺口 #347-36｜只檢查一部分〕補好後：加一個 condition，對 writtenAnchors 的每一筆查 anchorTargetCheck，結果是寫入拒絕時不通過。key 解析不到、Lifecycle 錨點和決策表自己的寫入拒絕寫在各自的 Feature。",
+  "outcomes": [
+    {
+      "changes": [],
+      "code": "semantic.invalid_node",
+      "id": "01a2b2ec-4c31-778c-b42a-12d439a286ac",
+      "key": "refused",
+      "kind": "failure",
+      "title": "寫入拒絕，什麼都沒有寫"
+    },
+    {
+      "changes": [
+        "01a2b2eb-e7cf-73ec-8233-3253c36858c8"
+      ],
+      "code": "written",
+      "id": "01a2b2ec-4c31-778d-873a-b9e40bd12277",
+      "key": "written",
+      "kind": "success",
+      "title": "寫入成功"
+    }
+  ],
+  "params": [
+    "01a2b2eb-e7cf-73eb-a1eb-424986e79db4",
+    "01a2b2eb-e7cf-73ed-bf30-b0ddca790d41",
+    "01a2b2eb-e7cf-73ef-9682-533d2893bc35"
+  ],
+  "title": "寫入 Rule 的錨點和效果"
+}

@@ -1,0 +1,41 @@
+{
+  "definition": [
+    {
+      "text": "錨點指到的操作和 outcome，實際上是哪一種情形。"
+    }
+  ],
+  "id": "01a2b2eb-e7cf-73fa-aa25-5f3e855ac5a5",
+  "key": "anchorOutcomeState",
+  "notes": "出處：11 §7.3〔共識：D489 (1)〕、21 §4〔共識：D110、D472〕。只看用 ID 寫的；用 key 寫而解析不到是寫入拒絕。",
+  "title": "錨點寫的結果的情形",
+  "type": {
+    "type": "enum",
+    "values": [
+      {
+        "id": "01a2b2ed-f5bc-72e1-8b40-61c51556cd53",
+        "title": "這個操作的失敗結果",
+        "value": "failure"
+      },
+      {
+        "id": "01a2b2ed-f5bc-72e2-8d00-54092e3535fb",
+        "title": "這個操作的成功結果",
+        "value": "success"
+      },
+      {
+        "id": "01a2b2ed-f5bc-72e3-82f8-f3a4692e350a",
+        "title": "這個操作沒有這個結果",
+        "value": "notInOperation"
+      },
+      {
+        "id": "01a2b2ed-f5bc-72e4-9a56-3bb0000f12f7",
+        "title": "操作不存在，或指到的不是操作",
+        "value": "operationMissing"
+      },
+      {
+        "id": "01a2b2ed-f5bc-72e5-9305-b5c4ecaaf38c",
+        "title": "操作已軟刪除",
+        "value": "operationDeleted"
+      }
+    ]
+  }
+}

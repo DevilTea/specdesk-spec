@@ -1,0 +1,183 @@
+{
+  "demonstrates": [
+    "01a2b2eb-e7cf-73ff-a0b1-b3c4f70aad12"
+  ],
+  "examples": {
+    "expects": [
+      {
+        "id": "01a2b2f0-833f-76aa-bd8f-db154f6181e9",
+        "source": {
+          "predicate": "01a2b2f0-72f7-728b-b413-87132a25d4c4"
+        }
+      },
+      {
+        "id": "01a2b2f0-833f-76ab-94c9-19b24efd5f05",
+        "source": {
+          "formula": "01a2b2f0-72f7-728a-ba44-64c17e7294d5"
+        }
+      }
+    ],
+    "inputs": [
+      {
+        "id": "01a2b2f0-833f-76a8-9f36-b617480a2fbf",
+        "source": {
+          "noun": "01a2b2eb-e7cf-73fe-8ee7-97a7399a30b8"
+        }
+      },
+      {
+        "id": "01a2b2f0-833f-76a9-ba8b-30242d27026e",
+        "source": {
+          "noun": "01a2b2eb-e7cf-73fd-a2c3-ba3a0020a636"
+        }
+      }
+    ],
+    "rows": [
+      {
+        "expect": {
+          "01a2b2f0-833f-76aa-bd8f-db154f6181e9": true,
+          "01a2b2f0-833f-76ab-94c9-19b24efd5f05": "01a2b21d-770a-7261-9e03-d27b2f63fd88"
+        },
+        "id": "01a2b2f0-833f-76ac-9645-04dbc32ea4f9",
+        "source": "requirement",
+        "title": "選到的人要有空",
+        "values": {
+          "01a2b2f0-833f-76a8-9f36-b617480a2fbf": [
+            "選到的主持人"
+          ],
+          "01a2b2f0-833f-76a9-ba8b-30242d27026e": [
+            {
+              "01a2b2ed-f5bd-75f4-9c01-8ac14272a5a4": "選到的人要有空",
+              "01a2b2ed-f5bd-75f5-bafa-fee5da8d4b84": [
+                "選到的主持人",
+                "主持人"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "expect": {
+          "01a2b2f0-833f-76aa-bd8f-db154f6181e9": false,
+          "01a2b2f0-833f-76ab-94c9-19b24efd5f05": "01a2b21d-770a-7262-8bfe-4875e6a571e3"
+        },
+        "id": "01a2b2f0-833f-76ad-8acd-e1867c40b3ef",
+        "source": "requirement",
+        "title": "只說金額要大於 5",
+        "values": {
+          "01a2b2f0-833f-76a8-9f36-b617480a2fbf": [
+            "選到的主持人"
+          ],
+          "01a2b2f0-833f-76a9-ba8b-30242d27026e": [
+            {
+              "01a2b2ed-f5bd-75f4-9c01-8ac14272a5a4": "選到的人要有空",
+              "01a2b2ed-f5bd-75f5-bafa-fee5da8d4b84": [
+                "選到的主持人"
+              ]
+            },
+            {
+              "01a2b2ed-f5bd-75f4-9c01-8ac14272a5a4": "金額要大於 5",
+              "01a2b2ed-f5bd-75f5-bafa-fee5da8d4b84": [
+                "金額"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "expect": {
+          "01a2b2f0-833f-76aa-bd8f-db154f6181e9": true,
+          "01a2b2f0-833f-76ab-94c9-19b24efd5f05": "01a2b21d-770a-7261-9e03-d27b2f63fd88"
+        },
+        "id": "01a2b2f0-833f-76ae-a2db-468217f0349d",
+        "source": "derived",
+        "title": "一條讀到兩個挑的名詞",
+        "values": {
+          "01a2b2f0-833f-76a8-9f36-b617480a2fbf": [
+            "選到的主持人",
+            "選到的時段"
+          ],
+          "01a2b2f0-833f-76a9-ba8b-30242d27026e": [
+            {
+              "01a2b2ed-f5bd-75f4-9c01-8ac14272a5a4": "人和時段都有空",
+              "01a2b2ed-f5bd-75f5-bafa-fee5da8d4b84": [
+                "選到的主持人",
+                "選到的時段"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "expect": {
+          "01a2b2f0-833f-76aa-bd8f-db154f6181e9": false,
+          "01a2b2f0-833f-76ab-94c9-19b24efd5f05": "01a2b21d-770a-7262-8bfe-4875e6a571e3"
+        },
+        "id": "01a2b2f0-833f-76af-a212-3c1526c19411",
+        "source": "derived",
+        "title": "結果沒有挑任何名詞",
+        "values": {
+          "01a2b2f0-833f-76a8-9f36-b617480a2fbf": [],
+          "01a2b2f0-833f-76a9-ba8b-30242d27026e": [
+            {
+              "01a2b2ed-f5bd-75f4-9c01-8ac14272a5a4": "選到的人要有空",
+              "01a2b2ed-f5bd-75f5-bafa-fee5da8d4b84": [
+                "主持人"
+              ]
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "given": [
+    {
+      "text": [
+        {
+          "text": "這個結果挑的名詞是 "
+        },
+        {
+          "value": "01a2b2f0-833f-76a8-9f36-b617480a2fbf"
+        }
+      ]
+    }
+  ],
+  "id": "01a2b2eb-e7cf-742d-9490-6e120948aa7a",
+  "then": [
+    {
+      "text": [
+        {
+          "text": "每一條都讀到："
+        },
+        {
+          "value": "01a2b2f0-833f-76aa-bd8f-db154f6181e9"
+        },
+        {
+          "text": "；診斷："
+        },
+        {
+          "value": "01a2b2f0-833f-76ab-94c9-19b24efd5f05"
+        }
+      ]
+    }
+  ],
+  "title": "choice 要讀到挑的名詞",
+  "when": [
+    {
+      "text": [
+        {
+          "text": "錨在它上面的 choice 讀 "
+        },
+        {
+          "value": "01a2b2f0-833f-76a9-ba8b-30242d27026e"
+        }
+      ]
+    },
+    {
+      "text": [
+        {
+          "text": "執行 validate"
+        }
+      ]
+    }
+  ]
+}

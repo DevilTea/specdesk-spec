@@ -1,0 +1,65 @@
+{
+  "decisionTable": {
+    "hitPolicy": "unique",
+    "id": "01a2b2f0-730e-77cf-8cf2-6e22d812374a",
+    "inputs": [
+      {
+        "id": "01a2b2f0-730e-77d0-9f47-93bb9658099a",
+        "source": {
+          "noun": "01a2b2eb-e7cf-740d-8fa0-38472e57cdc2"
+        }
+      }
+    ],
+    "key": "shapePathUse",
+    "outputs": [
+      {
+        "id": "01a2b2f0-730e-77d1-8639-fca4a0e6fa2b",
+        "key": "allowed",
+        "title": "可以",
+        "type": {
+          "type": "boolean"
+        }
+      }
+    ],
+    "rules": [
+      {
+        "id": "01a2b2f0-730e-77d2-ab11-858a4a5f7900",
+        "key": "inside",
+        "then": {
+          "01a2b2f0-730e-77d1-8639-fca4a0e6fa2b": true
+        },
+        "when": {
+          "01a2b2f0-730e-77d0-9f47-93bb9658099a": [
+            "01a2b2ed-f5be-7789-8ef2-da1f1fb069de",
+            "01a2b2ed-f5be-778a-9389-e4366f5ab294",
+            "01a2b2ed-f5be-778b-a7ec-45cc15abc92b",
+            "01a2b2ed-f5be-778c-bd03-434ded24ca28"
+          ]
+        }
+      },
+      {
+        "id": "01a2b2f0-730e-77d3-877c-8b2fe5619be4",
+        "key": "outside",
+        "then": {
+          "01a2b2f0-730e-77d1-8639-fca4a0e6fa2b": false
+        },
+        "when": {
+          "01a2b2f0-730e-77d0-9f47-93bb9658099a": [
+            "01a2b2ed-f5be-778d-8383-24037876ec6c",
+            "01a2b2ed-f5be-778e-8b6d-565d6b46737f"
+          ]
+        }
+      }
+    ],
+    "title": "路徑能不能這樣走"
+  },
+  "id": "01a2b2eb-e7cf-740e-a048-c95689de8d5b",
+  "notes": "出處：11 §7.3「錨在名詞上」〔推得：D496〕。沒有欄位的名詞，Rule 在 statement 裡引用它，範圍和樣式寫在型別。",
+  "parent": "01a2b2eb-e7cf-73ea-bf42-4a012da772a2",
+  "rank": "a1",
+  "statement": [
+    {
+      "text": "fields 的路徑可以走進 record、清單的每一筆和沿用的型別，不能沿 ref 走到對方的清單。沒有欄位的名詞沒有東西可以錨：那種要求寫在型別裡。"
+    }
+  ]
+}

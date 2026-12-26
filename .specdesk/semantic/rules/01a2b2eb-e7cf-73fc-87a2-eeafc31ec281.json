@@ -1,0 +1,125 @@
+{
+  "decisionTable": {
+    "hitPolicy": "unique",
+    "id": "01a2b2f0-730d-700d-831c-da9e8ea268cb",
+    "inputs": [
+      {
+        "id": "01a2b2f0-730d-700e-a805-036fea576d28",
+        "source": {
+          "noun": "01a2b2eb-e7cf-73fb-8466-8fa1277e0ce5"
+        }
+      },
+      {
+        "id": "01a2b2f0-730d-700f-8e2b-cf8018eeaff6",
+        "source": {
+          "noun": "01a2b2eb-e7cf-73fa-aa25-5f3e855ac5a5"
+        }
+      }
+    ],
+    "key": "anchorOutcomeCheck",
+    "outputs": [
+      {
+        "id": "01a2b2f0-730d-7010-b8e0-0598493d1a8b",
+        "key": "finding",
+        "title": "validate 的診斷",
+        "type": {
+          "type": "enum",
+          "values": [
+            {
+              "id": "01a2b2f0-730d-7011-8c96-7d78a3ed8dbf",
+              "title": "沒有",
+              "value": "none"
+            },
+            {
+              "id": "01a2b2f0-730d-7012-9814-bd3772f1a5a7",
+              "title": "error，擋 merge",
+              "value": "error"
+            },
+            {
+              "id": "01a2b2f0-730d-7013-bc15-0fa6e5ca5737",
+              "title": "warning，不擋 merge",
+              "value": "warning"
+            }
+          ]
+        }
+      }
+    ],
+    "rules": [
+      {
+        "id": "01a2b2f0-730d-7014-b1eb-7aa5644e38d9",
+        "key": "failure",
+        "then": {
+          "01a2b2f0-730d-7010-b8e0-0598493d1a8b": "01a2b2f0-730d-7011-8c96-7d78a3ed8dbf"
+        },
+        "when": {
+          "01a2b2f0-730d-700f-8e2b-cf8018eeaff6": "01a2b2ed-f5bc-72e1-8b40-61c51556cd53"
+        }
+      },
+      {
+        "id": "01a2b2f0-730d-7015-96d3-d3b70d6e708f",
+        "key": "reached",
+        "then": {
+          "01a2b2f0-730d-7010-b8e0-0598493d1a8b": "01a2b2f0-730d-7011-8c96-7d78a3ed8dbf"
+        },
+        "when": {
+          "01a2b2f0-730d-700e-a805-036fea576d28": "01a2b2ed-f5bc-72e7-9c5a-f64d20f705da",
+          "01a2b2f0-730d-700f-8e2b-cf8018eeaff6": "01a2b2ed-f5bc-72e2-8d00-54092e3535fb"
+        }
+      },
+      {
+        "id": "01a2b2f0-730d-7016-9875-ee6d67d12fef",
+        "key": "refusedWithSuccess",
+        "then": {
+          "01a2b2f0-730d-7010-b8e0-0598493d1a8b": "01a2b2f0-730d-7012-9814-bd3772f1a5a7"
+        },
+        "when": {
+          "01a2b2f0-730d-700e-a805-036fea576d28": "01a2b2ed-f5bc-72e6-a8b5-d957677d3313",
+          "01a2b2f0-730d-700f-8e2b-cf8018eeaff6": "01a2b2ed-f5bc-72e2-8d00-54092e3535fb"
+        },
+        "why": [
+          {
+            "text": "不通過卻回成功的結果，兩邊對不起來。"
+          }
+        ]
+      },
+      {
+        "id": "01a2b2f0-730d-7017-8ef2-77ae993328ba",
+        "key": "broken",
+        "then": {
+          "01a2b2f0-730d-7010-b8e0-0598493d1a8b": "01a2b2f0-730d-7012-9814-bd3772f1a5a7"
+        },
+        "when": {
+          "01a2b2f0-730d-700f-8e2b-cf8018eeaff6": [
+            "01a2b2ed-f5bc-72e3-82f8-f3a4692e350a",
+            "01a2b2ed-f5bc-72e4-9a56-3bb0000f12f7"
+          ]
+        }
+      },
+      {
+        "id": "01a2b2f0-730e-77c6-aaef-de08013c1fe5",
+        "key": "deleted",
+        "then": {
+          "01a2b2f0-730d-7010-b8e0-0598493d1a8b": "01a2b2f0-730d-7013-bc15-0fa6e5ca5737"
+        },
+        "when": {
+          "01a2b2f0-730d-700f-8e2b-cf8018eeaff6": "01a2b2ed-f5bc-72e5-9305-b5c4ecaaf38c"
+        },
+        "why": [
+          {
+            "text": "目標已軟刪除只警告（D110）。"
+          }
+        ]
+      }
+    ],
+    "title": "錨點的結果對不對"
+  },
+  "id": "01a2b2eb-e7cf-73fc-87a2-eeafc31ec281",
+  "notes": "出處：11 §7.3「錨點依種類定必填」〔共識：D489 (1)〕；操作不存在或已軟刪除照結構性引用的一般規則〔推得：D110、D472〕。Rule 自己已刪除時只警告。存不成的寫入拒絕、資料不一致由 validate 報，見 Rule 01a28417-9ea6-7657-bc78-f2b353a46510 和 01a2b23a-272d-739b-9ba9-6e945a2f265d。",
+  "parent": "01a2b2eb-e7cf-73e8-b9d3-e53d49233809",
+  "rank": "a8",
+  "statement": [
+    {
+      "text": "錨點的 outcome 要是那個操作的結果，condition 和 permission 的還要是失敗的結果。不是時照樣寫入，validate 報 error、擋 merge；操作不存在也一樣，操作已軟刪除時只報 warning。"
+    }
+  ]
+}

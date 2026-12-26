@@ -1,0 +1,253 @@
+{
+  "demonstrates": [
+    "01a2b2eb-e7cf-7418-ae3c-22974d8cabfd"
+  ],
+  "examples": {
+    "expects": [
+      {
+        "id": "01a2b2f0-833f-76dd-912e-74b74b048e1b",
+        "source": {
+          "predicate": "01a2b2f0-72f7-7294-88cb-95b0463440f4"
+        }
+      },
+      {
+        "id": "01a2b2f0-833f-76de-b191-6d9799f1a93b",
+        "source": {
+          "formula": "01a2b2f0-72f7-7293-824b-49cb663e1650"
+        }
+      }
+    ],
+    "inputs": [
+      {
+        "id": "01a2b2f0-833f-76db-84b3-4acfcf470a1a",
+        "source": {
+          "noun": "01a2b253-86ba-7355-a6f5-bc8f17973167"
+        }
+      },
+      {
+        "id": "01a2b2f0-833f-76dc-95a2-54e08287eb79",
+        "source": {
+          "noun": "01a2b2eb-e7cf-7417-86d0-abc6f360e127"
+        }
+      }
+    ],
+    "rows": [
+      {
+        "expect": {
+          "01a2b2f0-833f-76dd-912e-74b74b048e1b": true,
+          "01a2b2f0-833f-76de-b191-6d9799f1a93b": "01a2b21d-770a-7261-9e03-d27b2f63fd88"
+        },
+        "id": "01a2b2f0-833f-76df-9761-74d8f8ed1312",
+        "source": "requirement",
+        "title": "列在這個結果的 changes",
+        "values": {
+          "01a2b2f0-833f-76db-84b3-4acfcf470a1a": [
+            {
+              "01a2b253-a9a0-772d-a7c7-a8939ca0e37a": "退款",
+              "01a2b253-a9a0-772e-8fd2-f7d42663df15": "01a2b253-8daa-7535-bd58-6c0867dff747",
+              "01a2b253-a9a0-772f-9173-4c842acaa008": "refunded"
+            }
+          ],
+          "01a2b2f0-833f-76dc-95a2-54e08287eb79": [
+            {
+              "01a2b2ed-f5c0-7686-8904-e470591e26f9": "退款",
+              "01a2b2ed-f5c0-7687-95e5-6117af9314f2": "refunded"
+            }
+          ]
+        }
+      },
+      {
+        "expect": {
+          "01a2b2f0-833f-76dd-912e-74b74b048e1b": true,
+          "01a2b2f0-833f-76de-b191-6d9799f1a93b": "01a2b21d-770a-7261-9e03-d27b2f63fd88"
+        },
+        "id": "01a2b2f0-833f-76e0-b372-053661658fd4",
+        "source": "requirement",
+        "title": "列在這個結果的 returns",
+        "values": {
+          "01a2b2f0-833f-76db-84b3-4acfcf470a1a": [
+            {
+              "01a2b253-a9a0-772d-a7c7-a8939ca0e37a": "退款",
+              "01a2b253-a9a0-772e-8fd2-f7d42663df15": "01a2b253-8daa-7536-85ce-2d5ad4f8b260",
+              "01a2b253-a9a0-772f-9173-4c842acaa008": "refunded"
+            }
+          ],
+          "01a2b2f0-833f-76dc-95a2-54e08287eb79": [
+            {
+              "01a2b2ed-f5c0-7686-8904-e470591e26f9": "退款",
+              "01a2b2ed-f5c0-7687-95e5-6117af9314f2": "refunded"
+            }
+          ]
+        }
+      },
+      {
+        "expect": {
+          "01a2b2f0-833f-76dd-912e-74b74b048e1b": false,
+          "01a2b2f0-833f-76de-b191-6d9799f1a93b": "01a2b21d-770a-7262-8bfe-4875e6a571e3"
+        },
+        "id": "01a2b2f0-833f-76e1-a96f-2c26bf536215",
+        "source": "derived",
+        "title": "只列在別的結果的 changes",
+        "values": {
+          "01a2b2f0-833f-76db-84b3-4acfcf470a1a": [
+            {
+              "01a2b253-a9a0-772d-a7c7-a8939ca0e37a": "退款",
+              "01a2b253-a9a0-772e-8fd2-f7d42663df15": "01a2b253-8daa-7535-bd58-6c0867dff747",
+              "01a2b253-a9a0-772f-9173-4c842acaa008": "partlyRefunded"
+            }
+          ],
+          "01a2b2f0-833f-76dc-95a2-54e08287eb79": [
+            {
+              "01a2b2ed-f5c0-7686-8904-e470591e26f9": "退款",
+              "01a2b2ed-f5c0-7687-95e5-6117af9314f2": "refunded"
+            }
+          ]
+        }
+      },
+      {
+        "expect": {
+          "01a2b2f0-833f-76dd-912e-74b74b048e1b": false,
+          "01a2b2f0-833f-76de-b191-6d9799f1a93b": "01a2b21d-770a-7262-8bfe-4875e6a571e3"
+        },
+        "id": "01a2b2f0-833f-76e2-86cb-f57588a92691",
+        "source": "requirement",
+        "title": "只是參數",
+        "values": {
+          "01a2b2f0-833f-76db-84b3-4acfcf470a1a": [
+            {
+              "01a2b253-a9a0-772d-a7c7-a8939ca0e37a": "退款",
+              "01a2b253-a9a0-772e-8fd2-f7d42663df15": "01a2b253-8daa-7534-8c5a-0cbecb586fc0"
+            }
+          ],
+          "01a2b2f0-833f-76dc-95a2-54e08287eb79": [
+            {
+              "01a2b2ed-f5c0-7686-8904-e470591e26f9": "退款",
+              "01a2b2ed-f5c0-7687-95e5-6117af9314f2": "refunded"
+            }
+          ]
+        }
+      },
+      {
+        "expect": {
+          "01a2b2f0-833f-76dd-912e-74b74b048e1b": false,
+          "01a2b2f0-833f-76de-b191-6d9799f1a93b": "01a2b21d-770a-7262-8bfe-4875e6a571e3"
+        },
+        "id": "01a2b2f0-833f-76e3-8578-80ab0923721e",
+        "source": "requirement",
+        "title": "由系統挑",
+        "values": {
+          "01a2b2f0-833f-76db-84b3-4acfcf470a1a": [
+            {
+              "01a2b253-a9a0-772d-a7c7-a8939ca0e37a": "退款",
+              "01a2b253-a9a0-772e-8fd2-f7d42663df15": "01a2b253-8daa-7537-9c14-e3c1da2713f9",
+              "01a2b253-a9a0-772f-9173-4c842acaa008": "refunded"
+            }
+          ],
+          "01a2b2f0-833f-76dc-95a2-54e08287eb79": [
+            {
+              "01a2b2ed-f5c0-7686-8904-e470591e26f9": "退款",
+              "01a2b2ed-f5c0-7687-95e5-6117af9314f2": "refunded"
+            }
+          ]
+        }
+      },
+      {
+        "expect": {
+          "01a2b2f0-833f-76dd-912e-74b74b048e1b": false,
+          "01a2b2f0-833f-76de-b191-6d9799f1a93b": "01a2b21d-770a-7262-8bfe-4875e6a571e3"
+        },
+        "id": "01a2b2f0-833f-76e4-bc4f-c260295cd94b",
+        "source": "requirement",
+        "title": "哪裡都沒有列",
+        "values": {
+          "01a2b2f0-833f-76db-84b3-4acfcf470a1a": [],
+          "01a2b2f0-833f-76dc-95a2-54e08287eb79": [
+            {
+              "01a2b2ed-f5c0-7686-8904-e470591e26f9": "退款",
+              "01a2b2ed-f5c0-7687-95e5-6117af9314f2": "refunded"
+            }
+          ]
+        }
+      },
+      {
+        "expect": {
+          "01a2b2f0-833f-76dd-912e-74b74b048e1b": false,
+          "01a2b2f0-833f-76de-b191-6d9799f1a93b": "01a2b21d-770a-7262-8bfe-4875e6a571e3"
+        },
+        "id": "01a2b2f0-833f-76e5-8a57-4b72a72d125a",
+        "source": "derived",
+        "title": "一個結果列了，另一個沒有",
+        "values": {
+          "01a2b2f0-833f-76db-84b3-4acfcf470a1a": [
+            {
+              "01a2b253-a9a0-772d-a7c7-a8939ca0e37a": "退款",
+              "01a2b253-a9a0-772e-8fd2-f7d42663df15": "01a2b253-8daa-7535-bd58-6c0867dff747",
+              "01a2b253-a9a0-772f-9173-4c842acaa008": "refunded"
+            }
+          ],
+          "01a2b2f0-833f-76dc-95a2-54e08287eb79": [
+            {
+              "01a2b2ed-f5c0-7686-8904-e470591e26f9": "退款",
+              "01a2b2ed-f5c0-7687-95e5-6117af9314f2": "refunded"
+            },
+            {
+              "01a2b2ed-f5c0-7686-8904-e470591e26f9": "取消",
+              "01a2b2ed-f5c0-7687-95e5-6117af9314f2": "cancelled"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "given": [
+    {
+      "text": [
+        {
+          "text": "同一個名詞在各個操作裡的用法："
+        },
+        {
+          "value": "01a2b2f0-833f-76db-84b3-4acfcf470a1a"
+        }
+      ]
+    }
+  ],
+  "id": "01a2b2eb-e7d0-732e-8e6c-fedc07e8af9c",
+  "then": [
+    {
+      "text": [
+        {
+          "text": "都列了："
+        },
+        {
+          "value": "01a2b2f0-833f-76dd-912e-74b74b048e1b"
+        },
+        {
+          "text": "；診斷："
+        },
+        {
+          "value": "01a2b2f0-833f-76de-b191-6d9799f1a93b"
+        }
+      ]
+    }
+  ],
+  "title": "effect 能設哪些名詞",
+  "when": [
+    {
+      "text": [
+        {
+          "text": "effect 設它："
+        },
+        {
+          "value": "01a2b2f0-833f-76dc-95a2-54e08287eb79"
+        }
+      ]
+    },
+    {
+      "text": [
+        {
+          "text": "執行 validate"
+        }
+      ]
+    }
+  ]
+}

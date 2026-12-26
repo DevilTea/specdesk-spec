@@ -1,0 +1,222 @@
+{
+  "demonstrates": [
+    "01a2b2eb-e7cf-7403-9d76-f6c273ecfcc9",
+    "01a2b2eb-e7cf-7404-ae7b-1f4ec1df1d76"
+  ],
+  "examples": {
+    "expects": [
+      {
+        "id": "01a2b2f0-833f-76b2-b500-88e0410675ea",
+        "source": {
+          "predicate": "01a2b2f0-72f7-728c-9348-c9adae63c6af"
+        }
+      },
+      {
+        "id": "01a2b2f0-833f-76b3-9907-078528466c03",
+        "source": {
+          "predicate": "01a2b2f0-72f7-728d-8c2a-3ad32a364d9a"
+        }
+      }
+    ],
+    "inputs": [
+      {
+        "id": "01a2b2f0-833f-76b0-8036-f1b840aa04d2",
+        "source": {
+          "noun": "01a2b2eb-e7cf-7401-9381-7b0f377ccfa7"
+        }
+      },
+      {
+        "id": "01a2b2f0-833f-76b1-b41d-76b4e9664728",
+        "source": {
+          "noun": "01a2b2eb-e7cf-7402-9817-a9b0a2e03081"
+        }
+      }
+    ],
+    "rows": [
+      {
+        "expect": {
+          "01a2b2f0-833f-76b2-b500-88e0410675ea": true,
+          "01a2b2f0-833f-76b3-9907-078528466c03": true
+        },
+        "id": "01a2b2f0-833f-76b4-8405-7c8fd7bb5932",
+        "source": "requirement",
+        "title": "兩個操作，每條規則寫一個",
+        "values": {
+          "01a2b2f0-833f-76b0-8036-f1b840aa04d2": [
+            "封存",
+            "匯出"
+          ],
+          "01a2b2f0-833f-76b1-b41d-76b4e9664728": [
+            {
+              "01a2b2ed-f5bd-75f6-a7ed-c6bfb7a05e59": [
+                "封存"
+              ],
+              "01a2b2ed-f5bd-75f7-b2e1-bf7c88a24989": true
+            },
+            {
+              "01a2b2ed-f5bd-75f6-a7ed-c6bfb7a05e59": [
+                "匯出"
+              ],
+              "01a2b2ed-f5bd-75f7-b2e1-bf7c88a24989": true
+            }
+          ]
+        }
+      },
+      {
+        "expect": {
+          "01a2b2f0-833f-76b2-b500-88e0410675ea": false,
+          "01a2b2f0-833f-76b3-9907-078528466c03": true
+        },
+        "id": "01a2b2f0-833f-76b5-b733-627377b855ee",
+        "source": "requirement",
+        "title": "寫了沒有錨定的操作",
+        "values": {
+          "01a2b2f0-833f-76b0-8036-f1b840aa04d2": [
+            "封存",
+            "匯出"
+          ],
+          "01a2b2f0-833f-76b1-b41d-76b4e9664728": [
+            {
+              "01a2b2ed-f5bd-75f6-a7ed-c6bfb7a05e59": [
+                "封存"
+              ],
+              "01a2b2ed-f5bd-75f7-b2e1-bf7c88a24989": true
+            },
+            {
+              "01a2b2ed-f5bd-75f6-a7ed-c6bfb7a05e59": [
+                "刪除"
+              ],
+              "01a2b2ed-f5bd-75f7-b2e1-bf7c88a24989": true
+            }
+          ]
+        }
+      },
+      {
+        "expect": {
+          "01a2b2f0-833f-76b2-b500-88e0410675ea": true,
+          "01a2b2f0-833f-76b3-9907-078528466c03": false
+        },
+        "id": "01a2b2f0-833f-76b6-96f9-23457a8b31ba",
+        "source": "requirement",
+        "title": "一條規則寫了兩個操作",
+        "values": {
+          "01a2b2f0-833f-76b0-8036-f1b840aa04d2": [
+            "封存",
+            "匯出"
+          ],
+          "01a2b2f0-833f-76b1-b41d-76b4e9664728": [
+            {
+              "01a2b2ed-f5bd-75f6-a7ed-c6bfb7a05e59": [
+                "封存",
+                "匯出"
+              ],
+              "01a2b2ed-f5bd-75f7-b2e1-bf7c88a24989": true
+            }
+          ]
+        }
+      },
+      {
+        "expect": {
+          "01a2b2f0-833f-76b2-b500-88e0410675ea": true,
+          "01a2b2f0-833f-76b3-9907-078528466c03": false
+        },
+        "id": "01a2b2f0-833f-76b7-9f6c-19fb0d8db7bb",
+        "source": "requirement",
+        "title": "一條規則沒有寫操作",
+        "values": {
+          "01a2b2f0-833f-76b0-8036-f1b840aa04d2": [
+            "封存",
+            "匯出"
+          ],
+          "01a2b2f0-833f-76b1-b41d-76b4e9664728": [
+            {
+              "01a2b2ed-f5bd-75f6-a7ed-c6bfb7a05e59": [
+                "封存"
+              ],
+              "01a2b2ed-f5bd-75f7-b2e1-bf7c88a24989": true
+            },
+            {
+              "01a2b2ed-f5bd-75f6-a7ed-c6bfb7a05e59": [],
+              "01a2b2ed-f5bd-75f7-b2e1-bf7c88a24989": true
+            }
+          ]
+        }
+      },
+      {
+        "expect": {
+          "01a2b2f0-833f-76b2-b500-88e0410675ea": true,
+          "01a2b2f0-833f-76b3-9907-078528466c03": true
+        },
+        "id": "01a2b2f0-833f-76b8-a44b-65baed661157",
+        "source": "requirement",
+        "title": "只錨在一個操作，沒有操作欄",
+        "values": {
+          "01a2b2f0-833f-76b0-8036-f1b840aa04d2": [
+            "封存"
+          ],
+          "01a2b2f0-833f-76b1-b41d-76b4e9664728": [
+            {
+              "01a2b2ed-f5bd-75f6-a7ed-c6bfb7a05e59": [],
+              "01a2b2ed-f5bd-75f7-b2e1-bf7c88a24989": true
+            },
+            {
+              "01a2b2ed-f5bd-75f6-a7ed-c6bfb7a05e59": [],
+              "01a2b2ed-f5bd-75f7-b2e1-bf7c88a24989": true
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "given": [
+    {
+      "text": [
+        {
+          "text": "Rule 的 permission 錨在 "
+        },
+        {
+          "value": "01a2b2f0-833f-76b0-8036-f1b840aa04d2"
+        }
+      ]
+    }
+  ],
+  "id": "01a2b2eb-e7d0-7328-bec6-8dbd2eaa7b89",
+  "then": [
+    {
+      "text": [
+        {
+          "text": "操作欄只寫錨定的操作："
+        },
+        {
+          "value": "01a2b2f0-833f-76b2-b500-88e0410675ea"
+        },
+        {
+          "text": "；每一條規則只對到一個操作："
+        },
+        {
+          "value": "01a2b2f0-833f-76b3-9907-078528466c03"
+        }
+      ]
+    },
+    {
+      "text": [
+        {
+          "text": "有一個不成立時，寫入拒絕"
+        }
+      ]
+    }
+  ],
+  "title": "決策表的操作欄",
+  "when": [
+    {
+      "text": [
+        {
+          "text": "Agent 寫入一張輸出操作的結果的決策表，每一條規則是 "
+        },
+        {
+          "value": "01a2b2f0-833f-76b1-b41d-76b4e9664728"
+        }
+      ]
+    }
+  ]
+}

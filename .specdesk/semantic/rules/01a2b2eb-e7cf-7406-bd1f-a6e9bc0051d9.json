@@ -1,0 +1,70 @@
+{
+  "expression": {
+    "predicates": {
+      "01a2b2f0-72f7-728e-a52a-aae0c6414e1e": {
+        "key": "operationReadsColumn",
+        "predicate": {
+          "as": "r",
+          "holds": {
+            "args": [
+              {
+                "args": [
+                  {
+                    "field": "01a2b2ed-f5bd-75f7-b2e1-bf7c88a24989",
+                    "of": "r"
+                  },
+                  {
+                    "literal": {
+                      "type": "boolean",
+                      "value": true
+                    }
+                  }
+                ],
+                "op": "eq"
+              },
+              {
+                "args": [
+                  {
+                    "args": [
+                      {
+                        "field": "01a2b2ed-f5bd-75f6-a7ed-c6bfb7a05e59",
+                        "of": "r"
+                      }
+                    ],
+                    "op": "isEmpty"
+                  },
+                  {
+                    "args": [
+                      {
+                        "field": "01a2b2ed-f5bd-75f6-a7ed-c6bfb7a05e59",
+                        "of": "r"
+                      },
+                      {
+                        "noun": "01a2b2eb-e7cf-7405-91a0-17e6c5fbeadd"
+                      }
+                    ],
+                    "op": "contains"
+                  }
+                ],
+                "op": "any"
+              }
+            ],
+            "op": "all"
+          },
+          "list": "01a2b2eb-e7cf-7402-9817-a9b0a2e03081",
+          "op": "exists"
+        },
+        "title": "這個操作算讀了這一欄"
+      }
+    }
+  },
+  "id": "01a2b2eb-e7cf-7406-bd1f-a6e9bc0051d9",
+  "notes": "出處：11 §2「操作」的 returns〔推得：D489 (2)、D515〕。所以只有別的操作的規則看的欄，才可以是這個操作還沒有值的名詞；讀得到哪些名詞見 Rule 01a2b253-86ba-7366-ac35-da78c0718e53。",
+  "parent": "01a2b2eb-e7cf-73e8-b9d3-e53d49233809",
+  "rank": "aD",
+  "statement": [
+    {
+      "text": "決策表錨在好幾個操作上時，只在操作欄寫明是別的操作的規則裡看的輸入欄，不算這個操作讀的。沒有操作欄，或有一條規則看不出是哪個操作時，照樣算。"
+    }
+  ]
+}

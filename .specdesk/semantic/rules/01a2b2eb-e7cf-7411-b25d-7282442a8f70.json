@@ -1,0 +1,92 @@
+{
+  "decisionTable": {
+    "hitPolicy": "unique",
+    "id": "01a2b2f0-730e-77d4-a6d8-d601564f0652",
+    "inputs": [
+      {
+        "id": "01a2b2f0-730e-77d5-9f62-0381adf95976",
+        "source": {
+          "noun": "01a2b2eb-e7cf-740f-92fe-204bf5fae400"
+        }
+      },
+      {
+        "id": "01a2b2f0-730e-77d6-a417-cf366c6499d5",
+        "source": {
+          "noun": "01a2b2eb-e7cf-7410-9338-39ad98fef1a1"
+        }
+      }
+    ],
+    "key": "shapeFieldCheck",
+    "outputs": [
+      {
+        "id": "01a2b2f0-730e-77d7-b575-5e4dc267f614",
+        "key": "finding",
+        "title": "欄位被拿掉的診斷",
+        "type": {
+          "type": "enum",
+          "values": [
+            {
+              "id": "01a2b2f0-730e-77d8-952e-6115ef6694ed",
+              "title": "沒有",
+              "value": "none"
+            },
+            {
+              "id": "01a2b2f0-730e-77d9-8229-9f5d780b2fed",
+              "title": "error，擋 merge",
+              "value": "error"
+            },
+            {
+              "id": "01a2b2f0-730e-77da-a7ae-559ef9788883",
+              "title": "warning，不擋 merge",
+              "value": "warning"
+            }
+          ]
+        }
+      }
+    ],
+    "rules": [
+      {
+        "id": "01a2b2f0-730e-77db-b6cc-2a2f23bd783e",
+        "key": "present",
+        "then": {
+          "01a2b2f0-730e-77d7-b575-5e4dc267f614": "01a2b2f0-730e-77d8-952e-6115ef6694ed"
+        },
+        "when": {
+          "01a2b2f0-730e-77d5-9f62-0381adf95976": false
+        }
+      },
+      {
+        "id": "01a2b2f0-730e-77dc-90b4-01092d9b950b",
+        "key": "removed",
+        "then": {
+          "01a2b2f0-730e-77d7-b575-5e4dc267f614": "01a2b2f0-730e-77d9-8229-9f5d780b2fed"
+        },
+        "when": {
+          "01a2b2f0-730e-77d5-9f62-0381adf95976": true,
+          "01a2b2f0-730e-77d6-a417-cf366c6499d5": false
+        }
+      },
+      {
+        "id": "01a2b2f0-730e-77dd-98dc-54fa40142c25",
+        "key": "deleted",
+        "then": {
+          "01a2b2f0-730e-77d7-b575-5e4dc267f614": "01a2b2f0-730e-77da-a7ae-559ef9788883"
+        },
+        "when": {
+          "01a2b2f0-730e-77d5-9f62-0381adf95976": true,
+          "01a2b2f0-730e-77d6-a417-cf366c6499d5": true
+        }
+      }
+    ],
+    "title": "錨定的欄位還在嗎"
+  },
+  "id": "01a2b2eb-e7cf-7411-b25d-7282442a8f70",
+  "notes": "出處：11 §7.3「錨在名詞上」的分級〔推得：D472、D496〕。名詞不存在、不是名詞或已經刪除，另外照結構性引用的一般規則報（21 §4），這張表只看欄位。",
+  "parent": "01a2b2eb-e7cf-73ea-bf42-4a012da772a2",
+  "rank": "a2",
+  "statement": [
+    {
+      "text": "存下之後，shape 錨點指的欄位從名詞拿掉時，validate 報 error、擋 merge；Rule 或名詞已經刪除時只報 warning。"
+    }
+  ]
+}

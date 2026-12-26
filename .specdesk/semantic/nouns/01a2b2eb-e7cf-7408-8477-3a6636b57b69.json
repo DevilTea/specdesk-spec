@@ -1,0 +1,36 @@
+{
+  "definition": [
+    {
+      "text": "讀到的狀態，和這個操作的關係。"
+    }
+  ],
+  "id": "01a2b2eb-e7cf-7408-8477-3a6636b57b69",
+  "key": "readLifecycle",
+  "notes": "出處：11 §7.3〔共識：D463〕、D503 (3)〔共識〕。同一份 Lifecycle 又建立又觸發時算建立。關係由例子直接給；要算出事件會改到哪些 member，得先寫出 Lifecycle 的路由，留給操作和 Lifecycle 的接合。",
+  "title": "讀的是哪一份狀態",
+  "type": {
+    "type": "enum",
+    "values": [
+      {
+        "id": "01a2b2ed-f5be-7781-be17-e90d2a7ba258",
+        "title": "這個操作沒有觸發、也沒有建立的 Lifecycle",
+        "value": "unrelated"
+      },
+      {
+        "id": "01a2b2ed-f5be-7782-ac4a-945565ea126b",
+        "title": "這個操作觸發的 Lifecycle 裡，不會被它改到的 member",
+        "value": "otherMember"
+      },
+      {
+        "id": "01a2b2ed-f5be-7783-a8bf-29e190292cb6",
+        "title": "這個操作觸發的 Lifecycle 裡，會被它改到的部分",
+        "value": "triggered"
+      },
+      {
+        "id": "01a2b2ed-f5be-7784-9ac2-f740b69b9655",
+        "title": "這個操作用 creates 建立的 Lifecycle",
+        "value": "created"
+      }
+    ]
+  }
+}

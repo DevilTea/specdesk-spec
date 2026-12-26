@@ -1,0 +1,35 @@
+{
+  "definition": [
+    {
+      "text": "一張有操作欄、或輸出操作的結果的決策表，每一條規則怎麼寫。可能不合規則。"
+    }
+  ],
+  "id": "01a2b2eb-e7cf-7402-9817-a9b0a2e03081",
+  "key": "outcomeTableRows",
+  "notes": "出處：11 §7.3〔共識：D463、D489 (2)〕。",
+  "title": "決定結果的決策表的規則",
+  "type": {
+    "fields": [
+      {
+        "id": "01a2b2ed-f5bd-75f6-a7ed-c6bfb7a05e59",
+        "key": "operations",
+        "title": "操作欄寫的操作；沒有這一欄或沒有寫條件時是空的",
+        "type": {
+          "of": {
+            "type": "text"
+          },
+          "type": "set"
+        }
+      },
+      {
+        "id": "01a2b2ed-f5bd-75f7-b2e1-bf7c88a24989",
+        "key": "usesColumn",
+        "title": "這條規則看了要問的那個輸入欄",
+        "type": {
+          "type": "boolean"
+        }
+      }
+    ],
+    "type": "list"
+  }
+}

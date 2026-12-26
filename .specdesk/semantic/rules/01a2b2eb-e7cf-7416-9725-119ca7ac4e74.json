@@ -1,0 +1,145 @@
+{
+  "anchors": [
+    {
+      "kind": "condition",
+      "operationId": "01a2b2eb-e7cf-73f0-8f11-d7003f430811",
+      "outcome": "01a2b2ec-4c31-778c-b42a-12d439a286ac",
+      "predicate": "01a2b2f0-72f7-7292-b0cc-6c7738232f2c"
+    }
+  ],
+  "expression": {
+    "predicates": {
+      "01a2b2f0-72f7-7292-b0cc-6c7738232f2c": {
+        "key": "effectsNameOneOutcome",
+        "predicate": {
+          "as": "e",
+          "holds": {
+            "args": [
+              {
+                "as": "a",
+                "list": "01a2b2eb-e7cf-73eb-a1eb-424986e79db4",
+                "op": "count",
+                "where": {
+                  "args": [
+                    {
+                      "args": [
+                        {
+                          "field": "01a2b2ec-4c30-70a7-813c-456a63e767ee",
+                          "of": "a"
+                        },
+                        {
+                          "literal": {
+                            "type": "enum",
+                            "value": "01a2b2ed-f5c2-740e-8855-350a64927729"
+                          }
+                        }
+                      ],
+                      "op": "eq"
+                    },
+                    {
+                      "args": [
+                        {
+                          "field": "01a2b2ec-4c30-70a9-9a6e-0c5ce71ece44",
+                          "of": "a"
+                        },
+                        {
+                          "literal": {
+                            "type": "enum",
+                            "value": "01a2b2ed-f5c1-7719-9fbd-61612fd32192"
+                          }
+                        }
+                      ],
+                      "op": "eq"
+                    },
+                    {
+                      "args": [
+                        {
+                          "field": "01a2b2ec-4c30-70aa-a068-67bd890a3901",
+                          "of": "a"
+                        }
+                      ],
+                      "op": "isPresent"
+                    },
+                    {
+                      "args": [
+                        {
+                          "arg": {
+                            "field": "01a2b2ec-4c30-70aa-a068-67bd890a3901",
+                            "of": "a"
+                          },
+                          "letters": "ascii",
+                          "op": "foldCase"
+                        },
+                        {
+                          "arg": {
+                            "field": "01a2b2ec-4c31-7786-b544-c1aaf57a6ebb",
+                            "of": "e"
+                          },
+                          "letters": "ascii",
+                          "op": "foldCase"
+                        }
+                      ],
+                      "op": "eq"
+                    },
+                    {
+                      "args": [
+                        {
+                          "args": [
+                            {
+                              "args": [
+                                {
+                                  "field": "01a2b2ec-4c31-7785-851a-383a799615e3",
+                                  "of": "e"
+                                }
+                              ],
+                              "op": "isPresent"
+                            }
+                          ],
+                          "op": "not"
+                        },
+                        {
+                          "args": [
+                            {
+                              "field": "01a2b2ec-4c31-7785-851a-383a799615e3",
+                              "of": "e"
+                            },
+                            {
+                              "field": "01a2b2ec-4c30-70a8-9673-ecabd1fccd18",
+                              "of": "a"
+                            }
+                          ],
+                          "op": "eq"
+                        }
+                      ],
+                      "op": "any"
+                    }
+                  ],
+                  "op": "all"
+                }
+              },
+              {
+                "literal": {
+                  "type": "integer",
+                  "value": "1"
+                }
+              }
+            ],
+            "op": "eq"
+          },
+          "list": "01a2b2eb-e7cf-73ed-bf30-b0ddca790d41",
+          "op": "forall"
+        },
+        "title": "每一項剛好指到一個 effect 錨點"
+      }
+    }
+  },
+  "id": "01a2b2eb-e7cf-7416-9725-119ca7ac4e74",
+  "notes": "出處：11 §7.3 的 effect 和「效果的 operationId」〔共識：D463、D535〕。結果的 key 用 ASCII 小寫比對，見 Rule 01a2b253-86ba-734b-950b-0c8b4b73125e。存的只有結果的 ID，不存 operationId，讀回來也沒有；結果的 ID 在整個 Workspace 唯一（Rule 01a28416-f7d7-70d9-8e6f-2dbb7a7d3adb），所以知道是哪個操作的。Predicate 只看用 key 寫的；用 ID 寫、卻不是那個操作的結果時也是寫入拒絕〔共識：D535〕。分不出時的訊息列出每個操作的結果 ID，沒有檢查。",
+  "parent": "01a2b2eb-e7cf-73e9-8215-96083ef4d825",
+  "rank": "a1",
+  "statement": [
+    {
+      "text": "expression.effects 的每一項要指到這條 Rule 用 effect 錨定的一個結果。結果的 key 在好幾個錨定的操作裡都有時，用 operationId 寫明是哪個操作。找不到，或分不出是哪一個時，寫入拒絕。"
+    }
+  ]
+}

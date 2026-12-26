@@ -1,0 +1,213 @@
+{
+  "expression": {
+    "formulas": {
+      "01a2b2f0-72f7-7297-a9b3-77bf09d34e56": {
+        "expression": {
+          "args": [
+            {
+              "as": "s",
+              "list": "01a2b2eb-e7cf-741d-af83-7654fbdd9aa9",
+              "of": {
+                "record": {
+                  "01a2b2ed-f5c1-7711-a9f9-7c81e5ca60e8": {
+                    "field": "01a2b2ed-f5c1-7711-a9f9-7c81e5ca60e8",
+                    "of": "s"
+                  },
+                  "01a2b2ed-f5c1-7712-96a2-29771b1a1b46": {
+                    "condition": {
+                      "args": [
+                        {
+                          "field": "01a2b2ed-f5c1-7712-96a2-29771b1a1b46",
+                          "of": "s"
+                        },
+                        {
+                          "literal": {
+                            "type": "integer",
+                            "value": "5"
+                          }
+                        }
+                      ],
+                      "op": "lt"
+                    },
+                    "else": {
+                      "field": "01a2b2ed-f5c1-7712-96a2-29771b1a1b46",
+                      "of": "s"
+                    },
+                    "op": "if",
+                    "then": {
+                      "args": [
+                        {
+                          "field": "01a2b2ed-f5c1-7712-96a2-29771b1a1b46",
+                          "of": "s"
+                        },
+                        {
+                          "literal": {
+                            "type": "integer",
+                            "value": "10"
+                          }
+                        }
+                      ],
+                      "op": "add"
+                    }
+                  }
+                }
+              },
+              "op": "collect",
+              "where": {
+                "args": [
+                  {
+                    "field": "01a2b2ed-f5c1-7712-96a2-29771b1a1b46",
+                    "of": "s"
+                  },
+                  {
+                    "literal": {
+                      "type": "integer",
+                      "value": "0"
+                    }
+                  }
+                ],
+                "op": "neq"
+              }
+            },
+            {
+              "as": "n",
+              "list": "01a2b2eb-e7cf-741e-9323-02664c135c81",
+              "of": {
+                "record": {
+                  "01a2b2ed-f5c1-7711-a9f9-7c81e5ca60e8": {
+                    "field": "01a2b2ed-f5c1-7713-aed4-6d10f9610f6f",
+                    "of": "n"
+                  },
+                  "01a2b2ed-f5c1-7712-96a2-29771b1a1b46": {
+                    "field": "01a2b2ed-f5c1-7714-83be-a2b27d3e0552",
+                    "of": "n"
+                  }
+                }
+              },
+              "op": "collect"
+            }
+          ],
+          "op": "concat"
+        },
+        "key": "stockAfterEdit",
+        "title": "移除 0 個的、不到 5 個的加 10、新增幾筆之後的庫存",
+        "type": {
+          "noun": "01a2b2eb-e7cf-741d-af83-7654fbdd9aa9"
+        }
+      },
+      "01a2b2f0-72f7-7298-96f4-e785f2d52f42": {
+        "expression": {
+          "as": "s",
+          "list": "01a2b2eb-e7cf-741d-af83-7654fbdd9aa9",
+          "op": "collect"
+        },
+        "key": "stockItself",
+        "title": "庫存本身",
+        "type": {
+          "noun": "01a2b2eb-e7cf-741d-af83-7654fbdd9aa9"
+        }
+      }
+    },
+    "properties": {
+      "01a2b2f0-72f7-7296-bf73-b23000ccec4d": {
+        "assume": {
+          "args": [
+            {
+              "list": "01a2b2eb-e7cf-741e-9323-02664c135c81",
+              "op": "count"
+            },
+            {
+              "literal": {
+                "type": "integer",
+                "value": "0"
+              }
+            }
+          ],
+          "op": "eq"
+        },
+        "followUp": {
+          "01a2b2eb-e7cf-741d-af83-7654fbdd9aa9": {
+            "edit": {
+              "change": {
+                "as": "s",
+                "set": {
+                  "01a2b2ed-f5c1-7712-96a2-29771b1a1b46": {
+                    "args": [
+                      {
+                        "field": "01a2b2ed-f5c1-7712-96a2-29771b1a1b46",
+                        "of": "s"
+                      },
+                      {
+                        "literal": {
+                          "type": "integer",
+                          "value": "10"
+                        }
+                      }
+                    ],
+                    "op": "add"
+                  }
+                },
+                "where": {
+                  "args": [
+                    {
+                      "field": "01a2b2ed-f5c1-7712-96a2-29771b1a1b46",
+                      "of": "s"
+                    },
+                    {
+                      "literal": {
+                        "type": "integer",
+                        "value": "5"
+                      }
+                    }
+                  ],
+                  "op": "lt"
+                }
+              },
+              "remove": {
+                "as": "s",
+                "where": {
+                  "args": [
+                    {
+                      "field": "01a2b2ed-f5c1-7712-96a2-29771b1a1b46",
+                      "of": "s"
+                    },
+                    {
+                      "literal": {
+                        "type": "integer",
+                        "value": "0"
+                      }
+                    }
+                  ],
+                  "op": "eq"
+                }
+              }
+            }
+          }
+        },
+        "holds": {
+          "args": [
+            {
+              "formula": "01a2b2f0-72f7-7298-96f4-e785f2d52f42",
+              "run": "followUp"
+            },
+            {
+              "formula": "01a2b2f0-72f7-7297-a9b3-77bf09d34e56"
+            }
+          ],
+          "op": "eq"
+        },
+        "key": "editReadsTheOldValues",
+        "title": "沒有新增時，edit 的結果和公式 stockAfterEdit 說的相同"
+      }
+    }
+  },
+  "id": "01a2b2eb-e7cf-741f-b424-d0680fd1fbb2",
+  "notes": "出處：11 §7.3〔共識：D518 (1)〕。公式照這段話另外寫一次；性質用 followUp 的 edit 做同樣的移除和改，看兩邊一不一致；它只到抽樣（清單沒有長度上限），門檻由例子列補上。新增的部分只有例子列。例子的清單沒有識別欄位；有識別欄位時，新增的和留下的重複就放不進型別（D519），寫在 effect 的檢查。",
+  "parent": "01a2b2eb-e7cf-73e9-8215-96083ef4d825",
+  "rank": "a5",
+  "statement": [
+    {
+      "text": "edit 先移除、再改、再新增；三段讀的都是操作前的值，沒有碰到的筆不變。所以新增的不會被這次的移除或改碰到，改過的值也不影響移除哪些。map 等於沒有 where 的 change。"
+    }
+  ]
+}

@@ -13,9 +13,15 @@
     ],
     "inputs": [
       {
-        "id": "01a2b253-fee9-7342-9636-52d9fd459b9c",
+        "id": "01a2b2f0-833c-7766-96c3-e4c9ad4c8181",
         "source": {
-          "noun": "01a2b253-86ba-733e-854a-2e3620b9690d"
+          "noun": "01a2b253-86ba-7355-a6f5-bc8f17973167"
+        }
+      },
+      {
+        "id": "01a2b2f0-833c-7767-aa53-4841ea826b24",
+        "source": {
+          "noun": "01a2b2eb-e7cf-7414-a5c4-95e036121fa9"
         }
       },
       {
@@ -40,9 +46,13 @@
         "source": "requirement",
         "title": "沒有列，維持原值",
         "values": {
-          "01a2b253-fee9-7342-9636-52d9fd459b9c": false,
           "01a2b253-fee9-7343-b720-ba5ff9301d63": "ACTIVE",
-          "01a2b253-fee9-7344-af55-a481a455e9b2": null
+          "01a2b253-fee9-7344-af55-a481a455e9b2": null,
+          "01a2b2f0-833c-7766-96c3-e4c9ad4c8181": [],
+          "01a2b2f0-833c-7767-aa53-4841ea826b24": {
+            "01a2b2ed-f5bf-7221-b279-2991cc700ccf": "結案",
+            "01a2b2ed-f5bf-7222-8b2a-f6c6ad2f68ef": "closed"
+          }
         }
       },
       {
@@ -53,9 +63,19 @@
         "source": "requirement",
         "title": "列了，照 effect",
         "values": {
-          "01a2b253-fee9-7342-9636-52d9fd459b9c": true,
           "01a2b253-fee9-7343-b720-ba5ff9301d63": "ACTIVE",
-          "01a2b253-fee9-7344-af55-a481a455e9b2": "CLOSED"
+          "01a2b253-fee9-7344-af55-a481a455e9b2": "CLOSED",
+          "01a2b2f0-833c-7766-96c3-e4c9ad4c8181": [
+            {
+              "01a2b253-a9a0-772d-a7c7-a8939ca0e37a": "結案",
+              "01a2b253-a9a0-772e-8fd2-f7d42663df15": "01a2b253-8daa-7535-bd58-6c0867dff747",
+              "01a2b253-a9a0-772f-9173-4c842acaa008": "closed"
+            }
+          ],
+          "01a2b2f0-833c-7767-aa53-4841ea826b24": {
+            "01a2b2ed-f5bf-7221-b279-2991cc700ccf": "結案",
+            "01a2b2ed-f5bf-7222-8b2a-f6c6ad2f68ef": "closed"
+          }
         }
       },
       {
@@ -66,9 +86,42 @@
         "source": "requirement",
         "title": "列了，沒有寫 effect，不知道變成什麼",
         "values": {
-          "01a2b253-fee9-7342-9636-52d9fd459b9c": true,
           "01a2b253-fee9-7343-b720-ba5ff9301d63": "ACTIVE",
-          "01a2b253-fee9-7344-af55-a481a455e9b2": null
+          "01a2b253-fee9-7344-af55-a481a455e9b2": null,
+          "01a2b2f0-833c-7766-96c3-e4c9ad4c8181": [
+            {
+              "01a2b253-a9a0-772d-a7c7-a8939ca0e37a": "結案",
+              "01a2b253-a9a0-772e-8fd2-f7d42663df15": "01a2b253-8daa-7535-bd58-6c0867dff747",
+              "01a2b253-a9a0-772f-9173-4c842acaa008": "closed"
+            }
+          ],
+          "01a2b2f0-833c-7767-aa53-4841ea826b24": {
+            "01a2b2ed-f5bf-7221-b279-2991cc700ccf": "結案",
+            "01a2b2ed-f5bf-7222-8b2a-f6c6ad2f68ef": "closed"
+          }
+        }
+      },
+      {
+        "expect": {
+          "01a2b253-fee9-7345-9815-1b87128b27a8": "ACTIVE"
+        },
+        "id": "01a2b2f0-833c-7768-8302-a56fece3915c",
+        "source": "derived",
+        "title": "只有同一個操作的別的結果列了它",
+        "values": {
+          "01a2b253-fee9-7343-b720-ba5ff9301d63": "ACTIVE",
+          "01a2b253-fee9-7344-af55-a481a455e9b2": null,
+          "01a2b2f0-833c-7766-96c3-e4c9ad4c8181": [
+            {
+              "01a2b253-a9a0-772d-a7c7-a8939ca0e37a": "結案",
+              "01a2b253-a9a0-772e-8fd2-f7d42663df15": "01a2b253-8daa-7535-bd58-6c0867dff747",
+              "01a2b253-a9a0-772f-9173-4c842acaa008": "rejected"
+            }
+          ],
+          "01a2b2f0-833c-7767-aa53-4841ea826b24": {
+            "01a2b2ed-f5bf-7221-b279-2991cc700ccf": "結案",
+            "01a2b2ed-f5bf-7222-8b2a-f6c6ad2f68ef": "closed"
+          }
         }
       }
     ]
@@ -87,13 +140,13 @@
     {
       "text": [
         {
-          "text": "結果的 changes 列了它："
+          "text": "它在各個操作裡的用法："
         },
         {
-          "value": "01a2b253-fee9-7342-9636-52d9fd459b9c"
+          "value": "01a2b2f0-833c-7766-96c3-e4c9ad4c8181"
         },
         {
-          "text": "；effect 算出的值是 "
+          "text": "；這個結果的 effect 算出的值是 "
         },
         {
           "value": "01a2b253-fee9-7344-af55-a481a455e9b2"
@@ -120,7 +173,10 @@
     {
       "text": [
         {
-          "text": "操作得到這個結果"
+          "text": "操作得到結果 "
+        },
+        {
+          "value": "01a2b2f0-833c-7767-aa53-4841ea826b24"
         }
       ]
     }

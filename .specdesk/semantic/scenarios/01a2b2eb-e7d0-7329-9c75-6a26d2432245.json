@@ -1,0 +1,164 @@
+{
+  "demonstrates": [
+    "01a2b2eb-e7cf-7406-bd1f-a6e9bc0051d9"
+  ],
+  "examples": {
+    "expects": [
+      {
+        "id": "01a2b2f0-833f-76bb-bdca-3a36d7831c3d",
+        "source": {
+          "predicate": "01a2b2f0-72f7-728e-a52a-aae0c6414e1e"
+        }
+      }
+    ],
+    "inputs": [
+      {
+        "id": "01a2b2f0-833f-76b9-9c8f-26b9718f99cc",
+        "source": {
+          "noun": "01a2b2eb-e7cf-7402-9817-a9b0a2e03081"
+        }
+      },
+      {
+        "id": "01a2b2f0-833f-76ba-8641-b0928b7b78c4",
+        "source": {
+          "noun": "01a2b2eb-e7cf-7405-91a0-17e6c5fbeadd"
+        }
+      }
+    ],
+    "rows": [
+      {
+        "expect": {
+          "01a2b2f0-833f-76bb-bdca-3a36d7831c3d": false
+        },
+        "id": "01a2b2f0-833f-76bc-bd62-8b9c65449044",
+        "source": "requirement",
+        "title": "看這一欄的規則寫明是「下載」",
+        "values": {
+          "01a2b2f0-833f-76b9-9c8f-26b9718f99cc": [
+            {
+              "01a2b2ed-f5bd-75f6-a7ed-c6bfb7a05e59": [
+                "下載"
+              ],
+              "01a2b2ed-f5bd-75f7-b2e1-bf7c88a24989": true
+            },
+            {
+              "01a2b2ed-f5bd-75f6-a7ed-c6bfb7a05e59": [
+                "建立匯出"
+              ],
+              "01a2b2ed-f5bd-75f7-b2e1-bf7c88a24989": false
+            }
+          ],
+          "01a2b2f0-833f-76ba-8641-b0928b7b78c4": "建立匯出"
+        }
+      },
+      {
+        "expect": {
+          "01a2b2f0-833f-76bb-bdca-3a36d7831c3d": true
+        },
+        "id": "01a2b2f0-833f-76bd-a35b-906a06a10ae7",
+        "source": "requirement",
+        "title": "問的就是「下載」",
+        "values": {
+          "01a2b2f0-833f-76b9-9c8f-26b9718f99cc": [
+            {
+              "01a2b2ed-f5bd-75f6-a7ed-c6bfb7a05e59": [
+                "下載"
+              ],
+              "01a2b2ed-f5bd-75f7-b2e1-bf7c88a24989": true
+            },
+            {
+              "01a2b2ed-f5bd-75f6-a7ed-c6bfb7a05e59": [
+                "建立匯出"
+              ],
+              "01a2b2ed-f5bd-75f7-b2e1-bf7c88a24989": false
+            }
+          ],
+          "01a2b2f0-833f-76ba-8641-b0928b7b78c4": "下載"
+        }
+      },
+      {
+        "expect": {
+          "01a2b2f0-833f-76bb-bdca-3a36d7831c3d": true
+        },
+        "id": "01a2b2f0-833f-76be-8272-7654cc5c96a0",
+        "source": "requirement",
+        "title": "有一條看這一欄的規則沒有寫操作",
+        "values": {
+          "01a2b2f0-833f-76b9-9c8f-26b9718f99cc": [
+            {
+              "01a2b2ed-f5bd-75f6-a7ed-c6bfb7a05e59": [],
+              "01a2b2ed-f5bd-75f7-b2e1-bf7c88a24989": true
+            },
+            {
+              "01a2b2ed-f5bd-75f6-a7ed-c6bfb7a05e59": [
+                "建立匯出"
+              ],
+              "01a2b2ed-f5bd-75f7-b2e1-bf7c88a24989": false
+            }
+          ],
+          "01a2b2f0-833f-76ba-8641-b0928b7b78c4": "建立匯出"
+        }
+      },
+      {
+        "expect": {
+          "01a2b2f0-833f-76bb-bdca-3a36d7831c3d": false
+        },
+        "id": "01a2b2f0-833f-76bf-99ec-35e72393d7e2",
+        "source": "derived",
+        "title": "沒有任何規則看這一欄",
+        "values": {
+          "01a2b2f0-833f-76b9-9c8f-26b9718f99cc": [
+            {
+              "01a2b2ed-f5bd-75f6-a7ed-c6bfb7a05e59": [
+                "下載"
+              ],
+              "01a2b2ed-f5bd-75f7-b2e1-bf7c88a24989": false
+            }
+          ],
+          "01a2b2f0-833f-76ba-8641-b0928b7b78c4": "下載"
+        }
+      }
+    ]
+  },
+  "given": [
+    {
+      "text": [
+        {
+          "text": "決策表的規則和它們有沒有看「匯出的編號」這一欄："
+        },
+        {
+          "value": "01a2b2f0-833f-76b9-9c8f-26b9718f99cc"
+        }
+      ]
+    }
+  ],
+  "id": "01a2b2eb-e7d0-7329-9c75-6a26d2432245",
+  "then": [
+    {
+      "text": [
+        {
+          "text": "它算讀了「匯出的編號」："
+        },
+        {
+          "value": "01a2b2f0-833f-76bb-bdca-3a36d7831c3d"
+        }
+      ]
+    }
+  ],
+  "title": "別的操作的規則不算",
+  "when": [
+    {
+      "text": [
+        {
+          "text": "檢查 "
+        },
+        {
+          "value": "01a2b2f0-833f-76ba-8641-b0928b7b78c4"
+        },
+        {
+          "text": " 讀了哪些名詞"
+        }
+      ]
+    }
+  ]
+}

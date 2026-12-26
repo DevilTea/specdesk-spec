@@ -1,0 +1,65 @@
+{
+  "anchors": [
+    {
+      "kind": "condition",
+      "operationId": "01a2b2eb-e7cf-73f0-8f11-d7003f430811",
+      "outcome": "01a2b2ec-4c31-778c-b42a-12d439a286ac",
+      "predicate": "01a2b2f0-72f7-7295-a979-f6a1747c06e3"
+    }
+  ],
+  "expression": {
+    "predicates": {
+      "01a2b2f0-72f7-7295-a979-f6a1747c06e3": {
+        "key": "editsHaveAPart",
+        "predicate": {
+          "as": "e",
+          "holds": {
+            "args": [
+              {
+                "args": [
+                  {
+                    "args": [
+                      {
+                        "field": "01a2b2ec-4c31-7788-ad3d-2b29b904f8a4",
+                        "of": "e"
+                      }
+                    ],
+                    "op": "isPresent"
+                  }
+                ],
+                "op": "not"
+              },
+              {
+                "args": [
+                  {
+                    "args": [
+                      {
+                        "field": "01a2b2ec-4c31-7788-ad3d-2b29b904f8a4",
+                        "of": "e"
+                      }
+                    ],
+                    "op": "isEmpty"
+                  }
+                ],
+                "op": "not"
+              }
+            ],
+            "op": "any"
+          },
+          "list": "01a2b2eb-e7cf-73ed-bf30-b0ddca790d41",
+          "op": "forall"
+        },
+        "title": "每個 edit 至少寫一段"
+      }
+    }
+  },
+  "id": "01a2b2eb-e7cf-741c-873f-c489426164d8",
+  "notes": "出處：11 §7.3〔共識：D518 (1)〕〔推得：D472〕。",
+  "parent": "01a2b2eb-e7cf-73e9-8215-96083ef4d825",
+  "rank": "a4",
+  "statement": [
+    {
+      "text": "edit 的 remove、change、add 至少要寫一段；一段都沒有寫時，寫入拒絕。"
+    }
+  ]
+}

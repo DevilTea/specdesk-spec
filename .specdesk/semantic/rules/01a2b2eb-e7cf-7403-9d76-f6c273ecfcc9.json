@@ -1,0 +1,36 @@
+{
+  "expression": {
+    "predicates": {
+      "01a2b2f0-72f7-728c-9348-c9adae63c6af": {
+        "key": "operationColumnIsAnchored",
+        "predicate": {
+          "as": "r",
+          "holds": {
+            "args": [
+              {
+                "field": "01a2b2ed-f5bd-75f6-a7ed-c6bfb7a05e59",
+                "of": "r"
+              },
+              {
+                "noun": "01a2b2eb-e7cf-7401-9381-7b0f377ccfa7"
+              }
+            ],
+            "op": "subset"
+          },
+          "list": "01a2b2eb-e7cf-7402-9817-a9b0a2e03081",
+          "op": "forall"
+        },
+        "title": "操作欄只寫錨定的操作"
+      }
+    }
+  },
+  "id": "01a2b2eb-e7cf-7403-9d76-f6c273ecfcc9",
+  "notes": "出處：11 §7.3 的操作欄〔共識：D463〕、欄的值和輸出〔共識：D489 (2)〕；寫入拒絕〔推得：D472〕：引用同一個資源裡沒有的東西。這種欄取代用 enum 名詞代表操作的權限矩陣（D262、D365）。MCP 寫操作和結果的 key。決策表的完整性照一般的決策表檢查。這一條和下一條的寫入拒絕沒有接到操作 writeRuleAnchors，只檢查決策表自己的內容。",
+  "parent": "01a2b2eb-e7cf-73e8-b9d3-e53d49233809",
+  "rank": "aB",
+  "statement": [
+    {
+      "text": "決策表可以有輸入欄 { operation: true }，值是操作；也可以有型別是 { outcome: true } 的輸出，值是操作的結果。操作欄存操作 ID，只能寫這條 Rule 錨定的操作；寫了別的操作時，寫入拒絕。"
+    }
+  ]
+}

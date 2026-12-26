@@ -1,0 +1,104 @@
+{
+  "demonstrates": [
+    "01a2b2eb-e7cf-73f4-8339-2def51e46ee8"
+  ],
+  "examples": {
+    "expects": [
+      {
+        "id": "01a2b2f0-833e-710b-855b-5785e039542c",
+        "source": {
+          "output": "01a2b2f0-730d-7006-b957-a035a0a713c9"
+        }
+      }
+    ],
+    "inputs": [
+      {
+        "id": "01a2b2f0-833e-710a-a2c0-606d01e94d82",
+        "source": {
+          "noun": "01a2b2eb-e7cf-73f3-8ea4-c23b61d991dd"
+        }
+      }
+    ],
+    "rows": [
+      {
+        "expect": {
+          "01a2b2f0-833e-710b-855b-5785e039542c": "01a2b2f0-730d-7007-b36d-dd5fbb6df7df"
+        },
+        "id": "01a2b2f0-833e-710c-b1ea-a715cb9c0db3",
+        "source": "requirement",
+        "title": "呼叫端是管理員",
+        "values": {
+          "01a2b2f0-833e-710a-a2c0-606d01e94d82": "01a2b2ed-f5bb-76a9-aa6e-f1c044d703fe"
+        }
+      },
+      {
+        "expect": {
+          "01a2b2f0-833e-710b-855b-5785e039542c": "01a2b2f0-730d-7008-a80d-9a45ade0d9e3"
+        },
+        "id": "01a2b2f0-833e-710d-9527-4b508bfb67a2",
+        "source": "requirement",
+        "title": "呼叫端不是管理員",
+        "values": {
+          "01a2b2f0-833e-710a-a2c0-606d01e94d82": "01a2b2ed-f5bb-76aa-b307-b7316740b146"
+        }
+      },
+      {
+        "expect": {
+          "01a2b2f0-833e-710b-855b-5785e039542c": "01a2b2f0-730d-7007-b36d-dd5fbb6df7df"
+        },
+        "id": "01a2b2f0-833e-710e-834d-5c440125680a",
+        "source": "requirement",
+        "title": "權限矩陣給出 refunded",
+        "values": {
+          "01a2b2f0-833e-710a-a2c0-606d01e94d82": "01a2b2ed-f5bb-76ab-bf0d-515e5b3dbfc3"
+        }
+      },
+      {
+        "expect": {
+          "01a2b2f0-833e-710b-855b-5785e039542c": "01a2b2f0-730d-7009-af95-0eb4c3d710b7"
+        },
+        "id": "01a2b2f0-833e-710f-8d15-1f9c420efb7a",
+        "source": "derived",
+        "title": "權限矩陣給出 forbidden",
+        "values": {
+          "01a2b2f0-833e-710a-a2c0-606d01e94d82": "01a2b2ed-f5bb-76ac-8498-163bf4adcc91"
+        }
+      }
+    ]
+  },
+  "given": [
+    {
+      "text": [
+        {
+          "text": "一條錨在操作上的 condition 或 permission"
+        }
+      ]
+    }
+  ],
+  "id": "01a2b2eb-e7cf-742b-b109-7c7442233689",
+  "then": [
+    {
+      "text": [
+        {
+          "text": "判斷："
+        },
+        {
+          "value": "01a2b2f0-833e-710b-855b-5785e039542c"
+        }
+      ]
+    }
+  ],
+  "title": "這條 Rule 讓操作通過嗎",
+  "when": [
+    {
+      "text": [
+        {
+          "text": "對這次呼叫，"
+        },
+        {
+          "value": "01a2b2f0-833e-710a-a2c0-606d01e94d82"
+        }
+      ]
+    }
+  ]
+}

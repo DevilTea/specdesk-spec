@@ -1,0 +1,92 @@
+{
+  "decisionTable": {
+    "hitPolicy": "unique",
+    "id": "01a2b2f0-730c-731f-bdd4-d54c19cd93eb",
+    "inputs": [
+      {
+        "id": "01a2b2f0-730d-7005-bec7-77664f1b3252",
+        "source": {
+          "noun": "01a2b2eb-e7cf-73f3-8ea4-c23b61d991dd"
+        }
+      }
+    ],
+    "key": "anchorVerdict",
+    "outputs": [
+      {
+        "id": "01a2b2f0-730d-7006-b957-a035a0a713c9",
+        "key": "verdict",
+        "title": "判斷",
+        "type": {
+          "type": "enum",
+          "values": [
+            {
+              "id": "01a2b2f0-730d-7007-b36d-dd5fbb6df7df",
+              "title": "這條 Rule 讓它通過",
+              "value": "passes"
+            },
+            {
+              "id": "01a2b2f0-730d-7008-a80d-9a45ade0d9e3",
+              "title": "給出錨點寫的失敗結果",
+              "value": "anchorOutcome"
+            },
+            {
+              "id": "01a2b2f0-730d-7009-af95-0eb4c3d710b7",
+              "title": "給出決策表輸出的失敗結果",
+              "value": "tableOutcome"
+            }
+          ]
+        }
+      }
+    ],
+    "rules": [
+      {
+        "id": "01a2b2f0-730d-700a-8177-fa9b684c64e0",
+        "key": "pass",
+        "then": {
+          "01a2b2f0-730d-7006-b957-a035a0a713c9": "01a2b2f0-730d-7007-b36d-dd5fbb6df7df"
+        },
+        "when": {
+          "01a2b2f0-730d-7005-bec7-77664f1b3252": [
+            "01a2b2ed-f5bb-76a9-aa6e-f1c044d703fe",
+            "01a2b2ed-f5bb-76ab-bf0d-515e5b3dbfc3"
+          ]
+        },
+        "why": [
+          {
+            "text": "別的 Rule 仍然可以擋。"
+          }
+        ]
+      },
+      {
+        "id": "01a2b2f0-730d-700b-95e6-19c950ea9d5c",
+        "key": "predicate",
+        "then": {
+          "01a2b2f0-730d-7006-b957-a035a0a713c9": "01a2b2f0-730d-7008-a80d-9a45ade0d9e3"
+        },
+        "when": {
+          "01a2b2f0-730d-7005-bec7-77664f1b3252": "01a2b2ed-f5bb-76aa-b307-b7316740b146"
+        }
+      },
+      {
+        "id": "01a2b2f0-730d-700c-b17b-f66a31513902",
+        "key": "table",
+        "then": {
+          "01a2b2f0-730d-7006-b957-a035a0a713c9": "01a2b2f0-730d-7009-af95-0eb4c3d710b7"
+        },
+        "when": {
+          "01a2b2f0-730d-7005-bec7-77664f1b3252": "01a2b2ed-f5bb-76ac-8498-163bf4adcc91"
+        }
+      }
+    ],
+    "title": "這條 Rule 讓操作通過嗎"
+  },
+  "id": "01a2b2eb-e7cf-73f4-8339-2def51e46ee8",
+  "notes": "出處：11 §7.3 的種類表〔共識：D463〕、錨點依種類定必填和輸出成功就是通過〔共識：D489 (1)(2)〕。好幾條 Rule 給出不同的結果時得到哪一個，寫在操作的結果怎麼合成。",
+  "parent": "01a2b2eb-e7cf-73e8-b9d3-e53d49233809",
+  "rank": "a2",
+  "statement": [
+    {
+      "text": "condition 說資料允不允許，permission 說誰可以做。連到的 Predicate 是通過的條件：成立就通過，不成立時給出錨點寫的失敗結果。用決策表時，輸出成功的結果就是這條 Rule 讓它通過，輸出失敗的結果就給出那個結果。"
+    }
+  ]
+}

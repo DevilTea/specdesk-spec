@@ -1,0 +1,46 @@
+{
+  "definition": [
+    {
+      "text": "shape 錨點的一個欄位，從名詞走到它的路。"
+    }
+  ],
+  "id": "01a2b2eb-e7cf-740d-8fa0-38472e57cdc2",
+  "key": "shapePath",
+  "notes": "出處：11 §7.3「錨在名詞上」〔推得：D496〕。",
+  "title": "欄位的路徑怎麼走",
+  "type": {
+    "type": "enum",
+    "values": [
+      {
+        "id": "01a2b2ed-f5be-7789-8ef2-da1f1fb069de",
+        "title": "名詞自己的欄位",
+        "value": "ownField"
+      },
+      {
+        "id": "01a2b2ed-f5be-778a-9389-e4366f5ab294",
+        "title": "record 欄位裡面的欄位",
+        "value": "insideRecord"
+      },
+      {
+        "id": "01a2b2ed-f5be-778b-a7ec-45cc15abc92b",
+        "title": "清單每一筆的欄位，包括清單裡的清單",
+        "value": "insideItem"
+      },
+      {
+        "id": "01a2b2ed-f5be-778c-bd03-434ded24ca28",
+        "title": "用 { noun } 沿用的型別裡的欄位",
+        "value": "throughReusedNoun"
+      },
+      {
+        "id": "01a2b2ed-f5be-778d-8383-24037876ec6c",
+        "title": "沿 ref 走到對方那一筆的欄位",
+        "value": "throughRef"
+      },
+      {
+        "id": "01a2b2ed-f5be-778e-8b6d-565d6b46737f",
+        "title": "整數、文字、enum 這種沒有欄位的名詞",
+        "value": "noFields"
+      }
+    ]
+  }
+}

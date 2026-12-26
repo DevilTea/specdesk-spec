@@ -1,0 +1,104 @@
+{
+  "demonstrates": [
+    "01a2b2eb-e7cf-7421-927f-9c4b02a5b560"
+  ],
+  "examples": {
+    "expects": [
+      {
+        "id": "01a2b2f0-8340-735a-a8bc-777cb5bdaeaa",
+        "source": {
+          "output": "01a2b2f0-730e-77ee-8f38-3b77216a04c3"
+        }
+      }
+    ],
+    "inputs": [
+      {
+        "id": "01a2b2f0-8340-7359-8e59-8280610131aa",
+        "source": {
+          "noun": "01a2b2eb-e7cf-7420-83ad-1304e3980880"
+        }
+      }
+    ],
+    "rows": [
+      {
+        "expect": {
+          "01a2b2f0-8340-735a-a8bc-777cb5bdaeaa": true
+        },
+        "id": "01a2b2f0-8340-735b-a215-afede7cc33d8",
+        "source": "requirement",
+        "title": "沒有寫 needs，或照抄自己",
+        "values": {
+          "01a2b2f0-8340-7359-8e59-8280610131aa": "01a2b2ed-f5c1-7715-8794-6ac66f7e46a1"
+        }
+      },
+      {
+        "expect": {
+          "01a2b2f0-8340-735a-a8bc-777cb5bdaeaa": true
+        },
+        "id": "01a2b2f0-8340-735c-83af-664ee391ffd1",
+        "source": "requirement",
+        "title": "needs 可以沒有值，設成沒有值",
+        "values": {
+          "01a2b2f0-8340-7359-8e59-8280610131aa": "01a2b2ed-f5c1-7716-9813-974d9aa3b844"
+        }
+      },
+      {
+        "expect": {
+          "01a2b2f0-8340-735a-a8bc-777cb5bdaeaa": false
+        },
+        "id": "01a2b2f0-8340-735d-9423-cc65e98983bd",
+        "source": "derived",
+        "title": "needs 一定有值，設成沒有值",
+        "values": {
+          "01a2b2f0-8340-7359-8e59-8280610131aa": "01a2b2ed-f5c1-7717-a761-9efc4bf39f80"
+        }
+      },
+      {
+        "expect": {
+          "01a2b2f0-8340-735a-a8bc-777cb5bdaeaa": false
+        },
+        "id": "01a2b2f0-8340-735e-adfb-02326703803f",
+        "source": "requirement",
+        "title": "needs 加上一個技能",
+        "values": {
+          "01a2b2f0-8340-7359-8e59-8280610131aa": "01a2b2ed-f5c1-7718-b085-d82539dc5d62"
+        }
+      }
+    ]
+  },
+  "given": [
+    {
+      "text": [
+        {
+          "text": "list 名詞 jobs 的欄位 needs 是 skills 的識別值的集合"
+        }
+      ]
+    }
+  ],
+  "id": "01a2b2eb-e7d0-7331-aa9d-a4b96e02abf4",
+  "then": [
+    {
+      "text": [
+        {
+          "text": "可以："
+        },
+        {
+          "value": "01a2b2f0-8340-735a-a8bc-777cb5bdaeaa"
+        }
+      ]
+    }
+  ],
+  "title": "逐筆改集合欄位",
+  "when": [
+    {
+      "text": [
+        {
+          "text": "effect 用 map 改 jobs，needs 寫的是："
+        },
+        {
+          "value": "01a2b2f0-8340-7359-8e59-8280610131aa"
+        }
+      ]
+    }
+  ]
+}

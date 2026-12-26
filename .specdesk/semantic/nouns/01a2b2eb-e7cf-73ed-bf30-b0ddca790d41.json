@@ -1,0 +1,51 @@
+{
+  "definition": [
+    {
+      "text": "呼叫端這次寫在 Rule 的 expression.effects 裡的每一項；一項設好幾個名詞時，每個名詞算一筆。可能不合規則。"
+    }
+  ],
+  "id": "01a2b2eb-e7cf-73ed-bf30-b0ddca790d41",
+  "key": "writtenEffects",
+  "notes": "出處：11 §7.3 的 effect〔共識：D463、D518 (1)、D535〕。",
+  "title": "寫入的效果",
+  "type": {
+    "fields": [
+      {
+        "id": "01a2b2ec-4c31-7785-851a-383a799615e3",
+        "key": "operation",
+        "title": "寫的 operationId；沒有寫就沒有值",
+        "type": {
+          "optional": true,
+          "type": "text"
+        }
+      },
+      {
+        "id": "01a2b2ec-4c31-7786-b544-c1aaf57a6ebb",
+        "key": "outcome",
+        "title": "寫的結果的 key",
+        "type": {
+          "type": "text"
+        }
+      },
+      {
+        "id": "01a2b2ec-4c31-7787-8b00-b6a70298f05d",
+        "key": "noun",
+        "title": "設哪個名詞",
+        "type": {
+          "type": "text"
+        }
+      },
+      {
+        "id": "01a2b2ec-4c31-7788-ad3d-2b29b904f8a4",
+        "key": "editParts",
+        "title": "這個名詞用 edit 時，寫了哪幾段；不是 edit 就沒有值",
+        "type": {
+          "of": "01a2b2eb-e7cf-73ee-9505-95040cb75f16",
+          "optional": true,
+          "type": "set"
+        }
+      }
+    ],
+    "type": "list"
+  }
+}

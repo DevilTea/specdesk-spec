@@ -1,0 +1,68 @@
+{
+  "anchors": [
+    {
+      "kind": "effect",
+      "operationId": "01a2b2eb-e7cf-73f0-8f11-d7003f430811",
+      "outcome": "01a2b2ec-4c31-778d-873a-b9e40bd12277"
+    }
+  ],
+  "expression": {
+    "effects": [
+      {
+        "outcome": "01a2b2ec-4c31-778d-873a-b9e40bd12277",
+        "set": {
+          "01a2b2eb-e7cf-73ec-8233-3253c36858c8": {
+            "formula": "01a2b2f0-72f7-7284-a5e9-e3ce414a67c1"
+          }
+        }
+      }
+    ],
+    "formulas": {
+      "01a2b2f0-72f7-7284-a5e9-e3ce414a67c1": {
+        "expression": {
+          "as": "a",
+          "list": "01a2b2eb-e7cf-73eb-a1eb-424986e79db4",
+          "of": {
+            "record": {
+              "01a2b2ec-4c31-7780-a3ff-5f099619c97f": {
+                "field": "01a2b2ec-4c30-70a7-813c-456a63e767ee",
+                "of": "a"
+              },
+              "01a2b2ec-4c31-7781-97a8-d2985d3f86ed": {
+                "field": "01a2b2ec-4c30-70a8-9673-ecabd1fccd18",
+                "of": "a"
+              },
+              "01a2b2ec-4c31-7782-a99a-c44e1590035a": {
+                "field": "01a2b2ec-4c30-70a9-9a6e-0c5ce71ece44",
+                "of": "a"
+              },
+              "01a2b2ec-4c31-7783-91a5-008f6aa5164b": {
+                "field": "01a2b2ec-4c30-70aa-a068-67bd890a3901",
+                "of": "a"
+              },
+              "01a2b2ec-4c31-7784-9688-1c8c54482150": {
+                "field": "01a2b2ec-4c30-70ab-8070-879e62ddec42",
+                "of": "a"
+              }
+            }
+          },
+          "op": "collect"
+        },
+        "key": "anchorsAfterWrite",
+        "title": "寫入之後存下的錨點",
+        "type": {
+          "noun": "01a2b2eb-e7cf-73ec-8233-3253c36858c8"
+        }
+      }
+    }
+  },
+  "id": "01a2b2eb-e7cf-73f1-83d9-c8f26fc6e587",
+  "notes": "出處：11 §7.3〔共識：D250、D463〕；整份取代，一批是一個交易（24 §1，D67）。錨點是集合，只換順序不算修改，見 Rule 01a28463-11fd-753e-8d3b-515032338448。",
+  "parent": "01a2b2eb-e7cf-73e8-b9d3-e53d49233809",
+  "rank": "a0",
+  "statement": [
+    {
+      "text": "寫入成功時，Rule 存下的錨點就是這次寫的那些；寫入拒絕時，存下的不變。"
+    }
+  ]
+}

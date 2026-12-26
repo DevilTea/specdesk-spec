@@ -1,0 +1,66 @@
+{
+  "expression": {
+    "formulas": {
+      "01a2b2f0-72f7-728f-8e11-1b939e86e8ac": {
+        "expression": {
+          "condition": {
+            "predicate": "01a2b2f0-72f7-7290-9fdd-ad917184fe48"
+          },
+          "else": {
+            "literal": {
+              "type": "enum",
+              "value": "01a2b21d-770a-7262-8bfe-4875e6a571e3"
+            }
+          },
+          "op": "if",
+          "then": {
+            "literal": {
+              "type": "enum",
+              "value": "01a2b21d-770a-7261-9e03-d27b2f63fd88"
+            }
+          }
+        },
+        "key": "eventAnchorFinding",
+        "title": "錨在這個事件上的診斷",
+        "type": {
+          "noun": "01a2b21d-76e9-72f6-ab46-0fb341c7e016"
+        }
+      }
+    },
+    "predicates": {
+      "01a2b2f0-72f7-7290-9fdd-ad917184fe48": {
+        "key": "eventTakesAnchors",
+        "predicate": {
+          "as": "t",
+          "holds": {
+            "args": [
+              {
+                "field": "01a2b2ed-f5be-7786-8ed2-99f9c666787c",
+                "of": "t"
+              },
+              {
+                "literal": {
+                  "type": "boolean",
+                  "value": true
+                }
+              }
+            ],
+            "op": "eq"
+          },
+          "list": "01a2b2eb-e7cf-740a-aa3b-adcf299f2ea4",
+          "op": "forall"
+        },
+        "title": "這個事件沒有操作觸發，可以錨在上面"
+      }
+    }
+  },
+  "id": "01a2b2eb-e7cf-740b-8d82-bf6fe609e65c",
+  "notes": "出處：11 §7.3「由操作觸發的事件」〔共識：D463 (4)〕〔推得：D472〕，data 也一樣〔共識：D536〕。資料合不合法改寫成 condition，資料上的後果改寫成 effect〔共識：D463〕。沒有操作觸發的事件（外部系統造成的）照舊錨在事件上，條件用決策表加 guards；data 只留給這種事件。寫的人忘了把它建成操作時，檢查看不出來。",
+  "parent": "01a2b2eb-e7cf-73e8-b9d3-e53d49233809",
+  "rank": "aF",
+  "statement": [
+    {
+      "text": "一個 Lifecycle 事件由操作觸發時，錨點只寫在操作上，事件自己不能再有錨點，四種都一樣。錨在上面時照樣寫入，validate 報 error、擋 merge。已軟刪除的操作不算觸發。"
+    }
+  ]
+}

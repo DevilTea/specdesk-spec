@@ -1,0 +1,158 @@
+{
+  "anchors": [
+    {
+      "kind": "condition",
+      "operationId": "01a2b2eb-e7cf-73f0-8f11-d7003f430811",
+      "outcome": "01a2b2ec-4c31-778c-b42a-12d439a286ac",
+      "predicate": "01a2b2f0-72f7-7291-babc-e330dd74c99c"
+    }
+  ],
+  "expression": {
+    "predicates": {
+      "01a2b2f0-72f7-7291-babc-e330dd74c99c": {
+        "key": "shapeAnchorsNameFields",
+        "predicate": {
+          "as": "a",
+          "holds": {
+            "args": [
+              {
+                "args": [
+                  {
+                    "field": "01a2b2ec-4c30-70a9-9a6e-0c5ce71ece44",
+                    "of": "a"
+                  },
+                  {
+                    "literal": {
+                      "type": "enum",
+                      "value": "01a2b2ed-f5c1-771b-861b-656eb26d32ff"
+                    }
+                  }
+                ],
+                "op": "neq"
+              },
+              {
+                "args": [
+                  {
+                    "args": [
+                      {
+                        "list": {
+                          "field": "01a2b2ec-4c30-70ad-a292-dbc32c4f1ef1",
+                          "of": "a"
+                        },
+                        "op": "count"
+                      },
+                      {
+                        "literal": {
+                          "type": "integer",
+                          "value": "1"
+                        }
+                      }
+                    ],
+                    "op": "gte"
+                  },
+                  {
+                    "as": "f",
+                    "holds": {
+                      "args": [
+                        {
+                          "as": "g",
+                          "list": {
+                            "field": "01a2b2ec-4c30-70ad-a292-dbc32c4f1ef1",
+                            "of": "a"
+                          },
+                          "op": "count",
+                          "where": {
+                            "args": [
+                              {
+                                "field": "01a2b2ec-4c30-70ae-a2e9-f7dfcc609b7d",
+                                "of": "g"
+                              },
+                              {
+                                "field": "01a2b2ec-4c30-70ae-a2e9-f7dfcc609b7d",
+                                "of": "f"
+                              }
+                            ],
+                            "op": "eq"
+                          }
+                        },
+                        {
+                          "literal": {
+                            "type": "integer",
+                            "value": "1"
+                          }
+                        }
+                      ],
+                      "op": "eq"
+                    },
+                    "list": {
+                      "field": "01a2b2ec-4c30-70ad-a292-dbc32c4f1ef1",
+                      "of": "a"
+                    },
+                    "op": "forall"
+                  },
+                  {
+                    "args": [
+                      {
+                        "args": [
+                          {
+                            "field": "01a2b2ec-4c30-70aa-a068-67bd890a3901",
+                            "of": "a"
+                          }
+                        ],
+                        "op": "isPresent"
+                      }
+                    ],
+                    "op": "not"
+                  },
+                  {
+                    "args": [
+                      {
+                        "args": [
+                          {
+                            "field": "01a2b2ec-4c30-70ab-8070-879e62ddec42",
+                            "of": "a"
+                          }
+                        ],
+                        "op": "isPresent"
+                      }
+                    ],
+                    "op": "not"
+                  },
+                  {
+                    "args": [
+                      {
+                        "field": "01a2b2ec-4c30-70ac-9b97-c8f8c7fec0b5",
+                        "of": "a"
+                      },
+                      {
+                        "literal": {
+                          "type": "boolean",
+                          "value": false
+                        }
+                      }
+                    ],
+                    "op": "eq"
+                  }
+                ],
+                "op": "all"
+              }
+            ],
+            "op": "any"
+          },
+          "list": "01a2b2eb-e7cf-73eb-a1eb-424986e79db4",
+          "op": "forall"
+        },
+        "title": "shape 錨點的欄位對"
+      }
+    }
+  },
+  "id": "01a2b2eb-e7cf-740c-b3be-be07c312b74c",
+  "notes": "出處：11 §7.3「錨在名詞上」〔推得：D323、D472、D489 (1)、D496〕。一條 Rule 對同一個名詞只寫一筆，見「兩筆相同的錨點」那一條；可以和別種錨點放在同一條 Rule。存的是欄位 ID，MCP 讀寫都用 infeasible.why 這種路徑，所以改名不影響；用 key 寫而解析不到時寫入拒絕。",
+  "parent": "01a2b2eb-e7cf-73ea-bf42-4a012da772a2",
+  "rank": "a0",
+  "statement": [
+    {
+      "text": "shape 錨點說這條 Rule 講的是一個名詞的哪些欄位：寫名詞和 fields。fields 至少一個，同一個欄位只寫一次，也不能帶別種錨點的欄位；不合時，寫入拒絕。"
+    }
+  ]
+}

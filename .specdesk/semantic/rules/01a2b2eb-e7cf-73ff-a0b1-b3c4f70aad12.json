@@ -1,0 +1,73 @@
+{
+  "expression": {
+    "formulas": {
+      "01a2b2f0-72f7-728a-ba44-64c17e7294d5": {
+        "expression": {
+          "condition": {
+            "predicate": "01a2b2f0-72f7-728b-b413-87132a25d4c4"
+          },
+          "else": {
+            "literal": {
+              "type": "enum",
+              "value": "01a2b21d-770a-7262-8bfe-4875e6a571e3"
+            }
+          },
+          "op": "if",
+          "then": {
+            "literal": {
+              "type": "enum",
+              "value": "01a2b21d-770a-7261-9e03-d27b2f63fd88"
+            }
+          }
+        },
+        "key": "choiceReadFinding",
+        "title": "validate 的診斷",
+        "type": {
+          "noun": "01a2b21d-76e9-72f6-ab46-0fb341c7e016"
+        }
+      }
+    },
+    "predicates": {
+      "01a2b2f0-72f7-728b-b413-87132a25d4c4": {
+        "key": "everyChoiceReadsAPick",
+        "predicate": {
+          "as": "c",
+          "holds": {
+            "args": [
+              {
+                "args": [
+                  {
+                    "args": [
+                      {
+                        "field": "01a2b2ed-f5bd-75f5-bafa-fee5da8d4b84",
+                        "of": "c"
+                      },
+                      {
+                        "noun": "01a2b2eb-e7cf-73fe-8ee7-97a7399a30b8"
+                      }
+                    ],
+                    "op": "intersect"
+                  }
+                ],
+                "op": "isEmpty"
+              }
+            ],
+            "op": "not"
+          },
+          "list": "01a2b2eb-e7cf-73fd-a2c3-ba3a0020a636",
+          "op": "forall"
+        },
+        "title": "每一條 choice 都讀到挑的名詞"
+      }
+    }
+  },
+  "id": "01a2b2eb-e7cf-73ff-a0b1-b3c4f70aad12",
+  "notes": "出處：11 §7.3〔共識：D524 (5)〕，是資料不一致。choice 另外能讀操作前的值和 params；還沒有值的名詞見 Rule 01a2b253-86ba-7366-ac35-da78c0718e53。",
+  "parent": "01a2b2eb-e7cf-73e8-b9d3-e53d49233809",
+  "rank": "a9",
+  "statement": [
+    {
+      "text": "choice 的 Predicate 要讀到那個結果挑的名詞，沿定義讀到也算；沒有讀到任何一個時照樣寫入，validate 報 error、擋 merge。"
+    }
+  ]
+}

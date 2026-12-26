@@ -1,6 +1,122 @@
 {
+  "expression": {
+    "predicates": {
+      "01a2b2f0-72f7-7299-8af9-05d2fbf7b69b": {
+        "key": "conditionalEventHasRule",
+        "predicate": {
+          "as": "r",
+          "holds": {
+            "args": [
+              {
+                "args": [
+                  {
+                    "field": "01a2b2ed-f5bf-7220-b761-bcc22a9fd096",
+                    "of": "r"
+                  },
+                  {
+                    "literal": {
+                      "type": "boolean",
+                      "value": false
+                    }
+                  }
+                ],
+                "op": "eq"
+              },
+              {
+                "args": [
+                  {
+                    "args": [
+                      {
+                        "args": [
+                          {
+                            "field": "01a2b2ed-f5bf-721f-ab02-e2ec6162ab87",
+                            "of": "r"
+                          },
+                          {
+                            "literal": {
+                              "type": "boolean",
+                              "value": false
+                            }
+                          }
+                        ],
+                        "op": "eq"
+                      },
+                      {
+                        "args": [
+                          {
+                            "field": "01a2b2ed-f5bf-721e-8732-c4ce70a745cd",
+                            "of": "r"
+                          },
+                          {
+                            "literal": {
+                              "type": "enum",
+                              "value": "01a28463-11ff-7490-a6b5-4a0b09b37436"
+                            }
+                          }
+                        ],
+                        "op": "eq"
+                      }
+                    ],
+                    "op": "all"
+                  },
+                  {
+                    "args": [
+                      {
+                        "args": [
+                          {
+                            "field": "01a2b2ed-f5bf-721f-ab02-e2ec6162ab87",
+                            "of": "r"
+                          },
+                          {
+                            "literal": {
+                              "type": "boolean",
+                              "value": true
+                            }
+                          }
+                        ],
+                        "op": "eq"
+                      },
+                      {
+                        "args": [
+                          {
+                            "field": "01a2b2ed-f5bf-721e-8732-c4ce70a745cd",
+                            "of": "r"
+                          },
+                          [
+                            {
+                              "literal": {
+                                "type": "enum",
+                                "value": "01a28463-11ff-7490-a6b5-4a0b09b37436"
+                              }
+                            },
+                            {
+                              "literal": {
+                                "type": "enum",
+                                "value": "01a28463-11ff-7492-9ecf-0516eb7f9e6d"
+                              }
+                            }
+                          ]
+                        ],
+                        "op": "in"
+                      }
+                    ],
+                    "op": "all"
+                  }
+                ],
+                "op": "any"
+              }
+            ],
+            "op": "all"
+          },
+          "list": "01a2b2eb-e7cf-7413-8133-6aa67fc9b236",
+          "op": "exists"
+        },
+        "title": "有一條決定這個條件事件的 Rule"
+      }
+    }
+  },
   "id": "01a28463-11fd-7544-bb30-f1aa8f3634b7",
-  "notes": "出處：11 §7.3〔共識：D232〕，已刪除的節點不算〔推得：D110、D250〕；已刪除包括所屬 Feature 已軟刪除的 Rule。沒有時的診斷是未完成（Feature「Lifecycle 的檢查和診斷的歸屬」）。",
+  "notes": "出處：11 §7.3〔共識：D232〕，操作的 condition 和 permission 也算〔共識：D463 (4)〕，只看標成條件事件的事件〔共識：D493 (4)〕；已刪除的節點不算〔推得：D110、D250〕，包括所屬 Feature 已軟刪除的 Rule。由操作觸發的事件不能直接錨，所以只剩第二種。沒有時的診斷是未完成（Feature「Lifecycle 的檢查和診斷的歸屬」）。",
   "parent": "01a28463-11fd-752f-9883-4bc4cfd35ab4",
   "rank": "aK",
   "statement": [
@@ -11,7 +127,7 @@
       "ref": "01a28461-30fd-733d-b22e-7f0a935eee6c"
     },
     {
-      "text": " 都要有一條錨定它的 condition Rule；已刪除的 Rule 不算。"
+      "text": " 都要有一條決定它的 Rule：直接錨在事件上的 condition，或錨在觸發它的操作上的 condition 或 permission。已刪除的 Rule 不算。"
     }
   ]
 }
