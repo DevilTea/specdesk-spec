@@ -1,11 +1,157 @@
 {
+  "expression": {
+    "formulas": {
+      "01a2b271-8238-754f-be75-a3dfcb25d0ff": {
+        "expression": {
+          "list": {
+            "follow": [
+              "01a2b271-7e9e-735f-8b71-1c90c30c7abe"
+            ],
+            "noun": "01a2b271-7cba-7750-bf65-7045979384ca"
+          },
+          "of": {
+            "field": "01a2b271-7e9e-7360-aac2-c45dfde0eee9"
+          },
+          "op": "unionOver"
+        },
+        "key": "enumBranchValues",
+        "title": "整個 if 或 coalesce 可能的值",
+        "type": {
+          "of": {
+            "type": "text"
+          },
+          "type": "set"
+        }
+      },
+      "01a2b271-8238-7550-8d76-ffa6d6cd7070": {
+        "expression": {
+          "list": {
+            "follow": [
+              "01a2b271-7e9e-735f-8b71-1c90c30c7abe"
+            ],
+            "noun": "01a2b271-7cba-7750-bf65-7045979384ca"
+          },
+          "of": {
+            "condition": {
+              "args": [
+                {
+                  "field": "01a2b271-7e9e-7361-8e52-1c70ef976757"
+                },
+                {
+                  "literal": {
+                    "type": "boolean",
+                    "value": false
+                  }
+                }
+              ],
+              "op": "eq"
+            },
+            "else": {
+              "literal": {
+                "of": "text",
+                "type": "set",
+                "values": []
+              }
+            },
+            "op": "if",
+            "then": {
+              "field": "01a2b271-7e9e-7360-aac2-c45dfde0eee9"
+            }
+          },
+          "op": "unionOver"
+        },
+        "key": "enumOwnValues",
+        "title": "替代值以外的運算元可能的值",
+        "type": {
+          "of": {
+            "type": "text"
+          },
+          "type": "set"
+        }
+      }
+    },
+    "predicates": {
+      "01a2b271-8238-7551-b62f-6077727ac6d9": {
+        "key": "enumComparisonIsLegal",
+        "predicate": {
+          "holds": {
+            "args": [
+              {
+                "args": [
+                  {
+                    "args": [
+                      {
+                        "args": [
+                          {
+                            "field": "01a2b271-7e9e-7360-aac2-c45dfde0eee9"
+                          },
+                          {
+                            "follow": [
+                              "01a2b271-7e9e-7362-8b11-b84d94e48a97"
+                            ],
+                            "noun": "01a2b271-7cba-7750-bf65-7045979384ca"
+                          }
+                        ],
+                        "op": "intersect"
+                      }
+                    ],
+                    "op": "isEmpty"
+                  }
+                ],
+                "op": "not"
+              },
+              {
+                "args": [
+                  {
+                    "args": [
+                      {
+                        "field": "01a2b271-7e9e-7361-8e52-1c70ef976757"
+                      },
+                      {
+                        "literal": {
+                          "type": "boolean",
+                          "value": true
+                        }
+                      }
+                    ],
+                    "op": "eq"
+                  },
+                  {
+                    "args": [
+                      {
+                        "field": "01a2b271-7e9e-7360-aac2-c45dfde0eee9"
+                      },
+                      {
+                        "formula": "01a2b271-8238-7550-8d76-ffa6d6cd7070"
+                      }
+                    ],
+                    "op": "subset"
+                  }
+                ],
+                "op": "all"
+              }
+            ],
+            "op": "any"
+          },
+          "list": {
+            "follow": [
+              "01a2b271-7e9e-735f-8b71-1c90c30c7abe"
+            ],
+            "noun": "01a2b271-7cba-7750-bf65-7045979384ca"
+          },
+          "op": "forall"
+        },
+        "title": "比較合格"
+      }
+    }
+  },
   "id": "01a28416-f7d7-70e1-a9a1-926733b72edd",
-  "notes": "出處：11 §2「enum 的比較」〔共識：D375〕。enum 字面值的型別是它那一個值；巢狀的 if 遞迴展開；if 的錯誤由公式宣告的型別檢查。不同名詞的值是不同的元素（D358），效果等於不同名詞的 enum 不能比較。規則本身放在 bedrock/expression（D344）。",
+  "notes": "出處：11 §2「enum 的比較」〔共識：D375〕。enum 字面值的型別是它那一個值；巢狀的 if 遞迴展開；if 的錯誤由公式宣告的型別檢查。不同名詞的值是不同的元素（D358），效果等於不同名詞的 enum 不能比較。規則本身放在 bedrock/expression（D344）。 coalesce 的替代值〔推得：D375、D498 (1)〕：例如「沒有值時當成 closed」的 closed。Predicate 的 in 一次看一個選項。",
   "parent": "01a28416-f7d6-7359-8f52-696598ae82f9",
   "rank": "aJ",
   "statement": [
     {
-      "text": "eq、neq、in 比較的兩邊都是 enum、值的集合完全沒有交集時，是 TYPE_MISMATCH；比較的一邊是 if 時每一支分別和另一邊檢查，if 本身的兩支取聯集、不在 if 報錯。"
+      "text": "eq、neq、in 比較的兩邊都是 enum、值的集合完全沒有交集時，是 TYPE_MISMATCH；比較的一邊是 if 時每一支分別和另一邊檢查，if 本身的兩支取聯集、不在 if 報錯。coalesce 和 if 相同，但是值都在其他運算元裡的替代值，不必和另一邊有交集。"
     }
   ]
 }

@@ -1,0 +1,55 @@
+{
+  "demonstrates": [
+    "01a2b271-7cba-7722-bb12-bc6233db9d9f"
+  ],
+  "given": [
+    {
+      "text": [
+        {
+          "text": "duration 名詞 waitTime 的 scale 是 1"
+        }
+      ]
+    },
+    {
+      "text": [
+        {
+          "text": "instant 名詞 startedAt"
+        }
+      ]
+    }
+  ],
+  "id": "01a2b271-7cba-7754-89d8-c3f4ab27eeba",
+  "then": [
+    {
+      "text": [
+        {
+          "text": "第一次 validate 報 error，原因是 SCALE_MISMATCH"
+        }
+      ]
+    },
+    {
+      "text": [
+        {
+          "text": "第二次沒有這個 error；waitTime 是 PT1.5S 時加上 2 秒"
+        }
+      ]
+    }
+  ],
+  "title": "先用 round 取整再加",
+  "when": [
+    {
+      "text": [
+        {
+          "text": "Agent 寫公式 startedAt + waitTime，再執行 validate"
+        }
+      ]
+    },
+    {
+      "text": [
+        {
+          "text": "Agent 改成 startedAt + round(waitTime，scale 0，half-up)，再執行 validate"
+        }
+      ]
+    }
+  ]
+}

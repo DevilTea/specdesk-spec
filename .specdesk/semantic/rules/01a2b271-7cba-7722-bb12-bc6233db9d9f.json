@@ -1,0 +1,39 @@
+{
+  "expression": {
+    "predicates": {
+      "01a2b271-8238-7525-92f6-4bf33c1dec27": {
+        "key": "spanAddsToInstant",
+        "predicate": {
+          "args": [
+            {
+              "formula": "01a2b21d-79e4-74fc-8c74-0921780ba057"
+            },
+            {
+              "literal": {
+                "type": "integer",
+                "value": "0"
+              }
+            }
+          ],
+          "op": "eq"
+        },
+        "title": "這個期間可以直接加到時間點"
+      }
+    }
+  },
+  "id": "01a2b271-7cba-7722-bb12-bc6233db9d9f",
+  "notes": "出處：11 §2〔共識：D484 (1)〕，比照 decimal 的 scale 規則。沒有寫 scale 時是 0，見 Rule 01a2b21d-76e9-7306-a20f-21de1e1e1a64。",
+  "parent": "01a2b271-7cba-771c-b52a-5df8e9482f64",
+  "rank": "a1",
+  "statement": [
+    {
+      "text": "時間點加上或減去的期間要是整數秒。期間的 scale 大於 "
+    },
+    {
+      "number": "0"
+    },
+    {
+      "text": " 時是 SCALE_MISMATCH：要先用 round 取整，不會自動取整。"
+    }
+  ]
+}

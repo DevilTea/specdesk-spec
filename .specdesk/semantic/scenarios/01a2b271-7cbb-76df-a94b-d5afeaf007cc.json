@@ -1,0 +1,271 @@
+{
+  "demonstrates": [
+    "01a28416-f7d7-70e1-a9a1-926733b72edd"
+  ],
+  "examples": {
+    "expects": [
+      {
+        "id": "01a2b271-83ac-7355-90c9-63f25386bd5a",
+        "source": {
+          "predicate": "01a2b271-8238-7551-b62f-6077727ac6d9"
+        }
+      },
+      {
+        "id": "01a2b271-83ac-7356-95d1-61ef82905c8c",
+        "source": {
+          "formula": "01a2b271-8238-754f-be75-a3dfcb25d0ff"
+        }
+      }
+    ],
+    "inputs": [
+      {
+        "id": "01a2b271-83ac-7354-b975-4950e1aee862",
+        "source": {
+          "noun": "01a2b271-7cba-7750-bf65-7045979384ca"
+        }
+      }
+    ],
+    "rows": [
+      {
+        "expect": {
+          "01a2b271-83ac-7355-90c9-63f25386bd5a": true,
+          "01a2b271-83ac-7356-95d1-61ef82905c8c": [
+            "orderStatus.PENDING",
+            "orderStatus.PAID"
+          ]
+        },
+        "id": "01a2b271-83ac-7357-8fc6-7aadb921b3c8",
+        "source": "derived",
+        "title": "訂單狀態比已付款",
+        "values": {
+          "01a2b271-83ac-7354-b975-4950e1aee862": {
+            "01a2b271-7e9e-735f-8b71-1c90c30c7abe": [
+              {
+                "01a2b271-7e9e-7360-aac2-c45dfde0eee9": [
+                  "orderStatus.PENDING",
+                  "orderStatus.PAID"
+                ],
+                "01a2b271-7e9e-7361-8e52-1c70ef976757": false
+              }
+            ],
+            "01a2b271-7e9e-7362-8b11-b84d94e48a97": [
+              "orderStatus.PAID"
+            ]
+          }
+        }
+      },
+      {
+        "expect": {
+          "01a2b271-83ac-7355-90c9-63f25386bd5a": false,
+          "01a2b271-83ac-7356-95d1-61ef82905c8c": [
+            "orderStatus.PENDING",
+            "orderStatus.PAID"
+          ]
+        },
+        "id": "01a2b271-83ac-7358-9af6-b618140bbfd5",
+        "source": "requirement",
+        "title": "訂單狀態比顏色的 RED",
+        "values": {
+          "01a2b271-83ac-7354-b975-4950e1aee862": {
+            "01a2b271-7e9e-735f-8b71-1c90c30c7abe": [
+              {
+                "01a2b271-7e9e-7360-aac2-c45dfde0eee9": [
+                  "orderStatus.PENDING",
+                  "orderStatus.PAID"
+                ],
+                "01a2b271-7e9e-7361-8e52-1c70ef976757": false
+              }
+            ],
+            "01a2b271-7e9e-7362-8b11-b84d94e48a97": [
+              "color.RED"
+            ]
+          }
+        }
+      },
+      {
+        "expect": {
+          "01a2b271-83ac-7355-90c9-63f25386bd5a": false,
+          "01a2b271-83ac-7356-95d1-61ef82905c8c": [
+            "orderStatus.PENDING",
+            "orderStatus.PAID",
+            "color.RED"
+          ]
+        },
+        "id": "01a2b271-83ac-7359-8e51-1edd385b598e",
+        "source": "requirement",
+        "title": "if 的一支是 RED，另一邊是訂單狀態",
+        "values": {
+          "01a2b271-83ac-7354-b975-4950e1aee862": {
+            "01a2b271-7e9e-735f-8b71-1c90c30c7abe": [
+              {
+                "01a2b271-7e9e-7360-aac2-c45dfde0eee9": [
+                  "orderStatus.PENDING",
+                  "orderStatus.PAID"
+                ],
+                "01a2b271-7e9e-7361-8e52-1c70ef976757": false
+              },
+              {
+                "01a2b271-7e9e-7360-aac2-c45dfde0eee9": [
+                  "color.RED"
+                ],
+                "01a2b271-7e9e-7361-8e52-1c70ef976757": false
+              }
+            ],
+            "01a2b271-7e9e-7362-8b11-b84d94e48a97": [
+              "orderStatus.PENDING",
+              "orderStatus.PAID"
+            ]
+          }
+        }
+      },
+      {
+        "expect": {
+          "01a2b271-83ac-7355-90c9-63f25386bd5a": true,
+          "01a2b271-83ac-7356-95d1-61ef82905c8c": [
+            "orderStatus.OPEN",
+            "orderStatus.CLOSED"
+          ]
+        },
+        "id": "01a2b271-83ac-735a-a570-0ad8de423c09",
+        "source": "requirement",
+        "title": "沒有值時當成 CLOSED，再比 OPEN",
+        "values": {
+          "01a2b271-83ac-7354-b975-4950e1aee862": {
+            "01a2b271-7e9e-735f-8b71-1c90c30c7abe": [
+              {
+                "01a2b271-7e9e-7360-aac2-c45dfde0eee9": [
+                  "orderStatus.OPEN",
+                  "orderStatus.CLOSED"
+                ],
+                "01a2b271-7e9e-7361-8e52-1c70ef976757": false
+              },
+              {
+                "01a2b271-7e9e-7360-aac2-c45dfde0eee9": [
+                  "orderStatus.CLOSED"
+                ],
+                "01a2b271-7e9e-7361-8e52-1c70ef976757": true
+              }
+            ],
+            "01a2b271-7e9e-7362-8b11-b84d94e48a97": [
+              "orderStatus.OPEN"
+            ]
+          }
+        }
+      },
+      {
+        "expect": {
+          "01a2b271-83ac-7355-90c9-63f25386bd5a": false,
+          "01a2b271-83ac-7356-95d1-61ef82905c8c": [
+            "orderStatus.OPEN",
+            "orderStatus.CLOSED",
+            "color.RED"
+          ]
+        },
+        "id": "01a2b271-83ac-735b-8ed9-e9cbe15cf87c",
+        "source": "derived",
+        "title": "替代值不在其他運算元裡，又和另一邊沒有交集",
+        "values": {
+          "01a2b271-83ac-7354-b975-4950e1aee862": {
+            "01a2b271-7e9e-735f-8b71-1c90c30c7abe": [
+              {
+                "01a2b271-7e9e-7360-aac2-c45dfde0eee9": [
+                  "orderStatus.OPEN",
+                  "orderStatus.CLOSED"
+                ],
+                "01a2b271-7e9e-7361-8e52-1c70ef976757": false
+              },
+              {
+                "01a2b271-7e9e-7360-aac2-c45dfde0eee9": [
+                  "color.RED"
+                ],
+                "01a2b271-7e9e-7361-8e52-1c70ef976757": true
+              }
+            ],
+            "01a2b271-7e9e-7362-8b11-b84d94e48a97": [
+              "orderStatus.OPEN"
+            ]
+          }
+        }
+      },
+      {
+        "expect": {
+          "01a2b271-83ac-7355-90c9-63f25386bd5a": false,
+          "01a2b271-83ac-7356-95d1-61ef82905c8c": [
+            "orderStatus.OPEN",
+            "orderStatus.CLOSED"
+          ]
+        },
+        "id": "01a2b271-83ac-735c-ab1e-7347b9c51450",
+        "source": "derived",
+        "title": "if 的一支是 CLOSED，再比 OPEN",
+        "values": {
+          "01a2b271-83ac-7354-b975-4950e1aee862": {
+            "01a2b271-7e9e-735f-8b71-1c90c30c7abe": [
+              {
+                "01a2b271-7e9e-7360-aac2-c45dfde0eee9": [
+                  "orderStatus.OPEN",
+                  "orderStatus.CLOSED"
+                ],
+                "01a2b271-7e9e-7361-8e52-1c70ef976757": false
+              },
+              {
+                "01a2b271-7e9e-7360-aac2-c45dfde0eee9": [
+                  "orderStatus.CLOSED"
+                ],
+                "01a2b271-7e9e-7361-8e52-1c70ef976757": false
+              }
+            ],
+            "01a2b271-7e9e-7362-8b11-b84d94e48a97": [
+              "orderStatus.OPEN"
+            ]
+          }
+        }
+      }
+    ]
+  },
+  "given": [
+    {
+      "text": [
+        {
+          "text": "比較的一邊的每一支，和另一邊的值，是 "
+        },
+        {
+          "value": "01a2b271-83ac-7354-b975-4950e1aee862"
+        }
+      ]
+    }
+  ],
+  "id": "01a2b271-7cbb-76df-a94b-d5afeaf007cc",
+  "then": [
+    {
+      "text": [
+        {
+          "text": "比較合格："
+        },
+        {
+          "value": "01a2b271-83ac-7355-90c9-63f25386bd5a"
+        }
+      ]
+    },
+    {
+      "text": [
+        {
+          "text": "整個 if 或 coalesce 可能的值是 "
+        },
+        {
+          "value": "01a2b271-83ac-7356-95d1-61ef82905c8c"
+        }
+      ]
+    }
+  ],
+  "title": "enum 的比較要有交集",
+  "when": [
+    {
+      "text": [
+        {
+          "text": "Predicate 用 eq 比這兩邊"
+        }
+      ]
+    }
+  ]
+}

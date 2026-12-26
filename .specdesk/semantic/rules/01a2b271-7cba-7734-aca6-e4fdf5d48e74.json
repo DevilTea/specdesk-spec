@@ -1,0 +1,73 @@
+{
+  "expression": {
+    "predicates": {
+      "01a2b271-8238-7538-9e42-1bd190f456fe": {
+        "key": "sameIgnoringAsciiCase",
+        "predicate": {
+          "args": [
+            {
+              "arg": {
+                "follow": [
+                  "01a2b271-7e9a-70bb-b2d0-49a34259bc6f"
+                ],
+                "noun": "01a2b271-7cba-7731-a089-4ba80a952e2c"
+              },
+              "letters": "ascii",
+              "op": "foldCase"
+            },
+            {
+              "arg": {
+                "follow": [
+                  "01a2b271-7e9a-70bc-8e8f-86cb0b20b9b0"
+                ],
+                "noun": "01a2b271-7cba-7731-a089-4ba80a952e2c"
+              },
+              "letters": "ascii",
+              "op": "foldCase"
+            }
+          ],
+          "op": "eq"
+        },
+        "title": "只有 A 到 Z 不分大小寫時相同"
+      },
+      "01a2b271-8238-7539-a29b-0e0ca1f67d84": {
+        "key": "sameIgnoringUnicodeCase",
+        "predicate": {
+          "args": [
+            {
+              "arg": {
+                "follow": [
+                  "01a2b271-7e9a-70bb-b2d0-49a34259bc6f"
+                ],
+                "noun": "01a2b271-7cba-7731-a089-4ba80a952e2c"
+              },
+              "letters": "unicode",
+              "op": "foldCase"
+            },
+            {
+              "arg": {
+                "follow": [
+                  "01a2b271-7e9a-70bc-8e8f-86cb0b20b9b0"
+                ],
+                "noun": "01a2b271-7cba-7731-a089-4ba80a952e2c"
+              },
+              "letters": "unicode",
+              "op": "foldCase"
+            }
+          ],
+          "op": "eq"
+        },
+        "title": "照 Unicode 不分大小寫時相同"
+      }
+    }
+  },
+  "id": "01a2b271-7cba-7734-aca6-e4fdf5d48e74",
+  "notes": "出處：11 §2「文字的樣式、不分大小寫和先後」〔推得：D497〕。沒有寫 letters 是形狀不對，寫入拒絕（D472），見 Rule 01a28416-f7d7-70db-ad9f-386a85479ce6。",
+  "parent": "01a2b271-7cba-771c-b52a-5df8e9482f64",
+  "rank": "aC",
+  "statement": [
+    {
+      "text": "要不分大小寫比較，兩邊都先用 foldCase 換過再比。letters 一定要寫，因為兩種的結果不同：ascii 只換 A 到 Z；unicode 照 Unicode 完整的 case folding，不是轉成小寫。"
+    }
+  ]
+}

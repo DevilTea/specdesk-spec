@@ -1,0 +1,552 @@
+{
+  "decisionTable": {
+    "hitPolicy": "unique",
+    "id": "01a2b271-8248-72a2-adf8-86bab84e436b",
+    "inputs": [
+      {
+        "id": "01a2b271-824a-7497-b7a3-abd2f1ce6f62",
+        "source": {
+          "noun": "01a2b271-7cba-771e-bf52-24008685c485"
+        }
+      },
+      {
+        "id": "01a2b271-824a-7498-9b05-06b1b1744420",
+        "source": {
+          "noun": "01a2b271-7cba-771f-bc31-048e00802490"
+        }
+      },
+      {
+        "id": "01a2b271-824a-7499-8bee-11f67525d8e7",
+        "source": {
+          "noun": "01a2b271-7cba-7720-a5ce-8b3f5e5792fc"
+        }
+      }
+    ],
+    "key": "timeArithmetic",
+    "outputs": [
+      {
+        "id": "01a2b271-824a-749a-811d-b986b350b53c",
+        "key": "result",
+        "title": "結果",
+        "type": {
+          "type": "enum",
+          "values": [
+            {
+              "id": "01a2b271-824a-749b-a1d5-04db82c3c0c4",
+              "title": "時間點",
+              "value": "instant"
+            },
+            {
+              "id": "01a2b271-824a-749c-a8a9-66eb7451c786",
+              "title": "期間",
+              "value": "duration"
+            },
+            {
+              "id": "01a2b271-824a-749d-807a-a48fe5cc2e6a",
+              "title": "decimal",
+              "value": "decimal"
+            },
+            {
+              "id": "01a2b271-824a-749e-9e5f-da632b37197e",
+              "title": "型別錯誤",
+              "value": "typeError"
+            },
+            {
+              "id": "01a2b271-824a-749f-a60d-d0b3c14d0ce7",
+              "title": "沒有時間，照數值的規則",
+              "value": "numericRule"
+            }
+          ]
+        }
+      }
+    ],
+    "rules": [
+      {
+        "id": "01a2b271-824a-74a0-a2ae-9eb4a5a1effc",
+        "key": "instantMinusInstant",
+        "then": {
+          "01a2b271-824a-749a-811d-b986b350b53c": "01a2b271-824a-749c-a8a9-66eb7451c786"
+        },
+        "when": {
+          "01a2b271-824a-7497-b7a3-abd2f1ce6f62": "01a2b271-7dc6-74ae-8185-d7dff7e2e7e1",
+          "01a2b271-824a-7498-9b05-06b1b1744420": "01a2b271-7dc6-74b1-978b-3b43e807ad01",
+          "01a2b271-824a-7499-8bee-11f67525d8e7": "01a2b271-7dc7-7204-9049-f3f3bb7bf849"
+        }
+      },
+      {
+        "id": "01a2b271-824a-74a1-9a30-594b5ad431af",
+        "key": "instantAndDuration",
+        "then": {
+          "01a2b271-824a-749a-811d-b986b350b53c": "01a2b271-824a-749b-a1d5-04db82c3c0c4"
+        },
+        "when": {
+          "01a2b271-824a-7497-b7a3-abd2f1ce6f62": [
+            "01a2b271-7dc6-74ad-b51f-9b456f377ac2",
+            "01a2b271-7dc6-74ae-8185-d7dff7e2e7e1"
+          ],
+          "01a2b271-824a-7498-9b05-06b1b1744420": "01a2b271-7dc6-74b1-978b-3b43e807ad01",
+          "01a2b271-824a-7499-8bee-11f67525d8e7": "01a2b271-7dc7-7205-bc5e-597747d61a2a"
+        }
+      },
+      {
+        "id": "01a2b271-824a-74a2-ba1f-601fb18725b6",
+        "key": "durationPlusInstant",
+        "then": {
+          "01a2b271-824a-749a-811d-b986b350b53c": "01a2b271-824a-749b-a1d5-04db82c3c0c4"
+        },
+        "when": {
+          "01a2b271-824a-7497-b7a3-abd2f1ce6f62": "01a2b271-7dc6-74ad-b51f-9b456f377ac2",
+          "01a2b271-824a-7498-9b05-06b1b1744420": "01a2b271-7dc6-74b2-abd0-297bda77f1ce",
+          "01a2b271-824a-7499-8bee-11f67525d8e7": "01a2b271-7dc7-7204-9049-f3f3bb7bf849"
+        },
+        "why": [
+          {
+            "text": "加法兩邊對調，意思相同。"
+          }
+        ]
+      },
+      {
+        "id": "01a2b271-824a-74a3-95be-7fae416a285c",
+        "key": "durations",
+        "then": {
+          "01a2b271-824a-749a-811d-b986b350b53c": "01a2b271-824a-749c-a8a9-66eb7451c786"
+        },
+        "when": {
+          "01a2b271-824a-7497-b7a3-abd2f1ce6f62": [
+            "01a2b271-7dc6-74ad-b51f-9b456f377ac2",
+            "01a2b271-7dc6-74ae-8185-d7dff7e2e7e1"
+          ],
+          "01a2b271-824a-7498-9b05-06b1b1744420": "01a2b271-7dc6-74b2-abd0-297bda77f1ce",
+          "01a2b271-824a-7499-8bee-11f67525d8e7": "01a2b271-7dc7-7205-bc5e-597747d61a2a"
+        }
+      },
+      {
+        "id": "01a2b271-824a-74a4-8de4-a03bcdaf2d70",
+        "key": "scaledDuration",
+        "then": {
+          "01a2b271-824a-749a-811d-b986b350b53c": "01a2b271-824a-749c-a8a9-66eb7451c786"
+        },
+        "when": {
+          "01a2b271-824a-7497-b7a3-abd2f1ce6f62": [
+            "01a2b271-7dc6-74af-9162-86ab992a107f",
+            "01a2b271-7dc6-74b0-ae87-4951693d4a9f"
+          ],
+          "01a2b271-824a-7498-9b05-06b1b1744420": "01a2b271-7dc6-74b2-abd0-297bda77f1ce",
+          "01a2b271-824a-7499-8bee-11f67525d8e7": "01a2b271-7dc7-7206-b8c8-615488bda046"
+        }
+      },
+      {
+        "id": "01a2b271-824a-74a5-98b3-0c36bef85970",
+        "key": "numberTimesDuration",
+        "then": {
+          "01a2b271-824a-749a-811d-b986b350b53c": "01a2b271-824a-749c-a8a9-66eb7451c786"
+        },
+        "when": {
+          "01a2b271-824a-7497-b7a3-abd2f1ce6f62": "01a2b271-7dc6-74af-9162-86ab992a107f",
+          "01a2b271-824a-7498-9b05-06b1b1744420": "01a2b271-7dc6-74b3-a502-652649aa3449",
+          "01a2b271-824a-7499-8bee-11f67525d8e7": "01a2b271-7dc7-7205-bc5e-597747d61a2a"
+        },
+        "why": [
+          {
+            "text": "乘法兩邊對調，意思相同。"
+          }
+        ]
+      },
+      {
+        "id": "01a2b271-824a-74a6-9104-5b8049086f77",
+        "key": "ratio",
+        "then": {
+          "01a2b271-824a-749a-811d-b986b350b53c": "01a2b271-824a-749d-807a-a48fe5cc2e6a"
+        },
+        "when": {
+          "01a2b271-824a-7497-b7a3-abd2f1ce6f62": "01a2b271-7dc6-74b0-ae87-4951693d4a9f",
+          "01a2b271-824a-7498-9b05-06b1b1744420": "01a2b271-7dc6-74b2-abd0-297bda77f1ce",
+          "01a2b271-824a-7499-8bee-11f67525d8e7": "01a2b271-7dc7-7205-bc5e-597747d61a2a"
+        }
+      },
+      {
+        "id": "01a2b271-824a-74a7-b567-501152a31112",
+        "key": "numbers",
+        "then": {
+          "01a2b271-824a-749a-811d-b986b350b53c": "01a2b271-824a-749f-a60d-d0b3c14d0ce7"
+        },
+        "when": {
+          "01a2b271-824a-7498-9b05-06b1b1744420": [
+            "01a2b271-7dc6-74b3-a502-652649aa3449",
+            "01a2b271-7dc7-7203-b00c-903ee1e11ebf"
+          ],
+          "01a2b271-824a-7499-8bee-11f67525d8e7": [
+            "01a2b271-7dc7-7206-b8c8-615488bda046",
+            "01a2b271-7dc7-7207-9402-6e376116a538"
+          ]
+        }
+      },
+      {
+        "id": "01a2b271-824a-74a8-9b09-537fb7b51eb5",
+        "key": "twoInstants",
+        "then": {
+          "01a2b271-824a-749a-811d-b986b350b53c": "01a2b271-824a-749e-9e5f-da632b37197e"
+        },
+        "when": {
+          "01a2b271-824a-7497-b7a3-abd2f1ce6f62": [
+            "01a2b271-7dc6-74ad-b51f-9b456f377ac2",
+            "01a2b271-7dc6-74af-9162-86ab992a107f",
+            "01a2b271-7dc6-74b0-ae87-4951693d4a9f"
+          ],
+          "01a2b271-824a-7498-9b05-06b1b1744420": "01a2b271-7dc6-74b1-978b-3b43e807ad01",
+          "01a2b271-824a-7499-8bee-11f67525d8e7": "01a2b271-7dc7-7204-9049-f3f3bb7bf849"
+        }
+      },
+      {
+        "id": "01a2b271-824a-74a9-adf3-1986e4ae4cb8",
+        "key": "instantTimesDuration",
+        "then": {
+          "01a2b271-824a-749a-811d-b986b350b53c": "01a2b271-824a-749e-9e5f-da632b37197e"
+        },
+        "when": {
+          "01a2b271-824a-7497-b7a3-abd2f1ce6f62": [
+            "01a2b271-7dc6-74af-9162-86ab992a107f",
+            "01a2b271-7dc6-74b0-ae87-4951693d4a9f"
+          ],
+          "01a2b271-824a-7498-9b05-06b1b1744420": "01a2b271-7dc6-74b1-978b-3b43e807ad01",
+          "01a2b271-824a-7499-8bee-11f67525d8e7": "01a2b271-7dc7-7205-bc5e-597747d61a2a"
+        }
+      },
+      {
+        "id": "01a2b271-824a-74aa-b872-bc45d33485d5",
+        "key": "durationMinusInstant",
+        "then": {
+          "01a2b271-824a-749a-811d-b986b350b53c": "01a2b271-824a-749e-9e5f-da632b37197e"
+        },
+        "when": {
+          "01a2b271-824a-7497-b7a3-abd2f1ce6f62": [
+            "01a2b271-7dc6-74ae-8185-d7dff7e2e7e1",
+            "01a2b271-7dc6-74af-9162-86ab992a107f",
+            "01a2b271-7dc6-74b0-ae87-4951693d4a9f"
+          ],
+          "01a2b271-824a-7498-9b05-06b1b1744420": "01a2b271-7dc6-74b2-abd0-297bda77f1ce",
+          "01a2b271-824a-7499-8bee-11f67525d8e7": "01a2b271-7dc7-7204-9049-f3f3bb7bf849"
+        }
+      },
+      {
+        "id": "01a2b271-824a-74ab-be1b-698b1ba3e304",
+        "key": "durationProduct",
+        "then": {
+          "01a2b271-824a-749a-811d-b986b350b53c": "01a2b271-824a-749e-9e5f-da632b37197e"
+        },
+        "when": {
+          "01a2b271-824a-7497-b7a3-abd2f1ce6f62": "01a2b271-7dc6-74af-9162-86ab992a107f",
+          "01a2b271-824a-7498-9b05-06b1b1744420": "01a2b271-7dc6-74b2-abd0-297bda77f1ce",
+          "01a2b271-824a-7499-8bee-11f67525d8e7": "01a2b271-7dc7-7205-bc5e-597747d61a2a"
+        }
+      },
+      {
+        "id": "01a2b271-824a-74ac-aa0b-b5741dc36f2c",
+        "key": "instantWithNumber",
+        "then": {
+          "01a2b271-824a-749a-811d-b986b350b53c": "01a2b271-824a-749e-9e5f-da632b37197e"
+        },
+        "when": {
+          "01a2b271-824a-7498-9b05-06b1b1744420": "01a2b271-7dc6-74b1-978b-3b43e807ad01",
+          "01a2b271-824a-7499-8bee-11f67525d8e7": [
+            "01a2b271-7dc7-7206-b8c8-615488bda046",
+            "01a2b271-7dc7-7207-9402-6e376116a538"
+          ]
+        }
+      },
+      {
+        "id": "01a2b271-824a-74ad-a8e4-0c752514064d",
+        "key": "numberWithInstant",
+        "then": {
+          "01a2b271-824a-749a-811d-b986b350b53c": "01a2b271-824a-749e-9e5f-da632b37197e"
+        },
+        "when": {
+          "01a2b271-824a-7498-9b05-06b1b1744420": [
+            "01a2b271-7dc6-74b3-a502-652649aa3449",
+            "01a2b271-7dc7-7203-b00c-903ee1e11ebf"
+          ],
+          "01a2b271-824a-7499-8bee-11f67525d8e7": "01a2b271-7dc7-7204-9049-f3f3bb7bf849"
+        }
+      },
+      {
+        "id": "01a2b271-824a-74ae-97d4-98bcb8cdf4aa",
+        "key": "durationPlusNumber",
+        "then": {
+          "01a2b271-824a-749a-811d-b986b350b53c": "01a2b271-824a-749e-9e5f-da632b37197e"
+        },
+        "when": {
+          "01a2b271-824a-7497-b7a3-abd2f1ce6f62": [
+            "01a2b271-7dc6-74ad-b51f-9b456f377ac2",
+            "01a2b271-7dc6-74ae-8185-d7dff7e2e7e1"
+          ],
+          "01a2b271-824a-7498-9b05-06b1b1744420": "01a2b271-7dc6-74b2-abd0-297bda77f1ce",
+          "01a2b271-824a-7499-8bee-11f67525d8e7": "01a2b271-7dc7-7206-b8c8-615488bda046"
+        }
+      },
+      {
+        "id": "01a2b271-824a-74af-b09a-662c088ebdf0",
+        "key": "durationWithUnit",
+        "then": {
+          "01a2b271-824a-749a-811d-b986b350b53c": "01a2b271-824a-749e-9e5f-da632b37197e"
+        },
+        "when": {
+          "01a2b271-824a-7498-9b05-06b1b1744420": "01a2b271-7dc6-74b2-abd0-297bda77f1ce",
+          "01a2b271-824a-7499-8bee-11f67525d8e7": "01a2b271-7dc7-7207-9402-6e376116a538"
+        },
+        "why": [
+          {
+            "text": "期間不和有單位的數值混用。"
+          }
+        ]
+      },
+      {
+        "id": "01a2b271-824a-74b0-b410-8a48b36d7e2f",
+        "key": "numberAndDuration",
+        "then": {
+          "01a2b271-824a-749a-811d-b986b350b53c": "01a2b271-824a-749e-9e5f-da632b37197e"
+        },
+        "when": {
+          "01a2b271-824a-7497-b7a3-abd2f1ce6f62": [
+            "01a2b271-7dc6-74ad-b51f-9b456f377ac2",
+            "01a2b271-7dc6-74ae-8185-d7dff7e2e7e1",
+            "01a2b271-7dc6-74b0-ae87-4951693d4a9f"
+          ],
+          "01a2b271-824a-7498-9b05-06b1b1744420": "01a2b271-7dc6-74b3-a502-652649aa3449",
+          "01a2b271-824a-7499-8bee-11f67525d8e7": "01a2b271-7dc7-7205-bc5e-597747d61a2a"
+        }
+      },
+      {
+        "id": "01a2b271-824a-74b1-9cf7-3eff06a0051e",
+        "key": "unitAndDuration",
+        "then": {
+          "01a2b271-824a-749a-811d-b986b350b53c": "01a2b271-824a-749e-9e5f-da632b37197e"
+        },
+        "when": {
+          "01a2b271-824a-7498-9b05-06b1b1744420": "01a2b271-7dc7-7203-b00c-903ee1e11ebf",
+          "01a2b271-824a-7499-8bee-11f67525d8e7": "01a2b271-7dc7-7205-bc5e-597747d61a2a"
+        },
+        "why": [
+          {
+            "text": "期間不和有單位的數值混用。"
+          }
+        ]
+      }
+    ],
+    "title": "時間的四則運算得到什麼"
+  },
+  "expression": {
+    "formulas": {
+      "01a2b271-8238-751d-a397-758ffa714cff": {
+        "expression": {
+          "args": [
+            {
+              "follow": [
+                "01a2b271-7dc6-74a9-a9e8-7b0681cdef8d"
+              ],
+              "noun": "01a2b271-7cba-771d-9ae4-0c6e80144d13"
+            },
+            {
+              "follow": [
+                "01a2b271-7dc6-74a8-b045-97d48384e6de"
+              ],
+              "noun": "01a2b271-7cba-771d-9ae4-0c6e80144d13"
+            }
+          ],
+          "op": "sub"
+        },
+        "key": "timeBetween",
+        "title": "兩個時間點差多久",
+        "type": {
+          "scale": 0,
+          "type": "duration"
+        }
+      },
+      "01a2b271-8238-751e-83ee-50acea5612c5": {
+        "expression": {
+          "args": [
+            {
+              "follow": [
+                "01a2b271-7dc6-74a8-b045-97d48384e6de"
+              ],
+              "noun": "01a2b271-7cba-771d-9ae4-0c6e80144d13"
+            },
+            {
+              "follow": [
+                "01a2b271-7dc6-74aa-b2b2-a677bcd3d4b5"
+              ],
+              "noun": "01a2b271-7cba-771d-9ae4-0c6e80144d13"
+            }
+          ],
+          "op": "add"
+        },
+        "key": "timeAfterSpan",
+        "title": "加上期間的時間點",
+        "type": {
+          "type": "instant"
+        }
+      },
+      "01a2b271-8238-751f-a12b-62f136a0727b": {
+        "expression": {
+          "args": [
+            {
+              "follow": [
+                "01a2b271-7dc6-74a8-b045-97d48384e6de"
+              ],
+              "noun": "01a2b271-7cba-771d-9ae4-0c6e80144d13"
+            },
+            {
+              "follow": [
+                "01a2b271-7dc6-74aa-b2b2-a677bcd3d4b5"
+              ],
+              "noun": "01a2b271-7cba-771d-9ae4-0c6e80144d13"
+            }
+          ],
+          "op": "sub"
+        },
+        "key": "timeBeforeSpan",
+        "title": "減去期間的時間點",
+        "type": {
+          "type": "instant"
+        }
+      },
+      "01a2b271-8238-7520-b597-8ac42e6195d8": {
+        "expression": {
+          "args": [
+            {
+              "follow": [
+                "01a2b271-7dc6-74aa-b2b2-a677bcd3d4b5"
+              ],
+              "noun": "01a2b271-7cba-771d-9ae4-0c6e80144d13"
+            },
+            {
+              "follow": [
+                "01a2b271-7dc6-74ab-bffc-a934367ed554"
+              ],
+              "noun": "01a2b271-7cba-771d-9ae4-0c6e80144d13"
+            }
+          ],
+          "op": "add"
+        },
+        "key": "spanTotal",
+        "title": "兩個期間的和",
+        "type": {
+          "scale": 0,
+          "type": "duration"
+        }
+      },
+      "01a2b271-8238-7521-a9b2-0aa7d70d3a96": {
+        "expression": {
+          "args": [
+            {
+              "follow": [
+                "01a2b271-7dc6-74aa-b2b2-a677bcd3d4b5"
+              ],
+              "noun": "01a2b271-7cba-771d-9ae4-0c6e80144d13"
+            },
+            {
+              "follow": [
+                "01a2b271-7dc6-74ab-bffc-a934367ed554"
+              ],
+              "noun": "01a2b271-7cba-771d-9ae4-0c6e80144d13"
+            }
+          ],
+          "op": "sub"
+        },
+        "key": "spanDifference",
+        "title": "兩個期間的差",
+        "type": {
+          "scale": 0,
+          "type": "duration"
+        }
+      },
+      "01a2b271-8238-7522-8150-62737546599e": {
+        "expression": {
+          "args": [
+            {
+              "follow": [
+                "01a2b271-7dc6-74aa-b2b2-a677bcd3d4b5"
+              ],
+              "noun": "01a2b271-7cba-771d-9ae4-0c6e80144d13"
+            },
+            {
+              "follow": [
+                "01a2b271-7dc6-74ac-80dc-43e4b821813e"
+              ],
+              "noun": "01a2b271-7cba-771d-9ae4-0c6e80144d13"
+            }
+          ],
+          "op": "mul"
+        },
+        "key": "spanTimesFactor",
+        "title": "期間乘以倍數",
+        "type": {
+          "scale": 1,
+          "type": "duration"
+        }
+      },
+      "01a2b271-8238-7523-8bb0-2e0d200d7e33": {
+        "expression": {
+          "args": [
+            {
+              "follow": [
+                "01a2b271-7dc6-74aa-b2b2-a677bcd3d4b5"
+              ],
+              "noun": "01a2b271-7cba-771d-9ae4-0c6e80144d13"
+            },
+            {
+              "follow": [
+                "01a2b271-7dc6-74ac-80dc-43e4b821813e"
+              ],
+              "noun": "01a2b271-7cba-771d-9ae4-0c6e80144d13"
+            }
+          ],
+          "op": "div",
+          "rounding": "half-up",
+          "scale": 1
+        },
+        "key": "spanPerFactor",
+        "title": "期間除以倍數",
+        "type": {
+          "scale": 1,
+          "type": "duration"
+        }
+      },
+      "01a2b271-8238-7524-a60f-6ea8838783af": {
+        "expression": {
+          "args": [
+            {
+              "follow": [
+                "01a2b271-7dc6-74aa-b2b2-a677bcd3d4b5"
+              ],
+              "noun": "01a2b271-7cba-771d-9ae4-0c6e80144d13"
+            },
+            {
+              "follow": [
+                "01a2b271-7dc6-74ab-bffc-a934367ed554"
+              ],
+              "noun": "01a2b271-7cba-771d-9ae4-0c6e80144d13"
+            }
+          ],
+          "op": "div",
+          "rounding": "half-up",
+          "scale": 2
+        },
+        "key": "spanRatio",
+        "title": "兩個期間的比",
+        "type": {
+          "scale": 2,
+          "type": "decimal"
+        }
+      }
+    }
+  },
+  "id": "01a2b271-7cba-7721-bbb6-97be52f4e0c1",
+  "notes": "出處：11 §2「時間」〔共識：D465〕。RFC 列出得到什麼的組合；沒有列的當成型別錯誤，期間加時間點、數值乘期間照加法和乘法兩邊對調，都是照列出的推得，見這條 Rule 的留言串。這裡的數值是 integer 和 decimal：money 和期間能不能乘除，RFC 沒有寫，還沒有定，不算在「其他」裡。乘除結果的小數位數照 mul、div 的寫法。八個公式是這張表的結果型別用平台自己算一次；期間乘以、除以名詞只抽樣（D465 寫明證明做不到）。",
+  "parent": "01a2b271-7cba-771c-b52a-5df8e9482f64",
+  "rank": "a0",
+  "statement": [
+    {
+      "text": "時間點減時間點得到期間；時間點加上或減去期間得到時間點；兩個期間相加、相減，或期間乘上、除以沒有單位的數值，得到期間；期間除以期間得到 decimal。時間點、期間、integer 和 decimal 之間的其他四則運算都是型別錯誤，包括和有單位的數值一起算。"
+    }
+  ]
+}

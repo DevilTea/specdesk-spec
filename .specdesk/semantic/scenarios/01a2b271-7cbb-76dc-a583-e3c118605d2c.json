@@ -1,0 +1,108 @@
+{
+  "demonstrates": [
+    "01a2b271-7cba-774d-89ab-8ddd4d6d5396",
+    "01a2b271-7cba-774e-9405-c5494929d386"
+  ],
+  "examples": {
+    "expects": [
+      {
+        "id": "01a2b271-83ac-733d-abf9-1b8e2870ed38",
+        "source": {
+          "output": "01a2b271-824b-703a-afa6-68987e537a31"
+        }
+      }
+    ],
+    "inputs": [
+      {
+        "id": "01a2b271-83ac-733c-913a-5111c2774d4c",
+        "source": {
+          "noun": "01a2b271-7cba-774c-a70f-a366a9be6c52"
+        }
+      }
+    ],
+    "rows": [
+      {
+        "expect": {
+          "01a2b271-83ac-733d-abf9-1b8e2870ed38": true
+        },
+        "id": "01a2b271-83ac-733e-8a5b-e523c4409a97",
+        "source": "requirement",
+        "title": "自己直接比較可以不填的到期日",
+        "values": {
+          "01a2b271-83ac-733c-913a-5111c2774d4c": "01a2b271-7e9e-7356-81ea-bd148703b8c8"
+        }
+      },
+      {
+        "expect": {
+          "01a2b271-83ac-733d-abf9-1b8e2870ed38": true
+        },
+        "id": "01a2b271-83ac-733f-9701-406691b50a61",
+        "source": "requirement",
+        "title": "P1 是 a < b，P2 是 all(P1, c > 0)，三個都可以沒有值，查 P2",
+        "values": {
+          "01a2b271-83ac-733c-913a-5111c2774d4c": "01a2b271-7e9e-7357-86b5-02de94f68837"
+        }
+      },
+      {
+        "expect": {
+          "01a2b271-83ac-733d-abf9-1b8e2870ed38": false
+        },
+        "id": "01a2b271-83ac-7340-8fbc-6dded19758b4",
+        "source": "requirement",
+        "title": "P2 只引用 P1，P1 自己已經報了",
+        "values": {
+          "01a2b271-83ac-733c-913a-5111c2774d4c": "01a2b271-7e9e-7358-8c2d-669d3842dcba"
+        }
+      },
+      {
+        "expect": {
+          "01a2b271-83ac-733d-abf9-1b8e2870ed38": false
+        },
+        "id": "01a2b271-83ac-7341-874a-fd77cfbbc01d",
+        "source": "requirement",
+        "title": "P1 先問過 c 有沒有值，P2 是 all(P1, c > 0)",
+        "values": {
+          "01a2b271-83ac-733c-913a-5111c2774d4c": "01a2b271-7e9e-7359-905f-89eec9c17292"
+        }
+      },
+      {
+        "expect": {
+          "01a2b271-83ac-733d-abf9-1b8e2870ed38": false
+        },
+        "id": "01a2b271-83ac-7342-8404-ed487fbedca1",
+        "source": "requirement",
+        "title": "condition 問過有沒有折價券，effect 用折價券的金額",
+        "values": {
+          "01a2b271-83ac-733c-913a-5111c2774d4c": "01a2b271-7e9e-735a-840e-812927c7d69e"
+        }
+      }
+    ]
+  },
+  "given": [],
+  "id": "01a2b271-7cbb-76dc-a583-e3c118605d2c",
+  "then": [
+    {
+      "text": [
+        {
+          "text": "要報："
+        },
+        {
+          "value": "01a2b271-83ac-733d-abf9-1b8e2870ed38"
+        }
+      ]
+    }
+  ],
+  "title": "同一個沒有值不重複報",
+  "when": [
+    {
+      "text": [
+        {
+          "text": "檢查一個定義會不會讀到沒有的值，它是："
+        },
+        {
+          "value": "01a2b271-83ac-733c-913a-5111c2774d4c"
+        }
+      ]
+    }
+  ]
+}

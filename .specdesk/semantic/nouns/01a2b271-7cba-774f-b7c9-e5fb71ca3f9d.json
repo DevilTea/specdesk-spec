@@ -1,0 +1,49 @@
+{
+  "definition": [
+    {
+      "text": "兩個數值的型別裡，某一個單位名稱的指數，和 money 的幣別。"
+    }
+  ],
+  "id": "01a2b271-7cba-774f-b7c9-e5fb71ca3f9d",
+  "key": "numericOperands",
+  "title": "運算的兩邊的單位和幣別",
+  "type": {
+    "fields": [
+      {
+        "id": "01a2b271-7e9e-735b-92ef-d78bec76d702",
+        "key": "leftExponent",
+        "title": "左邊那個單位的指數，沒有就是 0",
+        "type": {
+          "type": "integer"
+        }
+      },
+      {
+        "id": "01a2b271-7e9e-735c-98fd-e5b75152c2df",
+        "key": "rightExponent",
+        "title": "右邊那個單位的指數，沒有就是 0",
+        "type": {
+          "type": "integer"
+        }
+      },
+      {
+        "id": "01a2b271-7e9e-735d-b4d8-14dc80061582",
+        "key": "leftCurrency",
+        "title": "左邊的幣別，不是 money 就沒有值",
+        "type": {
+          "optional": true,
+          "type": "text"
+        }
+      },
+      {
+        "id": "01a2b271-7e9e-735e-a030-0c11f80a06ca",
+        "key": "rightCurrency",
+        "title": "右邊的幣別，不是 money 就沒有值",
+        "type": {
+          "optional": true,
+          "type": "text"
+        }
+      }
+    ],
+    "type": "record"
+  }
+}

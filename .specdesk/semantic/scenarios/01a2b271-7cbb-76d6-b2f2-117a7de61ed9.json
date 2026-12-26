@@ -1,0 +1,252 @@
+{
+  "demonstrates": [
+    "01a2b271-7cba-7743-97f8-dc034c214fc2"
+  ],
+  "examples": {
+    "expects": [
+      {
+        "id": "01a2b271-83ab-7831-aca4-dc3396333881",
+        "source": {
+          "formula": "01a2b271-8238-7542-80b8-50b373104396"
+        }
+      },
+      {
+        "id": "01a2b271-83ab-7832-9bc0-b60728091c3a",
+        "source": {
+          "formula": "01a2b271-8238-7543-ac4d-752a93b14c5f"
+        }
+      },
+      {
+        "id": "01a2b271-83ab-7833-8e69-fafb9ff99736",
+        "source": {
+          "predicate": "01a2b271-8238-7545-86b0-5a598a4689fa"
+        }
+      }
+    ],
+    "inputs": [
+      {
+        "id": "01a2b271-83ab-7830-89f6-a12b22a93fd3",
+        "source": {
+          "noun": "01a2b271-7cba-7741-b3cf-5384984b2669"
+        }
+      }
+    ],
+    "rows": [
+      {
+        "expect": {
+          "01a2b271-83ab-7831-aca4-dc3396333881": "01a2b271-7e9c-778a-8f40-58edc7c6ee6f",
+          "01a2b271-83ab-7832-9bc0-b60728091c3a": "01a2b271-7e9c-778a-8f40-58edc7c6ee6f",
+          "01a2b271-83ab-7833-8e69-fafb9ff99736": false
+        },
+        "id": "01a2b271-83ab-7834-8bc0-9a910442adc2",
+        "source": "requirement",
+        "title": "第一筆成立，第二筆求不出值，exists 也不提早停",
+        "values": {
+          "01a2b271-83ab-7830-89f6-a12b22a93fd3": [
+            {
+              "01a2b271-7e9d-705a-a3fb-1d7c8ff5404b": "01a2b271-7e9c-7788-aeb3-f4624b488cb6",
+              "01a2b271-7e9d-705b-8384-435a3646e97f": true
+            },
+            {
+              "01a2b271-7e9d-705a-a3fb-1d7c8ff5404b": "01a2b271-7e9c-778a-8f40-58edc7c6ee6f",
+              "01a2b271-7e9d-705b-8384-435a3646e97f": true
+            }
+          ]
+        }
+      },
+      {
+        "expect": {
+          "01a2b271-83ab-7831-aca4-dc3396333881": "01a2b271-7e9c-778a-8f40-58edc7c6ee6f",
+          "01a2b271-83ab-7832-9bc0-b60728091c3a": "01a2b271-7e9c-778a-8f40-58edc7c6ee6f",
+          "01a2b271-83ab-7833-8e69-fafb9ff99736": false
+        },
+        "id": "01a2b271-83ab-7835-816b-71332e821ac2",
+        "source": "requirement",
+        "title": "兩筆對調，結果相同",
+        "values": {
+          "01a2b271-83ab-7830-89f6-a12b22a93fd3": [
+            {
+              "01a2b271-7e9d-705a-a3fb-1d7c8ff5404b": "01a2b271-7e9c-778a-8f40-58edc7c6ee6f",
+              "01a2b271-7e9d-705b-8384-435a3646e97f": true
+            },
+            {
+              "01a2b271-7e9d-705a-a3fb-1d7c8ff5404b": "01a2b271-7e9c-7788-aeb3-f4624b488cb6",
+              "01a2b271-7e9d-705b-8384-435a3646e97f": true
+            }
+          ]
+        }
+      },
+      {
+        "expect": {
+          "01a2b271-83ab-7831-aca4-dc3396333881": "01a2b271-7e9c-778a-8f40-58edc7c6ee6f",
+          "01a2b271-83ab-7832-9bc0-b60728091c3a": "01a2b271-7e9c-778a-8f40-58edc7c6ee6f",
+          "01a2b271-83ab-7833-8e69-fafb9ff99736": false
+        },
+        "id": "01a2b271-83ab-7836-85d2-5c1058613bc6",
+        "source": "requirement",
+        "title": "第一筆不成立，第二筆求不出值，forall 也不提早停",
+        "values": {
+          "01a2b271-83ab-7830-89f6-a12b22a93fd3": [
+            {
+              "01a2b271-7e9d-705a-a3fb-1d7c8ff5404b": "01a2b271-7e9c-7789-89ae-09c4d39cafd1",
+              "01a2b271-7e9d-705b-8384-435a3646e97f": true
+            },
+            {
+              "01a2b271-7e9d-705a-a3fb-1d7c8ff5404b": "01a2b271-7e9c-778a-8f40-58edc7c6ee6f",
+              "01a2b271-7e9d-705b-8384-435a3646e97f": true
+            }
+          ]
+        }
+      },
+      {
+        "expect": {
+          "01a2b271-83ab-7831-aca4-dc3396333881": "01a2b271-7e9c-778a-8f40-58edc7c6ee6f",
+          "01a2b271-83ab-7832-9bc0-b60728091c3a": "01a2b271-7e9c-778a-8f40-58edc7c6ee6f",
+          "01a2b271-83ab-7833-8e69-fafb9ff99736": true
+        },
+        "id": "01a2b271-ce8f-7229-9519-1d6811caa8e0",
+        "source": "derived",
+        "title": "求不出值的那一筆被 where 篩掉，sum 求得出；forall 和 exists 照樣算到它",
+        "values": {
+          "01a2b271-83ab-7830-89f6-a12b22a93fd3": [
+            {
+              "01a2b271-7e9d-705a-a3fb-1d7c8ff5404b": "01a2b271-7e9c-7788-aeb3-f4624b488cb6",
+              "01a2b271-7e9d-705b-8384-435a3646e97f": true
+            },
+            {
+              "01a2b271-7e9d-705a-a3fb-1d7c8ff5404b": "01a2b271-7e9c-778a-8f40-58edc7c6ee6f",
+              "01a2b271-7e9d-705b-8384-435a3646e97f": false
+            }
+          ]
+        }
+      },
+      {
+        "expect": {
+          "01a2b271-83ab-7831-aca4-dc3396333881": "01a2b271-7e9c-7788-aeb3-f4624b488cb6",
+          "01a2b271-83ab-7832-9bc0-b60728091c3a": "01a2b271-7e9c-7788-aeb3-f4624b488cb6",
+          "01a2b271-83ab-7833-8e69-fafb9ff99736": true
+        },
+        "id": "01a2b271-83ab-7838-964f-dc4c374e57ea",
+        "source": "derived",
+        "title": "每一筆都成立",
+        "values": {
+          "01a2b271-83ab-7830-89f6-a12b22a93fd3": [
+            {
+              "01a2b271-7e9d-705a-a3fb-1d7c8ff5404b": "01a2b271-7e9c-7788-aeb3-f4624b488cb6",
+              "01a2b271-7e9d-705b-8384-435a3646e97f": true
+            },
+            {
+              "01a2b271-7e9d-705a-a3fb-1d7c8ff5404b": "01a2b271-7e9c-7788-aeb3-f4624b488cb6",
+              "01a2b271-7e9d-705b-8384-435a3646e97f": true
+            }
+          ]
+        }
+      },
+      {
+        "expect": {
+          "01a2b271-83ab-7831-aca4-dc3396333881": "01a2b271-7e9c-7789-89ae-09c4d39cafd1",
+          "01a2b271-83ab-7832-9bc0-b60728091c3a": "01a2b271-7e9c-7788-aeb3-f4624b488cb6",
+          "01a2b271-83ab-7833-8e69-fafb9ff99736": true
+        },
+        "id": "01a2b271-83ab-7839-b2d1-4c5aaef6a8ed",
+        "source": "derived",
+        "title": "有一筆不成立",
+        "values": {
+          "01a2b271-83ab-7830-89f6-a12b22a93fd3": [
+            {
+              "01a2b271-7e9d-705a-a3fb-1d7c8ff5404b": "01a2b271-7e9c-7788-aeb3-f4624b488cb6",
+              "01a2b271-7e9d-705b-8384-435a3646e97f": true
+            },
+            {
+              "01a2b271-7e9d-705a-a3fb-1d7c8ff5404b": "01a2b271-7e9c-7789-89ae-09c4d39cafd1",
+              "01a2b271-7e9d-705b-8384-435a3646e97f": true
+            }
+          ]
+        }
+      },
+      {
+        "expect": {
+          "01a2b271-83ab-7831-aca4-dc3396333881": "01a2b271-7e9c-7789-89ae-09c4d39cafd1",
+          "01a2b271-83ab-7832-9bc0-b60728091c3a": "01a2b271-7e9c-7789-89ae-09c4d39cafd1",
+          "01a2b271-83ab-7833-8e69-fafb9ff99736": true
+        },
+        "id": "01a2b271-83ab-783a-bb6c-151505e52366",
+        "source": "derived",
+        "title": "都不成立",
+        "values": {
+          "01a2b271-83ab-7830-89f6-a12b22a93fd3": [
+            {
+              "01a2b271-7e9d-705a-a3fb-1d7c8ff5404b": "01a2b271-7e9c-7789-89ae-09c4d39cafd1",
+              "01a2b271-7e9d-705b-8384-435a3646e97f": true
+            }
+          ]
+        }
+      },
+      {
+        "expect": {
+          "01a2b271-83ab-7831-aca4-dc3396333881": "01a2b271-7e9c-7788-aeb3-f4624b488cb6",
+          "01a2b271-83ab-7832-9bc0-b60728091c3a": "01a2b271-7e9c-7789-89ae-09c4d39cafd1",
+          "01a2b271-83ab-7833-8e69-fafb9ff99736": true
+        },
+        "id": "01a2b271-83ab-783b-b0c3-ecd0fd805fca",
+        "source": "derived",
+        "title": "空的清單",
+        "values": {
+          "01a2b271-83ab-7830-89f6-a12b22a93fd3": []
+        }
+      }
+    ]
+  },
+  "given": [
+    {
+      "text": [
+        {
+          "text": "逐筆的運算對每一筆算出 "
+        },
+        {
+          "value": "01a2b271-83ab-7830-89f6-a12b22a93fd3"
+        }
+      ]
+    }
+  ],
+  "id": "01a2b271-7cbb-76d6-b2f2-117a7de61ed9",
+  "notes": "forall 和 exists 不能寫 where，是現在的格式，不是 RFC 寫的；所以第四列標成「推得」。",
+  "then": [
+    {
+      "text": [
+        {
+          "text": "forall 的結果是 "
+        },
+        {
+          "value": "01a2b271-83ab-7831-aca4-dc3396333881"
+        },
+        {
+          "text": "，exists 的是 "
+        },
+        {
+          "value": "01a2b271-83ab-7832-9bc0-b60728091c3a"
+        }
+      ]
+    },
+    {
+      "text": [
+        {
+          "text": "sum 求得出值："
+        },
+        {
+          "value": "01a2b271-83ab-7833-8e69-fafb9ff99736"
+        }
+      ]
+    }
+  ],
+  "title": "有一筆求不出值",
+  "when": [
+    {
+      "text": [
+        {
+          "text": "用 forall、exists 和有 where 的 sum 讀這份清單"
+        }
+      ]
+    }
+  ]
+}

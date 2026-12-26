@@ -1,0 +1,114 @@
+{
+  "demonstrates": [
+    "01a2b271-7cba-773a-a572-76c73af3ceeb"
+  ],
+  "examples": {
+    "expects": [
+      {
+        "id": "01a2b271-83ab-780a-b44e-853fc62c612f",
+        "source": {
+          "predicate": "01a2b271-8238-753a-9c03-10aa5d27ec67"
+        }
+      }
+    ],
+    "inputs": [
+      {
+        "id": "01a2b271-83ab-7809-ac04-e99b839e9429",
+        "source": {
+          "noun": "01a2b271-7cba-7739-a99c-b346f505a22e"
+        }
+      }
+    ],
+    "rows": [
+      {
+        "expect": {
+          "01a2b271-83ab-780a-b44e-853fc62c612f": true
+        },
+        "id": "01a2b271-83ab-780b-90e9-18012ab6671d",
+        "source": "derived",
+        "title": "兩邊都有值",
+        "values": {
+          "01a2b271-83ab-7809-ac04-e99b839e9429": {
+            "01a2b271-7e9c-7780-8456-089ba102a285": "3",
+            "01a2b271-7e9c-7781-830a-74f2e7988dbf": "3"
+          }
+        }
+      },
+      {
+        "expect": {
+          "01a2b271-83ab-780a-b44e-853fc62c612f": false
+        },
+        "id": "01a2b271-83ab-780c-b67e-5d8fc86cd70b",
+        "source": "requirement",
+        "title": "左邊沒有值",
+        "values": {
+          "01a2b271-83ab-7809-ac04-e99b839e9429": {
+            "01a2b271-7e9c-7781-830a-74f2e7988dbf": "3"
+          }
+        }
+      },
+      {
+        "expect": {
+          "01a2b271-83ab-780a-b44e-853fc62c612f": false
+        },
+        "id": "01a2b271-83ab-780d-b925-ab71aa417638",
+        "source": "requirement",
+        "title": "右邊沒有值",
+        "values": {
+          "01a2b271-83ab-7809-ac04-e99b839e9429": {
+            "01a2b271-7e9c-7780-8456-089ba102a285": "0"
+          }
+        }
+      },
+      {
+        "expect": {
+          "01a2b271-83ab-780a-b44e-853fc62c612f": false
+        },
+        "id": "01a2b271-83ab-780e-8786-84a9820be9cc",
+        "source": "requirement",
+        "title": "兩邊都沒有值，不算相同",
+        "values": {
+          "01a2b271-83ab-7809-ac04-e99b839e9429": {}
+        }
+      }
+    ]
+  },
+  "given": [
+    {
+      "text": [
+        {
+          "text": "要比的兩個整數是 "
+        },
+        {
+          "value": "01a2b271-83ab-7809-ac04-e99b839e9429"
+        },
+        {
+          "text": " 的 number 和 otherNumber"
+        }
+      ]
+    }
+  ],
+  "id": "01a2b271-7cbb-76d0-80cc-2d4d021200aa",
+  "then": [
+    {
+      "text": [
+        {
+          "text": "求得出值："
+        },
+        {
+          "value": "01a2b271-83ab-780a-b44e-853fc62c612f"
+        }
+      ]
+    }
+  ],
+  "title": "直接比較沒有的值",
+  "when": [
+    {
+      "text": [
+        {
+          "text": "Predicate 用 eq 比這兩個整數"
+        }
+      ]
+    }
+  ]
+}

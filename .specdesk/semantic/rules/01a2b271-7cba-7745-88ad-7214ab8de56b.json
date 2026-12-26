@@ -1,0 +1,99 @@
+{
+  "expression": {
+    "formulas": {
+      "01a2b271-8238-7546-8971-78fb143d1d03": {
+        "expression": {
+          "condition": {
+            "holds": {
+              "args": [
+                {
+                  "field": "01a2b271-7e9d-705d-9800-0ba9b6dd73cb"
+                },
+                {
+                  "literal": {
+                    "type": "enum",
+                    "value": "01a2b271-7e9d-7060-b99e-e765e8aeb63d"
+                  }
+                }
+              ],
+              "op": "eq"
+            },
+            "list": "01a2b271-7cba-7744-9b5d-ba1ce02ac275",
+            "op": "exists"
+          },
+          "else": {
+            "condition": {
+              "holds": {
+                "args": [
+                  {
+                    "field": "01a2b271-7e9d-705d-9800-0ba9b6dd73cb"
+                  },
+                  {
+                    "literal": {
+                      "type": "enum",
+                      "value": "01a2b271-7e9d-705f-8ddb-6f1e2c692bea"
+                    }
+                  }
+                ],
+                "op": "eq"
+              },
+              "list": "01a2b271-7cba-7744-9b5d-ba1ce02ac275",
+              "op": "exists"
+            },
+            "else": {
+              "literal": {
+                "type": "enum",
+                "value": "01a2b271-823a-73de-8549-e5b773b1ecce"
+              }
+            },
+            "op": "if",
+            "then": {
+              "literal": {
+                "type": "enum",
+                "value": "01a2b271-823a-73df-a60b-a568c4642211"
+              }
+            }
+          },
+          "op": "if",
+          "then": {
+            "literal": {
+              "type": "enum",
+              "value": "01a2b271-823a-73e0-8a87-20e9e8e63489"
+            }
+          }
+        },
+        "key": "followUpRun",
+        "title": "第二組輸入的結果",
+        "type": {
+          "type": "enum",
+          "values": [
+            {
+              "id": "01a2b271-823a-73de-8549-e5b773b1ecce",
+              "title": "拿來檢查 holds",
+              "value": "checked"
+            },
+            {
+              "id": "01a2b271-823a-73df-a60b-a568c4642211",
+              "title": "捨棄這個樣本",
+              "value": "discarded"
+            },
+            {
+              "id": "01a2b271-823a-73e0-8a87-20e9e8e63489",
+              "title": "性質求不出值",
+              "value": "noAnswer"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "id": "01a2b271-7cba-7745-88ad-7214ab8de56b",
+  "notes": "出處：11 §2「沒給的值」〔推得：D498 (1)〕；超出範圍時捨棄〔共識：D361〕，見 Rule 01a28454-36c6-7644-830c-68c72c071828。",
+  "parent": "01a2b271-7cba-7738-b528-eb62b9e22dd6",
+  "rank": "a5",
+  "statement": [
+    {
+      "text": "性質的 followUp 用 map 改清單時，有一筆求不出值，整個性質就求不出值，不管別筆有沒有超出範圍；每一筆都求得出、有一筆超出範圍時，才捨棄這個樣本。"
+    }
+  ]
+}

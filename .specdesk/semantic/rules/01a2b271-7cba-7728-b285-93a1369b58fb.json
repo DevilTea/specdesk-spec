@@ -1,0 +1,45 @@
+{
+  "expression": {
+    "formulas": {
+      "01a2b271-8238-7531-b49a-1a9f772faaea": {
+        "expression": {
+          "list": "01a2b271-7cba-7726-bbec-1013437e5e23",
+          "of": {
+            "field": "01a2b271-7e98-75d2-9f78-a5c9eb3e77e6"
+          },
+          "op": "unionOver"
+        },
+        "key": "lettersInAnyItem",
+        "title": "任何一筆有的值",
+        "type": {
+          "of": "01a2b271-7cba-7724-9eed-626cb5422ec9",
+          "type": "set"
+        }
+      },
+      "01a2b271-8238-7532-b3dc-70918cb6c5ab": {
+        "expression": {
+          "list": "01a2b271-7cba-7726-bbec-1013437e5e23",
+          "of": {
+            "field": "01a2b271-7e98-75d2-9f78-a5c9eb3e77e6"
+          },
+          "op": "intersectOver"
+        },
+        "key": "lettersInEveryItem",
+        "title": "每一筆都有的值",
+        "type": {
+          "of": "01a2b271-7cba-7724-9eed-626cb5422ec9",
+          "type": "set"
+        }
+      }
+    }
+  },
+  "id": "01a2b271-7cba-7728-b285-93a1369b58fb",
+  "notes": "出處：11 §2〔共識：D466〕、〔共識：D514〕（空的清單的交集是「全部的值」，文字沒有這種集合）。空的清單的聯集照聯集的意思推得。intersectOver 用在別的集合上，RFC 只寫「先不收」，當成型別錯誤是照 D472 的性質推得，見這條 Rule 的留言串。",
+  "parent": "01a2b271-7cba-771c-b52a-5df8e9482f64",
+  "rank": "a4",
+  "statement": [
+    {
+      "text": "unionOver 取清單每一筆的集合的聯集，intersectOver 取交集。清單是空的時候，聯集是空的集合，交集是全部的值。所以 intersectOver 只收 enum 名詞的集合（例如文字就列不出全部的值）；用在裝文字、整數或識別值的集合上是型別錯誤，改寫成 forall 加 contains。"
+    }
+  ]
+}

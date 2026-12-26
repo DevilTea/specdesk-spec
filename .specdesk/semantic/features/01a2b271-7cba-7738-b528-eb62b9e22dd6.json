@@ -1,0 +1,13 @@
+{
+  "id": "01a2b271-7cba-7738-b528-eb62b9e22dd6",
+  "keyScenarios": [
+    "01a2b271-7cbb-76d4-8d2e-86399e3cf59a",
+    "01a2b271-7cbb-76d5-b4b3-8d4be925de6b",
+    "01a2b271-7cbb-76d6-b2f2-117a7de61ed9",
+    "01a2b271-7cbb-76d9-9e06-2a2dd1be0fc5"
+  ],
+  "notes": "出處：RFC 11 §2「沒給的值」〔共識：D498 (1)〕〔推得：D498 (1)、D472、D485〕。哪裡可以標 optional、例子列和資料怎麼寫沒有值，見 Feature「可以沒有值的名詞和欄位」。沒有寫在這裡的：讀 record 裡的欄位（Rule 01a2b262-d3c1-7210-9ed7-3046d595dddd）；決策表的儲存格；由定義算出的名詞比型別；兩個 effect 都設成沒有值；取第一筆而一筆都沒有。診斷碼不是需求，沒有寫進 statement。",
+  "rank": "a5O",
+  "summary": "運算式讀到沒有的值時求不出值，不會當成 false、0 或空的。先用 isPresent 問，或用 coalesce 給替代的值，就求得出。作者漏掉這種情形時，validate 提醒，並附上會發生的輸入。",
+  "title": "沒有值時怎麼求值"
+}

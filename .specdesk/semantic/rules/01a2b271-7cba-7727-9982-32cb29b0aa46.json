@@ -1,0 +1,265 @@
+{
+  "expression": {
+    "formulas": {
+      "01a2b271-8238-752a-bd37-003b970e2ecb": {
+        "expression": {
+          "args": [
+            {
+              "follow": [
+                "01a2b271-7e98-75ce-b6a3-afbe951b6282"
+              ],
+              "noun": "01a2b271-7cba-7725-97b1-794d8f8bcebb"
+            },
+            {
+              "follow": [
+                "01a2b271-7e98-75cf-ad59-395cae6174a2"
+              ],
+              "noun": "01a2b271-7cba-7725-97b1-794d8f8bcebb"
+            }
+          ],
+          "op": "union"
+        },
+        "key": "lettersUnion",
+        "title": "聯集",
+        "type": {
+          "of": "01a2b271-7cba-7724-9eed-626cb5422ec9",
+          "type": "set"
+        }
+      },
+      "01a2b271-8238-752b-aae5-097ed4e8ea2c": {
+        "expression": {
+          "args": [
+            {
+              "follow": [
+                "01a2b271-7e98-75ce-b6a3-afbe951b6282"
+              ],
+              "noun": "01a2b271-7cba-7725-97b1-794d8f8bcebb"
+            },
+            {
+              "follow": [
+                "01a2b271-7e98-75cf-ad59-395cae6174a2"
+              ],
+              "noun": "01a2b271-7cba-7725-97b1-794d8f8bcebb"
+            }
+          ],
+          "op": "intersect"
+        },
+        "key": "lettersIntersection",
+        "title": "交集",
+        "type": {
+          "of": "01a2b271-7cba-7724-9eed-626cb5422ec9",
+          "type": "set"
+        }
+      },
+      "01a2b271-8238-752c-810c-cb86c8212dca": {
+        "expression": {
+          "args": [
+            {
+              "follow": [
+                "01a2b271-7e98-75ce-b6a3-afbe951b6282"
+              ],
+              "noun": "01a2b271-7cba-7725-97b1-794d8f8bcebb"
+            },
+            {
+              "follow": [
+                "01a2b271-7e98-75cf-ad59-395cae6174a2"
+              ],
+              "noun": "01a2b271-7cba-7725-97b1-794d8f8bcebb"
+            }
+          ],
+          "op": "difference"
+        },
+        "key": "lettersDifference",
+        "title": "差集",
+        "type": {
+          "of": "01a2b271-7cba-7724-9eed-626cb5422ec9",
+          "type": "set"
+        }
+      },
+      "01a2b271-8238-752d-9798-a66d507406cc": {
+        "expression": {
+          "arg": {
+            "follow": [
+              "01a2b271-7e98-75ce-b6a3-afbe951b6282"
+            ],
+            "noun": "01a2b271-7cba-7725-97b1-794d8f8bcebb"
+          },
+          "op": "count"
+        },
+        "key": "leftLetterCount",
+        "title": "左邊有幾個值",
+        "type": {
+          "min": "0",
+          "type": "integer"
+        }
+      }
+    },
+    "predicates": {
+      "01a2b271-8238-752e-bb27-77ea79c89ad6": {
+        "key": "leftHasLetter",
+        "predicate": {
+          "args": [
+            {
+              "follow": [
+                "01a2b271-7e98-75ce-b6a3-afbe951b6282"
+              ],
+              "noun": "01a2b271-7cba-7725-97b1-794d8f8bcebb"
+            },
+            {
+              "follow": [
+                "01a2b271-7e98-75d0-b190-f5bb6d4970c2"
+              ],
+              "noun": "01a2b271-7cba-7725-97b1-794d8f8bcebb"
+            }
+          ],
+          "op": "contains"
+        },
+        "title": "左邊有這個值"
+      },
+      "01a2b271-8238-752f-995d-a5ef139c5ca2": {
+        "key": "leftIsSubset",
+        "predicate": {
+          "args": [
+            {
+              "follow": [
+                "01a2b271-7e98-75ce-b6a3-afbe951b6282"
+              ],
+              "noun": "01a2b271-7cba-7725-97b1-794d8f8bcebb"
+            },
+            {
+              "follow": [
+                "01a2b271-7e98-75cf-ad59-395cae6174a2"
+              ],
+              "noun": "01a2b271-7cba-7725-97b1-794d8f8bcebb"
+            }
+          ],
+          "op": "subset"
+        },
+        "title": "左邊的值都在右邊"
+      },
+      "01a2b271-8238-7530-a5a4-1748c316d308": {
+        "key": "leftIsEmpty",
+        "predicate": {
+          "args": [
+            {
+              "follow": [
+                "01a2b271-7e98-75ce-b6a3-afbe951b6282"
+              ],
+              "noun": "01a2b271-7cba-7725-97b1-794d8f8bcebb"
+            }
+          ],
+          "op": "isEmpty"
+        },
+        "title": "左邊是空的"
+      }
+    },
+    "properties": {
+      "01a2b271-8238-7527-bc22-4aca5f1c9c57": {
+        "holds": {
+          "args": [
+            {
+              "args": [
+                {
+                  "follow": [
+                    "01a2b271-7e98-75ce-b6a3-afbe951b6282"
+                  ],
+                  "noun": "01a2b271-7cba-7725-97b1-794d8f8bcebb"
+                },
+                {
+                  "formula": "01a2b271-8238-752a-bd37-003b970e2ecb"
+                }
+              ],
+              "op": "subset"
+            },
+            {
+              "args": [
+                {
+                  "follow": [
+                    "01a2b271-7e98-75cf-ad59-395cae6174a2"
+                  ],
+                  "noun": "01a2b271-7cba-7725-97b1-794d8f8bcebb"
+                },
+                {
+                  "formula": "01a2b271-8238-752a-bd37-003b970e2ecb"
+                }
+              ],
+              "op": "subset"
+            }
+          ],
+          "op": "all"
+        },
+        "key": "unionHoldsBothSides",
+        "title": "聯集包含兩邊的每個值"
+      },
+      "01a2b271-8238-7528-8c19-ea85702785c7": {
+        "holds": {
+          "args": [
+            {
+              "args": [
+                {
+                  "formula": "01a2b271-8238-752b-aae5-097ed4e8ea2c"
+                },
+                {
+                  "follow": [
+                    "01a2b271-7e98-75ce-b6a3-afbe951b6282"
+                  ],
+                  "noun": "01a2b271-7cba-7725-97b1-794d8f8bcebb"
+                }
+              ],
+              "op": "subset"
+            },
+            {
+              "args": [
+                {
+                  "formula": "01a2b271-8238-752b-aae5-097ed4e8ea2c"
+                },
+                {
+                  "follow": [
+                    "01a2b271-7e98-75cf-ad59-395cae6174a2"
+                  ],
+                  "noun": "01a2b271-7cba-7725-97b1-794d8f8bcebb"
+                }
+              ],
+              "op": "subset"
+            }
+          ],
+          "op": "all"
+        },
+        "key": "intersectionIsInBothSides",
+        "title": "交集的值兩邊都有"
+      },
+      "01a2b271-8238-7529-8394-ec6ad8383dbb": {
+        "holds": {
+          "args": [
+            {
+              "args": [
+                {
+                  "formula": "01a2b271-8238-752c-810c-cb86c8212dca"
+                },
+                {
+                  "follow": [
+                    "01a2b271-7e98-75cf-ad59-395cae6174a2"
+                  ],
+                  "noun": "01a2b271-7cba-7725-97b1-794d8f8bcebb"
+                }
+              ],
+              "op": "intersect"
+            }
+          ],
+          "op": "isEmpty"
+        },
+        "key": "differenceAvoidsRight",
+        "title": "差集沒有右邊的值"
+      }
+    }
+  },
+  "id": "01a2b271-7cba-7727-9982-32cb29b0aa46",
+  "notes": "出處：11 §2「enum 值的集合」〔共識：D466〕、「文字、整數、識別值的集合」〔共識：D514〕。例子用 enum 的集合；文字的集合用在 Predicate enumComparisonIsLegal。",
+  "parent": "01a2b271-7cba-771c-b52a-5df8e9482f64",
+  "rank": "a3",
+  "statement": [
+    {
+      "text": "兩個集合可以取聯集（union）、交集（intersect）和差集（difference：左邊有、右邊沒有的值）；可以問集合裡有沒有某個值（contains）、左邊的值是不是都在右邊（subset）、是不是空的（isEmpty），也可以算有幾個值（count）。裝 enum 的值、文字、整數或識別值的集合都一樣。"
+    }
+  ]
+}

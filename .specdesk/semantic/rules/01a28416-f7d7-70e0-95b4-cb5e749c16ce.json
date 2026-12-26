@@ -1,6 +1,137 @@
 {
+  "expression": {
+    "predicates": {
+      "01a2b271-8238-754c-a584-bdafa6fad035": {
+        "key": "currenciesAgree",
+        "predicate": {
+          "args": [
+            {
+              "args": [
+                {
+                  "follow": [
+                    "01a2b271-7e9e-735d-b4d8-14dc80061582"
+                  ],
+                  "noun": "01a2b271-7cba-774f-b7c9-e5fb71ca3f9d"
+                },
+                {
+                  "literal": {
+                    "type": "text",
+                    "value": ""
+                  }
+                }
+              ],
+              "op": "coalesce"
+            },
+            {
+              "args": [
+                {
+                  "follow": [
+                    "01a2b271-7e9e-735e-a030-0c11f80a06ca"
+                  ],
+                  "noun": "01a2b271-7cba-774f-b7c9-e5fb71ca3f9d"
+                },
+                {
+                  "literal": {
+                    "type": "text",
+                    "value": ""
+                  }
+                }
+              ],
+              "op": "coalesce"
+            }
+          ],
+          "op": "eq"
+        },
+        "title": "可以相加、比較或放進對方的位置"
+      },
+      "01a2b271-8238-754d-99e7-aa509986db7f": {
+        "key": "currencyProductIsLegal",
+        "predicate": {
+          "args": [
+            {
+              "args": [
+                {
+                  "args": [
+                    {
+                      "follow": [
+                        "01a2b271-7e9e-735d-b4d8-14dc80061582"
+                      ],
+                      "noun": "01a2b271-7cba-774f-b7c9-e5fb71ca3f9d"
+                    }
+                  ],
+                  "op": "isPresent"
+                },
+                {
+                  "args": [
+                    {
+                      "follow": [
+                        "01a2b271-7e9e-735e-a030-0c11f80a06ca"
+                      ],
+                      "noun": "01a2b271-7cba-774f-b7c9-e5fb71ca3f9d"
+                    }
+                  ],
+                  "op": "isPresent"
+                }
+              ],
+              "op": "all"
+            }
+          ],
+          "op": "not"
+        },
+        "title": "可以相乘"
+      },
+      "01a2b271-8238-754e-b6fb-6c6779c52936": {
+        "key": "currencyCancels",
+        "predicate": {
+          "args": [
+            {
+              "args": [
+                {
+                  "follow": [
+                    "01a2b271-7e9e-735d-b4d8-14dc80061582"
+                  ],
+                  "noun": "01a2b271-7cba-774f-b7c9-e5fb71ca3f9d"
+                }
+              ],
+              "op": "isPresent"
+            },
+            {
+              "args": [
+                {
+                  "follow": [
+                    "01a2b271-7e9e-735e-a030-0c11f80a06ca"
+                  ],
+                  "noun": "01a2b271-7cba-774f-b7c9-e5fb71ca3f9d"
+                }
+              ],
+              "op": "isPresent"
+            },
+            {
+              "args": [
+                {
+                  "follow": [
+                    "01a2b271-7e9e-735d-b4d8-14dc80061582"
+                  ],
+                  "noun": "01a2b271-7cba-774f-b7c9-e5fb71ca3f9d"
+                },
+                {
+                  "follow": [
+                    "01a2b271-7e9e-735e-a030-0c11f80a06ca"
+                  ],
+                  "noun": "01a2b271-7cba-774f-b7c9-e5fb71ca3f9d"
+                }
+              ],
+              "op": "eq"
+            }
+          ],
+          "op": "all"
+        },
+        "title": "相除時幣別抵銷"
+      }
+    }
+  },
   "id": "01a28416-f7d7-70e0-95b4-cb5e749c16ce",
-  "notes": "出處：11 §2〔推得：D359、D367〕、〔推得：D326、D359〕：只有一套純量型別，「不同幣別不能相加或比較」裡不帶幣別也是一種幣別；expression 和 decision 相同。money 本身的規則照 D326；單位另外照乘除的規則計算。",
+  "notes": "出處：11 §2〔推得：D359、D367〕、〔推得：D326、D359〕：只有一套純量型別，「不同幣別不能相加或比較」裡不帶幣別也是一種幣別；expression 和 decision 相同。money 本身的規則照 D326；單位另外照乘除的規則計算。 Predicate 只看幣別；不同幣別的 money 相除、數值除以 money 會怎樣，RFC 沒有寫。",
   "parent": "01a28416-f7d6-7359-8f52-696598ae82f9",
   "rank": "aI",
   "statement": [

@@ -1,0 +1,197 @@
+{
+  "demonstrates": [
+    "01a2b271-7cba-7732-b483-5fb10e4aa37c"
+  ],
+  "examples": {
+    "expects": [
+      {
+        "id": "01a2b271-83ab-77e8-a635-76f9117090dd",
+        "source": {
+          "predicate": "01a2b271-8238-7534-88e2-eb39bd8a5397"
+        }
+      },
+      {
+        "id": "01a2b271-83ab-77e9-87f7-ac0dc7d96541",
+        "source": {
+          "predicate": "01a2b271-8238-7535-9266-aaa7a00f11c5"
+        }
+      }
+    ],
+    "inputs": [
+      {
+        "id": "01a2b271-83aa-75e7-a3ee-eacb0f91f991",
+        "source": {
+          "noun": "01a2b271-7cba-7731-a089-4ba80a952e2c"
+        }
+      }
+    ],
+    "rows": [
+      {
+        "expect": {
+          "01a2b271-83ab-77e8-a635-76f9117090dd": true,
+          "01a2b271-83ab-77e9-87f7-ac0dc7d96541": false
+        },
+        "id": "01a2b271-83ab-77ea-8d99-99b66e9b2d8f",
+        "source": "derived",
+        "title": "Z 在 a 前面",
+        "values": {
+          "01a2b271-83aa-75e7-a3ee-eacb0f91f991": {
+            "01a2b271-7e9a-70bb-b2d0-49a34259bc6f": "Z",
+            "01a2b271-7e9a-70bc-8e8f-86cb0b20b9b0": "a"
+          }
+        }
+      },
+      {
+        "expect": {
+          "01a2b271-83ab-77e8-a635-76f9117090dd": false,
+          "01a2b271-83ab-77e9-87f7-ac0dc7d96541": false
+        },
+        "id": "01a2b271-83ab-77eb-9a6d-cce7022eaeec",
+        "source": "derived",
+        "title": "a 不在 Z 前面",
+        "values": {
+          "01a2b271-83aa-75e7-a3ee-eacb0f91f991": {
+            "01a2b271-7e9a-70bb-b2d0-49a34259bc6f": "a",
+            "01a2b271-7e9a-70bc-8e8f-86cb0b20b9b0": "Z"
+          }
+        }
+      },
+      {
+        "expect": {
+          "01a2b271-83ab-77e8-a635-76f9117090dd": true,
+          "01a2b271-83ab-77e9-87f7-ac0dc7d96541": false
+        },
+        "id": "01a2b271-83ab-77ec-968e-50a31a74fce4",
+        "source": "derived",
+        "title": "10 在 9 前面，不當成數字",
+        "values": {
+          "01a2b271-83aa-75e7-a3ee-eacb0f91f991": {
+            "01a2b271-7e9a-70bb-b2d0-49a34259bc6f": "10",
+            "01a2b271-7e9a-70bc-8e8f-86cb0b20b9b0": "9"
+          }
+        }
+      },
+      {
+        "expect": {
+          "01a2b271-83ab-77e8-a635-76f9117090dd": false,
+          "01a2b271-83ab-77e9-87f7-ac0dc7d96541": false
+        },
+        "id": "01a2b271-83ab-77ed-a279-3ff570667323",
+        "source": "derived",
+        "title": "é 在 z 後面，不看語系",
+        "values": {
+          "01a2b271-83aa-75e7-a3ee-eacb0f91f991": {
+            "01a2b271-7e9a-70bb-b2d0-49a34259bc6f": "é",
+            "01a2b271-7e9a-70bc-8e8f-86cb0b20b9b0": "z"
+          }
+        }
+      },
+      {
+        "expect": {
+          "01a2b271-83ab-77e8-a635-76f9117090dd": true,
+          "01a2b271-83ab-77e9-87f7-ac0dc7d96541": false
+        },
+        "id": "01a2b271-83ab-77ee-ab55-04a39e93610a",
+        "source": "derived",
+        "title": "比較短的那段在前面",
+        "values": {
+          "01a2b271-83aa-75e7-a3ee-eacb0f91f991": {
+            "01a2b271-7e9a-70bb-b2d0-49a34259bc6f": "ab",
+            "01a2b271-7e9a-70bc-8e8f-86cb0b20b9b0": "abc"
+          }
+        }
+      },
+      {
+        "expect": {
+          "01a2b271-83ab-77e8-a635-76f9117090dd": true,
+          "01a2b271-83ab-77e9-87f7-ac0dc7d96541": false
+        },
+        "id": "01a2b271-83ab-77ef-ae93-36407d29cb46",
+        "source": "derived",
+        "title": "比 U+FF5E 大的碼位在後面，不看 UTF-16",
+        "values": {
+          "01a2b271-83aa-75e7-a3ee-eacb0f91f991": {
+            "01a2b271-7e9a-70bb-b2d0-49a34259bc6f": "～",
+            "01a2b271-7e9a-70bc-8e8f-86cb0b20b9b0": "😀"
+          }
+        }
+      },
+      {
+        "expect": {
+          "01a2b271-83ab-77e8-a635-76f9117090dd": false,
+          "01a2b271-83ab-77e9-87f7-ac0dc7d96541": true
+        },
+        "id": "01a2b271-83ab-77f0-9cb0-9ba1604525ea",
+        "source": "derived",
+        "title": "一樣的文字",
+        "values": {
+          "01a2b271-83aa-75e7-a3ee-eacb0f91f991": {
+            "01a2b271-7e9a-70bb-b2d0-49a34259bc6f": "orderId",
+            "01a2b271-7e9a-70bc-8e8f-86cb0b20b9b0": "orderId"
+          }
+        }
+      },
+      {
+        "expect": {
+          "01a2b271-83ab-77e8-a635-76f9117090dd": false,
+          "01a2b271-83ab-77e9-87f7-ac0dc7d96541": false
+        },
+        "id": "01a2b271-83ab-77f1-a627-0edeb30691e5",
+        "source": "derived",
+        "title": "只差大小寫",
+        "values": {
+          "01a2b271-83aa-75e7-a3ee-eacb0f91f991": {
+            "01a2b271-7e9a-70bb-b2d0-49a34259bc6f": "orderId",
+            "01a2b271-7e9a-70bc-8e8f-86cb0b20b9b0": "orderID"
+          }
+        }
+      }
+    ]
+  },
+  "given": [
+    {
+      "text": [
+        {
+          "text": "兩段文字是 "
+        },
+        {
+          "value": "01a2b271-83aa-75e7-a3ee-eacb0f91f991"
+        }
+      ]
+    }
+  ],
+  "id": "01a2b271-7cbb-76ca-80fd-d11574d39f06",
+  "notes": "RFC 寫的是規則，期望值照 Unicode 的碼位手查：Z U+005A、a U+0061、z U+007A、é U+00E9、～ U+FF5E、😀 U+1F600。",
+  "then": [
+    {
+      "text": [
+        {
+          "text": "左邊排在右邊前面："
+        },
+        {
+          "value": "01a2b271-83ab-77e8-a635-76f9117090dd"
+        }
+      ]
+    },
+    {
+      "text": [
+        {
+          "text": "相同："
+        },
+        {
+          "value": "01a2b271-83ab-77e9-87f7-ac0dc7d96541"
+        }
+      ]
+    }
+  ],
+  "title": "文字照碼位的先後",
+  "when": [
+    {
+      "text": [
+        {
+          "text": "Predicate 比這兩段文字"
+        }
+      ]
+    }
+  ]
+}

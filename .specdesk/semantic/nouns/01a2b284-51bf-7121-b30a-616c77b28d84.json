@@ -1,0 +1,47 @@
+{
+  "definition": [
+    {
+      "text": "兩個文字的集合，和算聯集的公式在型別上宣告的 maxItems。"
+    }
+  ],
+  "id": "01a2b284-51bf-7121-b30a-616c77b28d84",
+  "key": "tagSets",
+  "notes": "用文字的集合，因為 enum 名詞的集合不能寫 maxItems（Rule 01a2b21d-76e9-7310-be5e-32df29bd79c0）。",
+  "title": "要合起來的兩個文字集合",
+  "type": {
+    "fields": [
+      {
+        "id": "01a2b284-5845-775b-b5ce-5727a5c04ecc",
+        "key": "left",
+        "title": "左邊的集合",
+        "type": {
+          "of": {
+            "type": "text"
+          },
+          "type": "set"
+        }
+      },
+      {
+        "id": "01a2b284-5845-775c-b566-cd6e58bf6fd1",
+        "key": "right",
+        "title": "右邊的集合",
+        "type": {
+          "of": {
+            "type": "text"
+          },
+          "type": "set"
+        }
+      },
+      {
+        "id": "01a2b284-5845-775d-9e0d-b91263c44681",
+        "key": "maxItems",
+        "title": "公式的型別宣告的 maxItems",
+        "type": {
+          "min": "0",
+          "type": "integer"
+        }
+      }
+    ],
+    "type": "record"
+  }
+}

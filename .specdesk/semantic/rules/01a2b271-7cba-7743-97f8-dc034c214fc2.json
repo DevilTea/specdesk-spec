@@ -1,0 +1,219 @@
+{
+  "expression": {
+    "formulas": {
+      "01a2b271-8238-7542-80b8-50b373104396": {
+        "expression": {
+          "condition": {
+            "holds": {
+              "args": [
+                {
+                  "field": "01a2b271-7e9d-705a-a3fb-1d7c8ff5404b"
+                },
+                {
+                  "literal": {
+                    "type": "enum",
+                    "value": "01a2b271-7e9c-778a-8f40-58edc7c6ee6f"
+                  }
+                }
+              ],
+              "op": "eq"
+            },
+            "list": "01a2b271-7cba-7741-b3cf-5384984b2669",
+            "op": "exists"
+          },
+          "else": {
+            "condition": {
+              "holds": {
+                "args": [
+                  {
+                    "field": "01a2b271-7e9d-705a-a3fb-1d7c8ff5404b"
+                  },
+                  {
+                    "literal": {
+                      "type": "enum",
+                      "value": "01a2b271-7e9c-7788-aeb3-f4624b488cb6"
+                    }
+                  }
+                ],
+                "op": "eq"
+              },
+              "list": "01a2b271-7cba-7741-b3cf-5384984b2669",
+              "op": "forall"
+            },
+            "else": {
+              "literal": {
+                "type": "enum",
+                "value": "01a2b271-7e9c-7789-89ae-09c4d39cafd1"
+              }
+            },
+            "op": "if",
+            "then": {
+              "literal": {
+                "type": "enum",
+                "value": "01a2b271-7e9c-7788-aeb3-f4624b488cb6"
+              }
+            }
+          },
+          "op": "if",
+          "then": {
+            "literal": {
+              "type": "enum",
+              "value": "01a2b271-7e9c-778a-8f40-58edc7c6ee6f"
+            }
+          }
+        },
+        "key": "everyItemAnswer",
+        "title": "forall 的結果",
+        "type": {
+          "noun": "01a2b271-7cba-773e-9de7-2199a581a7c4"
+        }
+      },
+      "01a2b271-8238-7543-ac4d-752a93b14c5f": {
+        "expression": {
+          "condition": {
+            "holds": {
+              "args": [
+                {
+                  "field": "01a2b271-7e9d-705a-a3fb-1d7c8ff5404b"
+                },
+                {
+                  "literal": {
+                    "type": "enum",
+                    "value": "01a2b271-7e9c-778a-8f40-58edc7c6ee6f"
+                  }
+                }
+              ],
+              "op": "eq"
+            },
+            "list": "01a2b271-7cba-7741-b3cf-5384984b2669",
+            "op": "exists"
+          },
+          "else": {
+            "condition": {
+              "holds": {
+                "args": [
+                  {
+                    "field": "01a2b271-7e9d-705a-a3fb-1d7c8ff5404b"
+                  },
+                  {
+                    "literal": {
+                      "type": "enum",
+                      "value": "01a2b271-7e9c-7788-aeb3-f4624b488cb6"
+                    }
+                  }
+                ],
+                "op": "eq"
+              },
+              "list": "01a2b271-7cba-7741-b3cf-5384984b2669",
+              "op": "exists"
+            },
+            "else": {
+              "literal": {
+                "type": "enum",
+                "value": "01a2b271-7e9c-7789-89ae-09c4d39cafd1"
+              }
+            },
+            "op": "if",
+            "then": {
+              "literal": {
+                "type": "enum",
+                "value": "01a2b271-7e9c-7788-aeb3-f4624b488cb6"
+              }
+            }
+          },
+          "op": "if",
+          "then": {
+            "literal": {
+              "type": "enum",
+              "value": "01a2b271-7e9c-778a-8f40-58edc7c6ee6f"
+            }
+          }
+        },
+        "key": "someItemAnswer",
+        "title": "exists 的結果",
+        "type": {
+          "noun": "01a2b271-7cba-773e-9de7-2199a581a7c4"
+        }
+      },
+      "01a2b271-8238-7544-8f75-aa34bfbea4f4": {
+        "expression": {
+          "list": "01a2b271-7cba-7742-bb20-d5c60e33c4c8",
+          "of": {
+            "field": "01a2b271-7e9d-705c-86f2-abafbe5bf9b2"
+          },
+          "op": "sum",
+          "where": {
+            "args": [
+              {
+                "field": "01a2b271-7e9d-705c-86f2-abafbe5bf9b2"
+              }
+            ],
+            "op": "isPresent"
+          }
+        },
+        "key": "givenNumbersTotal",
+        "title": "有值的整數的和",
+        "type": {
+          "type": "integer"
+        }
+      }
+    },
+    "predicates": {
+      "01a2b271-8238-7545-86b0-5a598a4689fa": {
+        "key": "keptItemsHaveAnswers",
+        "predicate": {
+          "holds": {
+            "args": [
+              {
+                "args": [
+                  {
+                    "field": "01a2b271-7e9d-705b-8384-435a3646e97f"
+                  },
+                  {
+                    "literal": {
+                      "type": "boolean",
+                      "value": false
+                    }
+                  }
+                ],
+                "op": "eq"
+              },
+              {
+                "args": [
+                  {
+                    "args": [
+                      {
+                        "field": "01a2b271-7e9d-705a-a3fb-1d7c8ff5404b"
+                      },
+                      {
+                        "literal": {
+                          "type": "enum",
+                          "value": "01a2b271-7e9c-778a-8f40-58edc7c6ee6f"
+                        }
+                      }
+                    ],
+                    "op": "eq"
+                  }
+                ],
+                "op": "not"
+              }
+            ],
+            "op": "any"
+          },
+          "list": "01a2b271-7cba-7741-b3cf-5384984b2669",
+          "op": "forall"
+        },
+        "title": "sum 求得出值"
+      }
+    }
+  },
+  "id": "01a2b271-7cba-7743-97f8-dc034c214fc2",
+  "notes": "出處：11 §2「沒給的值」〔推得：D498 (1)〕。取第一筆（collect）只算排在最前面的，寫在清單的運算。RFC 沒有寫哪些運算有 where；現在的格式裡 sum 和 count 有。沒有檢查：where 自己求不出值的情形，和好幾個原因取哪一個，RFC 只說固定，沒有寫先後。",
+  "parent": "01a2b271-7cba-7738-b528-eb62b9e22dd6",
+  "rank": "a4",
+  "statement": [
+    {
+      "text": "sum、count、forall、exists、unionOver 和 intersectOver 每一筆都算，不會提早停：有一筆求不出值，整個就求不出值。所以結果不隨清單的順序改變；好幾筆因為不同的原因求不出值時，報出的原因也不隨順序改變。能寫 where 的運算先篩掉沒有值的，就求得出。"
+    }
+  ]
+}

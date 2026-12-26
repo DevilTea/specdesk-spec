@@ -1,0 +1,123 @@
+{
+  "demonstrates": [
+    "01a2b271-7cba-772d-a302-582407f3a0fd"
+  ],
+  "examples": {
+    "expects": [
+      {
+        "id": "01a2b271-83aa-75da-817f-b92933fa4865",
+        "source": {
+          "predicate": "01a2b271-8238-7533-acea-dfae76dba16e"
+        }
+      }
+    ],
+    "inputs": [
+      {
+        "id": "01a2b284-686a-75dd-b023-1f894b906be2",
+        "source": {
+          "noun": "01a2b284-51bf-7121-b30a-616c77b28d84"
+        }
+      }
+    ],
+    "rows": [
+      {
+        "expect": {
+          "01a2b271-83aa-75da-817f-b92933fa4865": true
+        },
+        "id": "01a2b271-83aa-75db-adb2-17fb9d9b5848",
+        "source": "requirement",
+        "title": "聯集 3 個，上限 3",
+        "values": {
+          "01a2b284-686a-75dd-b023-1f894b906be2": {
+            "01a2b284-5845-775b-b5ce-5727a5c04ecc": [
+              "urgent",
+              "gift"
+            ],
+            "01a2b284-5845-775c-b566-cd6e58bf6fd1": [
+              "fragile"
+            ],
+            "01a2b284-5845-775d-9e0d-b91263c44681": "3"
+          }
+        }
+      },
+      {
+        "expect": {
+          "01a2b271-83aa-75da-817f-b92933fa4865": false
+        },
+        "id": "01a2b271-83aa-75dc-9316-b95cafeccdb5",
+        "source": "requirement",
+        "title": "聯集 3 個，上限 2",
+        "values": {
+          "01a2b284-686a-75dd-b023-1f894b906be2": {
+            "01a2b284-5845-775b-b5ce-5727a5c04ecc": [
+              "urgent",
+              "gift"
+            ],
+            "01a2b284-5845-775c-b566-cd6e58bf6fd1": [
+              "fragile"
+            ],
+            "01a2b284-5845-775d-9e0d-b91263c44681": "2"
+          }
+        }
+      },
+      {
+        "expect": {
+          "01a2b271-83aa-75da-817f-b92933fa4865": true
+        },
+        "id": "01a2b271-83aa-75dd-b9dd-43ff4ee3a8f5",
+        "source": "derived",
+        "title": "兩邊重疊，聯集 2 個，上限 2",
+        "values": {
+          "01a2b284-686a-75dd-b023-1f894b906be2": {
+            "01a2b284-5845-775b-b5ce-5727a5c04ecc": [
+              "urgent",
+              "gift"
+            ],
+            "01a2b284-5845-775c-b566-cd6e58bf6fd1": [
+              "gift"
+            ],
+            "01a2b284-5845-775d-9e0d-b91263c44681": "2"
+          }
+        }
+      }
+    ]
+  },
+  "given": [
+    {
+      "text": [
+        {
+          "text": "左邊和右邊的文字集合在 "
+        },
+        {
+          "value": "01a2b284-686a-75dd-b023-1f894b906be2"
+        },
+        {
+          "text": "，公式的型別是文字的集合，宣告的 maxItems 也在裡面"
+        }
+      ]
+    }
+  ],
+  "id": "01a2b271-7cbb-76c7-92ec-6bb8f4990bf6",
+  "then": [
+    {
+      "text": [
+        {
+          "text": "個數沒有超過："
+        },
+        {
+          "value": "01a2b271-83aa-75da-817f-b92933fa4865"
+        }
+      ]
+    }
+  ],
+  "title": "算出的集合超過 maxItems",
+  "when": [
+    {
+      "text": [
+        {
+          "text": "公式算兩邊的聯集"
+        }
+      ]
+    }
+  ]
+}

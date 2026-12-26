@@ -1,0 +1,112 @@
+{
+  "demonstrates": [
+    "01a2b271-7cba-7743-97f8-dc034c214fc2"
+  ],
+  "examples": {
+    "expects": [
+      {
+        "id": "01a2b271-83ab-783d-9261-bcd5979812e8",
+        "source": {
+          "formula": "01a2b271-8238-7544-8f75-aa34bfbea4f4"
+        }
+      }
+    ],
+    "inputs": [
+      {
+        "id": "01a2b271-83ab-783c-b195-6cdcbb5bb1af",
+        "source": {
+          "noun": "01a2b271-7cba-7742-bb20-d5c60e33c4c8"
+        }
+      }
+    ],
+    "rows": [
+      {
+        "expect": {
+          "01a2b271-83ab-783d-9261-bcd5979812e8": "15"
+        },
+        "id": "01a2b271-83ab-783e-aa8c-c36ea6fdec82",
+        "source": "derived",
+        "title": "中間一筆沒有值",
+        "values": {
+          "01a2b271-83ab-783c-b195-6cdcbb5bb1af": [
+            {
+              "01a2b271-7e9d-705c-86f2-abafbe5bf9b2": "10"
+            },
+            {},
+            {
+              "01a2b271-7e9d-705c-86f2-abafbe5bf9b2": "5"
+            }
+          ]
+        }
+      },
+      {
+        "expect": {
+          "01a2b271-83ab-783d-9261-bcd5979812e8": "15"
+        },
+        "id": "01a2b271-83ab-783f-8d1a-61828a996126",
+        "source": "derived",
+        "title": "沒有值的排在前面，結果相同",
+        "values": {
+          "01a2b271-83ab-783c-b195-6cdcbb5bb1af": [
+            {},
+            {
+              "01a2b271-7e9d-705c-86f2-abafbe5bf9b2": "10"
+            },
+            {
+              "01a2b271-7e9d-705c-86f2-abafbe5bf9b2": "5"
+            }
+          ]
+        }
+      },
+      {
+        "expect": {
+          "01a2b271-83ab-783d-9261-bcd5979812e8": "0"
+        },
+        "id": "01a2b271-83ab-7840-a94c-e735150674bf",
+        "source": "derived",
+        "title": "每一筆都沒有值",
+        "values": {
+          "01a2b271-83ab-783c-b195-6cdcbb5bb1af": [
+            {},
+            {}
+          ]
+        }
+      }
+    ]
+  },
+  "given": [
+    {
+      "text": [
+        {
+          "text": "清單每一筆的整數是 "
+        },
+        {
+          "value": "01a2b271-83ab-783c-b195-6cdcbb5bb1af"
+        }
+      ]
+    }
+  ],
+  "id": "01a2b271-7cbb-76d7-acfe-d57b1970816e",
+  "then": [
+    {
+      "text": [
+        {
+          "text": "和是 "
+        },
+        {
+          "value": "01a2b271-83ab-783d-9261-bcd5979812e8"
+        }
+      ]
+    }
+  ],
+  "title": "先用 where 篩掉沒有值的",
+  "when": [
+    {
+      "text": [
+        {
+          "text": "公式用 where 只留有值的，再加總"
+        }
+      ]
+    }
+  ]
+}

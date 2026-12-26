@@ -1,0 +1,49 @@
+{
+  "demonstrates": [
+    "01a2b271-7cba-773a-a572-76c73af3ceeb",
+    "01a2b271-7cba-774a-a5a1-b97a9b8aa5fb"
+  ],
+  "given": [
+    {
+      "text": [
+        {
+          "text": "instant 名詞 couponExpiry 可以沒有值，沒有填就是不會到期"
+        }
+      ]
+    },
+    {
+      "text": [
+        {
+          "text": "Predicate couponIsValid 只寫「now 早於 couponExpiry」"
+        }
+      ]
+    }
+  ],
+  "id": "01a2b271-7cbb-76d1-a6c4-400b724580b2",
+  "then": [
+    {
+      "text": [
+        {
+          "text": "couponIsValid 求不出值，不是「已過期」"
+        }
+      ]
+    },
+    {
+      "text": [
+        {
+          "text": "validate 對 couponIsValid 報未完成，附一組 couponExpiry 沒有值的輸入，訊息寫出沒有值的是 couponExpiry"
+        }
+      ]
+    }
+  ],
+  "title": "沒有填到期日的那一張求不出值",
+  "when": [
+    {
+      "text": [
+        {
+          "text": "例子列的 couponExpiry 是 null，執行 validate"
+        }
+      ]
+    }
+  ]
+}

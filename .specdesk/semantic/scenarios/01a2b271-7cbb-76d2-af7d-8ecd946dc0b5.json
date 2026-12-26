@@ -1,0 +1,130 @@
+{
+  "demonstrates": [
+    "01a2b21d-76e9-7314-9327-d0828823185e",
+    "01a2b271-7cba-773b-963b-5ec2cc5baf20"
+  ],
+  "examples": {
+    "expects": [
+      {
+        "id": "01a2b271-83ab-7810-82d4-c9f56210c98f",
+        "source": {
+          "predicate": "01a2b271-8238-753b-8637-7ae1e68305af"
+        }
+      },
+      {
+        "id": "01a2b271-83ab-7811-a716-a08e3036227c",
+        "source": {
+          "predicate": "01a2b271-8238-753c-bd8e-704b153f4a49"
+        }
+      },
+      {
+        "id": "01a2b271-83ab-7812-85ea-6c0918cabf2c",
+        "source": {
+          "predicate": "01a2b271-8238-753d-ab02-0cd042390751"
+        }
+      },
+      {
+        "id": "01a2b271-83ab-7813-ab16-448822b3e28a",
+        "source": {
+          "predicate": "01a2b271-8238-753e-9693-9fc49066a760"
+        }
+      }
+    ],
+    "inputs": [
+      {
+        "id": "01a2b271-83ab-780f-97a3-08980f057bd4",
+        "source": {
+          "noun": "01a2b271-7cba-7739-a99c-b346f505a22e"
+        }
+      }
+    ],
+    "rows": [
+      {
+        "expect": {
+          "01a2b271-83ab-7810-82d4-c9f56210c98f": true,
+          "01a2b271-83ab-7811-a716-a08e3036227c": true,
+          "01a2b271-83ab-7812-85ea-6c0918cabf2c": true,
+          "01a2b271-83ab-7813-ab16-448822b3e28a": true
+        },
+        "id": "01a2b271-83ab-7814-a350-953dee518109",
+        "source": "requirement",
+        "title": "0、空的文字、false 和空的集合",
+        "values": {
+          "01a2b271-83ab-780f-97a3-08980f057bd4": {
+            "01a2b271-7e9c-7780-8456-089ba102a285": "0",
+            "01a2b271-7e9c-7782-8e6f-b1e8e4147268": "",
+            "01a2b271-7e9c-7783-a08b-071ef67fd0f8": false,
+            "01a2b271-7e9c-7784-92eb-5a7099d2a35d": []
+          }
+        }
+      },
+      {
+        "expect": {
+          "01a2b271-83ab-7810-82d4-c9f56210c98f": false,
+          "01a2b271-83ab-7811-a716-a08e3036227c": false,
+          "01a2b271-83ab-7812-85ea-6c0918cabf2c": false,
+          "01a2b271-83ab-7813-ab16-448822b3e28a": false
+        },
+        "id": "01a2b271-83ab-7815-ac14-585a0be86a30",
+        "source": "requirement",
+        "title": "都沒有給",
+        "values": {
+          "01a2b271-83ab-780f-97a3-08980f057bd4": {}
+        }
+      }
+    ]
+  },
+  "given": [
+    {
+      "text": [
+        {
+          "text": "資料是 "
+        },
+        {
+          "value": "01a2b271-83ab-780f-97a3-08980f057bd4"
+        }
+      ]
+    }
+  ],
+  "id": "01a2b271-7cbb-76d2-af7d-8ecd946dc0b5",
+  "then": [
+    {
+      "text": [
+        {
+          "text": "整數有值："
+        },
+        {
+          "value": "01a2b271-83ab-7810-82d4-c9f56210c98f"
+        },
+        {
+          "text": "；文字："
+        },
+        {
+          "value": "01a2b271-83ab-7811-a716-a08e3036227c"
+        },
+        {
+          "text": "；真假："
+        },
+        {
+          "value": "01a2b271-83ab-7812-85ea-6c0918cabf2c"
+        },
+        {
+          "text": "；集合："
+        },
+        {
+          "value": "01a2b271-83ab-7813-ab16-448822b3e28a"
+        }
+      ]
+    }
+  ],
+  "title": "哪些算有值",
+  "when": [
+    {
+      "text": [
+        {
+          "text": "Predicate 用 isPresent 問每一個"
+        }
+      ]
+    }
+  ]
+}

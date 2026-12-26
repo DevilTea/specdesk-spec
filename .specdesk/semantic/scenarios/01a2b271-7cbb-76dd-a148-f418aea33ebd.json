@@ -1,0 +1,168 @@
+{
+  "demonstrates": [
+    "01a28416-f7d7-70dd-91cf-f94a67416886"
+  ],
+  "examples": {
+    "expects": [
+      {
+        "id": "01a2b271-83ac-7344-9b11-79e16eac2105",
+        "source": {
+          "predicate": "01a2b271-8238-754b-bb0c-b7950f214647"
+        }
+      },
+      {
+        "id": "01a2b271-83ac-7345-96a5-4d5ebfa6cb4a",
+        "source": {
+          "formula": "01a2b271-8238-7549-b0ea-a095d68604a3"
+        }
+      },
+      {
+        "id": "01a2b271-83ac-7346-9841-3c06dd7257af",
+        "source": {
+          "formula": "01a2b271-8238-754a-b85f-db9366f4ee8e"
+        }
+      }
+    ],
+    "inputs": [
+      {
+        "id": "01a2b271-83ac-7343-bd96-5d4b1e6a63e1",
+        "source": {
+          "noun": "01a2b271-7cba-774f-b7c9-e5fb71ca3f9d"
+        }
+      }
+    ],
+    "rows": [
+      {
+        "expect": {
+          "01a2b271-83ac-7344-9b11-79e16eac2105": false,
+          "01a2b271-83ac-7345-96a5-4d5ebfa6cb4a": "0",
+          "01a2b271-83ac-7346-9841-3c06dd7257af": "2"
+        },
+        "id": "01a2b271-83ac-7347-80e3-eea260d445cb",
+        "source": "requirement",
+        "title": "重量乘每公斤運費，kg 抵銷",
+        "values": {
+          "01a2b271-83ac-7343-bd96-5d4b1e6a63e1": {
+            "01a2b271-7e9e-735b-92ef-d78bec76d702": "1",
+            "01a2b271-7e9e-735c-98fd-e5b75152c2df": "-1"
+          }
+        }
+      },
+      {
+        "expect": {
+          "01a2b271-83ac-7344-9b11-79e16eac2105": true,
+          "01a2b271-83ac-7345-96a5-4d5ebfa6cb4a": "2",
+          "01a2b271-83ac-7346-9841-3c06dd7257af": "0"
+        },
+        "id": "01a2b271-83ac-7348-85f7-b5bd12cbb2bb",
+        "source": "derived",
+        "title": "兩個重量",
+        "values": {
+          "01a2b271-83ac-7343-bd96-5d4b1e6a63e1": {
+            "01a2b271-7e9e-735b-92ef-d78bec76d702": "1",
+            "01a2b271-7e9e-735c-98fd-e5b75152c2df": "1"
+          }
+        }
+      },
+      {
+        "expect": {
+          "01a2b271-83ac-7344-9b11-79e16eac2105": false,
+          "01a2b271-83ac-7345-96a5-4d5ebfa6cb4a": "1",
+          "01a2b271-83ac-7346-9841-3c06dd7257af": "1"
+        },
+        "id": "01a2b271-83ac-7349-a154-b6c3383eeb1d",
+        "source": "derived",
+        "title": "重量和沒有單位的數值",
+        "values": {
+          "01a2b271-83ac-7343-bd96-5d4b1e6a63e1": {
+            "01a2b271-7e9e-735b-92ef-d78bec76d702": "1",
+            "01a2b271-7e9e-735c-98fd-e5b75152c2df": "0"
+          }
+        }
+      },
+      {
+        "expect": {
+          "01a2b271-83ac-7344-9b11-79e16eac2105": false,
+          "01a2b271-83ac-7345-96a5-4d5ebfa6cb4a": "1",
+          "01a2b271-83ac-7346-9841-3c06dd7257af": "-1"
+        },
+        "id": "01a2b272-b98e-710d-8915-b695c8f59e5e",
+        "source": "derived",
+        "title": "沒有單位的數值和重量",
+        "values": {
+          "01a2b271-83ac-7343-bd96-5d4b1e6a63e1": {
+            "01a2b271-7e9e-735b-92ef-d78bec76d702": "0",
+            "01a2b271-7e9e-735c-98fd-e5b75152c2df": "1"
+          }
+        }
+      },
+      {
+        "expect": {
+          "01a2b271-83ac-7344-9b11-79e16eac2105": true,
+          "01a2b271-83ac-7345-96a5-4d5ebfa6cb4a": "0",
+          "01a2b271-83ac-7346-9841-3c06dd7257af": "0"
+        },
+        "id": "01a2b271-83ac-734a-a9ef-718378926b0d",
+        "source": "derived",
+        "title": "兩個沒有單位的數值",
+        "values": {
+          "01a2b271-83ac-7343-bd96-5d4b1e6a63e1": {
+            "01a2b271-7e9e-735b-92ef-d78bec76d702": "0",
+            "01a2b271-7e9e-735c-98fd-e5b75152c2df": "0"
+          }
+        }
+      }
+    ]
+  },
+  "given": [
+    {
+      "text": [
+        {
+          "text": "兩個數值的型別裡，kg 的指數在 "
+        },
+        {
+          "value": "01a2b271-83ac-7343-bd96-5d4b1e6a63e1"
+        }
+      ]
+    }
+  ],
+  "id": "01a2b271-7cbb-76dd-a148-f418aea33ebd",
+  "then": [
+    {
+      "text": [
+        {
+          "text": "可以相加："
+        },
+        {
+          "value": "01a2b271-83ac-7344-9b11-79e16eac2105"
+        }
+      ]
+    },
+    {
+      "text": [
+        {
+          "text": "相乘之後 kg 的指數是 "
+        },
+        {
+          "value": "01a2b271-83ac-7345-96a5-4d5ebfa6cb4a"
+        },
+        {
+          "text": "，相除之後是 "
+        },
+        {
+          "value": "01a2b271-83ac-7346-9841-3c06dd7257af"
+        }
+      ]
+    }
+  ],
+  "title": "乘除之後的單位",
+  "when": [
+    {
+      "text": [
+        {
+          "text": "公式把兩個數值相加、相乘或相除"
+        }
+      ]
+    }
+  ]
+}

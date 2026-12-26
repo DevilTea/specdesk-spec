@@ -1,0 +1,52 @@
+{
+  "expression": {
+    "predicates": {
+      "01a2b271-8238-753a-9c03-10aa5d27ec67": {
+        "key": "comparisonHasAnswer",
+        "predicate": {
+          "args": [
+            {
+              "args": [
+                {
+                  "follow": [
+                    "01a2b271-7e9c-7780-8456-089ba102a285"
+                  ],
+                  "noun": "01a2b271-7cba-7739-a99c-b346f505a22e"
+                }
+              ],
+              "op": "isPresent"
+            },
+            {
+              "args": [
+                {
+                  "follow": [
+                    "01a2b271-7e9c-7781-830a-74f2e7988dbf"
+                  ],
+                  "noun": "01a2b271-7cba-7739-a99c-b346f505a22e"
+                }
+              ],
+              "op": "isPresent"
+            }
+          ],
+          "op": "all"
+        },
+        "title": "比較這兩個整數求得出值"
+      }
+    }
+  },
+  "id": "01a2b271-7cba-773a-a572-76c73af3ceeb",
+  "notes": "出處：11 §2「沒給的值」〔共識：D498 (1)〕〔推得：D498 (1)〕。例如到期日可以不填，Predicate 只寫「現在早於到期日」時，沒填的那一張求不出值；當成不成立的話，沒填的會默默變成過期。比兩筆 record 時，兩邊都沒有值的欄位算相同，見 Rule 01a2b262-d3c1-7213-918b-287aed8c8097。",
+  "parent": "01a2b271-7cba-7738-b528-eb62b9e22dd6",
+  "rank": "a0",
+  "statement": [
+    {
+      "text": "運算式直接拿沒有的值來算或比較時，求不出值，不會當成不成立或 "
+    },
+    {
+      "plain": "0"
+    },
+    {
+      "text": "。eq 的兩邊都沒有值時也求不出值，不算相同。"
+    }
+  ]
+}

@@ -1,0 +1,81 @@
+{
+  "definition": [
+    {
+      "text": "union、intersect、difference、subset 的兩邊，或 contains 的集合和值；或是公式宣告的集合和算出的集合。"
+    }
+  ],
+  "id": "01a2b271-7cba-7729-84a8-f26997626042",
+  "key": "setPairing",
+  "notes": "RFC 沒有寫的沒有列：不同 enum 名詞的兩個集合，和指到不同清單的兩個識別值集合。",
+  "title": "放在一起的兩個集合",
+  "type": {
+    "type": "enum",
+    "values": [
+      {
+        "id": "01a2b271-7e99-775b-a905-1da1dfff4391",
+        "title": "同一個 enum 名詞的值",
+        "value": "sameEnumNoun"
+      },
+      {
+        "id": "01a2b271-7e99-775c-b813-bb394255a56b",
+        "title": "都是文字",
+        "value": "texts"
+      },
+      {
+        "id": "01a2b271-7e99-775d-b8d4-0eb006ae4c45",
+        "title": "單位相同的整數",
+        "value": "integersSameUnit"
+      },
+      {
+        "id": "01a2b271-7e99-775e-8834-8aafcdd444cd",
+        "title": "單位不同的整數",
+        "value": "integersOtherUnit"
+      },
+      {
+        "id": "01a2b271-7e99-775f-b372-a750ecda3cfc",
+        "title": "有單位的整數，和不是空的整數字面值",
+        "value": "unitIntegersAndLiteral"
+      },
+      {
+        "id": "01a2b271-7e99-7760-9db9-e6d9d47cfe70",
+        "title": "有單位的整數，和空的字面值",
+        "value": "unitIntegersAndEmptyLiteral"
+      },
+      {
+        "id": "01a2b271-7e99-7761-afba-8e4bb31f2686",
+        "title": "文字和整數",
+        "value": "textAndInteger"
+      },
+      {
+        "id": "01a2b272-a9d2-7097-a8d3-88b2e5f55140",
+        "title": "同一份清單的識別值",
+        "value": "identitiesOfSameList"
+      },
+      {
+        "id": "01a2b271-7e99-7762-ac12-db7b8081a71e",
+        "title": "識別值，和識別欄位那種型別（文字或整數）的值",
+        "value": "identitiesAndItsFieldType"
+      },
+      {
+        "id": "01a2b271-7e99-7763-9c57-a0081d21e0c4",
+        "title": "識別欄位是 enum 的識別值，和字面值",
+        "value": "enumIdentitiesAndLiteral"
+      },
+      {
+        "id": "01a2b271-7e99-7764-91f3-3721ccdb58b5",
+        "title": "識別欄位是 enum 的識別值，和那個 enum 名詞的集合",
+        "value": "enumIdentitiesAndEnumNoun"
+      },
+      {
+        "id": "01a2b271-7e99-7765-b5f9-33cdf6c5d82b",
+        "title": "公式宣告成某份清單的識別值，值取自同一份清單的識別值集合",
+        "value": "declaredIdentitiesFromSameList"
+      },
+      {
+        "id": "01a2b271-7e99-7766-af9e-2c466fa33154",
+        "title": "公式宣告成某份清單的識別值，值取自文字的集合、字面值或另一份清單",
+        "value": "declaredIdentitiesFromElsewhere"
+      }
+    ]
+  }
+}

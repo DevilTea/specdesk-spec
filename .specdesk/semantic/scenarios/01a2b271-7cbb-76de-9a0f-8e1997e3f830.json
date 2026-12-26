@@ -1,0 +1,163 @@
+{
+  "demonstrates": [
+    "01a28416-f7d7-70e0-95b4-cb5e749c16ce"
+  ],
+  "examples": {
+    "expects": [
+      {
+        "id": "01a2b271-83ac-734c-af14-e51c956a76b8",
+        "source": {
+          "predicate": "01a2b271-8238-754c-a584-bdafa6fad035"
+        }
+      },
+      {
+        "id": "01a2b271-83ac-734d-9536-6ad7b1ef4f4e",
+        "source": {
+          "predicate": "01a2b271-8238-754d-99e7-aa509986db7f"
+        }
+      },
+      {
+        "id": "01a2b271-83ac-734e-a95c-905d162160a0",
+        "source": {
+          "predicate": "01a2b271-8238-754e-b6fb-6c6779c52936"
+        }
+      }
+    ],
+    "inputs": [
+      {
+        "id": "01a2b271-83ac-734b-9199-1da2dbe0a696",
+        "source": {
+          "noun": "01a2b271-7cba-774f-b7c9-e5fb71ca3f9d"
+        }
+      }
+    ],
+    "rows": [
+      {
+        "expect": {
+          "01a2b271-83ac-734c-af14-e51c956a76b8": true,
+          "01a2b271-83ac-734d-9536-6ad7b1ef4f4e": false,
+          "01a2b271-83ac-734e-a95c-905d162160a0": true
+        },
+        "id": "01a2b271-83ac-734f-818f-70cc6eb6afbe",
+        "source": "requirement",
+        "title": "兩邊都是 TWD",
+        "values": {
+          "01a2b271-83ac-734b-9199-1da2dbe0a696": {
+            "01a2b271-7e9e-735b-92ef-d78bec76d702": "0",
+            "01a2b271-7e9e-735c-98fd-e5b75152c2df": "0",
+            "01a2b271-7e9e-735d-b4d8-14dc80061582": "TWD",
+            "01a2b271-7e9e-735e-a030-0c11f80a06ca": "TWD"
+          }
+        }
+      },
+      {
+        "expect": {
+          "01a2b271-83ac-734c-af14-e51c956a76b8": false,
+          "01a2b271-83ac-734d-9536-6ad7b1ef4f4e": false
+        },
+        "id": "01a2b271-83ac-7350-8395-ffdbd9e09770",
+        "source": "requirement",
+        "title": "TWD 和 USD",
+        "values": {
+          "01a2b271-83ac-734b-9199-1da2dbe0a696": {
+            "01a2b271-7e9e-735b-92ef-d78bec76d702": "0",
+            "01a2b271-7e9e-735c-98fd-e5b75152c2df": "0",
+            "01a2b271-7e9e-735d-b4d8-14dc80061582": "TWD",
+            "01a2b271-7e9e-735e-a030-0c11f80a06ca": "USD"
+          }
+        }
+      },
+      {
+        "expect": {
+          "01a2b271-83ac-734c-af14-e51c956a76b8": false,
+          "01a2b271-83ac-734d-9536-6ad7b1ef4f4e": true,
+          "01a2b271-83ac-734e-a95c-905d162160a0": false
+        },
+        "id": "01a2b271-83ac-7351-922d-6538e2d20d85",
+        "source": "requirement",
+        "title": "TWD 和不帶幣別的數值",
+        "values": {
+          "01a2b271-83ac-734b-9199-1da2dbe0a696": {
+            "01a2b271-7e9e-735b-92ef-d78bec76d702": "0",
+            "01a2b271-7e9e-735c-98fd-e5b75152c2df": "0",
+            "01a2b271-7e9e-735d-b4d8-14dc80061582": "TWD"
+          }
+        }
+      },
+      {
+        "expect": {
+          "01a2b271-83ac-734c-af14-e51c956a76b8": false,
+          "01a2b271-83ac-734d-9536-6ad7b1ef4f4e": true
+        },
+        "id": "01a2b271-83ac-7352-bc2b-58476c00d039",
+        "source": "requirement",
+        "title": "不帶幣別的數值和 TWD",
+        "values": {
+          "01a2b271-83ac-734b-9199-1da2dbe0a696": {
+            "01a2b271-7e9e-735b-92ef-d78bec76d702": "0",
+            "01a2b271-7e9e-735c-98fd-e5b75152c2df": "0",
+            "01a2b271-7e9e-735e-a030-0c11f80a06ca": "TWD"
+          }
+        }
+      },
+      {
+        "expect": {
+          "01a2b271-83ac-734c-af14-e51c956a76b8": true,
+          "01a2b271-83ac-734d-9536-6ad7b1ef4f4e": true,
+          "01a2b271-83ac-734e-a95c-905d162160a0": false
+        },
+        "id": "01a2b271-83ac-7353-abe5-e76b1863564d",
+        "source": "derived",
+        "title": "兩邊都不帶幣別",
+        "values": {
+          "01a2b271-83ac-734b-9199-1da2dbe0a696": {
+            "01a2b271-7e9e-735b-92ef-d78bec76d702": "0",
+            "01a2b271-7e9e-735c-98fd-e5b75152c2df": "0"
+          }
+        }
+      }
+    ]
+  },
+  "given": [
+    {
+      "text": [
+        {
+          "text": "兩個數值的幣別在 "
+        },
+        {
+          "value": "01a2b271-83ac-734b-9199-1da2dbe0a696"
+        }
+      ]
+    }
+  ],
+  "id": "01a2b271-7cbb-76de-9a0f-8e1997e3f830",
+  "notes": "相除的期望值只寫在 RFC 說得出的列：同幣別抵銷；不同幣別相除、數值除以 money 沒有寫。",
+  "then": [
+    {
+      "text": [
+        {
+          "text": "可以相加："
+        },
+        {
+          "value": "01a2b271-83ac-734c-af14-e51c956a76b8"
+        },
+        {
+          "text": "；可以相乘："
+        },
+        {
+          "value": "01a2b271-83ac-734d-9536-6ad7b1ef4f4e"
+        }
+      ]
+    }
+  ],
+  "title": "幣別相同才能相加",
+  "when": [
+    {
+      "text": [
+        {
+          "text": "公式把兩個數值相加、相乘或相除"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,179 @@
+{
+  "decisionTable": {
+    "hitPolicy": "unique",
+    "id": "01a2b271-824a-74d3-885d-b6beda2af0ca",
+    "inputs": [
+      {
+        "id": "01a2b271-824a-74d4-a754-531ca281ffe2",
+        "source": {
+          "noun": "01a2b271-7cba-7746-b47c-26bb7aa9d635"
+        }
+      },
+      {
+        "id": "01a2b271-824a-74d5-a8f5-a4c8308d3e3c",
+        "source": {
+          "noun": "01a2b271-7cba-7747-a1b9-6b2bbfe4bf10"
+        }
+      }
+    ],
+    "key": "absentValueUse",
+    "outputs": [
+      {
+        "id": "01a2b271-824a-74d6-ac9f-79ae36764c80",
+        "key": "result",
+        "title": "結果",
+        "type": {
+          "type": "enum",
+          "values": [
+            {
+              "id": "01a2b271-824a-74d7-acc5-da7cf0b5642a",
+              "title": "可以",
+              "value": "fine"
+            },
+            {
+              "id": "01a2b271-824b-7032-a960-bcae5f84e156",
+              "title": "未完成",
+              "value": "unfinished"
+            },
+            {
+              "id": "01a2b271-824b-7033-96a2-196db39df8b7",
+              "title": "型別錯誤",
+              "value": "typeError"
+            }
+          ]
+        }
+      }
+    ],
+    "rules": [
+      {
+        "id": "01a2b271-824b-7034-95f3-01c4adbd9c50",
+        "key": "given",
+        "then": {
+          "01a2b271-824a-74d6-ac9f-79ae36764c80": "01a2b271-824a-74d7-acc5-da7cf0b5642a"
+        },
+        "when": {
+          "01a2b271-824a-74d4-a754-531ca281ffe2": "01a2b271-7e9d-7061-98ba-60eeaad5b21d"
+        }
+      },
+      {
+        "id": "01a2b271-824b-7035-b689-88640083de17",
+        "key": "optional",
+        "then": {
+          "01a2b271-824a-74d6-ac9f-79ae36764c80": "01a2b271-824a-74d7-acc5-da7cf0b5642a"
+        },
+        "when": {
+          "01a2b271-824a-74d4-a754-531ca281ffe2": [
+            "01a2b271-7e9d-7062-b153-e9ccd4ba34f5",
+            "01a2b271-7e9d-7063-8782-e65af2cfaf5d"
+          ],
+          "01a2b271-824a-74d5-a8f5-a4c8308d3e3c": "01a2b271-7e9d-7065-9dd9-801c1cbeccdf"
+        }
+      },
+      {
+        "id": "01a2b271-824b-7036-b809-80ee3b127bc2",
+        "key": "maybeAbsent",
+        "then": {
+          "01a2b271-824a-74d6-ac9f-79ae36764c80": "01a2b271-824b-7032-a960-bcae5f84e156"
+        },
+        "when": {
+          "01a2b271-824a-74d4-a754-531ca281ffe2": "01a2b271-7e9d-7062-b153-e9ccd4ba34f5",
+          "01a2b271-824a-74d5-a8f5-a4c8308d3e3c": [
+            "01a2b271-7e9d-7064-b55b-d7de39013c13",
+            "01a2b271-7e9d-7066-a6fb-bf008e48b946"
+          ]
+        },
+        "why": [
+          {
+            "text": "作者還沒有說沒有值時怎麼辦，和除以 0 一樣。"
+          }
+        ]
+      },
+      {
+        "id": "01a2b271-824b-7037-b26d-d6e7bfedd21f",
+        "key": "neverGiven",
+        "then": {
+          "01a2b271-824a-74d6-ac9f-79ae36764c80": "01a2b271-824b-7033-96a2-196db39df8b7"
+        },
+        "when": {
+          "01a2b271-824a-74d4-a754-531ca281ffe2": "01a2b271-7e9d-7063-8782-e65af2cfaf5d",
+          "01a2b271-824a-74d5-a8f5-a4c8308d3e3c": [
+            "01a2b271-7e9d-7064-b55b-d7de39013c13",
+            "01a2b271-7e9d-7066-a6fb-bf008e48b946"
+          ]
+        },
+        "why": [
+          {
+            "text": "不論什麼輸入都求不出值，是寫錯。"
+          }
+        ]
+      }
+    ],
+    "title": "沒有值的運算式放在哪裡"
+  },
+  "expression": {
+    "formulas": {
+      "01a2b271-8238-7547-b5c3-8e6a1b3c3893": {
+        "expression": {
+          "condition": {
+            "args": [
+              {
+                "args": [
+                  {
+                    "follow": [
+                      "01a2b271-7e9c-7780-8456-089ba102a285"
+                    ],
+                    "noun": "01a2b271-7cba-7739-a99c-b346f505a22e"
+                  }
+                ],
+                "op": "isPresent"
+              },
+              {
+                "args": [
+                  {
+                    "follow": [
+                      "01a2b271-7e9c-7780-8456-089ba102a285"
+                    ],
+                    "noun": "01a2b271-7cba-7739-a99c-b346f505a22e"
+                  },
+                  {
+                    "literal": {
+                      "type": "integer",
+                      "value": "0"
+                    }
+                  }
+                ],
+                "op": "gt"
+              }
+            ],
+            "op": "all"
+          },
+          "else": {
+            "absent": true
+          },
+          "op": "if",
+          "then": {
+            "follow": [
+              "01a2b271-7e9c-7780-8456-089ba102a285"
+            ],
+            "noun": "01a2b271-7cba-7739-a99c-b346f505a22e"
+          }
+        },
+        "key": "positiveNumber",
+        "title": "大於 0 的整數，不是就沒有值",
+        "type": {
+          "optional": true,
+          "type": "integer"
+        }
+      }
+    }
+  },
+  "id": "01a2b271-7cba-7748-9747-99fa8b0a0a5b",
+  "notes": "出處：11 §2「沒給的值」的提醒和寫法〔推得：D472、D498 (1)〕。前面問過有沒有值，走到這裡就一定有值。",
+  "parent": "01a2b271-7cba-7738-b528-eb62b9e22dd6",
+  "rank": "a6",
+  "statement": [
+    {
+      "text": "有的輸入沒有值的運算式，拿來比較、計算，或放進一定要有值的位置時，是未完成。一定沒有值的（寫成 { absent: true }）放在這些地方是型別錯誤。可以沒有值的位置兩種都收。"
+    }
+  ]
+}

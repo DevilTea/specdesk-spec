@@ -1,0 +1,36 @@
+{
+  "definition": [
+    {
+      "text": "四則運算左邊的值是哪一種。"
+    }
+  ],
+  "id": "01a2b271-7cba-771f-bc31-048e00802490",
+  "key": "leftTimeOperand",
+  "notes": "這裡的數值是 integer 和 decimal。money 和期間能不能乘除，RFC 沒有寫。",
+  "title": "運算的左邊",
+  "type": {
+    "type": "enum",
+    "values": [
+      {
+        "id": "01a2b271-7dc6-74b1-978b-3b43e807ad01",
+        "title": "時間點",
+        "value": "instant"
+      },
+      {
+        "id": "01a2b271-7dc6-74b2-abd0-297bda77f1ce",
+        "title": "期間",
+        "value": "duration"
+      },
+      {
+        "id": "01a2b271-7dc6-74b3-a502-652649aa3449",
+        "title": "沒有單位的數值",
+        "value": "plainNumber"
+      },
+      {
+        "id": "01a2b271-7dc7-7203-b00c-903ee1e11ebf",
+        "title": "有單位的數值",
+        "value": "numberWithUnit"
+      }
+    ]
+  }
+}

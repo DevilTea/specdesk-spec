@@ -1,0 +1,50 @@
+{
+  "expression": {
+    "predicates": {
+      "01a2b271-8238-7533-acea-dfae76dba16e": {
+        "key": "unionFitsMaxItems",
+        "predicate": {
+          "args": [
+            {
+              "arg": {
+                "args": [
+                  {
+                    "follow": [
+                      "01a2b284-5845-775b-b5ce-5727a5c04ecc"
+                    ],
+                    "noun": "01a2b284-51bf-7121-b30a-616c77b28d84"
+                  },
+                  {
+                    "follow": [
+                      "01a2b284-5845-775c-b566-cd6e58bf6fd1"
+                    ],
+                    "noun": "01a2b284-51bf-7121-b30a-616c77b28d84"
+                  }
+                ],
+                "op": "union"
+              },
+              "op": "count"
+            },
+            {
+              "follow": [
+                "01a2b284-5845-775d-9e0d-b91263c44681"
+              ],
+              "noun": "01a2b284-51bf-7121-b30a-616c77b28d84"
+            }
+          ],
+          "op": "lte"
+        },
+        "title": "聯集的個數沒有超過宣告的上限"
+      }
+    }
+  },
+  "id": "01a2b271-7cba-772d-a302-582407f3a0fd",
+  "notes": "出處：11 §2〔共識：D514〕、〔推得：D472、D484、D497〕、〔共識：D484 (3)〕（maxLength）；已知矛盾見 Rule 01a28465-18fb-7165-b62b-f809a6666a63。只檢查集合的個數：算文字長度、逐一問集合裡的值還沒有寫法，公式的型別也不能拿名詞當上限。",
+  "parent": "01a2b271-7cba-771c-b52a-5df8e9482f64",
+  "rank": "a8",
+  "statement": [
+    {
+      "text": "公式算出的文字超過宣告的 maxLength 或不符合 pattern，或算出的集合有值放不進元素的範圍、個數超過 maxItems 時，這個公式求不出值，和算出超出範圍的數值一樣是已知矛盾。"
+    }
+  ]
+}

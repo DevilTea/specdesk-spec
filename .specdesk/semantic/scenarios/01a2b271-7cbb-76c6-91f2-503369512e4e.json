@@ -1,0 +1,69 @@
+{
+  "demonstrates": [
+    "01a2b271-7cba-772c-82aa-af1c48fb190d"
+  ],
+  "given": [
+    {
+      "text": [
+        {
+          "text": "enum 名詞 permission 有 READ、WRITE"
+        }
+      ]
+    }
+  ],
+  "id": "01a2b271-7cbb-76c6-91f2-503369512e4e",
+  "then": [
+    {
+      "text": [
+        {
+          "text": "第一個是 enum 值的集合"
+        }
+      ]
+    },
+    {
+      "text": [
+        {
+          "text": "第二個是文字的集合，第三個是整數的集合"
+        }
+      ]
+    },
+    {
+      "text": [
+        {
+          "text": "第四個寫入拒絕：整數的值不能有小數"
+        }
+      ]
+    }
+  ],
+  "title": "集合的字面值怎麼寫",
+  "when": [
+    {
+      "text": [
+        {
+          "text": "Agent 寫字面值 { type: set, values: [READ] }"
+        }
+      ]
+    },
+    {
+      "text": [
+        {
+          "text": "Agent 寫字面值 { type: set, of: text, values: [urgent] }"
+        }
+      ]
+    },
+    {
+      "text": [
+        {
+          "text": "Agent 寫字面值 { type: set, of: integer, values: [80, 443] }，每個值是字串"
+        }
+      ]
+    },
+    {
+      "text": [
+        {
+          "text": "Agent 寫字面值 { type: set, of: integer, values: [1.5] }"
+        }
+      ]
+    }
+  ]
+}

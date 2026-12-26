@@ -1,0 +1,47 @@
+{
+  "expression": {
+    "predicates": {
+      "01a2b271-8238-7536-989e-5868c680abdb": {
+        "key": "textIsKey",
+        "predicate": {
+          "args": [
+            {
+              "follow": [
+                "01a2b271-7e9a-70bb-b2d0-49a34259bc6f"
+              ],
+              "noun": "01a2b271-7cba-7731-a089-4ba80a952e2c"
+            }
+          ],
+          "op": "matches",
+          "pattern": "[a-z][A-Za-z0-9]*"
+        },
+        "title": "小寫字母開頭，後面只有英文字母和數字"
+      },
+      "01a2b271-8238-7537-855e-9ac5c42a9f69": {
+        "key": "textIsNotBlank",
+        "predicate": {
+          "args": [
+            {
+              "follow": [
+                "01a2b271-7e9a-70bb-b2d0-49a34259bc6f"
+              ],
+              "noun": "01a2b271-7cba-7731-a089-4ba80a952e2c"
+            }
+          ],
+          "op": "matches",
+          "pattern": ".*\\S.*"
+        },
+        "title": "至少有一個不是空白的字元"
+      }
+    }
+  },
+  "id": "01a2b271-7cba-7733-b418-d913e8a7ead7",
+  "notes": "出處：11 §2「文字的樣式、不分大小寫和先後」〔推得：D497〕，兩個樣式是 RFC 的例子。樣式收哪些寫法和型別的 pattern 相同，見 Rule 01a2b21d-76e9-730f-818e-aa2ab880c12c。",
+  "parent": "01a2b271-7cba-771c-b52a-5df8e9482f64",
+  "rank": "aB",
+  "statement": [
+    {
+      "text": "Predicate 的 matches 問整段文字符不符合樣式，不是其中一段符合就好。"
+    }
+  ]
+}

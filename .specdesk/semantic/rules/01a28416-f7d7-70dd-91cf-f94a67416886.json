@@ -1,6 +1,81 @@
 {
+  "expression": {
+    "formulas": {
+      "01a2b271-8238-7549-b0ea-a095d68604a3": {
+        "expression": {
+          "args": [
+            {
+              "follow": [
+                "01a2b271-7e9e-735b-92ef-d78bec76d702"
+              ],
+              "noun": "01a2b271-7cba-774f-b7c9-e5fb71ca3f9d"
+            },
+            {
+              "follow": [
+                "01a2b271-7e9e-735c-98fd-e5b75152c2df"
+              ],
+              "noun": "01a2b271-7cba-774f-b7c9-e5fb71ca3f9d"
+            }
+          ],
+          "op": "add"
+        },
+        "key": "productExponent",
+        "title": "相乘之後的指數",
+        "type": {
+          "type": "integer"
+        }
+      },
+      "01a2b271-8238-754a-b85f-db9366f4ee8e": {
+        "expression": {
+          "args": [
+            {
+              "follow": [
+                "01a2b271-7e9e-735b-92ef-d78bec76d702"
+              ],
+              "noun": "01a2b271-7cba-774f-b7c9-e5fb71ca3f9d"
+            },
+            {
+              "follow": [
+                "01a2b271-7e9e-735c-98fd-e5b75152c2df"
+              ],
+              "noun": "01a2b271-7cba-774f-b7c9-e5fb71ca3f9d"
+            }
+          ],
+          "op": "sub"
+        },
+        "key": "quotientExponent",
+        "title": "相除之後的指數",
+        "type": {
+          "type": "integer"
+        }
+      }
+    },
+    "predicates": {
+      "01a2b271-8238-754b-bb0c-b7950f214647": {
+        "key": "unitExponentsAgree",
+        "predicate": {
+          "args": [
+            {
+              "follow": [
+                "01a2b271-7e9e-735b-92ef-d78bec76d702"
+              ],
+              "noun": "01a2b271-7cba-774f-b7c9-e5fb71ca3f9d"
+            },
+            {
+              "follow": [
+                "01a2b271-7e9e-735c-98fd-e5b75152c2df"
+              ],
+              "noun": "01a2b271-7cba-774f-b7c9-e5fb71ca3f9d"
+            }
+          ],
+          "op": "eq"
+        },
+        "title": "兩邊那個單位的指數相同"
+      }
+    }
+  },
   "id": "01a28416-f7d7-70dd-91cf-f94a67416886",
-  "notes": "出處：11 §2「單位」〔共識：D359〕和「其他運算」〔推得：D359〕。例如 parcelWeight × feePerKg 的結果是 TWD。單位只是型別檢查，值照舊是精確的十進位。",
+  "notes": "出處：11 §2「單位」〔共識：D359〕和「其他運算」〔推得：D359〕。例如 parcelWeight × feePerKg 的結果是 TWD。單位只是型別檢查，值照舊是精確的十進位。 公式和 Predicate 看一個單位名稱：每一個名稱的指數都相同，才是同單位。round 和 sum 保留單位沒有檢查。",
   "parent": "01a28416-f7d6-7359-8f52-696598ae82f9",
   "rank": "aF",
   "statement": [

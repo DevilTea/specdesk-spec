@@ -1,0 +1,67 @@
+{
+  "definition": [
+    {
+      "text": "時間運算的運算元：開始和結束的時間點、兩個期間，和一個沒有單位的倍數。"
+    }
+  ],
+  "id": "01a2b271-7cba-771d-9ae4-0c6e80144d13",
+  "key": "timeOperands",
+  "notes": "範圍只是讓例子和檢查的結果落在寫得出來的時間裡，除數不是 0；不是 RFC 的限制。",
+  "title": "運算的時間點和期間",
+  "type": {
+    "fields": [
+      {
+        "id": "01a2b271-7dc6-74a8-b045-97d48384e6de",
+        "key": "start",
+        "title": "開始的時間點",
+        "type": {
+          "max": "2100-01-01T00:00:00Z",
+          "min": "2000-01-01T00:00:00Z",
+          "type": "instant"
+        }
+      },
+      {
+        "id": "01a2b271-7dc6-74a9-a9e8-7b0681cdef8d",
+        "key": "end",
+        "title": "結束或到期的時間點",
+        "type": {
+          "max": "2100-01-01T00:00:00Z",
+          "min": "2000-01-01T00:00:00Z",
+          "type": "instant"
+        }
+      },
+      {
+        "id": "01a2b271-7dc6-74aa-b2b2-a677bcd3d4b5",
+        "key": "span",
+        "title": "期間",
+        "type": {
+          "max": "P3650D",
+          "min": "-P3650D",
+          "type": "duration"
+        }
+      },
+      {
+        "id": "01a2b271-7dc6-74ab-bffc-a934367ed554",
+        "key": "otherSpan",
+        "title": "另一個期間，大於 0",
+        "type": {
+          "max": "P3650D",
+          "min": "PT1S",
+          "type": "duration"
+        }
+      },
+      {
+        "id": "01a2b271-7dc6-74ac-80dc-43e4b821813e",
+        "key": "factor",
+        "title": "沒有單位的倍數，大於 0",
+        "type": {
+          "max": "100",
+          "min": "0.1",
+          "scale": 1,
+          "type": "decimal"
+        }
+      }
+    ],
+    "type": "record"
+  }
+}

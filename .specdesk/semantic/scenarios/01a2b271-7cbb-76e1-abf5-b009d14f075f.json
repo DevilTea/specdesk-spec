@@ -1,0 +1,97 @@
+{
+  "demonstrates": [
+    "01a2b21d-76e9-7309-ad09-01f080f7db77"
+  ],
+  "examples": {
+    "expects": [
+      {
+        "id": "01a2b271-83ac-7368-bf51-4ed0d3e9cbd5",
+        "source": {
+          "predicate": "01a2b271-8238-7552-a7e3-bbd3f725a62d"
+        }
+      }
+    ],
+    "inputs": [
+      {
+        "id": "01a2b271-83ac-7367-ad97-d45da90011b6",
+        "source": {
+          "noun": "01a2b271-7cba-771d-9ae4-0c6e80144d13"
+        }
+      }
+    ],
+    "rows": [
+      {
+        "expect": {
+          "01a2b271-83ac-7368-bf51-4ed0d3e9cbd5": true
+        },
+        "id": "01a2b271-83ac-7369-a381-deaeae00b761",
+        "source": "requirement",
+        "title": "P1D 和 PT24H",
+        "values": {
+          "01a2b271-83ac-7367-ad97-d45da90011b6": {
+            "01a2b271-7dc6-74a8-b045-97d48384e6de": "2026-01-01T00:00:00Z",
+            "01a2b271-7dc6-74a9-a9e8-7b0681cdef8d": "2026-01-01T00:00:00Z",
+            "01a2b271-7dc6-74aa-b2b2-a677bcd3d4b5": "P1D",
+            "01a2b271-7dc6-74ab-bffc-a934367ed554": "PT24H",
+            "01a2b271-7dc6-74ac-80dc-43e4b821813e": "1"
+          }
+        }
+      },
+      {
+        "expect": {
+          "01a2b271-83ac-7368-bf51-4ed0d3e9cbd5": false
+        },
+        "id": "01a2b271-83ac-736a-8757-fdb52a255d4c",
+        "source": "derived",
+        "title": "P1D 和 PT23H59M59S",
+        "values": {
+          "01a2b271-83ac-7367-ad97-d45da90011b6": {
+            "01a2b271-7dc6-74a8-b045-97d48384e6de": "2026-01-01T00:00:00Z",
+            "01a2b271-7dc6-74a9-a9e8-7b0681cdef8d": "2026-01-01T00:00:00Z",
+            "01a2b271-7dc6-74aa-b2b2-a677bcd3d4b5": "P1D",
+            "01a2b271-7dc6-74ab-bffc-a934367ed554": "PT23H59M59S",
+            "01a2b271-7dc6-74ac-80dc-43e4b821813e": "1"
+          }
+        }
+      }
+    ]
+  },
+  "given": [
+    {
+      "text": [
+        {
+          "text": "兩個期間是 "
+        },
+        {
+          "value": "01a2b271-83ac-7367-ad97-d45da90011b6"
+        },
+        {
+          "text": " 的 span 和 otherSpan"
+        }
+      ]
+    }
+  ],
+  "id": "01a2b271-7cbb-76e1-abf5-b009d14f075f",
+  "then": [
+    {
+      "text": [
+        {
+          "text": "相等："
+        },
+        {
+          "value": "01a2b271-83ac-7368-bf51-4ed0d3e9cbd5"
+        }
+      ]
+    }
+  ],
+  "title": "寫法不同、一樣長的期間相等",
+  "when": [
+    {
+      "text": [
+        {
+          "text": "Predicate 用 eq 比這兩個期間"
+        }
+      ]
+    }
+  ]
+}

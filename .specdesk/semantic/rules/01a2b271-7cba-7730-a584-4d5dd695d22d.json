@@ -1,0 +1,83 @@
+{
+  "decisionTable": {
+    "hitPolicy": "unique",
+    "id": "01a2b271-824a-74bb-91a9-762019ea75f3",
+    "inputs": [
+      {
+        "id": "01a2b271-824a-74bc-bf16-b0281f8830c4",
+        "source": {
+          "noun": "01a2b271-7cba-772e-85b2-5318fd9dcb70"
+        }
+      },
+      {
+        "id": "01a2b271-824a-74bd-ae42-79df0265033f",
+        "source": {
+          "noun": "01a2b271-7cba-772f-9859-0b0b6a7887db"
+        }
+      }
+    ],
+    "key": "textAndSetComparison",
+    "outputs": [
+      {
+        "id": "01a2b271-824a-74be-97d3-d81dc87dde8e",
+        "key": "allowed",
+        "title": "可以",
+        "type": {
+          "type": "boolean"
+        }
+      }
+    ],
+    "rules": [
+      {
+        "id": "01a2b271-824a-74bf-bbea-965d9bbf40a7",
+        "key": "text",
+        "then": {
+          "01a2b271-824a-74be-97d3-d81dc87dde8e": true
+        },
+        "when": {
+          "01a2b271-824a-74bc-bf16-b0281f8830c4": "01a2b271-7e9a-70b6-970e-7d93f8bcb7f5",
+          "01a2b271-824a-74bd-ae42-79df0265033f": [
+            "01a2b271-7e9a-70b8-b803-9b9d66abb0d3",
+            "01a2b271-7e9a-70b9-9a92-fd44098a10fe"
+          ]
+        }
+      },
+      {
+        "id": "01a2b271-824a-74c0-a41d-26ca17209b25",
+        "key": "textIn",
+        "then": {
+          "01a2b271-824a-74be-97d3-d81dc87dde8e": false
+        },
+        "when": {
+          "01a2b271-824a-74bc-bf16-b0281f8830c4": "01a2b271-7e9a-70b6-970e-7d93f8bcb7f5",
+          "01a2b271-824a-74bd-ae42-79df0265033f": "01a2b271-7e9a-70ba-82dd-96231ede293b"
+        }
+      },
+      {
+        "id": "01a2b271-824a-74c1-9397-908835a47d5e",
+        "key": "set",
+        "then": {
+          "01a2b271-824a-74be-97d3-d81dc87dde8e": false
+        },
+        "when": {
+          "01a2b271-824a-74bc-bf16-b0281f8830c4": "01a2b271-7e9a-70b7-bc91-b09304719aaf"
+        },
+        "why": [
+          {
+            "text": "用 contains、subset 和 isEmpty。"
+          }
+        ]
+      }
+    ],
+    "title": "文字和集合能用哪些比較"
+  },
+  "id": "01a2b271-7cba-7730-a584-4d5dd695d22d",
+  "notes": "出處：11 §2「文字的樣式、不分大小寫和先後」〔推得：D497〕（先後），D467 (1)、D484（in 不收文字，集合不能用 eq、neq、in）〔推得〕。集合不能比先後，是照 D466 列的運算推得。record 只能用哪些比較見 Rule 01a2b262-d3c1-7214-a29a-cfd7d6ab0113；record 或清單裡的欄位跟著整筆比時不受這裡限制。",
+  "parent": "01a2b271-7cba-771c-b52a-5df8e9482f64",
+  "rank": "a9",
+  "statement": [
+    {
+      "text": "文字可以用 eq、neq 比相不相同，也可以用 gt、gte、lt、lte 比先後，不能用 in。集合不能用 eq、neq、in 比，也不能比先後，要用 contains、subset 和 isEmpty。用錯是型別錯誤。"
+    }
+  ]
+}

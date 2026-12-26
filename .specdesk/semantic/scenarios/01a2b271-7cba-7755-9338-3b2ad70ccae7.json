@@ -1,0 +1,126 @@
+{
+  "demonstrates": [
+    "01a2b271-7cba-7723-9930-e0cfbab9b1cd"
+  ],
+  "examples": {
+    "expects": [
+      {
+        "id": "01a2b271-83aa-75b0-98df-94ebf9d99770",
+        "source": {
+          "predicate": "01a2b271-8238-7526-925a-ef3a2a8fb80a"
+        }
+      }
+    ],
+    "inputs": [
+      {
+        "id": "01a2b271-83aa-75ae-9097-9e84476f944d",
+        "source": {
+          "noun": "01a2b1cc-9914-71f8-92b0-bc9b59149f0b"
+        }
+      },
+      {
+        "id": "01a2b271-83aa-75af-ad13-2fd5a48d7f55",
+        "source": {
+          "noun": "01a2b271-7cba-771d-9ae4-0c6e80144d13"
+        }
+      }
+    ],
+    "rows": [
+      {
+        "expect": {
+          "01a2b271-83aa-75b0-98df-94ebf9d99770": false
+        },
+        "id": "01a2b271-83aa-75b1-b54f-1838ffee431b",
+        "source": "requirement",
+        "title": "早一秒",
+        "values": {
+          "01a2b271-83aa-75ae-9097-9e84476f944d": "2026-03-01T11:59:59Z",
+          "01a2b271-83aa-75af-ad13-2fd5a48d7f55": {
+            "01a2b271-7dc6-74a8-b045-97d48384e6de": "2026-01-01T00:00:00Z",
+            "01a2b271-7dc6-74a9-a9e8-7b0681cdef8d": "2026-03-01T12:00:00Z",
+            "01a2b271-7dc6-74aa-b2b2-a677bcd3d4b5": "PT0S",
+            "01a2b271-7dc6-74ab-bffc-a934367ed554": "PT1S",
+            "01a2b271-7dc6-74ac-80dc-43e4b821813e": "1"
+          }
+        }
+      },
+      {
+        "expect": {
+          "01a2b271-83aa-75b0-98df-94ebf9d99770": true
+        },
+        "id": "01a2b271-83aa-75b2-b24c-0cb37db05cd1",
+        "source": "requirement",
+        "title": "剛好到期",
+        "values": {
+          "01a2b271-83aa-75ae-9097-9e84476f944d": "2026-03-01T12:00:00Z",
+          "01a2b271-83aa-75af-ad13-2fd5a48d7f55": {
+            "01a2b271-7dc6-74a8-b045-97d48384e6de": "2026-01-01T00:00:00Z",
+            "01a2b271-7dc6-74a9-a9e8-7b0681cdef8d": "2026-03-01T12:00:00Z",
+            "01a2b271-7dc6-74aa-b2b2-a677bcd3d4b5": "PT0S",
+            "01a2b271-7dc6-74ab-bffc-a934367ed554": "PT1S",
+            "01a2b271-7dc6-74ac-80dc-43e4b821813e": "1"
+          }
+        }
+      },
+      {
+        "expect": {
+          "01a2b271-83aa-75b0-98df-94ebf9d99770": true
+        },
+        "id": "01a2b271-83aa-75b3-be4f-123f7abba1d4",
+        "source": "requirement",
+        "title": "晚一秒",
+        "values": {
+          "01a2b271-83aa-75ae-9097-9e84476f944d": "2026-03-01T12:00:01Z",
+          "01a2b271-83aa-75af-ad13-2fd5a48d7f55": {
+            "01a2b271-7dc6-74a8-b045-97d48384e6de": "2026-01-01T00:00:00Z",
+            "01a2b271-7dc6-74a9-a9e8-7b0681cdef8d": "2026-03-01T12:00:00Z",
+            "01a2b271-7dc6-74aa-b2b2-a677bcd3d4b5": "PT0S",
+            "01a2b271-7dc6-74ab-bffc-a934367ed554": "PT1S",
+            "01a2b271-7dc6-74ac-80dc-43e4b821813e": "1"
+          }
+        }
+      }
+    ]
+  },
+  "given": [
+    {
+      "text": [
+        {
+          "text": "現在是 "
+        },
+        {
+          "value": "01a2b271-83aa-75ae-9097-9e84476f944d"
+        }
+      ]
+    }
+  ],
+  "id": "01a2b271-7cba-7755-9338-3b2ad70ccae7",
+  "then": [
+    {
+      "text": [
+        {
+          "text": "已到期："
+        },
+        {
+          "value": "01a2b271-83aa-75b0-98df-94ebf9d99770"
+        }
+      ]
+    }
+  ],
+  "title": "到期的那一刻",
+  "when": [
+    {
+      "text": [
+        {
+          "text": "到期的時間在 "
+        },
+        {
+          "value": "01a2b271-83aa-75af-ad13-2fd5a48d7f55"
+        },
+        {
+          "text": " 的 end，Predicate 判斷到期了沒有"
+        }
+      ]
+    }
+  ]
+}

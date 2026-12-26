@@ -1,0 +1,40 @@
+{
+  "definition": [
+    {
+      "text": "檢查一個定義時，它在哪裡讀到沒有的值。"
+    }
+  ],
+  "id": "01a2b271-7cba-774c-a70f-a366a9be6c52",
+  "key": "absentReadSource",
+  "title": "從哪裡讀到沒有的值",
+  "type": {
+    "type": "enum",
+    "values": [
+      {
+        "id": "01a2b271-7e9e-7356-81ea-bd148703b8c8",
+        "title": "自己直接讀到",
+        "value": "ownRead"
+      },
+      {
+        "id": "01a2b271-7e9e-7357-86b5-02de94f68837",
+        "title": "自己直接讀到，引用的定義也讀到而且自己也報",
+        "value": "ownAndReference"
+      },
+      {
+        "id": "01a2b271-7e9e-7358-8c2d-669d3842dcba",
+        "title": "只經過引用的定義讀到，那個定義自己也報",
+        "value": "reportedByReference"
+      },
+      {
+        "id": "01a2b271-7e9e-7359-905f-89eec9c17292",
+        "title": "引用的定義先問過有沒有值，自己因此讀不到",
+        "value": "guardedByReference"
+      },
+      {
+        "id": "01a2b271-7e9e-735a-840e-812927c7d69e",
+        "title": "effect 只在沒有確定選到它的結果的輸入才會讀到",
+        "value": "otherOutcomeOnly"
+      }
+    ]
+  }
+}

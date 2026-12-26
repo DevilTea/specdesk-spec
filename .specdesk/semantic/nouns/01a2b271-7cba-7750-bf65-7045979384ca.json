@@ -1,0 +1,56 @@
+{
+  "definition": [
+    {
+      "text": "比較的一邊可能的幾支，和另一邊的值。"
+    }
+  ],
+  "id": "01a2b271-7cba-7750-bf65-7045979384ca",
+  "key": "enumComparison",
+  "notes": "值寫成「名詞.值」，因為不同名詞的 enum 值是不同的元素（D358）。",
+  "title": "enum 的比較",
+  "type": {
+    "fields": [
+      {
+        "id": "01a2b271-7e9e-735f-8b71-1c90c30c7abe",
+        "key": "branches",
+        "title": "一邊的每一支：if 的兩支、coalesce 的每個運算元；不是這兩種就只有一支",
+        "type": {
+          "fields": [
+            {
+              "id": "01a2b271-7e9e-7360-aac2-c45dfde0eee9",
+              "key": "values",
+              "title": "這一支可能的值",
+              "type": {
+                "of": {
+                  "type": "text"
+                },
+                "type": "set"
+              }
+            },
+            {
+              "id": "01a2b271-7e9e-7361-8e52-1c70ef976757",
+              "key": "isReplacement",
+              "title": "是 coalesce 的替代值",
+              "type": {
+                "type": "boolean"
+              }
+            }
+          ],
+          "type": "list"
+        }
+      },
+      {
+        "id": "01a2b271-7e9e-7362-8b11-b84d94e48a97",
+        "key": "other",
+        "title": "另一邊可能的值",
+        "type": {
+          "of": {
+            "type": "text"
+          },
+          "type": "set"
+        }
+      }
+    ],
+    "type": "record"
+  }
+}

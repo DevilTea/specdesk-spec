@@ -1,0 +1,165 @@
+{
+  "demonstrates": [
+    "01a2b271-7cba-7733-b418-d913e8a7ead7"
+  ],
+  "examples": {
+    "expects": [
+      {
+        "id": "01a2b271-83ab-77f3-a22e-7a8c589998a9",
+        "source": {
+          "predicate": "01a2b271-8238-7536-989e-5868c680abdb"
+        }
+      },
+      {
+        "id": "01a2b271-83ab-77f4-a0c5-e58b5c7b23e4",
+        "source": {
+          "predicate": "01a2b271-8238-7537-855e-9ac5c42a9f69"
+        }
+      }
+    ],
+    "inputs": [
+      {
+        "id": "01a2b271-83ab-77f2-94b7-25157b1517e6",
+        "source": {
+          "noun": "01a2b271-7cba-7731-a089-4ba80a952e2c"
+        }
+      }
+    ],
+    "rows": [
+      {
+        "expect": {
+          "01a2b271-83ab-77f3-a22e-7a8c589998a9": true,
+          "01a2b271-83ab-77f4-a0c5-e58b5c7b23e4": true
+        },
+        "id": "01a2b271-83ab-77f5-b436-618f508c78e5",
+        "source": "requirement",
+        "title": "小寫開頭的英數字",
+        "values": {
+          "01a2b271-83ab-77f2-94b7-25157b1517e6": {
+            "01a2b271-7e9a-70bb-b2d0-49a34259bc6f": "orderId",
+            "01a2b271-7e9a-70bc-8e8f-86cb0b20b9b0": ""
+          }
+        }
+      },
+      {
+        "expect": {
+          "01a2b271-83ab-77f3-a22e-7a8c589998a9": false,
+          "01a2b271-83ab-77f4-a0c5-e58b5c7b23e4": true
+        },
+        "id": "01a2b271-83ab-77f6-b079-e83b0e480ba6",
+        "source": "requirement",
+        "title": "大寫開頭",
+        "values": {
+          "01a2b271-83ab-77f2-94b7-25157b1517e6": {
+            "01a2b271-7e9a-70bb-b2d0-49a34259bc6f": "OrderId",
+            "01a2b271-7e9a-70bc-8e8f-86cb0b20b9b0": ""
+          }
+        }
+      },
+      {
+        "expect": {
+          "01a2b271-83ab-77f3-a22e-7a8c589998a9": false,
+          "01a2b271-83ab-77f4-a0c5-e58b5c7b23e4": true
+        },
+        "id": "01a2b271-83ab-77f7-86d9-04ef0894eb1c",
+        "source": "requirement",
+        "title": "中間有連字號，只有前面一段符合",
+        "values": {
+          "01a2b271-83ab-77f2-94b7-25157b1517e6": {
+            "01a2b271-7e9a-70bb-b2d0-49a34259bc6f": "order-id",
+            "01a2b271-7e9a-70bc-8e8f-86cb0b20b9b0": ""
+          }
+        }
+      },
+      {
+        "expect": {
+          "01a2b271-83ab-77f3-a22e-7a8c589998a9": false,
+          "01a2b271-83ab-77f4-a0c5-e58b5c7b23e4": false
+        },
+        "id": "01a2b271-83ab-77f8-b38e-a1f3607396ca",
+        "source": "requirement",
+        "title": "只有空白",
+        "values": {
+          "01a2b271-83ab-77f2-94b7-25157b1517e6": {
+            "01a2b271-7e9a-70bb-b2d0-49a34259bc6f": "   ",
+            "01a2b271-7e9a-70bc-8e8f-86cb0b20b9b0": ""
+          }
+        }
+      },
+      {
+        "expect": {
+          "01a2b271-83ab-77f3-a22e-7a8c589998a9": false,
+          "01a2b271-83ab-77f4-a0c5-e58b5c7b23e4": false
+        },
+        "id": "01a2b271-83ab-77f9-986e-f9cdcc94de0c",
+        "source": "derived",
+        "title": "空的文字",
+        "values": {
+          "01a2b271-83ab-77f2-94b7-25157b1517e6": {
+            "01a2b271-7e9a-70bb-b2d0-49a34259bc6f": "",
+            "01a2b271-7e9a-70bc-8e8f-86cb0b20b9b0": ""
+          }
+        }
+      },
+      {
+        "expect": {
+          "01a2b271-83ab-77f3-a22e-7a8c589998a9": false,
+          "01a2b271-83ab-77f4-a0c5-e58b5c7b23e4": true
+        },
+        "id": "01a2b271-83ab-77fa-a1ed-506721715ea4",
+        "source": "derived",
+        "title": "前後有空白，裡面有字",
+        "values": {
+          "01a2b271-83ab-77f2-94b7-25157b1517e6": {
+            "01a2b271-7e9a-70bb-b2d0-49a34259bc6f": " a ",
+            "01a2b271-7e9a-70bc-8e8f-86cb0b20b9b0": ""
+          }
+        }
+      }
+    ]
+  },
+  "given": [
+    {
+      "text": [
+        {
+          "text": "一段文字在 "
+        },
+        {
+          "value": "01a2b271-83ab-77f2-94b7-25157b1517e6"
+        },
+        {
+          "text": " 的 left"
+        }
+      ]
+    }
+  ],
+  "id": "01a2b271-7cbb-76cb-812d-a5599da1eeae",
+  "then": [
+    {
+      "text": [
+        {
+          "text": "符合 key 的寫法："
+        },
+        {
+          "value": "01a2b271-83ab-77f3-a22e-7a8c589998a9"
+        },
+        {
+          "text": "；不是空白："
+        },
+        {
+          "value": "01a2b271-83ab-77f4-a0c5-e58b5c7b23e4"
+        }
+      ]
+    }
+  ],
+  "title": "整段符合樣式",
+  "when": [
+    {
+      "text": [
+        {
+          "text": "Predicate 用 matches 比對 [a-z][A-Za-z0-9]* 和 .*\\S.*"
+        }
+      ]
+    }
+  ]
+}

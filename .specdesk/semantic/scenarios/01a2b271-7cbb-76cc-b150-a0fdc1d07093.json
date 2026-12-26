@@ -1,0 +1,132 @@
+{
+  "demonstrates": [
+    "01a2b271-7cba-7734-aca6-e4fdf5d48e74"
+  ],
+  "examples": {
+    "expects": [
+      {
+        "id": "01a2b271-83ab-77fc-b794-cc46243da56a",
+        "source": {
+          "predicate": "01a2b271-8238-7538-9e42-1bd190f456fe"
+        }
+      },
+      {
+        "id": "01a2b271-83ab-77fd-bad6-5009443cc21a",
+        "source": {
+          "predicate": "01a2b271-8238-7539-a29b-0e0ca1f67d84"
+        }
+      }
+    ],
+    "inputs": [
+      {
+        "id": "01a2b271-83ab-77fb-bfb5-ef6f8ba69f29",
+        "source": {
+          "noun": "01a2b271-7cba-7731-a089-4ba80a952e2c"
+        }
+      }
+    ],
+    "rows": [
+      {
+        "expect": {
+          "01a2b271-83ab-77fc-b794-cc46243da56a": true,
+          "01a2b271-83ab-77fd-bad6-5009443cc21a": true
+        },
+        "id": "01a2b271-83ab-77fe-a96c-98e0f2db1110",
+        "source": "derived",
+        "title": "只有 A 到 Z 的大小寫不同",
+        "values": {
+          "01a2b271-83ab-77fb-bfb5-ef6f8ba69f29": {
+            "01a2b271-7e9a-70bb-b2d0-49a34259bc6f": "orderId",
+            "01a2b271-7e9a-70bc-8e8f-86cb0b20b9b0": "ORDERID"
+          }
+        }
+      },
+      {
+        "expect": {
+          "01a2b271-83ab-77fc-b794-cc46243da56a": false,
+          "01a2b271-83ab-77fd-bad6-5009443cc21a": true
+        },
+        "id": "01a2b271-83ab-77ff-8fa0-c47dda340abd",
+        "source": "requirement",
+        "title": "德文的 ß 和 SS",
+        "values": {
+          "01a2b271-83ab-77fb-bfb5-ef6f8ba69f29": {
+            "01a2b271-7e9a-70bb-b2d0-49a34259bc6f": "STRASSE",
+            "01a2b271-7e9a-70bc-8e8f-86cb0b20b9b0": "straße"
+          }
+        }
+      },
+      {
+        "expect": {
+          "01a2b271-83ab-77fc-b794-cc46243da56a": false,
+          "01a2b271-83ab-77fd-bad6-5009443cc21a": true
+        },
+        "id": "01a2b271-83ab-7800-8255-f016dc695f36",
+        "source": "requirement",
+        "title": "希臘文字尾的 σ",
+        "values": {
+          "01a2b271-83ab-77fb-bfb5-ef6f8ba69f29": {
+            "01a2b271-7e9a-70bb-b2d0-49a34259bc6f": "ΟΔΟΣ",
+            "01a2b271-7e9a-70bc-8e8f-86cb0b20b9b0": "οδοσ"
+          }
+        }
+      },
+      {
+        "expect": {
+          "01a2b271-83ab-77fc-b794-cc46243da56a": false,
+          "01a2b271-83ab-77fd-bad6-5009443cc21a": false
+        },
+        "id": "01a2b271-83ab-7801-b27a-c9dd770162ea",
+        "source": "derived",
+        "title": "字母不同",
+        "values": {
+          "01a2b271-83ab-77fb-bfb5-ef6f8ba69f29": {
+            "01a2b271-7e9a-70bb-b2d0-49a34259bc6f": "orderId",
+            "01a2b271-7e9a-70bc-8e8f-86cb0b20b9b0": "orderIt"
+          }
+        }
+      }
+    ]
+  },
+  "given": [
+    {
+      "text": [
+        {
+          "text": "兩段文字是 "
+        },
+        {
+          "value": "01a2b271-83ab-77fb-bfb5-ef6f8ba69f29"
+        }
+      ]
+    }
+  ],
+  "id": "01a2b271-7cbb-76cc-b150-a0fdc1d07093",
+  "then": [
+    {
+      "text": [
+        {
+          "text": "letters 是 ascii 時相同："
+        },
+        {
+          "value": "01a2b271-83ab-77fc-b794-cc46243da56a"
+        },
+        {
+          "text": "；是 unicode 時相同："
+        },
+        {
+          "value": "01a2b271-83ab-77fd-bad6-5009443cc21a"
+        }
+      ]
+    }
+  ],
+  "title": "不分大小寫的兩種比法",
+  "when": [
+    {
+      "text": [
+        {
+          "text": "Predicate 把兩邊用 foldCase 換過再比"
+        }
+      ]
+    }
+  ]
+}
