@@ -1,0 +1,117 @@
+{
+  "anchors": [
+    {
+      "kind": "condition",
+      "operationId": "01a2b240-a083-77f4-aeef-f56d9a1418e8"
+    },
+    {
+      "kind": "effect",
+      "operationId": "01a2b240-a083-77f4-aeef-f56d9a1418e8",
+      "outcome": "01a2b240-b454-754e-b48c-6643f5661a52"
+    }
+  ],
+  "decisionTable": {
+    "hitPolicy": "unique",
+    "id": "01a2b240-cfde-7210-a3f4-73ec219cb4ce",
+    "inputs": [
+      {
+        "id": "01a2b240-cfde-7211-bbb5-e82f6f4fde20",
+        "source": {
+          "noun": "01a2b240-a083-77eb-a300-c92e7a9edabc"
+        }
+      },
+      {
+        "id": "01a2b240-cfde-7212-a823-07c5da1f765c",
+        "source": {
+          "noun": "01a2b240-a083-77ec-8714-4095a9f63956"
+        }
+      }
+    ],
+    "key": "mergeCommitRecognition",
+    "outputs": [
+      {
+        "id": "01a2b240-cfde-7213-8dc8-87064f22ae84",
+        "key": "result",
+        "title": "結果",
+        "type": {
+          "outcome": true
+        }
+      }
+    ],
+    "rules": [
+      {
+        "id": "01a2b240-cfde-7214-8d64-e2464a841ff3",
+        "key": "ours",
+        "then": {
+          "01a2b240-cfde-7213-8dc8-87064f22ae84": "01a2b240-b454-754d-a672-ab31b6c4cac6"
+        },
+        "when": {
+          "01a2b240-cfde-7211-bbb5-e82f6f4fde20": [
+            "01a2b240-b452-72fa-b189-73b9c7d1f52d",
+            "01a2b240-b452-72fb-af18-602cb96eaa65"
+          ],
+          "01a2b240-cfde-7212-a823-07c5da1f765c": true
+        }
+      },
+      {
+        "id": "01a2b240-cfde-7215-b3dd-f1f8b04c416d",
+        "key": "claimed",
+        "then": {
+          "01a2b240-cfde-7213-8dc8-87064f22ae84": "01a2b240-b454-754e-b48c-6643f5661a52"
+        },
+        "when": {
+          "01a2b240-cfde-7211-bbb5-e82f6f4fde20": [
+            "01a2b240-b452-72fa-b189-73b9c7d1f52d",
+            "01a2b240-b452-72fb-af18-602cb96eaa65"
+          ],
+          "01a2b240-cfde-7212-a823-07c5da1f765c": false
+        },
+        "why": [
+          {
+            "text": "有 push 權限的人可以偽造 trailer；關掉別人的變更集會連帶刪掉備份和工作目錄（D216）。"
+          }
+        ]
+      },
+      {
+        "id": "01a2b240-cfde-7216-b8fa-af474dec5cbf",
+        "key": "unrelated",
+        "then": {
+          "01a2b240-cfde-7213-8dc8-87064f22ae84": "01a2b240-b454-754f-95df-901113de5c57"
+        },
+        "when": {
+          "01a2b240-cfde-7211-bbb5-e82f6f4fde20": "01a2b240-b452-72fc-b675-0425d53999b8"
+        },
+        "why": [
+          {
+            "text": "其他種類的 commit 不是變更集的 merge。"
+          }
+        ]
+      }
+    ],
+    "title": "目標分支上指到變更集的 commit 算什麼"
+  },
+  "expression": {
+    "effects": [
+      {
+        "outcome": "01a2b240-b454-754e-b48c-6643f5661a52",
+        "set": {
+          "01a2b1fd-d11b-7322-8a58-8bb97e9f77b2": {
+            "literal": {
+              "type": "boolean",
+              "value": true
+            }
+          }
+        }
+      }
+    ]
+  },
+  "id": "01a2b240-a083-77f3-a2bd-86e05d402371",
+  "notes": "出處：23 §5 第 5 點、§5.1；D183、D216、D224。資料庫比遠端舊時也一樣認得出來；結果不明時放棄的也算，那時同樣改成已 merge（D219）。只對開啟中的變更集標自稱已 merge，已經關閉的不用擋；這一點沒有檢查，因為操作的條件不能讀它觸發的狀態。23 §5 第 5 點只寫 Kind 是 change-set；合併變更集的 merge commit 是 merge-change-set（22 §4.1），一樣算，是推得的。擋住 merge 是合併前限制的 merge.claimed。",
+  "parent": "01a2b240-a083-77ef-b1b5-7d9d20b47d36",
+  "rank": "a3",
+  "statement": [
+    {
+      "text": "服務啟動和每次 fetch 之後，比對目標分支上指到某個變更集的 commit；服務推的 merge commit 都帶簽章。Kind 對、簽章驗得過的，才把對應的變更集標成已 merge，不會 merge 兩次：還開啟的、merge 結果不明的，和結果不明時放棄的都算；簽章驗不過的只是自稱已 merge：不關掉變更集，擋住它的 merge，標出來交給人處理。"
+    }
+  ]
+}

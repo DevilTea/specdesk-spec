@@ -1,0 +1,144 @@
+{
+  "anchors": [
+    {
+      "event": "01a276c4-ac9d-76a2-9e20-a2ec291fc23a",
+      "kind": "data",
+      "lifecycleId": "01a276c4-ac9c-70fd-87c9-77f4464ed568"
+    },
+    {
+      "event": "01a276c4-ac9d-76a3-86af-33d23ac77429",
+      "kind": "data",
+      "lifecycleId": "01a276c4-ac9c-70fd-87c9-77f4464ed568"
+    }
+  ],
+  "decisionTable": {
+    "hitPolicy": "unique",
+    "id": "01a2b240-cfdd-7384-a759-b0c9e910b757",
+    "infeasible": [
+      {
+        "id": "01a2b240-cfde-720e-ae00-15417faf731b",
+        "when": {
+          "01a2b240-cfdd-7385-90c2-22e0021fd429": true,
+          "01a2b240-cfdd-7386-9284-cb62737f8d6b": "01a2b240-b452-72f7-b81f-a2a7795d7029"
+        },
+        "why": [
+          {
+            "text": "記下的 commit 接在 base 後面，目標分支還是 base 就不會含有它。"
+          }
+        ]
+      },
+      {
+        "id": "01a2b240-cfde-720f-a3ad-49cccf076863",
+        "when": {
+          "01a2b240-cfdd-7385-90c2-22e0021fd429": true,
+          "01a2b240-cfdd-7386-9284-cb62737f8d6b": "01a2b240-b452-72f9-8444-77c0ca951910"
+        },
+        "why": [
+          {
+            "text": "分支不在了，就沒有歷史可以含有它。"
+          }
+        ]
+      }
+    ],
+    "inputs": [
+      {
+        "id": "01a2b240-cfdd-7385-90c2-22e0021fd429",
+        "source": {
+          "noun": "01a2b240-a083-77e8-aa88-4e4d36759432"
+        }
+      },
+      {
+        "id": "01a2b240-cfdd-7386-9284-cb62737f8d6b",
+        "source": {
+          "noun": "01a2b240-a083-77ea-ba2e-65496dfc7108"
+        }
+      }
+    ],
+    "key": "landingDecision",
+    "outputs": [
+      {
+        "id": "01a2b240-cfdd-7387-b5d4-6fb8aa4accd1",
+        "key": "result",
+        "title": "結論",
+        "type": {
+          "type": "enum",
+          "values": [
+            {
+              "id": "01a2b240-cfdd-7388-af85-175fcb124760",
+              "title": "已經落地",
+              "value": "landed"
+            },
+            {
+              "id": "01a2b240-cfdd-7389-9eb0-ddfd3219976f",
+              "title": "確定沒有落地",
+              "value": "notLanded"
+            },
+            {
+              "id": "01a2b240-cfdd-738a-8fa6-631bb9da3668",
+              "title": "還不知道，紀錄保留",
+              "value": "unknown"
+            }
+          ]
+        }
+      }
+    ],
+    "rules": [
+      {
+        "id": "01a2b240-cfdd-738b-99fa-2b478b49953d",
+        "key": "landed",
+        "then": {
+          "01a2b240-cfdd-7387-b5d4-6fb8aa4accd1": "01a2b240-cfdd-7388-af85-175fcb124760"
+        },
+        "when": {
+          "01a2b240-cfdd-7385-90c2-22e0021fd429": true,
+          "01a2b240-cfdd-7386-9284-cb62737f8d6b": "01a2b240-b452-72f8-98a4-088688ea38d4"
+        }
+      },
+      {
+        "id": "01a2b240-cfdd-738c-934c-506d1ddc7692",
+        "key": "movedOn",
+        "then": {
+          "01a2b240-cfdd-7387-b5d4-6fb8aa4accd1": "01a2b240-cfdd-7389-9eb0-ddfd3219976f"
+        },
+        "when": {
+          "01a2b240-cfdd-7385-90c2-22e0021fd429": false,
+          "01a2b240-cfdd-7386-9284-cb62737f8d6b": [
+            "01a2b240-b452-72f8-98a4-088688ea38d4",
+            "01a2b240-b452-72f9-8444-77c0ca951910"
+          ]
+        },
+        "why": [
+          {
+            "text": "push 帶租約，只在目標分支還是 base 時更新，所以不可能再落地（D183）。"
+          }
+        ]
+      },
+      {
+        "id": "01a2b240-cfde-720d-b775-9ba7a3a2a95d",
+        "key": "stillAtBase",
+        "then": {
+          "01a2b240-cfdd-7387-b5d4-6fb8aa4accd1": "01a2b240-cfdd-738a-8fa6-631bb9da3668"
+        },
+        "when": {
+          "01a2b240-cfdd-7385-90c2-22e0021fd429": false,
+          "01a2b240-cfdd-7386-9284-cb62737f8d6b": "01a2b240-b452-72f7-b81f-a2a7795d7029"
+        },
+        "why": [
+          {
+            "text": "前一次 push 可能還在進行（D183）。"
+          }
+        ]
+      }
+    ],
+    "title": "結果不明的 merge 有沒有落地"
+  },
+  "id": "01a2b240-a083-77f0-ae9a-b73cb56be36b",
+  "notes": "出處：23 §5 第 5 點；D183、D219。landed 對應事件 confirmedLanded，notLanded 對應 confirmedNotLanded；unknown 沒有事件。已放棄的變更集照同一張表，改成已 merge 或維持已放棄由 Lifecycle 的 assertion landedIsMerged、notLandedStaysAbandoned 檢查。第一次 push 被明確拒絕時也算確定沒有落地，在 push 的那張表。",
+  "parent": "01a2b240-a083-77ef-b1b5-7d9d20b47d36",
+  "rank": "a0",
+  "statement": [
+    {
+      "text": "結果不明的 merge 有沒有落地，以遠端是否含有服務記下的那個 commit 為準，不論簽章驗不驗得過。不含時，目標分支已經離開那次 merge 的 base 或被刪除，才算確定沒有落地；還是 base 時結果仍然不明，紀錄保留。"
+    }
+  ]
+}

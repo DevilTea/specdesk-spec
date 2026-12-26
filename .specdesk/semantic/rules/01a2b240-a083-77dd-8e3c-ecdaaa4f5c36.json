@@ -1,0 +1,92 @@
+{
+  "anchors": [
+    {
+      "kind": "effect",
+      "operationId": "01a2b240-a083-77cf-91e8-d5f4fb029859",
+      "outcome": "01a2b240-a2bd-764e-84ae-223f64621a08"
+    },
+    {
+      "kind": "effect",
+      "operationId": "01a2b240-a083-77cf-91e8-d5f4fb029859",
+      "outcome": "01a2b26b-a5b4-72c3-b897-828776f52d72"
+    }
+  ],
+  "expression": {
+    "effects": [
+      {
+        "outcome": "01a2b240-a2bd-764e-84ae-223f64621a08",
+        "set": {
+          "01a2b1fd-d11b-7309-9a93-83326ed9ccbe": {
+            "formula": "01a2b240-cf92-72d7-b38a-a00cbbd8fa67"
+          }
+        }
+      },
+      {
+        "outcome": "01a2b26b-a5b4-72c3-b897-828776f52d72",
+        "set": {
+          "01a2b1fd-d11b-7309-9a93-83326ed9ccbe": {
+            "formula": "01a2b240-cf92-72d7-b38a-a00cbbd8fa67"
+          }
+        }
+      }
+    ],
+    "formulas": {
+      "01a2b240-cf92-72d7-b38a-a00cbbd8fa67": {
+        "expression": {
+          "condition": {
+            "args": [
+              {
+                "args": [
+                  {
+                    "noun": "01a2b240-a083-77c9-8ba8-cdfd47360862"
+                  }
+                ],
+                "op": "isPresent"
+              },
+              {
+                "args": [
+                  {
+                    "noun": "01a2b240-a083-77ca-a5a1-7b0788a3f772"
+                  },
+                  {
+                    "literal": {
+                      "type": "boolean",
+                      "value": true
+                    }
+                  }
+                ],
+                "op": "eq"
+              }
+            ],
+            "op": "all"
+          },
+          "else": {
+            "noun": "01a2b1cc-9914-71fa-9704-69e0e22ae658"
+          },
+          "op": "if",
+          "then": {
+            "follow": [
+              "01a2b240-a2bc-7010-9e97-e6024aafcebb"
+            ],
+            "noun": "01a2b240-a083-77c9-8ba8-cdfd47360862"
+          }
+        },
+        "key": "restoredCreator",
+        "title": "還原之後的建立者",
+        "type": {
+          "optional": true,
+          "type": "text"
+        }
+      }
+    }
+  },
+  "id": "01a2b240-a083-77dd-8e3c-ecdaaa4f5c36",
+  "notes": "出處：23 §3 第 7 點「還原的人」；D184。寫入者照 trailer，不改。",
+  "parent": "01a2b240-a083-77d1-bf9d-0d790b60d7a3",
+  "rank": "aB",
+  "statement": [
+    {
+      "text": "還原時，備份記的建立者不是這個專案的成員的話，還原的人當建立者，否則沒有人能把變更集標成可以審查。"
+    }
+  ]
+}

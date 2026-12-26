@@ -1,0 +1,95 @@
+{
+  "decisionTable": {
+    "hitPolicy": "unique",
+    "id": "01a2b240-cfde-7217-b41a-25cc56fb3d27",
+    "infeasible": [
+      {
+        "id": "01a2b240-cfde-721e-ae92-b4232b2872ef",
+        "when": {
+          "01a2b240-cfde-7218-995b-89beef513359": false,
+          "01a2b240-cfde-7219-9984-e00bb4cdc417": true
+        },
+        "why": [
+          {
+            "text": "不知道是誰，就沒有權限可以檢查。"
+          }
+        ]
+      }
+    ],
+    "inputs": [
+      {
+        "id": "01a2b240-cfde-7218-995b-89beef513359",
+        "source": {
+          "noun": "01a2b240-a083-77ed-838a-a7d42462ce32"
+        }
+      },
+      {
+        "id": "01a2b240-cfde-7219-9984-e00bb4cdc417",
+        "source": {
+          "noun": "01a2b240-a083-77ee-892a-30dc888c014a"
+        }
+      }
+    ],
+    "key": "recoveredWriteHandling",
+    "outputs": [
+      {
+        "id": "01a2b240-cfde-721a-9db9-fc5fc89f5f85",
+        "key": "keep",
+        "title": "補 commit",
+        "type": {
+          "type": "boolean"
+        }
+      }
+    ],
+    "rules": [
+      {
+        "id": "01a2b240-cfde-721b-ad48-d5b280dfb574",
+        "key": "allowed",
+        "then": {
+          "01a2b240-cfde-721a-9db9-fc5fc89f5f85": true
+        },
+        "when": {
+          "01a2b240-cfde-7218-995b-89beef513359": true,
+          "01a2b240-cfde-7219-9984-e00bb4cdc417": true
+        }
+      },
+      {
+        "id": "01a2b240-cfde-721c-8059-1df4b9d3bb7f",
+        "key": "lostPermission",
+        "then": {
+          "01a2b240-cfde-721a-9db9-fc5fc89f5f85": false
+        },
+        "when": {
+          "01a2b240-cfde-7218-995b-89beef513359": true,
+          "01a2b240-cfde-7219-9984-e00bb4cdc417": false
+        }
+      },
+      {
+        "id": "01a2b240-cfde-721d-ac87-eaf221c2635e",
+        "key": "unknownAuthor",
+        "then": {
+          "01a2b240-cfde-721a-9db9-fc5fc89f5f85": false
+        },
+        "when": {
+          "01a2b240-cfde-7218-995b-89beef513359": false,
+          "01a2b240-cfde-7219-9984-e00bb4cdc417": false
+        },
+        "why": [
+          {
+            "text": "作者不明的內容不能進到變更集（22 §1.1）。"
+          }
+        ]
+      }
+    ],
+    "title": "復原出來、還沒 commit 的變更怎麼處理"
+  },
+  "id": "01a2b240-a083-77f8-8126-22596b8349de",
+  "notes": "出處：23 §5 第 5 點；D23、D178。clone 壞掉時保留下來的工作目錄，裡面沒有 commit 的變更也照這條處理。丟掉時記進操作紀錄沒有檢查。",
+  "parent": "01a2b240-a083-77ef-b1b5-7d9d20b47d36",
+  "rank": "a7",
+  "statement": [
+    {
+      "text": "交易日誌復原之後補一次 commit，工作目錄不留下沒有 commit 的變更。補之前依實際改到的資源推出分類，用寫入者當下的權限重新檢查；寫入者不明，或已經沒有權限時，這些變更丟掉並記進操作紀錄。"
+    }
+  ]
+}

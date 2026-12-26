@@ -1,0 +1,48 @@
+{
+  "definition": [
+    {
+      "text": "備份 commit 的 trailer 記的標題、目標分支、建立者和 base；trailer 讀不出來時沒有值（23 §3 第 7 點、22 §4.1；D128、D184）。"
+    }
+  ],
+  "id": "01a2b240-a083-77c9-8ba8-cdfd47360862",
+  "key": "backupContent",
+  "title": "備份記的變更集資料",
+  "type": {
+    "fields": [
+      {
+        "id": "01a2b240-a2bc-700e-bc61-99353e3370fc",
+        "key": "title",
+        "title": "標題",
+        "type": {
+          "type": "text"
+        }
+      },
+      {
+        "id": "01a2b240-a2bc-700f-b157-d10d09a9f2b4",
+        "key": "target",
+        "title": "目標分支",
+        "type": {
+          "type": "text"
+        }
+      },
+      {
+        "id": "01a2b240-a2bc-7010-9e97-e6024aafcebb",
+        "key": "creator",
+        "title": "建立者的帳號",
+        "type": {
+          "type": "text"
+        }
+      },
+      {
+        "id": "01a2b240-a2bc-7011-a635-90f454f58400",
+        "key": "base",
+        "title": "base commit",
+        "type": {
+          "type": "text"
+        }
+      }
+    ],
+    "optional": true,
+    "type": "record"
+  }
+}

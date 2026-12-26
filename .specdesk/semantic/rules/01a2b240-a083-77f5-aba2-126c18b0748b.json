@@ -1,0 +1,102 @@
+{
+  "anchors": [
+    {
+      "kind": "condition",
+      "operationId": "01a2b1cc-9914-721e-b88a-922f7ae2a53f",
+      "outcome": "01a2b240-a2b9-7755-ba0e-4a68726f73ea",
+      "predicate": "01a2b240-cf92-72d8-9deb-456730316333"
+    },
+    {
+      "kind": "condition",
+      "operationId": "01a2b1cc-9914-721e-b88a-922f7ae2a53f",
+      "outcome": "01a2b240-a2b9-7756-affb-ea8f199f3c92",
+      "predicate": "01a2b240-cf92-72d9-8d17-90f17fc9ac0c"
+    },
+    {
+      "kind": "effect",
+      "operationId": "01a2b1cc-9914-721e-b88a-922f7ae2a53f",
+      "outcome": "01a2b1cc-9940-77af-a238-786f0a03adbf"
+    }
+  ],
+  "expression": {
+    "effects": [
+      {
+        "outcome": "01a2b1cc-9940-77af-a238-786f0a03adbf",
+        "set": {
+          "01a2b1fd-d11b-7313-b247-99ed041d216f": {
+            "edit": {
+              "add": [
+                {
+                  "record": {
+                    "01a2b1fd-d681-709b-b8d0-e66fe1889cef": {
+                      "literal": {
+                        "type": "enum",
+                        "value": "01a2b25a-596a-7170-b7fd-726433ee23be"
+                      }
+                    },
+                    "01a2b1fd-d681-709f-bd74-78d9eeaa401d": {
+                      "noun": "01a2b1cc-9914-71fa-9704-69e0e22ae658"
+                    }
+                  }
+                }
+              ]
+            }
+          },
+          "01a2b1fd-d11b-7322-8a58-8bb97e9f77b2": {
+            "literal": {
+              "type": "boolean",
+              "value": false
+            }
+          }
+        }
+      }
+    ],
+    "predicates": {
+      "01a2b240-cf92-72d8-9deb-456730316333": {
+        "key": "claimIsFlagged",
+        "predicate": {
+          "args": [
+            {
+              "noun": "01a2b1fd-d11b-7322-8a58-8bb97e9f77b2"
+            },
+            {
+              "literal": {
+                "type": "boolean",
+                "value": true
+              }
+            }
+          ],
+          "op": "eq"
+        },
+        "title": "有自稱已 merge 的標記"
+      },
+      "01a2b240-cf92-72d9-8d17-90f17fc9ac0c": {
+        "key": "seenClaimIsCurrent",
+        "predicate": {
+          "args": [
+            {
+              "noun": "01a2b240-a083-77e7-ab63-02fe42d1ced2"
+            },
+            {
+              "literal": {
+                "type": "boolean",
+                "value": true
+              }
+            }
+          ],
+          "op": "eq"
+        },
+        "title": "看過的就是標記的那個 commit"
+      }
+    }
+  },
+  "id": "01a2b240-a083-77f5-aba2-126c18b0748b",
+  "notes": "出處：23 §5 第 5 點「解除」；D218。誰可以做在 Rule 01a276c4-ac9c-7103-83dd-8f648b66529f。沒有標記或標記的已經換成另一個 commit 時拒絕，RFC 沒有寫，是從「看過那個 commit」推得的。解除過的 commit 之後再看到，不能又標起來，否則恢復不了 merge；這一點沒有檢查。",
+  "parent": "01a2b240-a083-77ef-b1b5-7d9d20b47d36",
+  "rank": "a4",
+  "statement": [
+    {
+      "text": "建立者或有「merge 變更集」權限的人看過自稱已 merge 的那個 commit，確認它不是這個變更集的 merge 之後，清掉標記，恢復可以 merge；也可以直接放棄變更集。"
+    }
+  ]
+}

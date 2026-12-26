@@ -1,7 +1,7 @@
 {
   "id": "01a2b1cc-9914-721e-b88a-922f7ae2a53f",
   "key": "clearClaimedMerge",
-  "notes": "出處：23 §5 第 5 點；D218；22 §1.2 的「沒有對應權限 key 的動作」、D198。這裡只寫「誰可以做」；動作改了什麼，等備份和崩潰復原（23 §3 第 7 點、§5 第 5 點）寫進規格時再補。代碼取程式現在回的 auth.scope_denied，RFC 沒有定。",
+  "notes": "出處：23 §5 第 5 點；D218；22 §1.2 的「沒有對應權限 key 的動作」、D198。失敗的順序和代碼照程式現在的做法，RFC 沒有定。",
   "outcomes": [
     {
       "changes": [],
@@ -13,6 +13,25 @@
     },
     {
       "changes": [],
+      "code": "change_set.no_claim",
+      "id": "01a2b240-a2b9-7755-ba0e-4a68726f73ea",
+      "key": "noClaim",
+      "kind": "failure",
+      "title": "沒有自稱已 merge 的標記"
+    },
+    {
+      "changes": [],
+      "code": "change_set.merge_claim_changed",
+      "id": "01a2b240-a2b9-7756-affb-ea8f199f3c92",
+      "key": "claimChanged",
+      "kind": "failure",
+      "title": "標記的已經是另一個 commit"
+    },
+    {
+      "changes": [
+        "01a2b1fd-d11b-7322-8a58-8bb97e9f77b2",
+        "01a2b1fd-d11b-7313-b247-99ed041d216f"
+      ],
       "code": "done",
       "id": "01a2b1cc-9940-77af-a238-786f0a03adbf",
       "key": "done",
@@ -23,7 +42,8 @@
   "params": [
     "01a2b1cc-9914-71f9-92f3-d545942af6e5",
     "01a2b1cc-9914-71fa-9704-69e0e22ae658",
-    "01a2b1fd-d11b-7306-aae3-ef145675f757"
+    "01a2b1fd-d11b-7306-aae3-ef145675f757",
+    "01a2b240-a083-77e7-ab63-02fe42d1ced2"
   ],
   "title": "解除自稱已 merge 的標記"
 }

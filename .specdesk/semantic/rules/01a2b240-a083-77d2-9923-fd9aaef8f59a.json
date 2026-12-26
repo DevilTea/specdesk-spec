@@ -1,0 +1,75 @@
+{
+  "decisionTable": {
+    "hitPolicy": "unique",
+    "id": "01a2b240-cfd9-7066-b653-a3be157054c7",
+    "inputs": [
+      {
+        "id": "01a2b240-cfdc-73f7-b835-36fc04b2af41",
+        "source": {
+          "noun": "01a2b240-a082-751c-8343-9c625ebe9d87"
+        }
+      }
+    ],
+    "key": "backupRefChoice",
+    "outputs": [
+      {
+        "id": "01a2b240-cfdc-73f8-a40b-b023b654ec93",
+        "key": "kind",
+        "title": "ref 的種類",
+        "type": {
+          "type": "enum",
+          "values": [
+            {
+              "id": "01a2b240-cfdc-73f9-b22a-10a9e724a31d",
+              "title": "refs/specdesk/change-sets/<id>",
+              "value": "customRef"
+            },
+            {
+              "id": "01a2b240-cfdc-73fa-8eb4-721b0879c265",
+              "title": "specdesk/<id> 分支",
+              "value": "branch"
+            }
+          ]
+        }
+      }
+    ],
+    "rules": [
+      {
+        "id": "01a2b240-cfdc-73fb-a9f8-2fb000d00878",
+        "key": "accepted",
+        "then": {
+          "01a2b240-cfdc-73f8-a40b-b023b654ec93": "01a2b240-cfdc-73f9-b22a-10a9e724a31d"
+        },
+        "when": {
+          "01a2b240-cfdc-73f7-b835-36fc04b2af41": true
+        }
+      },
+      {
+        "id": "01a2b240-cfdd-7378-8055-664cd758c15f",
+        "key": "refused",
+        "then": {
+          "01a2b240-cfdc-73f8-a40b-b023b654ec93": "01a2b240-cfdc-73fa-8eb4-721b0879c265"
+        },
+        "when": {
+          "01a2b240-cfdc-73f7-b835-36fc04b2af41": false
+        }
+      }
+    ],
+    "title": "備份推到哪一種 ref"
+  },
+  "id": "01a2b240-a083-77d2-9923-fd9aaef8f59a",
+  "notes": "出處：23 §3 第 7 點「推到哪裡」、§2；D87。怎麼讓 CI 略過備份分支寫在部署文件。",
+  "parent": "01a2b240-a083-77d1-bf9d-0d790b60d7a3",
+  "rank": "a0",
+  "statement": [
+    {
+      "text": "備份優先推到 refs/specdesk/change-sets/ 底下、以變更集 ID 命名的 ref，不會出現在平台的分支列表，也不觸發 CI；平台不接受時改用 specdesk/ 開頭的分支。用哪一種由專案的 "
+    },
+    {
+      "plain": "G0"
+    },
+    {
+      "text": " 的寫入測試決定。"
+    }
+  ]
+}

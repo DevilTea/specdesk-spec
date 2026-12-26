@@ -1,0 +1,132 @@
+{
+  "demonstrates": [
+    "01a2b240-a083-77f0-ae9a-b73cb56be36b"
+  ],
+  "examples": {
+    "expects": [
+      {
+        "id": "01a2b240-e767-76b8-96da-cf52e745a7cc",
+        "source": {
+          "output": "01a2b240-cfdd-7387-b5d4-6fb8aa4accd1"
+        }
+      }
+    ],
+    "inputs": [
+      {
+        "id": "01a2b240-e767-76b6-a1f7-127d308c462d",
+        "source": {
+          "noun": "01a2b240-a083-77e8-aa88-4e4d36759432"
+        }
+      },
+      {
+        "id": "01a2b240-e767-76b7-9e95-e53920457a97",
+        "source": {
+          "noun": "01a2b240-a083-77ea-ba2e-65496dfc7108"
+        }
+      }
+    ],
+    "rows": [
+      {
+        "expect": {
+          "01a2b240-e767-76b8-96da-cf52e745a7cc": "01a2b240-cfdd-7388-af85-175fcb124760"
+        },
+        "id": "01a2b240-e767-76b9-9606-cb0f5468d71f",
+        "source": "requirement",
+        "title": "落地了",
+        "values": {
+          "01a2b240-e767-76b6-a1f7-127d308c462d": true,
+          "01a2b240-e767-76b7-9e95-e53920457a97": "01a2b240-b452-72f8-98a4-088688ea38d4"
+        }
+      },
+      {
+        "expect": {
+          "01a2b240-e767-76b8-96da-cf52e745a7cc": "01a2b240-cfdd-7388-af85-175fcb124760"
+        },
+        "id": "01a2b240-e767-76ba-850b-6c019779f790",
+        "source": "requirement",
+        "title": "落地之後又有人推了別的 commit",
+        "values": {
+          "01a2b240-e767-76b6-a1f7-127d308c462d": true,
+          "01a2b240-e767-76b7-9e95-e53920457a97": "01a2b240-b452-72f8-98a4-088688ea38d4"
+        }
+      },
+      {
+        "expect": {
+          "01a2b240-e767-76b8-96da-cf52e745a7cc": "01a2b240-cfdd-7389-9eb0-ddfd3219976f"
+        },
+        "id": "01a2b240-e767-76bb-aa3a-7a68a676dda6",
+        "source": "requirement",
+        "title": "別人先推了別的 commit",
+        "values": {
+          "01a2b240-e767-76b6-a1f7-127d308c462d": false,
+          "01a2b240-e767-76b7-9e95-e53920457a97": "01a2b240-b452-72f8-98a4-088688ea38d4"
+        }
+      },
+      {
+        "expect": {
+          "01a2b240-e767-76b8-96da-cf52e745a7cc": "01a2b240-cfdd-7389-9eb0-ddfd3219976f"
+        },
+        "id": "01a2b240-e767-76bc-940c-fc240a83437c",
+        "source": "requirement",
+        "title": "目標分支被刪除",
+        "values": {
+          "01a2b240-e767-76b6-a1f7-127d308c462d": false,
+          "01a2b240-e767-76b7-9e95-e53920457a97": "01a2b240-b452-72f9-8444-77c0ca951910"
+        }
+      },
+      {
+        "expect": {
+          "01a2b240-e767-76b8-96da-cf52e745a7cc": "01a2b240-cfdd-738a-8fa6-631bb9da3668"
+        },
+        "id": "01a2b240-e767-76bd-9e38-e29824b79904",
+        "source": "requirement",
+        "title": "目標分支還是 base",
+        "values": {
+          "01a2b240-e767-76b6-a1f7-127d308c462d": false,
+          "01a2b240-e767-76b7-9e95-e53920457a97": "01a2b240-b452-72f7-b81f-a2a7795d7029"
+        }
+      }
+    ]
+  },
+  "given": [
+    {
+      "text": [
+        {
+          "text": "一次 merge 的 push 結果不明，服務記下了要推的 commit"
+        }
+      ]
+    }
+  ],
+  "id": "01a2b240-a083-77fa-8e22-abaac619e93a",
+  "then": [
+    {
+      "text": [
+        {
+          "text": "結論是 "
+        },
+        {
+          "value": "01a2b240-e767-76b8-96da-cf52e745a7cc"
+        }
+      ]
+    }
+  ],
+  "title": "fetch 之後判定結果不明的 merge",
+  "when": [
+    {
+      "text": [
+        {
+          "text": "fetch 之後，目標分支現在是 "
+        },
+        {
+          "value": "01a2b240-e767-76b7-9e95-e53920457a97"
+        },
+        {
+          "text": "，含有那個 commit 是 "
+        },
+        {
+          "value": "01a2b240-e767-76b6-a1f7-127d308c462d"
+        }
+      ]
+    }
+  ]
+}

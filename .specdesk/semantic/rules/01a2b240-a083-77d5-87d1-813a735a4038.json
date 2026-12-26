@@ -1,0 +1,105 @@
+{
+  "anchors": [
+    {
+      "kind": "condition",
+      "operationId": "01a2b240-a083-77cd-b967-d759aebc07c9",
+      "outcome": "01a2b240-a2bd-7647-a758-c245077b34d8",
+      "predicate": "01a2b240-cf92-72cd-8d0f-ba2cc04ca5ea"
+    },
+    {
+      "kind": "effect",
+      "operationId": "01a2b240-a083-77cd-b967-d759aebc07c9",
+      "outcome": "01a2b240-a2bd-7648-83bb-07811ef7feb2"
+    }
+  ],
+  "expression": {
+    "effects": [
+      {
+        "outcome": "01a2b240-a2bd-7648-83bb-07811ef7feb2",
+        "set": {
+          "01a2b240-a082-7517-af70-c8d47a5d7171": {
+            "formula": "01a2b240-cf92-72cc-9a94-3cac52422537"
+          }
+        }
+      }
+    ],
+    "formulas": {
+      "01a2b240-cf92-72cc-9a94-3cac52422537": {
+        "expression": {
+          "condition": {
+            "args": [
+              {
+                "args": [
+                  {
+                    "noun": "01a2b240-a082-7517-af70-c8d47a5d7171"
+                  }
+                ],
+                "op": "isPresent"
+              },
+              {
+                "args": [
+                  {
+                    "args": [
+                      {
+                        "noun": "01a2b240-a082-7519-bef3-c6508aa20256"
+                      }
+                    ],
+                    "op": "isPresent"
+                  },
+                  {
+                    "args": [
+                      {
+                        "predicate": "01a2b240-cf92-72ce-ac65-33fea424efc6"
+                      }
+                    ],
+                    "op": "not"
+                  }
+                ],
+                "op": "any"
+              }
+            ],
+            "op": "all"
+          },
+          "else": {
+            "absent": true
+          },
+          "op": "if",
+          "then": {
+            "noun": "01a2b240-a082-7517-af70-c8d47a5d7171"
+          }
+        },
+        "key": "backupAfterClosing",
+        "title": "關閉之後遠端的備份",
+        "type": {
+          "noun": "01a2b240-a082-7517-af70-c8d47a5d7171"
+        }
+      }
+    },
+    "predicates": {
+      "01a2b240-cf92-72cd-8d0f-ba2cc04ca5ea": {
+        "key": "changeSetIsMerged",
+        "predicate": {
+          "in": [
+            "01a276c4-ac9d-76b2-8957-6cc9a883c56c"
+          ],
+          "state": {
+            "lifecycleId": "01a276c4-ac9c-70fd-87c9-77f4464ed568",
+            "member": [
+              "01a276c4-ac9d-7696-85f3-925208f354d9"
+            ]
+          }
+        },
+        "title": "已經 merge"
+      }
+    }
+  },
+  "id": "01a2b240-a083-77d5-87d1-813a735a4038",
+  "notes": "出處：23 §3 第 1、7 點；D87、D132、D209。放棄時的刪除由 Rule 01a276c4-ac9c-7103-83dd-8f648b66529f 用同一個公式。標出分歧的備份也不刪：它可能是別人放的。D209 只寫放棄時不刪外來的，merge 之後也一樣是推得的。",
+  "parent": "01a2b240-a083-77d1-bf9d-0d790b60d7a3",
+  "rank": "a3",
+  "statement": [
+    {
+      "text": "變更集 merge 或放棄之後，刪掉遠端的備份；外來的備份不刪。"
+    }
+  ]
+}

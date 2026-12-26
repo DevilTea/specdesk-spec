@@ -1,0 +1,335 @@
+{
+  "anchors": [
+    {
+      "kind": "condition",
+      "operationId": "01a2b240-a083-77d0-9da4-20f1003bf2a1"
+    },
+    {
+      "kind": "effect",
+      "operationId": "01a2b240-a083-77d0-9da4-20f1003bf2a1",
+      "outcome": "01a2b240-a2bd-7651-a0d7-3c4c94fd4c29"
+    },
+    {
+      "kind": "effect",
+      "operationId": "01a2b240-a083-77d0-9da4-20f1003bf2a1",
+      "outcome": "01a2b26b-a5b4-72c5-a9ca-4157eb67869d"
+    },
+    {
+      "kind": "effect",
+      "operationId": "01a2b240-a083-77d0-9da4-20f1003bf2a1",
+      "outcome": "01a2b240-a2bd-7652-9c46-585897331f71"
+    }
+  ],
+  "decisionTable": {
+    "hitPolicy": "unique",
+    "id": "01a2b240-cfdd-7379-888c-c717a7d07102",
+    "infeasible": [
+      {
+        "id": "01a2b240-cfdd-7383-a087-fe3e6a75c254",
+        "when": {
+          "01a2b240-cfdd-737b-a86d-310a5e2fee8f": false,
+          "01a2b240-cfdd-737c-9055-f4c59dbc8899": true
+        },
+        "why": [
+          {
+            "text": "只有自己的備份才比較新舊。"
+          }
+        ]
+      }
+    ],
+    "inputs": [
+      {
+        "id": "01a2b240-cfdd-737a-8bfb-bd395fcf7afd",
+        "source": {
+          "noun": "01a2b240-a083-77c7-ba71-3cdafb302b8b"
+        }
+      },
+      {
+        "id": "01a2b240-cfdd-737b-a86d-310a5e2fee8f",
+        "source": {
+          "predicate": "01a2b240-cf92-72ce-ac65-33fea424efc6"
+        }
+      },
+      {
+        "id": "01a2b240-cfdd-737c-9055-f4c59dbc8899",
+        "source": {
+          "predicate": "01a2b240-cf92-72d1-8ec3-b2d372197b61"
+        }
+      },
+      {
+        "id": "01a2b26b-ab79-72f8-9826-5c9ab96f7159",
+        "source": {
+          "predicate": "01a2b26b-ab6b-76db-8a12-aed221129702"
+        }
+      }
+    ],
+    "key": "rebuildOutcome",
+    "outputs": [
+      {
+        "id": "01a2b240-cfdd-737d-b1b6-df792159e763",
+        "key": "result",
+        "title": "結果",
+        "type": {
+          "outcome": true
+        }
+      }
+    ],
+    "rules": [
+      {
+        "id": "01a2b240-cfdd-737e-9e75-2bb372f8ba34",
+        "key": "unreadable",
+        "then": {
+          "01a2b240-cfdd-737d-b1b6-df792159e763": "01a2b240-a2bd-764f-a472-9b2c0497bc42"
+        },
+        "when": {
+          "01a2b240-cfdd-737a-8bfb-bd395fcf7afd": false,
+          "01a2b240-cfdd-737b-a86d-310a5e2fee8f": false,
+          "01a2b240-cfdd-737c-9055-f4c59dbc8899": false
+        },
+        "why": [
+          {
+            "text": "可能只是連不上，不能當成沒有備份（D87）。"
+          }
+        ]
+      },
+      {
+        "id": "01a2b240-cfdd-737f-a70b-5a068139a35b",
+        "key": "unreadableOurs",
+        "then": {
+          "01a2b240-cfdd-737d-b1b6-df792159e763": "01a2b240-a2bd-764f-a472-9b2c0497bc42"
+        },
+        "when": {
+          "01a2b240-cfdd-737a-8bfb-bd395fcf7afd": false,
+          "01a2b240-cfdd-737b-a86d-310a5e2fee8f": true
+        },
+        "why": [
+          {
+            "text": "遠端有自己的備份，只是這次讀不到。"
+          }
+        ]
+      },
+      {
+        "id": "01a2b240-cfdd-7380-87f8-4bd900048396",
+        "key": "complete",
+        "then": {
+          "01a2b240-cfdd-737d-b1b6-df792159e763": "01a2b240-a2bd-7650-b84b-d22baa9b381b"
+        },
+        "when": {
+          "01a2b240-cfdd-737a-8bfb-bd395fcf7afd": true,
+          "01a2b240-cfdd-737b-a86d-310a5e2fee8f": true,
+          "01a2b240-cfdd-737c-9055-f4c59dbc8899": false,
+          "01a2b26b-ab79-72f8-9826-5c9ab96f7159": false
+        }
+      },
+      {
+        "id": "01a2b26b-ab79-72f9-a2d7-3835768ae609",
+        "key": "completeWithConflicts",
+        "then": {
+          "01a2b240-cfdd-737d-b1b6-df792159e763": "01a2b26b-a5b4-72c4-a38c-548a8db6b979"
+        },
+        "when": {
+          "01a2b240-cfdd-737a-8bfb-bd395fcf7afd": true,
+          "01a2b240-cfdd-737b-a86d-310a5e2fee8f": true,
+          "01a2b240-cfdd-737c-9055-f4c59dbc8899": false,
+          "01a2b26b-ab79-72f8-9826-5c9ab96f7159": true
+        }
+      },
+      {
+        "id": "01a2b240-cfdd-7381-a8e3-167b1fed3b54",
+        "key": "older",
+        "then": {
+          "01a2b240-cfdd-737d-b1b6-df792159e763": "01a2b240-a2bd-7651-a0d7-3c4c94fd4c29"
+        },
+        "when": {
+          "01a2b240-cfdd-737a-8bfb-bd395fcf7afd": true,
+          "01a2b240-cfdd-737b-a86d-310a5e2fee8f": true,
+          "01a2b240-cfdd-737c-9055-f4c59dbc8899": true,
+          "01a2b26b-ab79-72f8-9826-5c9ab96f7159": false
+        }
+      },
+      {
+        "id": "01a2b26b-ab79-72fa-b220-eac1c7b01966",
+        "key": "olderWithConflicts",
+        "then": {
+          "01a2b240-cfdd-737d-b1b6-df792159e763": "01a2b26b-a5b4-72c5-a9ca-4157eb67869d"
+        },
+        "when": {
+          "01a2b240-cfdd-737a-8bfb-bd395fcf7afd": true,
+          "01a2b240-cfdd-737b-a86d-310a5e2fee8f": true,
+          "01a2b240-cfdd-737c-9055-f4c59dbc8899": true,
+          "01a2b26b-ab79-72f8-9826-5c9ab96f7159": true
+        }
+      },
+      {
+        "id": "01a2b240-cfdd-7382-8468-ed2fe75debb9",
+        "key": "noneOrForeign",
+        "then": {
+          "01a2b240-cfdd-737d-b1b6-df792159e763": "01a2b240-a2bd-7652-9c46-585897331f71"
+        },
+        "when": {
+          "01a2b240-cfdd-737a-8bfb-bd395fcf7afd": true,
+          "01a2b240-cfdd-737b-a86d-310a5e2fee8f": false,
+          "01a2b240-cfdd-737c-9055-f4c59dbc8899": false
+        },
+        "why": [
+          {
+            "text": "沒有備份或是外來的（D208、D209）。"
+          }
+        ]
+      }
+    ],
+    "title": "怎麼重建"
+  },
+  "expression": {
+    "effects": [
+      {
+        "outcome": "01a2b240-a2bd-7651-a0d7-3c4c94fd4c29",
+        "set": {
+          "01a2b1fd-d11b-7313-b247-99ed041d216f": {
+            "edit": {
+              "add": [
+                {
+                  "record": {
+                    "01a2b1fd-d681-709b-b8d0-e66fe1889cef": {
+                      "literal": {
+                        "type": "enum",
+                        "value": "01a2b25a-596a-7171-a340-30dd949645d6"
+                      }
+                    }
+                  }
+                }
+              ]
+            }
+          },
+          "01a2b240-a083-77c8-9baf-a9751979b3b9": {
+            "literal": {
+              "type": "enum",
+              "value": "01a2b240-a2bc-700c-aac9-16c33e8af664"
+            }
+          }
+        }
+      },
+      {
+        "outcome": "01a2b26b-a5b4-72c5-a9ca-4157eb67869d",
+        "set": {
+          "01a2b1fd-d11b-7313-b247-99ed041d216f": {
+            "edit": {
+              "add": [
+                {
+                  "record": {
+                    "01a2b1fd-d681-709b-b8d0-e66fe1889cef": {
+                      "literal": {
+                        "type": "enum",
+                        "value": "01a2b25a-596a-7171-a340-30dd949645d6"
+                      }
+                    }
+                  }
+                }
+              ]
+            }
+          },
+          "01a2b240-a083-77c8-9baf-a9751979b3b9": {
+            "literal": {
+              "type": "enum",
+              "value": "01a2b240-a2bc-700c-aac9-16c33e8af664"
+            }
+          }
+        }
+      },
+      {
+        "outcome": "01a2b240-a2bd-7652-9c46-585897331f71",
+        "set": {
+          "01a2b1fd-d11b-7313-b247-99ed041d216f": {
+            "edit": {
+              "add": [
+                {
+                  "record": {
+                    "01a2b1fd-d681-709b-b8d0-e66fe1889cef": {
+                      "literal": {
+                        "type": "enum",
+                        "value": "01a2b25a-596a-7171-a340-30dd949645d6"
+                      }
+                    }
+                  }
+                }
+              ]
+            }
+          },
+          "01a2b231-b7e6-70d8-a206-21c3d74aa51f": {
+            "literal": {
+              "type": "integer",
+              "value": "0"
+            }
+          },
+          "01a2b240-a082-7519-bef3-c6508aa20256": {
+            "condition": {
+              "args": [
+                {
+                  "noun": "01a2b240-a082-7517-af70-c8d47a5d7171"
+                }
+              ],
+              "op": "isPresent"
+            },
+            "else": {
+              "absent": true
+            },
+            "op": "if",
+            "then": {
+              "record": {
+                "01a2b240-a2bb-72d7-8477-44151a24111b": {
+                  "follow": [
+                    "01a2b240-a2ba-727e-ad7e-38b24285f8db"
+                  ],
+                  "noun": "01a2b240-a082-7517-af70-c8d47a5d7171"
+                }
+              }
+            }
+          },
+          "01a2b240-a083-77c8-9baf-a9751979b3b9": {
+            "literal": {
+              "type": "enum",
+              "value": "01a2b240-a2bc-700d-ad1d-b9fc46583a0c"
+            }
+          }
+        }
+      }
+    ],
+    "predicates": {
+      "01a2b240-cf92-72d1-8ec3-b2d372197b61": {
+        "key": "backupMissesLastWrites",
+        "predicate": {
+          "args": [
+            {
+              "predicate": "01a2b240-cf92-72ce-ac65-33fea424efc6"
+            },
+            {
+              "args": [
+                {
+                  "noun": "01a2b26b-a55a-763b-a63a-b0cf8a8915e4"
+                },
+                {
+                  "literal": {
+                    "type": "boolean",
+                    "value": false
+                  }
+                }
+              ],
+              "op": "eq"
+            }
+          ],
+          "op": "all"
+        },
+        "title": "備份比服務記得的內容舊"
+      }
+    }
+  },
+  "id": "01a2b240-a083-77d8-9bcd-ae6ad9876c50",
+  "notes": "出處：23 §3 第 7 點「讀不到備份時不重建」「沒有備份時」「備份的來源」；D87、D208、D209。標題、建立者和目標分支記在資料庫，照樣保留。外來的備份標成分歧，和沒有備份一樣處理內容。回到草稿由事件 rebuilt、rebuiltWithConflicts 和 contentReset 表示。RFC 只寫兩種情況回到草稿：在新的服務還原（D184）和內容回到目標分支的版本（D208）；從自己的備份重建也回到草稿是推得的，見討論串。有沒有丟失比的是內容，不比寫入序號：重建本身也讓序號加一。",
+  "parent": "01a2b240-a083-77d1-bf9d-0d790b60d7a3",
+  "rank": "a6",
+  "statement": [
+    {
+      "text": "資料目錄遺失後，開啟中的變更集從自己的備份重建；備份比服務記得的內容舊時，標明最後的寫入丟失。沒有備份，或遠端的是外來的時，內容回到目標分支的版本，標明內容丟失，由人決定重寫或放棄。重建之後都回到草稿；內容丟失記進操作紀錄。讀不到備份時不重建，維持暫時無法使用並重試，不當成沒有備份。"
+    }
+  ]
+}

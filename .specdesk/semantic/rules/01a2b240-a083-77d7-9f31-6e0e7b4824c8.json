@@ -1,0 +1,234 @@
+{
+  "anchors": [
+    {
+      "kind": "condition",
+      "operationId": "01a2b1cc-9914-721d-8f1f-8b34e4ff7375",
+      "outcome": "01a2b240-a2b8-75df-97ea-2bc79486f3ce",
+      "predicate": "01a2b240-cf91-75cf-85f8-ca6a1e1f1c9b"
+    },
+    {
+      "kind": "condition",
+      "operationId": "01a2b1cc-9914-721d-8f1f-8b34e4ff7375",
+      "outcome": "01a2b240-a2b8-75de-847a-3367ec562a0d",
+      "predicate": "01a2b240-cf92-72c9-8945-4e06c7999463"
+    },
+    {
+      "kind": "condition",
+      "operationId": "01a2b1cc-9914-721d-8f1f-8b34e4ff7375",
+      "outcome": "01a2b240-a2b9-7753-81d3-a2df4d07a573",
+      "predicate": "01a2b240-cf92-72cf-b677-72fb6fc1bfcc"
+    },
+    {
+      "kind": "condition",
+      "operationId": "01a2b1cc-9914-721d-8f1f-8b34e4ff7375",
+      "outcome": "01a2b240-a2b9-7754-ae0e-8be4b3f6ced2",
+      "predicate": "01a2b240-cf92-72d0-bf2e-b1b893f58ff5"
+    },
+    {
+      "kind": "effect",
+      "operationId": "01a2b1cc-9914-721d-8f1f-8b34e4ff7375",
+      "outcome": "01a2b240-a2b9-7754-ae0e-8be4b3f6ced2"
+    },
+    {
+      "kind": "effect",
+      "operationId": "01a2b1cc-9914-721d-8f1f-8b34e4ff7375",
+      "outcome": "01a2b1cc-9940-77ad-a4ac-075d8ca5b179"
+    }
+  ],
+  "expression": {
+    "effects": [
+      {
+        "outcome": "01a2b240-a2b9-7754-ae0e-8be4b3f6ced2",
+        "set": {
+          "01a2b240-a082-7519-bef3-c6508aa20256": {
+            "record": {
+              "01a2b240-a2bb-72d7-8477-44151a24111b": {
+                "condition": {
+                  "args": [
+                    {
+                      "noun": "01a2b240-a082-7517-af70-c8d47a5d7171"
+                    }
+                  ],
+                  "op": "isPresent"
+                },
+                "else": {
+                  "absent": true
+                },
+                "op": "if",
+                "then": {
+                  "follow": [
+                    "01a2b240-a2ba-727e-ad7e-38b24285f8db"
+                  ],
+                  "noun": "01a2b240-a082-7517-af70-c8d47a5d7171"
+                }
+              }
+            }
+          }
+        }
+      },
+      {
+        "outcome": "01a2b1cc-9940-77ad-a4ac-075d8ca5b179",
+        "set": {
+          "01a2b240-a082-7517-af70-c8d47a5d7171": {
+            "record": {
+              "01a2b240-a2ba-727e-ad7e-38b24285f8db": {
+                "noun": "01a2b240-a082-751a-98af-d0d1246e1ac6"
+              },
+              "01a2b240-a2ba-727f-bae4-51a372df0062": {
+                "literal": {
+                  "type": "boolean",
+                  "value": true
+                }
+              },
+              "01a2b240-a2ba-7280-8356-2060837d619b": {
+                "literal": {
+                  "type": "boolean",
+                  "value": true
+                }
+              },
+              "01a2b240-a2ba-7281-b909-abce15ea2381": {
+                "noun": "01a2b1fd-d11b-7311-bb12-7645a01d71fb"
+              },
+              "01a2b26b-a5b4-72c1-92b4-520f74148aec": {
+                "noun": "01a2b231-b7e6-70d8-a206-21c3d74aa51f"
+              }
+            }
+          },
+          "01a2b240-a082-7518-9372-938b04c4c081": {
+            "record": {
+              "01a2b240-a2bb-72d5-9037-759714604019": {
+                "noun": "01a2b240-a082-751a-98af-d0d1246e1ac6"
+              },
+              "01a2b240-a2bb-72d6-bd7c-5ca738af1d08": {
+                "noun": "01a2b1fd-d11b-7311-bb12-7645a01d71fb"
+              }
+            }
+          },
+          "01a2b240-a082-7519-bef3-c6508aa20256": {
+            "absent": true
+          }
+        }
+      }
+    ],
+    "predicates": {
+      "01a2b240-cf92-72cf-b677-72fb6fc1bfcc": {
+        "key": "backupIsDiverged",
+        "predicate": {
+          "args": [
+            {
+              "noun": "01a2b240-a082-7519-bef3-c6508aa20256"
+            }
+          ],
+          "op": "isPresent"
+        },
+        "title": "標出了分歧"
+      },
+      "01a2b240-cf92-72d0-bf2e-b1b893f58ff5": {
+        "key": "divergenceIsCurrent",
+        "predicate": {
+          "args": [
+            {
+              "args": [
+                {
+                  "noun": "01a2b240-a082-7519-bef3-c6508aa20256"
+                }
+              ],
+              "op": "isPresent"
+            },
+            {
+              "args": [
+                {
+                  "args": [
+                    {
+                      "args": [
+                        {
+                          "args": [
+                            {
+                              "noun": "01a2b240-a082-7517-af70-c8d47a5d7171"
+                            }
+                          ],
+                          "op": "isPresent"
+                        }
+                      ],
+                      "op": "not"
+                    },
+                    {
+                      "args": [
+                        {
+                          "args": [
+                            {
+                              "follow": [
+                                "01a2b240-a2bb-72d7-8477-44151a24111b"
+                              ],
+                              "noun": "01a2b240-a082-7519-bef3-c6508aa20256"
+                            }
+                          ],
+                          "op": "isPresent"
+                        }
+                      ],
+                      "op": "not"
+                    }
+                  ],
+                  "op": "all"
+                },
+                {
+                  "args": [
+                    {
+                      "args": [
+                        {
+                          "noun": "01a2b240-a082-7517-af70-c8d47a5d7171"
+                        }
+                      ],
+                      "op": "isPresent"
+                    },
+                    {
+                      "args": [
+                        {
+                          "follow": [
+                            "01a2b240-a2bb-72d7-8477-44151a24111b"
+                          ],
+                          "noun": "01a2b240-a082-7519-bef3-c6508aa20256"
+                        }
+                      ],
+                      "op": "isPresent"
+                    },
+                    {
+                      "args": [
+                        {
+                          "follow": [
+                            "01a2b240-a2ba-727e-ad7e-38b24285f8db"
+                          ],
+                          "noun": "01a2b240-a082-7517-af70-c8d47a5d7171"
+                        },
+                        {
+                          "follow": [
+                            "01a2b240-a2bb-72d7-8477-44151a24111b"
+                          ],
+                          "noun": "01a2b240-a082-7519-bef3-c6508aa20256"
+                        }
+                      ],
+                      "op": "eq"
+                    }
+                  ],
+                  "op": "all"
+                }
+              ],
+              "op": "any"
+            }
+          ],
+          "op": "all"
+        },
+        "title": "遠端的備份還是標出分歧時的那一個"
+      }
+    }
+  },
+  "id": "01a2b240-a083-77d7-9f31-6e0e7b4824c8",
+  "notes": "出處：23 §3 第 7 點「備份的來源」；D87、D209。誰可以做在 Rule 01a276c4-ac9c-7103-83dd-8f648b66529f。外來的備份只有兩條路：用本機的內容重新備份，或放棄變更集。備份關掉、沒有分歧或已經關閉時拒絕，RFC 沒有寫，是推得的。",
+  "parent": "01a2b240-a083-77d1-bf9d-0d790b60d7a3",
+  "rank": "a5",
+  "statement": [
+    {
+      "text": "備份分歧時，由人決定用本機的內容重新備份。重新備份只覆蓋標出分歧時看到的那個 commit，遠端又變了就重新標出分歧。"
+    }
+  ]
+}

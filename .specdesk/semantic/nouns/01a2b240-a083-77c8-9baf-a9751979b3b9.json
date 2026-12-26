@@ -1,0 +1,26 @@
+{
+  "definition": [
+    {
+      "text": "資料目錄遺失之後，變更集的內容丟了多少；沒有丟失時沒有值（23 §3 第 7 點；D208）。"
+    }
+  ],
+  "id": "01a2b240-a083-77c8-9baf-a9751979b3b9",
+  "key": "contentLoss",
+  "title": "內容丟失的標記",
+  "type": {
+    "optional": true,
+    "type": "enum",
+    "values": [
+      {
+        "id": "01a2b240-a2bc-700c-aac9-16c33e8af664",
+        "title": "最後的寫入沒有備份到，丟失了",
+        "value": "lastWrites"
+      },
+      {
+        "id": "01a2b240-a2bc-700d-ad1d-b9fc46583a0c",
+        "title": "沒有可用的備份，內容整個回到目標分支的版本",
+        "value": "all"
+      }
+    ]
+  }
+}

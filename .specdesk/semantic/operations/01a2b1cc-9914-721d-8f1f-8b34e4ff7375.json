@@ -1,7 +1,7 @@
 {
   "id": "01a2b1cc-9914-721d-8f1f-8b34e4ff7375",
   "key": "rebackupChangeSet",
-  "notes": "出處：23 §3 第 7 點；D209；22 §1.2 的「沒有對應權限 key 的動作」、D198。這裡只寫「誰可以做」；動作改了什麼，等備份和崩潰復原（23 §3 第 7 點、§5 第 5 點）寫進規格時再補。代碼取程式現在回的 auth.scope_denied，RFC 沒有定。",
+  "notes": "出處：23 §3 第 7 點；D87、D209；22 §1.2 的「沒有對應權限 key 的動作」、D198。失敗的順序和代碼照程式現在的做法，RFC 沒有定。",
   "outcomes": [
     {
       "changes": [],
@@ -13,6 +13,44 @@
     },
     {
       "changes": [],
+      "code": "change_set.closed",
+      "id": "01a2b240-a2b8-75de-847a-3367ec562a0d",
+      "key": "notOpen",
+      "kind": "failure",
+      "title": "變更集已經關閉，或 merge 還沒有結果"
+    },
+    {
+      "changes": [],
+      "code": "change_set.backups_disabled",
+      "id": "01a2b240-a2b8-75df-97ea-2bc79486f3ce",
+      "key": "backupDisabled",
+      "kind": "failure",
+      "title": "專案關掉了備份"
+    },
+    {
+      "changes": [],
+      "code": "change_set.backup_not_diverged",
+      "id": "01a2b240-a2b9-7753-81d3-a2df4d07a573",
+      "key": "notDiverged",
+      "kind": "failure",
+      "title": "備份沒有分歧"
+    },
+    {
+      "changes": [
+        "01a2b240-a082-7519-bef3-c6508aa20256"
+      ],
+      "code": "change_set.backup_changed",
+      "id": "01a2b240-a2b9-7754-ae0e-8be4b3f6ced2",
+      "key": "backupChanged",
+      "kind": "failure",
+      "title": "遠端的備份又變了，重新標出分歧"
+    },
+    {
+      "changes": [
+        "01a2b240-a082-7517-af70-c8d47a5d7171",
+        "01a2b240-a082-7518-9372-938b04c4c081",
+        "01a2b240-a082-7519-bef3-c6508aa20256"
+      ],
       "code": "done",
       "id": "01a2b1cc-9940-77ad-a4ac-075d8ca5b179",
       "key": "done",

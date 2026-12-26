@@ -1,0 +1,65 @@
+{
+  "id": "01a2b240-a083-77cc-875b-8932b6368f73",
+  "key": "backUpChangeSet",
+  "notes": "出處：23 §3 第 7 點；D87、D117、D182、D210。服務在寫入之後做的，沒有呼叫者。推失敗之後要不要重試、隔多久，RFC 沒有寫。失敗的順序和代碼照程式現在的做法或這裡取的名稱，RFC 沒有定。",
+  "outcomes": [
+    {
+      "changes": [],
+      "code": "backup.off",
+      "id": "01a2b240-a2bc-7014-ae0b-fab1b0d827ec",
+      "key": "backupOff",
+      "kind": "failure",
+      "title": "專案關掉了備份"
+    },
+    {
+      "changes": [],
+      "code": "change_set.closed",
+      "id": "01a2b240-a2bc-7015-a0ea-00b267448453",
+      "key": "alreadyClosed",
+      "kind": "failure",
+      "title": "變更集已經 merge 或放棄"
+    },
+    {
+      "changes": [],
+      "code": "backup.stopped",
+      "id": "01a2b240-a2bc-7016-915d-a190032e9843",
+      "key": "backupStopped",
+      "kind": "failure",
+      "title": "備份已經分歧，停止備份"
+    },
+    {
+      "changes": [],
+      "code": "backup.push_failed",
+      "id": "01a2b240-a2bc-7017-8d75-6691bd481c41",
+      "key": "pushFailed",
+      "kind": "failure",
+      "source": "environment",
+      "title": "推備份失敗"
+    },
+    {
+      "changes": [
+        "01a2b240-a082-7519-bef3-c6508aa20256"
+      ],
+      "code": "change_set.backup_diverged",
+      "id": "01a2b240-a2bc-7018-8b37-a345030074ee",
+      "key": "diverged",
+      "kind": "failure",
+      "title": "遠端的備份不是這次要推的祖先，不覆蓋"
+    },
+    {
+      "changes": [
+        "01a2b240-a082-7517-af70-c8d47a5d7171",
+        "01a2b240-a082-7518-9372-938b04c4c081"
+      ],
+      "code": "backed_up",
+      "id": "01a2b240-a2bc-7019-b594-56e4c6055e11",
+      "key": "backedUp",
+      "kind": "success",
+      "title": "備份好了"
+    }
+  ],
+  "params": [
+    "01a2b1fd-d11b-7306-aae3-ef145675f757"
+  ],
+  "title": "備份變更集"
+}

@@ -1,0 +1,133 @@
+{
+  "id": "01a2b240-a083-77d0-9da4-20f1003bf2a1",
+  "key": "rebuildChangeSet",
+  "notes": "出處：23 §3 第 7 點；D87、D208–D210。用在資料庫還在、重新 clone 之後找不到開啟中變更集的內容時；服務做的。失敗的順序和代碼照程式現在的做法或這裡取的名稱，RFC 沒有定。",
+  "outcomes": [
+    {
+      "changes": [],
+      "code": "change_set.unavailable",
+      "id": "01a2b240-a2bd-764f-a472-9b2c0497bc42",
+      "key": "temporarilyUnavailable",
+      "kind": "failure",
+      "title": "讀不到遠端的備份，暫時無法使用，之後重試"
+    },
+    {
+      "changes": [],
+      "code": "change_set.closed",
+      "id": "01a2b25a-596a-717c-8591-29a07a5d41d1",
+      "key": "notOpen",
+      "kind": "failure",
+      "title": "變更集已經關閉，或 merge 還沒有結果"
+    },
+    {
+      "changes": [
+        "01a2b1fd-d11b-7311-bb12-7645a01d71fb",
+        "01a2b1fd-d11b-7314-9705-77fcfd5ae17d",
+        "01a2b240-a082-7518-9372-938b04c4c081",
+        "01a2b231-b7e6-70d8-a206-21c3d74aa51f"
+      ],
+      "code": "rebuilt",
+      "events": [
+        {
+          "event": "01a2b25a-593f-771f-90b8-26f587142bb5",
+          "lifecycleId": "01a276c4-ac9c-70fd-87c9-77f4464ed568",
+          "whenUnavailable": "01a2b25a-596a-717c-8591-29a07a5d41d1"
+        }
+      ],
+      "id": "01a2b240-a2bd-7650-b84b-d22baa9b381b",
+      "key": "rebuilt",
+      "kind": "success",
+      "title": "從備份重建，內容完整"
+    },
+    {
+      "changes": [
+        "01a2b1fd-d11b-7311-bb12-7645a01d71fb",
+        "01a2b1fd-d11b-7314-9705-77fcfd5ae17d",
+        "01a2b240-a082-7518-9372-938b04c4c081",
+        "01a2b231-b7e6-70d8-a206-21c3d74aa51f"
+      ],
+      "code": "rebuilt_with_conflicts",
+      "events": [
+        {
+          "event": "01a2b26b-a561-73c9-824b-3b4e5ee1fa30",
+          "lifecycleId": "01a276c4-ac9c-70fd-87c9-77f4464ed568",
+          "whenUnavailable": "01a2b25a-596a-717c-8591-29a07a5d41d1"
+        }
+      ],
+      "id": "01a2b26b-a5b4-72c4-a38c-548a8db6b979",
+      "key": "rebuiltWithConflicts",
+      "kind": "success",
+      "title": "從備份重建，內容完整，備份帶著還沒解的衝突"
+    },
+    {
+      "changes": [
+        "01a2b1fd-d11b-7311-bb12-7645a01d71fb",
+        "01a2b1fd-d11b-7314-9705-77fcfd5ae17d",
+        "01a2b240-a082-7518-9372-938b04c4c081",
+        "01a2b231-b7e6-70d8-a206-21c3d74aa51f",
+        "01a2b240-a083-77c8-9baf-a9751979b3b9",
+        "01a2b1fd-d11b-7313-b247-99ed041d216f"
+      ],
+      "code": "rebuilt_partly",
+      "events": [
+        {
+          "event": "01a2b25a-593f-771f-90b8-26f587142bb5",
+          "lifecycleId": "01a276c4-ac9c-70fd-87c9-77f4464ed568",
+          "whenUnavailable": "01a2b25a-596a-717c-8591-29a07a5d41d1"
+        }
+      ],
+      "id": "01a2b240-a2bd-7651-a0d7-3c4c94fd4c29",
+      "key": "rebuiltPartly",
+      "kind": "success",
+      "title": "從比較舊的備份重建，最後的寫入丟失"
+    },
+    {
+      "changes": [
+        "01a2b1fd-d11b-7311-bb12-7645a01d71fb",
+        "01a2b1fd-d11b-7314-9705-77fcfd5ae17d",
+        "01a2b240-a082-7518-9372-938b04c4c081",
+        "01a2b231-b7e6-70d8-a206-21c3d74aa51f",
+        "01a2b240-a083-77c8-9baf-a9751979b3b9",
+        "01a2b1fd-d11b-7313-b247-99ed041d216f"
+      ],
+      "code": "rebuilt_partly_with_conflicts",
+      "events": [
+        {
+          "event": "01a2b26b-a561-73c9-824b-3b4e5ee1fa30",
+          "lifecycleId": "01a276c4-ac9c-70fd-87c9-77f4464ed568",
+          "whenUnavailable": "01a2b25a-596a-717c-8591-29a07a5d41d1"
+        }
+      ],
+      "id": "01a2b26b-a5b4-72c5-a9ca-4157eb67869d",
+      "key": "rebuiltPartlyWithConflicts",
+      "kind": "success",
+      "title": "從比較舊的備份重建，最後的寫入丟失，備份帶著還沒解的衝突"
+    },
+    {
+      "changes": [
+        "01a2b1fd-d11b-7311-bb12-7645a01d71fb",
+        "01a2b1fd-d11b-7314-9705-77fcfd5ae17d",
+        "01a2b240-a083-77c8-9baf-a9751979b3b9",
+        "01a2b240-a082-7519-bef3-c6508aa20256",
+        "01a2b231-b7e6-70d8-a206-21c3d74aa51f",
+        "01a2b1fd-d11b-7313-b247-99ed041d216f"
+      ],
+      "code": "content_lost",
+      "events": [
+        {
+          "event": "01a2b25a-593f-7720-9c85-4fc54f1049c8",
+          "lifecycleId": "01a276c4-ac9c-70fd-87c9-77f4464ed568",
+          "whenUnavailable": "01a2b25a-596a-717c-8591-29a07a5d41d1"
+        }
+      ],
+      "id": "01a2b240-a2bd-7652-9c46-585897331f71",
+      "key": "contentReset",
+      "kind": "success",
+      "title": "沒有可用的備份，內容回到目標分支的版本"
+    }
+  ],
+  "params": [
+    "01a2b1fd-d11b-7306-aae3-ef145675f757"
+  ],
+  "title": "資料目錄遺失後重建變更集"
+}

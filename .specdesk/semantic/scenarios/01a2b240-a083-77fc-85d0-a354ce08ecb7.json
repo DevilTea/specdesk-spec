@@ -1,0 +1,108 @@
+{
+  "demonstrates": [
+    "01a2b240-a083-77f8-8126-22596b8349de"
+  ],
+  "examples": {
+    "expects": [
+      {
+        "id": "01a2b240-e768-7359-a7ed-af6eac62ed21",
+        "source": {
+          "output": "01a2b240-cfde-721a-9db9-fc5fc89f5f85"
+        }
+      }
+    ],
+    "inputs": [
+      {
+        "id": "01a2b240-e768-7357-983c-6ccac46bf61b",
+        "source": {
+          "noun": "01a2b240-a083-77ed-838a-a7d42462ce32"
+        }
+      },
+      {
+        "id": "01a2b240-e768-7358-9046-1fa2d82667e7",
+        "source": {
+          "noun": "01a2b240-a083-77ee-892a-30dc888c014a"
+        }
+      }
+    ],
+    "rows": [
+      {
+        "expect": {
+          "01a2b240-e768-7359-a7ed-af6eac62ed21": true
+        },
+        "id": "01a2b240-e768-735a-80f5-4bd0183b5e5b",
+        "source": "requirement",
+        "title": "寫入者還有權限",
+        "values": {
+          "01a2b240-e768-7357-983c-6ccac46bf61b": true,
+          "01a2b240-e768-7358-9046-1fa2d82667e7": true
+        }
+      },
+      {
+        "expect": {
+          "01a2b240-e768-7359-a7ed-af6eac62ed21": false
+        },
+        "id": "01a2b240-e768-735b-9008-739dcf1f6b8c",
+        "source": "requirement",
+        "title": "寫入者已經失去權限",
+        "values": {
+          "01a2b240-e768-7357-983c-6ccac46bf61b": true,
+          "01a2b240-e768-7358-9046-1fa2d82667e7": false
+        }
+      },
+      {
+        "expect": {
+          "01a2b240-e768-7359-a7ed-af6eac62ed21": false
+        },
+        "id": "01a2b240-e768-735c-a651-a1dc96c6079c",
+        "source": "requirement",
+        "title": "不知道是誰寫的",
+        "values": {
+          "01a2b240-e768-7357-983c-6ccac46bf61b": false,
+          "01a2b240-e768-7358-9046-1fa2d82667e7": false
+        }
+      }
+    ]
+  },
+  "given": [
+    {
+      "text": [
+        {
+          "text": "知道寫入者是 "
+        },
+        {
+          "value": "01a2b240-e768-7357-983c-6ccac46bf61b"
+        },
+        {
+          "text": "，他現在還有權限是 "
+        },
+        {
+          "value": "01a2b240-e768-7358-9046-1fa2d82667e7"
+        }
+      ]
+    }
+  ],
+  "id": "01a2b240-a083-77fc-85d0-a354ce08ecb7",
+  "then": [
+    {
+      "text": [
+        {
+          "text": "補 commit 是 "
+        },
+        {
+          "value": "01a2b240-e768-7359-a7ed-af6eac62ed21"
+        }
+      ]
+    }
+  ],
+  "title": "復原之後工作目錄有沒 commit 的變更",
+  "when": [
+    {
+      "text": [
+        {
+          "text": "交易日誌復原之後，服務處理這些變更"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,152 @@
+{
+  "demonstrates": [
+    "01a2b240-a083-77db-bd8f-0780c28ae995"
+  ],
+  "examples": {
+    "expects": [
+      {
+        "id": "01a2b240-e767-76a6-8692-d6b8ad0bdf68",
+        "source": {
+          "outcome": true
+        }
+      },
+      {
+        "id": "01a2b240-e767-76a7-b515-2862d302c626",
+        "source": {
+          "predicate": "01a2b216-e21a-7454-b0d3-c5882240b079"
+        }
+      }
+    ],
+    "inputs": [
+      {
+        "id": "01a2b240-e767-76a3-9af0-2d8e73480874",
+        "source": {
+          "noun": "01a2b1cc-9914-71f9-92f3-d545942af6e5"
+        }
+      },
+      {
+        "id": "01a2b240-e767-76a4-9cbf-3b8cb0a3e9a2",
+        "source": {
+          "noun": "01a2b1cc-9914-71fa-9704-69e0e22ae658"
+        }
+      },
+      {
+        "id": "01a2b240-e767-76a5-8310-914974d7ceb3",
+        "source": {
+          "noun": "01a2b1fd-d11b-7305-b0c7-3f92f6251e7f"
+        }
+      }
+    ],
+    "rows": [
+      {
+        "expect": {
+          "01a2b240-e767-76a6-8692-d6b8ad0bdf68": "01a2b240-a2bd-764a-bc24-9a0098e59cce",
+          "01a2b240-e767-76a7-b515-2862d302c626": true
+        },
+        "id": "01a2b240-e767-76a8-86d7-0ef65e0d1eb2",
+        "source": "requirement",
+        "title": "有一個分類的撰寫權限",
+        "values": {
+          "01a2b240-e767-76a3-9af0-2d8e73480874": "01a2b1cc-993f-7192-9ae5-ba2e0c4a0c99",
+          "01a2b240-e767-76a4-9cbf-3b8cb0a3e9a2": "小美",
+          "01a2b240-e767-76a5-8310-914974d7ceb3": [
+            "01a2b1cc-993e-75cf-a648-cf40bd6139ab"
+          ]
+        }
+      },
+      {
+        "expect": {
+          "01a2b240-e767-76a6-8692-d6b8ad0bdf68": "01a2b240-a2bd-7649-8da4-027a01f4af41",
+          "01a2b240-e767-76a7-b515-2862d302c626": true
+        },
+        "id": "01a2b240-e767-76a9-8249-38a5a42b3f65",
+        "source": "requirement",
+        "title": "只有核准權限",
+        "values": {
+          "01a2b240-e767-76a3-9af0-2d8e73480874": "01a2b1cc-993f-7192-9ae5-ba2e0c4a0c99",
+          "01a2b240-e767-76a4-9cbf-3b8cb0a3e9a2": "小美",
+          "01a2b240-e767-76a5-8310-914974d7ceb3": [
+            "01a2b1cc-993e-75d0-a767-17afe614902b"
+          ]
+        }
+      },
+      {
+        "expect": {
+          "01a2b240-e767-76a6-8692-d6b8ad0bdf68": "01a2b240-a2bd-764a-bc24-9a0098e59cce",
+          "01a2b240-e767-76a7-b515-2862d302c626": true
+        },
+        "id": "01a2b24d-49ed-7685-aa87-9a372d6c2f37",
+        "source": "requirement",
+        "title": "Agent token，帶一個撰寫權限",
+        "values": {
+          "01a2b240-e767-76a3-9af0-2d8e73480874": "01a2b1cc-993f-7193-941a-402dbefab04a",
+          "01a2b240-e767-76a4-9cbf-3b8cb0a3e9a2": "小美",
+          "01a2b240-e767-76a5-8310-914974d7ceb3": [
+            "01a2b1cc-993e-75cf-a648-cf40bd6139ab"
+          ]
+        }
+      },
+      {
+        "expect": {
+          "01a2b240-e767-76a6-8692-d6b8ad0bdf68": "01a2b240-a2bd-7649-8da4-027a01f4af41",
+          "01a2b240-e767-76a7-b515-2862d302c626": true
+        },
+        "id": "01a2b24d-49ed-7686-bd33-39735eba8f2d",
+        "source": "requirement",
+        "title": "Agent token，沒有選定任何權限",
+        "values": {
+          "01a2b240-e767-76a3-9af0-2d8e73480874": "01a2b1cc-993f-7193-941a-402dbefab04a",
+          "01a2b240-e767-76a4-9cbf-3b8cb0a3e9a2": "小美",
+          "01a2b240-e767-76a5-8310-914974d7ceb3": []
+        }
+      }
+    ]
+  },
+  "given": [
+    {
+      "text": [
+        {
+          "value": "01a2b240-e767-76a4-9cbf-3b8cb0a3e9a2"
+        },
+        {
+          "text": " 能用的權限是 "
+        },
+        {
+          "value": "01a2b240-e767-76a5-8310-914974d7ceb3"
+        }
+      ]
+    }
+  ],
+  "id": "01a2b240-a083-77e4-bc6f-58fad4d90e70",
+  "then": [
+    {
+      "text": [
+        {
+          "text": "結果是 "
+        },
+        {
+          "value": "01a2b240-e767-76a6-8692-d6b8ad0bdf68"
+        }
+      ]
+    }
+  ],
+  "title": "誰可以列出遠端的備份",
+  "when": [
+    {
+      "text": [
+        {
+          "text": "他從 "
+        },
+        {
+          "value": "01a2b240-e767-76a3-9af0-2d8e73480874"
+        },
+        {
+          "text": " 呼叫"
+        },
+        {
+          "ref": "01a2b240-a083-77ce-8b6b-43270552d1ba"
+        }
+      ]
+    }
+  ]
+}

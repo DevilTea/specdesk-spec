@@ -1,0 +1,218 @@
+{
+  "anchors": [
+    {
+      "kind": "condition",
+      "operationId": "01a2b240-a083-77cf-91e8-d5f4fb029859"
+    },
+    {
+      "kind": "effect",
+      "operationId": "01a2b240-a083-77cf-91e8-d5f4fb029859",
+      "outcome": "01a2b240-a2bd-764e-84ae-223f64621a08"
+    },
+    {
+      "kind": "effect",
+      "operationId": "01a2b240-a083-77cf-91e8-d5f4fb029859",
+      "outcome": "01a2b26b-a5b4-72c3-b897-828776f52d72"
+    },
+    {
+      "kind": "effect",
+      "operationId": "01a2b240-a083-77d0-9da4-20f1003bf2a1",
+      "outcome": "01a2b240-a2bd-7650-b84b-d22baa9b381b"
+    },
+    {
+      "kind": "effect",
+      "operationId": "01a2b240-a083-77d0-9da4-20f1003bf2a1",
+      "outcome": "01a2b26b-a5b4-72c4-a38c-548a8db6b979"
+    },
+    {
+      "kind": "effect",
+      "operationId": "01a2b240-a083-77d0-9da4-20f1003bf2a1",
+      "outcome": "01a2b240-a2bd-7651-a0d7-3c4c94fd4c29"
+    },
+    {
+      "kind": "effect",
+      "operationId": "01a2b240-a083-77d0-9da4-20f1003bf2a1",
+      "outcome": "01a2b26b-a5b4-72c5-a9ca-4157eb67869d"
+    }
+  ],
+  "decisionTable": {
+    "hitPolicy": "unique",
+    "id": "01a2b26b-ab79-72fb-873f-d05c553f3d38",
+    "inputs": [
+      {
+        "id": "01a2b26b-ab79-72fc-ba46-cb56bf45d2e2",
+        "source": {
+          "predicate": "01a2b26b-ab6b-76db-8a12-aed221129702"
+        }
+      }
+    ],
+    "key": "restoreOutcome",
+    "outputs": [
+      {
+        "id": "01a2b26b-ab79-72fd-aef4-4d65c0f25656",
+        "key": "result",
+        "title": "結果",
+        "type": {
+          "outcome": true
+        }
+      }
+    ],
+    "rules": [
+      {
+        "id": "01a2b26b-ab79-72fe-adea-3ae532dcf85a",
+        "key": "clean",
+        "then": {
+          "01a2b26b-ab79-72fd-aef4-4d65c0f25656": "01a2b240-a2bd-764e-84ae-223f64621a08"
+        },
+        "when": {
+          "01a2b26b-ab79-72fc-ba46-cb56bf45d2e2": false
+        }
+      },
+      {
+        "id": "01a2b26b-ab79-72ff-83a2-8f12db47fb28",
+        "key": "conflicted",
+        "then": {
+          "01a2b26b-ab79-72fd-aef4-4d65c0f25656": "01a2b26b-a5b4-72c3-b897-828776f52d72"
+        },
+        "when": {
+          "01a2b26b-ab79-72fc-ba46-cb56bf45d2e2": true
+        },
+        "why": [
+          {
+            "text": "衝突中的資源在備份的內容裡已經是目標分支的版本，之後的同步看不出它衝突過；不標出來，我方還沒 merge 的版本就沒有人知道了（D87、D176）。"
+          }
+        ]
+      }
+    ],
+    "title": "還原之後有沒有衝突"
+  },
+  "expression": {
+    "effects": [
+      {
+        "outcome": "01a2b240-a2bd-764e-84ae-223f64621a08",
+        "set": {
+          "01a2b231-b7e6-70d8-a206-21c3d74aa51f": {
+            "formula": "01a2b26b-ab6b-76da-9194-0c29605a87c4"
+          }
+        }
+      },
+      {
+        "outcome": "01a2b26b-a5b4-72c3-b897-828776f52d72",
+        "set": {
+          "01a2b231-b7e6-70d8-a206-21c3d74aa51f": {
+            "formula": "01a2b26b-ab6b-76da-9194-0c29605a87c4"
+          }
+        }
+      },
+      {
+        "outcome": "01a2b240-a2bd-7650-b84b-d22baa9b381b",
+        "set": {
+          "01a2b231-b7e6-70d8-a206-21c3d74aa51f": {
+            "formula": "01a2b26b-ab6b-76da-9194-0c29605a87c4"
+          }
+        }
+      },
+      {
+        "outcome": "01a2b26b-a5b4-72c4-a38c-548a8db6b979",
+        "set": {
+          "01a2b231-b7e6-70d8-a206-21c3d74aa51f": {
+            "formula": "01a2b26b-ab6b-76da-9194-0c29605a87c4"
+          }
+        }
+      },
+      {
+        "outcome": "01a2b240-a2bd-7651-a0d7-3c4c94fd4c29",
+        "set": {
+          "01a2b231-b7e6-70d8-a206-21c3d74aa51f": {
+            "formula": "01a2b26b-ab6b-76da-9194-0c29605a87c4"
+          }
+        }
+      },
+      {
+        "outcome": "01a2b26b-a5b4-72c5-a9ca-4157eb67869d",
+        "set": {
+          "01a2b231-b7e6-70d8-a206-21c3d74aa51f": {
+            "formula": "01a2b26b-ab6b-76da-9194-0c29605a87c4"
+          }
+        }
+      }
+    ],
+    "formulas": {
+      "01a2b26b-ab6b-76da-9194-0c29605a87c4": {
+        "expression": {
+          "condition": {
+            "args": [
+              {
+                "noun": "01a2b240-a082-7517-af70-c8d47a5d7171"
+              }
+            ],
+            "op": "isPresent"
+          },
+          "else": {
+            "literal": {
+              "type": "integer",
+              "value": "0"
+            }
+          },
+          "op": "if",
+          "then": {
+            "follow": [
+              "01a2b26b-a5b4-72c1-92b4-520f74148aec"
+            ],
+            "noun": "01a2b240-a082-7517-af70-c8d47a5d7171"
+          }
+        },
+        "key": "conflictsInBackup",
+        "title": "備份記的衝突資源數",
+        "type": {
+          "noun": "01a2b231-b7e6-70d8-a206-21c3d74aa51f"
+        }
+      }
+    },
+    "predicates": {
+      "01a2b26b-ab6b-76db-8a12-aed221129702": {
+        "key": "backupHasConflicts",
+        "predicate": {
+          "args": [
+            {
+              "args": [
+                {
+                  "noun": "01a2b240-a082-7517-af70-c8d47a5d7171"
+                }
+              ],
+              "op": "isPresent"
+            },
+            {
+              "args": [
+                {
+                  "follow": [
+                    "01a2b26b-a5b4-72c1-92b4-520f74148aec"
+                  ],
+                  "noun": "01a2b240-a082-7517-af70-c8d47a5d7171"
+                },
+                {
+                  "literal": {
+                    "type": "integer",
+                    "value": "1"
+                  }
+                }
+              ],
+              "op": "gte"
+            }
+          ],
+          "op": "all"
+        },
+        "title": "備份帶著還沒解的衝突"
+      }
+    }
+  },
+  "id": "01a2b26b-a55a-763d-a76f-a99c102bb04e",
+  "notes": "出處：23 §3 第 7 點「衝突也要備份」、22 §4.1；D87、D176。備份時記下幾個衝突，在 Rule「還沒 merge 或放棄的變更集，寫入之後服務稍微延遲再推一份備份」的 effect。還原從「沒有衝突」建立，同一個結果再觸發「同步到目標分支時出現衝突」，所以做完就是衝突中，不能 merge；重建由事件 rebuiltWithConflicts 表示。規格只有衝突的數量，沒有是哪些資源；我方的版本是備份 commit 的另一個 parent，這一點沒有檢查。",
+  "parent": "01a2b240-a083-77d1-bf9d-0d790b60d7a3",
+  "rank": "aE",
+  "statement": [
+    {
+      "text": "還沒解的衝突也備份：備份帶著同步前我方的版本，並列出衝突中的資源。還原或從備份重建之後，衝突和備份記的一樣，不照資料庫原本記的。"
+    }
+  ]
+}

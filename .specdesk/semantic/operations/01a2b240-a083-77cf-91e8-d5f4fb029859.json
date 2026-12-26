@@ -1,0 +1,103 @@
+{
+  "id": "01a2b240-a083-77cf-91e8-d5f4fb029859",
+  "key": "restoreChangeSetBackup",
+  "notes": "出處：23 §3 第 7 點「還原」「還原的人」；D83、D87、D184、D210。用在新的服務、資料庫也遺失的時候，由人選擇。合併變更集的備份要另外的條件（23 §5.1），和分支合併一起寫。失敗的順序和代碼照程式現在的做法或這裡取的名稱，RFC 沒有定。",
+  "outcomes": [
+    {
+      "changes": [],
+      "code": "auth.scope_denied",
+      "id": "01a2b240-a2bd-764b-beaf-bc7f6692bfa5",
+      "key": "forbidden",
+      "kind": "failure",
+      "title": "不能做這個動作"
+    },
+    {
+      "changes": [],
+      "code": "change_set.exists",
+      "id": "01a2b240-a2bd-764c-be01-ba991b59162b",
+      "key": "alreadyHere",
+      "kind": "failure",
+      "title": "平台已經有這個變更集"
+    },
+    {
+      "changes": [],
+      "code": "change_set.backup_not_found",
+      "id": "01a2b240-a2bd-764d-8216-a74420f6ab27",
+      "key": "noBackup",
+      "kind": "failure",
+      "title": "遠端沒有這個備份"
+    },
+    {
+      "changes": [],
+      "code": "change_set.backup_invalid",
+      "id": "01a2b26b-a5b4-72c2-bff7-7a584af51ad5",
+      "key": "backupInvalid",
+      "kind": "failure",
+      "title": "備份讀不出這個變更集的資料"
+    },
+    {
+      "changes": [
+        "01a2b1fd-d11b-7307-91cd-1a0f8606628c",
+        "01a2b1fd-d11b-730d-b127-891d83a2b040",
+        "01a2b1fd-d11b-7309-9a93-83326ed9ccbe",
+        "01a2b1fd-d11b-730b-9a55-426942ab5d32",
+        "01a2b1fd-d11b-7311-bb12-7645a01d71fb",
+        "01a2b1fd-d11b-7312-95bd-0c13b4a4cc2a",
+        "01a2b1fd-d11b-7314-9705-77fcfd5ae17d",
+        "01a2b240-a082-7518-9372-938b04c4c081",
+        "01a2b240-a082-7519-bef3-c6508aa20256",
+        "01a2b240-a083-77c8-9baf-a9751979b3b9",
+        "01a2b231-b7e6-70d8-a206-21c3d74aa51f",
+        "01a2b1fd-d11b-7313-b247-99ed041d216f",
+        "01a2b231-b7e6-70fa-826d-fc928faaf8fa",
+        "01a2b231-b7e6-70fb-9a99-fe8648449130",
+        "01a2b249-b805-7468-8efa-59624faa85fa",
+        "01a2b1fd-d11b-7322-8a58-8bb97e9f77b2"
+      ],
+      "code": "restored",
+      "creates": "01a276c4-ac9c-70fd-87c9-77f4464ed568",
+      "id": "01a2b240-a2bd-764e-84ae-223f64621a08",
+      "key": "restored",
+      "kind": "success",
+      "title": "還原了，沒有未解的衝突"
+    },
+    {
+      "changes": [
+        "01a2b1fd-d11b-7307-91cd-1a0f8606628c",
+        "01a2b1fd-d11b-730d-b127-891d83a2b040",
+        "01a2b1fd-d11b-7309-9a93-83326ed9ccbe",
+        "01a2b1fd-d11b-730b-9a55-426942ab5d32",
+        "01a2b1fd-d11b-7311-bb12-7645a01d71fb",
+        "01a2b1fd-d11b-7312-95bd-0c13b4a4cc2a",
+        "01a2b1fd-d11b-7314-9705-77fcfd5ae17d",
+        "01a2b240-a082-7518-9372-938b04c4c081",
+        "01a2b240-a082-7519-bef3-c6508aa20256",
+        "01a2b240-a083-77c8-9baf-a9751979b3b9",
+        "01a2b231-b7e6-70d8-a206-21c3d74aa51f",
+        "01a2b1fd-d11b-7313-b247-99ed041d216f",
+        "01a2b231-b7e6-70fa-826d-fc928faaf8fa",
+        "01a2b231-b7e6-70fb-9a99-fe8648449130",
+        "01a2b249-b805-7468-8efa-59624faa85fa",
+        "01a2b1fd-d11b-7322-8a58-8bb97e9f77b2"
+      ],
+      "code": "restored_with_conflicts",
+      "creates": "01a276c4-ac9c-70fd-87c9-77f4464ed568",
+      "events": [
+        {
+          "event": "01a276c4-ac9d-769a-befc-bb67061cd882",
+          "lifecycleId": "01a276c4-ac9c-70fd-87c9-77f4464ed568"
+        }
+      ],
+      "id": "01a2b26b-a5b4-72c3-b897-828776f52d72",
+      "key": "restoredWithConflicts",
+      "kind": "success",
+      "title": "還原了，備份帶著還沒解的衝突"
+    }
+  ],
+  "params": [
+    "01a2b1cc-9914-71f9-92f3-d545942af6e5",
+    "01a2b1cc-9914-71fa-9704-69e0e22ae658",
+    "01a2b1fd-d11b-7306-aae3-ef145675f757"
+  ],
+  "title": "從遠端的備份還原變更集"
+}

@@ -32,10 +32,11 @@
               "member": "01a276c4-ac9d-7696-85f3-925208f354d9"
             }
           },
+          "event": "01a276c4-ac9d-7699-861e-7c20d9c89cb6",
           "key": "readyNeverBackToDraft",
           "kind": "transition",
           "necessary": true,
-          "title": "標成可以審查之後不會回到草稿",
+          "title": "標成可以審查之後，再寫入也不會回到草稿",
           "when": {
             "is": "01a276c4-ac9d-76ae-a398-835cb40b028c",
             "kind": "state",
@@ -228,6 +229,125 @@
                 "member": "01a276c4-ac9d-7697-bb05-999333311bc1"
               }
             ]
+          }
+        },
+        "01a2b25a-593f-7722-b78a-d3239d5046ea": {
+          "assert": {
+            "is": "01a276c4-ac9d-76ae-a398-835cb40b028c",
+            "kind": "state",
+            "member": "01a276c4-ac9d-7696-85f3-925208f354d9"
+          },
+          "event": "01a2b231-b7fa-71d8-8d66-7ae198ef6f14",
+          "key": "syncedKeepsReady",
+          "kind": "transition",
+          "necessary": true,
+          "title": "標成可以審查之後不會回到草稿：同步到最新的目標分支，沒有衝突",
+          "when": {
+            "is": "01a276c4-ac9d-76ae-a398-835cb40b028c",
+            "kind": "state",
+            "member": "01a276c4-ac9d-7696-85f3-925208f354d9"
+          }
+        },
+        "01a2b25a-593f-7723-b2b2-0366f754c4bb": {
+          "assert": {
+            "is": "01a276c4-ac9d-76ae-a398-835cb40b028c",
+            "kind": "state",
+            "member": "01a276c4-ac9d-7696-85f3-925208f354d9"
+          },
+          "event": "01a276c4-ac9d-769a-befc-bb67061cd882",
+          "key": "syncConflictedKeepsReady",
+          "kind": "transition",
+          "necessary": true,
+          "title": "標成可以審查之後不會回到草稿：同步到目標分支時出現衝突",
+          "when": {
+            "is": "01a276c4-ac9d-76ae-a398-835cb40b028c",
+            "kind": "state",
+            "member": "01a276c4-ac9d-7696-85f3-925208f354d9"
+          }
+        },
+        "01a2b25a-593f-7724-8649-97342a8a26e6": {
+          "assert": {
+            "is": "01a276c4-ac9d-76ae-a398-835cb40b028c",
+            "kind": "state",
+            "member": "01a276c4-ac9d-7696-85f3-925208f354d9"
+          },
+          "event": "01a2b231-b7fa-71d9-a11e-75730d7bc822",
+          "key": "retargetedKeepsReady",
+          "kind": "transition",
+          "necessary": true,
+          "title": "標成可以審查之後不會回到草稿：改目標分支",
+          "when": {
+            "is": "01a276c4-ac9d-76ae-a398-835cb40b028c",
+            "kind": "state",
+            "member": "01a276c4-ac9d-7696-85f3-925208f354d9"
+          }
+        },
+        "01a2b25a-593f-7725-8b2e-8d3efda3c58b": {
+          "assert": {
+            "is": "01a276c4-ac9d-76ae-a398-835cb40b028c",
+            "kind": "state",
+            "member": "01a276c4-ac9d-7696-85f3-925208f354d9"
+          },
+          "event": "01a276c4-ac9d-769b-b5e6-41cb76bbfe07",
+          "key": "resolveConflictsKeepsReady",
+          "kind": "transition",
+          "necessary": true,
+          "title": "標成可以審查之後不會回到草稿：最後一個衝突解完，變更集不再衝突",
+          "when": {
+            "is": "01a276c4-ac9d-76ae-a398-835cb40b028c",
+            "kind": "state",
+            "member": "01a276c4-ac9d-7696-85f3-925208f354d9"
+          }
+        },
+        "01a2b25a-593f-7726-a39f-2a284d87451c": {
+          "assert": {
+            "is": "01a276c4-ac9d-76ae-a398-835cb40b028c",
+            "kind": "state",
+            "member": "01a276c4-ac9d-7696-85f3-925208f354d9"
+          },
+          "event": "01a276c4-ac9d-769d-b145-1fba0143b176",
+          "key": "mergeRefusedKeepsReady",
+          "kind": "transition",
+          "necessary": true,
+          "title": "標成可以審查之後不會回到草稿：合併前的限制沒有通過（退回）",
+          "when": {
+            "is": "01a276c4-ac9d-76ae-a398-835cb40b028c",
+            "kind": "state",
+            "member": "01a276c4-ac9d-7696-85f3-925208f354d9"
+          }
+        },
+        "01a2b25a-593f-7727-8fba-d114aa7432b9": {
+          "assert": {
+            "is": "01a276c4-ac9d-76ae-a398-835cb40b028c",
+            "kind": "state",
+            "member": "01a276c4-ac9d-7696-85f3-925208f354d9"
+          },
+          "event": "01a2b1fd-d369-753b-a2ba-28c65e2befae",
+          "key": "mergeHeldKeepsReady",
+          "kind": "transition",
+          "necessary": true,
+          "title": "標成可以審查之後不會回到草稿：影響到的主張還沒有檢查結果，沒有開始 merge",
+          "when": {
+            "is": "01a276c4-ac9d-76ae-a398-835cb40b028c",
+            "kind": "state",
+            "member": "01a276c4-ac9d-7696-85f3-925208f354d9"
+          }
+        },
+        "01a2b25a-593f-7728-99bb-99c3e3bfc830": {
+          "assert": {
+            "is": "01a276c4-ac9d-76ae-a398-835cb40b028c",
+            "kind": "state",
+            "member": "01a276c4-ac9d-7696-85f3-925208f354d9"
+          },
+          "event": "01a2b216-df53-74c4-a1ce-6e11c706cc6b",
+          "key": "mergeFetchFailedKeepsReady",
+          "kind": "transition",
+          "necessary": true,
+          "title": "標成可以審查之後不會回到草稿：fetch 目標分支失敗，沒有開始 merge",
+          "when": {
+            "is": "01a276c4-ac9d-76ae-a398-835cb40b028c",
+            "kind": "state",
+            "member": "01a276c4-ac9d-7696-85f3-925208f354d9"
           }
         }
       },
@@ -434,6 +554,62 @@
           "initiator": "user",
           "key": "retargeted",
           "title": "改目標分支"
+        },
+        "01a2b25a-593f-771f-90b8-26f587142bb5": {
+          "dispatch": [
+            {
+              "event": "01a2b25a-593f-7729-b22c-edc17b961a1f",
+              "member": "01a276c4-ac9d-7696-85f3-925208f354d9"
+            },
+            {
+              "event": "01a2b25a-593f-772b-83c0-ba6eff24997a",
+              "member": "01a276c4-ac9d-7697-bb05-999333311bc1"
+            }
+          ],
+          "initiator": "service",
+          "key": "rebuilt",
+          "title": "資料目錄遺失後從備份重建，備份沒有未解的衝突"
+        },
+        "01a2b25a-593f-7720-9c85-4fc54f1049c8": {
+          "dispatch": [
+            {
+              "event": "01a2b25a-593f-7729-b22c-edc17b961a1f",
+              "member": "01a276c4-ac9d-7696-85f3-925208f354d9"
+            },
+            {
+              "event": "01a2b25a-593f-772b-83c0-ba6eff24997a",
+              "member": "01a276c4-ac9d-7697-bb05-999333311bc1"
+            }
+          ],
+          "initiator": "service",
+          "key": "contentReset",
+          "title": "沒有可用的備份，內容回到目標分支的版本"
+        },
+        "01a2b25a-593f-7721-b02a-3c747cc599f7": {
+          "dispatch": [
+            {
+              "event": "01a2b25a-593f-772a-83ee-daaedb508622",
+              "member": "01a276c4-ac9d-7696-85f3-925208f354d9"
+            }
+          ],
+          "initiator": "service",
+          "key": "recognizedMerged",
+          "title": "目標分支上認出這個變更集的 merge"
+        },
+        "01a2b26b-a561-73c9-824b-3b4e5ee1fa30": {
+          "dispatch": [
+            {
+              "event": "01a2b25a-593f-7729-b22c-edc17b961a1f",
+              "member": "01a276c4-ac9d-7696-85f3-925208f354d9"
+            },
+            {
+              "event": "01a276c4-ac9d-76c3-8656-0eb5bcd12b43",
+              "member": "01a276c4-ac9d-7697-bb05-999333311bc1"
+            }
+          ],
+          "initiator": "service",
+          "key": "rebuiltWithConflicts",
+          "title": "資料目錄遺失後從備份重建，備份帶著還沒解的衝突"
         }
       },
       "finalMembers": [
@@ -495,6 +671,12 @@
         },
         "01a2b216-df53-74c6-88d5-c8a88ad4d5be": {
           "key": "mergeHeld"
+        },
+        "01a2b25a-593f-7729-b22c-edc17b961a1f": {
+          "key": "rebuilt"
+        },
+        "01a2b25a-593f-772a-83ee-daaedb508622": {
+          "key": "recognize"
         }
       },
       "initial": "01a276c4-ac9d-76ad-a7a2-d3fd8ef473e6",
@@ -509,7 +691,9 @@
             "01a276c4-ac9d-76b5-a77b-d27edb7629bb": "01a276c4-ac9d-76ad-a7a2-d3fd8ef473e6",
             "01a276c4-ac9d-76b6-ab5e-939274dc9b8e": "01a276c4-ac9d-76ad-a7a2-d3fd8ef473e6",
             "01a276c4-ac9d-76b8-b86b-c2a1c8fd1bab": "01a276c4-ac9d-76ad-a7a2-d3fd8ef473e6",
-            "01a276c4-ac9d-76bf-b656-2bff2b3a98f5": "01a276c4-ac9d-76b3-96cd-4f59cab68d04"
+            "01a276c4-ac9d-76bf-b656-2bff2b3a98f5": "01a276c4-ac9d-76b3-96cd-4f59cab68d04",
+            "01a2b25a-593f-7729-b22c-edc17b961a1f": "01a276c4-ac9d-76ad-a7a2-d3fd8ef473e6",
+            "01a2b25a-593f-772a-83ee-daaedb508622": "01a276c4-ac9d-76b2-8957-6cc9a883c56c"
           },
           "title": "草稿"
         },
@@ -522,7 +706,9 @@
             "01a276c4-ac9d-76b7-b7c3-4ef8438fd89f": "01a276c4-ac9d-76af-9c23-0a300504fda5",
             "01a276c4-ac9d-76b8-b86b-c2a1c8fd1bab": "01a276c4-ac9d-76ae-a398-835cb40b028c",
             "01a276c4-ac9d-76bf-b656-2bff2b3a98f5": "01a276c4-ac9d-76b3-96cd-4f59cab68d04",
-            "01a2b216-df53-74c6-88d5-c8a88ad4d5be": "01a276c4-ac9d-76ae-a398-835cb40b028c"
+            "01a2b216-df53-74c6-88d5-c8a88ad4d5be": "01a276c4-ac9d-76ae-a398-835cb40b028c",
+            "01a2b25a-593f-7729-b22c-edc17b961a1f": "01a276c4-ac9d-76ad-a7a2-d3fd8ef473e6",
+            "01a2b25a-593f-772a-83ee-daaedb508622": "01a276c4-ac9d-76b2-8957-6cc9a883c56c"
           },
           "title": "可以審查"
         },
@@ -543,7 +729,8 @@
             "01a276c4-ac9d-76bc-a7e2-2dee0350214f": "01a276c4-ac9d-76b0-96a5-8295da2b64a0",
             "01a276c4-ac9d-76bd-964b-3de5e899deef": "01a276c4-ac9d-76b2-8957-6cc9a883c56c",
             "01a276c4-ac9d-76be-a22a-14b4e61d6177": "01a276c4-ac9d-76ae-a398-835cb40b028c",
-            "01a276c4-ac9d-76bf-b656-2bff2b3a98f5": "01a276c4-ac9d-76b1-ad84-0b323a092355"
+            "01a276c4-ac9d-76bf-b656-2bff2b3a98f5": "01a276c4-ac9d-76b1-ad84-0b323a092355",
+            "01a2b25a-593f-772a-83ee-daaedb508622": "01a276c4-ac9d-76b2-8957-6cc9a883c56c"
           },
           "title": "merge 結果不明"
         },
@@ -552,7 +739,8 @@
           "narrative": "已放棄，但帶著 merge 結果不明的紀錄；確認落地就改成已 merge，確認沒有落地就是一般的已放棄（D219、D245）。",
           "on": {
             "01a276c4-ac9d-76bd-964b-3de5e899deef": "01a276c4-ac9d-76b2-8957-6cc9a883c56c",
-            "01a276c4-ac9d-76be-a22a-14b4e61d6177": "01a276c4-ac9d-76b3-96cd-4f59cab68d04"
+            "01a276c4-ac9d-76be-a22a-14b4e61d6177": "01a276c4-ac9d-76b3-96cd-4f59cab68d04",
+            "01a2b25a-593f-772a-83ee-daaedb508622": "01a276c4-ac9d-76b2-8957-6cc9a883c56c"
           },
           "title": "已放棄、結果不明"
         },
@@ -581,6 +769,9 @@
         },
         "01a2b1fd-d36a-715e-b318-d4de30ed4c4d": {
           "key": "mergeStart"
+        },
+        "01a2b25a-593f-772b-83c0-ba6eff24997a": {
+          "key": "clear"
         }
       },
       "initial": "01a276c4-ac9d-76c1-b587-f1d2d6184ec5",
@@ -592,7 +783,8 @@
           "narrative": "沒有未解的衝突。",
           "on": {
             "01a276c4-ac9d-76c3-8656-0eb5bcd12b43": "01a276c4-ac9d-76c2-b7a0-fd026b02dce9",
-            "01a2b1fd-d36a-715e-b318-d4de30ed4c4d": "01a276c4-ac9d-76c1-b587-f1d2d6184ec5"
+            "01a2b1fd-d36a-715e-b318-d4de30ed4c4d": "01a276c4-ac9d-76c1-b587-f1d2d6184ec5",
+            "01a2b25a-593f-772b-83c0-ba6eff24997a": "01a276c4-ac9d-76c1-b587-f1d2d6184ec5"
           },
           "title": "沒有衝突"
         },
@@ -601,7 +793,8 @@
           "narrative": "有資源標成衝突中。",
           "on": {
             "01a276c4-ac9d-76c3-8656-0eb5bcd12b43": "01a276c4-ac9d-76c2-b7a0-fd026b02dce9",
-            "01a276c4-ac9d-76c4-b93b-d1cb50830fef": "01a276c4-ac9d-76c1-b587-f1d2d6184ec5"
+            "01a276c4-ac9d-76c4-b93b-d1cb50830fef": "01a276c4-ac9d-76c1-b587-f1d2d6184ec5",
+            "01a2b25a-593f-772b-83c0-ba6eff24997a": "01a276c4-ac9d-76c1-b587-f1d2d6184ec5"
           },
           "title": "衝突中"
         }
@@ -609,7 +802,7 @@
       "title": "和目標分支的同步"
     }
   },
-  "notes": "出處：23 §3 第 1、6、8 點、§4、§5 第 2、5 點；D132、D133、D145、D182、D183、D219、D245。\n這裡只寫先後順序。markReady、write、abandon、mergeAccepted、mergeRefused、mergeHeld、mergeFetchFailed、mergeAgain、synced、syncConflicted、resolveConflicts、retargeted 由操作觸發，誰能做、什麼時候被拒絕寫在錨在那些操作上的 Rule；push 的結果和 fetch 的判定是環境或服務的事件。\nmember sync 的狀態和名詞「衝突中的資源數」說的是同一件事：是 0 就是沒有衝突。操作的條件不能讀它觸發的狀態，所以條件讀這個數；兩邊一致由例子列的 Predicate conflictsFitSyncState 核對。\n資訊 lifecycle.user_cannot_finish 是事實，不是缺口：正在 push、結果不明和「已放棄、結果不明」都要等遠端或之後的 fetch 才有結論（D183、D219），使用者不能自己結束。\n資訊 lifecycle.guard_value_changed_by_operation 列的名詞（核准、寫入紀錄、寫入序號、目標世代、衝突中的資源數）：guard 的檢查假設它們沿著路徑不變，實際上開變更集、寫入、同步、改目標、核准和撤回會改。沒有查到的是「前一步改了值，使後一步變得可以或不可以」，例如寫入讓核准作廢之後不能 merge；這一部分由操作的 effect、invariant 和各 Scenario 的列檢查。例子的事件序列也用同一組值走完全程。",
+  "notes": "出處：23 §3 第 1、6、8 點、§4、§5 第 2、5 點；D132、D133、D145、D182、D183、D219、D245。\n這裡只寫先後順序。markReady、write、abandon、mergeAccepted、mergeRefused、mergeHeld、mergeFetchFailed、mergeAgain、synced、syncConflicted、resolveConflicts、retargeted、rebuilt、rebuiltWithConflicts、contentReset、recognizedMerged 由操作觸發，誰能做、什麼時候被拒絕寫在錨在那些操作上的 Rule；push 的結果和 fetch 的判定是環境或服務的事件。\nmember sync 的狀態和名詞「衝突中的資源數」說的是同一件事：是 0 就是沒有衝突。操作的條件不能讀它觸發的狀態，所以條件讀這個數；兩邊一致由例子列的 Predicate conflictsFitSyncState 核對。\n資訊 lifecycle.user_cannot_finish 是事實，不是缺口：正在 push、結果不明和「已放棄、結果不明」都要等遠端或之後的 fetch 才有結論（D183、D219），使用者不能自己結束。\n資訊 lifecycle.guard_value_changed_by_operation 列的名詞（核准、寫入紀錄、寫入序號、目標世代、衝突中的資源數）：guard 的檢查假設它們沿著路徑不變，實際上開變更集、寫入、同步、改目標、核准和撤回會改。沒有查到的是「前一步改了值，使後一步變得可以或不可以」，例如寫入讓核准作廢之後不能 merge；這一部分由操作的 effect、invariant 和各 Scenario 的列檢查。例子的事件序列也用同一組值走完全程。",
   "root": "01a276c4-ac9d-7695-acaf-f88825374c6a",
   "subject": {
     "summary": "一份變更集從開啟（草稿）、標成可以審查、merge 到長期分支或放棄的過程。RFC 的狀態是 open／merged／abandoned 加上草稿旗標（23 §3 第 1 點、D132）；這裡把 open 依草稿旗標分成 draft、ready，加上 merge 進行中（pushing）和結果不明（resultUnknown）兩個過程中的狀態（23 §5 第 2、5 點），以及「已放棄、帶著結果不明的紀錄」（abandonedPending，D219、D245）。",

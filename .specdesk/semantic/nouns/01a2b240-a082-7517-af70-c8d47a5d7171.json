@@ -1,0 +1,57 @@
+{
+  "definition": [
+    {
+      "text": "遠端上這個變更集的備份 ref 目前指到的 commit；沒有這個 ref 時沒有值。signatureValid：簽章用這個專案目前或舊的金鑰驗得過，簽的內容包括專案 slug、tree、parents 和其他 trailer。sameChangeSet：trailer 寫的是同一個變更集。writeSequence：簽進備份的寫入序號。conflicts：備份列出的、還沒解的衝突資源數。格式壞掉的當成簽章驗不過（23 §3 第 7 點、22 §4.1；D87、D176、D182、D210、D224）。"
+    }
+  ],
+  "id": "01a2b240-a082-7517-af70-c8d47a5d7171",
+  "key": "remoteBackup",
+  "title": "遠端的備份",
+  "type": {
+    "fields": [
+      {
+        "id": "01a2b240-a2ba-727e-ad7e-38b24285f8db",
+        "key": "commit",
+        "title": "commit",
+        "type": {
+          "type": "text"
+        }
+      },
+      {
+        "id": "01a2b240-a2ba-727f-bae4-51a372df0062",
+        "key": "signatureValid",
+        "title": "簽章驗得過",
+        "type": {
+          "type": "boolean"
+        }
+      },
+      {
+        "id": "01a2b240-a2ba-7280-8356-2060837d619b",
+        "key": "sameChangeSet",
+        "title": "是同一個變更集",
+        "type": {
+          "type": "boolean"
+        }
+      },
+      {
+        "id": "01a2b240-a2ba-7281-b909-abce15ea2381",
+        "key": "writeSequence",
+        "title": "簽進的寫入序號",
+        "type": {
+          "noun": "01a2b1fd-d11b-7311-bb12-7645a01d71fb"
+        }
+      },
+      {
+        "id": "01a2b26b-a5b4-72c1-92b4-520f74148aec",
+        "key": "conflicts",
+        "title": "還沒解的衝突資源數",
+        "type": {
+          "min": "0",
+          "type": "integer"
+        }
+      }
+    ],
+    "optional": true,
+    "type": "record"
+  }
+}
