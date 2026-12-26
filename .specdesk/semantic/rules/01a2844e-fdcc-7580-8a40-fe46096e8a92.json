@@ -1,11 +1,70 @@
 {
+  "expression": {
+    "formulas": {
+      "01a2b312-f5fd-71e6-ba30-89808981d266": {
+        "expression": {
+          "as": "s",
+          "first": true,
+          "list": "01a2b312-9968-738e-b30a-abb3826ea141",
+          "of": {
+            "field": "01a2b312-b3b9-70e1-bb8e-f2e7bd0ff9f7",
+            "of": "s"
+          },
+          "op": "collect",
+          "orderBy": [
+            {
+              "by": {
+                "field": "01a2b312-b3b9-70e1-bb8e-f2e7bd0ff9f7",
+                "of": "s"
+              }
+            }
+          ],
+          "where": {
+            "args": [
+              {
+                "field": "01a2b312-b3b9-70e2-939f-d5b7b1e5df8f",
+                "of": "s"
+              },
+              {
+                "literal": {
+                  "type": "boolean",
+                  "value": true
+                }
+              }
+            ],
+            "op": "eq"
+          }
+        },
+        "key": "exampleScenarioOfRule",
+        "title": "拿哪個 Scenario 當例子",
+        "type": {
+          "optional": true,
+          "type": "text"
+        }
+      }
+    },
+    "predicates": {
+      "01a2b312-f5fd-71e7-9656-1f48b6e96e8f": {
+        "key": "ruleHasExampleRow",
+        "predicate": {
+          "args": [
+            {
+              "formula": "01a2b312-f5fd-71e6-ba30-89808981d266"
+            }
+          ],
+          "op": "isPresent"
+        },
+        "title": "有例子列可以用"
+      }
+    }
+  },
   "id": "01a2844e-fdcc-7580-8a40-fe46096e8a92",
-  "notes": "出處：11 §6 細節〔推得：D439〕（D439 第 (7) 點）。「第一個」的順序 RFC 沒寫，見 Rule 01a2844e-fdcc-757f-8b73-0aaf71b878e4 的留言串。",
+  "notes": "出處：11 §6 細節〔推得：D439〕（D439 第 (7) 點）；照 ID：owner 2026-12-26 決定（specdesk#347）。ID 照建立的先後遞增，所以是最早建立的那一個。",
   "parent": "01a2844e-fdcc-7575-9c76-fc588995b69e",
   "rank": "aA",
   "statement": [
     {
-      "text": "Rule 第二層用公式或 Predicate 時，取第一個 demonstrates 這條 Rule、有例子表的 Scenario 的第一列算出結果。"
+      "text": "Rule 第二層用公式或 Predicate 時，取 demonstrates 這條 Rule、有例子列的 Scenario 裡 ID 最小的那一個，用它的第一列算出結果。改了關鍵情境也不換例子。"
     }
   ]
 }

@@ -336,6 +336,105 @@
         }
       }
     },
+    "predicates": {
+      "01a2b312-f5fd-71e5-a712-63a6f9a64ab4": {
+        "key": "placeNeighbourFound",
+        "predicate": {
+          "args": [
+            {
+              "args": [
+                {
+                  "args": [
+                    {
+                      "noun": "01a2b288-001c-74eb-af57-e934e2dafc6e"
+                    }
+                  ],
+                  "op": "isPresent"
+                }
+              ],
+              "op": "not"
+            },
+            {
+              "args": [
+                {
+                  "follow": [
+                    "01a2b288-07a0-7103-a732-618e841eef5e"
+                  ],
+                  "noun": "01a2b288-001c-74eb-af57-e934e2dafc6e"
+                },
+                [
+                  {
+                    "literal": {
+                      "type": "enum",
+                      "value": "01a2b288-07a0-7104-b0df-85f67859729a"
+                    }
+                  },
+                  {
+                    "literal": {
+                      "type": "enum",
+                      "value": "01a2b288-07a0-7105-9824-5f44989f934b"
+                    }
+                  }
+                ]
+              ],
+              "op": "in"
+            },
+            {
+              "args": [
+                {
+                  "args": [
+                    {
+                      "follow": [
+                        "01a2b288-07a0-7103-a732-618e841eef5e"
+                      ],
+                      "noun": "01a2b288-001c-74eb-af57-e934e2dafc6e"
+                    },
+                    [
+                      {
+                        "literal": {
+                          "type": "enum",
+                          "value": "01a2b288-07a0-7106-8ca9-d7f11786f110"
+                        }
+                      },
+                      {
+                        "literal": {
+                          "type": "enum",
+                          "value": "01a2b288-07a0-7107-ac52-d27e5a22bd2a"
+                        }
+                      }
+                    ]
+                  ],
+                  "op": "in"
+                },
+                {
+                  "as": "m",
+                  "holds": {
+                    "args": [
+                      {
+                        "field": "01a2b288-07a0-7102-ae4c-0e41849ee13c",
+                        "of": "m"
+                      },
+                      {
+                        "follow": [
+                          "01a2b288-07a0-7108-bbf2-8225f0f1fe08"
+                        ],
+                        "noun": "01a2b288-001c-74eb-af57-e934e2dafc6e"
+                      }
+                    ],
+                    "op": "eq"
+                  },
+                  "list": "01a2b288-001c-74ea-a1cd-0c7617c1d893",
+                  "op": "exists"
+                }
+              ],
+              "op": "all"
+            }
+          ],
+          "op": "any"
+        },
+        "title": "位置指的 Feature 在那一章裡"
+      }
+    },
     "properties": {
       "01a2b288-6213-7263-bcfa-5450b7c7deaa": {
         "holds": {
@@ -370,7 +469,7 @@
     }
   },
   "id": "01a2b288-001c-7511-ab0b-3768db5a8e23",
-  "notes": "出處：11 §6「章」的 MCP〔共識：D460〕；沒有說就放在最後：D477 第 (1) 點「放在最後（預設）」〔共識：D477〕。rank 比照 Rule，見 constrains 指的那一條。位置寫的 Feature 不在那一章裡時怎麼辦，RFC 沒有寫，見這條 Rule 的留言串；公式沒有處理這種情形，也沒有例子列。",
+  "notes": "出處：11 §6「章」的 MCP〔共識：D460〕；沒有說就放在最後：D477 第 (1) 點「放在最後（預設）」〔共識：D477〕。rank 比照 Rule，見 constrains 指的那一條。位置指的 Feature 不在那一章裡時整批拒絕：owner 2026-12-26 決定（specdesk#347）；placeNeighbourFound 不成立時沒有寫入，前後兩個公式的結果沒有意義。整批拒絕見 Rule 01a28417-9ea6-7657-bc78-f2b353a46510。",
   "parent": "01a2b288-001c-7507-8877-22157bdfcb9d",
   "rank": "a9",
   "statement": [
@@ -381,7 +480,7 @@
       "ref": "01a2b288-001c-74eb-af57-e934e2dafc6e"
     },
     {
-      "text": "），沒有說就放在最後；rank 由工具算，呼叫端不寫。放進去之後，那一章其他 Feature 彼此的先後不變。"
+      "text": "），沒有說就放在最後；rank 由工具算，呼叫端不寫。位置指的那個 Feature 不在那一章裡，或已經刪除時，整批拒絕，由呼叫端重新指定。放進去之後，那一章其他 Feature 彼此的先後不變。"
     }
   ]
 }

@@ -1,0 +1,108 @@
+{
+  "anchors": [
+    {
+      "kind": "condition",
+      "operationId": "01a2b312-9968-7399-9ea8-957ebb261a6f",
+      "outcome": "01a2b312-b3ba-72c2-a9ec-f1f3cf0417bf",
+      "predicate": "01a2b312-f5fd-71ec-8d69-1813b61bc65b"
+    },
+    {
+      "kind": "effect",
+      "operationId": "01a2b312-9968-7399-9ea8-957ebb261a6f",
+      "outcome": "01a2b312-b3ba-72c2-a9ec-f1f3cf0417bf"
+    }
+  ],
+  "expression": {
+    "effects": [
+      {
+        "outcome": "01a2b312-b3ba-72c2-a9ec-f1f3cf0417bf",
+        "set": {
+          "01a2b312-9968-7398-8569-db2a9f8bacdc": {
+            "formula": "01a2b312-f5fd-71eb-9abb-a38914879ae0"
+          }
+        }
+      }
+    ],
+    "formulas": {
+      "01a2b312-f5fd-71eb-9abb-a38914879ae0": {
+        "expression": {
+          "as": "r",
+          "list": "01a2b312-9968-7397-8716-d7dfe82aada2",
+          "of": {
+            "record": {
+              "01a2b312-b3ba-72bf-899b-2179659c1d92": {
+                "field": "01a2b312-b3ba-72bc-b7ca-d6312bf9a3b8",
+                "of": "r"
+              },
+              "01a2b312-b3ba-72c0-92f3-f8298eb3f3b7": {
+                "field": "01a2b312-b3ba-72bd-8c5f-3076d77a9639",
+                "of": "r"
+              }
+            }
+          },
+          "op": "collect",
+          "where": {
+            "args": [
+              {
+                "field": "01a2b312-b3ba-72be-bfe1-484c112ec95d",
+                "of": "r"
+              },
+              {
+                "literal": {
+                  "type": "boolean",
+                  "value": true
+                }
+              }
+            ],
+            "op": "eq"
+          }
+        },
+        "key": "exportRowsMissingValues",
+        "title": "缺值的列",
+        "type": {
+          "noun": "01a2b312-9968-7398-8569-db2a9f8bacdc"
+        }
+      }
+    },
+    "predicates": {
+      "01a2b312-f5fd-71ec-8d69-1813b61bc65b": {
+        "key": "noExportRowMissesValues",
+        "predicate": {
+          "args": [
+            {
+              "as": "r",
+              "holds": {
+                "args": [
+                  {
+                    "field": "01a2b312-b3ba-72be-bfe1-484c112ec95d",
+                    "of": "r"
+                  },
+                  {
+                    "literal": {
+                      "type": "boolean",
+                      "value": true
+                    }
+                  }
+                ],
+                "op": "eq"
+              },
+              "list": "01a2b312-9968-7397-8716-d7dfe82aada2",
+              "op": "exists"
+            }
+          ],
+          "op": "not"
+        },
+        "title": "沒有缺值的列"
+      }
+    }
+  },
+  "id": "01a2b312-9968-739a-9b0e-a0b7071c70f0",
+  "notes": "出處：owner 2026-12-26 決定（specdesk#347）。缺值可以先存著，到 merge 才擋（D472），所以在變更集裡匯出會碰到。匯出的檔案會被當成完整的例子，少幾列不容易發現。因為別的原因拒絕時，缺值的列是空的。",
+  "parent": "01a28439-d0c1-732d-b487-2e4db0ff8ec2",
+  "rank": "a5V",
+  "statement": [
+    {
+      "text": "匯出範圍內有例子列缺少匯出要用的值時，整個匯出拒絕，不產生檔案，並列出缺值的列。"
+    }
+  ]
+}

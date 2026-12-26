@@ -1,0 +1,134 @@
+{
+  "demonstrates": [
+    "01a2844e-fdcc-7580-8a40-fe46096e8a92"
+  ],
+  "examples": {
+    "expects": [
+      {
+        "id": "01a2b313-0396-7013-a961-cf7a90873e13",
+        "source": {
+          "formula": "01a2b312-f5fd-71e6-ba30-89808981d266"
+        }
+      }
+    ],
+    "inputs": [
+      {
+        "id": "01a2b313-0396-7012-8637-d0659419558c",
+        "source": {
+          "noun": "01a2b312-9968-738e-b30a-abb3826ea141"
+        }
+      }
+    ],
+    "rows": [
+      {
+        "expect": {
+          "01a2b313-0396-7013-a961-cf7a90873e13": "s1"
+        },
+        "id": "01a2b313-0396-7014-84e4-997e0ffff319",
+        "source": "requirement",
+        "title": "三個都有例子列：ID 最小的",
+        "values": {
+          "01a2b313-0396-7012-8637-d0659419558c": [
+            {
+              "01a2b312-b3b9-70e1-bb8e-f2e7bd0ff9f7": "s3",
+              "01a2b312-b3b9-70e2-939f-d5b7b1e5df8f": true
+            },
+            {
+              "01a2b312-b3b9-70e1-bb8e-f2e7bd0ff9f7": "s1",
+              "01a2b312-b3b9-70e2-939f-d5b7b1e5df8f": true
+            },
+            {
+              "01a2b312-b3b9-70e1-bb8e-f2e7bd0ff9f7": "s2",
+              "01a2b312-b3b9-70e2-939f-d5b7b1e5df8f": true
+            }
+          ]
+        }
+      },
+      {
+        "expect": {
+          "01a2b313-0396-7013-a961-cf7a90873e13": "s2"
+        },
+        "id": "01a2b313-0396-7015-8740-a0d4af7d9f2b",
+        "source": "requirement",
+        "title": "ID 最小的沒有例子列，跳過",
+        "values": {
+          "01a2b313-0396-7012-8637-d0659419558c": [
+            {
+              "01a2b312-b3b9-70e1-bb8e-f2e7bd0ff9f7": "s1",
+              "01a2b312-b3b9-70e2-939f-d5b7b1e5df8f": false
+            },
+            {
+              "01a2b312-b3b9-70e1-bb8e-f2e7bd0ff9f7": "s2",
+              "01a2b312-b3b9-70e2-939f-d5b7b1e5df8f": true
+            },
+            {
+              "01a2b312-b3b9-70e1-bb8e-f2e7bd0ff9f7": "s3",
+              "01a2b312-b3b9-70e2-939f-d5b7b1e5df8f": true
+            }
+          ]
+        }
+      },
+      {
+        "expect": {
+          "01a2b313-0396-7013-a961-cf7a90873e13": null
+        },
+        "id": "01a2b319-99a2-75ee-a465-9e174a63deed",
+        "source": "requirement",
+        "title": "都沒有例子列：沒有例子可以用",
+        "values": {
+          "01a2b313-0396-7012-8637-d0659419558c": [
+            {
+              "01a2b312-b3b9-70e1-bb8e-f2e7bd0ff9f7": "s1",
+              "01a2b312-b3b9-70e2-939f-d5b7b1e5df8f": false
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "given": [
+    {
+      "text": [
+        {
+          "text": "示範「退款期限」的 Scenario 是 "
+        },
+        {
+          "value": "01a2b313-0396-7012-8637-d0659419558c"
+        }
+      ]
+    }
+  ],
+  "id": "01a2b312-9968-7390-a6dc-7a99cd1dfe3d",
+  "notes": "期望值出自 D439 第 (7) 點和 owner 2026-12-26 決定（specdesk#347）。",
+  "then": [
+    {
+      "text": [
+        {
+          "text": "例子出自 "
+        },
+        {
+          "value": "01a2b313-0396-7013-a961-cf7a90873e13"
+        },
+        {
+          "text": " 的第一列；沒有值就是沒有例子列可以用"
+        }
+      ]
+    }
+  ],
+  "title": "好幾個 Scenario 可以當例子時用哪一個",
+  "when": [
+    {
+      "text": [
+        {
+          "text": "在 "
+        },
+        {
+          "ref": "01a2844e-fdcc-7559-95e4-0089f83a5725"
+        },
+        {
+          "text": " 打開「退款期限」"
+        }
+      ]
+    }
+  ]
+}

@@ -19,25 +19,49 @@
         "type": {
           "type": "boolean"
         }
+      },
+      {
+        "id": "01a2b312-f65d-74fa-bf66-5662ec54df3c",
+        "key": "hintsChanged",
+        "title": "列在 hintsChanged",
+        "type": {
+          "type": "boolean"
+        }
       }
     ],
     "rules": [
       {
+        "id": "01a2b312-f65d-74fb-86e4-cfe7e073b8e2",
+        "key": "keyScenarios",
+        "then": {
+          "01a2b288-622d-723c-863a-14d7dbaae218": false,
+          "01a2b312-f65d-74fa-bf66-5662ec54df3c": true
+        },
+        "when": {
+          "01a2b288-622d-723b-ad92-613bbeb0b486": "01a2b288-07a1-7751-9f47-230e15726944"
+        },
+        "why": [
+          {
+            "text": "顯示提示不影響規格的意思，但是審查的人要看得到改了什麼（D457、D534）。"
+          }
+        ]
+      },
+      {
         "id": "01a2b288-622d-723d-b470-96d1454e6148",
         "key": "displayOnly",
         "then": {
-          "01a2b288-622d-723c-863a-14d7dbaae218": false
+          "01a2b288-622d-723c-863a-14d7dbaae218": false,
+          "01a2b312-f65d-74fa-bf66-5662ec54df3c": false
         },
         "when": {
           "01a2b288-622d-723b-ad92-613bbeb0b486": [
-            "01a2b288-07a1-7751-9f47-230e15726944",
             "01a2b288-07a1-7752-813e-3d451be40b08",
             "01a2b288-07a1-7753-9fd1-6742d410bbad"
           ]
         },
         "why": [
           {
-            "text": "只用來顯示，不影響規格的意思（D457、D460）。"
+            "text": "只用來顯示（D460）；搬章和重排在差異裡另外列（D477）。"
           }
         ]
       },
@@ -45,7 +69,8 @@
         "id": "01a2b288-622d-723e-932d-4eea105a713a",
         "key": "notContent",
         "then": {
-          "01a2b288-622d-723c-863a-14d7dbaae218": false
+          "01a2b288-622d-723c-863a-14d7dbaae218": false,
+          "01a2b312-f65d-74fa-bf66-5662ec54df3c": false
         },
         "when": {
           "01a2b288-622d-723b-ad92-613bbeb0b486": "01a2b288-07a1-7750-9602-73ddeebb18c5"
@@ -60,7 +85,8 @@
         "id": "01a2b288-622d-723f-b66d-6bfb4066040c",
         "key": "content",
         "then": {
-          "01a2b288-622d-723c-863a-14d7dbaae218": true
+          "01a2b288-622d-723c-863a-14d7dbaae218": true,
+          "01a2b312-f65d-74fa-bf66-5662ec54df3c": false
         },
         "when": {
           "01a2b288-622d-723b-ad92-613bbeb0b486": "01a2b288-07a1-7754-b096-813919fdceb2"
@@ -72,10 +98,10 @@
         ]
       }
     ],
-    "title": "改 Feature 的這個部分算不算修改"
+    "title": "改 Feature 的這個部分算不算修改、怎麼列"
   },
   "id": "01a28413-c7dd-72c5-baf0-4afd91a318bb",
-  "notes": "出處：11 §2「Feature 的關鍵情境」〔共識：D457〕和細節〔推得：D439、D453、D457〕；§6「章」：chapter、rank 不算進 digest，只改它們不讓引用方受影響〔共識：D460〕，只搬章或重排不改變 readiness〔共識：D477〕；只改 notes 或 derivedFrom 也不算〔共識：D254、D271，21 §5〕。搬章和重排不讓交接過期是推得的：交接是否過期看 digest。",
+  "notes": "出處：11 §2「Feature 的關鍵情境」〔共識：D457〕和細節〔推得：D439、D453、D457〕；§6「章」：chapter、rank 不算進 digest，只改它們不讓引用方受影響〔共識：D460〕，只搬章或重排不改變 readiness〔共識：D477〕；只改 notes 或 derivedFrom 也不算〔共識：D254、D271，21 §5〕。搬章和重排不讓交接過期是推得的：交接是否過期看 digest。hintsChanged 只列改了的顯示提示，notesChanged 只看備註〔共識：D534〕；搬章和重排怎麼列見 Rule 01a2b288-001c-7514-9b4a-26cacdee7290。",
   "parent": "01a28413-c7dd-72a7-87d3-9c16e5e30d62",
   "rank": "aL",
   "statement": [
@@ -86,7 +112,13 @@
       "ref": "01a28413-c7dd-72aa-9208-c39bda24b50f"
     },
     {
-      "text": "、所屬的章和 rank 只用來顯示，不算進 Feature 的 digest：只改它們不讓引用方受影響、不讓交接過期；只搬章或重排也不改變交接的 readiness。關鍵情境不是關聯，Impact 不沿它擴散。"
+      "text": "、所屬的章和 rank 只用來顯示，不算進 Feature 的 digest：只改它們不讓引用方受影響、不讓交接過期；只搬章或重排也不改變交接的 readiness。關鍵情境不是關聯，Impact 不沿它擴散。改了"
+    },
+    {
+      "ref": "01a28413-c7dd-72aa-9208-c39bda24b50f"
+    },
+    {
+      "text": "時，變更集的差異把它列在 hintsChanged，不算備註。"
     }
   ]
 }

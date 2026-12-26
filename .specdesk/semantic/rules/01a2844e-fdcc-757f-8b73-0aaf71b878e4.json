@@ -1,11 +1,184 @@
 {
+  "decisionTable": {
+    "hitPolicy": "unique",
+    "id": "01a2b312-f65a-72a9-927b-f44d0fcddf8f",
+    "inputs": [
+      {
+        "id": "01a2b312-f65c-76aa-aa29-f486af3372b5",
+        "source": {
+          "noun": "01a2b312-9968-738b-9495-2d65516e683b"
+        }
+      },
+      {
+        "id": "01a2b312-f65c-76ab-902f-0713f7e84841",
+        "source": {
+          "noun": "01a2b312-9968-738c-aaa8-d32ae36ba864"
+        }
+      },
+      {
+        "id": "01a2b312-f65c-76ac-9745-32e3a19c8c24",
+        "source": {
+          "predicate": "01a2b312-f5fd-71e7-9656-1f48b6e96e8f"
+        }
+      },
+      {
+        "id": "01a2b312-f65c-76ad-a326-d3f109b9209a",
+        "source": {
+          "noun": "01a2b312-9968-738d-9880-726d6874c8b7"
+        }
+      }
+    ],
+    "key": "secondLayerExample",
+    "outputs": [
+      {
+        "id": "01a2b312-f65c-76ae-bbfd-f5a97a9d3dfe",
+        "key": "shown",
+        "title": "顯示的內容",
+        "type": {
+          "type": "enum",
+          "values": [
+            {
+              "id": "01a2b312-f65c-76af-9bd8-99e22b8cfce0",
+              "title": "決策表的一條規則",
+              "value": "tableRule"
+            },
+            {
+              "id": "01a2b312-f65c-76b0-baa5-aff6e2304b6a",
+              "title": "一列例子算出的結果",
+              "value": "computedRow"
+            },
+            {
+              "id": "01a2b312-f65c-76b1-b2fb-42ca526b78fb",
+              "title": "狀態圖的一小段",
+              "value": "stateDiagram"
+            },
+            {
+              "id": "01a2b312-f65c-76b2-968c-d72df2a152d3",
+              "title": "名詞和欄位",
+              "value": "nounFields"
+            },
+            {
+              "id": "01a2b312-f65c-76b3-bd7a-3663455420eb",
+              "title": "操作的名稱和結果",
+              "value": "operationOutcome"
+            },
+            {
+              "id": "01a2b312-f65c-76b4-ab51-e291695bc8b0",
+              "title": "寫「還沒有例子」",
+              "value": "noExampleYet"
+            }
+          ]
+        }
+      }
+    ],
+    "rules": [
+      {
+        "id": "01a2b312-f65d-74f3-aaf8-55faf45c3c83",
+        "key": "table",
+        "then": {
+          "01a2b312-f65c-76ae-bbfd-f5a97a9d3dfe": "01a2b312-f65c-76af-9bd8-99e22b8cfce0"
+        },
+        "when": {
+          "01a2b312-f65c-76aa-aa29-f486af3372b5": true
+        },
+        "why": [
+          {
+            "text": "公式常常只是決策表的一欄，決策表比較完整（owner 2026-12-26 決定，specdesk#347）。"
+          }
+        ]
+      },
+      {
+        "id": "01a2b312-f65d-74f4-b0cd-ab09ef455f81",
+        "key": "row",
+        "then": {
+          "01a2b312-f65c-76ae-bbfd-f5a97a9d3dfe": "01a2b312-f65c-76b0-baa5-aff6e2304b6a"
+        },
+        "when": {
+          "01a2b312-f65c-76aa-aa29-f486af3372b5": false,
+          "01a2b312-f65c-76ab-902f-0713f7e84841": true,
+          "01a2b312-f65c-76ac-9745-32e3a19c8c24": true
+        }
+      },
+      {
+        "id": "01a2b312-f65d-74f5-b303-9bbdcf9fcac0",
+        "key": "noRow",
+        "then": {
+          "01a2b312-f65c-76ae-bbfd-f5a97a9d3dfe": "01a2b312-f65c-76b4-ab51-e291695bc8b0"
+        },
+        "when": {
+          "01a2b312-f65c-76aa-aa29-f486af3372b5": false,
+          "01a2b312-f65c-76ab-902f-0713f7e84841": true,
+          "01a2b312-f65c-76ac-9745-32e3a19c8c24": false
+        },
+        "why": [
+          {
+            "text": "這一層就是要給例子，沒有就照實說；公式展開後看得到（owner 2026-12-26 決定，specdesk#347）。"
+          }
+        ]
+      },
+      {
+        "id": "01a2b312-f65d-74f6-9f6c-99768d69c0d6",
+        "key": "lifecycle",
+        "then": {
+          "01a2b312-f65c-76ae-bbfd-f5a97a9d3dfe": "01a2b312-f65c-76b1-b2fb-42ca526b78fb"
+        },
+        "when": {
+          "01a2b312-f65c-76aa-aa29-f486af3372b5": false,
+          "01a2b312-f65c-76ab-902f-0713f7e84841": false,
+          "01a2b312-f65c-76ad-a326-d3f109b9209a": "01a2b312-b3b8-7375-8ea9-83eb268fe350"
+        }
+      },
+      {
+        "id": "01a2b312-f65d-74f7-897f-91145989dafa",
+        "key": "noun",
+        "then": {
+          "01a2b312-f65c-76ae-bbfd-f5a97a9d3dfe": "01a2b312-f65c-76b2-968c-d72df2a152d3"
+        },
+        "when": {
+          "01a2b312-f65c-76aa-aa29-f486af3372b5": false,
+          "01a2b312-f65c-76ab-902f-0713f7e84841": false,
+          "01a2b312-f65c-76ad-a326-d3f109b9209a": "01a2b312-b3b8-7376-b9c4-44077a4a5662"
+        }
+      },
+      {
+        "id": "01a2b312-f65d-74f8-96f0-3694e6549cd0",
+        "key": "operation",
+        "then": {
+          "01a2b312-f65c-76ae-bbfd-f5a97a9d3dfe": "01a2b312-f65c-76b3-bd7a-3663455420eb"
+        },
+        "when": {
+          "01a2b312-f65c-76aa-aa29-f486af3372b5": false,
+          "01a2b312-f65c-76ab-902f-0713f7e84841": false,
+          "01a2b312-f65c-76ad-a326-d3f109b9209a": "01a2b312-b3b8-7377-9b4d-86e4529407f6"
+        },
+        "why": [
+          {
+            "text": "看得出說的是哪個動作，和連到名詞的做法一致（owner 2026-12-26 決定，specdesk#347）。"
+          }
+        ]
+      },
+      {
+        "id": "01a2b312-f65d-74f9-b2fc-069546eb5f3f",
+        "key": "nothing",
+        "then": {
+          "01a2b312-f65c-76ae-bbfd-f5a97a9d3dfe": "01a2b312-f65c-76b4-ab51-e291695bc8b0"
+        },
+        "when": {
+          "01a2b312-f65c-76aa-aa29-f486af3372b5": false,
+          "01a2b312-f65c-76ab-902f-0713f7e84841": false,
+          "01a2b312-f65c-76ad-a326-d3f109b9209a": "01a2b312-b3b8-7374-9d80-0e994528bb81"
+        }
+      }
+    ],
+    "title": "Rule 第二層顯示什麼"
+  },
   "id": "01a2844e-fdcc-757f-8b73-0aaf71b878e4",
-  "notes": "出處：11 §6〔共識：D435〕，錨在名詞上的〔推得：D435 第 (4) 點〕。RFC 沒有寫的三種情形，見這條 Rule 的留言串：同時有決策表和公式（或 Predicate）時用哪一種；有公式、卻沒有帶例子表的 Scenario 示範它時寫什麼；只有錨在操作上的錨點時寫什麼。這些定下來之前選法寫不完整，所以沒有寫成決策表。",
+  "notes": "出處：11 §6〔共識：D435〕，連到名詞的〔推得：D435 (4)〕；同時有決策表和公式、有公式卻沒有例子、只連到操作這三種：owner 2026-12-26 決定（specdesk#347）。錨點同時連到好幾種東西時顯示什麼還沒有定，見這條 Rule 的留言串。",
   "parent": "01a2844e-fdcc-7575-9c76-fc588995b69e",
   "rank": "a9",
   "statement": [
     {
-      "text": "Rule 第二層的例子依內文的種類：有決策表時取一條規則寫成句子，有公式或 Predicate 時取一列例子算出結果，只有錨點時是狀態圖的一小段，錨在名詞上時寫那個名詞和欄位，都沒有時寫「還沒有例子」。"
+      "text": "Rule 第二層的例子依內文的種類：有決策表時取一條規則寫成句子，同時有公式也一樣。沒有決策表、有公式或 Predicate 時，取一列例子算出結果，一列都沒有時寫「還沒有例子」。只有錨點時，連到 Lifecycle 的是狀態圖的一小段，連到名詞的寫名詞和欄位，連到操作的寫操作的名稱和結果。都沒有時寫「還沒有例子」。"
     }
   ]
 }

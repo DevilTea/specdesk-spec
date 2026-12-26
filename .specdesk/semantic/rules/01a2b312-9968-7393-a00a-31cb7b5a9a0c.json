@@ -1,0 +1,77 @@
+{
+  "anchors": [
+    {
+      "kind": "effect",
+      "operationId": "01a2b23a-272d-7399-a1a0-6738943b7496",
+      "outcome": "01a2b23a-28a9-73a7-b761-a748403a4424"
+    }
+  ],
+  "expression": {
+    "effects": [
+      {
+        "outcome": "01a2b23a-28a9-73a7-b761-a748403a4424",
+        "set": {
+          "01a2b23a-272d-7398-bb57-51b3a7d03243": {
+            "formula": "01a2b312-f5fd-71e8-b8ec-f6b82b365c4b"
+          }
+        }
+      }
+    ],
+    "formulas": {
+      "01a2b312-f5fd-71e8-b8ec-f6b82b365c4b": {
+        "expression": {
+          "as": "p",
+          "list": "01a2b23a-272d-7396-a5d5-a55cd0fa2535",
+          "of": {
+            "record": {
+              "01a2b23a-28a9-73a5-8157-c31c2afee814": {
+                "field": "01a2b23a-28a9-73a1-b2db-cdc31b2afba2",
+                "of": "p"
+              },
+              "01a2b23a-28a9-73a6-b39f-050cff5f4638": {
+                "field": "01a2b23a-28a9-73a2-b0f4-0030221d6fdc",
+                "of": "p"
+              }
+            }
+          },
+          "op": "collect",
+          "where": {
+            "args": [
+              {
+                "field": "01a2b23a-28a9-73a2-b0f4-0030221d6fdc",
+                "of": "p"
+              },
+              {
+                "literal": {
+                  "type": "enum",
+                  "value": "01a2b206-c588-7587-8e8c-bcb367e00cb5"
+                }
+              }
+            ],
+            "op": "eq"
+          }
+        },
+        "key": "diagnosticsWhenRefused",
+        "title": "被拒絕時回應附上的診斷",
+        "type": {
+          "noun": "01a2b23a-272d-7398-bb57-51b3a7d03243"
+        }
+      }
+    }
+  },
+  "id": "01a2b312-9968-7393-a00a-31cb7b5a9a0c",
+  "notes": "出處：owner 2026-12-26 決定（specdesk#347）。內容存不成時，引用和型別多半還不能檢查，列出來也不完整。寫入成功時附上全部，見 Rule 01a2b23a-272d-739a-a778-1db23a56cef4。",
+  "parent": "01a28417-9ea6-7654-beab-931ef4bfb31a",
+  "rank": "a0K",
+  "statement": [
+    {
+      "text": "整批寫入被拒絕時，回應只列讓它被拒絕的問題，也就是 "
+    },
+    {
+      "ref": "01a2b206-c586-765d-b707-3d38d58defc3"
+    },
+    {
+      "text": " 是「無法存放」的；這一批的其他問題不列，修好再寫時才看得到。"
+    }
+  ]
+}

@@ -1,0 +1,78 @@
+{
+  "expression": {
+    "predicates": {
+      "01a2b312-f5fd-71e4-9d09-afe276d8e3ea": {
+        "key": "operationListedOnPage",
+        "predicate": {
+          "as": "d",
+          "holds": {
+            "args": [
+              {
+                "args": [
+                  {
+                    "field": "01a2b288-07a2-71f6-9382-c300f6bdf1ae",
+                    "of": "d"
+                  },
+                  {
+                    "noun": "01a2b288-001c-74fa-8894-127ab5acb9bf"
+                  }
+                ],
+                "op": "eq"
+              },
+              {
+                "args": [
+                  {
+                    "field": "01a2b288-07a2-71f5-8f38-67b1b6928737",
+                    "of": "d"
+                  },
+                  [
+                    {
+                      "literal": {
+                        "type": "enum",
+                        "value": "01a2b312-a616-702d-ab2a-2fbb09b022fa"
+                      }
+                    }
+                  ]
+                ],
+                "op": "in"
+              },
+              {
+                "as": "r",
+                "holds": {
+                  "args": [
+                    {
+                      "field": "01a2b288-6216-7793-96d2-a488cffc7c61",
+                      "of": "r"
+                    },
+                    {
+                      "field": "01a2b288-07a2-71f4-ba5f-670c47786851",
+                      "of": "d"
+                    }
+                  ],
+                  "op": "eq"
+                },
+                "list": {
+                  "formula": "01a2b288-6213-726e-bec2-926013718691"
+                },
+                "op": "exists"
+              }
+            ],
+            "op": "all"
+          },
+          "list": "01a2b288-001c-74f9-95eb-7da6175bb399",
+          "op": "exists"
+        },
+        "title": "這個操作列在 Feature 頁"
+      }
+    }
+  },
+  "id": "01a2b312-9968-7389-adbf-fc3f8ce1527c",
+  "notes": "出處：owner 2026-12-26 決定（specdesk#347）：只連到操作的 Rule，要在頁面上看得到它說的是哪個操作。情境測試的操作要不要列、選了情境時操作怎樣算有關，還沒有定，見這條 Rule 的留言串；公式沒有回答。",
+  "parent": "01a2b288-001c-7526-b9b6-c99da920b8b2",
+  "rank": "a3V",
+  "statement": [
+    {
+      "text": "Feature 頁另外列一組操作：自己的 Rule 的錨點指到的操作。"
+    }
+  ]
+}

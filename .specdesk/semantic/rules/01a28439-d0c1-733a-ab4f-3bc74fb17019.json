@@ -1,4 +1,49 @@
 {
+  "anchors": [
+    {
+      "kind": "condition",
+      "operationId": "01a2b312-9968-7399-9ea8-957ebb261a6f",
+      "outcome": "01a2b312-b3ba-72c1-a6fd-8d13ea500320",
+      "predicate": "01a2b312-f5fd-71e9-a021-3e7901c0e0ed"
+    }
+  ],
+  "expression": {
+    "predicates": {
+      "01a2b312-f5fd-71e9-a021-3e7901c0e0ed": {
+        "key": "exportLanguageIsSupported",
+        "predicate": {
+          "args": [
+            {
+              "args": [
+                {
+                  "args": [
+                    {
+                      "noun": "01a2b312-9968-7394-bb1e-44088b36b2f8"
+                    }
+                  ],
+                  "op": "isPresent"
+                }
+              ],
+              "op": "not"
+            },
+            {
+              "args": [
+                {
+                  "noun": "01a2b312-9968-7395-bf8a-f4d1375aa36c"
+                },
+                {
+                  "noun": "01a2b312-9968-7394-bb1e-44088b36b2f8"
+                }
+              ],
+              "op": "contains"
+            }
+          ],
+          "op": "any"
+        },
+        "title": "關鍵字語言可以用"
+      }
+    }
+  },
   "id": "01a28439-d0c1-733a-ab4f-3bc74fb17019",
   "notes": "出處：11 §2「第 1 階段的最小匯出」：只接受 Gherkin 官方支援的語言代碼。",
   "parent": "01a28439-d0c1-732d-b487-2e4db0ff8ec2",
