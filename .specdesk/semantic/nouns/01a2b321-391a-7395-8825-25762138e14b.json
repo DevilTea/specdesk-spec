@@ -1,0 +1,54 @@
+{
+  "definition": [
+    {
+      "text": "專案的操作紀錄裡，管理者刪掉別人的訊息或 Decision 說明的紀錄：刪了什麼、誰刪的、原本是誰寫的，不記內容。"
+    }
+  ],
+  "id": "01a2b321-391a-7395-8825-25762138e14b",
+  "key": "reviewLog",
+  "notes": "出處：27 §4 第 6 點（D292、D298）；22 §4。",
+  "title": "操作紀錄裡留言串的紀錄",
+  "type": {
+    "fields": [
+      {
+        "id": "01a2b321-3920-725e-8106-c33adf6a8074",
+        "key": "action",
+        "title": "做了什麼",
+        "type": {
+          "type": "enum",
+          "values": [
+            {
+              "id": "01a2b321-3920-725f-8e46-4bd9ab49214a",
+              "title": "標記刪除訊息",
+              "value": "messageDeleted"
+            },
+            {
+              "id": "01a2b321-3920-7260-bdad-51a4e177a45d",
+              "title": "標記刪除 Decision 的說明",
+              "value": "decisionDeleted"
+            }
+          ]
+        }
+      },
+      {
+        "id": "01a2b321-3920-7261-9117-9137f5f4c565",
+        "key": "actor",
+        "title": "誰刪的",
+        "type": {
+          "optional": true,
+          "type": "text"
+        }
+      },
+      {
+        "id": "01a2b321-3920-7262-9f0c-b06bd60bfb03",
+        "key": "author",
+        "title": "原本是誰寫的",
+        "type": {
+          "optional": true,
+          "type": "text"
+        }
+      }
+    ],
+    "type": "list"
+  }
+}

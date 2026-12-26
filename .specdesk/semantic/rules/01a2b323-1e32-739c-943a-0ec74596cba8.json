@@ -1,0 +1,69 @@
+{
+  "anchors": [
+    {
+      "kind": "condition",
+      "operationId": "01a2b321-391a-73a8-883f-d14dd330eb3c",
+      "outcome": "01a2b321-3922-707d-9fe2-d8baef43ce2a",
+      "predicate": "01a2b327-8167-7406-be39-1b16259be7cd"
+    },
+    {
+      "kind": "condition",
+      "operationId": "01a2b321-391a-73aa-985e-77b69b9d2f20",
+      "outcome": "01a2b321-3922-7085-a62c-5a46f02416dc",
+      "predicate": "01a2b327-8167-7406-be39-1b16259be7cd"
+    }
+  ],
+  "expression": {
+    "predicates": {
+      "01a2b327-8167-7406-be39-1b16259be7cd": {
+        "key": "messageIsNotDeleted",
+        "predicate": {
+          "args": [
+            {
+              "as": "m",
+              "holds": {
+                "args": [
+                  {
+                    "args": [
+                      {
+                        "field": "01a2b321-391f-71cd-a863-a396650a4abf",
+                        "of": "m"
+                      },
+                      {
+                        "noun": "01a2b321-391a-7394-9235-0bfabef84b3e"
+                      }
+                    ],
+                    "op": "eq"
+                  },
+                  {
+                    "args": [
+                      {
+                        "field": "01a2b321-391f-71d7-b0e4-bda1959b2f0c",
+                        "of": "m"
+                      }
+                    ],
+                    "op": "isPresent"
+                  }
+                ],
+                "op": "all"
+              },
+              "list": "01a2b321-391a-738b-a945-47b0def03122",
+              "op": "exists"
+            }
+          ],
+          "op": "not"
+        },
+        "title": "訊息沒有標記刪除"
+      }
+    }
+  },
+  "id": "01a2b323-1e32-739c-943a-0ec74596cba8",
+  "notes": "出處：27 §4 第 6 點〔推得：D75、D292、D297〕：內容已經清掉，所以不能修改。再標記一次沒有意義，拒絕是〔推論〕，和程式一致。",
+  "parent": "01a2b323-1e31-7282-9c47-5875533aa3b0",
+  "rank": "a5",
+  "statement": [
+    {
+      "text": "已經標記刪除的訊息不能再修改，也不能再標記一次；寫的人在還可以撤回的時間內照樣可以撤回它。"
+    }
+  ]
+}

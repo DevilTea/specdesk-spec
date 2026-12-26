@@ -1,0 +1,161 @@
+{
+  "definition": [
+    {
+      "text": "專案裡的每串 "
+    },
+    {
+      "ref": "01a2b321-391a-7383-a945-7e3f5f7ccf2c"
+    },
+    {
+      "text": "，和判斷它擋什麼要看的情況。"
+    }
+  ],
+  "id": "01a2b321-391a-739a-95ca-93670a96cab3",
+  "key": "projectThreads",
+  "notes": "出處：27 §3（D94、D126、D387、D391、D394）。",
+  "title": "專案的留言串",
+  "type": {
+    "fields": [
+      {
+        "id": "01a2b321-3921-7194-a6f3-873ac150aae8",
+        "key": "id",
+        "title": "留言串 ID",
+        "type": {
+          "type": "text"
+        }
+      },
+      {
+        "id": "01a2b321-3921-7195-84cc-01d917b1ff00",
+        "key": "state",
+        "title": "狀態",
+        "type": {
+          "type": "enum",
+          "values": [
+            {
+              "id": "01a2b321-3921-7196-a39c-83669272308b",
+              "title": "open",
+              "value": "open"
+            },
+            {
+              "id": "01a2b321-3921-7197-a801-e1ab2038a5e4",
+              "title": "ready",
+              "value": "ready"
+            },
+            {
+              "id": "01a2b321-3921-7198-abd3-9ab6be39e27d",
+              "title": "resolved",
+              "value": "resolved"
+            },
+            {
+              "id": "01a2b321-3921-7199-ad61-07592409374a",
+              "title": "dismissed",
+              "value": "dismissed"
+            }
+          ]
+        }
+      },
+      {
+        "id": "01a2b321-3921-719a-aaf5-d258d70afe29",
+        "key": "blocking",
+        "title": "是阻擋性",
+        "type": {
+          "type": "boolean"
+        }
+      },
+      {
+        "id": "01a2b321-3921-719b-b400-67af01e3bd92",
+        "key": "home",
+        "title": "屬於哪裡",
+        "type": {
+          "type": "enum",
+          "values": [
+            {
+              "id": "01a2b321-3921-719c-97b6-42ab5c2f2769",
+              "title": "長期分支的內容",
+              "value": "longLived"
+            },
+            {
+              "id": "01a2b321-3921-719d-8f2b-1a9df55b7a0b",
+              "title": "某個變更集",
+              "value": "changeSet"
+            }
+          ]
+        }
+      },
+      {
+        "id": "01a2b321-3921-719e-9f0e-050c7497e285",
+        "key": "changeSet",
+        "title": "在哪個變更集的版本上開的，或錨在哪個變更集上",
+        "type": {
+          "onlyIf": {
+            "01a2b321-3921-719b-b400-67af01e3bd92": [
+              "01a2b321-3921-719d-8f2b-1a9df55b7a0b"
+            ]
+          },
+          "type": "text"
+        }
+      },
+      {
+        "id": "01a2b321-3921-719f-941c-87f12d3402dc",
+        "key": "changeSetState",
+        "title": "那個變更集的狀態",
+        "type": {
+          "onlyIf": {
+            "01a2b321-3921-719b-b400-67af01e3bd92": [
+              "01a2b321-3921-719d-8f2b-1a9df55b7a0b"
+            ]
+          },
+          "type": "enum",
+          "values": [
+            {
+              "id": "01a2b321-3921-71a0-903c-bc2f2488f248",
+              "title": "開啟中",
+              "value": "open"
+            },
+            {
+              "id": "01a2b321-3921-71a1-b757-ae82ab683ee0",
+              "title": "已 merge",
+              "value": "merged"
+            },
+            {
+              "id": "01a2b321-3921-71a2-89d0-7406a3ba0d40",
+              "title": "已放棄",
+              "value": "abandoned"
+            }
+          ]
+        }
+      },
+      {
+        "id": "01a2b321-3921-71a3-9bfa-c28e1a7d5744",
+        "key": "mergeInSource",
+        "title": "交接來源的 commit 包含那次 merge",
+        "type": {
+          "onlyIf": {
+            "01a2b321-3921-719b-b400-67af01e3bd92": [
+              "01a2b321-3921-719d-8f2b-1a9df55b7a0b"
+            ]
+          },
+          "type": "boolean"
+        }
+      },
+      {
+        "id": "01a2b321-3921-71a4-9bce-d3d909768ef6",
+        "key": "onPromotedSketch",
+        "title": "錨在被這個變更集轉正的草圖上",
+        "type": {
+          "type": "boolean"
+        }
+      },
+      {
+        "id": "01a2b321-3921-71a5-b971-88a8b9399ba2",
+        "key": "inHandoffScope",
+        "title": "錨在交接範圍內的資源上",
+        "type": {
+          "type": "boolean"
+        }
+      }
+    ],
+    "identity": "01a2b321-3921-7194-a6f3-873ac150aae8",
+    "type": "list"
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "definition": [
+    {
+      "text": "留言當下看的是哪個分支或變更集、哪個 commit。"
+    }
+  ],
+  "id": "01a2b321-391a-738a-b4bb-3cf467176591",
+  "key": "seenVersion",
+  "notes": "出處：27 §4 第 2 點（D73）。",
+  "title": "留言看到的版本",
+  "type": {
+    "fields": [
+      {
+        "id": "01a2b321-391f-71c8-84b9-06f354d95dc3",
+        "key": "source",
+        "title": "分支或變更集",
+        "type": {
+          "type": "enum",
+          "values": [
+            {
+              "id": "01a2b321-391f-71c9-ab68-d9bd12e7b48a",
+              "title": "分支",
+              "value": "branch"
+            },
+            {
+              "id": "01a2b321-391f-71ca-a397-154211b33c61",
+              "title": "變更集",
+              "value": "changeSet"
+            }
+          ]
+        }
+      },
+      {
+        "id": "01a2b321-391f-71cb-9a93-4081f09689bd",
+        "key": "name",
+        "title": "分支名稱或變更集 ID",
+        "type": {
+          "type": "text"
+        }
+      },
+      {
+        "id": "01a2b321-391f-71cc-b507-99debe8136ab",
+        "key": "commit",
+        "title": "commit",
+        "type": {
+          "type": "text"
+        }
+      }
+    ],
+    "type": "record"
+  }
+}

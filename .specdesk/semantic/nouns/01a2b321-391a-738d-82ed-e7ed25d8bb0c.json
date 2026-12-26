@@ -1,0 +1,33 @@
+{
+  "definition": [
+    {
+      "text": "開留言串、回覆、修改訊息或修改 Decision 說明時寫的內容，和它有幾個字元；一定要有。"
+    }
+  ],
+  "id": "01a2b321-391a-738d-82ed-e7ed25d8bb0c",
+  "key": "commentText",
+  "notes": "出處：27 §4 第 5 點。空白的內容怎麼處理，RFC 沒有寫。〔缺口 #347-29｜由例子直接給〕補好後：拿掉 length 欄位，改成從 text 算字元數。",
+  "title": "這次寫的留言內容",
+  "type": {
+    "fields": [
+      {
+        "id": "01a2b321-3920-7250-a58f-ea8121631163",
+        "key": "text",
+        "title": "內容",
+        "type": {
+          "type": "text"
+        }
+      },
+      {
+        "id": "01a2b321-3920-7251-b4d8-db516ba77ec9",
+        "key": "length",
+        "title": "字元數",
+        "type": {
+          "min": "0",
+          "type": "integer"
+        }
+      }
+    ],
+    "type": "record"
+  }
+}

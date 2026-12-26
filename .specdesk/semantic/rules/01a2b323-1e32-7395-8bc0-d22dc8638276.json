@@ -1,0 +1,166 @@
+{
+  "constrains": [
+    "01a276c4-ac9c-7101-a117-147770393b5f",
+    "01a284fa-7287-7188-84f6-ad2e7b31f3a5"
+  ],
+  "expression": {
+    "formulas": {
+      "01a2b327-8167-73ff-931b-0a92a964f161": {
+        "expression": {
+          "as": "t",
+          "list": "01a2b321-391a-739a-95ca-93670a96cab3",
+          "of": {
+            "record": {
+              "01a2b327-8169-7234-b1c6-fb6247a95418": {
+                "field": "01a2b321-3921-7194-a6f3-873ac150aae8",
+                "of": "t"
+              }
+            }
+          },
+          "op": "collect",
+          "where": {
+            "args": [
+              {
+                "args": [
+                  {
+                    "field": "01a2b321-3921-7195-84cc-01d917b1ff00",
+                    "of": "t"
+                  },
+                  [
+                    {
+                      "literal": {
+                        "type": "enum",
+                        "value": "01a2b321-3921-7196-a39c-83669272308b"
+                      }
+                    },
+                    {
+                      "literal": {
+                        "type": "enum",
+                        "value": "01a2b321-3921-7197-a801-e1ab2038a5e4"
+                      }
+                    }
+                  ]
+                ],
+                "op": "in"
+              },
+              {
+                "args": [
+                  {
+                    "args": [
+                      {
+                        "field": "01a2b321-3921-71a4-9bce-d3d909768ef6",
+                        "of": "t"
+                      },
+                      {
+                        "literal": {
+                          "type": "boolean",
+                          "value": true
+                        }
+                      }
+                    ],
+                    "op": "eq"
+                  },
+                  {
+                    "args": [
+                      {
+                        "args": [
+                          {
+                            "field": "01a2b321-3921-719a-aaf5-d258d70afe29",
+                            "of": "t"
+                          },
+                          {
+                            "literal": {
+                              "type": "boolean",
+                              "value": true
+                            }
+                          }
+                        ],
+                        "op": "eq"
+                      },
+                      {
+                        "args": [
+                          {
+                            "field": "01a2b321-3921-719b-b400-67af01e3bd92",
+                            "of": "t"
+                          },
+                          {
+                            "literal": {
+                              "type": "enum",
+                              "value": "01a2b321-3921-719d-8f2b-1a9df55b7a0b"
+                            }
+                          }
+                        ],
+                        "op": "eq"
+                      },
+                      {
+                        "args": [
+                          {
+                            "field": "01a2b321-3921-719e-9f0e-050c7497e285",
+                            "of": "t"
+                          },
+                          {
+                            "noun": "01a2b1fd-d11b-7306-aae3-ef145675f757"
+                          }
+                        ],
+                        "op": "eq"
+                      }
+                    ],
+                    "op": "all"
+                  }
+                ],
+                "op": "any"
+              }
+            ],
+            "op": "all"
+          }
+        },
+        "key": "threadsBlockingMerge",
+        "title": "擋這個變更集 merge 的留言串",
+        "type": {
+          "fields": [
+            {
+              "id": "01a2b327-8169-7234-b1c6-fb6247a95418",
+              "key": "id",
+              "title": "留言串 ID",
+              "type": {
+                "type": "text"
+              }
+            }
+          ],
+          "identity": "01a2b327-8169-7234-b1c6-fb6247a95418",
+          "type": "list"
+        }
+      },
+      "01a2b327-8167-7400-9f27-334770ee5166": {
+        "expression": {
+          "as": "x",
+          "list": {
+            "formula": "01a2b327-8167-73ff-931b-0a92a964f161"
+          },
+          "op": "count"
+        },
+        "key": "blockingThreadCount",
+        "title": "擋 merge 的留言串數",
+        "type": {
+          "min": "0",
+          "type": "integer"
+        }
+      }
+    }
+  },
+  "id": "01a2b323-1e32-7395-8bc0-d22dc8638276",
+  "notes": "出處：27 §3（D94、D126）；22 §3。不擋的理由：否則修正它的變更集會被它自己擋住。這個清單的個數就是名詞 openBlockingThreads。〔缺口 #347-24｜換了寫法〕補好後：用 definedBy 把 openBlockingThreads 連到 blockingThreadCount。",
+  "parent": "01a2b323-1e31-7281-bba6-0fa956cf07d5",
+  "rank": "a2",
+  "statement": [
+    {
+      "text": "擋一個變更集 merge 的 "
+    },
+    {
+      "ref": "01a2b321-391a-7383-a945-7e3f5f7ccf2c"
+    },
+    {
+      "text": "：在這個變更集的版本上開的、或錨在這個變更集上的阻擋性留言串，加上錨在被它轉正的草圖上的。open 和 ready 都擋。長期分支內容上的留言串不擋 merge。"
+    }
+  ]
+}

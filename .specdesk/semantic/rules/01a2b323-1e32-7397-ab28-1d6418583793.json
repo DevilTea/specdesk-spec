@@ -1,0 +1,157 @@
+{
+  "anchors": [
+    {
+      "kind": "permission",
+      "operationId": "01a2b321-391a-73a8-883f-d14dd330eb3c",
+      "outcome": "01a2b321-3922-707c-b7ca-a721114abfb1",
+      "predicate": "01a2b327-8167-7402-a9ba-283cb4e5f2ba"
+    },
+    {
+      "kind": "permission",
+      "operationId": "01a2b321-391a-73a9-802c-e10688c06601",
+      "outcome": "01a2b321-3922-7081-89b2-85a83620499c",
+      "predicate": "01a2b327-8167-7402-a9ba-283cb4e5f2ba"
+    }
+  ],
+  "expression": {
+    "predicates": {
+      "01a2b327-8167-7402-a9ba-283cb4e5f2ba": {
+        "key": "callerWroteTheMessage",
+        "predicate": {
+          "as": "m",
+          "holds": {
+            "args": [
+              {
+                "args": [
+                  {
+                    "field": "01a2b321-391f-71cd-a863-a396650a4abf",
+                    "of": "m"
+                  },
+                  {
+                    "noun": "01a2b321-391a-7394-9235-0bfabef84b3e"
+                  }
+                ],
+                "op": "eq"
+              },
+              {
+                "args": [
+                  {
+                    "args": [
+                      {
+                        "field": "01a2b321-391f-71d4-8072-14cb3554ba88",
+                        "of": "m"
+                      }
+                    ],
+                    "op": "isPresent"
+                  },
+                  {
+                    "args": [
+                      {
+                        "noun": "01a2b1cc-9914-71fa-9704-69e0e22ae658"
+                      }
+                    ],
+                    "op": "isPresent"
+                  },
+                  {
+                    "args": [
+                      {
+                        "field": "01a2b321-391f-71d4-8072-14cb3554ba88",
+                        "of": "m"
+                      },
+                      {
+                        "noun": "01a2b1cc-9914-71fa-9704-69e0e22ae658"
+                      }
+                    ],
+                    "op": "eq"
+                  },
+                  {
+                    "args": [
+                      {
+                        "args": [
+                          {
+                            "noun": "01a2b321-391a-7397-bfc3-94a133246749"
+                          },
+                          {
+                            "literal": {
+                              "type": "boolean",
+                              "value": false
+                            }
+                          }
+                        ],
+                        "op": "eq"
+                      },
+                      {
+                        "args": [
+                          {
+                            "args": [
+                              {
+                                "field": "01a2b321-391f-71d5-ba8c-1523e78420f1",
+                                "of": "m"
+                              },
+                              {
+                                "literal": {
+                                  "type": "boolean",
+                                  "value": true
+                                }
+                              }
+                            ],
+                            "op": "eq"
+                          },
+                          {
+                            "args": [
+                              {
+                                "field": "01a2b3f0-7b70-72dd-9f91-d1cc811f9187",
+                                "of": "m"
+                              }
+                            ],
+                            "op": "isPresent"
+                          },
+                          {
+                            "args": [
+                              {
+                                "noun": "01a2b3f0-78b6-76fa-9124-de5a37d91c7a"
+                              }
+                            ],
+                            "op": "isPresent"
+                          },
+                          {
+                            "args": [
+                              {
+                                "field": "01a2b3f0-7b70-72dd-9f91-d1cc811f9187",
+                                "of": "m"
+                              },
+                              {
+                                "noun": "01a2b3f0-78b6-76fa-9124-de5a37d91c7a"
+                              }
+                            ],
+                            "op": "eq"
+                          }
+                        ],
+                        "op": "all"
+                      }
+                    ],
+                    "op": "any"
+                  }
+                ],
+                "op": "all"
+              }
+            ],
+            "op": "all"
+          },
+          "list": "01a2b321-391a-738b-a945-47b0def03122",
+          "op": "exists"
+        },
+        "title": "是呼叫者寫的"
+      }
+    }
+  },
+  "id": "01a2b323-1e32-7397-ab28-1d6418583793",
+  "notes": "出處：27 §4 第 6 點（D292）；Agent 不能處理人寫的是〔推得：D85、D292〕。不能處理另一張 token 寫的，照owner 2026-12-26 的原則（specdesk#347），由協調者定（留言串 01a2b3eb-ba00-76be-af1c-a8e508849cf2）。",
+  "parent": "01a2b323-1e31-7282-9c47-5875533aa3b0",
+  "rank": "a0",
+  "statement": [
+    {
+      "text": "只有寫的人可以修改和撤回訊息；人也可以處理自己的 Agent 寫的。Agent 只能處理同一張 token 寫的，不能處理人寫的，也不能處理擁有者另一張 token 寫的。"
+    }
+  ]
+}

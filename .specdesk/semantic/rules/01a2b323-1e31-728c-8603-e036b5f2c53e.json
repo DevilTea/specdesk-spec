@@ -1,0 +1,132 @@
+{
+  "anchors": [
+    {
+      "kind": "permission",
+      "operationId": "01a2b321-391a-73a1-9b2a-112005e9165f",
+      "outcome": "01a2b3f0-7b71-730f-a702-88e5c9f64f8b",
+      "predicate": "01a2b3fa-7fa5-71ca-921e-8ff2e68e8490"
+    },
+    {
+      "kind": "permission",
+      "operationId": "01a2b321-391a-73a2-b99c-2d1449f42ec0",
+      "outcome": "01a2b3f0-7b71-7310-91ce-6ee1e3c80700",
+      "predicate": "01a2b3fa-7fa5-71ca-921e-8ff2e68e8490"
+    },
+    {
+      "kind": "permission",
+      "operationId": "01a2b321-391a-73a3-8582-989f965964bb",
+      "outcome": "01a2b3f0-7b71-7311-a97f-f99c75e4d14c",
+      "predicate": "01a2b3fa-7fa5-71ca-921e-8ff2e68e8490"
+    },
+    {
+      "kind": "permission",
+      "operationId": "01a2b321-391a-73a4-81a7-46bc5f26e66b",
+      "outcome": "01a2b3f0-7b71-7312-89c9-7dcbc47f4875",
+      "predicate": "01a2b3fa-7fa5-71ca-921e-8ff2e68e8490"
+    },
+    {
+      "kind": "permission",
+      "operationId": "01a2b321-391a-73a5-9b11-a549962c0f70",
+      "outcome": "01a2b3f0-7b71-7313-b457-d03fe9e2c7ce",
+      "predicate": "01a2b3fa-7fa5-71ca-921e-8ff2e68e8490"
+    },
+    {
+      "kind": "permission",
+      "operationId": "01a2b321-391a-73a7-b501-822158daea2d",
+      "outcome": "01a2b3f0-7b71-7314-aad8-56185fff2422",
+      "predicate": "01a2b3fa-7fa5-71ca-921e-8ff2e68e8490"
+    },
+    {
+      "kind": "permission",
+      "operationId": "01a2b321-391a-73a8-883f-d14dd330eb3c",
+      "outcome": "01a2b3f0-7b71-7315-adc1-26cfac2eb6b0",
+      "predicate": "01a2b3fa-7fa5-71ca-921e-8ff2e68e8490"
+    },
+    {
+      "kind": "permission",
+      "operationId": "01a2b321-391a-73a9-802c-e10688c06601",
+      "outcome": "01a2b3f0-7b71-7317-a02f-da75c408f0dd",
+      "predicate": "01a2b3fa-7fa5-71ca-921e-8ff2e68e8490"
+    },
+    {
+      "kind": "permission",
+      "operationId": "01a2b321-391a-73aa-985e-77b69b9d2f20",
+      "outcome": "01a2b3f0-7b71-7319-a230-f28b81ff5f5e",
+      "predicate": "01a2b3fa-7fa5-71ca-921e-8ff2e68e8490"
+    },
+    {
+      "kind": "permission",
+      "operationId": "01a2b321-391a-73ac-987f-1ff424b3c80b",
+      "outcome": "01a2b3f0-7b71-731a-a4ed-a66fedf4ca4f",
+      "predicate": "01a2b3fa-7fa5-71ca-921e-8ff2e68e8490"
+    },
+    {
+      "kind": "permission",
+      "operationId": "01a2b321-391a-73ad-a61c-f4d2a6b95f43",
+      "outcome": "01a2b3f0-7b71-731b-8241-eafc0d1de90f",
+      "predicate": "01a2b3fa-7fa5-71ca-921e-8ff2e68e8490"
+    }
+  ],
+  "expression": {
+    "predicates": {
+      "01a2b3fa-7fa5-71ca-921e-8ff2e68e8490": {
+        "key": "callerMayReview",
+        "predicate": {
+          "args": [
+            {
+              "args": [
+                {
+                  "noun": "01a2b1cc-9914-71fa-9704-69e0e22ae658"
+                }
+              ],
+              "op": "isPresent"
+            },
+            {
+              "args": [
+                {
+                  "args": [
+                    {
+                      "noun": "01a2b1cc-9914-71f9-92f3-d545942af6e5"
+                    },
+                    {
+                      "literal": {
+                        "type": "enum",
+                        "value": "01a2b1cc-993f-7193-941a-402dbefab04a"
+                      }
+                    }
+                  ],
+                  "op": "neq"
+                },
+                {
+                  "args": [
+                    {
+                      "args": [
+                        {
+                          "noun": "01a2b1fd-d11b-7305-b0c7-3f92f6251e7f"
+                        }
+                      ],
+                      "op": "isEmpty"
+                    }
+                  ],
+                  "op": "not"
+                }
+              ],
+              "op": "any"
+            }
+          ],
+          "op": "all"
+        },
+        "title": "可以做審查動作"
+      }
+    }
+  },
+  "id": "01a2b323-1e31-728c-8603-e036b5f2c53e",
+  "notes": "出處：27 §2〔推得：D73、D198〕「權限集合是空的 token 不能留言」、22 §1.2（D198）「選定權限是空的 token 只能讀」。目前有效的權限就是名詞 callerPermissions：選定的權限和上限的交集，每次請求重新計算。22 §1.2 的「至少要有一個撰寫權限或 merge 變更集權限」是變更集的動作，不適用這裡。CLI 的那一句照owner 2026-12-26 的原則（specdesk#347），由協調者定（留言串 01a2b3eb-ba00-76be-af1c-a8e508849cf2）。dismiss 和撤回 Decision 一律要定案權限（Rule 01a2b323-1e31-7292-b71f-34b20b416c4a、01a2b323-1e32-739e-afc0-dce43d558d52），已經擋下空的 token，不重複寫。",
+  "parent": "01a2b323-1e31-7280-92b7-62096c79b154",
+  "rank": "a3",
+  "statement": [
+    {
+      "text": "透過 token 做審查動作時，token 目前有效的權限不能是空的：至少要有一個，哪一個都可以，Agent token 和個人 token 都一樣。選定的權限後來都被本人失去了，也算空的。有自己權限 key 的動作，仍然要那個權限。在 Workbench 登入的成員沒有職責也可以留言；主機上的 CLI 沒有帳號，不能開留言串，也不能做其他審查動作。"
+    }
+  ]
+}

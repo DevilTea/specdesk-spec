@@ -1,0 +1,43 @@
+{
+  "id": "01a2b321-391a-73ad-a61c-f4d2a6b95f43",
+  "key": "markDecisionDeleted",
+  "notes": "出處：27 §4 第 6 點（D298）。代碼和失敗的先後不是需求，RFC 沒有寫。〔缺口 #347-8｜換了寫法〕補好後：標明失敗之間沒有規定先後。留言串或訊息不存在、看不到專案時的結果是通用規則，隨 24 寫。",
+  "outcomes": [
+    {
+      "changes": [],
+      "code": "READ_ONLY",
+      "id": "01a2b3f0-7b71-731b-8241-eafc0d1de90f",
+      "key": "readOnly",
+      "kind": "failure",
+      "title": "這次請求只能讀：token 沒有可用的權限，或不是專案成員送的"
+    },
+    {
+      "changes": [],
+      "code": "NOT_ALLOWED",
+      "id": "01a2b321-3922-7090-99e3-e544a0b7a2dd",
+      "key": "notAllowed",
+      "kind": "failure",
+      "title": "沒有 Decision，或不是記錄的人，也不是管理者"
+    },
+    {
+      "changes": [],
+      "code": "ALREADY_DELETED",
+      "id": "01a2b321-3922-7091-a152-70b9f5e48a4f",
+      "key": "alreadyDeleted",
+      "kind": "failure",
+      "title": "已經標記刪除"
+    },
+    {
+      "changes": [
+        "01a2b321-391a-7393-93b7-dd6c190df719",
+        "01a2b321-391a-7395-8825-25762138e14b"
+      ],
+      "code": "DELETED",
+      "id": "01a2b321-3922-7092-a131-1b41b1149198",
+      "key": "deleted",
+      "kind": "success",
+      "title": "已標記刪除說明"
+    }
+  ],
+  "title": "標記刪除 Decision 的說明"
+}

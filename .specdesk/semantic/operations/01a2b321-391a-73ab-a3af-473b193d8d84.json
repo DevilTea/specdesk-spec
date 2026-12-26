@@ -1,0 +1,45 @@
+{
+  "id": "01a2b321-391a-73ab-a3af-473b193d8d84",
+  "key": "withdrawDecision",
+  "notes": "出處：27 §4 第 6 點（D75、D298）。代碼和失敗的先後不是需求，RFC 沒有寫。〔缺口 #347-8｜換了寫法〕補好後：標明失敗之間沒有規定先後。留言串或訊息不存在、看不到專案時的結果是通用規則，隨 24 寫。",
+  "outcomes": [
+    {
+      "changes": [],
+      "code": "NOT_RECORDER",
+      "id": "01a2b321-3922-7087-92bc-9423df42e667",
+      "key": "notRecorder",
+      "kind": "failure",
+      "title": "沒有 Decision，或不是記錄它的人"
+    },
+    {
+      "changes": [],
+      "code": "FINALIZE_LOST",
+      "id": "01a2b321-3922-7088-8773-4fb0458818ff",
+      "key": "finalizeLost",
+      "kind": "failure",
+      "title": "已經沒有定案權限，只能標記刪除"
+    },
+    {
+      "changes": [],
+      "code": "TOO_LATE",
+      "id": "01a2b321-3922-7089-96a2-f4b5a3a6fc41",
+      "key": "tooLate",
+      "kind": "failure",
+      "title": "等待時間已經過了，或已經歸檔"
+    },
+    {
+      "changes": [
+        "01a2b321-391a-7393-93b7-dd6c190df719"
+      ],
+      "code": "WITHDRAWN",
+      "id": "01a2b321-3922-708a-94ed-de3e00910a1b",
+      "key": "withdrawn",
+      "kind": "success",
+      "title": "已撤回 Decision"
+    }
+  ],
+  "params": [
+    "01a2b1cc-9914-71f8-92b0-bc9b59149f0b"
+  ],
+  "title": "撤回 Decision"
+}

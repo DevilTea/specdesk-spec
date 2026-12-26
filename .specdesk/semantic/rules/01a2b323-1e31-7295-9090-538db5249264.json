@@ -1,0 +1,90 @@
+{
+  "anchors": [
+    {
+      "kind": "condition",
+      "operationId": "01a2b321-391a-73a6-8ca4-ea9932b3f335",
+      "outcome": "01a2b321-3922-7073-81ab-281a791235ec",
+      "predicate": "01a2b327-8167-73fb-a2f0-14cf4c50e9c9"
+    },
+    {
+      "kind": "condition",
+      "operationId": "01a2b321-391a-73a7-b501-822158daea2d",
+      "outcome": "01a2b321-3922-707a-aa8e-9212e520690f",
+      "predicate": "01a2b327-8167-73fb-a2f0-14cf4c50e9c9"
+    },
+    {
+      "kind": "invariant",
+      "operationId": "01a2b321-391a-73a7-b501-822158daea2d",
+      "outcome": "01a2b321-3922-707b-bd86-67fbb2962964",
+      "predicate": "01a2b327-8167-73fc-9937-8b15a0b9700f"
+    }
+  ],
+  "expression": {
+    "predicates": {
+      "01a2b327-8167-73fb-a2f0-14cf4c50e9c9": {
+        "key": "threadIsGeneral",
+        "predicate": {
+          "args": [
+            {
+              "noun": "01a2b321-391a-7384-9abe-b19f6c856ad4"
+            },
+            {
+              "literal": {
+                "type": "enum",
+                "value": "01a2b321-391f-71c2-b90c-40b34a5784da"
+              }
+            }
+          ],
+          "op": "eq"
+        },
+        "title": "是一般的留言串"
+      },
+      "01a2b327-8167-73fc-9937-8b15a0b9700f": {
+        "key": "impactThreadsBlock",
+        "predicate": {
+          "args": [
+            {
+              "args": [
+                {
+                  "noun": "01a2b321-391a-7384-9abe-b19f6c856ad4"
+                },
+                {
+                  "literal": {
+                    "type": "enum",
+                    "value": "01a2b321-391f-71c2-b90c-40b34a5784da"
+                  }
+                }
+              ],
+              "op": "eq"
+            },
+            {
+              "args": [
+                {
+                  "noun": "01a2b321-391a-7386-a0df-9d099de33387"
+                },
+                {
+                  "literal": {
+                    "type": "boolean",
+                    "value": true
+                  }
+                }
+              ],
+              "op": "eq"
+            }
+          ],
+          "op": "any"
+        },
+        "title": "影響確認串一律是阻擋性"
+      }
+    }
+  },
+  "id": "01a2b323-1e31-7295-9090-538db5249264",
+  "notes": "出處：27 §3.1（D148、D151）。",
+  "parent": "01a2b323-1e31-7280-92b7-62096c79b154",
+  "rank": "aC",
+  "statement": [
+    {
+      "text": "影響確認串不能 dismiss，也不能改成「只是建議」：它一律是阻擋性。"
+    }
+  ]
+}

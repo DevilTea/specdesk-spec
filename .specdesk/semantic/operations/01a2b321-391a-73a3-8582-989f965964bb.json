@@ -1,0 +1,68 @@
+{
+  "id": "01a2b321-391a-73a3-8582-989f965964bb",
+  "key": "markThreadReady",
+  "notes": "出處：27 §2（D165、D288）。代碼和失敗的先後不是需求，RFC 沒有寫。〔缺口 #347-8｜換了寫法〕補好後：標明失敗之間沒有規定先後。留言串或訊息不存在、看不到專案時的結果是通用規則，隨 24 寫。",
+  "outcomes": [
+    {
+      "changes": [],
+      "code": "READ_ONLY",
+      "id": "01a2b3f0-7b71-7311-a97f-f99c75e4d14c",
+      "key": "readOnly",
+      "kind": "failure",
+      "title": "這次請求只能讀：token 沒有可用的權限，或不是專案成員送的"
+    },
+    {
+      "changes": [],
+      "code": "SKETCH_HAS_TWO_STATES",
+      "id": "01a2b321-3922-7061-9f98-16150c4f8677",
+      "key": "sketchHasTwoStates",
+      "kind": "failure",
+      "title": "草圖的留言串沒有 ready"
+    },
+    {
+      "changes": [],
+      "code": "MESSAGE_TOO_LONG",
+      "id": "01a2b321-3922-7062-aac3-54b47a699470",
+      "key": "messageTooLong",
+      "kind": "failure",
+      "title": "內容超過長度上限"
+    },
+    {
+      "changes": [],
+      "code": "NOT_OPEN",
+      "id": "01a2b321-3922-7063-b4b2-48ab4cdd8107",
+      "key": "notOpen",
+      "kind": "failure",
+      "title": "留言串不是開啟的"
+    },
+    {
+      "changes": [
+        "01a2b321-391a-7387-91fe-5e97d92a344f",
+        "01a2b321-391a-738b-a945-47b0def03122"
+      ],
+      "choices": [
+        {
+          "fresh": true,
+          "noun": "01a2b321-391a-738e-99b5-145908131220"
+        }
+      ],
+      "code": "MARKED",
+      "events": [
+        {
+          "event": "01a2b321-391c-74a2-8fce-ae5b93d44979",
+          "lifecycleId": "01a2b321-391a-73a0-804c-d3b6836cfc1a",
+          "whenUnavailable": "01a2b321-3922-7063-b4b2-48ab4cdd8107"
+        }
+      ],
+      "id": "01a2b321-3922-7064-9e65-cdfc6dbe1a01",
+      "key": "marked",
+      "kind": "success",
+      "title": "已標成 ready"
+    }
+  ],
+  "params": [
+    "01a2b321-391a-738c-ac7e-246d8337f0dc",
+    "01a2b321-391a-738a-b4bb-3cf467176591"
+  ],
+  "title": "把留言串標成 ready"
+}

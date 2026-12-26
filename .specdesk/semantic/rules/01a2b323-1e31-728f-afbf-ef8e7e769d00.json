@@ -1,0 +1,91 @@
+{
+  "anchors": [
+    {
+      "kind": "condition",
+      "operationId": "01a2b321-391a-73a4-81a7-46bc5f26e66b",
+      "outcome": "01a2b321-3922-7066-9f4b-3bf19b5707fe",
+      "predicate": "01a2b327-8167-73f4-af0c-50ea0bc25f53"
+    },
+    {
+      "kind": "permission",
+      "operationId": "01a2b321-391a-73a4-81a7-46bc5f26e66b",
+      "outcome": "01a2b321-3922-7067-bf98-0a6ec7b13c79",
+      "predicate": "01a2b327-8167-73f5-b163-6c477b11ae17"
+    }
+  ],
+  "expression": {
+    "predicates": {
+      "01a2b327-8167-73f4-af0c-50ea0bc25f53": {
+        "key": "explanationIsGiven",
+        "predicate": {
+          "args": [
+            {
+              "noun": "01a2b321-391a-738c-ac7e-246d8337f0dc"
+            }
+          ],
+          "op": "isPresent"
+        },
+        "title": "附了說明"
+      },
+      "01a2b327-8167-73f5-b163-6c477b11ae17": {
+        "key": "callerMayReturnReady",
+        "predicate": {
+          "args": [
+            {
+              "args": [
+                {
+                  "noun": "01a2b321-391a-7397-bfc3-94a133246749"
+                },
+                {
+                  "literal": {
+                    "type": "boolean",
+                    "value": false
+                  }
+                }
+              ],
+              "op": "eq"
+            },
+            {
+              "args": [
+                {
+                  "args": [
+                    {
+                      "noun": "01a2b321-391a-7387-91fe-5e97d92a344f"
+                    }
+                  ],
+                  "op": "isPresent"
+                },
+                {
+                  "args": [
+                    {
+                      "noun": "01a2b321-391a-7387-91fe-5e97d92a344f"
+                    },
+                    {
+                      "literal": {
+                        "type": "enum",
+                        "value": "01a2b321-391f-71c7-8e84-60da49de0cae"
+                      }
+                    }
+                  ],
+                  "op": "eq"
+                }
+              ],
+              "op": "all"
+            }
+          ],
+          "op": "any"
+        },
+        "title": "可以退回這個 ready"
+      }
+    }
+  },
+  "id": "01a2b323-1e31-728f-afbf-ef8e7e769d00",
+  "notes": "出處：27 §2（D288）。「最後一次標成 ready 的是誰」在寫入的同一個交易裡判斷〔推得：D288〕：判斷讀的就是操作當下的值，沒有另外寫。〔缺口 #347-58｜只寫文字〕補好後：主張檢查和寫入之間不會被別人改過。",
+  "parent": "01a2b323-1e31-7280-92b7-62096c79b154",
+  "rank": "a6",
+  "statement": [
+    {
+      "text": "覺得還沒處理好時，可以把 ready 退回 open，要附一則說明；權限和留言相同，但是 Agent 不能退回人標的 ready。"
+    }
+  ]
+}

@@ -1,0 +1,89 @@
+{
+  "anchors": [
+    {
+      "kind": "effect",
+      "operationId": "01a2b321-391a-73aa-985e-77b69b9d2f20",
+      "outcome": "01a2b321-3922-7086-a973-1674d049497f"
+    }
+  ],
+  "expression": {
+    "effects": [
+      {
+        "outcome": "01a2b321-3922-7086-a973-1674d049497f",
+        "set": {
+          "01a2b321-391a-738b-a945-47b0def03122": {
+            "edit": {
+              "change": {
+                "as": "m",
+                "set": {
+                  "01a2b321-391f-71d6-9f88-00d488d7ebcf": {
+                    "condition": {
+                      "args": [
+                        {
+                          "args": [
+                            {
+                              "noun": "01a2b321-391a-7389-9d39-69417c385d85"
+                            },
+                            {
+                              "literal": {
+                                "type": "boolean",
+                                "value": true
+                              }
+                            }
+                          ],
+                          "op": "eq"
+                        },
+                        {
+                          "args": [
+                            {
+                              "field": "01a2b321-391f-71d6-9f88-00d488d7ebcf",
+                              "of": "m"
+                            }
+                          ],
+                          "op": "isPresent"
+                        }
+                      ],
+                      "op": "all"
+                    },
+                    "else": {
+                      "absent": true
+                    },
+                    "op": "if",
+                    "then": {
+                      "field": "01a2b321-391f-71d6-9f88-00d488d7ebcf",
+                      "of": "m"
+                    }
+                  },
+                  "01a2b321-391f-71d7-b0e4-bda1959b2f0c": {
+                    "noun": "01a2b1cc-9914-71fa-9704-69e0e22ae658"
+                  }
+                },
+                "where": {
+                  "args": [
+                    {
+                      "field": "01a2b321-391f-71cd-a863-a396650a4abf",
+                      "of": "m"
+                    },
+                    {
+                      "noun": "01a2b321-391a-7394-9235-0bfabef84b3e"
+                    }
+                  ],
+                  "op": "eq"
+                }
+              }
+            }
+          }
+        }
+      }
+    ]
+  },
+  "id": "01a2b323-1e32-739b-8333-590378531341",
+  "notes": "出處：27 §4 第 6 點（D75、D292、D297）。歸檔後的標記是另外一筆新的紀錄，不改 Git 裡既有的檔案。隱藏是顯示的行為：歸檔後 text 還在，由 deletedBy 決定不顯示。",
+  "parent": "01a2b323-1e31-7282-9c47-5875533aa3b0",
+  "rank": "a4",
+  "statement": [
+    {
+      "text": "標記刪除之後，specdesk 不再顯示那則訊息的內容，只顯示已刪除和誰刪的。歸檔前標記刪除時一併清掉原文，之後無法從 specdesk 復原，也不會寫進 Git；歸檔之後只能隱藏，已經寫進 Git 的內容仍在歷史裡。"
+    }
+  ]
+}

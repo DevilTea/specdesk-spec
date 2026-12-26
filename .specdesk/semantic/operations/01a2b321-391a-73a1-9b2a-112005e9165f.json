@@ -1,0 +1,71 @@
+{
+  "id": "01a2b321-391a-73a1-9b2a-112005e9165f",
+  "key": "openReviewThread",
+  "notes": "出處：27 §2、§3（D73、D126）。代碼和失敗的先後不是需求，RFC 沒有寫。〔缺口 #347-8｜換了寫法〕補好後：標明失敗之間沒有規定先後。留言串或訊息不存在、看不到專案時的結果是通用規則，隨 24 寫。",
+  "outcomes": [
+    {
+      "changes": [],
+      "code": "READ_ONLY",
+      "id": "01a2b3f0-7b71-730f-a702-88e5c9f64f8b",
+      "key": "readOnly",
+      "kind": "failure",
+      "title": "這次請求只能讀：token 沒有可用的權限，或不是專案成員送的"
+    },
+    {
+      "changes": [],
+      "code": "ANCHOR_NOT_FOUND",
+      "id": "01a2b321-3921-71ae-b2c8-6a3d71314caa",
+      "key": "anchorNotFound",
+      "kind": "failure",
+      "title": "在看到的版本裡找不到錨點的目標"
+    },
+    {
+      "changes": [],
+      "code": "BLOCKING_NOT_ALLOWED",
+      "id": "01a2b321-3921-71af-9779-ffa17da0528b",
+      "key": "blockingNotAllowed",
+      "kind": "failure",
+      "title": "Agent 開的留言串不能指定成阻擋性"
+    },
+    {
+      "changes": [],
+      "code": "MESSAGE_TOO_LONG",
+      "id": "01a2b321-3921-71b0-855e-63b8d865c353",
+      "key": "messageTooLong",
+      "kind": "failure",
+      "title": "內容超過長度上限"
+    },
+    {
+      "changes": [
+        "01a2b321-391a-7384-9abe-b19f6c856ad4",
+        "01a2b321-391a-7385-93df-9ead04cc9e44",
+        "01a2b321-391a-7386-a0df-9d099de33387",
+        "01a2b321-391a-7387-91fe-5e97d92a344f",
+        "01a2b321-391a-7388-8d72-57609fafe948",
+        "01a2b321-391a-7389-9d39-69417c385d85",
+        "01a2b321-391a-7393-93b7-dd6c190df719",
+        "01a2b321-391a-738f-8a22-5fb9d19bd25d",
+        "01a2b321-391a-738b-a945-47b0def03122"
+      ],
+      "choices": [
+        {
+          "fresh": true,
+          "noun": "01a2b321-391a-738e-99b5-145908131220"
+        }
+      ],
+      "code": "OPENED",
+      "creates": "01a2b321-391a-73a0-804c-d3b6836cfc1a",
+      "id": "01a2b321-3921-71b1-a79e-403e6a22b95a",
+      "key": "opened",
+      "kind": "success",
+      "title": "留言串已開啟"
+    }
+  ],
+  "params": [
+    "01a2b321-391a-7382-bca0-34c5fb25ec9c",
+    "01a2b321-391a-7390-b104-f23dd8eb42e7",
+    "01a2b321-391a-738d-82ed-e7ed25d8bb0c",
+    "01a2b321-391a-738a-b4bb-3cf467176591"
+  ],
+  "title": "開留言串"
+}

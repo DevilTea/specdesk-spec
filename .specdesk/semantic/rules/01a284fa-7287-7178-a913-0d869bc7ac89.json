@@ -1,6 +1,66 @@
 {
+  "anchors": [
+    {
+      "kind": "condition",
+      "operationId": "01a2b321-391a-73a3-8582-989f965964bb",
+      "outcome": "01a2b321-3922-7061-9f98-16150c4f8677",
+      "predicate": "01a2b328-1aee-7064-a90f-23a24d85e1bb"
+    },
+    {
+      "kind": "condition",
+      "operationId": "01a2b321-391a-73a6-8ca4-ea9932b3f335",
+      "outcome": "01a2b321-3922-7074-bd54-7781b7790d03",
+      "predicate": "01a2b328-1aee-7064-a90f-23a24d85e1bb"
+    }
+  ],
+  "expression": {
+    "predicates": {
+      "01a2b328-1aee-7064-a90f-23a24d85e1bb": {
+        "key": "threadIsNotOnSketch",
+        "predicate": {
+          "args": [
+            {
+              "args": [
+                {
+                  "args": [
+                    {
+                      "follow": [
+                        "01a2b321-391e-717e-8ea1-6c4092c59f0b"
+                      ],
+                      "noun": "01a2b321-391a-7382-bca0-34c5fb25ec9c"
+                    }
+                  ],
+                  "op": "isPresent"
+                }
+              ],
+              "op": "not"
+            },
+            {
+              "args": [
+                {
+                  "follow": [
+                    "01a2b321-391e-717e-8ea1-6c4092c59f0b"
+                  ],
+                  "noun": "01a2b321-391a-7382-bca0-34c5fb25ec9c"
+                },
+                {
+                  "literal": {
+                    "type": "enum",
+                    "value": "01a2b1fd-d680-773c-9809-e0e236217334"
+                  }
+                }
+              ],
+              "op": "neq"
+            }
+          ],
+          "op": "any"
+        },
+        "title": "不是草圖的留言串"
+      }
+    }
+  },
   "id": "01a284fa-7287-7178-a913-0d869bc7ac89",
-  "notes": "出處：12 §2 第 5 點（D163）；27 §3（D153）「草圖的留言是 §2 四種狀態的例外」。留言用留言 pin 錨定在草圖的 widget 上（27 §3 的 {viewId, widgetId}）；誰可以 resolve 是 27 的規則。",
+  "notes": "出處：12 §2 第 5 點（D163）；27 §3（D153）「草圖的留言是 §2 四種狀態的例外」。留言用留言 pin 錨定在草圖的 widget 上（27 §3 的 {viewId, widgetId}）。沒有 ready 和 dismiss；誰可以 resolve 照一般的規則（Rule 01a2b323-1e31-7292-b71f-34b20b416c4a）。",
   "parent": "01a284fa-7287-7165-9fbb-4620f107df92",
   "rank": "aH",
   "statement": [

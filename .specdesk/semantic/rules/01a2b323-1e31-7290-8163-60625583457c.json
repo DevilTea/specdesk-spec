@@ -1,0 +1,53 @@
+{
+  "anchors": [
+    {
+      "kind": "permission",
+      "operationId": "01a2b321-391a-73a5-9b11-a549962c0f70",
+      "outcome": "01a2b321-3922-706b-928c-18eab765f78b",
+      "predicate": "01a2b327-8167-73f6-ab56-ee8b23285bc1"
+    },
+    {
+      "kind": "permission",
+      "operationId": "01a2b321-391a-73a6-8ca4-ea9932b3f335",
+      "outcome": "01a2b321-3922-7071-a763-bd107947b83d",
+      "predicate": "01a2b327-8167-73f6-ab56-ee8b23285bc1"
+    },
+    {
+      "kind": "permission",
+      "operationId": "01a2b321-391a-73a7-b501-822158daea2d",
+      "outcome": "01a2b321-3922-7078-bf5f-607fd9c89ab7",
+      "predicate": "01a2b327-8167-73f6-ab56-ee8b23285bc1"
+    }
+  ],
+  "expression": {
+    "predicates": {
+      "01a2b327-8167-73f6-ab56-ee8b23285bc1": {
+        "key": "callerIsPerson",
+        "predicate": {
+          "args": [
+            {
+              "noun": "01a2b321-391a-7397-bfc3-94a133246749"
+            },
+            {
+              "literal": {
+                "type": "boolean",
+                "value": false
+              }
+            }
+          ],
+          "op": "eq"
+        },
+        "title": "呼叫者是人"
+      }
+    }
+  },
+  "id": "01a2b323-1e31-7290-8163-60625583457c",
+  "notes": "出處：27 §2（D165）、§3（D126「由人設定」）。用個人 token 送的算人（22 §1.2）。接受 ready 就是 resolve 一串已經標成 ready 的留言串。",
+  "parent": "01a2b323-1e31-7280-92b7-62096c79b154",
+  "rank": "a7",
+  "statement": [
+    {
+      "text": "resolve、dismiss 和接受 ready 只能由人做；改阻擋性也是。Agent 不能。"
+    }
+  ]
+}

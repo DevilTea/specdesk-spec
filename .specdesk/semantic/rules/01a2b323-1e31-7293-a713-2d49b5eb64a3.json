@@ -1,0 +1,96 @@
+{
+  "anchors": [
+    {
+      "kind": "permission",
+      "operationId": "01a2b321-391a-73a5-9b11-a549962c0f70",
+      "outcome": "01a2b321-3922-706d-89bd-609ca59dbcb8",
+      "predicate": "01a2b327-8167-73fa-8415-d03f6ea2f722"
+    },
+    {
+      "kind": "effect",
+      "operationId": "01a2b321-391a-73a5-9b11-a549962c0f70",
+      "outcome": "01a2b321-3922-7070-8061-51b66d82a142"
+    }
+  ],
+  "constrains": [
+    "01a28465-18fc-7067-89d2-0a9d6bfc28a3"
+  ],
+  "expression": {
+    "effects": [
+      {
+        "outcome": "01a2b321-3922-7070-8061-51b66d82a142",
+        "set": {
+          "01a2b321-391a-7393-93b7-dd6c190df719": {
+            "condition": {
+              "args": [
+                {
+                  "noun": "01a2b321-391a-7392-860e-b3bd3891b021"
+                }
+              ],
+              "op": "isPresent"
+            },
+            "else": {
+              "absent": true
+            },
+            "op": "if",
+            "then": {
+              "record": {
+                "01a2b321-3920-7258-8084-fd571bbd29e4": {
+                  "follow": [
+                    "01a2b321-3920-7254-936d-8abeb158105a"
+                  ],
+                  "noun": "01a2b321-391a-7392-860e-b3bd3891b021"
+                },
+                "01a2b321-3920-725b-89ad-3f01ec25cb24": {
+                  "follow": [
+                    "01a2b321-3920-7257-a075-7794d059e4ae"
+                  ],
+                  "noun": "01a2b321-391a-7392-860e-b3bd3891b021"
+                },
+                "01a2b321-3920-725c-bdaf-26804bc00a47": {
+                  "noun": "01a2b1cc-9914-71fa-9704-69e0e22ae658"
+                }
+              }
+            }
+          }
+        }
+      }
+    ],
+    "predicates": {
+      "01a2b327-8167-73fa-8415-d03f6ea2f722": {
+        "key": "callerMayRecordDecision",
+        "predicate": {
+          "args": [
+            {
+              "args": [
+                {
+                  "args": [
+                    {
+                      "noun": "01a2b321-391a-7392-860e-b3bd3891b021"
+                    }
+                  ],
+                  "op": "isPresent"
+                }
+              ],
+              "op": "not"
+            },
+            {
+              "predicate": "01a2b327-8167-73f8-b568-9ca87a038e19"
+            }
+          ],
+          "op": "any"
+        },
+        "title": "可以記錄這個 Decision"
+      }
+    }
+  },
+  "id": "01a2b323-1e31-7293-a713-2d49b5eb64a3",
+  "notes": "出處：27 §2（D125）、§4 第 4 點（D76、D265、D329）。Decision 用來豁免已知矛盾或接受為驗證依據時，要帶的綁定寫在 Feature「豁免已知矛盾」。",
+  "parent": "01a2b323-1e31-7280-92b7-62096c79b154",
+  "rank": "aA",
+  "statement": [
+    {
+      "text": "resolve 時可以一起記錄 Decision，要有定案權限；自己開的留言串，沒有定案權限時只能 resolve，不能記錄 Decision。Decision 跟著留言串，任何錨點的留言串都可以有。"
+    }
+  ]
+}

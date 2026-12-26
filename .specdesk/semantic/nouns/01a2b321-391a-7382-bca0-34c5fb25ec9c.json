@@ -1,0 +1,140 @@
+{
+  "definition": [
+    {
+      "ref": "01a2b321-391a-7383-a945-7e3f5f7ccf2c"
+    },
+    {
+      "text": "錨在哪裡：哪一種目標、目標的內部 ID、目標裡的哪一個部分，和目標屬於哪個 "
+    },
+    {
+      "ref": "01a2b1fd-d11b-730a-8fbf-ae36529d674f"
+    },
+    {
+      "text": "。"
+    }
+  ],
+  "id": "01a2b321-391a-7382-bca0-34c5fb25ec9c",
+  "key": "threadAnchor",
+  "notes": "出處：27 §2 的表（D167、D289）、§3（D65、D73、D76、D77、D108、D153、D155、D357、D475）。存的寫法是 { node }、{ node, row }、{ viewId, widgetId, variantId? }、{ topicId }、{ changeSetId }、{ resourceId }、{ apiId, operationId }、{ dictionaryId, key }、{ scope: \"workspace\" }；kind、target、part 是模型用來統一讀的欄位。錨在 Asset 上用 { resourceId }，因為定案權限不同，這裡分成自己的一種。開的時候由開的人指定，之後不變。草圖轉正之後，錨在它的 widget 上的留言串跟著屬於正式 UI。",
+  "title": "留言串的錨點",
+  "type": {
+    "fields": [
+      {
+        "id": "01a2b321-391e-7170-bbbc-2532990fb144",
+        "key": "kind",
+        "title": "錨在哪一種目標上",
+        "type": {
+          "type": "enum",
+          "values": [
+            {
+              "id": "01a2b321-391e-7171-acc2-b8d883f89298",
+              "title": "語意節點",
+              "value": "node"
+            },
+            {
+              "id": "01a2b321-391e-7172-8f92-e3e2f8418fe7",
+              "title": "例子表的一列",
+              "value": "exampleRow"
+            },
+            {
+              "id": "01a2b321-391e-7173-87a1-da0e6ce28b3c",
+              "title": "View 裡的一個 widget",
+              "value": "widget"
+            },
+            {
+              "id": "01a2b321-391e-7174-8dbe-2569710e3630",
+              "title": "主題",
+              "value": "topic"
+            },
+            {
+              "id": "01a2b321-391e-7175-93dc-dd1a021becdd",
+              "title": "整個變更集",
+              "value": "changeSet"
+            },
+            {
+              "id": "01a2b321-391e-7176-8d91-58eb84ef75d0",
+              "title": "沒有專用寫法的資源，例如 Flow、API 契約文件、測試案例、範例資料、Design System、字典和應用",
+              "value": "resource"
+            },
+            {
+              "id": "01a2b321-391e-7177-b088-33fddf92309c",
+              "title": "Asset",
+              "value": "asset"
+            },
+            {
+              "id": "01a2b321-391e-7178-a1ea-6b657a0db74e",
+              "title": "API 契約裡的一個 operation",
+              "value": "apiOperation"
+            },
+            {
+              "id": "01a2b321-391e-7179-a891-d49f516e0c4c",
+              "title": "字典裡的一個 key",
+              "value": "dictionaryKey"
+            },
+            {
+              "id": "01a2b321-391e-717a-a782-651a6a252e29",
+              "title": "Workspace 本身",
+              "value": "workspace"
+            }
+          ]
+        }
+      },
+      {
+        "id": "01a2b321-391e-717b-80d1-333b3471a950",
+        "key": "target",
+        "title": "目標的內部 ID；例子列是 Scenario，widget 是 View，operation 是 API 文件，key 是字典",
+        "type": {
+          "onlyIf": {
+            "01a2b321-391e-7170-bbbc-2532990fb144": [
+              "01a2b321-391e-7171-acc2-b8d883f89298",
+              "01a2b321-391e-7172-8f92-e3e2f8418fe7",
+              "01a2b321-391e-7173-87a1-da0e6ce28b3c",
+              "01a2b321-391e-7174-8dbe-2569710e3630",
+              "01a2b321-391e-7175-93dc-dd1a021becdd",
+              "01a2b321-391e-7176-8d91-58eb84ef75d0",
+              "01a2b321-391e-7177-b088-33fddf92309c",
+              "01a2b321-391e-7178-a1ea-6b657a0db74e",
+              "01a2b321-391e-7179-a891-d49f516e0c4c"
+            ]
+          },
+          "type": "text"
+        }
+      },
+      {
+        "id": "01a2b321-391e-717c-aae6-943f5c2d36e6",
+        "key": "part",
+        "title": "目標裡的部分：列的 ID、Widget ID、operationId 或 key",
+        "type": {
+          "onlyIf": {
+            "01a2b321-391e-7170-bbbc-2532990fb144": [
+              "01a2b321-391e-7172-8f92-e3e2f8418fe7",
+              "01a2b321-391e-7173-87a1-da0e6ce28b3c",
+              "01a2b321-391e-7178-a1ea-6b657a0db74e",
+              "01a2b321-391e-7179-a891-d49f516e0c4c"
+            ]
+          },
+          "type": "text"
+        }
+      },
+      {
+        "id": "01a2b321-391e-717d-a442-1f3ef9817af6",
+        "key": "variant",
+        "title": "哪一個 Variant；只有錨在 widget 上才可以有",
+        "type": {
+          "optional": true,
+          "type": "text"
+        }
+      },
+      {
+        "id": "01a2b321-391e-717e-8ea1-6c4092c59f0b",
+        "key": "category",
+        "title": "目標屬於哪個分類；變更集、Workspace 和 Asset 沒有",
+        "type": {
+          "noun": "01a2b1fd-d11b-730a-8fbf-ae36529d674f",
+          "optional": true
+        }
+      }
+    ],
+    "type": "record"
+  }
+}

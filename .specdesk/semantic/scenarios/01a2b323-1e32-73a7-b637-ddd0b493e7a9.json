@@ -1,0 +1,77 @@
+{
+  "demonstrates": [
+    "01a2b323-1e31-7284-a7f6-933959784180",
+    "01a2b323-1e31-728e-b490-eda0af321349",
+    "01a2b323-1e31-728f-afbf-ef8e7e769d00",
+    "01a2b323-1e31-7294-8d6e-6fb0848cb5fd"
+  ],
+  "eventPath": {
+    "events": [
+      "01a2b321-391c-74a2-8fce-ae5b93d44979",
+      "01a2b321-391c-74a3-a764-0c44383e1523",
+      "01a2b321-391c-74a2-8fce-ae5b93d44979",
+      "01a2b321-391c-74a4-8c55-d118bafe1dee"
+    ],
+    "lifecycleId": "01a2b321-391a-73a0-804c-d3b6836cfc1a"
+  },
+  "given": [
+    {
+      "text": [
+        {
+          "text": "小美在 main 的「訂單上限」上開了一串 "
+        },
+        {
+          "ref": "01a2b321-391a-7383-a945-7e3f5f7ccf2c"
+        }
+      ]
+    }
+  ],
+  "id": "01a2b323-1e32-73a7-b637-ddd0b493e7a9",
+  "then": [
+    {
+      "text": [
+        {
+          "text": "變更集 merge 的時候，留言串還是 ready，沒有自己關掉"
+        }
+      ]
+    },
+    {
+      "text": [
+        {
+          "text": "小美 resolve 之後，留言串的狀態不再改變"
+        }
+      ]
+    }
+  ],
+  "title": "Agent 標成 ready，人退回，改好之後 resolve",
+  "when": [
+    {
+      "text": [
+        {
+          "text": "Agent 開變更集修正，把留言串標成 ready"
+        }
+      ]
+    },
+    {
+      "text": [
+        {
+          "text": "小美看了覺得還沒處理好，附說明退回 open"
+        }
+      ]
+    },
+    {
+      "text": [
+        {
+          "text": "Agent 再改一次，又標成 ready，變更集 merge"
+        }
+      ]
+    },
+    {
+      "text": [
+        {
+          "text": "小美 resolve"
+        }
+      ]
+    }
+  ]
+}

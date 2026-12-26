@@ -1,0 +1,107 @@
+{
+  "anchors": [
+    {
+      "kind": "permission",
+      "operationId": "01a2b321-391a-73a5-9b11-a549962c0f70",
+      "outcome": "01a2b321-3922-706c-8e3a-8d8e5433e1f0",
+      "predicate": "01a2b327-8167-73f9-829c-4f37fb23dcc7"
+    },
+    {
+      "kind": "permission",
+      "operationId": "01a2b321-391a-73a6-8ca4-ea9932b3f335",
+      "outcome": "01a2b321-3922-7072-ae57-20863522fdce",
+      "predicate": "01a2b327-8167-73f8-b568-9ca87a038e19"
+    }
+  ],
+  "constrains": [
+    "01a2b2ce-ac9e-71d1-a098-b9cf04dd7d6c"
+  ],
+  "expression": {
+    "predicates": {
+      "01a2b327-8167-73f9-829c-4f37fb23dcc7": {
+        "key": "callerMayResolve",
+        "predicate": {
+          "args": [
+            {
+              "predicate": "01a2b327-8167-73f8-b568-9ca87a038e19"
+            },
+            {
+              "args": [
+                {
+                  "args": [
+                    {
+                      "noun": "01a2b321-391a-7384-9abe-b19f6c856ad4"
+                    },
+                    {
+                      "literal": {
+                        "type": "enum",
+                        "value": "01a2b321-391f-71c2-b90c-40b34a5784da"
+                      }
+                    }
+                  ],
+                  "op": "eq"
+                },
+                {
+                  "args": [
+                    {
+                      "args": [
+                        {
+                          "noun": "01a2b1cc-9914-71fa-9704-69e0e22ae658"
+                        }
+                      ],
+                      "op": "isPresent"
+                    },
+                    {
+                      "args": [
+                        {
+                          "follow": [
+                            "01a2b321-391f-71c4-ba5b-36c646457732"
+                          ],
+                          "noun": "01a2b321-391a-7385-93df-9ead04cc9e44"
+                        },
+                        {
+                          "noun": "01a2b1cc-9914-71fa-9704-69e0e22ae658"
+                        }
+                      ],
+                      "op": "eq"
+                    },
+                    {
+                      "args": [
+                        {
+                          "follow": [
+                            "01a2b321-391f-71c5-8dd3-c8f7f0c5b4a0"
+                          ],
+                          "noun": "01a2b321-391a-7385-93df-9ead04cc9e44"
+                        },
+                        {
+                          "literal": {
+                            "type": "boolean",
+                            "value": false
+                          }
+                        }
+                      ],
+                      "op": "eq"
+                    }
+                  ],
+                  "op": "all"
+                }
+              ],
+              "op": "all"
+            }
+          ],
+          "op": "any"
+        },
+        "title": "可以 resolve"
+      }
+    }
+  },
+  "id": "01a2b323-1e31-7292-b71f-34b20b416c4a",
+  "notes": "出處：27 §2（D122、D125）、§3.1（D148）。和 Rule 01a2b2ce-ac9e-71d1-a098-b9cf04dd7d6c 的決策表是同一件事；那一張表用一個布林值表示「是他自己開的」，這裡從發起人算出來。",
+  "parent": "01a2b323-1e31-7280-92b7-62096c79b154",
+  "rank": "a9",
+  "statement": [
+    {
+      "text": "resolve 要有定案權限；人開的一般留言串，發起人也可以自己 resolve。Agent 開的不適用，影響確認串也不適用。dismiss 一律要定案權限。"
+    }
+  ]
+}

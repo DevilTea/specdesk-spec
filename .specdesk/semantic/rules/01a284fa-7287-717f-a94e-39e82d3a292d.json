@@ -4,6 +4,17 @@
       "kind": "effect",
       "operationId": "01a2b1e9-0108-727d-8c32-0d66e37602c6",
       "outcome": "01a2b1e9-097a-761c-bf3d-26af5bf1ee22"
+    },
+    {
+      "kind": "condition",
+      "operationId": "01a2b1e9-0108-727d-8c32-0d66e37602c6",
+      "outcome": "01a2b316-6f8e-744b-9d51-065bb9bab329",
+      "predicate": "01a2b319-949a-77d9-b42a-6e51ce51711b"
+    },
+    {
+      "kind": "effect",
+      "operationId": "01a2b1e9-0108-727d-8c32-0d66e37602c6",
+      "outcome": "01a2b316-6f8e-744b-9d51-065bb9bab329"
     }
   ],
   "expression": {
@@ -13,6 +24,14 @@
         "set": {
           "01a2b1e9-0108-7272-aca0-8b281881293c": {
             "formula": "01a2b2eb-bfdc-7754-adeb-de7a9be421d4"
+          }
+        }
+      },
+      {
+        "outcome": "01a2b316-6f8e-744b-9d51-065bb9bab329",
+        "set": {
+          "01a2b316-6eea-7667-8586-cc25dcc49275": {
+            "formula": "01a2b319-949a-77d8-ad30-65d0f86962c7"
           }
         }
       }
@@ -64,11 +83,134 @@
         "type": {
           "noun": "01a2b1e9-0108-7272-aca0-8b281881293c"
         }
+      },
+      "01a2b319-949a-77d8-ad30-65d0f86962c7": {
+        "expression": {
+          "as": "t",
+          "list": {
+            "formula": "01a2b1e9-31c7-7307-b694-a4c3b8281dce"
+          },
+          "of": {
+            "record": {
+              "01a2b316-6f8e-7448-a42c-9b81206dd503": {
+                "field": "01a2b1e9-31c8-70ed-a6a4-af3f40fae437",
+                "of": "t"
+              },
+              "01a2b316-6f8e-7449-9638-62710bf0bd3f": {
+                "field": "01a2b2eb-bfde-77ad-8851-00ca5dc2cee6",
+                "follow": [
+                  "01a2b1e9-0979-7326-bda9-c9461961b7de"
+                ],
+                "of": "t"
+              }
+            }
+          },
+          "op": "collect",
+          "where": {
+            "args": [
+              {
+                "as": "v",
+                "holds": {
+                  "args": [
+                    {
+                      "args": [
+                        {
+                          "field": "01a2b1e9-0978-736c-afbb-4e8af4ab62ba",
+                          "of": "v"
+                        },
+                        {
+                          "noun": "01a2b1e9-0108-7276-b33a-ba83fa67c7ff"
+                        }
+                      ],
+                      "op": "eq"
+                    },
+                    {
+                      "args": [
+                        {
+                          "field": "01a2b1e9-0978-736d-a68c-64972dc33a25",
+                          "follow": [
+                            "01a2b1e9-0978-7362-8369-49d87c465faa"
+                          ],
+                          "of": "v"
+                        },
+                        {
+                          "field": "01a2b2eb-bfde-77ad-8851-00ca5dc2cee6",
+                          "of": "t"
+                        }
+                      ],
+                      "op": "contains"
+                    }
+                  ],
+                  "op": "all"
+                },
+                "list": "01a2b1e9-0108-726f-a6bb-cd520352ffc3",
+                "op": "exists"
+              }
+            ],
+            "op": "not"
+          }
+        },
+        "key": "newKeysWithUnusedDictionary",
+        "title": "指定的字典不合格的新 key",
+        "type": {
+          "noun": "01a2b316-6eea-7667-8586-cc25dcc49275"
+        }
+      }
+    },
+    "predicates": {
+      "01a2b319-949a-77d9-b42a-6e51ce51711b": {
+        "key": "newKeyDictionariesAreUsed",
+        "predicate": {
+          "as": "t",
+          "holds": {
+            "as": "v",
+            "holds": {
+              "args": [
+                {
+                  "args": [
+                    {
+                      "field": "01a2b1e9-0978-736c-afbb-4e8af4ab62ba",
+                      "of": "v"
+                    },
+                    {
+                      "noun": "01a2b1e9-0108-7276-b33a-ba83fa67c7ff"
+                    }
+                  ],
+                  "op": "eq"
+                },
+                {
+                  "args": [
+                    {
+                      "field": "01a2b1e9-0978-736d-a68c-64972dc33a25",
+                      "follow": [
+                        "01a2b1e9-0978-7362-8369-49d87c465faa"
+                      ],
+                      "of": "v"
+                    },
+                    {
+                      "field": "01a2b2eb-bfde-77ad-8851-00ca5dc2cee6",
+                      "of": "t"
+                    }
+                  ],
+                  "op": "contains"
+                }
+              ],
+              "op": "all"
+            },
+            "list": "01a2b1e9-0108-726f-a6bb-cd520352ffc3",
+            "op": "exists"
+          },
+          "list": {
+            "formula": "01a2b1e9-31c7-7307-b694-a4c3b8281dce"
+          },
+          "op": "forall"
+        },
+        "title": "新的 key 指定的字典都有使用"
       }
     }
   },
   "id": "01a284fa-7287-717f-a94e-39e82d3a292d",
-  "notes": "出處：12 §3（D49、D63、D64、D475）；15 §5；owner 2026-12-26 決定（specdesk#347）：一個應用使用多份字典時，Agent 每次指定新的 key 寫進哪一份。文字寫在那份字典的預設 Locale〔推得：D94 用預設 Locale 的文字比對〕，其他 Locale 之後再翻譯。要新增哪些 key 由 Rule 01a284fa-7287-7184-8feb-a5d58c76f157 的公式 textsToAddOnPromotion 算。指定了應用沒有使用的字典時怎麼回應，沒有寫，見留言串 01a2b2e5-c5a6-74c8-bd6d-393ba638fba4。",
+  "notes": "出處：12 §3（D49、D63、D64、D475）；15 §5；owner 2026-12-26 決定（specdesk#347）：一個應用使用多份字典時，Agent 每次指定新的 key 寫進哪一份。文字寫在那份字典的預設 Locale〔推得：D94 用預設 Locale 的文字比對〕，其他 Locale 之後再翻譯。要新增哪些 key 由 Rule 01a284fa-7287-7184-8feb-a5d58c76f157 的公式 textsToAddOnPromotion 算。指定了應用沒有使用的字典時整個拒絕，是照 owner 2026-12-26 決定的原則定案（specdesk#347，留言串 01a2b2e5-c5a6-74c8-bd6d-393ba638fba4）；key 已經在字典裡、只是重用時，不看指定的字典〔推得〕。",
   "parent": "01a284fa-7287-7166-8782-6bae930942f9",
   "rank": "a3",
   "statement": [
@@ -91,7 +233,7 @@
       "ref": "01a2b1e9-0108-726c-8477-8245ec5652f2"
     },
     {
-      "text": " 使用的字典。"
+      "text": " 使用的字典。指定了應用沒有使用的字典時，整個轉正被拒絕，並列出是哪幾筆。"
     }
   ]
 }

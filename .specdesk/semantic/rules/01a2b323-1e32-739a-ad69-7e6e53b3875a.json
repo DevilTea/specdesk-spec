@@ -1,0 +1,388 @@
+{
+  "anchors": [
+    {
+      "kind": "permission",
+      "operationId": "01a2b321-391a-73aa-985e-77b69b9d2f20",
+      "outcome": "01a2b321-3922-7084-a515-fe2f59257ce5",
+      "predicate": "01a2b327-8167-7405-b823-4345b3b78ac0"
+    },
+    {
+      "kind": "effect",
+      "operationId": "01a2b321-391a-73aa-985e-77b69b9d2f20",
+      "outcome": "01a2b321-3922-7086-a973-1674d049497f"
+    }
+  ],
+  "expression": {
+    "effects": [
+      {
+        "outcome": "01a2b321-3922-7086-a973-1674d049497f",
+        "set": {
+          "01a2b321-391a-7395-8825-25762138e14b": {
+            "formula": "01a2b327-8167-7404-a7b6-721ddb6e8aed"
+          }
+        }
+      }
+    ],
+    "formulas": {
+      "01a2b327-8167-7404-a7b6-721ddb6e8aed": {
+        "expression": {
+          "args": [
+            {
+              "as": "l",
+              "list": "01a2b321-391a-7395-8825-25762138e14b",
+              "op": "collect"
+            },
+            {
+              "as": "m",
+              "list": "01a2b321-391a-738b-a945-47b0def03122",
+              "of": {
+                "record": {
+                  "01a2b321-3920-725e-8106-c33adf6a8074": {
+                    "literal": {
+                      "type": "enum",
+                      "value": "01a2b321-3920-725f-8e46-4bd9ab49214a"
+                    }
+                  },
+                  "01a2b321-3920-7261-9117-9137f5f4c565": {
+                    "noun": "01a2b1cc-9914-71fa-9704-69e0e22ae658"
+                  },
+                  "01a2b321-3920-7262-9f0c-b06bd60bfb03": {
+                    "field": "01a2b321-391f-71d4-8072-14cb3554ba88",
+                    "of": "m"
+                  }
+                }
+              },
+              "op": "collect",
+              "where": {
+                "args": [
+                  {
+                    "args": [
+                      {
+                        "field": "01a2b321-391f-71cd-a863-a396650a4abf",
+                        "of": "m"
+                      },
+                      {
+                        "noun": "01a2b321-391a-7394-9235-0bfabef84b3e"
+                      }
+                    ],
+                    "op": "eq"
+                  },
+                  {
+                    "args": [
+                      {
+                        "args": [
+                          {
+                            "args": [
+                              {
+                                "field": "01a2b321-391f-71d4-8072-14cb3554ba88",
+                                "of": "m"
+                              }
+                            ],
+                            "op": "isPresent"
+                          },
+                          {
+                            "args": [
+                              {
+                                "noun": "01a2b1cc-9914-71fa-9704-69e0e22ae658"
+                              }
+                            ],
+                            "op": "isPresent"
+                          },
+                          {
+                            "args": [
+                              {
+                                "field": "01a2b321-391f-71d4-8072-14cb3554ba88",
+                                "of": "m"
+                              },
+                              {
+                                "noun": "01a2b1cc-9914-71fa-9704-69e0e22ae658"
+                              }
+                            ],
+                            "op": "eq"
+                          },
+                          {
+                            "args": [
+                              {
+                                "args": [
+                                  {
+                                    "noun": "01a2b321-391a-7397-bfc3-94a133246749"
+                                  },
+                                  {
+                                    "literal": {
+                                      "type": "boolean",
+                                      "value": false
+                                    }
+                                  }
+                                ],
+                                "op": "eq"
+                              },
+                              {
+                                "args": [
+                                  {
+                                    "args": [
+                                      {
+                                        "field": "01a2b321-391f-71d5-ba8c-1523e78420f1",
+                                        "of": "m"
+                                      },
+                                      {
+                                        "literal": {
+                                          "type": "boolean",
+                                          "value": true
+                                        }
+                                      }
+                                    ],
+                                    "op": "eq"
+                                  },
+                                  {
+                                    "args": [
+                                      {
+                                        "field": "01a2b3f0-7b70-72dd-9f91-d1cc811f9187",
+                                        "of": "m"
+                                      }
+                                    ],
+                                    "op": "isPresent"
+                                  },
+                                  {
+                                    "args": [
+                                      {
+                                        "noun": "01a2b3f0-78b6-76fa-9124-de5a37d91c7a"
+                                      }
+                                    ],
+                                    "op": "isPresent"
+                                  },
+                                  {
+                                    "args": [
+                                      {
+                                        "field": "01a2b3f0-7b70-72dd-9f91-d1cc811f9187",
+                                        "of": "m"
+                                      },
+                                      {
+                                        "noun": "01a2b3f0-78b6-76fa-9124-de5a37d91c7a"
+                                      }
+                                    ],
+                                    "op": "eq"
+                                  }
+                                ],
+                                "op": "all"
+                              }
+                            ],
+                            "op": "any"
+                          }
+                        ],
+                        "op": "all"
+                      }
+                    ],
+                    "op": "not"
+                  }
+                ],
+                "op": "all"
+              }
+            }
+          ],
+          "op": "concat"
+        },
+        "key": "reviewLogAfterMessageDeletion",
+        "title": "標記刪除之後的操作紀錄",
+        "type": {
+          "noun": "01a2b321-391a-7395-8825-25762138e14b"
+        }
+      }
+    },
+    "predicates": {
+      "01a2b327-8167-7405-b823-4345b3b78ac0": {
+        "key": "callerMayDeleteMessage",
+        "predicate": {
+          "as": "m",
+          "holds": {
+            "args": [
+              {
+                "args": [
+                  {
+                    "field": "01a2b321-391f-71cd-a863-a396650a4abf",
+                    "of": "m"
+                  },
+                  {
+                    "noun": "01a2b321-391a-7394-9235-0bfabef84b3e"
+                  }
+                ],
+                "op": "eq"
+              },
+              {
+                "args": [
+                  {
+                    "args": [
+                      {
+                        "args": [
+                          {
+                            "field": "01a2b321-391f-71d4-8072-14cb3554ba88",
+                            "of": "m"
+                          }
+                        ],
+                        "op": "isPresent"
+                      },
+                      {
+                        "args": [
+                          {
+                            "noun": "01a2b1cc-9914-71fa-9704-69e0e22ae658"
+                          }
+                        ],
+                        "op": "isPresent"
+                      },
+                      {
+                        "args": [
+                          {
+                            "field": "01a2b321-391f-71d4-8072-14cb3554ba88",
+                            "of": "m"
+                          },
+                          {
+                            "noun": "01a2b1cc-9914-71fa-9704-69e0e22ae658"
+                          }
+                        ],
+                        "op": "eq"
+                      },
+                      {
+                        "args": [
+                          {
+                            "args": [
+                              {
+                                "noun": "01a2b321-391a-7397-bfc3-94a133246749"
+                              },
+                              {
+                                "literal": {
+                                  "type": "boolean",
+                                  "value": false
+                                }
+                              }
+                            ],
+                            "op": "eq"
+                          },
+                          {
+                            "args": [
+                              {
+                                "args": [
+                                  {
+                                    "field": "01a2b321-391f-71d5-ba8c-1523e78420f1",
+                                    "of": "m"
+                                  },
+                                  {
+                                    "literal": {
+                                      "type": "boolean",
+                                      "value": true
+                                    }
+                                  }
+                                ],
+                                "op": "eq"
+                              },
+                              {
+                                "args": [
+                                  {
+                                    "field": "01a2b3f0-7b70-72dd-9f91-d1cc811f9187",
+                                    "of": "m"
+                                  }
+                                ],
+                                "op": "isPresent"
+                              },
+                              {
+                                "args": [
+                                  {
+                                    "noun": "01a2b3f0-78b6-76fa-9124-de5a37d91c7a"
+                                  }
+                                ],
+                                "op": "isPresent"
+                              },
+                              {
+                                "args": [
+                                  {
+                                    "field": "01a2b3f0-7b70-72dd-9f91-d1cc811f9187",
+                                    "of": "m"
+                                  },
+                                  {
+                                    "noun": "01a2b3f0-78b6-76fa-9124-de5a37d91c7a"
+                                  }
+                                ],
+                                "op": "eq"
+                              }
+                            ],
+                            "op": "all"
+                          }
+                        ],
+                        "op": "any"
+                      }
+                    ],
+                    "op": "all"
+                  },
+                  {
+                    "args": [
+                      {
+                        "args": [
+                          {
+                            "noun": "01a2b1cc-9914-71fb-8d60-2467fae4b635"
+                          },
+                          {
+                            "literal": {
+                              "type": "boolean",
+                              "value": true
+                            }
+                          }
+                        ],
+                        "op": "eq"
+                      },
+                      {
+                        "args": [
+                          {
+                            "args": [
+                              {
+                                "noun": "01a2b1cc-9914-71f9-92f3-d545942af6e5"
+                              },
+                              {
+                                "literal": {
+                                  "type": "enum",
+                                  "value": "01a2b1cc-993f-7192-9ae5-ba2e0c4a0c99"
+                                }
+                              }
+                            ],
+                            "op": "eq"
+                          },
+                          {
+                            "args": [
+                              {
+                                "noun": "01a2b321-391a-7398-9a00-3a405e884396"
+                              },
+                              {
+                                "literal": {
+                                  "type": "boolean",
+                                  "value": true
+                                }
+                              }
+                            ],
+                            "op": "eq"
+                          }
+                        ],
+                        "op": "all"
+                      }
+                    ],
+                    "op": "any"
+                  }
+                ],
+                "op": "any"
+              }
+            ],
+            "op": "all"
+          },
+          "list": "01a2b321-391a-738b-a945-47b0def03122",
+          "op": "exists"
+        },
+        "title": "可以標記刪除這則訊息"
+      }
+    }
+  },
+  "id": "01a2b323-1e32-739a-ad69-7e6e53b3875a",
+  "notes": "出處：27 §4 第 6 點（D75、D292）。刪除自己寫的不記操作紀錄〔推得：D292 講的是管理者〕。token 的權限上限是本人在這個專案的職責（22 §1.2，D85），所以平台管理員的 token 沒有這個權力；帶著「專案管理」權限的個人 token 有。外洩的機密還是要輪換，畫面要提醒。",
+  "parent": "01a2b323-1e31-7282-9c47-5875533aa3b0",
+  "rank": "a3",
+  "statement": [
+    {
+      "text": "寫的人隨時可以標記刪除自己的訊息；專案管理者和在 Workbench 登入的平台管理員可以標記刪除任何訊息，例如有人誤貼 token 或個資；平台管理員的 token 不行。管理者刪掉別人寫的，記進操作紀錄，寫明是誰刪的、原本是誰寫的，不記內容。"
+    }
+  ]
+}

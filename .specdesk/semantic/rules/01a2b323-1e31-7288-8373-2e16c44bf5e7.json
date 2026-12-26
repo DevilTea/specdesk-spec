@@ -1,0 +1,113 @@
+{
+  "expression": {
+    "formulas": {
+      "01a2b327-8167-73ef-a060-d156f99b75a8": {
+        "expression": {
+          "as": "t",
+          "list": "01a2b321-391a-739c-b44f-78dd280fae7d",
+          "of": {
+            "record": {
+              "01a2b327-8167-740a-a50b-269ffc8db5c3": {
+                "field": "01a2b321-3921-71a6-a36d-595ae0be44d4",
+                "of": "t"
+              }
+            }
+          },
+          "op": "collect",
+          "where": {
+            "args": [
+              {
+                "args": [
+                  {
+                    "field": "01a2b321-3921-71a7-90ea-bc9e75d65cf1",
+                    "of": "t"
+                  },
+                  {
+                    "noun": "01a2b321-391a-739d-8f3c-0a87f91f854c"
+                  }
+                ],
+                "op": "eq"
+              },
+              {
+                "args": [
+                  {
+                    "args": [
+                      {
+                        "args": [
+                          {
+                            "noun": "01a2b321-391a-739e-a3fa-71ff921b135d"
+                          }
+                        ],
+                        "op": "isPresent"
+                      }
+                    ],
+                    "op": "not"
+                  },
+                  {
+                    "args": [
+                      {
+                        "args": [
+                          {
+                            "field": "01a2b321-3921-71a8-8c85-28d88abfac25",
+                            "of": "t"
+                          }
+                        ],
+                        "op": "isPresent"
+                      },
+                      {
+                        "args": [
+                          {
+                            "field": "01a2b321-3921-71a8-8c85-28d88abfac25",
+                            "of": "t"
+                          },
+                          {
+                            "noun": "01a2b321-391a-739e-a3fa-71ff921b135d"
+                          }
+                        ],
+                        "op": "eq"
+                      }
+                    ],
+                    "op": "all"
+                  }
+                ],
+                "op": "any"
+              }
+            ],
+            "op": "all"
+          }
+        },
+        "key": "listedThreads",
+        "title": "列出的留言串",
+        "type": {
+          "fields": [
+            {
+              "id": "01a2b327-8167-740a-a50b-269ffc8db5c3",
+              "key": "thread",
+              "title": "留言串 ID",
+              "type": {
+                "type": "text"
+              }
+            }
+          ],
+          "identity": "01a2b327-8167-740a-a50b-269ffc8db5c3",
+          "type": "list"
+        }
+      }
+    }
+  },
+  "id": "01a2b323-1e31-7288-8373-2e16c44bf5e7",
+  "notes": "出處：27 §3（D357、D382）。",
+  "parent": "01a2b323-1e31-727f-bbe3-87e052795b17",
+  "rank": "a5",
+  "statement": [
+    {
+      "text": "依節點列出 "
+    },
+    {
+      "ref": "01a2b321-391a-7383-a945-7e3f5f7ccf2c"
+    },
+    {
+      "text": " 時，給 Scenario 就列出它本身和它所有例子列上的留言串；指定例子列時只列那一列的。已經歸檔的和還在進行的都一樣。"
+    }
+  ]
+}

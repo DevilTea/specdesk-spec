@@ -1,0 +1,52 @@
+{
+  "id": "01a2b321-391a-73a2-b99c-2d1449f42ec0",
+  "key": "replyToThread",
+  "notes": "出處：27 §2、§4（D73）。代碼和失敗的先後不是需求，RFC 沒有寫。〔缺口 #347-8｜換了寫法〕補好後：標明失敗之間沒有規定先後。留言串或訊息不存在、看不到專案時的結果是通用規則，隨 24 寫。",
+  "outcomes": [
+    {
+      "changes": [],
+      "code": "READ_ONLY",
+      "id": "01a2b3f0-7b71-7310-91ce-6ee1e3c80700",
+      "key": "readOnly",
+      "kind": "failure",
+      "title": "這次請求只能讀：token 沒有可用的權限，或不是專案成員送的"
+    },
+    {
+      "changes": [],
+      "code": "THREAD_CLOSED",
+      "id": "01a2b321-3922-705d-af98-28a76c3f95f9",
+      "key": "threadClosed",
+      "kind": "failure",
+      "title": "留言串已經定案"
+    },
+    {
+      "changes": [],
+      "code": "MESSAGE_TOO_LONG",
+      "id": "01a2b321-3922-705e-9153-c619ddc638b3",
+      "key": "messageTooLong",
+      "kind": "failure",
+      "title": "內容超過長度上限"
+    },
+    {
+      "changes": [
+        "01a2b321-391a-738b-a945-47b0def03122"
+      ],
+      "choices": [
+        {
+          "fresh": true,
+          "noun": "01a2b321-391a-738e-99b5-145908131220"
+        }
+      ],
+      "code": "REPLIED",
+      "id": "01a2b321-3922-705f-a208-e812c75e2c81",
+      "key": "replied",
+      "kind": "success",
+      "title": "已回覆"
+    }
+  ],
+  "params": [
+    "01a2b321-391a-738d-82ed-e7ed25d8bb0c",
+    "01a2b321-391a-738a-b4bb-3cf467176591"
+  ],
+  "title": "回覆留言串"
+}

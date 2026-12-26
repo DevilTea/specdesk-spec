@@ -1,0 +1,54 @@
+{
+  "id": "01a2b321-391a-73a7-b501-822158daea2d",
+  "key": "changeThreadBlocking",
+  "notes": "出處：27 §3（D126、D288）。代碼和失敗的先後不是需求，RFC 沒有寫。〔缺口 #347-8｜換了寫法〕補好後：標明失敗之間沒有規定先後。留言串或訊息不存在、看不到專案時的結果是通用規則，隨 24 寫。",
+  "outcomes": [
+    {
+      "changes": [],
+      "code": "READ_ONLY",
+      "id": "01a2b3f0-7b71-7314-aad8-56185fff2422",
+      "key": "readOnly",
+      "kind": "failure",
+      "title": "這次請求只能讀：token 沒有可用的權限，或不是專案成員送的"
+    },
+    {
+      "changes": [],
+      "code": "AGENT_NOT_ALLOWED",
+      "id": "01a2b321-3922-7078-bf5f-607fd9c89ab7",
+      "key": "agentNotAllowed",
+      "kind": "failure",
+      "title": "Agent 不能做這件事"
+    },
+    {
+      "changes": [],
+      "code": "FORBIDDEN",
+      "id": "01a2b321-3922-7079-842f-ce5d4b1866e6",
+      "key": "forbidden",
+      "kind": "failure",
+      "title": "不是發起人，也沒有定案權限"
+    },
+    {
+      "changes": [],
+      "code": "IMPACT_ALWAYS_BLOCKING",
+      "id": "01a2b321-3922-707a-aa8e-9212e520690f",
+      "key": "impactAlwaysBlocking",
+      "kind": "failure",
+      "title": "影響確認串一律是阻擋性"
+    },
+    {
+      "changes": [
+        "01a2b321-391a-7386-a0df-9d099de33387",
+        "01a2b321-391a-738f-8a22-5fb9d19bd25d"
+      ],
+      "code": "CHANGED",
+      "id": "01a2b321-3922-707b-bd86-67fbb2962964",
+      "key": "changed",
+      "kind": "success",
+      "title": "已改阻擋性"
+    }
+  ],
+  "params": [
+    "01a2b321-391a-7391-9faf-8c3f643e5d2f"
+  ],
+  "title": "改留言串的阻擋性"
+}

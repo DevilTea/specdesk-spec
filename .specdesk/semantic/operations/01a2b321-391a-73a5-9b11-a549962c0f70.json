@@ -1,0 +1,87 @@
+{
+  "id": "01a2b321-391a-73a5-9b11-a549962c0f70",
+  "key": "resolveThread",
+  "notes": "出處：27 §2、§4 第 4 點（D76、D122、D125）；接受 ready 就是 resolve 一串 ready 的留言串。代碼和失敗的先後不是需求，RFC 沒有寫。〔缺口 #347-8｜換了寫法〕補好後：標明失敗之間沒有規定先後。留言串或訊息不存在、看不到專案時的結果是通用規則，隨 24 寫。",
+  "outcomes": [
+    {
+      "changes": [],
+      "code": "READ_ONLY",
+      "id": "01a2b3f0-7b71-7313-b457-d03fe9e2c7ce",
+      "key": "readOnly",
+      "kind": "failure",
+      "title": "這次請求只能讀：token 沒有可用的權限，或不是專案成員送的"
+    },
+    {
+      "changes": [],
+      "code": "AGENT_NOT_ALLOWED",
+      "id": "01a2b321-3922-706b-928c-18eab765f78b",
+      "key": "agentNotAllowed",
+      "kind": "failure",
+      "title": "Agent 不能做這件事"
+    },
+    {
+      "changes": [],
+      "code": "FORBIDDEN",
+      "id": "01a2b321-3922-706c-8e3a-8d8e5433e1f0",
+      "key": "forbidden",
+      "kind": "failure",
+      "title": "沒有這個錨點的定案權限"
+    },
+    {
+      "changes": [],
+      "code": "DECISION_FORBIDDEN",
+      "id": "01a2b321-3922-706d-89bd-609ca59dbcb8",
+      "key": "decisionForbidden",
+      "kind": "failure",
+      "title": "沒有定案權限，不能記錄 Decision"
+    },
+    {
+      "changes": [],
+      "code": "MESSAGE_TOO_LONG",
+      "id": "01a2b321-3922-706e-835b-9c3d78d69b96",
+      "key": "messageTooLong",
+      "kind": "failure",
+      "title": "內容超過長度上限"
+    },
+    {
+      "changes": [],
+      "code": "ALREADY_CLOSED",
+      "id": "01a2b321-3922-706f-8463-f11617768c83",
+      "key": "alreadyClosed",
+      "kind": "failure",
+      "title": "留言串已經定案"
+    },
+    {
+      "changes": [
+        "01a2b321-391a-7388-8d72-57609fafe948",
+        "01a2b321-391a-738b-a945-47b0def03122",
+        "01a2b321-391a-7393-93b7-dd6c190df719"
+      ],
+      "choices": [
+        {
+          "fresh": true,
+          "noun": "01a2b321-391a-738e-99b5-145908131220"
+        }
+      ],
+      "code": "RESOLVED",
+      "events": [
+        {
+          "event": "01a2b321-391c-74a4-8c55-d118bafe1dee",
+          "lifecycleId": "01a2b321-391a-73a0-804c-d3b6836cfc1a",
+          "whenUnavailable": "01a2b321-3922-706f-8463-f11617768c83"
+        }
+      ],
+      "id": "01a2b321-3922-7070-8061-51b66d82a142",
+      "key": "resolved",
+      "kind": "success",
+      "title": "已 resolve"
+    }
+  ],
+  "params": [
+    "01a2b321-391a-738c-ac7e-246d8337f0dc",
+    "01a2b321-391a-738a-b4bb-3cf467176591",
+    "01a2b321-391a-7392-860e-b3bd3891b021",
+    "01a2b1cc-9914-71f8-92b0-bc9b59149f0b"
+  ],
+  "title": "resolve 留言串"
+}

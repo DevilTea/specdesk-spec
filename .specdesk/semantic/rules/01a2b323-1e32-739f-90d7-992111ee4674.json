@@ -1,0 +1,223 @@
+{
+  "anchors": [
+    {
+      "kind": "permission",
+      "operationId": "01a2b321-391a-73ad-a61c-f4d2a6b95f43",
+      "outcome": "01a2b321-3922-7090-99e3-e544a0b7a2dd",
+      "predicate": "01a2b327-8167-7409-998b-7ca2c1270edb"
+    },
+    {
+      "kind": "condition",
+      "operationId": "01a2b321-391a-73ad-a61c-f4d2a6b95f43",
+      "outcome": "01a2b321-3922-7091-a152-70b9f5e48a4f",
+      "predicate": "01a2b327-8167-7408-a1ec-585e1cc8eae6"
+    },
+    {
+      "kind": "effect",
+      "operationId": "01a2b321-391a-73ad-a61c-f4d2a6b95f43",
+      "outcome": "01a2b321-3922-7092-a131-1b41b1149198"
+    }
+  ],
+  "constrains": [
+    "01a28465-18fc-7067-89d2-0a9d6bfc28a3"
+  ],
+  "expression": {
+    "effects": [
+      {
+        "outcome": "01a2b321-3922-7092-a131-1b41b1149198",
+        "set": {
+          "01a2b321-391a-7393-93b7-dd6c190df719": {
+            "record": {
+              "01a2b321-3920-7258-8084-fd571bbd29e4": {
+                "follow": [
+                  "01a2b321-3920-7258-8084-fd571bbd29e4"
+                ],
+                "noun": "01a2b321-391a-7393-93b7-dd6c190df719"
+              },
+              "01a2b321-3920-725b-89ad-3f01ec25cb24": {
+                "condition": {
+                  "args": [
+                    {
+                      "noun": "01a2b321-391a-7389-9d39-69417c385d85"
+                    },
+                    {
+                      "literal": {
+                        "type": "boolean",
+                        "value": true
+                      }
+                    }
+                  ],
+                  "op": "eq"
+                },
+                "else": {
+                  "absent": true
+                },
+                "op": "if",
+                "then": {
+                  "follow": [
+                    "01a2b321-3920-725b-89ad-3f01ec25cb24"
+                  ],
+                  "noun": "01a2b321-391a-7393-93b7-dd6c190df719"
+                }
+              },
+              "01a2b321-3920-725c-bdaf-26804bc00a47": {
+                "follow": [
+                  "01a2b321-3920-725c-bdaf-26804bc00a47"
+                ],
+                "noun": "01a2b321-391a-7393-93b7-dd6c190df719"
+              },
+              "01a2b321-3920-725d-9e1b-d79271b22926": {
+                "noun": "01a2b1cc-9914-71fa-9704-69e0e22ae658"
+              }
+            }
+          }
+        }
+      }
+    ],
+    "predicates": {
+      "01a2b327-8167-7409-998b-7ca2c1270edb": {
+        "key": "callerMayDeleteDecision",
+        "predicate": {
+          "args": [
+            {
+              "args": [
+                {
+                  "noun": "01a2b321-391a-7393-93b7-dd6c190df719"
+                }
+              ],
+              "op": "isPresent"
+            },
+            {
+              "args": [
+                {
+                  "args": [
+                    {
+                      "args": [
+                        {
+                          "noun": "01a2b321-391a-7393-93b7-dd6c190df719"
+                        }
+                      ],
+                      "op": "isPresent"
+                    },
+                    {
+                      "args": [
+                        {
+                          "follow": [
+                            "01a2b321-3920-725c-bdaf-26804bc00a47"
+                          ],
+                          "noun": "01a2b321-391a-7393-93b7-dd6c190df719"
+                        }
+                      ],
+                      "op": "isPresent"
+                    },
+                    {
+                      "args": [
+                        {
+                          "noun": "01a2b1cc-9914-71fa-9704-69e0e22ae658"
+                        }
+                      ],
+                      "op": "isPresent"
+                    },
+                    {
+                      "args": [
+                        {
+                          "follow": [
+                            "01a2b321-3920-725c-bdaf-26804bc00a47"
+                          ],
+                          "noun": "01a2b321-391a-7393-93b7-dd6c190df719"
+                        },
+                        {
+                          "noun": "01a2b1cc-9914-71fa-9704-69e0e22ae658"
+                        }
+                      ],
+                      "op": "eq"
+                    },
+                    {
+                      "args": [
+                        {
+                          "noun": "01a2b321-391a-7397-bfc3-94a133246749"
+                        },
+                        {
+                          "literal": {
+                            "type": "boolean",
+                            "value": false
+                          }
+                        }
+                      ],
+                      "op": "eq"
+                    }
+                  ],
+                  "op": "all"
+                },
+                {
+                  "args": [
+                    {
+                      "args": [
+                        {
+                          "noun": "01a2b1cc-9914-71fb-8d60-2467fae4b635"
+                        },
+                        {
+                          "literal": {
+                            "type": "boolean",
+                            "value": true
+                          }
+                        }
+                      ],
+                      "op": "eq"
+                    },
+                    {
+                      "args": [
+                        {
+                          "args": [
+                            {
+                              "noun": "01a2b1cc-9914-71f9-92f3-d545942af6e5"
+                            },
+                            {
+                              "literal": {
+                                "type": "enum",
+                                "value": "01a2b1cc-993f-7192-9ae5-ba2e0c4a0c99"
+                              }
+                            }
+                          ],
+                          "op": "eq"
+                        },
+                        {
+                          "args": [
+                            {
+                              "noun": "01a2b321-391a-7398-9a00-3a405e884396"
+                            },
+                            {
+                              "literal": {
+                                "type": "boolean",
+                                "value": true
+                              }
+                            }
+                          ],
+                          "op": "eq"
+                        }
+                      ],
+                      "op": "all"
+                    }
+                  ],
+                  "op": "any"
+                }
+              ],
+              "op": "any"
+            }
+          ],
+          "op": "all"
+        },
+        "title": "可以標記刪除 Decision 的說明"
+      }
+    }
+  },
+  "id": "01a2b323-1e32-739f-90d7-992111ee4674",
+  "notes": "出處：27 §4 第 6 點（D298；記錄的人一律可以標記刪除自己的〔推得：D75、D292〕）。綁定的 digest 不在模型的 Decision 裡，寫在 Feature「豁免已知矛盾」。〔缺口 #347-66｜只寫文字〕補好後：加一個 effect：不是記錄的人刪的時候，在 reviewLog 加一筆；例子列補上刪除之後的 reviewLog。",
+  "parent": "01a2b323-1e31-7282-9c47-5875533aa3b0",
+  "rank": "a8",
+  "statement": [
+    {
+      "text": "標記刪除 Decision 只清掉或隱藏說明；種類、綁定的 digest 和效力不變，豁免照樣有效。記錄的人和管理者都可以做，平台管理員的 token 不行；管理者刪別人的要記進操作紀錄。"
+    }
+  ]
+}

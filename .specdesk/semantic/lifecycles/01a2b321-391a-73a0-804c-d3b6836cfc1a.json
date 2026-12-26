@@ -1,0 +1,111 @@
+{
+  "id": "01a2b321-391a-73a0-804c-d3b6836cfc1a",
+  "machines": {
+    "01a2b321-391c-749d-b239-157b6b10e6dc": {
+      "assertions": {
+        "01a2b321-391c-74a7-9d69-420f4876fcda": {
+          "assert": {
+            "kind": "not",
+            "of": {
+              "event": "01a2b321-391c-74a2-8fce-ae5b93d44979",
+              "kind": "enabled"
+            }
+          },
+          "key": "closedIsFinal",
+          "kind": "invariant",
+          "necessary": true,
+          "title": "定案之後不能再標成 ready",
+          "when": {
+            "kind": "final"
+          }
+        },
+        "01a2b321-391c-74a8-82b5-417a2212bd8c": {
+          "assert": {
+            "kind": "not",
+            "of": {
+              "event": "01a2b321-391c-74a3-a764-0c44383e1523",
+              "kind": "enabled"
+            }
+          },
+          "key": "onlyReadyReturns",
+          "kind": "invariant",
+          "necessary": true,
+          "title": "只有 ready 能退回 open",
+          "when": {
+            "is": "01a2b321-391c-749e-8ac0-0c4bb7168540",
+            "kind": "state"
+          }
+        }
+      },
+      "events": {
+        "01a2b321-391c-74a2-8fce-ae5b93d44979": {
+          "condition": true,
+          "initiator": "user",
+          "key": "markReady",
+          "title": "標成 ready"
+        },
+        "01a2b321-391c-74a3-a764-0c44383e1523": {
+          "condition": true,
+          "initiator": "user",
+          "key": "returnToOpen",
+          "title": "退回 open"
+        },
+        "01a2b321-391c-74a4-8c55-d118bafe1dee": {
+          "condition": true,
+          "initiator": "user",
+          "key": "resolve",
+          "title": "resolve"
+        },
+        "01a2b321-391c-74a5-889c-bdb3b7d9a061": {
+          "condition": true,
+          "initiator": "user",
+          "key": "dismiss",
+          "title": "dismiss"
+        }
+      },
+      "initial": "01a2b321-391c-749e-8ac0-0c4bb7168540",
+      "key": "thread",
+      "kind": "fsm",
+      "states": {
+        "01a2b321-391c-749e-8ac0-0c4bb7168540": {
+          "key": "open",
+          "narrative": "還有事要處理或要回答",
+          "on": {
+            "01a2b321-391c-74a2-8fce-ae5b93d44979": "01a2b321-391c-749f-8187-f8391848d707",
+            "01a2b321-391c-74a4-8c55-d118bafe1dee": "01a2b321-391c-74a0-aa6a-be6c8270aed6",
+            "01a2b321-391c-74a5-889c-bdb3b7d9a061": "01a2b321-391c-74a1-a046-a3b11abc233d"
+          },
+          "title": "開啟"
+        },
+        "01a2b321-391c-749f-8187-f8391848d707": {
+          "key": "ready",
+          "narrative": "有人認為已經處理好，等人接受或退回",
+          "on": {
+            "01a2b321-391c-74a3-a764-0c44383e1523": "01a2b321-391c-749e-8ac0-0c4bb7168540",
+            "01a2b321-391c-74a4-8c55-d118bafe1dee": "01a2b321-391c-74a0-aa6a-be6c8270aed6",
+            "01a2b321-391c-74a5-889c-bdb3b7d9a061": "01a2b321-391c-74a1-a046-a3b11abc233d"
+          },
+          "title": "等人接受"
+        },
+        "01a2b321-391c-74a0-aa6a-be6c8270aed6": {
+          "final": true,
+          "key": "resolved",
+          "narrative": "人確認處理好了，之後歸檔",
+          "title": "已解決"
+        },
+        "01a2b321-391c-74a1-a046-a3b11abc233d": {
+          "final": true,
+          "key": "dismissed",
+          "narrative": "人決定不處理，之後歸檔",
+          "title": "不處理"
+        }
+      }
+    }
+  },
+  "notes": "出處：27 §2（D165、D288）。每個事件由操作觸發。草圖的留言串只走 open 和 resolved（Rule 01a284fa-7287-7178-a913-0d869bc7ac89）。歸檔不是狀態的改變。",
+  "root": "01a2b321-391c-749d-b239-157b6b10e6dc",
+  "subject": {
+    "summary": "一串留言從開啟、標成 ready，到 resolve 或 dismiss 的過程（27 §2）",
+    "title": "留言串"
+  }
+}

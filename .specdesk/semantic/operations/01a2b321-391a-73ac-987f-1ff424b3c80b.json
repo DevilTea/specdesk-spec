@@ -1,0 +1,62 @@
+{
+  "id": "01a2b321-391a-73ac-987f-1ff424b3c80b",
+  "key": "editDecision",
+  "notes": "出處：27 §4 第 6 點（D75、D298）。代碼和失敗的先後不是需求，RFC 沒有寫。〔缺口 #347-8｜換了寫法〕補好後：標明失敗之間沒有規定先後。留言串或訊息不存在、看不到專案時的結果是通用規則，隨 24 寫。",
+  "outcomes": [
+    {
+      "changes": [],
+      "code": "READ_ONLY",
+      "id": "01a2b3f0-7b71-731a-a4ed-a66fedf4ca4f",
+      "key": "readOnly",
+      "kind": "failure",
+      "title": "這次請求只能讀：token 沒有可用的權限，或不是專案成員送的"
+    },
+    {
+      "changes": [],
+      "code": "NOT_RECORDER",
+      "id": "01a2b321-3922-708b-bace-54e71847d349",
+      "key": "notRecorder",
+      "kind": "failure",
+      "title": "沒有 Decision，或不是記錄它的人"
+    },
+    {
+      "changes": [],
+      "code": "ALREADY_DELETED",
+      "id": "01a2b321-3922-708c-9ddf-bda932009f70",
+      "key": "alreadyDeleted",
+      "kind": "failure",
+      "title": "已經標記刪除"
+    },
+    {
+      "changes": [],
+      "code": "TOO_LATE",
+      "id": "01a2b321-3922-708d-9400-01a38258fe9c",
+      "key": "tooLate",
+      "kind": "failure",
+      "title": "等待時間已經過了，或已經歸檔"
+    },
+    {
+      "changes": [],
+      "code": "MESSAGE_TOO_LONG",
+      "id": "01a2b321-3922-708e-9a2f-a7b7b345e9d2",
+      "key": "messageTooLong",
+      "kind": "failure",
+      "title": "內容超過長度上限"
+    },
+    {
+      "changes": [
+        "01a2b321-391a-7393-93b7-dd6c190df719"
+      ],
+      "code": "EDITED",
+      "id": "01a2b321-3922-708f-b19f-61067e7f4ba5",
+      "key": "edited",
+      "kind": "success",
+      "title": "已修改說明"
+    }
+  ],
+  "params": [
+    "01a2b321-391a-738d-82ed-e7ed25d8bb0c",
+    "01a2b1cc-9914-71f8-92b0-bc9b59149f0b"
+  ],
+  "title": "修改 Decision 的說明"
+}

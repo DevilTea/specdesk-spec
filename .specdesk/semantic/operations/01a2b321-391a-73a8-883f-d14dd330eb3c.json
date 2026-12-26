@@ -1,0 +1,71 @@
+{
+  "id": "01a2b321-391a-73a8-883f-d14dd330eb3c",
+  "key": "editMessage",
+  "notes": "出處：27 §4 第 6 點（D75、D292）。代碼和失敗的先後不是需求，RFC 沒有寫。〔缺口 #347-8｜換了寫法〕補好後：標明失敗之間沒有規定先後。留言串或訊息不存在、看不到專案時的結果是通用規則，隨 24 寫。",
+  "outcomes": [
+    {
+      "changes": [],
+      "code": "READ_ONLY",
+      "id": "01a2b3f0-7b71-7315-adc1-26cfac2eb6b0",
+      "key": "readOnly",
+      "kind": "failure",
+      "title": "這次請求只能讀：token 沒有可用的權限，或不是專案成員送的"
+    },
+    {
+      "changes": [],
+      "code": "NOT_AUTHOR",
+      "id": "01a2b321-3922-707c-b7ca-a721114abfb1",
+      "key": "notAuthor",
+      "kind": "failure",
+      "title": "不是寫這則訊息的人"
+    },
+    {
+      "changes": [],
+      "code": "STEP_MESSAGE",
+      "id": "01a2b3f0-7b71-7316-b2b6-865ad87f6f3d",
+      "key": "stepMessage",
+      "kind": "failure",
+      "title": "改變狀態時留下的訊息不能修改或撤回"
+    },
+    {
+      "changes": [],
+      "code": "ALREADY_DELETED",
+      "id": "01a2b321-3922-707d-9fe2-d8baef43ce2a",
+      "key": "alreadyDeleted",
+      "kind": "failure",
+      "title": "已經標記刪除"
+    },
+    {
+      "changes": [],
+      "code": "TOO_LATE",
+      "id": "01a2b321-3922-707e-9cd8-4e3d139c1a33",
+      "key": "tooLate",
+      "kind": "failure",
+      "title": "等待時間已經過了，或已經歸檔"
+    },
+    {
+      "changes": [],
+      "code": "MESSAGE_TOO_LONG",
+      "id": "01a2b321-3922-707f-8bc7-871ae7352567",
+      "key": "messageTooLong",
+      "kind": "failure",
+      "title": "內容超過長度上限"
+    },
+    {
+      "changes": [
+        "01a2b321-391a-738b-a945-47b0def03122"
+      ],
+      "code": "EDITED",
+      "id": "01a2b321-3922-7080-9caf-630f5065ef6c",
+      "key": "edited",
+      "kind": "success",
+      "title": "已修改"
+    }
+  ],
+  "params": [
+    "01a2b321-391a-7394-9235-0bfabef84b3e",
+    "01a2b321-391a-738d-82ed-e7ed25d8bb0c",
+    "01a2b1cc-9914-71f8-92b0-bc9b59149f0b"
+  ],
+  "title": "修改訊息"
+}

@@ -1,0 +1,190 @@
+{
+  "anchors": [
+    {
+      "kind": "permission",
+      "operationId": "01a2b321-391a-73ab-a3af-473b193d8d84",
+      "outcome": "01a2b321-3922-7087-92bc-9423df42e667",
+      "predicate": "01a2b327-8167-7407-8195-90f9d1b5fbba"
+    },
+    {
+      "kind": "permission",
+      "operationId": "01a2b321-391a-73ab-a3af-473b193d8d84",
+      "outcome": "01a2b321-3922-7088-8773-4fb0458818ff",
+      "predicate": "01a2b327-8167-73f8-b568-9ca87a038e19"
+    },
+    {
+      "kind": "effect",
+      "operationId": "01a2b321-391a-73ab-a3af-473b193d8d84",
+      "outcome": "01a2b321-3922-708a-94ed-de3e00910a1b"
+    },
+    {
+      "kind": "permission",
+      "operationId": "01a2b321-391a-73ac-987f-1ff424b3c80b",
+      "outcome": "01a2b321-3922-708b-bace-54e71847d349",
+      "predicate": "01a2b327-8167-7407-8195-90f9d1b5fbba"
+    },
+    {
+      "kind": "condition",
+      "operationId": "01a2b321-391a-73ac-987f-1ff424b3c80b",
+      "outcome": "01a2b321-3922-708c-9ddf-bda932009f70",
+      "predicate": "01a2b327-8167-7408-a1ec-585e1cc8eae6"
+    },
+    {
+      "kind": "effect",
+      "operationId": "01a2b321-391a-73ac-987f-1ff424b3c80b",
+      "outcome": "01a2b321-3922-708f-b19f-61067e7f4ba5"
+    }
+  ],
+  "expression": {
+    "effects": [
+      {
+        "outcome": "01a2b321-3922-708a-94ed-de3e00910a1b",
+        "set": {
+          "01a2b321-391a-7393-93b7-dd6c190df719": {
+            "absent": true
+          }
+        }
+      },
+      {
+        "outcome": "01a2b321-3922-708f-b19f-61067e7f4ba5",
+        "set": {
+          "01a2b321-391a-7393-93b7-dd6c190df719": {
+            "record": {
+              "01a2b321-3920-7258-8084-fd571bbd29e4": {
+                "follow": [
+                  "01a2b321-3920-7258-8084-fd571bbd29e4"
+                ],
+                "noun": "01a2b321-391a-7393-93b7-dd6c190df719"
+              },
+              "01a2b321-3920-725b-89ad-3f01ec25cb24": {
+                "follow": [
+                  "01a2b321-3920-7250-a58f-ea8121631163"
+                ],
+                "noun": "01a2b321-391a-738d-82ed-e7ed25d8bb0c"
+              },
+              "01a2b321-3920-725c-bdaf-26804bc00a47": {
+                "follow": [
+                  "01a2b321-3920-725c-bdaf-26804bc00a47"
+                ],
+                "noun": "01a2b321-391a-7393-93b7-dd6c190df719"
+              }
+            }
+          }
+        }
+      }
+    ],
+    "predicates": {
+      "01a2b327-8167-7407-8195-90f9d1b5fbba": {
+        "key": "callerRecordedTheDecision",
+        "predicate": {
+          "args": [
+            {
+              "args": [
+                {
+                  "noun": "01a2b321-391a-7393-93b7-dd6c190df719"
+                }
+              ],
+              "op": "isPresent"
+            },
+            {
+              "args": [
+                {
+                  "follow": [
+                    "01a2b321-3920-725c-bdaf-26804bc00a47"
+                  ],
+                  "noun": "01a2b321-391a-7393-93b7-dd6c190df719"
+                }
+              ],
+              "op": "isPresent"
+            },
+            {
+              "args": [
+                {
+                  "noun": "01a2b1cc-9914-71fa-9704-69e0e22ae658"
+                }
+              ],
+              "op": "isPresent"
+            },
+            {
+              "args": [
+                {
+                  "follow": [
+                    "01a2b321-3920-725c-bdaf-26804bc00a47"
+                  ],
+                  "noun": "01a2b321-391a-7393-93b7-dd6c190df719"
+                },
+                {
+                  "noun": "01a2b1cc-9914-71fa-9704-69e0e22ae658"
+                }
+              ],
+              "op": "eq"
+            },
+            {
+              "args": [
+                {
+                  "noun": "01a2b321-391a-7397-bfc3-94a133246749"
+                },
+                {
+                  "literal": {
+                    "type": "boolean",
+                    "value": false
+                  }
+                }
+              ],
+              "op": "eq"
+            }
+          ],
+          "op": "all"
+        },
+        "title": "是呼叫者記錄的 Decision"
+      },
+      "01a2b327-8167-7408-a1ec-585e1cc8eae6": {
+        "key": "explanationIsNotDeleted",
+        "predicate": {
+          "args": [
+            {
+              "args": [
+                {
+                  "args": [
+                    {
+                      "noun": "01a2b321-391a-7393-93b7-dd6c190df719"
+                    }
+                  ],
+                  "op": "isPresent"
+                }
+              ],
+              "op": "not"
+            },
+            {
+              "args": [
+                {
+                  "args": [
+                    {
+                      "follow": [
+                        "01a2b321-3920-725d-9e1b-d79271b22926"
+                      ],
+                      "noun": "01a2b321-391a-7393-93b7-dd6c190df719"
+                    }
+                  ],
+                  "op": "isPresent"
+                }
+              ],
+              "op": "not"
+            }
+          ],
+          "op": "any"
+        },
+        "title": "Decision 的說明沒有標記刪除"
+      }
+    }
+  },
+  "id": "01a2b323-1e32-739e-afc0-dce43d558d52",
+  "notes": "出處：27 §4 第 6 點〔推得：D75、D292、D297、D298〕。",
+  "parent": "01a2b323-1e31-7282-9c47-5875533aa3b0",
+  "rank": "a7",
+  "statement": [
+    {
+      "text": "記錄 Decision 的人可以撤回它，或修改它的說明，時間限制和訊息相同。撤回會拿掉它的效力，所以要仍然有定案權限；已經失去定案權限時，只能標記刪除。說明標記刪除之後不能再修改。"
+    }
+  ]
+}

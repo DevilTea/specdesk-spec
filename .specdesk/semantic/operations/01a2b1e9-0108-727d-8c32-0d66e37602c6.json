@@ -1,7 +1,7 @@
 {
   "id": "01a2b1e9-0108-727d-8c32-0d66e37602c6",
   "key": "promoteSketch",
-  "notes": "出處：12 §3（D63）、§3.1（D94）；owner 2026-12-26 決定（specdesk#347）（要刪的草圖、新 key 寫進哪一份字典）。代碼和兩個失敗的先後不是需求，RFC 沒有寫。〔缺口 #347-8｜換了寫法〕補好後：標明兩個失敗之間沒有規定先後。只列 RFC 明寫的拒絕；指定的草圖不存在、沒有權限、expectedRevision 不符時的結果是寫入工具的通用規則，隨 22、24 寫。列出的草圖或字典不合格時（見留言串 01a2b2e5-c5a6-74c8-bd6d-393ba638fba4）也還沒有寫。沒有算進模型的：Variant 和 Flow 的對應，寫在各自的 Rule。",
+  "notes": "出處：12 §3（D63）、§3.1（D94）；owner 2026-12-26 決定（specdesk#347）（要刪的草圖、新 key 寫進哪一份字典）。代碼和四個失敗的先後不是需求，RFC 沒有寫。〔缺口 #347-8｜換了寫法〕補好後：標明四個失敗之間沒有規定先後。只列 RFC 明寫的拒絕；指定的草圖不存在、沒有權限、expectedRevision 不符時的結果是寫入工具的通用規則，隨 22、24 寫。列出的草圖或字典不合格時整個拒絕，是照 owner 2026-12-26 決定的原則定案（specdesk#347，留言串 01a2b2e5-c5a6-74c8-bd6d-393ba638fba4）。沒有算進模型的：Variant 和 Flow 的對應，寫在各自的 Rule。",
   "outcomes": [
     {
       "changes": [],
@@ -21,6 +21,28 @@
         "01a2b1e9-0108-727b-87a1-148a508cc4a1"
       ],
       "title": "抽出的 key 在字典裡的文字不同"
+    },
+    {
+      "changes": [],
+      "code": "UNSUITABLE_SKETCH",
+      "id": "01a2b316-6f8e-744a-a18e-cbf38b321ae0",
+      "key": "unsuitableSketch",
+      "kind": "failure",
+      "returns": [
+        "01a2b316-6eea-7666-b37b-6735b5ad7a9c"
+      ],
+      "title": "要一起刪除的清單裡有不合格的草圖"
+    },
+    {
+      "changes": [],
+      "code": "DICTIONARY_NOT_USED",
+      "id": "01a2b316-6f8e-744b-9d51-065bb9bab329",
+      "key": "dictionaryNotUsed",
+      "kind": "failure",
+      "returns": [
+        "01a2b316-6eea-7667-8586-cc25dcc49275"
+      ],
+      "title": "替新的 key 指定的字典，應用沒有使用"
     },
     {
       "changes": [

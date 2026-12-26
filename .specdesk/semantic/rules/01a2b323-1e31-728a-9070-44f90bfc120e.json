@@ -1,0 +1,131 @@
+{
+  "anchors": [
+    {
+      "kind": "condition",
+      "operationId": "01a2b321-391a-73a1-9b2a-112005e9165f",
+      "outcome": "01a2b321-3921-71b0-855e-63b8d865c353",
+      "predicate": "01a2b327-8167-73f1-aa71-a9fb677cb1ee"
+    },
+    {
+      "kind": "condition",
+      "operationId": "01a2b321-391a-73a2-b99c-2d1449f42ec0",
+      "outcome": "01a2b321-3922-705e-9153-c619ddc638b3",
+      "predicate": "01a2b327-8167-73f1-aa71-a9fb677cb1ee"
+    },
+    {
+      "kind": "condition",
+      "operationId": "01a2b321-391a-73a3-8582-989f965964bb",
+      "outcome": "01a2b321-3922-7062-aac3-54b47a699470",
+      "predicate": "01a2b327-8167-73f0-ace8-570b3d94f4fb"
+    },
+    {
+      "kind": "condition",
+      "operationId": "01a2b321-391a-73a4-81a7-46bc5f26e66b",
+      "outcome": "01a2b321-3922-7068-86cd-20e41f8fd2bf",
+      "predicate": "01a2b327-8167-73f0-ace8-570b3d94f4fb"
+    },
+    {
+      "kind": "condition",
+      "operationId": "01a2b321-391a-73a5-9b11-a549962c0f70",
+      "outcome": "01a2b321-3922-706e-835b-9c3d78d69b96",
+      "predicate": "01a2b327-8167-73f0-ace8-570b3d94f4fb"
+    },
+    {
+      "kind": "condition",
+      "operationId": "01a2b321-391a-73a6-8ca4-ea9932b3f335",
+      "outcome": "01a2b321-3922-7075-a5f3-2fa04f1ab37b",
+      "predicate": "01a2b327-8167-73f0-ace8-570b3d94f4fb"
+    },
+    {
+      "kind": "condition",
+      "operationId": "01a2b321-391a-73a8-883f-d14dd330eb3c",
+      "outcome": "01a2b321-3922-707f-8bc7-871ae7352567",
+      "predicate": "01a2b327-8167-73f1-aa71-a9fb677cb1ee"
+    },
+    {
+      "kind": "condition",
+      "operationId": "01a2b321-391a-73ac-987f-1ff424b3c80b",
+      "outcome": "01a2b321-3922-708e-9a2f-a7b7b345e9d2",
+      "predicate": "01a2b327-8167-73f1-aa71-a9fb677cb1ee"
+    }
+  ],
+  "expression": {
+    "predicates": {
+      "01a2b327-8167-73f0-ace8-570b3d94f4fb": {
+        "key": "messageFits",
+        "predicate": {
+          "args": [
+            {
+              "args": [
+                {
+                  "args": [
+                    {
+                      "noun": "01a2b321-391a-738c-ac7e-246d8337f0dc"
+                    }
+                  ],
+                  "op": "isPresent"
+                }
+              ],
+              "op": "not"
+            },
+            {
+              "args": [
+                {
+                  "follow": [
+                    "01a2b321-3920-724f-ad5c-2fde6a7d764f"
+                  ],
+                  "noun": "01a2b321-391a-738c-ac7e-246d8337f0dc"
+                },
+                {
+                  "literal": {
+                    "type": "integer",
+                    "value": "20000"
+                  }
+                }
+              ],
+              "op": "lte"
+            }
+          ],
+          "op": "any"
+        },
+        "title": "附的說明沒有超過長度上限"
+      },
+      "01a2b327-8167-73f1-aa71-a9fb677cb1ee": {
+        "key": "commentFits",
+        "predicate": {
+          "args": [
+            {
+              "follow": [
+                "01a2b321-3920-7251-b4d8-db516ba77ec9"
+              ],
+              "noun": "01a2b321-391a-738d-82ed-e7ed25d8bb0c"
+            },
+            {
+              "literal": {
+                "type": "integer",
+                "value": "20000"
+              }
+            }
+          ],
+          "op": "lte"
+        },
+        "title": "留言內容沒有超過長度上限"
+      }
+    }
+  },
+  "id": "01a2b323-1e31-728a-9070-44f90bfc120e",
+  "notes": "出處：27 §4 第 5 點〔推得：D74、D99、D236〕。修改訊息和 Decision 的說明用同一個上限〔推得〕。一串最多 100,000 則訊息的上限隨歸檔那一塊寫。",
+  "parent": "01a2b323-1e31-7280-92b7-62096c79b154",
+  "rank": "a1",
+  "statement": [
+    {
+      "text": "一則訊息最多 "
+    },
+    {
+      "number": "20,000"
+    },
+    {
+      "text": " 個字元，超過時整次拒絕。"
+    }
+  ]
+}

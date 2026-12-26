@@ -1,0 +1,113 @@
+{
+  "anchors": [
+    {
+      "kind": "permission",
+      "operationId": "01a2b321-391a-73a7-b501-822158daea2d",
+      "outcome": "01a2b321-3922-7079-842f-ce5d4b1866e6",
+      "predicate": "01a2b327-8167-73fe-82d6-96cf247a65b6"
+    },
+    {
+      "kind": "effect",
+      "operationId": "01a2b321-391a-73a7-b501-822158daea2d",
+      "outcome": "01a2b321-3922-707b-bd86-67fbb2962964"
+    }
+  ],
+  "expression": {
+    "effects": [
+      {
+        "outcome": "01a2b321-3922-707b-bd86-67fbb2962964",
+        "set": {
+          "01a2b321-391a-7386-a0df-9d099de33387": {
+            "noun": "01a2b321-391a-7391-9faf-8c3f643e5d2f"
+          },
+          "01a2b321-391a-738f-8a22-5fb9d19bd25d": {
+            "edit": {
+              "add": [
+                {
+                  "record": {
+                    "01a2b321-3920-7252-a85b-92f50ad01f57": {
+                      "noun": "01a2b321-391a-7391-9faf-8c3f643e5d2f"
+                    },
+                    "01a2b321-3920-7253-a1b8-dd15fc143f7f": {
+                      "noun": "01a2b1cc-9914-71fa-9704-69e0e22ae658"
+                    }
+                  }
+                }
+              ]
+            }
+          }
+        }
+      }
+    ],
+    "predicates": {
+      "01a2b327-8167-73fe-82d6-96cf247a65b6": {
+        "key": "callerMayChangeBlocking",
+        "predicate": {
+          "args": [
+            {
+              "predicate": "01a2b327-8167-73f8-b568-9ca87a038e19"
+            },
+            {
+              "args": [
+                {
+                  "args": [
+                    {
+                      "noun": "01a2b1cc-9914-71fa-9704-69e0e22ae658"
+                    }
+                  ],
+                  "op": "isPresent"
+                },
+                {
+                  "args": [
+                    {
+                      "follow": [
+                        "01a2b321-391f-71c4-ba5b-36c646457732"
+                      ],
+                      "noun": "01a2b321-391a-7385-93df-9ead04cc9e44"
+                    },
+                    {
+                      "noun": "01a2b1cc-9914-71fa-9704-69e0e22ae658"
+                    }
+                  ],
+                  "op": "eq"
+                },
+                {
+                  "args": [
+                    {
+                      "follow": [
+                        "01a2b321-391f-71c5-8dd3-c8f7f0c5b4a0"
+                      ],
+                      "noun": "01a2b321-391a-7385-93df-9ead04cc9e44"
+                    },
+                    {
+                      "literal": {
+                        "type": "boolean",
+                        "value": false
+                      }
+                    }
+                  ],
+                  "op": "eq"
+                }
+              ],
+              "op": "all"
+            }
+          ],
+          "op": "any"
+        },
+        "title": "可以改阻擋性"
+      }
+    }
+  },
+  "id": "01a2b323-1e32-7394-821a-b0ed866e199c",
+  "notes": "出處：27 §3（D288；〔推得：D126、D288〕Agent 開的那一段）。已經定案的留言串不擋任何東西，改它的阻擋性會怎樣，RFC 沒有寫，這裡不寫。",
+  "parent": "01a2b323-1e31-7281-bba6-0fa956cf07d5",
+  "rank": "a1",
+  "statement": [
+    {
+      "ref": "01a2b321-391a-7383-a945-7e3f5f7ccf2c"
+    },
+    {
+      "text": " 開了之後，發起人或有定案權限的人可以改它的阻擋性，每次都記在留言串的歷程裡。Agent 開的留言串，它的擁有者不算發起人，要有定案權限才能改。"
+    }
+  ]
+}

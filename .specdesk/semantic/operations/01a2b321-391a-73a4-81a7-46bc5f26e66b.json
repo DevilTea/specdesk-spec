@@ -1,0 +1,75 @@
+{
+  "id": "01a2b321-391a-73a4-81a7-46bc5f26e66b",
+  "key": "returnThreadToOpen",
+  "notes": "出處：27 §2（D288）。代碼和失敗的先後不是需求，RFC 沒有寫。〔缺口 #347-8｜換了寫法〕補好後：標明失敗之間沒有規定先後。留言串或訊息不存在、看不到專案時的結果是通用規則，隨 24 寫。",
+  "outcomes": [
+    {
+      "changes": [],
+      "code": "READ_ONLY",
+      "id": "01a2b3f0-7b71-7312-89c9-7dcbc47f4875",
+      "key": "readOnly",
+      "kind": "failure",
+      "title": "這次請求只能讀：token 沒有可用的權限，或不是專案成員送的"
+    },
+    {
+      "changes": [],
+      "code": "EXPLANATION_MISSING",
+      "id": "01a2b321-3922-7066-9f4b-3bf19b5707fe",
+      "key": "explanationMissing",
+      "kind": "failure",
+      "title": "沒有附說明"
+    },
+    {
+      "changes": [],
+      "code": "MARKED_BY_PERSON",
+      "id": "01a2b321-3922-7067-bf98-0a6ec7b13c79",
+      "key": "markedByPerson",
+      "kind": "failure",
+      "title": "人標的 ready，Agent 不能退回"
+    },
+    {
+      "changes": [],
+      "code": "MESSAGE_TOO_LONG",
+      "id": "01a2b321-3922-7068-86cd-20e41f8fd2bf",
+      "key": "messageTooLong",
+      "kind": "failure",
+      "title": "內容超過長度上限"
+    },
+    {
+      "changes": [],
+      "code": "NOT_READY",
+      "id": "01a2b321-3922-7069-822f-e5f60161d0b6",
+      "key": "notReady",
+      "kind": "failure",
+      "title": "留言串不是 ready"
+    },
+    {
+      "changes": [
+        "01a2b321-391a-738b-a945-47b0def03122"
+      ],
+      "choices": [
+        {
+          "fresh": true,
+          "noun": "01a2b321-391a-738e-99b5-145908131220"
+        }
+      ],
+      "code": "RETURNED",
+      "events": [
+        {
+          "event": "01a2b321-391c-74a3-a764-0c44383e1523",
+          "lifecycleId": "01a2b321-391a-73a0-804c-d3b6836cfc1a",
+          "whenUnavailable": "01a2b321-3922-7069-822f-e5f60161d0b6"
+        }
+      ],
+      "id": "01a2b321-3922-706a-ba7d-36b2c2631328",
+      "key": "returned",
+      "kind": "success",
+      "title": "已退回 open"
+    }
+  ],
+  "params": [
+    "01a2b321-391a-738c-ac7e-246d8337f0dc",
+    "01a2b321-391a-738a-b4bb-3cf467176591"
+  ],
+  "title": "把 ready 退回 open"
+}

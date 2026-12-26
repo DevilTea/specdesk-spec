@@ -1,0 +1,75 @@
+{
+  "anchors": [
+    {
+      "kind": "condition",
+      "operationId": "01a2b321-391a-73a8-883f-d14dd330eb3c",
+      "outcome": "01a2b3f0-7b71-7316-b2b6-865ad87f6f3d",
+      "predicate": "01a2b3f0-e8d0-71a2-8e82-f256c57669f9"
+    },
+    {
+      "kind": "condition",
+      "operationId": "01a2b321-391a-73a9-802c-e10688c06601",
+      "outcome": "01a2b3f0-7b71-7318-be19-960fb1b74bb4",
+      "predicate": "01a2b3f0-e8d0-71a2-8e82-f256c57669f9"
+    }
+  ],
+  "expression": {
+    "predicates": {
+      "01a2b3f0-e8d0-71a2-8e82-f256c57669f9": {
+        "key": "messageIsComment",
+        "predicate": {
+          "args": [
+            {
+              "as": "m",
+              "holds": {
+                "args": [
+                  {
+                    "args": [
+                      {
+                        "field": "01a2b321-391f-71cd-a863-a396650a4abf",
+                        "of": "m"
+                      },
+                      {
+                        "noun": "01a2b321-391a-7394-9235-0bfabef84b3e"
+                      }
+                    ],
+                    "op": "eq"
+                  },
+                  {
+                    "args": [
+                      {
+                        "field": "01a2b321-391f-71ce-ab88-fe4479bfbcd5",
+                        "of": "m"
+                      },
+                      {
+                        "literal": {
+                          "type": "enum",
+                          "value": "01a2b321-391f-71cf-9a6c-f7f9746c6fd3"
+                        }
+                      }
+                    ],
+                    "op": "neq"
+                  }
+                ],
+                "op": "all"
+              },
+              "list": "01a2b321-391a-738b-a945-47b0def03122",
+              "op": "exists"
+            }
+          ],
+          "op": "not"
+        },
+        "title": "不是改變狀態的訊息"
+      }
+    }
+  },
+  "id": "01a2b3f0-78b6-76fb-a0ff-00c1400e082e",
+  "notes": "RFC 沒有寫，照owner 2026-12-26 的原則（specdesk#347），由協調者定（留言串 01a2b3eb-ba00-76be-af1c-a8e508849cf2）。標記刪除的規則在 Rule 01a2b323-1e32-739a-ad69-7e6e53b3875a、01a2b323-1e32-739b-8333-590378531341。",
+  "parent": "01a2b323-1e31-7282-9c47-5875533aa3b0",
+  "rank": "a9",
+  "statement": [
+    {
+      "text": "標成 ready、退回、resolve 和 dismiss 留下的訊息記的是一個步驟，不能修改也不能撤回。裡面有不該留的內容時，可以標記刪除：只清掉內容，誰做了哪一步還在。"
+    }
+  ]
+}
