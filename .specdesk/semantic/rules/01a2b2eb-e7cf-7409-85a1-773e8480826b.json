@@ -64,7 +64,10 @@
           "01a2b2f0-730e-77ca-ba72-eb65f1c3aed1": true
         },
         "when": {
-          "01a2b2f0-730e-77c8-a227-c234adfcf260": "01a2b2ed-f5be-7780-a34a-ec373400834a",
+          "01a2b2f0-730e-77c8-a227-c234adfcf260": [
+            "01a2b2ed-f5be-7780-a34a-ec373400834a",
+            "01a2b30e-0c78-74a2-bd01-617cafe48242"
+          ],
           "01a2b2f0-730e-77c9-8056-b421414e06ba": "01a2b2ed-f5be-7783-a8bf-29e190292cb6"
         },
         "why": [
@@ -80,6 +83,11 @@
           "01a2b2f0-730e-77ca-ba72-eb65f1c3aed1": false
         },
         "when": {
+          "01a2b2f0-730e-77c8-a227-c234adfcf260": [
+            "01a2b2ed-f5be-777f-8f0a-46fdbc8ef741",
+            "01a2b2ed-f5be-7780-a34a-ec373400834a",
+            "01a2b30e-0c78-74a2-bd01-617cafe48242"
+          ],
           "01a2b2f0-730e-77c9-8056-b421414e06ba": "01a2b2ed-f5be-7784-9ac2-f740b69b9655"
         },
         "why": [
@@ -87,17 +95,36 @@
             "text": "建立之前主體還不存在。"
           }
         ]
+      },
+      {
+        "id": "01a2b311-8abc-72ec-b31f-12492d6cd987",
+        "key": "after",
+        "then": {
+          "01a2b2f0-730e-77ca-ba72-eb65f1c3aed1": true
+        },
+        "when": {
+          "01a2b2f0-730e-77c8-a227-c234adfcf260": "01a2b30e-0c78-74a3-bed1-7ef345e552e3",
+          "01a2b2f0-730e-77c9-8056-b421414e06ba": [
+            "01a2b2ed-f5be-7783-a8bf-29e190292cb6",
+            "01a2b2ed-f5be-7784-9ac2-f740b69b9655"
+          ]
+        },
+        "why": [
+          {
+            "text": "invariant 說的是操作之後，這時狀態已經改了，主體也已經存在。"
+          }
+        ]
       }
     ],
-    "title": "操作的條件讀得到這個狀態嗎"
+    "title": "操作的內容讀得到這個狀態嗎"
   },
   "id": "01a2b2eb-e7cf-7409-85a1-773e8480826b",
-  "notes": "出處：11 §7.3 的 { state, in }〔共識：D463 (2)、D493 (3)〕〔推得：D468、D524〕，不會改到的 member〔共識：D503 (3)〕；讀法不限，沿決策表的輸出或由定義算出的名詞讀到也算〔推得：D463、D468〕。effect 和 invariant 能不能讀，這一段沒有寫。D503 (3) 還沒有實作。例子列裡的狀態從哪裡來，寫在操作和 Lifecycle 的接合。",
+  "notes": "出處：11 §7.3 的 { state, in }〔共識：D463 (2)、D493 (3)〕〔推得：D468、D524〕，不會改到的 member〔共識：D503 (3)〕；讀法不限，沿決策表的輸出或由定義算出的名詞讀到也算〔推得：D463、D468〕。effect 和 invariant：owner 2026-12-26 的原則（specdesk#347），由協調者定，和它們讀名詞的規則一致；平台還沒有做到（缺口 #347-5、#347-25）。D503 (3) 還沒有實作。例子列裡的狀態從哪裡來，寫在操作和 Lifecycle 的接合。",
   "parent": "01a2b2eb-e7cf-73e8-b9d3-e53d49233809",
   "rank": "aE",
   "statement": [
     {
-      "text": "運算式可以用 { state, in } 問一份 Lifecycle 現在是不是某些狀態。操作的 condition 和 permission 不能讀它自己會改到的狀態，也不能讀它建立的那份 Lifecycle；同一份 Lifecycle 裡它不會改到的 member 可以讀。choice 可以讀操作觸發之前的狀態，但是一樣不能讀建立的那份。讀了不能讀的照樣寫入，validate 報 error、擋 merge。"
+      "text": "運算式可以用 { state, in } 問一份 Lifecycle 現在是不是某些狀態。操作的 condition 和 permission 不能讀它自己會改到的狀態，也不能讀它建立的那份 Lifecycle；同一份 Lifecycle 裡它不會改到的 member 可以讀。choice 和 effect 可以讀操作觸發之前的狀態，但是一樣不能讀建立的那份。invariant 讀操作之後的狀態，觸發的和建立的都可以。讀了不能讀的照樣寫入，validate 報 error、擋 merge。"
     }
   ]
 }

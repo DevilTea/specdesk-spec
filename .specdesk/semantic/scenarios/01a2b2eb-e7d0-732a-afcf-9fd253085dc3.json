@@ -121,6 +121,78 @@
           "01a2b2f0-833f-76c0-9759-f85141af18ac": "01a2b2ed-f5be-7780-a34a-ec373400834a",
           "01a2b2f0-833f-76c1-829f-e22eee84fd11": "01a2b2ed-f5be-7782-ac4a-945565ea126b"
         }
+      },
+      {
+        "expect": {
+          "01a2b2f0-833f-76c2-8090-2a66719b0abc": true
+        },
+        "id": "01a2b312-34b7-768f-a549-e34b2da4f4e2",
+        "source": "requirement",
+        "title": "effect 照操作前的狀態決定改成什麼",
+        "values": {
+          "01a2b2f0-833f-76c0-9759-f85141af18ac": "01a2b30e-0c78-74a2-bd01-617cafe48242",
+          "01a2b2f0-833f-76c1-829f-e22eee84fd11": "01a2b2ed-f5be-7783-a8bf-29e190292cb6"
+        }
+      },
+      {
+        "expect": {
+          "01a2b2f0-833f-76c2-8090-2a66719b0abc": false
+        },
+        "id": "01a2b312-34b8-71e0-9b09-47f044b523aa",
+        "source": "requirement",
+        "title": "effect 讀新主體的狀態",
+        "values": {
+          "01a2b2f0-833f-76c0-9759-f85141af18ac": "01a2b30e-0c78-74a2-bd01-617cafe48242",
+          "01a2b2f0-833f-76c1-829f-e22eee84fd11": "01a2b2ed-f5be-7784-9ac2-f740b69b9655"
+        }
+      },
+      {
+        "expect": {
+          "01a2b2f0-833f-76c2-8090-2a66719b0abc": true
+        },
+        "id": "01a2b312-34b8-71e1-89aa-208d0dd5e634",
+        "source": "requirement",
+        "title": "invariant 說 merge 之後變更集已經關閉",
+        "values": {
+          "01a2b2f0-833f-76c0-9759-f85141af18ac": "01a2b30e-0c78-74a3-bed1-7ef345e552e3",
+          "01a2b2f0-833f-76c1-829f-e22eee84fd11": "01a2b2ed-f5be-7783-a8bf-29e190292cb6"
+        }
+      },
+      {
+        "expect": {
+          "01a2b2f0-833f-76c2-8090-2a66719b0abc": true
+        },
+        "id": "01a2b312-34b8-71e2-92b0-e0eb93107985",
+        "source": "requirement",
+        "title": "invariant 說建立之後主體在起始狀態",
+        "values": {
+          "01a2b2f0-833f-76c0-9759-f85141af18ac": "01a2b30e-0c78-74a3-bed1-7ef345e552e3",
+          "01a2b2f0-833f-76c1-829f-e22eee84fd11": "01a2b2ed-f5be-7784-9ac2-f740b69b9655"
+        }
+      },
+      {
+        "expect": {
+          "01a2b2f0-833f-76c2-8090-2a66719b0abc": true
+        },
+        "id": "01a2b312-34b8-71e3-85a2-c6971a3994b8",
+        "source": "derived",
+        "title": "effect 讀無關的 Lifecycle",
+        "values": {
+          "01a2b2f0-833f-76c0-9759-f85141af18ac": "01a2b30e-0c78-74a2-bd01-617cafe48242",
+          "01a2b2f0-833f-76c1-829f-e22eee84fd11": "01a2b2ed-f5be-7781-be17-e90d2a7ba258"
+        }
+      },
+      {
+        "expect": {
+          "01a2b2f0-833f-76c2-8090-2a66719b0abc": true
+        },
+        "id": "01a2b312-34b8-71e4-ab3c-87dc97afa181",
+        "source": "derived",
+        "title": "invariant 讀不會改到的 member",
+        "values": {
+          "01a2b2f0-833f-76c0-9759-f85141af18ac": "01a2b30e-0c78-74a3-bed1-7ef345e552e3",
+          "01a2b2f0-833f-76c1-829f-e22eee84fd11": "01a2b2ed-f5be-7782-ac4a-945565ea126b"
+        }
       }
     ]
   },
@@ -149,7 +221,7 @@
       ]
     }
   ],
-  "title": "條件能不能讀 Lifecycle 的狀態",
+  "title": "操作的內容能不能讀 Lifecycle 的狀態",
   "when": [
     {
       "text": [

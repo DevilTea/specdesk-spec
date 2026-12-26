@@ -8,6 +8,44 @@
     }
   ],
   "expression": {
+    "formulas": {
+      "01a2b311-8aa2-7001-8aa6-264e72480517": {
+        "expression": {
+          "condition": {
+            "args": [
+              {
+                "noun": "01a2b262-d3c1-7201-9460-83b0ed7b600b"
+              },
+              {
+                "literal": {
+                  "type": "boolean",
+                  "value": true
+                }
+              }
+            ],
+            "op": "eq"
+          },
+          "else": {
+            "literal": {
+              "type": "enum",
+              "value": "01a2b21d-770a-7261-9e03-d27b2f63fd88"
+            }
+          },
+          "op": "if",
+          "then": {
+            "literal": {
+              "type": "enum",
+              "value": "01a2b21d-770a-7262-8bfe-4875e6a571e3"
+            }
+          }
+        },
+        "key": "identityMayBeAbsentFinding",
+        "title": "識別欄位沿用的名詞的診斷",
+        "type": {
+          "noun": "01a2b21d-76e9-72f6-ab46-0fb341c7e016"
+        }
+      }
+    },
     "predicates": {
       "01a2b263-315e-751c-aacf-b5b5458f0b0b": {
         "key": "identityNamesUsableField",
@@ -119,12 +157,12 @@
     }
   },
   "id": "01a2b262-d3c1-723a-8229-ea835ecfc438",
-  "notes": "出處：11 §2：引用同一個資源裡不存在的元素是無法存放〔共識：D472〕〔推得：D467〕；識別欄位可以不給〔推得：D472、D498 (1)〕、識別欄位寫 onlyIf〔推得：D472、D509〕是寫入拒絕。沒有檢查：識別欄位沿用的名詞可以沒有值時，欄位也可以沒有值，這時算哪一級 RFC 沒有寫，見留言串。",
+  "notes": "出處：11 §2：引用同一個資源裡不存在的元素是無法存放〔共識：D472〕〔推得：D467〕；識別欄位可以不給〔推得：D472、D498 (1)〕、識別欄位寫 onlyIf〔推得：D472、D509〕是寫入拒絕。沿用的名詞可以沒有值時照樣寫入、擋 merge：owner 2026-12-26 決定（specdesk#347）。",
   "parent": "01a2b262-d3c1-71fe-8bd6-8123b6ddf3d2",
   "rank": "a1",
   "statement": [
     {
-      "text": "identity 要寫這份清單自己的一個欄位，那個欄位一定有值：指到不存在的欄位，或那個欄位寫了 optional 或 onlyIf 時，寫入拒絕。"
+      "text": "identity 要寫這份清單自己的一個欄位，那個欄位一定有值：指到不存在的欄位，或那個欄位寫了 optional 或 onlyIf 時，寫入拒絕。欄位沿用的名詞可以沒有值時，要看別的名詞才知道，照樣寫入，validate 報 error、擋 merge。"
     }
   ]
 }

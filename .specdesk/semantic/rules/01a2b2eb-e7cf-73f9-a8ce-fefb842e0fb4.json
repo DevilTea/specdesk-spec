@@ -133,80 +133,6 @@
                         }
                       ],
                       "op": "any"
-                    },
-                    {
-                      "args": [
-                        {
-                          "args": [
-                            {
-                              "args": [
-                                {
-                                  "args": [
-                                    {
-                                      "field": "01a2b2ec-4c30-70ab-8070-879e62ddec42",
-                                      "of": "a"
-                                    }
-                                  ],
-                                  "op": "isPresent"
-                                }
-                              ],
-                              "op": "not"
-                            },
-                            {
-                              "args": [
-                                {
-                                  "args": [
-                                    {
-                                      "field": "01a2b2ec-4c30-70ab-8070-879e62ddec42",
-                                      "of": "b"
-                                    }
-                                  ],
-                                  "op": "isPresent"
-                                }
-                              ],
-                              "op": "not"
-                            }
-                          ],
-                          "op": "all"
-                        },
-                        {
-                          "args": [
-                            {
-                              "args": [
-                                {
-                                  "field": "01a2b2ec-4c30-70ab-8070-879e62ddec42",
-                                  "of": "a"
-                                }
-                              ],
-                              "op": "isPresent"
-                            },
-                            {
-                              "args": [
-                                {
-                                  "field": "01a2b2ec-4c30-70ab-8070-879e62ddec42",
-                                  "of": "b"
-                                }
-                              ],
-                              "op": "isPresent"
-                            },
-                            {
-                              "args": [
-                                {
-                                  "field": "01a2b2ec-4c30-70ab-8070-879e62ddec42",
-                                  "of": "a"
-                                },
-                                {
-                                  "field": "01a2b2ec-4c30-70ab-8070-879e62ddec42",
-                                  "of": "b"
-                                }
-                              ],
-                              "op": "eq"
-                            }
-                          ],
-                          "op": "all"
-                        }
-                      ],
-                      "op": "any"
                     }
                   ],
                   "op": "all"
@@ -224,17 +150,17 @@
           "list": "01a2b2eb-e7cf-73eb-a1eb-424986e79db4",
           "op": "forall"
         },
-        "title": "沒有兩筆相同的錨點"
+        "title": "同一個東西、種類和結果只有一筆"
       }
     }
   },
   "id": "01a2b2eb-e7cf-73f9-a8ce-fefb842e0fb4",
-  "notes": "出處：11 §7.3「細節」〔推得：D110、D250、D472〕。只有 Predicate 不同的兩筆（同一個操作、種類和結果）收不收，RFC 只在〔實作〕段落寫了，見留言串；Lifecycle 上的 invariant 不看 Predicate，見 Rule 01a28463-11fd-753d-9141-8d9fed2482e8。",
+  "notes": "出處：11 §7.3「細節」〔推得：D110、D250、D472〕。只有 Predicate 不同也不收，和 Lifecycle 上的 invariant 一致（Rule 01a28463-11fd-753d-9141-8d9fed2482e8）：owner 2026-12-26 的原則（specdesk#347），由協調者定。",
   "parent": "01a2b2eb-e7cf-73e8-b9d3-e53d49233809",
   "rank": "a7",
   "statement": [
     {
-      "text": "同一條 Rule 不能寫兩筆相同的錨點：錨在同一個東西、種類、結果和 Predicate 都相同時，寫入拒絕。"
+      "text": "同一條 Rule 裡，錨在同一個東西、種類和結果都相同的錨點只能有一筆，不論 Predicate 是否相同；寫第二筆時，寫入拒絕。要兩個條件時，用 all 合成一個 Predicate，或拆成兩條 Rule。"
     }
   ]
 }

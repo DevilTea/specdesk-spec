@@ -1,4 +1,105 @@
 {
+  "decisionTable": {
+    "hitPolicy": "unique",
+    "id": "01a2b311-8abc-72dd-baa3-65311f5dc1b8",
+    "inputs": [
+      {
+        "id": "01a2b311-8abc-72de-adaf-30d41e681cce",
+        "source": {
+          "formula": "01a2b263-315e-7517-82d7-f48fda93a8e4"
+        }
+      },
+      {
+        "id": "01a2b311-8abc-72df-817a-125087bdc707",
+        "source": {
+          "noun": "01a2b30a-f34a-7467-a561-4b5d7d943a6e"
+        }
+      }
+    ],
+    "key": "onlyIfItemUse",
+    "outputs": [
+      {
+        "id": "01a2b311-8abc-72e0-8205-213f015cb03c",
+        "key": "result",
+        "title": "結果",
+        "type": {
+          "type": "enum",
+          "values": [
+            {
+              "id": "01a2b311-8abc-72e1-b121-3fac92ffab75",
+              "title": "照常使用",
+              "value": "used"
+            },
+            {
+              "id": "01a2b311-8abc-72e2-ac12-ef2020aef514",
+              "title": "求不出值",
+              "value": "noAnswer"
+            },
+            {
+              "id": "01a2b311-8abc-72e3-9043-40deb318651b",
+              "title": "已知矛盾",
+              "value": "knownContradiction"
+            },
+            {
+              "id": "01a2b311-8abc-72e4-8f24-13d6e6284d5b",
+              "title": "捨棄這個樣本",
+              "value": "discarded"
+            }
+          ]
+        }
+      }
+    ],
+    "rules": [
+      {
+        "id": "01a2b311-8abc-72e5-8f8b-4744a86d667d",
+        "key": "fits",
+        "then": {
+          "01a2b311-8abc-72e0-8205-213f015cb03c": "01a2b311-8abc-72e1-b121-3fac92ffab75"
+        },
+        "when": {
+          "01a2b311-8abc-72de-adaf-30d41e681cce": "01a2b263-3160-7031-9b34-37808d5f4565"
+        }
+      },
+      {
+        "id": "01a2b311-8abc-72e6-8fae-c641045c9e9c",
+        "key": "missing",
+        "then": {
+          "01a2b311-8abc-72e0-8205-213f015cb03c": "01a2b311-8abc-72e2-ac12-ef2020aef514"
+        },
+        "when": {
+          "01a2b311-8abc-72de-adaf-30d41e681cce": "01a2b263-3160-7032-b06d-1a90f3515fc1"
+        }
+      },
+      {
+        "id": "01a2b311-8abc-72e7-a310-afd850cbe3dc",
+        "key": "formulaExtra",
+        "then": {
+          "01a2b311-8abc-72e0-8205-213f015cb03c": "01a2b311-8abc-72e3-9043-40deb318651b"
+        },
+        "when": {
+          "01a2b311-8abc-72de-adaf-30d41e681cce": "01a2b263-3160-7033-a4ce-6222cdfac903",
+          "01a2b311-8abc-72df-817a-125087bdc707": "01a2b30b-ff85-744c-8bdb-6c28c2da6f89"
+        }
+      },
+      {
+        "id": "01a2b311-8abc-72e8-842f-3e27f1832549",
+        "key": "followUpExtra",
+        "then": {
+          "01a2b311-8abc-72e0-8205-213f015cb03c": "01a2b311-8abc-72e4-8f24-13d6e6284d5b"
+        },
+        "when": {
+          "01a2b311-8abc-72de-adaf-30d41e681cce": "01a2b263-3160-7033-a4ce-6222cdfac903",
+          "01a2b311-8abc-72df-817a-125087bdc707": "01a2b30b-ff85-744d-8bb6-a778f39f2f42"
+        },
+        "why": [
+          {
+            "text": "第二組輸入不合法，不是性質不成立。"
+          }
+        ]
+      }
+    ],
+    "title": "不合條件的一筆怎麼處理"
+  },
   "expression": {
     "formulas": {
       "01a2b263-315e-7517-82d7-f48fda93a8e4": {
@@ -57,12 +158,12 @@
     }
   },
   "id": "01a2b262-d3c1-7225-b8d1-c682316b9f08",
-  "notes": "出處：11 §2「onlyIf」的算出的一筆〔推得：D314、D472、D498〕。性質的 followUp 算出的一筆，條件成立卻沒有那個欄位時同樣求不出值；條件不成立卻有時怎麼處理，RFC 只說是超出宣告的型別，沒有另外寫，見留言串。map 只改了看的欄位時，照改完的那一筆看。操作的 effect 算出這種值時照其他超出範圍的值處理（D519），寫在 effect 的檢查。",
+  "notes": "出處：11 §2「onlyIf」的算出的一筆〔推得：D314、D472、D498〕。followUp 多了欄位時捨棄樣本，和算出不合樣式的文字相同：owner 2026-12-26 決定（specdesk#347）。map 只改了看的欄位時，照改完的那一筆看。操作的 effect 算出這種值時照其他超出範圍的值處理（D519），寫在 effect 的檢查。",
   "parent": "01a2b262-d3c1-71fc-be24-3d00953bec67",
   "rank": "a5",
   "statement": [
     {
-      "text": "公式算出的一筆，條件成立卻沒有那個欄位時求不出值；條件不成立卻有那個欄位時，是算出超出宣告型別的結果，屬於已知矛盾。"
+      "text": "公式算出的一筆，條件成立卻沒有那個欄位時求不出值；條件不成立卻有那個欄位時，是算出超出宣告型別的結果，屬於已知矛盾。性質的 followUp 算出的一筆也照條件看：缺了欄位時求不出值，多了欄位時捨棄那個樣本。"
     }
   ]
 }

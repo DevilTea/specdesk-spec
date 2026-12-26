@@ -69,7 +69,8 @@
           "01a2b253-c44d-7773-b9de-60341e9f98e7": [
             "01a2b253-8dac-7387-a1c9-e73269df50aa",
             "01a2b253-8dac-7388-8717-e9a1dd3336f9",
-            "01a2b253-8dac-7389-af5a-0a71ee768ac4"
+            "01a2b253-8dac-7389-af5a-0a71ee768ac4",
+            "01a2b30e-0c77-77fd-b174-b41cfe067d0f"
           ]
         },
         "why": [
@@ -112,7 +113,7 @@
     "title": "操作引用的目標有問題時"
   },
   "id": "01a2b253-86ba-7351-8aec-7de693580efe",
-  "notes": "出處：11 §2「操作」〔共識：D489 (3)〕：Lifecycle、事件或 creates 指錯是 B 級；21 §4：結構性引用照同一張表〔推得：D110、D250〕，key 解析不到是 A 級〔共識：D472〕。級別的總表是決策表 gradeOfProblem。操作自己已軟刪除時，資料不一致只報 warning（Rule 01a2b23a-272d-739b-9ba9-6e945a2f265d）。事件寫成 member 內部的事件（不是公開事件）時也報 error，RFC 只寫在〔實作〕段落，這裡沒有寫，見留言串。",
+  "notes": "出處：11 §2「操作」〔共識：D489 (3)〕：Lifecycle、事件或 creates 指錯是 B 級；21 §4：結構性引用照同一張表〔推得：D110、D250〕，key 解析不到是 A 級〔共識：D472〕。級別的總表是決策表 gradeOfProblem。操作自己已軟刪除時，資料不一致只報 warning（Rule 01a2b23a-272d-739b-9ba9-6e945a2f265d）。member 內部的事件不能觸發，和錨點只能指公開事件一致：owner 2026-12-26 決定（specdesk#347）。",
   "parent": "01a2b253-86ba-7344-84ad-164db29c7450",
   "rank": "aC",
   "statement": [
@@ -120,7 +121,7 @@
       "ref": "01a2b253-86ba-7335-9984-a1f4de07d133"
     },
     {
-      "text": "引用的名詞和 Lifecycle，用 key 寫而解析不到時，寫入拒絕；其他問題照樣寫入：目標不存在、種類不對或事件不在那份 Lifecycle 裡時，validate 報 error、擋 merge；目標已軟刪除時報 warning。"
+      "text": "引用的名詞和 Lifecycle，用 key 寫而解析不到時，寫入拒絕；其他問題照樣寫入：目標不存在、種類不對或事件不在那份 Lifecycle 的公開事件裡時，validate 報 error、擋 merge；目標已軟刪除時報 warning。"
     }
   ]
 }

@@ -21,6 +21,12 @@
         "source": {
           "predicate": "01a2b271-8238-754e-b6fb-6c6779c52936"
         }
+      },
+      {
+        "id": "01a2b312-34b3-70a8-89fd-0fd0e88208b1",
+        "source": {
+          "predicate": "01a2b311-8aa2-7002-9076-7db2fbf79f75"
+        }
       }
     ],
     "inputs": [
@@ -36,7 +42,8 @@
         "expect": {
           "01a2b271-83ac-734c-af14-e51c956a76b8": true,
           "01a2b271-83ac-734d-9536-6ad7b1ef4f4e": false,
-          "01a2b271-83ac-734e-a95c-905d162160a0": true
+          "01a2b271-83ac-734e-a95c-905d162160a0": true,
+          "01a2b312-34b3-70a8-89fd-0fd0e88208b1": true
         },
         "id": "01a2b271-83ac-734f-818f-70cc6eb6afbe",
         "source": "requirement",
@@ -53,7 +60,9 @@
       {
         "expect": {
           "01a2b271-83ac-734c-af14-e51c956a76b8": false,
-          "01a2b271-83ac-734d-9536-6ad7b1ef4f4e": false
+          "01a2b271-83ac-734d-9536-6ad7b1ef4f4e": false,
+          "01a2b271-83ac-734e-a95c-905d162160a0": false,
+          "01a2b312-34b3-70a8-89fd-0fd0e88208b1": false
         },
         "id": "01a2b271-83ac-7350-8395-ffdbd9e09770",
         "source": "requirement",
@@ -71,7 +80,8 @@
         "expect": {
           "01a2b271-83ac-734c-af14-e51c956a76b8": false,
           "01a2b271-83ac-734d-9536-6ad7b1ef4f4e": true,
-          "01a2b271-83ac-734e-a95c-905d162160a0": false
+          "01a2b271-83ac-734e-a95c-905d162160a0": false,
+          "01a2b312-34b3-70a8-89fd-0fd0e88208b1": true
         },
         "id": "01a2b271-83ac-7351-922d-6538e2d20d85",
         "source": "requirement",
@@ -87,7 +97,9 @@
       {
         "expect": {
           "01a2b271-83ac-734c-af14-e51c956a76b8": false,
-          "01a2b271-83ac-734d-9536-6ad7b1ef4f4e": true
+          "01a2b271-83ac-734d-9536-6ad7b1ef4f4e": true,
+          "01a2b271-83ac-734e-a95c-905d162160a0": false,
+          "01a2b312-34b3-70a8-89fd-0fd0e88208b1": false
         },
         "id": "01a2b271-83ac-7352-bc2b-58476c00d039",
         "source": "requirement",
@@ -104,7 +116,8 @@
         "expect": {
           "01a2b271-83ac-734c-af14-e51c956a76b8": true,
           "01a2b271-83ac-734d-9536-6ad7b1ef4f4e": true,
-          "01a2b271-83ac-734e-a95c-905d162160a0": false
+          "01a2b271-83ac-734e-a95c-905d162160a0": false,
+          "01a2b312-34b3-70a8-89fd-0fd0e88208b1": true
         },
         "id": "01a2b271-83ac-7353-abe5-e76b1863564d",
         "source": "derived",
@@ -131,7 +144,7 @@
     }
   ],
   "id": "01a2b271-7cbb-76de-9a0f-8e1997e3f830",
-  "notes": "相除的期望值只寫在 RFC 說得出的列：同幣別抵銷；不同幣別相除、數值除以 money 沒有寫。",
+  "notes": "不同幣別相除、數值除以 money 的期望值出自 owner 2026-12-26 決定（specdesk#347）。",
   "then": [
     {
       "text": [
@@ -146,6 +159,12 @@
         },
         {
           "value": "01a2b271-83ac-734d-9536-6ad7b1ef4f4e"
+        },
+        {
+          "text": "；可以相除："
+        },
+        {
+          "value": "01a2b312-34b3-70a8-89fd-0fd0e88208b1"
         }
       ]
     }

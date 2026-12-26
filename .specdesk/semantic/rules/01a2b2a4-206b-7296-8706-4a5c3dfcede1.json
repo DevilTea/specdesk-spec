@@ -1,11 +1,66 @@
 {
+  "decisionTable": {
+    "hitPolicy": "unique",
+    "id": "01a2b311-8abb-73d4-a221-2046b5c92fd6",
+    "inputs": [
+      {
+        "id": "01a2b311-8abb-73d5-a4a4-783a85e481e9",
+        "source": {
+          "noun": "01a2b30a-f34a-7466-bf14-f34a6fcec6a4"
+        }
+      }
+    ],
+    "key": "listFormulaFieldUse",
+    "outputs": [
+      {
+        "id": "01a2b311-8abb-73d6-8aea-ed7ddf4b6f96",
+        "key": "allowed",
+        "title": "可以",
+        "type": {
+          "type": "boolean"
+        }
+      }
+    ],
+    "rules": [
+      {
+        "id": "01a2b311-8abb-73d7-a3fb-2aa737d7f6ff",
+        "key": "enumValues",
+        "then": {
+          "01a2b311-8abb-73d6-8aea-ed7ddf4b6f96": true
+        },
+        "when": {
+          "01a2b311-8abb-73d5-a4a4-783a85e481e9": "01a2b30b-ff85-7446-9735-7433953fc9f2"
+        }
+      },
+      {
+        "id": "01a2b311-8abb-73d8-9078-7883849aeaab",
+        "key": "openValues",
+        "then": {
+          "01a2b311-8abb-73d6-8aea-ed7ddf4b6f96": false
+        },
+        "when": {
+          "01a2b311-8abb-73d5-a4a4-783a85e481e9": [
+            "01a2b30b-ff85-7447-b7d7-8b37b7bcb3fc",
+            "01a2b30b-ff85-7448-ac09-524fc536b122",
+            "01a2b30b-ff85-7449-a5d9-ad922af84ca8"
+          ]
+        },
+        "why": [
+          {
+            "text": "先收緊，之後可以再放寬。"
+          }
+        ]
+      }
+    ],
+    "title": "集合欄位能不能放進清單公式"
+  },
   "id": "01a2b2a4-206b-7296-8706-4a5c3dfcede1",
-  "notes": "出處：11 §2「文字、整數、識別值的集合」的限制〔推得：D514〕。文字和整數的集合算不算「這種集合」，和違反時是哪一級，RFC 沒有寫清楚，見留言串。先收緊，之後放寬不會破壞既有的定義。",
+  "notes": "出處：11 §2「文字、整數、識別值的集合」的限制〔推得：D514〕；「這種集合」是這三種，和級別：owner 2026-12-26 決定（specdesk#347）。裝 enum 值的集合不受這個限制。先收緊，之後放寬不會破壞既有的定義。",
   "parent": "01a2b2a4-206a-71aa-841d-253b06869e9d",
   "rank": "a8",
   "statement": [
     {
-      "text": "清單公式的結果和 collect 的 of，欄位不能是某份清單的識別值的集合。"
+      "text": "清單公式的結果和 collect 的 of，欄位不能是裝文字、整數或識別值的集合；寫了是型別錯誤，validate 報 error、擋 merge。"
     }
   ]
 }

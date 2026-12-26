@@ -2,38 +2,93 @@
   "demonstrates": [
     "01a2b2a4-206b-7296-8706-4a5c3dfcede1"
   ],
-  "given": [
-    {
-      "text": [
-        {
-          "text": "list 名詞 jobs 有欄位 needs，是 skills 的識別值的集合"
+  "examples": {
+    "expects": [
+      {
+        "id": "01a2b312-34b1-71c2-946b-3a4cf1bd4ed6",
+        "source": {
+          "output": "01a2b311-8abb-73d6-8aea-ed7ddf4b6f96"
         }
-      ]
-    }
-  ],
+      }
+    ],
+    "inputs": [
+      {
+        "id": "01a2b312-34b1-71c1-aa7f-6dea6c88b7fd",
+        "source": {
+          "noun": "01a2b30a-f34a-7466-bf14-f34a6fcec6a4"
+        }
+      }
+    ],
+    "rows": [
+      {
+        "expect": {
+          "01a2b312-34b1-71c2-946b-3a4cf1bd4ed6": true
+        },
+        "id": "01a2b312-34b1-71c3-8db6-c7b531c36868",
+        "source": "derived",
+        "title": "每個人和他的權限，權限是 enum 的值",
+        "values": {
+          "01a2b312-34b1-71c1-aa7f-6dea6c88b7fd": "01a2b30b-ff85-7446-9735-7433953fc9f2"
+        }
+      },
+      {
+        "expect": {
+          "01a2b312-34b1-71c2-946b-3a4cf1bd4ed6": false
+        },
+        "id": "01a2b312-34b1-71c4-943c-c1d35f014dcf",
+        "source": "requirement",
+        "title": "每個人和他的標籤，標籤是文字",
+        "values": {
+          "01a2b312-34b1-71c1-aa7f-6dea6c88b7fd": "01a2b30b-ff85-7447-b7d7-8b37b7bcb3fc"
+        }
+      },
+      {
+        "expect": {
+          "01a2b312-34b1-71c2-946b-3a4cf1bd4ed6": false
+        },
+        "id": "01a2b312-34b1-71c5-b52b-a215d852abc6",
+        "source": "requirement",
+        "title": "每個人和他中獎的號碼",
+        "values": {
+          "01a2b312-34b1-71c1-aa7f-6dea6c88b7fd": "01a2b30b-ff85-7448-ac09-524fc536b122"
+        }
+      },
+      {
+        "expect": {
+          "01a2b312-34b1-71c2-946b-3a4cf1bd4ed6": false
+        },
+        "id": "01a2b312-34b1-71c6-9c81-2cbebb14708b",
+        "source": "requirement",
+        "title": "每個工作和它需要的技能",
+        "values": {
+          "01a2b312-34b1-71c1-aa7f-6dea6c88b7fd": "01a2b30b-ff85-7449-a5d9-ad922af84ca8"
+        }
+      }
+    ]
+  },
+  "given": [],
   "id": "01a2b2a4-206b-72bd-9e90-1e7d9c85ea68",
   "then": [
     {
       "text": [
         {
-          "text": "不能這樣寫"
-        }
-      ]
-    },
-    {
-      "text": [
+          "text": "可以："
+        },
         {
-          "text": "Agent 改成只留 jobs 的識別值，要用 needs 時逐筆讀 jobs"
+          "value": "01a2b312-34b1-71c2-946b-3a4cf1bd4ed6"
         }
       ]
     }
   ],
-  "title": "清單公式的欄位不能是識別值的集合",
+  "title": "清單公式的集合欄位",
   "when": [
     {
       "text": [
         {
-          "text": "Agent 寫一條清單公式，每一筆的 of 照抄 needs"
+          "text": "Agent 寫一條清單公式，每一筆有一個集合欄位，裝的是："
+        },
+        {
+          "value": "01a2b312-34b1-71c1-aa7f-6dea6c88b7fd"
         }
       ]
     }

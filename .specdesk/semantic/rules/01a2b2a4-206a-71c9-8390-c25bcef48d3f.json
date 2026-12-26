@@ -64,12 +64,12 @@
     "title": "哪些型別可以拿來排序"
   },
   "id": "01a2b2a4-206a-71c9-8390-c25bcef48d3f",
-  "notes": "出處：11 §2「取第一筆」的排序〔推得：D498 (2)〕。文字照碼位的先後，見 Rule 01a2b271-7cba-7732-b483-5fb10e4aa37c。用不能排的型別是哪一級，RFC 沒有寫，見留言串。各層的先後和 direction 用公式 chosenHost 的例子檢查。",
+  "notes": "出處：11 §2「取第一筆」的排序〔推得：D498 (2)〕。文字照碼位的先後，見 Rule 01a2b271-7cba-7732-b483-5fb10e4aa37c。用不能排的型別是型別錯誤：owner 2026-12-26 決定（specdesk#347）。各層的先後和 direction 用公式 chosenHost 的例子檢查。",
   "parent": "01a2b2a4-206a-71a9-909e-f37992c5ccba",
   "rank": "a1",
   "statement": [
     {
-      "text": "orderBy 有一層以上，前一層相同才看後一層。沒有寫 direction 或寫 asc 是小的在前，desc 是大的在前。每一層的 by 可以是數值、時間或文字；符合 where 的每一筆都要求得出 by，可以沒有值的先用 coalesce 說排在哪裡。"
+      "text": "orderBy 有一層以上，前一層相同才看後一層。沒有寫 direction 或寫 asc 是小的在前，desc 是大的在前。每一層的 by 可以是數值、時間或文字，別的型別是型別錯誤；符合 where 的每一筆都要求得出 by，可以沒有值的先用 coalesce 說排在哪裡。"
     }
   ]
 }
