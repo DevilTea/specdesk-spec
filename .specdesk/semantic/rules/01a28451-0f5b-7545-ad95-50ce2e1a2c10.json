@@ -1,11 +1,306 @@
 {
+  "expression": {
+    "formulas": {
+      "01a2b322-c801-7133-b918-08155787cc4d": {
+        "expression": {
+          "args": [
+            {
+              "as": "t",
+              "list": "01a2b3ff-1a56-7282-8801-04c25e84a318",
+              "of": {
+                "record": {
+                  "01a2b322-c802-7472-b6c7-3dc83b2e64c9": {
+                    "field": "01a2b3ff-1a73-7194-bb5c-4dcd255079ed",
+                    "of": "t"
+                  },
+                  "01a2b3ff-d01a-7621-9293-f381235a6dee": {
+                    "absent": true
+                  }
+                }
+              },
+              "op": "collect",
+              "where": {
+                "args": [
+                  {
+                    "args": [
+                      {
+                        "args": [
+                          {
+                            "noun": "01a2b322-bf1e-775a-b059-32bc9ecf9171"
+                          },
+                          {
+                            "literal": {
+                              "type": "boolean",
+                              "value": true
+                            }
+                          }
+                        ],
+                        "op": "eq"
+                      },
+                      {
+                        "args": [
+                          {
+                            "field": "01a2b3ff-1a73-7195-80dc-11e93aeb2e8d",
+                            "of": "t"
+                          },
+                          {
+                            "literal": {
+                              "type": "enum",
+                              "value": "01a2b3ff-1a73-7196-9e95-d759d0e7bbe6"
+                            }
+                          }
+                        ],
+                        "op": "eq"
+                      }
+                    ],
+                    "op": "all"
+                  },
+                  {
+                    "args": [
+                      {
+                        "field": "01a2b3ff-1a73-719b-a0e8-c6b28d11a5c4",
+                        "of": "t"
+                      },
+                      {
+                        "noun": "01a2b322-bf1e-7769-922e-c0f333b35c0e"
+                      }
+                    ],
+                    "op": "eq"
+                  }
+                ],
+                "op": "all"
+              }
+            },
+            {
+              "as": "t",
+              "list": "01a2b3ff-1a56-7282-8801-04c25e84a318",
+              "of": {
+                "record": {
+                  "01a2b322-c802-7472-b6c7-3dc83b2e64c9": {
+                    "field": "01a2b3ff-1a73-7194-bb5c-4dcd255079ed",
+                    "of": "t"
+                  },
+                  "01a2b3ff-d01a-7621-9293-f381235a6dee": {
+                    "field": "01a2b3ff-1a73-719b-a0e8-c6b28d11a5c4",
+                    "of": "t"
+                  }
+                }
+              },
+              "op": "collect",
+              "where": {
+                "args": [
+                  {
+                    "args": [
+                      {
+                        "args": [
+                          {
+                            "noun": "01a2b322-bf1e-775a-b059-32bc9ecf9171"
+                          },
+                          {
+                            "literal": {
+                              "type": "boolean",
+                              "value": true
+                            }
+                          }
+                        ],
+                        "op": "eq"
+                      },
+                      {
+                        "args": [
+                          {
+                            "field": "01a2b3ff-1a73-7195-80dc-11e93aeb2e8d",
+                            "of": "t"
+                          },
+                          {
+                            "literal": {
+                              "type": "enum",
+                              "value": "01a2b3ff-1a73-7196-9e95-d759d0e7bbe6"
+                            }
+                          }
+                        ],
+                        "op": "eq"
+                      }
+                    ],
+                    "op": "all"
+                  },
+                  {
+                    "as": "s",
+                    "holds": {
+                      "args": [
+                        {
+                          "args": [
+                            {
+                              "field": "01a2b288-07a1-775f-842a-aa41a22eed9b",
+                              "of": "s"
+                            },
+                            {
+                              "field": "01a2b3ff-1a73-719b-a0e8-c6b28d11a5c4",
+                              "of": "t"
+                            }
+                          ],
+                          "op": "eq"
+                        },
+                        {
+                          "args": [
+                            {
+                              "field": "01a2b288-07a1-7760-a06e-0ba36de533e4",
+                              "of": "s"
+                            },
+                            {
+                              "noun": "01a2b322-bf1e-7769-922e-c0f333b35c0e"
+                            }
+                          ],
+                          "op": "contains"
+                        }
+                      ],
+                      "op": "all"
+                    },
+                    "list": "01a2b288-001c-74f7-9b7e-aeafc490bc28",
+                    "op": "exists"
+                  }
+                ],
+                "op": "all"
+              }
+            }
+          ],
+          "op": "concat"
+        },
+        "key": "testCasesOfRule",
+        "title": "驗證這條 Rule 的測試案例",
+        "type": {
+          "fields": [
+            {
+              "id": "01a2b322-c802-7472-b6c7-3dc83b2e64c9",
+              "key": "testCase",
+              "title": "測試案例",
+              "type": {
+                "type": "text"
+              }
+            },
+            {
+              "id": "01a2b3ff-d01a-7621-9293-f381235a6dee",
+              "key": "scenario",
+              "title": "經過哪個 Scenario；直接驗證時沒有",
+              "type": {
+                "optional": true,
+                "type": "text"
+              }
+            }
+          ],
+          "type": "list"
+        }
+      }
+    },
+    "predicates": {
+      "01a2b322-c801-7134-a4b0-ce9f114d4d7b": {
+        "key": "ruleIsVerifiedByTestCase",
+        "predicate": {
+          "as": "t",
+          "holds": {
+            "args": [
+              {
+                "args": [
+                  {
+                    "args": [
+                      {
+                        "noun": "01a2b322-bf1e-775a-b059-32bc9ecf9171"
+                      },
+                      {
+                        "literal": {
+                          "type": "boolean",
+                          "value": true
+                        }
+                      }
+                    ],
+                    "op": "eq"
+                  },
+                  {
+                    "args": [
+                      {
+                        "field": "01a2b3ff-1a73-7195-80dc-11e93aeb2e8d",
+                        "of": "t"
+                      },
+                      {
+                        "literal": {
+                          "type": "enum",
+                          "value": "01a2b3ff-1a73-7196-9e95-d759d0e7bbe6"
+                        }
+                      }
+                    ],
+                    "op": "eq"
+                  }
+                ],
+                "op": "all"
+              },
+              {
+                "args": [
+                  {
+                    "args": [
+                      {
+                        "field": "01a2b3ff-1a73-719b-a0e8-c6b28d11a5c4",
+                        "of": "t"
+                      },
+                      {
+                        "noun": "01a2b322-bf1e-7769-922e-c0f333b35c0e"
+                      }
+                    ],
+                    "op": "eq"
+                  },
+                  {
+                    "as": "s",
+                    "holds": {
+                      "args": [
+                        {
+                          "args": [
+                            {
+                              "field": "01a2b288-07a1-775f-842a-aa41a22eed9b",
+                              "of": "s"
+                            },
+                            {
+                              "field": "01a2b3ff-1a73-719b-a0e8-c6b28d11a5c4",
+                              "of": "t"
+                            }
+                          ],
+                          "op": "eq"
+                        },
+                        {
+                          "args": [
+                            {
+                              "field": "01a2b288-07a1-7760-a06e-0ba36de533e4",
+                              "of": "s"
+                            },
+                            {
+                              "noun": "01a2b322-bf1e-7769-922e-c0f333b35c0e"
+                            }
+                          ],
+                          "op": "contains"
+                        }
+                      ],
+                      "op": "all"
+                    },
+                    "list": "01a2b288-001c-74f7-9b7e-aeafc490bc28",
+                    "op": "exists"
+                  }
+                ],
+                "op": "any"
+              }
+            ],
+            "op": "all"
+          },
+          "list": "01a2b3ff-1a56-7282-8801-04c25e84a318",
+          "op": "exists"
+        },
+        "title": "有測試案例驗證它"
+      }
+    }
+  },
   "id": "01a28451-0f5b-7545-ad95-50ce2e1a2c10",
-  "notes": "出處：11 §6 的表〔共識：D264、D90〕；測試案例本身在 RFC 19。",
+  "notes": "出處：11 §6 的表〔共識：D90、D264〕；經過 Scenario 也算〔共識：D90〕（19 §3「測試依據覆蓋」）；模組啟用時才算（01 §3）。測試案例本身見 Feature「測試案例」。Scenario 只 demonstrates 所屬的 Feature 時不算，見 Rule 01a28451-0f5b-754f-acbe-a38809c639f0。",
   "parent": "01a28451-0f5b-7541-b28f-0f60a41fed0f",
   "rank": "a3",
   "statement": [
     {
-      "text": "有測試案例 verifies 一條 Rule 時，那個測試案例是這條 Rule 的 "
+      "text": "啟用測試案例模組時，測試案例 verifies 一條 Rule，或 verifies 一個 demonstrates 這條 Rule 的 Scenario，那個測試案例就是這條 Rule 的 "
     },
     {
       "ref": "01a28451-0f5b-7539-aab4-c3758d123942"

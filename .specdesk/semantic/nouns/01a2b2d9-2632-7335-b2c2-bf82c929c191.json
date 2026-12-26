@@ -6,7 +6,7 @@
   ],
   "id": "01a2b2d9-2632-7335-b2c2-bf82c929c191",
   "key": "fixtureDatasets",
-  "notes": "出處：19 §4〔共識：D91〕。內容寫成一段文字，模型不看裡面；名稱、schema 和它自己的檢查隨 19 寫。",
+  "notes": "出處：19 §4〔共識：D57、D91、D333〕。內容寫成一段文字。〔缺口 #347-40｜換了寫法〕補好後：content 改成任意的 JSON，和名詞的型別比對。",
   "title": "範例資料",
   "type": {
     "fields": [
@@ -15,6 +15,23 @@
         "key": "id",
         "title": "內部 ID",
         "type": {
+          "type": "text"
+        }
+      },
+      {
+        "id": "01a2b322-c051-7684-9166-2a9e8deffbd1",
+        "key": "name",
+        "title": "名稱",
+        "type": {
+          "type": "text"
+        }
+      },
+      {
+        "id": "01a2b322-c051-7685-b842-bf78d99a2e87",
+        "key": "noun",
+        "title": "當型別的名詞的 ID；沒有指定就沒有值",
+        "type": {
+          "optional": true,
           "type": "text"
         }
       },

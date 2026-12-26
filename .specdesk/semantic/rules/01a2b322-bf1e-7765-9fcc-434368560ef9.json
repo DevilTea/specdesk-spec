@@ -1,0 +1,93 @@
+{
+  "expression": {
+    "predicates": {
+      "01a2b3ff-d018-7339-b31e-117ede3a5938": {
+        "key": "verifiesTargetsAreAllowed",
+        "predicate": {
+          "as": "r",
+          "holds": {
+            "args": [
+              {
+                "args": [
+                  {
+                    "field": "01a2b3ff-1a73-7195-80dc-11e93aeb2e8d",
+                    "of": "r"
+                  },
+                  {
+                    "literal": {
+                      "type": "enum",
+                      "value": "01a2b3ff-1a73-7196-9e95-d759d0e7bbe6"
+                    }
+                  }
+                ],
+                "op": "neq"
+              },
+              {
+                "as": "n",
+                "holds": {
+                  "args": [
+                    {
+                      "args": [
+                        {
+                          "field": "01a2b3ff-1a72-72a0-9b43-65f396ae935b",
+                          "of": "n"
+                        },
+                        {
+                          "field": "01a2b3ff-1a73-719b-a0e8-c6b28d11a5c4",
+                          "of": "r"
+                        }
+                      ],
+                      "op": "eq"
+                    },
+                    {
+                      "args": [
+                        {
+                          "field": "01a2b3ff-1a72-72a1-ba6a-1b0e2ee8f557",
+                          "of": "n"
+                        },
+                        [
+                          {
+                            "literal": {
+                              "type": "enum",
+                              "value": "01a2b3ff-1a72-72a2-bdfc-1303ec102ea9"
+                            }
+                          },
+                          {
+                            "literal": {
+                              "type": "enum",
+                              "value": "01a2b3ff-1a72-72a3-9033-f6f1e18dba25"
+                            }
+                          }
+                        ]
+                      ],
+                      "op": "in"
+                    }
+                  ],
+                  "op": "all"
+                },
+                "list": "01a2b3ff-1a56-727f-944a-1e5cf58892d9",
+                "op": "exists"
+              }
+            ],
+            "op": "any"
+          },
+          "list": "01a2b3ff-1a56-7282-8801-04c25e84a318",
+          "op": "forall"
+        },
+        "title": "verifies 指到的都是 Rule 或 Scenario"
+      }
+    }
+  },
+  "id": "01a2b322-bf1e-7765-9fcc-434368560ef9",
+  "notes": "出處：19 §3〔共識：D92〕、21 §3 的 verifies。怎麼報在「只引用，不複製」那一條，和 Rule 01a28417-9ea6-7658-83ba-259959d6f921 相同。",
+  "parent": "01a2b322-bf1e-774b-94cb-6ac4de0fd823",
+  "rank": "a7",
+  "statement": [
+    {
+      "ref": "01a2b322-bf1e-7758-86d4-cd3fef638ebb"
+    },
+    {
+      "text": "用 verifies 指到它驗證的 Rule 或 Scenario，可以指到好幾個。指到別的種類是資料不一致，例子列也不行：例子列屬於它的 Scenario，要驗證就指到那個 Scenario。"
+    }
+  ]
+}

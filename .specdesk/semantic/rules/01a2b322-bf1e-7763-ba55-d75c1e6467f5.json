@@ -1,0 +1,119 @@
+{
+  "decisionTable": {
+    "hitPolicy": "unique",
+    "id": "01a2b322-c81a-73dc-9e6d-d0b55b976746",
+    "inputs": [
+      {
+        "id": "01a2b322-c81a-73dd-9ae1-d71094f420e2",
+        "source": {
+          "noun": "01a2b322-bf1e-775d-b9c8-29fc96804909"
+        }
+      },
+      {
+        "id": "01a2b322-c81a-73de-a631-5e0383c2d31f",
+        "source": {
+          "noun": "01a28686-9afb-7675-86aa-bf7759f1105e"
+        }
+      },
+      {
+        "id": "01a2b322-c81a-73df-a949-5c3b2fa63bc4",
+        "source": {
+          "noun": "01a2b322-bf1e-775b-863e-3b776ee72e01"
+        }
+      }
+    ],
+    "key": "testStepAvailability",
+    "outputs": [
+      {
+        "id": "01a2b322-c81a-73e0-be4c-487cb4379434",
+        "key": "available",
+        "title": "可以用",
+        "type": {
+          "type": "boolean"
+        }
+      }
+    ],
+    "rules": [
+      {
+        "id": "01a2b322-c81a-73e1-877d-434d548da98c",
+        "key": "text",
+        "then": {
+          "01a2b322-c81a-73e0-be4c-487cb4379434": true
+        },
+        "when": {
+          "01a2b322-c81a-73dd-9ae1-d71094f420e2": "01a2b322-c04f-74a2-81bd-faa667654ac9"
+        }
+      },
+      {
+        "id": "01a2b322-c81a-73e2-a1e8-d96769c9b67f",
+        "key": "flow",
+        "then": {
+          "01a2b322-c81a-73e0-be4c-487cb4379434": true
+        },
+        "when": {
+          "01a2b322-c81a-73dd-9ae1-d71094f420e2": [
+            "01a2b322-c04f-749f-adb4-27fc27c690c7",
+            "01a2b322-c04f-74a0-b73a-6941ce5eaad0"
+          ],
+          "01a2b322-c81a-73de-a631-5e0383c2d31f": true
+        }
+      },
+      {
+        "id": "01a2b322-c81a-73e3-9d90-6cb8289ed266",
+        "key": "noFlow",
+        "then": {
+          "01a2b322-c81a-73e0-be4c-487cb4379434": false
+        },
+        "when": {
+          "01a2b322-c81a-73dd-9ae1-d71094f420e2": [
+            "01a2b322-c04f-749f-adb4-27fc27c690c7",
+            "01a2b322-c04f-74a0-b73a-6941ce5eaad0"
+          ],
+          "01a2b322-c81a-73de-a631-5e0383c2d31f": false
+        },
+        "why": [
+          {
+            "text": "Flow 屬於 UI 模組。"
+          }
+        ]
+      },
+      {
+        "id": "01a2b322-c81a-73e4-b9bc-f5e85126fd57",
+        "key": "api",
+        "then": {
+          "01a2b322-c81a-73e0-be4c-487cb4379434": true
+        },
+        "when": {
+          "01a2b322-c81a-73dd-9ae1-d71094f420e2": "01a2b322-c04f-74a1-82d5-04597ca334d0",
+          "01a2b322-c81a-73df-a949-5c3b2fa63bc4": true
+        }
+      },
+      {
+        "id": "01a2b322-c81a-73e5-8463-1c5b5245c441",
+        "key": "noApi",
+        "then": {
+          "01a2b322-c81a-73e0-be4c-487cb4379434": false
+        },
+        "when": {
+          "01a2b322-c81a-73dd-9ae1-d71094f420e2": "01a2b322-c04f-74a1-82d5-04597ca334d0",
+          "01a2b322-c81a-73df-a949-5c3b2fa63bc4": false
+        },
+        "why": [
+          {
+            "text": "API operation 屬於 API 模組。"
+          }
+        ]
+      }
+    ],
+    "title": "哪些步驟可以用"
+  },
+  "id": "01a2b322-bf1e-7763-ba55-d75c1e6467f5",
+  "notes": "出處：19 §3「不依賴其他選配模組」〔共識：D82、D92〕。模組之後停用時，既有的步驟保留、標示「模組已停用」，是停用模組的一般規則（02 §3），隨 02 寫。",
+  "parent": "01a2b322-bf1e-774b-94cb-6ac4de0fd823",
+  "rank": "a5",
+  "statement": [
+    {
+      "text": "測試案例模組不依賴其他選配模組：沒有 UI 模組時不能用 Flow 的步驟和轉場，沒有 API 模組時不能用 API operation，文字的步驟一定可以。"
+    }
+  ]
+}

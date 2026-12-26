@@ -1,0 +1,71 @@
+{
+  "demonstrates": [
+    "01a2b322-bf1e-774c-9f1c-4212f1a22414"
+  ],
+  "examples": {
+    "expects": [],
+    "inputs": [
+      {
+        "id": "01a2b322-c9e5-74c3-8230-b0fba0ed598e",
+        "source": {
+          "noun": "01a2b2d9-2632-7335-b2c2-bf82c929c191"
+        }
+      }
+    ],
+    "rows": [
+      {
+        "expect": {},
+        "id": "01a2b322-c9e5-74c4-9fac-38e45d48e081",
+        "source": "requirement",
+        "title": "有的指定名詞，有的沒有",
+        "values": {
+          "01a2b322-c9e5-74c3-8230-b0fba0ed598e": [
+            {
+              "01a2b2d9-273d-76b2-a657-2f62b3da2816": "f-1",
+              "01a2b2d9-273d-76b3-923e-b686ad1453fc": "{ \"status\": \"PENDING\" }",
+              "01a2b322-c051-7684-9166-2a9e8deffbd1": "退款中",
+              "01a2b322-c051-7685-b842-bf78d99a2e87": "退款"
+            },
+            {
+              "01a2b2d9-273d-76b2-a657-2f62b3da2816": "f-3",
+              "01a2b2d9-273d-76b3-923e-b686ad1453fc": "{ \"code\": \"REFUND_TOO_LATE\" }",
+              "01a2b322-c051-7684-9166-2a9e8deffbd1": "逾期的錯誤"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "given": [
+    {
+      "text": [
+        {
+          "text": "Workspace 的範例資料是 "
+        },
+        {
+          "value": "01a2b322-c9e5-74c3-8230-b0fba0ed598e"
+        }
+      ]
+    }
+  ],
+  "id": "01a2b322-bf1e-776a-81b3-1e8b2459ef86",
+  "then": [
+    {
+      "text": [
+        {
+          "text": "f-1 的 ID 沒有變，引用它的地方都不用改"
+        }
+      ]
+    }
+  ],
+  "title": "兩份範例資料",
+  "when": [
+    {
+      "text": [
+        {
+          "text": "Agent 把「退款中」改名成「等待退款」，內容不變"
+        }
+      ]
+    }
+  ]
+}

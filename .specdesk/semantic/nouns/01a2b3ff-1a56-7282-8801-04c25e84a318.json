@@ -1,0 +1,79 @@
+{
+  "definition": [
+    {
+      "text": "每個 "
+    },
+    {
+      "ref": "01a2b322-bf1e-7758-86d4-cd3fef638ebb"
+    },
+    {
+      "text": " 指到的每一個東西：verifies、步驟和要用的 "
+    },
+    {
+      "ref": "01a2b2d9-2632-7335-b2c2-bf82c929c191"
+    },
+    {
+      "text": " 各算一筆。"
+    }
+  ],
+  "id": "01a2b3ff-1a56-7282-8801-04c25e84a318",
+  "key": "testCaseReferences",
+  "notes": "出處：19 §3〔共識：D92〕、21 §2、§3。步驟的先後寫在 testCaseSteps，兩邊說的是同一件事。target 寫成文字，因為可能指到已經不在的東西。",
+  "title": "測試案例的引用",
+  "type": {
+    "fields": [
+      {
+        "id": "01a2b3ff-1a73-7194-bb5c-4dcd255079ed",
+        "key": "testCase",
+        "title": "測試案例",
+        "type": {
+          "type": "text"
+        }
+      },
+      {
+        "id": "01a2b3ff-1a73-7195-80dc-11e93aeb2e8d",
+        "key": "place",
+        "title": "寫在哪裡",
+        "type": {
+          "type": "enum",
+          "values": [
+            {
+              "id": "01a2b3ff-1a73-7196-9e95-d759d0e7bbe6",
+              "title": "verifies",
+              "value": "verifies"
+            },
+            {
+              "id": "01a2b3ff-1a73-7197-89cd-393802c2049d",
+              "title": "指到 Flow 步驟的步驟",
+              "value": "flowStep"
+            },
+            {
+              "id": "01a2b3ff-1a73-7198-a55d-539e920586f2",
+              "title": "指到轉場的步驟",
+              "value": "flowTransition"
+            },
+            {
+              "id": "01a2b3ff-1a73-7199-a27b-c2d1011abeb1",
+              "title": "指到 API operation 的步驟",
+              "value": "apiOperation"
+            },
+            {
+              "id": "01a2b3ff-1a73-719a-bd5f-7b4135ea5805",
+              "title": "要用的範例資料",
+              "value": "fixture"
+            }
+          ]
+        }
+      },
+      {
+        "id": "01a2b3ff-1a73-719b-a0e8-c6b28d11a5c4",
+        "key": "target",
+        "title": "指到的 ID",
+        "type": {
+          "type": "text"
+        }
+      }
+    ],
+    "type": "list"
+  }
+}

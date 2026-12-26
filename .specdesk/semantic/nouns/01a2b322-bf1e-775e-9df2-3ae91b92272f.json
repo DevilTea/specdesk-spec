@@ -1,0 +1,66 @@
+{
+  "definition": [
+    {
+      "text": "每個 "
+    },
+    {
+      "ref": "01a2b322-bf1e-7758-86d4-cd3fef638ebb"
+    },
+    {
+      "text": " 的步驟，照先後排。"
+    }
+  ],
+  "id": "01a2b322-bf1e-775e-9df2-3ae91b92272f",
+  "key": "testCaseSteps",
+  "title": "測試案例的步驟",
+  "type": {
+    "fields": [
+      {
+        "id": "01a2b322-c04f-74a3-a68a-7a613cbe525b",
+        "key": "testCase",
+        "title": "測試案例",
+        "type": {
+          "type": "text"
+        }
+      },
+      {
+        "id": "01a2b322-c04f-74a4-9379-460b33abb6fd",
+        "key": "kind",
+        "title": "哪一種",
+        "type": {
+          "noun": "01a2b322-bf1e-775d-b9c8-29fc96804909"
+        }
+      },
+      {
+        "id": "01a2b322-c04f-74a5-8a4e-be15f48ccc42",
+        "key": "target",
+        "title": "指到的 Flow 步驟、轉場或 API operation",
+        "type": {
+          "onlyIf": {
+            "01a2b322-c04f-74a4-9379-460b33abb6fd": [
+              "01a2b322-c04f-749f-adb4-27fc27c690c7",
+              "01a2b322-c04f-74a0-b73a-6941ce5eaad0",
+              "01a2b322-c04f-74a1-82d5-04597ca334d0"
+            ]
+          },
+          "type": "text"
+        }
+      },
+      {
+        "id": "01a2b322-c04f-74a6-b2c1-bb07a3d5d739",
+        "key": "text",
+        "title": "文字的內容",
+        "type": {
+          "onlyIf": {
+            "01a2b322-c04f-74a4-9379-460b33abb6fd": [
+              "01a2b322-c04f-74a2-81bd-faa667654ac9"
+            ]
+          },
+          "type": "text"
+        }
+      }
+    ],
+    "ordered": true,
+    "type": "list"
+  }
+}

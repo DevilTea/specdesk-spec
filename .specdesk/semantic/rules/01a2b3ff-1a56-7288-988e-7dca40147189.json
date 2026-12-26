@@ -1,0 +1,119 @@
+{
+  "expression": {
+    "formulas": {
+      "01a2b3ff-d018-733a-a590-dc5c86391091": {
+        "expression": {
+          "as": "c",
+          "list": "01a2b322-bf1e-775f-b613-ad6ac7a931db",
+          "of": {
+            "record": {
+              "01a2b3ff-d01a-7620-bf7d-a4a435bddc39": {
+                "field": "01a2b322-c04f-74ab-94d7-0fe04265307e",
+                "of": "c"
+              }
+            }
+          },
+          "op": "collect",
+          "where": {
+            "args": [
+              {
+                "args": [
+                  {
+                    "as": "r",
+                    "holds": {
+                      "args": [
+                        {
+                          "args": [
+                            {
+                              "field": "01a2b3ff-1a73-7194-bb5c-4dcd255079ed",
+                              "of": "r"
+                            },
+                            {
+                              "field": "01a2b322-c04f-74ab-94d7-0fe04265307e",
+                              "of": "c"
+                            }
+                          ],
+                          "op": "eq"
+                        },
+                        {
+                          "args": [
+                            {
+                              "field": "01a2b3ff-1a73-7195-80dc-11e93aeb2e8d",
+                              "of": "r"
+                            },
+                            {
+                              "literal": {
+                                "type": "enum",
+                                "value": "01a2b3ff-1a73-7196-9e95-d759d0e7bbe6"
+                              }
+                            }
+                          ],
+                          "op": "eq"
+                        }
+                      ],
+                      "op": "all"
+                    },
+                    "list": "01a2b3ff-1a56-7282-8801-04c25e84a318",
+                    "op": "exists"
+                  }
+                ],
+                "op": "not"
+              },
+              {
+                "args": [
+                  {
+                    "as": "p",
+                    "holds": {
+                      "args": [
+                        {
+                          "field": "01a2b322-c04f-74a3-a68a-7a613cbe525b",
+                          "of": "p"
+                        },
+                        {
+                          "field": "01a2b322-c04f-74ab-94d7-0fe04265307e",
+                          "of": "c"
+                        }
+                      ],
+                      "op": "eq"
+                    },
+                    "list": "01a2b322-bf1e-775e-9df2-3ae91b92272f",
+                    "op": "exists"
+                  }
+                ],
+                "op": "not"
+              }
+            ],
+            "op": "any"
+          }
+        },
+        "key": "unfinishedTestCases",
+        "title": "未完成的測試案例",
+        "type": {
+          "fields": [
+            {
+              "id": "01a2b3ff-d01a-7620-bf7d-a4a435bddc39",
+              "key": "testCase",
+              "title": "測試案例",
+              "type": {
+                "type": "text"
+              }
+            }
+          ],
+          "type": "list"
+        }
+      }
+    }
+  },
+  "id": "01a2b3ff-1a56-7288-988e-7dca40147189",
+  "notes": "出處：owner 2026-12-26 的原則（specdesk#347），由協調者定：先存下來，缺什麼看得見。未完成是哪一級、擋不擋見 Rule 01a2b23a-272d-7393-ba78-d15ae1f5deea 和 01a28465-18fb-715f-a06d-e7a0c194c2a7。",
+  "parent": "01a2b322-bf1e-774b-94cb-6ac4de0fd823",
+  "rank": "aB",
+  "statement": [
+    {
+      "ref": "01a2b322-bf1e-7758-86d4-cd3fef638ebb"
+    },
+    {
+      "text": "可以先寫一部分：沒有 verifies，或一個步驟都沒有時，照樣寫入，列成未完成，不擋 merge。"
+    }
+  ]
+}

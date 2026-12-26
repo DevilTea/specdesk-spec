@@ -1,0 +1,121 @@
+{
+  "expression": {
+    "formulas": {
+      "01a2b3ff-d018-7336-a265-caded0772cc3": {
+        "expression": {
+          "as": "o",
+          "list": "01a2b3ff-1a56-7284-808d-1f7102f6e1e5",
+          "op": "collect",
+          "where": {
+            "args": [
+              {
+                "noun": "01a2b3ff-1a56-7283-95c9-9a76fe955fe7"
+              },
+              {
+                "literal": {
+                  "type": "enum",
+                  "value": "01a2b3ff-1a73-719c-8e30-02662d385fae"
+                }
+              }
+            ],
+            "op": "eq"
+          }
+        },
+        "key": "draftSteps",
+        "title": "帶進來的步驟",
+        "type": {
+          "noun": "01a2b3ff-1a56-7284-808d-1f7102f6e1e5"
+        }
+      },
+      "01a2b3ff-d018-7337-ae86-faf63f1a9053": {
+        "expression": {
+          "as": "s",
+          "list": "01a2b3ff-1a56-7285-92fe-9adba96116f9",
+          "of": {
+            "record": {
+              "01a2b3ff-d01a-761e-b23d-3fbc8d9cc9af": {
+                "field": "01a2b3ff-1a73-71a0-ad70-07e07ed27b1f",
+                "of": "s"
+              }
+            }
+          },
+          "op": "collect"
+        },
+        "key": "draftVerifies",
+        "title": "帶進來的 verifies",
+        "type": {
+          "fields": [
+            {
+              "id": "01a2b3ff-d01a-761e-b23d-3fbc8d9cc9af",
+              "key": "scenario",
+              "title": "Scenario",
+              "type": {
+                "type": "text"
+              }
+            }
+          ],
+          "type": "list"
+        }
+      },
+      "01a2b3ff-d018-7338-8bd9-c9154f083e48": {
+        "expression": {
+          "as": "x",
+          "list": "01a2b3ff-1a56-7286-bf9d-9801464f9e6f",
+          "of": {
+            "record": {
+              "01a2b3ff-d01a-761f-91e5-eb5641a61f0b": {
+                "field": "01a2b3ff-1a73-71a1-8f8f-dc6b1812fc49",
+                "of": "x"
+              }
+            }
+          },
+          "op": "collect",
+          "where": {
+            "args": [
+              {
+                "noun": "01a2b3ff-1a56-7283-95c9-9a76fe955fe7"
+              },
+              {
+                "literal": {
+                  "type": "enum",
+                  "value": "01a2b3ff-1a73-719d-91db-9bc593fe1556"
+                }
+              }
+            ],
+            "op": "eq"
+          }
+        },
+        "key": "draftFixtures",
+        "title": "帶進來的範例資料",
+        "type": {
+          "fields": [
+            {
+              "id": "01a2b3ff-d01a-761f-91e5-eb5641a61f0b",
+              "key": "fixture",
+              "title": "範例資料的 ID",
+              "type": {
+                "type": "text"
+              }
+            }
+          ],
+          "type": "list"
+        }
+      }
+    }
+  },
+  "id": "01a2b3ff-1a56-7287-a9c3-17323d2bb556",
+  "notes": "出處：24 §1（可以從 Scenario 或 Flow 建立）〔共識：D92〕；帶出什麼是 owner 2026-12-26 的原則（specdesk#347），由協調者定。Flow 的哪一條算主要路徑，定案沒有寫，由建立的 Agent 選；例子列直接給那條路徑。",
+  "parent": "01a2b322-bf1e-774b-94cb-6ac4de0fd823",
+  "rank": "aA",
+  "statement": [
+    {
+      "text": "從 Flow 建立時，主要路徑的每個步驟和轉場照順序各帶成一個引用，verifies 指到這條 Flow 說明的 Scenario。從 Scenario 建立時，verifies 指到它，帶上它引用的"
+    },
+    {
+      "ref": "01a2b2d9-2632-7335-b2c2-bf82c929c191"
+    },
+    {
+      "text": "，步驟留空。帶進來的全部是引用。Flow 有分支時，另外的分支要再建一個。"
+    }
+  ]
+}

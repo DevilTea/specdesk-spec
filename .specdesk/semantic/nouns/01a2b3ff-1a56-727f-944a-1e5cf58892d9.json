@@ -1,0 +1,104 @@
+{
+  "definition": [
+    {
+      "text": "來源裡的每個節點，和 Flow 的每個步驟、轉場：是哪一種、現在的標題、有沒有軟刪除。"
+    }
+  ],
+  "id": "01a2b3ff-1a56-727f-944a-1e5cf58892d9",
+  "key": "referableNodes",
+  "notes": "只列測試案例和範例資料會指到、或容易指錯的種類。Flow 的步驟和轉場跟著它的 Flow 軟刪除。",
+  "title": "可以被指到的節點",
+  "type": {
+    "fields": [
+      {
+        "id": "01a2b3ff-1a72-72a0-9b43-65f396ae935b",
+        "key": "id",
+        "title": "ID",
+        "type": {
+          "type": "text"
+        }
+      },
+      {
+        "id": "01a2b3ff-1a72-72a1-ba6a-1b0e2ee8f557",
+        "key": "kind",
+        "title": "哪一種",
+        "type": {
+          "type": "enum",
+          "values": [
+            {
+              "id": "01a2b3ff-1a72-72a2-bdfc-1303ec102ea9",
+              "title": "Rule",
+              "value": "rule"
+            },
+            {
+              "id": "01a2b3ff-1a72-72a3-9033-f6f1e18dba25",
+              "title": "Scenario",
+              "value": "scenario"
+            },
+            {
+              "id": "01a2b3ff-1a72-72a4-a0ae-14b05a7bb1a5",
+              "title": "Feature",
+              "value": "feature"
+            },
+            {
+              "id": "01a2b3ff-1a72-72a5-941b-a5caf2b28a8e",
+              "title": "名詞",
+              "value": "noun"
+            },
+            {
+              "id": "01a2b3ff-1a72-72a6-90a9-3ae4dc202350",
+              "title": "Flow 的一個步驟",
+              "value": "flowStep"
+            },
+            {
+              "id": "01a2b3ff-1a72-72a7-8b40-6f78d39dcf0c",
+              "title": "Flow 的一個轉場",
+              "value": "flowTransition"
+            },
+            {
+              "id": "01a2b3ff-1a72-72a8-bd06-25b3190556a7",
+              "title": "API operation",
+              "value": "apiOperation"
+            },
+            {
+              "id": "01a2b3ff-1a72-72a9-beb0-a3f8ee6fc340",
+              "title": "範例資料",
+              "value": "fixture"
+            }
+          ]
+        }
+      },
+      {
+        "id": "01a2b3ff-1a72-72aa-86f6-5b8e915ead33",
+        "key": "title",
+        "title": "現在的標題",
+        "type": {
+          "type": "text"
+        }
+      },
+      {
+        "id": "01a2b3ff-1a72-72ab-944c-5f566dabb200",
+        "key": "deleted",
+        "title": "已軟刪除",
+        "type": {
+          "type": "boolean"
+        }
+      },
+      {
+        "id": "01a2b3ff-1a72-72ac-a38a-dc355d3632b3",
+        "key": "hasType",
+        "title": "名詞有型別",
+        "type": {
+          "onlyIf": {
+            "01a2b3ff-1a72-72a1-ba6a-1b0e2ee8f557": [
+              "01a2b3ff-1a72-72a5-941b-a5caf2b28a8e"
+            ]
+          },
+          "type": "boolean"
+        }
+      }
+    ],
+    "identity": "01a2b3ff-1a72-72a0-9b43-65f396ae935b",
+    "type": "list"
+  }
+}
