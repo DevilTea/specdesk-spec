@@ -1,0 +1,140 @@
+{
+  "anchors": [
+    {
+      "kind": "effect",
+      "operationId": "01a2b2d9-2632-7319-bab3-475e13d9baae",
+      "outcome": "01a2b2d9-2651-7722-b4b7-5e5cd396418f"
+    }
+  ],
+  "expression": {
+    "effects": [
+      {
+        "outcome": "01a2b2d9-2651-7722-b4b7-5e5cd396418f",
+        "set": {
+          "01a2b2d9-2632-7315-86ce-0f3978fc06cc": {
+            "edit": {
+              "add": [
+                {
+                  "record": {
+                    "01a2b2d9-2650-7435-879c-6cf81b428f61": {
+                      "follow": [
+                        "01a2b2d9-2650-743c-a5c2-f1821807516a"
+                      ],
+                      "noun": "01a2b2d9-2632-7317-8eb6-9e085af202af"
+                    },
+                    "01a2b2d9-2650-7436-96b6-5872526002f8": {
+                      "literal": {
+                        "type": "enum",
+                        "value": "01a2b2d9-2650-7437-88fa-d1b7ac35d11f"
+                      }
+                    }
+                  }
+                }
+              ],
+              "remove": {
+                "as": "d",
+                "where": {
+                  "args": [
+                    {
+                      "field": "01a2b2d9-2650-7435-879c-6cf81b428f61",
+                      "of": "d"
+                    },
+                    {
+                      "follow": [
+                        "01a2b2d9-2650-743c-a5c2-f1821807516a"
+                      ],
+                      "noun": "01a2b2d9-2632-7317-8eb6-9e085af202af"
+                    }
+                  ],
+                  "op": "eq"
+                }
+              }
+            }
+          },
+          "01a2b2d9-2632-7316-880f-849586141d3d": {
+            "formula": "01a2b2d9-4877-7694-9b4b-10bde4eda9c4"
+          }
+        }
+      }
+    ],
+    "formulas": {
+      "01a2b2d9-4877-7694-9b4b-10bde4eda9c4": {
+        "expression": {
+          "args": [
+            {
+              "as": "s",
+              "list": "01a2b2d9-2632-7316-880f-849586141d3d",
+              "op": "collect",
+              "where": {
+                "args": [
+                  {
+                    "field": "01a2b2d9-2650-7438-a320-329485cdca86",
+                    "of": "s"
+                  },
+                  {
+                    "follow": [
+                      "01a2b2d9-2650-743c-a5c2-f1821807516a"
+                    ],
+                    "noun": "01a2b2d9-2632-7317-8eb6-9e085af202af"
+                  }
+                ],
+                "op": "neq"
+              }
+            },
+            {
+              "as": "w",
+              "list": "01a2b2d9-2632-7318-885e-d65b68b651d3",
+              "of": {
+                "record": {
+                  "01a2b2d9-2650-7438-a320-329485cdca86": {
+                    "follow": [
+                      "01a2b2d9-2650-743c-a5c2-f1821807516a"
+                    ],
+                    "noun": "01a2b2d9-2632-7317-8eb6-9e085af202af"
+                  },
+                  "01a2b2d9-2650-7439-bb3f-69ef562525e1": {
+                    "field": "01a2b2d9-2651-771e-bd3f-74e9887cf116",
+                    "of": "w"
+                  },
+                  "01a2b2d9-2650-743a-a0e0-604702638744": {
+                    "field": "01a2b2d9-2651-771f-8dc3-5573e6c66f6b",
+                    "of": "w"
+                  },
+                  "01a2b2d9-2650-743b-812f-e18e178a6d8b": {
+                    "field": "01a2b2d9-2651-7720-bef4-7dd81353e5d6",
+                    "of": "w"
+                  }
+                }
+              },
+              "op": "collect",
+              "where": {
+                "args": [
+                  {
+                    "field": "01a2b2d9-2651-771f-8dc3-5573e6c66f6b",
+                    "of": "w"
+                  }
+                ],
+                "op": "isPresent"
+              }
+            }
+          ],
+          "op": "concat"
+        },
+        "key": "apiOperationsAfterWrite",
+        "title": "寫入之後全部的 API operation",
+        "type": {
+          "noun": "01a2b2d9-2632-7316-880f-849586141d3d"
+        }
+      }
+    }
+  },
+  "id": "01a2b2d9-2632-7320-9848-eba7765b30c9",
+  "notes": "出處：16 §2〔共識：D79〕（整批套用）。模型只記有哪些文件和 API operation，沒有記介面的其他細節。新的文件的內部 ID 由工具配發。〔缺口 #347-40｜只檢查一部分〕補好後：effect 也算參數、回應和 schema 的內容。",
+  "parent": "01a2b2d9-2632-7311-9c68-e02f4abc110a",
+  "rank": "a6",
+  "statement": [
+    {
+      "text": "寫入成功時，那一份文件的內容換成套用之後的樣子，別的文件不變；原本沒有這份文件時，多一份 kind 是 openapi 的文件。"
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "definition": [
+    {
+      "text": "變更集裡全部 API 契約文件的 "
+    },
+    {
+      "ref": "01a2b2d9-2632-7314-b8d6-830eb444bbbd"
+    },
+    {
+      "text": "。"
+    }
+  ],
+  "id": "01a2b2d9-2632-7316-880f-849586141d3d",
+  "key": "storedApiOperations",
+  "notes": "只列規則會讀的部分；其他介面細節照 OpenAPI 存。沒有宣告實現哪個操作時要怎麼辦，見 Feature「API operation 實現語意操作」的留言串。",
+  "title": "存下的 API operation",
+  "type": {
+    "fields": [
+      {
+        "id": "01a2b2d9-2650-7438-a320-329485cdca86",
+        "key": "document",
+        "title": "所在文件的內部 ID",
+        "type": {
+          "type": "text"
+        }
+      },
+      {
+        "id": "01a2b2d9-2650-7439-bb3f-69ef562525e1",
+        "key": "path",
+        "title": "HTTP 方法和路徑",
+        "type": {
+          "type": "text"
+        }
+      },
+      {
+        "id": "01a2b2d9-2650-743a-a0e0-604702638744",
+        "key": "operationId",
+        "title": "operationId",
+        "type": {
+          "type": "text"
+        }
+      },
+      {
+        "id": "01a2b2d9-2650-743b-812f-e18e178a6d8b",
+        "key": "implements",
+        "title": "實現的語意操作的 ID；沒有宣告就沒有值",
+        "type": {
+          "optional": true,
+          "type": "text"
+        }
+      }
+    ],
+    "type": "list"
+  }
+}

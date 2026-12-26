@@ -1,0 +1,100 @@
+{
+  "expression": {
+    "formulas": {
+      "01a2b2d9-4877-7697-9304-23bccf620481": {
+        "expression": {
+          "as": "o",
+          "list": "01a2b253-86ba-733d-961e-60318599b365",
+          "of": {
+            "record": {
+              "01a2b2d9-4878-7129-b096-15d8272b4d7f": {
+                "field": "01a2b253-8dac-7380-add6-daefcf6808c6",
+                "of": "o"
+              }
+            }
+          },
+          "op": "collect",
+          "where": {
+            "args": [
+              {
+                "as": "r",
+                "holds": {
+                  "args": [
+                    {
+                      "field": "01a2b2d9-273b-7754-8377-130bc839234b",
+                      "of": "r"
+                    },
+                    {
+                      "field": "01a2b253-8dac-7380-add6-daefcf6808c6",
+                      "of": "o"
+                    }
+                  ],
+                  "op": "eq"
+                },
+                "list": "01a2b2d9-2632-7328-b849-5dea9be36968",
+                "op": "exists"
+              }
+            ],
+            "op": "not"
+          }
+        },
+        "key": "outcomesWithoutResponse",
+        "title": "沒有對到回應的結果",
+        "type": {
+          "fields": [
+            {
+              "id": "01a2b2d9-4878-7129-b096-15d8272b4d7f",
+              "key": "key",
+              "title": "結果",
+              "type": {
+                "type": "text"
+              }
+            }
+          ],
+          "type": "list"
+        }
+      }
+    },
+    "predicates": {
+      "01a2b2d9-4877-7698-907a-10637c308d83": {
+        "key": "everyOutcomeHasResponse",
+        "predicate": {
+          "as": "o",
+          "holds": {
+            "as": "r",
+            "holds": {
+              "args": [
+                {
+                  "field": "01a2b2d9-273b-7754-8377-130bc839234b",
+                  "of": "r"
+                },
+                {
+                  "field": "01a2b253-8dac-7380-add6-daefcf6808c6",
+                  "of": "o"
+                }
+              ],
+              "op": "eq"
+            },
+            "list": "01a2b2d9-2632-7328-b849-5dea9be36968",
+            "op": "exists"
+          },
+          "list": "01a2b253-86ba-733d-961e-60318599b365",
+          "op": "forall"
+        },
+        "title": "每個結果都對到了"
+      }
+    }
+  },
+  "id": "01a2b2d9-2632-7329-9195-3e38532945bd",
+  "notes": "出處：16 §1〔共識：D463〕；級別〔共識：D472〕，21 §4。所以操作多了一個結果時，實現它的 API 會報出來。",
+  "parent": "01a2b2d9-2632-7312-89c4-cea99bbda499",
+  "rank": "a2",
+  "statement": [
+    {
+      "ref": "01a2b2d9-2632-7314-b8d6-830eb444bbbd"
+    },
+    {
+      "text": "要把它實現的操作的每個結果對到一個 HTTP status 和 response，成功和失敗的都要；有結果沒有對到是資料不一致。"
+    }
+  ]
+}

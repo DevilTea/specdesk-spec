@@ -1,0 +1,172 @@
+{
+  "anchors": [
+    {
+      "kind": "condition",
+      "operationId": "01a2b2d9-2632-7323-9c87-57754916dda4",
+      "outcome": "01a2b2d9-273b-774c-b3bd-51e88d6e8b1f",
+      "predicate": "01a2b2d9-4877-7695-b8ea-c743dcb037f3"
+    },
+    {
+      "kind": "condition",
+      "operationId": "01a2b2d9-2632-7323-9c87-57754916dda4",
+      "outcome": "01a2b2d9-273b-774d-8c0d-e96b00419227",
+      "predicate": "01a2b2d9-4877-7696-81f8-870f89844e80"
+    }
+  ],
+  "expression": {
+    "predicates": {
+      "01a2b2d9-4877-7695-b8ea-c743dcb037f3": {
+        "key": "renamedApiOperationExists",
+        "predicate": {
+          "as": "s",
+          "holds": {
+            "args": [
+              {
+                "args": [
+                  {
+                    "field": "01a2b2d9-2650-7438-a320-329485cdca86",
+                    "of": "s"
+                  },
+                  {
+                    "follow": [
+                      "01a2b2d9-273a-718b-a6a7-b00a7ba4abf6"
+                    ],
+                    "noun": "01a2b2d9-2632-7321-8786-4e78854b4328"
+                  }
+                ],
+                "op": "eq"
+              },
+              {
+                "args": [
+                  {
+                    "field": "01a2b2d9-2650-743a-a0e0-604702638744",
+                    "of": "s"
+                  },
+                  {
+                    "follow": [
+                      "01a2b2d9-273a-718c-8f74-1d2f9cae52ad"
+                    ],
+                    "noun": "01a2b2d9-2632-7321-8786-4e78854b4328"
+                  }
+                ],
+                "op": "eq"
+              }
+            ],
+            "op": "all"
+          },
+          "list": "01a2b2d9-2632-7316-880f-849586141d3d",
+          "op": "exists"
+        },
+        "title": "要改的 API operation 存在"
+      },
+      "01a2b2d9-4877-7696-81f8-870f89844e80": {
+        "key": "newOperationIdIsUsable",
+        "predicate": {
+          "args": [
+            {
+              "args": [
+                {
+                  "follow": [
+                    "01a2b2d9-273a-718d-87ac-87ea4e51ae2e"
+                  ],
+                  "noun": "01a2b2d9-2632-7321-8786-4e78854b4328"
+                },
+                {
+                  "literal": {
+                    "type": "text",
+                    "value": ""
+                  }
+                }
+              ],
+              "op": "neq"
+            },
+            {
+              "args": [
+                {
+                  "args": [
+                    {
+                      "follow": [
+                        "01a2b2d9-273a-718d-87ac-87ea4e51ae2e"
+                      ],
+                      "noun": "01a2b2d9-2632-7321-8786-4e78854b4328"
+                    },
+                    {
+                      "follow": [
+                        "01a2b2d9-273a-718c-8f74-1d2f9cae52ad"
+                      ],
+                      "noun": "01a2b2d9-2632-7321-8786-4e78854b4328"
+                    }
+                  ],
+                  "op": "eq"
+                },
+                {
+                  "args": [
+                    {
+                      "as": "s",
+                      "holds": {
+                        "args": [
+                          {
+                            "args": [
+                              {
+                                "field": "01a2b2d9-2650-7438-a320-329485cdca86",
+                                "of": "s"
+                              },
+                              {
+                                "follow": [
+                                  "01a2b2d9-273a-718b-a6a7-b00a7ba4abf6"
+                                ],
+                                "noun": "01a2b2d9-2632-7321-8786-4e78854b4328"
+                              }
+                            ],
+                            "op": "eq"
+                          },
+                          {
+                            "args": [
+                              {
+                                "field": "01a2b2d9-2650-743a-a0e0-604702638744",
+                                "of": "s"
+                              },
+                              {
+                                "follow": [
+                                  "01a2b2d9-273a-718d-87ac-87ea4e51ae2e"
+                                ],
+                                "noun": "01a2b2d9-2632-7321-8786-4e78854b4328"
+                              }
+                            ],
+                            "op": "eq"
+                          }
+                        ],
+                        "op": "all"
+                      },
+                      "list": "01a2b2d9-2632-7316-880f-849586141d3d",
+                      "op": "exists"
+                    }
+                  ],
+                  "op": "not"
+                }
+              ],
+              "op": "any"
+            }
+          ],
+          "op": "all"
+        },
+        "title": "新的名稱能用"
+      }
+    }
+  },
+  "id": "01a2b2d9-2632-7325-a277-64aa84e799a0",
+  "notes": "出處：16 §2（operationId 必填且唯一）〔推得：D57、D79〕。",
+  "parent": "01a2b2d9-2632-7311-9c68-e02f4abc110a",
+  "rank": "a8",
+  "statement": [
+    {
+      "text": "改名時，要改的"
+    },
+    {
+      "ref": "01a2b2d9-2632-7314-b8d6-830eb444bbbd"
+    },
+    {
+      "text": "要存在；新的 operationId 不能是空的，也不能是同一份文件裡別的 operationId。"
+    }
+  ]
+}

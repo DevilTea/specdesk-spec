@@ -1,0 +1,38 @@
+{
+  "id": "01a2b2d9-2632-7323-9c87-57754916dda4",
+  "key": "renameApiOperation",
+  "notes": "出處：16 §2、20 §3〔共識：D57、D79〕、24 §1。結果的 code 是模型用的名稱，RFC 沒有定。〔缺口 #347-8｜換了寫法〕補好後：標明 notFound 和 nameUnusable 的先後不是需求。",
+  "outcomes": [
+    {
+      "changes": [],
+      "code": "NOT_FOUND",
+      "id": "01a2b2d9-273b-774c-b3bd-51e88d6e8b1f",
+      "key": "notFound",
+      "kind": "failure",
+      "title": "沒有這個 API operation"
+    },
+    {
+      "changes": [],
+      "code": "NAME_UNUSABLE",
+      "id": "01a2b2d9-273b-774d-8c0d-e96b00419227",
+      "key": "nameUnusable",
+      "kind": "failure",
+      "title": "新的名稱是空的，或已經有人用"
+    },
+    {
+      "changes": [
+        "01a2b2d9-2632-7316-880f-849586141d3d",
+        "01a2b2d9-2632-7322-a3d7-30c3bdddadb9"
+      ],
+      "code": "RENAMED",
+      "id": "01a2b2d9-273b-774e-9ab2-f4c49fa35e8f",
+      "key": "renamed",
+      "kind": "success",
+      "title": "改名成功"
+    }
+  ],
+  "params": [
+    "01a2b2d9-2632-7321-8786-4e78854b4328"
+  ],
+  "title": "改 API operation 的名稱"
+}

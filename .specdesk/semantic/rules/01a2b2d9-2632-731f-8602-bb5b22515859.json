@@ -1,0 +1,163 @@
+{
+  "anchors": [
+    {
+      "kind": "condition",
+      "operationId": "01a2b2d9-2632-7319-bab3-475e13d9baae",
+      "outcome": "01a2b2d9-2651-7721-9eca-1145ee10aa43",
+      "predicate": "01a2b2d9-4877-7692-92bb-b906b527de85"
+    },
+    {
+      "kind": "invariant",
+      "operationId": "01a2b2d9-2632-7319-bab3-475e13d9baae",
+      "outcome": "01a2b2d9-2651-7722-b4b7-5e5cd396418f",
+      "predicate": "01a2b2d9-4877-7693-b2ba-3740ee81716f"
+    },
+    {
+      "kind": "invariant",
+      "operationId": "01a2b2d9-2632-7323-9c87-57754916dda4",
+      "outcome": "01a2b2d9-273b-774e-9ab2-f4c49fa35e8f",
+      "predicate": "01a2b2d9-4877-7693-b2ba-3740ee81716f"
+    }
+  ],
+  "expression": {
+    "predicates": {
+      "01a2b2d9-4877-7692-92bb-b906b527de85": {
+        "key": "operationIdsAreUsable",
+        "predicate": {
+          "as": "a",
+          "holds": {
+            "args": [
+              {
+                "args": [
+                  {
+                    "field": "01a2b2d9-2651-771f-8dc3-5573e6c66f6b",
+                    "of": "a"
+                  }
+                ],
+                "op": "isPresent"
+              },
+              {
+                "args": [
+                  {
+                    "as": "b",
+                    "list": "01a2b2d9-2632-7318-885e-d65b68b651d3",
+                    "op": "count",
+                    "where": {
+                      "args": [
+                        {
+                          "args": [
+                            {
+                              "field": "01a2b2d9-2651-771f-8dc3-5573e6c66f6b",
+                              "of": "b"
+                            }
+                          ],
+                          "op": "isPresent"
+                        },
+                        {
+                          "args": [
+                            {
+                              "field": "01a2b2d9-2651-771f-8dc3-5573e6c66f6b",
+                              "of": "b"
+                            },
+                            {
+                              "field": "01a2b2d9-2651-771f-8dc3-5573e6c66f6b",
+                              "of": "a"
+                            }
+                          ],
+                          "op": "eq"
+                        }
+                      ],
+                      "op": "all"
+                    }
+                  },
+                  {
+                    "literal": {
+                      "type": "integer",
+                      "value": "1"
+                    }
+                  }
+                ],
+                "op": "eq"
+              }
+            ],
+            "op": "all"
+          },
+          "list": "01a2b2d9-2632-7318-885e-d65b68b651d3",
+          "op": "forall"
+        },
+        "title": "每個 operationId 都有寫，而且不重複"
+      },
+      "01a2b2d9-4877-7693-b2ba-3740ee81716f": {
+        "key": "storedOperationIdsAreUnique",
+        "predicate": {
+          "as": "a",
+          "holds": {
+            "args": [
+              {
+                "as": "b",
+                "list": "01a2b2d9-2632-7316-880f-849586141d3d",
+                "op": "count",
+                "where": {
+                  "args": [
+                    {
+                      "args": [
+                        {
+                          "field": "01a2b2d9-2650-7438-a320-329485cdca86",
+                          "of": "b"
+                        },
+                        {
+                          "field": "01a2b2d9-2650-7438-a320-329485cdca86",
+                          "of": "a"
+                        }
+                      ],
+                      "op": "eq"
+                    },
+                    {
+                      "args": [
+                        {
+                          "field": "01a2b2d9-2650-743a-a0e0-604702638744",
+                          "of": "b"
+                        },
+                        {
+                          "field": "01a2b2d9-2650-743a-a0e0-604702638744",
+                          "of": "a"
+                        }
+                      ],
+                      "op": "eq"
+                    }
+                  ],
+                  "op": "all"
+                }
+              },
+              {
+                "literal": {
+                  "type": "integer",
+                  "value": "1"
+                }
+              }
+            ],
+            "op": "eq"
+          },
+          "list": "01a2b2d9-2632-7316-880f-849586141d3d",
+          "op": "forall"
+        },
+        "title": "同一份文件裡的 operationId 不重複"
+      }
+    }
+  },
+  "id": "01a2b2d9-2632-731f-8602-bb5b22515859",
+  "notes": "出處：16 §2「operation 的識別」〔共識：D79〕：必填且唯一。唯一的範圍是一份文件，因為識別是文件的內部 ID 加 operationId；缺少或重複是形狀不對和同一個資源裡的重複，照 D472 是無法存放〔推得：D79、D472〕。分大小寫比較，因為 operationId 是對外的契約〔推得〕。invariant 只檢查到有限的清單長度。",
+  "parent": "01a2b2d9-2632-7311-9c68-e02f4abc110a",
+  "rank": "a5",
+  "statement": [
+    {
+      "text": "每個"
+    },
+    {
+      "ref": "01a2b2d9-2632-7314-b8d6-830eb444bbbd"
+    },
+    {
+      "text": "都要有 operationId，在同一份文件裡不能重複；缺少或重複時寫入拒絕。文件的內部 ID 加上 operationId 就認得出是哪一個。"
+    }
+  ]
+}

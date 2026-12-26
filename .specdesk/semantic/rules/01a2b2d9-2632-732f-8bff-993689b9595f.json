@@ -1,0 +1,169 @@
+{
+  "expression": {
+    "formulas": {
+      "01a2b2d9-4877-769b-b8ba-2bbf81a74999": {
+        "expression": {
+          "as": "r",
+          "list": "01a2b2d9-2632-732d-80dc-010f6625b127",
+          "op": "collect",
+          "where": {
+            "args": [
+              {
+                "as": "s",
+                "holds": {
+                  "args": [
+                    {
+                      "args": [
+                        {
+                          "field": "01a2b2d9-2650-7438-a320-329485cdca86",
+                          "of": "s"
+                        },
+                        {
+                          "follow": [
+                            "01a2b2d9-273c-7731-a78c-73683c308b2c"
+                          ],
+                          "noun": "01a2b2d9-2632-732e-925d-b7825211b125"
+                        }
+                      ],
+                      "op": "eq"
+                    },
+                    {
+                      "args": [
+                        {
+                          "field": "01a2b2d9-2650-743a-a0e0-604702638744",
+                          "of": "s"
+                        },
+                        {
+                          "follow": [
+                            "01a2b2d9-273c-7732-a623-f93f1e39c3eb"
+                          ],
+                          "noun": "01a2b2d9-2632-732e-925d-b7825211b125"
+                        }
+                      ],
+                      "op": "eq"
+                    },
+                    {
+                      "args": [
+                        {
+                          "args": [
+                            {
+                              "field": "01a2b2d9-2650-743b-812f-e18e178a6d8b",
+                              "of": "s"
+                            }
+                          ],
+                          "op": "isPresent"
+                        },
+                        {
+                          "args": [
+                            {
+                              "field": "01a2b2d9-2650-743b-812f-e18e178a6d8b",
+                              "of": "s"
+                            },
+                            {
+                              "field": "01a2b2d9-273c-7730-82a9-965b7d3e46c9",
+                              "of": "r"
+                            }
+                          ],
+                          "op": "eq"
+                        }
+                      ],
+                      "op": "all"
+                    }
+                  ],
+                  "op": "all"
+                },
+                "list": "01a2b2d9-2632-7316-880f-849586141d3d",
+                "op": "exists"
+              },
+              {
+                "as": "s",
+                "holds": {
+                  "args": [
+                    {
+                      "args": [
+                        {
+                          "field": "01a2b2df-48ca-71b8-b461-786e93546d37",
+                          "of": "s"
+                        },
+                        {
+                          "follow": [
+                            "01a2b2d9-273c-7731-a78c-73683c308b2c"
+                          ],
+                          "noun": "01a2b2d9-2632-732e-925d-b7825211b125"
+                        }
+                      ],
+                      "op": "eq"
+                    },
+                    {
+                      "args": [
+                        {
+                          "field": "01a2b2df-48ca-71ba-88b2-bd1892a8fd22",
+                          "of": "s"
+                        },
+                        {
+                          "follow": [
+                            "01a2b2d9-273c-7732-a623-f93f1e39c3eb"
+                          ],
+                          "noun": "01a2b2d9-2632-732e-925d-b7825211b125"
+                        }
+                      ],
+                      "op": "eq"
+                    },
+                    {
+                      "args": [
+                        {
+                          "args": [
+                            {
+                              "field": "01a2b2f4-d02d-75bc-a146-28f571205d09",
+                              "of": "s"
+                            }
+                          ],
+                          "op": "isPresent"
+                        },
+                        {
+                          "args": [
+                            {
+                              "field": "01a2b2f4-d02d-75bc-a146-28f571205d09",
+                              "of": "s"
+                            },
+                            {
+                              "field": "01a2b2d9-273c-7730-82a9-965b7d3e46c9",
+                              "of": "r"
+                            }
+                          ],
+                          "op": "eq"
+                        }
+                      ],
+                      "op": "all"
+                    }
+                  ],
+                  "op": "all"
+                },
+                "list": "01a2b2df-4228-72be-a5c1-e4b6795c7fd7",
+                "op": "exists"
+              }
+            ],
+            "op": "any"
+          }
+        },
+        "key": "rulesAffectedByApiChange",
+        "title": "受影響的 Rule",
+        "type": {
+          "noun": "01a2b2d9-2632-732d-80dc-010f6625b127"
+        }
+      }
+    }
+  },
+  "id": "01a2b2d9-2632-732f-8bff-993689b9595f",
+  "notes": "出處：16 §1、21 §5〔共識：D463〕（D147 原本的雙向）；兩端都看〔推得：16 §2.1〕。反過來，Rule 改變時受影響的 API operation 見 Rule 01a2b1e9-0108-72a7-8e4e-67ff2fe64b5f。",
+  "parent": "01a2b2d9-2632-7312-89c4-cea99bbda499",
+  "rank": "a5",
+  "statement": [
+    {
+      "ref": "01a2b2d9-2632-7314-b8d6-830eb444bbbd"
+    },
+    {
+      "text": "改變時，錨在它實現的操作上的 Rule 都受影響。改變之前和之後實現的操作都算：拿掉它，或改成實現別的操作時，原本那個操作的 Rule 也受影響。"
+    }
+  ]
+}

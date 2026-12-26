@@ -1,0 +1,271 @@
+{
+  "demonstrates": [
+    "01a2b2d9-2632-7338-867b-90a753499aa9",
+    "01a2b2d9-2632-7339-9bbe-ec6bbce7b3dd"
+  ],
+  "examples": {
+    "expects": [
+      {
+        "id": "01a2b2e0-213a-7598-ae8f-732fdd6b0615",
+        "source": {
+          "formula": "01a2b2e0-0dd0-70c1-8873-fe9881b7d2f2"
+        }
+      },
+      {
+        "id": "01a2b2e0-213a-7599-b650-862008f63cbf",
+        "source": {
+          "formula": "01a2b2e0-0dd0-70c2-8de4-87d3321e1dad"
+        }
+      },
+      {
+        "id": "01a2b2e0-213a-759a-b510-8cf89efbce6c",
+        "source": {
+          "formula": "01a2b2e0-0dd0-70c3-8591-69f3c9143887"
+        }
+      }
+    ],
+    "inputs": [
+      {
+        "id": "01a2b2e0-213a-7596-aa43-77a894492170",
+        "source": {
+          "noun": "01a2b2df-4228-72be-a5c1-e4b6795c7fd7"
+        }
+      },
+      {
+        "id": "01a2b2e0-213a-7597-b3e0-d6758fcffe50",
+        "source": {
+          "noun": "01a2b2d9-2632-7316-880f-849586141d3d"
+        }
+      }
+    ],
+    "rows": [
+      {
+        "expect": {
+          "01a2b2e0-213a-7598-ae8f-732fdd6b0615": [
+            {
+              "01a2b2e0-0dd1-77d4-bf22-45544cd27e35": "退款 API",
+              "01a2b2e0-0dd1-77d5-813e-17b65c4fcb31": "createRefund"
+            }
+          ],
+          "01a2b2e0-213a-7599-b650-862008f63cbf": [
+            {
+              "01a2b2e0-0dd1-77d6-92fa-901617b31906": "退款 API",
+              "01a2b2e0-0dd1-77d7-a949-35b9f9e9d8ea": "requestRefund"
+            }
+          ],
+          "01a2b2e0-213a-759a-b510-8cf89efbce6c": []
+        },
+        "id": "01a2b2e0-213a-759b-811b-debf2bd74427",
+        "source": "requirement",
+        "title": "有人直接在 Git 裡把 createRefund 改成 requestRefund",
+        "values": {
+          "01a2b2e0-213a-7596-aa43-77a894492170": [
+            {
+              "01a2b2df-48ca-71b8-b461-786e93546d37": "退款 API",
+              "01a2b2df-48ca-71b9-9bf7-d797c5de8206": "POST /refunds",
+              "01a2b2df-48ca-71ba-88b2-bd1892a8fd22": "createRefund",
+              "01a2b2f4-d02d-75bc-a146-28f571205d09": "申請退款"
+            }
+          ],
+          "01a2b2e0-213a-7597-b3e0-d6758fcffe50": [
+            {
+              "01a2b2d9-2650-7438-a320-329485cdca86": "退款 API",
+              "01a2b2d9-2650-7439-bb3f-69ef562525e1": "POST /refunds",
+              "01a2b2d9-2650-743a-a0e0-604702638744": "requestRefund",
+              "01a2b2d9-2650-743b-812f-e18e178a6d8b": "申請退款"
+            }
+          ]
+        }
+      },
+      {
+        "expect": {
+          "01a2b2e0-213a-7598-ae8f-732fdd6b0615": [],
+          "01a2b2e0-213a-7599-b650-862008f63cbf": [
+            {
+              "01a2b2e0-0dd1-77d6-92fa-901617b31906": "退款 API",
+              "01a2b2e0-0dd1-77d7-a949-35b9f9e9d8ea": "listRefunds"
+            }
+          ],
+          "01a2b2e0-213a-759a-b510-8cf89efbce6c": []
+        },
+        "id": "01a2b2e0-213a-759c-8c1d-1a86aa661c2b",
+        "source": "derived",
+        "title": "加了一個 operation",
+        "values": {
+          "01a2b2e0-213a-7596-aa43-77a894492170": [
+            {
+              "01a2b2df-48ca-71b8-b461-786e93546d37": "退款 API",
+              "01a2b2df-48ca-71b9-9bf7-d797c5de8206": "POST /refunds",
+              "01a2b2df-48ca-71ba-88b2-bd1892a8fd22": "createRefund",
+              "01a2b2f4-d02d-75bc-a146-28f571205d09": "申請退款"
+            }
+          ],
+          "01a2b2e0-213a-7597-b3e0-d6758fcffe50": [
+            {
+              "01a2b2d9-2650-7438-a320-329485cdca86": "退款 API",
+              "01a2b2d9-2650-7439-bb3f-69ef562525e1": "POST /refunds",
+              "01a2b2d9-2650-743a-a0e0-604702638744": "createRefund",
+              "01a2b2d9-2650-743b-812f-e18e178a6d8b": "申請退款"
+            },
+            {
+              "01a2b2d9-2650-7438-a320-329485cdca86": "退款 API",
+              "01a2b2d9-2650-7439-bb3f-69ef562525e1": "GET /refunds",
+              "01a2b2d9-2650-743a-a0e0-604702638744": "listRefunds"
+            }
+          ]
+        }
+      },
+      {
+        "expect": {
+          "01a2b2e0-213a-7598-ae8f-732fdd6b0615": [],
+          "01a2b2e0-213a-7599-b650-862008f63cbf": [],
+          "01a2b2e0-213a-759a-b510-8cf89efbce6c": [
+            {
+              "01a2b2e0-0dd1-77d8-8064-997a4b172d55": "退款 API",
+              "01a2b2e0-0dd1-77d9-8ce5-4bc14176497e": "createRefund"
+            }
+          ]
+        },
+        "id": "01a2b2e0-213a-759d-860e-d2af8ba38110",
+        "source": "derived",
+        "title": "路徑改了，operationId 沒變",
+        "values": {
+          "01a2b2e0-213a-7596-aa43-77a894492170": [
+            {
+              "01a2b2df-48ca-71b8-b461-786e93546d37": "退款 API",
+              "01a2b2df-48ca-71b9-9bf7-d797c5de8206": "POST /refunds",
+              "01a2b2df-48ca-71ba-88b2-bd1892a8fd22": "createRefund",
+              "01a2b2f4-d02d-75bc-a146-28f571205d09": "申請退款"
+            }
+          ],
+          "01a2b2e0-213a-7597-b3e0-d6758fcffe50": [
+            {
+              "01a2b2d9-2650-7438-a320-329485cdca86": "退款 API",
+              "01a2b2d9-2650-7439-bb3f-69ef562525e1": "POST /v2/refunds",
+              "01a2b2d9-2650-743a-a0e0-604702638744": "createRefund",
+              "01a2b2d9-2650-743b-812f-e18e178a6d8b": "申請退款"
+            }
+          ]
+        }
+      },
+      {
+        "expect": {
+          "01a2b2e0-213a-7598-ae8f-732fdd6b0615": [
+            {
+              "01a2b2e0-0dd1-77d4-bf22-45544cd27e35": "退款 API",
+              "01a2b2e0-0dd1-77d5-813e-17b65c4fcb31": "createRefund"
+            }
+          ],
+          "01a2b2e0-213a-7599-b650-862008f63cbf": [
+            {
+              "01a2b2e0-0dd1-77d6-92fa-901617b31906": "前台 API",
+              "01a2b2e0-0dd1-77d7-a949-35b9f9e9d8ea": "createRefund"
+            }
+          ],
+          "01a2b2e0-213a-759a-b510-8cf89efbce6c": []
+        },
+        "id": "01a2b2e0-213a-759e-a6a6-aca870296f43",
+        "source": "derived",
+        "title": "另一份文件有同名的 operation",
+        "values": {
+          "01a2b2e0-213a-7596-aa43-77a894492170": [
+            {
+              "01a2b2df-48ca-71b8-b461-786e93546d37": "退款 API",
+              "01a2b2df-48ca-71b9-9bf7-d797c5de8206": "POST /refunds",
+              "01a2b2df-48ca-71ba-88b2-bd1892a8fd22": "createRefund",
+              "01a2b2f4-d02d-75bc-a146-28f571205d09": "申請退款"
+            }
+          ],
+          "01a2b2e0-213a-7597-b3e0-d6758fcffe50": [
+            {
+              "01a2b2d9-2650-7438-a320-329485cdca86": "前台 API",
+              "01a2b2d9-2650-7439-bb3f-69ef562525e1": "POST /refunds",
+              "01a2b2d9-2650-743a-a0e0-604702638744": "createRefund"
+            }
+          ]
+        }
+      },
+      {
+        "expect": {
+          "01a2b2e0-213a-7598-ae8f-732fdd6b0615": [],
+          "01a2b2e0-213a-7599-b650-862008f63cbf": [],
+          "01a2b2e0-213a-759a-b510-8cf89efbce6c": []
+        },
+        "id": "01a2b2e0-213a-759f-b82e-572722aacd83",
+        "source": "derived",
+        "title": "沒有改變",
+        "values": {
+          "01a2b2e0-213a-7596-aa43-77a894492170": [
+            {
+              "01a2b2df-48ca-71b8-b461-786e93546d37": "退款 API",
+              "01a2b2df-48ca-71b9-9bf7-d797c5de8206": "POST /refunds",
+              "01a2b2df-48ca-71ba-88b2-bd1892a8fd22": "createRefund",
+              "01a2b2f4-d02d-75bc-a146-28f571205d09": "申請退款"
+            }
+          ],
+          "01a2b2e0-213a-7597-b3e0-d6758fcffe50": [
+            {
+              "01a2b2d9-2650-7438-a320-329485cdca86": "退款 API",
+              "01a2b2d9-2650-7439-bb3f-69ef562525e1": "POST /refunds",
+              "01a2b2d9-2650-743a-a0e0-604702638744": "createRefund",
+              "01a2b2d9-2650-743b-812f-e18e178a6d8b": "申請退款"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "given": [
+    {
+      "text": [
+        {
+          "text": "較舊的版本有 "
+        },
+        {
+          "value": "01a2b2e0-213a-7596-aa43-77a894492170"
+        }
+      ]
+    }
+  ],
+  "id": "01a2b2d9-2632-734b-9991-d4e23e9711f1",
+  "then": [
+    {
+      "text": [
+        {
+          "text": "不見的是 "
+        },
+        {
+          "value": "01a2b2e0-213a-7598-ae8f-732fdd6b0615"
+        },
+        {
+          "text": "，多出來的是 "
+        },
+        {
+          "value": "01a2b2e0-213a-7599-b650-862008f63cbf"
+        },
+        {
+          "text": "，路徑改變的是 "
+        },
+        {
+          "value": "01a2b2e0-213a-759a-b510-8cf89efbce6c"
+        }
+      ]
+    }
+  ],
+  "title": "兩個版本之間的差異",
+  "when": [
+    {
+      "text": [
+        {
+          "text": "較新的版本有 "
+        },
+        {
+          "value": "01a2b2e0-213a-7597-b3e0-d6758fcffe50"
+        },
+        {
+          "text": "，比較兩個版本"
+        }
+      ]
+    }
+  ]
+}

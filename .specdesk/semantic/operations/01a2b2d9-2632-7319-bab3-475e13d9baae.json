@@ -1,0 +1,39 @@
+{
+  "id": "01a2b2d9-2632-7319-bab3-475e13d9baae",
+  "key": "writeApiDocument",
+  "notes": "出處：16 §2（D79）、24 §1。權限、revision 和變更集的狀態見操作 writeToChangeSet。結果的 code 是模型用的名稱，RFC 沒有定。〔缺口 #347-8｜換了寫法〕補好後：標明 refused 和 renameNeeded 的先後不是需求。",
+  "outcomes": [
+    {
+      "changes": [],
+      "code": "REFUSED",
+      "id": "01a2b2d9-2651-7721-9eca-1145ee10aa43",
+      "key": "refused",
+      "kind": "failure",
+      "title": "寫入拒絕，整批不寫"
+    },
+    {
+      "changes": [],
+      "code": "USE_RENAME",
+      "id": "01a2b2f4-6ec9-760b-96c7-55aad574574f",
+      "key": "renameNeeded",
+      "kind": "failure",
+      "title": "寫入拒絕，要改 operationId 請用改名操作"
+    },
+    {
+      "changes": [
+        "01a2b2d9-2632-7315-86ce-0f3978fc06cc",
+        "01a2b2d9-2632-7316-880f-849586141d3d"
+      ],
+      "code": "WRITTEN",
+      "id": "01a2b2d9-2651-7722-b4b7-5e5cd396418f",
+      "key": "written",
+      "kind": "success",
+      "title": "寫入成功"
+    }
+  ],
+  "params": [
+    "01a2b2d9-2632-7317-8eb6-9e085af202af",
+    "01a2b2d9-2632-7318-885e-d65b68b651d3"
+  ],
+  "title": "寫入 API 契約文件"
+}

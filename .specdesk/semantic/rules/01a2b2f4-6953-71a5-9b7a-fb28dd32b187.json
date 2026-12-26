@@ -1,0 +1,77 @@
+{
+  "expression": {
+    "formulas": {
+      "01a2b2f4-f542-74ba-a72b-ee32caf801d6": {
+        "expression": {
+          "as": "s",
+          "list": "01a2b2d9-2632-7316-880f-849586141d3d",
+          "of": {
+            "record": {
+              "01a2b2f4-f544-7265-ad55-63dddbf5ea3d": {
+                "field": "01a2b2d9-2650-7438-a320-329485cdca86",
+                "of": "s"
+              },
+              "01a2b2f4-f544-7266-b5cd-79f92a805266": {
+                "field": "01a2b2d9-2650-743a-a0e0-604702638744",
+                "of": "s"
+              }
+            }
+          },
+          "op": "collect",
+          "where": {
+            "args": [
+              {
+                "args": [
+                  {
+                    "field": "01a2b2d9-2650-743b-812f-e18e178a6d8b",
+                    "of": "s"
+                  }
+                ],
+                "op": "isPresent"
+              }
+            ],
+            "op": "not"
+          }
+        },
+        "key": "apiOperationsWithoutOperation",
+        "title": "還沒有寫實現哪個操作的 API",
+        "type": {
+          "fields": [
+            {
+              "id": "01a2b2f4-f544-7265-ad55-63dddbf5ea3d",
+              "key": "document",
+              "title": "文件的內部 ID",
+              "type": {
+                "type": "text"
+              }
+            },
+            {
+              "id": "01a2b2f4-f544-7266-b5cd-79f92a805266",
+              "key": "operationId",
+              "title": "operationId",
+              "type": {
+                "type": "text"
+              }
+            }
+          ],
+          "type": "list"
+        }
+      }
+    }
+  },
+  "id": "01a2b2f4-6953-71a5-9b7a-fb28dd32b187",
+  "notes": "出處：owner 2026-12-26 的原則（specdesk#347），由協調者定：匯入既有的文件不會卡住，缺的又看得見。級別寫在決策表 gradeOfProblem 的「作者還沒寫完」。",
+  "parent": "01a2b2d9-2632-7312-89c4-cea99bbda499",
+  "rank": "a6",
+  "statement": [
+    {
+      "text": "沒有寫實現哪個語意操作的"
+    },
+    {
+      "ref": "01a2b2d9-2632-7314-b8d6-830eb444bbbd"
+    },
+    {
+      "text": "照樣寫入，validate 列成未完成，不擋 merge。"
+    }
+  ]
+}

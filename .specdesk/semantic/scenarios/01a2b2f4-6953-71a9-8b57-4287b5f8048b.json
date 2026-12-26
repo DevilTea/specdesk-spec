@@ -1,0 +1,207 @@
+{
+  "demonstrates": [
+    "01a2b2f4-6953-71a8-aa9e-01dfd6e16069"
+  ],
+  "examples": {
+    "expects": [
+      {
+        "id": "01a2b2f4-f86d-7118-b91d-daabf2ecc2e5",
+        "source": {
+          "output": "01a2b2f4-f555-716c-a787-a104348e7dbd"
+        }
+      }
+    ],
+    "inputs": [
+      {
+        "id": "01a2b2f4-f86d-7117-98c7-a987f7fbd726",
+        "source": {
+          "noun": "01a2b2f4-6953-71a7-b0c2-003a44d3e892"
+        }
+      }
+    ],
+    "rows": [
+      {
+        "expect": {
+          "01a2b2f4-f86d-7118-b91d-daabf2ecc2e5": true
+        },
+        "id": "01a2b2f4-f86d-7119-ad38-a116a76be937",
+        "source": "requirement",
+        "title": "拿掉 GET /refunds",
+        "values": {
+          "01a2b2f4-f86d-7117-98c7-a987f7fbd726": "01a2b2f4-d02d-75bd-a796-e03cff15ecca"
+        }
+      },
+      {
+        "expect": {
+          "01a2b2f4-f86d-7118-b91d-daabf2ecc2e5": true
+        },
+        "id": "01a2b2f4-f86d-711a-8bab-7cd9d84360b4",
+        "source": "requirement",
+        "title": "POST /refunds 改成 POST /v2/refunds",
+        "values": {
+          "01a2b2f4-f86d-7117-98c7-a987f7fbd726": "01a2b2f4-d02d-75bf-8ee6-70ca8e0e409c"
+        }
+      },
+      {
+        "expect": {
+          "01a2b2f4-f86d-7118-b91d-daabf2ecc2e5": true
+        },
+        "id": "01a2b2f4-f86d-711b-8daa-948eb6f5f4be",
+        "source": "requirement",
+        "title": "createRefund 改成 requestRefund",
+        "values": {
+          "01a2b2f4-f86d-7117-98c7-a987f7fbd726": "01a2b2f4-d02d-75c0-ab1e-3e29eed40637"
+        }
+      },
+      {
+        "expect": {
+          "01a2b2f4-f86d-7118-b91d-daabf2ecc2e5": true
+        },
+        "id": "01a2b2f4-f86d-711c-88e1-457841a2f50e",
+        "source": "requirement",
+        "title": "退款多了必填的原因",
+        "values": {
+          "01a2b2f4-f86d-7117-98c7-a987f7fbd726": "01a2b2f4-d02d-75c1-b799-7a69f7fd0cbf"
+        }
+      },
+      {
+        "expect": {
+          "01a2b2f4-f86d-7118-b91d-daabf2ecc2e5": true
+        },
+        "id": "01a2b2f4-f86d-711d-9bff-cdacf6ba56de",
+        "source": "requirement",
+        "title": "金額的上限從 10,000 降到 5,000",
+        "values": {
+          "01a2b2f4-f86d-7117-98c7-a987f7fbd726": "01a2b2f4-d02d-75c3-b929-0b2aa6096b3b"
+        }
+      },
+      {
+        "expect": {
+          "01a2b2f4-f86d-7118-b91d-daabf2ecc2e5": true
+        },
+        "id": "01a2b2f4-f86d-711e-a5d4-b05f68084a1f",
+        "source": "requirement",
+        "title": "回應拿掉 status",
+        "values": {
+          "01a2b2f4-f86d-7117-98c7-a987f7fbd726": "01a2b2f4-d02d-75c5-b0df-374e9e78ab86"
+        }
+      },
+      {
+        "expect": {
+          "01a2b2f4-f86d-7118-b91d-daabf2ecc2e5": true
+        },
+        "id": "01a2b2f4-f86d-711f-b5ce-d9a3846169f2",
+        "source": "requirement",
+        "title": "status 變成可以沒有",
+        "values": {
+          "01a2b2f4-f86d-7117-98c7-a987f7fbd726": "01a2b2f4-d02d-75c6-ac26-9c56830641a0"
+        }
+      },
+      {
+        "expect": {
+          "01a2b2f4-f86d-7118-b91d-daabf2ecc2e5": true
+        },
+        "id": "01a2b2f4-f86d-7120-9454-578967c91175",
+        "source": "requirement",
+        "title": "拿掉 409",
+        "values": {
+          "01a2b2f4-f86d-7117-98c7-a987f7fbd726": "01a2b2f4-d02d-75c8-83a8-a2d51dfa024c"
+        }
+      },
+      {
+        "expect": {
+          "01a2b2f4-f86d-7118-b91d-daabf2ecc2e5": true
+        },
+        "id": "01a2b2f8-4805-72cd-8b44-59c52e559ed1",
+        "source": "requirement",
+        "title": "status 多了一個值 CANCELLED",
+        "values": {
+          "01a2b2f4-f86d-7117-98c7-a987f7fbd726": "01a2b2f7-3633-70d0-8c25-99b6308f49d6"
+        }
+      },
+      {
+        "expect": {
+          "01a2b2f4-f86d-7118-b91d-daabf2ecc2e5": true
+        },
+        "id": "01a2b2f8-4805-72ce-87e9-26d53da7a9b1",
+        "source": "requirement",
+        "title": "多回一個 202",
+        "values": {
+          "01a2b2f4-f86d-7117-98c7-a987f7fbd726": "01a2b2f7-3633-70d1-a6dd-661b3e812949"
+        }
+      },
+      {
+        "expect": {
+          "01a2b2f4-f86d-7118-b91d-daabf2ecc2e5": false
+        },
+        "id": "01a2b2f4-f86d-7121-bc11-9800e5b4d474",
+        "source": "requirement",
+        "title": "加上 GET /refunds",
+        "values": {
+          "01a2b2f4-f86d-7117-98c7-a987f7fbd726": "01a2b2f4-d02d-75be-be21-a17464a21586"
+        }
+      },
+      {
+        "expect": {
+          "01a2b2f4-f86d-7118-b91d-daabf2ecc2e5": false
+        },
+        "id": "01a2b2f4-f86d-7122-af55-fa4b4cae83f2",
+        "source": "requirement",
+        "title": "退款多了選填的備註",
+        "values": {
+          "01a2b2f4-f86d-7117-98c7-a987f7fbd726": "01a2b2f4-d02d-75c2-b4be-417c7b103d50"
+        }
+      },
+      {
+        "expect": {
+          "01a2b2f4-f86d-7118-b91d-daabf2ecc2e5": false
+        },
+        "id": "01a2b2f4-f86d-7123-b545-f7544828647d",
+        "source": "requirement",
+        "title": "金額的上限從 5,000 提高到 10,000",
+        "values": {
+          "01a2b2f4-f86d-7117-98c7-a987f7fbd726": "01a2b2f4-d02d-75c4-bfeb-aa47fce696e4"
+        }
+      },
+      {
+        "expect": {
+          "01a2b2f4-f86d-7118-b91d-daabf2ecc2e5": false
+        },
+        "id": "01a2b2f4-f86d-7124-9455-7362f3f5dc16",
+        "source": "requirement",
+        "title": "回應多了 requestedAt",
+        "values": {
+          "01a2b2f4-f86d-7117-98c7-a987f7fbd726": "01a2b2f4-d02d-75c7-95c3-5964dc3abe78"
+        }
+      }
+    ]
+  },
+  "given": [],
+  "id": "01a2b2f4-6953-71a9-8b57-4287b5f8048b",
+  "notes": "期望值出自協調者照 owner 2026-12-26 的原則定的表（specdesk#347）。",
+  "then": [
+    {
+      "text": [
+        {
+          "text": "是破壞性變更："
+        },
+        {
+          "value": "01a2b2f4-f86d-7118-b91d-daabf2ecc2e5"
+        }
+      ]
+    }
+  ],
+  "title": "哪些改變算破壞性",
+  "when": [
+    {
+      "text": [
+        {
+          "text": "比較兩個版本時看到一個改變："
+        },
+        {
+          "value": "01a2b2f4-f86d-7117-98c7-a987f7fbd726"
+        }
+      ]
+    }
+  ]
+}

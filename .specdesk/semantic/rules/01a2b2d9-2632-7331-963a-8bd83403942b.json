@@ -1,0 +1,109 @@
+{
+  "decisionTable": {
+    "hitPolicy": "unique",
+    "id": "01a2b2d9-488c-7503-a3a6-8021e04bb075",
+    "inputs": [
+      {
+        "id": "01a2b2d9-488d-7544-bdcd-e91768161f04",
+        "source": {
+          "noun": "01a2b2d9-2632-7330-9a83-eb38e41168bd"
+        }
+      }
+    ],
+    "key": "apiDocumentParts",
+    "outputs": [
+      {
+        "id": "01a2b2d9-488e-71c3-959f-0002ab0c9af4",
+        "key": "stored",
+        "title": "存在文件裡",
+        "type": {
+          "type": "boolean"
+        }
+      },
+      {
+        "id": "01a2b2d9-488e-71c4-a32c-928ebbda302f",
+        "key": "source",
+        "title": "從哪裡來",
+        "type": {
+          "type": "enum",
+          "values": [
+            {
+              "id": "01a2b2d9-488e-71c5-a566-741950c6401a",
+              "title": "手寫",
+              "value": "handWritten"
+            },
+            {
+              "id": "01a2b2d9-488e-71c6-b69b-c6f82700278f",
+              "title": "由名詞產生",
+              "value": "noun"
+            },
+            {
+              "id": "01a2b2d9-488e-71c7-895f-edbbc3f1ac28",
+              "title": "由範例資料展開",
+              "value": "fixture"
+            }
+          ]
+        }
+      }
+    ],
+    "rules": [
+      {
+        "id": "01a2b2d9-488e-71c8-a797-04e366bab852",
+        "key": "written",
+        "then": {
+          "01a2b2d9-488e-71c3-959f-0002ab0c9af4": true,
+          "01a2b2d9-488e-71c4-a32c-928ebbda302f": "01a2b2d9-488e-71c5-a566-741950c6401a"
+        },
+        "when": {
+          "01a2b2d9-488d-7544-bdcd-e91768161f04": [
+            "01a2b2d9-273c-7733-a28d-9dfa2c4e9aab",
+            "01a2b2d9-273c-7734-90b4-5206ce2ba94b",
+            "01a2b2d9-273c-7735-9569-2a13d9aebd30"
+          ]
+        }
+      },
+      {
+        "id": "01a2b2d9-488e-71c9-87cd-3a4ce5319506",
+        "key": "schema",
+        "then": {
+          "01a2b2d9-488e-71c3-959f-0002ab0c9af4": false,
+          "01a2b2d9-488e-71c4-a32c-928ebbda302f": "01a2b2d9-488e-71c6-b69b-c6f82700278f"
+        },
+        "when": {
+          "01a2b2d9-488d-7544-bdcd-e91768161f04": "01a2b2d9-273c-7736-a3ed-f8ccc150db63"
+        },
+        "why": [
+          {
+            "text": "名詞是資料形狀的唯一來源（D313）。"
+          }
+        ]
+      },
+      {
+        "id": "01a2b2d9-488e-71ca-8010-f4458b782ce0",
+        "key": "example",
+        "then": {
+          "01a2b2d9-488e-71c3-959f-0002ab0c9af4": false,
+          "01a2b2d9-488e-71c4-a32c-928ebbda302f": "01a2b2d9-488e-71c7-895f-edbbc3f1ac28"
+        },
+        "when": {
+          "01a2b2d9-488d-7544-bdcd-e91768161f04": "01a2b2d9-273c-7737-ac1f-727a82b02ba5"
+        },
+        "why": [
+          {
+            "text": "同一份資料不用寫兩次（D91）。"
+          }
+        ]
+      }
+    ],
+    "title": "文件的每一部分從哪裡來"
+  },
+  "id": "01a2b2d9-2632-7331-963a-8bd83403942b",
+  "notes": "出處：16 §1「和名詞的分工」〔共識：D313、D317〕、「產生的部分不存檔」〔共識：D333〕；範例〔共識：D91〕。名詞那一側見 Rule 01a28428-8e7f-768b-a3ee-c1db28608647。",
+  "parent": "01a2b2d9-2632-7313-a243-d8a00f162143",
+  "rank": "a0",
+  "statement": [
+    {
+      "text": "領域資料的 component schema 由名詞產生，不手改，也不存進文件；文件只存引用哪個名詞和 API 自己的設定。路徑、參數、狀態碼、序列化這些 HTTP 介面的細節手寫，以文件為準。輸出時才把兩邊組合起來。"
+    }
+  ]
+}

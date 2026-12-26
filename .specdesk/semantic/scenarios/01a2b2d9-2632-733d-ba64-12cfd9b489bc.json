@@ -1,0 +1,48 @@
+{
+  "demonstrates": [
+    "01a2b2d9-2632-731d-ac68-91c222dfe258"
+  ],
+  "given": [
+    {
+      "text": [
+        {
+          "text": "「前台 API」目前的 revision 是 r5"
+        }
+      ]
+    }
+  ],
+  "id": "01a2b2d9-2632-733d-ba64-12cfd9b489bc",
+  "then": [
+    {
+      "text": [
+        {
+          "text": "兩次都寫入成功"
+        }
+      ]
+    },
+    {
+      "text": [
+        {
+          "text": "沒有別的寫法：Workspace 的檔案不開放給人或產品直接寫"
+        }
+      ]
+    }
+  ],
+  "title": "用 JSON Patch 或整份取代寫入",
+  "when": [
+    {
+      "text": [
+        {
+          "text": "Agent 送出一份 JSON Patch 加上一個 operation，帶 expectedRevision r5"
+        }
+      ]
+    },
+    {
+      "text": [
+        {
+          "text": "Agent 讀到新的 revision r6 之後，把既有服務的 OpenAPI 整份取代進來，帶 expectedRevision r6"
+        }
+      ]
+    }
+  ]
+}

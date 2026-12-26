@@ -1,0 +1,136 @@
+{
+  "demonstrates": [
+    "01a2b2d9-2632-7337-beb2-8c5d2a406589"
+  ],
+  "examples": {
+    "expects": [
+      {
+        "id": "01a2b2d9-a735-70fe-9e76-a662d96109e4",
+        "source": {
+          "formula": "01a2b2d9-4877-769c-8fd7-1b33273bf71e"
+        }
+      }
+    ],
+    "inputs": [
+      {
+        "id": "01a2b2d9-a735-70fc-876d-2b9d0dc4e019",
+        "source": {
+          "noun": "01a2b2d9-2632-7335-b2c2-bf82c929c191"
+        }
+      },
+      {
+        "id": "01a2b2d9-a735-70fd-a2d5-83d9adb92050",
+        "source": {
+          "noun": "01a2b2d9-2632-7336-ad49-abc1b4a9a787"
+        }
+      }
+    ],
+    "rows": [
+      {
+        "expect": {
+          "01a2b2d9-a735-70fe-9e76-a662d96109e4": [
+            {
+              "01a2b2d9-4879-702a-8f05-701e03a792eb": "createRefund",
+              "01a2b2d9-4879-702b-9293-0374580b8e0d": "01a2b2da-4366-7716-be3d-894ff4dd4af9",
+              "01a2b2d9-4879-702e-92e1-11ea3b85145a": "{ \"status\": \"PENDING\" }"
+            },
+            {
+              "01a2b2d9-4879-702a-8f05-701e03a792eb": "createRefund",
+              "01a2b2d9-4879-702b-9293-0374580b8e0d": "01a2b2da-4366-7717-a585-1792149da588",
+              "01a2b2d9-4879-702e-92e1-11ea3b85145a": "{ \"status\": \"PENDING\" }"
+            }
+          ]
+        },
+        "id": "01a2b2d9-a735-70ff-9663-bbf918453649",
+        "source": "derived",
+        "title": "request 和 response 引用同一份資料",
+        "values": {
+          "01a2b2d9-a735-70fc-876d-2b9d0dc4e019": [
+            {
+              "01a2b2d9-273d-76b2-a657-2f62b3da2816": "退款中",
+              "01a2b2d9-273d-76b3-923e-b686ad1453fc": "{ \"status\": \"PENDING\" }"
+            },
+            {
+              "01a2b2d9-273d-76b2-a657-2f62b3da2816": "太晚",
+              "01a2b2d9-273d-76b3-923e-b686ad1453fc": "{ \"code\": \"REFUND_TOO_LATE\" }"
+            }
+          ],
+          "01a2b2d9-a735-70fd-a2d5-83d9adb92050": [
+            {
+              "01a2b2d9-273d-76b4-b140-a05d93fb1b5b": "createRefund",
+              "01a2b2d9-273d-76b5-81e9-7c1a8d6a2225": "01a2b2da-4366-7716-be3d-894ff4dd4af9",
+              "01a2b2d9-273d-76b8-ad06-0217399f0f4c": "退款中"
+            },
+            {
+              "01a2b2d9-273d-76b4-b140-a05d93fb1b5b": "createRefund",
+              "01a2b2d9-273d-76b5-81e9-7c1a8d6a2225": "01a2b2da-4366-7717-a585-1792149da588",
+              "01a2b2d9-273d-76b8-ad06-0217399f0f4c": "退款中"
+            }
+          ]
+        }
+      },
+      {
+        "expect": {
+          "01a2b2d9-a735-70fe-9e76-a662d96109e4": []
+        },
+        "id": "01a2b2d9-a735-7100-9964-294cc42927f5",
+        "source": "derived",
+        "title": "沒有引用範例資料",
+        "values": {
+          "01a2b2d9-a735-70fc-876d-2b9d0dc4e019": [
+            {
+              "01a2b2d9-273d-76b2-a657-2f62b3da2816": "退款中",
+              "01a2b2d9-273d-76b3-923e-b686ad1453fc": "{ \"status\": \"PENDING\" }"
+            },
+            {
+              "01a2b2d9-273d-76b2-a657-2f62b3da2816": "太晚",
+              "01a2b2d9-273d-76b3-923e-b686ad1453fc": "{ \"code\": \"REFUND_TOO_LATE\" }"
+            }
+          ],
+          "01a2b2d9-a735-70fd-a2d5-83d9adb92050": []
+        }
+      }
+    ]
+  },
+  "given": [
+    {
+      "text": [
+        {
+          "text": "範例資料是 "
+        },
+        {
+          "value": "01a2b2d9-a735-70fc-876d-2b9d0dc4e019"
+        }
+      ]
+    }
+  ],
+  "id": "01a2b2d9-2632-7349-9fa7-8a6560ee62da",
+  "then": [
+    {
+      "text": [
+        {
+          "text": "文件的 examples 是 "
+        },
+        {
+          "value": "01a2b2d9-a735-70fe-9e76-a662d96109e4"
+        }
+      ]
+    }
+  ],
+  "title": "範例展開成 examples",
+  "when": [
+    {
+      "text": [
+        {
+          "text": "API operation 的範例引用 "
+        },
+        {
+          "value": "01a2b2d9-a735-70fd-a2d5-83d9adb92050"
+        },
+        {
+          "text": "，產品取得文件"
+        }
+      ]
+    }
+  ]
+}

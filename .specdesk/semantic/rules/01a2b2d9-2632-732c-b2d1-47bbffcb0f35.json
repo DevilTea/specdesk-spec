@@ -1,0 +1,59 @@
+{
+  "expression": {
+    "formulas": {
+      "01a2b2d9-4877-769a-9de2-6b88d8c6242d": {
+        "expression": {
+          "as": "s",
+          "list": "01a2b2d9-2632-7316-880f-849586141d3d",
+          "op": "collect",
+          "where": {
+            "args": [
+              {
+                "args": [
+                  {
+                    "field": "01a2b2d9-2650-743b-812f-e18e178a6d8b",
+                    "of": "s"
+                  }
+                ],
+                "op": "isPresent"
+              },
+              {
+                "args": [
+                  {
+                    "field": "01a2b2d9-2650-743b-812f-e18e178a6d8b",
+                    "of": "s"
+                  },
+                  {
+                    "noun": "01a2b2d9-2632-732b-b624-526fab6b37dc"
+                  }
+                ],
+                "op": "eq"
+              }
+            ],
+            "op": "all"
+          }
+        },
+        "key": "implementingApiOperations",
+        "title": "實現這個操作的 API",
+        "type": {
+          "noun": "01a2b2d9-2632-7316-880f-849586141d3d"
+        }
+      }
+    }
+  },
+  "id": "01a2b2d9-2632-732c-b2d1-47bbffcb0f35",
+  "notes": "出處：16 §1〔共識：D463〕（invokes 拿掉）；不假設每個 UI 動作都對應一個 HTTP API〔推得：D463〕。轉場和動作指到語意操作見 Rule 01a28667-ae25-7548-b8c8-b9b8efb3489d。",
+  "parent": "01a2b2d9-2632-7312-89c4-cea99bbda499",
+  "rank": "a4",
+  "statement": [
+    {
+      "text": "畫面呼叫哪個 API 不另外寫，由轉場或動作呼叫的語意操作，推出實現它的"
+    },
+    {
+      "ref": "01a2b2d9-2632-7314-b8d6-830eb444bbbd"
+    },
+    {
+      "text": "。操作沒有 API 實現時就沒有，不算錯。"
+    }
+  ]
+}

@@ -1,0 +1,111 @@
+{
+  "demonstrates": [
+    "01a2b2d9-2632-7327-a21c-cde85d66503f"
+  ],
+  "examples": {
+    "expects": [
+      {
+        "id": "01a2b2d9-a734-7524-84cc-a6525d21fd03",
+        "source": {
+          "output": "01a2b253-c44d-7774-8b17-ae5dada083eb"
+        }
+      }
+    ],
+    "inputs": [
+      {
+        "id": "01a2b2d9-a734-7523-bbce-f7e7130fc885",
+        "source": {
+          "noun": "01a2b253-86ba-7341-83a1-2e9b84a0b7e0"
+        }
+      }
+    ],
+    "rows": [
+      {
+        "expect": {
+          "01a2b2d9-a734-7524-84cc-a6525d21fd03": "01a2b253-c44e-743a-a054-9f9914b3af12"
+        },
+        "id": "01a2b2d9-a734-7525-bea0-6128362cbe45",
+        "source": "requirement",
+        "title": "用 key 寫，沒有這個操作",
+        "values": {
+          "01a2b2d9-a734-7523-bbce-f7e7130fc885": "01a2b253-8dac-7386-b0ab-4f45fae22145"
+        }
+      },
+      {
+        "expect": {
+          "01a2b2d9-a734-7524-84cc-a6525d21fd03": "01a2b253-c44e-743b-916e-0bee31300ca1"
+        },
+        "id": "01a2b2d9-a734-7526-ac12-b39458236273",
+        "source": "requirement",
+        "title": "用 ID 寫，目標不存在",
+        "values": {
+          "01a2b2d9-a734-7523-bbce-f7e7130fc885": "01a2b253-8dac-7387-a1c9-e73269df50aa"
+        }
+      },
+      {
+        "expect": {
+          "01a2b2d9-a734-7524-84cc-a6525d21fd03": "01a2b253-c44e-743b-916e-0bee31300ca1"
+        },
+        "id": "01a2b2d9-a734-7527-b7cc-1a4f6528d2bb",
+        "source": "requirement",
+        "title": "用 ID 指到一個名詞",
+        "values": {
+          "01a2b2d9-a734-7523-bbce-f7e7130fc885": "01a2b253-8dac-7388-8717-e9a1dd3336f9"
+        }
+      },
+      {
+        "expect": {
+          "01a2b2d9-a734-7524-84cc-a6525d21fd03": "01a2b253-c44e-743c-9a49-1121330cf6a5"
+        },
+        "id": "01a2b2d9-a734-7528-aaa5-286e3ca3d42f",
+        "source": "requirement",
+        "title": "操作已軟刪除",
+        "values": {
+          "01a2b2d9-a734-7523-bbce-f7e7130fc885": "01a2b253-8dac-738a-8231-f9430aa6b114"
+        }
+      },
+      {
+        "expect": {
+          "01a2b2d9-a734-7524-84cc-a6525d21fd03": "01a2b253-c44e-743d-af11-c560fa26e700"
+        },
+        "id": "01a2b2d9-a734-7529-8800-a8ed6d43bb99",
+        "source": "requirement",
+        "title": "操作存在",
+        "values": {
+          "01a2b2d9-a734-7523-bbce-f7e7130fc885": "01a2b253-8dac-7385-912f-732b17380c41"
+        }
+      }
+    ]
+  },
+  "given": [],
+  "id": "01a2b2d9-2632-7341-a9f4-2eaae586ec3d",
+  "notes": "期望值出自 21 §4（D110、D472）。",
+  "then": [
+    {
+      "text": [
+        {
+          "text": "結果："
+        },
+        {
+          "value": "01a2b2d9-a734-7524-84cc-a6525d21fd03"
+        }
+      ]
+    }
+  ],
+  "title": "operation 指錯時",
+  "when": [
+    {
+      "text": [
+        {
+          "text": "Agent 在一個 API operation 寫 operation，目標的情形："
+        },
+        {
+          "value": "01a2b2d9-a734-7523-bbce-f7e7130fc885"
+        },
+        {
+          "text": "，再執行 validate"
+        }
+      ]
+    }
+  ]
+}

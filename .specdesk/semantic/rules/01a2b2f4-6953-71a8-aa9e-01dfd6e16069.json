@@ -1,0 +1,124 @@
+{
+  "decisionTable": {
+    "hitPolicy": "unique",
+    "id": "01a2b2f4-f554-7757-a803-53af9ec36390",
+    "inputs": [
+      {
+        "id": "01a2b2f4-f555-716b-aabb-2233eb602060",
+        "source": {
+          "noun": "01a2b2f4-6953-71a7-b0c2-003a44d3e892"
+        }
+      }
+    ],
+    "key": "breakingApiChange",
+    "outputs": [
+      {
+        "id": "01a2b2f4-f555-716c-a787-a104348e7dbd",
+        "key": "breaking",
+        "title": "破壞性變更",
+        "type": {
+          "type": "boolean"
+        }
+      }
+    ],
+    "rules": [
+      {
+        "id": "01a2b2f4-f555-716d-b3b5-9c6fb63237a4",
+        "key": "callFails",
+        "then": {
+          "01a2b2f4-f555-716c-a787-a104348e7dbd": true
+        },
+        "when": {
+          "01a2b2f4-f555-716b-aabb-2233eb602060": [
+            "01a2b2f4-d02d-75bd-a796-e03cff15ecca",
+            "01a2b2f4-d02d-75bf-8ee6-70ca8e0e409c",
+            "01a2b2f4-d02d-75c1-b799-7a69f7fd0cbf",
+            "01a2b2f4-d02d-75c3-b929-0b2aa6096b3b"
+          ]
+        },
+        "why": [
+          {
+            "text": "原本的呼叫會失敗。"
+          }
+        ]
+      },
+      {
+        "id": "01a2b2f4-f555-716e-bbaa-ad09f0ece736",
+        "key": "readFails",
+        "then": {
+          "01a2b2f4-f555-716c-a787-a104348e7dbd": true
+        },
+        "when": {
+          "01a2b2f4-f555-716b-aabb-2233eb602060": [
+            "01a2b2f4-d02d-75c5-b0df-374e9e78ab86",
+            "01a2b2f4-d02d-75c6-ac26-9c56830641a0",
+            "01a2b2f4-d02d-75c8-83a8-a2d51dfa024c"
+          ]
+        },
+        "why": [
+          {
+            "text": "程式讀不到原本一定有的東西。"
+          }
+        ]
+      },
+      {
+        "id": "01a2b2f7-f5a4-7264-aa1d-f9e6a8a37996",
+        "key": "unknownOutput",
+        "then": {
+          "01a2b2f4-f555-716c-a787-a104348e7dbd": true
+        },
+        "when": {
+          "01a2b2f4-f555-716b-aabb-2233eb602060": [
+            "01a2b2f7-3633-70d0-8c25-99b6308f49d6",
+            "01a2b2f7-3633-70d1-a6dd-661b3e812949"
+          ]
+        },
+        "why": [
+          {
+            "text": "嚴格檢查的程式遇到沒看過的值或 status 會失敗。"
+          }
+        ]
+      },
+      {
+        "id": "01a2b2f4-f555-716f-ab66-2f25f4c1edbe",
+        "key": "nameChanges",
+        "then": {
+          "01a2b2f4-f555-716c-a787-a104348e7dbd": true
+        },
+        "when": {
+          "01a2b2f4-f555-716b-aabb-2233eb602060": "01a2b2f4-d02d-75c0-ab1e-3e29eed40637"
+        },
+        "why": [
+          {
+            "text": "產生的程式碼用它當名稱，重新產生之後原本的呼叫會斷。"
+          }
+        ]
+      },
+      {
+        "id": "01a2b2f4-f555-7170-9626-db482deccd4b",
+        "key": "compatible",
+        "then": {
+          "01a2b2f4-f555-716c-a787-a104348e7dbd": false
+        },
+        "when": {
+          "01a2b2f4-f555-716b-aabb-2233eb602060": [
+            "01a2b2f4-d02d-75be-be21-a17464a21586",
+            "01a2b2f4-d02d-75c2-b4be-417c7b103d50",
+            "01a2b2f4-d02d-75c4-bfeb-aa47fce696e4",
+            "01a2b2f4-d02d-75c7-95c3-5964dc3abe78"
+          ]
+        }
+      }
+    ],
+    "title": "哪些改變算破壞性"
+  },
+  "id": "01a2b2f4-6953-71a8-aa9e-01dfd6e16069",
+  "notes": "出處：16 §2.1 的「分類出破壞性變更」〔共識：D165〕；哪些算是 owner 2026-12-26 的原則（specdesk#347），由協調者定。照「用舊文件產生的程式還能不能用」判斷。〔缺口 #347-40｜由例子直接給〕補好後：是哪一種改變，從兩個版本的文件算出來。",
+  "parent": "01a2b2d9-2632-7313-a243-d8a00f162143",
+  "rank": "a7",
+  "statement": [
+    {
+      "text": "照舊文件產生的程式不能照樣用的改變，是破壞性變更。"
+    }
+  ]
+}

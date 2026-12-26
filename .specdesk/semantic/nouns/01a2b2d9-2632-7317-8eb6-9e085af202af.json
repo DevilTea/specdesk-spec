@@ -1,0 +1,76 @@
+{
+  "definition": [
+    {
+      "text": "呼叫端這次寫入的那一份文件，和套用之後的檢查結果。可能不合規則。"
+    }
+  ],
+  "id": "01a2b2d9-2632-7317-8eb6-9e085af202af",
+  "key": "writtenApiDocument",
+  "notes": "出處：16 §2（D79）。合不合 OpenAPI 的格式由函式庫判斷，這裡只記結果。〔缺口 #347-40｜由例子直接給〕補好後：patchApplies、validOpenApi、refsStayInside、refsResolve 改成從文件的內容算。",
+  "title": "寫入的 API 契約文件",
+  "type": {
+    "fields": [
+      {
+        "id": "01a2b2d9-2650-743c-a5c2-f1821807516a",
+        "key": "id",
+        "title": "內部 ID",
+        "type": {
+          "type": "text"
+        }
+      },
+      {
+        "id": "01a2b2d9-2650-743d-bdcc-6dbdea339c37",
+        "key": "method",
+        "title": "寫法",
+        "type": {
+          "type": "enum",
+          "values": [
+            {
+              "id": "01a2b2d9-2650-743e-af3e-b0ef7b57f8af",
+              "title": "JSON Patch",
+              "value": "patch"
+            },
+            {
+              "id": "01a2b2d9-2650-743f-bbdb-c9038a489ef9",
+              "title": "整份取代",
+              "value": "replace"
+            }
+          ]
+        }
+      },
+      {
+        "id": "01a2b2d9-2650-7440-85d5-2f1ae7cffa07",
+        "key": "patchApplies",
+        "title": "JSON Patch 的每一步都套用得上；整份取代時是 true",
+        "type": {
+          "type": "boolean"
+        }
+      },
+      {
+        "id": "01a2b2d9-2650-7441-89bd-70bb5eba2e54",
+        "key": "validOpenApi",
+        "title": "套用之後合乎 OpenAPI 的格式",
+        "type": {
+          "type": "boolean"
+        }
+      },
+      {
+        "id": "01a2b2f4-6ec8-7544-9fe2-31ef686766e0",
+        "key": "refsStayInside",
+        "title": "套用之後每個 $ref 都指到這份文件裡面",
+        "type": {
+          "type": "boolean"
+        }
+      },
+      {
+        "id": "01a2b2d9-2650-7442-afe4-dd8ba1705c36",
+        "key": "refsResolve",
+        "title": "套用之後每個 $ref 都解析得到",
+        "type": {
+          "type": "boolean"
+        }
+      }
+    ],
+    "type": "record"
+  }
+}

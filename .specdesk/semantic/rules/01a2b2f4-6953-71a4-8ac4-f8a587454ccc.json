@@ -1,0 +1,108 @@
+{
+  "anchors": [
+    {
+      "kind": "condition",
+      "operationId": "01a2b2d9-2632-7319-bab3-475e13d9baae",
+      "outcome": "01a2b2f4-6ec9-760b-96c7-55aad574574f",
+      "predicate": "01a2b2f4-f542-74b9-93ca-baac3ad2a156"
+    }
+  ],
+  "expression": {
+    "predicates": {
+      "01a2b2f4-f542-74b9-93ca-baac3ad2a156": {
+        "key": "writeKeepsOperationIds",
+        "predicate": {
+          "args": [
+            {
+              "as": "s",
+              "holds": {
+                "args": [
+                  {
+                    "args": [
+                      {
+                        "field": "01a2b2d9-2650-7438-a320-329485cdca86",
+                        "of": "s"
+                      },
+                      {
+                        "follow": [
+                          "01a2b2d9-2650-743c-a5c2-f1821807516a"
+                        ],
+                        "noun": "01a2b2d9-2632-7317-8eb6-9e085af202af"
+                      }
+                    ],
+                    "op": "eq"
+                  },
+                  {
+                    "as": "w",
+                    "holds": {
+                      "args": [
+                        {
+                          "args": [
+                            {
+                              "field": "01a2b2d9-2651-771e-bd3f-74e9887cf116",
+                              "of": "w"
+                            },
+                            {
+                              "field": "01a2b2d9-2650-7439-bb3f-69ef562525e1",
+                              "of": "s"
+                            }
+                          ],
+                          "op": "eq"
+                        },
+                        {
+                          "args": [
+                            {
+                              "field": "01a2b2d9-2651-771f-8dc3-5573e6c66f6b",
+                              "of": "w"
+                            }
+                          ],
+                          "op": "isPresent"
+                        },
+                        {
+                          "args": [
+                            {
+                              "field": "01a2b2d9-2651-771f-8dc3-5573e6c66f6b",
+                              "of": "w"
+                            },
+                            {
+                              "field": "01a2b2d9-2650-743a-a0e0-604702638744",
+                              "of": "s"
+                            }
+                          ],
+                          "op": "neq"
+                        }
+                      ],
+                      "op": "all"
+                    },
+                    "list": "01a2b2d9-2632-7318-885e-d65b68b651d3",
+                    "op": "exists"
+                  }
+                ],
+                "op": "all"
+              },
+              "list": "01a2b2d9-2632-7316-880f-849586141d3d",
+              "op": "exists"
+            }
+          ],
+          "op": "not"
+        },
+        "title": "沒有用一般的寫入改 operationId"
+      }
+    }
+  },
+  "id": "01a2b2f4-6953-71a4-8ac4-f8a587454ccc",
+  "notes": "出處：20 §3〔共識：D57〕（只能透過原子的改名操作改）；一般的寫入怎麼處理是 owner 2026-12-26 的原則（specdesk#347），由協調者定。方法和路徑也不同時，當成拿掉一個、加上一個。訊息的內容沒有檢查。",
+  "parent": "01a2b2d9-2632-7311-9c68-e02f4abc110a",
+  "rank": "a9",
+  "statement": [
+    {
+      "text": "同一個 HTTP 方法和路徑原本就有"
+    },
+    {
+      "ref": "01a2b2d9-2632-7314-b8d6-830eb444bbbd"
+    },
+    {
+      "text": "時，一般的寫入不能換掉它的 operationId：寫入拒絕，訊息請呼叫端改用改名操作。"
+    }
+  ]
+}

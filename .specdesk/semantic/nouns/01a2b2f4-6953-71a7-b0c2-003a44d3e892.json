@@ -1,0 +1,86 @@
+{
+  "definition": [
+    {
+      "text": "比較同一份 OpenAPI 文件的兩個版本時看到的一個改變。"
+    }
+  ],
+  "id": "01a2b2f4-6953-71a7-b0c2-003a44d3e892",
+  "key": "apiChange",
+  "notes": "出處：owner 2026-12-26 的原則（specdesk#347），由協調者定。",
+  "title": "API 契約的一個改變",
+  "type": {
+    "type": "enum",
+    "values": [
+      {
+        "id": "01a2b2f4-d02d-75bd-a796-e03cff15ecca",
+        "title": "拿掉一個 API operation",
+        "value": "operationRemoved"
+      },
+      {
+        "id": "01a2b2f4-d02d-75be-be21-a17464a21586",
+        "title": "加一個 API operation",
+        "value": "operationAdded"
+      },
+      {
+        "id": "01a2b2f4-d02d-75bf-8ee6-70ca8e0e409c",
+        "title": "改 HTTP 方法或路徑",
+        "value": "addressChanged"
+      },
+      {
+        "id": "01a2b2f4-d02d-75c0-ab1e-3e29eed40637",
+        "title": "改 operationId",
+        "value": "operationIdChanged"
+      },
+      {
+        "id": "01a2b2f4-d02d-75c1-b799-7a69f7fd0cbf",
+        "title": "request 多了必填的欄位或參數",
+        "value": "requiredInputAdded"
+      },
+      {
+        "id": "01a2b2f4-d02d-75c2-b4be-417c7b103d50",
+        "title": "request 多了選填的欄位或參數",
+        "value": "optionalInputAdded"
+      },
+      {
+        "id": "01a2b2f4-d02d-75c3-b929-0b2aa6096b3b",
+        "title": "request 能收的值變少",
+        "value": "inputNarrowed"
+      },
+      {
+        "id": "01a2b2f4-d02d-75c4-bfeb-aa47fce696e4",
+        "title": "request 能收的值變多",
+        "value": "inputWidened"
+      },
+      {
+        "id": "01a2b2f4-d02d-75c5-b0df-374e9e78ab86",
+        "title": "response 拿掉一個欄位",
+        "value": "outputRemoved"
+      },
+      {
+        "id": "01a2b2f4-d02d-75c6-ac26-9c56830641a0",
+        "title": "response 一定有的欄位變成可以沒有",
+        "value": "outputMayBeAbsent"
+      },
+      {
+        "id": "01a2b2f4-d02d-75c7-95c3-5964dc3abe78",
+        "title": "response 多了一個欄位",
+        "value": "outputAdded"
+      },
+      {
+        "id": "01a2b2f4-d02d-75c8-83a8-a2d51dfa024c",
+        "title": "拿掉一個 status",
+        "value": "statusRemoved"
+      },
+      {
+        "id": "01a2b2f7-3633-70d0-8c25-99b6308f49d6",
+        "title": "response 可能的值變多",
+        "value": "outputWidened"
+      },
+      {
+        "id": "01a2b2f7-3633-70d1-a6dd-661b3e812949",
+        "title": "多一個 status",
+        "value": "statusAdded"
+      }
+    ]
+  }
+}

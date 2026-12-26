@@ -1,0 +1,78 @@
+{
+  "anchors": [
+    {
+      "kind": "condition",
+      "operationId": "01a2b2d9-2632-7319-bab3-475e13d9baae",
+      "outcome": "01a2b2d9-2651-7721-9eca-1145ee10aa43",
+      "predicate": "01a2b2f4-f542-74bb-8727-245bca93be5f"
+    }
+  ],
+  "expression": {
+    "predicates": {
+      "01a2b2f4-f542-74bb-8727-245bca93be5f": {
+        "key": "eachOutcomeIsMappedOnce",
+        "predicate": {
+          "as": "w",
+          "holds": {
+            "as": "r",
+            "holds": {
+              "args": [
+                {
+                  "as": "q",
+                  "list": {
+                    "field": "01a2b2f4-6ec9-7608-8fba-dfa92e864b23",
+                    "of": "w"
+                  },
+                  "op": "count",
+                  "where": {
+                    "args": [
+                      {
+                        "field": "01a2b2f4-6ec9-7609-9041-0d8cbc8cd00d",
+                        "of": "q"
+                      },
+                      {
+                        "field": "01a2b2f4-6ec9-7609-9041-0d8cbc8cd00d",
+                        "of": "r"
+                      }
+                    ],
+                    "op": "eq"
+                  }
+                },
+                {
+                  "literal": {
+                    "type": "integer",
+                    "value": "1"
+                  }
+                }
+              ],
+              "op": "eq"
+            },
+            "list": {
+              "field": "01a2b2f4-6ec9-7608-8fba-dfa92e864b23",
+              "of": "w"
+            },
+            "op": "forall"
+          },
+          "list": "01a2b2d9-2632-7318-885e-d65b68b651d3",
+          "op": "forall"
+        },
+        "title": "沒有結果寫了兩次"
+      }
+    }
+  },
+  "id": "01a2b2f4-6953-71a6-a6d9-989716415660",
+  "notes": "出處：owner 2026-12-26 的原則（specdesk#347），由協調者定：語意操作是權威，對外看得出差別的就是不同的結果；要回不同的 status，就把操作的結果分開。同一個資源裡的重複是無法存放〔共識：D472〕。",
+  "parent": "01a2b2d9-2632-7312-89c4-cea99bbda499",
+  "rank": "a7",
+  "statement": [
+    {
+      "text": "操作的一個結果只對到一個回應；同一個"
+    },
+    {
+      "ref": "01a2b2d9-2632-7314-b8d6-830eb444bbbd"
+    },
+    {
+      "text": "把同一個結果寫了兩次時，寫入拒絕。不同的結果可以對到同一個 status。"
+    }
+  ]
+}

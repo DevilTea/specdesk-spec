@@ -1,0 +1,100 @@
+{
+  "anchors": [
+    {
+      "kind": "condition",
+      "operationId": "01a2b2d9-2632-7319-bab3-475e13d9baae",
+      "outcome": "01a2b2d9-2651-7721-9eca-1145ee10aa43",
+      "predicate": "01a2b2d9-4877-7691-9bd6-3086ac20daac"
+    }
+  ],
+  "expression": {
+    "predicates": {
+      "01a2b2d9-4877-7691-9bd6-3086ac20daac": {
+        "key": "apiDocumentIsStorable",
+        "predicate": {
+          "args": [
+            {
+              "args": [
+                {
+                  "follow": [
+                    "01a2b2d9-2650-7440-85d5-2f1ae7cffa07"
+                  ],
+                  "noun": "01a2b2d9-2632-7317-8eb6-9e085af202af"
+                },
+                {
+                  "literal": {
+                    "type": "boolean",
+                    "value": true
+                  }
+                }
+              ],
+              "op": "eq"
+            },
+            {
+              "args": [
+                {
+                  "follow": [
+                    "01a2b2d9-2650-7441-89bd-70bb5eba2e54"
+                  ],
+                  "noun": "01a2b2d9-2632-7317-8eb6-9e085af202af"
+                },
+                {
+                  "literal": {
+                    "type": "boolean",
+                    "value": true
+                  }
+                }
+              ],
+              "op": "eq"
+            },
+            {
+              "args": [
+                {
+                  "follow": [
+                    "01a2b2f4-6ec8-7544-9fe2-31ef686766e0"
+                  ],
+                  "noun": "01a2b2d9-2632-7317-8eb6-9e085af202af"
+                },
+                {
+                  "literal": {
+                    "type": "boolean",
+                    "value": true
+                  }
+                }
+              ],
+              "op": "eq"
+            },
+            {
+              "args": [
+                {
+                  "follow": [
+                    "01a2b2d9-2650-7442-afe4-dd8ba1705c36"
+                  ],
+                  "noun": "01a2b2d9-2632-7317-8eb6-9e085af202af"
+                },
+                {
+                  "literal": {
+                    "type": "boolean",
+                    "value": true
+                  }
+                }
+              ],
+              "op": "eq"
+            }
+          ],
+          "op": "all"
+        },
+        "title": "文件存得進去"
+      }
+    }
+  },
+  "id": "01a2b2d9-2632-731e-bd88-b684920aa49f",
+  "notes": "出處：16 §2「只透過 MCP 寫入」〔共識：D79〕：整批原子套用，寫入時驗證，包括解析 $ref。形狀不對和引用同一個資源裡不存在的元素是無法存放〔共識：D472〕。$ref 不能指到文件以外：每一份文件自己就是完整的（owner 2026-12-26 的原則（specdesk#347），由協調者定）。〔缺口 #347-40｜由例子直接給〕補好後：Predicate 直接看 JSON Patch 的步驟、文件的格式和每個 $ref 的目標，不讀四個布林值。",
+  "parent": "01a2b2d9-2632-7311-9c68-e02f4abc110a",
+  "rank": "a4",
+  "statement": [
+    {
+      "text": "寫入時檢查套用之後的整份文件：JSON Patch 有一步套用不上、文件不合 OpenAPI 的格式，有 $ref 解析不到，或指到這份文件以外（別的 API 契約文件或外面的網址）時，整批拒絕，什麼都不寫。"
+    }
+  ]
+}
