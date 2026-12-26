@@ -1,0 +1,111 @@
+{
+  "demonstrates": [
+    "01a2b407-90d0-7550-bc9f-59eca3658a6a"
+  ],
+  "examples": {
+    "expects": [
+      {
+        "id": "01a2b408-9f6e-7486-88ba-87d0798a9ce1",
+        "source": {
+          "predicate": "01a2b408-954e-75ce-a2d2-5af68baccd3c"
+        }
+      }
+    ],
+    "inputs": [
+      {
+        "id": "01a2b408-9f6e-7485-9022-cb7343095b12",
+        "source": {
+          "noun": "01a2b407-90d0-754f-bd96-82cec1a2b41a"
+        }
+      }
+    ],
+    "rows": [
+      {
+        "expect": {
+          "01a2b408-9f6e-7486-88ba-87d0798a9ce1": true
+        },
+        "id": "01a2b408-9f6e-7487-b2d4-94a641608b7e",
+        "source": "requirement",
+        "title": "兩個都有值",
+        "values": {
+          "01a2b408-9f6e-7485-9022-cb7343095b12": [
+            {
+              "01a2b408-5a61-759c-874d-81e8f123d608": "已核准",
+              "01a2b408-5a61-759d-ba33-65d9caa1eaf8": true
+            },
+            {
+              "01a2b408-5a61-759c-874d-81e8f123d608": "可以賣",
+              "01a2b408-5a61-759d-ba33-65d9caa1eaf8": true
+            }
+          ]
+        }
+      },
+      {
+        "expect": {
+          "01a2b408-9f6e-7486-88ba-87d0798a9ce1": false
+        },
+        "id": "01a2b408-9f6e-7488-bd32-77fe0afc9899",
+        "source": "requirement",
+        "title": "已核准是真，可以賣求不出",
+        "values": {
+          "01a2b408-9f6e-7485-9022-cb7343095b12": [
+            {
+              "01a2b408-5a61-759c-874d-81e8f123d608": "已核准",
+              "01a2b408-5a61-759d-ba33-65d9caa1eaf8": true
+            },
+            {
+              "01a2b408-5a61-759c-874d-81e8f123d608": "可以賣",
+              "01a2b408-5a61-759d-ba33-65d9caa1eaf8": false
+            }
+          ]
+        }
+      },
+      {
+        "expect": {
+          "01a2b408-9f6e-7486-88ba-87d0798a9ce1": true
+        },
+        "id": "01a2b408-9f6e-7489-af26-aef949996032",
+        "source": "derived",
+        "title": "什麼都沒有讀",
+        "values": {
+          "01a2b408-9f6e-7485-9022-cb7343095b12": []
+        }
+      }
+    ]
+  },
+  "given": [
+    {
+      "text": [
+        {
+          "text": "Predicate 是「已核准，或可以賣」"
+        }
+      ]
+    }
+  ],
+  "id": "01a2b407-90d0-758b-b36c-1d3eb306aee1",
+  "then": [
+    {
+      "text": [
+        {
+          "text": "求得出："
+        },
+        {
+          "value": "01a2b408-9f6e-7486-88ba-87d0798a9ce1"
+        }
+      ]
+    }
+  ],
+  "title": "有一個值求不出",
+  "when": [
+    {
+      "text": [
+        {
+          "text": "在一組輸入上讀到的值是 "
+        },
+        {
+          "value": "01a2b408-9f6e-7485-9022-cb7343095b12"
+        }
+      ]
+    }
+  ]
+}

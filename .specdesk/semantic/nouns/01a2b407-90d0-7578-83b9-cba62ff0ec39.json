@@ -1,0 +1,60 @@
+{
+  "definition": [
+    {
+      "text": "錨在操作結果上的一個 invariant 沒辦法在模型上查的原因。"
+    }
+  ],
+  "id": "01a2b407-90d0-7578-83b9-cba62ff0ec39",
+  "key": "invariantObstacle",
+  "title": "為什麼沒辦法查",
+  "type": {
+    "type": "enum",
+    "values": [
+      {
+        "id": "01a2b408-5a6c-748a-b23b-bdac6266911b",
+        "title": "可以查",
+        "value": "none"
+      },
+      {
+        "id": "01a2b408-5a6c-748b-b6b1-4ab68cf5e7b8",
+        "title": "讀到這個結果會改、但沒有寫 effect 的名詞",
+        "value": "changeWithoutEffect"
+      },
+      {
+        "id": "01a2b408-5a6c-748c-ace9-a3b57e7ffc4c",
+        "title": "讀到這個結果觸發或建立的 Lifecycle 的狀態",
+        "value": "ownLifecycleState"
+      },
+      {
+        "id": "01a2b408-5a6c-748d-9599-20ad27e32d91",
+        "title": "讀到決策表的輸出，那張表讀這個結果會改的名詞或狀態",
+        "value": "outputAfterChange"
+      },
+      {
+        "id": "01a2b408-5a6c-748e-8034-24b92735cfaf",
+        "title": "讀到這個結果回傳、但沒有寫 effect 的名詞",
+        "value": "returnWithoutEffect"
+      },
+      {
+        "id": "01a2b408-5a6c-748f-970a-4ff140618ae7",
+        "title": "讀到只有別的結果才回傳的名詞，或讀回傳的名詞的決策表輸出",
+        "value": "returnedElsewhere"
+      },
+      {
+        "id": "01a2b408-5a6c-7490-9c8c-73bf3414745c",
+        "title": "讀到兩個 effect 已經互相矛盾的名詞",
+        "value": "effectsDisagree"
+      },
+      {
+        "id": "01a2b408-5a6c-7491-bdec-448a964a4b4c",
+        "title": "讀到只有別的結果才挑的名詞",
+        "value": "pickedElsewhere"
+      },
+      {
+        "id": "01a2b408-5a6c-7492-9bd6-3fefa9335a35",
+        "title": "結果的內容形狀不對",
+        "value": "malformedOutcome"
+      }
+    ]
+  }
+}

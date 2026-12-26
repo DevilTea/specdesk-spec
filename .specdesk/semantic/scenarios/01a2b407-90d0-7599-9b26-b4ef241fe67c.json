@@ -1,0 +1,48 @@
+{
+  "demonstrates": [
+    "01a2b407-90d0-757a-82ae-8033cb3e1bb7"
+  ],
+  "given": [
+    {
+      "text": [
+        {
+          "text": "目標分支上，扣款的 changes 列了餘額，沒有寫 effect，invariant「餘額不小於 0」沒有查"
+        }
+      ]
+    },
+    {
+      "text": [
+        {
+          "text": "變更集補上 effect：餘額減金額，沒有條件"
+        }
+      ]
+    }
+  ],
+  "id": "01a2b407-90d0-7599-9b26-b4ef241fe67c",
+  "then": [
+    {
+      "text": [
+        {
+          "text": "invariant 的反例算這個 merge 新造成的"
+        }
+      ]
+    },
+    {
+      "text": [
+        {
+          "text": "merge 被擋下"
+        }
+      ]
+    }
+  ],
+  "title": "補上 effect 之後才找到反例",
+  "when": [
+    {
+      "text": [
+        {
+          "text": "Agent 要 merge 這個變更集"
+        }
+      ]
+    }
+  ]
+}

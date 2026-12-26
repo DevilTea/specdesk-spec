@@ -1,0 +1,106 @@
+{
+  "decisionTable": {
+    "hitPolicy": "unique",
+    "id": "01a2b408-956a-7466-9dd7-3a37184047a1",
+    "inputs": [
+      {
+        "id": "01a2b408-959c-77b6-a8a1-c198ed2eeefa",
+        "source": {
+          "output": "01a2b408-956a-7436-b112-74aa491d8812"
+        }
+      },
+      {
+        "id": "01a2b408-956b-7120-8757-929d6e734d9b",
+        "source": {
+          "noun": "01a2b407-90d0-7586-9b9b-d049a06c2c30"
+        }
+      }
+    ],
+    "key": "valueAfterReport",
+    "outputs": [
+      {
+        "id": "01a2b408-956b-7121-a167-93c43cd0a3b0",
+        "key": "report",
+        "title": "報什麼",
+        "type": {
+          "type": "enum",
+          "values": [
+            {
+              "id": "01a2b408-956b-7122-a2ef-0be07a7d6091",
+              "title": "不報",
+              "value": "none"
+            },
+            {
+              "id": "01a2b408-956b-7123-b757-00cd2a5193c0",
+              "title": "已知矛盾",
+              "value": "knownContradiction"
+            },
+            {
+              "id": "01a2b408-956b-7124-9663-f3f2d4928551",
+              "title": "檢查沒有完成",
+              "value": "checkIncomplete"
+            }
+          ]
+        }
+      }
+    ],
+    "rules": [
+      {
+        "id": "01a2b408-956b-7125-89d7-d278d900775f",
+        "key": "explained",
+        "then": {
+          "01a2b408-956b-7121-a167-93c43cd0a3b0": "01a2b408-956b-7122-a2ef-0be07a7d6091"
+        },
+        "when": {
+          "01a2b408-956b-7120-8757-929d6e734d9b": true
+        }
+      },
+      {
+        "id": "01a2b408-956b-7126-bbc5-cae93999d0cb",
+        "key": "contradiction",
+        "then": {
+          "01a2b408-956b-7121-a167-93c43cd0a3b0": "01a2b408-956b-7123-b757-00cd2a5193c0"
+        },
+        "when": {
+          "01a2b408-956b-7120-8757-929d6e734d9b": false,
+          "01a2b408-959c-77b6-a8a1-c198ed2eeefa": "01a2b408-5a62-742e-8d1c-d98dc5fb1806"
+        }
+      },
+      {
+        "id": "01a2b408-956b-7127-ad40-a0f00d130031",
+        "key": "incomplete",
+        "then": {
+          "01a2b408-956b-7121-a167-93c43cd0a3b0": "01a2b408-956b-7124-9663-f3f2d4928551"
+        },
+        "when": {
+          "01a2b408-956b-7120-8757-929d6e734d9b": false,
+          "01a2b408-959c-77b6-a8a1-c198ed2eeefa": "01a2b408-5a62-742f-9548-ee6a9d26536b"
+        }
+      },
+      {
+        "id": "01a2b408-956b-7128-a9cd-9fe3dd2ef516",
+        "key": "passed",
+        "then": {
+          "01a2b408-956b-7121-a167-93c43cd0a3b0": "01a2b408-956b-7122-a2ef-0be07a7d6091"
+        },
+        "when": {
+          "01a2b408-956b-7120-8757-929d6e734d9b": false,
+          "01a2b408-959c-77b6-a8a1-c198ed2eeefa": [
+            "01a2b408-5a62-7430-9355-c5b36c7f4e71",
+            "01a2b408-5a62-7431-a9c3-077ca8272068"
+          ]
+        }
+      }
+    ],
+    "title": "操作後的值報什麼"
+  },
+  "id": "01a2b407-90d0-7587-93ba-fd8d0b3a7e2f",
+  "notes": "出處：11 §7.4「結論衝突的比對」〔共識：D519〕〔推得：D360、D519〕。ref 指不到、而相關的名詞已經報了值不收時，也算已經說明。",
+  "parent": "01a2b407-90d0-757b-bbee-019a498ae8ad",
+  "rank": "a4",
+  "statement": [
+    {
+      "text": "找到反例是已知矛盾，查不完是檢查沒有完成；證明或抽樣通過不報。同一個名詞的問題已經由別的診斷說明時，不重複報。"
+    }
+  ]
+}

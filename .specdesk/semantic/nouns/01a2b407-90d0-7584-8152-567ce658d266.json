@@ -1,0 +1,74 @@
+{
+  "definition": [
+    {
+      "text": "整個 Workspace 裡用到一個名詞的每個地方，和那個資源刪除了沒有。"
+    }
+  ],
+  "id": "01a2b407-90d0-7584-8152-567ce658d266",
+  "key": "typeNounUses",
+  "notes": "出處：11 §7.4〔推得：D520〕。名詞、公式和決策表的輸出沿用它的型別時，它指到自己的 ref 在那裡還是指到它，所以也算一筆 refTarget。",
+  "title": "用到這個名詞的地方",
+  "type": {
+    "fields": [
+      {
+        "id": "01a2b408-5a70-7204-815b-c083a8f08c37",
+        "key": "place",
+        "title": "怎麼用",
+        "type": {
+          "type": "enum",
+          "values": [
+            {
+              "id": "01a2b408-5a70-7205-8fad-914495f2c992",
+              "title": "沿用它的型別",
+              "value": "asType"
+            },
+            {
+              "id": "01a2b408-5a70-7206-bc47-7554ac0db2d9",
+              "title": "操作的 params、changes、returns 或 choices",
+              "value": "operationList"
+            },
+            {
+              "id": "01a2b408-5a70-7207-aef5-2587cd85f935",
+              "title": "Rule 的公式、Predicate、性質、effect、assume 或決策表的輸入欄讀它的值",
+              "value": "ruleValue"
+            },
+            {
+              "id": "01a2b408-5a70-7208-be0e-a4361dc6be09",
+              "title": "例子表的欄",
+              "value": "exampleColumn"
+            },
+            {
+              "id": "01a2b408-5a70-7209-805b-3a13d852905d",
+              "title": "以它為型別的範例資料",
+              "value": "fixture"
+            },
+            {
+              "id": "01a2b408-5a70-720a-b5f1-d275de0c555f",
+              "title": "別的名詞的 ref 指到它的一筆",
+              "value": "refTarget"
+            },
+            {
+              "id": "01a2b408-5a70-720b-aad4-68e630c37258",
+              "title": "shape 錨點",
+              "value": "shapeAnchor"
+            },
+            {
+              "id": "01a2b408-5a70-720c-83a4-96157c194f0a",
+              "title": "說明文字裡的引用",
+              "value": "wording"
+            }
+          ]
+        }
+      },
+      {
+        "id": "01a2b408-5a70-720d-9673-cea8c33086a1",
+        "key": "deleted",
+        "title": "那個資源已刪除",
+        "type": {
+          "type": "boolean"
+        }
+      }
+    ],
+    "type": "list"
+  }
+}

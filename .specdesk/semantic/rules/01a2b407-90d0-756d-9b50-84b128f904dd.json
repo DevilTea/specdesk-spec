@@ -1,0 +1,65 @@
+{
+  "expression": {
+    "predicates": {
+      "01a2b408-954e-75d4-ae52-e19013187b50": {
+        "key": "addsNothingTwice",
+        "predicate": {
+          "args": [
+            {
+              "as": "a",
+              "holds": {
+                "as": "b",
+                "holds": {
+                  "args": [
+                    {
+                      "args": [
+                        {
+                          "field": "01a2b408-5a67-77cf-a8c3-4fe93de5a580",
+                          "of": "a"
+                        },
+                        {
+                          "field": "01a2b408-5a67-77cf-a8c3-4fe93de5a580",
+                          "of": "b"
+                        }
+                      ],
+                      "op": "neq"
+                    },
+                    {
+                      "args": [
+                        {
+                          "field": "01a2b408-5a67-77d0-8464-83482d63de13",
+                          "of": "a"
+                        },
+                        {
+                          "field": "01a2b408-5a67-77d0-8464-83482d63de13",
+                          "of": "b"
+                        }
+                      ],
+                      "op": "eq"
+                    }
+                  ],
+                  "op": "all"
+                },
+                "list": "01a2b407-90d0-756c-bbc2-075237b4eb37",
+                "op": "exists"
+              },
+              "list": "01a2b407-90d0-756c-bbc2-075237b4eb37",
+              "op": "exists"
+            }
+          ],
+          "op": "not"
+        },
+        "title": "沒有兩個 effect 新增相同的一筆"
+      }
+    }
+  },
+  "id": "01a2b407-90d0-756d-9b50-84b128f904dd",
+  "notes": "出處：§2〔共識：D518 (2)〕。不合併，因為可能真的要兩筆。",
+  "parent": "01a2b407-90d0-755e-a2be-19304cf46930",
+  "rank": "a5",
+  "statement": [
+    {
+      "text": "兩個 effect 各新增寫法相同的一筆時，操作後是兩筆；validate 列一筆資訊，不擋。"
+    }
+  ]
+}

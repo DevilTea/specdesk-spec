@@ -1,0 +1,66 @@
+{
+  "expression": {
+    "predicates": {
+      "01a2b408-954e-75d7-a571-b5c1eeab119a": {
+        "key": "refsFindTheirItems",
+        "predicate": {
+          "as": "r",
+          "holds": {
+            "args": [
+              {
+                "args": [
+                  {
+                    "args": [
+                      {
+                        "field": "01a2b408-5a6e-747d-8083-49e57d4e001a",
+                        "of": "r"
+                      }
+                    ],
+                    "op": "isPresent"
+                  }
+                ],
+                "op": "not"
+              },
+              {
+                "args": [
+                  {
+                    "noun": "01a2b407-90d0-757f-8e0e-c0ed45a008fd"
+                  },
+                  {
+                    "args": [
+                      {
+                        "field": "01a2b408-5a6e-747d-8083-49e57d4e001a",
+                        "of": "r"
+                      },
+                      {
+                        "literal": {
+                          "type": "text",
+                          "value": ""
+                        }
+                      }
+                    ],
+                    "op": "coalesce"
+                  }
+                ],
+                "op": "contains"
+              }
+            ],
+            "op": "any"
+          },
+          "list": "01a2b407-90d0-757e-9f10-61d6edcfee12",
+          "op": "forall"
+        },
+        "title": "每個 ref 都指得到"
+      }
+    }
+  },
+  "id": "01a2b407-90d0-7580-8721-a50562eebc25",
+  "notes": "出處：11 §7.4「結論衝突的比對」〔共識：D519〕〔推得：D518〕。例子：移除一個使用者，「權限」清單還有一筆指到他。",
+  "parent": "01a2b407-90d0-757b-bbee-019a498ae8ad",
+  "rank": "a1",
+  "statement": [
+    {
+      "text": "操作之後，每個 ref 指的那一筆都要還在。這個結果寫的 ref 指到沒有的筆，或它移除、整份換掉一份清單、改了識別欄位，而別的名詞還指到原本的筆，都是反例；那個名詞不必列在 changes。兩份相連的清單一起改時，看兩份操作後的值。"
+    }
+  ]
+}

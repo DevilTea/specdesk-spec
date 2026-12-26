@@ -1,0 +1,77 @@
+{
+  "decisionTable": {
+    "hitPolicy": "unique",
+    "id": "01a2b408-956a-743d-aadf-52bfc743ab0f",
+    "inputs": [
+      {
+        "id": "01a2b408-956a-743e-b093-c36957c56d75",
+        "source": {
+          "noun": "01a2b407-90d0-7559-b243-ac47e739e51e"
+        }
+      }
+    ],
+    "key": "noInputReport",
+    "outputs": [
+      {
+        "id": "01a2b408-956a-743f-971c-1e18cbc344c2",
+        "key": "report",
+        "title": "報什麼",
+        "type": {
+          "type": "enum",
+          "values": [
+            {
+              "id": "01a2b408-956a-7440-a460-8b2ddd02273f",
+              "title": "不報",
+              "value": "none"
+            },
+            {
+              "id": "01a2b408-956a-7441-add3-0d0a7420afdf",
+              "title": "前提永遠不成立，未完成",
+              "value": "unfinished"
+            }
+          ]
+        }
+      }
+    ],
+    "rules": [
+      {
+        "id": "01a2b408-956a-7442-b003-2341c942b1a3",
+        "key": "invariant",
+        "then": {
+          "01a2b408-956a-743f-971c-1e18cbc344c2": "01a2b408-956a-7441-add3-0d0a7420afdf"
+        },
+        "when": {
+          "01a2b408-956a-743e-b093-c36957c56d75": "01a2b408-5a63-714f-8756-150d64bb5e6e"
+        },
+        "why": [
+          {
+            "text": "它在 Rule 上，交接只列得到這一筆。"
+          }
+        ]
+      },
+      {
+        "id": "01a2b408-956a-7443-9020-6fdb1a39e4c7",
+        "key": "others",
+        "then": {
+          "01a2b408-956a-743f-971c-1e18cbc344c2": "01a2b408-956a-7440-a460-8b2ddd02273f"
+        },
+        "when": {
+          "01a2b408-956a-743e-b093-c36957c56d75": [
+            "01a2b408-5a63-714d-b1d9-5b28570de23b",
+            "01a2b408-5a63-714e-9c5f-30a020c7e1ce"
+          ]
+        }
+      }
+    ],
+    "title": "沒有輸入時報什麼"
+  },
+  "id": "01a2b407-90d0-755a-a9ad-4447b50a0591",
+  "notes": "出處：§7.4「沒有輸入選得到的結果」〔共識：D531〕、invariant〔推得：D360、D521〕、級別比照性質永遠不成立的 assume（Rule 01a28454-36c6-763c-9fa4-46c5bf77c144）。結果得不到的那一筆見 Rule 01a2b317-6745-7531-bfb1-7b7ac66a677c。算得出的部分沒有輸入、別的部分求不出時，不說永遠不成立，是檢查沒有完成。",
+  "parent": "01a2b407-90d0-7545-8569-bcafecaa023a",
+  "rank": "a6",
+  "statement": [
+    {
+      "text": "證明沒有任何輸入得得到這個結果時，invariant 報前提永遠不成立，是未完成；兩個 effect 的比對和值合不合型別不另外報，因為結果得不到已經報在操作上。"
+    }
+  ]
+}

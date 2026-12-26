@@ -1,0 +1,42 @@
+{
+  "definition": [
+    {
+      "text": "同一個結果裡，每個 effect 對清單的同一筆改的每個欄位，和改成的值。"
+    }
+  ],
+  "id": "01a2b407-90d0-7562-91f6-5d499538bd60",
+  "key": "itemWrites",
+  "notes": "map 改每一筆，edit 的 change 只改符合條件的。值寫成文字，只看相不相同。〔缺口 #347-37｜由例子直接給〕補好後：value 改成欄位自己的型別。",
+  "title": "改到這一筆的欄位",
+  "type": {
+    "fields": [
+      {
+        "id": "01a2b408-5a65-7281-a636-b7de40e36ba1",
+        "key": "rule",
+        "title": "哪一條 Rule",
+        "type": {
+          "type": "text"
+        }
+      },
+      {
+        "id": "01a2b408-5a65-7282-a999-218b872539f6",
+        "key": "field",
+        "title": "哪個欄位",
+        "type": {
+          "type": "text"
+        }
+      },
+      {
+        "id": "01a2b408-5a65-7283-89cd-0cd50b2ff2f5",
+        "key": "value",
+        "title": "改成的值",
+        "type": {
+          "optional": true,
+          "type": "text"
+        }
+      }
+    ],
+    "ordered": true,
+    "type": "list"
+  }
+}

@@ -1,0 +1,124 @@
+{
+  "expression": {
+    "predicates": {
+      "01a2b408-954e-75d5-b66a-a56138b6dfdb": {
+        "key": "assumesInvariantBefore",
+        "predicate": {
+          "args": [
+            {
+              "as": "r",
+              "holds": {
+                "args": [
+                  {
+                    "args": [
+                      {
+                        "field": "01a2b408-5a6a-7738-ae44-149dc592019a",
+                        "of": "r"
+                      },
+                      {
+                        "literal": {
+                          "type": "enum",
+                          "value": "01a2b408-5a6a-7734-8a29-4f441c1ecbf6"
+                        }
+                      }
+                    ],
+                    "op": "eq"
+                  },
+                  {
+                    "args": [
+                      {
+                        "field": "01a2b408-5a6a-7738-ae44-149dc592019a",
+                        "of": "r"
+                      },
+                      {
+                        "literal": {
+                          "type": "enum",
+                          "value": "01a2b408-5a6a-7735-b206-83eb9a55adba"
+                        }
+                      }
+                    ],
+                    "op": "eq"
+                  },
+                  {
+                    "args": [
+                      {
+                        "field": "01a2b408-5a6a-7738-ae44-149dc592019a",
+                        "of": "r"
+                      },
+                      {
+                        "literal": {
+                          "type": "enum",
+                          "value": "01a2b408-5a6a-7736-b41e-245a51b0f729"
+                        }
+                      }
+                    ],
+                    "op": "eq"
+                  }
+                ],
+                "op": "any"
+              },
+              "list": "01a2b407-90d0-7572-87dc-46c9b629f995",
+              "op": "exists"
+            },
+            {
+              "args": [
+                {
+                  "as": "r",
+                  "holds": {
+                    "args": [
+                      {
+                        "args": [
+                          {
+                            "field": "01a2b408-5a6a-7738-ae44-149dc592019a",
+                            "of": "r"
+                          },
+                          {
+                            "literal": {
+                              "type": "enum",
+                              "value": "01a2b408-5a6a-7732-82f6-532b2b09b814"
+                            }
+                          }
+                        ],
+                        "op": "eq"
+                      },
+                      {
+                        "args": [
+                          {
+                            "field": "01a2b408-5a6a-7738-ae44-149dc592019a",
+                            "of": "r"
+                          },
+                          {
+                            "literal": {
+                              "type": "enum",
+                              "value": "01a2b408-5a6a-7733-8938-114e60462362"
+                            }
+                          }
+                        ],
+                        "op": "eq"
+                      }
+                    ],
+                    "op": "any"
+                  },
+                  "list": "01a2b407-90d0-7572-87dc-46c9b629f995",
+                  "op": "exists"
+                }
+              ],
+              "op": "not"
+            }
+          ],
+          "op": "all"
+        },
+        "title": "前提加上操作前成立"
+      }
+    }
+  },
+  "id": "01a2b407-90d0-7574-ad6e-4562082d0f48",
+  "notes": "出處：11 §7.4「結論衝突的比對」〔共識：D495 (1)、D521〕、回傳的名詞〔推得：D464 (2)、D515〕、挑的名詞〔推得：D524 (5)〕、Lifecycle 的狀態和什麼都沒讀〔推得：D463 (2)、D521〕。例子：數量是 1 到 10 的參數，主張「數量的兩倍不超過 5」，先假設它成立就永遠找不到錯。",
+  "parent": "01a2b407-90d0-756f-992d-bbb2aa650d7d",
+  "rank": "a1",
+  "statement": [
+    {
+      "text": "invariant 讀到存著的資料時，前提加上它在操作前就成立。讀到回傳的名詞或系統挑的名詞時不加。只讀這次呼叫的參數，或什麼都沒讀時也不加：要對每一次呼叫成立。"
+    }
+  ]
+}

@@ -1,0 +1,129 @@
+{
+  "demonstrates": [
+    "01a2b407-90d0-7554-9b5e-6f3008eeb3c3"
+  ],
+  "examples": {
+    "expects": [
+      {
+        "id": "01a2b408-9f6e-748c-a9cb-32a9d318525a",
+        "source": {
+          "output": "01a2b408-956a-742b-a913-1ea50bd6c581"
+        }
+      }
+    ],
+    "inputs": [
+      {
+        "id": "01a2b408-9f6e-748a-bcd5-7102cc5067a4",
+        "source": {
+          "noun": "01a2b407-90d0-7551-b40d-c1cd416a719d"
+        }
+      },
+      {
+        "id": "01a2b408-9f6e-748b-b05a-793ac530263f",
+        "source": {
+          "noun": "01a2b407-90d0-7552-936a-3c86dab1143d"
+        }
+      }
+    ],
+    "rows": [
+      {
+        "expect": {
+          "01a2b408-9f6e-748c-a9cb-32a9d318525a": "01a2b408-5a61-75a5-83d3-b91eb29aefc4"
+        },
+        "id": "01a2b408-9f6e-748d-b5f0-fc6f1b2904d2",
+        "source": "requirement",
+        "title": "沒有讀狀態",
+        "values": {
+          "01a2b408-9f6e-748a-bcd5-7102cc5067a4": "01a2b408-5a61-759e-9da6-88deac21df8a",
+          "01a2b408-9f6e-748b-b05a-793ac530263f": "01a2b408-5a61-75a0-908d-ccb80521c8c6"
+        }
+      },
+      {
+        "expect": {
+          "01a2b408-9f6e-748c-a9cb-32a9d318525a": "01a2b408-5a61-75a5-83d3-b91eb29aefc4"
+        },
+        "id": "01a2b408-9f6e-748e-9ec8-d9eab103233f",
+        "source": "requirement",
+        "title": "已付款而且已出貨，走得到",
+        "values": {
+          "01a2b408-9f6e-748a-bcd5-7102cc5067a4": "01a2b408-5a61-759e-9da6-88deac21df8a",
+          "01a2b408-9f6e-748b-b05a-793ac530263f": "01a2b408-5a61-75a1-a5a3-c16d313b955e"
+        }
+      },
+      {
+        "expect": {
+          "01a2b408-9f6e-748c-a9cb-32a9d318525a": "01a2b408-5a61-75a4-950f-798136134683"
+        },
+        "id": "01a2b408-9f6e-748f-8be1-ed90a9c92aff",
+        "source": "requirement",
+        "title": "未付款而且已出貨，走不到",
+        "values": {
+          "01a2b408-9f6e-748a-bcd5-7102cc5067a4": "01a2b408-5a61-759e-9da6-88deac21df8a",
+          "01a2b408-9f6e-748b-b05a-793ac530263f": "01a2b408-5a61-75a2-9ce2-f962acbac475"
+        }
+      },
+      {
+        "expect": {
+          "01a2b408-9f6e-748c-a9cb-32a9d318525a": "01a2b408-5a61-75a6-8ef9-7abb26be7506"
+        },
+        "id": "01a2b408-9f6e-7490-ac05-6bed29f10578",
+        "source": "requirement",
+        "title": "狀態太多，列不出來",
+        "values": {
+          "01a2b408-9f6e-748a-bcd5-7102cc5067a4": "01a2b408-5a61-759f-8532-69f3b691f2a5",
+          "01a2b408-9f6e-748b-b05a-793ac530263f": "01a2b408-5a61-75a3-aa82-4eb870af8633"
+        }
+      },
+      {
+        "expect": {
+          "01a2b408-9f6e-748c-a9cb-32a9d318525a": "01a2b408-5a61-75a5-83d3-b91eb29aefc4"
+        },
+        "id": "01a2b408-9f6e-7491-889e-b2efb605d12e",
+        "source": "derived",
+        "title": "狀態列不出來，但是沒有讀到",
+        "values": {
+          "01a2b408-9f6e-748a-bcd5-7102cc5067a4": "01a2b408-5a61-759f-8532-69f3b691f2a5",
+          "01a2b408-9f6e-748b-b05a-793ac530263f": "01a2b408-5a61-75a0-908d-ccb80521c8c6"
+        }
+      }
+    ]
+  },
+  "given": [
+    {
+      "text": [
+        {
+          "text": "可達的狀態："
+        },
+        {
+          "value": "01a2b408-9f6e-748a-bcd5-7102cc5067a4"
+        }
+      ]
+    }
+  ],
+  "id": "01a2b407-90d0-758c-9679-4049abd308f8",
+  "then": [
+    {
+      "text": [
+        {
+          "text": "反例："
+        },
+        {
+          "value": "01a2b408-9f6e-748c-a9cb-32a9d318525a"
+        }
+      ]
+    }
+  ],
+  "title": "反例裡的狀態",
+  "when": [
+    {
+      "text": [
+        {
+          "text": "找到一組反例，同一份 Lifecycle 的狀態："
+        },
+        {
+          "value": "01a2b408-9f6e-748b-b05a-793ac530263f"
+        }
+      ]
+    }
+  ]
+}

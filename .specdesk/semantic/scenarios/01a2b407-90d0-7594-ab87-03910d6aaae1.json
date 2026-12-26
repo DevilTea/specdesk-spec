@@ -1,0 +1,115 @@
+{
+  "demonstrates": [
+    "01a2b407-90d0-756d-9b50-84b128f904dd"
+  ],
+  "examples": {
+    "expects": [
+      {
+        "id": "01a2b408-9f6e-74c8-8633-bb568d9eeb3b",
+        "source": {
+          "predicate": "01a2b408-954e-75d4-ae52-e19013187b50"
+        }
+      }
+    ],
+    "inputs": [
+      {
+        "id": "01a2b408-9f6e-74c7-81c8-6d02b5c2f18e",
+        "source": {
+          "noun": "01a2b407-90d0-756c-bbc2-075237b4eb37"
+        }
+      }
+    ],
+    "rows": [
+      {
+        "expect": {
+          "01a2b408-9f6e-74c8-8633-bb568d9eeb3b": true
+        },
+        "id": "01a2b408-9f6e-74c9-9cad-cbe3a220207d",
+        "source": "requirement",
+        "title": "兩條 Rule 加的不同",
+        "values": {
+          "01a2b408-9f6e-74c7-81c8-6d02b5c2f18e": [
+            {
+              "01a2b408-5a67-77cf-a8c3-4fe93de5a580": "記錄核准",
+              "01a2b408-5a67-77d0-8464-83482d63de13": "kind=APPROVED"
+            },
+            {
+              "01a2b408-5a67-77cf-a8c3-4fe93de5a580": "記錄通知",
+              "01a2b408-5a67-77d0-8464-83482d63de13": "kind=NOTIFIED"
+            }
+          ]
+        }
+      },
+      {
+        "expect": {
+          "01a2b408-9f6e-74c8-8633-bb568d9eeb3b": false
+        },
+        "id": "01a2b408-9f6e-74ca-9405-b0ad08656817",
+        "source": "requirement",
+        "title": "兩條 Rule 加的相同",
+        "values": {
+          "01a2b408-9f6e-74c7-81c8-6d02b5c2f18e": [
+            {
+              "01a2b408-5a67-77cf-a8c3-4fe93de5a580": "記錄核准",
+              "01a2b408-5a67-77d0-8464-83482d63de13": "kind=APPROVED"
+            },
+            {
+              "01a2b408-5a67-77cf-a8c3-4fe93de5a580": "也記錄核准",
+              "01a2b408-5a67-77d0-8464-83482d63de13": "kind=APPROVED"
+            }
+          ]
+        }
+      },
+      {
+        "expect": {
+          "01a2b408-9f6e-74c8-8633-bb568d9eeb3b": true
+        },
+        "id": "01a2b408-9f6e-74cb-bbd4-5a98b8876082",
+        "source": "derived",
+        "title": "同一條 Rule 加兩筆相同的",
+        "values": {
+          "01a2b408-9f6e-74c7-81c8-6d02b5c2f18e": [
+            {
+              "01a2b408-5a67-77cf-a8c3-4fe93de5a580": "記錄核准",
+              "01a2b408-5a67-77d0-8464-83482d63de13": "kind=APPROVED"
+            },
+            {
+              "01a2b408-5a67-77cf-a8c3-4fe93de5a580": "記錄核准",
+              "01a2b408-5a67-77d0-8464-83482d63de13": "kind=APPROVED"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "given": [],
+  "id": "01a2b407-90d0-7594-ab87-03910d6aaae1",
+  "then": [
+    {
+      "text": [
+        {
+          "text": "沒有兩個 effect 新增相同的一筆："
+        },
+        {
+          "value": "01a2b408-9f6e-74c8-8633-bb568d9eeb3b"
+        },
+        {
+          "text": "；有的話列一筆資訊"
+        }
+      ]
+    }
+  ],
+  "title": "兩條 Rule 都加一筆紀錄",
+  "when": [
+    {
+      "text": [
+        {
+          "text": "effect 新增的每一筆是 "
+        },
+        {
+          "value": "01a2b408-9f6e-74c7-81c8-6d02b5c2f18e"
+        }
+      ]
+    }
+  ]
+}

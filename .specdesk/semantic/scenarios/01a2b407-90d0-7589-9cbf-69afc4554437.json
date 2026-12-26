@@ -1,0 +1,41 @@
+{
+  "demonstrates": [
+    "01a2b407-90d0-754c-a67e-c78abffc2f4a"
+  ],
+  "given": [
+    {
+      "text": [
+        {
+          "text": "操作「扣款」的條件是餘額不小於金額，不成立時回 insufficient"
+        }
+      ]
+    },
+    {
+      "text": [
+        {
+          "text": "結果 debited 有兩個 effect 設餘額：一個是餘額減金額，一個是餘額減金額、最少 0"
+        }
+      ]
+    }
+  ],
+  "id": "01a2b407-90d0-7589-9cbf-69afc4554437",
+  "then": [
+    {
+      "text": [
+        {
+          "text": "不報矛盾：兩個算式只在餘額小於金額時不同，那時得到的是 insufficient"
+        }
+      ]
+    }
+  ],
+  "title": "只在不會扣款的輸入上不同",
+  "when": [
+    {
+      "text": [
+        {
+          "text": "檢查 debited 的 effect 有沒有矛盾"
+        }
+      ]
+    }
+  ]
+}

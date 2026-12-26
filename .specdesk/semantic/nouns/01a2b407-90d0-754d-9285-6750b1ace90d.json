@@ -1,0 +1,55 @@
+{
+  "definition": [
+    {
+      "text": "檢查讀到一張決策表的輸出時，那張表在這組輸入上的情形。"
+    }
+  ],
+  "id": "01a2b407-90d0-754d-9285-6750b1ace90d",
+  "key": "tableOutputState",
+  "title": "決策表在這組輸入上怎樣",
+  "type": {
+    "type": "enum",
+    "values": [
+      {
+        "id": "01a2b408-5a60-73e5-824e-c1aa5333d656",
+        "title": "有一個答案",
+        "value": "oneAnswer"
+      },
+      {
+        "id": "01a2b408-5a60-73e6-a4f7-a800791d2f5b",
+        "title": "沒有規則處理",
+        "value": "gap"
+      },
+      {
+        "id": "01a2b408-5a60-73e7-a2f7-b0b1f3e18e1d",
+        "title": "規則互相矛盾，包括矛盾的是別的輸出",
+        "value": "contradiction"
+      },
+      {
+        "id": "01a2b408-5a60-73e8-93d5-1d7f763c3de4",
+        "title": "欄讀到的值有一個求不出",
+        "value": "inputUnknown"
+      },
+      {
+        "id": "01a2b408-5a60-73e9-90e8-677b0799edcf",
+        "title": "表不合法、已刪除、在循環上，或有操作欄",
+        "value": "unusable"
+      },
+      {
+        "id": "01a2b408-5a60-73ea-a022-e1f3fce0e797",
+        "title": "分析沒有做完，不能確定沒有缺口和矛盾",
+        "value": "analysisUnfinished"
+      },
+      {
+        "id": "01a2b408-5a60-73eb-a2bd-497fce886df1",
+        "title": "確定每組輸入都有答案，但是分析寫不出是哪個",
+        "value": "soundButUnlisted"
+      },
+      {
+        "id": "01a2b408-5a60-73ec-86de-aa601d0b8c6b",
+        "title": "落在表宣告不可能的組合裡",
+        "value": "declaredImpossible"
+      }
+    ]
+  }
+}

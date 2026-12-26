@@ -1,0 +1,119 @@
+{
+  "decisionTable": {
+    "hitPolicy": "unique",
+    "id": "01a2b408-956a-7444-b07e-74b6bd3be358",
+    "infeasible": [
+      {
+        "id": "01a2b408-956a-744d-a145-a0bd5ec6dd17",
+        "when": {
+          "01a2b408-956a-7445-aee7-1eed1e9d6899": true,
+          "01a2b408-956a-7447-99f2-6eab1ea2a0c5": false
+        },
+        "why": [
+          {
+            "text": "反例本來就是在這個前提下找到的。"
+          }
+        ]
+      }
+    ],
+    "inputs": [
+      {
+        "id": "01a2b408-956a-7445-aee7-1eed1e9d6899",
+        "source": {
+          "predicate": "01a2b408-954e-75d5-b66a-a56138b6dfdb"
+        }
+      },
+      {
+        "id": "01a2b408-956a-7446-9ff0-a02572d061fd",
+        "source": {
+          "predicate": "01a2b408-954e-75d6-97f1-a458a1957d1e"
+        }
+      },
+      {
+        "id": "01a2b408-956a-7447-99f2-6eab1ea2a0c5",
+        "source": {
+          "noun": "01a2b407-90d0-7575-9e13-8161779a60ca"
+        }
+      }
+    ],
+    "key": "invariantCounterexample",
+    "outputs": [
+      {
+        "id": "01a2b408-956a-7448-bf58-2f6b0c62bb4c",
+        "key": "result",
+        "title": "結論",
+        "type": {
+          "noun": "01a2b407-90d0-7557-9748-87862ccf80dd"
+        }
+      }
+    ],
+    "rules": [
+      {
+        "id": "01a2b408-956a-7449-a669-b9df4af87792",
+        "key": "assumed",
+        "then": {
+          "01a2b408-956a-7448-bf58-2f6b0c62bb4c": "01a2b408-5a62-742e-8d1c-d98dc5fb1806"
+        },
+        "when": {
+          "01a2b408-956a-7445-aee7-1eed1e9d6899": true,
+          "01a2b408-956a-7447-99f2-6eab1ea2a0c5": true
+        }
+      },
+      {
+        "id": "01a2b408-956a-744a-9ff0-4cc34fa0563e",
+        "key": "callData",
+        "then": {
+          "01a2b408-956a-7448-bf58-2f6b0c62bb4c": "01a2b408-5a62-742e-8d1c-d98dc5fb1806"
+        },
+        "when": {
+          "01a2b408-956a-7445-aee7-1eed1e9d6899": false,
+          "01a2b408-956a-7446-9ff0-a02572d061fd": true
+        },
+        "why": [
+          {
+            "text": "沒有存著的資料可以假設，反例就是真的。"
+          }
+        ]
+      },
+      {
+        "id": "01a2b408-956a-744b-9544-c0ffc18fa03c",
+        "key": "survives",
+        "then": {
+          "01a2b408-956a-7448-bf58-2f6b0c62bb4c": "01a2b408-5a62-742e-8d1c-d98dc5fb1806"
+        },
+        "when": {
+          "01a2b408-956a-7445-aee7-1eed1e9d6899": false,
+          "01a2b408-956a-7446-9ff0-a02572d061fd": false,
+          "01a2b408-956a-7447-99f2-6eab1ea2a0c5": true
+        }
+      },
+      {
+        "id": "01a2b408-956a-744c-b463-ae20a81f46ef",
+        "key": "mayBeUnreachable",
+        "then": {
+          "01a2b408-956a-7448-bf58-2f6b0c62bb4c": "01a2b408-5a62-742f-9548-ee6a9d26536b"
+        },
+        "when": {
+          "01a2b408-956a-7445-aee7-1eed1e9d6899": false,
+          "01a2b408-956a-7446-9ff0-a02572d061fd": false,
+          "01a2b408-956a-7447-99f2-6eab1ea2a0c5": false
+        },
+        "why": [
+          {
+            "text": "少了對存著的資料的假設，反例可能走不到。"
+          }
+        ]
+      }
+    ],
+    "title": "反例算什麼"
+  },
+  "id": "01a2b407-90d0-7576-840f-9316d2743526",
+  "notes": "出處：11 §7.4「結論衝突的比對」〔共識：D521、D525〕〔推得：D464 (2)、D515、D524 (6)〕。",
+  "parent": "01a2b407-90d0-756f-992d-bbb2aa650d7d",
+  "rank": "a2",
+  "statement": [
+    {
+      "text": "有「操作前成立」這個前提時，找到的反例是已知矛盾。沒有這個前提時，看算出 invariant 用到什麼：都只屬於這次呼叫，反例就是已知矛盾；用到存著的資料時，加上操作前成立還找得到反例才是已知矛盾，找不到是檢查沒有完成。條件讀什麼不影響。"
+    }
+  ]
+}

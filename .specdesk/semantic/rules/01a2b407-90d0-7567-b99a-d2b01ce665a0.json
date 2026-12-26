@@ -1,0 +1,68 @@
+{
+  "expression": {
+    "formulas": {
+      "01a2b408-954e-75d2-8890-f4ab78702b82": {
+        "expression": {
+          "condition": {
+            "as": "w",
+            "holds": {
+              "args": [
+                {
+                  "field": "01a2b408-5a65-7282-a999-218b872539f6",
+                  "of": "w"
+                },
+                {
+                  "noun": "01a2b407-90d0-7565-b5ef-9921d1eb3dc7"
+                }
+              ],
+              "op": "eq"
+            },
+            "list": "01a2b407-90d0-7562-91f6-5d499538bd60",
+            "op": "exists"
+          },
+          "else": {
+            "noun": "01a2b407-90d0-7566-86bf-df1c727bde32"
+          },
+          "op": "if",
+          "then": {
+            "as": "w",
+            "first": true,
+            "list": "01a2b407-90d0-7562-91f6-5d499538bd60",
+            "of": {
+              "field": "01a2b408-5a65-7283-89cd-0cd50b2ff2f5",
+              "of": "w"
+            },
+            "op": "collect",
+            "where": {
+              "args": [
+                {
+                  "field": "01a2b408-5a65-7282-a999-218b872539f6",
+                  "of": "w"
+                },
+                {
+                  "noun": "01a2b407-90d0-7565-b5ef-9921d1eb3dc7"
+                }
+              ],
+              "op": "eq"
+            }
+          }
+        },
+        "key": "fieldValueAfter",
+        "title": "欄位操作後的值",
+        "type": {
+          "optional": true,
+          "type": "text"
+        }
+      }
+    }
+  },
+  "id": "01a2b407-90d0-7567-b99a-d2b01ce665a0",
+  "notes": "出處：§2 和 11 §7.4「結論衝突的比對」〔共識：D495 (2)、D518 (2)〕。有矛盾時值不算數，另外報；沒有矛盾時，改同一個欄位的每個 effect 值都相同，取哪一個都一樣。被移除的一筆操作後不在了。移除合起來、新增都加進去，只有宣告。",
+  "parent": "01a2b407-90d0-755e-a2be-19304cf46930",
+  "rank": "a3",
+  "statement": [
+    {
+      "text": "操作後，一筆的每個欄位是改它的那個 effect 算出的值；沒有 effect 改的欄位照操作前的值。每個 effect 的移除合在一起算，新增的都加進去。"
+    }
+  ]
+}

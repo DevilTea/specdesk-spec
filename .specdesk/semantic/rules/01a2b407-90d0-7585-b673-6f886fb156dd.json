@@ -1,0 +1,179 @@
+{
+  "expression": {
+    "predicates": {
+      "01a2b408-954e-75d8-b22b-418749c953df": {
+        "key": "nounIsOnlyAType",
+        "predicate": {
+          "args": [
+            {
+              "as": "u",
+              "holds": {
+                "args": [
+                  {
+                    "args": [
+                      {
+                        "field": "01a2b408-5a70-720d-9673-cea8c33086a1",
+                        "of": "u"
+                      },
+                      {
+                        "literal": {
+                          "type": "boolean",
+                          "value": false
+                        }
+                      }
+                    ],
+                    "op": "eq"
+                  },
+                  {
+                    "args": [
+                      {
+                        "args": [
+                          {
+                            "field": "01a2b408-5a70-7204-815b-c083a8f08c37",
+                            "of": "u"
+                          },
+                          {
+                            "literal": {
+                              "type": "enum",
+                              "value": "01a2b408-5a70-7205-8fad-914495f2c992"
+                            }
+                          }
+                        ],
+                        "op": "eq"
+                      }
+                    ],
+                    "op": "any"
+                  }
+                ],
+                "op": "all"
+              },
+              "list": "01a2b407-90d0-7584-8152-567ce658d266",
+              "op": "exists"
+            },
+            {
+              "args": [
+                {
+                  "as": "u",
+                  "holds": {
+                    "args": [
+                      {
+                        "args": [
+                          {
+                            "field": "01a2b408-5a70-720d-9673-cea8c33086a1",
+                            "of": "u"
+                          },
+                          {
+                            "literal": {
+                              "type": "boolean",
+                              "value": false
+                            }
+                          }
+                        ],
+                        "op": "eq"
+                      },
+                      {
+                        "args": [
+                          {
+                            "args": [
+                              {
+                                "field": "01a2b408-5a70-7204-815b-c083a8f08c37",
+                                "of": "u"
+                              },
+                              {
+                                "literal": {
+                                  "type": "enum",
+                                  "value": "01a2b408-5a70-7206-bc47-7554ac0db2d9"
+                                }
+                              }
+                            ],
+                            "op": "eq"
+                          },
+                          {
+                            "args": [
+                              {
+                                "field": "01a2b408-5a70-7204-815b-c083a8f08c37",
+                                "of": "u"
+                              },
+                              {
+                                "literal": {
+                                  "type": "enum",
+                                  "value": "01a2b408-5a70-7207-aef5-2587cd85f935"
+                                }
+                              }
+                            ],
+                            "op": "eq"
+                          },
+                          {
+                            "args": [
+                              {
+                                "field": "01a2b408-5a70-7204-815b-c083a8f08c37",
+                                "of": "u"
+                              },
+                              {
+                                "literal": {
+                                  "type": "enum",
+                                  "value": "01a2b408-5a70-7208-be0e-a4361dc6be09"
+                                }
+                              }
+                            ],
+                            "op": "eq"
+                          },
+                          {
+                            "args": [
+                              {
+                                "field": "01a2b408-5a70-7204-815b-c083a8f08c37",
+                                "of": "u"
+                              },
+                              {
+                                "literal": {
+                                  "type": "enum",
+                                  "value": "01a2b408-5a70-7209-805b-3a13d852905d"
+                                }
+                              }
+                            ],
+                            "op": "eq"
+                          },
+                          {
+                            "args": [
+                              {
+                                "field": "01a2b408-5a70-7204-815b-c083a8f08c37",
+                                "of": "u"
+                              },
+                              {
+                                "literal": {
+                                  "type": "enum",
+                                  "value": "01a2b408-5a70-720a-b5f1-d275de0c555f"
+                                }
+                              }
+                            ],
+                            "op": "eq"
+                          }
+                        ],
+                        "op": "any"
+                      }
+                    ],
+                    "op": "all"
+                  },
+                  "list": "01a2b407-90d0-7584-8152-567ce658d266",
+                  "op": "exists"
+                }
+              ],
+              "op": "not"
+            }
+          ],
+          "op": "all"
+        },
+        "title": "只當型別用"
+      }
+    }
+  },
+  "id": "01a2b407-90d0-7585-b673-6f886fb156dd",
+  "notes": "出處：11 §7.4「結論衝突的比對」〔共識：D520〕〔推得：D520〕。例子：「成員清單」只用來定義「申請單」的欄位，移除使用者時不說「成員清單」還指到他。",
+  "parent": "01a2b407-90d0-757b-bbee-019a498ae8ad",
+  "rank": "a3",
+  "statement": [
+    {
+      "text": "名詞只當型別用，是有別的名詞、公式或決策表的輸出沿用它的型別，而且沒有任何地方用到它的值。shape 錨點和說明文字裡的引用不算用到值，已刪除的資源都不看。沒有人沿用、也沒有人用到值的名詞不算，照樣檢查。"
+    }
+  ]
+}

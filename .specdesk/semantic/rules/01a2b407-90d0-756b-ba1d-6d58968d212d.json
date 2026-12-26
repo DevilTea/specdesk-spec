@@ -1,0 +1,189 @@
+{
+  "expression": {
+    "formulas": {
+      "01a2b408-954e-75d3-b65d-963c34cdb4d1": {
+        "expression": {
+          "condition": {
+            "args": [
+              {
+                "args": [
+                  {
+                    "follow": [
+                      "01a2b408-5a67-77c9-b798-d91ca8c211ea"
+                    ],
+                    "noun": "01a2b407-90d0-7569-ad0e-53a5b495c896"
+                  },
+                  {
+                    "literal": {
+                      "type": "enum",
+                      "value": "01a2b408-5a66-7290-a400-fe42c3b1b830"
+                    }
+                  }
+                ],
+                "op": "eq"
+              },
+              {
+                "args": [
+                  {
+                    "follow": [
+                      "01a2b408-5a67-77ca-9550-ef78b56d9f87"
+                    ],
+                    "noun": "01a2b407-90d0-7569-ad0e-53a5b495c896"
+                  },
+                  {
+                    "literal": {
+                      "type": "enum",
+                      "value": "01a2b408-5a66-7290-a400-fe42c3b1b830"
+                    }
+                  }
+                ],
+                "op": "eq"
+              }
+            ],
+            "op": "all"
+          },
+          "else": {
+            "condition": {
+              "args": [
+                {
+                  "args": [
+                    {
+                      "follow": [
+                        "01a2b408-5a67-77c9-b798-d91ca8c211ea"
+                      ],
+                      "noun": "01a2b407-90d0-7569-ad0e-53a5b495c896"
+                    },
+                    {
+                      "literal": {
+                        "type": "enum",
+                        "value": "01a2b408-5a66-7290-a400-fe42c3b1b830"
+                      }
+                    }
+                  ],
+                  "op": "eq"
+                },
+                {
+                  "args": [
+                    {
+                      "follow": [
+                        "01a2b408-5a67-77ca-9550-ef78b56d9f87"
+                      ],
+                      "noun": "01a2b407-90d0-7569-ad0e-53a5b495c896"
+                    },
+                    {
+                      "literal": {
+                        "type": "enum",
+                        "value": "01a2b408-5a66-7290-a400-fe42c3b1b830"
+                      }
+                    }
+                  ],
+                  "op": "eq"
+                }
+              ],
+              "op": "any"
+            },
+            "else": {
+              "condition": {
+                "args": [
+                  {
+                    "args": [
+                      {
+                        "follow": [
+                          "01a2b408-5a67-77c9-b798-d91ca8c211ea"
+                        ],
+                        "noun": "01a2b407-90d0-7569-ad0e-53a5b495c896"
+                      },
+                      {
+                        "literal": {
+                          "type": "enum",
+                          "value": "01a2b408-5a66-728f-96b8-56f8fd5f3c77"
+                        }
+                      }
+                    ],
+                    "op": "eq"
+                  },
+                  {
+                    "args": [
+                      {
+                        "follow": [
+                          "01a2b408-5a67-77ca-9550-ef78b56d9f87"
+                        ],
+                        "noun": "01a2b407-90d0-7569-ad0e-53a5b495c896"
+                      },
+                      {
+                        "literal": {
+                          "type": "enum",
+                          "value": "01a2b408-5a66-728f-96b8-56f8fd5f3c77"
+                        }
+                      }
+                    ],
+                    "op": "eq"
+                  },
+                  {
+                    "args": [
+                      {
+                        "follow": [
+                          "01a2b408-5a67-77cb-ba9b-9988c905cab4"
+                        ],
+                        "noun": "01a2b407-90d0-7569-ad0e-53a5b495c896"
+                      },
+                      {
+                        "literal": {
+                          "type": "boolean",
+                          "value": true
+                        }
+                      }
+                    ],
+                    "op": "eq"
+                  }
+                ],
+                "op": "all"
+              },
+              "else": {
+                "literal": {
+                  "type": "enum",
+                  "value": "01a2b408-5a67-77cc-b629-90fcb7147c38"
+                }
+              },
+              "op": "if",
+              "then": {
+                "literal": {
+                  "type": "enum",
+                  "value": "01a2b408-5a67-77ce-94fc-753d00a2475e"
+                }
+              }
+            },
+            "op": "if",
+            "then": {
+              "literal": {
+                "type": "enum",
+                "value": "01a2b408-5a67-77ce-94fc-753d00a2475e"
+              }
+            }
+          },
+          "op": "if",
+          "then": {
+            "literal": {
+              "type": "enum",
+              "value": "01a2b408-5a67-77cd-a233-1eb8afe2fd5d"
+            }
+          }
+        },
+        "key": "listEffectCheck",
+        "title": "兩個 effect 怎麼合",
+        "type": {
+          "noun": "01a2b407-90d0-756a-bda2-ca7f6124da47"
+        }
+      }
+    }
+  },
+  "id": "01a2b407-90d0-756b-ba1d-6d58968d212d",
+  "notes": "出處：§2 和 11 §7.4「結論衝突的比對」〔共識：D518 (2)〕；兩個都整份換掉〔推得：D495 (2)〕：整份設定算改了每個欄位。在模型上寫不出整份清單的比較時，是檢查沒有完成；例子列照樣比。",
+  "parent": "01a2b407-90d0-755e-a2be-19304cf46930",
+  "rank": "a4",
+  "statement": [
+    {
+      "text": "兩個 effect 改同一份清單時，都往有順序的清單新增，或一個整份換掉、另一個逐筆改，都合不起來：照樣寫入，validate 報 error、擋 merge。兩個都整份換掉時，整份比。"
+    }
+  ]
+}

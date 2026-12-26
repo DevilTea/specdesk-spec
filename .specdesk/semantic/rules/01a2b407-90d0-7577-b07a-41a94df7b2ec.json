@@ -1,0 +1,74 @@
+{
+  "expression": {
+    "predicates": {
+      "01a2b408-954e-75d6-97f1-a458a1957d1e": {
+        "key": "usesOnlyCallData",
+        "predicate": {
+          "as": "r",
+          "holds": {
+            "args": [
+              {
+                "args": [
+                  {
+                    "field": "01a2b408-5a6a-773a-bbb1-90a9a5e4180e",
+                    "of": "r"
+                  },
+                  {
+                    "literal": {
+                      "type": "enum",
+                      "value": "01a2b408-5a6a-7731-b0aa-4d7587bbf4d4"
+                    }
+                  }
+                ],
+                "op": "eq"
+              },
+              {
+                "args": [
+                  {
+                    "field": "01a2b408-5a6a-773a-bbb1-90a9a5e4180e",
+                    "of": "r"
+                  },
+                  {
+                    "literal": {
+                      "type": "enum",
+                      "value": "01a2b408-5a6a-7732-82f6-532b2b09b814"
+                    }
+                  }
+                ],
+                "op": "eq"
+              },
+              {
+                "args": [
+                  {
+                    "field": "01a2b408-5a6a-773a-bbb1-90a9a5e4180e",
+                    "of": "r"
+                  },
+                  {
+                    "literal": {
+                      "type": "enum",
+                      "value": "01a2b408-5a6a-7733-8938-114e60462362"
+                    }
+                  }
+                ],
+                "op": "eq"
+              }
+            ],
+            "op": "any"
+          },
+          "list": "01a2b407-90d0-7573-bcbf-811c3555ffae",
+          "op": "forall"
+        },
+        "title": "用到的都只屬於這次呼叫"
+      }
+    }
+  },
+  "id": "01a2b407-90d0-7577-b07a-41a94df7b2ec",
+  "notes": "出處：11 §7.4〔共識：D525〕〔推得：D518 (3)、D521、D524 (6)〕。什麼都沒用到時也成立〔推得：D521〕。",
+  "parent": "01a2b407-90d0-756f-992d-bbb2aa650d7d",
+  "rank": "a3",
+  "statement": [
+    {
+      "text": "只屬於這次呼叫的資料是：操作的參數、它回傳的名詞和系統挑的名詞。參數列在這個操作任何一個結果的 changes 時，是存著的資料。"
+    }
+  ]
+}

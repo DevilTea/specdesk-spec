@@ -1,0 +1,98 @@
+{
+  "demonstrates": [
+    "01a2b407-90d0-755d-9e60-b5f5675da3b7"
+  ],
+  "examples": {
+    "expects": [
+      {
+        "id": "01a2b408-9f6e-74a5-8f01-40a58bf45c1b",
+        "source": {
+          "predicate": "01a2b408-954e-75cf-88fe-27d44a7196fc"
+        }
+      }
+    ],
+    "inputs": [
+      {
+        "id": "01a2b408-9f6e-74a3-afc0-07d345c79be0",
+        "source": {
+          "noun": "01a2b407-90d0-755c-bd7f-b3f567ec2161"
+        }
+      },
+      {
+        "id": "01a2b408-9f6e-74a4-901d-f942d9233826",
+        "source": {
+          "noun": "01a2b407-90d0-755b-861c-84d4ec3ac401"
+        }
+      }
+    ],
+    "rows": [
+      {
+        "expect": {
+          "01a2b408-9f6e-74a5-8f01-40a58bf45c1b": true
+        },
+        "id": "01a2b408-9f6e-74a6-ae9a-77d48494c485",
+        "source": "requirement",
+        "title": "主張讀到選到的主持人",
+        "values": {
+          "01a2b408-9f6e-74a3-afc0-07d345c79be0": "pickedHost",
+          "01a2b408-9f6e-74a4-901d-f942d9233826": [
+            "pickedHost",
+            "people"
+          ]
+        }
+      },
+      {
+        "expect": {
+          "01a2b408-9f6e-74a5-8f01-40a58bf45c1b": false
+        },
+        "id": "01a2b408-9f6e-74a7-96fa-d45de4d0f893",
+        "source": "requirement",
+        "title": "主張沒有讀到",
+        "values": {
+          "01a2b408-9f6e-74a3-afc0-07d345c79be0": "pickedHost",
+          "01a2b408-9f6e-74a4-901d-f942d9233826": [
+            "people"
+          ]
+        }
+      }
+    ]
+  },
+  "given": [
+    {
+      "text": [
+        {
+          "text": "choice 限制的是 "
+        },
+        {
+          "value": "01a2b408-9f6e-74a3-afc0-07d345c79be0"
+        }
+      ]
+    }
+  ],
+  "id": "01a2b407-90d0-758f-b6c1-3580c8f116a6",
+  "then": [
+    {
+      "text": [
+        {
+          "text": "這條限制加進前提："
+        },
+        {
+          "value": "01a2b408-9f6e-74a5-8f01-40a58bf45c1b"
+        }
+      ]
+    }
+  ],
+  "title": "限制只幫讀到它的主張",
+  "when": [
+    {
+      "text": [
+        {
+          "text": "檢查一個主張，它讀到 "
+        },
+        {
+          "value": "01a2b408-9f6e-74a4-901d-f942d9233826"
+        }
+      ]
+    }
+  ]
+}

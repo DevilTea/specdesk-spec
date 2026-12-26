@@ -1,0 +1,46 @@
+{
+  "definition": [
+    {
+      "text": "檢查讀到的一個值，是這次呼叫才有的，還是存著的。"
+    }
+  ],
+  "id": "01a2b407-90d0-7571-b642-7e1949611596",
+  "key": "dataOrigin",
+  "notes": "出處：11 §7.4〔推得：D515、D518 (3)、D521〕。參數列在這個操作任何一個結果的 changes 時，是存著的資料；別的操作改不改它不影響。參數用 ref 指到存著的清單時，只讀參數自己的值算參數；沿著 ref 讀到那一筆的欄位，或讀那份清單，是存著的資料。",
+  "title": "資料從哪裡來",
+  "type": {
+    "type": "enum",
+    "values": [
+      {
+        "id": "01a2b408-5a6a-7731-b0aa-4d7587bbf4d4",
+        "title": "只屬於這次呼叫的參數",
+        "value": "callParameter"
+      },
+      {
+        "id": "01a2b408-5a6a-7732-82f6-532b2b09b814",
+        "title": "這個操作回傳的名詞",
+        "value": "returned"
+      },
+      {
+        "id": "01a2b408-5a6a-7733-8938-114e60462362",
+        "title": "系統挑的名詞",
+        "value": "picked"
+      },
+      {
+        "id": "01a2b408-5a6a-7734-8a29-4f441c1ecbf6",
+        "title": "存著的資料",
+        "value": "stored"
+      },
+      {
+        "id": "01a2b408-5a6a-7735-b206-83eb9a55adba",
+        "title": "Lifecycle 的狀態",
+        "value": "lifecycleState"
+      },
+      {
+        "id": "01a2b408-5a6a-7736-b41e-245a51b0f729",
+        "title": "看不出來",
+        "value": "unknown"
+      }
+    ]
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "definition": [
+    {
+      "text": "檢查一個結果時，一組合法輸入和這個結果的關係。"
+    }
+  ],
+  "id": "01a2b407-90d0-7546-a887-39805acd7ac8",
+  "key": "outcomeOnInput",
+  "notes": "由公式 composedOutcome 和 Predicate compositionIsKnown 決定（Feature 01a2b317-6745-7520-933c-897422ca168f）。這裡直接給，因為要說的是檢查怎麼用它。",
+  "title": "這組輸入得到哪個結果",
+  "type": {
+    "type": "enum",
+    "values": [
+      {
+        "id": "01a2b407-9567-73d8-8bbe-0f27aaceffcc",
+        "title": "確定得到它",
+        "value": "selected"
+      },
+      {
+        "id": "01a2b407-9568-72ec-b4e0-120121ae8bed",
+        "title": "只差寫成文字的條件：照它們成立的一種情形，就得到它",
+        "value": "selectedIfTextHolds"
+      },
+      {
+        "id": "01a2b407-9568-72ed-a7e5-eac7587a2217",
+        "title": "確定不是它",
+        "value": "notSelected"
+      },
+      {
+        "id": "01a2b407-9568-72ee-b6d0-8f43d3dd53fb",
+        "title": "算不出是哪個結果，可能是它",
+        "value": "undecided"
+      }
+    ]
+  }
+}

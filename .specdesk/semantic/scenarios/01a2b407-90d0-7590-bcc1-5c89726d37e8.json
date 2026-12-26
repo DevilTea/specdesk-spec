@@ -1,0 +1,177 @@
+{
+  "demonstrates": [
+    "01a2b407-90d0-7560-8520-71d4b90d3c98"
+  ],
+  "examples": {
+    "expects": [
+      {
+        "id": "01a2b408-9f6e-74a9-9322-0bac4c9f6acb",
+        "source": {
+          "predicate": "01a2b408-954e-75d0-9cd5-8044875fbd7a"
+        }
+      }
+    ],
+    "inputs": [
+      {
+        "id": "01a2b408-9f6e-74a8-93bc-9cc759438c59",
+        "source": {
+          "noun": "01a2b407-90d0-755f-bcf5-20a308aee441"
+        }
+      }
+    ],
+    "rows": [
+      {
+        "expect": {
+          "01a2b408-9f6e-74a9-9322-0bac4c9f6acb": true
+        },
+        "id": "01a2b408-9f6e-74aa-a08f-e871894d271d",
+        "source": "requirement",
+        "title": "兩個算式，值相同",
+        "values": {
+          "01a2b408-9f6e-74a8-93bc-9cc759438c59": [
+            {
+              "01a2b408-5a64-70b9-ac1f-aecd600954ae": "扣款",
+              "01a2b408-5a64-70ba-aeba-d7af475b949a": "40"
+            },
+            {
+              "01a2b408-5a64-70b9-ac1f-aecd600954ae": "記帳",
+              "01a2b408-5a64-70ba-aeba-d7af475b949a": "40"
+            }
+          ]
+        }
+      },
+      {
+        "expect": {
+          "01a2b408-9f6e-74a9-9322-0bac4c9f6acb": false
+        },
+        "id": "01a2b408-9f6e-74ab-a355-0172539779cc",
+        "source": "requirement",
+        "title": "值不同",
+        "values": {
+          "01a2b408-9f6e-74a8-93bc-9cc759438c59": [
+            {
+              "01a2b408-5a64-70b9-ac1f-aecd600954ae": "扣款",
+              "01a2b408-5a64-70ba-aeba-d7af475b949a": "40"
+            },
+            {
+              "01a2b408-5a64-70b9-ac1f-aecd600954ae": "記帳",
+              "01a2b408-5a64-70ba-aeba-d7af475b949a": "0"
+            }
+          ]
+        }
+      },
+      {
+        "expect": {
+          "01a2b408-9f6e-74a9-9322-0bac4c9f6acb": true
+        },
+        "id": "01a2b408-9f6e-74ac-b156-810576e9226a",
+        "source": "requirement",
+        "title": "都設成沒有值",
+        "values": {
+          "01a2b408-9f6e-74a8-93bc-9cc759438c59": [
+            {
+              "01a2b408-5a64-70b9-ac1f-aecd600954ae": "清空"
+            },
+            {
+              "01a2b408-5a64-70b9-ac1f-aecd600954ae": "重設"
+            }
+          ]
+        }
+      },
+      {
+        "expect": {
+          "01a2b408-9f6e-74a9-9322-0bac4c9f6acb": false
+        },
+        "id": "01a2b408-9f6e-74ad-a711-b36faf86a758",
+        "source": "requirement",
+        "title": "一個清空，一個設值",
+        "values": {
+          "01a2b408-9f6e-74a8-93bc-9cc759438c59": [
+            {
+              "01a2b408-5a64-70b9-ac1f-aecd600954ae": "清空"
+            },
+            {
+              "01a2b408-5a64-70b9-ac1f-aecd600954ae": "重設",
+              "01a2b408-5a64-70ba-aeba-d7af475b949a": "0"
+            }
+          ]
+        }
+      },
+      {
+        "expect": {
+          "01a2b408-9f6e-74a9-9322-0bac4c9f6acb": false
+        },
+        "id": "01a2b408-9f6e-74ae-8530-c13275e2ad6a",
+        "source": "derived",
+        "title": "第三個和前兩個不同",
+        "values": {
+          "01a2b408-9f6e-74a8-93bc-9cc759438c59": [
+            {
+              "01a2b408-5a64-70b9-ac1f-aecd600954ae": "扣款",
+              "01a2b408-5a64-70ba-aeba-d7af475b949a": "40"
+            },
+            {
+              "01a2b408-5a64-70b9-ac1f-aecd600954ae": "記帳",
+              "01a2b408-5a64-70ba-aeba-d7af475b949a": "40"
+            },
+            {
+              "01a2b408-5a64-70b9-ac1f-aecd600954ae": "結算",
+              "01a2b408-5a64-70ba-aeba-d7af475b949a": "39"
+            }
+          ]
+        }
+      },
+      {
+        "expect": {
+          "01a2b408-9f6e-74a9-9322-0bac4c9f6acb": true
+        },
+        "id": "01a2b408-9f6e-74af-821a-39b0f8834ac0",
+        "source": "derived",
+        "title": "只有一個 effect",
+        "values": {
+          "01a2b408-9f6e-74a8-93bc-9cc759438c59": [
+            {
+              "01a2b408-5a64-70b9-ac1f-aecd600954ae": "扣款",
+              "01a2b408-5a64-70ba-aeba-d7af475b949a": "40"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "given": [
+    {
+      "text": [
+        {
+          "text": "在一組得到這個結果的輸入上，每個 effect 算出 "
+        },
+        {
+          "value": "01a2b408-9f6e-74a8-93bc-9cc759438c59"
+        }
+      ]
+    }
+  ],
+  "id": "01a2b407-90d0-7590-bcc1-5c89726d37e8",
+  "then": [
+    {
+      "text": [
+        {
+          "text": "相同："
+        },
+        {
+          "value": "01a2b408-9f6e-74a9-9322-0bac4c9f6acb"
+        }
+      ]
+    }
+  ],
+  "title": "兩個 effect 設同一個名詞",
+  "when": [
+    {
+      "text": [
+        {
+          "text": "檢查 effect 有沒有矛盾"
+        }
+      ]
+    }
+  ]
+}

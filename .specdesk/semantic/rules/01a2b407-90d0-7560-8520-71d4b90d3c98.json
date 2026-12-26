@@ -1,0 +1,125 @@
+{
+  "expression": {
+    "predicates": {
+      "01a2b408-954e-75d0-9cd5-8044875fbd7a": {
+        "key": "effectValuesAgree",
+        "predicate": {
+          "as": "a",
+          "holds": {
+            "as": "b",
+            "holds": {
+              "args": [
+                {
+                  "args": [
+                    {
+                      "args": [
+                        {
+                          "args": [
+                            {
+                              "field": "01a2b408-5a64-70ba-aeba-d7af475b949a",
+                              "of": "a"
+                            }
+                          ],
+                          "op": "isPresent"
+                        }
+                      ],
+                      "op": "not"
+                    },
+                    {
+                      "args": [
+                        {
+                          "args": [
+                            {
+                              "field": "01a2b408-5a64-70ba-aeba-d7af475b949a",
+                              "of": "b"
+                            }
+                          ],
+                          "op": "isPresent"
+                        }
+                      ],
+                      "op": "not"
+                    }
+                  ],
+                  "op": "all"
+                },
+                {
+                  "args": [
+                    {
+                      "args": [
+                        {
+                          "field": "01a2b408-5a64-70ba-aeba-d7af475b949a",
+                          "of": "a"
+                        }
+                      ],
+                      "op": "isPresent"
+                    },
+                    {
+                      "args": [
+                        {
+                          "field": "01a2b408-5a64-70ba-aeba-d7af475b949a",
+                          "of": "b"
+                        }
+                      ],
+                      "op": "isPresent"
+                    },
+                    {
+                      "args": [
+                        {
+                          "args": [
+                            {
+                              "field": "01a2b408-5a64-70ba-aeba-d7af475b949a",
+                              "of": "a"
+                            },
+                            {
+                              "literal": {
+                                "type": "text",
+                                "value": ""
+                              }
+                            }
+                          ],
+                          "op": "coalesce"
+                        },
+                        {
+                          "args": [
+                            {
+                              "field": "01a2b408-5a64-70ba-aeba-d7af475b949a",
+                              "of": "b"
+                            },
+                            {
+                              "literal": {
+                                "type": "text",
+                                "value": ""
+                              }
+                            }
+                          ],
+                          "op": "coalesce"
+                        }
+                      ],
+                      "op": "eq"
+                    }
+                  ],
+                  "op": "all"
+                }
+              ],
+              "op": "any"
+            },
+            "list": "01a2b407-90d0-755f-bcf5-20a308aee441",
+            "op": "forall"
+          },
+          "list": "01a2b407-90d0-755f-bcf5-20a308aee441",
+          "op": "forall"
+        },
+        "title": "每個 effect 算出的值相同"
+      }
+    }
+  },
+  "id": "01a2b407-90d0-7560-8520-71d4b90d3c98",
+  "notes": "出處：11 §7.4「結論衝突的比對」的「比對」〔共識：D464 (2)〕〔推得：D361〕、都沒有值〔推得：D498 (1)〕。名詞不收的值照樣比：一起超出範圍、但數值不同時，兩邊都報。不看名詞收不收，才不會漏掉只在那些輸入上的不一致。",
+  "parent": "01a2b407-90d0-755e-a2be-19304cf46930",
+  "rank": "a0",
+  "statement": [
+    {
+      "text": "同一個結果有好幾個 effect 設同一個單一值的名詞時，任何兩個在得到這個結果的輸入上算出的值都要相同，否則是已知矛盾。都設成沒有值才算相同，一個有值、一個沒有值是不同。比的是兩個算式在操作前的值上算出什麼，不看名詞收不收。"
+    }
+  ]
+}

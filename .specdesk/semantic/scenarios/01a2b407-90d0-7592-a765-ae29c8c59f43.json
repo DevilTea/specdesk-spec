@@ -1,0 +1,311 @@
+{
+  "demonstrates": [
+    "01a2b407-90d0-7564-8298-b67aeb8d4a1d",
+    "01a2b407-90d0-7567-b99a-d2b01ce665a0"
+  ],
+  "examples": {
+    "expects": [
+      {
+        "id": "01a2b408-9f6e-74b4-9852-ce67438c52ff",
+        "source": {
+          "predicate": "01a2b408-954e-75d1-898d-7cbe5b2ff02f"
+        }
+      },
+      {
+        "id": "01a2b408-9f6e-74b5-9a53-d824c8a4c7ff",
+        "source": {
+          "formula": "01a2b408-954e-75d2-8890-f4ab78702b82"
+        }
+      }
+    ],
+    "inputs": [
+      {
+        "id": "01a2b408-9f6e-74b0-8d73-5c94d49c8c23",
+        "source": {
+          "noun": "01a2b407-90d0-7565-b5ef-9921d1eb3dc7"
+        }
+      },
+      {
+        "id": "01a2b408-9f6e-74b1-9ff5-3d8ed48c632d",
+        "source": {
+          "noun": "01a2b407-90d0-7566-86bf-df1c727bde32"
+        }
+      },
+      {
+        "id": "01a2b408-9f6e-74b2-bf9a-14063981845a",
+        "source": {
+          "noun": "01a2b407-90d0-7563-90cc-a0afdb27c040"
+        }
+      },
+      {
+        "id": "01a2b408-9f6e-74b3-85ef-76cae026febb",
+        "source": {
+          "noun": "01a2b407-90d0-7562-91f6-5d499538bd60"
+        }
+      }
+    ],
+    "rows": [
+      {
+        "expect": {
+          "01a2b408-9f6e-74b4-9852-ce67438c52ff": true,
+          "01a2b408-9f6e-74b5-9a53-d824c8a4c7ff": "yes"
+        },
+        "id": "01a2b408-9f6e-74b6-a598-a9f82b79f0ed",
+        "source": "requirement",
+        "title": "兩個 effect 改不同的欄位",
+        "values": {
+          "01a2b408-9f6e-74b0-8d73-5c94d49c8c23": "notified",
+          "01a2b408-9f6e-74b1-9ff5-3d8ed48c632d": "no",
+          "01a2b408-9f6e-74b2-bf9a-14063981845a": [],
+          "01a2b408-9f6e-74b3-85ef-76cae026febb": [
+            {
+              "01a2b408-5a65-7281-a636-b7de40e36ba1": "通知",
+              "01a2b408-5a65-7282-a999-218b872539f6": "notified",
+              "01a2b408-5a65-7283-89cd-0cd50b2ff2f5": "yes"
+            },
+            {
+              "01a2b408-5a65-7281-a636-b7de40e36ba1": "延期",
+              "01a2b408-5a65-7282-a999-218b872539f6": "expiresOn",
+              "01a2b408-5a65-7283-89cd-0cd50b2ff2f5": "2027"
+            }
+          ]
+        }
+      },
+      {
+        "expect": {
+          "01a2b408-9f6e-74b4-9852-ce67438c52ff": true,
+          "01a2b408-9f6e-74b5-9a53-d824c8a4c7ff": "GIFT"
+        },
+        "id": "01a2b408-9f6e-74b7-9108-a93ed1b6ba5f",
+        "source": "requirement",
+        "title": "沒有 effect 改這個欄位",
+        "values": {
+          "01a2b408-9f6e-74b0-8d73-5c94d49c8c23": "kind",
+          "01a2b408-9f6e-74b1-9ff5-3d8ed48c632d": "GIFT",
+          "01a2b408-9f6e-74b2-bf9a-14063981845a": [],
+          "01a2b408-9f6e-74b3-85ef-76cae026febb": [
+            {
+              "01a2b408-5a65-7281-a636-b7de40e36ba1": "通知",
+              "01a2b408-5a65-7282-a999-218b872539f6": "notified",
+              "01a2b408-5a65-7283-89cd-0cd50b2ff2f5": "yes"
+            }
+          ]
+        }
+      },
+      {
+        "expect": {
+          "01a2b408-9f6e-74b4-9852-ce67438c52ff": true,
+          "01a2b408-9f6e-74b5-9a53-d824c8a4c7ff": "yes"
+        },
+        "id": "01a2b408-9f6e-74b8-9e2c-3db9554f1aa2",
+        "source": "requirement",
+        "title": "改同一個欄位，值相同",
+        "values": {
+          "01a2b408-9f6e-74b0-8d73-5c94d49c8c23": "notified",
+          "01a2b408-9f6e-74b1-9ff5-3d8ed48c632d": "no",
+          "01a2b408-9f6e-74b2-bf9a-14063981845a": [],
+          "01a2b408-9f6e-74b3-85ef-76cae026febb": [
+            {
+              "01a2b408-5a65-7281-a636-b7de40e36ba1": "通知",
+              "01a2b408-5a65-7282-a999-218b872539f6": "notified",
+              "01a2b408-5a65-7283-89cd-0cd50b2ff2f5": "yes"
+            },
+            {
+              "01a2b408-5a65-7281-a636-b7de40e36ba1": "提醒",
+              "01a2b408-5a65-7282-a999-218b872539f6": "notified",
+              "01a2b408-5a65-7283-89cd-0cd50b2ff2f5": "yes"
+            }
+          ]
+        }
+      },
+      {
+        "expect": {
+          "01a2b408-9f6e-74b4-9852-ce67438c52ff": false
+        },
+        "id": "01a2b408-9f6e-74b9-815e-7e587b9bd330",
+        "source": "requirement",
+        "title": "改同一個欄位，值不同",
+        "values": {
+          "01a2b408-9f6e-74b0-8d73-5c94d49c8c23": "notified",
+          "01a2b408-9f6e-74b1-9ff5-3d8ed48c632d": "no",
+          "01a2b408-9f6e-74b2-bf9a-14063981845a": [],
+          "01a2b408-9f6e-74b3-85ef-76cae026febb": [
+            {
+              "01a2b408-5a65-7281-a636-b7de40e36ba1": "通知",
+              "01a2b408-5a65-7282-a999-218b872539f6": "notified",
+              "01a2b408-5a65-7283-89cd-0cd50b2ff2f5": "yes"
+            },
+            {
+              "01a2b408-5a65-7281-a636-b7de40e36ba1": "重設",
+              "01a2b408-5a65-7282-a999-218b872539f6": "notified",
+              "01a2b408-5a65-7283-89cd-0cd50b2ff2f5": "no"
+            }
+          ]
+        }
+      },
+      {
+        "expect": {
+          "01a2b408-9f6e-74b4-9852-ce67438c52ff": false
+        },
+        "id": "01a2b408-9f6e-74ba-aabb-4b3056db3101",
+        "source": "requirement",
+        "title": "一條移除過期的，一條改每一張",
+        "values": {
+          "01a2b408-9f6e-74b0-8d73-5c94d49c8c23": "notified",
+          "01a2b408-9f6e-74b1-9ff5-3d8ed48c632d": "no",
+          "01a2b408-9f6e-74b2-bf9a-14063981845a": [
+            {
+              "01a2b408-5a65-7284-a643-507f19f555fd": "清過期"
+            }
+          ],
+          "01a2b408-9f6e-74b3-85ef-76cae026febb": [
+            {
+              "01a2b408-5a65-7281-a636-b7de40e36ba1": "通知",
+              "01a2b408-5a65-7282-a999-218b872539f6": "notified",
+              "01a2b408-5a65-7283-89cd-0cd50b2ff2f5": "yes"
+            }
+          ]
+        }
+      },
+      {
+        "expect": {
+          "01a2b408-9f6e-74b4-9852-ce67438c52ff": true
+        },
+        "id": "01a2b408-9f6e-74bb-9644-58d16e3c7e1e",
+        "source": "derived",
+        "title": "同一條 Rule 移除它，也寫了改",
+        "values": {
+          "01a2b408-9f6e-74b0-8d73-5c94d49c8c23": "notified",
+          "01a2b408-9f6e-74b1-9ff5-3d8ed48c632d": "no",
+          "01a2b408-9f6e-74b2-bf9a-14063981845a": [
+            {
+              "01a2b408-5a65-7284-a643-507f19f555fd": "清過期"
+            }
+          ],
+          "01a2b408-9f6e-74b3-85ef-76cae026febb": [
+            {
+              "01a2b408-5a65-7281-a636-b7de40e36ba1": "清過期",
+              "01a2b408-5a65-7282-a999-218b872539f6": "notified",
+              "01a2b408-5a65-7283-89cd-0cd50b2ff2f5": "yes"
+            }
+          ]
+        }
+      },
+      {
+        "expect": {
+          "01a2b408-9f6e-74b4-9852-ce67438c52ff": true
+        },
+        "id": "01a2b408-9f6e-74bc-a081-10959303e2be",
+        "source": "requirement",
+        "title": "兩條都移除它",
+        "values": {
+          "01a2b408-9f6e-74b0-8d73-5c94d49c8c23": "notified",
+          "01a2b408-9f6e-74b1-9ff5-3d8ed48c632d": "no",
+          "01a2b408-9f6e-74b2-bf9a-14063981845a": [
+            {
+              "01a2b408-5a65-7284-a643-507f19f555fd": "清過期"
+            },
+            {
+              "01a2b408-5a65-7284-a643-507f19f555fd": "清已用"
+            }
+          ],
+          "01a2b408-9f6e-74b3-85ef-76cae026febb": []
+        }
+      },
+      {
+        "expect": {
+          "01a2b408-9f6e-74b4-9852-ce67438c52ff": true,
+          "01a2b408-9f6e-74b5-9a53-d824c8a4c7ff": null
+        },
+        "id": "01a2b40c-4b60-76f2-ba36-c4fb97541214",
+        "source": "derived",
+        "title": "原本沒有值，沒有 effect 改",
+        "values": {
+          "01a2b408-9f6e-74b0-8d73-5c94d49c8c23": "note",
+          "01a2b408-9f6e-74b1-9ff5-3d8ed48c632d": null,
+          "01a2b408-9f6e-74b2-bf9a-14063981845a": [],
+          "01a2b408-9f6e-74b3-85ef-76cae026febb": [
+            {
+              "01a2b408-5a65-7281-a636-b7de40e36ba1": "通知",
+              "01a2b408-5a65-7282-a999-218b872539f6": "notified",
+              "01a2b408-5a65-7283-89cd-0cd50b2ff2f5": "yes"
+            }
+          ]
+        }
+      },
+      {
+        "expect": {
+          "01a2b408-9f6e-74b4-9852-ce67438c52ff": true,
+          "01a2b408-9f6e-74b5-9a53-d824c8a4c7ff": null
+        },
+        "id": "01a2b408-9f6e-74bd-8d7c-9794f44cb5c4",
+        "source": "requirement",
+        "title": "改成沒有值",
+        "values": {
+          "01a2b408-9f6e-74b0-8d73-5c94d49c8c23": "note",
+          "01a2b408-9f6e-74b1-9ff5-3d8ed48c632d": "急件",
+          "01a2b408-9f6e-74b2-bf9a-14063981845a": [],
+          "01a2b408-9f6e-74b3-85ef-76cae026febb": [
+            {
+              "01a2b408-5a65-7281-a636-b7de40e36ba1": "清備註",
+              "01a2b408-5a65-7282-a999-218b872539f6": "note"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "given": [
+    {
+      "text": [
+        {
+          "text": "一張優惠券的「"
+        },
+        {
+          "value": "01a2b408-9f6e-74b0-8d73-5c94d49c8c23"
+        },
+        {
+          "text": "」操作前是 "
+        },
+        {
+          "value": "01a2b408-9f6e-74b1-9ff5-3d8ed48c632d"
+        }
+      ]
+    }
+  ],
+  "id": "01a2b407-90d0-7592-a765-ae29c8c59f43",
+  "then": [
+    {
+      "text": [
+        {
+          "text": "沒有矛盾："
+        },
+        {
+          "value": "01a2b408-9f6e-74b4-9852-ce67438c52ff"
+        },
+        {
+          "text": "；沒有矛盾時，那個欄位照改它的 effect，沒有人改就不變"
+        }
+      ]
+    }
+  ],
+  "title": "兩個 effect 改到同一張優惠券",
+  "when": [
+    {
+      "text": [
+        {
+          "text": "effect 移除它："
+        },
+        {
+          "value": "01a2b408-9f6e-74b2-bf9a-14063981845a"
+        },
+        {
+          "text": "；effect 改它的欄位："
+        },
+        {
+          "value": "01a2b408-9f6e-74b3-85ef-76cae026febb"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "definition": [
+    {
+      "text": "帶著 ref 的名詞，在這個操作發生時是哪一種資料。"
+    }
+  ],
+  "id": "01a2b407-90d0-7581-b89a-01924bfe52a1",
+  "key": "refHolderKind",
+  "title": "帶 ref 的名詞是哪一種",
+  "type": {
+    "type": "enum",
+    "values": [
+      {
+        "id": "01a2b408-5a6f-705d-a4c1-bd6dee064b93",
+        "title": "存著的資料",
+        "value": "stored"
+      },
+      {
+        "id": "01a2b408-5a6f-705e-92ac-5e72f2d779a9",
+        "title": "只屬於這次呼叫的參數",
+        "value": "callParameter"
+      },
+      {
+        "id": "01a2b408-5a6f-705f-b06d-a6e1f14fef1f",
+        "title": "只在別的操作的 params 或 returns，這個操作讀不到",
+        "value": "otherCallOnly"
+      },
+      {
+        "id": "01a2b408-5a6f-7060-9857-b21d674e7597",
+        "title": "只在別的操作的 params 或 returns，但這個操作讀得到",
+        "value": "otherCallReadHere"
+      },
+      {
+        "id": "01a2b408-5a6f-7061-82f8-6d988fa54924",
+        "title": "只當型別用",
+        "value": "typeOnly"
+      },
+      {
+        "id": "01a2b408-5a6f-7062-a912-dc61692d63e7",
+        "title": "由定義算出",
+        "value": "computed"
+      },
+      {
+        "id": "01a2b408-5a6f-7063-930c-25db0f4d2dd6",
+        "title": "這個結果列了、但沒有寫 effect",
+        "value": "listedWithoutEffect"
+      },
+      {
+        "id": "01a2b408-5a6f-7064-a070-ae366f291b18",
+        "title": "指到兩份清單，其中一份這個結果列了、但沒有寫 effect",
+        "value": "twoListsOneUnknown"
+      }
+    ]
+  }
+}

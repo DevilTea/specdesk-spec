@@ -1,0 +1,126 @@
+{
+  "expression": {
+    "formulas": {
+      "01a2b408-954e-75cd-8b2f-a3840b121171": {
+        "expression": {
+          "condition": {
+            "as": "d",
+            "holds": {
+              "args": [
+                {
+                  "args": [
+                    {
+                      "field": "01a2b407-9568-72f4-a985-79515d274675",
+                      "of": "d"
+                    },
+                    {
+                      "literal": {
+                        "type": "boolean",
+                        "value": true
+                      }
+                    }
+                  ],
+                  "op": "eq"
+                },
+                {
+                  "args": [
+                    {
+                      "field": "01a2b407-9568-72f5-bed0-1f562cab5d25",
+                      "of": "d"
+                    },
+                    {
+                      "literal": {
+                        "type": "enum",
+                        "value": "01a2b407-9568-72ef-a48b-ed61bb53e48b"
+                      }
+                    }
+                  ],
+                  "op": "eq"
+                }
+              ],
+              "op": "all"
+            },
+            "list": "01a2b407-90d0-7548-ab95-dbb7eff449e8",
+            "op": "exists"
+          },
+          "else": {
+            "condition": {
+              "as": "d",
+              "holds": {
+                "args": [
+                  {
+                    "args": [
+                      {
+                        "field": "01a2b407-9568-72f4-a985-79515d274675",
+                        "of": "d"
+                      },
+                      {
+                        "literal": {
+                          "type": "boolean",
+                          "value": true
+                        }
+                      }
+                    ],
+                    "op": "eq"
+                  },
+                  {
+                    "args": [
+                      {
+                        "field": "01a2b407-9568-72f5-bed0-1f562cab5d25",
+                        "of": "d"
+                      },
+                      {
+                        "literal": {
+                          "type": "enum",
+                          "value": "01a2b407-9568-72f2-b716-77e3736c7e15"
+                        }
+                      }
+                    ],
+                    "op": "eq"
+                  }
+                ],
+                "op": "all"
+              },
+              "list": "01a2b407-90d0-7548-ab95-dbb7eff449e8",
+              "op": "exists"
+            },
+            "else": {
+              "literal": {
+                "type": "enum",
+                "value": "01a2b407-9568-72f7-b84a-7fc4b4e688c1"
+              }
+            },
+            "op": "if",
+            "then": {
+              "literal": {
+                "type": "enum",
+                "value": "01a2b407-9568-72f8-a6fa-9a104b341661"
+              }
+            }
+          },
+          "op": "if",
+          "then": {
+            "literal": {
+              "type": "enum",
+              "value": "01a2b407-9568-72f6-a8fa-0efbefbccc38"
+            }
+          }
+        },
+        "key": "declaredImpossible",
+        "title": "宣告為不可能",
+        "type": {
+          "noun": "01a2b407-90d0-7549-b280-7f4673e79999"
+        }
+      }
+    }
+  },
+  "id": "01a2b407-90d0-754a-8d95-1a41ded57ba2",
+  "notes": "出處：11 §7.4「結論衝突的比對」〔推得：D379、D489 (2)、D517〕。有一個組合確定落在裡面時，別張表讀不到也一樣不可能。",
+  "parent": "01a2b407-90d0-7545-8569-bcafecaa023a",
+  "rank": "a0",
+  "statement": [
+    {
+      "text": "輸入落在這個操作的決策表宣告不可能的組合裡時，不會發生。只看宣告自己寫的欄：別的欄求不出值，照樣不可能；自己的欄求不出值，不算落在裡面。別的操作的宣告不算。表不合法或分析沒有完成時，不知道宣告了什麼。"
+    }
+  ]
+}
