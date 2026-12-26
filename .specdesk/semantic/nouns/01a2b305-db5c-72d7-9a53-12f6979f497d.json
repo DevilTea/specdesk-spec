@@ -1,0 +1,50 @@
+{
+  "definition": [
+    {
+      "text": "規格 repo 裡由 specdesk 建立的 tag，標出一次 release 用的是哪一版規格。"
+    }
+  ],
+  "id": "01a2b305-db5c-72d7-9a53-12f6979f497d",
+  "key": "releaseTags",
+  "notes": "出處：28 §2〔共識：D71、D83〕。productVersion 只是給人看的標註：specdesk 不知道產品 repo。",
+  "title": "release tag",
+  "type": {
+    "fields": [
+      {
+        "id": "01a2b305-db72-7795-a950-6c20a6817311",
+        "key": "name",
+        "title": "名稱",
+        "type": {
+          "type": "text"
+        }
+      },
+      {
+        "id": "01a2b305-db72-7796-b60e-6152877391bb",
+        "key": "branch",
+        "title": "建在哪條長期分支上",
+        "type": {
+          "type": "text"
+        }
+      },
+      {
+        "id": "01a2b312-2aca-7399-bedf-32f6770fd663",
+        "key": "commit",
+        "title": "指到的 commit",
+        "type": {
+          "type": "text"
+        }
+      },
+      {
+        "id": "01a2b305-db72-7797-b4e0-855fae245f9c",
+        "key": "productVersion",
+        "title": "對應的產品版本；沒有註明就沒有值",
+        "type": {
+          "optional": true,
+          "type": "text"
+        }
+      }
+    ],
+    "identity": "01a2b305-db72-7795-a950-6c20a6817311",
+    "type": "list"
+  }
+}

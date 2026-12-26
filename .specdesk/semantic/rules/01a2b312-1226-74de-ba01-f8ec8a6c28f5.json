@@ -1,0 +1,55 @@
+{
+  "anchors": [
+    {
+      "kind": "condition",
+      "operationId": "01a2b312-1226-74dc-ac1e-2bdaf6e01be0",
+      "outcome": "01a2b312-b208-70a9-8130-89bc748056ef",
+      "predicate": "01a2b305-e28b-72c0-9981-70318313e102"
+    },
+    {
+      "kind": "condition",
+      "operationId": "01a2b312-1226-74dc-ac1e-2bdaf6e01be0",
+      "outcome": "01a2b312-b208-70aa-a805-43bd20a20c6f",
+      "predicate": "01a2b312-c5e5-7539-8218-178f6b7f239f"
+    }
+  ],
+  "expression": {
+    "predicates": {
+      "01a2b312-c5e5-7539-8218-178f6b7f239f": {
+        "key": "noOpenUpgrade",
+        "predicate": {
+          "args": [
+            {
+              "as": "u",
+              "holds": {
+                "args": [
+                  {
+                    "field": "01a2b312-b207-72b0-a12a-8e465a3461d2",
+                    "of": "u"
+                  },
+                  {
+                    "noun": "01a2b312-1226-74db-bc2f-6bdcd5854ecb"
+                  }
+                ],
+                "op": "eq"
+              },
+              "list": "01a2b312-1226-74da-a88a-de1338baa4e0",
+              "op": "exists"
+            }
+          ],
+          "op": "not"
+        },
+        "title": "還沒有開著的升級"
+      }
+    }
+  },
+  "id": "01a2b312-1226-74de-ba01-f8ec8a6c28f5",
+  "notes": "出處：28 §4〔共識：D62〕；同時只有一個〔推得：D62〕：升級程式從同一個舊格式算，兩個會改到一樣的檔案。",
+  "parent": "01a2b305-db5c-72d6-a194-f8e5a7dab11e",
+  "rank": "a5",
+  "statement": [
+    {
+      "text": "只有舊格式的分支可以升級，同一條分支同時只有一個開著的升級。"
+    }
+  ]
+}

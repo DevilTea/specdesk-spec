@@ -1,0 +1,41 @@
+{
+  "anchors": [
+    {
+      "kind": "condition",
+      "operationId": "01a2b305-db5c-72da-b97b-a175dc0c7103",
+      "outcome": "01a2b312-2acb-755b-a2b0-4867e852bfbc",
+      "predicate": "01a2b312-c5e5-752e-831c-34f013531db4"
+    }
+  ],
+  "expression": {
+    "predicates": {
+      "01a2b312-c5e5-752e-831c-34f013531db4": {
+        "key": "taggedCommitWasSeen",
+        "predicate": {
+          "args": [
+            {
+              "follow": [
+                "01a2b312-2aca-739a-bfe5-c8941dea4318"
+              ],
+              "noun": "01a2b305-db5c-72d8-bc2a-66991e61e64f"
+            },
+            {
+              "noun": "01a2b312-1226-74d0-98af-7a6495c29bdb"
+            }
+          ],
+          "op": "eq"
+        },
+        "title": "看到的就是現在最新的"
+      }
+    }
+  },
+  "id": "01a2b312-1226-74d1-b7fc-d58e7bfe0c0e",
+  "notes": "出處：owner 2026-12-26 的原則（specdesk#347），由協調者定：凍結的一定是人看過的那一版。",
+  "parent": "01a2b305-db5c-72d4-a412-7e69faf2e1c6",
+  "rank": "a4",
+  "statement": [
+    {
+      "text": "release tag 指到建立的人看到的、那條分支最新的 commit。這段時間分支又有新的 commit 時拒絕，請他看過再建立一次。"
+    }
+  ]
+}

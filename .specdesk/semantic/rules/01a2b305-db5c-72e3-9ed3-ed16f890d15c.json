@@ -1,0 +1,197 @@
+{
+  "decisionTable": {
+    "hitPolicy": "unique",
+    "id": "01a2b305-e29e-7407-8f49-2d05bc8073ad",
+    "inputs": [
+      {
+        "id": "01a2b305-e2a0-74fc-acdc-e5b461d2aa3b",
+        "source": {
+          "noun": "01a2b305-db5c-72e1-8ef5-d36beb450a73"
+        }
+      },
+      {
+        "id": "01a2b305-e2a0-74fd-8297-a8298f49d133",
+        "source": {
+          "predicate": "01a2b305-e28b-72b9-9ffa-8176093fb708"
+        }
+      }
+    ],
+    "key": "snapshotContents",
+    "outputs": [
+      {
+        "id": "01a2b305-e2a0-74fe-b7d9-5c7e9cdf2b8c",
+        "key": "included",
+        "title": "放進快照",
+        "type": {
+          "type": "boolean"
+        }
+      },
+      {
+        "id": "01a2b305-e2a0-74ff-a72b-128a6c37703b",
+        "key": "source",
+        "title": "從哪裡來",
+        "type": {
+          "type": "enum",
+          "values": [
+            {
+              "id": "01a2b305-e2a0-7500-ad0f-dd3a8d9b477d",
+              "title": "ref 上的內容",
+              "value": "ref"
+            },
+            {
+              "id": "01a2b305-e2a0-7501-a5a7-be525617c912",
+              "title": "輸出時當場渲染",
+              "value": "rendered"
+            },
+            {
+              "id": "01a2b305-e2a0-7502-be58-1876ddeeca27",
+              "title": "輸出時產生",
+              "value": "generated"
+            },
+            {
+              "id": "01a2b305-e2a0-7503-a33a-6679dc34e48d",
+              "title": "沒有",
+              "value": "none"
+            }
+          ]
+        }
+      }
+    ],
+    "rules": [
+      {
+        "id": "01a2b305-e2a0-7504-b6ac-7568fc1ef4a7",
+        "key": "spec",
+        "then": {
+          "01a2b305-e2a0-74fe-b7d9-5c7e9cdf2b8c": true,
+          "01a2b305-e2a0-74ff-a72b-128a6c37703b": "01a2b305-e2a0-7500-ad0f-dd3a8d9b477d"
+        },
+        "when": {
+          "01a2b305-e2a0-74fc-acdc-e5b461d2aa3b": [
+            "01a2b305-dc74-768c-b9f4-5ca09ed7b876",
+            "01a2b305-dc74-768d-9e32-6ee8237804db",
+            "01a2b305-dc74-768e-ad0f-dbdae06557b2",
+            "01a2b305-dc74-768f-9963-bf0c2d1469cf",
+            "01a2b305-dc74-7690-adcd-953235c63d1c",
+            "01a2b305-dc74-7691-b700-406aa7808c69",
+            "01a2b312-b206-72fc-810c-1efd41915564",
+            "01a2b312-b206-72fd-9a43-3503b16eba67",
+            "01a2b312-b206-72fe-9ce8-19cf92dae5f7"
+          ]
+        }
+      },
+      {
+        "id": "01a2b305-e2a0-7505-9684-c085e3a0197f",
+        "key": "screenshots",
+        "then": {
+          "01a2b305-e2a0-74fe-b7d9-5c7e9cdf2b8c": true,
+          "01a2b305-e2a0-74ff-a72b-128a6c37703b": "01a2b305-e2a0-7501-a5a7-be525617c912"
+        },
+        "when": {
+          "01a2b305-e2a0-74fc-acdc-e5b461d2aa3b": "01a2b305-dc74-7692-b685-95a4004eda72",
+          "01a2b305-e2a0-74fd-8297-a8298f49d133": true
+        },
+        "why": [
+          {
+            "text": "正式證據不進 Git，凍結時才渲染（D61）。"
+          }
+        ]
+      },
+      {
+        "id": "01a2b305-e2a0-7506-a161-70422b8e891f",
+        "key": "noScreenshots",
+        "then": {
+          "01a2b305-e2a0-74fe-b7d9-5c7e9cdf2b8c": false,
+          "01a2b305-e2a0-74ff-a72b-128a6c37703b": "01a2b305-e2a0-7503-a33a-6679dc34e48d"
+        },
+        "when": {
+          "01a2b305-e2a0-74fc-acdc-e5b461d2aa3b": "01a2b305-dc74-7692-b685-95a4004eda72",
+          "01a2b305-e2a0-74fd-8297-a8298f49d133": false
+        }
+      },
+      {
+        "id": "01a2b305-e2a0-7507-9553-54fe06da31cf",
+        "key": "generated",
+        "then": {
+          "01a2b305-e2a0-74fe-b7d9-5c7e9cdf2b8c": true,
+          "01a2b305-e2a0-74ff-a72b-128a6c37703b": "01a2b305-e2a0-7502-be58-1876ddeeca27"
+        },
+        "when": {
+          "01a2b305-e2a0-74fc-acdc-e5b461d2aa3b": [
+            "01a2b305-dc74-7693-87a2-1943e40b2cab",
+            "01a2b305-dc74-7694-ad54-88b51b3ae5bf"
+          ]
+        }
+      },
+      {
+        "id": "01a2b312-c601-70fd-b791-8ad0755610e9",
+        "key": "notAuthority",
+        "then": {
+          "01a2b305-e2a0-74fe-b7d9-5c7e9cdf2b8c": false,
+          "01a2b305-e2a0-74ff-a72b-128a6c37703b": "01a2b305-e2a0-7503-a33a-6679dc34e48d"
+        },
+        "when": {
+          "01a2b305-e2a0-74fc-acdc-e5b461d2aa3b": [
+            "01a2b312-b206-72ff-8eff-a867a580cfe7",
+            "01a2b312-b206-7300-b31d-b525907b9255"
+          ]
+        },
+        "why": [
+          {
+            "text": "還在討論的內容，不是當時的規格。"
+          }
+        ]
+      },
+      {
+        "id": "01a2b305-e2a0-7508-bb0d-33b88bbaf9b7",
+        "key": "package",
+        "then": {
+          "01a2b305-e2a0-74fe-b7d9-5c7e9cdf2b8c": false,
+          "01a2b305-e2a0-74ff-a72b-128a6c37703b": "01a2b305-e2a0-7503-a33a-6679dc34e48d"
+        },
+        "when": {
+          "01a2b305-e2a0-74fc-acdc-e5b461d2aa3b": "01a2b305-dc74-7695-8018-403aac872c2c"
+        },
+        "why": [
+          {
+            "text": "檔案比較小，也不必在靜態檔案裡處理 sandbox。"
+          }
+        ]
+      }
+    ],
+    "title": "快照的每一部分"
+  },
+  "expression": {
+    "predicates": {
+      "01a2b305-e28b-72b9-9ffa-8176093fb708": {
+        "key": "snapshotWantsScreenshots",
+        "predicate": {
+          "args": [
+            {
+              "follow": [
+                "01a2b305-dc74-7697-a4cd-53e66cdddcef"
+              ],
+              "noun": "01a2b305-db5c-72e2-93b2-584b5ea68e81"
+            },
+            {
+              "literal": {
+                "type": "boolean",
+                "value": true
+              }
+            }
+          ],
+          "op": "eq"
+        },
+        "title": "要包括截圖"
+      }
+    }
+  },
+  "id": "01a2b305-db5c-72e3-9ed3-ed16f890d15c",
+  "notes": "出處：28 §2「內容」「不做」〔共識：D60〕、§3〔共識：D61〕；API 契約、測試案例、範例資料、草圖和主題是 owner 2026-12-26 的原則（specdesk#347），由協調者定。API 契約輸出時怎麼組合見 Feature「API 契約的輸出和差異」。截圖以 data URI 放進 HTML，所以仍是單檔。正式證據不進 Git 見 Rule 01a28667-ae25-7560-bb96-3212747fc8db。",
+  "parent": "01a2b305-db5c-72d5-a0f6-018bc79e4e5f",
+  "rank": "a2",
+  "statement": [
+    {
+      "text": "快照放 ref 上權威的內容：語意規格、正式 View 的結構、Flow、字典、API 契約、測試案例、範例資料、Design System 的版本資訊和已歸檔的 Decision，加上輸出時當場渲染的截圖、唯讀的瀏覽介面和一份機器可讀的 JSON。可以選擇不要截圖。草圖和主題不是權威，不放進去。Design System 套件的程式碼不放進去，所以看不到即時渲染。"
+    }
+  ]
+}

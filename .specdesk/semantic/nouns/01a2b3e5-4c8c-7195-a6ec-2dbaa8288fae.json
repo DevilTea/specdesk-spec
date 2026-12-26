@@ -1,0 +1,44 @@
+{
+  "definition": [
+    {
+      "text": "ref 上的每個 API operation、測試案例、範例資料和已歸檔的 Decision，和它連到的規格節點。"
+    }
+  ],
+  "id": "01a2b3e5-4c8c-7195-a6ec-2dbaa8288fae",
+  "key": "attachedContent",
+  "notes": "連到哪裡：API operation 是它實現的語意操作（16 §1，D463）；測試案例是它 verifies 的 Rule，verifies 一個 Scenario 時是那個 Scenario 示範的 Rule 和 Feature（19 §3，D92）；範例資料是引用它的 View，和引用它的 Scenario、API operation、測試案例所連到的節點（19 §4，D91）；Decision 是留言串錨定的節點（27 §4，D76）。〔缺口 #347-21｜由例子直接給〕補好後：belongsTo 改成沿引用算出來，不直接給。",
+  "title": "連到規格節點的內容",
+  "type": {
+    "fields": [
+      {
+        "id": "01a2b3e5-8bd5-7632-84d4-06be653635e5",
+        "key": "id",
+        "title": "內部 ID",
+        "type": {
+          "type": "text"
+        }
+      },
+      {
+        "id": "01a2b3e5-8bd5-7633-b205-d58baeb9937f",
+        "key": "part",
+        "title": "哪一種",
+        "type": {
+          "noun": "01a2b305-db5c-72e1-8ef5-d36beb450a73"
+        }
+      },
+      {
+        "id": "01a2b3e5-8bd5-7634-9309-3d6416d04631",
+        "key": "belongsTo",
+        "title": "連到的 Rule、Feature、語意操作、View 和 Flow",
+        "type": {
+          "of": {
+            "type": "text"
+          },
+          "type": "set"
+        }
+      }
+    ],
+    "identity": "01a2b3e5-8bd5-7632-84d4-06be653635e5",
+    "type": "list"
+  }
+}

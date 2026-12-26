@@ -1,0 +1,43 @@
+{
+  "definition": [
+    {
+      "text": "一份 Workspace 內容裡的每個 "
+    },
+    {
+      "ref": "01a28667-ae25-7506-b822-138f705b0c6b"
+    },
+    {
+      "text": "，和它的步驟走到哪些 View。"
+    }
+  ],
+  "id": "01a2b3e5-4c8c-7194-92c0-0aa9b223a632",
+  "key": "flows",
+  "notes": "出處：14 §2 第 2 點（D95）。步驟指到 Variant 時，算那個 Variant 所屬的 View。",
+  "title": "Workspace 的 Flow",
+  "type": {
+    "fields": [
+      {
+        "id": "01a2b3e5-8bd5-7630-83a6-d29c6a46ba98",
+        "key": "id",
+        "title": "內部 ID",
+        "type": {
+          "type": "text"
+        }
+      },
+      {
+        "id": "01a2b3e5-8bd5-7631-b286-350c68a33dc6",
+        "key": "views",
+        "title": "走到的 View",
+        "type": {
+          "of": {
+            "list": "01a2b1e9-0108-726f-a6bb-cd520352ffc3",
+            "type": "ref"
+          },
+          "type": "set"
+        }
+      }
+    ],
+    "identity": "01a2b3e5-8bd5-7630-83a6-d29c6a46ba98",
+    "type": "list"
+  }
+}

@@ -1,0 +1,110 @@
+{
+  "expression": {
+    "predicates": {
+      "01a2b305-e28b-72c1-9825-4e5e21893eb5": {
+        "key": "everyOldVersionUpgrades",
+        "predicate": {
+          "as": "v",
+          "holds": {
+            "args": [
+              {
+                "args": [
+                  {
+                    "field": "01a2b305-dc76-76b9-83d7-0532d0d08997",
+                    "of": "v"
+                  },
+                  {
+                    "noun": "01a2b305-db5c-72f3-b53d-a9d9fb27fbf2"
+                  }
+                ],
+                "op": "gte"
+              },
+              {
+                "as": "u",
+                "holds": {
+                  "args": [
+                    {
+                      "args": [
+                        {
+                          "field": "01a2b305-dc76-76ba-a557-217ef35a0f7b",
+                          "of": "u"
+                        },
+                        {
+                          "field": "01a2b305-dc76-76b9-83d7-0532d0d08997",
+                          "of": "v"
+                        }
+                      ],
+                      "op": "eq"
+                    },
+                    {
+                      "args": [
+                        {
+                          "field": "01a2b305-dc76-76bb-939b-123c3c497ee6",
+                          "of": "u"
+                        },
+                        {
+                          "args": [
+                            {
+                              "field": "01a2b305-dc76-76b9-83d7-0532d0d08997",
+                              "of": "v"
+                            },
+                            {
+                              "literal": {
+                                "type": "integer",
+                                "value": "1"
+                              }
+                            }
+                          ],
+                          "op": "add"
+                        }
+                      ],
+                      "op": "eq"
+                    }
+                  ],
+                  "op": "all"
+                },
+                "list": "01a2b305-db5c-72f6-a98c-100745a1aba9",
+                "op": "exists"
+              }
+            ],
+            "op": "any"
+          },
+          "list": "01a2b305-db5c-72f5-a6f4-9a75d3d2bb98",
+          "op": "forall"
+        },
+        "title": "每個舊版本都有升到下一版的程式"
+      },
+      "01a2b305-e28b-72c2-9188-c2b81f1fb93f": {
+        "key": "upgradesOnlyGoForward",
+        "predicate": {
+          "as": "u",
+          "holds": {
+            "args": [
+              {
+                "field": "01a2b305-dc76-76bb-939b-123c3c497ee6",
+                "of": "u"
+              },
+              {
+                "field": "01a2b305-dc76-76ba-a557-217ef35a0f7b",
+                "of": "u"
+              }
+            ],
+            "op": "gt"
+          },
+          "list": "01a2b305-db5c-72f6-a98c-100745a1aba9",
+          "op": "forall"
+        },
+        "title": "沒有往回的程式"
+      }
+    }
+  },
+  "id": "01a2b305-db5c-72f7-a9ad-36375ccff3bb",
+  "notes": "出處：28 §4〔共識：D62〕；每改一次就加一個版本和升級程式〔推得：D62、D332〕（20 §2）。用意是格式改版時，團隊現有的 Workspace 不會失效。",
+  "parent": "01a2b305-db5c-72d6-a194-f8e5a7dab11e",
+  "rank": "a1",
+  "statement": [
+    {
+      "text": "每改一次格式就附一個升級程式，只往新的方向升；所以每個舊的 schemaVersion 都能一步一步升到目前的版本。"
+    }
+  ]
+}

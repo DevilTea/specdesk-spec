@@ -1,0 +1,82 @@
+{
+  "expression": {
+    "formulas": {
+      "01a2b305-e28b-72bb-b030-7ebd398bcc9b": {
+        "expression": {
+          "condition": {
+            "args": [
+              {
+                "args": [
+                  {
+                    "follow": [
+                      "01a2b305-dc74-7698-bfeb-36e0e73737b3"
+                    ],
+                    "noun": "01a2b305-db5c-72e2-93b2-584b5ea68e81"
+                  }
+                ],
+                "op": "isPresent"
+              },
+              {
+                "args": [
+                  {
+                    "follow": [
+                      "01a2b305-dc74-7698-bfeb-36e0e73737b3"
+                    ],
+                    "noun": "01a2b305-db5c-72e2-93b2-584b5ea68e81"
+                  },
+                  {
+                    "literal": {
+                      "type": "enum",
+                      "value": "01a2b305-dc74-769a-a4eb-6138a6be5264"
+                    }
+                  }
+                ],
+                "op": "eq"
+              }
+            ],
+            "op": "all"
+          },
+          "else": {
+            "literal": {
+              "type": "enum",
+              "value": "01a2b305-e28c-758a-bf35-d0cf54019655"
+            }
+          },
+          "op": "if",
+          "then": {
+            "literal": {
+              "type": "enum",
+              "value": "01a2b305-e28c-758b-8391-2e6da23801c0"
+            }
+          }
+        },
+        "key": "screenshotFormatInUse",
+        "title": "用哪一種格式",
+        "type": {
+          "type": "enum",
+          "values": [
+            {
+              "id": "01a2b305-e28c-758a-bf35-d0cf54019655",
+              "title": "WebP",
+              "value": "webp"
+            },
+            {
+              "id": "01a2b305-e28c-758b-8391-2e6da23801c0",
+              "title": "PNG",
+              "value": "png"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "id": "01a2b305-db5c-72e7-a844-d8299bba24a1",
+  "notes": "出處：28 §5「截圖格式」〔共識：D98〕。",
+  "parent": "01a2b305-db5c-72d5-a0f6-018bc79e4e5f",
+  "rank": "a6",
+  "statement": [
+    {
+      "text": "截圖沒有指定格式時用 WebP，也可以選 PNG。"
+    }
+  ]
+}

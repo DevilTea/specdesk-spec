@@ -1,0 +1,47 @@
+{
+  "id": "01a2b312-1226-74dc-ac1e-2bdaf6e01be0",
+  "key": "openSchemaUpgrade",
+  "notes": "出處：28 §4〔共識：D62〕；owner 2026-12-26 的原則（specdesk#347），由協調者定。branchSchemaVersion 是要升級的那條分支的。代碼是模型用的名稱。〔缺口 #347-8｜換了寫法〕補好後：標明三種失敗的先後不是需求。",
+  "outcomes": [
+    {
+      "changes": [],
+      "code": "auth.scope_denied",
+      "id": "01a2b312-b208-70a8-a32d-dace40fd484b",
+      "key": "forbidden",
+      "kind": "failure",
+      "title": "不能做這個動作"
+    },
+    {
+      "changes": [],
+      "code": "schema.not_outdated",
+      "id": "01a2b312-b208-70a9-8130-89bc748056ef",
+      "key": "notOutdated",
+      "kind": "failure",
+      "title": "這條分支不是舊格式"
+    },
+    {
+      "changes": [],
+      "code": "schema.upgrade_open",
+      "id": "01a2b312-b208-70aa-a805-43bd20a20c6f",
+      "key": "alreadyOpen",
+      "kind": "failure",
+      "title": "這條分支已經有開著的升級"
+    },
+    {
+      "changes": [
+        "01a2b312-1226-74da-a88a-de1338baa4e0"
+      ],
+      "code": "opened",
+      "id": "01a2b312-b208-70ab-aa1a-4912aa2de6ee",
+      "key": "opened",
+      "kind": "success",
+      "title": "開了變更集"
+    }
+  ],
+  "params": [
+    "01a2b1cc-9914-71f9-92f3-d545942af6e5",
+    "01a2b1cc-9914-71fa-9704-69e0e22ae658",
+    "01a2b312-1226-74db-bc2f-6bdcd5854ecb"
+  ],
+  "title": "開升級 Workspace 的變更集"
+}

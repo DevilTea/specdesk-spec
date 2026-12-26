@@ -1,0 +1,143 @@
+{
+  "demonstrates": [
+    "01a2b305-db5c-72f4-9ec4-29cbd4cb6b2d"
+  ],
+  "examples": {
+    "expects": [
+      {
+        "id": "01a2b305-e61d-72ab-89a4-7c1bfcb35c27",
+        "source": {
+          "predicate": "01a2b305-e28b-72bf-8a52-2f8b25e8479f"
+        }
+      },
+      {
+        "id": "01a2b305-e61d-72ac-b3c8-3ede9c54debe",
+        "source": {
+          "predicate": "01a2b305-e28b-72c0-9981-70318313e102"
+        }
+      },
+      {
+        "id": "01a2b313-0200-761b-9a9d-cf33d24ba291",
+        "source": {
+          "predicate": "01a2b312-c5e5-7537-9d29-9c8f778eb521"
+        }
+      }
+    ],
+    "inputs": [
+      {
+        "id": "01a2b305-e61d-72a9-afde-4ac85ec604a8",
+        "source": {
+          "noun": "01a2b305-db5c-72f2-ad36-6ce351f5661a"
+        }
+      },
+      {
+        "id": "01a2b305-e61d-72aa-9887-c3dbe2a7f5df",
+        "source": {
+          "noun": "01a2b305-db5c-72f3-b53d-a9d9fb27fbf2"
+        }
+      }
+    ],
+    "rows": [
+      {
+        "expect": {
+          "01a2b305-e61d-72ab-89a4-7c1bfcb35c27": true,
+          "01a2b305-e61d-72ac-b3c8-3ede9c54debe": false,
+          "01a2b313-0200-761b-9a9d-cf33d24ba291": false
+        },
+        "id": "01a2b305-e61d-72ad-bcab-474218d729d2",
+        "source": "requirement",
+        "title": "版本相同",
+        "values": {
+          "01a2b305-e61d-72a9-afde-4ac85ec604a8": "3",
+          "01a2b305-e61d-72aa-9887-c3dbe2a7f5df": "3"
+        }
+      },
+      {
+        "expect": {
+          "01a2b305-e61d-72ab-89a4-7c1bfcb35c27": false,
+          "01a2b305-e61d-72ac-b3c8-3ede9c54debe": true,
+          "01a2b313-0200-761b-9a9d-cf33d24ba291": false
+        },
+        "id": "01a2b305-e61d-72ae-b1d2-e42c1eb00935",
+        "source": "requirement",
+        "title": "舊一版",
+        "values": {
+          "01a2b305-e61d-72a9-afde-4ac85ec604a8": "2",
+          "01a2b305-e61d-72aa-9887-c3dbe2a7f5df": "3"
+        }
+      },
+      {
+        "expect": {
+          "01a2b305-e61d-72ab-89a4-7c1bfcb35c27": false,
+          "01a2b305-e61d-72ac-b3c8-3ede9c54debe": false,
+          "01a2b313-0200-761b-9a9d-cf33d24ba291": true
+        },
+        "id": "01a2b305-e61d-72af-9688-dd4bbc8aa79e",
+        "source": "requirement",
+        "title": "分支比 specdesk 新",
+        "values": {
+          "01a2b305-e61d-72a9-afde-4ac85ec604a8": "4",
+          "01a2b305-e61d-72aa-9887-c3dbe2a7f5df": "3"
+        }
+      }
+    ]
+  },
+  "given": [
+    {
+      "text": [
+        {
+          "text": "分支 1.x 上的 schemaVersion 是 "
+        },
+        {
+          "value": "01a2b305-e61d-72a9-afde-4ac85ec604a8"
+        },
+        {
+          "text": "，這一版 specdesk 寫的是 "
+        },
+        {
+          "value": "01a2b305-e61d-72aa-9887-c3dbe2a7f5df"
+        }
+      ]
+    }
+  ],
+  "id": "01a2b305-db5c-7307-ac94-ef9bc6c4e1ea",
+  "notes": "分支比較新的那一列出自 owner 2026-12-26 的原則（specdesk#347），由協調者定。",
+  "then": [
+    {
+      "text": [
+        {
+          "text": "可以寫入："
+        },
+        {
+          "value": "01a2b305-e61d-72ab-89a4-7c1bfcb35c27"
+        }
+      ]
+    },
+    {
+      "text": [
+        {
+          "text": "提示升級分支："
+        },
+        {
+          "value": "01a2b305-e61d-72ac-b3c8-3ede9c54debe"
+        },
+        {
+          "text": "；提示升級 specdesk："
+        },
+        {
+          "value": "01a2b313-0200-761b-9a9d-cf33d24ba291"
+        }
+      ]
+    }
+  ],
+  "title": "分支的格式和 specdesk 不同",
+  "when": [
+    {
+      "text": [
+        {
+          "text": "有人要把變更集 merge 進 1.x"
+        }
+      ]
+    }
+  ]
+}

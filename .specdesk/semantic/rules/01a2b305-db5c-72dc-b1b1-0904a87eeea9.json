@@ -1,0 +1,104 @@
+{
+  "anchors": [
+    {
+      "kind": "condition",
+      "operationId": "01a2b305-db5c-72da-b97b-a175dc0c7103",
+      "outcome": "01a2b305-db72-779d-8768-413946ec2e56",
+      "predicate": "01a2b305-e28b-72b8-92a6-2293a3811e5b"
+    },
+    {
+      "kind": "effect",
+      "operationId": "01a2b305-db5c-72da-b97b-a175dc0c7103",
+      "outcome": "01a2b305-db72-779f-abbc-757af40e0aa6"
+    }
+  ],
+  "expression": {
+    "effects": [
+      {
+        "outcome": "01a2b305-db72-779f-abbc-757af40e0aa6",
+        "set": {
+          "01a2b305-db5c-72d7-9a53-12f6979f497d": {
+            "edit": {
+              "add": [
+                {
+                  "record": {
+                    "01a2b305-db72-7795-a950-6c20a6817311": {
+                      "follow": [
+                        "01a2b305-db72-7798-8054-0e29b94a879b"
+                      ],
+                      "noun": "01a2b305-db5c-72d8-bc2a-66991e61e64f"
+                    },
+                    "01a2b305-db72-7796-b60e-6152877391bb": {
+                      "follow": [
+                        "01a2b305-db72-7799-a7fd-6e1be171473e"
+                      ],
+                      "noun": "01a2b305-db5c-72d8-bc2a-66991e61e64f"
+                    },
+                    "01a2b305-db72-7797-b4e0-855fae245f9c": {
+                      "follow": [
+                        "01a2b305-db72-779a-b70e-adf9dffdddef"
+                      ],
+                      "noun": "01a2b305-db5c-72d8-bc2a-66991e61e64f"
+                    },
+                    "01a2b312-2aca-7399-bedf-32f6770fd663": {
+                      "follow": [
+                        "01a2b312-2aca-739a-bfe5-c8941dea4318"
+                      ],
+                      "noun": "01a2b305-db5c-72d8-bc2a-66991e61e64f"
+                    }
+                  }
+                }
+              ]
+            }
+          }
+        }
+      }
+    ],
+    "predicates": {
+      "01a2b305-e28b-72b8-92a6-2293a3811e5b": {
+        "key": "tagNameIsFree",
+        "predicate": {
+          "args": [
+            {
+              "as": "t",
+              "holds": {
+                "args": [
+                  {
+                    "field": "01a2b305-db72-7795-a950-6c20a6817311",
+                    "of": "t"
+                  },
+                  {
+                    "follow": [
+                      "01a2b305-db72-7798-8054-0e29b94a879b"
+                    ],
+                    "noun": "01a2b305-db5c-72d8-bc2a-66991e61e64f"
+                  }
+                ],
+                "op": "eq"
+              },
+              "list": "01a2b305-db5c-72d7-9a53-12f6979f497d",
+              "op": "exists"
+            }
+          ],
+          "op": "not"
+        },
+        "title": "還沒有同名的 tag"
+      }
+    }
+  },
+  "id": "01a2b305-db5c-72dc-b1b1-0904a87eeea9",
+  "notes": "出處：28 §2〔共識：D71〕；同名時拒絕〔推得：D71〕：tag 標的是凍結的那一版，換掉它，引用它的 release notes 和快照就對不上。指到哪個 commit 見上一條。",
+  "parent": "01a2b305-db5c-72d4-a412-7e69faf2e1c6",
+  "rank": "a1",
+  "statement": [
+    {
+      "text": "建立 release tag 之後，規格 repo 多一個這個名稱的"
+    },
+    {
+      "ref": "01a2b305-db5c-72d7-9a53-12f6979f497d"
+    },
+    {
+      "text": "，記著建在哪條分支、指到哪個 commit、對應哪個產品版本。已經有同名的 tag 時拒絕，原本的不動。"
+    }
+  ]
+}

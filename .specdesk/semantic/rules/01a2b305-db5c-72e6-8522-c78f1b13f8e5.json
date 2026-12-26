@@ -1,0 +1,382 @@
+{
+  "expression": {
+    "formulas": {
+      "01a2b305-e28b-72ba-a8be-08f2326b3209": {
+        "expression": {
+          "as": "v",
+          "list": "01a2b1e9-0108-726f-a6bb-cd520352ffc3",
+          "op": "collect",
+          "where": {
+            "args": [
+              {
+                "args": [
+                  {
+                    "field": "01a2b1e9-0978-736e-8375-cd81f341c221",
+                    "of": "v"
+                  },
+                  {
+                    "literal": {
+                      "type": "enum",
+                      "value": "01a28667-ae26-74e7-a71c-099246a1b603"
+                    }
+                  }
+                ],
+                "op": "eq"
+              },
+              {
+                "args": [
+                  {
+                    "args": [
+                      {
+                        "args": [
+                          {
+                            "follow": [
+                              "01a2b305-dc74-7696-a9be-0efec481e9f1"
+                            ],
+                            "noun": "01a2b305-db5c-72e2-93b2-584b5ea68e81"
+                          }
+                        ],
+                        "op": "isPresent"
+                      }
+                    ],
+                    "op": "not"
+                  },
+                  {
+                    "args": [
+                      {
+                        "field": "01a2b1e9-0978-736d-a68c-64972dc33a25",
+                        "of": "v"
+                      },
+                      {
+                        "follow": [
+                          "01a2b305-dc74-7696-a9be-0efec481e9f1"
+                        ],
+                        "noun": "01a2b305-db5c-72e2-93b2-584b5ea68e81"
+                      }
+                    ],
+                    "op": "eq"
+                  }
+                ],
+                "op": "any"
+              }
+            ],
+            "op": "all"
+          }
+        },
+        "key": "snapshotViews",
+        "title": "快照裡的 View",
+        "type": {
+          "noun": "01a2b1e9-0108-726f-a6bb-cd520352ffc3"
+        }
+      },
+      "01a2b312-c5e5-752f-a005-b9f42414e56d": {
+        "expression": {
+          "as": "d",
+          "list": "01a2b1e9-0108-7271-bf06-74db1e25a566",
+          "of": {
+            "record": {
+              "01a2b312-c5e7-7197-844c-f4e9bf70e55e": {
+                "field": "01a2b1e9-0979-7326-bda9-c9461961b7de",
+                "of": "d"
+              }
+            }
+          },
+          "op": "collect",
+          "where": {
+            "args": [
+              {
+                "args": [
+                  {
+                    "args": [
+                      {
+                        "follow": [
+                          "01a2b305-dc74-7696-a9be-0efec481e9f1"
+                        ],
+                        "noun": "01a2b305-db5c-72e2-93b2-584b5ea68e81"
+                      }
+                    ],
+                    "op": "isPresent"
+                  }
+                ],
+                "op": "not"
+              },
+              {
+                "as": "a",
+                "holds": {
+                  "args": [
+                    {
+                      "args": [
+                        {
+                          "field": "01a2b1e9-0978-735f-942a-b36bf8f52409",
+                          "of": "a"
+                        },
+                        {
+                          "follow": [
+                            "01a2b305-dc74-7696-a9be-0efec481e9f1"
+                          ],
+                          "noun": "01a2b305-db5c-72e2-93b2-584b5ea68e81"
+                        }
+                      ],
+                      "op": "eq"
+                    },
+                    {
+                      "args": [
+                        {
+                          "field": "01a2b1e9-0978-7362-8369-49d87c465faa",
+                          "of": "a"
+                        },
+                        {
+                          "field": "01a2b1e9-0979-7326-bda9-c9461961b7de",
+                          "of": "d"
+                        }
+                      ],
+                      "op": "contains"
+                    }
+                  ],
+                  "op": "all"
+                },
+                "list": "01a2b1e9-0108-726c-8477-8245ec5652f2",
+                "op": "exists"
+              }
+            ],
+            "op": "any"
+          }
+        },
+        "key": "snapshotDictionaries",
+        "title": "快照裡的字典",
+        "type": {
+          "fields": [
+            {
+              "id": "01a2b312-c5e7-7197-844c-f4e9bf70e55e",
+              "key": "id",
+              "title": "字典",
+              "type": {
+                "type": "text"
+              }
+            }
+          ],
+          "type": "list"
+        }
+      },
+      "01a2b3e5-cb6f-7366-9331-5088748ed7b0": {
+        "expression": {
+          "as": "f",
+          "list": "01a2b3e5-4c8c-7194-92c0-0aa9b223a632",
+          "of": {
+            "record": {
+              "01a2b3e9-8bb2-757d-81bb-147d907c0669": {
+                "field": "01a2b3e5-8bd5-7630-83a6-d29c6a46ba98",
+                "of": "f"
+              }
+            }
+          },
+          "op": "collect",
+          "where": {
+            "args": [
+              {
+                "args": [
+                  {
+                    "args": [
+                      {
+                        "follow": [
+                          "01a2b305-dc74-7696-a9be-0efec481e9f1"
+                        ],
+                        "noun": "01a2b305-db5c-72e2-93b2-584b5ea68e81"
+                      }
+                    ],
+                    "op": "isPresent"
+                  }
+                ],
+                "op": "not"
+              },
+              {
+                "as": "w",
+                "holds": {
+                  "args": [
+                    {
+                      "args": [
+                        {
+                          "field": "01a2b3e5-8bd5-7631-b286-350c68a33dc6",
+                          "of": "f"
+                        },
+                        {
+                          "field": "01a2b1e9-0978-736c-afbb-4e8af4ab62ba",
+                          "of": "w"
+                        }
+                      ],
+                      "op": "contains"
+                    },
+                    {
+                      "args": [
+                        {
+                          "args": [
+                            {
+                              "field": "01a2b1e9-0978-736e-8375-cd81f341c221",
+                              "of": "w"
+                            },
+                            {
+                              "literal": {
+                                "type": "enum",
+                                "value": "01a28667-ae26-74e7-a71c-099246a1b603"
+                              }
+                            }
+                          ],
+                          "op": "eq"
+                        },
+                        {
+                          "args": [
+                            {
+                              "args": [
+                                {
+                                  "args": [
+                                    {
+                                      "follow": [
+                                        "01a2b305-dc74-7696-a9be-0efec481e9f1"
+                                      ],
+                                      "noun": "01a2b305-db5c-72e2-93b2-584b5ea68e81"
+                                    }
+                                  ],
+                                  "op": "isPresent"
+                                }
+                              ],
+                              "op": "not"
+                            },
+                            {
+                              "args": [
+                                {
+                                  "field": "01a2b1e9-0978-736d-a68c-64972dc33a25",
+                                  "of": "w"
+                                },
+                                {
+                                  "follow": [
+                                    "01a2b305-dc74-7696-a9be-0efec481e9f1"
+                                  ],
+                                  "noun": "01a2b305-db5c-72e2-93b2-584b5ea68e81"
+                                }
+                              ],
+                              "op": "eq"
+                            }
+                          ],
+                          "op": "any"
+                        }
+                      ],
+                      "op": "all"
+                    }
+                  ],
+                  "op": "all"
+                },
+                "list": "01a2b1e9-0108-726f-a6bb-cd520352ffc3",
+                "op": "exists"
+              }
+            ],
+            "op": "any"
+          }
+        },
+        "key": "snapshotFlows",
+        "title": "快照裡的 Flow",
+        "type": {
+          "fields": [
+            {
+              "id": "01a2b3e9-8bb2-757d-81bb-147d907c0669",
+              "key": "id",
+              "title": "Flow",
+              "type": {
+                "type": "text"
+              }
+            }
+          ],
+          "type": "list"
+        }
+      },
+      "01a2b3e5-cb6f-7367-8352-c4e6d62e61af": {
+        "expression": {
+          "as": "s",
+          "list": "01a2b1e9-0108-726d-835d-b5152082da55",
+          "op": "collect",
+          "where": {
+            "args": [
+              {
+                "args": [
+                  {
+                    "args": [
+                      {
+                        "follow": [
+                          "01a2b305-dc74-7696-a9be-0efec481e9f1"
+                        ],
+                        "noun": "01a2b305-db5c-72e2-93b2-584b5ea68e81"
+                      }
+                    ],
+                    "op": "isPresent"
+                  }
+                ],
+                "op": "not"
+              },
+              {
+                "as": "a",
+                "holds": {
+                  "args": [
+                    {
+                      "args": [
+                        {
+                          "field": "01a2b1e9-0978-735f-942a-b36bf8f52409",
+                          "of": "a"
+                        },
+                        {
+                          "follow": [
+                            "01a2b305-dc74-7696-a9be-0efec481e9f1"
+                          ],
+                          "noun": "01a2b305-db5c-72e2-93b2-584b5ea68e81"
+                        }
+                      ],
+                      "op": "eq"
+                    },
+                    {
+                      "args": [
+                        {
+                          "field": "01a2b1e9-0978-7361-b3ea-634df969357c",
+                          "of": "a"
+                        }
+                      ],
+                      "op": "isPresent"
+                    },
+                    {
+                      "args": [
+                        {
+                          "field": "01a2b1e9-0978-7361-b3ea-634df969357c",
+                          "of": "a"
+                        },
+                        {
+                          "field": "01a2b1e9-0978-7365-afd6-ae5391cbaef2",
+                          "of": "s"
+                        }
+                      ],
+                      "op": "eq"
+                    }
+                  ],
+                  "op": "all"
+                },
+                "list": "01a2b1e9-0108-726c-8477-8245ec5652f2",
+                "op": "exists"
+              }
+            ],
+            "op": "any"
+          }
+        },
+        "key": "snapshotDesignSystems",
+        "title": "快照裡的 Design System",
+        "type": {
+          "noun": "01a2b1e9-0108-726d-835d-b5152082da55"
+        }
+      }
+    }
+  },
+  "id": "01a2b305-db5c-72e6-8522-c78f1b13f8e5",
+  "notes": "出處：28 §2「範圍」〔共識：D60、D475〕。Flow 和字典照應用縮小是 owner 2026-12-26 的原則（specdesk#347），由協調者定，照 D475 (4)；Design System 一起縮小是從同一條推得的：一個應用最多指定一個（D475 (2)）。別的應用的 View 只列出參照，照 18 §2「範圍外的 UI」〔共識：D156〕。",
+  "parent": "01a2b305-db5c-72d5-a0f6-018bc79e4e5f",
+  "rank": "a5",
+  "statement": [
+    {
+      "text": "指定應用時，快照只有屬於那個應用的正式 View、走到那些 View 的 Flow，和那個應用使用的字典和 Design System；沒有指定時全部都有。一條 Flow 走到兩個應用時，兩邊的快照都有它；別的應用的 View 只列出是哪一個，不放內容。"
+    }
+  ]
+}

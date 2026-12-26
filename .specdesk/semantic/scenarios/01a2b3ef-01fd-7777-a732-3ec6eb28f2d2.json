@@ -1,0 +1,206 @@
+{
+  "demonstrates": [
+    "01a2b3e5-4c8c-719a-bc8d-318120abe8bc"
+  ],
+  "examples": {
+    "expects": [
+      {
+        "id": "01a2b3ef-1538-7201-861c-734c2d817584",
+        "source": {
+          "predicate": "01a2b3e5-cb70-75fd-bfaa-d3e975e94694"
+        }
+      }
+    ],
+    "inputs": [
+      {
+        "id": "01a2b3ef-1538-71ff-973d-568cba0b34f8",
+        "source": {
+          "noun": "01a2b1fd-d11b-731a-8a58-3e0fc6783179"
+        }
+      },
+      {
+        "id": "01a2b3ef-1538-7200-9dfc-d46411bc1dd0",
+        "source": {
+          "noun": "01a2b1fd-d11b-731f-927f-90736da6cf5f"
+        }
+      }
+    ],
+    "rows": [
+      {
+        "expect": {
+          "01a2b3ef-1538-7201-861c-734c2d817584": true
+        },
+        "id": "01a2b3ef-1538-7202-9abd-6c81490e4b3e",
+        "source": "requirement",
+        "title": "一般的變更集，分支是目前的格式",
+        "values": {
+          "01a2b3ef-1538-71ff-973d-568cba0b34f8": "01a2b1fd-d682-75cb-bfcd-c0d02014801d",
+          "01a2b3ef-1538-7200-9dfc-d46411bc1dd0": {
+            "01a2b1fd-d682-75de-99fd-7dd48738a117": true,
+            "01a2b1fd-d682-75df-ba88-5dd2309ea5e1": true,
+            "01a2b1fd-d682-75e0-b310-19a126842e99": true
+          }
+        }
+      },
+      {
+        "expect": {
+          "01a2b3ef-1538-7201-861c-734c2d817584": false
+        },
+        "id": "01a2b3ef-1539-70a5-8b16-da0e3eeb1151",
+        "source": "requirement",
+        "title": "一般的變更集，分支是舊格式",
+        "values": {
+          "01a2b3ef-1538-71ff-973d-568cba0b34f8": "01a2b1fd-d682-75cb-bfcd-c0d02014801d",
+          "01a2b3ef-1538-7200-9dfc-d46411bc1dd0": {
+            "01a2b1fd-d682-75de-99fd-7dd48738a117": true,
+            "01a2b1fd-d682-75df-ba88-5dd2309ea5e1": true,
+            "01a2b1fd-d682-75e0-b310-19a126842e99": false
+          }
+        }
+      },
+      {
+        "expect": {
+          "01a2b3ef-1538-7201-861c-734c2d817584": true
+        },
+        "id": "01a2b3ef-1539-70a6-8455-064106b1b281",
+        "source": "derived",
+        "title": "升級這條分支的變更集",
+        "values": {
+          "01a2b3ef-1538-71ff-973d-568cba0b34f8": "01a2b1fd-d682-75cb-bfcd-c0d02014801d",
+          "01a2b3ef-1538-7200-9dfc-d46411bc1dd0": {
+            "01a2b1fd-d682-75de-99fd-7dd48738a117": true,
+            "01a2b1fd-d682-75df-ba88-5dd2309ea5e1": true,
+            "01a2b1fd-d682-75e0-b310-19a126842e99": false,
+            "01a2b3e5-9fc1-70eb-9c57-5b7655155b7c": {
+              "01a2b3e5-9fc1-70ec-b875-fbfae787f36d": "2",
+              "01a2b3e5-9fc1-70ed-9be4-340a01a6b346": "2",
+              "01a2b3e5-9fc1-70ee-b4de-7486eef2ce6f": "3",
+              "01a2b3e5-9fc1-70ef-9d81-f89a1d5ca151": "3"
+            }
+          }
+        }
+      },
+      {
+        "expect": {
+          "01a2b3ef-1538-7201-861c-734c2d817584": true
+        },
+        "id": "01a2b3ef-1539-70a7-a405-834486c62440",
+        "source": "derived",
+        "title": "從最早的格式升一版",
+        "values": {
+          "01a2b3ef-1538-71ff-973d-568cba0b34f8": "01a2b1fd-d682-75cb-bfcd-c0d02014801d",
+          "01a2b3ef-1538-7200-9dfc-d46411bc1dd0": {
+            "01a2b1fd-d682-75de-99fd-7dd48738a117": true,
+            "01a2b1fd-d682-75df-ba88-5dd2309ea5e1": true,
+            "01a2b1fd-d682-75e0-b310-19a126842e99": false,
+            "01a2b3e5-9fc1-70eb-9c57-5b7655155b7c": {
+              "01a2b3e5-9fc1-70ec-b875-fbfae787f36d": "1",
+              "01a2b3e5-9fc1-70ed-9be4-340a01a6b346": "1",
+              "01a2b3e5-9fc1-70ee-b4de-7486eef2ce6f": "2",
+              "01a2b3e5-9fc1-70ef-9d81-f89a1d5ca151": "2"
+            }
+          }
+        }
+      },
+      {
+        "expect": {
+          "01a2b3ef-1538-7201-861c-734c2d817584": false
+        },
+        "id": "01a2b3ef-1539-70a8-ae9a-877c2d6e1396",
+        "source": "derived",
+        "title": "開了之後，分支已經換成比 specdesk 新的版本",
+        "values": {
+          "01a2b3ef-1538-71ff-973d-568cba0b34f8": "01a2b1fd-d682-75cb-bfcd-c0d02014801d",
+          "01a2b3ef-1538-7200-9dfc-d46411bc1dd0": {
+            "01a2b1fd-d682-75de-99fd-7dd48738a117": true,
+            "01a2b1fd-d682-75df-ba88-5dd2309ea5e1": true,
+            "01a2b1fd-d682-75e0-b310-19a126842e99": false,
+            "01a2b3e5-9fc1-70eb-9c57-5b7655155b7c": {
+              "01a2b3e5-9fc1-70ec-b875-fbfae787f36d": "4",
+              "01a2b3e5-9fc1-70ed-9be4-340a01a6b346": "2",
+              "01a2b3e5-9fc1-70ee-b4de-7486eef2ce6f": "3",
+              "01a2b3e5-9fc1-70ef-9d81-f89a1d5ca151": "3"
+            }
+          }
+        }
+      },
+      {
+        "expect": {
+          "01a2b3ef-1538-7201-861c-734c2d817584": false
+        },
+        "id": "01a2b3ef-1539-70a9-8220-36fdade97345",
+        "source": "derived",
+        "title": "開了之後，specdesk 又換了一版",
+        "values": {
+          "01a2b3ef-1538-71ff-973d-568cba0b34f8": "01a2b1fd-d682-75cb-bfcd-c0d02014801d",
+          "01a2b3ef-1538-7200-9dfc-d46411bc1dd0": {
+            "01a2b1fd-d682-75de-99fd-7dd48738a117": true,
+            "01a2b1fd-d682-75df-ba88-5dd2309ea5e1": true,
+            "01a2b1fd-d682-75e0-b310-19a126842e99": false,
+            "01a2b3e5-9fc1-70eb-9c57-5b7655155b7c": {
+              "01a2b3e5-9fc1-70ec-b875-fbfae787f36d": "2",
+              "01a2b3e5-9fc1-70ed-9be4-340a01a6b346": "2",
+              "01a2b3e5-9fc1-70ee-b4de-7486eef2ce6f": "3",
+              "01a2b3e5-9fc1-70ef-9d81-f89a1d5ca151": "4"
+            }
+          }
+        }
+      },
+      {
+        "expect": {
+          "01a2b3ef-1538-7201-861c-734c2d817584": false
+        },
+        "id": "01a2b3ef-1539-70aa-8e12-132d0818e150",
+        "source": "requirement",
+        "title": "分支合併，來源或目的還是舊格式",
+        "values": {
+          "01a2b3ef-1538-71ff-973d-568cba0b34f8": "01a2b1fd-d682-75cc-9cc3-ab69ffc77d74",
+          "01a2b3ef-1538-7200-9dfc-d46411bc1dd0": {
+            "01a2b1fd-d682-75de-99fd-7dd48738a117": true,
+            "01a2b1fd-d682-75df-ba88-5dd2309ea5e1": true,
+            "01a2b1fd-d682-75e0-b310-19a126842e99": false
+          }
+        }
+      }
+    ]
+  },
+  "given": [
+    {
+      "text": [
+        {
+          "text": "目標分支的情況是 "
+        },
+        {
+          "value": "01a2b3ef-1538-7200-9dfc-d46411bc1dd0"
+        }
+      ]
+    }
+  ],
+  "id": "01a2b3ef-01fd-7777-a732-3ec6eb28f2d2",
+  "notes": "一般的變更集和分支合併出自 22 §3（D62）；升級的那幾列照 28 §4 推得。",
+  "then": [
+    {
+      "text": [
+        {
+          "text": "目標分支的格式可以 merge："
+        },
+        {
+          "value": "01a2b3ef-1538-7201-861c-734c2d817584"
+        }
+      ]
+    }
+  ],
+  "title": "目標分支是舊格式時可不可以 merge",
+  "when": [
+    {
+      "text": [
+        {
+          "text": "有人要 merge，種類是 "
+        },
+        {
+          "value": "01a2b3ef-1538-71ff-973d-568cba0b34f8"
+        }
+      ]
+    }
+  ]
+}

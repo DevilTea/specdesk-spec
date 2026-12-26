@@ -1,0 +1,42 @@
+{
+  "definition": [
+    {
+      "text": "還沒有 merge 的升級變更集：升級哪條分支，升級程式從哪個 schemaVersion 換成哪個。"
+    }
+  ],
+  "id": "01a2b312-1226-74da-a88a-de1338baa4e0",
+  "key": "schemaUpgrades",
+  "title": "開著的升級",
+  "type": {
+    "fields": [
+      {
+        "id": "01a2b312-b207-72b0-a12a-8e465a3461d2",
+        "key": "branch",
+        "title": "分支",
+        "type": {
+          "type": "text"
+        }
+      },
+      {
+        "id": "01a2b3e5-9fc0-77f3-8a7b-72467e9bb524",
+        "key": "from",
+        "title": "從哪個版本",
+        "type": {
+          "min": "1",
+          "type": "integer"
+        }
+      },
+      {
+        "id": "01a2b3e5-9fc0-77f4-b64a-487e4aa0ae2b",
+        "key": "to",
+        "title": "換成哪個版本",
+        "type": {
+          "min": "1",
+          "type": "integer"
+        }
+      }
+    ],
+    "identity": "01a2b312-b207-72b0-a12a-8e465a3461d2",
+    "type": "list"
+  }
+}

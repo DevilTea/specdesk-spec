@@ -1,0 +1,112 @@
+{
+  "demonstrates": [
+    "01a2b305-db5c-72ea-a87f-1f9617faaaa2"
+  ],
+  "examples": {
+    "expects": [
+      {
+        "id": "01a2b305-e61d-729e-9507-bdd726358438",
+        "source": {
+          "predicate": "01a2b305-e28b-72bc-97e3-712b49b6c173"
+        }
+      }
+    ],
+    "inputs": [
+      {
+        "id": "01a2b305-e61d-729c-9f06-2b0bbf94b654",
+        "source": {
+          "noun": "01a2b305-db5c-72e8-8695-51a5d8063158"
+        }
+      },
+      {
+        "id": "01a2b305-e61d-729d-b23d-72abedd02436",
+        "source": {
+          "noun": "01a2b305-db5c-72e9-b117-e2044780cd1b"
+        }
+      }
+    ],
+    "rows": [
+      {
+        "expect": {
+          "01a2b305-e61d-729e-9507-bdd726358438": false
+        },
+        "id": "01a2b305-e61d-729f-9796-7251e269c1d5",
+        "source": "requirement",
+        "title": "剛好在門檻上",
+        "values": {
+          "01a2b305-e61d-729c-9f06-2b0bbf94b654": "50000000",
+          "01a2b305-e61d-729d-b23d-72abedd02436": "50000000"
+        }
+      },
+      {
+        "expect": {
+          "01a2b305-e61d-729e-9507-bdd726358438": true
+        },
+        "id": "01a2b305-e61d-72a0-ab52-87f4883fa2eb",
+        "source": "requirement",
+        "title": "多一個位元組",
+        "values": {
+          "01a2b305-e61d-729c-9f06-2b0bbf94b654": "50000001",
+          "01a2b305-e61d-729d-b23d-72abedd02436": "50000000"
+        }
+      },
+      {
+        "expect": {
+          "01a2b305-e61d-729e-9507-bdd726358438": false
+        },
+        "id": "01a2b305-e61d-72a1-b1e7-5ac3cadefc3e",
+        "source": "derived",
+        "title": "少一個位元組",
+        "values": {
+          "01a2b305-e61d-729c-9f06-2b0bbf94b654": "49999999",
+          "01a2b305-e61d-729d-b23d-72abedd02436": "50000000"
+        }
+      }
+    ]
+  },
+  "given": [
+    {
+      "text": [
+        {
+          "text": "警告的門檻是 "
+        },
+        {
+          "value": "01a2b305-e61d-729d-b23d-72abedd02436"
+        },
+        {
+          "text": " 位元組"
+        }
+      ]
+    }
+  ],
+  "id": "01a2b305-db5c-7302-9855-2922a09875a8",
+  "notes": "門檻的數值是舉例，由實作決定。",
+  "then": [
+    {
+      "text": [
+        {
+          "text": "照樣輸出，顯示大小；警告："
+        },
+        {
+          "value": "01a2b305-e61d-729e-9507-bdd726358438"
+        }
+      ]
+    }
+  ],
+  "title": "快照太大時警告，照樣輸出",
+  "when": [
+    {
+      "text": [
+        {
+          "text": "輸出的檔案是 "
+        },
+        {
+          "value": "01a2b305-e61d-729c-9f06-2b0bbf94b654"
+        },
+        {
+          "text": " 位元組"
+        }
+      ]
+    }
+  ]
+}

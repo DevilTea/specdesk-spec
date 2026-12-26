@@ -1,0 +1,203 @@
+{
+  "demonstrates": [
+    "01a2b305-db5c-72f7-a9ad-36375ccff3bb"
+  ],
+  "examples": {
+    "expects": [
+      {
+        "id": "01a2b305-e61d-72b3-8c10-d3f9728053ee",
+        "source": {
+          "predicate": "01a2b305-e28b-72c1-9825-4e5e21893eb5"
+        }
+      },
+      {
+        "id": "01a2b305-e61d-72b4-b411-1ff5be6e0c4d",
+        "source": {
+          "predicate": "01a2b305-e28b-72c2-9188-c2b81f1fb93f"
+        }
+      }
+    ],
+    "inputs": [
+      {
+        "id": "01a2b305-e61d-72b0-af9f-6d555e7a9ada",
+        "source": {
+          "noun": "01a2b305-db5c-72f5-a6f4-9a75d3d2bb98"
+        }
+      },
+      {
+        "id": "01a2b305-e61d-72b1-b834-6eb726410fcb",
+        "source": {
+          "noun": "01a2b305-db5c-72f3-b53d-a9d9fb27fbf2"
+        }
+      },
+      {
+        "id": "01a2b305-e61d-72b2-a6c5-98e9c8f16ebc",
+        "source": {
+          "noun": "01a2b305-db5c-72f6-a98c-100745a1aba9"
+        }
+      }
+    ],
+    "rows": [
+      {
+        "expect": {
+          "01a2b305-e61d-72b3-8c10-d3f9728053ee": true,
+          "01a2b305-e61d-72b4-b411-1ff5be6e0c4d": true
+        },
+        "id": "01a2b305-e61d-72b5-ad7c-3bddeb343d4a",
+        "source": "requirement",
+        "title": "1 到 2、2 到 3 都有",
+        "values": {
+          "01a2b305-e61d-72b0-af9f-6d555e7a9ada": [
+            {
+              "01a2b305-dc76-76b9-83d7-0532d0d08997": "1"
+            },
+            {
+              "01a2b305-dc76-76b9-83d7-0532d0d08997": "2"
+            },
+            {
+              "01a2b305-dc76-76b9-83d7-0532d0d08997": "3"
+            }
+          ],
+          "01a2b305-e61d-72b1-b834-6eb726410fcb": "3",
+          "01a2b305-e61d-72b2-a6c5-98e9c8f16ebc": [
+            {
+              "01a2b305-dc76-76ba-a557-217ef35a0f7b": "1",
+              "01a2b305-dc76-76bb-939b-123c3c497ee6": "2"
+            },
+            {
+              "01a2b305-dc76-76ba-a557-217ef35a0f7b": "2",
+              "01a2b305-dc76-76bb-939b-123c3c497ee6": "3"
+            }
+          ]
+        }
+      },
+      {
+        "expect": {
+          "01a2b305-e61d-72b3-8c10-d3f9728053ee": false,
+          "01a2b305-e61d-72b4-b411-1ff5be6e0c4d": true
+        },
+        "id": "01a2b305-e61d-72b6-b099-65f44f3a09ea",
+        "source": "requirement",
+        "title": "少了 2 到 3",
+        "values": {
+          "01a2b305-e61d-72b0-af9f-6d555e7a9ada": [
+            {
+              "01a2b305-dc76-76b9-83d7-0532d0d08997": "1"
+            },
+            {
+              "01a2b305-dc76-76b9-83d7-0532d0d08997": "2"
+            },
+            {
+              "01a2b305-dc76-76b9-83d7-0532d0d08997": "3"
+            }
+          ],
+          "01a2b305-e61d-72b1-b834-6eb726410fcb": "3",
+          "01a2b305-e61d-72b2-a6c5-98e9c8f16ebc": [
+            {
+              "01a2b305-dc76-76ba-a557-217ef35a0f7b": "1",
+              "01a2b305-dc76-76bb-939b-123c3c497ee6": "2"
+            }
+          ]
+        }
+      },
+      {
+        "expect": {
+          "01a2b305-e61d-72b3-8c10-d3f9728053ee": true,
+          "01a2b305-e61d-72b4-b411-1ff5be6e0c4d": true
+        },
+        "id": "01a2b305-e61d-72b7-aea1-8877c4b43e62",
+        "source": "derived",
+        "title": "還沒有改過格式",
+        "values": {
+          "01a2b305-e61d-72b0-af9f-6d555e7a9ada": [
+            {
+              "01a2b305-dc76-76b9-83d7-0532d0d08997": "1"
+            }
+          ],
+          "01a2b305-e61d-72b1-b834-6eb726410fcb": "1",
+          "01a2b305-e61d-72b2-a6c5-98e9c8f16ebc": []
+        }
+      },
+      {
+        "expect": {
+          "01a2b305-e61d-72b3-8c10-d3f9728053ee": true,
+          "01a2b305-e61d-72b4-b411-1ff5be6e0c4d": false
+        },
+        "id": "01a2b305-e61d-72b8-8783-a3b99441ec6a",
+        "source": "requirement",
+        "title": "有一個往回的程式",
+        "values": {
+          "01a2b305-e61d-72b0-af9f-6d555e7a9ada": [
+            {
+              "01a2b305-dc76-76b9-83d7-0532d0d08997": "1"
+            },
+            {
+              "01a2b305-dc76-76b9-83d7-0532d0d08997": "2"
+            }
+          ],
+          "01a2b305-e61d-72b1-b834-6eb726410fcb": "2",
+          "01a2b305-e61d-72b2-a6c5-98e9c8f16ebc": [
+            {
+              "01a2b305-dc76-76ba-a557-217ef35a0f7b": "1",
+              "01a2b305-dc76-76bb-939b-123c3c497ee6": "2"
+            },
+            {
+              "01a2b305-dc76-76ba-a557-217ef35a0f7b": "2",
+              "01a2b305-dc76-76bb-939b-123c3c497ee6": "1"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "given": [
+    {
+      "text": [
+        {
+          "text": "有過的 schemaVersion 是 "
+        },
+        {
+          "value": "01a2b305-e61d-72b0-af9f-6d555e7a9ada"
+        },
+        {
+          "text": "，目前是 "
+        },
+        {
+          "value": "01a2b305-e61d-72b1-b834-6eb726410fcb"
+        }
+      ]
+    }
+  ],
+  "id": "01a2b305-db5c-7308-a817-6dba81f45385",
+  "then": [
+    {
+      "text": [
+        {
+          "text": "每個舊版本都能升："
+        },
+        {
+          "value": "01a2b305-e61d-72b3-8c10-d3f9728053ee"
+        },
+        {
+          "text": "；只往新的方向："
+        },
+        {
+          "value": "01a2b305-e61d-72b4-b411-1ff5be6e0c4d"
+        }
+      ]
+    }
+  ],
+  "title": "每個舊版本都升得上來",
+  "when": [
+    {
+      "text": [
+        {
+          "text": "看這一版 specdesk 附的升級程式 "
+        },
+        {
+          "value": "01a2b305-e61d-72b2-a6c5-98e9c8f16ebc"
+        }
+      ]
+    }
+  ]
+}

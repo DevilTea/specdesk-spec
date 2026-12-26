@@ -1,0 +1,48 @@
+{
+  "definition": [
+    {
+      "text": "呼叫者給的 tag 名稱、要建在哪條分支上，和選填的產品版本。"
+    }
+  ],
+  "id": "01a2b305-db5c-72d8-bc2a-66991e61e64f",
+  "key": "newReleaseTag",
+  "title": "要建立的 release tag",
+  "type": {
+    "fields": [
+      {
+        "id": "01a2b305-db72-7798-8054-0e29b94a879b",
+        "key": "name",
+        "title": "名稱",
+        "type": {
+          "type": "text"
+        }
+      },
+      {
+        "id": "01a2b305-db72-7799-a7fd-6e1be171473e",
+        "key": "branch",
+        "title": "分支",
+        "type": {
+          "type": "text"
+        }
+      },
+      {
+        "id": "01a2b312-2aca-739a-bfe5-c8941dea4318",
+        "key": "seenCommit",
+        "title": "呼叫者看到的、這條分支最新的 commit",
+        "type": {
+          "type": "text"
+        }
+      },
+      {
+        "id": "01a2b305-db72-779a-b70e-adf9dffdddef",
+        "key": "productVersion",
+        "title": "對應的產品版本；沒有註明就沒有值",
+        "type": {
+          "optional": true,
+          "type": "text"
+        }
+      }
+    ],
+    "type": "record"
+  }
+}

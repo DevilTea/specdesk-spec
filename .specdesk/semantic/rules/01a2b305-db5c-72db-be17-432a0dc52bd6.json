@@ -1,0 +1,54 @@
+{
+  "anchors": [
+    {
+      "kind": "permission",
+      "operationId": "01a2b305-db5c-72da-b97b-a175dc0c7103",
+      "outcome": "01a2b305-db72-779b-b860-4502a72a2ef0",
+      "predicate": "01a2b305-e28a-71f8-8f99-0137b01d12e0"
+    }
+  ],
+  "expression": {
+    "predicates": {
+      "01a2b305-e28a-71f8-8f99-0137b01d12e0": {
+        "key": "callerMayCreateReleaseTags",
+        "predicate": {
+          "args": [
+            {
+              "args": [
+                {
+                  "noun": "01a2b1cc-9914-71fa-9704-69e0e22ae658"
+                }
+              ],
+              "op": "isPresent"
+            },
+            {
+              "args": [
+                {
+                  "noun": "01a2b1fd-d11b-7305-b0c7-3f92f6251e7f"
+                },
+                {
+                  "literal": {
+                    "type": "enum",
+                    "value": "01a2819e-c66e-7066-aad1-f09de81e1b37"
+                  }
+                }
+              ],
+              "op": "contains"
+            }
+          ],
+          "op": "all"
+        },
+        "title": "有建立 release tag 的權限"
+      }
+    }
+  },
+  "id": "01a2b305-db5c-72db-be17-432a0dc52bd6",
+  "notes": "出處：28 §2〔共識：D71〕、22 §1.1、§1.2〔共識：D180〕。Agent token 帶不了這個權限見 Rule 01a281a0-0f54-73c0-93c9-1bb4e92d9631。",
+  "parent": "01a2b305-db5c-72d4-a412-7e69faf2e1c6",
+  "rank": "a0",
+  "statement": [
+    {
+      "text": "有「建立 release tag」權限的人可以建立 release tag：登入 Workbench，或用帶這個權限的個人 token。Agent token 不能。"
+    }
+  ]
+}

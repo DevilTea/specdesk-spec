@@ -1,0 +1,85 @@
+{
+  "anchors": [
+    {
+      "kind": "permission",
+      "operationId": "01a2b312-1226-74dc-ac1e-2bdaf6e01be0",
+      "outcome": "01a2b312-b208-70a8-a32d-dace40fd484b",
+      "predicate": "01a2b312-c5e5-7538-bcc3-5e124b5fcc92"
+    },
+    {
+      "kind": "effect",
+      "operationId": "01a2b312-1226-74dc-ac1e-2bdaf6e01be0",
+      "outcome": "01a2b312-b208-70ab-aa1a-4912aa2de6ee"
+    }
+  ],
+  "expression": {
+    "effects": [
+      {
+        "outcome": "01a2b312-b208-70ab-aa1a-4912aa2de6ee",
+        "set": {
+          "01a2b312-1226-74da-a88a-de1338baa4e0": {
+            "edit": {
+              "add": [
+                {
+                  "record": {
+                    "01a2b312-b207-72b0-a12a-8e465a3461d2": {
+                      "noun": "01a2b312-1226-74db-bc2f-6bdcd5854ecb"
+                    },
+                    "01a2b3e5-9fc0-77f3-8a7b-72467e9bb524": {
+                      "noun": "01a2b305-db5c-72f2-ad36-6ce351f5661a"
+                    },
+                    "01a2b3e5-9fc0-77f4-b64a-487e4aa0ae2b": {
+                      "noun": "01a2b305-db5c-72f3-b53d-a9d9fb27fbf2"
+                    }
+                  }
+                }
+              ]
+            }
+          }
+        }
+      }
+    ],
+    "predicates": {
+      "01a2b312-c5e5-7538-bcc3-5e124b5fcc92": {
+        "key": "callerMayUpgradeSchema",
+        "predicate": {
+          "args": [
+            {
+              "args": [
+                {
+                  "noun": "01a2b1cc-9914-71fa-9704-69e0e22ae658"
+                }
+              ],
+              "op": "isPresent"
+            },
+            {
+              "args": [
+                {
+                  "noun": "01a2b1fd-d11b-7305-b0c7-3f92f6251e7f"
+                },
+                {
+                  "literal": {
+                    "type": "enum",
+                    "value": "01a2b1cc-993e-75e7-8927-9914a4de6901"
+                  }
+                }
+              ],
+              "op": "contains"
+            }
+          ],
+          "op": "all"
+        },
+        "title": "有 Workspace 設定的撰寫權限"
+      }
+    }
+  },
+  "id": "01a2b312-1226-74dd-9de5-cd5a4d39eb92",
+  "notes": "出處：owner 2026-12-26 的原則（specdesk#347），由協調者定。怎麼核准見下面「升級程式自己換的內容」那一條。",
+  "parent": "01a2b305-db5c-72d6-a194-f8e5a7dab11e",
+  "rank": "a4",
+  "statement": [
+    {
+      "text": "有 Workspace 設定撰寫權限的人可以開升級的變更集。它從分支現在的格式升到這一版 specdesk 的格式。"
+    }
+  ]
+}

@@ -1,0 +1,143 @@
+{
+  "expression": {
+    "predicates": {
+      "01a2b305-e28b-72bf-8a52-2f8b25e8479f": {
+        "key": "schemaIsWritable",
+        "predicate": {
+          "args": [
+            {
+              "noun": "01a2b305-db5c-72f2-ad36-6ce351f5661a"
+            },
+            {
+              "noun": "01a2b305-db5c-72f3-b53d-a9d9fb27fbf2"
+            }
+          ],
+          "op": "eq"
+        },
+        "title": "可以寫入"
+      },
+      "01a2b305-e28b-72c0-9981-70318313e102": {
+        "key": "schemaUpgradeOffered",
+        "predicate": {
+          "args": [
+            {
+              "noun": "01a2b305-db5c-72f2-ad36-6ce351f5661a"
+            },
+            {
+              "noun": "01a2b305-db5c-72f3-b53d-a9d9fb27fbf2"
+            }
+          ],
+          "op": "lt"
+        },
+        "title": "提示升級"
+      },
+      "01a2b312-c5e5-7537-9d29-9c8f778eb521": {
+        "key": "specdeskUpgradeNeeded",
+        "predicate": {
+          "args": [
+            {
+              "noun": "01a2b305-db5c-72f2-ad36-6ce351f5661a"
+            },
+            {
+              "noun": "01a2b305-db5c-72f3-b53d-a9d9fb27fbf2"
+            }
+          ],
+          "op": "gt"
+        },
+        "title": "提示升級 specdesk"
+      }
+    },
+    "properties": {
+      "01a2b312-c5e5-7536-a2ba-c313b70bfa4e": {
+        "holds": {
+          "args": [
+            {
+              "args": [
+                {
+                  "predicate": "01a2b305-e28b-72bf-8a52-2f8b25e8479f"
+                },
+                {
+                  "args": [
+                    {
+                      "predicate": "01a2b305-e28b-72c0-9981-70318313e102"
+                    }
+                  ],
+                  "op": "not"
+                },
+                {
+                  "args": [
+                    {
+                      "predicate": "01a2b312-c5e5-7537-9d29-9c8f778eb521"
+                    }
+                  ],
+                  "op": "not"
+                }
+              ],
+              "op": "all"
+            },
+            {
+              "args": [
+                {
+                  "args": [
+                    {
+                      "predicate": "01a2b305-e28b-72bf-8a52-2f8b25e8479f"
+                    }
+                  ],
+                  "op": "not"
+                },
+                {
+                  "predicate": "01a2b305-e28b-72c0-9981-70318313e102"
+                },
+                {
+                  "args": [
+                    {
+                      "predicate": "01a2b312-c5e5-7537-9d29-9c8f778eb521"
+                    }
+                  ],
+                  "op": "not"
+                }
+              ],
+              "op": "all"
+            },
+            {
+              "args": [
+                {
+                  "args": [
+                    {
+                      "predicate": "01a2b305-e28b-72bf-8a52-2f8b25e8479f"
+                    }
+                  ],
+                  "op": "not"
+                },
+                {
+                  "args": [
+                    {
+                      "predicate": "01a2b305-e28b-72c0-9981-70318313e102"
+                    }
+                  ],
+                  "op": "not"
+                },
+                {
+                  "predicate": "01a2b312-c5e5-7537-9d29-9c8f778eb521"
+                }
+              ],
+              "op": "all"
+            }
+          ],
+          "op": "any"
+        },
+        "key": "notWritableAlwaysHasAHint",
+        "title": "不能寫入時，剛好有一種提示"
+      }
+    }
+  },
+  "id": "01a2b305-db5c-72f4-9ec4-29cbd4cb6b2d",
+  "notes": "出處：28 §4〔共識：D62〕、23 §6。分支比較新時提示升級 specdesk 是 owner 2026-12-26 的原則（specdesk#347），由協調者定：升級分支沒有用。提示的內容沒有檢查。",
+  "parent": "01a2b305-db5c-72d6-a194-f8e5a7dab11e",
+  "rank": "a0",
+  "statement": [
+    {
+      "text": "specdesk 只寫入目前格式的 Workspace。分支上是舊格式時不寫入，先提示升級那條分支；分支的格式比這一版 specdesk 新時也不寫入，提示升級 specdesk，並寫出兩邊的版本。"
+    }
+  ]
+}

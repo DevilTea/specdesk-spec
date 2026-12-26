@@ -1,0 +1,51 @@
+{
+  "definition": [
+    {
+      "text": "升級的變更集改到的每個資源、所屬的分類，和只執行升級程式時它會是什麼內容。"
+    }
+  ],
+  "id": "01a2b3e5-4c8c-719b-a817-8b16c12889e0",
+  "key": "upgradeChanges",
+  "notes": "〔缺口 #347-40｜換了寫法〕補好後：兩個內容改成任意的 JSON；現在寫成一段文字來比較。",
+  "title": "升級變更集改到的資源",
+  "type": {
+    "fields": [
+      {
+        "id": "01a2b3e5-9fc0-77f8-8188-98e865ce440d",
+        "key": "resource",
+        "title": "資源",
+        "type": {
+          "type": "text"
+        }
+      },
+      {
+        "id": "01a2b3e5-9fc0-77f9-bdc6-bd90db596050",
+        "key": "category",
+        "title": "分類",
+        "type": {
+          "noun": "01a2b1fd-d11b-730a-8fbf-ae36529d674f"
+        }
+      },
+      {
+        "id": "01a2b3e5-9fc0-77fa-8df0-37cf4f2c02f5",
+        "key": "converted",
+        "title": "只執行升級程式時的內容；那時沒有這個資源就沒有值",
+        "type": {
+          "optional": true,
+          "type": "text"
+        }
+      },
+      {
+        "id": "01a2b3e5-9fc0-77fb-a066-c70493a53da0",
+        "key": "content",
+        "title": "變更集裡的內容；刪掉了就沒有值",
+        "type": {
+          "optional": true,
+          "type": "text"
+        }
+      }
+    ],
+    "identity": "01a2b3e5-9fc0-77f8-8188-98e865ce440d",
+    "type": "list"
+  }
+}

@@ -1,11 +1,41 @@
 {
+  "anchors": [
+    {
+      "kind": "condition",
+      "operationId": "01a2b305-db5c-72da-b97b-a175dc0c7103",
+      "outcome": "01a2b305-db72-779c-8271-454fec7c5e73",
+      "predicate": "01a2b305-e28b-72c3-aa49-57c8ceeb698b"
+    }
+  ],
+  "expression": {
+    "predicates": {
+      "01a2b305-e28b-72c3-aa49-57c8ceeb698b": {
+        "key": "releaseTagOnLongLivedBranch",
+        "predicate": {
+          "args": [
+            {
+              "noun": "01a2b305-db5c-72d9-bc28-e47bd5f1bef4"
+            },
+            {
+              "literal": {
+                "type": "boolean",
+                "value": true
+              }
+            }
+          ],
+          "op": "eq"
+        },
+        "title": "分支是長期分支"
+      }
+    }
+  },
   "id": "01a2b261-3879-77e0-a949-c66b93285962",
-  "notes": "出處：23 §5.1 第 6 點；D71、D83。只宣告；怎麼建立 release tag 屬於 28。",
+  "notes": "出處：23 §5.1 第 6 點、28 §2；D71、D83。不能建在別的分支上〔推得：D71、D83〕：長期分支的內容才都經過核准。怎麼建立見 Feature「release tag」。",
   "parent": "01a2b261-3879-77d9-a8ad-82bdca97ce34",
   "rank": "a6",
   "statement": [
     {
-      "text": "release tag 可以建在任何長期分支上，不限 main。"
+      "text": "release tag 可以建在任何長期分支上，不限 main；不能建在別的分支上。"
     }
   ]
 }

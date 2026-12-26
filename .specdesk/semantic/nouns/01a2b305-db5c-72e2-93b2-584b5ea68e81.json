@@ -1,0 +1,54 @@
+{
+  "definition": [
+    {
+      "text": "呼叫者這次要輸出多少。"
+    }
+  ],
+  "id": "01a2b305-db5c-72e2-93b2-584b5ea68e81",
+  "key": "snapshotOptions",
+  "notes": "出處：28 §2「範圍」〔共識：D60、D475〕、§5「截圖格式」〔共識：D98〕。",
+  "title": "輸出快照的範圍",
+  "type": {
+    "fields": [
+      {
+        "id": "01a2b305-dc74-7696-a9be-0efec481e9f1",
+        "key": "app",
+        "title": "只輸出這個應用；沒有指定就沒有值",
+        "type": {
+          "optional": true,
+          "type": "text"
+        }
+      },
+      {
+        "id": "01a2b305-dc74-7697-a4cd-53e66cdddcef",
+        "key": "withScreenshots",
+        "title": "包括截圖",
+        "type": {
+          "type": "boolean"
+        }
+      },
+      {
+        "id": "01a2b305-dc74-7698-bfeb-36e0e73737b3",
+        "key": "screenshotFormat",
+        "title": "截圖的格式；沒有指定就沒有值",
+        "type": {
+          "optional": true,
+          "type": "enum",
+          "values": [
+            {
+              "id": "01a2b305-dc74-7699-b9e7-dda0b19b6b7b",
+              "title": "WebP",
+              "value": "webp"
+            },
+            {
+              "id": "01a2b305-dc74-769a-a4eb-6138a6be5264",
+              "title": "PNG",
+              "value": "png"
+            }
+          ]
+        }
+      }
+    ],
+    "type": "record"
+  }
+}

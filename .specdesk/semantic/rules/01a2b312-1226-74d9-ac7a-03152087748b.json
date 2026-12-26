@@ -1,0 +1,77 @@
+{
+  "anchors": [
+    {
+      "kind": "permission",
+      "operationId": "01a2b312-1226-74d7-bca0-c81b8cb59a34",
+      "outcome": "01a2b312-b207-72a2-87c2-301da805a063",
+      "predicate": "01a2b312-c5e5-7532-97aa-90a3ec27b86d"
+    }
+  ],
+  "expression": {
+    "predicates": {
+      "01a2b312-c5e5-7532-97aa-90a3ec27b86d": {
+        "key": "callerMayReadProject",
+        "predicate": {
+          "args": [
+            {
+              "args": [
+                {
+                  "noun": "01a2b1cc-9914-71fa-9704-69e0e22ae658"
+                }
+              ],
+              "op": "isPresent"
+            },
+            {
+              "as": "m",
+              "holds": {
+                "args": [
+                  {
+                    "args": [
+                      {
+                        "field": "01a2b2ce-ae80-72cc-a10d-dafa24af9828",
+                        "of": "m"
+                      },
+                      {
+                        "noun": "01a2b1cc-9914-71fa-9704-69e0e22ae658"
+                      }
+                    ],
+                    "op": "eq"
+                  },
+                  {
+                    "args": [
+                      {
+                        "field": "01a2b2ce-ae80-72cd-b4fa-18f0ca837041",
+                        "of": "m"
+                      },
+                      {
+                        "literal": {
+                          "type": "boolean",
+                          "value": true
+                        }
+                      }
+                    ],
+                    "op": "eq"
+                  }
+                ],
+                "op": "all"
+              },
+              "list": "01a2b2ce-ac9e-71bd-8975-15ba07a9841d",
+              "op": "exists"
+            }
+          ],
+          "op": "all"
+        },
+        "title": "讀得到這個專案"
+      }
+    }
+  },
+  "id": "01a2b312-1226-74d9-ac7a-03152087748b",
+  "notes": "出處：28 §5〔共識：D98〕；誰可以是 owner 2026-12-26 的原則（specdesk#347），由協調者定：快照的內容本來就讀得到。成員都能讀見 Rule 01a2b2ce-ac9e-71d5-ad2b-6615c8bca8c5。",
+  "parent": "01a2b305-db5c-72d5-a0f6-018bc79e4e5f",
+  "rank": "aE",
+  "statement": [
+    {
+      "text": "能讀這個專案的人都可以從 Workbench 的 tag 頁面或 API 下載快照，不需要特別的權限。"
+    }
+  ]
+}

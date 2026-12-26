@@ -1,0 +1,64 @@
+{
+  "id": "01a2b305-db5c-72da-b97b-a175dc0c7103",
+  "key": "createReleaseTag",
+  "notes": "出處：28 §2〔共識：D71、D83、D119〕、22 §1.1。代碼是比照建立長期分支取的，RFC 沒有定。〔缺口 #347-8｜換了寫法〕補好後：標明 forbidden、branchNotLongLived、tagExists、branchMoved 的先後不是需求。〔缺口 #347-59｜沒有寫〕補好後：加一列推上去失敗時 tag 清單不變的例子。",
+  "outcomes": [
+    {
+      "changes": [],
+      "code": "auth.scope_denied",
+      "id": "01a2b305-db72-779b-b860-4502a72a2ef0",
+      "key": "forbidden",
+      "kind": "failure",
+      "title": "不能做這個動作"
+    },
+    {
+      "changes": [],
+      "code": "tag.branch_not_long_lived",
+      "id": "01a2b305-db72-779c-8271-454fec7c5e73",
+      "key": "branchNotLongLived",
+      "kind": "failure",
+      "title": "分支不是長期分支"
+    },
+    {
+      "changes": [],
+      "code": "tag.exists",
+      "id": "01a2b305-db72-779d-8768-413946ec2e56",
+      "key": "tagExists",
+      "kind": "failure",
+      "title": "已經有同名的 tag"
+    },
+    {
+      "changes": [],
+      "code": "tag.branch_moved",
+      "id": "01a2b312-2acb-755b-a2b0-4867e852bfbc",
+      "key": "branchMoved",
+      "kind": "failure",
+      "title": "分支已經有新的 commit，請看過再建立"
+    },
+    {
+      "changes": [],
+      "code": "tag.push_failed",
+      "id": "01a2b305-db72-779e-a17f-4366b68dee3e",
+      "key": "tagPushFailed",
+      "kind": "failure",
+      "source": "environment",
+      "title": "推上去失敗，沒有建立"
+    },
+    {
+      "changes": [
+        "01a2b305-db5c-72d7-9a53-12f6979f497d"
+      ],
+      "code": "created",
+      "id": "01a2b305-db72-779f-abbc-757af40e0aa6",
+      "key": "created",
+      "kind": "success",
+      "title": "建立了"
+    }
+  ],
+  "params": [
+    "01a2b1cc-9914-71f9-92f3-d545942af6e5",
+    "01a2b1cc-9914-71fa-9704-69e0e22ae658",
+    "01a2b305-db5c-72d8-bc2a-66991e61e64f"
+  ],
+  "title": "建立 release tag"
+}

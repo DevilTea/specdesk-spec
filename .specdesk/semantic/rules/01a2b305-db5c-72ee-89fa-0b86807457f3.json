@@ -1,0 +1,311 @@
+{
+  "anchors": [
+    {
+      "kind": "effect",
+      "operationId": "01a2b312-1226-74d7-bca0-c81b8cb59a34",
+      "outcome": "01a2b312-b207-72a3-bac7-b3f148d96d40"
+    },
+    {
+      "kind": "condition",
+      "operationId": "01a2b312-1226-74d8-beb3-9e2088484693",
+      "outcome": "01a2b312-b207-72a4-8abf-c1df9225174b",
+      "predicate": "01a2b312-c5e5-7534-9bbc-fd1da05de3e5"
+    },
+    {
+      "kind": "effect",
+      "operationId": "01a2b312-1226-74d8-beb3-9e2088484693",
+      "outcome": "01a2b312-b207-72a5-a929-0ec69f7a259f"
+    },
+    {
+      "kind": "invariant",
+      "operationId": "01a2b312-1226-74d7-bca0-c81b8cb59a34",
+      "outcome": "01a2b312-b207-72a3-bac7-b3f148d96d40",
+      "predicate": "01a2b312-c5e5-7535-a710-8aa6aa522d50"
+    },
+    {
+      "kind": "invariant",
+      "operationId": "01a2b312-1226-74d8-beb3-9e2088484693",
+      "outcome": "01a2b312-b207-72a5-a929-0ec69f7a259f",
+      "predicate": "01a2b312-c5e5-7535-a710-8aa6aa522d50"
+    }
+  ],
+  "expression": {
+    "effects": [
+      {
+        "outcome": "01a2b312-b207-72a3-bac7-b3f148d96d40",
+        "set": {
+          "01a2b305-db5c-72ec-b910-ea33b06a8671": {
+            "edit": {
+              "add": [
+                {
+                  "record": {
+                    "01a2b305-dc75-77dc-8da5-1eca36623865": {
+                      "noun": "01a2b312-1226-74d5-97d6-833d630bbf99"
+                    },
+                    "01a2b305-dc75-77dd-a972-a2bafe89979c": {
+                      "condition": {
+                        "predicate": "01a2b305-e28b-72bd-b76b-50e119acd5cc"
+                      },
+                      "else": {
+                        "literal": {
+                          "type": "enum",
+                          "value": "01a2b305-dc75-77de-8cd0-eaef8eec0b59"
+                        }
+                      },
+                      "op": "if",
+                      "then": {
+                        "literal": {
+                          "type": "enum",
+                          "value": "01a2b305-dc75-77df-992d-fc1af1d92b71"
+                        }
+                      }
+                    }
+                  }
+                }
+              ]
+            }
+          }
+        }
+      },
+      {
+        "outcome": "01a2b312-b207-72a5-a929-0ec69f7a259f",
+        "set": {
+          "01a2b305-db5c-72ec-b910-ea33b06a8671": {
+            "edit": {
+              "change": {
+                "as": "j",
+                "set": {
+                  "01a2b305-dc75-77dd-a972-a2bafe89979c": {
+                    "literal": {
+                      "type": "enum",
+                      "value": "01a2b305-dc75-77df-992d-fc1af1d92b71"
+                    }
+                  }
+                },
+                "where": {
+                  "args": [
+                    {
+                      "args": [
+                        {
+                          "as": "k",
+                          "list": "01a2b305-db5c-72ec-b910-ea33b06a8671",
+                          "op": "count",
+                          "where": {
+                            "args": [
+                              {
+                                "field": "01a2b305-dc75-77dd-a972-a2bafe89979c",
+                                "of": "k"
+                              },
+                              {
+                                "literal": {
+                                  "type": "enum",
+                                  "value": "01a2b305-dc75-77df-992d-fc1af1d92b71"
+                                }
+                              }
+                            ],
+                            "op": "eq"
+                          }
+                        },
+                        {
+                          "noun": "01a2b305-db5c-72ed-bde4-8846335cfa86"
+                        }
+                      ],
+                      "op": "lte"
+                    },
+                    {
+                      "args": [
+                        {
+                          "formula": "01a2b312-c5e5-7533-8e2e-d97fe9e704d0"
+                        }
+                      ],
+                      "op": "isPresent"
+                    },
+                    {
+                      "args": [
+                        {
+                          "field": "01a2b305-dc75-77dc-8da5-1eca36623865",
+                          "of": "j"
+                        },
+                        {
+                          "formula": "01a2b312-c5e5-7533-8e2e-d97fe9e704d0"
+                        }
+                      ],
+                      "op": "eq"
+                    }
+                  ],
+                  "op": "all"
+                }
+              },
+              "remove": {
+                "as": "j",
+                "where": {
+                  "args": [
+                    {
+                      "field": "01a2b305-dc75-77dc-8da5-1eca36623865",
+                      "of": "j"
+                    },
+                    {
+                      "noun": "01a2b312-1226-74d6-b9dc-b1a59751b4dd"
+                    }
+                  ],
+                  "op": "eq"
+                }
+              }
+            }
+          }
+        }
+      }
+    ],
+    "formulas": {
+      "01a2b312-c5e5-7533-8e2e-d97fe9e704d0": {
+        "expression": {
+          "as": "j",
+          "first": true,
+          "list": "01a2b305-db5c-72ec-b910-ea33b06a8671",
+          "of": {
+            "field": "01a2b305-dc75-77dc-8da5-1eca36623865",
+            "of": "j"
+          },
+          "op": "collect",
+          "where": {
+            "args": [
+              {
+                "field": "01a2b305-dc75-77dd-a972-a2bafe89979c",
+                "of": "j"
+              },
+              {
+                "literal": {
+                  "type": "enum",
+                  "value": "01a2b305-dc75-77de-8cd0-eaef8eec0b59"
+                }
+              }
+            ],
+            "op": "eq"
+          }
+        },
+        "key": "nextWaitingSnapshot",
+        "title": "下一個輪到的",
+        "type": {
+          "optional": true,
+          "type": "text"
+        }
+      }
+    },
+    "predicates": {
+      "01a2b305-e28b-72bd-b76b-50e119acd5cc": {
+        "key": "snapshotMayStart",
+        "predicate": {
+          "args": [
+            {
+              "as": "j",
+              "list": "01a2b305-db5c-72ec-b910-ea33b06a8671",
+              "op": "count",
+              "where": {
+                "args": [
+                  {
+                    "field": "01a2b305-dc75-77dd-a972-a2bafe89979c",
+                    "of": "j"
+                  },
+                  {
+                    "literal": {
+                      "type": "enum",
+                      "value": "01a2b305-dc75-77df-992d-fc1af1d92b71"
+                    }
+                  }
+                ],
+                "op": "eq"
+              }
+            },
+            {
+              "noun": "01a2b305-db5c-72ed-bde4-8846335cfa86"
+            }
+          ],
+          "op": "lt"
+        },
+        "title": "還可以再開始一個"
+      },
+      "01a2b312-c5e5-7534-9bbc-fd1da05de3e5": {
+        "key": "finishedWasRunning",
+        "predicate": {
+          "as": "j",
+          "holds": {
+            "args": [
+              {
+                "args": [
+                  {
+                    "field": "01a2b305-dc75-77dc-8da5-1eca36623865",
+                    "of": "j"
+                  },
+                  {
+                    "noun": "01a2b312-1226-74d6-b9dc-b1a59751b4dd"
+                  }
+                ],
+                "op": "eq"
+              },
+              {
+                "args": [
+                  {
+                    "field": "01a2b305-dc75-77dd-a972-a2bafe89979c",
+                    "of": "j"
+                  },
+                  {
+                    "literal": {
+                      "type": "enum",
+                      "value": "01a2b305-dc75-77df-992d-fc1af1d92b71"
+                    }
+                  }
+                ],
+                "op": "eq"
+              }
+            ],
+            "op": "all"
+          },
+          "list": "01a2b305-db5c-72ec-b910-ea33b06a8671",
+          "op": "exists"
+        },
+        "title": "正在產生這一個"
+      },
+      "01a2b312-c5e5-7535-a710-8aa6aa522d50": {
+        "key": "snapshotsWithinLimit",
+        "predicate": {
+          "args": [
+            {
+              "as": "j",
+              "list": "01a2b305-db5c-72ec-b910-ea33b06a8671",
+              "op": "count",
+              "where": {
+                "args": [
+                  {
+                    "field": "01a2b305-dc75-77dd-a972-a2bafe89979c",
+                    "of": "j"
+                  },
+                  {
+                    "literal": {
+                      "type": "enum",
+                      "value": "01a2b305-dc75-77df-992d-fc1af1d92b71"
+                    }
+                  }
+                ],
+                "op": "eq"
+              }
+            },
+            {
+              "noun": "01a2b305-db5c-72ed-bde4-8846335cfa86"
+            }
+          ],
+          "op": "lte"
+        },
+        "title": "沒有超過上限"
+      }
+    }
+  },
+  "id": "01a2b305-db5c-72ee-89fa-0b86807457f3",
+  "notes": "出處：28 §5「API」〔共識：D98〕：渲染很吃資源；排隊是 owner 2026-12-26 的原則（specdesk#347），由協調者定：在背景產生，本來就要等。畫面要顯示正在等。改上限時怎麼辦見下一條。",
+  "parent": "01a2b305-db5c-72d5-a0f6-018bc79e4e5f",
+  "rank": "a9",
+  "statement": [
+    {
+      "text": "快照在背景產生，同時產生的數量有上限。到上限時排隊，前面的產生完、數量低於上限時，就輪到等最久的那一個。"
+    }
+  ]
+}
