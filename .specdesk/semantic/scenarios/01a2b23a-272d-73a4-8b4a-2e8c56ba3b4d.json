@@ -1,0 +1,123 @@
+{
+  "demonstrates": [
+    "01a28461-30fd-7378-825f-4a3dc5749890"
+  ],
+  "examples": {
+    "expects": [
+      {
+        "id": "01a2b23a-2fbd-7137-b694-f57a6f98ae39",
+        "source": {
+          "predicate": "01a2b23a-2c9b-74fb-8d3e-c5596a6c83ee"
+        }
+      }
+    ],
+    "inputs": [
+      {
+        "id": "01a2b23a-2fbd-7135-8784-78214e1b03d9",
+        "source": {
+          "noun": "01a2b23a-272d-73a2-88d0-fa04b855ea72"
+        }
+      },
+      {
+        "id": "01a2b23a-2fbd-7136-81e3-2f8be7732c90",
+        "source": {
+          "noun": "01a2b23a-272d-73a3-8a09-52981e91878c"
+        }
+      }
+    ],
+    "rows": [
+      {
+        "expect": {
+          "01a2b23a-2fbd-7137-b694-f57a6f98ae39": true
+        },
+        "id": "01a2b23a-2fbd-7138-8515-f556647f8260",
+        "source": "requirement",
+        "title": "只在狀態的 on",
+        "values": {
+          "01a2b23a-2fbd-7135-8784-78214e1b03d9": true,
+          "01a2b23a-2fbd-7136-81e3-2f8be7732c90": false
+        }
+      },
+      {
+        "expect": {
+          "01a2b23a-2fbd-7137-b694-f57a6f98ae39": true
+        },
+        "id": "01a2b23a-2fbd-7139-9314-c37e490484a9",
+        "source": "requirement",
+        "title": "只在 signal filter",
+        "values": {
+          "01a2b23a-2fbd-7135-8784-78214e1b03d9": false,
+          "01a2b23a-2fbd-7136-81e3-2f8be7732c90": true
+        }
+      },
+      {
+        "expect": {
+          "01a2b23a-2fbd-7137-b694-f57a6f98ae39": true
+        },
+        "id": "01a2b23a-2fbd-713a-abd2-c1050100ac63",
+        "source": "requirement",
+        "title": "兩個都有",
+        "values": {
+          "01a2b23a-2fbd-7135-8784-78214e1b03d9": true,
+          "01a2b23a-2fbd-7136-81e3-2f8be7732c90": true
+        }
+      },
+      {
+        "expect": {
+          "01a2b23a-2fbd-7137-b694-f57a6f98ae39": false
+        },
+        "id": "01a2b23a-2fbd-713b-9c6f-37e252d2b062",
+        "source": "requirement",
+        "title": "兩個都沒有",
+        "values": {
+          "01a2b23a-2fbd-7135-8784-78214e1b03d9": false,
+          "01a2b23a-2fbd-7136-81e3-2f8be7732c90": false
+        }
+      }
+    ]
+  },
+  "given": [
+    {
+      "text": [
+        {
+          "text": "一個事件出現在某個狀態的 on："
+        },
+        {
+          "value": "01a2b23a-2fbd-7135-8784-78214e1b03d9"
+        },
+        {
+          "text": "；是某個 signal filter 的 event："
+        },
+        {
+          "value": "01a2b23a-2fbd-7136-81e3-2f8be7732c90"
+        }
+      ]
+    }
+  ],
+  "id": "01a2b23a-272d-73a4-8b4a-2e8c56ba3b4d",
+  "then": [
+    {
+      "text": [
+        {
+          "text": "寫入成功；事件有被用到："
+        },
+        {
+          "value": "01a2b23a-2fbd-7137-b694-f57a6f98ae39"
+        },
+        {
+          "text": "，沒有時列成未完成"
+        }
+      ]
+    }
+  ],
+  "title": "事件有沒有被用到",
+  "when": [
+    {
+      "text": [
+        {
+          "text": "Agent 寫入這份 Lifecycle，再執行 validate"
+        }
+      ]
+    }
+  ]
+}

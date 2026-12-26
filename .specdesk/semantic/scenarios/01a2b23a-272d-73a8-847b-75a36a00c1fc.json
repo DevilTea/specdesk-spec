@@ -1,0 +1,79 @@
+{
+  "demonstrates": [
+    "01a28472-f081-757a-8b4d-dd957110e937"
+  ],
+  "given": [
+    {
+      "text": [
+        {
+          "ref": "01a28471-820a-778d-83f9-96b05d8d5ae9"
+        },
+        {
+          "text": "有 enum 輸出 decision，型別直接寫在表上，值是 accept、reject"
+        }
+      ]
+    },
+    {
+      "text": [
+        {
+          "text": "名詞 fee 是 {{plain:0}} 到 {{plain:100}} 的 integer，另一張表的輸出 fee 用它的型別"
+        }
+      ]
+    }
+  ],
+  "id": "01a2b23a-272d-73a8-847b-75a36a00c1fc",
+  "then": [
+    {
+      "text": [
+        {
+          "text": "四次寫入都成功"
+        }
+      ]
+    },
+    {
+      "text": [
+        {
+          "text": "validate 對四個值各報一筆 error，擋 merge"
+        }
+      ]
+    }
+  ],
+  "title": "then、deny 和 guard 的值不合輸出的型別",
+  "when": [
+    {
+      "text": [
+        {
+          "text": "Agent 寫入一條規則，then 寫 decision 為 hold"
+        }
+      ]
+    },
+    {
+      "text": [
+        {
+          "text": "Agent 寫入 deny-overrides 表，deny 的值寫 decision 為 stop"
+        }
+      ]
+    },
+    {
+      "text": [
+        {
+          "text": "Agent 在另一張表寫入一條規則，then 寫 fee 為 {{plain:150}}"
+        }
+      ]
+    },
+    {
+      "text": [
+        {
+          "text": "Agent 寫入 guard，指定輸出 decision 的值是 hold 時產生條件事件"
+        }
+      ]
+    },
+    {
+      "text": [
+        {
+          "text": "執行 validate"
+        }
+      ]
+    }
+  ]
+}

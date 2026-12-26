@@ -1,11 +1,89 @@
 {
+  "expression": {
+    "predicates": {
+      "01a2b23a-2c9b-74f9-b98f-be25d616fbda": {
+        "key": "constrainsPointElsewhere",
+        "predicate": {
+          "args": [
+            {
+              "args": [
+                {
+                  "args": [
+                    {
+                      "follow": [
+                        "01a2b23a-28aa-71de-a3d5-892c1c80aa5f"
+                      ],
+                      "noun": "01a2b23a-272d-739d-bce5-635938b01b9b"
+                    }
+                  ],
+                  "op": "isPresent"
+                }
+              ],
+              "op": "not"
+            },
+            {
+              "args": [
+                {
+                  "args": [
+                    {
+                      "args": [
+                        {
+                          "follow": [
+                            "01a2b23a-28aa-71de-a3d5-892c1c80aa5f"
+                          ],
+                          "noun": "01a2b23a-272d-739d-bce5-635938b01b9b"
+                        },
+                        {
+                          "follow": [
+                            "01a2b23a-28aa-71dd-94f2-2fcfddcff3fb"
+                          ],
+                          "noun": "01a2b23a-272d-739d-bce5-635938b01b9b"
+                        }
+                      ],
+                      "op": "contains"
+                    }
+                  ],
+                  "op": "not"
+                },
+                {
+                  "args": [
+                    {
+                      "args": [
+                        {
+                          "follow": [
+                            "01a2b23a-28aa-71de-a3d5-892c1c80aa5f"
+                          ],
+                          "noun": "01a2b23a-272d-739d-bce5-635938b01b9b"
+                        },
+                        {
+                          "follow": [
+                            "01a2b23a-28aa-71dc-9656-a24b1cc3f3e9"
+                          ],
+                          "noun": "01a2b23a-272d-739d-bce5-635938b01b9b"
+                        }
+                      ],
+                      "op": "contains"
+                    }
+                  ],
+                  "op": "not"
+                }
+              ],
+              "op": "all"
+            }
+          ],
+          "op": "any"
+        },
+        "title": "constrains 沒有指向所屬的 Feature 或自己"
+      }
+    }
+  },
   "id": "01a28413-c7dd-72c0-9ea4-0311c7e057cc",
-  "notes": "出處：11 §2「只有 Feature 和 Rule」（D336）；「寫入時就拒絕的錯誤」〔推得：D336、D250〕：同一個資源本身就看得出來。",
+  "notes": "出處：11 §2「只有 Feature 和 Rule」（D336）；「寫入時就拒絕的錯誤」〔推得：D336、D250〕，2026-12-18 由 D472 修訂：兩種都是 B 級，不擋寫入、擋 merge。這條 Rule 算已刪除時只警告，見 Feature「寫入時拒絕和 validate 的分工」。",
   "parent": "01a28413-c7dd-72a7-87d3-9c16e5e30d62",
   "rank": "aG",
   "statement": [
     {
-      "text": "Rule 的 constrains 指向所屬的 Feature，或指向這條 Rule 自己時，寫入拒絕。"
+      "text": "Rule 的 constrains 不能指向所屬的 Feature，也不能指向這條 Rule 自己；指到時照樣寫入，validate 報 error、擋 merge。"
     }
   ]
 }

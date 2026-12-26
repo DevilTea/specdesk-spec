@@ -1,11 +1,52 @@
 {
+  "expression": {
+    "predicates": {
+      "01a2b23a-2c9b-74fb-8d3e-c5596a6c83ee": {
+        "key": "fsmEventIsUsed",
+        "predicate": {
+          "args": [
+            {
+              "args": [
+                {
+                  "noun": "01a2b23a-272d-73a2-88d0-fa04b855ea72"
+                },
+                {
+                  "literal": {
+                    "type": "boolean",
+                    "value": true
+                  }
+                }
+              ],
+              "op": "eq"
+            },
+            {
+              "args": [
+                {
+                  "noun": "01a2b23a-272d-73a3-8a09-52981e91878c"
+                },
+                {
+                  "literal": {
+                    "type": "boolean",
+                    "value": true
+                  }
+                }
+              ],
+              "op": "eq"
+            }
+          ],
+          "op": "any"
+        },
+        "title": "事件有被用到"
+      }
+    }
+  },
   "id": "01a28461-30fd-7378-825f-4a3dc5749890",
-  "notes": "出處：11 §7.2〔共識：D349〕（同一個資源的檢查）。",
+  "notes": "出處：11 §7.2「FSM 的事件要被用到」〔共識：D349〕，2026-12-18 由 D472 修訂：沒有用到的事件是 D 級的未完成，比照 define() 的「沒有用到的宣告」，不擋寫入。",
   "parent": "01a28461-30fd-736b-b165-c39e16e78367",
   "rank": "aC",
   "statement": [
     {
-      "text": "FSM 的事件元素沒有出現在任何狀態的 on，也不是任何 signal filter 的 event 時，寫入拒絕，診斷指向那個事件元素。"
+      "text": "FSM 的事件元素沒有出現在任何狀態的 on，也不是任何 signal filter 的 event 時，算未完成：照樣寫入，validate 列出診斷，指向那個事件元素，不擋 merge。"
     }
   ]
 }

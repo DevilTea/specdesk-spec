@@ -1,0 +1,151 @@
+{
+  "definition": [
+    {
+      "text": "規格裡的一個問題，照性質分成幾種，不看它在哪裡被看到。"
+    }
+  ],
+  "id": "01a2b23a-272d-7392-80e5-7302cdee7623",
+  "key": "specProblemKind",
+  "notes": "出處：21 §4「問題的分級」的性質欄、11 §2「寫入時就拒絕的錯誤」（D472）；顯示提示見 21 §4。RFC 的性質欄最後寫「等」，沒有列到的問題照性質歸類。公式算出的結果超出範圍不是 valueDoesNotFitType，是 definitionsConflict（D314，Rule 01a28465-18fb-7165-b62b-f809a6666a63）。顯示提示的目標已軟刪除時屬於哪一級，RFC 沒有寫，只寫了 validate 給 warning（11 §2「Feature 的關鍵情境」），這裡沒有列。",
+  "title": "問題是什麼",
+  "type": {
+    "type": "enum",
+    "values": [
+      {
+        "id": "01a2b23a-2790-73c9-a37d-de394e2ed9fc",
+        "title": "形狀不對",
+        "value": "malformed"
+      },
+      {
+        "id": "01a2b23a-2790-73ca-b176-ef14a44e2fba",
+        "title": "字面值寫錯，解析不了",
+        "value": "literalUnreadable"
+      },
+      {
+        "id": "01a2b23a-2790-73cb-929c-e0b66141f562",
+        "title": "用 key 寫的引用解析不到 ID",
+        "value": "keyUnresolved"
+      },
+      {
+        "id": "01a2b23a-2790-73cc-8b6f-db07246ffbf6",
+        "title": "超過存放的大小上限",
+        "value": "tooLargeToStore"
+      },
+      {
+        "id": "01a2b23a-2790-73cd-8bf0-f741bddeabac",
+        "title": "同一個資源裡有重複",
+        "value": "duplicateInResource"
+      },
+      {
+        "id": "01a2b23a-2790-73ce-a889-87b6f5b49691",
+        "title": "欄位的組合不允許，例如錨點的種類和目標",
+        "value": "fieldsNotAllowedTogether"
+      },
+      {
+        "id": "01a2b23a-2790-73cf-bc8f-358bcf3ad2fc",
+        "title": "引用同一個資源裡不存在的元素",
+        "value": "elementMissingInResource"
+      },
+      {
+        "id": "01a2b23a-2790-73d0-9f2f-0c27e666c5f9",
+        "title": "必填的部分是空的",
+        "value": "requiredPartEmpty"
+      },
+      {
+        "id": "01a2b23a-2790-73d1-b90a-e01da7005143",
+        "title": "這次寫入新加、和別的定義重複的名稱",
+        "value": "newDuplicateName"
+      },
+      {
+        "id": "01a2b23a-2790-73d2-8fbe-7cdd6e6385a7",
+        "title": "引用或關係的目標不存在",
+        "value": "targetMissing"
+      },
+      {
+        "id": "01a2b23a-2790-73d3-afee-5adfa9348f63",
+        "title": "引用或關係的目標種類不對",
+        "value": "targetWrongKind"
+      },
+      {
+        "id": "01a2b23a-2790-73d4-852b-df41d0e8e5f6",
+        "title": "型別、幣別、單位或 scale 不合",
+        "value": "typeMismatch"
+      },
+      {
+        "id": "01a2b23a-2790-73d5-81fd-1c58764b372d",
+        "title": "定義互相引用成循環",
+        "value": "definitionCycle"
+      },
+      {
+        "id": "01a2b23a-2790-73d6-a0bb-40c9b9e8396b",
+        "title": "兩個變更集各自加了同一個名稱，合在一起才重複",
+        "value": "duplicateNameAcrossChanges"
+      },
+      {
+        "id": "01a2b23a-2790-73d7-965c-cc8fd4bb75f4",
+        "title": "作者寫的值不合型別，包括超出範圍",
+        "value": "valueDoesNotFitType"
+      },
+      {
+        "id": "01a2b23a-2791-77b3-9ebc-d8cb9a18eb2e",
+        "title": "型別自己矛盾",
+        "value": "typeContradictsItself"
+      },
+      {
+        "id": "01a2b23a-2791-77b4-92b1-2343ab9f2aac",
+        "title": "例子列缺少欄位要的值",
+        "value": "rowValueMissing"
+      },
+      {
+        "id": "01a2b23a-2791-77b5-b5e7-615e0e83354a",
+        "title": "例子和模型算出的不同",
+        "value": "rowDisagreesWithModel"
+      },
+      {
+        "id": "01a2b23a-2791-77b6-b7d3-bb84e0754556",
+        "title": "規格各處都寫得對，但是互相衝突",
+        "value": "definitionsConflict"
+      },
+      {
+        "id": "01a2b23a-2791-77b7-99f6-5a13f715c9a0",
+        "title": "作者還沒寫完",
+        "value": "notWrittenYet"
+      },
+      {
+        "id": "01a2b23a-2791-77b8-b95a-6e8a0b5a51d4",
+        "title": "檢查沒有做完",
+        "value": "checkNotFinished"
+      },
+      {
+        "id": "01a2b23a-2791-77b9-b19e-ef753905ca80",
+        "title": "有規則，但是測試依據、畫面或翻譯不夠，或正式證據過期",
+        "value": "evidenceMissing"
+      },
+      {
+        "id": "01a2b23a-2791-77ba-842f-0693d8afcba1",
+        "title": "引用已軟刪除的目標",
+        "value": "targetDeleted"
+      },
+      {
+        "id": "01a2b23a-2791-77bb-8e89-b661ce7efe72",
+        "title": "範圍內的 Flow 連到草圖",
+        "value": "flowLeadsToSketch"
+      },
+      {
+        "id": "01a2b23a-2791-77bc-8e4d-e855024a9717",
+        "title": "正式 View 直接寫文字，沒有用 key",
+        "value": "formalViewPlainText"
+      },
+      {
+        "id": "01a2b23a-2791-77bd-87df-a6beb3efe4e1",
+        "title": "顯示提示（關鍵情境、章）的目標不存在或種類不對",
+        "value": "hintTargetUnusable"
+      },
+      {
+        "id": "01a2b23a-2791-77be-aaf8-4761dcc9be6e",
+        "title": "不是問題，只是讓人知道",
+        "value": "onlyInformation"
+      }
+    ]
+  }
+}

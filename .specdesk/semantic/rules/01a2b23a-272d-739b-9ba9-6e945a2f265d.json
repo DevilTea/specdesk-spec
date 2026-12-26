@@ -1,0 +1,86 @@
+{
+  "constrains": [
+    "01a28413-c7dd-72a7-87d3-9c16e5e30d62",
+    "01a28415-5c01-7437-8d95-1099be1442da",
+    "01a28416-f7d6-7359-8f52-696598ae82f9",
+    "01a28439-d0c0-71f9-ac3c-b9f14048a576",
+    "01a2843a-f368-767e-832d-93636801bf59",
+    "01a28452-bea0-74e9-ba56-2098d453a8cf",
+    "01a28463-11fd-752f-9883-4bc4cfd35ab4",
+    "01a28467-08b4-7638-ab14-2db17099353a",
+    "01a28472-f081-756f-be33-2c48181bbed8",
+    "01a28667-ae25-751e-8a0f-bda7fca4057e",
+    "01a28686-9afb-7680-b710-43f803783640",
+    "01a28686-9afb-7681-acf3-fe45e0a99802",
+    "01a2b1e9-0108-72a9-b0b4-d554f9335a72",
+    "01a2b21d-76e9-7304-8c8b-0be69c95e811",
+    "01a2b21d-76e9-7312-8dc1-2db4207398f7"
+  ],
+  "expression": {
+    "formulas": {
+      "01a2b23a-2c9b-74f8-a163-011b40c10088": {
+        "expression": {
+          "condition": {
+            "args": [
+              {
+                "noun": "01a2b217-e349-724a-86bc-fa14e7859ed6"
+              },
+              {
+                "literal": {
+                  "type": "boolean",
+                  "value": true
+                }
+              }
+            ],
+            "op": "eq"
+          },
+          "else": {
+            "literal": {
+              "type": "enum",
+              "value": "01a2b23a-2c9c-77ab-9c1d-eedb6097abdf"
+            }
+          },
+          "op": "if",
+          "then": {
+            "literal": {
+              "type": "enum",
+              "value": "01a2b23a-2c9c-77ac-9c40-e0ed36549f68"
+            }
+          }
+        },
+        "key": "levelOfInconsistency",
+        "title": "validate 怎麼報資料不一致的問題",
+        "type": {
+          "type": "enum",
+          "values": [
+            {
+              "id": "01a2b23a-2c9c-77ab-9c1d-eedb6097abdf",
+              "title": "error，擋 merge",
+              "value": "error"
+            },
+            {
+              "id": "01a2b23a-2c9c-77ac-9c40-e0ed36549f68",
+              "title": "warning，不擋 merge",
+              "value": "warning"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "id": "01a2b23a-272d-739b-9ba9-6e945a2f265d",
+  "notes": "出處：D483 (1)〔共識〕：已刪除資源上的 B 級問題一律只警告，從 D257 的引用問題推廣到名詞型別自己矛盾、決策表的值不合型別、例子列缺值、constrains、guard 等；21 §4〔共識：D257、D472〕。Rule 算已刪除見 Rule 01a28413-c7dd-72bc-83da-5625f6dfe81e。擋不擋 merge 的完整判斷在 Rule 01a2b206-c587-7183-8574-6dea8de736c6。已知矛盾、無法存放在已刪除的資源上怎麼報，RFC 沒有寫，這裡只講資料不一致；例如存檔的 Scenario 沒有 given（Rule 01a28439-d0c1-731f-b8b1-ebfb853c4ee2）是存放格式不對，不照這一條。constrains 列的是底下有 Rule 說資料不一致擋 merge 的 Feature。公式只算資料不一致的情形。",
+  "parent": "01a28417-9ea6-7654-beab-931ef4bfb31a",
+  "rank": "a0O",
+  "statement": [
+    {
+      "text": "資料不一致的問題，validate 報 error、擋 merge；有問題的資源自己已經軟刪除時（Rule 算已刪除時也是）只報 warning、不擋 merge 和 "
+    },
+    {
+      "plain": "G2"
+    },
+    {
+      "text": "，復原之後回到 error。其他 Rule 說某種資料不一致「validate 報 error、擋 merge」時，都照這一條；無法存放和已知矛盾不照這一條。"
+    }
+  ]
+}

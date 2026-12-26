@@ -1,0 +1,120 @@
+{
+  "demonstrates": [
+    "01a28463-11fd-753f-ba2f-4d032a6e28f8"
+  ],
+  "examples": {
+    "expects": [
+      {
+        "id": "01a2b23a-2fbd-713e-a6ac-236b72c57d30",
+        "source": {
+          "output": "01a2b23a-2ca8-7031-8dc9-1dba986996fe"
+        }
+      }
+    ],
+    "inputs": [
+      {
+        "id": "01a2b23a-2fbd-713c-a4e6-51232488bc18",
+        "source": {
+          "noun": "01a2b23a-272d-73a5-924a-d69165b5bce7"
+        }
+      },
+      {
+        "id": "01a2b23a-2fbd-713d-a2f6-9b126e0bed73",
+        "source": {
+          "noun": "01a2b23a-272d-73a6-8244-432d8374391e"
+        }
+      }
+    ],
+    "rows": [
+      {
+        "expect": {
+          "01a2b23a-2fbd-713e-a6ac-236b72c57d30": "01a2b23a-2ca8-7032-9bf3-a5fd253cb28b"
+        },
+        "id": "01a2b23a-2fbd-713f-b5db-14c2a3b68866",
+        "source": "requirement",
+        "title": "用 ID 寫，是錨定的事件",
+        "values": {
+          "01a2b23a-2fbd-713c-a4e6-51232488bc18": "01a2b23a-28ab-77b5-899f-6031a3e0b307",
+          "01a2b23a-2fbd-713d-a2f6-9b126e0bed73": true
+        }
+      },
+      {
+        "expect": {
+          "01a2b23a-2fbd-713e-a6ac-236b72c57d30": "01a2b23a-2ca8-7032-9bf3-a5fd253cb28b"
+        },
+        "id": "01a2b23a-2fbd-7140-90c0-b88ec6b7675a",
+        "source": "requirement",
+        "title": "用 key 寫，是錨定的事件",
+        "values": {
+          "01a2b23a-2fbd-713c-a4e6-51232488bc18": "01a2b23a-28ab-77b4-a772-c3c4ee2d351a",
+          "01a2b23a-2fbd-713d-a2f6-9b126e0bed73": true
+        }
+      },
+      {
+        "expect": {
+          "01a2b23a-2fbd-713e-a6ac-236b72c57d30": "01a2b23a-2ca8-7033-8aea-428455e24108"
+        },
+        "id": "01a2b23a-2fbd-7141-a227-92d1e5255304",
+        "source": "requirement",
+        "title": "用 ID 寫成別的事件",
+        "values": {
+          "01a2b23a-2fbd-713c-a4e6-51232488bc18": "01a2b23a-28ab-77b5-899f-6031a3e0b307",
+          "01a2b23a-2fbd-713d-a2f6-9b126e0bed73": false
+        }
+      },
+      {
+        "expect": {
+          "01a2b23a-2fbd-713e-a6ac-236b72c57d30": "01a2b23a-2ca8-7034-a2ff-54f23cad9810"
+        },
+        "id": "01a2b23a-2fbd-7142-8ea6-e4a930bdd452",
+        "source": "derived",
+        "title": "用 key 寫，在錨定的事件裡找不到",
+        "values": {
+          "01a2b23a-2fbd-713c-a4e6-51232488bc18": "01a2b23a-28ab-77b4-a772-c3c4ee2d351a",
+          "01a2b23a-2fbd-713d-a2f6-9b126e0bed73": false
+        }
+      }
+    ]
+  },
+  "given": [
+    {
+      "text": [
+        {
+          "text": "guard 的事件用 "
+        },
+        {
+          "value": "01a2b23a-2fbd-713c-a4e6-51232488bc18"
+        },
+        {
+          "text": " 寫；它是這條 Rule 的 condition 錨點的事件："
+        },
+        {
+          "value": "01a2b23a-2fbd-713d-a2f6-9b126e0bed73"
+        }
+      ]
+    }
+  ],
+  "id": "01a2b23a-272d-73a7-8ae7-d18cf4b6176c",
+  "then": [
+    {
+      "text": [
+        {
+          "text": "結果是 "
+        },
+        {
+          "value": "01a2b23a-2fbd-713e-a6ac-236b72c57d30"
+        }
+      ]
+    }
+  ],
+  "title": "guard 的事件寫錯時的結果",
+  "when": [
+    {
+      "text": [
+        {
+          "text": "Agent 寫入這條 Rule，再執行 validate"
+        }
+      ]
+    }
+  ]
+}

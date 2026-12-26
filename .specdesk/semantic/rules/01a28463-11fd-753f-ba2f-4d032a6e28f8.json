@@ -1,11 +1,102 @@
 {
+  "decisionTable": {
+    "hitPolicy": "unique",
+    "id": "01a2b23a-2ca8-702e-8a4a-762fd0ffbc24",
+    "inputs": [
+      {
+        "id": "01a2b23a-2ca8-702f-85a5-579af0c4662f",
+        "source": {
+          "noun": "01a2b23a-272d-73a5-924a-d69165b5bce7"
+        }
+      },
+      {
+        "id": "01a2b23a-2ca8-7030-a2f3-3fbe9ea614c2",
+        "source": {
+          "noun": "01a2b23a-272d-73a6-8244-432d8374391e"
+        }
+      }
+    ],
+    "key": "guardEventCheck",
+    "outputs": [
+      {
+        "id": "01a2b23a-2ca8-7031-8dc9-1dba986996fe",
+        "key": "result",
+        "title": "結果",
+        "type": {
+          "type": "enum",
+          "values": [
+            {
+              "id": "01a2b23a-2ca8-7032-9bf3-a5fd253cb28b",
+              "title": "沒有這個問題",
+              "value": "accepted"
+            },
+            {
+              "id": "01a2b23a-2ca8-7033-8aea-428455e24108",
+              "title": "照樣寫入，validate 報 error、擋 merge",
+              "value": "validateError"
+            },
+            {
+              "id": "01a2b23a-2ca8-7034-a2ff-54f23cad9810",
+              "title": "寫入拒絕",
+              "value": "refusedOnWrite"
+            }
+          ]
+        }
+      }
+    ],
+    "rules": [
+      {
+        "id": "01a2b23a-2ca8-7035-b80f-75ad970ddcaa",
+        "key": "anchored",
+        "then": {
+          "01a2b23a-2ca8-7031-8dc9-1dba986996fe": "01a2b23a-2ca8-7032-9bf3-a5fd253cb28b"
+        },
+        "when": {
+          "01a2b23a-2ca8-7030-a2f3-3fbe9ea614c2": true
+        }
+      },
+      {
+        "id": "01a2b23a-2ca8-7036-bd30-ec7651f34cbb",
+        "key": "otherId",
+        "then": {
+          "01a2b23a-2ca8-7031-8dc9-1dba986996fe": "01a2b23a-2ca8-7033-8aea-428455e24108"
+        },
+        "when": {
+          "01a2b23a-2ca8-702f-85a5-579af0c4662f": "01a2b23a-28ab-77b5-899f-6031a3e0b307",
+          "01a2b23a-2ca8-7030-a2f3-3fbe9ea614c2": false
+        },
+        "why": [
+          {
+            "text": "存得成 ID，但是指到的事件不對：資料不一致（D472）。"
+          }
+        ]
+      },
+      {
+        "id": "01a2b23a-2ca8-7037-a8be-910ca4c59d7e",
+        "key": "unknownKey",
+        "then": {
+          "01a2b23a-2ca8-7031-8dc9-1dba986996fe": "01a2b23a-2ca8-7034-a2ff-54f23cad9810"
+        },
+        "when": {
+          "01a2b23a-2ca8-702f-85a5-579af0c4662f": "01a2b23a-28ab-77b4-a772-c3c4ee2d351a",
+          "01a2b23a-2ca8-7030-a2f3-3fbe9ea614c2": false
+        },
+        "why": [
+          {
+            "text": "key 解析不到就存不成 ID：無法存放（D472）。"
+          }
+        ]
+      }
+    ],
+    "title": "guard 的事件的檢查"
+  },
   "id": "01a28463-11fd-753f-ba2f-4d032a6e28f8",
-  "notes": "出處：11 §7.3「細節」〔推得：D110、D250〕（同一個節點本身的不一致），RFC 21 §2。決策表本身寫在 Feature「決策表的格式」，其他寫入拒絕在 Feature「決策表的寫入拒絕和 validate」。",
+  "notes": "出處：11 §7.3「細節」〔推得：D110、D250〕，2026-12-18 由 D472 修訂：不是 condition 錨點的事件是 B 級，不擋寫入、擋 merge；RFC 21 §2。用 key 寫時在 condition 錨點的事件裡找（11 §7.3，Rule 01a28463-11fd-7537-9de8-d3b4b61e3350），找不到是 A 級的「key 解析不到 ID」〔推得：D323、D472〕。決策表本身寫在 Feature「決策表的格式」，其他寫入拒絕在 Feature「決策表的寫入拒絕和 validate」。",
   "parent": "01a28463-11fd-752f-9883-4bc4cfd35ab4",
   "rank": "aF",
   "statement": [
     {
-      "text": "決策表的 guards 裡的事件不是同一條 Rule 的 condition 錨點的事件時，寫入拒絕。"
+      "text": "決策表的 guard 的事件要是同一條 Rule 的 condition 錨點的事件。用元素 ID 寫成別的事件時，照樣寫入，validate 報 error、擋 merge；用 key 寫、在那些事件裡找不到時，是 key 解析不到，寫入拒絕。"
     }
   ]
 }

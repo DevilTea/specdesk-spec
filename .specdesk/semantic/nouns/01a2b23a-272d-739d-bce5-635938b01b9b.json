@@ -1,0 +1,44 @@
+{
+  "definition": [
+    {
+      "text": "一條 Rule 自己的 ID、所屬的 Feature，和它的 constrains 指向哪些節點。"
+    }
+  ],
+  "id": "01a2b23a-272d-739d-bce5-635938b01b9b",
+  "key": "ruleConstrains",
+  "notes": "出處：11 §2「只有 Feature 和 Rule」（D336）。同一個目標寫兩次是重複，另外看 Rule 01a28417-9ea6-7659-ac66-3f32de5afebb。",
+  "title": "一條 Rule 的 constrains",
+  "type": {
+    "fields": [
+      {
+        "id": "01a2b23a-28aa-71dc-9656-a24b1cc3f3e9",
+        "key": "rule",
+        "title": "這條 Rule 的 ID",
+        "type": {
+          "type": "text"
+        }
+      },
+      {
+        "id": "01a2b23a-28aa-71dd-94f2-2fcfddcff3fb",
+        "key": "parent",
+        "title": "所屬的 Feature 的 ID",
+        "type": {
+          "type": "text"
+        }
+      },
+      {
+        "id": "01a2b23a-28aa-71de-a3d5-892c1c80aa5f",
+        "key": "constrains",
+        "title": "constrains 指向的節點；沒有寫這個欄位時沒有值",
+        "type": {
+          "of": {
+            "type": "text"
+          },
+          "optional": true,
+          "type": "set"
+        }
+      }
+    ],
+    "type": "record"
+  }
+}

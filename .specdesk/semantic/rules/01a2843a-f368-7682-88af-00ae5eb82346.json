@@ -1,6 +1,118 @@
 {
+  "decisionTable": {
+    "hitPolicy": "unique",
+    "id": "01a2b23a-2ca7-7353-a1f5-42eca3d25ada",
+    "inputs": [
+      {
+        "id": "01a2b23a-2ca7-7354-bc3e-cec811b71439",
+        "source": {
+          "noun": "01a2b23a-272d-739f-bf17-c1fdc44bd8c6"
+        }
+      },
+      {
+        "id": "01a2b23a-2ca7-7355-b718-0d5918692f35",
+        "source": {
+          "noun": "01a2b23a-272d-73a0-85f3-2de8b2942561"
+        }
+      }
+    ],
+    "key": "exampleColumnKindCheck",
+    "outputs": [
+      {
+        "id": "01a2b23a-2ca7-7356-865e-039392f3003f",
+        "key": "result",
+        "title": "結果",
+        "type": {
+          "type": "enum",
+          "values": [
+            {
+              "id": "01a2b23a-2ca7-7357-889d-9061eade2159",
+              "title": "種類對",
+              "value": "accepted"
+            },
+            {
+              "id": "01a2b23a-2ca7-7358-a938-f225f203415b",
+              "title": "照樣寫入，validate 報 error、擋 merge",
+              "value": "validateError"
+            }
+          ]
+        }
+      }
+    ],
+    "rules": [
+      {
+        "id": "01a2b23a-2ca7-7359-a2e6-8865dd17edae",
+        "key": "inputValue",
+        "then": {
+          "01a2b23a-2ca7-7356-865e-039392f3003f": "01a2b23a-2ca7-7357-889d-9061eade2159"
+        },
+        "when": {
+          "01a2b23a-2ca7-7354-bc3e-cec811b71439": "01a2b23a-28ab-77ad-9f61-b8d61ee49af3",
+          "01a2b23a-2ca7-7355-b718-0d5918692f35": [
+            "01a2b23a-28ab-77af-8414-a7693e632e54",
+            "01a2b23a-28ab-77b0-855f-2d64551775ce"
+          ]
+        }
+      },
+      {
+        "id": "01a2b23a-2ca7-735a-8ca3-427d1dbc4389",
+        "key": "inputComputed",
+        "then": {
+          "01a2b23a-2ca7-7356-865e-039392f3003f": "01a2b23a-2ca7-7358-a938-f225f203415b"
+        },
+        "when": {
+          "01a2b23a-2ca7-7354-bc3e-cec811b71439": "01a2b23a-28ab-77ad-9f61-b8d61ee49af3",
+          "01a2b23a-2ca7-7355-b718-0d5918692f35": [
+            "01a2b23a-28ab-77b1-924f-7a396a3dbbfd",
+            "01a2b23a-28ab-77b2-87a7-e5816a966352",
+            "01a2b23a-28ab-77b3-b3bc-063b4d6bbb8a"
+          ]
+        },
+        "why": [
+          {
+            "text": "算出來的值不能當輸入；種類不對是資料不一致（D472）。"
+          }
+        ]
+      },
+      {
+        "id": "01a2b23a-2ca7-735b-8873-37331bf3465a",
+        "key": "expectComputed",
+        "then": {
+          "01a2b23a-2ca7-7356-865e-039392f3003f": "01a2b23a-2ca7-7357-889d-9061eade2159"
+        },
+        "when": {
+          "01a2b23a-2ca7-7354-bc3e-cec811b71439": "01a2b23a-28ab-77ae-8ec5-d6213fc21934",
+          "01a2b23a-2ca7-7355-b718-0d5918692f35": [
+            "01a2b23a-28ab-77b1-924f-7a396a3dbbfd",
+            "01a2b23a-28ab-77b2-87a7-e5816a966352",
+            "01a2b23a-28ab-77b3-b3bc-063b4d6bbb8a"
+          ]
+        }
+      },
+      {
+        "id": "01a2b23a-2ca8-702d-b098-95194329db3a",
+        "key": "expectValue",
+        "then": {
+          "01a2b23a-2ca7-7356-865e-039392f3003f": "01a2b23a-2ca7-7358-a938-f225f203415b"
+        },
+        "when": {
+          "01a2b23a-2ca7-7354-bc3e-cec811b71439": "01a2b23a-28ab-77ae-8ec5-d6213fc21934",
+          "01a2b23a-2ca7-7355-b718-0d5918692f35": [
+            "01a2b23a-28ab-77af-8414-a7693e632e54",
+            "01a2b23a-28ab-77b0-855f-2d64551775ce"
+          ]
+        },
+        "why": [
+          {
+            "text": "沒有算出來的值可以比對；種類不對是資料不一致（D472）。"
+          }
+        ]
+      }
+    ],
+    "title": "例子表的欄用 ID 可以指向哪一種定義"
+  },
   "id": "01a2843a-f368-7682-88af-00ae5eb82346",
-  "notes": "出處：11 §2「寫入時拒絕」〔推得：D250、D318、D354、D356〕：欄的來源種類不對。",
+  "notes": "出處：11 §2「寫入時拒絕」〔推得：D250、D318、D354、D356〕，2026-12-18 由 D472 修訂：欄的來源種類不對是 B 級，不擋寫入。用名稱寫、找不到時是 key 解析不到 ID，照舊寫入拒絕〔推得：D453、D472〕，決策表只講用 ID 寫的，見 Rule 01a28416-f7d7-70db-ad9f-386a85479ce6 的同一個原則。預期欄寫操作後的值、受測操作的結果，和有 definedBy 的名詞都是允許的（D464、D468），等同步例子表時再寫。來源不存在見 Rule 01a2843a-f368-7696-96b0-61e34b209883。",
   "parent": "01a2843a-f368-767e-832d-93636801bf59",
   "rank": "a1",
   "statement": [
@@ -8,7 +120,7 @@
       "ref": "01a28439-d0c0-71fa-9625-33d0e61d1795"
     },
     {
-      "text": " 的輸入欄指向公式、Predicate 或決策表的輸出，或預期欄指向名詞或 Lifecycle 的 member 時，寫入拒絕。"
+      "text": " 的輸入欄指向公式、Predicate 或決策表的輸出，或預期欄直接指向沒有 definedBy 的名詞，或指向 Lifecycle 的 member 時，是種類不對：用 ID 寫的照樣寫入，validate 報 error、擋 merge；用名稱寫、在那種欄可以指的東西裡找不到時，是名稱解析不到，寫入拒絕。"
     }
   ]
 }

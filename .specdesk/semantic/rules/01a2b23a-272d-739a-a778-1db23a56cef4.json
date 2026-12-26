@@ -1,0 +1,116 @@
+{
+  "anchors": [
+    {
+      "kind": "effect",
+      "operationId": "01a2b23a-272d-7399-a1a0-6738943b7496",
+      "outcome": "01a2b23a-28a9-73a8-a969-e26a9ca9fa45"
+    }
+  ],
+  "expression": {
+    "effects": [
+      {
+        "outcome": "01a2b23a-28a9-73a8-a969-e26a9ca9fa45",
+        "set": {
+          "01a2b23a-272d-7397-9e6c-287cca1b6eb4": {
+            "formula": "01a2b23a-2c9b-74f6-b81b-9af06283ee47"
+          },
+          "01a2b23a-272d-7398-bb57-51b3a7d03243": {
+            "formula": "01a2b23a-2c9b-74f7-b4c5-5c018db41cb5"
+          }
+        }
+      }
+    ],
+    "formulas": {
+      "01a2b23a-2c9b-74f6-b81b-9af06283ee47": {
+        "expression": {
+          "args": [
+            {
+              "as": "s",
+              "list": "01a2b23a-272d-7397-9e6c-287cca1b6eb4",
+              "op": "collect",
+              "where": {
+                "args": [
+                  {
+                    "as": "b",
+                    "holds": {
+                      "args": [
+                        {
+                          "field": "01a2b23a-28a9-739f-a560-e2f259205baf",
+                          "of": "b"
+                        },
+                        {
+                          "field": "01a2b23a-28a9-73a3-bdc1-f15fb3a3d23d",
+                          "of": "s"
+                        }
+                      ],
+                      "op": "eq"
+                    },
+                    "list": "01a2b23a-272d-7395-986e-d52eafff620a",
+                    "op": "exists"
+                  }
+                ],
+                "op": "not"
+              }
+            },
+            {
+              "as": "b",
+              "list": "01a2b23a-272d-7395-986e-d52eafff620a",
+              "of": {
+                "record": {
+                  "01a2b23a-28a9-73a3-bdc1-f15fb3a3d23d": {
+                    "field": "01a2b23a-28a9-739f-a560-e2f259205baf",
+                    "of": "b"
+                  },
+                  "01a2b23a-28a9-73a4-b6b1-30fa6813979f": {
+                    "field": "01a2b23a-28a9-73a0-afaf-da6dacdbe23a",
+                    "of": "b"
+                  }
+                }
+              },
+              "op": "collect"
+            }
+          ],
+          "op": "concat"
+        },
+        "key": "storedNodesAfterWrite",
+        "title": "寫入之後存下的節點",
+        "type": {
+          "noun": "01a2b23a-272d-7397-9e6c-287cca1b6eb4"
+        }
+      },
+      "01a2b23a-2c9b-74f7-b4c5-5c018db41cb5": {
+        "expression": {
+          "as": "p",
+          "list": "01a2b23a-272d-7396-a5d5-a55cd0fa2535",
+          "of": {
+            "record": {
+              "01a2b23a-28a9-73a5-8157-c31c2afee814": {
+                "field": "01a2b23a-28a9-73a1-b2db-cdc31b2afba2",
+                "of": "p"
+              },
+              "01a2b23a-28a9-73a6-b39f-050cff5f4638": {
+                "field": "01a2b23a-28a9-73a2-b0f4-0030221d6fdc",
+                "of": "p"
+              }
+            }
+          },
+          "op": "collect"
+        },
+        "key": "diagnosticsInResponse",
+        "title": "回應附上的診斷",
+        "type": {
+          "noun": "01a2b23a-272d-7398-bb57-51b3a7d03243"
+        }
+      }
+    }
+  },
+  "id": "01a2b23a-272d-739a-a778-1db23a56cef4",
+  "notes": "出處：21 §4〔共識：D472〕：寫入的回應照舊附上所有級別的診斷，分級只決定擋不擋；24 §1（D67：一批是一個交易，全部寫或全部不寫）。",
+  "parent": "01a28417-9ea6-7654-beab-931ef4bfb31a",
+  "rank": "a0G",
+  "statement": [
+    {
+      "text": "寫入成功時，這一批的節點全部存成這次寫的內容，沒有寫到的節點不變；回應附上這一批的全部診斷，不分級別。"
+    }
+  ]
+}

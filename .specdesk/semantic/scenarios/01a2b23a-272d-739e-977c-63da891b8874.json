@@ -1,0 +1,188 @@
+{
+  "demonstrates": [
+    "01a28413-c7dd-72c0-9ea4-0311c7e057cc",
+    "01a28413-c7dd-72c1-9f99-12e14437b442"
+  ],
+  "examples": {
+    "expects": [
+      {
+        "id": "01a2b23a-2fbc-76ba-9ac6-bf2e2d3172c3",
+        "source": {
+          "predicate": "01a2b23a-2c9b-74f9-b98f-be25d616fbda"
+        }
+      },
+      {
+        "id": "01a2b23a-2fbc-76bb-9ce8-b64dc3a857a4",
+        "source": {
+          "predicate": "01a2b23a-2c9b-74fa-83f6-c8cfd12e47ca"
+        }
+      }
+    ],
+    "inputs": [
+      {
+        "id": "01a2b23a-2fbc-76b9-a183-a02b85ed6d1e",
+        "source": {
+          "noun": "01a2b23a-272d-739d-bce5-635938b01b9b"
+        }
+      }
+    ],
+    "rows": [
+      {
+        "expect": {
+          "01a2b23a-2fbc-76ba-9ac6-bf2e2d3172c3": true,
+          "01a2b23a-2fbc-76bb-9ce8-b64dc3a857a4": true
+        },
+        "id": "01a2b23a-2fbc-76bc-857c-7e7b45677254",
+        "source": "requirement",
+        "title": "沒有寫 constrains",
+        "values": {
+          "01a2b23a-2fbc-76b9-a183-a02b85ed6d1e": {
+            "01a2b23a-28aa-71dc-9656-a24b1cc3f3e9": "Rule R",
+            "01a2b23a-28aa-71dd-94f2-2fcfddcff3fb": "Feature A"
+          }
+        }
+      },
+      {
+        "expect": {
+          "01a2b23a-2fbc-76ba-9ac6-bf2e2d3172c3": true,
+          "01a2b23a-2fbc-76bb-9ce8-b64dc3a857a4": false
+        },
+        "id": "01a2b23a-2fbc-76bd-978a-6da30cd3c298",
+        "source": "requirement",
+        "title": "寫成空的",
+        "values": {
+          "01a2b23a-2fbc-76b9-a183-a02b85ed6d1e": {
+            "01a2b23a-28aa-71dc-9656-a24b1cc3f3e9": "Rule R",
+            "01a2b23a-28aa-71dd-94f2-2fcfddcff3fb": "Feature A",
+            "01a2b23a-28aa-71de-a3d5-892c1c80aa5f": []
+          }
+        }
+      },
+      {
+        "expect": {
+          "01a2b23a-2fbc-76ba-9ac6-bf2e2d3172c3": true,
+          "01a2b23a-2fbc-76bb-9ce8-b64dc3a857a4": true
+        },
+        "id": "01a2b23a-2fbc-76be-a5ea-db80ef3b122c",
+        "source": "requirement",
+        "title": "指向別的 Feature 和別的 Rule",
+        "values": {
+          "01a2b23a-2fbc-76b9-a183-a02b85ed6d1e": {
+            "01a2b23a-28aa-71dc-9656-a24b1cc3f3e9": "Rule R",
+            "01a2b23a-28aa-71dd-94f2-2fcfddcff3fb": "Feature A",
+            "01a2b23a-28aa-71de-a3d5-892c1c80aa5f": [
+              "Feature B",
+              "Rule Q"
+            ]
+          }
+        }
+      },
+      {
+        "expect": {
+          "01a2b23a-2fbc-76ba-9ac6-bf2e2d3172c3": false,
+          "01a2b23a-2fbc-76bb-9ce8-b64dc3a857a4": true
+        },
+        "id": "01a2b23a-2fbc-76bf-8f00-f1218c36cb37",
+        "source": "requirement",
+        "title": "指向所屬的 Feature",
+        "values": {
+          "01a2b23a-2fbc-76b9-a183-a02b85ed6d1e": {
+            "01a2b23a-28aa-71dc-9656-a24b1cc3f3e9": "Rule R",
+            "01a2b23a-28aa-71dd-94f2-2fcfddcff3fb": "Feature A",
+            "01a2b23a-28aa-71de-a3d5-892c1c80aa5f": [
+              "Feature A"
+            ]
+          }
+        }
+      },
+      {
+        "expect": {
+          "01a2b23a-2fbc-76ba-9ac6-bf2e2d3172c3": false,
+          "01a2b23a-2fbc-76bb-9ce8-b64dc3a857a4": true
+        },
+        "id": "01a2b23a-2fbc-76c0-af21-cb54a3401dc5",
+        "source": "requirement",
+        "title": "指向自己",
+        "values": {
+          "01a2b23a-2fbc-76b9-a183-a02b85ed6d1e": {
+            "01a2b23a-28aa-71dc-9656-a24b1cc3f3e9": "Rule R",
+            "01a2b23a-28aa-71dd-94f2-2fcfddcff3fb": "Feature A",
+            "01a2b23a-28aa-71de-a3d5-892c1c80aa5f": [
+              "Rule R"
+            ]
+          }
+        }
+      },
+      {
+        "expect": {
+          "01a2b23a-2fbc-76ba-9ac6-bf2e2d3172c3": false,
+          "01a2b23a-2fbc-76bb-9ce8-b64dc3a857a4": true
+        },
+        "id": "01a2b23a-2fbc-76c1-9234-b2a1255f3d14",
+        "source": "requirement",
+        "title": "有一個指向別的 Feature，另一個指向自己",
+        "values": {
+          "01a2b23a-2fbc-76b9-a183-a02b85ed6d1e": {
+            "01a2b23a-28aa-71dc-9656-a24b1cc3f3e9": "Rule R",
+            "01a2b23a-28aa-71dd-94f2-2fcfddcff3fb": "Feature A",
+            "01a2b23a-28aa-71de-a3d5-892c1c80aa5f": [
+              "Feature B",
+              "Rule R"
+            ]
+          }
+        }
+      }
+    ]
+  },
+  "given": [
+    {
+      "text": [
+        {
+          "text": "一條 Rule 的 ID、所屬的 Feature 和 constrains 是 "
+        },
+        {
+          "value": "01a2b23a-2fbc-76b9-a183-a02b85ed6d1e"
+        }
+      ]
+    }
+  ],
+  "id": "01a2b23a-272d-739e-977c-63da891b8874",
+  "then": [
+    {
+      "text": [
+        {
+          "text": "constrains 沒有指向所屬的 Feature 或自己："
+        },
+        {
+          "value": "01a2b23a-2fbc-76ba-9ac6-bf2e2d3172c3"
+        },
+        {
+          "text": "；不成立時照樣寫入，validate 報 error"
+        }
+      ]
+    },
+    {
+      "text": [
+        {
+          "text": "constrains 沒有寫或至少有一個目標："
+        },
+        {
+          "value": "01a2b23a-2fbc-76bb-9ce8-b64dc3a857a4"
+        },
+        {
+          "text": "；不成立時寫入拒絕"
+        }
+      ]
+    }
+  ],
+  "title": "constrains 指到哪裡",
+  "when": [
+    {
+      "text": [
+        {
+          "text": "Agent 寫入這條 Rule，再執行 validate"
+        }
+      ]
+    }
+  ]
+}
