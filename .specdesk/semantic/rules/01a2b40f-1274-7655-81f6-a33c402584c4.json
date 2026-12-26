@@ -1,0 +1,126 @@
+{
+  "decisionTable": {
+    "hitPolicy": "unique",
+    "id": "01a2b43f-5c2d-764c-984b-67d5c9ea2b1b",
+    "infeasible": [
+      {
+        "id": "01a2b43f-5c2d-7658-8d00-243642539611",
+        "when": {
+          "01a2b43f-5c2d-764d-8819-b5234f71e373": false,
+          "01a2b43f-5c2d-764e-99a6-e662d9dc2737": [
+            "01a2b411-31aa-7683-8552-ad6631dcee1f",
+            "01a2b411-31aa-7684-9216-c26e20b07c69"
+          ]
+        },
+        "why": [
+          {
+            "text": "沒有靠限制時，挑不挑得到不影響它。"
+          }
+        ]
+      }
+    ],
+    "inputs": [
+      {
+        "id": "01a2b43f-5c2d-764d-8819-b5234f71e373",
+        "source": {
+          "noun": "01a2b40f-1274-7653-a475-f9ac6098c383"
+        }
+      },
+      {
+        "id": "01a2b43f-5c2d-764e-99a6-e662d9dc2737",
+        "source": {
+          "output": "01a2b411-31aa-7681-8aa3-a425afd9658b"
+        }
+      }
+    ],
+    "key": "pickWording",
+    "outputs": [
+      {
+        "id": "01a2b43f-5c2d-764f-9c72-23faeb37a67e",
+        "key": "claim",
+        "title": "寫什麼",
+        "type": {
+          "type": "enum",
+          "values": [
+            {
+              "id": "01a2b43f-5c2d-7650-8013-309a5bf3c48b",
+              "title": "挑什麼值都成立",
+              "value": "anyValue"
+            },
+            {
+              "id": "01a2b43f-5c2d-7651-a293-798db9e8ede6",
+              "title": "對每一個符合限制的值都成立",
+              "value": "everyAllowedValue"
+            },
+            {
+              "id": "01a2b43f-5c2d-7652-a1e4-3562a4c6361c",
+              "title": "另外寫明抽樣的是挑不挑得到",
+              "value": "pickingSampled"
+            },
+            {
+              "id": "01a2b43f-5c2d-7653-9a4e-7d1b67fd889a",
+              "title": "不說成立",
+              "value": "none"
+            }
+          ]
+        }
+      }
+    ],
+    "rules": [
+      {
+        "id": "01a2b43f-5c2d-7654-8ba8-5b1cb87c3cce",
+        "key": "independent",
+        "then": {
+          "01a2b43f-5c2d-764f-9c72-23faeb37a67e": "01a2b43f-5c2d-7650-8013-309a5bf3c48b"
+        },
+        "when": {
+          "01a2b43f-5c2d-764d-8819-b5234f71e373": false,
+          "01a2b43f-5c2d-764e-99a6-e662d9dc2737": "01a2b411-31aa-7682-9520-10376b802444"
+        }
+      },
+      {
+        "id": "01a2b43f-5c2d-7655-9b58-141350db57df",
+        "key": "allowed",
+        "then": {
+          "01a2b43f-5c2d-764f-9c72-23faeb37a67e": "01a2b43f-5c2d-7651-a293-798db9e8ede6"
+        },
+        "when": {
+          "01a2b43f-5c2d-764d-8819-b5234f71e373": true,
+          "01a2b43f-5c2d-764e-99a6-e662d9dc2737": "01a2b411-31aa-7682-9520-10376b802444"
+        }
+      },
+      {
+        "id": "01a2b43f-5c2d-7656-a43c-496551d1825b",
+        "key": "sampled",
+        "then": {
+          "01a2b43f-5c2d-764f-9c72-23faeb37a67e": "01a2b43f-5c2d-7652-a1e4-3562a4c6361c"
+        },
+        "when": {
+          "01a2b43f-5c2d-764d-8819-b5234f71e373": true,
+          "01a2b43f-5c2d-764e-99a6-e662d9dc2737": "01a2b411-31aa-7683-8552-ad6631dcee1f"
+        }
+      },
+      {
+        "id": "01a2b43f-5c2d-7657-a07f-4e88790d63f4",
+        "key": "open",
+        "then": {
+          "01a2b43f-5c2d-764f-9c72-23faeb37a67e": "01a2b43f-5c2d-7653-9a4e-7d1b67fd889a"
+        },
+        "when": {
+          "01a2b43f-5c2d-764d-8819-b5234f71e373": true,
+          "01a2b43f-5c2d-764e-99a6-e662d9dc2737": "01a2b411-31aa-7684-9216-c26e20b07c69"
+        }
+      }
+    ],
+    "title": "主張寫哪一種"
+  },
+  "id": "01a2b40f-1274-7655-81f6-a33c402584c4",
+  "notes": "出處：11 §7.4「系統自己挑的值」〔推得：D361、D523 (2)、D524〕。經過 effect 讀到也算。列出是哪幾條 choice、哪些 fresh，和多寫的那條假設，是訊息的內容，只寫文字。",
+  "parent": "01a2b40f-1274-7643-ba14-6af2157dfb0e",
+  "rank": "a6",
+  "statement": [
+    {
+      "text": "成立的 invariant 讀到系統挑的名詞時，覆蓋的主張寫明它靠什麼：靠限制的寫「對每一個符合限制的值都成立」，並列出靠哪幾條 choice 和哪些 fresh，假設另外寫一條「挑的值符合列出的限制」；和限制無關的寫「挑什麼值都成立」；降成抽樣通過的，寫明抽樣的是挑不挑得到。"
+    }
+  ]
+}

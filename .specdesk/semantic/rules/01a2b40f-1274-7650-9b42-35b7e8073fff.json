@@ -1,0 +1,97 @@
+{
+  "expression": {
+    "predicates": {
+      "01a2b411-3194-737b-8da7-0680fecd4918": {
+        "key": "pickCheckIsSettled",
+        "predicate": {
+          "args": [
+            {
+              "args": [
+                {
+                  "formula": "01a2b411-3194-737a-8a45-94db9cf6fd2e"
+                },
+                {
+                  "literal": {
+                    "type": "enum",
+                    "value": "01a2b410-8bbd-7447-a65a-58854fc56a90"
+                  }
+                }
+              ],
+              "op": "neq"
+            },
+            {
+              "args": [
+                {
+                  "args": [
+                    {
+                      "list": "01a2b40f-1274-764b-bc02-6887edbe86f9",
+                      "op": "count"
+                    },
+                    {
+                      "literal": {
+                        "type": "integer",
+                        "value": "1"
+                      }
+                    }
+                  ],
+                  "op": "gte"
+                },
+                {
+                  "args": [
+                    {
+                      "as": "i",
+                      "holds": {
+                        "args": [
+                          {
+                            "field": "01a2b410-8bbd-7443-a218-4d2d894abc5a",
+                            "of": "i"
+                          },
+                          {
+                            "literal": {
+                              "type": "enum",
+                              "value": "01a2b40f-820d-72ad-890b-0e6b14e8f38a"
+                            }
+                          }
+                        ],
+                        "op": "eq"
+                      },
+                      "list": "01a2b40f-1274-764b-bc02-6887edbe86f9",
+                      "op": "exists"
+                    }
+                  ],
+                  "op": "not"
+                },
+                {
+                  "args": [
+                    {
+                      "noun": "01a2b43f-58a3-7626-90b5-4c955220285c"
+                    },
+                    {
+                      "literal": {
+                        "type": "boolean",
+                        "value": false
+                      }
+                    }
+                  ],
+                  "op": "eq"
+                }
+              ],
+              "op": "all"
+            }
+          ],
+          "op": "any"
+        },
+        "title": "判斷新舊時算查完了"
+      }
+    }
+  },
+  "id": "01a2b40f-1274-7650-9b42-35b7e8073fff",
+  "notes": "出處：11 §7.4「系統自己挑的值」〔共識：D529〕。例子：目標分支上只找得到三組輸入、都挑得到，變更集改錯限制之後找到挑不到的，算這個 merge 新造成的。有一組不知道、或試到上限時不算查完〔推得：D529〕：D529 說的只是輸入太少。",
+  "parent": "01a2b40f-1274-7643-ba14-6af2157dfb0e",
+  "rank": "a3",
+  "statement": [
+    {
+      "text": "只因為查到的輸入太少而沒有完成時，照樣報檢查沒有完成；判斷矛盾是不是這個 merge 新造成的時，算查完了。一組都沒有查到、有一組不知道挑不挑得到，或找值時試到上限時，不算查完。"
+    }
+  ]
+}

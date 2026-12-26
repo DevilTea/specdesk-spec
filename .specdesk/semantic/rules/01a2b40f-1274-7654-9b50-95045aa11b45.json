@@ -1,0 +1,111 @@
+{
+  "decisionTable": {
+    "hitPolicy": "unique",
+    "id": "01a2b411-31aa-767e-b7fa-3651f25d53df",
+    "inputs": [
+      {
+        "id": "01a2b411-31aa-767f-9eef-71f5ccb5be6b",
+        "source": {
+          "noun": "01a2b40f-1274-7653-a475-f9ac6098c383"
+        }
+      },
+      {
+        "id": "01a2b411-31aa-7680-90b2-e98ee3d6ccc6",
+        "source": {
+          "formula": "01a2b411-3194-737a-8a45-94db9cf6fd2e"
+        }
+      }
+    ],
+    "key": "proofWithPicks",
+    "outputs": [
+      {
+        "id": "01a2b411-31aa-7681-8aa3-a425afd9658b",
+        "key": "level",
+        "title": "算什麼",
+        "type": {
+          "type": "enum",
+          "values": [
+            {
+              "id": "01a2b411-31aa-7682-9520-10376b802444",
+              "title": "證明",
+              "value": "proved"
+            },
+            {
+              "id": "01a2b411-31aa-7683-8552-ad6631dcee1f",
+              "title": "抽樣通過",
+              "value": "sampled"
+            },
+            {
+              "id": "01a2b411-31aa-7684-9216-c26e20b07c69",
+              "title": "檢查沒有完成",
+              "value": "checkIncomplete"
+            }
+          ]
+        }
+      }
+    ],
+    "rules": [
+      {
+        "id": "01a2b411-31aa-7685-8d87-1bb449f9c024",
+        "key": "independent",
+        "then": {
+          "01a2b411-31aa-7681-8aa3-a425afd9658b": "01a2b411-31aa-7682-9520-10376b802444"
+        },
+        "when": {
+          "01a2b411-31aa-767f-9eef-71f5ccb5be6b": false
+        }
+      },
+      {
+        "id": "01a2b411-31aa-7686-93f6-50a4c24dbd3a",
+        "key": "allPickable",
+        "then": {
+          "01a2b411-31aa-7681-8aa3-a425afd9658b": "01a2b411-31aa-7682-9520-10376b802444"
+        },
+        "when": {
+          "01a2b411-31aa-767f-9eef-71f5ccb5be6b": true,
+          "01a2b411-31aa-7680-90b2-e98ee3d6ccc6": "01a2b410-8bbd-7445-bd95-94b6cf865e55"
+        }
+      },
+      {
+        "id": "01a2b411-31aa-7687-ae9e-e6e504143f57",
+        "key": "sampled",
+        "then": {
+          "01a2b411-31aa-7681-8aa3-a425afd9658b": "01a2b411-31aa-7683-8552-ad6631dcee1f"
+        },
+        "when": {
+          "01a2b411-31aa-767f-9eef-71f5ccb5be6b": true,
+          "01a2b411-31aa-7680-90b2-e98ee3d6ccc6": "01a2b410-8bbd-7446-aea7-8187bbc3a45a"
+        }
+      },
+      {
+        "id": "01a2b411-31aa-7688-b6a5-b77b15bdbe02",
+        "key": "notConfirmed",
+        "then": {
+          "01a2b411-31aa-7681-8aa3-a425afd9658b": "01a2b411-31aa-7684-9216-c26e20b07c69"
+        },
+        "when": {
+          "01a2b411-31aa-767f-9eef-71f5ccb5be6b": true,
+          "01a2b411-31aa-7680-90b2-e98ee3d6ccc6": [
+            "01a2b410-8bbd-7444-a5bd-09f4123b48a9",
+            "01a2b410-8bbd-7447-a65a-58854fc56a90"
+          ]
+        },
+        "why": [
+          {
+            "text": "限制對有些輸入一個值都不收時，那些輸入會被前提默默排除。"
+          }
+        ]
+      }
+    ],
+    "title": "靠限制的證明算什麼"
+  },
+  "id": "01a2b40f-1274-7654-9b50-95045aa11b45",
+  "notes": "出處：11 §7.4「系統自己挑的值」〔推得：D523 (2)、D524 (5)〕。例子：choice 寫「選到的人有空，而且金額大於 5」，金額 0 時挑不到，「做完之後金額大於 5」卻看起來已經證明。讀到包括經過 effect 讀到。只因為查到的輸入太少而沒有完成時，判斷新舊時一樣算查完了〔推得：D529〕。",
+  "parent": "01a2b40f-1274-7643-ba14-6af2157dfb0e",
+  "rank": "a5",
+  "statement": [
+    {
+      "text": "證明成立的主張讀到系統挑的名詞、又靠了它的限制時，要看挑不挑得到：每一組都挑得到，照樣是證明；只有抽樣通過時，降成抽樣通過；有挑不到的輸入，或沒有查完時，是檢查沒有完成，寫明前提還沒有確認，不說已經證明。挑什麼值都成立的不受影響。"
+    }
+  ]
+}

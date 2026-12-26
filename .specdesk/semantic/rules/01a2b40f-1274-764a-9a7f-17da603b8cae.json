@@ -1,0 +1,121 @@
+{
+  "expression": {
+    "formulas": {
+      "01a2b43f-5c0b-7453-a206-cc459d2a8d0d": {
+        "expression": {
+          "as": "u",
+          "list": "01a2b40f-1274-7648-9474-ece59b9f281a",
+          "op": "count",
+          "where": {
+            "args": [
+              {
+                "as": "e",
+                "holds": {
+                  "args": [
+                    {
+                      "args": [
+                        {
+                          "position": "e"
+                        },
+                        {
+                          "position": "u"
+                        }
+                      ],
+                      "op": "lt"
+                    },
+                    {
+                      "args": [
+                        {
+                          "field": "01a2b410-8bbc-76d8-9f5f-e593f43e9d83",
+                          "of": "e"
+                        },
+                        {
+                          "field": "01a2b410-8bbc-76d8-9f5f-e593f43e9d83",
+                          "of": "u"
+                        }
+                      ],
+                      "op": "eq"
+                    }
+                  ],
+                  "op": "all"
+                },
+                "list": "01a2b40f-1274-7648-9474-ece59b9f281a",
+                "op": "exists"
+              }
+            ],
+            "op": "not"
+          }
+        },
+        "key": "usedValueCount",
+        "title": "用掉幾種值",
+        "type": {
+          "min": "0",
+          "type": "integer"
+        }
+      }
+    },
+    "predicates": {
+      "01a2b411-3194-7379-9e53-815e8c95123e": {
+        "key": "freshIsPickable",
+        "predicate": {
+          "args": [
+            {
+              "args": [
+                {
+                  "args": [
+                    {
+                      "noun": "01a2b40f-1274-7647-a7f1-70d0e502841e"
+                    }
+                  ],
+                  "op": "isPresent"
+                }
+              ],
+              "op": "not"
+            },
+            {
+              "args": [
+                {
+                  "args": [
+                    {
+                      "formula": "01a2b43f-5c0b-7453-a206-cc459d2a8d0d"
+                    },
+                    {
+                      "noun": "01a2b40f-1274-7649-81d2-de1054e2ef0f"
+                    }
+                  ],
+                  "op": "add"
+                },
+                {
+                  "args": [
+                    {
+                      "noun": "01a2b40f-1274-7647-a7f1-70d0e502841e"
+                    },
+                    {
+                      "literal": {
+                        "type": "integer",
+                        "value": "0"
+                      }
+                    }
+                  ],
+                  "op": "coalesce"
+                }
+              ],
+              "op": "lte"
+            }
+          ],
+          "op": "any"
+        },
+        "title": "還有沒用過的值"
+      }
+    }
+  },
+  "id": "01a2b40f-1274-764a-9a7f-17da603b8cae",
+  "notes": "出處：11 §7.4「系統自己挑的值」〔推得：D524 (2)(4)〕。例子：編號是 1 到 3，甲清單用掉 1 和 2，乙清單用掉 3，新編號要同時加進兩份：兩份各自都還有沒用過的，但是沒有一個值兩邊都沒用過。另外有 choice 的，見「確定得到這個結果的每一組輸入，都要有一組值可以挑」那一條。",
+  "parent": "01a2b40f-1274-7643-ba14-6af2157dfb0e",
+  "rank": "a1",
+  "statement": [
+    {
+      "text": "寫 fresh 的名詞，只有這個限制時，還有它要避開的每一份清單都沒用過的值，就挑得到；一次要好幾個時，要每一個都分得到不同的。沒有這種值時，就是挑不到。另外有 choice 限制它時，兩種限制一起看。"
+    }
+  ]
+}

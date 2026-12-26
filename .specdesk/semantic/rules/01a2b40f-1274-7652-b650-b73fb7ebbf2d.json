@@ -1,0 +1,111 @@
+{
+  "decisionTable": {
+    "hitPolicy": "unique",
+    "id": "01a2b411-31a9-7723-b6c2-b5a2657c8df5",
+    "inputs": [
+      {
+        "id": "01a2b411-31aa-7673-beec-0dc2d8bd6517",
+        "source": {
+          "noun": "01a2b40f-1274-7651-99bd-a1f23ab9dc4c"
+        }
+      },
+      {
+        "id": "01a2b411-31aa-7674-96c9-866c94302ecc",
+        "source": {
+          "formula": "01a2b411-3194-737a-8a45-94db9cf6fd2e"
+        }
+      }
+    ],
+    "key": "pickReport",
+    "outputs": [
+      {
+        "id": "01a2b411-31aa-7676-82b3-71edbb1b9bee",
+        "key": "pick",
+        "title": "挑不挑得到報什麼",
+        "type": {
+          "type": "enum",
+          "values": [
+            {
+              "id": "01a2b411-31aa-7677-b8ad-3b6cfcea682e",
+              "title": "不報",
+              "value": "none"
+            },
+            {
+              "id": "01a2b411-31aa-7678-bf8b-1bf47bde99a9",
+              "title": "已知矛盾",
+              "value": "knownContradiction"
+            },
+            {
+              "id": "01a2b411-31aa-7679-865d-9f24ba6bba18",
+              "title": "檢查沒有完成",
+              "value": "checkIncomplete"
+            }
+          ]
+        }
+      }
+    ],
+    "rules": [
+      {
+        "id": "01a2b411-31aa-767a-acdf-453acc2e290f",
+        "key": "noInput",
+        "then": {
+          "01a2b411-31aa-7676-82b3-71edbb1b9bee": "01a2b411-31aa-7677-b8ad-3b6cfcea682e"
+        },
+        "when": {
+          "01a2b411-31aa-7673-beec-0dc2d8bd6517": false
+        },
+        "why": [
+          {
+            "text": "先改條件，才談得到挑什麼。"
+          }
+        ]
+      },
+      {
+        "id": "01a2b411-31aa-767b-836c-87cc94e25ca2",
+        "key": "impossible",
+        "then": {
+          "01a2b411-31aa-7676-82b3-71edbb1b9bee": "01a2b411-31aa-7678-bf8b-1bf47bde99a9"
+        },
+        "when": {
+          "01a2b411-31aa-7673-beec-0dc2d8bd6517": true,
+          "01a2b411-31aa-7674-96c9-866c94302ecc": "01a2b410-8bbd-7444-a5bd-09f4123b48a9"
+        }
+      },
+      {
+        "id": "01a2b411-31aa-767c-91d9-c60fc9245109",
+        "key": "incomplete",
+        "then": {
+          "01a2b411-31aa-7676-82b3-71edbb1b9bee": "01a2b411-31aa-7679-865d-9f24ba6bba18"
+        },
+        "when": {
+          "01a2b411-31aa-7673-beec-0dc2d8bd6517": true,
+          "01a2b411-31aa-7674-96c9-866c94302ecc": "01a2b410-8bbd-7447-a65a-58854fc56a90"
+        }
+      },
+      {
+        "id": "01a2b411-31aa-767d-9dbd-aaf816a5a6ad",
+        "key": "fine",
+        "then": {
+          "01a2b411-31aa-7676-82b3-71edbb1b9bee": "01a2b411-31aa-7677-b8ad-3b6cfcea682e"
+        },
+        "when": {
+          "01a2b411-31aa-7673-beec-0dc2d8bd6517": true,
+          "01a2b411-31aa-7674-96c9-866c94302ecc": [
+            "01a2b410-8bbd-7445-bd95-94b6cf865e55",
+            "01a2b410-8bbd-7446-aea7-8187bbc3a45a"
+          ]
+        }
+      }
+    ],
+    "title": "報哪一種"
+  },
+  "id": "01a2b40f-1274-7652-b650-b73fb7ebbf2d",
+  "notes": "出處：11 §7.4「系統自己挑的值」〔推得：D524、D531〕。結果得不到要不要報、怎麼報，只看 Rule 01a2b317-6745-7531-bfb1-7b7ac66a677c。",
+  "parent": "01a2b40f-1274-7643-ba14-6af2157dfb0e",
+  "rank": "a4",
+  "statement": [
+    {
+      "text": "得不得到一個結果只看條件，不看 choice 和 fresh。沒有輸入得得到時，不報挑不到，沒有查完也不報。有輸入得得到、卻沒有值可以挑時，報的是挑不到，不說結果得不到，每一組輸入都挑不到也一樣。"
+    }
+  ]
+}

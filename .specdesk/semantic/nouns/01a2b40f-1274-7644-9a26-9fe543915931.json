@@ -1,0 +1,75 @@
+{
+  "definition": [
+    {
+      "text": "一組得到這個結果的輸入上，系統可能挑的每一組值，和它合不合每一條限制：同一個結果要挑的名詞一起算一組。"
+    }
+  ],
+  "id": "01a2b40f-1274-7644-9a26-9fe543915931",
+  "key": "pickCandidates",
+  "notes": "出處：11 §7.4「系統自己挑的值」〔共識：D524 (4)〕〔推得：D523 (2)〕。寫得成要範圍、小數位數、文字的長度和樣式都符合。〔缺口 #347-55｜由例子直接給〕補好後：holds 改成拿那一條限制的 Predicate，用這一組值算出來。",
+  "title": "要看的值",
+  "type": {
+    "fields": [
+      {
+        "id": "01a2b40f-820d-72a5-9ad8-dc3e50769704",
+        "key": "values",
+        "title": "這一組值",
+        "type": {
+          "type": "text"
+        }
+      },
+      {
+        "id": "01a2b43f-58bc-70a5-924e-04c752237f35",
+        "key": "limits",
+        "title": "這個結果的每一條限制",
+        "type": {
+          "fields": [
+            {
+              "id": "01a2b43f-58bc-70a6-889d-05cdcfce8d87",
+              "key": "limit",
+              "title": "哪一條",
+              "type": {
+                "type": "text"
+              }
+            },
+            {
+              "id": "01a2b43f-58bc-70a7-92f6-fcfd074eee79",
+              "key": "holds",
+              "title": "這一組值符合",
+              "type": {
+                "type": "boolean"
+              }
+            }
+          ],
+          "type": "list"
+        }
+      },
+      {
+        "id": "01a2b40f-820d-72a7-94ff-4c53e7389c52",
+        "key": "fitsType",
+        "title": "寫得成名詞的型別",
+        "type": {
+          "type": "enum",
+          "values": [
+            {
+              "id": "01a2b40f-820d-72a8-b477-4f8d2d838acd",
+              "title": "寫得成",
+              "value": "yes"
+            },
+            {
+              "id": "01a2b40f-820d-72a9-be8c-9c3962a929d2",
+              "title": "寫不成",
+              "value": "no"
+            },
+            {
+              "id": "01a2b40f-820d-72aa-b825-173d0a38b427",
+              "title": "看不出來",
+              "value": "unknown"
+            }
+          ]
+        }
+      }
+    ],
+    "type": "list"
+  }
+}

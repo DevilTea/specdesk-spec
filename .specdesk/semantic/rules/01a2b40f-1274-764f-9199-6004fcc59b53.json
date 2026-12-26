@@ -1,0 +1,192 @@
+{
+  "expression": {
+    "formulas": {
+      "01a2b411-3194-737a-8a45-94db9cf6fd2e": {
+        "expression": {
+          "condition": {
+            "as": "i",
+            "holds": {
+              "args": [
+                {
+                  "field": "01a2b410-8bbd-7443-a218-4d2d894abc5a",
+                  "of": "i"
+                },
+                {
+                  "literal": {
+                    "type": "enum",
+                    "value": "01a2b40f-820d-72ac-af5b-7062eaef1737"
+                  }
+                }
+              ],
+              "op": "eq"
+            },
+            "list": "01a2b40f-1274-764b-bc02-6887edbe86f9",
+            "op": "exists"
+          },
+          "else": {
+            "condition": {
+              "args": [
+                {
+                  "noun": "01a2b40f-1274-764c-bb2e-2ecb4afdd22c"
+                },
+                {
+                  "literal": {
+                    "type": "boolean",
+                    "value": true
+                  }
+                }
+              ],
+              "op": "eq"
+            },
+            "else": {
+              "condition": {
+                "args": [
+                  {
+                    "as": "i",
+                    "holds": {
+                      "args": [
+                        {
+                          "field": "01a2b410-8bbd-7443-a218-4d2d894abc5a",
+                          "of": "i"
+                        },
+                        {
+                          "literal": {
+                            "type": "enum",
+                            "value": "01a2b40f-820d-72ad-890b-0e6b14e8f38a"
+                          }
+                        }
+                      ],
+                      "op": "eq"
+                    },
+                    "list": "01a2b40f-1274-764b-bc02-6887edbe86f9",
+                    "op": "exists"
+                  },
+                  {
+                    "args": [
+                      {
+                        "noun": "01a2b43f-58a3-7626-90b5-4c955220285c"
+                      },
+                      {
+                        "literal": {
+                          "type": "boolean",
+                          "value": true
+                        }
+                      }
+                    ],
+                    "op": "eq"
+                  },
+                  {
+                    "args": [
+                      {
+                        "list": "01a2b40f-1274-764b-bc02-6887edbe86f9",
+                        "op": "count"
+                      },
+                      {
+                        "literal": {
+                          "type": "integer",
+                          "value": "0"
+                        }
+                      }
+                    ],
+                    "op": "eq"
+                  }
+                ],
+                "op": "any"
+              },
+              "else": {
+                "condition": {
+                  "args": [
+                    {
+                      "args": [
+                        {
+                          "noun": "01a2b40f-1274-764d-bf47-3b35fe418886"
+                        },
+                        {
+                          "literal": {
+                            "type": "boolean",
+                            "value": true
+                          }
+                        }
+                      ],
+                      "op": "eq"
+                    },
+                    {
+                      "args": [
+                        {
+                          "list": "01a2b40f-1274-764b-bc02-6887edbe86f9",
+                          "op": "count"
+                        },
+                        {
+                          "literal": {
+                            "type": "integer",
+                            "value": "10"
+                          }
+                        }
+                      ],
+                      "op": "gte"
+                    }
+                  ],
+                  "op": "any"
+                },
+                "else": {
+                  "literal": {
+                    "type": "enum",
+                    "value": "01a2b410-8bbd-7447-a65a-58854fc56a90"
+                  }
+                },
+                "op": "if",
+                "then": {
+                  "literal": {
+                    "type": "enum",
+                    "value": "01a2b410-8bbd-7446-aea7-8187bbc3a45a"
+                  }
+                }
+              },
+              "op": "if",
+              "then": {
+                "literal": {
+                  "type": "enum",
+                  "value": "01a2b410-8bbd-7447-a65a-58854fc56a90"
+                }
+              }
+            },
+            "op": "if",
+            "then": {
+              "literal": {
+                "type": "enum",
+                "value": "01a2b410-8bbd-7445-bd95-94b6cf865e55"
+              }
+            }
+          },
+          "op": "if",
+          "then": {
+            "literal": {
+              "type": "enum",
+              "value": "01a2b410-8bbd-7444-a5bd-09f4123b48a9"
+            }
+          }
+        },
+        "key": "pickCheck",
+        "title": "挑不挑得到的結論",
+        "type": {
+          "noun": "01a2b40f-1274-764e-a265-bcda2410f7b0"
+        }
+      }
+    }
+  },
+  "id": "01a2b40f-1274-764f-9199-6004fcc59b53",
+  "notes": "出處：11 §7.4「系統自己挑的值」〔共識：D524 (4)、D526〕〔推得：D360、D526、D529〕。試到上限〔推得：D523 (2)〕；找值時試過的那幾組不算查過的輸入。證明和抽樣通過都不報〔共識：D360〕。擋 merge 的一般規則見 Rule 01a2b206-c587-7183-8574-6dea8de736c6。",
+  "parent": "01a2b40f-1274-7643-ba14-6af2157dfb0e",
+  "rank": "a2",
+  "statement": [
+    {
+      "text": "證明有一組輸入挑不到，就是已知矛盾，這個 merge 新造成的擋 merge。一組挑得到的都沒有，或有一組不知道挑不挑得到，是檢查沒有完成；找值時每一組輸入都要挑別的值、試到上限還看不出規律，也是。證不出每一組都挑得到時，要查過至少 "
+    },
+    {
+      "number": "10"
+    },
+    {
+      "text": " 組不同的輸入、每一組都挑得到，才算抽樣通過；能得到這個結果的本來就只有幾組，而且都查過時也算。"
+    }
+  ]
+}
