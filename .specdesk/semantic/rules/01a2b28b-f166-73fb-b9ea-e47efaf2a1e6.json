@@ -1,0 +1,88 @@
+{
+  "decisionTable": {
+    "hitPolicy": "unique",
+    "id": "01a2b28c-5598-74d6-982b-8c27ea82b140",
+    "inputs": [
+      {
+        "id": "01a2b28c-5598-74d7-922c-ac77174072cd",
+        "source": {
+          "noun": "01a2b28b-f166-73f9-b60a-2d923a945166"
+        }
+      },
+      {
+        "id": "01a2b28c-5598-74d8-a9d1-c7e2d7b48eb9",
+        "source": {
+          "noun": "01a2b28b-f166-73fa-b35f-6faf00248b7d"
+        }
+      }
+    ],
+    "key": "computedNounOptional",
+    "outputs": [
+      {
+        "id": "01a2b28c-5598-74d9-99f8-e19ea57b6a9f",
+        "key": "canMatch",
+        "title": "兩邊的型別有可能相同",
+        "type": {
+          "type": "boolean"
+        }
+      }
+    ],
+    "rules": [
+      {
+        "id": "01a2b28c-5598-74da-8c0e-c0067cd9abde",
+        "key": "required",
+        "then": {
+          "01a2b28c-5598-74d9-99f8-e19ea57b6a9f": true
+        },
+        "when": {
+          "01a2b28c-5598-74d8-a9d1-c7e2d7b48eb9": false
+        }
+      },
+      {
+        "id": "01a2b28c-5599-71ea-bd33-7f2c6adafb6e",
+        "key": "formula",
+        "then": {
+          "01a2b28c-5598-74d9-99f8-e19ea57b6a9f": true
+        },
+        "when": {
+          "01a2b28c-5598-74d7-922c-ac77174072cd": "01a2b28c-1da9-7234-bf25-5f884eff59d8",
+          "01a2b28c-5598-74d8-a9d1-c7e2d7b48eb9": true
+        },
+        "why": [
+          {
+            "text": "公式的型別也可以寫 optional。"
+          }
+        ]
+      },
+      {
+        "id": "01a2b28c-5599-71eb-8814-12235da225bb",
+        "key": "alwaysGiven",
+        "then": {
+          "01a2b28c-5598-74d9-99f8-e19ea57b6a9f": false
+        },
+        "when": {
+          "01a2b28c-5598-74d7-922c-ac77174072cd": [
+            "01a2b28c-1da9-7235-992e-23040d977891",
+            "01a2b28c-1da9-7236-998e-31a91d45868b"
+          ],
+          "01a2b28c-5598-74d8-a9d1-c7e2d7b48eb9": true
+        },
+        "why": [
+          {
+            "text": "定義一定有值，永遠不同。"
+          }
+        ]
+      }
+    ],
+    "title": "由定義算出的名詞寫 optional"
+  },
+  "id": "01a2b28b-f166-73fb-b9ea-e47efaf2a1e6",
+  "notes": "出處：11 §2「型別要完全相同」和「沒給的值」〔推得：D485、D498 (1)〕。決策表的輸出不能寫 optional 見 Rule 01a2b21d-76e9-7313-a696-460ce046433c。訊息的內容沒有檢查。",
+  "parent": "01a2b28b-f165-72c9-af2f-a4d86c8926b4",
+  "rank": "a5",
+  "statement": [
+    {
+      "text": "Predicate 和決策表的輸出一定有值；輸出的型別沿用一個可以沒有值的名詞時也是。所以由它們算出的名詞寫了 optional 時，兩邊的型別一定不同；訊息要寫明拿掉名詞的 optional。"
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "definition": [
+    {
+      "text": "一個有 definedBy 的名詞出現的位置。"
+    }
+  ],
+  "id": "01a2b28b-f166-73f3-9662-8ed0fb760261",
+  "key": "computedNounPlace",
+  "notes": "沒有列的：操作的 params、changes、returns 和 choices，前三種見 Feature「回傳的和系統挑的名詞」；RFC 沒有寫一般的名詞能不能列在 params 或 changes。",
+  "title": "由定義算出的名詞寫在哪裡",
+  "type": {
+    "type": "enum",
+    "values": [
+      {
+        "id": "01a2b28c-1da7-7703-8d6c-1979c68312ff",
+        "title": "公式、Predicate 或決策表的輸入欄讀它",
+        "value": "readByDefinition"
+      },
+      {
+        "id": "01a2b28c-1da7-7704-a5f7-63d7bc6c9eb0",
+        "title": "例子表的預期欄",
+        "value": "expectedColumn"
+      },
+      {
+        "id": "01a2b28c-1da7-7705-814a-e290607856f7",
+        "title": "例子表的輸入欄",
+        "value": "inputColumn"
+      },
+      {
+        "id": "01a2b28c-1da7-7706-a8a8-980e21b9ca2b",
+        "title": "操作的 effect 設它的值",
+        "value": "effectSet"
+      },
+      {
+        "id": "01a2b28c-1da7-7707-bc4f-b587d1d220a1",
+        "title": "性質的 followUp 給它新的值",
+        "value": "followUpSet"
+      }
+    ]
+  }
+}

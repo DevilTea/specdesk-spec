@@ -1,0 +1,52 @@
+{
+  "expression": {
+    "predicates": {
+      "01a2b28c-557d-77ce-8dc3-87f70f76bffc": {
+        "key": "definitionTypeMatches",
+        "predicate": {
+          "args": [
+            {
+              "args": [
+                {
+                  "follow": [
+                    "01a2b28c-1da8-75c9-8aff-f9bc31bce721"
+                  ],
+                  "noun": "01a2b28b-f166-73f7-b2f8-de6149d2eb7b"
+                }
+              ],
+              "op": "isPresent"
+            },
+            {
+              "args": [
+                {
+                  "follow": [
+                    "01a2b28c-1da8-75c9-8aff-f9bc31bce721"
+                  ],
+                  "noun": "01a2b28b-f166-73f7-b2f8-de6149d2eb7b"
+                },
+                {
+                  "follow": [
+                    "01a2b28c-1da8-75ca-a2bc-f193ceed865c"
+                  ],
+                  "noun": "01a2b28b-f166-73f7-b2f8-de6149d2eb7b"
+                }
+              ],
+              "op": "eq"
+            }
+          ],
+          "op": "all"
+        },
+        "title": "名詞和定義的型別完全相同"
+      }
+    }
+  },
+  "id": "01a2b28b-f166-73f8-84e8-93eead3d0ca9",
+  "notes": "出處：11 §2「型別要完全相同」〔共識：D485〕；pattern 比寫法〔推得：D485、D497〕、可不可以沒有值〔推得：D485、D498 (1)〕、onlyIf〔推得：D485、D509〕。資料不一致擋 merge 和 G2，不能豁免。範圍相同時，「公式算出超出宣告範圍的結果」（Rule 01a28465-18fb-7165-b62b-f809a6666a63）就涵蓋名詞的範圍，不用另一套檢查。公式和輸出的型別寫 { noun: 這個名詞 } 時，兩邊自然相同。同一份欄位見 Rule 01a2b262-d3c1-7215-9bb5-da1d88ed84a5。這裡比「同一種型別」嚴：放寬過的和嚴格的是同一種型別，可以比較、互相代入（Rule 01a2b262-d3c1-7232-bde9-978a2c762061），但是解析後不完全相同，所以不能一邊當名詞的型別、一邊當定義的型別。比的是解析後的樣子，怎麼解析沒有檢查。",
+  "parent": "01a2b28b-f165-72c9-af2f-a4d86c8926b4",
+  "rank": "a4",
+  "statement": [
+    {
+      "text": "有 definedBy 的名詞，型別和它的定義解析後的型別要完全相同：種類、scale、幣別、單位、min、max、maxLength、pattern 的寫法、集合的 of、enum 的值，和可不可以沒有值。record 要用同一份欄位，裡面的每個欄位也照同樣的部分比，包括 onlyIf 的條件；所以放寬過的和嚴格的不同。名詞沒有寫型別也算不同。不同是資料不一致。"
+    }
+  ]
+}

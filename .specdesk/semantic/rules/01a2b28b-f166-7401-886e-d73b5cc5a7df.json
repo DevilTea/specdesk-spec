@@ -1,0 +1,64 @@
+{
+  "expression": {
+    "predicates": {
+      "01a2b28c-557d-77d0-8730-f73efdb6625c": {
+        "key": "nameFindsOutput",
+        "predicate": {
+          "holds": {
+            "args": [
+              {
+                "args": [
+                  {
+                    "arg": {
+                      "field": "01a2b28c-1da9-723b-bf82-052327c680e5"
+                    },
+                    "letters": "ascii",
+                    "op": "foldCase"
+                  },
+                  {
+                    "arg": {
+                      "follow": [
+                        "01a2b28c-1daa-76e3-9498-4fe72357c6d1"
+                      ],
+                      "noun": "01a2b28b-f166-7400-8e16-3345d3c8a00a"
+                    },
+                    "letters": "ascii",
+                    "op": "foldCase"
+                  }
+                ],
+                "op": "eq"
+              },
+              {
+                "args": [
+                  {
+                    "field": "01a2b28c-1da9-723a-be2d-b52b0733edca"
+                  },
+                  {
+                    "follow": [
+                      "01a2b28c-1daa-76e4-a1c3-5808c00f4625"
+                    ],
+                    "noun": "01a2b28b-f166-7400-8e16-3345d3c8a00a"
+                  }
+                ],
+                "op": "eq"
+              }
+            ],
+            "op": "all"
+          },
+          "list": "01a2b28b-f166-73ff-8f90-e8aa8e5173bb",
+          "op": "exists"
+        },
+        "title": "寫的名稱對到這個輸出"
+      }
+    }
+  },
+  "id": "01a2b28b-f166-7401-886e-d73b5cc5a7df",
+  "notes": "出處：11 §2〔共識：D486 (2)〕。所以 Agent 不必分批，改名時也不會悄悄綁錯。名稱不分大小寫〔共識：D341、D378〕。Predicate 只檢查輸出的名稱；表的名稱和 definedBy 指到的定義照同樣的規則。",
+  "parent": "01a28416-f7d6-7359-8f52-696598ae82f9",
+  "rank": "a5V",
+  "statement": [
+    {
+      "text": "同一批寫入裡，definedBy 和 { output } 用名稱寫的引用照整批寫完之後的狀態對：這一批新建、改名的定義、決策表和輸出，都用寫完之後的名稱找。"
+    }
+  ]
+}

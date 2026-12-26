@@ -1,0 +1,136 @@
+{
+  "demonstrates": [
+    "01a2b28b-f166-73fb-b9ea-e47efaf2a1e6"
+  ],
+  "examples": {
+    "expects": [
+      {
+        "id": "01a2b28c-e465-70ab-ba96-00eddeade645",
+        "source": {
+          "output": "01a2b28c-5598-74d9-99f8-e19ea57b6a9f"
+        }
+      }
+    ],
+    "inputs": [
+      {
+        "id": "01a2b28c-e465-70a9-9865-634944243876",
+        "source": {
+          "noun": "01a2b28b-f166-73f9-b60a-2d923a945166"
+        }
+      },
+      {
+        "id": "01a2b28c-e465-70aa-971f-568abc70ce78",
+        "source": {
+          "noun": "01a2b28b-f166-73fa-b35f-6faf00248b7d"
+        }
+      }
+    ],
+    "rows": [
+      {
+        "expect": {
+          "01a2b28c-e465-70ab-ba96-00eddeade645": false
+        },
+        "id": "01a2b28c-e465-70ac-bbc1-f82609e01413",
+        "source": "requirement",
+        "title": "Predicate，名詞寫了 optional",
+        "values": {
+          "01a2b28c-e465-70a9-9865-634944243876": "01a2b28c-1da9-7235-992e-23040d977891",
+          "01a2b28c-e465-70aa-971f-568abc70ce78": true
+        }
+      },
+      {
+        "expect": {
+          "01a2b28c-e465-70ab-ba96-00eddeade645": false
+        },
+        "id": "01a2b28c-e465-70ad-a971-bc3a3c3ad7d9",
+        "source": "requirement",
+        "title": "決策表的輸出，名詞寫了 optional",
+        "values": {
+          "01a2b28c-e465-70a9-9865-634944243876": "01a2b28c-1da9-7236-998e-31a91d45868b",
+          "01a2b28c-e465-70aa-971f-568abc70ce78": true
+        }
+      },
+      {
+        "expect": {
+          "01a2b28c-e465-70ab-ba96-00eddeade645": true
+        },
+        "id": "01a2b28c-e465-70ae-84c8-6f870405bb5d",
+        "source": "requirement",
+        "title": "公式的型別也寫 optional",
+        "values": {
+          "01a2b28c-e465-70a9-9865-634944243876": "01a2b28c-1da9-7234-bf25-5f884eff59d8",
+          "01a2b28c-e465-70aa-971f-568abc70ce78": true
+        }
+      },
+      {
+        "expect": {
+          "01a2b28c-e465-70ab-ba96-00eddeade645": true
+        },
+        "id": "01a2b28c-e465-70af-ba91-827a5caff249",
+        "source": "derived",
+        "title": "Predicate，名詞沒有寫",
+        "values": {
+          "01a2b28c-e465-70a9-9865-634944243876": "01a2b28c-1da9-7235-992e-23040d977891",
+          "01a2b28c-e465-70aa-971f-568abc70ce78": false
+        }
+      },
+      {
+        "expect": {
+          "01a2b28c-e465-70ab-ba96-00eddeade645": true
+        },
+        "id": "01a2b28c-e465-70b0-8169-0245c0910a67",
+        "source": "derived",
+        "title": "決策表的輸出，名詞沒有寫",
+        "values": {
+          "01a2b28c-e465-70a9-9865-634944243876": "01a2b28c-1da9-7236-998e-31a91d45868b",
+          "01a2b28c-e465-70aa-971f-568abc70ce78": false
+        }
+      },
+      {
+        "expect": {
+          "01a2b28c-e465-70ab-ba96-00eddeade645": true
+        },
+        "id": "01a2b28c-e465-70b1-b2fb-2221207aa5d2",
+        "source": "derived",
+        "title": "公式，名詞沒有寫",
+        "values": {
+          "01a2b28c-e465-70a9-9865-634944243876": "01a2b28c-1da9-7234-bf25-5f884eff59d8",
+          "01a2b28c-e465-70aa-971f-568abc70ce78": false
+        }
+      }
+    ]
+  },
+  "given": [],
+  "id": "01a2b28b-f166-7408-a7e6-93f9404f5732",
+  "then": [
+    {
+      "text": [
+        {
+          "text": "兩邊的型別有可能相同："
+        },
+        {
+          "value": "01a2b28c-e465-70ab-ba96-00eddeade645"
+        }
+      ]
+    }
+  ],
+  "title": "由 Predicate 算出的名詞不能寫 optional",
+  "when": [
+    {
+      "text": [
+        {
+          "text": "名詞由「"
+        },
+        {
+          "value": "01a2b28c-e465-70a9-9865-634944243876"
+        },
+        {
+          "text": "」算出，它的型別寫了 optional："
+        },
+        {
+          "value": "01a2b28c-e465-70aa-971f-568abc70ce78"
+        }
+      ]
+    }
+  ]
+}

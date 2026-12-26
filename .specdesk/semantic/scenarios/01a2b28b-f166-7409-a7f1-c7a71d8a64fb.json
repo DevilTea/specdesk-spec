@@ -1,0 +1,192 @@
+{
+  "demonstrates": [
+    "01a2b28b-f166-73fd-896e-cfc53bd4d2dc"
+  ],
+  "examples": {
+    "expects": [
+      {
+        "id": "01a2b28c-e465-70b3-a2ac-cc1777488094",
+        "source": {
+          "predicate": "01a2b28c-557d-77cf-b7b1-4faf87d75959"
+        }
+      }
+    ],
+    "inputs": [
+      {
+        "id": "01a2b28c-e465-70b2-abe6-a6fdd376ad0c",
+        "source": {
+          "noun": "01a2b28b-f166-73fc-9a61-a939e72cbfeb"
+        }
+      }
+    ],
+    "rows": [
+      {
+        "expect": {
+          "01a2b28c-e465-70b3-a2ac-cc1777488094": true
+        },
+        "id": "01a2b28c-e465-70b4-8b2e-b933892a8af7",
+        "source": "derived",
+        "title": "剩餘額度由公式算出，公式又讀剩餘額度",
+        "values": {
+          "01a2b28c-e465-70b2-abe6-a6fdd376ad0c": [
+            {
+              "01a2b28c-1da9-7237-8f9f-be5362c0b1a3": "名詞 剩餘額度",
+              "01a2b28c-1da9-7238-8ab6-a1d61525c204": "公式 remaining",
+              "01a2b28c-1da9-7239-bc13-64a18926e7f7": false
+            },
+            {
+              "01a2b28c-1da9-7237-8f9f-be5362c0b1a3": "公式 remaining",
+              "01a2b28c-1da9-7238-8ab6-a1d61525c204": "名詞 剩餘額度",
+              "01a2b28c-1da9-7239-bc13-64a18926e7f7": false
+            }
+          ]
+        }
+      },
+      {
+        "expect": {
+          "01a2b28c-e465-70b3-a2ac-cc1777488094": false
+        },
+        "id": "01a2b28c-e465-70b5-96c1-2b99f0abebfb",
+        "source": "derived",
+        "title": "公式只把剩餘額度當成型別",
+        "values": {
+          "01a2b28c-e465-70b2-abe6-a6fdd376ad0c": [
+            {
+              "01a2b28c-1da9-7237-8f9f-be5362c0b1a3": "名詞 剩餘額度",
+              "01a2b28c-1da9-7238-8ab6-a1d61525c204": "公式 remaining",
+              "01a2b28c-1da9-7239-bc13-64a18926e7f7": false
+            },
+            {
+              "01a2b28c-1da9-7237-8f9f-be5362c0b1a3": "公式 remaining",
+              "01a2b28c-1da9-7238-8ab6-a1d61525c204": "名詞 剩餘額度",
+              "01a2b28c-1da9-7239-bc13-64a18926e7f7": true
+            },
+            {
+              "01a2b28c-1da9-7237-8f9f-be5362c0b1a3": "公式 remaining",
+              "01a2b28c-1da9-7238-8ab6-a1d61525c204": "名詞 上限",
+              "01a2b28c-1da9-7239-bc13-64a18926e7f7": false
+            }
+          ]
+        }
+      },
+      {
+        "expect": {
+          "01a2b28c-e465-70b3-a2ac-cc1777488094": true
+        },
+        "id": "01a2b28c-e465-70b6-a5e0-526be2394861",
+        "source": "derived",
+        "title": "公式引用自己",
+        "values": {
+          "01a2b28c-e465-70b2-abe6-a6fdd376ad0c": [
+            {
+              "01a2b28c-1da9-7237-8f9f-be5362c0b1a3": "公式 total",
+              "01a2b28c-1da9-7238-8ab6-a1d61525c204": "公式 total",
+              "01a2b28c-1da9-7239-bc13-64a18926e7f7": false
+            }
+          ]
+        }
+      },
+      {
+        "expect": {
+          "01a2b28c-e465-70b3-a2ac-cc1777488094": true
+        },
+        "id": "01a2b28c-e465-70b7-97da-cb0bc52cbe99",
+        "source": "derived",
+        "title": "名詞由決策表的輸出算出，表的欄又讀這個名詞",
+        "values": {
+          "01a2b28c-e465-70b2-abe6-a6fdd376ad0c": [
+            {
+              "01a2b28c-1da9-7237-8f9f-be5362c0b1a3": "名詞 提醒",
+              "01a2b28c-1da9-7238-8ab6-a1d61525c204": "決策表 提醒規則",
+              "01a2b28c-1da9-7239-bc13-64a18926e7f7": false
+            },
+            {
+              "01a2b28c-1da9-7237-8f9f-be5362c0b1a3": "決策表 提醒規則",
+              "01a2b28c-1da9-7238-8ab6-a1d61525c204": "Predicate 用完",
+              "01a2b28c-1da9-7239-bc13-64a18926e7f7": false
+            },
+            {
+              "01a2b28c-1da9-7237-8f9f-be5362c0b1a3": "Predicate 用完",
+              "01a2b28c-1da9-7238-8ab6-a1d61525c204": "名詞 提醒",
+              "01a2b28c-1da9-7239-bc13-64a18926e7f7": false
+            }
+          ]
+        }
+      },
+      {
+        "expect": {
+          "01a2b28c-e465-70b3-a2ac-cc1777488094": false
+        },
+        "id": "01a2b28c-e465-70b8-b3f2-0046df3d686e",
+        "source": "derived",
+        "title": "一個接一個，沒有繞回來",
+        "values": {
+          "01a2b28c-e465-70b2-abe6-a6fdd376ad0c": [
+            {
+              "01a2b28c-1da9-7237-8f9f-be5362c0b1a3": "公式 a",
+              "01a2b28c-1da9-7238-8ab6-a1d61525c204": "公式 b",
+              "01a2b28c-1da9-7239-bc13-64a18926e7f7": false
+            },
+            {
+              "01a2b28c-1da9-7237-8f9f-be5362c0b1a3": "公式 b",
+              "01a2b28c-1da9-7238-8ab6-a1d61525c204": "公式 c",
+              "01a2b28c-1da9-7239-bc13-64a18926e7f7": false
+            },
+            {
+              "01a2b28c-1da9-7237-8f9f-be5362c0b1a3": "公式 a",
+              "01a2b28c-1da9-7238-8ab6-a1d61525c204": "公式 c",
+              "01a2b28c-1da9-7239-bc13-64a18926e7f7": false
+            }
+          ]
+        }
+      },
+      {
+        "expect": {
+          "01a2b28c-e465-70b3-a2ac-cc1777488094": false
+        },
+        "id": "01a2b28c-e465-70b9-9b7f-d9f20c4700dc",
+        "source": "derived",
+        "title": "沒有引用",
+        "values": {
+          "01a2b28c-e465-70b2-abe6-a6fdd376ad0c": []
+        }
+      }
+    ]
+  },
+  "given": [
+    {
+      "text": [
+        {
+          "text": "定義之間的引用是 "
+        },
+        {
+          "value": "01a2b28c-e465-70b2-abe6-a6fdd376ad0c"
+        }
+      ]
+    }
+  ],
+  "id": "01a2b28b-f166-7409-a7f1-c7a71d8a64fb",
+  "notes": "RFC 寫的是規則，情形是照規則舉的。",
+  "then": [
+    {
+      "text": [
+        {
+          "text": "有循環："
+        },
+        {
+          "value": "01a2b28c-e465-70b3-a2ac-cc1777488094"
+        }
+      ]
+    }
+  ],
+  "title": "定義繞回自己",
+  "when": [
+    {
+      "text": [
+        {
+          "text": "執行 validate"
+        }
+      ]
+    }
+  ]
+}

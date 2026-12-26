@@ -1,0 +1,155 @@
+{
+  "decisionTable": {
+    "hitPolicy": "unique",
+    "id": "01a2b28c-5596-74e8-a8f1-ed3ea9e9e079",
+    "inputs": [
+      {
+        "id": "01a2b28c-5596-74e9-b34c-a6779489efca",
+        "source": {
+          "predicate": "01a2b28c-557d-77cb-b9df-5630155867a2"
+        }
+      },
+      {
+        "id": "01a2b28c-5596-74ea-8da7-e1e8f89a9878",
+        "source": {
+          "predicate": "01a2b28c-557d-77cc-abd2-4dd479d89530"
+        }
+      }
+    ],
+    "key": "quotaNoticeRule",
+    "outputs": [
+      {
+        "id": "01a2b28c-5596-74eb-8d7e-6348fd870d82",
+        "key": "notice",
+        "title": "提醒",
+        "type": {
+          "noun": "01a2b28b-f166-73f0-9cc6-9318b3f6488e"
+        }
+      }
+    ],
+    "rules": [
+      {
+        "id": "01a2b28c-5598-74cc-acb1-ace42feef4ef",
+        "key": "stop",
+        "then": {
+          "01a2b28c-5596-74eb-8d7e-6348fd870d82": "01a2b28b-f506-708e-993f-7264e217322b"
+        },
+        "when": {
+          "01a2b28c-5596-74e9-b34c-a6779489efca": true
+        }
+      },
+      {
+        "id": "01a2b28c-5598-74cd-b4fc-5130b4d6154c",
+        "key": "last",
+        "then": {
+          "01a2b28c-5596-74eb-8d7e-6348fd870d82": "01a2b28b-f506-708d-8461-6a3eb770f45a"
+        },
+        "when": {
+          "01a2b28c-5596-74e9-b34c-a6779489efca": false,
+          "01a2b28c-5596-74ea-8da7-e1e8f89a9878": true
+        }
+      },
+      {
+        "id": "01a2b28c-5598-74ce-b8b9-d09ba0356892",
+        "key": "none",
+        "then": {
+          "01a2b28c-5596-74eb-8d7e-6348fd870d82": "01a2b28b-f506-708c-9fcd-aff1cc22b16b"
+        },
+        "when": {
+          "01a2b28c-5596-74e9-b34c-a6779489efca": false,
+          "01a2b28c-5596-74ea-8da7-e1e8f89a9878": false
+        }
+      }
+    ],
+    "title": "什麼時候提醒"
+  },
+  "expression": {
+    "formulas": {
+      "01a2b28c-557d-77ca-a427-ef9093e586eb": {
+        "expression": {
+          "condition": {
+            "args": [
+              {
+                "noun": "01a2b28b-f166-73ed-9d1b-4eca074f8745"
+              },
+              {
+                "noun": "01a2b28b-f166-73ee-870f-7fb686b92cb8"
+              }
+            ],
+            "op": "gte"
+          },
+          "else": {
+            "literal": {
+              "type": "integer",
+              "value": "0"
+            }
+          },
+          "op": "if",
+          "then": {
+            "args": [
+              {
+                "noun": "01a2b28b-f166-73ed-9d1b-4eca074f8745"
+              },
+              {
+                "noun": "01a2b28b-f166-73ee-870f-7fb686b92cb8"
+              }
+            ],
+            "op": "sub"
+          }
+        },
+        "key": "remainingQuota",
+        "title": "上限減已用，最少是 0",
+        "type": {
+          "noun": "01a2b28b-f166-73ef-8b07-bd9ee5b3c655"
+        }
+      }
+    },
+    "predicates": {
+      "01a2b28c-557d-77cb-b9df-5630155867a2": {
+        "key": "quotaIsUsedUp",
+        "predicate": {
+          "args": [
+            {
+              "noun": "01a2b28b-f166-73ef-8b07-bd9ee5b3c655"
+            },
+            {
+              "literal": {
+                "type": "integer",
+                "value": "0"
+              }
+            }
+          ],
+          "op": "eq"
+        },
+        "title": "額度用完了"
+      },
+      "01a2b28c-557d-77cc-abd2-4dd479d89530": {
+        "key": "oneExportLeft",
+        "predicate": {
+          "args": [
+            {
+              "noun": "01a2b28b-f166-73ef-8b07-bd9ee5b3c655"
+            },
+            {
+              "literal": {
+                "type": "integer",
+                "value": "1"
+              }
+            }
+          ],
+          "op": "eq"
+        },
+        "title": "只剩最後一次"
+      }
+    }
+  },
+  "id": "01a2b28b-f166-73f1-bcbe-431d92e2cd07",
+  "notes": "出處：11 §2「由定義算出的名詞」〔共識：D468〕。「剩餘額度由上限和已用算出來」是 §2「回傳的資料」的例子（D515）；減到最少是 0 和提醒的內容只是讓例子完整，不是 specdesk 的需求。只能寫一個，所以同一個名詞不會有兩種定義。",
+  "parent": "01a2b28b-f165-72c9-af2f-a4d86c8926b4",
+  "rank": "a0",
+  "statement": [
+    {
+      "text": "名詞可以帶 definedBy，指到一個公式、一個 Predicate 或決策表的一個輸出，最多一個。這個名詞的值由它算出，公式、Predicate 和決策表讀這個名詞時，用的都是算出的值。"
+    }
+  ]
+}

@@ -1,0 +1,120 @@
+{
+  "demonstrates": [
+    "01a2b28b-f166-73f5-82ab-00753fc2c0dd",
+    "01a2b28b-f166-73f8-84e8-93eead3d0ca9"
+  ],
+  "examples": {
+    "expects": [
+      {
+        "id": "01a2b28c-e464-76f0-887a-5bcf3c7ffdd6",
+        "source": {
+          "output": "01a2b23a-2ca7-7349-972f-42a38c032276"
+        }
+      }
+    ],
+    "inputs": [
+      {
+        "id": "01a2b28c-e464-76ef-b848-d730da5413b6",
+        "source": {
+          "noun": "01a2b23a-272d-7392-80e5-7302cdee7623"
+        }
+      }
+    ],
+    "rows": [
+      {
+        "expect": {
+          "01a2b28c-e464-76f0-887a-5bcf3c7ffdd6": "01a2b206-c588-7588-9db8-014a853c727b"
+        },
+        "id": "01a2b28c-e464-76f1-b683-257af7d68616",
+        "source": "requirement",
+        "title": "用 ID 指到不存在的公式",
+        "values": {
+          "01a2b28c-e464-76ef-b848-d730da5413b6": "01a2b23a-2790-73d2-8fbe-7cdd6e6385a7"
+        }
+      },
+      {
+        "expect": {
+          "01a2b28c-e464-76f0-887a-5bcf3c7ffdd6": "01a2b206-c588-7588-9db8-014a853c727b"
+        },
+        "id": "01a2b28c-e464-76f2-854a-0efcda1ea9b1",
+        "source": "requirement",
+        "title": "用 ID 指到一個 Feature",
+        "values": {
+          "01a2b28c-e464-76ef-b848-d730da5413b6": "01a2b23a-2790-73d3-afee-5adfa9348f63"
+        }
+      },
+      {
+        "expect": {
+          "01a2b28c-e464-76f0-887a-5bcf3c7ffdd6": "01a2b206-c588-758c-9307-fb299642703c"
+        },
+        "id": "01a2b28c-e464-76f3-b121-639dfff75c7b",
+        "source": "derived",
+        "title": "公式所屬的 Rule 已軟刪除",
+        "values": {
+          "01a2b28c-e464-76ef-b848-d730da5413b6": "01a2b23a-2791-77ba-842f-0693d8afcba1"
+        }
+      },
+      {
+        "expect": {
+          "01a2b28c-e464-76f0-887a-5bcf3c7ffdd6": "01a2b206-c588-7587-8e8c-bcb367e00cb5"
+        },
+        "id": "01a2b28c-e464-76f4-ab05-66e257385439",
+        "source": "derived",
+        "title": "公式和 Predicate 都寫",
+        "values": {
+          "01a2b28c-e464-76ef-b848-d730da5413b6": "01a2b23a-2790-73c9-a37d-de394e2ed9fc"
+        }
+      },
+      {
+        "expect": {
+          "01a2b28c-e464-76f0-887a-5bcf3c7ffdd6": "01a2b206-c588-7587-8e8c-bcb367e00cb5"
+        },
+        "id": "01a2b28c-e464-76f5-95c3-d80786be0814",
+        "source": "requirement",
+        "title": "用名稱寫，沒有這個名稱的定義",
+        "values": {
+          "01a2b28c-e464-76ef-b848-d730da5413b6": "01a2b23a-2790-73cb-929c-e0b66141f562"
+        }
+      },
+      {
+        "expect": {
+          "01a2b28c-e464-76f0-887a-5bcf3c7ffdd6": "01a2b206-c588-7588-9db8-014a853c727b"
+        },
+        "id": "01a2b28c-e464-76f6-8127-55e87ee443f4",
+        "source": "requirement",
+        "title": "公式宣告的型別和名詞不同",
+        "values": {
+          "01a2b28c-e464-76ef-b848-d730da5413b6": "01a2b23a-2790-73d4-852b-df41d0e8e5f6"
+        }
+      }
+    ]
+  },
+  "given": [],
+  "id": "01a2b28b-f166-7406-944e-0669e22179f0",
+  "notes": "期望值出自 11 §2、21 §2 和 §4（D472）。已軟刪除的目標 merge 時只警告，交接時才擋。",
+  "then": [
+    {
+      "text": [
+        {
+          "text": "級別是 "
+        },
+        {
+          "value": "01a2b28c-e464-76f0-887a-5bcf3c7ffdd6"
+        }
+      ]
+    }
+  ],
+  "title": "definedBy 指錯時是哪一級",
+  "when": [
+    {
+      "text": [
+        {
+          "text": "Agent 寫入一個名詞，它的 definedBy 有一個問題："
+        },
+        {
+          "value": "01a2b28c-e464-76ef-b848-d730da5413b6"
+        }
+      ]
+    }
+  ]
+}

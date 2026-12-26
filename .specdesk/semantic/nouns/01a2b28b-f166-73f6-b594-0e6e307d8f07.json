@@ -1,0 +1,138 @@
+{
+  "definition": [
+    {
+      "text": "一個型別解析之後要比的部分；沒有寫的部分沒有值。"
+    }
+  ],
+  "id": "01a2b28b-f166-73f6-b594-0e6e307d8f07",
+  "key": "comparedType",
+  "notes": "出處：11 §2「型別要完全相同」列的部分〔共識：D485〕〔推得：D485、D497、D498 (1)、D509〕。min、max 換成比較用的值：數值用正規形式，時間用秒數，因為時間照寫的樣子存，P1D 和 PT24H 相同〔共識：D484 (2)〕。scale 是解析後的值：duration 沒有寫時是 0，見 Rule 01a2b21d-76e9-7306-a20f-21de1e1e1a64。fieldsFrom 是 Rule 01a2b262-d3c1-7215-9bb5-da1d88ed84a5 說的「同一份欄位」；同一份裡每個欄位本來就一樣，只有放寬會讓它們不同，所以裡面的欄位只列放寬過的。集合的 maxItems，RFC 沒有列，見這個名詞的留言串；list 名詞由清單公式算出還沒有開放，沒有寫。",
+  "title": "解析後的型別",
+  "type": {
+    "fields": [
+      {
+        "id": "01a2b28c-1da8-75bc-900b-3ea744426fe7",
+        "key": "kind",
+        "title": "種類",
+        "type": {
+          "noun": "01a2b21d-76e9-72f0-8d16-8518210ebd02"
+        }
+      },
+      {
+        "id": "01a2b28c-1da8-75bd-b143-adec11d88e65",
+        "key": "scale",
+        "title": "小數位數；duration 沒有寫時是 0，沒有小數位數的種類沒有值",
+        "type": {
+          "min": "0",
+          "optional": true,
+          "type": "integer"
+        }
+      },
+      {
+        "id": "01a2b28c-1da8-75be-b55c-65b9c6160f95",
+        "key": "currency",
+        "title": "幣別",
+        "type": {
+          "optional": true,
+          "type": "text"
+        }
+      },
+      {
+        "id": "01a2b28c-1da8-75bf-bf54-01ac15263daf",
+        "key": "unit",
+        "title": "單位",
+        "type": {
+          "optional": true,
+          "type": "text"
+        }
+      },
+      {
+        "id": "01a2b28c-1da8-75c0-9655-0505ef9bec17",
+        "key": "min",
+        "title": "下限，換成比較用的值",
+        "type": {
+          "optional": true,
+          "type": "text"
+        }
+      },
+      {
+        "id": "01a2b28c-1da8-75c1-ad53-e404fc87bf74",
+        "key": "max",
+        "title": "上限，換成比較用的值",
+        "type": {
+          "optional": true,
+          "type": "text"
+        }
+      },
+      {
+        "id": "01a2b28c-1da8-75c2-8570-1cb170ee277a",
+        "key": "maxLength",
+        "title": "文字的長度上限",
+        "type": {
+          "min": "1",
+          "optional": true,
+          "type": "integer"
+        }
+      },
+      {
+        "id": "01a2b28c-1da8-75c3-8bac-11cee1e6074d",
+        "key": "pattern",
+        "title": "文字的樣式，照寫的樣子",
+        "type": {
+          "optional": true,
+          "type": "text"
+        }
+      },
+      {
+        "id": "01a2b28c-1da8-75c4-b978-51b73490eaba",
+        "key": "setOf",
+        "title": "集合的 of",
+        "type": {
+          "optional": true,
+          "type": "text"
+        }
+      },
+      {
+        "id": "01a2b28c-1da8-75c5-8c66-95f36b3730c9",
+        "key": "enumValues",
+        "title": "enum 的值，寫成「哪個名詞.值」；不是 enum 就沒有值",
+        "type": {
+          "of": {
+            "type": "text"
+          },
+          "optional": true,
+          "type": "set"
+        }
+      },
+      {
+        "id": "01a2b28c-1da8-75c6-a79b-1bcf83e72586",
+        "key": "mayBeAbsent",
+        "title": "可以沒有值",
+        "type": {
+          "type": "boolean"
+        }
+      },
+      {
+        "id": "01a2b28c-1da8-75c7-9f4a-57a03d4a163b",
+        "key": "fieldsFrom",
+        "title": "用的是哪一份欄位；不是 record 就沒有值",
+        "type": {
+          "optional": true,
+          "type": "text"
+        }
+      },
+      {
+        "id": "01a2b2ab-424b-725b-bb47-5865e9467031",
+        "key": "loosenedFields",
+        "title": "放寬之後和那一份不同的欄位：變成可以不給，或不再檢查 onlyIf、範圍和樣式",
+        "type": {
+          "of": {
+            "type": "text"
+          },
+          "type": "set"
+        }
+      }
+    ],
+    "type": "record"
+  }
+}

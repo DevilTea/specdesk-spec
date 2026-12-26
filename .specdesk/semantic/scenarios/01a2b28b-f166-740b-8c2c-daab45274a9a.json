@@ -1,0 +1,176 @@
+{
+  "demonstrates": [
+    "01a2b28b-f166-7401-886e-d73b5cc5a7df"
+  ],
+  "examples": {
+    "expects": [
+      {
+        "id": "01a2b28c-e465-70bc-81af-7581f188b6b9",
+        "source": {
+          "predicate": "01a2b28c-557d-77d0-8730-f73efdb6625c"
+        }
+      }
+    ],
+    "inputs": [
+      {
+        "id": "01a2b28c-e465-70ba-becb-89c9b83108be",
+        "source": {
+          "noun": "01a2b28b-f166-73ff-8f90-e8aa8e5173bb"
+        }
+      },
+      {
+        "id": "01a2b28c-e465-70bb-8bd1-9d4f3bd99a27",
+        "source": {
+          "noun": "01a2b28b-f166-7400-8e16-3345d3c8a00a"
+        }
+      }
+    ],
+    "rows": [
+      {
+        "expect": {
+          "01a2b28c-e465-70bc-81af-7581f188b6b9": true
+        },
+        "id": "01a2b28c-e465-70bd-a099-96a7b04fbc4f",
+        "source": "requirement",
+        "title": "grade 對到新增的那個",
+        "values": {
+          "01a2b28c-e465-70ba-becb-89c9b83108be": [
+            {
+              "01a2b28c-1da9-723a-be2d-b52b0733edca": "out-1",
+              "01a2b28c-1da9-723b-bf82-052327c680e5": "level"
+            },
+            {
+              "01a2b28c-1da9-723a-be2d-b52b0733edca": "out-2",
+              "01a2b28c-1da9-723b-bf82-052327c680e5": "grade"
+            }
+          ],
+          "01a2b28c-e465-70bb-8bd1-9d4f3bd99a27": {
+            "01a2b28c-1daa-76e3-9498-4fe72357c6d1": "grade",
+            "01a2b28c-1daa-76e4-a1c3-5808c00f4625": "out-2"
+          }
+        }
+      },
+      {
+        "expect": {
+          "01a2b28c-e465-70bc-81af-7581f188b6b9": false
+        },
+        "id": "01a2b28c-e465-70be-8d22-6bb293022462",
+        "source": "requirement",
+        "title": "grade 不是原本的那個",
+        "values": {
+          "01a2b28c-e465-70ba-becb-89c9b83108be": [
+            {
+              "01a2b28c-1da9-723a-be2d-b52b0733edca": "out-1",
+              "01a2b28c-1da9-723b-bf82-052327c680e5": "level"
+            },
+            {
+              "01a2b28c-1da9-723a-be2d-b52b0733edca": "out-2",
+              "01a2b28c-1da9-723b-bf82-052327c680e5": "grade"
+            }
+          ],
+          "01a2b28c-e465-70bb-8bd1-9d4f3bd99a27": {
+            "01a2b28c-1daa-76e3-9498-4fe72357c6d1": "grade",
+            "01a2b28c-1daa-76e4-a1c3-5808c00f4625": "out-1"
+          }
+        }
+      },
+      {
+        "expect": {
+          "01a2b28c-e465-70bc-81af-7581f188b6b9": true
+        },
+        "id": "01a2b28c-e465-70bf-8284-48bb0aaaa21d",
+        "source": "requirement",
+        "title": "level 對到改名的那個",
+        "values": {
+          "01a2b28c-e465-70ba-becb-89c9b83108be": [
+            {
+              "01a2b28c-1da9-723a-be2d-b52b0733edca": "out-1",
+              "01a2b28c-1da9-723b-bf82-052327c680e5": "level"
+            },
+            {
+              "01a2b28c-1da9-723a-be2d-b52b0733edca": "out-2",
+              "01a2b28c-1da9-723b-bf82-052327c680e5": "grade"
+            }
+          ],
+          "01a2b28c-e465-70bb-8bd1-9d4f3bd99a27": {
+            "01a2b28c-1daa-76e3-9498-4fe72357c6d1": "level",
+            "01a2b28c-1daa-76e4-a1c3-5808c00f4625": "out-1"
+          }
+        }
+      },
+      {
+        "expect": {
+          "01a2b28c-e465-70bc-81af-7581f188b6b9": true
+        },
+        "id": "01a2b28c-e465-70c0-a3e3-bd70c2e49f83",
+        "source": "derived",
+        "title": "只差大小寫，照樣對到",
+        "values": {
+          "01a2b28c-e465-70ba-becb-89c9b83108be": [
+            {
+              "01a2b28c-1da9-723a-be2d-b52b0733edca": "out-1",
+              "01a2b28c-1da9-723b-bf82-052327c680e5": "level"
+            },
+            {
+              "01a2b28c-1da9-723a-be2d-b52b0733edca": "out-2",
+              "01a2b28c-1da9-723b-bf82-052327c680e5": "grade"
+            }
+          ],
+          "01a2b28c-e465-70bb-8bd1-9d4f3bd99a27": {
+            "01a2b28c-1daa-76e3-9498-4fe72357c6d1": "Grade",
+            "01a2b28c-1daa-76e4-a1c3-5808c00f4625": "out-2"
+          }
+        }
+      }
+    ]
+  },
+  "given": [
+    {
+      "text": [
+        {
+          "text": "一張決策表原本有輸出 grade，ID 是 out-1"
+        }
+      ]
+    }
+  ],
+  "id": "01a2b28b-f166-740b-8c2c-daab45274a9a",
+  "notes": "前三列是 D486 (2) 的例子。",
+  "then": [
+    {
+      "text": [
+        {
+          "text": "引用對到 outputId 那個輸出："
+        },
+        {
+          "value": "01a2b28c-e465-70bc-81af-7581f188b6b9"
+        }
+      ]
+    }
+  ],
+  "title": "同一批改名又新建輸出",
+  "when": [
+    {
+      "text": [
+        {
+          "text": "Agent 在同一批把 out-1 改名成 level，再新增輸出 grade（ID 是 out-2），並寫一個公式引用 "
+        },
+        {
+          "value": "01a2b28c-e465-70bb-8bd1-9d4f3bd99a27"
+        },
+        {
+          "text": " 的 name"
+        }
+      ]
+    },
+    {
+      "text": [
+        {
+          "text": "整批寫完之後，表的輸出是 "
+        },
+        {
+          "value": "01a2b28c-e465-70ba-becb-89c9b83108be"
+        }
+      ]
+    }
+  ]
+}
