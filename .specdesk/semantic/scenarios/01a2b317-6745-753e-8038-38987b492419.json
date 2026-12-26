@@ -1,0 +1,125 @@
+{
+  "demonstrates": [
+    "01a2b317-6745-7533-bff7-6318bfe98391"
+  ],
+  "examples": {
+    "expects": [
+      {
+        "id": "01a2b319-9b9b-733c-8df3-03d5ce14a14b",
+        "source": {
+          "formula": "01a2b319-9110-7708-aeb9-d8f36b8a46f7"
+        }
+      }
+    ],
+    "inputs": [
+      {
+        "id": "01a2b319-9b9b-733b-b9ca-ccd12e201ce5",
+        "source": {
+          "noun": "01a2b317-6745-7532-ae9b-cf8ef76fbba3"
+        }
+      }
+    ],
+    "rows": [
+      {
+        "expect": {
+          "01a2b319-9b9b-733c-8df3-03d5ce14a14b": [
+            {
+              "01a2b319-9110-770b-bad3-33d81bd04bfb": "tooMuch",
+              "01a2b319-9110-770c-a479-21fc9b6140ba": "庫存至少 5 而且至多 3"
+            }
+          ]
+        },
+        "id": "01a2b319-9b9b-733d-a837-5a3e545c81f4",
+        "source": "requirement",
+        "title": "一個條件寫錯，後面兩個都得不到",
+        "values": {
+          "01a2b319-9b9b-733b-b9ca-ccd12e201ce5": [
+            {
+              "01a2b319-711d-7789-a876-6ff51578f3ce": "tooMuch",
+              "01a2b319-711d-778a-93c3-3b94b3da5e2a": "庫存至少 5 而且至多 3"
+            },
+            {
+              "01a2b319-711d-7789-a876-6ff51578f3ce": "refunded",
+              "01a2b319-711d-778a-93c3-3b94b3da5e2a": "庫存至少 5 而且至多 3"
+            }
+          ]
+        }
+      },
+      {
+        "expect": {
+          "01a2b319-9b9b-733c-8df3-03d5ce14a14b": [
+            {
+              "01a2b319-9110-770b-bad3-33d81bd04bfb": "tooMuch",
+              "01a2b319-9110-770c-a479-21fc9b6140ba": "金額大於 10 而且小於 5"
+            },
+            {
+              "01a2b319-9110-770b-bad3-33d81bd04bfb": "refunded",
+              "01a2b319-9110-770c-a479-21fc9b6140ba": "庫存至少 5 而且至多 3"
+            }
+          ]
+        },
+        "id": "01a2b319-9b9b-733e-962e-9d0e98fe67af",
+        "source": "requirement",
+        "title": "原因不同，分開報",
+        "values": {
+          "01a2b319-9b9b-733b-b9ca-ccd12e201ce5": [
+            {
+              "01a2b319-711d-7789-a876-6ff51578f3ce": "tooMuch",
+              "01a2b319-711d-778a-93c3-3b94b3da5e2a": "金額大於 10 而且小於 5"
+            },
+            {
+              "01a2b319-711d-7789-a876-6ff51578f3ce": "refunded",
+              "01a2b319-711d-778a-93c3-3b94b3da5e2a": "庫存至少 5 而且至多 3"
+            }
+          ]
+        }
+      },
+      {
+        "expect": {
+          "01a2b319-9b9b-733c-8df3-03d5ce14a14b": []
+        },
+        "id": "01a2b319-9b9b-733f-a0b2-c25bed68a45a",
+        "source": "derived",
+        "title": "沒有得不到的結果",
+        "values": {
+          "01a2b319-9b9b-733b-b9ca-ccd12e201ce5": []
+        }
+      }
+    ]
+  },
+  "given": [
+    {
+      "text": [
+        {
+          "text": "證明得不到的結果和原因是 "
+        },
+        {
+          "value": "01a2b319-9b9b-733b-b9ca-ccd12e201ce5"
+        }
+      ]
+    }
+  ],
+  "id": "01a2b317-6745-753e-8038-38987b492419",
+  "then": [
+    {
+      "text": [
+        {
+          "text": "報 "
+        },
+        {
+          "value": "01a2b319-9b9b-733c-8df3-03d5ce14a14b"
+        }
+      ]
+    }
+  ],
+  "title": "同一個原因只報一筆",
+  "when": [
+    {
+      "text": [
+        {
+          "text": "執行 validate"
+        }
+      ]
+    }
+  ]
+}

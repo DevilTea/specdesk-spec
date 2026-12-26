@@ -1,0 +1,100 @@
+{
+  "decisionTable": {
+    "hitPolicy": "unique",
+    "id": "01a2b3e3-754b-766b-bb41-b91a8113af88",
+    "inputs": [
+      {
+        "id": "01a2b3e3-754d-766d-b7d8-0d8d373443ba",
+        "source": {
+          "noun": "01a2b3e2-d2a6-76e2-80fd-28d3673ca0e2"
+        }
+      }
+    ],
+    "key": "compositionChecks",
+    "outputs": [
+      {
+        "id": "01a2b3e3-754d-766e-b8da-e3a8b1b57540",
+        "key": "notGiven",
+        "title": "檢查沒有 Rule 給出的結果",
+        "type": {
+          "type": "boolean"
+        }
+      },
+      {
+        "id": "01a2b3e3-754d-766f-bb13-07a7a1448e08",
+        "key": "shadowAndOverlap",
+        "title": "被蓋掉和同時給出",
+        "type": {
+          "type": "enum",
+          "values": [
+            {
+              "id": "01a2b3e3-754d-7670-909a-c834227ced72",
+              "title": "檢查",
+              "value": "checked"
+            },
+            {
+              "id": "01a2b3e3-754d-7671-9a61-cb413d6f3c74",
+              "title": "不檢查",
+              "value": "skipped"
+            },
+            {
+              "id": "01a2b3e3-754d-7672-84b0-6d152b73ccef",
+              "title": "檢查沒有完成",
+              "value": "checkIncomplete"
+            }
+          ]
+        }
+      }
+    ],
+    "rules": [
+      {
+        "id": "01a2b3e3-754d-7673-9357-c91ac19aad95",
+        "key": "analyzable",
+        "then": {
+          "01a2b3e3-754d-766e-b8da-e3a8b1b57540": true,
+          "01a2b3e3-754d-766f-bb13-07a7a1448e08": "01a2b3e3-754d-7670-909a-c834227ced72"
+        },
+        "when": {
+          "01a2b3e3-754d-766d-b7d8-0d8d373443ba": "01a2b3e3-3bc0-764d-ab98-1db4b0aa2c52"
+        }
+      },
+      {
+        "id": "01a2b3e3-754d-7674-9e03-8424ae9a509d",
+        "key": "hasErrors",
+        "then": {
+          "01a2b3e3-754d-766e-b8da-e3a8b1b57540": true,
+          "01a2b3e3-754d-766f-bb13-07a7a1448e08": "01a2b3e3-754d-7671-9a61-cb413d6f3c74"
+        },
+        "when": {
+          "01a2b3e3-754d-766d-b7d8-0d8d373443ba": "01a2b3e3-3bc0-764e-aef1-c7c16bcd2ab9"
+        },
+        "why": [
+          {
+            "text": "先報那個 error，修好再檢查。"
+          }
+        ]
+      },
+      {
+        "id": "01a2b3e3-754d-7675-ae56-699e1a989277",
+        "key": "overBudget",
+        "then": {
+          "01a2b3e3-754d-766e-b8da-e3a8b1b57540": true,
+          "01a2b3e3-754d-766f-bb13-07a7a1448e08": "01a2b3e3-754d-7672-84b0-6d152b73ccef"
+        },
+        "when": {
+          "01a2b3e3-754d-766d-b7d8-0d8d373443ba": "01a2b3e3-3bc0-764f-959c-dc45c5ad3e94"
+        }
+      }
+    ],
+    "title": "決策表的狀況怎麼影響檢查"
+  },
+  "id": "01a2b3e2-d2a6-76e3-b654-efbd614d714c",
+  "notes": "出處：11 §7.4「合成的細節」〔推得：D489〕、「建模擴充的新檢查」〔共識：D463、D472〕。",
+  "parent": "01a2b317-6745-7520-933c-897422ca168f",
+  "rank": "aA",
+  "statement": [
+    {
+      "text": "決策表有 validate 的 error 時，不檢查結果有沒有被前面的失敗蓋掉、不同的 Rule 會不會同時給出失敗；超過預算時，這兩項報檢查沒有完成。沒有 Rule 給得出來的結果只看寫了什麼，每一種狀況都照樣檢查。"
+    }
+  ]
+}

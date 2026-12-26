@@ -1,0 +1,145 @@
+{
+  "expression": {
+    "formulas": {
+      "01a2b319-9110-7704-b1d8-3b6fe73e828a": {
+        "expression": {
+          "as": "o",
+          "list": "01a2b253-86ba-733d-961e-60318599b365",
+          "of": {
+            "record": {
+              "01a2b319-9110-7709-960d-2c30d760962e": {
+                "field": "01a2b253-8dac-7380-add6-daefcf6808c6",
+                "of": "o"
+              }
+            }
+          },
+          "op": "collect",
+          "where": {
+            "args": [
+              {
+                "args": [
+                  {
+                    "args": [
+                      {
+                        "field": "01a2b253-8dac-7382-8aa9-b2410a7e5135",
+                        "of": "o"
+                      },
+                      {
+                        "literal": {
+                          "type": "enum",
+                          "value": "01a2b253-8daa-7533-a200-fafbefe7aa8b"
+                        }
+                      }
+                    ],
+                    "op": "eq"
+                  },
+                  {
+                    "args": [
+                      {
+                        "field": "01a2b253-8dac-7383-9fd5-4ed28f4723c9",
+                        "of": "o"
+                      },
+                      {
+                        "literal": {
+                          "type": "boolean",
+                          "value": false
+                        }
+                      }
+                    ],
+                    "op": "eq"
+                  },
+                  {
+                    "args": [
+                      {
+                        "args": [
+                          {
+                            "noun": "01a2b317-6745-7526-a1b2-58da579b3247"
+                          },
+                          {
+                            "field": "01a2b253-8dac-7380-add6-daefcf6808c6",
+                            "of": "o"
+                          }
+                        ],
+                        "op": "contains"
+                      }
+                    ],
+                    "op": "not"
+                  }
+                ],
+                "op": "all"
+              },
+              {
+                "args": [
+                  {
+                    "as": "x",
+                    "holds": {
+                      "args": [
+                        {
+                          "args": [
+                            {
+                              "field": "01a2b319-7119-7228-809a-49c342b01342",
+                              "of": "x"
+                            },
+                            {
+                              "field": "01a2b253-8dac-7380-add6-daefcf6808c6",
+                              "of": "o"
+                            }
+                          ],
+                          "op": "eq"
+                        },
+                        {
+                          "args": [
+                            {
+                              "field": "01a2b319-7119-7229-869c-7aa9e3311cb7",
+                              "of": "x"
+                            },
+                            {
+                              "literal": {
+                                "type": "boolean",
+                                "value": false
+                              }
+                            }
+                          ],
+                          "op": "eq"
+                        }
+                      ],
+                      "op": "all"
+                    },
+                    "list": "01a2b317-6745-7525-ac55-bb2c905ad3dd",
+                    "op": "exists"
+                  }
+                ],
+                "op": "not"
+              }
+            ],
+            "op": "all"
+          }
+        },
+        "key": "outcomesNotGiven",
+        "title": "沒有 Rule 給得出來的失敗結果",
+        "type": {
+          "fields": [
+            {
+              "id": "01a2b319-9110-7709-960d-2c30d760962e",
+              "key": "outcome",
+              "title": "結果的 key",
+              "type": {
+                "type": "text"
+              }
+            }
+          ],
+          "type": "list"
+        }
+      }
+    }
+  },
+  "id": "01a2b317-6745-7527-b384-672e7526b904",
+  "notes": "出處：11 §7.4「建模擴充的新檢查」〔共識：D463、D472〕、合成的細節〔推得：D489 (3)〕。操作已軟刪除時不檢查這一條和下面幾條〔推得：D472〕。",
+  "parent": "01a2b317-6745-7520-933c-897422ca168f",
+  "rank": "a2",
+  "statement": [
+    {
+      "text": "失敗的結果沒有任何沒刪除的 Rule 給得出來時，validate 報未完成，不擋 merge。由外部系統決定的，和 whenUnavailable 指到的，不報。"
+    }
+  ]
+}

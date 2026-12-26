@@ -1,0 +1,266 @@
+{
+  "demonstrates": [
+    "01a2b317-6745-752c-b388-89e5cb63ad28"
+  ],
+  "examples": {
+    "expects": [
+      {
+        "id": "01a2b319-9b99-7102-b8f5-4e1038725745",
+        "source": {
+          "predicate": "01a2b319-9110-7707-9cdb-287ae375f347"
+        }
+      }
+    ],
+    "inputs": [
+      {
+        "id": "01a2b319-9b99-7100-be32-b61c6afd196f",
+        "source": {
+          "noun": "01a2b253-86ba-733d-961e-60318599b365"
+        }
+      },
+      {
+        "id": "01a2b319-9b99-7101-94cd-26997184f1f6",
+        "source": {
+          "noun": "01a2b317-6745-752b-a2d9-e83b4b39c90a"
+        }
+      }
+    ],
+    "rows": [
+      {
+        "expect": {
+          "01a2b319-9b99-7102-b8f5-4e1038725745": true
+        },
+        "id": "01a2b319-9b99-7103-ba7e-0285d0137293",
+        "source": "requirement",
+        "title": "只有一個成功",
+        "values": {
+          "01a2b319-9b99-7100-be32-b61c6afd196f": [
+            {
+              "01a2b253-8dac-7380-add6-daefcf6808c6": "forbidden",
+              "01a2b253-8dac-7381-bf3c-97d81dcd11d4": "refund.forbidden",
+              "01a2b253-8dac-7382-8aa9-b2410a7e5135": "01a2b253-8daa-7533-a200-fafbefe7aa8b",
+              "01a2b253-8dac-7383-9fd5-4ed28f4723c9": false
+            },
+            {
+              "01a2b253-8dac-7380-add6-daefcf6808c6": "tooLate",
+              "01a2b253-8dac-7381-bf3c-97d81dcd11d4": "refund.tooLate",
+              "01a2b253-8dac-7382-8aa9-b2410a7e5135": "01a2b253-8daa-7533-a200-fafbefe7aa8b",
+              "01a2b253-8dac-7383-9fd5-4ed28f4723c9": false
+            },
+            {
+              "01a2b253-8dac-7380-add6-daefcf6808c6": "tooMuch",
+              "01a2b253-8dac-7381-bf3c-97d81dcd11d4": "refund.tooMuch",
+              "01a2b253-8dac-7382-8aa9-b2410a7e5135": "01a2b253-8daa-7533-a200-fafbefe7aa8b",
+              "01a2b253-8dac-7383-9fd5-4ed28f4723c9": false
+            },
+            {
+              "01a2b253-8dac-7380-add6-daefcf6808c6": "refunded",
+              "01a2b253-8dac-7381-bf3c-97d81dcd11d4": "refund.refunded",
+              "01a2b253-8dac-7382-8aa9-b2410a7e5135": "01a2b253-8daa-7532-92cc-e8c9cd0e249a",
+              "01a2b253-8dac-7383-9fd5-4ed28f4723c9": false
+            }
+          ],
+          "01a2b319-9b99-7101-94cd-26997184f1f6": []
+        }
+      },
+      {
+        "expect": {
+          "01a2b319-9b99-7102-b8f5-4e1038725745": false
+        },
+        "id": "01a2b319-9b99-7104-a280-88ad3a61f855",
+        "source": "requirement",
+        "title": "兩個成功，沒有決策表",
+        "values": {
+          "01a2b319-9b99-7100-be32-b61c6afd196f": [
+            {
+              "01a2b253-8dac-7380-add6-daefcf6808c6": "forbidden",
+              "01a2b253-8dac-7381-bf3c-97d81dcd11d4": "refund.forbidden",
+              "01a2b253-8dac-7382-8aa9-b2410a7e5135": "01a2b253-8daa-7533-a200-fafbefe7aa8b",
+              "01a2b253-8dac-7383-9fd5-4ed28f4723c9": false
+            },
+            {
+              "01a2b253-8dac-7380-add6-daefcf6808c6": "refunded",
+              "01a2b253-8dac-7381-bf3c-97d81dcd11d4": "refund.refunded",
+              "01a2b253-8dac-7382-8aa9-b2410a7e5135": "01a2b253-8daa-7532-92cc-e8c9cd0e249a",
+              "01a2b253-8dac-7383-9fd5-4ed28f4723c9": false
+            },
+            {
+              "01a2b253-8dac-7380-add6-daefcf6808c6": "partlyRefunded",
+              "01a2b253-8dac-7381-bf3c-97d81dcd11d4": "refund.partlyRefunded",
+              "01a2b253-8dac-7382-8aa9-b2410a7e5135": "01a2b253-8daa-7532-92cc-e8c9cd0e249a",
+              "01a2b253-8dac-7383-9fd5-4ed28f4723c9": false
+            }
+          ],
+          "01a2b319-9b99-7101-94cd-26997184f1f6": []
+        }
+      },
+      {
+        "expect": {
+          "01a2b319-9b99-7102-b8f5-4e1038725745": true
+        },
+        "id": "01a2b319-9b99-7105-8ce6-d6486195630c",
+        "source": "requirement",
+        "title": "一張表輸出兩個成功",
+        "values": {
+          "01a2b319-9b99-7100-be32-b61c6afd196f": [
+            {
+              "01a2b253-8dac-7380-add6-daefcf6808c6": "forbidden",
+              "01a2b253-8dac-7381-bf3c-97d81dcd11d4": "refund.forbidden",
+              "01a2b253-8dac-7382-8aa9-b2410a7e5135": "01a2b253-8daa-7533-a200-fafbefe7aa8b",
+              "01a2b253-8dac-7383-9fd5-4ed28f4723c9": false
+            },
+            {
+              "01a2b253-8dac-7380-add6-daefcf6808c6": "refunded",
+              "01a2b253-8dac-7381-bf3c-97d81dcd11d4": "refund.refunded",
+              "01a2b253-8dac-7382-8aa9-b2410a7e5135": "01a2b253-8daa-7532-92cc-e8c9cd0e249a",
+              "01a2b253-8dac-7383-9fd5-4ed28f4723c9": false
+            },
+            {
+              "01a2b253-8dac-7380-add6-daefcf6808c6": "partlyRefunded",
+              "01a2b253-8dac-7381-bf3c-97d81dcd11d4": "refund.partlyRefunded",
+              "01a2b253-8dac-7382-8aa9-b2410a7e5135": "01a2b253-8daa-7532-92cc-e8c9cd0e249a",
+              "01a2b253-8dac-7383-9fd5-4ed28f4723c9": false
+            }
+          ],
+          "01a2b319-9b99-7101-94cd-26997184f1f6": [
+            {
+              "01a2b319-711c-75f3-b5f1-ab8b6c56d5e9": "退多少",
+              "01a2b319-711c-75f4-8089-6061708ac724": [
+                "refunded",
+                "partlyRefunded"
+              ],
+              "01a2b319-711c-75f5-aa7a-82db262fe594": false
+            }
+          ]
+        }
+      },
+      {
+        "expect": {
+          "01a2b319-9b99-7102-b8f5-4e1038725745": false
+        },
+        "id": "01a2b319-9b99-7106-98a6-554de893db5c",
+        "source": "derived",
+        "title": "表只輸出其中一個成功",
+        "values": {
+          "01a2b319-9b99-7100-be32-b61c6afd196f": [
+            {
+              "01a2b253-8dac-7380-add6-daefcf6808c6": "forbidden",
+              "01a2b253-8dac-7381-bf3c-97d81dcd11d4": "refund.forbidden",
+              "01a2b253-8dac-7382-8aa9-b2410a7e5135": "01a2b253-8daa-7533-a200-fafbefe7aa8b",
+              "01a2b253-8dac-7383-9fd5-4ed28f4723c9": false
+            },
+            {
+              "01a2b253-8dac-7380-add6-daefcf6808c6": "refunded",
+              "01a2b253-8dac-7381-bf3c-97d81dcd11d4": "refund.refunded",
+              "01a2b253-8dac-7382-8aa9-b2410a7e5135": "01a2b253-8daa-7532-92cc-e8c9cd0e249a",
+              "01a2b253-8dac-7383-9fd5-4ed28f4723c9": false
+            },
+            {
+              "01a2b253-8dac-7380-add6-daefcf6808c6": "partlyRefunded",
+              "01a2b253-8dac-7381-bf3c-97d81dcd11d4": "refund.partlyRefunded",
+              "01a2b253-8dac-7382-8aa9-b2410a7e5135": "01a2b253-8daa-7532-92cc-e8c9cd0e249a",
+              "01a2b253-8dac-7383-9fd5-4ed28f4723c9": false
+            }
+          ],
+          "01a2b319-9b99-7101-94cd-26997184f1f6": [
+            {
+              "01a2b319-711c-75f3-b5f1-ab8b6c56d5e9": "權限",
+              "01a2b319-711c-75f4-8089-6061708ac724": [
+                "refunded"
+              ],
+              "01a2b319-711c-75f5-aa7a-82db262fe594": false
+            }
+          ]
+        }
+      },
+      {
+        "expect": {
+          "01a2b319-9b99-7102-b8f5-4e1038725745": false
+        },
+        "id": "01a2b319-9b99-7107-b8b2-8898926aca2c",
+        "source": "derived",
+        "title": "決定的表所在的 Rule 已刪除",
+        "values": {
+          "01a2b319-9b99-7100-be32-b61c6afd196f": [
+            {
+              "01a2b253-8dac-7380-add6-daefcf6808c6": "forbidden",
+              "01a2b253-8dac-7381-bf3c-97d81dcd11d4": "refund.forbidden",
+              "01a2b253-8dac-7382-8aa9-b2410a7e5135": "01a2b253-8daa-7533-a200-fafbefe7aa8b",
+              "01a2b253-8dac-7383-9fd5-4ed28f4723c9": false
+            },
+            {
+              "01a2b253-8dac-7380-add6-daefcf6808c6": "refunded",
+              "01a2b253-8dac-7381-bf3c-97d81dcd11d4": "refund.refunded",
+              "01a2b253-8dac-7382-8aa9-b2410a7e5135": "01a2b253-8daa-7532-92cc-e8c9cd0e249a",
+              "01a2b253-8dac-7383-9fd5-4ed28f4723c9": false
+            },
+            {
+              "01a2b253-8dac-7380-add6-daefcf6808c6": "partlyRefunded",
+              "01a2b253-8dac-7381-bf3c-97d81dcd11d4": "refund.partlyRefunded",
+              "01a2b253-8dac-7382-8aa9-b2410a7e5135": "01a2b253-8daa-7532-92cc-e8c9cd0e249a",
+              "01a2b253-8dac-7383-9fd5-4ed28f4723c9": false
+            }
+          ],
+          "01a2b319-9b99-7101-94cd-26997184f1f6": [
+            {
+              "01a2b319-711c-75f3-b5f1-ab8b6c56d5e9": "退多少",
+              "01a2b319-711c-75f4-8089-6061708ac724": [
+                "refunded",
+                "partlyRefunded"
+              ],
+              "01a2b319-711c-75f5-aa7a-82db262fe594": true
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "given": [
+    {
+      "text": [
+        {
+          "text": "操作的結果是 "
+        },
+        {
+          "value": "01a2b319-9b99-7100-be32-b61c6afd196f"
+        }
+      ]
+    }
+  ],
+  "id": "01a2b317-6745-753c-8947-5e4908a67048",
+  "then": [
+    {
+      "text": [
+        {
+          "text": "知道成功時是哪一個："
+        },
+        {
+          "value": "01a2b319-9b99-7102-b8f5-4e1038725745"
+        },
+        {
+          "text": "；不知道時報未完成"
+        }
+      ]
+    }
+  ],
+  "title": "好幾個成功，沒有決定是哪一個",
+  "when": [
+    {
+      "text": [
+        {
+          "text": "輸出結果的決策表有 "
+        },
+        {
+          "value": "01a2b319-9b99-7101-94cd-26997184f1f6"
+        }
+      ]
+    },
+    {
+      "text": [
+        {
+          "text": "執行 validate"
+        }
+      ]
+    }
+  ]
+}

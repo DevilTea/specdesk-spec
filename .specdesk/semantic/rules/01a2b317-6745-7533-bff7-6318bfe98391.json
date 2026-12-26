@@ -1,0 +1,97 @@
+{
+  "expression": {
+    "formulas": {
+      "01a2b319-9110-7708-aeb9-d8f36b8a46f7": {
+        "expression": {
+          "as": "u",
+          "list": "01a2b317-6745-7532-ae9b-cf8ef76fbba3",
+          "of": {
+            "record": {
+              "01a2b319-9110-770b-bad3-33d81bd04bfb": {
+                "field": "01a2b319-711d-7789-a876-6ff51578f3ce",
+                "of": "u"
+              },
+              "01a2b319-9110-770c-a479-21fc9b6140ba": {
+                "field": "01a2b319-711d-778a-93c3-3b94b3da5e2a",
+                "of": "u"
+              }
+            }
+          },
+          "op": "collect",
+          "where": {
+            "args": [
+              {
+                "as": "e",
+                "holds": {
+                  "args": [
+                    {
+                      "args": [
+                        {
+                          "position": "e"
+                        },
+                        {
+                          "position": "u"
+                        }
+                      ],
+                      "op": "lt"
+                    },
+                    {
+                      "args": [
+                        {
+                          "field": "01a2b319-711d-778a-93c3-3b94b3da5e2a",
+                          "of": "e"
+                        },
+                        {
+                          "field": "01a2b319-711d-778a-93c3-3b94b3da5e2a",
+                          "of": "u"
+                        }
+                      ],
+                      "op": "eq"
+                    }
+                  ],
+                  "op": "all"
+                },
+                "list": "01a2b317-6745-7532-ae9b-cf8ef76fbba3",
+                "op": "exists"
+              }
+            ],
+            "op": "not"
+          }
+        },
+        "key": "reportedUnreachable",
+        "title": "要報的那幾筆",
+        "type": {
+          "fields": [
+            {
+              "id": "01a2b319-9110-770b-bad3-33d81bd04bfb",
+              "key": "outcome",
+              "title": "報在哪個結果",
+              "type": {
+                "type": "text"
+              }
+            },
+            {
+              "id": "01a2b319-9110-770c-a479-21fc9b6140ba",
+              "key": "reason",
+              "title": "合起來不可能的條件",
+              "type": {
+                "type": "text"
+              }
+            }
+          ],
+          "ordered": true,
+          "type": "list"
+        }
+      }
+    }
+  },
+  "id": "01a2b317-6745-7533-bff7-6318bfe98391",
+  "notes": "出處：11 §7.4「合成一筆」〔共識：D531〕。一個條件寫錯時，後面的結果常常全部得不到。訊息列出全部的結果，沒有檢查。",
+  "parent": "01a2b317-6745-7520-933c-897422ca168f",
+  "rank": "a7",
+  "statement": [
+    {
+      "text": "同一個操作裡，因為同樣的條件而得不到的好幾個結果只報一筆，放在排最前面的那個結果上；原因不同的分開報。"
+    }
+  ]
+}

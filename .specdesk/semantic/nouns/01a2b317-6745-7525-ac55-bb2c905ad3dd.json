@@ -1,0 +1,40 @@
+{
+  "definition": [
+    {
+      "text": "每一條 condition 或 permission Rule 給得出哪個結果：錨點寫的 outcome，或決策表裡適用這個操作的規則輸出的結果，每一種算一筆。"
+    }
+  ],
+  "id": "01a2b317-6745-7525-ac55-bb2c905ad3dd",
+  "key": "outcomeGivers",
+  "notes": "出處：11 §7.4「操作的結果」的合成細節〔推得：D489〕。只看寫了什麼，不看條件會不會成立；決策表有錯時照樣照寫的規則算。",
+  "title": "給得出結果的 Rule",
+  "type": {
+    "fields": [
+      {
+        "id": "01a2b319-7119-7227-a25f-87a9c22d8582",
+        "key": "rule",
+        "title": "哪一條 Rule",
+        "type": {
+          "type": "text"
+        }
+      },
+      {
+        "id": "01a2b319-7119-7228-809a-49c342b01342",
+        "key": "outcome",
+        "title": "結果的 key",
+        "type": {
+          "type": "text"
+        }
+      },
+      {
+        "id": "01a2b319-7119-7229-869c-7aa9e3311cb7",
+        "key": "ruleDeleted",
+        "title": "Rule 已刪除，包括所屬 Feature 已軟刪除的",
+        "type": {
+          "type": "boolean"
+        }
+      }
+    ],
+    "type": "list"
+  }
+}

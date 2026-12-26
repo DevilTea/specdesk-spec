@@ -1,0 +1,108 @@
+{
+  "demonstrates": [
+    "01a2b3e2-d2a6-76e3-b654-efbd614d714c"
+  ],
+  "examples": {
+    "expects": [
+      {
+        "id": "01a2b3e3-77ff-7330-a325-a21a8b95bd72",
+        "source": {
+          "output": "01a2b3e3-754d-766e-b8da-e3a8b1b57540"
+        }
+      },
+      {
+        "id": "01a2b3e3-77ff-7331-aea7-ed5ba0ee2d90",
+        "source": {
+          "output": "01a2b3e3-754d-766f-bb13-07a7a1448e08"
+        }
+      }
+    ],
+    "inputs": [
+      {
+        "id": "01a2b3e3-77fe-705a-8d73-a661933ead45",
+        "source": {
+          "noun": "01a2b3e2-d2a6-76e2-80fd-28d3673ca0e2"
+        }
+      }
+    ],
+    "rows": [
+      {
+        "expect": {
+          "01a2b3e3-77ff-7330-a325-a21a8b95bd72": true,
+          "01a2b3e3-77ff-7331-aea7-ed5ba0ee2d90": "01a2b3e3-754d-7670-909a-c834227ced72"
+        },
+        "id": "01a2b3e3-77ff-7332-b38e-a1fcf90a8a86",
+        "source": "requirement",
+        "title": "都能分析",
+        "values": {
+          "01a2b3e3-77fe-705a-8d73-a661933ead45": "01a2b3e3-3bc0-764d-ab98-1db4b0aa2c52"
+        }
+      },
+      {
+        "expect": {
+          "01a2b3e3-77ff-7330-a325-a21a8b95bd72": true,
+          "01a2b3e3-77ff-7331-aea7-ed5ba0ee2d90": "01a2b3e3-754d-7671-9a61-cb413d6f3c74"
+        },
+        "id": "01a2b3e3-77ff-7333-b51a-6061bcaa1600",
+        "source": "requirement",
+        "title": "有一張引用了不存在的名詞",
+        "values": {
+          "01a2b3e3-77fe-705a-8d73-a661933ead45": "01a2b3e3-3bc0-764e-aef1-c7c16bcd2ab9"
+        }
+      },
+      {
+        "expect": {
+          "01a2b3e3-77ff-7330-a325-a21a8b95bd72": true,
+          "01a2b3e3-77ff-7331-aea7-ed5ba0ee2d90": "01a2b3e3-754d-7672-84b0-6d152b73ccef"
+        },
+        "id": "01a2b3e3-77ff-7334-8ef7-b291c2031355",
+        "source": "requirement",
+        "title": "條件太多，組合超過預算",
+        "values": {
+          "01a2b3e3-77fe-705a-8d73-a661933ead45": "01a2b3e3-3bc0-764f-959c-dc45c5ad3e94"
+        }
+      }
+    ]
+  },
+  "given": [
+    {
+      "text": [
+        {
+          "text": "錨在操作「退款」上的決策表："
+        },
+        {
+          "value": "01a2b3e3-77fe-705a-8d73-a661933ead45"
+        }
+      ]
+    }
+  ],
+  "id": "01a2b3e2-d2a6-76e5-840a-03d5bfb11f7b",
+  "then": [
+    {
+      "text": [
+        {
+          "text": "檢查沒有 Rule 給出的結果："
+        },
+        {
+          "value": "01a2b3e3-77ff-7330-a325-a21a8b95bd72"
+        },
+        {
+          "text": "；被蓋掉和同時給出："
+        },
+        {
+          "value": "01a2b3e3-77ff-7331-aea7-ed5ba0ee2d90"
+        }
+      ]
+    }
+  ],
+  "title": "決策表分析不了時的檢查",
+  "when": [
+    {
+      "text": [
+        {
+          "text": "執行 validate"
+        }
+      ]
+    }
+  ]
+}

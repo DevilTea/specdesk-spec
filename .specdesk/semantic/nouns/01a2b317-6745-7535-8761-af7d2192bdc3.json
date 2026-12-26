@@ -1,0 +1,41 @@
+{
+  "definition": [
+    {
+      "text": "validate 在操作上報的一個問題。"
+    }
+  ],
+  "id": "01a2b317-6745-7535-8761-af7d2192bdc3",
+  "key": "operationFinding",
+  "notes": "出處：11 §7.4「操作的結果」的交接〔推得：D411、D486、D515、D530、D531〕。",
+  "title": "操作上的問題",
+  "type": {
+    "type": "enum",
+    "values": [
+      {
+        "id": "01a2b319-711e-734c-bbe5-2ea1b9fea9c6",
+        "title": "結果合不合得起來：沒有 Rule 給、被蓋掉、好幾個成功沒有決定，或檢查沒有完成",
+        "value": "composition"
+      },
+      {
+        "id": "01a2b3f0-5879-7445-895d-2c85bb3359bf",
+        "title": "不同的 Rule 可能同時給出不同的失敗，這是資訊",
+        "value": "failureOrder"
+      },
+      {
+        "id": "01a2b319-711e-734d-9502-f66799bce256",
+        "title": "回傳或會改的名詞沒有寫怎麼算",
+        "value": "valueNotWritten"
+      },
+      {
+        "id": "01a2b319-711e-734e-8d87-b942fed0f960",
+        "title": "沒有輸入得得到的結果",
+        "value": "neverSelected"
+      },
+      {
+        "id": "01a2b319-711e-734f-985d-14a7099572b3",
+        "title": "資料不一致，例如別的操作改了它回傳的名詞",
+        "value": "inconsistent"
+      }
+    ]
+  }
+}

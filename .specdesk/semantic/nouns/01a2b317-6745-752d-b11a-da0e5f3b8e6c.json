@@ -1,0 +1,41 @@
+{
+  "definition": [
+    {
+      "text": "對一個結果，檢查所有合法輸入之後知道了什麼。"
+    }
+  ],
+  "id": "01a2b317-6745-752d-b11a-da0e5f3b8e6c",
+  "key": "selectionResult",
+  "notes": "出處：11 §7.4「沒有輸入選得到的結果」〔共識：D531〕。看條件的內容、決策表宣告不可能的組合和 Lifecycle 到得了的狀態〔推得：D495 (1)、D517〕。",
+  "title": "有沒有輸入得得到這個結果",
+  "type": {
+    "type": "enum",
+    "values": [
+      {
+        "id": "01a2b319-711d-7785-8439-99b432214949",
+        "title": "證明沒有任何合法輸入得得到它",
+        "value": "proved"
+      },
+      {
+        "id": "01a2b319-711d-7786-ada2-bf10f8261816",
+        "title": "找到得得到它的輸入",
+        "value": "reachable"
+      },
+      {
+        "id": "01a2b319-711d-7787-b59f-9c243b4cf72b",
+        "title": "有的輸入算不出結果，可能就是它",
+        "value": "mayBeUndecided"
+      },
+      {
+        "id": "01a2b319-711d-7788-ab99-8c36cdbce8ca",
+        "title": "檢查沒有做完",
+        "value": "notFinished"
+      },
+      {
+        "id": "01a2b3f0-5879-7444-9d5b-2437947c9674",
+        "title": "條件本身有引用或型別的錯，沒有檢查",
+        "value": "conditionInvalid"
+      }
+    ]
+  }
+}

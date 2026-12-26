@@ -1,0 +1,43 @@
+{
+  "definition": [
+    {
+      "text": "錨在這個操作上、輸出操作的結果的每張決策表，和它適用這個操作的規則輸出了哪些成功的結果。"
+    }
+  ],
+  "id": "01a2b317-6745-752b-a2d9-e83b4b39c90a",
+  "key": "successTables",
+  "notes": "出處：11 §7.3〔共識：D489 (2)〕：輸出好幾個成功結果的表，就是決定它們的決策表。",
+  "title": "決定成功的決策表",
+  "type": {
+    "fields": [
+      {
+        "id": "01a2b319-711c-75f3-b5f1-ab8b6c56d5e9",
+        "key": "rule",
+        "title": "表在哪一條 Rule",
+        "type": {
+          "type": "text"
+        }
+      },
+      {
+        "id": "01a2b319-711c-75f4-8089-6061708ac724",
+        "key": "successes",
+        "title": "輸出的成功結果",
+        "type": {
+          "of": {
+            "type": "text"
+          },
+          "type": "set"
+        }
+      },
+      {
+        "id": "01a2b319-711c-75f5-aa7a-82db262fe594",
+        "key": "ruleDeleted",
+        "title": "Rule 已刪除，包括所屬 Feature 已軟刪除的",
+        "type": {
+          "type": "boolean"
+        }
+      }
+    ],
+    "type": "list"
+  }
+}

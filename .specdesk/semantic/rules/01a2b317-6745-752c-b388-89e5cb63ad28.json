@@ -1,0 +1,98 @@
+{
+  "expression": {
+    "predicates": {
+      "01a2b319-9110-7707-9cdb-287ae375f347": {
+        "key": "successIsDecided",
+        "predicate": {
+          "args": [
+            {
+              "args": [
+                {
+                  "as": "s",
+                  "list": "01a2b253-86ba-733d-961e-60318599b365",
+                  "op": "count",
+                  "where": {
+                    "args": [
+                      {
+                        "field": "01a2b253-8dac-7382-8aa9-b2410a7e5135",
+                        "of": "s"
+                      },
+                      {
+                        "literal": {
+                          "type": "enum",
+                          "value": "01a2b253-8daa-7532-92cc-e8c9cd0e249a"
+                        }
+                      }
+                    ],
+                    "op": "eq"
+                  }
+                },
+                {
+                  "literal": {
+                    "type": "integer",
+                    "value": "1"
+                  }
+                }
+              ],
+              "op": "lte"
+            },
+            {
+              "as": "t",
+              "holds": {
+                "args": [
+                  {
+                    "args": [
+                      {
+                        "field": "01a2b319-711c-75f5-aa7a-82db262fe594",
+                        "of": "t"
+                      },
+                      {
+                        "literal": {
+                          "type": "boolean",
+                          "value": false
+                        }
+                      }
+                    ],
+                    "op": "eq"
+                  },
+                  {
+                    "args": [
+                      {
+                        "arg": {
+                          "field": "01a2b319-711c-75f4-8089-6061708ac724",
+                          "of": "t"
+                        },
+                        "op": "count"
+                      },
+                      {
+                        "literal": {
+                          "type": "integer",
+                          "value": "2"
+                        }
+                      }
+                    ],
+                    "op": "gte"
+                  }
+                ],
+                "op": "all"
+              },
+              "list": "01a2b317-6745-752b-a2d9-e83b4b39c90a",
+              "op": "exists"
+            }
+          ],
+          "op": "any"
+        },
+        "title": "知道成功時是哪一個"
+      }
+    }
+  },
+  "id": "01a2b317-6745-752c-b388-89e5cb63ad28",
+  "notes": "出處：11 §7.4〔共識：D463〕、§7.3〔共識：D489 (2)〕。決策表有沒有漏掉組合，照一般的決策表檢查。",
+  "parent": "01a2b317-6745-7520-933c-897422ca168f",
+  "rank": "a5",
+  "statement": [
+    {
+      "text": "有好幾個成功的結果，卻沒有一張決策表輸出其中好幾個來決定是哪一個時，validate 報未完成，不擋 merge。"
+    }
+  ]
+}

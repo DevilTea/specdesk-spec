@@ -1,0 +1,71 @@
+{
+  "expression": {
+    "predicates": {
+      "01a2b319-9110-7706-9ed9-5679fc62cd3f": {
+        "key": "failuresMayOverlap",
+        "predicate": {
+          "as": "c",
+          "holds": {
+            "as": "x",
+            "holds": {
+              "as": "y",
+              "holds": {
+                "args": [
+                  {
+                    "args": [
+                      {
+                        "field": "01a2b319-711a-705a-8894-018c37645fbf",
+                        "of": "x"
+                      },
+                      {
+                        "field": "01a2b319-711a-705a-8894-018c37645fbf",
+                        "of": "y"
+                      }
+                    ],
+                    "op": "neq"
+                  },
+                  {
+                    "args": [
+                      {
+                        "field": "01a2b319-711a-705b-90ee-567da81973d2",
+                        "of": "x"
+                      },
+                      {
+                        "field": "01a2b319-711a-705b-90ee-567da81973d2",
+                        "of": "y"
+                      }
+                    ],
+                    "op": "neq"
+                  }
+                ],
+                "op": "all"
+              },
+              "list": {
+                "field": "01a2b319-711a-7059-a586-d6c0aec16ed1",
+                "of": "c"
+              },
+              "op": "exists"
+            },
+            "list": {
+              "field": "01a2b319-711a-7059-a586-d6c0aec16ed1",
+              "of": "c"
+            },
+            "op": "exists"
+          },
+          "list": "01a2b317-6745-7528-8c3b-a87c3dc1084e",
+          "op": "exists"
+        },
+        "title": "有兩條 Rule 可能同時給出不同的失敗"
+      }
+    }
+  },
+  "id": "01a2b317-6745-752a-863a-ea23a9fa06a7",
+  "notes": "出處：11 §7.4〔共識：D463〕：兩條 Rule 給出不同的失敗結果是資訊。給作者確認先後是不是要的順序。同一條 Rule 給出好幾個失敗時，先後由作者自己看，不列。一個操作一筆：owner 2026-12-26 的原則（specdesk#347），由協調者定；列出的內容沒有檢查。",
+  "parent": "01a2b317-6745-7520-933c-897422ca168f",
+  "rank": "a4",
+  "statement": [
+    {
+      "text": "不同的 Rule 可能同時給出不同的失敗時，validate 列一筆資訊，寫出哪個結果排在哪些結果前面；一個操作只列一筆。"
+    }
+  ]
+}
