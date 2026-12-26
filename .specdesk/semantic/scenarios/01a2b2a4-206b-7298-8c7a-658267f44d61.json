@@ -1,0 +1,170 @@
+{
+  "demonstrates": [
+    "01a2b2a4-206a-71af-b407-acf94f5e28d8"
+  ],
+  "examples": {
+    "expects": [
+      {
+        "id": "01a2b2a4-623c-72cc-90b4-7aa4ffb5ff77",
+        "source": {
+          "predicate": "01a2b2a4-5fbe-747c-9a86-9cdd9ad3bb12"
+        }
+      }
+    ],
+    "inputs": [
+      {
+        "id": "01a2b2a4-623c-72cb-8aea-524a49995ce9",
+        "source": {
+          "noun": "01a2b2a4-206a-71ae-aa6b-3bb28e6f5200"
+        }
+      }
+    ],
+    "rows": [
+      {
+        "expect": {
+          "01a2b2a4-623c-72cc-90b4-7aa4ffb5ff77": true
+        },
+        "id": "01a2b2a4-623c-72cd-9c28-ac51867db9ee",
+        "source": "requirement",
+        "title": "只有一筆，都不寫",
+        "values": {
+          "01a2b2a4-623c-72cb-8aea-524a49995ce9": {
+            "01a2b2a4-3e95-7308-8074-edc96e3cbee1": "1",
+            "01a2b2a4-3e95-7309-9eaa-9e70a79bcf4d": []
+          }
+        }
+      },
+      {
+        "expect": {
+          "01a2b2a4-623c-72cc-90b4-7aa4ffb5ff77": true
+        },
+        "id": "01a2b2a4-623d-7040-9e8d-ce927c38c1fc",
+        "source": "derived",
+        "title": "只有一筆，寫了代號和 of",
+        "values": {
+          "01a2b2a4-623c-72cb-8aea-524a49995ce9": {
+            "01a2b2a4-3e95-7308-8074-edc96e3cbee1": "1",
+            "01a2b2a4-3e95-7309-9eaa-9e70a79bcf4d": [
+              "w"
+            ],
+            "01a2b2a4-3e95-730a-95c2-2e819fb9f7a0": "w"
+          }
+        }
+      },
+      {
+        "expect": {
+          "01a2b2a4-623c-72cc-90b4-7aa4ffb5ff77": true
+        },
+        "id": "01a2b2a4-623d-7041-ba5f-8e8ecb5a530a",
+        "source": "requirement",
+        "title": "兩筆，of 寫外面的 v",
+        "values": {
+          "01a2b2a4-623c-72cb-8aea-524a49995ce9": {
+            "01a2b2a4-3e95-7308-8074-edc96e3cbee1": "2",
+            "01a2b2a4-3e95-7309-9eaa-9e70a79bcf4d": [
+              "v",
+              "w"
+            ],
+            "01a2b2a4-3e95-730a-95c2-2e819fb9f7a0": "v"
+          }
+        }
+      },
+      {
+        "expect": {
+          "01a2b2a4-623c-72cc-90b4-7aa4ffb5ff77": false
+        },
+        "id": "01a2b2a4-623d-7042-9129-1fd8a3c4b88b",
+        "source": "requirement",
+        "title": "兩筆，沒有寫 of",
+        "values": {
+          "01a2b2a4-623c-72cb-8aea-524a49995ce9": {
+            "01a2b2a4-3e95-7308-8074-edc96e3cbee1": "2",
+            "01a2b2a4-3e95-7309-9eaa-9e70a79bcf4d": [
+              "v",
+              "w"
+            ]
+          }
+        }
+      },
+      {
+        "expect": {
+          "01a2b2a4-623c-72cc-90b4-7aa4ffb5ff77": false
+        },
+        "id": "01a2b2a4-623d-7043-bea5-a2051a154fd4",
+        "source": "derived",
+        "title": "兩筆都沒有取代號，也沒有寫 of",
+        "values": {
+          "01a2b2a4-623c-72cb-8aea-524a49995ce9": {
+            "01a2b2a4-3e95-7308-8074-edc96e3cbee1": "2",
+            "01a2b2a4-3e95-7309-9eaa-9e70a79bcf4d": []
+          }
+        }
+      },
+      {
+        "expect": {
+          "01a2b2a4-623c-72cc-90b4-7aa4ffb5ff77": false
+        },
+        "id": "01a2b2a4-623d-7044-a0ef-5a1f0bbdfe67",
+        "source": "requirement",
+        "title": "of 寫了不存在的 x",
+        "values": {
+          "01a2b2a4-623c-72cb-8aea-524a49995ce9": {
+            "01a2b2a4-3e95-7308-8074-edc96e3cbee1": "2",
+            "01a2b2a4-3e95-7309-9eaa-9e70a79bcf4d": [
+              "v",
+              "w"
+            ],
+            "01a2b2a4-3e95-730a-95c2-2e819fb9f7a0": "x"
+          }
+        }
+      },
+      {
+        "expect": {
+          "01a2b2a4-623c-72cc-90b4-7aa4ffb5ff77": false
+        },
+        "id": "01a2b2a4-623d-7045-b7bc-ed923941c044",
+        "source": "derived",
+        "title": "只有一筆，of 寫了不存在的 x",
+        "values": {
+          "01a2b2a4-623c-72cb-8aea-524a49995ce9": {
+            "01a2b2a4-3e95-7308-8074-edc96e3cbee1": "1",
+            "01a2b2a4-3e95-7309-9eaa-9e70a79bcf4d": [
+              "w"
+            ],
+            "01a2b2a4-3e95-730a-95c2-2e819fb9f7a0": "x"
+          }
+        }
+      }
+    ]
+  },
+  "given": [],
+  "id": "01a2b2a4-206b-7298-8c7a-658267f44d61",
+  "then": [
+    {
+      "text": [
+        {
+          "text": "看得出讀的是哪一筆："
+        },
+        {
+          "value": "01a2b2a4-623c-72cc-90b4-7aa4ffb5ff77"
+        },
+        {
+          "text": "；看不出時寫入拒絕"
+        }
+      ]
+    }
+  ],
+  "title": "什麼時候要寫是哪一筆",
+  "when": [
+    {
+      "text": [
+        {
+          "text": "Agent 寫入一個公式，在每一筆裡讀一個欄位，寫法是 "
+        },
+        {
+          "value": "01a2b2a4-623c-72cb-8aea-524a49995ce9"
+        }
+      ]
+    }
+  ]
+}

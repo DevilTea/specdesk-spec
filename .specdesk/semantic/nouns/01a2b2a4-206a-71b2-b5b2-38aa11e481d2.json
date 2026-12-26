@@ -1,0 +1,42 @@
+{
+  "definition": [
+    {
+      "text": "示範讀每一筆裡面的清單用的訂單，每張訂單有明細。"
+    }
+  ],
+  "id": "01a2b2a4-206a-71b2-b5b2-38aa11e481d2",
+  "key": "sampleReceipts",
+  "title": "例子的訂單",
+  "type": {
+    "fields": [
+      {
+        "id": "01a2b2a4-3e97-73a0-9a45-3f19055108fe",
+        "key": "id",
+        "title": "訂單編號",
+        "type": {
+          "type": "text"
+        }
+      },
+      {
+        "id": "01a2b2a4-3e97-73a1-9d95-886a0eae083d",
+        "key": "lines",
+        "title": "明細",
+        "type": {
+          "fields": [
+            {
+              "id": "01a2b2a4-3e97-73a2-9ad7-23aa2c626806",
+              "key": "qty",
+              "title": "數量",
+              "type": {
+                "type": "integer"
+              }
+            }
+          ],
+          "type": "list"
+        }
+      }
+    ],
+    "identity": "01a2b2a4-3e97-73a0-9a45-3f19055108fe",
+    "type": "list"
+  }
+}

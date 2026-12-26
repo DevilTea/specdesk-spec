@@ -1,0 +1,69 @@
+{
+  "definition": [
+    {
+      "text": "清單公式算出的整份結果，和它宣告的型別。"
+    }
+  ],
+  "id": "01a2b2a4-206b-728d-9bbf-81e9c337afba",
+  "key": "listResultCase",
+  "notes": "出處：11 §2「清單公式」的超出宣告的範圍〔推得：D498 (2)〕。",
+  "title": "清單公式算出的結果",
+  "type": {
+    "fields": [
+      {
+        "id": "01a2b2a4-3e9d-71b8-b669-aab30d9fb9ee",
+        "key": "limit",
+        "title": "limit 算出的值；沒有寫就沒有值",
+        "type": {
+          "optional": true,
+          "type": "integer"
+        }
+      },
+      {
+        "id": "01a2b2a4-3e9d-71b9-abdd-2554ebec6aa8",
+        "key": "maxItems",
+        "title": "型別宣告的 maxItems；沒有寫就沒有值",
+        "type": {
+          "min": "0",
+          "optional": true,
+          "type": "integer"
+        }
+      },
+      {
+        "id": "01a2b2a4-3e9d-71ba-bcbe-953a747a7f24",
+        "key": "declaresIdentity",
+        "title": "型別宣告了識別欄位",
+        "type": {
+          "type": "boolean"
+        }
+      },
+      {
+        "id": "01a2b2a4-3e9d-71bb-91a5-c85fdb74778c",
+        "key": "items",
+        "title": "結果的每一筆",
+        "type": {
+          "fields": [
+            {
+              "id": "01a2b2a4-3e9d-71bc-b178-8d414e2b30ad",
+              "key": "identity",
+              "title": "識別值；型別沒有宣告識別欄位時是空的文字",
+              "type": {
+                "type": "text"
+              }
+            },
+            {
+              "id": "01a2b2a4-3e9d-71bd-8e37-4e6290c484c7",
+              "key": "fieldsFit",
+              "title": "每個欄位都在宣告的範圍裡",
+              "type": {
+                "type": "boolean"
+              }
+            }
+          ],
+          "type": "list"
+        }
+      }
+    ],
+    "type": "record"
+  }
+}

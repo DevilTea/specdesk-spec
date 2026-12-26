@@ -1,0 +1,101 @@
+{
+  "decisionTable": {
+    "hitPolicy": "unique",
+    "id": "01a2b2a4-5fd4-778c-9d7c-e0023c04f168",
+    "inputs": [
+      {
+        "id": "01a2b2a4-5fd4-778d-b467-ea3a97b7af9e",
+        "source": {
+          "noun": "01a2b2a4-206a-71d6-9838-f8a486871d35"
+        }
+      }
+    ],
+    "key": "listFormulaCheck",
+    "outputs": [
+      {
+        "id": "01a2b2a4-5fd4-778e-b672-89d9fcd10214",
+        "key": "result",
+        "title": "結果",
+        "type": {
+          "type": "enum",
+          "values": [
+            {
+              "id": "01a2b2a4-5fd4-778f-ad27-d74c57838677",
+              "title": "可以",
+              "value": "accepted"
+            },
+            {
+              "id": "01a2b2a4-5fd4-7790-8295-03ac680fd67d",
+              "title": "型別錯誤",
+              "value": "typeError"
+            },
+            {
+              "id": "01a2b2a4-5fd4-7791-acb8-9f3a57dfe13c",
+              "title": "寫入拒絕",
+              "value": "refused"
+            }
+          ]
+        }
+      }
+    ],
+    "rules": [
+      {
+        "id": "01a2b2a4-5fd4-7792-b29c-c13fad1b6ef2",
+        "key": "accepted",
+        "then": {
+          "01a2b2a4-5fd4-778e-b672-89d9fcd10214": "01a2b2a4-5fd4-778f-ad27-d74c57838677"
+        },
+        "when": {
+          "01a2b2a4-5fd4-778d-b467-ea3a97b7af9e": [
+            "01a2b2a4-3e9c-74a3-83b2-e75aa44fa17d",
+            "01a2b2a4-3e9c-74a4-b3a4-6e1577875772"
+          ]
+        }
+      },
+      {
+        "id": "01a2b2a4-5fd4-7793-8476-65d0c9873dcf",
+        "key": "typeError",
+        "then": {
+          "01a2b2a4-5fd4-778e-b672-89d9fcd10214": "01a2b2a4-5fd4-7790-8295-03ac680fd67d"
+        },
+        "when": {
+          "01a2b2a4-5fd4-778d-b467-ea3a97b7af9e": [
+            "01a2b2a4-3e9c-74a5-90f0-7a16ea04292f",
+            "01a2b2a4-3e9c-74a6-be4b-5371d7fe3e4a",
+            "01a2b2a4-3e9c-74a7-8d76-4b28f0c8e0bf"
+          ]
+        }
+      },
+      {
+        "id": "01a2b2a4-5fd4-7794-bad5-0247ed343b08",
+        "key": "refused",
+        "then": {
+          "01a2b2a4-5fd4-778e-b672-89d9fcd10214": "01a2b2a4-5fd4-7791-acb8-9f3a57dfe13c"
+        },
+        "when": {
+          "01a2b2a4-5fd4-778d-b467-ea3a97b7af9e": [
+            "01a2b2a4-3e9c-74a8-a50e-af63770dd5a0",
+            "01a2b2a4-3e9c-74a9-ae09-435c87aaae74",
+            "01a2b2a4-3e9c-74aa-bc3d-0e901bf727ce",
+            "01a2b2a4-3e9c-74ab-a1f9-279bca17c614"
+          ]
+        },
+        "why": [
+          {
+            "text": "要用結果就另外寫成公式再引用。"
+          }
+        ]
+      }
+    ],
+    "title": "清單公式的寫法對不對"
+  },
+  "id": "01a2b2a4-206a-71d7-80b2-08ab50c0de8b",
+  "notes": "出處：11 §2「清單公式」的型別〔推得：D472、D498 (2)〕、「接起幾份清單」〔推得：D472、D497 (1)〕。直接寫的清單型別加上 optional 是寫入拒絕，寫在決策表 optionalUse（Rule 01a2b21d-76e9-7313-a696-460ce046433c）。型別錯誤怎麼報見 Rule 01a28416-f7d7-70dc-9b7d-7cfdd9fbf05a，寫入拒絕見 Rule 01a28416-f7d7-70db-ad9f-386a85479ce6。",
+  "parent": "01a2b2a4-206a-71aa-841d-253b06869e9d",
+  "rank": "a1",
+  "statement": [
+    {
+      "text": "清單公式的整個運算式只能是一個沒有 first 的 collect，或接起至少一個這種 collect 的 concat。別的運算式是型別錯誤；這種 collect 或 concat 寫在別的運算裡、concat 一份都沒有，或其中一份不是這種 collect，是寫入拒絕。清單公式一定有值，不能寫 optional；其中一份的欄位放不進公式的型別是型別錯誤。"
+    }
+  ]
+}

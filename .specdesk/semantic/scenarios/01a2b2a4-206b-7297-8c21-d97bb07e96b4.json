@@ -1,0 +1,223 @@
+{
+  "demonstrates": [
+    "01a2b2a4-206a-71ad-af2e-51f064ad4e51"
+  ],
+  "examples": {
+    "expects": [
+      {
+        "id": "01a2b2a4-623c-72c4-a277-d2f5fcce789d",
+        "source": {
+          "predicate": "01a2b2a4-5fbe-747b-819a-a469ccb5fcdb"
+        }
+      },
+      {
+        "id": "01a2b2a4-623c-72c5-a969-282e5487e79a",
+        "source": {
+          "formula": "01a2b2a4-5fbe-747a-a6d3-58b91677fa1a"
+        }
+      }
+    ],
+    "inputs": [
+      {
+        "id": "01a2b2a4-623c-72c2-b1da-b076a0efaa07",
+        "source": {
+          "noun": "01a2b2a4-206a-71ab-8548-b7aaff8018eb"
+        }
+      },
+      {
+        "id": "01a2b2a4-623c-72c3-9c12-3725e9b6c324",
+        "source": {
+          "noun": "01a2b2a4-206a-71ac-9959-a9b760730a5d"
+        }
+      }
+    ],
+    "rows": [
+      {
+        "expect": {
+          "01a2b2a4-623c-72c4-a277-d2f5fcce789d": true,
+          "01a2b2a4-623c-72c5-a969-282e5487e79a": "2"
+        },
+        "id": "01a2b2a4-623c-72c6-975d-30d41b98fc25",
+        "source": "requirement",
+        "title": "兩個 View 各有一個 widget",
+        "values": {
+          "01a2b2a4-623c-72c2-b1da-b076a0efaa07": [
+            {
+              "01a2b2a4-234d-759e-a32b-bfeaf78677a2": "v1"
+            },
+            {
+              "01a2b2a4-234d-759e-a32b-bfeaf78677a2": "v2"
+            }
+          ],
+          "01a2b2a4-623c-72c3-9c12-3725e9b6c324": [
+            {
+              "01a2b2a4-234d-759f-b463-7651f83e8642": "a",
+              "01a2b2a4-234d-75a0-b581-7a01923cb71f": "v1"
+            },
+            {
+              "01a2b2a4-234d-759f-b463-7651f83e8642": "b",
+              "01a2b2a4-234d-75a0-b581-7a01923cb71f": "v2"
+            }
+          ]
+        }
+      },
+      {
+        "expect": {
+          "01a2b2a4-623c-72c4-a277-d2f5fcce789d": false,
+          "01a2b2a4-623c-72c5-a969-282e5487e79a": "0"
+        },
+        "id": "01a2b2a4-623c-72c7-adca-bd1bcd430ef5",
+        "source": "requirement",
+        "title": "兩個 widget 都在 v1，v2 沒有",
+        "values": {
+          "01a2b2a4-623c-72c2-b1da-b076a0efaa07": [
+            {
+              "01a2b2a4-234d-759e-a32b-bfeaf78677a2": "v1"
+            },
+            {
+              "01a2b2a4-234d-759e-a32b-bfeaf78677a2": "v2"
+            }
+          ],
+          "01a2b2a4-623c-72c3-9c12-3725e9b6c324": [
+            {
+              "01a2b2a4-234d-759f-b463-7651f83e8642": "a",
+              "01a2b2a4-234d-75a0-b581-7a01923cb71f": "v1"
+            },
+            {
+              "01a2b2a4-234d-759f-b463-7651f83e8642": "b",
+              "01a2b2a4-234d-75a0-b581-7a01923cb71f": "v1"
+            }
+          ]
+        }
+      },
+      {
+        "expect": {
+          "01a2b2a4-623c-72c4-a277-d2f5fcce789d": true,
+          "01a2b2a4-623c-72c5-a969-282e5487e79a": "1"
+        },
+        "id": "01a2b2a4-623c-72c8-9402-4a7ff3790652",
+        "source": "derived",
+        "title": "v1 有兩個，v2 有一個",
+        "values": {
+          "01a2b2a4-623c-72c2-b1da-b076a0efaa07": [
+            {
+              "01a2b2a4-234d-759e-a32b-bfeaf78677a2": "v1"
+            },
+            {
+              "01a2b2a4-234d-759e-a32b-bfeaf78677a2": "v2"
+            }
+          ],
+          "01a2b2a4-623c-72c3-9c12-3725e9b6c324": [
+            {
+              "01a2b2a4-234d-759f-b463-7651f83e8642": "a",
+              "01a2b2a4-234d-75a0-b581-7a01923cb71f": "v1"
+            },
+            {
+              "01a2b2a4-234d-759f-b463-7651f83e8642": "b",
+              "01a2b2a4-234d-75a0-b581-7a01923cb71f": "v1"
+            },
+            {
+              "01a2b2a4-234d-759f-b463-7651f83e8642": "c",
+              "01a2b2a4-234d-75a0-b581-7a01923cb71f": "v2"
+            }
+          ]
+        }
+      },
+      {
+        "expect": {
+          "01a2b2a4-623c-72c4-a277-d2f5fcce789d": false,
+          "01a2b2a4-623c-72c5-a969-282e5487e79a": "0"
+        },
+        "id": "01a2b2a4-623c-72c9-91d6-d863ea8ef204",
+        "source": "derived",
+        "title": "有 View，沒有任何 widget",
+        "values": {
+          "01a2b2a4-623c-72c2-b1da-b076a0efaa07": [
+            {
+              "01a2b2a4-234d-759e-a32b-bfeaf78677a2": "v1"
+            }
+          ],
+          "01a2b2a4-623c-72c3-9c12-3725e9b6c324": []
+        }
+      },
+      {
+        "expect": {
+          "01a2b2a4-623c-72c4-a277-d2f5fcce789d": true,
+          "01a2b2a4-623c-72c5-a969-282e5487e79a": "0"
+        },
+        "id": "01a2b2a4-623c-72ca-b428-7ba1c893448f",
+        "source": "derived",
+        "title": "沒有 View",
+        "values": {
+          "01a2b2a4-623c-72c2-b1da-b076a0efaa07": [],
+          "01a2b2a4-623c-72c3-9c12-3725e9b6c324": []
+        }
+      }
+    ]
+  },
+  "given": [
+    {
+      "text": [
+        {
+          "text": "View 有 "
+        },
+        {
+          "value": "01a2b2a4-623c-72c2-b1da-b076a0efaa07"
+        }
+      ]
+    },
+    {
+      "text": [
+        {
+          "text": "widget 有 "
+        },
+        {
+          "value": "01a2b2a4-623c-72c3-9c12-3725e9b6c324"
+        }
+      ]
+    }
+  ],
+  "id": "01a2b2a4-206b-7297-8c21-d97bb07e96b4",
+  "then": [
+    {
+      "text": [
+        {
+          "text": "每個 View 都有 widget："
+        },
+        {
+          "value": "01a2b2a4-623c-72c4-a277-d2f5fcce789d"
+        }
+      ]
+    },
+    {
+      "text": [
+        {
+          "text": "剛好一個的有 "
+        },
+        {
+          "value": "01a2b2a4-623c-72c5-a969-282e5487e79a"
+        },
+        {
+          "text": " 個"
+        }
+      ]
+    }
+  ],
+  "title": "每個 View 至少有一個 widget",
+  "when": [
+    {
+      "text": [
+        {
+          "text": "Predicate 對每個 View 問有沒有一個 widget 指到它"
+        }
+      ]
+    },
+    {
+      "text": [
+        {
+          "text": "公式數剛好有一個 widget 的 View"
+        }
+      ]
+    }
+  ]
+}

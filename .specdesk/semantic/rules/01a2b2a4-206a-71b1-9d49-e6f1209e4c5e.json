@@ -1,0 +1,58 @@
+{
+  "expression": {
+    "predicates": {
+      "01a2b2a4-5fbe-747d-bf1f-32168e7e4fc9": {
+        "key": "bindingIsAllowed",
+        "predicate": {
+          "args": [
+            {
+              "args": [
+                {
+                  "follow": [
+                    "01a2b2a4-3e96-71ab-bf79-52b130238947"
+                  ],
+                  "noun": "01a2b2a4-206a-71b0-856b-f7993009aac5"
+                }
+              ],
+              "op": "matches",
+              "pattern": "[a-z][A-Za-z0-9]*"
+            },
+            {
+              "args": [
+                {
+                  "args": [
+                    {
+                      "follow": [
+                        "01a2b2a4-3e96-71ac-b9dd-5ffd42b4eb56"
+                      ],
+                      "noun": "01a2b2a4-206a-71b0-856b-f7993009aac5"
+                    },
+                    {
+                      "follow": [
+                        "01a2b2a4-3e96-71ab-bf79-52b130238947"
+                      ],
+                      "noun": "01a2b2a4-206a-71b0-856b-f7993009aac5"
+                    }
+                  ],
+                  "op": "contains"
+                }
+              ],
+              "op": "not"
+            }
+          ],
+          "op": "all"
+        },
+        "title": "代號可以用"
+      }
+    }
+  },
+  "id": "01a2b2a4-206a-71b1-9d49-e6f1209e4c5e",
+  "notes": "出處：11 §2「代號和巢狀」〔推得：D472、D487 (2)〕；key 的寫法見 Rule 01a28415-5c01-743f-ab60-c6963d50aadd。只差大小寫的兩個代號算不算相同，RFC 沒有寫，見留言串，沒有例子列。型別錯誤怎麼報見 Rule 01a28416-f7d7-70dc-9b7d-7cfdd9fbf05a，寫入拒絕見 Rule 01a28416-f7d7-70db-ad9f-386a85479ce6。",
+  "parent": "01a2b2a4-206a-71a7-bc0c-1b216eca8ea6",
+  "rank": "a2",
+  "statement": [
+    {
+      "text": "代號的寫法和名詞的 key 相同，只在取它的那個運算裡有效，不能和外面的代號相同；不合的寫入拒絕。"
+    }
+  ]
+}

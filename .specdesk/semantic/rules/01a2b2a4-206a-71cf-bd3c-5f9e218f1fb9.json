@@ -1,0 +1,70 @@
+{
+  "expression": {
+    "formulas": {
+      "01a2b2a4-5fbe-748d-8593-361eafec7ef3": {
+        "expression": {
+          "condition": {
+            "as": "c",
+            "holds": {
+              "args": [
+                {
+                  "field": "01a2b2a4-3e9b-7108-976d-321c449c7e0b",
+                  "of": "c"
+                },
+                {
+                  "literal": {
+                    "type": "boolean",
+                    "value": false
+                  }
+                }
+              ],
+              "op": "eq"
+            },
+            "list": "01a2b2a4-206a-71ce-8de7-33f85fc5a9a5",
+            "op": "exists"
+          },
+          "else": {
+            "as": "c",
+            "first": true,
+            "list": "01a2b2a4-206a-71ce-8de7-33f85fc5a9a5",
+            "of": {
+              "field": "01a2b2a4-3e9b-7109-acd3-98fdebb825a5",
+              "of": "c"
+            },
+            "op": "collect",
+            "orderBy": [
+              {
+                "by": {
+                  "field": "01a2b2a4-3e9b-7107-882b-0bb99aaa338f",
+                  "of": "c"
+                }
+              }
+            ]
+          },
+          "op": "if",
+          "then": {
+            "literal": {
+              "type": "enum",
+              "value": "01a2b271-7e9c-778a-8f40-58edc7c6ee6f"
+            }
+          }
+        },
+        "key": "firstCandidateAnswer",
+        "title": "取第一筆的結果",
+        "type": {
+          "noun": "01a2b271-7cba-773e-9de7-2199a581a7c4",
+          "optional": true
+        }
+      }
+    }
+  },
+  "id": "01a2b2a4-206a-71cf-bd3c-5f9e218f1fb9",
+  "notes": "出處：11 §2「沒給的值」的「取第一筆的 of 只求排在最前面的」、「取第一筆」的「每一筆符合的都要有值」〔推得：D498 (1)、(2)〕。並列的那幾筆要算出來才比得出相不相同，見「排在最前面的有好幾筆」那一條；這裡的例子都沒有並列。和 sum、forall 每一筆都算不同，見 Rule 01a2b271-7cba-7743-97f8-dc034c214fc2。",
+  "parent": "01a2b2a4-206a-71a9-909e-f37992c5ccba",
+  "rank": "a4",
+  "statement": [
+    {
+      "text": "取第一筆時，of 只算排在最前面的：通常是一筆，並列時是並列的那幾筆。排在後面的 of 求不出值不影響結果。by 每一筆符合的都算，有一筆求不出就排不出先後，整個求不出值。"
+    }
+  ]
+}

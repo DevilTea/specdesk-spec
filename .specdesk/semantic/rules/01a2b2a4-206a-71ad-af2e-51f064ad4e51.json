@@ -1,0 +1,86 @@
+{
+  "expression": {
+    "formulas": {
+      "01a2b2a4-5fbe-747a-a6d3-58b91677fa1a": {
+        "expression": {
+          "as": "v",
+          "list": "01a2b2a4-206a-71ab-8548-b7aaff8018eb",
+          "op": "count",
+          "where": {
+            "args": [
+              {
+                "as": "w",
+                "list": "01a2b2a4-206a-71ac-9959-a9b760730a5d",
+                "op": "count",
+                "where": {
+                  "args": [
+                    {
+                      "field": "01a2b2a4-234d-75a0-b581-7a01923cb71f",
+                      "of": "w"
+                    },
+                    {
+                      "field": "01a2b2a4-234d-759e-a32b-bfeaf78677a2",
+                      "of": "v"
+                    }
+                  ],
+                  "op": "eq"
+                }
+              },
+              {
+                "literal": {
+                  "type": "integer",
+                  "value": "1"
+                }
+              }
+            ],
+            "op": "eq"
+          }
+        },
+        "key": "viewsWithOneWidget",
+        "title": "剛好有一個 widget 的 View 有幾個",
+        "type": {
+          "min": "0",
+          "type": "integer"
+        }
+      }
+    },
+    "predicates": {
+      "01a2b2a4-5fbe-747b-819a-a469ccb5fcdb": {
+        "key": "everyViewHasWidget",
+        "predicate": {
+          "as": "v",
+          "holds": {
+            "as": "w",
+            "holds": {
+              "args": [
+                {
+                  "field": "01a2b2a4-234d-75a0-b581-7a01923cb71f",
+                  "of": "w"
+                },
+                {
+                  "field": "01a2b2a4-234d-759e-a32b-bfeaf78677a2",
+                  "of": "v"
+                }
+              ],
+              "op": "eq"
+            },
+            "list": "01a2b2a4-206a-71ac-9959-a9b760730a5d",
+            "op": "exists"
+          },
+          "list": "01a2b2a4-206a-71ab-8548-b7aaff8018eb",
+          "op": "forall"
+        },
+        "title": "每個 View 至少有一個 widget"
+      }
+    }
+  },
+  "id": "01a2b2a4-206a-71ad-af2e-51f064ad4e51",
+  "notes": "出處：11 §2「代號和巢狀」〔推得：D487 (2)〕，D487 (2) 預留的寫法。「每個 View 至少有一個 widget」是 RFC 的例子。公式和 Predicate 示範 count 放在 count 裡、exists 放在 forall 裡，其他的組合沒有逐一示範。",
+  "parent": "01a2b2a4-206a-71a7-bc0c-1b216eca8ea6",
+  "rank": "a0",
+  "statement": [
+    {
+      "text": "sum、count、forall、exists、unionOver 和 intersectOver 都可以放在另一個的每一筆裡。as 替這一筆取代號，欄位的 of 說讀的是哪一筆；effect 和性質的 followUp 的 map 也可以寫 as。"
+    }
+  ]
+}

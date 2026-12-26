@@ -1,0 +1,61 @@
+{
+  "definition": [
+    {
+      "text": "示範一筆裡面還有清單時怎麼比。"
+    }
+  ],
+  "id": "01a2b2a4-206a-71c2-9906-69a8a6139a78",
+  "key": "sampleBoxes",
+  "title": "例子的包裹",
+  "type": {
+    "fields": [
+      {
+        "id": "01a2b2a4-3e9a-7791-9808-563144dd4e39",
+        "key": "to",
+        "title": "收件人",
+        "type": {
+          "type": "text"
+        }
+      },
+      {
+        "id": "01a2b2a4-3e9a-7792-908c-17bdd00d9b3d",
+        "key": "gifts",
+        "title": "贈品，沒有宣告順序；可以沒有值",
+        "type": {
+          "fields": [
+            {
+              "id": "01a2b2a4-3e9a-7793-8bc7-f7edc580bb29",
+              "key": "sku",
+              "title": "品項",
+              "type": {
+                "type": "text"
+              }
+            }
+          ],
+          "optional": true,
+          "type": "list"
+        }
+      },
+      {
+        "id": "01a2b2a4-3e9a-7794-96a4-d79694c5d1b6",
+        "key": "stops",
+        "title": "經過的站，有宣告順序",
+        "type": {
+          "fields": [
+            {
+              "id": "01a2b2a4-3e9a-7795-a5c7-470d32810003",
+              "key": "place",
+              "title": "地點",
+              "type": {
+                "type": "text"
+              }
+            }
+          ],
+          "ordered": true,
+          "type": "list"
+        }
+      }
+    ],
+    "type": "list"
+  }
+}

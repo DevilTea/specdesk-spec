@@ -1,0 +1,194 @@
+{
+  "expression": {
+    "predicates": {
+      "01a2b2a4-5fbe-7492-887d-72714a80e890": {
+        "key": "listResultFits",
+        "predicate": {
+          "args": [
+            {
+              "args": [
+                {
+                  "args": [
+                    {
+                      "args": [
+                        {
+                          "follow": [
+                            "01a2b2a4-3e9d-71b8-b669-aab30d9fb9ee"
+                          ],
+                          "noun": "01a2b2a4-206b-728d-9bbf-81e9c337afba"
+                        }
+                      ],
+                      "op": "isPresent"
+                    }
+                  ],
+                  "op": "not"
+                },
+                {
+                  "args": [
+                    {
+                      "follow": [
+                        "01a2b2a4-3e9d-71b8-b669-aab30d9fb9ee"
+                      ],
+                      "noun": "01a2b2a4-206b-728d-9bbf-81e9c337afba"
+                    },
+                    {
+                      "literal": {
+                        "type": "integer",
+                        "value": "0"
+                      }
+                    }
+                  ],
+                  "op": "gte"
+                }
+              ],
+              "op": "any"
+            },
+            {
+              "args": [
+                {
+                  "args": [
+                    {
+                      "args": [
+                        {
+                          "follow": [
+                            "01a2b2a4-3e9d-71b9-abdd-2554ebec6aa8"
+                          ],
+                          "noun": "01a2b2a4-206b-728d-9bbf-81e9c337afba"
+                        }
+                      ],
+                      "op": "isPresent"
+                    }
+                  ],
+                  "op": "not"
+                },
+                {
+                  "args": [
+                    {
+                      "list": {
+                        "follow": [
+                          "01a2b2a4-3e9d-71bb-91a5-c85fdb74778c"
+                        ],
+                        "noun": "01a2b2a4-206b-728d-9bbf-81e9c337afba"
+                      },
+                      "op": "count"
+                    },
+                    {
+                      "follow": [
+                        "01a2b2a4-3e9d-71b9-abdd-2554ebec6aa8"
+                      ],
+                      "noun": "01a2b2a4-206b-728d-9bbf-81e9c337afba"
+                    }
+                  ],
+                  "op": "lte"
+                }
+              ],
+              "op": "any"
+            },
+            {
+              "args": [
+                {
+                  "args": [
+                    {
+                      "follow": [
+                        "01a2b2a4-3e9d-71ba-bcbe-953a747a7f24"
+                      ],
+                      "noun": "01a2b2a4-206b-728d-9bbf-81e9c337afba"
+                    },
+                    {
+                      "literal": {
+                        "type": "boolean",
+                        "value": false
+                      }
+                    }
+                  ],
+                  "op": "eq"
+                },
+                {
+                  "as": "a",
+                  "holds": {
+                    "args": [
+                      {
+                        "as": "b",
+                        "list": {
+                          "follow": [
+                            "01a2b2a4-3e9d-71bb-91a5-c85fdb74778c"
+                          ],
+                          "noun": "01a2b2a4-206b-728d-9bbf-81e9c337afba"
+                        },
+                        "op": "count",
+                        "where": {
+                          "args": [
+                            {
+                              "field": "01a2b2a4-3e9d-71bc-b178-8d414e2b30ad",
+                              "of": "b"
+                            },
+                            {
+                              "field": "01a2b2a4-3e9d-71bc-b178-8d414e2b30ad",
+                              "of": "a"
+                            }
+                          ],
+                          "op": "eq"
+                        }
+                      },
+                      {
+                        "literal": {
+                          "type": "integer",
+                          "value": "1"
+                        }
+                      }
+                    ],
+                    "op": "eq"
+                  },
+                  "list": {
+                    "follow": [
+                      "01a2b2a4-3e9d-71bb-91a5-c85fdb74778c"
+                    ],
+                    "noun": "01a2b2a4-206b-728d-9bbf-81e9c337afba"
+                  },
+                  "op": "forall"
+                }
+              ],
+              "op": "any"
+            },
+            {
+              "as": "a",
+              "holds": {
+                "args": [
+                  {
+                    "field": "01a2b2a4-3e9d-71bd-8e37-4e6290c484c7",
+                    "of": "a"
+                  },
+                  {
+                    "literal": {
+                      "type": "boolean",
+                      "value": true
+                    }
+                  }
+                ],
+                "op": "eq"
+              },
+              "list": {
+                "follow": [
+                  "01a2b2a4-3e9d-71bb-91a5-c85fdb74778c"
+                ],
+                "noun": "01a2b2a4-206b-728d-9bbf-81e9c337afba"
+              },
+              "op": "forall"
+            }
+          ],
+          "op": "all"
+        },
+        "title": "結果放得進宣告的型別"
+      }
+    }
+  },
+  "id": "01a2b2a4-206b-728e-a4d1-43a3f8e7e22a",
+  "notes": "出處：11 §2「清單公式」的超出宣告的範圍〔推得：D472、D498 (2)〕、「接起幾份清單」〔推得：D497 (1)〕。算出超出範圍的結果是已知矛盾，見 Rule 01a28465-18fb-7165-b62b-f809a6666a63。訊息的內容沒有檢查。",
+  "parent": "01a2b2a4-206a-71aa-841d-253b06869e9d",
+  "rank": "a5",
+  "statement": [
+    {
+      "text": "limit 算出負數、結果的識別值重複、筆數超過 maxItems，或某個欄位超出範圍時，是算出超出宣告型別的結果，屬於已知矛盾，訊息寫出是哪一種。接起幾份清單時，看的是接起來之後的整份。"
+    }
+  ]
+}

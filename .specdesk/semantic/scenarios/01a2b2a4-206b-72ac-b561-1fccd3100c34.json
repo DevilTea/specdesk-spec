@@ -1,0 +1,132 @@
+{
+  "demonstrates": [
+    "01a2b2a4-206a-71cd-9713-bdc069af158b"
+  ],
+  "examples": {
+    "expects": [
+      {
+        "id": "01a2b2a4-623f-774a-aed9-ac4be6a74bd9",
+        "source": {
+          "formula": "01a2b2a4-5fbe-7488-a8e8-2d7d47b5d200"
+        }
+      },
+      {
+        "id": "01a2b2a4-623f-774b-9e3f-a2de4f33d547",
+        "source": {
+          "formula": "01a2b2a4-5fbe-748c-a3f3-bd61223e14d5"
+        }
+      }
+    ],
+    "inputs": [
+      {
+        "id": "01a2b2a4-623f-7749-9a0c-5100c7407fee",
+        "source": {
+          "noun": "01a2b2a4-206a-71c7-a37d-18a7baf965a7"
+        }
+      }
+    ],
+    "rows": [
+      {
+        "expect": {
+          "01a2b2a4-623f-774a-aed9-ac4be6a74bd9": null,
+          "01a2b2a4-623f-774b-9e3f-a2de4f33d547": "無"
+        },
+        "id": "01a2b2a4-623f-774c-a453-68ace6594b4c",
+        "source": "requirement",
+        "title": "都沒有空",
+        "values": {
+          "01a2b2a4-623f-7749-9a0c-5100c7407fee": [
+            {
+              "01a2b2a4-3e9a-779b-bfa5-d0c510e4d5d1": "Ann",
+              "01a2b2a4-3e9a-779c-bb74-46f29e5d8be3": false,
+              "01a2b2a4-3e9a-779d-8144-e44128e74fbf": "1"
+            },
+            {
+              "01a2b2a4-3e9a-779b-bfa5-d0c510e4d5d1": "Bo",
+              "01a2b2a4-3e9a-779c-bb74-46f29e5d8be3": false,
+              "01a2b2a4-3e9a-779d-8144-e44128e74fbf": "3"
+            }
+          ]
+        }
+      },
+      {
+        "expect": {
+          "01a2b2a4-623f-774a-aed9-ac4be6a74bd9": null,
+          "01a2b2a4-623f-774b-9e3f-a2de4f33d547": "無"
+        },
+        "id": "01a2b2a4-623f-774d-a9bd-0faec71ef54e",
+        "source": "requirement",
+        "title": "沒有任何主持人",
+        "values": {
+          "01a2b2a4-623f-7749-9a0c-5100c7407fee": []
+        }
+      },
+      {
+        "expect": {
+          "01a2b2a4-623f-774a-aed9-ac4be6a74bd9": "Ann",
+          "01a2b2a4-623f-774b-9e3f-a2de4f33d547": "Ann"
+        },
+        "id": "01a2b2a4-623f-774e-a484-bded6e89f505",
+        "source": "derived",
+        "title": "有一位有空",
+        "values": {
+          "01a2b2a4-623f-7749-9a0c-5100c7407fee": [
+            {
+              "01a2b2a4-3e9a-779b-bfa5-d0c510e4d5d1": "Ann",
+              "01a2b2a4-3e9a-779c-bb74-46f29e5d8be3": true,
+              "01a2b2a4-3e9a-779d-8144-e44128e74fbf": "1"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "given": [
+    {
+      "text": [
+        {
+          "text": "主持人有 "
+        },
+        {
+          "value": "01a2b2a4-623f-7749-9a0c-5100c7407fee"
+        }
+      ]
+    }
+  ],
+  "id": "01a2b2a4-206b-72ac-b561-1fccd3100c34",
+  "then": [
+    {
+      "text": [
+        {
+          "text": "第一條是 "
+        },
+        {
+          "value": "01a2b2a4-623f-774a-aed9-ac4be6a74bd9"
+        },
+        {
+          "text": "，第二條是 "
+        },
+        {
+          "value": "01a2b2a4-623f-774b-9e3f-a2de4f33d547"
+        }
+      ]
+    }
+  ],
+  "title": "沒有人有空",
+  "when": [
+    {
+      "text": [
+        {
+          "text": "一條公式取有空的第一位，型別可以沒有值"
+        }
+      ]
+    },
+    {
+      "text": [
+        {
+          "text": "另一條用 coalesce，沒有時寫「無」"
+        }
+      ]
+    }
+  ]
+}

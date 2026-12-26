@@ -1,0 +1,102 @@
+{
+  "decisionTable": {
+    "hitPolicy": "unique",
+    "id": "01a2b2a4-5fd1-71af-9713-1abb613e1b8e",
+    "inputs": [
+      {
+        "id": "01a2b2a4-5fd3-766a-aac5-bc7a22bcc3f3",
+        "source": {
+          "noun": "01a2b2a4-206a-71b3-8ed6-1e4971f8253f"
+        }
+      }
+    ],
+    "key": "itemListRead",
+    "outputs": [
+      {
+        "id": "01a2b2a4-5fd3-766b-9713-c814ad7bc3e6",
+        "key": "allowed",
+        "title": "可以",
+        "type": {
+          "type": "boolean"
+        }
+      }
+    ],
+    "rules": [
+      {
+        "id": "01a2b2a4-5fd3-766c-a68b-c11da9f9b1ca",
+        "key": "inside",
+        "then": {
+          "01a2b2a4-5fd3-766b-9713-c814ad7bc3e6": true
+        },
+        "when": {
+          "01a2b2a4-5fd3-766a-aac5-bc7a22bcc3f3": [
+            "01a2b2a4-3e97-73a3-a066-62df1c4ffb3e",
+            "01a2b2a4-3e97-73a4-a061-7d4d8644b1b8",
+            "01a2b2a4-3e97-73a5-95ed-feb7c11346d0"
+          ]
+        }
+      },
+      {
+        "id": "01a2b2a4-5fd3-766d-b9bf-9c4d5149f1a9",
+        "key": "otherItem",
+        "then": {
+          "01a2b2a4-5fd3-766b-9713-c814ad7bc3e6": false
+        },
+        "when": {
+          "01a2b2a4-5fd3-766a-aac5-bc7a22bcc3f3": "01a2b2a4-3e97-73a6-987b-869d159ec432"
+        },
+        "why": [
+          {
+            "text": "裡面的清單只屬於那一筆。"
+          }
+        ]
+      }
+    ],
+    "title": "讀不讀得到裡面的清單"
+  },
+  "expression": {
+    "predicates": {
+      "01a2b2a4-5fbe-747e-a450-ab65fec5d719": {
+        "key": "everyLineIsPositive",
+        "predicate": {
+          "as": "r",
+          "holds": {
+            "as": "l",
+            "holds": {
+              "args": [
+                {
+                  "field": "01a2b2a4-3e97-73a2-9ad7-23aa2c626806",
+                  "of": "l"
+                },
+                {
+                  "literal": {
+                    "type": "integer",
+                    "value": "0"
+                  }
+                }
+              ],
+              "op": "gt"
+            },
+            "list": {
+              "field": "01a2b2a4-3e97-73a1-9d95-886a0eae083d",
+              "of": "r"
+            },
+            "op": "forall"
+          },
+          "list": "01a2b2a4-206a-71b2-b5b2-38aa11e481d2",
+          "op": "forall"
+        },
+        "title": "每張訂單的每一筆明細，數量都大於 0"
+      }
+    }
+  },
+  "id": "01a2b2a4-206a-71b4-aaaf-e0651678c562",
+  "notes": "出處：11 §2「代號和巢狀」的 list: { field, of?, follow? }〔推得：D487 (2)〕、「順序和相同」的沿 ref〔推得：D508 (2)〕。「每張訂單的每筆明細數量都大於 0」是 D508 (1) 的例子。經過 ref 時是哪一級，RFC 沒有寫，見留言串。",
+  "parent": "01a2b2a4-206a-71a7-bc0c-1b216eca8ea6",
+  "rank": "a3",
+  "statement": [
+    {
+      "text": "逐筆的運算可以讀另一筆裡面的清單，包括放寬過的名詞裡的。只能往那一筆的 record 裡面走，不能經過 ref：沿 ref 走到的另一筆，裡面的清單不能逐筆讀，也不能整份比。"
+    }
+  ]
+}

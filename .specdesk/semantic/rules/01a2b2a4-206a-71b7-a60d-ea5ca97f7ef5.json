@@ -1,0 +1,71 @@
+{
+  "expression": {
+    "predicates": {
+      "01a2b2a4-5fbe-747f-bc36-0f10969caa29": {
+        "key": "tagsAreDistinct",
+        "predicate": {
+          "as": "a",
+          "holds": {
+            "args": [
+              {
+                "as": "b",
+                "list": "01a2b2a4-206a-71b6-a247-7fa0aef9d78d",
+                "op": "count",
+                "where": {
+                  "args": [
+                    {
+                      "args": [
+                        {
+                          "field": "01a2b2a4-3e98-7383-9260-17952146a094",
+                          "of": "b"
+                        },
+                        {
+                          "field": "01a2b2a4-3e98-7383-9260-17952146a094",
+                          "of": "a"
+                        }
+                      ],
+                      "op": "eq"
+                    },
+                    {
+                      "args": [
+                        {
+                          "field": "01a2b2a4-3e98-7384-bb2d-d62dadbdf77a",
+                          "of": "b"
+                        },
+                        {
+                          "field": "01a2b2a4-3e98-7384-bb2d-d62dadbdf77a",
+                          "of": "a"
+                        }
+                      ],
+                      "op": "eq"
+                    }
+                  ],
+                  "op": "all"
+                }
+              },
+              {
+                "literal": {
+                  "type": "integer",
+                  "value": "1"
+                }
+              }
+            ],
+            "op": "eq"
+          },
+          "list": "01a2b2a4-206a-71b6-a247-7fa0aef9d78d",
+          "op": "forall"
+        },
+        "title": "沒有兩筆名稱和顏色都相同"
+      }
+    }
+  },
+  "id": "01a2b2a4-206a-71b7-a60d-ea5ca97f7ef5",
+  "notes": "出處：11 §2「代號和巢狀」〔推得：D487 (2)〕。有識別欄位的清單，識別值本來就不能重複，見 Rule 01a2b262-d3c1-723c-9a6c-b2f9ccf87444。",
+  "parent": "01a2b2a4-206a-71a7-bc0c-1b216eca8ea6",
+  "rank": "a5",
+  "statement": [
+    {
+      "text": "沒有識別欄位的清單，「沒有重複的一筆」寫成：每一筆在同一份清單裡，和它相同的只有一筆，就是它自己。"
+    }
+  ]
+}

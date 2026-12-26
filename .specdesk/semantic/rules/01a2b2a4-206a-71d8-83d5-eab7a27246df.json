@@ -1,0 +1,62 @@
+{
+  "decisionTable": {
+    "hitPolicy": "unique",
+    "id": "01a2b2a4-5fd4-7795-83a3-b69583b27ca9",
+    "inputs": [
+      {
+        "id": "01a2b2a4-5fd4-7796-b1df-7f1c84e4de5b",
+        "source": {
+          "noun": "01a2b262-d3c1-720b-8314-0df3f41fe502"
+        }
+      }
+    ],
+    "key": "listFormulaUse",
+    "outputs": [
+      {
+        "id": "01a2b2a4-5fd4-7797-ae9c-a2ca257dd848",
+        "key": "allowed",
+        "title": "可以",
+        "type": {
+          "type": "boolean"
+        }
+      }
+    ],
+    "rules": [
+      {
+        "id": "01a2b2a4-5fd4-7798-b298-a8400433274f",
+        "key": "comparison",
+        "then": {
+          "01a2b2a4-5fd4-7797-ae9c-a2ca257dd848": true
+        },
+        "when": {
+          "01a2b2a4-5fd4-7796-b1df-7f1c84e4de5b": "01a2b262-e5b8-7076-937e-c24825f013aa"
+        }
+      },
+      {
+        "id": "01a2b2a4-5fd4-7799-a157-37a02c8fba39",
+        "key": "elsewhere",
+        "then": {
+          "01a2b2a4-5fd4-7797-ae9c-a2ca257dd848": false
+        },
+        "when": {
+          "01a2b2a4-5fd4-7796-b1df-7f1c84e4de5b": [
+            "01a2b262-e5b8-7074-baed-4d806c2b6abd",
+            "01a2b262-e5b8-7075-b842-60be3d9df2ea",
+            "01a2b262-e5b8-7077-975a-2c5e4701a99d",
+            "01a2b262-e5b8-7078-97c2-5bcd92af59ab"
+          ]
+        }
+      }
+    ],
+    "title": "整份清單公式能放在哪裡"
+  },
+  "id": "01a2b2a4-206a-71d8-83d5-eab7a27246df",
+  "notes": "出處：11 §2「清單公式」的讀它〔推得：D498 (2)〕。比清單名詞能放的地方少，見 Rule 01a2b262-d3c1-721a-8e0b-fdaa8e7be862。例子列的預期值寫整份清單。放錯地方是哪一級，RFC 沒有寫，和清單名詞的那一條相同。這一條只管運算式裡的運算元，effect 把整份清單換成清單公式（D518 (1)）是另一種寫法，不在這裡。",
+  "parent": "01a2b2a4-206a-71aa-841d-253b06869e9d",
+  "rank": "a2",
+  "statement": [
+    {
+      "text": "清單公式的結果用 list: { formula } 逐筆讀，每一種逐筆的運算和另一個 collect 都可以。整份只能放在 eq 或 neq 的一邊，而且兩邊要出自同一個 list 名詞。"
+    }
+  ]
+}

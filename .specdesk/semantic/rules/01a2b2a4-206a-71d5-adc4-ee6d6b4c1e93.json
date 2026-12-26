@@ -1,0 +1,80 @@
+{
+  "expression": {
+    "formulas": {
+      "01a2b2a4-5fbe-748f-a471-c4e2f4365f92": {
+        "expression": {
+          "as": "v",
+          "limit": {
+            "noun": "01a2b2a4-206a-71d4-8fd9-6592781157a4"
+          },
+          "list": "01a2b2a4-206a-71d3-af10-6c42e7a69547",
+          "of": {
+            "record": {
+              "01a2b2a4-5fbf-7669-a167-4b4042283872": {
+                "field": "01a2b2a4-3e9c-74a0-bc84-38c3639c95bc",
+                "of": "v"
+              }
+            }
+          },
+          "op": "collect",
+          "orderBy": [
+            {
+              "by": {
+                "field": "01a2b2a4-3e9c-74a2-819f-91b10188324a",
+                "of": "v"
+              },
+              "direction": "desc"
+            },
+            {
+              "by": {
+                "field": "01a2b2a4-3e9c-74a0-bc84-38c3639c95bc",
+                "of": "v"
+              },
+              "direction": "desc"
+            }
+          ],
+          "where": {
+            "args": [
+              {
+                "field": "01a2b2a4-3e9c-74a1-8ea6-a91c086b9775",
+                "of": "v"
+              },
+              {
+                "literal": {
+                  "type": "boolean",
+                  "value": true
+                }
+              }
+            ],
+            "op": "eq"
+          }
+        },
+        "key": "newestAutoVersions",
+        "title": "留下的自動存的版本",
+        "type": {
+          "fields": [
+            {
+              "id": "01a2b2a4-5fbf-7669-a167-4b4042283872",
+              "key": "number",
+              "title": "編號",
+              "type": {
+                "type": "integer"
+              }
+            }
+          ],
+          "identity": "01a2b2a4-5fbf-7669-a167-4b4042283872",
+          "type": "list"
+        }
+      }
+    }
+  },
+  "id": "01a2b2a4-206a-71d5-adc4-ee6d6b4c1e93",
+  "notes": "出處：11 §2「清單公式」〔推得：D498 (2)〕。「自動存的版本只留最新的 10 個，結果是那些版本的編號」是 RFC 的例子；同一秒存的照編號，是這個例子為了分得出先後而寫的。",
+  "parent": "01a2b2a4-206a-71aa-841d-253b06869e9d",
+  "rank": "a0",
+  "statement": [
+    {
+      "text": "公式的型別是清單時，運算式是一個沒有 first 的 collect：挑出符合 where 的，照 orderBy 排好，留前 limit 筆，每一筆改寫成 of 寫的一筆 record。沒有寫 limit 就全部留著，沒有寫 of 就是整筆。"
+    }
+  ]
+}

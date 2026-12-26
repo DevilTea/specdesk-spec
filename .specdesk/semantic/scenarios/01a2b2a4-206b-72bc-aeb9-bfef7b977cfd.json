@@ -1,0 +1,96 @@
+{
+  "demonstrates": [
+    "01a2b2a4-206b-7295-ad43-d3a908a6c25a"
+  ],
+  "examples": {
+    "expects": [
+      {
+        "id": "01a2b2a4-6241-721b-8f63-bdfbf274d847",
+        "source": {
+          "predicate": "01a2b2a4-5fbe-7494-a1bc-0f21231866eb"
+        }
+      }
+    ],
+    "inputs": [
+      {
+        "id": "01a2b2a4-6241-721a-943f-23928918a738",
+        "source": {
+          "noun": "01a2b2a4-206b-7294-bd0e-1ecec12f9d10"
+        }
+      }
+    ],
+    "rows": [
+      {
+        "expect": {
+          "01a2b2a4-6241-721b-8f63-bdfbf274d847": true
+        },
+        "id": "01a2b2a4-6241-721c-b820-429652919244",
+        "source": "requirement",
+        "title": "兩份都求得出",
+        "values": {
+          "01a2b2a4-6241-721a-943f-23928918a738": [
+            {
+              "01a2b2a4-3e9e-75f6-8591-d206253bc1c2": true
+            },
+            {
+              "01a2b2a4-3e9e-75f6-8591-d206253bc1c2": true
+            }
+          ]
+        }
+      },
+      {
+        "expect": {
+          "01a2b2a4-6241-721b-8f63-bdfbf274d847": false
+        },
+        "id": "01a2b2a4-6241-721d-a456-6ae6e3ecad1e",
+        "source": "requirement",
+        "title": "第二份有並列，求不出",
+        "values": {
+          "01a2b2a4-6241-721a-943f-23928918a738": [
+            {
+              "01a2b2a4-3e9e-75f6-8591-d206253bc1c2": true
+            },
+            {
+              "01a2b2a4-3e9e-75f6-8591-d206253bc1c2": false
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "given": [
+    {
+      "text": [
+        {
+          "text": "concat 的每一份："
+        },
+        {
+          "value": "01a2b2a4-6241-721a-943f-23928918a738"
+        }
+      ]
+    }
+  ],
+  "id": "01a2b2a4-206b-72bc-aeb9-bfef7b977cfd",
+  "then": [
+    {
+      "text": [
+        {
+          "text": "整個公式求得出值："
+        },
+        {
+          "value": "01a2b2a4-6241-721b-8f63-bdfbf274d847"
+        }
+      ]
+    }
+  ],
+  "title": "有一份求不出值",
+  "when": [
+    {
+      "text": [
+        {
+          "text": "求值"
+        }
+      ]
+    }
+  ]
+}

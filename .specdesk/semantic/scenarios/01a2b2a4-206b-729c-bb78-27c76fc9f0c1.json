@@ -1,0 +1,104 @@
+{
+  "demonstrates": [
+    "01a2b2a4-206a-71b4-aaaf-e0651678c562"
+  ],
+  "examples": {
+    "expects": [
+      {
+        "id": "01a2b2a4-623d-7055-9196-3220b83a17e1",
+        "source": {
+          "output": "01a2b2a4-5fd3-766b-9713-c814ad7bc3e6"
+        }
+      }
+    ],
+    "inputs": [
+      {
+        "id": "01a2b2a4-623d-7054-b531-a489d31ffd5e",
+        "source": {
+          "noun": "01a2b2a4-206a-71b3-8ed6-1e4971f8253f"
+        }
+      }
+    ],
+    "rows": [
+      {
+        "expect": {
+          "01a2b2a4-623d-7055-9196-3220b83a17e1": true
+        },
+        "id": "01a2b2a4-623d-7056-b877-2356d71921ab",
+        "source": "requirement",
+        "title": "訂單自己的明細",
+        "values": {
+          "01a2b2a4-623d-7054-b531-a489d31ffd5e": "01a2b2a4-3e97-73a3-a066-62df1c4ffb3e"
+        }
+      },
+      {
+        "expect": {
+          "01a2b2a4-623d-7055-9196-3220b83a17e1": true
+        },
+        "id": "01a2b2a4-623d-7057-89d0-cee88fe71686",
+        "source": "requirement",
+        "title": "訂單的 record 欄位「配送」裡的停靠點",
+        "values": {
+          "01a2b2a4-623d-7054-b531-a489d31ffd5e": "01a2b2a4-3e97-73a4-a061-7d4d8644b1b8"
+        }
+      },
+      {
+        "expect": {
+          "01a2b2a4-623d-7055-9196-3220b83a17e1": true
+        },
+        "id": "01a2b2a4-623d-7058-858e-445e7d0e2fc6",
+        "source": "requirement",
+        "title": "放寬過的決策表，每一條規則的條件清單",
+        "values": {
+          "01a2b2a4-623d-7054-b531-a489d31ffd5e": "01a2b2a4-3e97-73a5-95ed-feb7c11346d0"
+        }
+      },
+      {
+        "expect": {
+          "01a2b2a4-623d-7055-9196-3220b83a17e1": false
+        },
+        "id": "01a2b2a4-623d-7059-b1fa-099c96768c05",
+        "source": "requirement",
+        "title": "出貨單沿 ref 走到訂單，再讀訂單的明細",
+        "values": {
+          "01a2b2a4-623d-7054-b531-a489d31ffd5e": "01a2b2a4-3e97-73a6-987b-869d159ec432"
+        }
+      }
+    ]
+  },
+  "given": [
+    {
+      "text": [
+        {
+          "text": "訂單、決策表和出貨單都是 list 名詞；出貨單用 ref 指到訂單"
+        }
+      ]
+    }
+  ],
+  "id": "01a2b2a4-206b-729c-bb78-27c76fc9f0c1",
+  "then": [
+    {
+      "text": [
+        {
+          "text": "讀得到："
+        },
+        {
+          "value": "01a2b2a4-623d-7055-9196-3220b83a17e1"
+        }
+      ]
+    }
+  ],
+  "title": "走到裡面的清單",
+  "when": [
+    {
+      "text": [
+        {
+          "text": "巢狀的 forall 讀裡面的清單，走法是："
+        },
+        {
+          "value": "01a2b2a4-623d-7054-b531-a489d31ffd5e"
+        }
+      ]
+    }
+  ]
+}

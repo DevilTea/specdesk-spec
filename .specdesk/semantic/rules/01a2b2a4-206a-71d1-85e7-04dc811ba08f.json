@@ -1,0 +1,102 @@
+{
+  "expression": {
+    "predicates": {
+      "01a2b2a4-5fbe-748e-be85-b7a6c28faa57": {
+        "key": "firstIsDecided",
+        "predicate": {
+          "args": [
+            {
+              "args": [
+                {
+                  "noun": "01a2b2a4-206a-71b8-9ecc-2e611a7f1f69"
+                },
+                {
+                  "literal": {
+                    "type": "boolean",
+                    "value": true
+                  }
+                }
+              ],
+              "op": "eq"
+            },
+            {
+              "as": "a",
+              "holds": {
+                "as": "b",
+                "holds": {
+                  "args": [
+                    {
+                      "as": "x",
+                      "holds": {
+                        "args": [
+                          {
+                            "field": "01a2b2a4-3e9b-710a-ad93-4b91c30dffb3",
+                            "of": "x"
+                          },
+                          {
+                            "field": "01a2b2a4-3e9b-710a-ad93-4b91c30dffb3",
+                            "of": "a"
+                          }
+                        ],
+                        "op": "lt"
+                      },
+                      "list": "01a2b2a4-206a-71d0-bc65-f61ddeb272a5",
+                      "op": "exists"
+                    },
+                    {
+                      "as": "y",
+                      "holds": {
+                        "args": [
+                          {
+                            "field": "01a2b2a4-3e9b-710a-ad93-4b91c30dffb3",
+                            "of": "y"
+                          },
+                          {
+                            "field": "01a2b2a4-3e9b-710a-ad93-4b91c30dffb3",
+                            "of": "b"
+                          }
+                        ],
+                        "op": "lt"
+                      },
+                      "list": "01a2b2a4-206a-71d0-bc65-f61ddeb272a5",
+                      "op": "exists"
+                    },
+                    {
+                      "args": [
+                        {
+                          "field": "01a2b2a4-3e9b-710b-884a-93a51e738a06",
+                          "of": "a"
+                        },
+                        {
+                          "field": "01a2b2a4-3e9b-710b-884a-93a51e738a06",
+                          "of": "b"
+                        }
+                      ],
+                      "op": "eq"
+                    }
+                  ],
+                  "op": "any"
+                },
+                "list": "01a2b2a4-206a-71d0-bc65-f61ddeb272a5",
+                "op": "forall"
+              },
+              "list": "01a2b2a4-206a-71d0-bc65-f61ddeb272a5",
+              "op": "forall"
+            }
+          ],
+          "op": "any"
+        },
+        "title": "選得出第一筆"
+      }
+    }
+  },
+  "id": "01a2b2a4-206a-71d1-85e7-04dc811ba08f",
+  "notes": "出處：11 §2「取第一筆」的並列〔推得：D498 (2)〕、有宣告順序〔共識：D511〕。一筆都沒有時不是並列，是沒有值。",
+  "parent": "01a2b2a4-206a-71a9-909e-f37992c5ccba",
+  "rank": "a5",
+  "statement": [
+    {
+      "text": "清單沒有宣告順序，排在最前面的有好幾筆，而且結果不同時，求不出值，平台不替作者選。結果都相同時不算並列，照樣求得出值。有宣告順序的清單不會並列。"
+    }
+  ]
+}

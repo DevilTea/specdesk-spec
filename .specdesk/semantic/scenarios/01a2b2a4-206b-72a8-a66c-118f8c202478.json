@@ -1,0 +1,55 @@
+{
+  "demonstrates": [
+    "01a2b2a4-206a-71c9-8390-c25bcef48d3f"
+  ],
+  "given": [
+    {
+      "text": [
+        {
+          "text": "list 名詞 hosts 沒有宣告順序，識別欄位是 name，另外有可以沒有值的欄位 lastBookedAt"
+        }
+      ]
+    },
+    {
+      "text": [
+        {
+          "text": "一條公式取 hosts 的第一筆，結果是 name，型別可以沒有值"
+        }
+      ]
+    }
+  ],
+  "id": "01a2b2a4-206b-72a8-a66c-118f8c202478",
+  "then": [
+    {
+      "text": [
+        {
+          "text": "第一次報未完成，附一組有一筆 lastBookedAt 沒有值的輸入"
+        }
+      ]
+    },
+    {
+      "text": [
+        {
+          "text": "第二次不報：沒有值的排在最前面，好幾筆都沒有值時由 name 分出先後"
+        }
+      ]
+    }
+  ],
+  "title": "排序的欄位可以沒有值",
+  "when": [
+    {
+      "text": [
+        {
+          "text": "Agent 寫兩層 orderBy：先是 lastBookedAt，再是 name，然後執行 validate"
+        }
+      ]
+    },
+    {
+      "text": [
+        {
+          "text": "Agent 把第一層改成 coalesce(lastBookedAt, 1970-01-01T00:00:00Z)，再執行 validate"
+        }
+      ]
+    }
+  ]
+}

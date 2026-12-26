@@ -1,0 +1,171 @@
+{
+  "demonstrates": [
+    "01a2b2a4-206a-71cc-8eb9-a068f15f68fa"
+  ],
+  "examples": {
+    "expects": [
+      {
+        "id": "01a2b2a4-623f-773c-81e2-04b75ade5ada",
+        "source": {
+          "formula": "01a2b2a4-5fbe-7489-b6b9-d3b8f0e80a80"
+        }
+      },
+      {
+        "id": "01a2b2a4-623f-773d-a1bd-444803178639",
+        "source": {
+          "formula": "01a2b2a4-5fbe-748a-b1be-4d3e47fe8bcd"
+        }
+      },
+      {
+        "id": "01a2b2a4-623f-773e-967e-2c6577455a98",
+        "source": {
+          "formula": "01a2b2a4-5fbe-748b-87c7-647dce2e6cd6"
+        }
+      }
+    ],
+    "inputs": [
+      {
+        "id": "01a2b2a4-623e-7333-9683-fcda5c550873",
+        "source": {
+          "noun": "01a2b2a4-206a-71ca-9d8e-c738768e55bc"
+        }
+      }
+    ],
+    "rows": [
+      {
+        "expect": {
+          "01a2b2a4-623f-773c-81e2-04b75ade5ada": "Ann",
+          "01a2b2a4-623f-773d-a1bd-444803178639": "Ann",
+          "01a2b2a4-623f-773e-967e-2c6577455a98": "Cy"
+        },
+        "id": "01a2b2a4-623f-773f-b811-191d704aaa6c",
+        "source": "requirement",
+        "title": "前兩位的優先度相同，都最高",
+        "values": {
+          "01a2b2a4-623e-7333-9683-fcda5c550873": [
+            {
+              "01a2b2a4-3e9b-7105-84b5-d556e23a4cdf": "Ann",
+              "01a2b2a4-3e9b-7106-ac65-4fd04df9bff9": "2"
+            },
+            {
+              "01a2b2a4-3e9b-7105-84b5-d556e23a4cdf": "Bo",
+              "01a2b2a4-3e9b-7106-ac65-4fd04df9bff9": "2"
+            },
+            {
+              "01a2b2a4-3e9b-7105-84b5-d556e23a4cdf": "Cy",
+              "01a2b2a4-3e9b-7106-ac65-4fd04df9bff9": "1"
+            }
+          ]
+        }
+      },
+      {
+        "expect": {
+          "01a2b2a4-623f-773c-81e2-04b75ade5ada": "Cy",
+          "01a2b2a4-623f-773d-a1bd-444803178639": "Cy",
+          "01a2b2a4-623f-773e-967e-2c6577455a98": "Bo"
+        },
+        "id": "01a2b2a4-623f-7740-be17-394e18f1e601",
+        "source": "derived",
+        "title": "兩位的優先度都最低",
+        "values": {
+          "01a2b2a4-623e-7333-9683-fcda5c550873": [
+            {
+              "01a2b2a4-3e9b-7105-84b5-d556e23a4cdf": "Cy",
+              "01a2b2a4-3e9b-7106-ac65-4fd04df9bff9": "3"
+            },
+            {
+              "01a2b2a4-3e9b-7105-84b5-d556e23a4cdf": "Bo",
+              "01a2b2a4-3e9b-7106-ac65-4fd04df9bff9": "1"
+            },
+            {
+              "01a2b2a4-3e9b-7105-84b5-d556e23a4cdf": "Ann",
+              "01a2b2a4-3e9b-7106-ac65-4fd04df9bff9": "1"
+            }
+          ]
+        }
+      },
+      {
+        "expect": {
+          "01a2b2a4-623f-773c-81e2-04b75ade5ada": "Bo",
+          "01a2b2a4-623f-773d-a1bd-444803178639": "Bo",
+          "01a2b2a4-623f-773e-967e-2c6577455a98": "Bo"
+        },
+        "id": "01a2b2a4-623f-7741-98aa-078a2b38ac78",
+        "source": "requirement",
+        "title": "每一位的優先度都相同，三種都選最前面的",
+        "values": {
+          "01a2b2a4-623e-7333-9683-fcda5c550873": [
+            {
+              "01a2b2a4-3e9b-7105-84b5-d556e23a4cdf": "Bo",
+              "01a2b2a4-3e9b-7106-ac65-4fd04df9bff9": "2"
+            },
+            {
+              "01a2b2a4-3e9b-7105-84b5-d556e23a4cdf": "Ann",
+              "01a2b2a4-3e9b-7106-ac65-4fd04df9bff9": "2"
+            }
+          ]
+        }
+      },
+      {
+        "expect": {
+          "01a2b2a4-623f-773c-81e2-04b75ade5ada": null,
+          "01a2b2a4-623f-773d-a1bd-444803178639": null,
+          "01a2b2a4-623f-773e-967e-2c6577455a98": null
+        },
+        "id": "01a2b2a6-e4d2-75c7-9117-5e97e5550d9e",
+        "source": "derived",
+        "title": "名單是空的",
+        "values": {
+          "01a2b2a4-623e-7333-9683-fcda5c550873": []
+        }
+      }
+    ]
+  },
+  "given": [
+    {
+      "text": [
+        {
+          "text": "有宣告順序的候補名單是 "
+        },
+        {
+          "value": "01a2b2a4-623e-7333-9683-fcda5c550873"
+        }
+      ]
+    }
+  ],
+  "id": "01a2b2a4-206b-72a9-9c8a-e46ec2d661b7",
+  "then": [
+    {
+      "text": [
+        {
+          "text": "第一位是 "
+        },
+        {
+          "value": "01a2b2a4-623f-773c-81e2-04b75ade5ada"
+        },
+        {
+          "text": "；優先度最高的是 "
+        },
+        {
+          "value": "01a2b2a4-623f-773d-a1bd-444803178639"
+        },
+        {
+          "text": "；最低的是 "
+        },
+        {
+          "value": "01a2b2a4-623f-773e-967e-2c6577455a98"
+        }
+      ]
+    }
+  ],
+  "title": "有順序的候補名單",
+  "when": [
+    {
+      "text": [
+        {
+          "text": "一條公式沒有寫 orderBy，一條寫優先度由大到小，一條寫由小到大"
+        }
+      ]
+    }
+  ]
+}

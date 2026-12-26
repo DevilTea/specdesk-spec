@@ -1,0 +1,33 @@
+{
+  "definition": [
+    {
+      "text": "取第一筆時，符合 where 的每一筆照 orderBy 排在第幾，和它的 of 算出的結果。"
+    }
+  ],
+  "id": "01a2b2a4-206a-71d0-bc65-f61ddeb272a5",
+  "key": "rankedItems",
+  "notes": "出處：11 §2「取第一筆」的並列〔推得：D498 (2)〕。名次由例子直接給，規格沒有從 orderBy 計算。結果寫成文字，只看相不相同。",
+  "title": "排好先後的每一筆",
+  "type": {
+    "fields": [
+      {
+        "id": "01a2b2a4-3e9b-710a-ad93-4b91c30dffb3",
+        "key": "rank",
+        "title": "名次；分不出先後的名次相同",
+        "type": {
+          "min": "1",
+          "type": "integer"
+        }
+      },
+      {
+        "id": "01a2b2a4-3e9b-710b-884a-93a51e738a06",
+        "key": "result",
+        "title": "結果",
+        "type": {
+          "type": "text"
+        }
+      }
+    ],
+    "type": "list"
+  }
+}

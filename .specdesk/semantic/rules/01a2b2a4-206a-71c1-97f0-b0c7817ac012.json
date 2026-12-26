@@ -1,0 +1,173 @@
+{
+  "expression": {
+    "predicates": {
+      "01a2b2a4-5fbe-7485-bcfb-45b9c5b358e3": {
+        "key": "stepListsAreEqual",
+        "predicate": {
+          "args": [
+            {
+              "follow": [
+                "01a2b2a4-3e99-73f1-9389-5d994c788a71"
+              ],
+              "noun": "01a2b2a4-206a-71bf-89ee-c63a9890e423"
+            },
+            {
+              "follow": [
+                "01a2b2a4-3e99-73f2-9373-f8eaa047e933"
+              ],
+              "noun": "01a2b2a4-206a-71bf-89ee-c63a9890e423"
+            }
+          ],
+          "op": "eq"
+        },
+        "title": "eq 比兩份步驟"
+      },
+      "01a2b2a4-5fbe-7486-b9db-8002ec712055": {
+        "key": "stepsMatchByPosition",
+        "predicate": {
+          "args": [
+            {
+              "args": [
+                {
+                  "list": {
+                    "follow": [
+                      "01a2b2a4-3e99-73f1-9389-5d994c788a71"
+                    ],
+                    "noun": "01a2b2a4-206a-71bf-89ee-c63a9890e423"
+                  },
+                  "op": "count"
+                },
+                {
+                  "list": {
+                    "follow": [
+                      "01a2b2a4-3e99-73f2-9373-f8eaa047e933"
+                    ],
+                    "noun": "01a2b2a4-206a-71bf-89ee-c63a9890e423"
+                  },
+                  "op": "count"
+                }
+              ],
+              "op": "eq"
+            },
+            {
+              "as": "a",
+              "holds": {
+                "as": "b",
+                "holds": {
+                  "args": [
+                    {
+                      "args": [
+                        {
+                          "position": "a"
+                        },
+                        {
+                          "position": "b"
+                        }
+                      ],
+                      "op": "eq"
+                    },
+                    {
+                      "args": [
+                        {
+                          "field": "01a2b2a4-3e98-7385-8ef4-73eaf5cb8e34",
+                          "of": "a"
+                        },
+                        {
+                          "field": "01a2b2a4-3e98-7385-8ef4-73eaf5cb8e34",
+                          "of": "b"
+                        }
+                      ],
+                      "op": "eq"
+                    },
+                    {
+                      "args": [
+                        {
+                          "field": "01a2b2a4-3e98-7386-be95-b1f39e3ea8b3",
+                          "of": "a"
+                        },
+                        {
+                          "field": "01a2b2a4-3e98-7386-be95-b1f39e3ea8b3",
+                          "of": "b"
+                        }
+                      ],
+                      "op": "eq"
+                    }
+                  ],
+                  "op": "all"
+                },
+                "list": {
+                  "follow": [
+                    "01a2b2a4-3e99-73f2-9373-f8eaa047e933"
+                  ],
+                  "noun": "01a2b2a4-206a-71bf-89ee-c63a9890e423"
+                },
+                "op": "exists"
+              },
+              "list": {
+                "follow": [
+                  "01a2b2a4-3e99-73f1-9389-5d994c788a71"
+                ],
+                "noun": "01a2b2a4-206a-71bf-89ee-c63a9890e423"
+              },
+              "op": "forall"
+            }
+          ],
+          "op": "all"
+        },
+        "title": "筆數相同，每個位置的那一筆相同"
+      }
+    },
+    "properties": {
+      "01a2b2a4-5fbe-7484-8226-a529ca5af710": {
+        "holds": {
+          "args": [
+            {
+              "args": [
+                {
+                  "predicate": "01a2b2a4-5fbe-7485-bcfb-45b9c5b358e3"
+                },
+                {
+                  "predicate": "01a2b2a4-5fbe-7486-b9db-8002ec712055"
+                }
+              ],
+              "op": "all"
+            },
+            {
+              "args": [
+                {
+                  "args": [
+                    {
+                      "predicate": "01a2b2a4-5fbe-7485-bcfb-45b9c5b358e3"
+                    }
+                  ],
+                  "op": "not"
+                },
+                {
+                  "args": [
+                    {
+                      "predicate": "01a2b2a4-5fbe-7486-b9db-8002ec712055"
+                    }
+                  ],
+                  "op": "not"
+                }
+              ],
+              "op": "all"
+            }
+          ],
+          "op": "any"
+        },
+        "key": "equalMeansSamePlaces",
+        "title": "eq 和每個位置相同是同一件事"
+      }
+    }
+  },
+  "id": "01a2b2a4-206a-71c1-97f0-b0c7817ac012",
+  "notes": "出處：11 §2「順序和相同」的兩份清單相同〔推得：D498 (2)、D508 (2)〕。stepsMatchByPosition 照這句話另外寫一次，和 eq 對照；對照的性質只查到有限的長度（bounded）：清單沒有長度上限。",
+  "parent": "01a2b2a4-206a-71a8-ab21-19e0b04d9d91",
+  "rank": "a3",
+  "statement": [
+    {
+      "text": "兩份有宣告順序的清單，筆數相同，而且每個位置的那一筆都相同才相同。"
+    }
+  ]
+}

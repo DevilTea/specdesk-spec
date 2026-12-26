@@ -1,0 +1,189 @@
+{
+  "decisionTable": {
+    "hitPolicy": "unique",
+    "id": "01a2b2a4-5fd4-7780-a73c-37b21343edae",
+    "inputs": [
+      {
+        "id": "01a2b2a4-5fd4-7781-9126-0663f9e87b80",
+        "source": {
+          "noun": "01a2b2a4-206a-71b8-9ecc-2e611a7f1f69"
+        }
+      },
+      {
+        "id": "01a2b2a4-5fd4-7782-ae0d-b7df39e89eb8",
+        "source": {
+          "noun": "01a2b2a4-206a-71cb-b6b4-b850b0687e6c"
+        }
+      }
+    ],
+    "key": "orderBasis",
+    "outputs": [
+      {
+        "id": "01a2b2a4-5fd4-7783-bfde-0ab9b04f0b42",
+        "key": "basis",
+        "title": "照什麼排",
+        "type": {
+          "type": "enum",
+          "values": [
+            {
+              "id": "01a2b2a4-5fd4-7784-806a-d183304e07b2",
+              "title": "先照 orderBy，平手照原本的順序",
+              "value": "orderByThenList"
+            },
+            {
+              "id": "01a2b2a4-5fd4-7785-9d82-2b3a05b68b8c",
+              "title": "原本的順序",
+              "value": "listOrder"
+            },
+            {
+              "id": "01a2b2a4-5fd4-7786-833c-c5a384450fec",
+              "title": "只照 orderBy",
+              "value": "orderByOnly"
+            },
+            {
+              "id": "01a2b2a4-5fd4-7787-9ad3-8e06959a83a2",
+              "title": "沒有順序，型別錯誤",
+              "value": "typeError"
+            }
+          ]
+        }
+      }
+    ],
+    "rules": [
+      {
+        "id": "01a2b2a4-5fd4-7788-b90b-66c9f629b1c6",
+        "key": "both",
+        "then": {
+          "01a2b2a4-5fd4-7783-bfde-0ab9b04f0b42": "01a2b2a4-5fd4-7784-806a-d183304e07b2"
+        },
+        "when": {
+          "01a2b2a4-5fd4-7781-9126-0663f9e87b80": true,
+          "01a2b2a4-5fd4-7782-ae0d-b7df39e89eb8": true
+        }
+      },
+      {
+        "id": "01a2b2a4-5fd4-7789-a57a-31f4ef6dad63",
+        "key": "list",
+        "then": {
+          "01a2b2a4-5fd4-7783-bfde-0ab9b04f0b42": "01a2b2a4-5fd4-7785-9d82-2b3a05b68b8c"
+        },
+        "when": {
+          "01a2b2a4-5fd4-7781-9126-0663f9e87b80": true,
+          "01a2b2a4-5fd4-7782-ae0d-b7df39e89eb8": false
+        }
+      },
+      {
+        "id": "01a2b2a4-5fd4-778a-b823-09652503887e",
+        "key": "orderBy",
+        "then": {
+          "01a2b2a4-5fd4-7783-bfde-0ab9b04f0b42": "01a2b2a4-5fd4-7786-833c-c5a384450fec"
+        },
+        "when": {
+          "01a2b2a4-5fd4-7781-9126-0663f9e87b80": false,
+          "01a2b2a4-5fd4-7782-ae0d-b7df39e89eb8": true
+        }
+      },
+      {
+        "id": "01a2b2a4-5fd4-778b-b07a-34e36793b5f5",
+        "key": "none",
+        "then": {
+          "01a2b2a4-5fd4-7783-bfde-0ab9b04f0b42": "01a2b2a4-5fd4-7787-9ad3-8e06959a83a2"
+        },
+        "when": {
+          "01a2b2a4-5fd4-7781-9126-0663f9e87b80": false,
+          "01a2b2a4-5fd4-7782-ae0d-b7df39e89eb8": false
+        },
+        "why": [
+          {
+            "text": "沒有順序就沒有第一筆，也沒有前幾筆。"
+          }
+        ]
+      }
+    ],
+    "title": "照什麼排"
+  },
+  "expression": {
+    "formulas": {
+      "01a2b2a4-5fbe-7489-b6b9-d3b8f0e80a80": {
+        "expression": {
+          "as": "w",
+          "first": true,
+          "list": "01a2b2a4-206a-71ca-9d8e-c738768e55bc",
+          "of": {
+            "field": "01a2b2a4-3e9b-7105-84b5-d556e23a4cdf",
+            "of": "w"
+          },
+          "op": "collect"
+        },
+        "key": "firstOnWaitlist",
+        "title": "名單上的第一位",
+        "type": {
+          "optional": true,
+          "type": "text"
+        }
+      },
+      "01a2b2a4-5fbe-748a-b1be-4d3e47fe8bcd": {
+        "expression": {
+          "as": "w",
+          "first": true,
+          "list": "01a2b2a4-206a-71ca-9d8e-c738768e55bc",
+          "of": {
+            "field": "01a2b2a4-3e9b-7105-84b5-d556e23a4cdf",
+            "of": "w"
+          },
+          "op": "collect",
+          "orderBy": [
+            {
+              "by": {
+                "field": "01a2b2a4-3e9b-7106-ac65-4fd04df9bff9",
+                "of": "w"
+              },
+              "direction": "desc"
+            }
+          ]
+        },
+        "key": "highestOnWaitlist",
+        "title": "優先度最高的一位",
+        "type": {
+          "optional": true,
+          "type": "text"
+        }
+      },
+      "01a2b2a4-5fbe-748b-87c7-647dce2e6cd6": {
+        "expression": {
+          "as": "w",
+          "first": true,
+          "list": "01a2b2a4-206a-71ca-9d8e-c738768e55bc",
+          "of": {
+            "field": "01a2b2a4-3e9b-7105-84b5-d556e23a4cdf",
+            "of": "w"
+          },
+          "op": "collect",
+          "orderBy": [
+            {
+              "by": {
+                "field": "01a2b2a4-3e9b-7106-ac65-4fd04df9bff9",
+                "of": "w"
+              }
+            }
+          ]
+        },
+        "key": "lowestOnWaitlist",
+        "title": "優先度最低的一位",
+        "type": {
+          "optional": true,
+          "type": "text"
+        }
+      }
+    }
+  },
+  "id": "01a2b2a4-206a-71cc-8eb9-a068f15f68fa",
+  "notes": "出處：11 §2「取第一筆」的排序〔推得：D472、D498 (2)〕、平手照原本的順序〔共識：D511〕；limit 和公式宣告 ordered 見「清單公式」〔推得：D498 (2)〕。不要排、不要前幾筆、結果也沒有宣告順序的 collect 不需要順序，表不管那種情形。型別錯誤怎麼報見 Rule 01a28416-f7d7-70dc-9b7d-7cfdd9fbf05a。",
+  "parent": "01a2b2a4-206a-71a9-909e-f37992c5ccba",
+  "rank": "a2",
+  "statement": [
+    {
+      "text": "有宣告順序的清單可以不寫 orderBy，照原本的順序；寫了而每一層都平手時，也照原本的順序，前面的先，不管 direction。清單沒有宣告順序，又沒有寫 orderBy 時，取第一筆、寫 limit，或公式宣告 ordered，都是型別錯誤。"
+    }
+  ]
+}

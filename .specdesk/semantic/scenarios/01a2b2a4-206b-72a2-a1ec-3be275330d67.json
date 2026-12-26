@@ -1,0 +1,254 @@
+{
+  "demonstrates": [
+    "01a2b2a4-206a-71c0-8d87-78dc7c899c2e"
+  ],
+  "examples": {
+    "expects": [
+      {
+        "id": "01a2b2a4-623d-706f-abbe-27a32275c7a7",
+        "source": {
+          "predicate": "01a2b2a4-5fbe-7482-9c7c-4ad3e2db90b1"
+        }
+      },
+      {
+        "id": "01a2b2a4-623d-7070-bf55-1743d45138d1",
+        "source": {
+          "predicate": "01a2b2a4-5fbe-7483-9b2e-1163bb9e2dc6"
+        }
+      }
+    ],
+    "inputs": [
+      {
+        "id": "01a2b2a4-623d-706e-82d4-2f65750dbbf6",
+        "source": {
+          "noun": "01a2b2a4-206a-71be-b98d-1be96c525ca0"
+        }
+      }
+    ],
+    "rows": [
+      {
+        "expect": {
+          "01a2b2a4-623d-706f-abbe-27a32275c7a7": true,
+          "01a2b2a4-623d-7070-bf55-1743d45138d1": true
+        },
+        "id": "01a2b2a4-623d-7071-b4ce-4eee3674d0b7",
+        "source": "requirement",
+        "title": "同樣兩封，順序不同",
+        "values": {
+          "01a2b2a4-623d-706e-82d4-2f65750dbbf6": {
+            "01a2b2a4-3e99-73ef-9e82-04d4fc59bb4e": [
+              {
+                "01a2b2a4-3e99-73ed-bf01-f5935b5c1b3b": "Ann"
+              },
+              {
+                "01a2b2a4-3e99-73ed-bf01-f5935b5c1b3b": "Bo"
+              }
+            ],
+            "01a2b2a4-3e99-73f0-96c2-c76681249a55": [
+              {
+                "01a2b2a4-3e99-73ed-bf01-f5935b5c1b3b": "Bo"
+              },
+              {
+                "01a2b2a4-3e99-73ed-bf01-f5935b5c1b3b": "Ann"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "expect": {
+          "01a2b2a4-623d-706f-abbe-27a32275c7a7": false,
+          "01a2b2a4-623d-7070-bf55-1743d45138d1": false
+        },
+        "id": "01a2b2a4-623d-7072-b8d2-1b7afeb408f4",
+        "source": "requirement",
+        "title": "同一封寄了兩次，和寄一次",
+        "values": {
+          "01a2b2a4-623d-706e-82d4-2f65750dbbf6": {
+            "01a2b2a4-3e99-73ef-9e82-04d4fc59bb4e": [
+              {
+                "01a2b2a4-3e99-73ed-bf01-f5935b5c1b3b": "Ann"
+              },
+              {
+                "01a2b2a4-3e99-73ed-bf01-f5935b5c1b3b": "Ann"
+              }
+            ],
+            "01a2b2a4-3e99-73f0-96c2-c76681249a55": [
+              {
+                "01a2b2a4-3e99-73ed-bf01-f5935b5c1b3b": "Ann"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "expect": {
+          "01a2b2a4-623d-706f-abbe-27a32275c7a7": false,
+          "01a2b2a4-623d-7070-bf55-1743d45138d1": false
+        },
+        "id": "01a2b2a4-623e-7302-aef0-87c225a4d156",
+        "source": "derived",
+        "title": "筆數相同，重複的不是同一封",
+        "values": {
+          "01a2b2a4-623d-706e-82d4-2f65750dbbf6": {
+            "01a2b2a4-3e99-73ef-9e82-04d4fc59bb4e": [
+              {
+                "01a2b2a4-3e99-73ed-bf01-f5935b5c1b3b": "Ann"
+              },
+              {
+                "01a2b2a4-3e99-73ed-bf01-f5935b5c1b3b": "Ann"
+              },
+              {
+                "01a2b2a4-3e99-73ed-bf01-f5935b5c1b3b": "Bo"
+              }
+            ],
+            "01a2b2a4-3e99-73f0-96c2-c76681249a55": [
+              {
+                "01a2b2a4-3e99-73ed-bf01-f5935b5c1b3b": "Ann"
+              },
+              {
+                "01a2b2a4-3e99-73ed-bf01-f5935b5c1b3b": "Bo"
+              },
+              {
+                "01a2b2a4-3e99-73ed-bf01-f5935b5c1b3b": "Bo"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "expect": {
+          "01a2b2a4-623d-706f-abbe-27a32275c7a7": false,
+          "01a2b2a4-623d-7070-bf55-1743d45138d1": false
+        },
+        "id": "01a2b2a4-623e-7303-ad09-d727cbd39123",
+        "source": "derived",
+        "title": "同一個人，一封有備註、一封沒有",
+        "values": {
+          "01a2b2a4-623d-706e-82d4-2f65750dbbf6": {
+            "01a2b2a4-3e99-73ef-9e82-04d4fc59bb4e": [
+              {
+                "01a2b2a4-3e99-73ed-bf01-f5935b5c1b3b": "Ann",
+                "01a2b2a4-3e99-73ee-ae96-c0f800ac811e": "急"
+              }
+            ],
+            "01a2b2a4-3e99-73f0-96c2-c76681249a55": [
+              {
+                "01a2b2a4-3e99-73ed-bf01-f5935b5c1b3b": "Ann"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "expect": {
+          "01a2b2a4-623d-706f-abbe-27a32275c7a7": true,
+          "01a2b2a4-623d-7070-bf55-1743d45138d1": true
+        },
+        "id": "01a2b2a4-623e-7304-b3f8-78476251f9b5",
+        "source": "derived",
+        "title": "兩邊都沒有備註",
+        "values": {
+          "01a2b2a4-623d-706e-82d4-2f65750dbbf6": {
+            "01a2b2a4-3e99-73ef-9e82-04d4fc59bb4e": [
+              {
+                "01a2b2a4-3e99-73ed-bf01-f5935b5c1b3b": "Ann"
+              }
+            ],
+            "01a2b2a4-3e99-73f0-96c2-c76681249a55": [
+              {
+                "01a2b2a4-3e99-73ed-bf01-f5935b5c1b3b": "Ann"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "expect": {
+          "01a2b2a4-623d-706f-abbe-27a32275c7a7": true,
+          "01a2b2a4-623d-7070-bf55-1743d45138d1": true
+        },
+        "id": "01a2b2a4-623e-7305-83e2-9301ffbe3a6b",
+        "source": "derived",
+        "title": "兩份都是空的",
+        "values": {
+          "01a2b2a4-623d-706e-82d4-2f65750dbbf6": {
+            "01a2b2a4-3e99-73ef-9e82-04d4fc59bb4e": [],
+            "01a2b2a4-3e99-73f0-96c2-c76681249a55": []
+          }
+        }
+      },
+      {
+        "expect": {
+          "01a2b2a4-623d-706f-abbe-27a32275c7a7": false,
+          "01a2b2a4-623d-7070-bf55-1743d45138d1": false
+        },
+        "id": "01a2b2a4-623e-7306-9708-005d8d0e2fb2",
+        "source": "derived",
+        "title": "一份是空的",
+        "values": {
+          "01a2b2a4-623d-706e-82d4-2f65750dbbf6": {
+            "01a2b2a4-3e99-73ef-9e82-04d4fc59bb4e": [],
+            "01a2b2a4-3e99-73f0-96c2-c76681249a55": [
+              {
+                "01a2b2a4-3e99-73ed-bf01-f5935b5c1b3b": "Ann"
+              }
+            ]
+          }
+        }
+      }
+    ]
+  },
+  "given": [
+    {
+      "text": [
+        {
+          "text": "兩份沒有宣告順序的信："
+        },
+        {
+          "value": "01a2b2a4-623d-706e-82d4-2f65750dbbf6"
+        }
+      ]
+    }
+  ],
+  "id": "01a2b2a4-206b-72a2-a1ec-3be275330d67",
+  "then": [
+    {
+      "text": [
+        {
+          "text": "相同："
+        },
+        {
+          "value": "01a2b2a4-623d-706f-abbe-27a32275c7a7"
+        }
+      ]
+    },
+    {
+      "text": [
+        {
+          "text": "次數都相同："
+        },
+        {
+          "value": "01a2b2a4-623d-7070-bf55-1743d45138d1"
+        }
+      ]
+    }
+  ],
+  "title": "沒有順序的兩份清單",
+  "when": [
+    {
+      "text": [
+        {
+          "text": "Predicate 用 eq 比兩份"
+        }
+      ]
+    },
+    {
+      "text": [
+        {
+          "text": "另一個 Predicate 數每一筆在兩邊出現的次數"
+        }
+      ]
+    }
+  ]
+}

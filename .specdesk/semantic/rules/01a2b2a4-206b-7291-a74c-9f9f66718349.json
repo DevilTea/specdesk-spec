@@ -1,0 +1,125 @@
+{
+  "decisionTable": {
+    "hitPolicy": "unique",
+    "id": "01a2b2a4-5fd5-7288-8258-e67bcefae8eb",
+    "inputs": [
+      {
+        "id": "01a2b2a4-5fd5-7289-b249-6e78ed3c112d",
+        "source": {
+          "noun": "01a2b2a4-206b-728f-89fe-dd831cb5753f"
+        }
+      },
+      {
+        "id": "01a2b2a4-5fd5-728a-ae4a-6b767cba93bd",
+        "source": {
+          "noun": "01a2b2a4-206b-7290-9b71-c417ff2e0d55"
+        }
+      }
+    ],
+    "key": "rankTieReport",
+    "outputs": [
+      {
+        "id": "01a2b2a4-5fd5-728b-b594-ec4d2cb86d01",
+        "key": "reported",
+        "title": "報未完成",
+        "type": {
+          "type": "boolean"
+        }
+      }
+    ],
+    "rules": [
+      {
+        "id": "01a2b2a4-5fd5-728c-9a90-fbfe35528ad4",
+        "key": "property",
+        "then": {
+          "01a2b2a4-5fd5-728b-b594-ec4d2cb86d01": false
+        },
+        "when": {
+          "01a2b2a4-5fd5-728a-ae4a-6b767cba93bd": "01a2b2a4-3e9d-71c5-a6ca-47a49a71db40"
+        },
+        "why": [
+          {
+            "text": "排名在性質裡常是必要條件，同分沒有關係。"
+          }
+        ]
+      },
+      {
+        "id": "01a2b2a4-5fd5-728d-a1a2-aef95193825f",
+        "key": "tied",
+        "then": {
+          "01a2b2a4-5fd5-728b-b594-ec4d2cb86d01": true
+        },
+        "when": {
+          "01a2b2a4-5fd5-7289-b249-6e78ed3c112d": "01a2b2a4-3e9d-71be-b578-2d8eeb615609",
+          "01a2b2a4-5fd5-728a-ae4a-6b767cba93bd": [
+            "01a2b2a4-3e9d-71c3-a39b-6dbb0c78a4c5",
+            "01a2b2a4-3e9d-71c4-9f52-6028960a9dc6"
+          ]
+        },
+        "why": [
+          {
+            "text": "值相同的幾筆名次也相同。"
+          }
+        ]
+      },
+      {
+        "id": "01a2b2a4-5fd5-728e-b2fa-359f37efab3d",
+        "key": "decided",
+        "then": {
+          "01a2b2a4-5fd5-728b-b594-ec4d2cb86d01": false
+        },
+        "when": {
+          "01a2b2a4-5fd5-7289-b249-6e78ed3c112d": [
+            "01a2b2a4-3e9d-71bf-b3e6-654969efbee3",
+            "01a2b2a4-3e9d-71c0-9efd-2e8107288325",
+            "01a2b2a4-3e9d-71c1-9df4-a6bc9045ff16"
+          ],
+          "01a2b2a4-5fd5-728a-ae4a-6b767cba93bd": [
+            "01a2b2a4-3e9d-71c3-a39b-6dbb0c78a4c5",
+            "01a2b2a4-3e9d-71c4-9f52-6028960a9dc6"
+          ]
+        },
+        "why": [
+          {
+            "text": "每一筆的名次都不同。"
+          }
+        ]
+      },
+      {
+        "id": "01a2b2a4-5fd5-728f-a5df-d5c87c9280d9",
+        "key": "range",
+        "then": {
+          "01a2b2a4-5fd5-728b-b594-ec4d2cb86d01": false
+        },
+        "when": {
+          "01a2b2a4-5fd5-7289-b249-6e78ed3c112d": "01a2b2a4-3e9d-71c2-b61a-5c6c8edafddd",
+          "01a2b2a4-5fd5-728a-ae4a-6b767cba93bd": [
+            "01a2b2a4-3e9d-71c3-a39b-6dbb0c78a4c5",
+            "01a2b2a4-3e9d-71c4-9f52-6028960a9dc6"
+          ]
+        },
+        "why": [
+          {
+            "text": "數的是一段範圍，例如前 7 天內的，不是排名。"
+          }
+        ]
+      }
+    ],
+    "title": "用筆數寫的排名要不要提醒"
+  },
+  "id": "01a2b2a4-206b-7291-a74c-9f9f66718349",
+  "notes": "出處：11 §2「清單公式」的用筆數寫的排名〔推得：D472、D498 (2)〕。這種寫法求得出值，所以照寫法判斷。改用 sum、先相減再和 0 比等寫法認不出來，是現在的限制，RFC 有寫，這裡不當成需求。要留前幾筆時改用 limit。",
+  "parent": "01a2b2a4-206a-71aa-841d-253b06869e9d",
+  "rank": "a6",
+  "statement": [
+    {
+      "text": "用筆數寫的排名（例如「比它新的不到 "
+    },
+    {
+      "plain": "10"
+    },
+    {
+      "text": " 個」）沒有說值相同的幾筆誰在前，可能多留或少留：寫在公式、Predicate 或 effect 裡時是未完成。比的是識別欄位、同一個 where 裡另外比了識別欄位的大小或位置，或數的其實是一段範圍時，不報。性質裡的不看。"
+    }
+  ]
+}

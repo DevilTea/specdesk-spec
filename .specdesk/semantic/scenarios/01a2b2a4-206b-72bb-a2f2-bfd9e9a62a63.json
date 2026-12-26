@@ -1,0 +1,173 @@
+{
+  "demonstrates": [
+    "01a2b2a4-206b-7295-ad43-d3a908a6c25a"
+  ],
+  "examples": {
+    "expects": [
+      {
+        "id": "01a2b2a4-6240-7171-97d3-bcadded9b644",
+        "source": {
+          "formula": "01a2b2a4-5fbe-7493-95b4-7d874ff08d69"
+        }
+      }
+    ],
+    "inputs": [
+      {
+        "id": "01a2b2a4-6240-716f-ae37-3eff004a8774",
+        "source": {
+          "noun": "01a2b2a4-206b-7292-a87c-cab303974696"
+        }
+      },
+      {
+        "id": "01a2b2a4-6240-7170-ae7f-abd34956e63b",
+        "source": {
+          "noun": "01a2b2a4-206b-7293-aa43-707c0eb10f77"
+        }
+      }
+    ],
+    "rows": [
+      {
+        "expect": {
+          "01a2b2a4-6240-7171-97d3-bcadded9b644": [
+            {
+              "01a2b2a4-5fc0-7415-b347-fc1d6d801448": "Ann"
+            },
+            {
+              "01a2b2a4-5fc0-7415-b347-fc1d6d801448": "Bo"
+            },
+            {
+              "01a2b2a4-5fc0-7415-b347-fc1d6d801448": "Bo"
+            },
+            {
+              "01a2b2a4-5fc0-7415-b347-fc1d6d801448": "Cy"
+            }
+          ]
+        },
+        "id": "01a2b2a4-6240-7172-8cb2-73c7cf89988e",
+        "source": "requirement",
+        "title": "兩份都有同一筆，不去掉重複",
+        "values": {
+          "01a2b2a4-6240-716f-ae37-3eff004a8774": [
+            {
+              "01a2b2a4-3e9e-75f4-9991-0df5fa384e92": "Ann"
+            },
+            {
+              "01a2b2a4-3e9e-75f4-9991-0df5fa384e92": "Bo"
+            }
+          ],
+          "01a2b2a4-6240-7170-ae7f-abd34956e63b": [
+            {
+              "01a2b2a4-3e9e-75f5-abe7-134ed42da910": "Bo"
+            },
+            {
+              "01a2b2a4-3e9e-75f5-abe7-134ed42da910": "Cy"
+            }
+          ]
+        }
+      },
+      {
+        "expect": {
+          "01a2b2a4-6240-7171-97d3-bcadded9b644": [
+            {
+              "01a2b2a4-5fc0-7415-b347-fc1d6d801448": "Cy"
+            },
+            {
+              "01a2b2a4-5fc0-7415-b347-fc1d6d801448": "Ann"
+            }
+          ]
+        },
+        "id": "01a2b2a4-6241-7217-92bf-6348049f3530",
+        "source": "requirement",
+        "title": "先接第一份，不重新排",
+        "values": {
+          "01a2b2a4-6240-716f-ae37-3eff004a8774": [
+            {
+              "01a2b2a4-3e9e-75f4-9991-0df5fa384e92": "Cy"
+            }
+          ],
+          "01a2b2a4-6240-7170-ae7f-abd34956e63b": [
+            {
+              "01a2b2a4-3e9e-75f5-abe7-134ed42da910": "Ann"
+            }
+          ]
+        }
+      },
+      {
+        "expect": {
+          "01a2b2a4-6240-7171-97d3-bcadded9b644": [
+            {
+              "01a2b2a4-5fc0-7415-b347-fc1d6d801448": "Ann"
+            }
+          ]
+        },
+        "id": "01a2b2a4-6241-7218-9201-21574aab1e63",
+        "source": "derived",
+        "title": "第一份是空的",
+        "values": {
+          "01a2b2a4-6240-716f-ae37-3eff004a8774": [],
+          "01a2b2a4-6240-7170-ae7f-abd34956e63b": [
+            {
+              "01a2b2a4-3e9e-75f5-abe7-134ed42da910": "Ann"
+            }
+          ]
+        }
+      },
+      {
+        "expect": {
+          "01a2b2a4-6240-7171-97d3-bcadded9b644": []
+        },
+        "id": "01a2b2a4-6241-7219-ace0-1f2eeae680e0",
+        "source": "derived",
+        "title": "兩份都是空的",
+        "values": {
+          "01a2b2a4-6240-716f-ae37-3eff004a8774": [],
+          "01a2b2a4-6240-7170-ae7f-abd34956e63b": []
+        }
+      }
+    ]
+  },
+  "given": [
+    {
+      "text": [
+        {
+          "text": "第一份是 "
+        },
+        {
+          "value": "01a2b2a4-6240-716f-ae37-3eff004a8774"
+        },
+        {
+          "text": "，第二份是 "
+        },
+        {
+          "value": "01a2b2a4-6240-7170-ae7f-abd34956e63b"
+        },
+        {
+          "text": "，兩份都有宣告順序"
+        }
+      ]
+    }
+  ],
+  "id": "01a2b2a4-206b-72bb-a2f2-bfd9e9a62a63",
+  "then": [
+    {
+      "text": [
+        {
+          "text": "算出 "
+        },
+        {
+          "value": "01a2b2a4-6240-7171-97d3-bcadded9b644"
+        }
+      ]
+    }
+  ],
+  "title": "接起兩份清單",
+  "when": [
+    {
+      "text": [
+        {
+          "text": "清單公式用 concat 接起來，型別宣告 ordered"
+        }
+      ]
+    }
+  ]
+}

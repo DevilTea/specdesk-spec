@@ -1,0 +1,45 @@
+{
+  "definition": [
+    {
+      "text": "巢狀的逐筆運算裡讀一個欄位時，寫了什麼。可能不合規則。"
+    }
+  ],
+  "id": "01a2b2a4-206a-71ae-aa6b-3bb28e6f5200",
+  "key": "fieldReading",
+  "notes": "出處：11 §2「代號和巢狀」〔推得：D487 (2)〕。讀得到幾筆由例子直接給，規格沒有從運算式計算。",
+  "title": "每一筆裡讀一個欄位",
+  "type": {
+    "fields": [
+      {
+        "id": "01a2b2a4-3e95-7308-8074-edc96e3cbee1",
+        "key": "itemsInReach",
+        "title": "這裡讀得到幾筆，包括外面的",
+        "type": {
+          "min": "1",
+          "type": "integer"
+        }
+      },
+      {
+        "id": "01a2b2a4-3e95-7309-9eaa-9e70a79bcf4d",
+        "key": "names",
+        "title": "這些筆取的代號；沒有寫 as 的不在裡面",
+        "type": {
+          "of": {
+            "type": "text"
+          },
+          "type": "set"
+        }
+      },
+      {
+        "id": "01a2b2a4-3e95-730a-95c2-2e819fb9f7a0",
+        "key": "of",
+        "title": "欄位的 of；沒有寫就沒有值",
+        "type": {
+          "optional": true,
+          "type": "text"
+        }
+      }
+    ],
+    "type": "record"
+  }
+}

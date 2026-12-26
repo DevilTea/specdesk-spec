@@ -1,0 +1,41 @@
+{
+  "definition": [
+    {
+      "text": "逐筆讀一份清單時，數同一份清單裡某個值比這一筆大或小的有幾筆，那個比較的寫法。"
+    }
+  ],
+  "id": "01a2b2a4-206b-728f-89fe-dd831cb5753f",
+  "key": "rankForm",
+  "notes": "出處：11 §2「清單公式」的用筆數寫的排名〔推得：D498 (2)〕。",
+  "title": "用筆數寫的排名怎麼寫",
+  "type": {
+    "type": "enum",
+    "values": [
+      {
+        "id": "01a2b2a4-3e9d-71be-b578-2d8eeb615609",
+        "title": "比的是一般的欄位",
+        "value": "plainField"
+      },
+      {
+        "id": "01a2b2a4-3e9d-71bf-b3e6-654969efbee3",
+        "title": "比的是識別欄位",
+        "value": "identityField"
+      },
+      {
+        "id": "01a2b2a4-3e9d-71c0-9efd-2e8107288325",
+        "title": "比一般的欄位，同一個 where 裡另外比識別欄位的大小",
+        "value": "identityBreaksTie"
+      },
+      {
+        "id": "01a2b2a4-3e9d-71c1-9df4-a6bc9045ff16",
+        "title": "比一般的欄位，同一個 where 裡另外比位置",
+        "value": "positionBreaksTie"
+      },
+      {
+        "id": "01a2b2a4-3e9d-71c2-b61a-5c6c8edafddd",
+        "title": "那個值的另一個方向也有界限，界限是別的一筆算出來的別的值",
+        "value": "range"
+      }
+    ]
+  }
+}

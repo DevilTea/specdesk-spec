@@ -1,0 +1,42 @@
+{
+  "definition": [
+    {
+      "text": "取第一筆時，清單裡符合 where 的每一筆算出來的情形。"
+    }
+  ],
+  "id": "01a2b2a4-206a-71ce-8de7-33f85fc5a9a5",
+  "key": "sampleCandidates",
+  "notes": "出處：11 §2「沒給的值」的逐筆的運算和「取第一筆」的排序〔推得：D498 (1)、(2)〕。by 求不出值的那一筆本來就沒有名次，這裡的 rank 只是用來認出是哪一筆。",
+  "title": "每一筆排第幾、求不求得出",
+  "type": {
+    "fields": [
+      {
+        "id": "01a2b2a4-3e9b-7107-882b-0bb99aaa338f",
+        "key": "rank",
+        "title": "照 orderBy 排在第幾",
+        "type": {
+          "min": "1",
+          "type": "integer"
+        }
+      },
+      {
+        "id": "01a2b2a4-3e9b-7108-976d-321c449c7e0b",
+        "key": "keyHasAnswer",
+        "title": "它的 by 求得出值",
+        "type": {
+          "type": "boolean"
+        }
+      },
+      {
+        "id": "01a2b2a4-3e9b-7109-acd3-98fdebb825a5",
+        "key": "answer",
+        "title": "它的 of 算出的結果",
+        "type": {
+          "noun": "01a2b271-7cba-773e-9de7-2199a581a7c4"
+        }
+      }
+    ],
+    "identity": "01a2b2a4-3e9b-7107-882b-0bb99aaa338f",
+    "type": "list"
+  }
+}

@@ -1,0 +1,146 @@
+{
+  "demonstrates": [
+    "01a2b2a4-206a-71b1-9d49-e6f1209e4c5e"
+  ],
+  "examples": {
+    "expects": [
+      {
+        "id": "01a2b2a4-623d-7047-8199-ac19380e6988",
+        "source": {
+          "predicate": "01a2b2a4-5fbe-747d-bf1f-32168e7e4fc9"
+        }
+      }
+    ],
+    "inputs": [
+      {
+        "id": "01a2b2a4-623d-7046-8221-554ba829a5ff",
+        "source": {
+          "noun": "01a2b2a4-206a-71b0-856b-f7993009aac5"
+        }
+      }
+    ],
+    "rows": [
+      {
+        "expect": {
+          "01a2b2a4-623d-7047-8199-ac19380e6988": true
+        },
+        "id": "01a2b2a4-623d-7048-b4d2-1b2a3b6fa615",
+        "source": "requirement",
+        "title": "最外面的運算取 view",
+        "values": {
+          "01a2b2a4-623d-7046-8221-554ba829a5ff": {
+            "01a2b2a4-3e96-71ab-bf79-52b130238947": "view",
+            "01a2b2a4-3e96-71ac-b9dd-5ffd42b4eb56": []
+          }
+        }
+      },
+      {
+        "expect": {
+          "01a2b2a4-623d-7047-8199-ac19380e6988": true
+        },
+        "id": "01a2b2a4-623d-7049-9926-08e810d1d05a",
+        "source": "requirement",
+        "title": "裡面的運算取另一個名稱",
+        "values": {
+          "01a2b2a4-623d-7046-8221-554ba829a5ff": {
+            "01a2b2a4-3e96-71ab-bf79-52b130238947": "widget",
+            "01a2b2a4-3e96-71ac-b9dd-5ffd42b4eb56": [
+              "view"
+            ]
+          }
+        }
+      },
+      {
+        "expect": {
+          "01a2b2a4-623d-7047-8199-ac19380e6988": false
+        },
+        "id": "01a2b2a4-623d-704a-8e96-1e4f19b155aa",
+        "source": "requirement",
+        "title": "和外面的相同",
+        "values": {
+          "01a2b2a4-623d-7046-8221-554ba829a5ff": {
+            "01a2b2a4-3e96-71ab-bf79-52b130238947": "view",
+            "01a2b2a4-3e96-71ac-b9dd-5ffd42b4eb56": [
+              "view"
+            ]
+          }
+        }
+      },
+      {
+        "expect": {
+          "01a2b2a4-623d-7047-8199-ac19380e6988": false
+        },
+        "id": "01a2b2a4-623d-704b-91ee-ad273bb4cc2c",
+        "source": "derived",
+        "title": "和外面第二層的相同",
+        "values": {
+          "01a2b2a4-623d-7046-8221-554ba829a5ff": {
+            "01a2b2a4-3e96-71ab-bf79-52b130238947": "view",
+            "01a2b2a4-3e96-71ac-b9dd-5ffd42b4eb56": [
+              "app",
+              "view"
+            ]
+          }
+        }
+      },
+      {
+        "expect": {
+          "01a2b2a4-623d-7047-8199-ac19380e6988": false
+        },
+        "id": "01a2b2a4-623d-704c-9f34-b362b9997395",
+        "source": "requirement",
+        "title": "大寫開頭",
+        "values": {
+          "01a2b2a4-623d-7046-8221-554ba829a5ff": {
+            "01a2b2a4-3e96-71ab-bf79-52b130238947": "View",
+            "01a2b2a4-3e96-71ac-b9dd-5ffd42b4eb56": []
+          }
+        }
+      },
+      {
+        "expect": {
+          "01a2b2a4-623d-7047-8199-ac19380e6988": false
+        },
+        "id": "01a2b2a4-623d-704d-866f-ea74dabf9660",
+        "source": "derived",
+        "title": "有底線",
+        "values": {
+          "01a2b2a4-623d-7046-8221-554ba829a5ff": {
+            "01a2b2a4-3e96-71ab-bf79-52b130238947": "my_view",
+            "01a2b2a4-3e96-71ac-b9dd-5ffd42b4eb56": []
+          }
+        }
+      }
+    ]
+  },
+  "given": [],
+  "id": "01a2b2a4-206b-7299-ad51-4d3bed83d717",
+  "then": [
+    {
+      "text": [
+        {
+          "text": "代號可以用："
+        },
+        {
+          "value": "01a2b2a4-623d-7047-8199-ac19380e6988"
+        },
+        {
+          "text": "；不能用時寫入拒絕"
+        }
+      ]
+    }
+  ],
+  "title": "代號怎麼取",
+  "when": [
+    {
+      "text": [
+        {
+          "text": "逐筆的運算用 as 取代號，新的和外面的是 "
+        },
+        {
+          "value": "01a2b2a4-623d-7046-8221-554ba829a5ff"
+        }
+      ]
+    }
+  ]
+}

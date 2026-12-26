@@ -1,0 +1,90 @@
+{
+  "expression": {
+    "formulas": {
+      "01a2b2a4-5fbe-7493-95b4-7d874ff08d69": {
+        "expression": {
+          "args": [
+            {
+              "as": "p",
+              "list": "01a2b2a4-206b-7292-a87c-cab303974696",
+              "of": {
+                "record": {
+                  "01a2b2a4-5fc0-7415-b347-fc1d6d801448": {
+                    "field": "01a2b2a4-3e9e-75f4-9991-0df5fa384e92",
+                    "of": "p"
+                  }
+                }
+              },
+              "op": "collect"
+            },
+            {
+              "as": "p",
+              "list": "01a2b2a4-206b-7293-aa43-707c0eb10f77",
+              "of": {
+                "record": {
+                  "01a2b2a4-5fc0-7415-b347-fc1d6d801448": {
+                    "field": "01a2b2a4-3e9e-75f5-abe7-134ed42da910",
+                    "of": "p"
+                  }
+                }
+              },
+              "op": "collect"
+            }
+          ],
+          "op": "concat"
+        },
+        "key": "joinedParts",
+        "title": "接起來的兩份",
+        "type": {
+          "fields": [
+            {
+              "id": "01a2b2a4-5fc0-7415-b347-fc1d6d801448",
+              "key": "name",
+              "title": "名稱",
+              "type": {
+                "type": "text"
+              }
+            }
+          ],
+          "ordered": true,
+          "type": "list"
+        }
+      }
+    },
+    "predicates": {
+      "01a2b2a4-5fbe-7494-a1bc-0f21231866eb": {
+        "key": "joinedPartsHaveAnswer",
+        "predicate": {
+          "as": "p",
+          "holds": {
+            "args": [
+              {
+                "field": "01a2b2a4-3e9e-75f6-8591-d206253bc1c2",
+                "of": "p"
+              },
+              {
+                "literal": {
+                  "type": "boolean",
+                  "value": true
+                }
+              }
+            ],
+            "op": "eq"
+          },
+          "list": "01a2b2a4-206b-7294-bd0e-1ecec12f9d10",
+          "op": "forall"
+        },
+        "title": "每一份都求得出值"
+      }
+    }
+  },
+  "id": "01a2b2a4-206b-7295-ad43-d3a908a6c25a",
+  "notes": "出處：11 §2「接起幾份清單」〔推得：D497 (1)〕。每一份的 where、orderBy、limit、of、並列和排名的提醒，都和單獨一個 collect 相同；整份照抄也寫成 collect。有一份沒有順序是型別錯誤，見決策表 orderBasis（Feature「取第一筆和排序」）。「寫入之後的定義」（沒有碰到的加上這一批寫的）已經寫成公式 storedNodesAfterWrite（Rule 01a2b23a-272d-739a-a778-1db23a56cef4）。",
+  "parent": "01a2b2a4-206a-71aa-841d-253b06869e9d",
+  "rank": "a7",
+  "statement": [
+    {
+      "text": "concat 把每一份的結果依序接起來，不去掉重複：同樣的一筆在兩份裡就是兩筆。公式宣告 ordered 時，先照 args 的順序，再照每一份自己的順序，所以每一份都要有順序；並列只在同一份裡面比。任何一份求不出值，整個公式就求不出值。"
+    }
+  ]
+}

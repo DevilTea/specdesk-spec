@@ -1,0 +1,61 @@
+{
+  "definition": [
+    {
+      "text": "型別是清單的公式，運算式或型別寫成什麼樣子，或 collect、concat 寫在哪裡。"
+    }
+  ],
+  "id": "01a2b2a4-206a-71d6-9838-f8a486871d35",
+  "key": "listFormulaForm",
+  "notes": "出處：11 §2「清單公式」〔推得：D472、D498 (2)〕、「接起幾份清單」〔推得：D472、D497 (1)〕。",
+  "title": "清單公式的寫法",
+  "type": {
+    "type": "enum",
+    "values": [
+      {
+        "id": "01a2b2a4-3e9c-74a3-83b2-e75aa44fa17d",
+        "title": "一個沒有 first 的 collect",
+        "value": "oneCollect"
+      },
+      {
+        "id": "01a2b2a4-3e9c-74a4-b3a4-6e1577875772",
+        "title": "concat 接起幾個沒有 first 的 collect",
+        "value": "concatOfCollects"
+      },
+      {
+        "id": "01a2b2a4-3e9c-74a5-90f0-7a16ea04292f",
+        "title": "collect 和 concat 以外的運算式",
+        "value": "otherExpression"
+      },
+      {
+        "id": "01a2b2a4-3e9c-74a6-be4b-5371d7fe3e4a",
+        "title": "型別寫成 { noun: 清單名詞, optional: true }",
+        "value": "optionalNoun"
+      },
+      {
+        "id": "01a2b2a4-3e9c-74a7-8d76-4b28f0c8e0bf",
+        "title": "其中一份的欄位放不進公式的型別",
+        "value": "partFieldMismatch"
+      },
+      {
+        "id": "01a2b2a4-3e9c-74a8-a50e-af63770dd5a0",
+        "title": "沒有 first 的 collect 直接寫在別的運算裡",
+        "value": "collectInside"
+      },
+      {
+        "id": "01a2b2a4-3e9c-74a9-ae09-435c87aaae74",
+        "title": "concat 寫在別的運算裡",
+        "value": "concatInside"
+      },
+      {
+        "id": "01a2b2a4-3e9c-74aa-bc3d-0e901bf727ce",
+        "title": "concat 一份都沒有",
+        "value": "emptyConcat"
+      },
+      {
+        "id": "01a2b2a4-3e9c-74ab-a1f9-279bca17c614",
+        "title": "concat 的一份不是沒有 first 的 collect",
+        "value": "partNotCollect"
+      }
+    ]
+  }
+}

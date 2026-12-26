@@ -1,0 +1,95 @@
+{
+  "expression": {
+    "predicates": {
+      "01a2b2a4-5fbe-747c-9a86-9cdd9ad3bb12": {
+        "key": "fieldNamesItsItem",
+        "predicate": {
+          "args": [
+            {
+              "args": [
+                {
+                  "args": [
+                    {
+                      "args": [
+                        {
+                          "follow": [
+                            "01a2b2a4-3e95-730a-95c2-2e819fb9f7a0"
+                          ],
+                          "noun": "01a2b2a4-206a-71ae-aa6b-3bb28e6f5200"
+                        }
+                      ],
+                      "op": "isPresent"
+                    }
+                  ],
+                  "op": "not"
+                },
+                {
+                  "args": [
+                    {
+                      "follow": [
+                        "01a2b2a4-3e95-7308-8074-edc96e3cbee1"
+                      ],
+                      "noun": "01a2b2a4-206a-71ae-aa6b-3bb28e6f5200"
+                    },
+                    {
+                      "literal": {
+                        "type": "integer",
+                        "value": "1"
+                      }
+                    }
+                  ],
+                  "op": "eq"
+                }
+              ],
+              "op": "all"
+            },
+            {
+              "args": [
+                {
+                  "args": [
+                    {
+                      "follow": [
+                        "01a2b2a4-3e95-730a-95c2-2e819fb9f7a0"
+                      ],
+                      "noun": "01a2b2a4-206a-71ae-aa6b-3bb28e6f5200"
+                    }
+                  ],
+                  "op": "isPresent"
+                },
+                {
+                  "args": [
+                    {
+                      "follow": [
+                        "01a2b2a4-3e95-7309-9eaa-9e70a79bcf4d"
+                      ],
+                      "noun": "01a2b2a4-206a-71ae-aa6b-3bb28e6f5200"
+                    },
+                    {
+                      "follow": [
+                        "01a2b2a4-3e95-730a-95c2-2e819fb9f7a0"
+                      ],
+                      "noun": "01a2b2a4-206a-71ae-aa6b-3bb28e6f5200"
+                    }
+                  ],
+                  "op": "contains"
+                }
+              ],
+              "op": "all"
+            }
+          ],
+          "op": "any"
+        },
+        "title": "看得出讀的是哪一筆"
+      }
+    }
+  },
+  "id": "01a2b2a4-206a-71af-b407-acf94f5e28d8",
+  "notes": "出處：11 §2「代號和巢狀」〔推得：D472、D487 (2)〕。型別錯誤怎麼報見 Rule 01a28416-f7d7-70dc-9b7d-7cfdd9fbf05a，寫入拒絕見 Rule 01a28416-f7d7-70db-ad9f-386a85479ce6。",
+  "parent": "01a2b2a4-206a-71a7-bc0c-1b216eca8ea6",
+  "rank": "a1",
+  "statement": [
+    {
+      "text": "只讀得到一筆時，as 和 of 都可以不寫。讀得到不只一筆時，每個欄位都要用 of 說是哪一筆。沒有說，或寫了不存在的代號時，寫入拒絕。"
+    }
+  ]
+}

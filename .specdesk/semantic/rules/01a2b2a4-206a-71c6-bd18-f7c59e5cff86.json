@@ -1,0 +1,107 @@
+{
+  "decisionTable": {
+    "hitPolicy": "unique",
+    "id": "01a2b2a4-5fd4-7770-a683-1a617665d44d",
+    "inputs": [
+      {
+        "id": "01a2b2a4-5fd4-7771-9a23-a17dea60d965",
+        "source": {
+          "noun": "01a2b2a4-206a-71b8-9ecc-2e611a7f1f69"
+        }
+      },
+      {
+        "id": "01a2b2a4-5fd4-7772-a1b2-c470c7bbd996",
+        "source": {
+          "noun": "01a2b2a4-206a-71c5-bb40-fb90f7cce4ac"
+        }
+      }
+    ],
+    "key": "listRowMatch",
+    "outputs": [
+      {
+        "id": "01a2b2a4-5fd4-7773-88ab-d7f8ab8c19f3",
+        "key": "result",
+        "title": "結果",
+        "type": {
+          "type": "enum",
+          "values": [
+            {
+              "id": "01a2b2a4-5fd4-7774-b030-30451f725155",
+              "title": "一致",
+              "value": "matches"
+            },
+            {
+              "id": "01a2b2a4-5fd4-7775-b3f4-d4cf7fa6d5d5",
+              "title": "一致，另外列一筆資訊",
+              "value": "matchesWithInformation"
+            },
+            {
+              "id": "01a2b2a4-5fd4-7776-ae80-5262942aac4b",
+              "title": "不一致",
+              "value": "mismatch"
+            }
+          ]
+        }
+      }
+    ],
+    "rules": [
+      {
+        "id": "01a2b2a4-5fd4-7777-a13d-807a0d2e2b13",
+        "key": "same",
+        "then": {
+          "01a2b2a4-5fd4-7773-88ab-d7f8ab8c19f3": "01a2b2a4-5fd4-7774-b030-30451f725155"
+        },
+        "when": {
+          "01a2b2a4-5fd4-7772-a1b2-c470c7bbd996": "01a2b2a4-3e9a-7798-a9ae-769575bf0c61"
+        }
+      },
+      {
+        "id": "01a2b2a4-5fd4-7778-b5e4-db041e823023",
+        "key": "unorderedMoved",
+        "then": {
+          "01a2b2a4-5fd4-7773-88ab-d7f8ab8c19f3": "01a2b2a4-5fd4-7775-b3f4-d4cf7fa6d5d5"
+        },
+        "when": {
+          "01a2b2a4-5fd4-7771-9a23-a17dea60d965": false,
+          "01a2b2a4-5fd4-7772-a1b2-c470c7bbd996": "01a2b2a4-3e9a-7799-931d-096c632fea0b"
+        }
+      },
+      {
+        "id": "01a2b2a4-5fd4-7779-bdef-61fc0c549eca",
+        "key": "orderedMoved",
+        "then": {
+          "01a2b2a4-5fd4-7773-88ab-d7f8ab8c19f3": "01a2b2a4-5fd4-7776-ae80-5262942aac4b"
+        },
+        "when": {
+          "01a2b2a4-5fd4-7771-9a23-a17dea60d965": true,
+          "01a2b2a4-5fd4-7772-a1b2-c470c7bbd996": "01a2b2a4-3e9a-7799-931d-096c632fea0b"
+        },
+        "why": [
+          {
+            "text": "宣告了順序，順序就是內容。"
+          }
+        ]
+      },
+      {
+        "id": "01a2b2a4-5fd4-777a-94bb-3667135dc46e",
+        "key": "different",
+        "then": {
+          "01a2b2a4-5fd4-7773-88ab-d7f8ab8c19f3": "01a2b2a4-5fd4-7776-ae80-5262942aac4b"
+        },
+        "when": {
+          "01a2b2a4-5fd4-7772-a1b2-c470c7bbd996": "01a2b2a4-3e9a-779a-97a4-2b717030d930"
+        }
+      }
+    ],
+    "title": "例子列的清單一不一致"
+  },
+  "id": "01a2b2a4-206a-71c6-bd18-f7c59e5cff86",
+  "notes": "出處：11 §2「順序和相同」的例子列只差順序〔推得：D498 (2)〕。清單公式的預期值，順序照公式宣告的 ordered 比〔推得：D498 (2)〕。不一致是已知矛盾，見 Rule 01a28465-18fb-7164-b1b8-15cee8d3b83a。",
+  "parent": "01a2b2a4-206a-71a8-ab21-19e0b04d9d91",
+  "rank": "a5",
+  "statement": [
+    {
+      "text": "例子列預期的清單和算出來的只差順序時：清單沒有宣告順序就是一致，另外列一筆資訊，提醒可能漏了宣告；有宣告順序就是不一致。操作之後的 list 名詞的值也照這樣比。"
+    }
+  ]
+}

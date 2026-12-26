@@ -1,0 +1,186 @@
+{
+  "decisionTable": {
+    "hitPolicy": "unique",
+    "id": "01a2b2a4-5fd5-7281-bf26-dd906efc3d29",
+    "inputs": [
+      {
+        "id": "01a2b2a4-5fd5-7282-b194-00a5a5f15ea1",
+        "source": {
+          "noun": "01a2b2a4-206a-71b8-9ecc-2e611a7f1f69"
+        }
+      },
+      {
+        "id": "01a2b2a4-5fd5-7283-9c99-1ff5c2ccfdcf",
+        "source": {
+          "noun": "01a2b2a4-206b-728a-95eb-d74f35cf4e49"
+        }
+      }
+    ],
+    "key": "tieMatters",
+    "outputs": [
+      {
+        "id": "01a2b2a4-5fd5-7284-9a5c-9b2d52f9e32b",
+        "key": "matters",
+        "title": "會影響結果",
+        "type": {
+          "type": "boolean"
+        }
+      }
+    ],
+    "rules": [
+      {
+        "id": "01a2b2a4-5fd5-7285-b112-56987b38420a",
+        "key": "sourceOrdered",
+        "then": {
+          "01a2b2a4-5fd5-7284-9a5c-9b2d52f9e32b": false
+        },
+        "when": {
+          "01a2b2a4-5fd5-7282-b194-00a5a5f15ea1": true
+        },
+        "why": [
+          {
+            "text": "照原本的順序就分得出來。"
+          }
+        ]
+      },
+      {
+        "id": "01a2b2a4-5fd5-7286-acd0-f367e363f2c2",
+        "key": "decides",
+        "then": {
+          "01a2b2a4-5fd5-7284-9a5c-9b2d52f9e32b": true
+        },
+        "when": {
+          "01a2b2a4-5fd5-7282-b194-00a5a5f15ea1": false,
+          "01a2b2a4-5fd5-7283-9c99-1ff5c2ccfdcf": [
+            "01a2b2a4-3e9d-71b3-9e2d-142d70b2e3dc",
+            "01a2b2a4-3e9d-71b4-bc69-9260fd07bf55",
+            "01a2b2a4-3e9d-71b5-b583-23d45afda299"
+          ]
+        }
+      },
+      {
+        "id": "01a2b2a4-5fd5-7287-962d-5866957c6724",
+        "key": "kept",
+        "then": {
+          "01a2b2a4-5fd5-7284-9a5c-9b2d52f9e32b": false
+        },
+        "when": {
+          "01a2b2a4-5fd5-7282-b194-00a5a5f15ea1": false,
+          "01a2b2a4-5fd5-7283-9c99-1ff5c2ccfdcf": "01a2b2a4-3e9d-71b6-9301-53ac87ca259f"
+        },
+        "why": [
+          {
+            "text": "都留下來，結果又沒有順序，誰在前面都一樣。"
+          }
+        ]
+      }
+    ],
+    "title": "分不出先後要不要緊"
+  },
+  "expression": {
+    "formulas": {
+      "01a2b2a4-5fbe-7490-9f89-79843382d03b": {
+        "expression": {
+          "as": "s",
+          "limit": {
+            "literal": {
+              "type": "integer",
+              "value": "3"
+            }
+          },
+          "list": "01a2b2a4-206a-71db-b8f5-47911bbde160",
+          "of": {
+            "record": {
+              "01a2b2a4-5fbf-766a-8662-7700b7365771": {
+                "field": "01a2b2a4-3e9d-71b2-b66a-8c88fa80e739",
+                "of": "s"
+              }
+            }
+          },
+          "op": "collect",
+          "orderBy": [
+            {
+              "by": {
+                "field": "01a2b2a4-3e9d-71b2-b66a-8c88fa80e739",
+                "of": "s"
+              },
+              "direction": "desc"
+            }
+          ]
+        },
+        "key": "topScores",
+        "title": "最高的三個分數",
+        "type": {
+          "fields": [
+            {
+              "id": "01a2b2a4-5fbf-766a-8662-7700b7365771",
+              "key": "score",
+              "title": "分數",
+              "type": {
+                "type": "integer"
+              }
+            }
+          ],
+          "type": "list"
+        }
+      }
+    },
+    "predicates": {
+      "01a2b2a4-5fbe-7491-8e10-309bbcd53324": {
+        "key": "tieIsHarmless",
+        "predicate": {
+          "args": [
+            {
+              "args": [
+                {
+                  "output": "01a2b2a4-5fd5-7284-9a5c-9b2d52f9e32b"
+                },
+                {
+                  "literal": {
+                    "type": "boolean",
+                    "value": false
+                  }
+                }
+              ],
+              "op": "eq"
+            },
+            {
+              "as": "a",
+              "holds": {
+                "as": "b",
+                "holds": {
+                  "args": [
+                    {
+                      "field": "01a2b2a4-3e9d-71b7-a445-221ea56391ed",
+                      "of": "a"
+                    },
+                    {
+                      "field": "01a2b2a4-3e9d-71b7-a445-221ea56391ed",
+                      "of": "b"
+                    }
+                  ],
+                  "op": "eq"
+                },
+                "list": "01a2b2a4-206b-728b-942c-ffd91ea4424e",
+                "op": "forall"
+              },
+              "list": "01a2b2a4-206b-728b-942c-ffd91ea4424e",
+              "op": "forall"
+            }
+          ],
+          "op": "any"
+        },
+        "title": "求得出值"
+      }
+    }
+  },
+  "id": "01a2b2a4-206b-728c-8b2a-ca448d6e9a07",
+  "notes": "出處：11 §2「清單公式」的並列〔共識：D511、D512〕〔推得：D498 (2)〕。最高三個分數、結果只列分數，是 D512 的例子。",
+  "parent": "01a2b2a4-206a-71aa-841d-253b06869e9d",
+  "rank": "a4",
+  "statement": [
+    {
+      "text": "limit 切在分不出先後的幾筆中間，而且它們的結果不同時，求不出值，和取第一筆時並列一樣提醒；結果都相同時照樣求得出值。公式宣告了 ordered 時，留下的任何兩筆分不出先後、結果又不同，也求不出值。來源的清單有宣告順序時照原本的順序，不會並列。"
+    }
+  ]
+}

@@ -1,0 +1,80 @@
+{
+  "expression": {
+    "formulas": {
+      "01a2b2a4-5fbe-7488-a8e8-2d7d47b5d200": {
+        "expression": {
+          "as": "h",
+          "first": true,
+          "list": "01a2b2a4-206a-71c7-a37d-18a7baf965a7",
+          "of": {
+            "field": "01a2b2a4-3e9a-779b-bfa5-d0c510e4d5d1",
+            "of": "h"
+          },
+          "op": "collect",
+          "orderBy": [
+            {
+              "by": {
+                "field": "01a2b2a4-3e9a-779d-8144-e44128e74fbf",
+                "of": "h"
+              },
+              "direction": "desc"
+            },
+            {
+              "by": {
+                "args": [
+                  {
+                    "field": "01a2b2a4-3e9a-779e-84ca-a4051e396d02",
+                    "of": "h"
+                  },
+                  {
+                    "literal": {
+                      "type": "instant",
+                      "value": "1970-01-01T00:00:00Z"
+                    }
+                  }
+                ],
+                "op": "coalesce"
+              }
+            },
+            {
+              "by": {
+                "field": "01a2b2a4-3e9a-779b-bfa5-d0c510e4d5d1",
+                "of": "h"
+              }
+            }
+          ],
+          "where": {
+            "args": [
+              {
+                "field": "01a2b2a4-3e9a-779c-bb74-46f29e5d8be3",
+                "of": "h"
+              },
+              {
+                "literal": {
+                  "type": "boolean",
+                  "value": true
+                }
+              }
+            ],
+            "op": "eq"
+          }
+        },
+        "key": "chosenHost",
+        "title": "分派的主持人，沒有人有空就沒有值",
+        "type": {
+          "optional": true,
+          "type": "text"
+        }
+      }
+    }
+  },
+  "id": "01a2b2a4-206a-71c8-8ddd-5e80a82c246c",
+  "notes": "出處：11 §2「取第一筆」〔推得：D498 (2)〕。例子是「有空的主持人裡，優先度最高的先，相同時選最久沒被預約的」；從來沒被預約過的算最早，最後照名稱排，是這個例子為了分得出先後而寫的，不是平台的規則。",
+  "parent": "01a2b2a4-206a-71a9-909e-f37992c5ccba",
+  "rank": "a0",
+  "statement": [
+    {
+      "text": "collect 寫了 first: true 時，從一份清單挑出符合 where 的，照 orderBy 排好，取第一筆。結果是那一筆的 of，可以是一個值或一筆 record；沒有寫 of 就是整筆。"
+    }
+  ]
+}

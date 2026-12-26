@@ -1,0 +1,75 @@
+{
+  "decisionTable": {
+    "hitPolicy": "unique",
+    "id": "01a2b2a4-5fd4-777b-97d1-64db7ff5e1cb",
+    "inputs": [
+      {
+        "id": "01a2b2a4-5fd4-777c-ac31-0bf1fc720377",
+        "source": {
+          "noun": "01a2b21d-76e9-72f0-8d16-8518210ebd02"
+        }
+      }
+    ],
+    "key": "sortKeyUse",
+    "outputs": [
+      {
+        "id": "01a2b2a4-5fd4-777d-87d0-7da8874abfbe",
+        "key": "allowed",
+        "title": "可以",
+        "type": {
+          "type": "boolean"
+        }
+      }
+    ],
+    "rules": [
+      {
+        "id": "01a2b2a4-5fd4-777e-acf1-4fa1de3430bb",
+        "key": "ordered",
+        "then": {
+          "01a2b2a4-5fd4-777d-87d0-7da8874abfbe": true
+        },
+        "when": {
+          "01a2b2a4-5fd4-777c-ac31-0bf1fc720377": [
+            "01a2b21d-7709-72c3-a8ea-0c67a4ef2d2b",
+            "01a2b21d-7709-72c4-8f65-259af0e8db86",
+            "01a2b21d-7709-72c5-b365-6bd17562b49c",
+            "01a2b21d-7709-72c7-a23b-b7ac69dc9ac6",
+            "01a2b21d-7709-72c8-8fc8-30f14217c141",
+            "01a2b21d-7709-72c9-bb18-3beba6f937d8"
+          ]
+        }
+      },
+      {
+        "id": "01a2b2a4-5fd4-777f-b402-85207e07ddda",
+        "key": "unordered",
+        "then": {
+          "01a2b2a4-5fd4-777d-87d0-7da8874abfbe": false
+        },
+        "when": {
+          "01a2b2a4-5fd4-777c-ac31-0bf1fc720377": [
+            "01a2b21d-7709-72c2-b17a-bc1642e20df8",
+            "01a2b21d-7709-72c6-bcc6-c05030303e0f",
+            "01a2b21d-7709-72ca-9768-d26a0e914382",
+            "01a2b21d-7709-72cb-be91-77754b6f0dda",
+            "01a2b21d-7709-72cc-9724-5ffd9117a235"
+          ]
+        },
+        "why": [
+          {
+            "text": "沒有先後。"
+          }
+        ]
+      }
+    ],
+    "title": "哪些型別可以拿來排序"
+  },
+  "id": "01a2b2a4-206a-71c9-8390-c25bcef48d3f",
+  "notes": "出處：11 §2「取第一筆」的排序〔推得：D498 (2)〕。文字照碼位的先後，見 Rule 01a2b271-7cba-7732-b483-5fb10e4aa37c。用不能排的型別是哪一級，RFC 沒有寫，見留言串。各層的先後和 direction 用公式 chosenHost 的例子檢查。",
+  "parent": "01a2b2a4-206a-71a9-909e-f37992c5ccba",
+  "rank": "a1",
+  "statement": [
+    {
+      "text": "orderBy 有一層以上，前一層相同才看後一層。沒有寫 direction 或寫 asc 是小的在前，desc 是大的在前。每一層的 by 可以是數值、時間或文字；符合 where 的每一筆都要求得出 by，可以沒有值的先用 coalesce 說排在哪裡。"
+    }
+  ]
+}

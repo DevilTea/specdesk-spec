@@ -1,0 +1,131 @@
+{
+  "demonstrates": [
+    "01a2b2a4-206a-71b7-a60d-ea5ca97f7ef5"
+  ],
+  "examples": {
+    "expects": [
+      {
+        "id": "01a2b2a4-623d-705b-8e4a-f2bdf30f4156",
+        "source": {
+          "predicate": "01a2b2a4-5fbe-747f-bc36-0f10969caa29"
+        }
+      }
+    ],
+    "inputs": [
+      {
+        "id": "01a2b2a4-623d-705a-8d70-7fdb50163251",
+        "source": {
+          "noun": "01a2b2a4-206a-71b6-a247-7fa0aef9d78d"
+        }
+      }
+    ],
+    "rows": [
+      {
+        "expect": {
+          "01a2b2a4-623d-705b-8e4a-f2bdf30f4156": true
+        },
+        "id": "01a2b2a4-623d-705c-a221-e5e977003490",
+        "source": "derived",
+        "title": "名稱相同、顏色不同",
+        "values": {
+          "01a2b2a4-623d-705a-8d70-7fdb50163251": [
+            {
+              "01a2b2a4-3e98-7383-9260-17952146a094": "急件",
+              "01a2b2a4-3e98-7384-bb2d-d62dadbdf77a": "紅"
+            },
+            {
+              "01a2b2a4-3e98-7383-9260-17952146a094": "急件",
+              "01a2b2a4-3e98-7384-bb2d-d62dadbdf77a": "藍"
+            }
+          ]
+        }
+      },
+      {
+        "expect": {
+          "01a2b2a4-623d-705b-8e4a-f2bdf30f4156": false
+        },
+        "id": "01a2b2a4-623d-705d-bb52-cda12a8fae4a",
+        "source": "requirement",
+        "title": "兩筆完全相同",
+        "values": {
+          "01a2b2a4-623d-705a-8d70-7fdb50163251": [
+            {
+              "01a2b2a4-3e98-7383-9260-17952146a094": "急件",
+              "01a2b2a4-3e98-7384-bb2d-d62dadbdf77a": "紅"
+            },
+            {
+              "01a2b2a4-3e98-7383-9260-17952146a094": "一般",
+              "01a2b2a4-3e98-7384-bb2d-d62dadbdf77a": "藍"
+            },
+            {
+              "01a2b2a4-3e98-7383-9260-17952146a094": "急件",
+              "01a2b2a4-3e98-7384-bb2d-d62dadbdf77a": "紅"
+            }
+          ]
+        }
+      },
+      {
+        "expect": {
+          "01a2b2a4-623d-705b-8e4a-f2bdf30f4156": true
+        },
+        "id": "01a2b2a4-623d-705e-a8fd-fc0270cecef7",
+        "source": "derived",
+        "title": "只有一筆",
+        "values": {
+          "01a2b2a4-623d-705a-8d70-7fdb50163251": [
+            {
+              "01a2b2a4-3e98-7383-9260-17952146a094": "急件",
+              "01a2b2a4-3e98-7384-bb2d-d62dadbdf77a": "紅"
+            }
+          ]
+        }
+      },
+      {
+        "expect": {
+          "01a2b2a4-623d-705b-8e4a-f2bdf30f4156": true
+        },
+        "id": "01a2b2a4-623d-705f-9237-02e7ae42b540",
+        "source": "derived",
+        "title": "空的清單",
+        "values": {
+          "01a2b2a4-623d-705a-8d70-7fdb50163251": []
+        }
+      }
+    ]
+  },
+  "given": [
+    {
+      "text": [
+        {
+          "text": "標籤是 "
+        },
+        {
+          "value": "01a2b2a4-623d-705a-8d70-7fdb50163251"
+        }
+      ]
+    }
+  ],
+  "id": "01a2b2a4-206b-729e-b233-b3d5be579c40",
+  "then": [
+    {
+      "text": [
+        {
+          "text": "沒有重複："
+        },
+        {
+          "value": "01a2b2a4-623d-705b-8e4a-f2bdf30f4156"
+        }
+      ]
+    }
+  ],
+  "title": "沒有重複的一筆",
+  "when": [
+    {
+      "text": [
+        {
+          "text": "Predicate 對每一筆數同一份清單裡和它相同的有幾筆"
+        }
+      ]
+    }
+  ]
+}

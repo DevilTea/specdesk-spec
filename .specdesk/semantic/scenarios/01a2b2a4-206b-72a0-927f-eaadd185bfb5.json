@@ -1,0 +1,139 @@
+{
+  "demonstrates": [
+    "01a2b2a4-206a-71bc-8d03-9890d9ffc6bf"
+  ],
+  "examples": {
+    "expects": [
+      {
+        "id": "01a2b2a4-623d-7061-adf7-6a1ed1815d10",
+        "source": {
+          "predicate": "01a2b2a4-5fbe-7480-b92a-94c358aa350f"
+        }
+      }
+    ],
+    "inputs": [
+      {
+        "id": "01a2b2a4-623d-7060-b407-8f38816df069",
+        "source": {
+          "noun": "01a2b2a4-206a-71ba-a78f-2a284a419452"
+        }
+      }
+    ],
+    "rows": [
+      {
+        "expect": {
+          "01a2b2a4-623d-7061-adf7-6a1ed1815d10": true
+        },
+        "id": "01a2b2a4-623d-7062-af18-7eac59df7026",
+        "source": "requirement",
+        "title": "1、2、3",
+        "values": {
+          "01a2b2a4-623d-7060-b407-8f38816df069": [
+            {
+              "01a2b2a4-3e98-7385-8ef4-73eaf5cb8e34": "1",
+              "01a2b2a4-3e98-7386-be95-b1f39e3ea8b3": "挑選"
+            },
+            {
+              "01a2b2a4-3e98-7385-8ef4-73eaf5cb8e34": "2",
+              "01a2b2a4-3e98-7386-be95-b1f39e3ea8b3": "打包"
+            },
+            {
+              "01a2b2a4-3e98-7385-8ef4-73eaf5cb8e34": "3",
+              "01a2b2a4-3e98-7386-be95-b1f39e3ea8b3": "寄出"
+            }
+          ]
+        }
+      },
+      {
+        "expect": {
+          "01a2b2a4-623d-7061-adf7-6a1ed1815d10": false
+        },
+        "id": "01a2b2a4-623d-7063-8871-735521b7918e",
+        "source": "requirement",
+        "title": "從 0 開始",
+        "values": {
+          "01a2b2a4-623d-7060-b407-8f38816df069": [
+            {
+              "01a2b2a4-3e98-7385-8ef4-73eaf5cb8e34": "0",
+              "01a2b2a4-3e98-7386-be95-b1f39e3ea8b3": "挑選"
+            },
+            {
+              "01a2b2a4-3e98-7385-8ef4-73eaf5cb8e34": "1",
+              "01a2b2a4-3e98-7386-be95-b1f39e3ea8b3": "打包"
+            }
+          ]
+        }
+      },
+      {
+        "expect": {
+          "01a2b2a4-623d-7061-adf7-6a1ed1815d10": false
+        },
+        "id": "01a2b2a4-623d-7064-9aed-1c69ad756e70",
+        "source": "derived",
+        "title": "第二步和第三步的編號對調",
+        "values": {
+          "01a2b2a4-623d-7060-b407-8f38816df069": [
+            {
+              "01a2b2a4-3e98-7385-8ef4-73eaf5cb8e34": "1",
+              "01a2b2a4-3e98-7386-be95-b1f39e3ea8b3": "挑選"
+            },
+            {
+              "01a2b2a4-3e98-7385-8ef4-73eaf5cb8e34": "3",
+              "01a2b2a4-3e98-7386-be95-b1f39e3ea8b3": "打包"
+            },
+            {
+              "01a2b2a4-3e98-7385-8ef4-73eaf5cb8e34": "2",
+              "01a2b2a4-3e98-7386-be95-b1f39e3ea8b3": "寄出"
+            }
+          ]
+        }
+      },
+      {
+        "expect": {
+          "01a2b2a4-623d-7061-adf7-6a1ed1815d10": true
+        },
+        "id": "01a2b2a4-623d-7065-83be-10e7592e1b0b",
+        "source": "derived",
+        "title": "沒有步驟",
+        "values": {
+          "01a2b2a4-623d-7060-b407-8f38816df069": []
+        }
+      }
+    ]
+  },
+  "given": [
+    {
+      "text": [
+        {
+          "text": "有順序的步驟是 "
+        },
+        {
+          "value": "01a2b2a4-623d-7060-b407-8f38816df069"
+        }
+      ]
+    }
+  ],
+  "id": "01a2b2a4-206b-72a0-927f-eaadd185bfb5",
+  "then": [
+    {
+      "text": [
+        {
+          "text": "照順序編號："
+        },
+        {
+          "value": "01a2b2a4-623d-7061-adf7-6a1ed1815d10"
+        }
+      ]
+    }
+  ],
+  "title": "步驟照順序編號",
+  "when": [
+    {
+      "text": [
+        {
+          "text": "Predicate 對每一筆問編號是不是等於它的位置"
+        }
+      ]
+    }
+  ]
+}

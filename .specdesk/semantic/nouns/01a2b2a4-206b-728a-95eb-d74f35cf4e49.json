@@ -1,0 +1,36 @@
+{
+  "definition": [
+    {
+      "text": "照 orderBy 分不出先後的幾筆，落在結果的哪個位置。"
+    }
+  ],
+  "id": "01a2b2a4-206b-728a-95eb-d74f35cf4e49",
+  "key": "tiePlace",
+  "notes": "出處：11 §2「取第一筆」和「清單公式」的並列〔推得：D498 (2)〕〔共識：D512〕。位置由例子直接給，規格沒有從 orderBy 和 limit 計算。",
+  "title": "分不出先後的幾筆在哪裡",
+  "type": {
+    "type": "enum",
+    "values": [
+      {
+        "id": "01a2b2a4-3e9d-71b3-9e2d-142d70b2e3dc",
+        "title": "取第一筆時，排在最前面",
+        "value": "firstPlace"
+      },
+      {
+        "id": "01a2b2a4-3e9d-71b4-bc69-9260fd07bf55",
+        "title": "limit 切在它們中間",
+        "value": "atCut"
+      },
+      {
+        "id": "01a2b2a4-3e9d-71b5-b583-23d45afda299",
+        "title": "都留下來，公式宣告了 ordered",
+        "value": "keptOrdered"
+      },
+      {
+        "id": "01a2b2a4-3e9d-71b6-9301-53ac87ca259f",
+        "title": "都留下來，公式沒有宣告 ordered",
+        "value": "keptUnordered"
+      }
+    ]
+  }
+}

@@ -1,0 +1,131 @@
+{
+  "decisionTable": {
+    "hitPolicy": "unique",
+    "id": "01a2b2a4-5fd3-766e-9e25-f0a17833ff1b",
+    "inputs": [
+      {
+        "id": "01a2b2a4-5fd3-766f-8164-f6fb42997433",
+        "source": {
+          "noun": "01a2b2a4-206a-71b8-9ecc-2e611a7f1f69"
+        }
+      },
+      {
+        "id": "01a2b2a4-5fd3-7670-871b-996e26c2a6b8",
+        "source": {
+          "noun": "01a2b2a4-206a-71bb-8ece-2c41119c9151"
+        }
+      }
+    ],
+    "key": "positionRead",
+    "outputs": [
+      {
+        "id": "01a2b2a4-5fd4-7769-80a3-9550f7bade3e",
+        "key": "result",
+        "title": "結果",
+        "type": {
+          "type": "enum",
+          "values": [
+            {
+              "id": "01a2b2a4-5fd4-776a-8ba9-8f30302a15ed",
+              "title": "那一筆的位置",
+              "value": "position"
+            },
+            {
+              "id": "01a2b2a4-5fd4-776b-b3d9-f6cf5d884c77",
+              "title": "型別錯誤",
+              "value": "typeError"
+            },
+            {
+              "id": "01a2b2a4-5fd4-776c-893c-2e78dd11aa44",
+              "title": "寫入拒絕",
+              "value": "refused"
+            }
+          ]
+        }
+      }
+    ],
+    "rules": [
+      {
+        "id": "01a2b2a4-5fd4-776d-8c1e-9efa42dab86a",
+        "key": "ordered",
+        "then": {
+          "01a2b2a4-5fd4-7769-80a3-9550f7bade3e": "01a2b2a4-5fd4-776a-8ba9-8f30302a15ed"
+        },
+        "when": {
+          "01a2b2a4-5fd3-766f-8164-f6fb42997433": true,
+          "01a2b2a4-5fd3-7670-871b-996e26c2a6b8": "01a2b2a4-3e99-73ea-946d-5812a16796e2"
+        }
+      },
+      {
+        "id": "01a2b2a4-5fd4-776e-8a09-88d7b6f0a1f2",
+        "key": "unordered",
+        "then": {
+          "01a2b2a4-5fd4-7769-80a3-9550f7bade3e": "01a2b2a4-5fd4-776b-b3d9-f6cf5d884c77"
+        },
+        "when": {
+          "01a2b2a4-5fd3-766f-8164-f6fb42997433": false,
+          "01a2b2a4-5fd3-7670-871b-996e26c2a6b8": "01a2b2a4-3e99-73ea-946d-5812a16796e2"
+        },
+        "why": [
+          {
+            "text": "沒有順序就沒有第幾筆。"
+          }
+        ]
+      },
+      {
+        "id": "01a2b2a4-5fd4-776f-9f61-5a4d27d70985",
+        "key": "noName",
+        "then": {
+          "01a2b2a4-5fd4-7769-80a3-9550f7bade3e": "01a2b2a4-5fd4-776c-893c-2e78dd11aa44"
+        },
+        "when": {
+          "01a2b2a4-5fd3-7670-871b-996e26c2a6b8": [
+            "01a2b2a4-3e99-73eb-a30c-9762d149c489",
+            "01a2b2a4-3e99-73ec-b6bb-a5a00975fbf9"
+          ]
+        }
+      }
+    ],
+    "title": "讀位置"
+  },
+  "expression": {
+    "predicates": {
+      "01a2b2a4-5fbe-7480-b92a-94c358aa350f": {
+        "key": "stepsAreNumbered",
+        "predicate": {
+          "as": "s",
+          "holds": {
+            "args": [
+              {
+                "field": "01a2b2a4-3e98-7385-8ef4-73eaf5cb8e34",
+                "of": "s"
+              },
+              {
+                "position": "s"
+              }
+            ],
+            "op": "eq"
+          },
+          "list": "01a2b2a4-206a-71ba-a78f-2a284a419452",
+          "op": "forall"
+        },
+        "title": "步驟照順序編號"
+      }
+    }
+  },
+  "id": "01a2b2a4-206a-71bc-8d03-9890d9ffc6bf",
+  "notes": "出處：11 §2「順序和相同」的位置〔推得：D472、D498 (2)〕。沒有寫代號時寫入拒絕，照「一定要寫代號」和「形狀不對是寫入拒絕」推得。清單沒有宣告順序、代號也不存在時兩個問題都有，寫入就先拒絕。讀位置的運算，結果會隨清單的順序改變：這是逐筆的運算「結果不隨清單的順序改變」（Rule 01a2b271-7cba-7743-97f8-dc034c214fc2）的例外。型別錯誤怎麼報見 Rule 01a28416-f7d7-70dc-9b7d-7cfdd9fbf05a，寫入拒絕見 Rule 01a28416-f7d7-70db-ad9f-386a85479ce6。",
+  "parent": "01a2b2a4-206a-71a8-ab21-19e0b04d9d91",
+  "rank": "a1",
+  "statement": [
+    {
+      "text": "{ position: 代號 } 是那一筆在它自己那份清單裡的第幾筆，從 "
+    },
+    {
+      "number": "1"
+    },
+    {
+      "text": " 起算，一定要寫代號。清單沒有宣告順序時讀位置是型別錯誤；沒有寫代號或代號不存在時，寫入拒絕。"
+    }
+  ]
+}
