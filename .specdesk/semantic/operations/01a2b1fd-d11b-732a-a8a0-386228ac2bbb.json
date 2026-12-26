@@ -1,8 +1,16 @@
 {
   "id": "01a2b1fd-d11b-732a-a8a0-386228ac2bbb",
   "key": "withdrawApproval",
-  "notes": "出處：22 §2.1「撤回」、23 §5 第 5 點；D183、D212。失敗的順序和代碼照程式現在的做法，RFC 沒有定。\n〔缺口 #347-8｜換了寫法〕補好後：把這個操作的失敗標成「先後沒有規定」，拿掉說明裡講順序的那一句。",
+  "notes": "出處：22 §2.1「撤回」、23 §5 第 5 點；D183、D212。失敗的先後順序，和 RFC 沒有給的代碼、名稱，都不是需求（owner 2026-12-26 決定的原則，specdesk#347）。\n〔缺口 #347-8｜換了寫法〕補好後：把這個操作的失敗標成「先後沒有規定」，拿掉說明裡講順序的那一句。",
   "outcomes": [
+    {
+      "changes": [],
+      "code": "auth.scope_denied",
+      "id": "01a2b400-2cc5-7338-83a6-3d0e0eb9ee4c",
+      "key": "forbidden",
+      "kind": "failure",
+      "title": "不能做這個動作"
+    },
     {
       "changes": [],
       "code": "approval.not_found",

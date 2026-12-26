@@ -1,0 +1,57 @@
+{
+  "definition": [
+    {
+      "text": "Workspace 設定替一個分類列出的條件，每個條件一筆：要幾位有這個分類核准權限的人，或要幾位有某個職責的人（22 §2.1；D124）。"
+    }
+  ],
+  "id": "01a2b3ff-a6a3-713f-9f9a-322cfed4e278",
+  "key": "approvalConditions",
+  "title": "一個分類的核准條件",
+  "type": {
+    "fields": [
+      {
+        "id": "01a2b3ff-afd4-719a-9140-cadadbb3a84f",
+        "key": "by",
+        "title": "看什麼",
+        "type": {
+          "type": "enum",
+          "values": [
+            {
+              "id": "01a2b3ff-afd4-719b-9e36-a5db93332d1d",
+              "title": "有這個分類的核准權限",
+              "value": "permission"
+            },
+            {
+              "id": "01a2b3ff-afd4-719c-924d-3abc64e9febf",
+              "title": "有某個職責",
+              "value": "role"
+            }
+          ]
+        }
+      },
+      {
+        "id": "01a2b437-742d-7066-a412-b6f03941a48d",
+        "key": "roleId",
+        "title": "哪個職責，寫內部 ID",
+        "type": {
+          "onlyIf": {
+            "01a2b3ff-afd4-719a-9140-cadadbb3a84f": [
+              "01a2b3ff-afd4-719c-924d-3abc64e9febf"
+            ]
+          },
+          "type": "text"
+        }
+      },
+      {
+        "id": "01a2b3ff-afd4-719e-931d-04edb4e40a1e",
+        "key": "count",
+        "title": "要幾位",
+        "type": {
+          "min": "0",
+          "type": "integer"
+        }
+      }
+    ],
+    "type": "list"
+  }
+}
