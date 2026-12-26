@@ -1,0 +1,49 @@
+{
+  "definition": [
+    {
+      "text": "寫了 fresh 的名詞被這個結果的 effect 用在哪些清單的識別值，每用一次算一筆；只算加進清單的那一筆，或把識別值改成它算出來的那種寫法。"
+    }
+  ],
+  "id": "01a2b253-86ba-735c-a3da-ff429b8309ee",
+  "key": "identityUses",
+  "notes": "出處：11 §2「操作」〔共識：D524 (2)〕〔推得：D524〕。「正好就是它」是把公式和由定義算出的名詞解開之後看。form 這裡直接給，怎麼從 effect 看出來隨 §7.3 寫。",
+  "title": "清單的識別值和挑的值的關係",
+  "type": {
+    "fields": [
+      {
+        "id": "01a2b253-a9a1-763d-9641-9b3e91e7d0f5",
+        "key": "list",
+        "title": "清單",
+        "type": {
+          "type": "text"
+        }
+      },
+      {
+        "id": "01a2b253-a9a1-763e-aa3a-05f34e10a13d",
+        "key": "form",
+        "title": "識別值怎麼來的",
+        "type": {
+          "type": "enum",
+          "values": [
+            {
+              "id": "01a2b253-a9a1-763f-9cdf-40367c56ee16",
+              "title": "加進清單的那一筆，識別值正好就是它",
+              "value": "direct"
+            },
+            {
+              "id": "01a2b253-a9a1-7640-baf3-abd6964c5816",
+              "title": "識別值是用它算出來的，例如加一、if 的一支、整份換掉的清單公式，或改識別欄位",
+              "value": "derived"
+            },
+            {
+              "id": "01a2b253-a9a1-7641-af44-2358d40f7cc2",
+              "title": "識別值的型別和它不同，比不了",
+              "value": "notComparable"
+            }
+          ]
+        }
+      }
+    ],
+    "type": "list"
+  }
+}

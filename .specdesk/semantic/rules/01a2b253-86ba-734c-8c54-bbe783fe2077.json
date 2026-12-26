@@ -1,0 +1,67 @@
+{
+  "anchors": [
+    {
+      "kind": "condition",
+      "operationId": "01a2b253-86ba-7343-87d7-243d4d4682ad",
+      "outcome": "01a2b253-8dac-7394-adca-b8bc617eabba",
+      "predicate": "01a2b253-c43b-7017-b2ec-6ac8de081820"
+    }
+  ],
+  "expression": {
+    "predicates": {
+      "01a2b253-c43b-7017-b2ec-6ac8de081820": {
+        "key": "onlyFailuresComeFromEnvironment",
+        "predicate": {
+          "as": "o",
+          "holds": {
+            "args": [
+              {
+                "args": [
+                  {
+                    "field": "01a2b253-8daa-753e-9737-4e77e82e2380",
+                    "of": "o"
+                  },
+                  {
+                    "literal": {
+                      "type": "boolean",
+                      "value": false
+                    }
+                  }
+                ],
+                "op": "eq"
+              },
+              {
+                "args": [
+                  {
+                    "field": "01a2b253-8daa-753d-ae70-a5baca085c30",
+                    "of": "o"
+                  },
+                  {
+                    "literal": {
+                      "type": "enum",
+                      "value": "01a2b253-8daa-7533-a200-fafbefe7aa8b"
+                    }
+                  }
+                ],
+                "op": "eq"
+              }
+            ],
+            "op": "any"
+          },
+          "list": "01a2b253-86ba-733a-9536-e7ab5e75ff45",
+          "op": "forall"
+        },
+        "title": "成功的結果沒有寫 source"
+      }
+    }
+  },
+  "id": "01a2b253-86ba-734c-8c54-bbe783fe2077",
+  "notes": "出處：11 §2「操作」〔共識：D463〕；欄位的組合不允許是 A 級，寫入拒絕〔推得：D472〕。沒有 Rule 給出這種結果時不算漏寫，屬於 §7.4 的合成。",
+  "parent": "01a2b253-86ba-7344-84ad-164db29c7450",
+  "rank": "a7",
+  "statement": [
+    {
+      "text": "失敗的結果可以寫 source: \"environment\"，表示它發不發生由外部系統決定，例如推送被遠端拒絕；成功的結果寫了時，寫入拒絕。"
+    }
+  ]
+}

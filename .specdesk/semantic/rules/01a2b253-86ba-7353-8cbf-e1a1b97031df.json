@@ -1,0 +1,126 @@
+{
+  "decisionTable": {
+    "hitPolicy": "unique",
+    "id": "01a2b253-c44e-7442-a1a2-741ffc597b40",
+    "inputs": [
+      {
+        "id": "01a2b253-c44e-7443-b400-8c9cc43e57c4",
+        "source": {
+          "noun": "01a2b253-86ba-7342-bcf2-2db9c38af273"
+        }
+      }
+    ],
+    "key": "operationEditCounts",
+    "outputs": [
+      {
+        "id": "01a2b253-c44e-7444-aa3b-d02d34de49ec",
+        "key": "counts",
+        "title": "算修改",
+        "type": {
+          "type": "boolean"
+        }
+      }
+    ],
+    "rules": [
+      {
+        "id": "01a2b253-c44e-7445-b879-ea018ad5152a",
+        "key": "notContent",
+        "then": {
+          "01a2b253-c44e-7444-aa3b-d02d34de49ec": false
+        },
+        "when": {
+          "01a2b253-c44e-7443-b400-8c9cc43e57c4": "01a2b253-8dac-738b-aa14-7c7b4f3f76f6"
+        },
+        "why": [
+          {
+            "text": "digest 只排除這兩個欄位（D463）。"
+          }
+        ]
+      },
+      {
+        "id": "01a2b253-c44e-7446-a459-b619bd2e0f4c",
+        "key": "setOrder",
+        "then": {
+          "01a2b253-c44e-7444-aa3b-d02d34de49ec": false
+        },
+        "when": {
+          "01a2b253-c44e-7443-b400-8c9cc43e57c4": [
+            "01a2b253-8dac-738c-bfab-fe23712e5f27",
+            "01a2b253-8dac-738d-a3af-8324f2c1d1ba",
+            "01a2b253-8dac-738e-92c4-cc63151b61c4",
+            "01a2b253-8dac-738f-8a2e-88f5f9394c95"
+          ]
+        },
+        "why": [
+          {
+            "text": "這幾份清單是集合，次序沒有意義（D516、D524）。存的內容仍然照作者寫的順序。"
+          }
+        ]
+      },
+      {
+        "id": "01a2b253-c44e-7447-a541-eda7ae4dbd1e",
+        "key": "unrelatedEvents",
+        "then": {
+          "01a2b253-c44e-7444-aa3b-d02d34de49ec": false
+        },
+        "when": {
+          "01a2b253-c44e-7443-b400-8c9cc43e57c4": "01a2b253-8dac-7390-95b3-a4fb0d531048"
+        },
+        "why": [
+          {
+            "text": "不同 Lifecycle 的事件之間沒有先後（D516）。"
+          }
+        ]
+      },
+      {
+        "id": "01a2b253-c44e-7448-8da2-ecde947f54c6",
+        "key": "meaningfulOrder",
+        "then": {
+          "01a2b253-c44e-7444-aa3b-d02d34de49ec": true
+        },
+        "when": {
+          "01a2b253-c44e-7443-b400-8c9cc43e57c4": [
+            "01a2b253-8dac-7391-a3bf-83dbd31c4f10",
+            "01a2b253-8dac-7392-a742-40277915a5e9"
+          ]
+        },
+        "why": [
+          {
+            "text": "同一份 Lifecycle 的事件依序走，結果依序決定先回哪一個，順序有意義（D516）。"
+          }
+        ]
+      },
+      {
+        "id": "01a2b253-c44e-7449-ae46-565e10479dd1",
+        "key": "content",
+        "then": {
+          "01a2b253-c44e-7444-aa3b-d02d34de49ec": true
+        },
+        "when": {
+          "01a2b253-c44e-7443-b400-8c9cc43e57c4": "01a2b253-8dac-7393-a9c9-815e6b3dd5de"
+        },
+        "why": [
+          {
+            "text": "digest 比照名詞，title 改了也算（D340、D463）。"
+          }
+        ]
+      }
+    ],
+    "title": "對操作的修改算不算修改"
+  },
+  "id": "01a2b253-86ba-7353-8cbf-e1a1b97031df",
+  "notes": "出處：11 §2「操作」〔共識：D463〕：digest 只排除 notes、derivedFrom；21 §5〔共識：D516〕：params、changes、returns 是集合；語意 diff、Impact、值的語意改變、交接是否過期、Decision 的綁定用同一個正規化，結果的順序照舊有意義〔推得：D516、D247〕；choices 次序沒有意義〔共識：D524 (1)〕。算修改時誰受影響屬於 21 §5。比對「原本就有的診斷」時換順序不會變成新的診斷，屬於 21 §5。上線時 digest 改算法造成的一次過期是當時的情況，不寫。",
+  "parent": "01a2b253-86ba-7344-84ad-164db29c7450",
+  "rank": "aE",
+  "statement": [
+    {
+      "text": "改"
+    },
+    {
+      "ref": "01a2b253-86ba-7335-9984-a1f4de07d133"
+    },
+    {
+      "text": "算不算修改：只改 notes 或 derivedFrom 不算；params、changes、returns、choices 只換順序不算；events 裡不同 Lifecycle 的事件只換順序也不算。其他都算，包括換結果的順序，和換同一份 Lifecycle 的事件的先後。語意 diff、Impact、交接是否過期、Decision 的綁定都照這一條。"
+    }
+  ]
+}

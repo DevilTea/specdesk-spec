@@ -1,0 +1,88 @@
+{
+  "expression": {
+    "predicates": {
+      "01a2b253-c43b-7027-ba86-169a3b7f438b": {
+        "key": "freshTypeIsAllowed",
+        "predicate": {
+          "args": [
+            {
+              "args": [
+                {
+                  "follow": [
+                    "01a2b253-a9a1-763b-bc76-0e73d3064fca"
+                  ],
+                  "noun": "01a2b253-86ba-735b-9bc5-ec8187a2d7c2"
+                },
+                {
+                  "literal": {
+                    "type": "boolean",
+                    "value": false
+                  }
+                }
+              ],
+              "op": "eq"
+            },
+            {
+              "args": [
+                {
+                  "args": [
+                    {
+                      "follow": [
+                        "01a2b253-a9a1-763a-862e-e491c63aa0c9"
+                      ],
+                      "noun": "01a2b253-86ba-735b-9bc5-ec8187a2d7c2"
+                    },
+                    {
+                      "literal": {
+                        "type": "boolean",
+                        "value": false
+                      }
+                    }
+                  ],
+                  "op": "eq"
+                },
+                {
+                  "args": [
+                    {
+                      "follow": [
+                        "01a2b253-a9a1-7639-8731-feae88f24dc5"
+                      ],
+                      "noun": "01a2b253-86ba-735b-9bc5-ec8187a2d7c2"
+                    },
+                    [
+                      {
+                        "literal": {
+                          "type": "enum",
+                          "value": "01a2b21d-7709-72c9-bb18-3beba6f937d8"
+                        }
+                      },
+                      {
+                        "literal": {
+                          "type": "enum",
+                          "value": "01a2b21d-7709-72c3-a8ea-0c67a4ef2d2b"
+                        }
+                      }
+                    ]
+                  ],
+                  "op": "in"
+                }
+              ],
+              "op": "all"
+            }
+          ],
+          "op": "any"
+        },
+        "title": "fresh 的名詞是一定有值的文字或整數"
+      }
+    }
+  },
+  "id": "01a2b253-86ba-736a-9199-dc4a4fde03e7",
+  "notes": "出處：11 §2「操作」〔共識：D524 (2)〕，是型別的錯誤，B 級。enum 不收、有樣式的文字可以寫〔推得：D524〕。",
+  "parent": "01a2b253-86ba-735f-a040-0af80cd40394",
+  "rank": "aA",
+  "statement": [
+    {
+      "text": "寫 fresh 的名詞，型別只能是一定有值的文字或整數；不是時照樣寫入，validate 報 error、擋 merge。"
+    }
+  ]
+}

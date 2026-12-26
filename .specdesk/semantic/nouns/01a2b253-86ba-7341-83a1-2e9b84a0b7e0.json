@@ -1,0 +1,49 @@
+{
+  "definition": [
+    {
+      "ref": "01a2b253-86ba-7335-9984-a1f4de07d133"
+    },
+    {
+      "text": "的 params、changes、returns、choices、events 或 creates 裡，一個引用的目標是哪一種情形。"
+    }
+  ],
+  "id": "01a2b253-86ba-7341-83a1-2e9b84a0b7e0",
+  "key": "operationReferenceState",
+  "notes": "出處：11 §2「操作」〔共識：D489 (3)〕、21 §4〔共識：D110、D472〕。",
+  "title": "操作引用的目標",
+  "type": {
+    "type": "enum",
+    "values": [
+      {
+        "id": "01a2b253-8dac-7385-912f-732b17380c41",
+        "title": "存在、種類對、沒有刪除",
+        "value": "usable"
+      },
+      {
+        "id": "01a2b253-8dac-7386-b0ab-4f45fae22145",
+        "title": "用 key 寫，解析不到",
+        "value": "keyNotFound"
+      },
+      {
+        "id": "01a2b253-8dac-7387-a1c9-e73269df50aa",
+        "title": "用 ID 寫，目標不存在",
+        "value": "missing"
+      },
+      {
+        "id": "01a2b253-8dac-7388-8717-e9a1dd3336f9",
+        "title": "目標存在，但不是名詞（params、changes、returns、choices）或不是 Lifecycle（events、creates）",
+        "value": "wrongKind"
+      },
+      {
+        "id": "01a2b253-8dac-7389-af5a-0a71ee768ac4",
+        "title": "Lifecycle 存在，用 ID 寫的事件不在裡面",
+        "value": "eventMissing"
+      },
+      {
+        "id": "01a2b253-8dac-738a-8231-f9430aa6b114",
+        "title": "目標已軟刪除",
+        "value": "deleted"
+      }
+    ]
+  }
+}

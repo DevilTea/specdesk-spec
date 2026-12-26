@@ -1,0 +1,53 @@
+{
+  "definition": [
+    {
+      "text": "錨在"
+    },
+    {
+      "ref": "01a2b253-86ba-7335-9984-a1f4de07d133"
+    },
+    {
+      "text": "上的一條 Rule 讀到一個名詞：在哪一種內容裡、是哪個操作、哪個結果。直接讀，或經過公式、Predicate、由定義算出的名詞、決策表的輸出讀到，都算。"
+    }
+  ],
+  "id": "01a2b253-86ba-7359-be6b-20bd7b827730",
+  "key": "nounRead",
+  "notes": "出處：11 §2「操作」〔共識：D515、D524 (6)、D528〕。經過定義讀到時，定義用到的每一個名詞各算一次。這裡直接給展開之後讀到的一個名詞，怎麼從 Rule 的內容展開隨 §7.3 寫；所以決策表 nounReadCheck 只檢查讀到之後的判斷。",
+  "title": "讀到的名詞",
+  "type": {
+    "fields": [
+      {
+        "id": "01a2b253-a9a1-762c-a6a3-a933fc2bd0a8",
+        "key": "place",
+        "title": "在哪一種內容裡",
+        "type": {
+          "noun": "01a2b253-86ba-7358-98ad-513a113e0f48"
+        }
+      },
+      {
+        "id": "01a2b253-a9a1-762d-9af7-68356e6a4c54",
+        "key": "operation",
+        "title": "操作",
+        "type": {
+          "type": "text"
+        }
+      },
+      {
+        "id": "01a2b253-a9a1-762e-bad2-b40bf2d650da",
+        "key": "outcomeKey",
+        "title": "錨在哪個結果；condition 和 permission 發生在結果之前，沒有這一項",
+        "type": {
+          "onlyIf": {
+            "01a2b253-a9a1-762c-a6a3-a933fc2bd0a8": [
+              "01a2b253-a9a0-7737-a6d1-fdd5cad96668",
+              "01a2b253-a9a0-7738-8e75-2d944ba09ec7",
+              "01a2b253-a9a0-7739-a065-e87b2b13de4c"
+            ]
+          },
+          "type": "text"
+        }
+      }
+    ],
+    "type": "record"
+  }
+}

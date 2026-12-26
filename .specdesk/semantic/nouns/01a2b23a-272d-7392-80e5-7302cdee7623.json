@@ -6,7 +6,7 @@
   ],
   "id": "01a2b23a-272d-7392-80e5-7302cdee7623",
   "key": "specProblemKind",
-  "notes": "出處：21 §4「問題的分級」的性質欄、11 §2「寫入時就拒絕的錯誤」（D472）；顯示提示見 21 §4。RFC 的性質欄最後寫「等」，沒有列到的問題照性質歸類。公式算出的結果超出範圍不是 valueDoesNotFitType，是 definitionsConflict（D314，Rule 01a28465-18fb-7165-b62b-f809a6666a63）。顯示提示的目標已軟刪除時屬於哪一級，RFC 沒有寫，只寫了 validate 給 warning（11 §2「Feature 的關鍵情境」），這裡沒有列。",
+  "notes": "出處：21 §4「問題的分級」的性質欄、11 §2「寫入時就拒絕的錯誤」（D472）；顯示提示見 21 §4。RFC 的性質欄最後寫「等」，沒有列到的問題照性質歸類。公式算出的結果超出範圍不是 valueDoesNotFitType，是 definitionsConflict（D314，Rule 01a28465-18fb-7165-b62b-f809a6666a63）。顯示提示的目標已軟刪除時屬於哪一級，RFC 沒有寫，只寫了 validate 給 warning（11 §2「Feature 的關鍵情境」），這裡沒有列。 和操作有關的三種出自 11 §2「操作」（D515、D524、D528）：名詞在不同操作裡的用法衝突（系統挑的名詞由定義算出也算）、讀到還沒有值的名詞、系統挑的名詞沒有限制，RFC 都寫明是 B 級。同一個操作裡的衝突（例如同一個名詞又在 returns、又在 changes）是 fieldsNotAllowedTogether，寫入拒絕。",
   "title": "問題是什麼",
   "type": {
     "type": "enum",
@@ -95,6 +95,21 @@
         "id": "01a2b23a-2791-77b4-92b1-2343ab9f2aac",
         "title": "例子列缺少欄位要的值",
         "value": "rowValueMissing"
+      },
+      {
+        "id": "01a2b253-a9a4-73b0-9ee0-3a5251f68aa3",
+        "title": "名詞在不同操作裡的用法互相衝突，或系統挑的名詞由定義算出",
+        "value": "nounUsesConflict"
+      },
+      {
+        "id": "01a2b253-a9a4-73b1-bcc2-e2b02ef6537f",
+        "title": "讀的時候，那個名詞還沒有值",
+        "value": "nounHasNoValueYet"
+      },
+      {
+        "id": "01a2b253-a9a4-73b2-bbc5-f4fb55f062e9",
+        "title": "系統挑的名詞沒有任何限制",
+        "value": "pickWithoutLimit"
       },
       {
         "id": "01a2b23a-2791-77b5-b5e7-615e0e83354a",

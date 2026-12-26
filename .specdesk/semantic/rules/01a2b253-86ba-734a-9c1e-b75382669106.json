@@ -1,0 +1,67 @@
+{
+  "anchors": [
+    {
+      "kind": "condition",
+      "operationId": "01a2b253-86ba-7343-87d7-243d4d4682ad",
+      "outcome": "01a2b253-8dac-7394-adca-b8bc617eabba",
+      "predicate": "01a2b253-c43b-7015-ac61-eb1fa7fa9941"
+    }
+  ],
+  "expression": {
+    "predicates": {
+      "01a2b253-c43b-7015-ac61-eb1fa7fa9941": {
+        "key": "outcomeCodesAreUnique",
+        "predicate": {
+          "as": "o",
+          "holds": {
+            "args": [
+              {
+                "as": "x",
+                "list": "01a2b253-86ba-733a-9536-e7ab5e75ff45",
+                "op": "count",
+                "where": {
+                  "args": [
+                    {
+                      "field": "01a2b253-8daa-753b-931f-41f90fcd361e",
+                      "of": "x"
+                    },
+                    {
+                      "field": "01a2b253-8daa-753b-931f-41f90fcd361e",
+                      "of": "o"
+                    }
+                  ],
+                  "op": "eq"
+                }
+              },
+              {
+                "literal": {
+                  "type": "integer",
+                  "value": "1"
+                }
+              }
+            ],
+            "op": "eq"
+          },
+          "list": "01a2b253-86ba-733a-9536-e7ab5e75ff45",
+          "op": "forall"
+        },
+        "title": "代碼不重複"
+      }
+    }
+  },
+  "id": "01a2b253-86ba-734a-9c1e-b75382669106",
+  "notes": "出處：11 §2「結果的唯一性」〔推得：D358、D463、D472〕：比照 enum 的 value。不同操作可以用同一個代碼。",
+  "parent": "01a2b253-86ba-7344-84ad-164db29c7450",
+  "rank": "a5",
+  "statement": [
+    {
+      "text": "同一個"
+    },
+    {
+      "ref": "01a2b253-86ba-7335-9984-a1f4de07d133"
+    },
+    {
+      "text": "裡，結果的代碼不能重複，分大小寫比對；重複時寫入拒絕。"
+    }
+  ]
+}

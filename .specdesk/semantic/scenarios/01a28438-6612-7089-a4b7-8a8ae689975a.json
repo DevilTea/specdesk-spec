@@ -6,7 +6,14 @@
     {
       "text": [
         {
-          "text": "API operation createOrder"
+          "text": "語意操作 placeOrder"
+        }
+      ]
+    },
+    {
+      "text": [
+        {
+          "text": "API operation createOrder 宣告它實現 placeOrder"
         }
       ]
     }
@@ -16,24 +23,31 @@
     {
       "text": [
         {
-          "text": "寫入成功"
+          "text": "寫入成功，Rule 的內容沒有提到 createOrder"
         }
       ]
     },
     {
       "text": [
         {
-          "text": "Rule 的 governedBy 是 createOrder"
+          "text": "經過 placeOrder 找到這條 Rule"
         }
       ]
     }
   ],
-  "title": "Rule 用 governedBy 指向 API operation",
+  "title": "Rule 和 API operation 透過語意操作連起來",
   "when": [
     {
       "text": [
         {
-          "text": "Agent 寫入一條 Rule，governedBy 指向 createOrder"
+          "text": "Agent 寫入一條錨在 placeOrder 上的 Rule"
+        }
+      ]
+    },
+    {
+      "text": [
+        {
+          "text": "從 createOrder 找約束它的 Rule"
         }
       ]
     }

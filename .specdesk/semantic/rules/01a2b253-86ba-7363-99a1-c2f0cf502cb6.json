@@ -1,0 +1,214 @@
+{
+  "expression": {
+    "formulas": {
+      "01a2b253-c43b-7020-8f53-51a4a81794ae": {
+        "expression": {
+          "as": "u",
+          "list": "01a2b253-86ba-7355-a6f5-bc8f17973167",
+          "op": "collect",
+          "where": {
+            "args": [
+              {
+                "args": [
+                  {
+                    "args": [
+                      {
+                        "field": "01a2b253-a9a0-772e-8fd2-f7d42663df15",
+                        "of": "u"
+                      },
+                      {
+                        "literal": {
+                          "type": "enum",
+                          "value": "01a2b253-8daa-7535-bd58-6c0867dff747"
+                        }
+                      }
+                    ],
+                    "op": "eq"
+                  },
+                  {
+                    "as": "r",
+                    "holds": {
+                      "args": [
+                        {
+                          "args": [
+                            {
+                              "field": "01a2b253-a9a0-772e-8fd2-f7d42663df15",
+                              "of": "r"
+                            },
+                            {
+                              "literal": {
+                                "type": "enum",
+                                "value": "01a2b253-8daa-7536-85ce-2d5ad4f8b260"
+                              }
+                            }
+                          ],
+                          "op": "eq"
+                        },
+                        {
+                          "args": [
+                            {
+                              "field": "01a2b253-a9a0-772d-a7c7-a8939ca0e37a",
+                              "of": "r"
+                            },
+                            {
+                              "field": "01a2b253-a9a0-772d-a7c7-a8939ca0e37a",
+                              "of": "u"
+                            }
+                          ],
+                          "op": "neq"
+                        }
+                      ],
+                      "op": "all"
+                    },
+                    "list": "01a2b253-86ba-7355-a6f5-bc8f17973167",
+                    "op": "exists"
+                  }
+                ],
+                "op": "all"
+              },
+              {
+                "args": [
+                  {
+                    "args": [
+                      {
+                        "field": "01a2b253-a9a0-772e-8fd2-f7d42663df15",
+                        "of": "u"
+                      },
+                      {
+                        "literal": {
+                          "type": "enum",
+                          "value": "01a2b253-8daa-7536-85ce-2d5ad4f8b260"
+                        }
+                      }
+                    ],
+                    "op": "eq"
+                  },
+                  {
+                    "as": "c",
+                    "holds": {
+                      "args": [
+                        {
+                          "args": [
+                            {
+                              "field": "01a2b253-a9a0-772e-8fd2-f7d42663df15",
+                              "of": "c"
+                            },
+                            {
+                              "literal": {
+                                "type": "enum",
+                                "value": "01a2b253-8daa-7535-bd58-6c0867dff747"
+                              }
+                            }
+                          ],
+                          "op": "eq"
+                        },
+                        {
+                          "args": [
+                            {
+                              "field": "01a2b253-a9a0-772d-a7c7-a8939ca0e37a",
+                              "of": "c"
+                            },
+                            {
+                              "field": "01a2b253-a9a0-772d-a7c7-a8939ca0e37a",
+                              "of": "u"
+                            }
+                          ],
+                          "op": "neq"
+                        }
+                      ],
+                      "op": "all"
+                    },
+                    "list": "01a2b253-86ba-7355-a6f5-bc8f17973167",
+                    "op": "exists"
+                  }
+                ],
+                "op": "all"
+              }
+            ],
+            "op": "any"
+          }
+        },
+        "key": "returnedNounStoredElsewhere",
+        "title": "回傳的名詞被別的操作存下來：要報的地方",
+        "type": {
+          "noun": "01a2b253-86ba-7355-a6f5-bc8f17973167"
+        }
+      }
+    },
+    "properties": {
+      "01a2b253-c43b-701f-9105-753c6ef3601a": {
+        "holds": {
+          "args": [
+            {
+              "args": [
+                {
+                  "as": "a",
+                  "holds": {
+                    "args": [
+                      {
+                        "field": "01a2b253-a9a0-772e-8fd2-f7d42663df15",
+                        "of": "a"
+                      },
+                      {
+                        "literal": {
+                          "type": "enum",
+                          "value": "01a2b253-8daa-7535-bd58-6c0867dff747"
+                        }
+                      }
+                    ],
+                    "op": "eq"
+                  },
+                  "list": {
+                    "formula": "01a2b253-c43b-7020-8f53-51a4a81794ae"
+                  },
+                  "op": "exists"
+                }
+              ],
+              "op": "not"
+            },
+            {
+              "as": "b",
+              "holds": {
+                "args": [
+                  {
+                    "field": "01a2b253-a9a0-772e-8fd2-f7d42663df15",
+                    "of": "b"
+                  },
+                  {
+                    "literal": {
+                      "type": "enum",
+                      "value": "01a2b253-8daa-7536-85ce-2d5ad4f8b260"
+                    }
+                  }
+                ],
+                "op": "eq"
+              },
+              "list": {
+                "formula": "01a2b253-c43b-7020-8f53-51a4a81794ae"
+              },
+              "op": "exists"
+            }
+          ],
+          "op": "any"
+        },
+        "key": "bothSidesReported",
+        "title": "報了 changes 就一定也報 returns"
+      }
+    }
+  },
+  "id": "01a2b253-86ba-7363-99a1-c2f0cf502cb6",
+  "notes": "出處：11 §2「操作」〔共識：D515 (2)〕，是資料不一致；兩邊都報〔推得：D515、D472〕，所以改哪一邊、交接帶到哪一邊都看得到。同一個操作又回傳又改是欄位的組合不允許，寫入拒絕，見 Rule「回傳的名詞只屬於這一次呼叫」。好幾個操作可以回傳同一個名詞。例子：「建立匯出」回傳「下載代碼」，要記下最後用過的代碼，另外寫一個名詞。",
+  "parent": "01a2b253-86ba-735f-a040-0af80cd40394",
+  "rank": "a3",
+  "statement": [
+    {
+      "text": "一個"
+    },
+    {
+      "ref": "01a2b253-86ba-7335-9984-a1f4de07d133"
+    },
+    {
+      "text": "回傳的名詞，別的操作不能列在 changes，要存下來就用另一個名詞；這樣寫時照樣寫入，validate 報 error、擋 merge。列它的每個 changes，和回傳它的別的操作的每個 returns，兩邊都報。"
+    }
+  ]
+}

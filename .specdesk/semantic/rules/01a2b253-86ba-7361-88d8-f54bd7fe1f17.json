@@ -1,0 +1,114 @@
+{
+  "anchors": [
+    {
+      "kind": "condition",
+      "operationId": "01a2b253-86ba-7343-87d7-243d4d4682ad",
+      "outcome": "01a2b253-8dac-7394-adca-b8bc617eabba",
+      "predicate": "01a2b253-c43b-701d-ae1e-b8a7bd373dc5"
+    }
+  ],
+  "expression": {
+    "predicates": {
+      "01a2b253-c43b-701d-ae1e-b8a7bd373dc5": {
+        "key": "returnedNounsAreOnlyReturned",
+        "predicate": {
+          "as": "r",
+          "holds": {
+            "args": [
+              {
+                "args": [
+                  {
+                    "args": [
+                      {
+                        "field": "01a2b253-8dab-753d-aab8-6a98a50ab036",
+                        "of": "r"
+                      },
+                      {
+                        "literal": {
+                          "type": "enum",
+                          "value": "01a2b253-8daa-7536-85ce-2d5ad4f8b260"
+                        }
+                      }
+                    ],
+                    "op": "eq"
+                  }
+                ],
+                "op": "not"
+              },
+              {
+                "args": [
+                  {
+                    "as": "x",
+                    "holds": {
+                      "args": [
+                        {
+                          "args": [
+                            {
+                              "field": "01a2b253-8dab-753d-aab8-6a98a50ab036",
+                              "of": "x"
+                            },
+                            [
+                              {
+                                "literal": {
+                                  "type": "enum",
+                                  "value": "01a2b253-8daa-7534-8c5a-0cbecb586fc0"
+                                }
+                              },
+                              {
+                                "literal": {
+                                  "type": "enum",
+                                  "value": "01a2b253-8daa-7535-bd58-6c0867dff747"
+                                }
+                              }
+                            ]
+                          ],
+                          "op": "in"
+                        },
+                        {
+                          "args": [
+                            {
+                              "field": "01a2b253-8dab-753c-ac33-1d0eac3999de",
+                              "of": "x"
+                            },
+                            {
+                              "field": "01a2b253-8dab-753c-ac33-1d0eac3999de",
+                              "of": "r"
+                            }
+                          ],
+                          "op": "eq"
+                        }
+                      ],
+                      "op": "all"
+                    },
+                    "list": "01a2b253-86ba-733b-8bee-adf927ed4e1e",
+                    "op": "exists"
+                  }
+                ],
+                "op": "not"
+              }
+            ],
+            "op": "any"
+          },
+          "list": "01a2b253-86ba-733b-8bee-adf927ed4e1e",
+          "op": "forall"
+        },
+        "title": "回傳的名詞沒有列在 params 或 changes"
+      }
+    }
+  },
+  "id": "01a2b253-86ba-7361-88d8-f54bd7fe1f17",
+  "notes": "出處：11 §2「操作」〔共識：D515〕；寫入拒絕〔推得：D515〕。好幾個結果可以回傳同一個名詞〔推得：D515〕。",
+  "parent": "01a2b253-86ba-735f-a040-0af80cd40394",
+  "rank": "a1",
+  "statement": [
+    {
+      "text": "回傳的名詞只屬於這一次呼叫，不存下來：同一個"
+    },
+    {
+      "ref": "01a2b253-86ba-7335-9984-a1f4de07d133"
+    },
+    {
+      "text": "裡，列在 returns 的名詞不能又列在 params 或任何一個結果的 changes；這樣寫時寫入拒絕。"
+    }
+  ]
+}

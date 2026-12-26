@@ -1,0 +1,163 @@
+{
+  "demonstrates": [
+    "01a2b253-86ba-736c-b64f-7d2e79d669a8"
+  ],
+  "examples": {
+    "expects": [
+      {
+        "id": "01a2b253-feeb-7605-b164-d7ff478e5eae",
+        "source": {
+          "predicate": "01a2b253-c43b-7029-a5e4-d9a5e4b92a51"
+        }
+      }
+    ],
+    "inputs": [
+      {
+        "id": "01a2b253-feeb-7604-8588-c5fc716ea238",
+        "source": {
+          "noun": "01a2b253-86ba-735c-a3da-ff429b8309ee"
+        }
+      }
+    ],
+    "rows": [
+      {
+        "expect": {
+          "01a2b253-feeb-7605-b164-d7ff478e5eae": true
+        },
+        "id": "01a2b253-feeb-7606-bfd3-36c0b4232d61",
+        "source": "requirement",
+        "title": "直接當一份清單新一筆的識別值",
+        "values": {
+          "01a2b253-feeb-7604-8588-c5fc716ea238": [
+            {
+              "01a2b253-a9a1-763d-9641-9b3e91e7d0f5": "版本",
+              "01a2b253-a9a1-763e-aa3a-05f34e10a13d": "01a2b253-a9a1-763f-9cdf-40367c56ee16"
+            }
+          ]
+        }
+      },
+      {
+        "expect": {
+          "01a2b253-feeb-7605-b164-d7ff478e5eae": true
+        },
+        "id": "01a2b253-feeb-7607-b33e-8d423e8e629a",
+        "source": "requirement",
+        "title": "直接當兩份清單的識別值",
+        "values": {
+          "01a2b253-feeb-7604-8588-c5fc716ea238": [
+            {
+              "01a2b253-a9a1-763d-9641-9b3e91e7d0f5": "版本",
+              "01a2b253-a9a1-763e-aa3a-05f34e10a13d": "01a2b253-a9a1-763f-9cdf-40367c56ee16"
+            },
+            {
+              "01a2b253-a9a1-763d-9641-9b3e91e7d0f5": "稽核",
+              "01a2b253-a9a1-763e-aa3a-05f34e10a13d": "01a2b253-a9a1-763f-9cdf-40367c56ee16"
+            }
+          ]
+        }
+      },
+      {
+        "expect": {
+          "01a2b253-feeb-7605-b164-d7ff478e5eae": false
+        },
+        "id": "01a2b253-feeb-7608-81c2-921b6c2bd420",
+        "source": "requirement",
+        "title": "沒有拿它當任何識別值",
+        "values": {
+          "01a2b253-feeb-7604-8588-c5fc716ea238": []
+        }
+      },
+      {
+        "expect": {
+          "01a2b253-feeb-7605-b164-d7ff478e5eae": false
+        },
+        "id": "01a2b253-feeb-7609-9436-ac14ba7cde7e",
+        "source": "requirement",
+        "title": "識別值是它加一",
+        "values": {
+          "01a2b253-feeb-7604-8588-c5fc716ea238": [
+            {
+              "01a2b253-a9a1-763d-9641-9b3e91e7d0f5": "版本",
+              "01a2b253-a9a1-763e-aa3a-05f34e10a13d": "01a2b253-a9a1-7640-baf3-abd6964c5816"
+            }
+          ]
+        }
+      },
+      {
+        "expect": {
+          "01a2b253-feeb-7605-b164-d7ff478e5eae": false
+        },
+        "id": "01a2b253-feeb-760a-b445-437074328187",
+        "source": "requirement",
+        "title": "同一份清單有一筆直接用它，另一筆用它加一",
+        "values": {
+          "01a2b253-feeb-7604-8588-c5fc716ea238": [
+            {
+              "01a2b253-a9a1-763d-9641-9b3e91e7d0f5": "版本",
+              "01a2b253-a9a1-763e-aa3a-05f34e10a13d": "01a2b253-a9a1-763f-9cdf-40367c56ee16"
+            },
+            {
+              "01a2b253-a9a1-763d-9641-9b3e91e7d0f5": "版本",
+              "01a2b253-a9a1-763e-aa3a-05f34e10a13d": "01a2b253-a9a1-7640-baf3-abd6964c5816"
+            }
+          ]
+        }
+      },
+      {
+        "expect": {
+          "01a2b253-feeb-7605-b164-d7ff478e5eae": false
+        },
+        "id": "01a2b253-feeb-760b-8cc2-e37997310b6c",
+        "source": "requirement",
+        "title": "另一份清單的識別值型別不同",
+        "values": {
+          "01a2b253-feeb-7604-8588-c5fc716ea238": [
+            {
+              "01a2b253-a9a1-763d-9641-9b3e91e7d0f5": "版本",
+              "01a2b253-a9a1-763e-aa3a-05f34e10a13d": "01a2b253-a9a1-763f-9cdf-40367c56ee16"
+            },
+            {
+              "01a2b253-a9a1-763d-9641-9b3e91e7d0f5": "稽核",
+              "01a2b253-a9a1-763e-aa3a-05f34e10a13d": "01a2b253-a9a1-7641-af44-2358d40f7cc2"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "given": [
+    {
+      "text": [
+        {
+          "text": "寫了 fresh 的「新版本編號」被這個結果的 effect 這樣用："
+        },
+        {
+          "value": "01a2b253-feeb-7604-8588-c5fc716ea238"
+        }
+      ]
+    }
+  ],
+  "id": "01a2b253-86ba-7384-b90c-ad19ac158f82",
+  "then": [
+    {
+      "text": [
+        {
+          "text": "看得出要和什麼不同，不提醒："
+        },
+        {
+          "value": "01a2b253-feeb-7605-b164-d7ff478e5eae"
+        }
+      ]
+    }
+  ],
+  "title": "看不出 fresh 要和什麼不同",
+  "when": [
+    {
+      "text": [
+        {
+          "text": "執行 validate"
+        }
+      ]
+    }
+  ]
+}

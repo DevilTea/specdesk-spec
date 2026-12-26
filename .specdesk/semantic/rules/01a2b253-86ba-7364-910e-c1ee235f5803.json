@@ -1,0 +1,173 @@
+{
+  "expression": {
+    "formulas": {
+      "01a2b253-c43b-7021-b20b-551c213ec9eb": {
+        "expression": {
+          "as": "u",
+          "list": "01a2b253-86ba-7355-a6f5-bc8f17973167",
+          "op": "collect",
+          "where": {
+            "args": [
+              {
+                "args": [
+                  {
+                    "noun": "01a2b253-86ba-7356-989b-0c70d8bf4def"
+                  },
+                  {
+                    "literal": {
+                      "type": "boolean",
+                      "value": true
+                    }
+                  }
+                ],
+                "op": "eq"
+              },
+              {
+                "args": [
+                  {
+                    "args": [
+                      {
+                        "args": [
+                          {
+                            "field": "01a2b253-a9a0-772e-8fd2-f7d42663df15",
+                            "of": "u"
+                          },
+                          {
+                            "literal": {
+                              "type": "enum",
+                              "value": "01a2b253-8daa-7534-8c5a-0cbecb586fc0"
+                            }
+                          }
+                        ],
+                        "op": "eq"
+                      },
+                      {
+                        "as": "r",
+                        "holds": {
+                          "args": [
+                            {
+                              "args": [
+                                {
+                                  "field": "01a2b253-a9a0-772e-8fd2-f7d42663df15",
+                                  "of": "r"
+                                },
+                                {
+                                  "literal": {
+                                    "type": "enum",
+                                    "value": "01a2b253-8daa-7536-85ce-2d5ad4f8b260"
+                                  }
+                                }
+                              ],
+                              "op": "eq"
+                            },
+                            {
+                              "args": [
+                                {
+                                  "field": "01a2b253-a9a0-772d-a7c7-a8939ca0e37a",
+                                  "of": "r"
+                                },
+                                {
+                                  "field": "01a2b253-a9a0-772d-a7c7-a8939ca0e37a",
+                                  "of": "u"
+                                }
+                              ],
+                              "op": "neq"
+                            }
+                          ],
+                          "op": "all"
+                        },
+                        "list": "01a2b253-86ba-7355-a6f5-bc8f17973167",
+                        "op": "exists"
+                      }
+                    ],
+                    "op": "all"
+                  },
+                  {
+                    "args": [
+                      {
+                        "args": [
+                          {
+                            "field": "01a2b253-a9a0-772e-8fd2-f7d42663df15",
+                            "of": "u"
+                          },
+                          {
+                            "literal": {
+                              "type": "enum",
+                              "value": "01a2b253-8daa-7536-85ce-2d5ad4f8b260"
+                            }
+                          }
+                        ],
+                        "op": "eq"
+                      },
+                      {
+                        "as": "p",
+                        "holds": {
+                          "args": [
+                            {
+                              "args": [
+                                {
+                                  "field": "01a2b253-a9a0-772e-8fd2-f7d42663df15",
+                                  "of": "p"
+                                },
+                                {
+                                  "literal": {
+                                    "type": "enum",
+                                    "value": "01a2b253-8daa-7534-8c5a-0cbecb586fc0"
+                                  }
+                                }
+                              ],
+                              "op": "eq"
+                            },
+                            {
+                              "args": [
+                                {
+                                  "field": "01a2b253-a9a0-772d-a7c7-a8939ca0e37a",
+                                  "of": "p"
+                                },
+                                {
+                                  "field": "01a2b253-a9a0-772d-a7c7-a8939ca0e37a",
+                                  "of": "u"
+                                }
+                              ],
+                              "op": "neq"
+                            }
+                          ],
+                          "op": "all"
+                        },
+                        "list": "01a2b253-86ba-7355-a6f5-bc8f17973167",
+                        "op": "exists"
+                      }
+                    ],
+                    "op": "all"
+                  }
+                ],
+                "op": "any"
+              }
+            ],
+            "op": "all"
+          }
+        },
+        "key": "computedReturnAsParam",
+        "title": "由定義算出的回傳名詞當別的操作的參數：要報的地方",
+        "type": {
+          "noun": "01a2b253-86ba-7355-a6f5-bc8f17973167"
+        }
+      }
+    }
+  },
+  "id": "01a2b253-86ba-7364-910e-c1ee235f5803",
+  "notes": "出處：11 §2「操作」〔共識：D515 (2)〕；由定義算出的是資料不一致、兩邊都報〔推得：D515、D472〕。例子：「下載」把「建立匯出」回傳的「下載代碼」當參數。",
+  "parent": "01a2b253-86ba-735f-a040-0af80cd40394",
+  "rank": "a4",
+  "statement": [
+    {
+      "text": "別的"
+    },
+    {
+      "ref": "01a2b253-86ba-7335-9984-a1f4de07d133"
+    },
+    {
+      "text": "可以把回傳的名詞列在 params，把拿到的資料再交回來；由定義算出的除外，它的值由定義決定，不是呼叫端給的，這樣寫時照樣寫入，validate 在兩邊都報 error、擋 merge。"
+    }
+  ]
+}

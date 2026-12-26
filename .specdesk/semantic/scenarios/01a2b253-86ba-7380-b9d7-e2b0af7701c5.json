@@ -1,0 +1,55 @@
+{
+  "demonstrates": [
+    "01a2b253-86ba-7368-a84f-d77d0bd3f9b8"
+  ],
+  "given": [
+    {
+      "text": [
+        {
+          "text": "名詞「新退款編號」和「追蹤編號」"
+        }
+      ]
+    }
+  ],
+  "id": "01a2b253-86ba-7380-b9d7-e2b0af7701c5",
+  "then": [
+    {
+      "text": [
+        {
+          "text": "寫入成功"
+        }
+      ]
+    },
+    {
+      "text": [
+        {
+          "text": "「逾時」的 choices 讀回來是一個物件，寫名詞「追蹤編號」，沒有 fresh"
+        }
+      ]
+    },
+    {
+      "text": [
+        {
+          "text": "成功結果的 choices 照原樣，寫名詞「新退款編號」和 fresh: true"
+        }
+      ]
+    }
+  ],
+  "title": "choices 的簡寫讀回來是物件",
+  "when": [
+    {
+      "text": [
+        {
+          "text": "Agent 寫入操作「退款」：成功結果的 choices 是一個寫了 fresh: true 的「新退款編號」；失敗結果「逾時」由外部系統決定，choices 只寫名稱「追蹤編號」"
+        }
+      ]
+    },
+    {
+      "text": [
+        {
+          "text": "Agent 讀取這個操作"
+        }
+      ]
+    }
+  ]
+}

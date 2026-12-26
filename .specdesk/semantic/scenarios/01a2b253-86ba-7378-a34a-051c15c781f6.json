@@ -1,0 +1,126 @@
+{
+  "demonstrates": [
+    "01a2b253-86ba-7351-8aec-7de693580efe"
+  ],
+  "examples": {
+    "expects": [
+      {
+        "id": "01a2b253-fee9-734a-acef-6cd047938522",
+        "source": {
+          "output": "01a2b253-c44d-7774-8b17-ae5dada083eb"
+        }
+      }
+    ],
+    "inputs": [
+      {
+        "id": "01a2b253-fee9-7349-8d7a-60fb282d3553",
+        "source": {
+          "noun": "01a2b253-86ba-7341-83a1-2e9b84a0b7e0"
+        }
+      }
+    ],
+    "rows": [
+      {
+        "expect": {
+          "01a2b253-fee9-734a-acef-6cd047938522": "01a2b253-c44e-743a-a054-9f9914b3af12"
+        },
+        "id": "01a2b253-fee9-734b-a2b6-bd2da70aeb61",
+        "source": "requirement",
+        "title": "params 用不存在的 key 寫名詞",
+        "values": {
+          "01a2b253-fee9-7349-8d7a-60fb282d3553": "01a2b253-8dac-7386-b0ab-4f45fae22145"
+        }
+      },
+      {
+        "expect": {
+          "01a2b253-fee9-734a-acef-6cd047938522": "01a2b253-c44e-743b-916e-0bee31300ca1"
+        },
+        "id": "01a2b253-fee9-734c-87e4-ac168a76f8ed",
+        "source": "requirement",
+        "title": "events 用 ID 指一份不存在的 Lifecycle",
+        "values": {
+          "01a2b253-fee9-7349-8d7a-60fb282d3553": "01a2b253-8dac-7387-a1c9-e73269df50aa"
+        }
+      },
+      {
+        "expect": {
+          "01a2b253-fee9-734a-acef-6cd047938522": "01a2b253-c44e-743b-916e-0bee31300ca1"
+        },
+        "id": "01a2b253-fee9-734d-b2b6-f47d9ee3c616",
+        "source": "requirement",
+        "title": "creates 指到一個名詞",
+        "values": {
+          "01a2b253-fee9-7349-8d7a-60fb282d3553": "01a2b253-8dac-7388-8717-e9a1dd3336f9"
+        }
+      },
+      {
+        "expect": {
+          "01a2b253-fee9-734a-acef-6cd047938522": "01a2b253-c44e-743b-916e-0bee31300ca1"
+        },
+        "id": "01a2b253-fee9-734e-981a-ba55830201dd",
+        "source": "requirement",
+        "title": "events 用 ID 指一個不在那份 Lifecycle 裡的事件",
+        "values": {
+          "01a2b253-fee9-7349-8d7a-60fb282d3553": "01a2b253-8dac-7389-af5a-0a71ee768ac4"
+        }
+      },
+      {
+        "expect": {
+          "01a2b253-fee9-734a-acef-6cd047938522": "01a2b253-c44e-743c-9a49-1121330cf6a5"
+        },
+        "id": "01a2b253-feea-703b-93fe-199d9c95dbbd",
+        "source": "requirement",
+        "title": "changes 列的名詞已軟刪除",
+        "values": {
+          "01a2b253-fee9-7349-8d7a-60fb282d3553": "01a2b253-8dac-738a-8231-f9430aa6b114"
+        }
+      },
+      {
+        "expect": {
+          "01a2b253-fee9-734a-acef-6cd047938522": "01a2b253-c44e-743d-af11-c560fa26e700"
+        },
+        "id": "01a2b253-feea-703c-a98b-8f8d86a78963",
+        "source": "requirement",
+        "title": "returns 列的名詞存在",
+        "values": {
+          "01a2b253-fee9-7349-8d7a-60fb282d3553": "01a2b253-8dac-7385-912f-732b17380c41"
+        }
+      }
+    ]
+  },
+  "given": [
+    {
+      "text": [
+        {
+          "text": "操作裡的一個引用，目標的情形："
+        },
+        {
+          "value": "01a2b253-fee9-7349-8d7a-60fb282d3553"
+        }
+      ]
+    }
+  ],
+  "id": "01a2b253-86ba-7378-a34a-051c15c781f6",
+  "then": [
+    {
+      "text": [
+        {
+          "text": "結果："
+        },
+        {
+          "value": "01a2b253-fee9-734a-acef-6cd047938522"
+        }
+      ]
+    }
+  ],
+  "title": "操作引用的目標有問題",
+  "when": [
+    {
+      "text": [
+        {
+          "text": "寫入這個操作，再執行 validate"
+        }
+      ]
+    }
+  ]
+}

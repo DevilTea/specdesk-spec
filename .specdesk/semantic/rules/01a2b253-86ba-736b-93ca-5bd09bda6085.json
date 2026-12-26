@@ -1,0 +1,81 @@
+{
+  "expression": {
+    "predicates": {
+      "01a2b253-c43b-7028-a80a-d2698be8d724": {
+        "key": "freshPicksAreNew",
+        "predicate": {
+          "as": "p",
+          "holds": {
+            "args": [
+              {
+                "args": [
+                  {
+                    "as": "i",
+                    "holds": {
+                      "args": [
+                        {
+                          "field": "01a2b253-a9a1-7642-a2c4-6103e715fc1f",
+                          "of": "i"
+                        },
+                        {
+                          "field": "01a2b253-a9a1-7644-871b-889bedf31ab0",
+                          "of": "p"
+                        }
+                      ],
+                      "op": "eq"
+                    },
+                    "list": "01a2b253-86ba-735d-8708-b15a911b8deb",
+                    "op": "exists"
+                  }
+                ],
+                "op": "not"
+              },
+              {
+                "args": [
+                  {
+                    "as": "q",
+                    "list": "01a2b253-86ba-735e-89fd-87562e7359c7",
+                    "op": "count",
+                    "where": {
+                      "args": [
+                        {
+                          "field": "01a2b253-a9a1-7644-871b-889bedf31ab0",
+                          "of": "q"
+                        },
+                        {
+                          "field": "01a2b253-a9a1-7644-871b-889bedf31ab0",
+                          "of": "p"
+                        }
+                      ],
+                      "op": "eq"
+                    }
+                  },
+                  {
+                    "literal": {
+                      "type": "integer",
+                      "value": "1"
+                    }
+                  }
+                ],
+                "op": "eq"
+              }
+            ],
+            "op": "all"
+          },
+          "list": "01a2b253-86ba-735e-89fd-87562e7359c7",
+          "op": "forall"
+        },
+        "title": "挑到的都是新的識別值"
+      }
+    }
+  },
+  "id": "01a2b253-86ba-736b-93ca-5bd09bda6085",
+  "notes": "出處：11 §2「操作」〔共識：D524 (2)〕。只和操作前現有的比：已經刪掉的，或之前幾次挑過的編號，都可以再挑到，RFC 寫明那要等狀態模型。整數的識別值照同樣的規則，這裡用文字代表。",
+  "parent": "01a2b253-86ba-735f-a040-0af80cd40394",
+  "rank": "aB",
+  "statement": [
+    {
+      "text": "寫 fresh 的名詞，挑到的值不等於清單現有的任何一個識別值；同一個結果加進同一份清單的好幾個 fresh 彼此也不同。看的是這個結果的 effect 用 edit.add 加進去、直接拿它當識別值的每一份清單。"
+    }
+  ]
+}

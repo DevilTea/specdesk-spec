@@ -1,0 +1,205 @@
+{
+  "demonstrates": [
+    "01a2b253-86ba-736b-93ca-5bd09bda6085"
+  ],
+  "examples": {
+    "expects": [
+      {
+        "id": "01a2b253-feeb-75fd-b357-3b306c83fbe3",
+        "source": {
+          "predicate": "01a2b253-c43b-7028-a80a-d2698be8d724"
+        }
+      }
+    ],
+    "inputs": [
+      {
+        "id": "01a2b253-feeb-75fb-9144-22625917c446",
+        "source": {
+          "noun": "01a2b253-86ba-735d-8708-b15a911b8deb"
+        }
+      },
+      {
+        "id": "01a2b253-feeb-75fc-9b7e-1918b0533c1e",
+        "source": {
+          "noun": "01a2b253-86ba-735e-89fd-87562e7359c7"
+        }
+      }
+    ],
+    "rows": [
+      {
+        "expect": {
+          "01a2b253-feeb-75fd-b357-3b306c83fbe3": true
+        },
+        "id": "01a2b253-feeb-75fe-8640-f6cfe88c67f2",
+        "source": "requirement",
+        "title": "和現有的都不同",
+        "values": {
+          "01a2b253-feeb-75fb-9144-22625917c446": [
+            {
+              "01a2b253-a9a1-7642-a2c4-6103e715fc1f": "R1"
+            },
+            {
+              "01a2b253-a9a1-7642-a2c4-6103e715fc1f": "R2"
+            }
+          ],
+          "01a2b253-feeb-75fc-9b7e-1918b0533c1e": [
+            {
+              "01a2b253-a9a1-7643-bc8b-bae53e6c3cd3": "新退款編號",
+              "01a2b253-a9a1-7644-871b-889bedf31ab0": "R3"
+            }
+          ]
+        }
+      },
+      {
+        "expect": {
+          "01a2b253-feeb-75fd-b357-3b306c83fbe3": false
+        },
+        "id": "01a2b253-feeb-75ff-8a19-305528cabe5f",
+        "source": "requirement",
+        "title": "和現有的一筆相同",
+        "values": {
+          "01a2b253-feeb-75fb-9144-22625917c446": [
+            {
+              "01a2b253-a9a1-7642-a2c4-6103e715fc1f": "R1"
+            },
+            {
+              "01a2b253-a9a1-7642-a2c4-6103e715fc1f": "R2"
+            }
+          ],
+          "01a2b253-feeb-75fc-9b7e-1918b0533c1e": [
+            {
+              "01a2b253-a9a1-7643-bc8b-bae53e6c3cd3": "新退款編號",
+              "01a2b253-a9a1-7644-871b-889bedf31ab0": "R2"
+            }
+          ]
+        }
+      },
+      {
+        "expect": {
+          "01a2b253-feeb-75fd-b357-3b306c83fbe3": true
+        },
+        "id": "01a2b253-feeb-7600-af71-d1711a0c7931",
+        "source": "requirement",
+        "title": "一次加兩筆，彼此不同",
+        "values": {
+          "01a2b253-feeb-75fb-9144-22625917c446": [
+            {
+              "01a2b253-a9a1-7642-a2c4-6103e715fc1f": "R1"
+            }
+          ],
+          "01a2b253-feeb-75fc-9b7e-1918b0533c1e": [
+            {
+              "01a2b253-a9a1-7643-bc8b-bae53e6c3cd3": "新退款編號",
+              "01a2b253-a9a1-7644-871b-889bedf31ab0": "R2"
+            },
+            {
+              "01a2b253-a9a1-7643-bc8b-bae53e6c3cd3": "手續費編號",
+              "01a2b253-a9a1-7644-871b-889bedf31ab0": "R3"
+            }
+          ]
+        }
+      },
+      {
+        "expect": {
+          "01a2b253-feeb-75fd-b357-3b306c83fbe3": false
+        },
+        "id": "01a2b253-feeb-7601-88b3-24de6a7a269e",
+        "source": "requirement",
+        "title": "一次加兩筆，挑到同一個",
+        "values": {
+          "01a2b253-feeb-75fb-9144-22625917c446": [
+            {
+              "01a2b253-a9a1-7642-a2c4-6103e715fc1f": "R1"
+            }
+          ],
+          "01a2b253-feeb-75fc-9b7e-1918b0533c1e": [
+            {
+              "01a2b253-a9a1-7643-bc8b-bae53e6c3cd3": "新退款編號",
+              "01a2b253-a9a1-7644-871b-889bedf31ab0": "R2"
+            },
+            {
+              "01a2b253-a9a1-7643-bc8b-bae53e6c3cd3": "手續費編號",
+              "01a2b253-a9a1-7644-871b-889bedf31ab0": "R2"
+            }
+          ]
+        }
+      },
+      {
+        "expect": {
+          "01a2b253-feeb-75fd-b357-3b306c83fbe3": true
+        },
+        "id": "01a2b253-feeb-7602-a934-6fffeab273fa",
+        "source": "requirement",
+        "title": "R1 之前刪掉了，可以再挑到",
+        "values": {
+          "01a2b253-feeb-75fb-9144-22625917c446": [
+            {
+              "01a2b253-a9a1-7642-a2c4-6103e715fc1f": "R2"
+            }
+          ],
+          "01a2b253-feeb-75fc-9b7e-1918b0533c1e": [
+            {
+              "01a2b253-a9a1-7643-bc8b-bae53e6c3cd3": "新退款編號",
+              "01a2b253-a9a1-7644-871b-889bedf31ab0": "R1"
+            }
+          ]
+        }
+      },
+      {
+        "expect": {
+          "01a2b253-feeb-75fd-b357-3b306c83fbe3": true
+        },
+        "id": "01a2b253-feeb-7603-b4cd-dbcb19068238",
+        "source": "derived",
+        "title": "清單是空的",
+        "values": {
+          "01a2b253-feeb-75fb-9144-22625917c446": [],
+          "01a2b253-feeb-75fc-9b7e-1918b0533c1e": [
+            {
+              "01a2b253-a9a1-7643-bc8b-bae53e6c3cd3": "新退款編號",
+              "01a2b253-a9a1-7644-871b-889bedf31ab0": "R1"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "given": [
+    {
+      "text": [
+        {
+          "text": "清單現有的識別值是 "
+        },
+        {
+          "value": "01a2b253-feeb-75fb-9144-22625917c446"
+        }
+      ]
+    }
+  ],
+  "id": "01a2b253-86ba-7383-b9ed-f72b9b52f4aa",
+  "then": [
+    {
+      "text": [
+        {
+          "text": "都是新的："
+        },
+        {
+          "value": "01a2b253-feeb-75fd-b357-3b306c83fbe3"
+        }
+      ]
+    }
+  ],
+  "title": "新編號和現有的都不同",
+  "when": [
+    {
+      "text": [
+        {
+          "text": "系統替同一個結果加進這份清單的新項目挑編號："
+        },
+        {
+          "value": "01a2b253-feeb-75fc-9b7e-1918b0533c1e"
+        }
+      ]
+    }
+  ]
+}

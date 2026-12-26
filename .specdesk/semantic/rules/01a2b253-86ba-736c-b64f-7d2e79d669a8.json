@@ -1,0 +1,64 @@
+{
+  "expression": {
+    "predicates": {
+      "01a2b253-c43b-7029-a5e4-d9a5e4b92a51": {
+        "key": "freshIsFullyCompared",
+        "predicate": {
+          "args": [
+            {
+              "as": "d",
+              "holds": {
+                "args": [
+                  {
+                    "field": "01a2b253-a9a1-763e-aa3a-05f34e10a13d",
+                    "of": "d"
+                  },
+                  {
+                    "literal": {
+                      "type": "enum",
+                      "value": "01a2b253-a9a1-763f-9cdf-40367c56ee16"
+                    }
+                  }
+                ],
+                "op": "eq"
+              },
+              "list": "01a2b253-86ba-735c-a3da-ff429b8309ee",
+              "op": "exists"
+            },
+            {
+              "as": "d",
+              "holds": {
+                "args": [
+                  {
+                    "field": "01a2b253-a9a1-763e-aa3a-05f34e10a13d",
+                    "of": "d"
+                  },
+                  {
+                    "literal": {
+                      "type": "enum",
+                      "value": "01a2b253-a9a1-763f-9cdf-40367c56ee16"
+                    }
+                  }
+                ],
+                "op": "eq"
+              },
+              "list": "01a2b253-86ba-735c-a3da-ff429b8309ee",
+              "op": "forall"
+            }
+          ],
+          "op": "all"
+        },
+        "title": "看得出 fresh 要和什麼不同"
+      }
+    }
+  },
+  "id": "01a2b253-86ba-736c-b64f-7d2e79d669a8",
+  "notes": "出處：11 §2「操作」〔共識：D524 (2)〕〔推得：D472、D524〕：D 級的提醒。同一份清單另外也有直接用它的，照樣提醒〔推得：D524 (2)〕。提醒作者改寫成 choice。",
+  "parent": "01a2b253-86ba-735f-a040-0af80cd40394",
+  "rank": "aC",
+  "statement": [
+    {
+      "text": "寫了 fresh，卻有地方看不出它要和什麼不同時，validate 報未完成，不擋 merge：沒有任何清單直接拿它當識別值，或有一份清單的識別值是用它算出來的，或型別和它不同、比不了。算出來的識別值沒有限制，也不當成已經不同。"
+    }
+  ]
+}

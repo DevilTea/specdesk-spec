@@ -1,0 +1,41 @@
+{
+  "anchors": [
+    {
+      "kind": "condition",
+      "operationId": "01a2b253-86ba-7343-87d7-243d4d4682ad",
+      "outcome": "01a2b253-8dac-7394-adca-b8bc617eabba",
+      "predicate": "01a2b253-c43b-701c-9dc2-85362f5561ea"
+    }
+  ],
+  "expression": {
+    "predicates": {
+      "01a2b253-c43b-701c-9dc2-85362f5561ea": {
+        "key": "writtenListsAreNotEmpty",
+        "predicate": {
+          "as": "o",
+          "holds": {
+            "args": [
+              {
+                "field": "01a2b253-8daa-7540-8b10-edee561fb8fe",
+                "of": "o"
+              }
+            ],
+            "op": "isEmpty"
+          },
+          "list": "01a2b253-86ba-733a-9536-e7ab5e75ff45",
+          "op": "forall"
+        },
+        "title": "寫了的 returns、choices 都不是空的"
+      }
+    }
+  },
+  "id": "01a2b253-86ba-7360-8a28-46e86afefd37",
+  "notes": "出處：11 §2「操作」：returns〔推得：D515、D463〕、choices〔共識：D524 (1)〕。同一份清單裡不重複，見 Feature「操作和結果」。",
+  "parent": "01a2b253-86ba-735f-a040-0af80cd40394",
+  "rank": "a0",
+  "statement": [
+    {
+      "text": "結果的 returns 和 choices 都是選填；寫了就至少要列一個名詞，寫成空的時寫入拒絕。"
+    }
+  ]
+}

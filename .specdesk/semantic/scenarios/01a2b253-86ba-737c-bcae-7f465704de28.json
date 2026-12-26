@@ -1,0 +1,176 @@
+{
+  "demonstrates": [
+    "01a2b253-86ba-7364-910e-c1ee235f5803"
+  ],
+  "examples": {
+    "expects": [
+      {
+        "id": "01a2b253-feea-7051-bfa4-0ca700f0c509",
+        "source": {
+          "formula": "01a2b253-c43b-7021-b20b-551c213ec9eb"
+        }
+      }
+    ],
+    "inputs": [
+      {
+        "id": "01a2b253-feea-704f-ac62-c06fd2d3c046",
+        "source": {
+          "noun": "01a2b253-86ba-7356-989b-0c70d8bf4def"
+        }
+      },
+      {
+        "id": "01a2b253-feea-7050-b5ca-b6d1526c9dff",
+        "source": {
+          "noun": "01a2b253-86ba-7355-a6f5-bc8f17973167"
+        }
+      }
+    ],
+    "rows": [
+      {
+        "expect": {
+          "01a2b253-feea-7051-bfa4-0ca700f0c509": []
+        },
+        "id": "01a2b253-feea-7052-b633-e9b97760adbd",
+        "source": "requirement",
+        "title": "下載代碼由 effect 給值，當參數沒有問題",
+        "values": {
+          "01a2b253-feea-704f-ac62-c06fd2d3c046": false,
+          "01a2b253-feea-7050-b5ca-b6d1526c9dff": [
+            {
+              "01a2b253-a9a0-772d-a7c7-a8939ca0e37a": "建立匯出",
+              "01a2b253-a9a0-772e-8fd2-f7d42663df15": "01a2b253-8daa-7536-85ce-2d5ad4f8b260",
+              "01a2b253-a9a0-772f-9173-4c842acaa008": "created",
+              "01a2b253-a9a0-7730-be11-889b6d573f61": true
+            },
+            {
+              "01a2b253-a9a0-772d-a7c7-a8939ca0e37a": "下載",
+              "01a2b253-a9a0-772e-8fd2-f7d42663df15": "01a2b253-8daa-7534-8c5a-0cbecb586fc0"
+            }
+          ]
+        }
+      },
+      {
+        "expect": {
+          "01a2b253-feea-7051-bfa4-0ca700f0c509": [
+            {
+              "01a2b253-a9a0-772d-a7c7-a8939ca0e37a": "退款",
+              "01a2b253-a9a0-772e-8fd2-f7d42663df15": "01a2b253-8daa-7536-85ce-2d5ad4f8b260",
+              "01a2b253-a9a0-772f-9173-4c842acaa008": "refunded",
+              "01a2b253-a9a0-7730-be11-889b6d573f61": false
+            },
+            {
+              "01a2b253-a9a0-772d-a7c7-a8939ca0e37a": "通知",
+              "01a2b253-a9a0-772e-8fd2-f7d42663df15": "01a2b253-8daa-7534-8c5a-0cbecb586fc0"
+            }
+          ]
+        },
+        "id": "01a2b253-feea-7053-9b46-3f530e19e169",
+        "source": "requirement",
+        "title": "剩餘額度由定義算出，兩邊都報",
+        "values": {
+          "01a2b253-feea-704f-ac62-c06fd2d3c046": true,
+          "01a2b253-feea-7050-b5ca-b6d1526c9dff": [
+            {
+              "01a2b253-a9a0-772d-a7c7-a8939ca0e37a": "退款",
+              "01a2b253-a9a0-772e-8fd2-f7d42663df15": "01a2b253-8daa-7536-85ce-2d5ad4f8b260",
+              "01a2b253-a9a0-772f-9173-4c842acaa008": "refunded",
+              "01a2b253-a9a0-7730-be11-889b6d573f61": false
+            },
+            {
+              "01a2b253-a9a0-772d-a7c7-a8939ca0e37a": "通知",
+              "01a2b253-a9a0-772e-8fd2-f7d42663df15": "01a2b253-8daa-7534-8c5a-0cbecb586fc0"
+            }
+          ]
+        }
+      },
+      {
+        "expect": {
+          "01a2b253-feea-7051-bfa4-0ca700f0c509": []
+        },
+        "id": "01a2b253-feea-7054-b220-f9aa428d21b2",
+        "source": "derived",
+        "title": "由定義算出，沒有操作回傳它",
+        "values": {
+          "01a2b253-feea-704f-ac62-c06fd2d3c046": true,
+          "01a2b253-feea-7050-b5ca-b6d1526c9dff": [
+            {
+              "01a2b253-a9a0-772d-a7c7-a8939ca0e37a": "通知",
+              "01a2b253-a9a0-772e-8fd2-f7d42663df15": "01a2b253-8daa-7534-8c5a-0cbecb586fc0"
+            }
+          ]
+        }
+      },
+      {
+        "expect": {
+          "01a2b253-feea-7051-bfa4-0ca700f0c509": []
+        },
+        "id": "01a2b253-feea-7055-a610-f9fa397d4a21",
+        "source": "requirement",
+        "title": "由定義算出，兩個操作都回傳它",
+        "values": {
+          "01a2b253-feea-704f-ac62-c06fd2d3c046": true,
+          "01a2b253-feea-7050-b5ca-b6d1526c9dff": [
+            {
+              "01a2b253-a9a0-772d-a7c7-a8939ca0e37a": "退款",
+              "01a2b253-a9a0-772e-8fd2-f7d42663df15": "01a2b253-8daa-7536-85ce-2d5ad4f8b260",
+              "01a2b253-a9a0-772f-9173-4c842acaa008": "refunded",
+              "01a2b253-a9a0-7730-be11-889b6d573f61": false
+            },
+            {
+              "01a2b253-a9a0-772d-a7c7-a8939ca0e37a": "查額度",
+              "01a2b253-a9a0-772e-8fd2-f7d42663df15": "01a2b253-8daa-7536-85ce-2d5ad4f8b260",
+              "01a2b253-a9a0-772f-9173-4c842acaa008": "found",
+              "01a2b253-a9a0-7730-be11-889b6d573f61": false
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "given": [
+    {
+      "text": [
+        {
+          "text": "這個名詞由定義算出："
+        },
+        {
+          "value": "01a2b253-feea-704f-ac62-c06fd2d3c046"
+        }
+      ]
+    },
+    {
+      "text": [
+        {
+          "text": "名詞在各個操作裡的用法："
+        },
+        {
+          "value": "01a2b253-feea-7050-b5ca-b6d1526c9dff"
+        }
+      ]
+    }
+  ],
+  "id": "01a2b253-86ba-737c-bcae-7f465704de28",
+  "notes": "第三列只看這一條；由定義算出的名詞不是回傳的時能不能當參數，屬於由定義算出的名詞的規則。",
+  "then": [
+    {
+      "text": [
+        {
+          "text": "報 error 的地方："
+        },
+        {
+          "value": "01a2b253-feea-7051-bfa4-0ca700f0c509"
+        }
+      ]
+    }
+  ],
+  "title": "回傳的名詞當別的操作的參數",
+  "when": [
+    {
+      "text": [
+        {
+          "text": "執行 validate"
+        }
+      ]
+    }
+  ]
+}

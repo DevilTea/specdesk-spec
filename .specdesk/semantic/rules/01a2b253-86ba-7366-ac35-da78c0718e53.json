@@ -1,0 +1,651 @@
+{
+  "decisionTable": {
+    "hitPolicy": "unique",
+    "id": "01a2b253-c44e-744a-9c8b-8c1c368d0365",
+    "inputs": [
+      {
+        "id": "01a2b253-c44e-744b-86d3-fcba47df73c9",
+        "source": {
+          "formula": "01a2b253-c43b-7024-8c63-35b52100a96e"
+        }
+      },
+      {
+        "id": "01a2b253-c44e-744c-a95a-6f491eff8183",
+        "source": {
+          "formula": "01a2b253-c43b-7023-b798-1033018f138d"
+        }
+      }
+    ],
+    "key": "nounReadCheck",
+    "outputs": [
+      {
+        "id": "01a2b253-c44e-744d-8920-1e2cdfd369a2",
+        "key": "result",
+        "title": "結果",
+        "type": {
+          "type": "enum",
+          "values": [
+            {
+              "id": "01a2b253-c44e-744e-8e7c-3219a3e7ccd3",
+              "title": "讀得到",
+              "value": "readable"
+            },
+            {
+              "id": "01a2b253-c44e-744f-a069-4e199e72371f",
+              "title": "還沒有值，是資料不一致",
+              "value": "noValueYet"
+            },
+            {
+              "id": "01a2b253-c44e-7450-93a2-4faa8170bc73",
+              "title": "這個結果沒有值可以查，是未完成",
+              "value": "notChecked"
+            }
+          ]
+        }
+      }
+    ],
+    "rules": [
+      {
+        "id": "01a2b253-c44e-7451-b2c0-3e12903438bb",
+        "key": "known",
+        "then": {
+          "01a2b253-c44e-744d-8920-1e2cdfd369a2": "01a2b253-c44e-744e-8e7c-3219a3e7ccd3"
+        },
+        "when": {
+          "01a2b253-c44e-744b-86d3-fcba47df73c9": [
+            "01a2b253-a9a1-7632-a73f-fc7245ab3401",
+            "01a2b253-a9a1-7633-8d28-c1ec1a72d629"
+          ]
+        },
+        "why": [
+          {
+            "text": "由定義算出的，操作前後都照定義算（D515）；其他的呼叫端給了，或存著。"
+          }
+        ]
+      },
+      {
+        "id": "01a2b253-c44e-7452-91a8-86eeefa084ce",
+        "key": "beforeReturn",
+        "then": {
+          "01a2b253-c44e-744d-8920-1e2cdfd369a2": "01a2b253-c44e-744f-a069-4e199e72371f"
+        },
+        "when": {
+          "01a2b253-c44e-744b-86d3-fcba47df73c9": [
+            "01a2b253-a9a1-7634-9750-ecac8c731d66",
+            "01a2b253-a9a1-7635-8aff-eebaf6167f68"
+          ],
+          "01a2b253-c44e-744c-a95a-6f491eff8183": [
+            "01a2b253-a9a0-7736-a441-ddb659b20135",
+            "01a2b253-a9a0-7737-a6d1-fdd5cad96668",
+            "01a2b253-a9a0-7738-8e75-2d944ba09ec7"
+          ]
+        },
+        "why": [
+          {
+            "text": "回傳的名詞操作前沒有值，effect 自己也讀不到（D515）；choice 也一樣（D524）。"
+          }
+        ]
+      },
+      {
+        "id": "01a2b253-c44e-7453-be8a-a8cde9047718",
+        "key": "afterReturn",
+        "then": {
+          "01a2b253-c44e-744d-8920-1e2cdfd369a2": "01a2b253-c44e-744e-8e7c-3219a3e7ccd3"
+        },
+        "when": {
+          "01a2b253-c44e-744b-86d3-fcba47df73c9": "01a2b253-a9a1-7634-9750-ecac8c731d66",
+          "01a2b253-c44e-744c-a95a-6f491eff8183": "01a2b253-a9a0-7739-a065-e87b2b13de4c"
+        },
+        "why": [
+          {
+            "text": "invariant 用操作後的值（D515）。"
+          }
+        ]
+      },
+      {
+        "id": "01a2b253-c44e-7454-908d-192c31eee4a8",
+        "key": "returnedElsewhere",
+        "then": {
+          "01a2b253-c44e-744d-8920-1e2cdfd369a2": "01a2b253-c44e-7450-93a2-4faa8170bc73"
+        },
+        "when": {
+          "01a2b253-c44e-744b-86d3-fcba47df73c9": "01a2b253-a9a1-7635-8aff-eebaf6167f68",
+          "01a2b253-c44e-744c-a95a-6f491eff8183": "01a2b253-a9a0-7739-a065-e87b2b13de4c"
+        },
+        "why": [
+          {
+            "text": "這個結果沒有回傳它，不證，要報出來（D515、D530）。"
+          }
+        ]
+      },
+      {
+        "id": "01a2b253-c44e-7455-9347-939bb4a14953",
+        "key": "beforePick",
+        "then": {
+          "01a2b253-c44e-744d-8920-1e2cdfd369a2": "01a2b253-c44e-744f-a069-4e199e72371f"
+        },
+        "when": {
+          "01a2b253-c44e-744b-86d3-fcba47df73c9": [
+            "01a2b253-a9a1-7636-8bf4-08a6e9e6cfe1",
+            "01a2b253-a9a1-7637-8df7-7d26f5a5f79f"
+          ],
+          "01a2b253-c44e-744c-a95a-6f491eff8183": "01a2b253-a9a0-7736-a441-ddb659b20135"
+        },
+        "why": [
+          {
+            "text": "condition 和 permission 發生在挑之前（D524）。"
+          }
+        ]
+      },
+      {
+        "id": "01a2b253-c44e-7456-8ff2-607246992e63",
+        "key": "picked",
+        "then": {
+          "01a2b253-c44e-744d-8920-1e2cdfd369a2": "01a2b253-c44e-744e-8e7c-3219a3e7ccd3"
+        },
+        "when": {
+          "01a2b253-c44e-744b-86d3-fcba47df73c9": "01a2b253-a9a1-7636-8bf4-08a6e9e6cfe1",
+          "01a2b253-c44e-744c-a95a-6f491eff8183": [
+            "01a2b253-a9a0-7737-a6d1-fdd5cad96668",
+            "01a2b253-a9a0-7738-8e75-2d944ba09ec7",
+            "01a2b253-a9a0-7739-a065-e87b2b13de4c"
+          ]
+        },
+        "why": [
+          {
+            "text": "這個結果挑了它。"
+          }
+        ]
+      },
+      {
+        "id": "01a2b253-c44e-7457-88d4-c410efb622ee",
+        "key": "notPicked",
+        "then": {
+          "01a2b253-c44e-744d-8920-1e2cdfd369a2": "01a2b253-c44e-744f-a069-4e199e72371f"
+        },
+        "when": {
+          "01a2b253-c44e-744b-86d3-fcba47df73c9": "01a2b253-a9a1-7637-8df7-7d26f5a5f79f",
+          "01a2b253-c44e-744c-a95a-6f491eff8183": [
+            "01a2b253-a9a0-7737-a6d1-fdd5cad96668",
+            "01a2b253-a9a0-7738-8e75-2d944ba09ec7",
+            "01a2b253-a9a0-7739-a065-e87b2b13de4c"
+          ]
+        },
+        "why": [
+          {
+            "text": "這個結果沒有挑它（D524）。"
+          }
+        ]
+      },
+      {
+        "id": "01a2b253-c44e-7458-b2c2-20923f4ef030",
+        "key": "noSource",
+        "then": {
+          "01a2b253-c44e-744d-8920-1e2cdfd369a2": "01a2b253-c44e-744f-a069-4e199e72371f"
+        },
+        "when": {
+          "01a2b253-c44e-744b-86d3-fcba47df73c9": "01a2b253-a9a1-7638-9773-7de60376f832"
+        },
+        "why": [
+          {
+            "text": "這次操作沒有人給這個值（D528）。"
+          }
+        ]
+      }
+    ],
+    "title": "操作的 Rule 讀得到這個名詞嗎"
+  },
+  "expression": {
+    "formulas": {
+      "01a2b253-c43b-7023-b798-1033018f138d": {
+        "expression": {
+          "follow": [
+            "01a2b253-a9a1-762c-a6a3-a933fc2bd0a8"
+          ],
+          "noun": "01a2b253-86ba-7359-be6b-20bd7b827730"
+        },
+        "key": "nounReadPlace",
+        "title": "在哪一種內容裡讀",
+        "type": {
+          "noun": "01a2b253-86ba-7358-98ad-513a113e0f48"
+        }
+      },
+      "01a2b253-c43b-7024-8c63-35b52100a96e": {
+        "expression": {
+          "condition": {
+            "args": [
+              {
+                "noun": "01a2b253-86ba-7356-989b-0c70d8bf4def"
+              },
+              {
+                "literal": {
+                  "type": "boolean",
+                  "value": true
+                }
+              }
+            ],
+            "op": "eq"
+          },
+          "else": {
+            "condition": {
+              "as": "u",
+              "holds": {
+                "args": [
+                  {
+                    "args": [
+                      {
+                        "field": "01a2b253-a9a0-772d-a7c7-a8939ca0e37a",
+                        "of": "u"
+                      },
+                      {
+                        "follow": [
+                          "01a2b253-a9a1-762d-9af7-68356e6a4c54"
+                        ],
+                        "noun": "01a2b253-86ba-7359-be6b-20bd7b827730"
+                      }
+                    ],
+                    "op": "eq"
+                  },
+                  {
+                    "args": [
+                      {
+                        "field": "01a2b253-a9a0-772e-8fd2-f7d42663df15",
+                        "of": "u"
+                      },
+                      [
+                        {
+                          "literal": {
+                            "type": "enum",
+                            "value": "01a2b253-8daa-7534-8c5a-0cbecb586fc0"
+                          }
+                        },
+                        {
+                          "literal": {
+                            "type": "enum",
+                            "value": "01a2b253-8daa-7535-bd58-6c0867dff747"
+                          }
+                        }
+                      ]
+                    ],
+                    "op": "in"
+                  }
+                ],
+                "op": "all"
+              },
+              "list": "01a2b253-86ba-7355-a6f5-bc8f17973167",
+              "op": "exists"
+            },
+            "else": {
+              "condition": {
+                "args": [
+                  {
+                    "args": [
+                      {
+                        "follow": [
+                          "01a2b253-a9a1-762c-a6a3-a933fc2bd0a8"
+                        ],
+                        "noun": "01a2b253-86ba-7359-be6b-20bd7b827730"
+                      },
+                      {
+                        "literal": {
+                          "type": "enum",
+                          "value": "01a2b253-a9a0-7736-a441-ddb659b20135"
+                        }
+                      }
+                    ],
+                    "op": "neq"
+                  },
+                  {
+                    "as": "u",
+                    "holds": {
+                      "args": [
+                        {
+                          "args": [
+                            {
+                              "field": "01a2b253-a9a0-772d-a7c7-a8939ca0e37a",
+                              "of": "u"
+                            },
+                            {
+                              "follow": [
+                                "01a2b253-a9a1-762d-9af7-68356e6a4c54"
+                              ],
+                              "noun": "01a2b253-86ba-7359-be6b-20bd7b827730"
+                            }
+                          ],
+                          "op": "eq"
+                        },
+                        {
+                          "args": [
+                            {
+                              "field": "01a2b253-a9a0-772e-8fd2-f7d42663df15",
+                              "of": "u"
+                            },
+                            {
+                              "literal": {
+                                "type": "enum",
+                                "value": "01a2b253-8daa-7536-85ce-2d5ad4f8b260"
+                              }
+                            }
+                          ],
+                          "op": "eq"
+                        },
+                        {
+                          "args": [
+                            {
+                              "field": "01a2b253-a9a0-772f-9173-4c842acaa008",
+                              "of": "u"
+                            },
+                            {
+                              "follow": [
+                                "01a2b253-a9a1-762e-bad2-b40bf2d650da"
+                              ],
+                              "noun": "01a2b253-86ba-7359-be6b-20bd7b827730"
+                            }
+                          ],
+                          "op": "eq"
+                        }
+                      ],
+                      "op": "all"
+                    },
+                    "list": "01a2b253-86ba-7355-a6f5-bc8f17973167",
+                    "op": "exists"
+                  }
+                ],
+                "op": "all"
+              },
+              "else": {
+                "condition": {
+                  "as": "u",
+                  "holds": {
+                    "args": [
+                      {
+                        "args": [
+                          {
+                            "field": "01a2b253-a9a0-772d-a7c7-a8939ca0e37a",
+                            "of": "u"
+                          },
+                          {
+                            "follow": [
+                              "01a2b253-a9a1-762d-9af7-68356e6a4c54"
+                            ],
+                            "noun": "01a2b253-86ba-7359-be6b-20bd7b827730"
+                          }
+                        ],
+                        "op": "eq"
+                      },
+                      {
+                        "args": [
+                          {
+                            "field": "01a2b253-a9a0-772e-8fd2-f7d42663df15",
+                            "of": "u"
+                          },
+                          {
+                            "literal": {
+                              "type": "enum",
+                              "value": "01a2b253-8daa-7536-85ce-2d5ad4f8b260"
+                            }
+                          }
+                        ],
+                        "op": "eq"
+                      }
+                    ],
+                    "op": "all"
+                  },
+                  "list": "01a2b253-86ba-7355-a6f5-bc8f17973167",
+                  "op": "exists"
+                },
+                "else": {
+                  "condition": {
+                    "args": [
+                      {
+                        "args": [
+                          {
+                            "follow": [
+                              "01a2b253-a9a1-762c-a6a3-a933fc2bd0a8"
+                            ],
+                            "noun": "01a2b253-86ba-7359-be6b-20bd7b827730"
+                          },
+                          {
+                            "literal": {
+                              "type": "enum",
+                              "value": "01a2b253-a9a0-7736-a441-ddb659b20135"
+                            }
+                          }
+                        ],
+                        "op": "neq"
+                      },
+                      {
+                        "as": "u",
+                        "holds": {
+                          "args": [
+                            {
+                              "args": [
+                                {
+                                  "field": "01a2b253-a9a0-772d-a7c7-a8939ca0e37a",
+                                  "of": "u"
+                                },
+                                {
+                                  "follow": [
+                                    "01a2b253-a9a1-762d-9af7-68356e6a4c54"
+                                  ],
+                                  "noun": "01a2b253-86ba-7359-be6b-20bd7b827730"
+                                }
+                              ],
+                              "op": "eq"
+                            },
+                            {
+                              "args": [
+                                {
+                                  "field": "01a2b253-a9a0-772e-8fd2-f7d42663df15",
+                                  "of": "u"
+                                },
+                                {
+                                  "literal": {
+                                    "type": "enum",
+                                    "value": "01a2b253-8daa-7537-9c14-e3c1da2713f9"
+                                  }
+                                }
+                              ],
+                              "op": "eq"
+                            },
+                            {
+                              "args": [
+                                {
+                                  "field": "01a2b253-a9a0-772f-9173-4c842acaa008",
+                                  "of": "u"
+                                },
+                                {
+                                  "follow": [
+                                    "01a2b253-a9a1-762e-bad2-b40bf2d650da"
+                                  ],
+                                  "noun": "01a2b253-86ba-7359-be6b-20bd7b827730"
+                                }
+                              ],
+                              "op": "eq"
+                            }
+                          ],
+                          "op": "all"
+                        },
+                        "list": "01a2b253-86ba-7355-a6f5-bc8f17973167",
+                        "op": "exists"
+                      }
+                    ],
+                    "op": "all"
+                  },
+                  "else": {
+                    "condition": {
+                      "as": "u",
+                      "holds": {
+                        "args": [
+                          {
+                            "args": [
+                              {
+                                "field": "01a2b253-a9a0-772d-a7c7-a8939ca0e37a",
+                                "of": "u"
+                              },
+                              {
+                                "follow": [
+                                  "01a2b253-a9a1-762d-9af7-68356e6a4c54"
+                                ],
+                                "noun": "01a2b253-86ba-7359-be6b-20bd7b827730"
+                              }
+                            ],
+                            "op": "eq"
+                          },
+                          {
+                            "args": [
+                              {
+                                "field": "01a2b253-a9a0-772e-8fd2-f7d42663df15",
+                                "of": "u"
+                              },
+                              {
+                                "literal": {
+                                  "type": "enum",
+                                  "value": "01a2b253-8daa-7537-9c14-e3c1da2713f9"
+                                }
+                              }
+                            ],
+                            "op": "eq"
+                          }
+                        ],
+                        "op": "all"
+                      },
+                      "list": "01a2b253-86ba-7355-a6f5-bc8f17973167",
+                      "op": "exists"
+                    },
+                    "else": {
+                      "condition": {
+                        "as": "u",
+                        "holds": {
+                          "args": [
+                            {
+                              "field": "01a2b253-a9a0-772e-8fd2-f7d42663df15",
+                              "of": "u"
+                            },
+                            {
+                              "literal": {
+                                "type": "enum",
+                                "value": "01a2b253-8daa-7535-bd58-6c0867dff747"
+                              }
+                            }
+                          ],
+                          "op": "eq"
+                        },
+                        "list": "01a2b253-86ba-7355-a6f5-bc8f17973167",
+                        "op": "exists"
+                      },
+                      "else": {
+                        "condition": {
+                          "as": "u",
+                          "holds": {
+                            "args": [
+                              {
+                                "field": "01a2b253-a9a0-772e-8fd2-f7d42663df15",
+                                "of": "u"
+                              },
+                              {
+                                "literal": {
+                                  "type": "enum",
+                                  "value": "01a2b253-8daa-7537-9c14-e3c1da2713f9"
+                                }
+                              }
+                            ],
+                            "op": "eq"
+                          },
+                          "list": "01a2b253-86ba-7355-a6f5-bc8f17973167",
+                          "op": "exists"
+                        },
+                        "else": {
+                          "literal": {
+                            "type": "enum",
+                            "value": "01a2b253-a9a1-7633-8d28-c1ec1a72d629"
+                          }
+                        },
+                        "op": "if",
+                        "then": {
+                          "literal": {
+                            "type": "enum",
+                            "value": "01a2b253-a9a1-7638-9773-7de60376f832"
+                          }
+                        }
+                      },
+                      "op": "if",
+                      "then": {
+                        "literal": {
+                          "type": "enum",
+                          "value": "01a2b253-a9a1-7633-8d28-c1ec1a72d629"
+                        }
+                      }
+                    },
+                    "op": "if",
+                    "then": {
+                      "literal": {
+                        "type": "enum",
+                        "value": "01a2b253-a9a1-7637-8df7-7d26f5a5f79f"
+                      }
+                    }
+                  },
+                  "op": "if",
+                  "then": {
+                    "literal": {
+                      "type": "enum",
+                      "value": "01a2b253-a9a1-7636-8bf4-08a6e9e6cfe1"
+                    }
+                  }
+                },
+                "op": "if",
+                "then": {
+                  "literal": {
+                    "type": "enum",
+                    "value": "01a2b253-a9a1-7635-8aff-eebaf6167f68"
+                  }
+                }
+              },
+              "op": "if",
+              "then": {
+                "literal": {
+                  "type": "enum",
+                  "value": "01a2b253-a9a1-7634-9750-ecac8c731d66"
+                }
+              }
+            },
+            "op": "if",
+            "then": {
+              "literal": {
+                "type": "enum",
+                "value": "01a2b253-a9a1-7633-8d28-c1ec1a72d629"
+              }
+            }
+          },
+          "op": "if",
+          "then": {
+            "literal": {
+              "type": "enum",
+              "value": "01a2b253-a9a1-7632-a73f-fc7245ab3401"
+            }
+          }
+        },
+        "key": "nounReadFrom",
+        "title": "讀到的名詞從哪裡來",
+        "type": {
+          "noun": "01a2b253-86ba-735a-9eda-da9564fdb034"
+        }
+      }
+    }
+  },
+  "id": "01a2b253-86ba-7366-ac35-da78c0718e53",
+  "notes": "出處：11 §2「操作」：回傳的〔共識：D515 (1)〕〔推得：D515〕、系統挑的〔共識：D524 (6)〕、別的操作挑的〔共識：D528〕；invariant 沒有查時要報〔共識：D530 (1)〕；choice 見 §7.3〔共識：D524 (6)〕。由定義算出的名詞自己不擋，但是定義用到的每個名詞各自照這張表判斷，所以定義讀到沒有值的回傳資料時照樣報。決策表錨在好幾個操作上時，操作欄寫明是別的操作的列不算這個操作讀的，沒有操作欄或分不出來時照算〔推得：D515、D489 (2)〕；這一點隨 §7.3 的操作欄寫。回傳的名詞當例子表的輸入欄也是資料不一致〔推得：D515〕，隨例子表寫。由定義算出、又被某個操作挑的名詞，在挑它的操作上報，這裡不另外報。讀到的 Lifecycle 狀態屬於 §7.3。抽樣沒有走到公式裡「系統在這個結果挑的」那一支（formula.branch_not_sampled），例子列有走到。",
+  "parent": "01a2b253-86ba-735f-a040-0af80cd40394",
+  "rank": "a6",
+  "statement": [
+    {
+      "text": "錨在"
+    },
+    {
+      "ref": "01a2b253-86ba-7335-9984-a1f4de07d133"
+    },
+    {
+      "text": "上的 Rule 只能讀那個時候已經有值的名詞。沒有 definedBy 的回傳名詞，effect 算完才有值；系統挑的名詞，挑它的那個結果才有值，condition 和 permission 發生在挑之前；只有別的操作挑、這次沒有人給的名詞，也沒有值。由定義算出的名詞操作前後都照定義算，讀得到。讀到還沒有值的名詞時照樣寫入，validate 報 error、擋 merge，並寫出是經過哪個名詞讀到的；只有 invariant 讀到同一個操作的別的結果回傳的名詞時，算未完成，不擋 merge。"
+    }
+  ]
+}

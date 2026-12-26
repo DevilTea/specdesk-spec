@@ -1,0 +1,62 @@
+{
+  "anchors": [
+    {
+      "kind": "condition",
+      "operationId": "01a2b253-86ba-7343-87d7-243d4d4682ad",
+      "outcome": "01a2b253-8dac-7394-adca-b8bc617eabba",
+      "predicate": "01a2b253-c43b-7014-a5ee-a129a626c380"
+    }
+  ],
+  "expression": {
+    "predicates": {
+      "01a2b253-c43b-7014-a5ee-a129a626c380": {
+        "key": "outcomeCodesAreReadable",
+        "predicate": {
+          "as": "o",
+          "holds": {
+            "args": [
+              {
+                "args": [
+                  {
+                    "field": "01a2b253-8daa-753c-803e-698d05d391ad",
+                    "of": "o"
+                  },
+                  {
+                    "literal": {
+                      "type": "boolean",
+                      "value": false
+                    }
+                  }
+                ],
+                "op": "eq"
+              },
+              {
+                "args": [
+                  {
+                    "field": "01a2b253-8daa-753b-931f-41f90fcd361e",
+                    "of": "o"
+                  }
+                ],
+                "op": "matches",
+                "pattern": ".*[^\\s　 ].*"
+              }
+            ],
+            "op": "all"
+          },
+          "list": "01a2b253-86ba-733a-9536-e7ab5e75ff45",
+          "op": "forall"
+        },
+        "title": "每個代碼都是不空的一行"
+      }
+    }
+  },
+  "id": "01a2b253-86ba-7349-b327-e38b73f1501b",
+  "notes": "出處：11 §2「操作」〔共識：D463〕：任意不空的一行字串，比照 enum 的 value（Rule 01a28415-5c01-7448-addc-4fa678703e73：去掉前後空白之後不空，D370）。寫入拒絕〔推得：D472〕。代碼可以有點和底線，例如 semantic.revision_conflict。",
+  "parent": "01a2b253-86ba-7344-84ad-164db29c7450",
+  "rank": "a4",
+  "statement": [
+    {
+      "text": "結果的代碼是一行文字，去掉前後空白之後不能是空的；不合時寫入拒絕。"
+    }
+  ]
+}

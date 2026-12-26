@@ -1,0 +1,81 @@
+{
+  "definition": [
+    {
+      "text": "呼叫端這次替一個"
+    },
+    {
+      "ref": "01a2b253-86ba-7335-9984-a1f4de07d133"
+    },
+    {
+      "text": "寫的全部結果，照寫的順序。可能不合規則。"
+    }
+  ],
+  "id": "01a2b253-86ba-733a-9536-e7ab5e75ff45",
+  "key": "writtenOutcomes",
+  "notes": "出處：11 §2「操作」〔共識：D463〕。title 沒有要檢查的規則，沒有列；列出的名詞在 writtenNounUses，觸發的事件在 writtenEvents，三份說的是同一次寫入。文字型別放不進換行，所以代碼有沒有換行寫成是或否。",
+  "title": "寫入的結果",
+  "type": {
+    "fields": [
+      {
+        "id": "01a2b253-8daa-753a-aa9e-1ec6dcf5d300",
+        "key": "key",
+        "title": "key",
+        "type": {
+          "type": "text"
+        }
+      },
+      {
+        "id": "01a2b253-8daa-753b-931f-41f90fcd361e",
+        "key": "code",
+        "title": "對外的代碼",
+        "type": {
+          "type": "text"
+        }
+      },
+      {
+        "id": "01a2b253-8daa-753c-803e-698d05d391ad",
+        "key": "codeHasLineBreak",
+        "title": "代碼有換行字元",
+        "type": {
+          "type": "boolean"
+        }
+      },
+      {
+        "id": "01a2b253-8daa-753d-ae70-a5baca085c30",
+        "key": "kind",
+        "title": "種類",
+        "type": {
+          "noun": "01a2b253-86ba-7337-ad94-2d145ab9a434"
+        }
+      },
+      {
+        "id": "01a2b253-8daa-753e-9737-4e77e82e2380",
+        "key": "fromEnvironment",
+        "title": "寫了 source: \"environment\"",
+        "type": {
+          "type": "boolean"
+        }
+      },
+      {
+        "id": "01a2b253-8daa-753f-b63c-ee277a380648",
+        "key": "creates",
+        "title": "建立哪一份 Lifecycle 的新主體；沒有寫就沒有值",
+        "type": {
+          "optional": true,
+          "type": "text"
+        }
+      },
+      {
+        "id": "01a2b253-8daa-7540-8b10-edee561fb8fe",
+        "key": "emptyLists",
+        "title": "寫了，但是一項都沒有的清單",
+        "type": {
+          "of": "01a2b253-86ba-7339-93d7-6df09a1cefa9",
+          "type": "set"
+        }
+      }
+    ],
+    "ordered": true,
+    "type": "list"
+  }
+}

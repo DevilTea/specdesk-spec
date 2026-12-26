@@ -1,0 +1,46 @@
+{
+  "expression": {
+    "formulas": {
+      "01a2b253-c43b-7019-8249-066b3fc314b0": {
+        "expression": {
+          "condition": {
+            "args": [
+              {
+                "noun": "01a2b253-86ba-733e-854a-2e3620b9690d"
+              },
+              {
+                "literal": {
+                  "type": "boolean",
+                  "value": true
+                }
+              }
+            ],
+            "op": "eq"
+          },
+          "else": {
+            "noun": "01a2b253-86ba-733f-91a6-6e0af6bf239c"
+          },
+          "op": "if",
+          "then": {
+            "noun": "01a2b253-86ba-7340-920a-eea9d53aa39e"
+          }
+        },
+        "key": "valueAfterOutcome",
+        "title": "存著的名詞在操作後的值",
+        "type": {
+          "optional": true,
+          "type": "text"
+        }
+      }
+    }
+  },
+  "id": "01a2b253-86ba-734e-8198-78530dcfb329",
+  "notes": "出處：11 §2「操作」〔共識：D463〕。列了、但是沒有 effect 時，只知道它會變，不知道變成什麼（D530），公式就沒有值；怎麼提醒見 Rule「結果列的名詞沒有寫怎麼算」。只說存著的名詞，回傳的和由定義算出的名詞不照這一條，見 Feature「回傳的和系統挑的名詞」。effect 怎麼寫、好幾個 effect 怎麼合，屬於 §7.3、§7.4。",
+  "parent": "01a2b253-86ba-7344-84ad-164db29c7450",
+  "rank": "a9",
+  "statement": [
+    {
+      "text": "結果的 changes 列出它會改的名詞；沒有列的存著的名詞，維持操作前的值。"
+    }
+  ]
+}

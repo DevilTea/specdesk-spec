@@ -1,0 +1,57 @@
+{
+  "definition": [
+    {
+      "text": "錨在"
+    },
+    {
+      "ref": "01a2b253-86ba-7335-9984-a1f4de07d133"
+    },
+    {
+      "text": "上的 Rule 讀到的名詞，值是哪裡給的。"
+    }
+  ],
+  "id": "01a2b253-86ba-735a-9eda-da9564fdb034",
+  "key": "nounReadOrigin",
+  "notes": "出處：11 §2「操作」〔共識：D515、D524 (6)、D528〕。condition 和 permission 沒有錨定的結果時，算成「不是錨定的那個結果」。讀到別的操作回傳、自己沒有列的名詞時算 available：D528 寫明這次不報。",
+  "title": "讀到的名詞從哪裡來",
+  "type": {
+    "type": "enum",
+    "values": [
+      {
+        "id": "01a2b253-a9a1-7632-a73f-fc7245ab3401",
+        "title": "由定義算出",
+        "value": "computed"
+      },
+      {
+        "id": "01a2b253-a9a1-7633-8d28-c1ec1a72d629",
+        "title": "呼叫端給的、存著的，或這裡不管的",
+        "value": "available"
+      },
+      {
+        "id": "01a2b253-a9a1-7634-9750-ecac8c731d66",
+        "title": "這個結果回傳的",
+        "value": "returnedByThisOutcome"
+      },
+      {
+        "id": "01a2b253-a9a1-7635-8aff-eebaf6167f68",
+        "title": "這個操作回傳的，但不是錨定的那個結果",
+        "value": "returnedByOtherOutcome"
+      },
+      {
+        "id": "01a2b253-a9a1-7636-8bf4-08a6e9e6cfe1",
+        "title": "系統在這個結果挑的",
+        "value": "pickedByThisOutcome"
+      },
+      {
+        "id": "01a2b253-a9a1-7637-8df7-7d26f5a5f79f",
+        "title": "系統在這個操作挑的，但不是錨定的那個結果",
+        "value": "pickedByOtherOutcome"
+      },
+      {
+        "id": "01a2b253-a9a1-7638-9773-7de60376f832",
+        "title": "只有別的操作挑它，這個操作沒有列它，也沒有操作把它存下來",
+        "value": "pickedByOtherOperation"
+      }
+    ]
+  }
+}

@@ -1,0 +1,126 @@
+{
+  "decisionTable": {
+    "hitPolicy": "unique",
+    "id": "01a2b253-c448-779d-943d-75a93a014363",
+    "inputs": [
+      {
+        "id": "01a2b253-c44d-7773-b9de-60341e9f98e7",
+        "source": {
+          "noun": "01a2b253-86ba-7341-83a1-2e9b84a0b7e0"
+        }
+      }
+    ],
+    "key": "operationReferenceCheck",
+    "outputs": [
+      {
+        "id": "01a2b253-c44d-7774-8b17-ae5dada083eb",
+        "key": "result",
+        "title": "結果",
+        "type": {
+          "type": "enum",
+          "values": [
+            {
+              "id": "01a2b253-c44e-743a-a054-9f9914b3af12",
+              "title": "寫入拒絕",
+              "value": "refusedOnWrite"
+            },
+            {
+              "id": "01a2b253-c44e-743b-916e-0bee31300ca1",
+              "title": "寫入成功，validate 報 error，擋 merge",
+              "value": "validateError"
+            },
+            {
+              "id": "01a2b253-c44e-743c-9a49-1121330cf6a5",
+              "title": "寫入成功，validate 報 warning，不擋 merge",
+              "value": "validateWarning"
+            },
+            {
+              "id": "01a2b253-c44e-743d-af11-c560fa26e700",
+              "title": "寫入成功，沒有診斷",
+              "value": "accepted"
+            }
+          ]
+        }
+      }
+    ],
+    "rules": [
+      {
+        "id": "01a2b253-c44e-743e-b649-d1d3548e5b1a",
+        "key": "unresolved",
+        "then": {
+          "01a2b253-c44d-7774-8b17-ae5dada083eb": "01a2b253-c44e-743a-a054-9f9914b3af12"
+        },
+        "when": {
+          "01a2b253-c44d-7773-b9de-60341e9f98e7": "01a2b253-8dac-7386-b0ab-4f45fae22145"
+        },
+        "why": [
+          {
+            "text": "存不成 ID，是無法存放（D472）。"
+          }
+        ]
+      },
+      {
+        "id": "01a2b253-c44e-743f-bc09-1c96210528f3",
+        "key": "inconsistent",
+        "then": {
+          "01a2b253-c44d-7774-8b17-ae5dada083eb": "01a2b253-c44e-743b-916e-0bee31300ca1"
+        },
+        "when": {
+          "01a2b253-c44d-7773-b9de-60341e9f98e7": [
+            "01a2b253-8dac-7387-a1c9-e73269df50aa",
+            "01a2b253-8dac-7388-8717-e9a1dd3336f9",
+            "01a2b253-8dac-7389-af5a-0a71ee768ac4"
+          ]
+        },
+        "why": [
+          {
+            "text": "Lifecycle、事件或 creates 指錯是資料不一致（D489），名詞指錯也一樣（D110、D472）。"
+          }
+        ]
+      },
+      {
+        "id": "01a2b253-c44e-7440-8857-5d0856974248",
+        "key": "deleted",
+        "then": {
+          "01a2b253-c44d-7774-8b17-ae5dada083eb": "01a2b253-c44e-743c-9a49-1121330cf6a5"
+        },
+        "when": {
+          "01a2b253-c44d-7773-b9de-60341e9f98e7": "01a2b253-8dac-738a-8231-f9430aa6b114"
+        },
+        "why": [
+          {
+            "text": "目標已軟刪除只警告（D110、D472）。"
+          }
+        ]
+      },
+      {
+        "id": "01a2b253-c44e-7441-a297-883db79236f0",
+        "key": "usable",
+        "then": {
+          "01a2b253-c44d-7774-8b17-ae5dada083eb": "01a2b253-c44e-743d-af11-c560fa26e700"
+        },
+        "when": {
+          "01a2b253-c44d-7773-b9de-60341e9f98e7": "01a2b253-8dac-7385-912f-732b17380c41"
+        },
+        "why": [
+          {
+            "text": "沒有問題。"
+          }
+        ]
+      }
+    ],
+    "title": "操作引用的目標有問題時"
+  },
+  "id": "01a2b253-86ba-7351-8aec-7de693580efe",
+  "notes": "出處：11 §2「操作」〔共識：D489 (3)〕：Lifecycle、事件或 creates 指錯是 B 級；21 §4：結構性引用照同一張表〔推得：D110、D250〕，key 解析不到是 A 級〔共識：D472〕。級別的總表是決策表 gradeOfProblem。操作自己已軟刪除時，資料不一致只報 warning（Rule 01a2b23a-272d-739b-9ba9-6e945a2f265d）。事件寫成 member 內部的事件（不是公開事件）時也報 error，RFC 只寫在〔實作〕段落，這裡沒有寫，見留言串。",
+  "parent": "01a2b253-86ba-7344-84ad-164db29c7450",
+  "rank": "aC",
+  "statement": [
+    {
+      "ref": "01a2b253-86ba-7335-9984-a1f4de07d133"
+    },
+    {
+      "text": "引用的名詞和 Lifecycle，用 key 寫而解析不到時，寫入拒絕；其他問題照樣寫入：目標不存在、種類不對或事件不在那份 Lifecycle 裡時，validate 報 error、擋 merge；目標已軟刪除時報 warning。"
+    }
+  ]
+}

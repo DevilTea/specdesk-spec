@@ -1,0 +1,56 @@
+{
+  "demonstrates": [
+    "01a2b253-86ba-7345-96fd-78039e4b02fa",
+    "01a2b253-86ba-7347-881f-0bb3d70974b4"
+  ],
+  "given": [
+    {
+      "text": [
+        {
+          "text": "名詞「退款金額」「已退金額」「剩餘額度」「退款編號」，和 Lifecycle「訂單」"
+        }
+      ]
+    }
+  ],
+  "id": "01a2b253-86ba-7385-a81a-6a8579193981",
+  "then": [
+    {
+      "text": [
+        {
+          "text": "讀回的 key、title、params 和兩個結果都和寫入的相同，結果的順序也相同"
+        }
+      ]
+    },
+    {
+      "text": [
+        {
+          "text": "兩個結果各有工具配發的 ID"
+        }
+      ]
+    },
+    {
+      "text": [
+        {
+          "text": "操作沒有所屬的 Feature"
+        }
+      ]
+    }
+  ],
+  "title": "讀回的操作和寫入的相同",
+  "when": [
+    {
+      "text": [
+        {
+          "text": "Agent 建立操作 refundOrder：title 是「退款」，params 是「退款金額」；失敗的結果 tooLate，和成功的結果 refunded：changes「已退金額」、returns「剩餘額度」、choices「退款編號」（fresh）、events 觸發「訂單」的 refund，whenUnavailable 是 tooLate"
+        }
+      ]
+    },
+    {
+      "text": [
+        {
+          "text": "Agent 讀取這個操作"
+        }
+      ]
+    }
+  ]
+}

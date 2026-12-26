@@ -1,11 +1,17 @@
 {
   "id": "01a28438-6612-707e-a21f-e3bfffdacdaa",
-  "notes": "出處：11 §3〔共識：D153〕：spec-tool「節點不能帶外部關聯」不沿用；D336：governedBy 只在 Rule。目標和驗證照 RFC 21、16，之後隨那兩章寫。11 §2「Rule 檔的欄位」和 Rule 01a28413-c7dd-72b6-b648-bdf851de5c9d 都沒有列 governedBy；11 §3 和 21 §3 的關聯表寫 Rule 持有 governedBy。RFC 兩處沒有對齊，等 owner 補 RFC（D442）。",
+  "notes": "出處：D463 (5)〔共識〕，修訂 11 §3、§2「Contract 的使用時機」和 21 §3：governedBy 拿掉，語意操作是權威。原本這條寫 Rule 可以帶 governedBy 指向 API operation（D153、D336）。Rule 自己帶的關係是 constrains 和來源主題 derivedFrom。這是資料模型的規定，由情境說明。API operation 怎麼把每個結果對到 response、錨在操作上的 Rule 改了時 API operation 受影響，屬於 RFC 16、21 §5，還沒有寫。",
   "parent": "01a28438-6612-7076-a8ab-1fb6121a0462",
   "rank": "a6",
   "statement": [
     {
-      "text": "Rule 可以直接帶 governedBy 這類跨區塊的關聯，指向 API operation。"
+      "text": "Rule 沒有指向 API operation 的關聯：Rule 錨在語意"
+    },
+    {
+      "ref": "01a2b253-86ba-7335-9984-a1f4de07d133"
+    },
+    {
+      "text": "上，由 API operation 宣告它實現哪一個語意操作。"
     }
   ]
 }

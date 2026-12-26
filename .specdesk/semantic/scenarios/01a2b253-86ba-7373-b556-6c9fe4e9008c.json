@@ -1,0 +1,532 @@
+{
+  "demonstrates": [
+    "01a2b253-86ba-734f-8187-a73f3fd0faf1",
+    "01a2b253-86ba-7350-80a5-25473cab0a65"
+  ],
+  "examples": {
+    "expects": [
+      {
+        "id": "01a2b253-fee8-776a-b16d-269dc8242751",
+        "source": {
+          "outcome": true
+        }
+      },
+      {
+        "id": "01a2b253-fee8-776b-b0d3-3e018551c26c",
+        "source": {
+          "after": "01a2b253-86ba-733d-961e-60318599b365"
+        }
+      }
+    ],
+    "inputs": [
+      {
+        "id": "01a2b253-fee8-7766-bc12-fe1eca1af3d4",
+        "source": {
+          "noun": "01a2b253-86ba-733a-9536-e7ab5e75ff45"
+        }
+      },
+      {
+        "id": "01a2b253-fee8-7767-8216-1063bae59e7b",
+        "source": {
+          "noun": "01a2b253-86ba-733b-8bee-adf927ed4e1e"
+        }
+      },
+      {
+        "id": "01a2b253-fee8-7768-ba84-339c9da31530",
+        "source": {
+          "noun": "01a2b253-86ba-733c-9cd3-a94cc70f117a"
+        }
+      },
+      {
+        "id": "01a2b253-fee8-7769-b8fe-bcdb799eecbb",
+        "source": {
+          "noun": "01a2b253-86ba-733d-961e-60318599b365"
+        }
+      }
+    ],
+    "rows": [
+      {
+        "expect": {
+          "01a2b253-fee8-776a-b16d-269dc8242751": "01a2b253-8dac-7395-abda-82652a1afacd",
+          "01a2b253-fee8-776b-b0d3-3e018551c26c": [
+            {
+              "01a2b253-8dac-7380-add6-daefcf6808c6": "refused",
+              "01a2b253-8dac-7381-bf3c-97d81dcd11d4": "refund.refused",
+              "01a2b253-8dac-7382-8aa9-b2410a7e5135": "01a2b253-8daa-7533-a200-fafbefe7aa8b",
+              "01a2b253-8dac-7383-9fd5-4ed28f4723c9": false
+            },
+            {
+              "01a2b253-8dac-7380-add6-daefcf6808c6": "refunded",
+              "01a2b253-8dac-7381-bf3c-97d81dcd11d4": "refund.done",
+              "01a2b253-8dac-7382-8aa9-b2410a7e5135": "01a2b253-8daa-7532-92cc-e8c9cd0e249a",
+              "01a2b253-8dac-7383-9fd5-4ed28f4723c9": false
+            }
+          ]
+        },
+        "id": "01a2b253-fee8-776c-9097-1075e126c0b4",
+        "source": "requirement",
+        "title": "成功觸發兩份 Lifecycle 的事件，失敗也觸發一個",
+        "values": {
+          "01a2b253-fee8-7766-bc12-fe1eca1af3d4": [
+            {
+              "01a2b253-8daa-753a-aa9e-1ec6dcf5d300": "refused",
+              "01a2b253-8daa-753b-931f-41f90fcd361e": "refund.refused",
+              "01a2b253-8daa-753c-803e-698d05d391ad": false,
+              "01a2b253-8daa-753d-ae70-a5baca085c30": "01a2b253-8daa-7533-a200-fafbefe7aa8b",
+              "01a2b253-8daa-753e-9737-4e77e82e2380": false,
+              "01a2b253-8daa-7540-8b10-edee561fb8fe": []
+            },
+            {
+              "01a2b253-8daa-753a-aa9e-1ec6dcf5d300": "refunded",
+              "01a2b253-8daa-753b-931f-41f90fcd361e": "refund.done",
+              "01a2b253-8daa-753c-803e-698d05d391ad": false,
+              "01a2b253-8daa-753d-ae70-a5baca085c30": "01a2b253-8daa-7532-92cc-e8c9cd0e249a",
+              "01a2b253-8daa-753e-9737-4e77e82e2380": false,
+              "01a2b253-8daa-7540-8b10-edee561fb8fe": []
+            }
+          ],
+          "01a2b253-fee8-7767-8216-1063bae59e7b": [
+            {
+              "01a2b253-8dab-753c-ac33-1d0eac3999de": "退款金額",
+              "01a2b253-8dab-753d-aab8-6a98a50ab036": "01a2b253-8daa-7534-8c5a-0cbecb586fc0"
+            },
+            {
+              "01a2b253-8dab-753c-ac33-1d0eac3999de": "已退金額",
+              "01a2b253-8dab-753d-aab8-6a98a50ab036": "01a2b253-8daa-7535-bd58-6c0867dff747",
+              "01a2b253-8dab-753e-9b4d-038df96a6839": "refunded"
+            }
+          ],
+          "01a2b253-fee8-7768-ba84-339c9da31530": [
+            {
+              "01a2b253-8dac-737c-8289-fb3b6d568048": "refunded",
+              "01a2b253-8dac-737d-9302-634c3185f5f4": "訂單",
+              "01a2b253-8dac-737e-bcc4-231ff16cf8a1": "refund",
+              "01a2b253-8dac-737f-894c-4817d0e80cca": "refused"
+            },
+            {
+              "01a2b253-8dac-737c-8289-fb3b6d568048": "refunded",
+              "01a2b253-8dac-737d-9302-634c3185f5f4": "付款",
+              "01a2b253-8dac-737e-bcc4-231ff16cf8a1": "reverse"
+            },
+            {
+              "01a2b253-8dac-737c-8289-fb3b6d568048": "refused",
+              "01a2b253-8dac-737d-9302-634c3185f5f4": "退款申請",
+              "01a2b253-8dac-737e-bcc4-231ff16cf8a1": "reject"
+            }
+          ],
+          "01a2b253-fee8-7769-b8fe-bcdb799eecbb": []
+        }
+      },
+      {
+        "expect": {
+          "01a2b253-fee8-776a-b16d-269dc8242751": "01a2b253-8dac-7395-abda-82652a1afacd",
+          "01a2b253-fee8-776b-b0d3-3e018551c26c": [
+            {
+              "01a2b253-8dac-7380-add6-daefcf6808c6": "refused",
+              "01a2b253-8dac-7381-bf3c-97d81dcd11d4": "refund.refused",
+              "01a2b253-8dac-7382-8aa9-b2410a7e5135": "01a2b253-8daa-7533-a200-fafbefe7aa8b",
+              "01a2b253-8dac-7383-9fd5-4ed28f4723c9": false
+            },
+            {
+              "01a2b253-8dac-7380-add6-daefcf6808c6": "refunded",
+              "01a2b253-8dac-7381-bf3c-97d81dcd11d4": "refund.done",
+              "01a2b253-8dac-7382-8aa9-b2410a7e5135": "01a2b253-8daa-7532-92cc-e8c9cd0e249a",
+              "01a2b253-8dac-7383-9fd5-4ed28f4723c9": false
+            }
+          ]
+        },
+        "id": "01a2b253-fee8-776d-b305-fa5d21ce9781",
+        "source": "requirement",
+        "title": "不能發生時改回失敗的結果",
+        "values": {
+          "01a2b253-fee8-7766-bc12-fe1eca1af3d4": [
+            {
+              "01a2b253-8daa-753a-aa9e-1ec6dcf5d300": "refused",
+              "01a2b253-8daa-753b-931f-41f90fcd361e": "refund.refused",
+              "01a2b253-8daa-753c-803e-698d05d391ad": false,
+              "01a2b253-8daa-753d-ae70-a5baca085c30": "01a2b253-8daa-7533-a200-fafbefe7aa8b",
+              "01a2b253-8daa-753e-9737-4e77e82e2380": false,
+              "01a2b253-8daa-7540-8b10-edee561fb8fe": []
+            },
+            {
+              "01a2b253-8daa-753a-aa9e-1ec6dcf5d300": "refunded",
+              "01a2b253-8daa-753b-931f-41f90fcd361e": "refund.done",
+              "01a2b253-8daa-753c-803e-698d05d391ad": false,
+              "01a2b253-8daa-753d-ae70-a5baca085c30": "01a2b253-8daa-7532-92cc-e8c9cd0e249a",
+              "01a2b253-8daa-753e-9737-4e77e82e2380": false,
+              "01a2b253-8daa-7540-8b10-edee561fb8fe": []
+            }
+          ],
+          "01a2b253-fee8-7767-8216-1063bae59e7b": [
+            {
+              "01a2b253-8dab-753c-ac33-1d0eac3999de": "退款金額",
+              "01a2b253-8dab-753d-aab8-6a98a50ab036": "01a2b253-8daa-7534-8c5a-0cbecb586fc0"
+            },
+            {
+              "01a2b253-8dab-753c-ac33-1d0eac3999de": "已退金額",
+              "01a2b253-8dab-753d-aab8-6a98a50ab036": "01a2b253-8daa-7535-bd58-6c0867dff747",
+              "01a2b253-8dab-753e-9b4d-038df96a6839": "refunded"
+            }
+          ],
+          "01a2b253-fee8-7768-ba84-339c9da31530": [
+            {
+              "01a2b253-8dac-737c-8289-fb3b6d568048": "refunded",
+              "01a2b253-8dac-737d-9302-634c3185f5f4": "訂單",
+              "01a2b253-8dac-737e-bcc4-231ff16cf8a1": "refund",
+              "01a2b253-8dac-737f-894c-4817d0e80cca": "refused"
+            }
+          ],
+          "01a2b253-fee8-7769-b8fe-bcdb799eecbb": []
+        }
+      },
+      {
+        "expect": {
+          "01a2b253-fee8-776a-b16d-269dc8242751": "01a2b253-8dac-7395-abda-82652a1afacd",
+          "01a2b253-fee8-776b-b0d3-3e018551c26c": [
+            {
+              "01a2b253-8dac-7380-add6-daefcf6808c6": "refused",
+              "01a2b253-8dac-7381-bf3c-97d81dcd11d4": "refund.refused",
+              "01a2b253-8dac-7382-8aa9-b2410a7e5135": "01a2b253-8daa-7533-a200-fafbefe7aa8b",
+              "01a2b253-8dac-7383-9fd5-4ed28f4723c9": false
+            },
+            {
+              "01a2b253-8dac-7380-add6-daefcf6808c6": "refunded",
+              "01a2b253-8dac-7381-bf3c-97d81dcd11d4": "refund.done",
+              "01a2b253-8dac-7382-8aa9-b2410a7e5135": "01a2b253-8daa-7532-92cc-e8c9cd0e249a",
+              "01a2b253-8dac-7383-9fd5-4ed28f4723c9": false
+            }
+          ]
+        },
+        "id": "01a2b253-fee8-776e-9077-8054f643c8ea",
+        "source": "requirement",
+        "title": "沒有寫不能發生時怎麼辦",
+        "values": {
+          "01a2b253-fee8-7766-bc12-fe1eca1af3d4": [
+            {
+              "01a2b253-8daa-753a-aa9e-1ec6dcf5d300": "refused",
+              "01a2b253-8daa-753b-931f-41f90fcd361e": "refund.refused",
+              "01a2b253-8daa-753c-803e-698d05d391ad": false,
+              "01a2b253-8daa-753d-ae70-a5baca085c30": "01a2b253-8daa-7533-a200-fafbefe7aa8b",
+              "01a2b253-8daa-753e-9737-4e77e82e2380": false,
+              "01a2b253-8daa-7540-8b10-edee561fb8fe": []
+            },
+            {
+              "01a2b253-8daa-753a-aa9e-1ec6dcf5d300": "refunded",
+              "01a2b253-8daa-753b-931f-41f90fcd361e": "refund.done",
+              "01a2b253-8daa-753c-803e-698d05d391ad": false,
+              "01a2b253-8daa-753d-ae70-a5baca085c30": "01a2b253-8daa-7532-92cc-e8c9cd0e249a",
+              "01a2b253-8daa-753e-9737-4e77e82e2380": false,
+              "01a2b253-8daa-7540-8b10-edee561fb8fe": []
+            }
+          ],
+          "01a2b253-fee8-7767-8216-1063bae59e7b": [
+            {
+              "01a2b253-8dab-753c-ac33-1d0eac3999de": "退款金額",
+              "01a2b253-8dab-753d-aab8-6a98a50ab036": "01a2b253-8daa-7534-8c5a-0cbecb586fc0"
+            },
+            {
+              "01a2b253-8dab-753c-ac33-1d0eac3999de": "已退金額",
+              "01a2b253-8dab-753d-aab8-6a98a50ab036": "01a2b253-8daa-7535-bd58-6c0867dff747",
+              "01a2b253-8dab-753e-9b4d-038df96a6839": "refunded"
+            }
+          ],
+          "01a2b253-fee8-7768-ba84-339c9da31530": [
+            {
+              "01a2b253-8dac-737c-8289-fb3b6d568048": "refunded",
+              "01a2b253-8dac-737d-9302-634c3185f5f4": "訂單",
+              "01a2b253-8dac-737e-bcc4-231ff16cf8a1": "refund"
+            }
+          ],
+          "01a2b253-fee8-7769-b8fe-bcdb799eecbb": []
+        }
+      },
+      {
+        "expect": {
+          "01a2b253-fee8-776a-b16d-269dc8242751": "01a2b253-8dac-7394-adca-b8bc617eabba",
+          "01a2b253-fee8-776b-b0d3-3e018551c26c": []
+        },
+        "id": "01a2b253-fee8-776f-9789-9dee1387691f",
+        "source": "requirement",
+        "title": "改回的結果不存在",
+        "values": {
+          "01a2b253-fee8-7766-bc12-fe1eca1af3d4": [
+            {
+              "01a2b253-8daa-753a-aa9e-1ec6dcf5d300": "refused",
+              "01a2b253-8daa-753b-931f-41f90fcd361e": "refund.refused",
+              "01a2b253-8daa-753c-803e-698d05d391ad": false,
+              "01a2b253-8daa-753d-ae70-a5baca085c30": "01a2b253-8daa-7533-a200-fafbefe7aa8b",
+              "01a2b253-8daa-753e-9737-4e77e82e2380": false,
+              "01a2b253-8daa-7540-8b10-edee561fb8fe": []
+            },
+            {
+              "01a2b253-8daa-753a-aa9e-1ec6dcf5d300": "refunded",
+              "01a2b253-8daa-753b-931f-41f90fcd361e": "refund.done",
+              "01a2b253-8daa-753c-803e-698d05d391ad": false,
+              "01a2b253-8daa-753d-ae70-a5baca085c30": "01a2b253-8daa-7532-92cc-e8c9cd0e249a",
+              "01a2b253-8daa-753e-9737-4e77e82e2380": false,
+              "01a2b253-8daa-7540-8b10-edee561fb8fe": []
+            }
+          ],
+          "01a2b253-fee8-7767-8216-1063bae59e7b": [
+            {
+              "01a2b253-8dab-753c-ac33-1d0eac3999de": "退款金額",
+              "01a2b253-8dab-753d-aab8-6a98a50ab036": "01a2b253-8daa-7534-8c5a-0cbecb586fc0"
+            },
+            {
+              "01a2b253-8dab-753c-ac33-1d0eac3999de": "已退金額",
+              "01a2b253-8dab-753d-aab8-6a98a50ab036": "01a2b253-8daa-7535-bd58-6c0867dff747",
+              "01a2b253-8dab-753e-9b4d-038df96a6839": "refunded"
+            }
+          ],
+          "01a2b253-fee8-7768-ba84-339c9da31530": [
+            {
+              "01a2b253-8dac-737c-8289-fb3b6d568048": "refunded",
+              "01a2b253-8dac-737d-9302-634c3185f5f4": "訂單",
+              "01a2b253-8dac-737e-bcc4-231ff16cf8a1": "refund",
+              "01a2b253-8dac-737f-894c-4817d0e80cca": "alreadyRefunded"
+            }
+          ],
+          "01a2b253-fee8-7769-b8fe-bcdb799eecbb": []
+        }
+      },
+      {
+        "expect": {
+          "01a2b253-fee8-776a-b16d-269dc8242751": "01a2b253-8dac-7394-adca-b8bc617eabba",
+          "01a2b253-fee8-776b-b0d3-3e018551c26c": [
+            {
+              "01a2b253-8dac-7380-add6-daefcf6808c6": "refunded",
+              "01a2b253-8dac-7381-bf3c-97d81dcd11d4": "refund.done",
+              "01a2b253-8dac-7382-8aa9-b2410a7e5135": "01a2b253-8daa-7532-92cc-e8c9cd0e249a",
+              "01a2b253-8dac-7383-9fd5-4ed28f4723c9": false
+            }
+          ]
+        },
+        "id": "01a2b253-fee8-7770-8fa7-f0ff4f4c8981",
+        "source": "requirement",
+        "title": "改回的是成功的結果",
+        "values": {
+          "01a2b253-fee8-7766-bc12-fe1eca1af3d4": [
+            {
+              "01a2b253-8daa-753a-aa9e-1ec6dcf5d300": "refused",
+              "01a2b253-8daa-753b-931f-41f90fcd361e": "refund.refused",
+              "01a2b253-8daa-753c-803e-698d05d391ad": false,
+              "01a2b253-8daa-753d-ae70-a5baca085c30": "01a2b253-8daa-7533-a200-fafbefe7aa8b",
+              "01a2b253-8daa-753e-9737-4e77e82e2380": false,
+              "01a2b253-8daa-7540-8b10-edee561fb8fe": []
+            },
+            {
+              "01a2b253-8daa-753a-aa9e-1ec6dcf5d300": "refunded",
+              "01a2b253-8daa-753b-931f-41f90fcd361e": "refund.done",
+              "01a2b253-8daa-753c-803e-698d05d391ad": false,
+              "01a2b253-8daa-753d-ae70-a5baca085c30": "01a2b253-8daa-7532-92cc-e8c9cd0e249a",
+              "01a2b253-8daa-753e-9737-4e77e82e2380": false,
+              "01a2b253-8daa-7540-8b10-edee561fb8fe": []
+            },
+            {
+              "01a2b253-8daa-753a-aa9e-1ec6dcf5d300": "skipped",
+              "01a2b253-8daa-753b-931f-41f90fcd361e": "refund.skipped",
+              "01a2b253-8daa-753c-803e-698d05d391ad": false,
+              "01a2b253-8daa-753d-ae70-a5baca085c30": "01a2b253-8daa-7532-92cc-e8c9cd0e249a",
+              "01a2b253-8daa-753e-9737-4e77e82e2380": false,
+              "01a2b253-8daa-7540-8b10-edee561fb8fe": []
+            }
+          ],
+          "01a2b253-fee8-7767-8216-1063bae59e7b": [
+            {
+              "01a2b253-8dab-753c-ac33-1d0eac3999de": "退款金額",
+              "01a2b253-8dab-753d-aab8-6a98a50ab036": "01a2b253-8daa-7534-8c5a-0cbecb586fc0"
+            },
+            {
+              "01a2b253-8dab-753c-ac33-1d0eac3999de": "已退金額",
+              "01a2b253-8dab-753d-aab8-6a98a50ab036": "01a2b253-8daa-7535-bd58-6c0867dff747",
+              "01a2b253-8dab-753e-9b4d-038df96a6839": "refunded"
+            }
+          ],
+          "01a2b253-fee8-7768-ba84-339c9da31530": [
+            {
+              "01a2b253-8dac-737c-8289-fb3b6d568048": "refunded",
+              "01a2b253-8dac-737d-9302-634c3185f5f4": "訂單",
+              "01a2b253-8dac-737e-bcc4-231ff16cf8a1": "refund",
+              "01a2b253-8dac-737f-894c-4817d0e80cca": "skipped"
+            }
+          ],
+          "01a2b253-fee8-7769-b8fe-bcdb799eecbb": [
+            {
+              "01a2b253-8dac-7380-add6-daefcf6808c6": "refunded",
+              "01a2b253-8dac-7381-bf3c-97d81dcd11d4": "refund.done",
+              "01a2b253-8dac-7382-8aa9-b2410a7e5135": "01a2b253-8daa-7532-92cc-e8c9cd0e249a",
+              "01a2b253-8dac-7383-9fd5-4ed28f4723c9": false
+            }
+          ]
+        }
+      },
+      {
+        "expect": {
+          "01a2b253-fee8-776a-b16d-269dc8242751": "01a2b253-8dac-7394-adca-b8bc617eabba",
+          "01a2b253-fee8-776b-b0d3-3e018551c26c": []
+        },
+        "id": "01a2b253-fee9-731e-a243-d7ddcdda106b",
+        "source": "requirement",
+        "title": "兩個事件裡有一個改回的結果不存在",
+        "values": {
+          "01a2b253-fee8-7766-bc12-fe1eca1af3d4": [
+            {
+              "01a2b253-8daa-753a-aa9e-1ec6dcf5d300": "refused",
+              "01a2b253-8daa-753b-931f-41f90fcd361e": "refund.refused",
+              "01a2b253-8daa-753c-803e-698d05d391ad": false,
+              "01a2b253-8daa-753d-ae70-a5baca085c30": "01a2b253-8daa-7533-a200-fafbefe7aa8b",
+              "01a2b253-8daa-753e-9737-4e77e82e2380": false,
+              "01a2b253-8daa-7540-8b10-edee561fb8fe": []
+            },
+            {
+              "01a2b253-8daa-753a-aa9e-1ec6dcf5d300": "refunded",
+              "01a2b253-8daa-753b-931f-41f90fcd361e": "refund.done",
+              "01a2b253-8daa-753c-803e-698d05d391ad": false,
+              "01a2b253-8daa-753d-ae70-a5baca085c30": "01a2b253-8daa-7532-92cc-e8c9cd0e249a",
+              "01a2b253-8daa-753e-9737-4e77e82e2380": false,
+              "01a2b253-8daa-7540-8b10-edee561fb8fe": []
+            }
+          ],
+          "01a2b253-fee8-7767-8216-1063bae59e7b": [
+            {
+              "01a2b253-8dab-753c-ac33-1d0eac3999de": "退款金額",
+              "01a2b253-8dab-753d-aab8-6a98a50ab036": "01a2b253-8daa-7534-8c5a-0cbecb586fc0"
+            },
+            {
+              "01a2b253-8dab-753c-ac33-1d0eac3999de": "已退金額",
+              "01a2b253-8dab-753d-aab8-6a98a50ab036": "01a2b253-8daa-7535-bd58-6c0867dff747",
+              "01a2b253-8dab-753e-9b4d-038df96a6839": "refunded"
+            }
+          ],
+          "01a2b253-fee8-7768-ba84-339c9da31530": [
+            {
+              "01a2b253-8dac-737c-8289-fb3b6d568048": "refunded",
+              "01a2b253-8dac-737d-9302-634c3185f5f4": "訂單",
+              "01a2b253-8dac-737e-bcc4-231ff16cf8a1": "refund",
+              "01a2b253-8dac-737f-894c-4817d0e80cca": "refused"
+            },
+            {
+              "01a2b253-8dac-737c-8289-fb3b6d568048": "refunded",
+              "01a2b253-8dac-737d-9302-634c3185f5f4": "付款",
+              "01a2b253-8dac-737e-bcc4-231ff16cf8a1": "reverse",
+              "01a2b253-8dac-737f-894c-4817d0e80cca": "alreadyReversed"
+            }
+          ],
+          "01a2b253-fee8-7769-b8fe-bcdb799eecbb": []
+        }
+      },
+      {
+        "expect": {
+          "01a2b253-fee8-776a-b16d-269dc8242751": "01a2b253-8dac-7395-abda-82652a1afacd",
+          "01a2b253-fee8-776b-b0d3-3e018551c26c": [
+            {
+              "01a2b253-8dac-7380-add6-daefcf6808c6": "refused",
+              "01a2b253-8dac-7381-bf3c-97d81dcd11d4": "refund.refused",
+              "01a2b253-8dac-7382-8aa9-b2410a7e5135": "01a2b253-8daa-7533-a200-fafbefe7aa8b",
+              "01a2b253-8dac-7383-9fd5-4ed28f4723c9": false
+            },
+            {
+              "01a2b253-8dac-7380-add6-daefcf6808c6": "refunded",
+              "01a2b253-8dac-7381-bf3c-97d81dcd11d4": "refund.done",
+              "01a2b253-8dac-7382-8aa9-b2410a7e5135": "01a2b253-8daa-7532-92cc-e8c9cd0e249a",
+              "01a2b253-8dac-7383-9fd5-4ed28f4723c9": false,
+              "01a2b253-8dac-7384-b992-a5e3dfafb2b7": "退款單"
+            }
+          ]
+        },
+        "id": "01a2b253-fee9-731f-ada1-b4e22dd2290f",
+        "source": "requirement",
+        "title": "成功時建立一張退款單",
+        "values": {
+          "01a2b253-fee8-7766-bc12-fe1eca1af3d4": [
+            {
+              "01a2b253-8daa-753a-aa9e-1ec6dcf5d300": "refused",
+              "01a2b253-8daa-753b-931f-41f90fcd361e": "refund.refused",
+              "01a2b253-8daa-753c-803e-698d05d391ad": false,
+              "01a2b253-8daa-753d-ae70-a5baca085c30": "01a2b253-8daa-7533-a200-fafbefe7aa8b",
+              "01a2b253-8daa-753e-9737-4e77e82e2380": false,
+              "01a2b253-8daa-7540-8b10-edee561fb8fe": []
+            },
+            {
+              "01a2b253-8daa-753a-aa9e-1ec6dcf5d300": "refunded",
+              "01a2b253-8daa-753b-931f-41f90fcd361e": "refund.done",
+              "01a2b253-8daa-753c-803e-698d05d391ad": false,
+              "01a2b253-8daa-753d-ae70-a5baca085c30": "01a2b253-8daa-7532-92cc-e8c9cd0e249a",
+              "01a2b253-8daa-753e-9737-4e77e82e2380": false,
+              "01a2b253-8daa-753f-b63c-ee277a380648": "退款單",
+              "01a2b253-8daa-7540-8b10-edee561fb8fe": []
+            }
+          ],
+          "01a2b253-fee8-7767-8216-1063bae59e7b": [
+            {
+              "01a2b253-8dab-753c-ac33-1d0eac3999de": "退款金額",
+              "01a2b253-8dab-753d-aab8-6a98a50ab036": "01a2b253-8daa-7534-8c5a-0cbecb586fc0"
+            },
+            {
+              "01a2b253-8dab-753c-ac33-1d0eac3999de": "已退金額",
+              "01a2b253-8dab-753d-aab8-6a98a50ab036": "01a2b253-8daa-7535-bd58-6c0867dff747",
+              "01a2b253-8dab-753e-9b4d-038df96a6839": "refunded"
+            }
+          ],
+          "01a2b253-fee8-7768-ba84-339c9da31530": [],
+          "01a2b253-fee8-7769-b8fe-bcdb799eecbb": []
+        }
+      }
+    ]
+  },
+  "given": [
+    {
+      "text": [
+        {
+          "text": "操作「退款」要寫的結果是 "
+        },
+        {
+          "value": "01a2b253-fee8-7766-bc12-fe1eca1af3d4"
+        }
+      ]
+    },
+    {
+      "text": [
+        {
+          "text": "觸發的事件是 "
+        },
+        {
+          "value": "01a2b253-fee8-7768-ba84-339c9da31530"
+        }
+      ]
+    }
+  ],
+  "id": "01a2b253-86ba-7373-b556-6c9fe4e9008c",
+  "notes": "期望值出自 11 §2「操作」（D463、D489）。有兩個成功結果的那一列只看寫入，兩個成功怎麼選屬於 §7.4。",
+  "then": [
+    {
+      "text": [
+        {
+          "text": "結果是 "
+        },
+        {
+          "value": "01a2b253-fee8-776a-b16d-269dc8242751"
+        },
+        {
+          "text": "，存下的結果是 "
+        },
+        {
+          "value": "01a2b253-fee8-776b-b0d3-3e018551c26c"
+        }
+      ]
+    }
+  ],
+  "title": "結果觸發事件和建立主體",
+  "when": [
+    {
+      "text": [
+        {
+          "text": "Agent 呼叫 "
+        },
+        {
+          "ref": "01a2b253-86ba-7343-87d7-243d4d4682ad"
+        }
+      ]
+    }
+  ]
+}

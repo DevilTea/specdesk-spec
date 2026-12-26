@@ -1,0 +1,128 @@
+{
+  "demonstrates": [
+    "01a2b253-86ba-734e-8198-78530dcfb329"
+  ],
+  "examples": {
+    "expects": [
+      {
+        "id": "01a2b253-fee9-7345-9815-1b87128b27a8",
+        "source": {
+          "formula": "01a2b253-c43b-7019-8249-066b3fc314b0"
+        }
+      }
+    ],
+    "inputs": [
+      {
+        "id": "01a2b253-fee9-7342-9636-52d9fd459b9c",
+        "source": {
+          "noun": "01a2b253-86ba-733e-854a-2e3620b9690d"
+        }
+      },
+      {
+        "id": "01a2b253-fee9-7343-b720-ba5ff9301d63",
+        "source": {
+          "noun": "01a2b253-86ba-733f-91a6-6e0af6bf239c"
+        }
+      },
+      {
+        "id": "01a2b253-fee9-7344-af55-a481a455e9b2",
+        "source": {
+          "noun": "01a2b253-86ba-7340-920a-eea9d53aa39e"
+        }
+      }
+    ],
+    "rows": [
+      {
+        "expect": {
+          "01a2b253-fee9-7345-9815-1b87128b27a8": "ACTIVE"
+        },
+        "id": "01a2b253-fee9-7346-ad60-c781e9ca4b13",
+        "source": "requirement",
+        "title": "沒有列，維持原值",
+        "values": {
+          "01a2b253-fee9-7342-9636-52d9fd459b9c": false,
+          "01a2b253-fee9-7343-b720-ba5ff9301d63": "ACTIVE",
+          "01a2b253-fee9-7344-af55-a481a455e9b2": null
+        }
+      },
+      {
+        "expect": {
+          "01a2b253-fee9-7345-9815-1b87128b27a8": "CLOSED"
+        },
+        "id": "01a2b253-fee9-7347-87bf-a65d1fabe81b",
+        "source": "requirement",
+        "title": "列了，照 effect",
+        "values": {
+          "01a2b253-fee9-7342-9636-52d9fd459b9c": true,
+          "01a2b253-fee9-7343-b720-ba5ff9301d63": "ACTIVE",
+          "01a2b253-fee9-7344-af55-a481a455e9b2": "CLOSED"
+        }
+      },
+      {
+        "expect": {
+          "01a2b253-fee9-7345-9815-1b87128b27a8": null
+        },
+        "id": "01a2b253-fee9-7348-b660-9af272d12c4f",
+        "source": "requirement",
+        "title": "列了，沒有寫 effect，不知道變成什麼",
+        "values": {
+          "01a2b253-fee9-7342-9636-52d9fd459b9c": true,
+          "01a2b253-fee9-7343-b720-ba5ff9301d63": "ACTIVE",
+          "01a2b253-fee9-7344-af55-a481a455e9b2": null
+        }
+      }
+    ]
+  },
+  "given": [
+    {
+      "text": [
+        {
+          "text": "一個存著的名詞，操作前是 "
+        },
+        {
+          "value": "01a2b253-fee9-7343-b720-ba5ff9301d63"
+        }
+      ]
+    },
+    {
+      "text": [
+        {
+          "text": "結果的 changes 列了它："
+        },
+        {
+          "value": "01a2b253-fee9-7342-9636-52d9fd459b9c"
+        },
+        {
+          "text": "；effect 算出的值是 "
+        },
+        {
+          "value": "01a2b253-fee9-7344-af55-a481a455e9b2"
+        }
+      ]
+    }
+  ],
+  "id": "01a2b253-86ba-7377-b288-95e3f4b0d922",
+  "notes": "期望值出自 11 §2「操作」（D463、D530）。沒有列的名詞不會有 effect（那是 §7.3 的資料不一致），所以沒有這種列。",
+  "then": [
+    {
+      "text": [
+        {
+          "text": "操作後的值是 "
+        },
+        {
+          "value": "01a2b253-fee9-7345-9815-1b87128b27a8"
+        }
+      ]
+    }
+  ],
+  "title": "changes 沒列的名詞不變",
+  "when": [
+    {
+      "text": [
+        {
+          "text": "操作得到這個結果"
+        }
+      ]
+    }
+  ]
+}

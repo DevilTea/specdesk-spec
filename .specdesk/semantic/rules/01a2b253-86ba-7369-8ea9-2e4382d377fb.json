@@ -1,0 +1,58 @@
+{
+  "expression": {
+    "predicates": {
+      "01a2b253-c43b-7026-891f-3ff9eed467e7": {
+        "key": "pickedNounIsLimited",
+        "predicate": {
+          "args": [
+            {
+              "args": [
+                {
+                  "follow": [
+                    "01a2b253-a9a1-763b-bc76-0e73d3064fca"
+                  ],
+                  "noun": "01a2b253-86ba-735b-9bc5-ec8187a2d7c2"
+                },
+                {
+                  "literal": {
+                    "type": "boolean",
+                    "value": true
+                  }
+                }
+              ],
+              "op": "eq"
+            },
+            {
+              "args": [
+                {
+                  "follow": [
+                    "01a2b253-a9a1-763c-96d2-4cc9ec484c30"
+                  ],
+                  "noun": "01a2b253-86ba-735b-9bc5-ec8187a2d7c2"
+                },
+                {
+                  "literal": {
+                    "type": "boolean",
+                    "value": true
+                  }
+                }
+              ],
+              "op": "eq"
+            }
+          ],
+          "op": "any"
+        },
+        "title": "系統挑的名詞有限制"
+      }
+    }
+  },
+  "id": "01a2b253-86ba-7369-8ea9-2e4382d377fb",
+  "notes": "出處：11 §2「操作」〔共識：D524 (5)〕，是資料不一致。失敗的和由外部系統決定的結果也一樣要有限制〔推得：D463 (1)、D524 (1)(5)〕。choice Rule 自己怎麼寫屬於 §7.3。",
+  "parent": "01a2b253-86ba-735f-a040-0af80cd40394",
+  "rank": "a9",
+  "statement": [
+    {
+      "text": "系統挑的每個名詞都要有限制：寫 fresh，或有一條錨在同一個結果上的 choice Rule 讀到它。兩種都沒有時照樣寫入，validate 報 error、擋 merge。"
+    }
+  ]
+}

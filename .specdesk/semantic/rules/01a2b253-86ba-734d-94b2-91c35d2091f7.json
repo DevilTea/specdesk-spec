@@ -1,0 +1,112 @@
+{
+  "anchors": [
+    {
+      "kind": "condition",
+      "operationId": "01a2b253-86ba-7343-87d7-243d4d4682ad",
+      "outcome": "01a2b253-8dac-7394-adca-b8bc617eabba",
+      "predicate": "01a2b253-c43b-7018-8f95-896210de21e7"
+    }
+  ],
+  "expression": {
+    "predicates": {
+      "01a2b253-c43b-7018-8f95-896210de21e7": {
+        "key": "listedNounsAreDistinct",
+        "predicate": {
+          "as": "u",
+          "holds": {
+            "args": [
+              {
+                "as": "v",
+                "list": "01a2b253-86ba-733b-8bee-adf927ed4e1e",
+                "op": "count",
+                "where": {
+                  "args": [
+                    {
+                      "args": [
+                        {
+                          "field": "01a2b253-8dab-753c-ac33-1d0eac3999de",
+                          "of": "v"
+                        },
+                        {
+                          "field": "01a2b253-8dab-753c-ac33-1d0eac3999de",
+                          "of": "u"
+                        }
+                      ],
+                      "op": "eq"
+                    },
+                    {
+                      "args": [
+                        {
+                          "field": "01a2b253-8dab-753d-aab8-6a98a50ab036",
+                          "of": "v"
+                        },
+                        {
+                          "field": "01a2b253-8dab-753d-aab8-6a98a50ab036",
+                          "of": "u"
+                        }
+                      ],
+                      "op": "eq"
+                    },
+                    {
+                      "args": [
+                        {
+                          "args": [
+                            {
+                              "field": "01a2b253-8dab-753d-aab8-6a98a50ab036",
+                              "of": "u"
+                            },
+                            {
+                              "literal": {
+                                "type": "enum",
+                                "value": "01a2b253-8daa-7534-8c5a-0cbecb586fc0"
+                              }
+                            }
+                          ],
+                          "op": "eq"
+                        },
+                        {
+                          "args": [
+                            {
+                              "field": "01a2b253-8dab-753e-9b4d-038df96a6839",
+                              "of": "v"
+                            },
+                            {
+                              "field": "01a2b253-8dab-753e-9b4d-038df96a6839",
+                              "of": "u"
+                            }
+                          ],
+                          "op": "eq"
+                        }
+                      ],
+                      "op": "any"
+                    }
+                  ],
+                  "op": "all"
+                }
+              },
+              {
+                "literal": {
+                  "type": "integer",
+                  "value": "1"
+                }
+              }
+            ],
+            "op": "eq"
+          },
+          "list": "01a2b253-86ba-733b-8bee-adf927ed4e1e",
+          "op": "forall"
+        },
+        "title": "同一份清單裡的名詞不重複"
+      }
+    }
+  },
+  "id": "01a2b253-86ba-734d-94b2-91c35d2091f7",
+  "notes": "出處：11 §2「操作」：returns 不重複〔推得：D515、D463〕、choices 不重複〔共識：D524 (1)〕。params 和 changes 只寫了是集合（D516），重複時照「同一個資源裡的重複」是 A 級〔推得：D472〕。同一個名詞可以列在好幾個結果，也可以同時是 params 和 changes。",
+  "parent": "01a2b253-86ba-7344-84ad-164db29c7450",
+  "rank": "a8",
+  "statement": [
+    {
+      "text": "params 和每個結果的 changes、returns、choices，同一份清單裡不能重複列同一個名詞；重複時寫入拒絕。"
+    }
+  ]
+}

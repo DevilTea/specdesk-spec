@@ -1,0 +1,55 @@
+{
+  "definition": [
+    {
+      "text": "呼叫端這次寫的"
+    },
+    {
+      "ref": "01a2b253-86ba-7335-9984-a1f4de07d133"
+    },
+    {
+      "text": "，各個結果的 events 裡的每一項。可能不合規則。"
+    }
+  ],
+  "id": "01a2b253-86ba-733c-9cd3-a94cc70f117a",
+  "key": "writtenEvents",
+  "notes": "出處：11 §2「操作」〔共識：D463、D489 (3)〕。outcomeKey 是 writtenOutcomes 裡某個結果的 key。",
+  "title": "寫入的操作觸發的事件",
+  "type": {
+    "fields": [
+      {
+        "id": "01a2b253-8dac-737c-8289-fb3b6d568048",
+        "key": "outcomeKey",
+        "title": "哪個結果的 key",
+        "type": {
+          "type": "text"
+        }
+      },
+      {
+        "id": "01a2b253-8dac-737d-9302-634c3185f5f4",
+        "key": "lifecycle",
+        "title": "哪一份 Lifecycle",
+        "type": {
+          "type": "text"
+        }
+      },
+      {
+        "id": "01a2b253-8dac-737e-bcc4-231ff16cf8a1",
+        "key": "event",
+        "title": "哪個事件",
+        "type": {
+          "type": "text"
+        }
+      },
+      {
+        "id": "01a2b253-8dac-737f-894c-4817d0e80cca",
+        "key": "whenUnavailable",
+        "title": "事件不能發生時改回的結果的 key；沒有寫就沒有值",
+        "type": {
+          "optional": true,
+          "type": "text"
+        }
+      }
+    ],
+    "type": "list"
+  }
+}

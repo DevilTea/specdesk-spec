@@ -1,0 +1,67 @@
+{
+  "definition": [
+    {
+      "text": "同一個名詞，在哪些"
+    },
+    {
+      "ref": "01a2b253-86ba-7335-9984-a1f4de07d133"
+    },
+    {
+      "text": "的哪個地方被列出，每列一次算一筆。只列沒有軟刪除的操作。"
+    }
+  ],
+  "id": "01a2b253-86ba-7355-a6f5-bc8f17973167",
+  "key": "nounUsesInOperations",
+  "notes": "出處：11 §2「操作」〔共識：D463、D515、D524〕；已軟刪除的操作不算〔推得：D515〕。系統挑的名詞也照這樣算，見留言串。setByEffect 這裡直接給，怎麼從錨在結果上的 effect 判斷，隨 §7.3 寫。",
+  "title": "一個名詞在各個操作裡的用法",
+  "type": {
+    "fields": [
+      {
+        "id": "01a2b253-a9a0-772d-a7c7-a8939ca0e37a",
+        "key": "operation",
+        "title": "操作",
+        "type": {
+          "type": "text"
+        }
+      },
+      {
+        "id": "01a2b253-a9a0-772e-8fd2-f7d42663df15",
+        "key": "place",
+        "title": "列在哪裡",
+        "type": {
+          "noun": "01a2b253-86ba-7338-a0f1-68e740ba1538"
+        }
+      },
+      {
+        "id": "01a2b253-a9a0-772f-9173-4c842acaa008",
+        "key": "outcomeKey",
+        "title": "哪個結果的 key；params 不屬於任何結果",
+        "type": {
+          "onlyIf": {
+            "01a2b253-a9a0-772e-8fd2-f7d42663df15": [
+              "01a2b253-8daa-7535-bd58-6c0867dff747",
+              "01a2b253-8daa-7536-85ce-2d5ad4f8b260",
+              "01a2b253-8daa-7537-9c14-e3c1da2713f9"
+            ]
+          },
+          "type": "text"
+        }
+      },
+      {
+        "id": "01a2b253-a9a0-7730-be11-889b6d573f61",
+        "key": "setByEffect",
+        "title": "有錨在這個結果上的 effect 設它",
+        "type": {
+          "onlyIf": {
+            "01a2b253-a9a0-772e-8fd2-f7d42663df15": [
+              "01a2b253-8daa-7535-bd58-6c0867dff747",
+              "01a2b253-8daa-7536-85ce-2d5ad4f8b260"
+            ]
+          },
+          "type": "boolean"
+        }
+      }
+    ],
+    "type": "list"
+  }
+}

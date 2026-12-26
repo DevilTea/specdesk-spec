@@ -1,0 +1,174 @@
+{
+  "expression": {
+    "formulas": {
+      "01a2b253-c43b-7025-a1b3-8711b5d463c8": {
+        "expression": {
+          "as": "u",
+          "list": "01a2b253-86ba-7355-a6f5-bc8f17973167",
+          "op": "collect",
+          "where": {
+            "args": [
+              {
+                "args": [
+                  {
+                    "field": "01a2b253-a9a0-772e-8fd2-f7d42663df15",
+                    "of": "u"
+                  },
+                  [
+                    {
+                      "literal": {
+                        "type": "enum",
+                        "value": "01a2b253-8daa-7535-bd58-6c0867dff747"
+                      }
+                    },
+                    {
+                      "literal": {
+                        "type": "enum",
+                        "value": "01a2b253-8daa-7536-85ce-2d5ad4f8b260"
+                      }
+                    }
+                  ]
+                ],
+                "op": "in"
+              },
+              {
+                "args": [
+                  {
+                    "field": "01a2b253-a9a0-7730-be11-889b6d573f61",
+                    "of": "u"
+                  },
+                  {
+                    "literal": {
+                      "type": "boolean",
+                      "value": false
+                    }
+                  }
+                ],
+                "op": "eq"
+              },
+              {
+                "args": [
+                  {
+                    "noun": "01a2b253-86ba-7356-989b-0c70d8bf4def"
+                  },
+                  {
+                    "literal": {
+                      "type": "boolean",
+                      "value": false
+                    }
+                  }
+                ],
+                "op": "eq"
+              },
+              {
+                "args": [
+                  {
+                    "args": [
+                      {
+                        "field": "01a2b253-a9a0-772e-8fd2-f7d42663df15",
+                        "of": "u"
+                      },
+                      {
+                        "literal": {
+                          "type": "enum",
+                          "value": "01a2b253-8daa-7536-85ce-2d5ad4f8b260"
+                        }
+                      }
+                    ],
+                    "op": "eq"
+                  },
+                  {
+                    "args": [
+                      {
+                        "args": [
+                          {
+                            "noun": "01a2b253-86ba-7357-89ac-cd09e5dad360"
+                          },
+                          {
+                            "literal": {
+                              "type": "boolean",
+                              "value": false
+                            }
+                          }
+                        ],
+                        "op": "eq"
+                      },
+                      {
+                        "args": [
+                          {
+                            "as": "o",
+                            "holds": {
+                              "args": [
+                                {
+                                  "args": [
+                                    {
+                                      "field": "01a2b253-a9a0-772e-8fd2-f7d42663df15",
+                                      "of": "o"
+                                    },
+                                    [
+                                      {
+                                        "literal": {
+                                          "type": "enum",
+                                          "value": "01a2b253-8daa-7536-85ce-2d5ad4f8b260"
+                                        }
+                                      },
+                                      {
+                                        "literal": {
+                                          "type": "enum",
+                                          "value": "01a2b253-8daa-7537-9c14-e3c1da2713f9"
+                                        }
+                                      }
+                                    ]
+                                  ],
+                                  "op": "in"
+                                },
+                                {
+                                  "args": [
+                                    {
+                                      "field": "01a2b253-a9a0-772d-a7c7-a8939ca0e37a",
+                                      "of": "o"
+                                    },
+                                    {
+                                      "field": "01a2b253-a9a0-772d-a7c7-a8939ca0e37a",
+                                      "of": "u"
+                                    }
+                                  ],
+                                  "op": "neq"
+                                }
+                              ],
+                              "op": "all"
+                            },
+                            "list": "01a2b253-86ba-7355-a6f5-bc8f17973167",
+                            "op": "exists"
+                          }
+                        ],
+                        "op": "not"
+                      }
+                    ],
+                    "op": "all"
+                  }
+                ],
+                "op": "any"
+              }
+            ],
+            "op": "all"
+          }
+        },
+        "key": "usesWithoutValue",
+        "title": "沒有寫怎麼算的名詞",
+        "type": {
+          "noun": "01a2b253-86ba-7355-a6f5-bc8f17973167"
+        }
+      }
+    }
+  },
+  "id": "01a2b253-86ba-7367-a33c-98961d3e9b44",
+  "notes": "出處：11 §2「操作」：returns〔推得：D515、D472〕、changes〔共識：D530 (2)〕，別的操作回傳或系統挑的不報〔推得：D515、D524、D530〕，因為已經報資料不一致，寫了 effect 也一樣擋。值寫在 effect 或由 definedBy 算〔共識：D515〕。由外部系統決定的結果也報：它發不發生由外部決定，發生之後回傳、改成什麼還是規格的內容。已軟刪除的名詞列在 returns 時報不報，RFC 沒有寫，見留言串；例子列沒有這一種。讀到這種名詞的 invariant 沒有查，另外報（D530 (1)），隨 §7.4 寫。",
+  "parent": "01a2b253-86ba-735f-a040-0af80cd40394",
+  "rank": "a7",
+  "statement": [
+    {
+      "text": "結果的 returns 或 changes 列的名詞，沒有 effect 設它、也沒有 definedBy 時，validate 報未完成，每個一筆，不擋 merge；由外部系統決定的結果也一樣。列在 changes 的名詞已軟刪除，或是別的操作回傳的或由系統挑的時，不報這一種。"
+    }
+  ]
+}
