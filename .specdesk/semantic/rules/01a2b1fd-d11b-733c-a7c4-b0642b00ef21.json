@@ -1,0 +1,60 @@
+{
+  "anchors": [
+    {
+      "kind": "condition",
+      "operationId": "01a2b1fd-d11b-7329-a521-94a46b1fe981",
+      "outcome": "01a2b1fd-d74e-701d-b4c1-2339fa4cb0f5",
+      "predicate": "01a2b1fd-db96-7654-b8e5-a028819a601b"
+    }
+  ],
+  "expression": {
+    "predicates": {
+      "01a2b1fd-db96-7654-b8e5-a028819a601b": {
+        "key": "approvalSeesCurrentVersion",
+        "predicate": {
+          "args": [
+            {
+              "args": [
+                {
+                  "follow": [
+                    "01a2b1fd-d681-70a5-aa9c-655cc4e72437"
+                  ],
+                  "noun": "01a2b1fd-d11b-7315-853b-8b6e698b4d2f"
+                },
+                {
+                  "noun": "01a2b1fd-d11b-7311-bb12-7645a01d71fb"
+                }
+              ],
+              "op": "eq"
+            },
+            {
+              "args": [
+                {
+                  "follow": [
+                    "01a2b1fd-d681-70a6-b6ae-4df048d93a4e"
+                  ],
+                  "noun": "01a2b1fd-d11b-7315-853b-8b6e698b4d2f"
+                },
+                {
+                  "noun": "01a2b1fd-d11b-7312-95bd-0c13b4a4cc2a"
+                }
+              ],
+              "op": "eq"
+            }
+          ],
+          "op": "all"
+        },
+        "title": "看到的是目前的版本"
+      }
+    }
+  },
+  "id": "01a2b1fd-d11b-733c-a7c4-b0642b00ef21",
+  "notes": "出處：23 §3 第 8 點；D182。",
+  "parent": "01a2b1fd-d11b-732c-82bf-53143b953511",
+  "rank": "a2",
+  "statement": [
+    {
+      "text": "核准要帶審查人看到的寫入序號和目標世代，任何一個和變更集目前的不同就拒絕，避免核准算進沒有人看過的版本。"
+    }
+  ]
+}

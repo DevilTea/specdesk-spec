@@ -1,0 +1,41 @@
+{
+  "anchors": [
+    {
+      "kind": "condition",
+      "operationId": "01a2b1fd-d11b-7327-a45c-c29759d34cc5",
+      "outcome": "01a2b1fd-d74e-7015-a257-440df37873a1",
+      "predicate": "01a2b1fd-db96-7648-aa24-baed1cea4feb"
+    }
+  ],
+  "expression": {
+    "predicates": {
+      "01a2b1fd-db96-7648-aa24-baed1cea4feb": {
+        "key": "targetBranchIsLongLived",
+        "predicate": {
+          "args": [
+            {
+              "noun": "01a2b1fd-d11b-7310-8f94-e2ba44e2c724"
+            },
+            {
+              "literal": {
+                "type": "boolean",
+                "value": true
+              }
+            }
+          ],
+          "op": "eq"
+        },
+        "title": "目標分支是長期分支"
+      }
+    }
+  },
+  "id": "01a2b1fd-d11b-7330-a99f-a907e58602ed",
+  "notes": "出處：23 §5.1 第 3 點「合併前的限制一樣適用」、§1；D21、D83。merge 時會再檢查一次（merge.not_long_lived）。登記長期分支的樣式怎麼比對（D189）和分支合併一起寫。",
+  "parent": "01a276c4-ac9c-70f4-8ab7-ddb8ba18e2e7",
+  "rank": "Zzt",
+  "statement": [
+    {
+      "text": "變更集的目標分支要是長期分支。"
+    }
+  ]
+}

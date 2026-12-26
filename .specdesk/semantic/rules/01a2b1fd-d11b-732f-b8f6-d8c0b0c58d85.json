@@ -1,0 +1,55 @@
+{
+  "anchors": [
+    {
+      "kind": "condition",
+      "operationId": "01a2b1fd-d11b-7327-a45c-c29759d34cc5",
+      "outcome": "01a2b1fd-d74e-7014-bb5e-2810aaf5c08d",
+      "predicate": "01a2b1fd-db96-7647-807c-817d4bb4eb87"
+    },
+    {
+      "kind": "condition",
+      "operationId": "01a2b1cc-9914-721a-889a-0d0a15c5e383",
+      "outcome": "01a2b1fd-d74e-702c-a737-80bab4b54897",
+      "predicate": "01a2b1fd-db96-7647-807c-817d4bb4eb87"
+    }
+  ],
+  "expression": {
+    "predicates": {
+      "01a2b1fd-db96-7647-807c-817d4bb4eb87": {
+        "key": "titleIsGiven",
+        "predicate": {
+          "args": [
+            {
+              "args": [
+                {
+                  "noun": "01a2b1fd-d11b-7308-a213-0b67126dadc5"
+                }
+              ],
+              "op": "isPresent"
+            },
+            {
+              "args": [
+                {
+                  "noun": "01a2b1fd-d11b-7308-a213-0b67126dadc5"
+                }
+              ],
+              "op": "matches",
+              "pattern": ".*\\S.*"
+            }
+          ],
+          "op": "all"
+        },
+        "title": "有給不是空白的標題"
+      }
+    }
+  },
+  "id": "01a2b1fd-d11b-732f-b8f6-d8c0b0c58d85",
+  "notes": "出處：23 §3 第 1 點、22 §4.1；D128（標題是 merge 時 commit 的標題，必填）。只有空白算沒給，是從必填推得的。標題最長幾個字，RFC 沒有定。",
+  "parent": "01a276c4-ac9c-70f4-8ab7-ddb8ba18e2e7",
+  "rank": "Zzl",
+  "statement": [
+    {
+      "text": "開變更集要給標題；改標題時也不能改成空白。"
+    }
+  ]
+}

@@ -1,0 +1,179 @@
+{
+  "id": "01a2b1fd-d11b-732b-a668-5a62cc3911b8",
+  "key": "mergeChangeSet",
+  "notes": "出處：23 §5 第 1、2、5 點、22 §3；D127、D183、D206、D244、D472、D499。這是人按一次 merge 到開始 push 為止；push 的結果是 Lifecycle 的環境事件，見 Rule「push 的結果」。結果不明的時候按 merge 也是這個操作：限制和核准不重新檢查，直接再推同一個 commit，結果照樣由之後的 fetch 判定，所以對呼叫者仍然是「結果不明」。產品一次回答到 push 有結果為止，所以沒有 push_started 這個代碼；project.not_ready、merge.not_allowed 也是這裡取的名稱，產品照專案狀態回不同的 project.* 代碼，沒有權限時不論變更集的狀態都回同一個代碼。沒有權限和專案不能 merge 各分成兩個結果，是因為只有開啟中的變更集被擋下才算退回（22 §4；D206），而一個操作的兩個結果不能共用代碼。",
+  "outcomes": [
+    {
+      "changes": [
+        "01a2b1fd-d11b-7313-b247-99ed041d216f"
+      ],
+      "code": "auth.scope_denied",
+      "events": [
+        {
+          "event": "01a276c4-ac9d-769d-b145-1fba0143b176",
+          "lifecycleId": "01a276c4-ac9c-70fd-87c9-77f4464ed568",
+          "whenUnavailable": "01a2b216-df8a-75af-b9a3-3abe4b578088"
+        }
+      ],
+      "id": "01a2b1fd-d74e-7022-8c54-15a9476b0d12",
+      "key": "forbidden",
+      "kind": "failure",
+      "title": "不能做這個動作"
+    },
+    {
+      "changes": [
+        "01a2b1fd-d11b-7313-b247-99ed041d216f"
+      ],
+      "code": "project.not_ready",
+      "events": [
+        {
+          "event": "01a276c4-ac9d-769d-b145-1fba0143b176",
+          "lifecycleId": "01a276c4-ac9c-70fd-87c9-77f4464ed568",
+          "whenUnavailable": "01a2b216-df8a-75af-b9a3-3abe4b578088"
+        }
+      ],
+      "id": "01a2b1fd-d74e-7023-815a-d2b7b41c3609",
+      "key": "projectNotReady",
+      "kind": "failure",
+      "title": "專案現在不能 merge"
+    },
+    {
+      "changes": [],
+      "code": "merge.not_allowed",
+      "id": "01a2b216-df8a-75af-b9a3-3abe4b578088",
+      "key": "refusedUnrecorded",
+      "kind": "failure",
+      "title": "不能 merge，變更集已經關閉或前一次 merge 還沒有結果，不算退回"
+    },
+    {
+      "changes": [],
+      "code": "merge.fetch_failed",
+      "events": [
+        {
+          "event": "01a2b216-df53-74c4-a1ce-6e11c706cc6b",
+          "lifecycleId": "01a276c4-ac9c-70fd-87c9-77f4464ed568",
+          "whenUnavailable": "01a2b1fd-d74e-7029-bf3f-63787a4b8a59"
+        }
+      ],
+      "id": "01a2b1fd-d74e-7024-bb74-cf60362fecbc",
+      "key": "fetchFailed",
+      "kind": "failure",
+      "source": "environment",
+      "title": "fetch 目標分支失敗，沒有 merge"
+    },
+    {
+      "changes": [
+        "01a2b1fd-d11b-7313-b247-99ed041d216f"
+      ],
+      "code": "merge.conflicts",
+      "events": [
+        {
+          "event": "01a276c4-ac9d-769a-befc-bb67061cd882",
+          "lifecycleId": "01a276c4-ac9c-70fd-87c9-77f4464ed568",
+          "whenUnavailable": "01a2b1fd-d74e-7029-bf3f-63787a4b8a59"
+        }
+      ],
+      "id": "01a2b1fd-d74e-7025-8993-8e7a7cd0ab90",
+      "key": "conflicts",
+      "kind": "failure",
+      "title": "同步到最新的目標分支時有衝突"
+    },
+    {
+      "changes": [
+        "01a2b1fd-d11b-7313-b247-99ed041d216f"
+      ],
+      "code": "merge.restrictions",
+      "events": [
+        {
+          "event": "01a276c4-ac9d-769d-b145-1fba0143b176",
+          "lifecycleId": "01a276c4-ac9c-70fd-87c9-77f4464ed568",
+          "whenUnavailable": "01a2b1fd-d74e-7029-bf3f-63787a4b8a59"
+        }
+      ],
+      "id": "01a2b1fd-d74e-7026-80f8-0489075c6dff",
+      "key": "restrictionsUnmet",
+      "kind": "failure",
+      "returns": [
+        "01a2b1fd-d11b-731c-a7c0-3a1ab7de23a5"
+      ],
+      "title": "合併前的限制沒有通過"
+    },
+    {
+      "changes": [],
+      "code": "merge.checks_pending",
+      "events": [
+        {
+          "event": "01a2b1fd-d369-753b-a2ba-28c65e2befae",
+          "lifecycleId": "01a276c4-ac9c-70fd-87c9-77f4464ed568",
+          "whenUnavailable": "01a2b1fd-d74e-7026-80f8-0489075c6dff"
+        }
+      ],
+      "id": "01a2b1fd-d74e-7027-8f85-93752c15402f",
+      "key": "checksPending",
+      "kind": "failure",
+      "title": "影響到的主張還沒算完，沒有 merge"
+    },
+    {
+      "changes": [],
+      "code": "merge.checks_unavailable",
+      "events": [
+        {
+          "event": "01a2b1fd-d369-753b-a2ba-28c65e2befae",
+          "lifecycleId": "01a276c4-ac9c-70fd-87c9-77f4464ed568",
+          "whenUnavailable": "01a2b1fd-d74e-7026-80f8-0489075c6dff"
+        }
+      ],
+      "id": "01a2b1fd-d74e-7028-8928-bf5d03c15f61",
+      "key": "checksUnavailable",
+      "kind": "failure",
+      "title": "影響到的主張沒有檢查結果，沒有 merge"
+    },
+    {
+      "changes": [],
+      "code": "merge.result_unknown",
+      "events": [
+        {
+          "event": "01a276c4-ac9d-769f-b6bb-8fb3ee9ca29f",
+          "lifecycleId": "01a276c4-ac9c-70fd-87c9-77f4464ed568",
+          "whenUnavailable": "01a2b1fd-d74e-702a-8094-1a9d4360d48a"
+        }
+      ],
+      "id": "01a2b1fd-d74e-7029-bf3f-63787a4b8a59",
+      "key": "resultUnknown",
+      "kind": "failure",
+      "title": "前一次 merge 結果不明，再推同一個 commit"
+    },
+    {
+      "changes": [],
+      "code": "change_set.closed",
+      "id": "01a2b1fd-d74e-702a-8094-1a9d4360d48a",
+      "key": "closed",
+      "kind": "failure",
+      "title": "變更集已經關閉，或正在 push"
+    },
+    {
+      "changes": [
+        "01a2b1fd-d11b-7323-a919-5902fe671825",
+        "01a2b1fe-4f53-7274-b02e-1f1dd5a56916"
+      ],
+      "code": "push_started",
+      "events": [
+        {
+          "event": "01a276c4-ac9d-769c-af87-3c23d53f1296",
+          "lifecycleId": "01a276c4-ac9c-70fd-87c9-77f4464ed568",
+          "whenUnavailable": "01a2b1fd-d74e-7026-80f8-0489075c6dff"
+        }
+      ],
+      "id": "01a2b1fd-d74e-702b-924b-45f7f6929ad5",
+      "key": "pushStarted",
+      "kind": "success",
+      "title": "限制都通過，開始 push"
+    }
+  ],
+  "params": [
+    "01a2b1cc-9914-71f9-92f3-d545942af6e5",
+    "01a2b1cc-9914-71fa-9704-69e0e22ae658",
+    "01a2b1fd-d11b-7306-aae3-ef145675f757"
+  ],
+  "title": "merge 變更集"
+}

@@ -1,0 +1,50 @@
+{
+  "definition": [
+    {
+      "text": "把 merge 的 commit push 到目標分支之後，遠端怎麼回答（23 §5 第 2、5 點；D183、D227、D237）。認證失敗照 23 §7 讓專案進入認證失效，不在這裡。"
+    }
+  ],
+  "id": "01a2b1fd-d11b-7324-98a3-6de8fc919cda",
+  "key": "pushAnswer",
+  "title": "push 的回答",
+  "type": {
+    "type": "enum",
+    "values": [
+      {
+        "id": "01a2b1fd-d682-75e9-a170-d199abddb5f8",
+        "title": "成功",
+        "value": "accepted"
+      },
+      {
+        "id": "01a2b1fd-d682-75ea-bd6d-e5c7cebe6c1e",
+        "title": "目標分支已經前進（non-fast-forward）",
+        "value": "nonFastForward"
+      },
+      {
+        "id": "01a2b1fd-d682-75eb-bb02-572be80ee5ff",
+        "title": "租約過時（stale info）",
+        "value": "staleLease"
+      },
+      {
+        "id": "01a2b1fd-d682-75ec-be1e-924e50487510",
+        "title": "ref 被鎖住",
+        "value": "refLocked"
+      },
+      {
+        "id": "01a2b1fd-d682-75ed-a8a8-c8abfc6d3ab2",
+        "title": "沒有寫入權限（包括認證通過、但只能讀的）",
+        "value": "permissionDenied"
+      },
+      {
+        "id": "01a2b1fd-d682-75ee-805a-6642c0a8a05a",
+        "title": "分支保護拒絕",
+        "value": "branchProtected"
+      },
+      {
+        "id": "01a2b1fd-d682-75ef-9ff9-adfa4ae838f3",
+        "title": "沒有明確的回答（例如連線中斷）",
+        "value": "noAnswer"
+      }
+    ]
+  }
+}

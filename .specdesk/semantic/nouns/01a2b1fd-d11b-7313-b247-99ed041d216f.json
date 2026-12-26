@@ -1,0 +1,49 @@
+{
+  "definition": [
+    {
+      "text": "專案的操作紀錄裡，和這個變更集有關、規格目前寫到的紀錄：做了什麼、誰做的（22 §4；D72、D128）。操作紀錄還記其他事件，屬於 22 §4。"
+    }
+  ],
+  "id": "01a2b1fd-d11b-7313-b247-99ed041d216f",
+  "key": "changeSetLog",
+  "title": "操作紀錄裡這個變更集的紀錄",
+  "type": {
+    "fields": [
+      {
+        "id": "01a2b1fd-d681-709b-b8d0-e66fe1889cef",
+        "key": "action",
+        "title": "做了什麼",
+        "type": {
+          "type": "enum",
+          "values": [
+            {
+              "id": "01a2b1fd-d681-709c-a9e0-e29eff00e356",
+              "title": "放棄變更集",
+              "value": "abandoned"
+            },
+            {
+              "id": "01a2b1fd-d681-709d-a28a-f12387efab8f",
+              "title": "merge 被退回",
+              "value": "mergeRefused"
+            },
+            {
+              "id": "01a2b1fd-d681-709e-b23f-03b202b21b9d",
+              "title": "撤回核准",
+              "value": "approvalWithdrawn"
+            }
+          ]
+        }
+      },
+      {
+        "id": "01a2b1fd-d681-709f-bd74-78d9eeaa401d",
+        "key": "actor",
+        "title": "誰做的；主機上的 CLI 不代表帳號，沒有值",
+        "type": {
+          "optional": true,
+          "type": "text"
+        }
+      }
+    ],
+    "type": "list"
+  }
+}

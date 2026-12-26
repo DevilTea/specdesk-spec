@@ -1,0 +1,41 @@
+{
+  "anchors": [
+    {
+      "kind": "condition",
+      "operationId": "01a2b1fd-d11b-732b-a668-5a62cc3911b8",
+      "outcome": "01a2b1fd-d74e-7025-8993-8e7a7cd0ab90",
+      "predicate": "01a2b1fd-db96-7659-a059-5d35fdfbc0fe"
+    }
+  ],
+  "expression": {
+    "predicates": {
+      "01a2b1fd-db96-7659-a059-5d35fdfbc0fe": {
+        "key": "noConflictAfterReplay",
+        "predicate": {
+          "args": [
+            {
+              "noun": "01a2b1fd-d11b-731e-a12f-41bad2e55f2e"
+            },
+            {
+              "literal": {
+                "type": "integer",
+                "value": "0"
+              }
+            }
+          ],
+          "op": "eq"
+        },
+        "title": "同步之後沒有衝突"
+      }
+    }
+  },
+  "id": "01a2b1fd-d11b-7341-aa3c-35b3d54de755",
+  "notes": "出處：23 §5 第 2 點、§4 第 1 點、22 §3「已同步到目標分支最新狀態，沒有未解決的衝突」；D127、D133、D176。先停在衝突，不繼續檢查其他限制。還有沒解的衝突時不能開始 push，另外由 Lifecycle 的 assertion conflictBlocksMerge 檢查。分支合併有衝突時改開合併變更集（23 §5.1），和分支合併一起寫。",
+  "parent": "01a276c4-ac9c-70f4-8ab7-ddb8ba18e2e7",
+  "rank": "a2t",
+  "statement": [
+    {
+      "text": "merge 前先 fetch 目標分支，把變更集同步到最新的目標分支，有衝突就停止；所有衝突解完之前不能 merge。"
+    }
+  ]
+}

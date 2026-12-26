@@ -10,12 +10,12 @@
     }
   ],
   "id": "01a276c4-ac9c-7102-9252-872432ae3cce",
+  "notes": "出處：23 §5 第 5 點；D183、D212、D219。push 成功和被拒絕怎麼處理在 Rule「push 的結果照遠端的回答處理」。寫入擋住、可以放棄由 Lifecycle 的 assertion noWriteWhileMerging、unknownCanBeAbandoned 檢查，Rule 連不到 assertion，所以錨在 resultUnknown 狀態上；重按 merge 由操作 mergeChangeSet 的結果 resultUnknown 和它的例子檢查。fetch 怎麼判定、commit 在本機找不到時怎麼辦，和崩潰復原一起寫。",
   "parent": "01a276c4-ac9c-70f4-8ab7-ddb8ba18e2e7",
   "rank": "a4",
   "statement": [
     {
-      "text": "push 成功就是已 merge；暫時性的拒絕在平台內重試，重試用完或被權限、分支保護拒絕就退回、變更集維持開啟；結果不明時寫入一律擋住、不能撤回核准，重按 merge 再推同一個 commit，由之後的 fetch 判定有沒有落地。"
+      "text": "merge 結果不明時，寫入一律擋住，也不能撤回核准，但可以放棄。重按 merge 再推同一個 commit，不重新檢查限制、不重新計算核准，按的人要有「merge 變更集」權限；有沒有落地由之後的 fetch 判定。"
     }
-  ],
-  "notes": "出處：23 §5 第 2、5 點、22 §4；D183、D206、D212、D237。"
+  ]
 }

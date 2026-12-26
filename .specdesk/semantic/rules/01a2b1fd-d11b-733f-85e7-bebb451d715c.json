@@ -1,0 +1,54 @@
+{
+  "anchors": [
+    {
+      "kind": "permission",
+      "operationId": "01a2b1fd-d11b-732b-a668-5a62cc3911b8",
+      "outcome": "01a2b1fd-d74e-7022-8c54-15a9476b0d12",
+      "predicate": "01a2b1fd-db96-7657-a30e-f9d4ce2de594"
+    }
+  ],
+  "expression": {
+    "predicates": {
+      "01a2b1fd-db96-7657-a30e-f9d4ce2de594": {
+        "key": "callerMayMergeChangeSets",
+        "predicate": {
+          "args": [
+            {
+              "args": [
+                {
+                  "noun": "01a2b1cc-9914-71fa-9704-69e0e22ae658"
+                }
+              ],
+              "op": "isPresent"
+            },
+            {
+              "args": [
+                {
+                  "noun": "01a2b1fd-d11b-7305-b0c7-3f92f6251e7f"
+                },
+                {
+                  "literal": {
+                    "type": "enum",
+                    "value": "01a2819e-c66e-7063-b2d2-fd16f8d3448b"
+                  }
+                }
+              ],
+              "op": "contains"
+            }
+          ],
+          "op": "all"
+        },
+        "title": "有 merge 變更集的權限"
+      }
+    }
+  },
+  "id": "01a2b1fd-d11b-733f-85e7-bebb451d715c",
+  "notes": "出處：22 §3「執行的人有權限」、§1.2、§2、23 §5 第 1 點；D22、D85、D122、D124。核准的人和 merge 的人可以不同。MCP 沒有 merge 的工具（22 §2）。結果不明時重按 merge 也要這個權限（23 §5 第 5 點）。分支合併要的是「分支合併」權限，系統歸檔由服務自己執行。",
+  "parent": "01a276c4-ac9c-70f4-8ab7-ddb8ba18e2e7",
+  "rank": "a2V",
+  "statement": [
+    {
+      "text": "變更集由有「merge 變更集」權限的人 merge；Agent token 不能 merge，帶這個權限的個人 token 可以。"
+    }
+  ]
+}

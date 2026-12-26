@@ -1,0 +1,196 @@
+{
+  "anchors": [
+    {
+      "event": "01a276c4-ac9d-769e-954b-304480cb5cf4",
+      "kind": "data",
+      "lifecycleId": "01a276c4-ac9c-70fd-87c9-77f4464ed568"
+    },
+    {
+      "event": "01a276c4-ac9d-76a0-98e5-034dd02d974c",
+      "kind": "data",
+      "lifecycleId": "01a276c4-ac9c-70fd-87c9-77f4464ed568"
+    },
+    {
+      "event": "01a276c4-ac9d-76a1-8f4e-d5ba12229a0e",
+      "kind": "data",
+      "lifecycleId": "01a276c4-ac9c-70fd-87c9-77f4464ed568"
+    }
+  ],
+  "decisionTable": {
+    "hitPolicy": "unique",
+    "id": "01a2b1fd-db9c-726e-a6fb-c27f92189b52",
+    "inputs": [
+      {
+        "id": "01a2b1fd-db9f-7572-aba3-0dc45b6dee57",
+        "source": {
+          "noun": "01a2b1fd-d11b-7324-98a3-6de8fc919cda"
+        }
+      },
+      {
+        "id": "01a2b1fd-db9f-7573-871b-cd0ad96fdfe9",
+        "source": {
+          "noun": "01a2b1fd-d11b-7325-b8a7-e104eb2ffc1d"
+        }
+      },
+      {
+        "id": "01a2b1fd-db9f-7574-8ef8-84e004766ecf",
+        "source": {
+          "noun": "01a2b1fd-d11b-7326-a9f8-7eb863fe6a6c"
+        }
+      }
+    ],
+    "key": "pushAnswerHandling",
+    "outputs": [
+      {
+        "id": "01a2b1fd-db9f-7575-8460-a0cb152d9cd0",
+        "key": "next",
+        "title": "接下來",
+        "type": {
+          "type": "enum",
+          "values": [
+            {
+              "id": "01a2b1fd-db9f-7576-9b41-39b8e6784a5e",
+              "title": "已 merge",
+              "value": "merged"
+            },
+            {
+              "id": "01a2b1fd-db9f-7577-ad24-572922f18d07",
+              "title": "重新 fetch，再做一次",
+              "value": "retry"
+            },
+            {
+              "id": "01a2b1fd-db9f-7578-9f26-9cc06bf7ff7a",
+              "title": "退回，變更集維持開啟",
+              "value": "refused"
+            },
+            {
+              "id": "01a2b1fd-db9f-7579-a287-68b287a46708",
+              "title": "結果不明，保留紀錄",
+              "value": "unknown"
+            }
+          ]
+        }
+      }
+    ],
+    "rules": [
+      {
+        "id": "01a2b1fd-db9f-757a-a375-5d0704aad95c",
+        "key": "accepted",
+        "then": {
+          "01a2b1fd-db9f-7575-8460-a0cb152d9cd0": "01a2b1fd-db9f-7576-9b41-39b8e6784a5e"
+        },
+        "when": {
+          "01a2b1fd-db9f-7572-aba3-0dc45b6dee57": "01a2b1fd-d682-75e9-a170-d199abddb5f8"
+        }
+      },
+      {
+        "id": "01a2b1fd-db9f-757b-b582-3c6ef69dd9bf",
+        "key": "temporaryRetry",
+        "then": {
+          "01a2b1fd-db9f-7575-8460-a0cb152d9cd0": "01a2b1fd-db9f-7577-ad24-572922f18d07"
+        },
+        "when": {
+          "01a2b1fd-db9f-7572-aba3-0dc45b6dee57": [
+            "01a2b1fd-d682-75ea-bd6d-e5c7cebe6c1e",
+            "01a2b1fd-d682-75eb-bb02-572be80ee5ff",
+            "01a2b1fd-d682-75ec-be1e-924e50487510"
+          ],
+          "01a2b1fd-db9f-7573-871b-cd0ad96fdfe9": false,
+          "01a2b1fd-db9f-7574-8ef8-84e004766ecf": true
+        },
+        "why": [
+          {
+            "text": "暫時性的拒絕共用一個次數上限（23 §5 第 2 點；D183、D237）。"
+          }
+        ]
+      },
+      {
+        "id": "01a2b1fd-db9f-757c-92e9-4ac1740d2b51",
+        "key": "temporaryExhausted",
+        "then": {
+          "01a2b1fd-db9f-7575-8460-a0cb152d9cd0": "01a2b1fd-db9f-7578-9f26-9cc06bf7ff7a"
+        },
+        "when": {
+          "01a2b1fd-db9f-7572-aba3-0dc45b6dee57": [
+            "01a2b1fd-d682-75ea-bd6d-e5c7cebe6c1e",
+            "01a2b1fd-d682-75eb-bb02-572be80ee5ff",
+            "01a2b1fd-d682-75ec-be1e-924e50487510"
+          ],
+          "01a2b1fd-db9f-7573-871b-cd0ad96fdfe9": false,
+          "01a2b1fd-db9f-7574-8ef8-84e004766ecf": false
+        },
+        "why": [
+          {
+            "text": "次數用完就退回（D183、D206）。"
+          }
+        ]
+      },
+      {
+        "id": "01a2b1fd-dba0-7267-8ca7-b962aaadc6c1",
+        "key": "notAllowed",
+        "then": {
+          "01a2b1fd-db9f-7575-8460-a0cb152d9cd0": "01a2b1fd-db9f-7578-9f26-9cc06bf7ff7a"
+        },
+        "when": {
+          "01a2b1fd-db9f-7572-aba3-0dc45b6dee57": [
+            "01a2b1fd-d682-75ed-a8a8-c8abfc6d3ab2",
+            "01a2b1fd-d682-75ee-805a-6642c0a8a05a"
+          ],
+          "01a2b1fd-db9f-7573-871b-cd0ad96fdfe9": false
+        },
+        "why": [
+          {
+            "text": "再試也不會成功，要改設定；認證通過、但不能寫入也算這一種，專案不進入認證失效（D183、D227）。"
+          }
+        ]
+      },
+      {
+        "id": "01a2b1fd-dba0-7268-a351-13d519f79c7d",
+        "key": "repushRefused",
+        "then": {
+          "01a2b1fd-db9f-7575-8460-a0cb152d9cd0": "01a2b1fd-db9f-7579-a287-68b287a46708"
+        },
+        "when": {
+          "01a2b1fd-db9f-7572-aba3-0dc45b6dee57": [
+            "01a2b1fd-d682-75ea-bd6d-e5c7cebe6c1e",
+            "01a2b1fd-d682-75eb-bb02-572be80ee5ff",
+            "01a2b1fd-d682-75ec-be1e-924e50487510",
+            "01a2b1fd-d682-75ed-a8a8-c8abfc6d3ab2",
+            "01a2b1fd-d682-75ee-805a-6642c0a8a05a"
+          ],
+          "01a2b1fd-db9f-7573-871b-cd0ad96fdfe9": true
+        },
+        "why": [
+          {
+            "text": "重推被拒絕只代表這一次沒有成功，前一次 push 可能還在進行（23 §5 第 5 點；D183）。"
+          }
+        ]
+      },
+      {
+        "id": "01a2b1fd-dba0-7269-af82-f7b89698a64c",
+        "key": "noAnswer",
+        "then": {
+          "01a2b1fd-db9f-7575-8460-a0cb152d9cd0": "01a2b1fd-db9f-7579-a287-68b287a46708"
+        },
+        "when": {
+          "01a2b1fd-db9f-7572-aba3-0dc45b6dee57": "01a2b1fd-d682-75ef-9ff9-adfa4ae838f3"
+        },
+        "why": [
+          {
+            "text": "不知道有沒有落地，等 fetch 判定（D183）。"
+          }
+        ]
+      }
+    ],
+    "title": "push 的結果怎麼處理"
+  },
+  "id": "01a2b1fd-d11b-7347-9ccb-5e9d51ceeb42",
+  "notes": "出處：23 §5 第 2、5 點；D183、D206、D227、D237。事件 pushLanded 對應已 merge，pushRejected 對應退回，pushUnknown 對應結果不明；重試在服務裡做，狀態維持正在 push。次數上限是幾次，RFC 沒有定（程式是 3 次），所以寫成「還可以再試」，不寫數字，見討論串。認證失敗照 23 §7。",
+  "parent": "01a276c4-ac9c-70f4-8ab7-ddb8ba18e2e7",
+  "rank": "a3x",
+  "statement": [
+    {
+      "text": "push 的結果照遠端的回答處理：成功就是已 merge。目標分支已經前進、租約過時或 ref 被鎖住是暫時性的拒絕，重新 fetch、從同步那一步再做一次，用完次數上限就退回。沒有權限或分支保護拒絕時停止，不重試，回傳診斷碼和設定指引。沒有明確回答就是結果不明；重推同一個 commit 時被拒絕，也仍然是結果不明。"
+    }
+  ]
+}

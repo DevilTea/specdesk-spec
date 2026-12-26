@@ -1,0 +1,90 @@
+{
+  "definition": [
+    {
+      "text": "merge 之前檢查的每一項，值是沒通過時的診斷碼（22 §3；D127、D149、D216、D472）。"
+    }
+  ],
+  "id": "01a2b1fd-d11b-731b-89cb-c9ac37e457b6",
+  "key": "mergeRestriction",
+  "title": "合併前的限制",
+  "type": {
+    "type": "enum",
+    "values": [
+      {
+        "id": "01a2b1fd-d682-75cf-9278-0c4d1202f321",
+        "title": "目標分支上有自稱是這個變更集 merge、簽章驗不過的 commit",
+        "value": "merge.claimed"
+      },
+      {
+        "id": "01a2b1fd-d682-75d0-a1de-859b7694a596",
+        "title": "還是草稿",
+        "value": "merge.draft"
+      },
+      {
+        "id": "01a2b1fd-d682-75d1-a43f-aca2e973262d",
+        "title": "有沒解的衝突",
+        "value": "merge.conflicts"
+      },
+      {
+        "id": "01a2b1fd-d682-75d2-bb9c-e6a867c017e1",
+        "title": "核准規則沒有滿足",
+        "value": "merge.approvals"
+      },
+      {
+        "id": "01a2b1fd-d682-75d3-bd68-8504d13c19f0",
+        "title": "merge 的方向不在允許清單內",
+        "value": "merge.direction"
+      },
+      {
+        "id": "01a2b1fd-d682-75d4-bc33-cc790d8c9755",
+        "title": "目標分支不是長期分支",
+        "value": "merge.not_long_lived"
+      },
+      {
+        "id": "01a2b1fd-d682-75d5-92f1-212702ed2739",
+        "title": "讀不到目標分支上的 Workspace 設定",
+        "value": "merge.target_unreadable"
+      },
+      {
+        "id": "01a2b1fd-d682-75d6-bc1b-48bdba1bd2f7",
+        "title": "目標分支的 Workspace 不是目前的 schema 版本",
+        "value": "merge.target_schema"
+      },
+      {
+        "id": "01a2b1fd-d682-75d7-906a-fa8dfaf3f02b",
+        "title": "merge 後的結果沒有通過驗證",
+        "value": "merge.invalid_result"
+      },
+      {
+        "id": "01a2b1fd-d682-75d8-8e5c-8075101af3eb",
+        "title": "這個 merge 新造成已知矛盾",
+        "value": "merge.new_contradiction"
+      },
+      {
+        "id": "01a2b1fd-d682-75d9-b5a7-3be49f9bae0c",
+        "title": "改到 Workspace 資料夾以外",
+        "value": "merge.outside_workspace"
+      },
+      {
+        "id": "01a2b1fd-d682-75da-bb04-23aba830c05d",
+        "title": "變更集是空的",
+        "value": "merge.empty"
+      },
+      {
+        "id": "01a2b1fd-d682-75db-a1df-28e2c741ba0e",
+        "title": "有開著的阻擋性留言串",
+        "value": "merge.review_threads"
+      },
+      {
+        "id": "01a2b1fd-d682-75dc-86c0-ea9ea9767723",
+        "title": "有受影響的資源還沒確認",
+        "value": "merge.impact_confirmations"
+      },
+      {
+        "id": "01a2b1fd-d682-75dd-bf06-58ccfcc604f2",
+        "title": "受影響的分類沒有成員有定案權限",
+        "value": "merge.impact_finalizers"
+      }
+    ]
+  }
+}

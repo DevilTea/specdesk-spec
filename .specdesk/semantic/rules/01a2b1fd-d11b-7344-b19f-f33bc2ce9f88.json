@@ -1,0 +1,71 @@
+{
+  "anchors": [
+    {
+      "kind": "condition",
+      "operationId": "01a2b1fd-d11b-732b-a668-5a62cc3911b8",
+      "outcome": "01a2b1fd-d74e-7027-8f85-93752c15402f",
+      "predicate": "01a2b1fd-db96-765f-b722-c4be79f421a9"
+    },
+    {
+      "kind": "condition",
+      "operationId": "01a2b1fd-d11b-732b-a668-5a62cc3911b8",
+      "outcome": "01a2b1fd-d74e-7028-8928-bf5d03c15f61",
+      "predicate": "01a2b1fd-db96-7660-acca-bb93815a2daa"
+    }
+  ],
+  "expression": {
+    "predicates": {
+      "01a2b1fd-db96-765f-b722-c4be79f421a9": {
+        "key": "noClaimPending",
+        "predicate": {
+          "args": [
+            {
+              "follow": [
+                "01a2b1fd-d682-75e2-bc9f-73c7b82522de"
+              ],
+              "noun": "01a2b1fd-d11b-7320-a837-03a6716febd9"
+            },
+            {
+              "literal": {
+                "type": "integer",
+                "value": "0"
+              }
+            }
+          ],
+          "op": "eq"
+        },
+        "title": "影響到的主張都算完了"
+      },
+      "01a2b1fd-db96-7660-acca-bb93815a2daa": {
+        "key": "everyClaimHasResult",
+        "predicate": {
+          "args": [
+            {
+              "follow": [
+                "01a2b1fd-d682-75e3-8ad4-9d74d78fceac"
+              ],
+              "noun": "01a2b1fd-d11b-7320-a837-03a6716febd9"
+            },
+            {
+              "literal": {
+                "type": "integer",
+                "value": "0"
+              }
+            }
+          ],
+          "op": "eq"
+        },
+        "title": "影響到的主張都有結果"
+      }
+    }
+  },
+  "id": "01a2b1fd-d11b-7344-b19f-f33bc2ce9f88",
+  "notes": "出處：22 §3「問題的分級」「事先看 merge 會不會被內容擋下」、23 §5 第 7 點、11 §6；D472、D499、D506。沒有影響到的主張還沒算完時，merge 不等它們。草稿和沒解的衝突由 Lifecycle 決定：事件 mergeHeld 只在可以審查、沒有衝突時可用，不能用時改回報沒通過的限制（assertion draftIsNotHeld）。由伺服器等到算完再 merge（D506）還沒有寫進規格。",
+  "parent": "01a276c4-ac9c-70f4-8ab7-ddb8ba18e2e7",
+  "rank": "a3V",
+  "statement": [
+    {
+      "text": "這個 merge 影響到的主張還沒算完，或算過沒有結果時，不執行 merge，回報哪一種情況；內容沒有問題，不算退回。其他合併前的限制沒過時先回報那些限制，包括還是草稿和有沒解的衝突。"
+    }
+  ]
+}

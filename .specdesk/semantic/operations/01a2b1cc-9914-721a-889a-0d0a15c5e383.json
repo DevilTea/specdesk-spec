@@ -1,7 +1,7 @@
 {
   "id": "01a2b1cc-9914-721a-889a-0d0a15c5e383",
   "key": "renameChangeSet",
-  "notes": "出處：23 §3 第 1 點；D128、D454 第 (2) 點；22 §1.2 的「沒有對應權限 key 的動作」、D198。這裡只寫「誰可以做」，給 token 那條 Rule 使用。動作改了什麼、對應變更集的哪個 Lifecycle 事件，屬於 Feature「變更集從草稿到 merge」，等那一塊改寫成操作時再補。代碼取程式現在回的 auth.scope_denied，RFC 沒有定。",
+  "notes": "出處：23 §3 第 1 點；D128、D454 第 (2) 點；22 §1.2 的「沒有對應權限 key 的動作」、D198。失敗的順序和代碼照程式現在的做法，RFC 沒有定。",
   "outcomes": [
     {
       "changes": [],
@@ -13,6 +13,24 @@
     },
     {
       "changes": [],
+      "code": "change_set.invalid_title",
+      "id": "01a2b1fd-d74e-702c-a737-80bab4b54897",
+      "key": "titleMissing",
+      "kind": "failure",
+      "title": "沒有給標題"
+    },
+    {
+      "changes": [],
+      "code": "change_set.closed",
+      "id": "01a2b1fd-d74e-702d-9d3b-b6058709ee6b",
+      "key": "notOpen",
+      "kind": "failure",
+      "title": "變更集已經關閉，或 merge 還沒有結果"
+    },
+    {
+      "changes": [
+        "01a2b1fd-d11b-7307-91cd-1a0f8606628c"
+      ],
       "code": "done",
       "id": "01a2b1cc-9940-77a7-8033-cd5c480a8d9e",
       "key": "done",
@@ -21,7 +39,10 @@
     }
   ],
   "params": [
-    "01a2b1cc-9914-71f9-92f3-d545942af6e5"
+    "01a2b1cc-9914-71f9-92f3-d545942af6e5",
+    "01a2b1cc-9914-71fa-9704-69e0e22ae658",
+    "01a2b1fd-d11b-7306-aae3-ef145675f757",
+    "01a2b1fd-d11b-7308-a213-0b67126dadc5"
   ],
   "title": "改變更集的標題"
 }

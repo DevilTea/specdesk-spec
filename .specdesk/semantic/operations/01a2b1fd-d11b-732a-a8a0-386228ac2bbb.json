@@ -1,0 +1,40 @@
+{
+  "id": "01a2b1fd-d11b-732a-a8a0-386228ac2bbb",
+  "key": "withdrawApproval",
+  "notes": "出處：22 §2.1「撤回」、23 §5 第 5 點；D183、D212。失敗的順序和代碼照程式現在的做法，RFC 沒有定。",
+  "outcomes": [
+    {
+      "changes": [],
+      "code": "approval.not_found",
+      "id": "01a2b1fd-d74e-701f-99ce-4702126a00d9",
+      "key": "nothingToWithdraw",
+      "kind": "failure",
+      "title": "沒有自己的核准"
+    },
+    {
+      "changes": [],
+      "code": "change_set.closed",
+      "id": "01a2b1fd-d74e-7020-b9ef-73ade0340ab3",
+      "key": "notOpen",
+      "kind": "failure",
+      "title": "變更集已經關閉，或 merge 還沒有結果"
+    },
+    {
+      "changes": [
+        "01a2b1fd-d11b-7314-9705-77fcfd5ae17d",
+        "01a2b1fd-d11b-7313-b247-99ed041d216f"
+      ],
+      "code": "withdrawn",
+      "id": "01a2b1fd-d74e-7021-bcda-430b6aba8dee",
+      "key": "withdrawn",
+      "kind": "success",
+      "title": "核准撤回了"
+    }
+  ],
+  "params": [
+    "01a2b1cc-9914-71f9-92f3-d545942af6e5",
+    "01a2b1cc-9914-71fa-9704-69e0e22ae658",
+    "01a2b1fd-d11b-7306-aae3-ef145675f757"
+  ],
+  "title": "撤回核准"
+}

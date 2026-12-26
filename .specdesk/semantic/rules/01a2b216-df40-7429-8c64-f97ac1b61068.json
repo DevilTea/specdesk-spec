@@ -1,0 +1,80 @@
+{
+  "expression": {
+    "predicates": {
+      "01a2b216-e21a-7457-a25d-db4c936e1379": {
+        "key": "changeSetHasChanges",
+        "predicate": {
+          "args": [
+            {
+              "as": "c",
+              "holds": {
+                "args": [
+                  {
+                    "field": "01a2b1fd-d682-75c7-a58a-931229a53a14",
+                    "of": "c"
+                  }
+                ],
+                "op": "isPresent"
+              },
+              "list": "01a2b1fd-d11b-7316-9f27-34d61d62ecce",
+              "op": "exists"
+            },
+            {
+              "args": [
+                {
+                  "noun": "01a2b216-df40-7428-b2d4-43e95e91b014"
+                },
+                {
+                  "literal": {
+                    "type": "integer",
+                    "value": "0"
+                  }
+                }
+              ],
+              "op": "gt"
+            },
+            {
+              "args": [
+                {
+                  "noun": "01a2b1fd-d11b-7319-8620-5863d751b2fe"
+                },
+                {
+                  "literal": {
+                    "type": "integer",
+                    "value": "0"
+                  }
+                }
+              ],
+              "op": "gt"
+            },
+            {
+              "args": [
+                {
+                  "noun": "01a276c4-ac9c-70fb-a18a-f3647645ffee"
+                },
+                {
+                  "literal": {
+                    "type": "boolean",
+                    "value": true
+                  }
+                }
+              ],
+              "op": "eq"
+            }
+          ],
+          "op": "any"
+        },
+        "title": "變更集有改到檔案"
+      }
+    }
+  },
+  "id": "01a2b216-df40-7429-8c64-f97ac1b61068",
+  "notes": "出處：22 §3「變更集不是空的」、§2.1；D127、D249。名詞「變更集有改動」由這裡算出，所以例子列不會同時是空的又改到某個分類。",
+  "parent": "01a276c4-ac9c-70f4-8ab7-ddb8ba18e2e7",
+  "rank": "a3G",
+  "statement": [
+    {
+      "text": "變更集至少要改到一個檔案才能 merge；只改 Asset 也算有改動。合併變更集不檢查這一項。"
+    }
+  ]
+}

@@ -6,15 +6,189 @@
         "predicate": {
           "args": [
             {
-              "noun": "01a276c4-ac9c-70f6-b93d-2df3fd1d8472"
+              "args": [
+                {
+                  "noun": "01a2b1fd-d11b-7319-8620-5863d751b2fe"
+                },
+                {
+                  "literal": {
+                    "type": "integer",
+                    "value": "0"
+                  }
+                }
+              ],
+              "op": "eq"
             },
             {
-              "noun": "01a276c4-ac9c-70f5-9b48-60755a406160"
+              "as": "c",
+              "holds": {
+                "args": [
+                  {
+                    "as": "a",
+                    "list": "01a2b1fd-d11b-7314-9705-77fcfd5ae17d",
+                    "op": "count",
+                    "where": {
+                      "args": [
+                        {
+                          "args": [
+                            {
+                              "field": "01a2b1fd-d681-70a1-9411-ee5aa0aad0b5",
+                              "of": "a"
+                            },
+                            {
+                              "field": "01a2b1fd-d682-75c7-a58a-931229a53a14",
+                              "of": "c"
+                            }
+                          ],
+                          "op": "contains"
+                        },
+                        {
+                          "args": [
+                            {
+                              "field": "01a2b1fd-d681-70a2-b808-2978d7b9248d",
+                              "of": "a"
+                            },
+                            {
+                              "noun": "01a2b1fd-d11b-7311-bb12-7645a01d71fb"
+                            }
+                          ],
+                          "op": "eq"
+                        },
+                        {
+                          "args": [
+                            {
+                              "field": "01a2b1fd-d681-70a3-a038-f5ed3d889fb9",
+                              "of": "a"
+                            },
+                            {
+                              "noun": "01a2b1fd-d11b-7312-95bd-0c13b4a4cc2a"
+                            }
+                          ],
+                          "op": "eq"
+                        },
+                        {
+                          "as": "p",
+                          "holds": {
+                            "args": [
+                              {
+                                "args": [
+                                  {
+                                    "field": "01a2b1fd-d682-75c9-9974-2ffacb04c427",
+                                    "of": "p"
+                                  },
+                                  {
+                                    "field": "01a2b1fd-d681-70a0-b74c-39e9e22373de",
+                                    "of": "a"
+                                  }
+                                ],
+                                "op": "eq"
+                              },
+                              {
+                                "args": [
+                                  {
+                                    "field": "01a2b1fd-d682-75ca-ac88-b26e95f84c9e",
+                                    "of": "p"
+                                  },
+                                  {
+                                    "field": "01a2b1fd-d682-75c7-a58a-931229a53a14",
+                                    "of": "c"
+                                  }
+                                ],
+                                "op": "eq"
+                              }
+                            ],
+                            "op": "all"
+                          },
+                          "list": "01a2b1fd-d11b-7317-b87a-084cc5290535",
+                          "op": "exists"
+                        },
+                        {
+                          "args": [
+                            {
+                              "args": [
+                                {
+                                  "noun": "01a2b1fd-d11b-7318-8881-d2b808ac022c"
+                                },
+                                {
+                                  "literal": {
+                                    "type": "boolean",
+                                    "value": true
+                                  }
+                                }
+                              ],
+                              "op": "eq"
+                            },
+                            {
+                              "args": [
+                                {
+                                  "as": "w",
+                                  "holds": {
+                                    "args": [
+                                      {
+                                        "args": [
+                                          {
+                                            "field": "01a2b1fd-d681-7098-ba4a-c1a394c5d2b7",
+                                            "of": "w"
+                                          },
+                                          {
+                                            "field": "01a2b1fd-d681-70a0-b74c-39e9e22373de",
+                                            "of": "a"
+                                          }
+                                        ],
+                                        "op": "eq"
+                                      },
+                                      {
+                                        "args": [
+                                          {
+                                            "field": "01a2b1fd-d681-7099-9a95-a20b8a9f38da",
+                                            "of": "w"
+                                          }
+                                        ],
+                                        "op": "isPresent"
+                                      },
+                                      {
+                                        "args": [
+                                          {
+                                            "field": "01a2b1fd-d681-7099-9a95-a20b8a9f38da",
+                                            "of": "w"
+                                          },
+                                          {
+                                            "field": "01a2b1fd-d682-75c7-a58a-931229a53a14",
+                                            "of": "c"
+                                          }
+                                        ],
+                                        "op": "eq"
+                                      }
+                                    ],
+                                    "op": "all"
+                                  },
+                                  "list": "01a2b1fd-d11b-730b-9a55-426942ab5d32",
+                                  "op": "exists"
+                                }
+                              ],
+                              "op": "not"
+                            }
+                          ],
+                          "op": "any"
+                        }
+                      ],
+                      "op": "all"
+                    }
+                  },
+                  {
+                    "field": "01a2b1fd-d682-75c8-8c5b-7ee90a156741",
+                    "of": "c"
+                  }
+                ],
+                "op": "gte"
+              },
+              "list": "01a2b1fd-d11b-7316-9f27-34d61d62ecce",
+              "op": "forall"
             }
           ],
-          "op": "gte"
+          "op": "all"
         },
-        "title": "這個分類的核准規則滿足"
+        "title": "每個分類的核准規則都滿足"
       }
     },
     "properties": {
@@ -23,19 +197,44 @@
           "predicate": "01a276c4-aca4-749c-b9b3-326df97c67c1"
         },
         "followUp": {
-          "01a276c4-ac9c-70f6-b93d-2df3fd1d8472": {
-            "args": [
-              {
-                "noun": "01a276c4-ac9c-70f6-b93d-2df3fd1d8472"
-              },
-              {
-                "literal": {
-                  "type": "integer",
-                  "value": "1"
+          "01a2b1fd-d11b-7314-9705-77fcfd5ae17d": {
+            "edit": {
+              "add": [
+                {
+                  "record": {
+                    "01a2b1fd-d681-70a0-b74c-39e9e22373de": {
+                      "literal": {
+                        "type": "text",
+                        "value": "另一位核准人"
+                      }
+                    },
+                    "01a2b1fd-d681-70a1-9411-ee5aa0aad0b5": {
+                      "literal": {
+                        "type": "set",
+                        "values": [
+                          "01a2b1fd-d680-773a-81c6-2819a7e6df7f",
+                          "01a2b1fd-d680-773b-af1b-f19ca02dff19",
+                          "01a2b1fd-d680-773c-9809-e0e236217334",
+                          "01a2b1fd-d680-773d-abd6-32cfe91ab993",
+                          "01a2b1fd-d680-773e-b33b-8ff58fc1cc61",
+                          "01a2b1fd-d680-773f-8aef-9463c862336d",
+                          "01a2b1fd-d680-7740-b74c-679aae9d3216",
+                          "01a2b1fd-d680-7741-8c9c-dfc21f74a55e",
+                          "01a2b1fd-d680-7742-ac2d-f471f204323f",
+                          "01a2b1fd-d680-7743-91b0-e08a263aeec2"
+                        ]
+                      }
+                    },
+                    "01a2b1fd-d681-70a2-b808-2978d7b9248d": {
+                      "noun": "01a2b1fd-d11b-7311-bb12-7645a01d71fb"
+                    },
+                    "01a2b1fd-d681-70a3-a038-f5ed3d889fb9": {
+                      "noun": "01a2b1fd-d11b-7312-95bd-0c13b4a4cc2a"
+                    }
+                  }
                 }
-              }
-            ],
-            "op": "add"
+              ]
+            }
           }
         },
         "holds": {
@@ -47,8 +246,9 @@
     }
   },
   "id": "01a276c4-ac9c-70ff-a51a-d5b23abebf64",
-  "parent": "01a276c4-ac9c-70f4-8ab7-ddb8ba18e2e7",
-  "rank": "a1",
+  "notes": "出處：22 §2.1、23 §3 第 8 點；D70、D85、D124、D177、D178、D182、D249。merge 時重新計算（D177），所以讀的是核准人現在的權限；token 撤銷、到期或政策禁止之後，透過它給的核准不算。\n這裡只有「N 位有這個分類核准權限的人」這種條件。「有某個職責的 N 位」和它怎麼計數（D211：一個職責在同一分類只填一個條件）還沒有寫：要把核准人勾選的職責分配給條件，而項目帶文字集合的清單也不能在操作裡增加。\n同一個人只算一次：核准清單裡一個人最多一份。",
+  "parent": "01a2b1fd-d11b-732c-82bf-53143b953511",
+  "rank": "Zz",
   "statement": [
     {
       "text": "每個被改到的分類各要 "
@@ -57,14 +257,7 @@
       "ref": "01a276c4-ac9c-70f5-9b48-60755a406160"
     },
     {
-      "text": " 位有效的核准；"
-    },
-    {
-      "ref": "01a276c4-ac9c-70f6-b93d-2df3fd1d8472"
-    },
-    {
-      "text": " 不少於它時這個分類的核准規則滿足。"
+      "text": " 位有效的核准，同一個人只算一次。有效的核准要對得上目前的寫入序號和目標世代，核准人現在仍然有那個分類的核准權限，而且設定成「核准人必須不是作者」時沒有寫過那個分類。改到不屬於任何分類的檔案時，沒有人能核准它，核准規則不滿足。"
     }
-  ],
-  "notes": "出處：22 §2.1；D124、D177、D182。"
+  ]
 }

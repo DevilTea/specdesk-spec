@@ -1,0 +1,177 @@
+{
+  "constrains": [
+    "01a281a0-0f54-73c1-9a2e-304c8dc3bb3c"
+  ],
+  "expression": {
+    "formulas": {
+      "01a2b1fd-db96-7645-83b6-c2fc490bc398": {
+        "expression": {
+          "condition": {
+            "args": [
+              {
+                "noun": "01a2b1cc-9914-71f9-92f3-d545942af6e5"
+              },
+              {
+                "literal": {
+                  "type": "enum",
+                  "value": "01a2b1cc-993f-7192-9ae5-ba2e0c4a0c99"
+                }
+              }
+            ],
+            "op": "eq"
+          },
+          "else": {
+            "condition": {
+              "args": [
+                {
+                  "noun": "01a2b1cc-9914-71f9-92f3-d545942af6e5"
+                },
+                {
+                  "literal": {
+                    "type": "enum",
+                    "value": "01a2b1cc-993f-7193-941a-402dbefab04a"
+                  }
+                }
+              ],
+              "op": "eq"
+            },
+            "else": {
+              "literal": {
+                "type": "set",
+                "values": []
+              }
+            },
+            "op": "if",
+            "then": {
+              "condition": {
+                "args": [
+                  {
+                    "noun": "01a2819e-c66b-75fb-a070-a3f3af33d069"
+                  },
+                  {
+                    "literal": {
+                      "type": "enum",
+                      "value": "01a2819e-c66e-705e-81db-70072955c424"
+                    }
+                  }
+                ],
+                "op": "eq"
+              },
+              "else": {
+                "noun": "01a2b1cc-9914-720b-a309-f42d262828fd"
+              },
+              "op": "if",
+              "then": {
+                "args": [
+                  {
+                    "noun": "01a2b1cc-9914-720b-a309-f42d262828fd"
+                  },
+                  {
+                    "formula": "01a2b1cc-9b3d-7076-b8c0-0933b93cc082"
+                  }
+                ],
+                "op": "intersect"
+              }
+            }
+          },
+          "op": "if",
+          "then": {
+            "noun": "01a2b1fd-d11b-7304-a5c8-996ef831ed4d"
+          }
+        },
+        "key": "permissionsOfCaller",
+        "title": "這次請求能用的權限怎麼算",
+        "type": {
+          "noun": "01a2b1fd-d11b-7305-b0c7-3f92f6251e7f"
+        }
+      }
+    },
+    "predicates": {
+      "01a2b216-e21a-7454-b0d3-c5882240b079": {
+        "key": "callerFitsRequest",
+        "predicate": {
+          "args": [
+            {
+              "args": [
+                {
+                  "args": [
+                    {
+                      "noun": "01a2b1cc-9914-71f9-92f3-d545942af6e5"
+                    },
+                    {
+                      "literal": {
+                        "type": "enum",
+                        "value": "01a2b1cc-993f-7194-b221-e72acb031050"
+                      }
+                    }
+                  ],
+                  "op": "eq"
+                },
+                {
+                  "args": [
+                    {
+                      "args": [
+                        {
+                          "noun": "01a2b1cc-9914-71fa-9704-69e0e22ae658"
+                        }
+                      ],
+                      "op": "isPresent"
+                    }
+                  ],
+                  "op": "not"
+                },
+                {
+                  "args": [
+                    {
+                      "noun": "01a2b1fd-d11b-7305-b0c7-3f92f6251e7f"
+                    }
+                  ],
+                  "op": "isEmpty"
+                }
+              ],
+              "op": "all"
+            },
+            {
+              "args": [
+                {
+                  "args": [
+                    {
+                      "noun": "01a2b1cc-9914-71f9-92f3-d545942af6e5"
+                    },
+                    {
+                      "literal": {
+                        "type": "enum",
+                        "value": "01a2b1cc-993f-7194-b221-e72acb031050"
+                      }
+                    }
+                  ],
+                  "op": "neq"
+                },
+                {
+                  "args": [
+                    {
+                      "noun": "01a2b1cc-9914-71fa-9704-69e0e22ae658"
+                    }
+                  ],
+                  "op": "isPresent"
+                }
+              ],
+              "op": "all"
+            }
+          ],
+          "op": "any"
+        },
+        "title": "呼叫者的帳號和權限合得上請求的來源"
+      }
+    }
+  },
+  "id": "01a2b1fd-d11b-732d-ba97-19ac4d490868",
+  "notes": "出處：22 §1.1、§1.2、§2；D85、D122、D123、D198。token 這次能用的權限在 Feature「token 的權限和效期」的 Rule 01a281a0-0f54-73c1-9a2e-304c8dc3bb3c。各操作的 Rule 都讀名詞「這次請求目前有效的權限」這一個值；透過 token 的例子同時核對它和這裡算出來的相同。",
+  "parent": "01a276c4-ac9c-70f4-8ab7-ddb8ba18e2e7",
+  "rank": "Zz",
+  "statement": [
+    {
+      "text": "變更集的操作照這次請求目前有效的權限判斷：在 Workbench 登入的人，是他目前的職責給的權限；透過 token，是那張 token 這次請求能用的權限。不能授予 Agent token 的權限，Agent token 一律不能用；主機上的 CLI 不代表任何成員，沒有這些權限。"
+    }
+  ]
+}

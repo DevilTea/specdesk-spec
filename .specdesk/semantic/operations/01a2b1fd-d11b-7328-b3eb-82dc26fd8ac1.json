@@ -1,0 +1,49 @@
+{
+  "id": "01a2b1fd-d11b-7328-b3eb-82dc26fd8ac1",
+  "key": "writeToChangeSet",
+  "notes": "出處：23 §3 第 3、8 點、§5；D178、D182、D223。這裡只寫一次內容寫入對變更集本身的影響；內容本身的檢查屬於各種資源自己的規則，同一個變更集內的並行寫入照各資源的 revision CAS（20）。寫入衝突中的資源要帶目標分支版本的 revision，並可能把衝突解完（23 §4；D230），還沒有寫進規格。失敗的順序和代碼照程式現在的做法，RFC 沒有定。",
+  "outcomes": [
+    {
+      "changes": [],
+      "code": "auth.scope_denied",
+      "id": "01a2b1fd-d74e-7017-b158-6387d2453e75",
+      "key": "forbidden",
+      "kind": "failure",
+      "title": "不能做這個動作"
+    },
+    {
+      "changes": [],
+      "code": "change_set.closed",
+      "id": "01a2b1fd-d74e-7018-8bf9-bb7f40598113",
+      "key": "notOpen",
+      "kind": "failure",
+      "title": "變更集已經關閉，或 merge 還沒有結果"
+    },
+    {
+      "changes": [
+        "01a2b1fd-d11b-7311-bb12-7645a01d71fb",
+        "01a2b1fd-d11b-730b-9a55-426942ab5d32",
+        "01a2b1fd-d11b-7314-9705-77fcfd5ae17d"
+      ],
+      "code": "written",
+      "events": [
+        {
+          "event": "01a276c4-ac9d-7699-861e-7c20d9c89cb6",
+          "lifecycleId": "01a276c4-ac9c-70fd-87c9-77f4464ed568",
+          "whenUnavailable": "01a2b1fd-d74e-7018-8bf9-bb7f40598113"
+        }
+      ],
+      "id": "01a2b1fd-d74e-7019-af63-abde74d4d434",
+      "key": "written",
+      "kind": "success",
+      "title": "寫入完成"
+    }
+  ],
+  "params": [
+    "01a2b1cc-9914-71f9-92f3-d545942af6e5",
+    "01a2b1cc-9914-71fa-9704-69e0e22ae658",
+    "01a2b1fd-d11b-7306-aae3-ef145675f757",
+    "01a2b1fd-d11b-730c-a46a-9a393e8b6749"
+  ],
+  "title": "寫入變更集"
+}

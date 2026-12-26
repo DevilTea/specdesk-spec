@@ -115,12 +115,119 @@
           },
           "key": "conflictBlocksMerge",
           "kind": "invariant",
-          "necessary": false,
-          "title": "有未解的衝突時不能 merge（模型不含 guard，見 W-05）",
+          "necessary": true,
+          "title": "有未解的衝突時不能 merge",
           "when": {
             "is": "01a276c4-ac9d-76c2-b7a0-fd026b02dce9",
             "kind": "state",
             "member": "01a276c4-ac9d-7697-bb05-999333311bc1"
+          }
+        },
+        "01a2b1fd-d369-753c-affe-1887783d8432": {
+          "assert": {
+            "kind": "not",
+            "of": {
+              "event": "01a276c4-ac9d-769c-af87-3c23d53f1296",
+              "kind": "enabled"
+            }
+          },
+          "key": "draftNeverMerges",
+          "kind": "invariant",
+          "necessary": true,
+          "title": "草稿不能 merge",
+          "when": {
+            "is": "01a276c4-ac9d-76ad-a7a2-d3fd8ef473e6",
+            "kind": "state",
+            "member": "01a276c4-ac9d-7696-85f3-925208f354d9"
+          }
+        },
+        "01a2b1fd-d369-753d-baaa-dc56264bbbbc": {
+          "assert": {
+            "is": "01a276c4-ac9d-76b2-8957-6cc9a883c56c",
+            "kind": "state",
+            "member": "01a276c4-ac9d-7696-85f3-925208f354d9"
+          },
+          "event": "01a276c4-ac9d-76a2-9e20-a2ec291fc23a",
+          "key": "landedIsMerged",
+          "kind": "transition",
+          "necessary": true,
+          "title": "確認落地就是已 merge，放棄過的也一樣"
+        },
+        "01a2b1fd-d369-753e-8dd3-7177687097fc": {
+          "assert": {
+            "is": "01a276c4-ac9d-76b3-96cd-4f59cab68d04",
+            "kind": "state",
+            "member": "01a276c4-ac9d-7696-85f3-925208f354d9"
+          },
+          "event": "01a276c4-ac9d-76a3-86af-33d23ac77429",
+          "key": "notLandedStaysAbandoned",
+          "kind": "transition",
+          "necessary": true,
+          "title": "結果不明時放棄、確認沒有落地，就維持已放棄",
+          "when": {
+            "is": "01a276c4-ac9d-76b1-ad84-0b323a092355",
+            "kind": "state",
+            "member": "01a276c4-ac9d-7696-85f3-925208f354d9"
+          }
+        },
+        "01a2b1fd-d369-753f-a200-51a9be54f1a0": {
+          "assert": {
+            "is": "01a276c4-ac9d-76ae-a398-835cb40b028c",
+            "kind": "state",
+            "member": "01a276c4-ac9d-7696-85f3-925208f354d9"
+          },
+          "event": "01a276c4-ac9d-76a3-86af-33d23ac77429",
+          "key": "notLandedReopens",
+          "kind": "transition",
+          "necessary": true,
+          "title": "沒有放棄的，確認沒有落地就回到可以審查",
+          "when": {
+            "is": "01a276c4-ac9d-76b0-96a5-8295da2b64a0",
+            "kind": "state",
+            "member": "01a276c4-ac9d-7696-85f3-925208f354d9"
+          }
+        },
+        "01a2b1fd-d369-7540-87df-8ef124108921": {
+          "assert": {
+            "event": "01a276c4-ac9d-76a4-b1f7-930e9ee742d6",
+            "kind": "enabled"
+          },
+          "key": "unknownCanBeAbandoned",
+          "kind": "invariant",
+          "necessary": true,
+          "title": "merge 結果不明時可以放棄",
+          "when": {
+            "is": "01a276c4-ac9d-76b0-96a5-8295da2b64a0",
+            "kind": "state",
+            "member": "01a276c4-ac9d-7696-85f3-925208f354d9"
+          }
+        },
+        "01a2b216-df53-74c5-b764-a6b598a8782f": {
+          "assert": {
+            "kind": "not",
+            "of": {
+              "event": "01a2b1fd-d369-753b-a2ba-28c65e2befae",
+              "kind": "enabled"
+            }
+          },
+          "key": "draftIsNotHeld",
+          "kind": "invariant",
+          "necessary": true,
+          "title": "草稿或有衝突時，不會只回報檢查還沒算完",
+          "when": {
+            "kind": "any",
+            "of": [
+              {
+                "is": "01a276c4-ac9d-76ad-a7a2-d3fd8ef473e6",
+                "kind": "state",
+                "member": "01a276c4-ac9d-7696-85f3-925208f354d9"
+              },
+              {
+                "is": "01a276c4-ac9d-76c2-b7a0-fd026b02dce9",
+                "kind": "state",
+                "member": "01a276c4-ac9d-7697-bb05-999333311bc1"
+              }
+            ]
           }
         }
       },
@@ -183,6 +290,10 @@
             {
               "event": "01a276c4-ac9d-76b7-b7c3-4ef8438fd89f",
               "member": "01a276c4-ac9d-7696-85f3-925208f354d9"
+            },
+            {
+              "event": "01a2b1fd-d36a-715e-b318-d4de30ed4c4d",
+              "member": "01a276c4-ac9d-7697-bb05-999333311bc1"
             }
           ],
           "initiator": "user",
@@ -199,7 +310,7 @@
           ],
           "initiator": "user",
           "key": "mergeRefused",
-          "title": "合併前限制沒有通過（退回）"
+          "title": "合併前的限制沒有通過（退回）"
         },
         "01a276c4-ac9d-769e-954b-304480cb5cf4": {
           "dispatch": [
@@ -277,6 +388,34 @@
           "initiator": "user",
           "key": "abandon",
           "title": "放棄"
+        },
+        "01a2b1fd-d369-753b-a2ba-28c65e2befae": {
+          "condition": true,
+          "dispatch": [
+            {
+              "event": "01a2b216-df53-74c6-88d5-c8a88ad4d5be",
+              "member": "01a276c4-ac9d-7696-85f3-925208f354d9"
+            },
+            {
+              "event": "01a2b1fd-d36a-715e-b318-d4de30ed4c4d",
+              "member": "01a276c4-ac9d-7697-bb05-999333311bc1"
+            }
+          ],
+          "initiator": "user",
+          "key": "mergeHeld",
+          "title": "影響到的主張還沒有檢查結果，沒有開始 merge"
+        },
+        "01a2b216-df53-74c4-a1ce-6e11c706cc6b": {
+          "condition": true,
+          "dispatch": [
+            {
+              "event": "01a276c4-ac9d-76b8-b86b-c2a1c8fd1bab",
+              "member": "01a276c4-ac9d-7696-85f3-925208f354d9"
+            }
+          ],
+          "initiator": "user",
+          "key": "mergeFetchFailed",
+          "title": "fetch 目標分支失敗，沒有開始 merge"
         }
       },
       "finalMembers": [
@@ -335,6 +474,9 @@
         },
         "01a276c4-ac9d-76bf-b656-2bff2b3a98f5": {
           "key": "abandon"
+        },
+        "01a2b216-df53-74c6-88d5-c8a88ad4d5be": {
+          "key": "mergeHeld"
         }
       },
       "initial": "01a276c4-ac9d-76ad-a7a2-d3fd8ef473e6",
@@ -343,7 +485,6 @@
       "states": {
         "01a276c4-ac9d-76ad-a7a2-d3fd8ef473e6": {
           "key": "draft",
-          "title": "草稿",
           "narrative": "開啟中、草稿（open 加上草稿旗標）。",
           "on": {
             "01a276c4-ac9d-76b4-9e8f-6fb6aabd3091": "01a276c4-ac9d-76ae-a398-835cb40b028c",
@@ -351,61 +492,63 @@
             "01a276c4-ac9d-76b6-ab5e-939274dc9b8e": "01a276c4-ac9d-76ad-a7a2-d3fd8ef473e6",
             "01a276c4-ac9d-76b8-b86b-c2a1c8fd1bab": "01a276c4-ac9d-76ad-a7a2-d3fd8ef473e6",
             "01a276c4-ac9d-76bf-b656-2bff2b3a98f5": "01a276c4-ac9d-76b3-96cd-4f59cab68d04"
-          }
+          },
+          "title": "草稿"
         },
         "01a276c4-ac9d-76ae-a398-835cb40b028c": {
           "key": "ready",
-          "title": "可以審查",
           "narrative": "開啟中、可以審查（open，草稿旗標已拿掉）。",
           "on": {
             "01a276c4-ac9d-76b5-a77b-d27edb7629bb": "01a276c4-ac9d-76ae-a398-835cb40b028c",
             "01a276c4-ac9d-76b6-ab5e-939274dc9b8e": "01a276c4-ac9d-76ae-a398-835cb40b028c",
             "01a276c4-ac9d-76b7-b7c3-4ef8438fd89f": "01a276c4-ac9d-76af-9c23-0a300504fda5",
             "01a276c4-ac9d-76b8-b86b-c2a1c8fd1bab": "01a276c4-ac9d-76ae-a398-835cb40b028c",
-            "01a276c4-ac9d-76bf-b656-2bff2b3a98f5": "01a276c4-ac9d-76b3-96cd-4f59cab68d04"
-          }
+            "01a276c4-ac9d-76bf-b656-2bff2b3a98f5": "01a276c4-ac9d-76b3-96cd-4f59cab68d04",
+            "01a2b216-df53-74c6-88d5-c8a88ad4d5be": "01a276c4-ac9d-76ae-a398-835cb40b028c"
+          },
+          "title": "可以審查"
         },
         "01a276c4-ac9d-76af-9c23-0a300504fda5": {
           "key": "pushing",
-          "title": "正在 push",
-          "narrative": "合併前限制已通過，squash 成一個 commit 正在 push 到目標分支。",
+          "narrative": "合併前的限制都通過，準備好的 commit 正在 push 到目標分支；這段期間寫入一律等待或拒絕。",
           "on": {
             "01a276c4-ac9d-76b9-865c-52d2dd015f10": "01a276c4-ac9d-76b2-8957-6cc9a883c56c",
             "01a276c4-ac9d-76ba-91a3-98f509bcf3f8": "01a276c4-ac9d-76ae-a398-835cb40b028c",
             "01a276c4-ac9d-76bb-9587-9253db27f192": "01a276c4-ac9d-76b0-96a5-8295da2b64a0"
-          }
+          },
+          "title": "正在 push"
         },
         "01a276c4-ac9d-76b0-96a5-8295da2b64a0": {
           "key": "resultUnknown",
-          "title": "merge 結果不明",
           "narrative": "push 的結果不明，等 fetch 判定；重按 merge 再推同一個 commit，不重新檢查限制、不重新計算核准，落地與否仍由 fetch 判定（23 §5 第 5 點）。",
           "on": {
             "01a276c4-ac9d-76bc-a7e2-2dee0350214f": "01a276c4-ac9d-76b0-96a5-8295da2b64a0",
             "01a276c4-ac9d-76bd-964b-3de5e899deef": "01a276c4-ac9d-76b2-8957-6cc9a883c56c",
             "01a276c4-ac9d-76be-a22a-14b4e61d6177": "01a276c4-ac9d-76ae-a398-835cb40b028c",
             "01a276c4-ac9d-76bf-b656-2bff2b3a98f5": "01a276c4-ac9d-76b1-ad84-0b323a092355"
-          }
+          },
+          "title": "merge 結果不明"
         },
         "01a276c4-ac9d-76b1-ad84-0b323a092355": {
           "key": "abandonedPending",
-          "title": "已放棄、結果不明",
           "narrative": "已放棄，但帶著 merge 結果不明的紀錄；確認落地就改成已 merge，確認沒有落地就是一般的已放棄（D219、D245）。",
           "on": {
             "01a276c4-ac9d-76bd-964b-3de5e899deef": "01a276c4-ac9d-76b2-8957-6cc9a883c56c",
             "01a276c4-ac9d-76be-a22a-14b4e61d6177": "01a276c4-ac9d-76b3-96cd-4f59cab68d04"
-          }
+          },
+          "title": "已放棄、結果不明"
         },
         "01a276c4-ac9d-76b2-8957-6cc9a883c56c": {
           "final": true,
           "key": "merged",
-          "title": "已 merge",
-          "narrative": "已經 merge 進長期分支。"
+          "narrative": "已經 merge 進長期分支。",
+          "title": "已 merge"
         },
         "01a276c4-ac9d-76b3-96cd-4f59cab68d04": {
           "final": true,
           "key": "abandoned",
-          "title": "已放棄",
-          "narrative": "已放棄。"
+          "narrative": "已放棄。",
+          "title": "已放棄"
         }
       },
       "title": "變更集的狀態"
@@ -417,6 +560,9 @@
         },
         "01a276c4-ac9d-76c4-b93b-d1cb50830fef": {
           "key": "resolve"
+        },
+        "01a2b1fd-d36a-715e-b318-d4de30ed4c4d": {
+          "key": "mergeStart"
         }
       },
       "initial": "01a276c4-ac9d-76c1-b587-f1d2d6184ec5",
@@ -425,25 +571,27 @@
       "states": {
         "01a276c4-ac9d-76c1-b587-f1d2d6184ec5": {
           "key": "inSync",
-          "title": "沒有衝突",
           "narrative": "沒有未解的衝突。",
           "on": {
-            "01a276c4-ac9d-76c3-8656-0eb5bcd12b43": "01a276c4-ac9d-76c2-b7a0-fd026b02dce9"
-          }
+            "01a276c4-ac9d-76c3-8656-0eb5bcd12b43": "01a276c4-ac9d-76c2-b7a0-fd026b02dce9",
+            "01a2b1fd-d36a-715e-b318-d4de30ed4c4d": "01a276c4-ac9d-76c1-b587-f1d2d6184ec5"
+          },
+          "title": "沒有衝突"
         },
         "01a276c4-ac9d-76c2-b7a0-fd026b02dce9": {
           "key": "conflicted",
-          "title": "衝突中",
           "narrative": "有資源標成衝突中。",
           "on": {
             "01a276c4-ac9d-76c3-8656-0eb5bcd12b43": "01a276c4-ac9d-76c2-b7a0-fd026b02dce9",
             "01a276c4-ac9d-76c4-b93b-d1cb50830fef": "01a276c4-ac9d-76c1-b587-f1d2d6184ec5"
-          }
+          },
+          "title": "衝突中"
         }
       },
       "title": "和目標分支的同步"
     }
   },
+  "notes": "出處：23 §3 第 1、8 點、§5 第 2、5 點；D132、D145、D182、D183、D219、D245。\n這裡只寫先後順序。markReady、write、abandon、mergeAccepted、mergeRefused、mergeHeld、mergeFetchFailed、mergeAgain、syncConflicted 由操作觸發，誰能做、什麼時候被拒絕寫在錨在那些操作上的 Rule；push 的結果和 fetch 的判定是環境或服務的事件。\n資訊 lifecycle.user_cannot_finish 是事實，不是缺口：正在 push、結果不明和「已放棄、結果不明」都要等遠端或之後的 fetch 才有結論（D183、D219），使用者不能自己結束。\n資訊 lifecycle.guard_value_changed_by_operation 列的名詞（核准、寫入紀錄、寫入序號、目標世代）：guard 的檢查假設它們沿著路徑不變，實際上開變更集、寫入、核准和撤回會改。沒有查到的是「前一步改了值，使後一步變得可以或不可以」，例如寫入讓核准作廢之後不能 merge；這一部分由操作的 effect、invariant 和各 Scenario 的列檢查。例子的事件序列也用同一組值走完全程。",
   "root": "01a276c4-ac9d-7695-acaf-f88825374c6a",
   "subject": {
     "summary": "一份變更集從開啟（草稿）、標成可以審查、merge 到長期分支或放棄的過程。RFC 的狀態是 open／merged／abandoned 加上草稿旗標（23 §3 第 1 點、D132）；這裡把 open 依草稿旗標分成 draft、ready，加上 merge 進行中（pushing）和結果不明（resultUnknown）兩個過程中的狀態（23 §5 第 2、5 點），以及「已放棄、帶著結果不明的紀錄」（abandonedPending，D219、D245）。",

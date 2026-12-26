@@ -1,0 +1,93 @@
+{
+  "anchors": [
+    {
+      "kind": "permission",
+      "operationId": "01a2b1cc-9914-721b-85c8-6a5228b48a2d",
+      "outcome": "01a2b1cc-9940-77a8-ae38-b0a466575217",
+      "predicate": "01a2b1fd-db96-764c-a942-8a69acafc9cc"
+    }
+  ],
+  "expression": {
+    "predicates": {
+      "01a2b1fd-db96-764b-847a-85af37d138ca": {
+        "key": "callerIsCreator",
+        "predicate": {
+          "args": [
+            {
+              "args": [
+                {
+                  "noun": "01a2b1cc-9914-71fa-9704-69e0e22ae658"
+                }
+              ],
+              "op": "isPresent"
+            },
+            {
+              "args": [
+                {
+                  "noun": "01a2b1cc-9914-71fa-9704-69e0e22ae658"
+                },
+                {
+                  "noun": "01a2b1fd-d11b-7309-9a93-83326ed9ccbe"
+                }
+              ],
+              "op": "eq"
+            }
+          ],
+          "op": "all"
+        },
+        "title": "是建立者"
+      },
+      "01a2b1fd-db96-764c-a942-8a69acafc9cc": {
+        "key": "callerIsAuthor",
+        "predicate": {
+          "args": [
+            {
+              "args": [
+                {
+                  "noun": "01a2b1cc-9914-71fa-9704-69e0e22ae658"
+                }
+              ],
+              "op": "isPresent"
+            },
+            {
+              "args": [
+                {
+                  "predicate": "01a2b1fd-db96-764b-847a-85af37d138ca"
+                },
+                {
+                  "as": "w",
+                  "holds": {
+                    "args": [
+                      {
+                        "field": "01a2b1fd-d681-7098-ba4a-c1a394c5d2b7",
+                        "of": "w"
+                      },
+                      {
+                        "noun": "01a2b1cc-9914-71fa-9704-69e0e22ae658"
+                      }
+                    ],
+                    "op": "eq"
+                  },
+                  "list": "01a2b1fd-d11b-730b-9a55-426942ab5d32",
+                  "op": "exists"
+                }
+              ],
+              "op": "any"
+            }
+          ],
+          "op": "all"
+        },
+        "title": "是作者"
+      }
+    }
+  },
+  "id": "01a2b1fd-d11b-7336-9844-6c24b049d168",
+  "notes": "出處：23 §3 第 1 點「作者」；D132、D145。透過 token 開的、寫的都算擁有者（D85）。透過 token 標的時候，token 還要有撰寫權限，見 Rule 01a281a0-0f54-73c3-a0ac-a714027f65a8。這裡的作者不分分類，所以沒有分類的 Asset 寫入也算（20 §8；D154）；核准自己的變更時依分類判斷（D178），在 Feature「變更集的核准」。",
+  "parent": "01a276c4-ac9c-70f4-8ab7-ddb8ba18e2e7",
+  "rank": "a0V",
+  "statement": [
+    {
+      "text": "變更集的作者是建立者和寫入過的人，只上傳或替換過 Asset 的人也算；只有作者能把它標成可以審查，剛開、還沒寫入的變更集也能由建立者標。"
+    }
+  ]
+}

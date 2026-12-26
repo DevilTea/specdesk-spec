@@ -1,18 +1,81 @@
 {
   "anchors": [
     {
-      "event": "01a276c4-ac9d-76a4-b1f7-930e9ee742d6",
       "kind": "permission",
-      "lifecycleId": "01a276c4-ac9c-70fd-87c9-77f4464ed568"
+      "operationId": "01a2b1cc-9914-721c-8fb9-d1e3c3e32854",
+      "outcome": "01a2b1cc-9940-77aa-a0b5-befaab69d1d8",
+      "predicate": "01a2b1fd-db96-764f-a913-4507bfea620b"
+    },
+    {
+      "kind": "permission",
+      "operationId": "01a2b1cc-9914-721d-8f1f-8b34e4ff7375",
+      "outcome": "01a2b1cc-9940-77ac-8a1e-bf5a6394d2fb",
+      "predicate": "01a2b1fd-db96-764f-a913-4507bfea620b"
+    },
+    {
+      "kind": "permission",
+      "operationId": "01a2b1cc-9914-721e-b88a-922f7ae2a53f",
+      "outcome": "01a2b1cc-9940-77ae-9b6f-55ce87691a29",
+      "predicate": "01a2b1fd-db96-764f-a913-4507bfea620b"
+    },
+    {
+      "kind": "effect",
+      "operationId": "01a2b1cc-9914-721c-8fb9-d1e3c3e32854",
+      "outcome": "01a2b1cc-9940-77ab-a22b-4c91440a58fb"
     }
   ],
+  "expression": {
+    "effects": [
+      {
+        "outcome": "01a2b1cc-9940-77ab-a22b-4c91440a58fb",
+        "set": {
+          "01a2b1fd-d11b-7313-b247-99ed041d216f": {
+            "edit": {
+              "add": [
+                {
+                  "record": {
+                    "01a2b1fd-d681-709b-b8d0-e66fe1889cef": {
+                      "literal": {
+                        "type": "enum",
+                        "value": "01a2b1fd-d681-709c-a9e0-e29eff00e356"
+                      }
+                    },
+                    "01a2b1fd-d681-709f-bd74-78d9eeaa401d": {
+                      "noun": "01a2b1cc-9914-71fa-9704-69e0e22ae658"
+                    }
+                  }
+                }
+              ]
+            }
+          }
+        }
+      }
+    ],
+    "predicates": {
+      "01a2b1fd-db96-764f-a913-4507bfea620b": {
+        "key": "callerMayManageChangeSet",
+        "predicate": {
+          "args": [
+            {
+              "predicate": "01a2b1fd-db96-764b-847a-85af37d138ca"
+            },
+            {
+              "predicate": "01a2b1fd-db96-7657-a30e-f9d4ce2de594"
+            }
+          ],
+          "op": "any"
+        },
+        "title": "是建立者，或可以 merge 變更集"
+      }
+    }
+  },
   "id": "01a276c4-ac9c-7103-83dd-8f648b66529f",
+  "notes": "出處：23 §3 第 1、7 點、§5 第 5 點；D132、D209、D218、D219、D454 第 (2) 點。\n答案和原本的規格不同：原本由名詞「本人可以對這個變更集做這個動作」（01a2b1cc-9914-7211-ad97-4f826fbb9fc9）決定，透過 token 時看擁有者的職責有沒有 merge 變更集權限；現在看這次請求能用的權限。差別的例子：擁有者有 merge 變更集的職責、不是建立者，他的 Agent token 只帶撰寫權限，原本可以放棄別人的變更集，現在不行。依據是 22 §1.2：能使用 merge 變更集這類權限的，只有登入的人和帶著它的個人 token。RFC 沒有逐字寫，等 owner 決定，見討論串。\n終點由 Lifecycle 的 assertion mergedIsFinal、abandonedIsFinal、landedIsMerged、notLandedStaysAbandoned 檢查。放棄後刪除遠端備份（D87）等備份寫進規格時再補。",
   "parent": "01a276c4-ac9c-70f4-8ab7-ddb8ba18e2e7",
   "rank": "a5",
   "statement": [
     {
-      "text": "建立者或有 changeset.merge 權限的人可以放棄變更集；放棄是終點，只有在 merge 結果不明時放棄、之後確認已經落地的，改成已 merge。"
+      "text": "放棄變更集、用本機的內容重新備份、解除自稱已 merge 的標記，只有建立者或有「merge 變更集」權限的人可以做；只寫入過的人不行。已 merge 和已放棄都是終點，放棄的經過留在操作紀錄；只有在 merge 結果不明時放棄、之後確認已經落地的，改成已 merge。"
     }
-  ],
-  "notes": "出處：23 §3 第 1 點、23 §5 第 5 點；D132、D219。"
+  ]
 }

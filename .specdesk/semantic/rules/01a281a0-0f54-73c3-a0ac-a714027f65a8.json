@@ -72,7 +72,7 @@
                 {
                   "args": [
                     {
-                      "noun": "01a2b1cc-9914-720b-a309-f42d262828fd"
+                      "noun": "01a2b1fd-d11b-7305-b0c7-3f92f6251e7f"
                     },
                     {
                       "formula": "01a2b1cc-9b3e-74db-bf57-e476abf1c66a"
@@ -86,14 +86,14 @@
           ],
           "op": "not"
         },
-        "title": "token 至少有一個目前有效的撰寫權限"
+        "title": "這次請求至少有一個撰寫權限"
       },
       "01a2b1cc-9b3e-74dd-af00-4c273b74444f": {
         "key": "tokenHasUsableMerge",
         "predicate": {
           "args": [
             {
-              "noun": "01a2b1cc-9914-720b-a309-f42d262828fd"
+              "noun": "01a2b1fd-d11b-7305-b0c7-3f92f6251e7f"
             },
             {
               "literal": {
@@ -104,7 +104,7 @@
           ],
           "op": "contains"
         },
-        "title": "token 目前可以 merge 變更集"
+        "title": "這次請求可以 merge 變更集"
       },
       "01a2b1cc-9b3e-74de-9f52-f2faa6f6afd9": {
         "key": "keylessActionIsAllowed",
@@ -113,46 +113,27 @@
             {
               "args": [
                 {
-                  "noun": "01a2b1cc-9914-7211-ad97-4f826fbb9fc9"
+                  "noun": "01a2b1cc-9914-71f9-92f3-d545942af6e5"
                 },
                 {
                   "literal": {
-                    "type": "boolean",
-                    "value": true
+                    "type": "enum",
+                    "value": "01a2b1cc-993f-7193-941a-402dbefab04a"
                   }
                 }
               ],
-              "op": "eq"
+              "op": "neq"
             },
             {
-              "args": [
-                {
-                  "args": [
-                    {
-                      "noun": "01a2b1cc-9914-71f9-92f3-d545942af6e5"
-                    },
-                    {
-                      "literal": {
-                        "type": "enum",
-                        "value": "01a2b1cc-993f-7193-941a-402dbefab04a"
-                      }
-                    }
-                  ],
-                  "op": "neq"
-                },
-                {
-                  "predicate": "01a2b1cc-9b3e-74dc-a168-6490ff728181"
-                },
-                {
-                  "predicate": "01a2b1cc-9b3e-74dd-af00-4c273b74444f"
-                }
-              ],
-              "op": "any"
+              "predicate": "01a2b1cc-9b3e-74dc-a168-6490ff728181"
+            },
+            {
+              "predicate": "01a2b1cc-9b3e-74dd-af00-4c273b74444f"
             }
           ],
-          "op": "all"
+          "op": "any"
         },
-        "title": "可以改標題、放棄、重新備份、解除標記"
+        "title": "不是透過 token，或 token 有撰寫權限或 merge 變更集權限"
       },
       "01a2b1cc-9b3e-74df-869e-ffc707838f78": {
         "key": "markingReadyIsAllowed",
@@ -161,53 +142,34 @@
             {
               "args": [
                 {
-                  "noun": "01a2b1cc-9914-7211-ad97-4f826fbb9fc9"
+                  "noun": "01a2b1cc-9914-71f9-92f3-d545942af6e5"
                 },
                 {
                   "literal": {
-                    "type": "boolean",
-                    "value": true
+                    "type": "enum",
+                    "value": "01a2b1cc-993f-7193-941a-402dbefab04a"
                   }
                 }
               ],
-              "op": "eq"
+              "op": "neq"
             },
             {
-              "args": [
-                {
-                  "args": [
-                    {
-                      "noun": "01a2b1cc-9914-71f9-92f3-d545942af6e5"
-                    },
-                    {
-                      "literal": {
-                        "type": "enum",
-                        "value": "01a2b1cc-993f-7193-941a-402dbefab04a"
-                      }
-                    }
-                  ],
-                  "op": "neq"
-                },
-                {
-                  "predicate": "01a2b1cc-9b3e-74dc-a168-6490ff728181"
-                }
-              ],
-              "op": "any"
+              "predicate": "01a2b1cc-9b3e-74dc-a168-6490ff728181"
             }
           ],
-          "op": "all"
+          "op": "any"
         },
-        "title": "可以標成可以審查"
+        "title": "不是透過 token，或 token 有撰寫權限"
       }
     }
   },
   "id": "01a281a0-0f54-73c3-a0ac-a714027f65a8",
-  "notes": "出處：22 §1.2 的「沒有對應權限 key 的動作」；23 §3 第 1 點（改標題：建立者、寫入過的人或有 merge 變更集權限的人；標成可以審查：作者，也就是建立者和寫入過的人；放棄：建立者或有 merge 變更集權限的人）、第 7 點（重新備份：建立者或有 merge 變更集權限的人）；D132、D198、D209、D218、D454 第 (2) 點。「有效」是選定的權限和本人目前的上限、政策的交集（D198）。擁有者本人可不可以做這個動作，這裡只讀一個布林值（名詞「本人可以對這個變更集做這個動作」），因為那是變更集自己的規則，見 Feature「變更集從草稿到 merge」；那一塊改寫成操作時，這個名詞再改成由那邊的 Rule 算出來。",
+  "notes": "出處：22 §1.2 的「沒有對應權限 key 的動作」；23 §3 第 1、7 點；D132、D198、D209、D218、D454 第 (2) 點。「有效」是選定的權限和本人目前的上限、政策的交集（D198）：讀名詞「這次請求目前有效的權限」，怎麼算在 Feature「變更集從草稿到 merge」的 Rule「變更集的操作照這次請求目前有效的權限判斷」。這條只管 token 至少要有什麼權限；誰可以做這些動作由 Feature「變更集從草稿到 merge」的 Rule 算出來：改標題是建立者、寫入過的人或可以 merge 的人，標成可以審查是作者，其他三個是建立者或可以 merge 的人。兩邊的條件都要成立。\n「可以 merge 變更集」看這次請求能用的權限，只有擁有者的職責有還不夠。這和原本的規格不同，原本看擁有者的職責；理由和討論串在 Rule 01a276c4-ac9c-7103-83dd-8f648b66529f。",
   "parent": "01a2819e-c66b-75fa-bf00-b5395fd6cb00",
   "rank": "a6",
   "statement": [
     {
-      "text": "改變更集標題、標成可以審查、放棄、重新備份、解除自稱已 merge 的標記，沒有自己的權限 key。透過 token 做這些動作時，token 至少要有一個選定、目前也有效的撰寫權限，或者這個動作本來就接受的 merge 變更集權限；標成可以審查只限作者，不接受 merge 變更集權限。選定權限是空的 token 只能讀，不能放棄變更集。擁有者本人照樣要是可以做這個動作的人。"
+      "text": "改變更集標題、標成可以審查、放棄、重新備份、解除自稱已 merge 的標記，沒有自己的權限 key。透過 token 做這些動作時，token 至少要有一個選定、目前也有效的撰寫權限，或者這個動作本來就接受的 merge 變更集權限；標成可以審查只限作者，不接受 merge 變更集權限。選定權限是空的 token 只能讀，不能放棄變更集。擁有者還要是可以做這個動作的人：建立者和寫入過的人看擁有者的帳號，merge 變更集權限要 token 自己帶著。"
     }
   ]
 }

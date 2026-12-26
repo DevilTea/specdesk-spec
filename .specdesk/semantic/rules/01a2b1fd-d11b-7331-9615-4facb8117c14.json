@@ -1,0 +1,128 @@
+{
+  "anchors": [
+    {
+      "kind": "effect",
+      "operationId": "01a2b1fd-d11b-7327-a45c-c29759d34cc5",
+      "outcome": "01a2b1fd-d74e-7016-bd15-26d0a3c8940d"
+    }
+  ],
+  "expression": {
+    "effects": [
+      {
+        "outcome": "01a2b1fd-d74e-7016-bd15-26d0a3c8940d",
+        "set": {
+          "01a2b1fd-d11b-7307-91cd-1a0f8606628c": {
+            "noun": "01a2b1fd-d11b-7308-a213-0b67126dadc5"
+          },
+          "01a2b1fd-d11b-7309-9a93-83326ed9ccbe": {
+            "noun": "01a2b1cc-9914-71fa-9704-69e0e22ae658"
+          },
+          "01a2b1fd-d11b-730b-9a55-426942ab5d32": {
+            "edit": {
+              "remove": {
+                "as": "w",
+                "where": {
+                  "args": [
+                    {
+                      "field": "01a2b1fd-d681-7098-ba4a-c1a394c5d2b7",
+                      "of": "w"
+                    }
+                  ],
+                  "op": "isPresent"
+                }
+              }
+            }
+          },
+          "01a2b1fd-d11b-730d-b127-891d83a2b040": {
+            "formula": "01a2b1fd-db96-7649-833c-afd4feed9197"
+          },
+          "01a2b1fd-d11b-7311-bb12-7645a01d71fb": {
+            "literal": {
+              "type": "integer",
+              "value": "0"
+            }
+          },
+          "01a2b1fd-d11b-7312-95bd-0c13b4a4cc2a": {
+            "literal": {
+              "type": "integer",
+              "value": "0"
+            }
+          },
+          "01a2b1fd-d11b-7313-b247-99ed041d216f": {
+            "edit": {
+              "remove": {
+                "as": "l",
+                "where": {
+                  "args": [
+                    {
+                      "field": "01a2b1fd-d681-709b-b8d0-e66fe1889cef",
+                      "of": "l"
+                    }
+                  ],
+                  "op": "isPresent"
+                }
+              }
+            }
+          },
+          "01a2b1fd-d11b-7314-9705-77fcfd5ae17d": {
+            "edit": {
+              "remove": {
+                "as": "a",
+                "where": {
+                  "args": [
+                    {
+                      "field": "01a2b1fd-d681-70a0-b74c-39e9e22373de",
+                      "of": "a"
+                    }
+                  ],
+                  "op": "isPresent"
+                }
+              }
+            }
+          }
+        }
+      }
+    ],
+    "formulas": {
+      "01a2b1fd-db96-7649-833c-afd4feed9197": {
+        "expression": {
+          "args": [
+            {
+              "noun": "01a2b1fd-d11b-730e-92f7-79ed603eaaa7"
+            },
+            {
+              "noun": "01a2b1fd-d11b-730f-a650-6d317b3c8a3c"
+            }
+          ],
+          "op": "coalesce"
+        },
+        "key": "targetToOpen",
+        "title": "新變更集的目標分支",
+        "type": {
+          "type": "text"
+        }
+      }
+    }
+  },
+  "id": "01a2b1fd-d11b-7331-9615-4facb8117c14",
+  "notes": "出處：23 §3 第 1、8 點、§5.1 第 4 點；D83、D132、D145。從草稿開始由操作的「建立」寫出來（Lifecycle 的起始狀態）。序號從 0 開始，RFC 沒有寫，照程式；核准只比對相同不相同，從幾開始不影響結果。",
+  "parent": "01a276c4-ac9c-70f4-8ab7-ddb8ba18e2e7",
+  "rank": "Zzx",
+  "statement": [
+    {
+      "text": "開好的變更集是草稿，沒有寫入也沒有核准，寫入序號和目標世代從 "
+    },
+    {
+      "number": "0"
+    },
+    {
+      "text": " 開始；開的人是建立者。目標分支是開的時候指定的那一條，沒有指定就用 Workspace 設定的 "
+    },
+    {
+      "ref": "01a2b1fd-d11b-730f-a650-6d317b3c8a3c"
+    },
+    {
+      "text": "。"
+    }
+  ]
+}

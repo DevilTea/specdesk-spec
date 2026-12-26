@@ -1,0 +1,18 @@
+{
+  "anchors": [
+    {
+      "kind": "effect",
+      "operationId": "01a2b1fd-d11b-732b-a668-5a62cc3911b8",
+      "outcome": "01a2b1fd-d74e-7024-bb74-cf60362fecbc"
+    }
+  ],
+  "id": "01a2b1fd-d11b-7342-a7f2-81a2296848e8",
+  "notes": "出處：23 §5 第 2 點；D205、D206、D244。失敗由環境決定，例子的列算不出這個結果，所以只有宣告；沒有列出改變的名詞就是維持不變。已經有結果不明的 merge 時改回「結果不明」，由結果 fetchFailed 的 whenUnavailable 檢查。認證失敗照 23 §7 讓專案進入認證失效，屬於那一節。分支合併的 fetch 失敗照同樣的規則，和分支合併一起寫。",
+  "parent": "01a276c4-ac9c-70f4-8ab7-ddb8ba18e2e7",
+  "rank": "a2x",
+  "statement": [
+    {
+      "text": "fetch 目標分支因為認證以外的原因失敗時，這次 merge 停止：沒有 push，變更集不變、核准保留，不算退回；回應只帶失敗的分類，由人重試。已經有結果不明的 merge 時，回應「結果不明」。"
+    }
+  ]
+}

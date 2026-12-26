@@ -1,0 +1,124 @@
+{
+  "anchors": [
+    {
+      "kind": "effect",
+      "operationId": "01a2b1fd-d11b-732b-a668-5a62cc3911b8",
+      "outcome": "01a2b1fd-d74e-702b-924b-45f7f6929ad5"
+    }
+  ],
+  "expression": {
+    "effects": [
+      {
+        "outcome": "01a2b1fd-d74e-702b-924b-45f7f6929ad5",
+        "set": {
+          "01a2b1fd-d11b-7323-a919-5902fe671825": {
+            "record": {
+              "01a2b1fd-d682-75e4-8822-dab18480a287": {
+                "noun": "01a2b1fd-d11b-7307-91cd-1a0f8606628c"
+              },
+              "01a2b1fd-d682-75e5-8762-f181b6b54d29": {
+                "noun": "01a2b1fd-d11b-7306-aae3-ef145675f757"
+              },
+              "01a2b1fd-d682-75e6-a4c5-c794ad3b08ae": {
+                "noun": "01a2b1cc-9914-71fa-9704-69e0e22ae658"
+              },
+              "01a2b216-df89-7333-8bb9-332c809e59cc": {
+                "condition": {
+                  "args": [
+                    {
+                      "noun": "01a2b1fd-d11b-731a-8a58-3e0fc6783179"
+                    },
+                    {
+                      "literal": {
+                        "type": "enum",
+                        "value": "01a2b1fd-d682-75cd-897b-b79844e08ee5"
+                      }
+                    }
+                  ],
+                  "op": "eq"
+                },
+                "else": {
+                  "literal": {
+                    "type": "integer",
+                    "value": "1"
+                  }
+                },
+                "op": "if",
+                "then": {
+                  "literal": {
+                    "type": "integer",
+                    "value": "2"
+                  }
+                }
+              }
+            }
+          },
+          "01a2b1fe-4f53-7274-b02e-1f1dd5a56916": {
+            "formula": "01a2b1fe-7f31-75d1-92c5-effd878e183e"
+          }
+        }
+      }
+    ],
+    "formulas": {
+      "01a2b1fe-7f31-75d1-92c5-effd878e183e": {
+        "expression": {
+          "args": [
+            {
+              "as": "w",
+              "list": "01a2b1fd-d11b-730b-9a55-426942ab5d32",
+              "of": {
+                "record": {
+                  "01a2b1fe-50e5-7689-abbc-6432cdada017": {
+                    "literal": {
+                      "type": "enum",
+                      "value": "01a2b1fe-50e5-768a-9dbe-45b05cb3d320"
+                    }
+                  },
+                  "01a2b1fe-50e5-768c-a8a2-9d88161e982c": {
+                    "field": "01a2b1fd-d681-7098-ba4a-c1a394c5d2b7",
+                    "of": "w"
+                  }
+                }
+              },
+              "op": "collect"
+            },
+            {
+              "as": "a",
+              "list": "01a2b1fd-d11b-7314-9705-77fcfd5ae17d",
+              "of": {
+                "record": {
+                  "01a2b1fe-50e5-7689-abbc-6432cdada017": {
+                    "literal": {
+                      "type": "enum",
+                      "value": "01a2b1fe-50e5-768b-a98d-80426be8b6d3"
+                    }
+                  },
+                  "01a2b1fe-50e5-768c-a8a2-9d88161e982c": {
+                    "field": "01a2b1fd-d681-70a0-b74c-39e9e22373de",
+                    "of": "a"
+                  }
+                }
+              },
+              "op": "collect"
+            }
+          ],
+          "op": "concat"
+        },
+        "key": "peopleOfMergeCommit",
+        "title": "trailer 記下的人",
+        "type": {
+          "noun": "01a2b1fe-4f53-7274-b02e-1f1dd5a56916"
+        }
+      }
+    }
+  },
+  "id": "01a2b1fd-d11b-7345-b6eb-da1897c21ea9",
+  "notes": "出處：23 §5 第 2–4 點、22 §4；D86、D128。一次核准對應目標分支上的一個 commit，在平台上 revert 也只要 revert 這一個。trailer 的欄位和身分的寫法在 22 §4.1（D128、D129），還沒有寫進規格；簽章（D216）和崩潰復原一起寫。合併變更集的 merge commit（23 §5.1 第 3 點；D128、D180）只寫了有幾個 parent，來源的 commit 怎麼固定、內容怎麼合併，和分支合併一起寫；分支合併自己也不 squash。",
+  "parent": "01a276c4-ac9c-70f4-8ab7-ddb8ba18e2e7",
+  "rank": "a3l",
+  "statement": [
+    {
+      "text": "限制都通過後，一般的變更集 squash 成一個 commit，push 到目標分支，變更集內部的 commit 不會出現在目標分支上。合併變更集不 squash，產生有兩個 parent 的 merge commit，保留來源分支的歷史。兩種 commit 的標題都是變更集的標題，trailer 記下寫入的人、所有核准、執行 merge 的人和變更集的 ID。"
+    }
+  ]
+}

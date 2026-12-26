@@ -1,0 +1,43 @@
+{
+  "definition": [
+    {
+      "text": "merge 產生的 commit 的 trailer 記下的寫入的人和核准人；核准人是 merge 當下還有效的全部核准（23 §5 第 3 點、22 §2.1「紀錄」；D124、D128、D129）。同一個人寫入好幾次時可能重複；trailer 的格式在 22 §4.1。"
+    }
+  ],
+  "id": "01a2b1fe-4f53-7274-b02e-1f1dd5a56916",
+  "key": "mergeCommitPeople",
+  "title": "merge commit 記下的人",
+  "type": {
+    "fields": [
+      {
+        "id": "01a2b1fe-50e5-7689-abbc-6432cdada017",
+        "key": "as",
+        "title": "身分",
+        "type": {
+          "type": "enum",
+          "values": [
+            {
+              "id": "01a2b1fe-50e5-768a-9dbe-45b05cb3d320",
+              "title": "寫入的人",
+              "value": "author"
+            },
+            {
+              "id": "01a2b1fe-50e5-768b-a98d-80426be8b6d3",
+              "title": "核准人",
+              "value": "approver"
+            }
+          ]
+        }
+      },
+      {
+        "id": "01a2b1fe-50e5-768c-a8a2-9d88161e982c",
+        "key": "account",
+        "title": "帳號",
+        "type": {
+          "type": "text"
+        }
+      }
+    ],
+    "type": "list"
+  }
+}

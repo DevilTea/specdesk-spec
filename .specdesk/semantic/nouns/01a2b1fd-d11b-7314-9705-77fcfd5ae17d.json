@@ -1,0 +1,49 @@
+{
+  "definition": [
+    {
+      "text": "這個變更集上目前的核准，一個人最多一份：核准人、這份核准涵蓋的分類（核准人勾選的職責裡有核准權限的那些），和核准時審查人看到的寫入序號、目標世代（22 §2.1、23 §3 第 8 點；D177、D182）。"
+    }
+  ],
+  "id": "01a2b1fd-d11b-7314-9705-77fcfd5ae17d",
+  "key": "approvals",
+  "title": "變更集的核准",
+  "type": {
+    "fields": [
+      {
+        "id": "01a2b1fd-d681-70a0-b74c-39e9e22373de",
+        "key": "approver",
+        "title": "核准人",
+        "type": {
+          "type": "text"
+        }
+      },
+      {
+        "id": "01a2b1fd-d681-70a1-9411-ee5aa0aad0b5",
+        "key": "categories",
+        "title": "涵蓋的分類",
+        "type": {
+          "of": "01a2b1fd-d11b-730a-8fbf-ae36529d674f",
+          "type": "set"
+        }
+      },
+      {
+        "id": "01a2b1fd-d681-70a2-b808-2978d7b9248d",
+        "key": "writeSequence",
+        "title": "看到的寫入序號",
+        "type": {
+          "noun": "01a2b1fd-d11b-7311-bb12-7645a01d71fb"
+        }
+      },
+      {
+        "id": "01a2b1fd-d681-70a3-a038-f5ed3d889fb9",
+        "key": "targetGeneration",
+        "title": "看到的目標世代",
+        "type": {
+          "noun": "01a2b1fd-d11b-7312-95bd-0c13b4a4cc2a"
+        }
+      }
+    ],
+    "identity": "01a2b1fd-d681-70a0-b74c-39e9e22373de",
+    "type": "list"
+  }
+}

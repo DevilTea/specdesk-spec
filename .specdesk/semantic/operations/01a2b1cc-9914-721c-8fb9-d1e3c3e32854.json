@@ -1,7 +1,7 @@
 {
   "id": "01a2b1cc-9914-721c-8fb9-d1e3c3e32854",
   "key": "abandonChangeSet",
-  "notes": "出處：23 §3 第 1 點；D132、D454 第 (2) 點；22 §1.2 的「沒有對應權限 key 的動作」、D198。這裡只寫「誰可以做」，給 token 那條 Rule 使用。動作改了什麼、對應變更集的哪個 Lifecycle 事件，屬於 Feature「變更集從草稿到 merge」，等那一塊改寫成操作時再補。代碼取程式現在回的 auth.scope_denied，RFC 沒有定。",
+  "notes": "出處：23 §3 第 1 點、§5 第 5 點；D132、D219、D454 第 (2) 點；22 §1.2 的「沒有對應權限 key 的動作」、D198。放棄之後刪除遠端的備份（23 §3 第 7 點；D87），等備份寫進規格時再補。失敗的順序和代碼照程式現在的做法，RFC 沒有定。",
   "outcomes": [
     {
       "changes": [],
@@ -13,7 +13,24 @@
     },
     {
       "changes": [],
+      "code": "change_set.closed",
+      "id": "01a2b1fd-d74e-702f-bf3d-78ae39594163",
+      "key": "notOpen",
+      "kind": "failure",
+      "title": "變更集已經關閉，或 merge 還沒有結果"
+    },
+    {
+      "changes": [
+        "01a2b1fd-d11b-7313-b247-99ed041d216f"
+      ],
       "code": "done",
+      "events": [
+        {
+          "event": "01a276c4-ac9d-76a4-b1f7-930e9ee742d6",
+          "lifecycleId": "01a276c4-ac9c-70fd-87c9-77f4464ed568",
+          "whenUnavailable": "01a2b1fd-d74e-702f-bf3d-78ae39594163"
+        }
+      ],
       "id": "01a2b1cc-9940-77ab-a22b-4c91440a58fb",
       "key": "done",
       "kind": "success",
@@ -21,7 +38,9 @@
     }
   ],
   "params": [
-    "01a2b1cc-9914-71f9-92f3-d545942af6e5"
+    "01a2b1cc-9914-71f9-92f3-d545942af6e5",
+    "01a2b1cc-9914-71fa-9704-69e0e22ae658",
+    "01a2b1fd-d11b-7306-aae3-ef145675f757"
   ],
   "title": "放棄變更集"
 }

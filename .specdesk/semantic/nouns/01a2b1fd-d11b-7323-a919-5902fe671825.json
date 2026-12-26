@@ -1,0 +1,49 @@
+{
+  "definition": [
+    {
+      "text": "變更集 merge 時 準備 push 到目標分支的那一個 commit：標題、有幾個 parent，和 trailer 記下的變更集 ID、執行 merge 的人（23 §5 第 2–4 點、§5.1 第 3 點；D86、D128）。一般的變更集是 squash 出來的普通 commit，只有一個 parent；合併變更集是 merge commit，有目的分支和來源分支兩個 parent。"
+    }
+  ],
+  "id": "01a2b1fd-d11b-7323-a919-5902fe671825",
+  "key": "mergeCommit",
+  "title": "merge 產生的 commit",
+  "type": {
+    "fields": [
+      {
+        "id": "01a2b1fd-d682-75e4-8822-dab18480a287",
+        "key": "title",
+        "title": "標題",
+        "type": {
+          "type": "text"
+        }
+      },
+      {
+        "id": "01a2b1fd-d682-75e5-8762-f181b6b54d29",
+        "key": "changeSet",
+        "title": "變更集 ID",
+        "type": {
+          "type": "text"
+        }
+      },
+      {
+        "id": "01a2b1fd-d682-75e6-a4c5-c794ad3b08ae",
+        "key": "mergedBy",
+        "title": "執行 merge 的人",
+        "type": {
+          "type": "text"
+        }
+      },
+      {
+        "id": "01a2b216-df89-7333-8bb9-332c809e59cc",
+        "key": "parents",
+        "title": "有幾個 parent",
+        "type": {
+          "max": "2",
+          "min": "1",
+          "type": "integer"
+        }
+      }
+    ],
+    "type": "record"
+  }
+}

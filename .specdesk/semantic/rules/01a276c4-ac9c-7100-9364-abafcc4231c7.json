@@ -1,9 +1,27 @@
 {
   "anchors": [
     {
-      "event": "01a276c4-ac9d-7699-861e-7c20d9c89cb6",
-      "kind": "data",
-      "lifecycleId": "01a276c4-ac9c-70fd-87c9-77f4464ed568"
+      "kind": "effect",
+      "operationId": "01a2b1fd-d11b-7328-b3eb-82dc26fd8ac1",
+      "outcome": "01a2b1fd-d74e-7019-af63-abde74d4d434"
+    },
+    {
+      "kind": "invariant",
+      "operationId": "01a2b1fd-d11b-7328-b3eb-82dc26fd8ac1",
+      "outcome": "01a2b1fd-d74e-7019-af63-abde74d4d434",
+      "predicate": "01a2b1fd-db96-7655-afea-2574c14063a6"
+    },
+    {
+      "kind": "invariant",
+      "operationId": "01a2b1fd-d11b-7329-a521-94a46b1fe981",
+      "outcome": "01a2b1fd-d74e-701e-9cd9-6e3b92726f77",
+      "predicate": "01a2b1fd-db96-7655-afea-2574c14063a6"
+    },
+    {
+      "kind": "invariant",
+      "operationId": "01a2b1fd-d11b-732a-a8a0-386228ac2bbb",
+      "outcome": "01a2b1fd-d74e-7021-bcda-430b6aba8dee",
+      "predicate": "01a2b1fd-db96-7655-afea-2574c14063a6"
     },
     {
       "event": "01a276c4-ac9d-769b-b5e6-41cb76bbfe07",
@@ -11,13 +29,78 @@
       "lifecycleId": "01a276c4-ac9c-70fd-87c9-77f4464ed568"
     }
   ],
+  "expression": {
+    "effects": [
+      {
+        "outcome": "01a2b1fd-d74e-7019-af63-abde74d4d434",
+        "set": {
+          "01a2b1fd-d11b-7314-9705-77fcfd5ae17d": {
+            "edit": {
+              "remove": {
+                "as": "a",
+                "where": {
+                  "args": [
+                    {
+                      "field": "01a2b1fd-d681-70a0-b74c-39e9e22373de",
+                      "of": "a"
+                    }
+                  ],
+                  "op": "isPresent"
+                }
+              }
+            }
+          }
+        }
+      }
+    ],
+    "predicates": {
+      "01a2b1fd-db96-7655-afea-2574c14063a6": {
+        "key": "approvalsAreCurrent",
+        "predicate": {
+          "as": "a",
+          "holds": {
+            "args": [
+              {
+                "args": [
+                  {
+                    "field": "01a2b1fd-d681-70a2-b808-2978d7b9248d",
+                    "of": "a"
+                  },
+                  {
+                    "noun": "01a2b1fd-d11b-7311-bb12-7645a01d71fb"
+                  }
+                ],
+                "op": "eq"
+              },
+              {
+                "args": [
+                  {
+                    "field": "01a2b1fd-d681-70a3-a038-f5ed3d889fb9",
+                    "of": "a"
+                  },
+                  {
+                    "noun": "01a2b1fd-d11b-7312-95bd-0c13b4a4cc2a"
+                  }
+                ],
+                "op": "eq"
+              }
+            ],
+            "op": "all"
+          },
+          "list": "01a2b1fd-d11b-7314-9705-77fcfd5ae17d",
+          "op": "forall"
+        },
+        "title": "留著的核准都是目前版本的"
+      }
+    }
+  },
   "id": "01a276c4-ac9c-7100-9364-abafcc4231c7",
-  "parent": "01a276c4-ac9c-70f4-8ab7-ddb8ba18e2e7",
-  "rank": "a2",
+  "notes": "出處：22 §2.1、23 §3 第 8 點、23 §4 第 1 點；D124、D133、D182。寫入的部分有檢查；解衝突現在是 Lifecycle 的事件，沒有寫出它改了什麼，所以只宣告。\n範圍：改目標分支也會讓核准和影響確認全部作廢（23 §3 第 6 點、27 §3.1；D182），和同步、解衝突的操作一起寫。",
+  "parent": "01a2b1fd-d11b-732c-82bf-53143b953511",
+  "rank": "a3V",
   "statement": [
     {
       "text": "寫入和解衝突讓已給出的核准全部作廢；沒有衝突的同步不會。"
     }
-  ],
-  "notes": "出處：22 §2.1、23 §3 第 8 點、23 §4 第 1 點；D124、D133、D182。\n範圍：改目標分支也會讓核准和影響確認全部作廢（23 §3 第 6 點、27 §3.1，D182），這條 Rule 沒有寫改目標。"
+  ]
 }

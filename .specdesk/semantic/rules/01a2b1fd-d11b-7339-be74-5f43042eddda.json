@@ -1,0 +1,261 @@
+{
+  "anchors": [
+    {
+      "kind": "effect",
+      "operationId": "01a2b1fd-d11b-7328-b3eb-82dc26fd8ac1",
+      "outcome": "01a2b1fd-d74e-7019-af63-abde74d4d434"
+    },
+    {
+      "kind": "invariant",
+      "operationId": "01a2b1fd-d11b-7328-b3eb-82dc26fd8ac1",
+      "outcome": "01a2b1fd-d74e-7019-af63-abde74d4d434",
+      "predicate": "01a2b224-3372-759e-b768-4b436bb8f02a"
+    },
+    {
+      "kind": "invariant",
+      "operationId": "01a2b1fd-d11b-7327-a45c-c29759d34cc5",
+      "outcome": "01a2b1fd-d74e-7016-bd15-26d0a3c8940d",
+      "predicate": "01a2b224-3372-759e-b768-4b436bb8f02a"
+    }
+  ],
+  "expression": {
+    "effects": [
+      {
+        "outcome": "01a2b1fd-d74e-7019-af63-abde74d4d434",
+        "set": {
+          "01a2b1fd-d11b-730b-9a55-426942ab5d32": {
+            "edit": {
+              "add": [
+                {
+                  "record": {
+                    "01a2b1fd-d681-7098-ba4a-c1a394c5d2b7": {
+                      "noun": "01a2b1cc-9914-71fa-9704-69e0e22ae658"
+                    },
+                    "01a2b1fd-d681-7099-9a95-a20b8a9f38da": {
+                      "follow": [
+                        "01a2b1fd-d681-709a-9e7d-2778f154a856"
+                      ],
+                      "noun": "01a2b1fd-d11b-730c-a46a-9a393e8b6749"
+                    }
+                  }
+                }
+              ]
+            }
+          },
+          "01a2b1fd-d11b-7311-bb12-7645a01d71fb": {
+            "formula": "01a2b201-1b9b-7230-9f25-c80a86ba7235"
+          }
+        }
+      }
+    ],
+    "formulas": {
+      "01a2b201-1b9b-7230-9f25-c80a86ba7235": {
+        "expression": {
+          "args": [
+            {
+              "noun": "01a2b1fd-d11b-7311-bb12-7645a01d71fb"
+            },
+            {
+              "literal": {
+                "type": "integer",
+                "value": "1"
+              }
+            }
+          ],
+          "op": "add"
+        },
+        "key": "nextWriteSequence",
+        "title": "寫入之後的寫入序號",
+        "type": {
+          "noun": "01a2b1fd-d11b-7311-bb12-7645a01d71fb"
+        }
+      }
+    },
+    "predicates": {
+      "01a2b216-e21a-7456-af2b-24627a64004a": {
+        "key": "everyChangeWasWritten",
+        "predicate": {
+          "as": "c",
+          "holds": {
+            "as": "w",
+            "holds": {
+              "args": [
+                {
+                  "args": [
+                    {
+                      "field": "01a2b1fd-d681-7099-9a95-a20b8a9f38da",
+                      "of": "w"
+                    }
+                  ],
+                  "op": "isPresent"
+                },
+                {
+                  "args": [
+                    {
+                      "field": "01a2b1fd-d681-7099-9a95-a20b8a9f38da",
+                      "of": "w"
+                    },
+                    {
+                      "field": "01a2b1fd-d682-75c7-a58a-931229a53a14",
+                      "of": "c"
+                    }
+                  ],
+                  "op": "eq"
+                }
+              ],
+              "op": "all"
+            },
+            "list": "01a2b1fd-d11b-730b-9a55-426942ab5d32",
+            "op": "exists"
+          },
+          "list": "01a2b1fd-d11b-7316-9f27-34d61d62ecce",
+          "op": "forall"
+        },
+        "title": "改到的每個分類都有人寫入過"
+      },
+      "01a2b224-3372-759e-b768-4b436bb8f02a": {
+        "key": "writersFitVersion",
+        "predicate": {
+          "args": [
+            {
+              "args": [
+                {
+                  "args": [
+                    {
+                      "noun": "01a2b1fd-d11b-7311-bb12-7645a01d71fb"
+                    },
+                    {
+                      "literal": {
+                        "type": "integer",
+                        "value": "0"
+                      }
+                    }
+                  ],
+                  "op": "eq"
+                },
+                {
+                  "args": [
+                    {
+                      "as": "w",
+                      "holds": {
+                        "args": [
+                          {
+                            "field": "01a2b1fd-d681-7098-ba4a-c1a394c5d2b7",
+                            "of": "w"
+                          }
+                        ],
+                        "op": "isPresent"
+                      },
+                      "list": "01a2b1fd-d11b-730b-9a55-426942ab5d32",
+                      "op": "exists"
+                    }
+                  ],
+                  "op": "not"
+                }
+              ],
+              "op": "all"
+            },
+            {
+              "args": [
+                {
+                  "args": [
+                    {
+                      "noun": "01a2b1fd-d11b-7311-bb12-7645a01d71fb"
+                    },
+                    {
+                      "literal": {
+                        "type": "integer",
+                        "value": "1"
+                      }
+                    }
+                  ],
+                  "op": "gte"
+                },
+                {
+                  "as": "w",
+                  "holds": {
+                    "args": [
+                      {
+                        "field": "01a2b1fd-d681-7098-ba4a-c1a394c5d2b7",
+                        "of": "w"
+                      }
+                    ],
+                    "op": "isPresent"
+                  },
+                  "list": "01a2b1fd-d11b-730b-9a55-426942ab5d32",
+                  "op": "exists"
+                }
+              ],
+              "op": "all"
+            }
+          ],
+          "op": "any"
+        },
+        "title": "寫入序號是 0 時沒有人寫入過，之後有人寫入過"
+      },
+      "01a2b224-3373-73b4-bb8d-6d9f69058734": {
+        "key": "everyAssetWasWritten",
+        "predicate": {
+          "args": [
+            {
+              "args": [
+                {
+                  "noun": "01a2b216-df40-7428-b2d4-43e95e91b014"
+                },
+                {
+                  "literal": {
+                    "type": "integer",
+                    "value": "0"
+                  }
+                }
+              ],
+              "op": "eq"
+            },
+            {
+              "as": "w",
+              "holds": {
+                "args": [
+                  {
+                    "args": [
+                      {
+                        "field": "01a2b1fd-d681-7099-9a95-a20b8a9f38da",
+                        "of": "w"
+                      }
+                    ],
+                    "op": "isPresent"
+                  }
+                ],
+                "op": "not"
+              },
+              "list": "01a2b1fd-d11b-730b-9a55-426942ab5d32",
+              "op": "exists"
+            }
+          ],
+          "op": "any"
+        },
+        "title": "改到 Asset 時有人上傳或替換過 Asset"
+      }
+    }
+  },
+  "id": "01a2b1fd-d11b-7339-be74-5f43042eddda",
+  "notes": "出處：23 §3 第 8 點、22 §1；D178、D182。解衝突也加一，沒有衝突的同步不加；那兩個操作還沒有寫進規格，見 Rule「寫入和解衝突讓已給出的核准全部作廢」。\n三個 Predicate 也用來核對例子列的前提互相符合。改到的分類、Asset 都有人寫入過，是從寫入會記下作者推得的，沒有操作會算出改到了什麼，所以只在例子列檢查；合併變更集改到的可能只來自外部 commit（23 §5.1；D180），不適用。還原和重建備份也讓寫入序號加一（23 §3 第 7 點），那時可以沒有人寫入過，等備份寫進規格時再處理。",
+  "parent": "01a276c4-ac9c-70f4-8ab7-ddb8ba18e2e7",
+  "rank": "a7",
+  "statement": [
+    {
+      "text": "每次內容寫入讓變更集的寫入序號加 "
+    },
+    {
+      "number": "1"
+    },
+    {
+      "text": "，並記下是誰寫的、寫到哪一個分類，上傳或替換 Asset 也算，只是沒有分類；所以寫入序號還是 "
+    },
+    {
+      "number": "0"
+    },
+    {
+      "text": " 時沒有人寫入過，之後一定有人寫入過，一般的變更集改到的每個分類和 Asset 都有人寫入過。"
+    }
+  ]
+}

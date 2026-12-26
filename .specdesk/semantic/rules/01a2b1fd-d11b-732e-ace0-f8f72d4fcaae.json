@@ -1,0 +1,61 @@
+{
+  "anchors": [
+    {
+      "kind": "permission",
+      "operationId": "01a2b1fd-d11b-7327-a45c-c29759d34cc5",
+      "outcome": "01a2b1fd-d74e-7013-97b7-d88cd67e04c1",
+      "predicate": "01a2b201-1b9b-722f-ba2e-8be08c5f10cf"
+    }
+  ],
+  "expression": {
+    "predicates": {
+      "01a2b201-1b9b-722f-ba2e-8be08c5f10cf": {
+        "key": "callerMayWriteSomething",
+        "predicate": {
+          "args": [
+            {
+              "args": [
+                {
+                  "noun": "01a2b1cc-9914-71fa-9704-69e0e22ae658"
+                }
+              ],
+              "op": "isPresent"
+            },
+            {
+              "args": [
+                {
+                  "args": [
+                    {
+                      "args": [
+                        {
+                          "noun": "01a2b1fd-d11b-7305-b0c7-3f92f6251e7f"
+                        },
+                        {
+                          "formula": "01a2b1cc-9b3e-74db-bf57-e476abf1c66a"
+                        }
+                      ],
+                      "op": "intersect"
+                    }
+                  ],
+                  "op": "isEmpty"
+                }
+              ],
+              "op": "not"
+            }
+          ],
+          "op": "all"
+        },
+        "title": "至少有一個分類的撰寫權限"
+      }
+    }
+  },
+  "id": "01a2b1fd-d11b-732e-ace0-f8f72d4fcaae",
+  "notes": "出處：23 §3 第 1 點「誰能開」。改目標分支、手動同步、列出和還原備份的權限和開變更集相同（23 §3 第 6、7 點；D182），那些操作還沒有寫進規格。",
+  "parent": "01a276c4-ac9c-70f4-8ab7-ddb8ba18e2e7",
+  "rank": "ZzV",
+  "statement": [
+    {
+      "text": "有任何一個分類「撰寫」權限的人或 token 可以開變更集。"
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "definition": [
+    {
+      "text": "merge 之後的結果裡，這個 merge 影響到的主張檢查到哪裡（22 §3、11 §6；D472、D499、D505）。newContradictions：這個 merge 新造成、沒有有效豁免的已知矛盾數，也就是 merge 的結果有、目標分支 merge 前沒有的，包括抽樣找到的反例；用診斷碼、節點和位置比對，目標分支重放同一組輸入也不成立的不算新的。pending：還沒算完的主張數。unavailable：算過、沒有結果的主張數。"
+    }
+  ],
+  "id": "01a2b1fd-d11b-7320-a837-03a6716febd9",
+  "key": "mergeClaimCheck",
+  "title": "merge 要看的檢查",
+  "type": {
+    "fields": [
+      {
+        "id": "01a2b1fd-d682-75e1-9b43-5af239fb1dce",
+        "key": "newContradictions",
+        "title": "新造成的已知矛盾數",
+        "type": {
+          "min": "0",
+          "type": "integer"
+        }
+      },
+      {
+        "id": "01a2b1fd-d682-75e2-bc9f-73c7b82522de",
+        "key": "pending",
+        "title": "還沒算完的主張數",
+        "type": {
+          "min": "0",
+          "type": "integer"
+        }
+      },
+      {
+        "id": "01a2b1fd-d682-75e3-8ad4-9d74d78fceac",
+        "key": "unavailable",
+        "title": "沒有結果的主張數",
+        "type": {
+          "min": "0",
+          "type": "integer"
+        }
+      }
+    ],
+    "type": "record"
+  }
+}

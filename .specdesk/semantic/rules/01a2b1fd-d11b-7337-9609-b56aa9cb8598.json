@@ -1,0 +1,75 @@
+{
+  "anchors": [
+    {
+      "kind": "permission",
+      "operationId": "01a2b1cc-9914-721a-889a-0d0a15c5e383",
+      "outcome": "01a2b1cc-9940-77a6-949f-83126dd69631",
+      "predicate": "01a2b1fd-db96-764d-ae8c-390250b963d9"
+    },
+    {
+      "kind": "condition",
+      "operationId": "01a2b1cc-9914-721a-889a-0d0a15c5e383",
+      "outcome": "01a2b1fd-d74e-702d-9d3b-b6058709ee6b",
+      "predicate": "01a2b1fd-db96-764e-9345-6a726ebafd8a"
+    },
+    {
+      "kind": "effect",
+      "operationId": "01a2b1cc-9914-721a-889a-0d0a15c5e383",
+      "outcome": "01a2b1cc-9940-77a7-8033-cd5c480a8d9e"
+    }
+  ],
+  "expression": {
+    "effects": [
+      {
+        "outcome": "01a2b1cc-9940-77a7-8033-cd5c480a8d9e",
+        "set": {
+          "01a2b1fd-d11b-7307-91cd-1a0f8606628c": {
+            "noun": "01a2b1fd-d11b-7308-a213-0b67126dadc5"
+          }
+        }
+      }
+    ],
+    "predicates": {
+      "01a2b1fd-db96-764d-ae8c-390250b963d9": {
+        "key": "callerMayRename",
+        "predicate": {
+          "args": [
+            {
+              "predicate": "01a2b1fd-db96-764c-a942-8a69acafc9cc"
+            },
+            {
+              "predicate": "01a2b1fd-db96-7657-a30e-f9d4ce2de594"
+            }
+          ],
+          "op": "any"
+        },
+        "title": "可以改標題"
+      },
+      "01a2b1fd-db96-764e-9345-6a726ebafd8a": {
+        "key": "changeSetIsOpen",
+        "predicate": {
+          "in": [
+            "01a276c4-ac9d-76ad-a7a2-d3fd8ef473e6",
+            "01a276c4-ac9d-76ae-a398-835cb40b028c"
+          ],
+          "state": {
+            "lifecycleId": "01a276c4-ac9c-70fd-87c9-77f4464ed568",
+            "member": [
+              "01a276c4-ac9d-7696-85f3-925208f354d9"
+            ]
+          }
+        },
+        "title": "變更集開啟中，沒有進行中或結果不明的 merge"
+      }
+    }
+  },
+  "id": "01a2b1fd-d11b-7337-9609-b56aa9cb8598",
+  "notes": "出處：23 §3 第 1 點「誰能改標題」；D128、D454 第 (2) 點。「可以 merge 變更集」看這次請求能用的權限，所以透過 token 時要 token 自己帶著它；原本的規格看的是擁有者的職責，見 Rule 01a276c4-ac9c-7103-83dd-8f648b66529f。正在 push 和結果不明時也拒絕，是照程式的做法：commit 已經帶著標題。RFC 只寫「merge 前可以修改」，見討論串。",
+  "parent": "01a276c4-ac9c-70f4-8ab7-ddb8ba18e2e7",
+  "rank": "a0l",
+  "statement": [
+    {
+      "text": "merge 之前，建立者、寫入過的人或有「merge 變更集」權限的人可以改標題。"
+    }
+  ]
+}

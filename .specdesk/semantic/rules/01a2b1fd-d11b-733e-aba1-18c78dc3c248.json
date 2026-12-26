@@ -1,0 +1,113 @@
+{
+  "anchors": [
+    {
+      "kind": "condition",
+      "operationId": "01a2b1fd-d11b-732a-a8a0-386228ac2bbb",
+      "outcome": "01a2b1fd-d74e-701f-99ce-4702126a00d9",
+      "predicate": "01a2b1fd-db96-7656-b5e3-b53dffa1a4db"
+    },
+    {
+      "kind": "condition",
+      "operationId": "01a2b1fd-d11b-732a-a8a0-386228ac2bbb",
+      "outcome": "01a2b1fd-d74e-7020-b9ef-73ade0340ab3",
+      "predicate": "01a2b1fd-db96-764e-9345-6a726ebafd8a"
+    },
+    {
+      "kind": "effect",
+      "operationId": "01a2b1fd-d11b-732a-a8a0-386228ac2bbb",
+      "outcome": "01a2b1fd-d74e-7021-bcda-430b6aba8dee"
+    }
+  ],
+  "expression": {
+    "effects": [
+      {
+        "outcome": "01a2b1fd-d74e-7021-bcda-430b6aba8dee",
+        "set": {
+          "01a2b1fd-d11b-7313-b247-99ed041d216f": {
+            "edit": {
+              "add": [
+                {
+                  "record": {
+                    "01a2b1fd-d681-709b-b8d0-e66fe1889cef": {
+                      "literal": {
+                        "type": "enum",
+                        "value": "01a2b1fd-d681-709e-b23f-03b202b21b9d"
+                      }
+                    },
+                    "01a2b1fd-d681-709f-bd74-78d9eeaa401d": {
+                      "noun": "01a2b1cc-9914-71fa-9704-69e0e22ae658"
+                    }
+                  }
+                }
+              ]
+            }
+          },
+          "01a2b1fd-d11b-7314-9705-77fcfd5ae17d": {
+            "edit": {
+              "remove": {
+                "as": "a",
+                "where": {
+                  "args": [
+                    {
+                      "field": "01a2b1fd-d681-70a0-b74c-39e9e22373de",
+                      "of": "a"
+                    },
+                    {
+                      "noun": "01a2b1cc-9914-71fa-9704-69e0e22ae658"
+                    }
+                  ],
+                  "op": "eq"
+                }
+              }
+            }
+          }
+        }
+      }
+    ],
+    "predicates": {
+      "01a2b1fd-db96-7656-b5e3-b53dffa1a4db": {
+        "key": "callerHasApproved",
+        "predicate": {
+          "args": [
+            {
+              "args": [
+                {
+                  "noun": "01a2b1cc-9914-71fa-9704-69e0e22ae658"
+                }
+              ],
+              "op": "isPresent"
+            },
+            {
+              "as": "a",
+              "holds": {
+                "args": [
+                  {
+                    "field": "01a2b1fd-d681-70a0-b74c-39e9e22373de",
+                    "of": "a"
+                  },
+                  {
+                    "noun": "01a2b1cc-9914-71fa-9704-69e0e22ae658"
+                  }
+                ],
+                "op": "eq"
+              },
+              "list": "01a2b1fd-d11b-7314-9705-77fcfd5ae17d",
+              "op": "exists"
+            }
+          ],
+          "op": "all"
+        },
+        "title": "有自己的核准"
+      }
+    }
+  },
+  "id": "01a2b1fd-d11b-733e-aba1-18c78dc3c248",
+  "notes": "出處：22 §2.1「撤回」、23 §5 第 5 點；D183、D212。操作只找得到自己的核准，所以撤不到別人的。Agent token 能不能替擁有者撤回，RFC 沒有寫，見討論串；這裡沒有另外拒絕。",
+  "parent": "01a2b1fd-d11b-732c-82bf-53143b953511",
+  "rank": "a4",
+  "statement": [
+    {
+      "text": "merge 之前，核准人可以撤回自己的核准，記進操作紀錄；不能撤回別人的核准。merge 正在 push 或結果不明時不能撤回，因為 commit 已經記了核准人。"
+    }
+  ]
+}
