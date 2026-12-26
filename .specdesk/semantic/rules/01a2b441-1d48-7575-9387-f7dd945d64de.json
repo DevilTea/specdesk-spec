@@ -1,0 +1,41 @@
+{
+  "expression": {
+    "predicates": {
+      "01a2b442-b913-7122-8f91-67f80237c3e5": {
+        "key": "createdSubjectHasNoPosition",
+        "predicate": {
+          "args": [
+            {
+              "as": "p",
+              "holds": {
+                "args": [
+                  {
+                    "noun": "01a2b441-1d48-7573-a69c-a4ee9c2d75b2"
+                  },
+                  {
+                    "field": "01a2b441-3c41-764a-a188-9fb9ca9edcd4",
+                    "of": "p"
+                  }
+                ],
+                "op": "contains"
+              },
+              "list": "01a2b441-1d48-7574-abf6-06a74076b294",
+              "op": "exists"
+            }
+          ],
+          "op": "not"
+        },
+        "title": "沒有寫還不存在的主體的狀態"
+      }
+    }
+  },
+  "id": "01a2b441-1d48-7575-9387-f7dd945d64de",
+  "notes": "出處：11 §2「受測的操作和結果」〔共識：D493 (3)〕。新主體的名詞初值照 effect 算〔共識：D493 (3)〕；changes 沒有列的名詞維持操作前的值〔推得：D463 (1)、D493 (3)〕。",
+  "parent": "01a2b441-1d48-756b-911e-fb3ea0fd27b4",
+  "rank": "a4",
+  "statement": [
+    {
+      "text": "例子表測試的操作會建立一份 Lifecycle 時，不能再寫那份 Lifecycle 的狀態欄或 eventPath，因為建立之前主體還不存在；寫了照樣寫入，validate 報 error、擋 merge。"
+    }
+  ]
+}

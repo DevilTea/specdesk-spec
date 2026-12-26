@@ -1,0 +1,103 @@
+{
+  "expression": {
+    "formulas": {
+      "01a2b442-b913-711f-89e4-aa1ed6fc0544": {
+        "expression": {
+          "condition": {
+            "args": [
+              {
+                "noun": "01a2b441-1d48-7565-91b6-aa42100df82e"
+              },
+              {
+                "literal": {
+                  "type": "enum",
+                  "value": "01a2b441-3c3f-7057-8c6f-0cbfa5545897"
+                }
+              }
+            ],
+            "op": "eq"
+          },
+          "else": {
+            "condition": {
+              "args": [
+                {
+                  "noun": "01a2b441-1d48-7565-91b6-aa42100df82e"
+                },
+                {
+                  "literal": {
+                    "type": "enum",
+                    "value": "01a2b441-3c3f-7056-8680-a463f688d38c"
+                  }
+                }
+              ],
+              "op": "eq"
+            },
+            "else": {
+              "condition": {
+                "as": "s",
+                "holds": {
+                  "args": [
+                    {
+                      "field": "01a2b441-3c3f-7059-a976-b27723875702",
+                      "of": "s"
+                    },
+                    {
+                      "literal": {
+                        "type": "enum",
+                        "value": "01a2b441-3c3f-7054-8a3d-e8d9e82a4207"
+                      }
+                    }
+                  ],
+                  "op": "eq"
+                },
+                "list": "01a2b441-1d48-7566-8d24-f93c96c67e87",
+                "op": "exists"
+              },
+              "else": {
+                "literal": {
+                  "type": "enum",
+                  "value": "01a2b441-3c3f-705a-aed2-2eab2b850617"
+                }
+              },
+              "op": "if",
+              "then": {
+                "literal": {
+                  "type": "enum",
+                  "value": "01a2b441-3c3f-705b-b4f3-b7c1428cf28c"
+                }
+              }
+            },
+            "op": "if",
+            "then": {
+              "literal": {
+                "type": "enum",
+                "value": "01a2b441-3c3f-705c-829e-d575ae869317"
+              }
+            }
+          },
+          "op": "if",
+          "then": {
+            "literal": {
+              "type": "enum",
+              "value": "01a2b441-3c3f-705a-aed2-2eab2b850617"
+            }
+          }
+        },
+        "key": "eventCheck",
+        "title": "事件的檢查報什麼",
+        "type": {
+          "noun": "01a2b441-1d48-7567-ba57-bcec543d4358"
+        }
+      }
+    }
+  },
+  "id": "01a2b441-1d48-7568-beb8-01dd6b8a7d3f",
+  "notes": "出處：11 §7.4「操作的結果」的「事件不可用」〔推得：D110、D463 (3)、D472、D494〕。同一份 Lifecycle 的事件依序判斷，所以「先 arm 再 fire」這種依序成立的寫法不報 fire。交接的處理和結果合不合得起來相同（Rule 01a2b317-6745-7536-9a01-24607fe00f82）〔推得：D411、D423〕。",
+  "parent": "01a2b441-1d48-755d-a62d-081431759da0",
+  "rank": "a3",
+  "statement": [
+    {
+      "text": "事件在一個可達的狀態上不能發生、又沒有寫 whenUnavailable 時，validate 報未完成，不擋 merge，每個事件一筆。可達的狀態太多、列不完時，是檢查沒有完成。那份 Lifecycle 已刪除或不存在時不檢查，那個問題另外報。操作只因為被引用才帶進交接時，不列在交接的提醒裡。"
+    }
+  ]
+}

@@ -1,0 +1,79 @@
+{
+  "expression": {
+    "predicates": {
+      "01a2b442-b913-7124-bc59-d2426048c35f": {
+        "key": "guardValueMayChange",
+        "predicate": {
+          "as": "c",
+          "holds": {
+            "args": [
+              {
+                "args": [
+                  {
+                    "field": "01a2b441-3c42-74bc-9d93-e055f46f9d66",
+                    "of": "c"
+                  },
+                  {
+                    "literal": {
+                      "type": "boolean",
+                      "value": false
+                    }
+                  }
+                ],
+                "op": "eq"
+              },
+              {
+                "args": [
+                  {
+                    "args": [
+                      {
+                        "field": "01a2b441-3c42-74bd-bb04-a47d02e3abcd",
+                        "of": "c"
+                      },
+                      {
+                        "literal": {
+                          "type": "boolean",
+                          "value": false
+                        }
+                      }
+                    ],
+                    "op": "eq"
+                  },
+                  {
+                    "args": [
+                      {
+                        "field": "01a2b441-3c42-74be-9ff2-eea21eea1316",
+                        "of": "c"
+                      },
+                      {
+                        "literal": {
+                          "type": "boolean",
+                          "value": true
+                        }
+                      }
+                    ],
+                    "op": "eq"
+                  }
+                ],
+                "op": "any"
+              }
+            ],
+            "op": "all"
+          },
+          "list": "01a2b441-1d48-757a-9c5f-3fa0dcac69e2",
+          "op": "exists"
+        },
+        "title": "guard 讀的值會被操作改"
+      }
+    }
+  },
+  "id": "01a2b441-1d48-757b-a576-8a5ade8ece9e",
+  "notes": "出處：11 §7.4「由操作觸發的事件」〔共識：D405 (3)、D463 (4)、D533〕〔推得：D405 (3)、D463 (4)〕。決策表寫的 guard 讀的名詞也一樣，不限由操作推出的。結果同時直接設定好幾個主體共用的值、又沒有讀舊值時會漏報，D533 寫明這個代價。",
+  "parent": "01a28467-08b4-760c-bcb1-29aa55dced4f",
+  "rank": "aHl",
+  "statement": [
+    {
+      "text": "guard 讀的名詞會被操作的結果改掉時，分析結果加一筆資訊：這個值會被操作改，結果假設它不變。每個名詞一筆，不限那個結果在不在路徑上。結果建立的就是這份 Lifecycle 時，改的是新主體的初值，不加；但是操作讀到這個名詞操作前的值時照樣加。"
+    }
+  ]
+}

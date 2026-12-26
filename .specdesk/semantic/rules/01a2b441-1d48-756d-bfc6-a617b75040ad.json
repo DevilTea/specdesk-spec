@@ -1,0 +1,164 @@
+{
+  "decisionTable": {
+    "hitPolicy": "unique",
+    "id": "01a2b442-b93e-71dc-9f98-cbe2f1a7da9d",
+    "inputs": [
+      {
+        "id": "01a2b442-b93e-71dd-ba17-464495f2508d",
+        "source": {
+          "noun": "01a2b441-1d48-756c-a6ea-027a80f631f5"
+        }
+      }
+    ],
+    "key": "stateBeforeOperation",
+    "outputs": [
+      {
+        "id": "01a2b442-b93e-71de-87cd-af78a3e0d8b4",
+        "key": "read",
+        "title": "運算式讀到的狀態",
+        "type": {
+          "type": "enum",
+          "values": [
+            {
+              "id": "01a2b442-b93e-71df-af07-7020afe2bea4",
+              "title": "狀態欄寫的",
+              "value": "rowState"
+            },
+            {
+              "id": "01a2b442-b93e-71e0-9a25-fd74c00617c1",
+              "title": "eventPath 走完的",
+              "value": "pathEnd"
+            },
+            {
+              "id": "01a2b442-b93e-71e1-9f3f-e9c4b52b0920",
+              "title": "求不出，未完成",
+              "value": "notEvaluable"
+            },
+            {
+              "id": "01a2b442-b93e-71e2-a9c0-eef009d8c73c",
+              "title": "不能讀",
+              "value": "notReadable"
+            }
+          ]
+        }
+      },
+      {
+        "id": "01a2b442-b93e-71e3-ba7f-3cbc11fdde5a",
+        "key": "events",
+        "title": "事件從哪裡判斷",
+        "type": {
+          "type": "enum",
+          "values": [
+            {
+              "id": "01a2b442-b93e-71e4-af34-dfd710dbf3c8",
+              "title": "狀態欄寫的狀態都在裡面的可達狀態",
+              "value": "rowStates"
+            },
+            {
+              "id": "01a2b442-b93e-71e5-b2e3-f8c0f3ba8e13",
+              "title": "eventPath 走完的",
+              "value": "pathEnd"
+            },
+            {
+              "id": "01a2b442-b93e-71e6-8e66-48fe3c5b06d7",
+              "title": "全部可達的狀態",
+              "value": "allReachable"
+            },
+            {
+              "id": "01a2b442-b93e-71e7-b9d7-60c1552302d6",
+              "title": "初始狀態",
+              "value": "initial"
+            },
+            {
+              "id": "01a2b442-b93e-71e8-9535-d51acd4a1283",
+              "title": "求不出，未完成",
+              "value": "notEvaluable"
+            }
+          ]
+        }
+      }
+    ],
+    "rules": [
+      {
+        "id": "01a2b442-b93e-71e9-9ca1-fee13e9dfc6f",
+        "key": "column",
+        "then": {
+          "01a2b442-b93e-71de-87cd-af78a3e0d8b4": "01a2b442-b93e-71df-af07-7020afe2bea4",
+          "01a2b442-b93e-71e3-ba7f-3cbc11fdde5a": "01a2b442-b93e-71e4-af34-dfd710dbf3c8"
+        },
+        "when": {
+          "01a2b442-b93e-71dd-ba17-464495f2508d": "01a2b441-3c40-7256-8a57-e1e4a30bf696"
+        }
+      },
+      {
+        "id": "01a2b442-b93e-71ea-89c7-820f1792c2bd",
+        "key": "path",
+        "then": {
+          "01a2b442-b93e-71de-87cd-af78a3e0d8b4": "01a2b442-b93e-71e0-9a25-fd74c00617c1",
+          "01a2b442-b93e-71e3-ba7f-3cbc11fdde5a": "01a2b442-b93e-71e5-b2e3-f8c0f3ba8e13"
+        },
+        "when": {
+          "01a2b442-b93e-71dd-ba17-464495f2508d": "01a2b441-3c40-7257-8161-11f7d8b2602c"
+        }
+      },
+      {
+        "id": "01a2b442-b93e-71eb-95f4-6652e5d59620",
+        "key": "neither",
+        "then": {
+          "01a2b442-b93e-71de-87cd-af78a3e0d8b4": "01a2b442-b93e-71e1-9f3f-e9c4b52b0920",
+          "01a2b442-b93e-71e3-ba7f-3cbc11fdde5a": "01a2b442-b93e-71e6-8e66-48fe3c5b06d7"
+        },
+        "when": {
+          "01a2b442-b93e-71dd-ba17-464495f2508d": "01a2b441-3c40-7258-9a22-dbac229d3049"
+        },
+        "why": [
+          {
+            "text": "每個可達的狀態答案都一樣時，不知道是哪個也算得出。"
+          }
+        ]
+      },
+      {
+        "id": "01a2b442-b93e-71ec-ab18-5235ebca381f",
+        "key": "created",
+        "then": {
+          "01a2b442-b93e-71de-87cd-af78a3e0d8b4": "01a2b442-b93e-71e2-a9c0-eef009d8c73c",
+          "01a2b442-b93e-71e3-ba7f-3cbc11fdde5a": "01a2b442-b93e-71e7-b9d7-60c1552302d6"
+        },
+        "when": {
+          "01a2b442-b93e-71dd-ba17-464495f2508d": "01a2b441-3c40-7259-8c00-5749891eb66d"
+        },
+        "why": [
+          {
+            "text": "建立之前主體還不存在。"
+          }
+        ]
+      },
+      {
+        "id": "01a2b442-b93e-71ed-8a31-fee03b53137a",
+        "key": "unusable",
+        "then": {
+          "01a2b442-b93e-71de-87cd-af78a3e0d8b4": "01a2b442-b93e-71e1-9f3f-e9c4b52b0920",
+          "01a2b442-b93e-71e3-ba7f-3cbc11fdde5a": "01a2b442-b93e-71e8-9535-d51acd4a1283"
+        },
+        "when": {
+          "01a2b442-b93e-71dd-ba17-464495f2508d": "01a2b441-3c40-725a-ab84-174aa5197610"
+        },
+        "why": [
+          {
+            "text": "Lifecycle 本身的問題在操作上另外報。"
+          }
+        ]
+      }
+    ],
+    "title": "操作之前的狀態從哪裡來"
+  },
+  "id": "01a2b441-1d48-756d-bfc6-a617b75040ad",
+  "notes": "出處：11 §2「受測的操作和結果」〔推得：D110、D312、D381、D463 (3)、D464 (1)、D472、D493〕、§7.3〔推得：D282、D312、D463〕、建立的結果〔共識：D493 (3)〕。讀建立的那份的狀態是資料不一致，見 Rule 01a2b2eb-e7cf-7409-85a1-773e8480826b。eventPath 中間的 guard 讀到的狀態，用那一步的狀態〔推得：D354、D486〕。",
+  "parent": "01a2b441-1d48-756b-911e-fb3ea0fd27b4",
+  "rank": "a0",
+  "statement": [
+    {
+      "text": "操作之前的狀態，有狀態欄時是欄裡寫的狀態，有 eventPath 時是走完的狀態。兩種都沒有時，運算式讀這個狀態是未完成；問事件能不能發生時，看全部可達的狀態。得到的結果建立這份 Lifecycle 時，事件從初始狀態判斷。Lifecycle 不存在、已刪除或不合法時，兩種都求不出。"
+    }
+  ]
+}

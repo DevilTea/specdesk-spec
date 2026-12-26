@@ -1,0 +1,55 @@
+{
+  "demonstrates": [
+    "01a2b441-1d48-7572-9e2c-704b38dcf83f"
+  ],
+  "given": [
+    {
+      "text": [
+        {
+          "text": "Rule R 的 invariant 錨在狀態 merged 上，Predicate 是「草稿是空的」"
+        }
+      ]
+    },
+    {
+      "text": [
+        {
+          "text": "操作 merge 的結果 merged 觸發 mergeAccepted，effect 把草稿清空"
+        }
+      ]
+    },
+    {
+      "text": [
+        {
+          "text": "一列從 ready 開始，草稿有內容，預期得到 merged"
+        }
+      ]
+    }
+  ],
+  "id": "01a2b441-1d48-7585-bcf2-b43d60051c15",
+  "then": [
+    {
+      "text": [
+        {
+          "text": "這一列也算落在狀態 merged，用清空之後的草稿檢查 R，成立"
+        }
+      ]
+    },
+    {
+      "text": [
+        {
+          "text": "拿掉清空草稿的 effect、改成照抄之後，R 在這一列不成立"
+        }
+      ]
+    }
+  ],
+  "title": "merge 之後草稿要是空的",
+  "when": [
+    {
+      "text": [
+        {
+          "text": "執行 validate"
+        }
+      ]
+    }
+  ]
+}

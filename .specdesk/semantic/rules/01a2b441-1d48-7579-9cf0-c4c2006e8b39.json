@@ -1,0 +1,59 @@
+{
+  "expression": {
+    "predicates": {
+      "01a2b442-b913-7123-aece-1cfe6e1634dc": {
+        "key": "triggeredEventMayHappen",
+        "predicate": {
+          "as": "t",
+          "holds": {
+            "args": [
+              {
+                "args": [
+                  {
+                    "field": "01a2b441-3c42-74b7-b84b-fa06d407ea26",
+                    "of": "t"
+                  },
+                  {
+                    "literal": {
+                      "type": "enum",
+                      "value": "01a2b441-3c42-74b8-80e8-69ef36226e5a"
+                    }
+                  }
+                ],
+                "op": "eq"
+              },
+              {
+                "args": [
+                  {
+                    "field": "01a2b441-3c42-74b7-b84b-fa06d407ea26",
+                    "of": "t"
+                  },
+                  {
+                    "literal": {
+                      "type": "enum",
+                      "value": "01a2b441-3c42-74ba-90f5-e95c81e999e8"
+                    }
+                  }
+                ],
+                "op": "eq"
+              }
+            ],
+            "op": "any"
+          },
+          "list": "01a2b441-1d48-7578-a241-ca009cf5a795",
+          "op": "exists"
+        },
+        "title": "事件能發生"
+      }
+    }
+  },
+  "id": "01a2b441-1d48-7579-9cf0-c4c2006e8b39",
+  "notes": "出處：11 §7.4「由操作觸發的事件」〔共識：D463 (4)、D493 (4)〕、還沒有決定的成功照放寬算〔推得：D463 (3)(4)〕，RFC 只在〔實作〕段落寫明。推不出來時（合成沒有完成）是檢查沒有完成〔推得：D405、D472〕。錨點只寫在操作上，見 Rule 01a2b2eb-e7cf-740b-8d82-bf6fe609e65c。",
+  "parent": "01a28467-08b4-760c-bcb1-29aa55dced4f",
+  "rank": "aHV",
+  "statement": [
+    {
+      "text": "由操作觸發的事件，什麼時候能發生由操作推出：任何一個觸發它的結果得得到時就能發生。操作的 condition 和 permission 都算條件；事件有沒有標成條件事件都一樣。作者不為這種事件寫決策表的 guards，那只留給環境事件。"
+    }
+  ]
+}

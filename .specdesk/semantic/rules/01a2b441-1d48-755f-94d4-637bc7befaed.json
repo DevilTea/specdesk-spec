@@ -1,0 +1,48 @@
+{
+  "expression": {
+    "formulas": {
+      "01a2b442-b913-711d-868b-2d7101960748": {
+        "expression": {
+          "as": "e",
+          "first": true,
+          "list": "01a2b441-1d48-755e-a871-8a0b17da402c",
+          "of": {
+            "field": "01a2b441-3a88-7296-8d07-d4b0cb0fe719",
+            "of": "e"
+          },
+          "op": "collect",
+          "where": {
+            "args": [
+              {
+                "field": "01a2b441-3a88-7297-a72c-2510d2b8fd41",
+                "of": "e"
+              },
+              {
+                "literal": {
+                  "type": "boolean",
+                  "value": false
+                }
+              }
+            ],
+            "op": "eq"
+          }
+        },
+        "key": "firstStoppedEvent",
+        "title": "停在哪個事件",
+        "type": {
+          "optional": true,
+          "type": "text"
+        }
+      }
+    }
+  },
+  "id": "01a2b441-1d48-755f-94d4-637bc7befaed",
+  "notes": "出處：11 §2「受測的操作和結果」〔共識：D494〕、停下之後〔推得：D493 (2)、D494〕。",
+  "parent": "01a2b441-1d48-755d-a62d-081431759da0",
+  "rank": "a0",
+  "statement": [
+    {
+      "text": "一個結果對同一份 Lifecycle 觸發好幾個事件時，照 events 的順序走：第一個看操作之前的狀態，後面的看前一個發生之後的狀態。走到不能發生的事件就停，後面的不再判斷。不同的 Lifecycle 各自從操作之前的狀態判斷。"
+    }
+  ]
+}

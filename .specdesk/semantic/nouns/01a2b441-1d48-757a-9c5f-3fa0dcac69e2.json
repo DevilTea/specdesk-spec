@@ -1,0 +1,48 @@
+{
+  "definition": [
+    {
+      "text": "guard 讀的一個名詞，每個把它列在 changes 的操作結果。"
+    }
+  ],
+  "id": "01a2b441-1d48-757a-9c5f-3fa0dcac69e2",
+  "key": "guardNounChangers",
+  "notes": "出處：11 §7.4「由操作觸發的事件」〔共識：D463 (4)、D533〕。guard 讀的名詞沿 Predicate、公式和 definedBy 找〔推得：D405 (3)、D463 (4)〕。讀操作前的值：操作的 condition、permission，或這個結果的 effect、choice 讀到它，沿定義讀到也算〔共識：D533〕。",
+  "title": "會改這個名詞的結果",
+  "type": {
+    "fields": [
+      {
+        "id": "01a2b441-3c42-74bb-a5a8-cf4e8e8d01c9",
+        "key": "operation",
+        "title": "哪個操作",
+        "type": {
+          "type": "text"
+        }
+      },
+      {
+        "id": "01a2b441-3c42-74bc-9d93-e055f46f9d66",
+        "key": "operationDeleted",
+        "title": "操作已軟刪除",
+        "type": {
+          "type": "boolean"
+        }
+      },
+      {
+        "id": "01a2b441-3c42-74bd-bb04-a47d02e3abcd",
+        "key": "createsThisLifecycle",
+        "title": "這個結果建立的就是這份 Lifecycle",
+        "type": {
+          "type": "boolean"
+        }
+      },
+      {
+        "id": "01a2b441-3c42-74be-9ff2-eea21eea1316",
+        "key": "readsOldValue",
+        "title": "操作讀它操作前的值",
+        "type": {
+          "type": "boolean"
+        }
+      }
+    ],
+    "type": "list"
+  }
+}

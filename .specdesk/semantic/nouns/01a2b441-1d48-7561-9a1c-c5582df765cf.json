@@ -1,0 +1,41 @@
+{
+  "definition": [
+    {
+      "text": "這個結果觸發的每份 Lifecycle 裡，停下來的那個事件，和它的 whenUnavailable。沒有寫 whenUnavailable 時沒有值。"
+    }
+  ],
+  "id": "01a2b441-1d48-7561-9a1c-c5582df765cf",
+  "key": "stoppedEvents",
+  "notes": "出處：11 §2「受測的操作和結果」〔共識：D463 (3)、D493 (2)〕。每份 Lifecycle 最多一筆，見 firstStoppedEvent。",
+  "title": "不能發生的事件",
+  "type": {
+    "fields": [
+      {
+        "id": "01a2b441-3c3e-74bb-9acd-883e79005cfe",
+        "key": "lifecycle",
+        "title": "哪份 Lifecycle",
+        "type": {
+          "type": "text"
+        }
+      },
+      {
+        "id": "01a2b441-3c3e-74bc-9fbb-913040295ffa",
+        "key": "event",
+        "title": "事件",
+        "type": {
+          "type": "text"
+        }
+      },
+      {
+        "id": "01a2b441-3c3e-74bd-a87e-7cc676ab9327",
+        "key": "whenUnavailable",
+        "title": "改回哪個結果",
+        "type": {
+          "optional": true,
+          "type": "text"
+        }
+      }
+    ],
+    "type": "list"
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "definition": [
+    {
+      "text": "沒有刪除的操作裡，觸發這個事件的每個結果，和在一組固定的值之下會不會得到它。參數不固定：有一種參數得得到就算會。"
+    }
+  ],
+  "id": "01a2b441-1d48-7578-a241-ca009cf5a795",
+  "key": "outcomesTriggeringEvent",
+  "notes": "出處：11 §7.4「由操作觸發的事件」〔共識：D463 (4)〕〔推得：D463 (1)(3)(4)〕。從別的結果換過來的也算會。寫成文字的條件當成一個固定的值，和其他條件一樣。",
+  "title": "觸發這個事件的結果",
+  "type": {
+    "fields": [
+      {
+        "id": "01a2b441-3c42-74b5-97a6-4681c586d3a7",
+        "key": "operation",
+        "title": "哪個操作",
+        "type": {
+          "type": "text"
+        }
+      },
+      {
+        "id": "01a2b441-3c42-74b6-836a-5c11b4f37b63",
+        "key": "outcome",
+        "title": "哪個結果",
+        "type": {
+          "type": "text"
+        }
+      },
+      {
+        "id": "01a2b441-3c42-74b7-b84b-fa06d407ea26",
+        "key": "selected",
+        "title": "得得到嗎",
+        "type": {
+          "type": "enum",
+          "values": [
+            {
+              "id": "01a2b441-3c42-74b8-80e8-69ef36226e5a",
+              "title": "會",
+              "value": "yes"
+            },
+            {
+              "id": "01a2b441-3c42-74b9-9ce0-3b414b80d21c",
+              "title": "不會",
+              "value": "no"
+            },
+            {
+              "id": "01a2b441-3c42-74ba-90f5-e95c81e999e8",
+              "title": "有好幾個成功，還沒有決定是哪一個",
+              "value": "undecided"
+            }
+          ]
+        }
+      }
+    ],
+    "type": "list"
+  }
+}

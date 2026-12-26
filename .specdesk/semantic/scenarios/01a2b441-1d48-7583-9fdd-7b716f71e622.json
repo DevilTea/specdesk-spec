@@ -1,0 +1,138 @@
+{
+  "demonstrates": [
+    "01a2b441-1d48-756f-ad5e-72b72b235796"
+  ],
+  "examples": {
+    "expects": [
+      {
+        "id": "01a2b442-c807-763c-9bf0-c4cff3c1abe0",
+        "source": {
+          "formula": "01a2b442-b913-7120-8a76-0ba49085c6b6"
+        }
+      }
+    ],
+    "inputs": [
+      {
+        "id": "01a2b442-c807-763b-994c-c86837adf6d5",
+        "source": {
+          "noun": "01a2b441-1d48-756e-a4b0-6adcefb6a006"
+        }
+      }
+    ],
+    "rows": [
+      {
+        "expect": {
+          "01a2b442-c807-763c-9bf0-c4cff3c1abe0": "alreadyMerged"
+        },
+        "id": "01a2b442-c807-763d-9a27-a01894ec51c0",
+        "source": "requirement",
+        "title": "每個狀態都得到同一個",
+        "values": {
+          "01a2b442-c807-763b-994c-c86837adf6d5": [
+            {
+              "01a2b441-3c40-725b-a6c8-4aa5c959b6d2": "closed",
+              "01a2b441-3c40-725c-9519-7c8d64c96dc8": "alreadyMerged"
+            },
+            {
+              "01a2b441-3c40-725b-a6c8-4aa5c959b6d2": "merged",
+              "01a2b441-3c40-725c-9519-7c8d64c96dc8": "alreadyMerged"
+            }
+          ]
+        }
+      },
+      {
+        "expect": {
+          "01a2b442-c807-763c-9bf0-c4cff3c1abe0": null
+        },
+        "id": "01a2b442-c807-763e-9e73-ba32e2cd0d28",
+        "source": "requirement",
+        "title": "得到不同的結果",
+        "values": {
+          "01a2b442-c807-763b-994c-c86837adf6d5": [
+            {
+              "01a2b441-3c40-725b-a6c8-4aa5c959b6d2": "ready",
+              "01a2b441-3c40-725c-9519-7c8d64c96dc8": "merged"
+            },
+            {
+              "01a2b441-3c40-725b-a6c8-4aa5c959b6d2": "closed",
+              "01a2b441-3c40-725c-9519-7c8d64c96dc8": "alreadyMerged"
+            }
+          ]
+        }
+      },
+      {
+        "expect": {
+          "01a2b442-c807-763c-9bf0-c4cff3c1abe0": null
+        },
+        "id": "01a2b442-c807-763f-9dca-fe5eac6680dd",
+        "source": "requirement",
+        "title": "有一個算不出來",
+        "values": {
+          "01a2b442-c807-763b-994c-c86837adf6d5": [
+            {
+              "01a2b441-3c40-725b-a6c8-4aa5c959b6d2": "ready",
+              "01a2b441-3c40-725c-9519-7c8d64c96dc8": "merged"
+            },
+            {
+              "01a2b441-3c40-725b-a6c8-4aa5c959b6d2": "closed"
+            }
+          ]
+        }
+      },
+      {
+        "expect": {
+          "01a2b442-c807-763c-9bf0-c4cff3c1abe0": "merged"
+        },
+        "id": "01a2b442-c807-7640-bfde-38d12e783a45",
+        "source": "requirement",
+        "title": "只有一個可能的狀態",
+        "values": {
+          "01a2b442-c807-763b-994c-c86837adf6d5": [
+            {
+              "01a2b441-3c40-725b-a6c8-4aa5c959b6d2": "ready",
+              "01a2b441-3c40-725c-9519-7c8d64c96dc8": "merged"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "given": [
+    {
+      "text": [
+        {
+          "text": "一列沒有寫主體的狀態"
+        }
+      ]
+    }
+  ],
+  "id": "01a2b441-1d48-7583-9fdd-7b716f71e622",
+  "then": [
+    {
+      "text": [
+        {
+          "text": "這一列的結果是 "
+        },
+        {
+          "value": "01a2b442-c807-763c-9bf0-c4cff3c1abe0"
+        },
+        {
+          "text": "；沒有值表示求不出"
+        }
+      ]
+    }
+  ],
+  "title": "不知道主體在哪個狀態",
+  "when": [
+    {
+      "text": [
+        {
+          "text": "可達的每個狀態各自得到 "
+        },
+        {
+          "value": "01a2b442-c807-763b-994c-c86837adf6d5"
+        }
+      ]
+    }
+  ]
+}

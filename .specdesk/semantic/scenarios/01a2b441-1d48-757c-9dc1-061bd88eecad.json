@@ -1,0 +1,134 @@
+{
+  "demonstrates": [
+    "01a2b441-1d48-755f-94d4-637bc7befaed"
+  ],
+  "examples": {
+    "expects": [
+      {
+        "id": "01a2b442-c806-70bc-bd6d-59845a828786",
+        "source": {
+          "formula": "01a2b442-b913-711d-868b-2d7101960748"
+        }
+      }
+    ],
+    "inputs": [
+      {
+        "id": "01a2b442-c806-70bb-96d3-a6399997276c",
+        "source": {
+          "noun": "01a2b441-1d48-755e-a871-8a0b17da402c"
+        }
+      }
+    ],
+    "rows": [
+      {
+        "expect": {
+          "01a2b442-c806-70bc-bd6d-59845a828786": null
+        },
+        "id": "01a2b442-c806-70bd-8625-c799472f650b",
+        "source": "requirement",
+        "title": "從 idle 開始，arm 之後可以 fire",
+        "values": {
+          "01a2b442-c806-70bb-96d3-a6399997276c": [
+            {
+              "01a2b441-3a88-7296-8d07-d4b0cb0fe719": "arm",
+              "01a2b441-3a88-7297-a72c-2510d2b8fd41": true
+            },
+            {
+              "01a2b441-3a88-7296-8d07-d4b0cb0fe719": "fire",
+              "01a2b441-3a88-7297-a72c-2510d2b8fd41": true
+            }
+          ]
+        }
+      },
+      {
+        "expect": {
+          "01a2b442-c806-70bc-bd6d-59845a828786": "arm"
+        },
+        "id": "01a2b442-c806-70be-83bf-6469ecef903c",
+        "source": "requirement",
+        "title": "已經 armed，不能再 arm",
+        "values": {
+          "01a2b442-c806-70bb-96d3-a6399997276c": [
+            {
+              "01a2b441-3a88-7296-8d07-d4b0cb0fe719": "arm",
+              "01a2b441-3a88-7297-a72c-2510d2b8fd41": false
+            },
+            {
+              "01a2b441-3a88-7296-8d07-d4b0cb0fe719": "fire",
+              "01a2b441-3a88-7297-a72c-2510d2b8fd41": true
+            }
+          ]
+        }
+      },
+      {
+        "expect": {
+          "01a2b442-c806-70bc-bd6d-59845a828786": "fire"
+        },
+        "id": "01a2b442-c806-70bf-bb23-54da3f3ad86f",
+        "source": "requirement",
+        "title": "arm 之後不能 fire",
+        "values": {
+          "01a2b442-c806-70bb-96d3-a6399997276c": [
+            {
+              "01a2b441-3a88-7296-8d07-d4b0cb0fe719": "arm",
+              "01a2b441-3a88-7297-a72c-2510d2b8fd41": true
+            },
+            {
+              "01a2b441-3a88-7296-8d07-d4b0cb0fe719": "fire",
+              "01a2b441-3a88-7297-a72c-2510d2b8fd41": false
+            }
+          ]
+        }
+      },
+      {
+        "expect": {
+          "01a2b442-c806-70bc-bd6d-59845a828786": null
+        },
+        "id": "01a2b442-c806-70c0-b773-26565d639524",
+        "source": "derived",
+        "title": "沒有觸發事件",
+        "values": {
+          "01a2b442-c806-70bb-96d3-a6399997276c": []
+        }
+      }
+    ]
+  },
+  "given": [
+    {
+      "text": [
+        {
+          "text": "一個結果對同一份 Lifecycle 觸發的事件是 "
+        },
+        {
+          "value": "01a2b442-c806-70bb-96d3-a6399997276c"
+        }
+      ]
+    }
+  ],
+  "id": "01a2b441-1d48-757c-9dc1-061bd88eecad",
+  "then": [
+    {
+      "text": [
+        {
+          "text": "停在 "
+        },
+        {
+          "value": "01a2b442-c806-70bc-bd6d-59845a828786"
+        },
+        {
+          "text": "；沒有值表示都能發生"
+        }
+      ]
+    }
+  ],
+  "title": "先 arm 再 fire",
+  "when": [
+    {
+      "text": [
+        {
+          "text": "照順序走"
+        }
+      ]
+    }
+  ]
+}

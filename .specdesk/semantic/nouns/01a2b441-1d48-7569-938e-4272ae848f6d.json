@@ -1,0 +1,35 @@
+{
+  "definition": [
+    {
+      "text": "一組輸入和一個可達的狀態，看過事件、換過結果之後，和要檢查的結果的關係。"
+    }
+  ],
+  "id": "01a2b441-1d48-7569-938e-4272ae848f6d",
+  "key": "finalOutcomeOnInput",
+  "title": "看過事件之後，得到這個結果嗎",
+  "type": {
+    "type": "enum",
+    "values": [
+      {
+        "id": "01a2b441-3c3f-705d-b7a9-ebd77b98cdaa",
+        "title": "得到它，包括從別的結果換過來",
+        "value": "thisOutcome"
+      },
+      {
+        "id": "01a2b441-3c3f-705e-b500-a9b90ac80fa2",
+        "title": "得到別的結果，包括從它換走",
+        "value": "otherOutcome"
+      },
+      {
+        "id": "01a2b441-3c3f-705f-81f3-85b6c491f2ac",
+        "title": "不知道，可能是它：它在循環上，或停在它的事件，而且沒有寫換成什麼",
+        "value": "undecidedMaybeThis"
+      },
+      {
+        "id": "01a2b441-3c3f-7060-a97c-856a9aa0d6a4",
+        "title": "不知道是哪個，但確定不是它：它的事件不能發生，已經換掉了",
+        "value": "undecidedNotThis"
+      }
+    ]
+  }
+}

@@ -1,0 +1,161 @@
+{
+  "demonstrates": [
+    "01a2b441-1d48-757b-a576-8a5ade8ece9e"
+  ],
+  "examples": {
+    "expects": [
+      {
+        "id": "01a2b442-c808-736a-9b4c-72454d733f8c",
+        "source": {
+          "predicate": "01a2b442-b913-7124-bc59-d2426048c35f"
+        }
+      }
+    ],
+    "inputs": [
+      {
+        "id": "01a2b442-c808-7369-892b-b35dad7f2574",
+        "source": {
+          "noun": "01a2b441-1d48-757a-9c5f-3fa0dcac69e2"
+        }
+      }
+    ],
+    "rows": [
+      {
+        "expect": {
+          "01a2b442-c808-736a-9b4c-72454d733f8c": false
+        },
+        "id": "01a2b442-c808-736b-bd7a-c6a55ce12ee1",
+        "source": "requirement",
+        "title": "沒有操作改它",
+        "values": {
+          "01a2b442-c808-7369-892b-b35dad7f2574": []
+        }
+      },
+      {
+        "expect": {
+          "01a2b442-c808-736a-9b4c-72454d733f8c": true
+        },
+        "id": "01a2b442-c808-736c-90d4-2d6c262570f2",
+        "source": "requirement",
+        "title": "「延長權杖」會改它",
+        "values": {
+          "01a2b442-c808-7369-892b-b35dad7f2574": [
+            {
+              "01a2b441-3c42-74bb-a5a8-cf4e8e8d01c9": "延長權杖",
+              "01a2b441-3c42-74bc-9d93-e055f46f9d66": false,
+              "01a2b441-3c42-74bd-bb04-a47d02e3abcd": false,
+              "01a2b441-3c42-74be-9ff2-eea21eea1316": false
+            }
+          ]
+        }
+      },
+      {
+        "expect": {
+          "01a2b442-c808-736a-9b4c-72454d733f8c": false
+        },
+        "id": "01a2b442-c808-736d-a433-9a2c7c5aa876",
+        "source": "requirement",
+        "title": "「延長權杖」已刪除",
+        "values": {
+          "01a2b442-c808-7369-892b-b35dad7f2574": [
+            {
+              "01a2b441-3c42-74bb-a5a8-cf4e8e8d01c9": "延長權杖",
+              "01a2b441-3c42-74bc-9d93-e055f46f9d66": true,
+              "01a2b441-3c42-74bd-bb04-a47d02e3abcd": false,
+              "01a2b441-3c42-74be-9ff2-eea21eea1316": false
+            }
+          ]
+        }
+      },
+      {
+        "expect": {
+          "01a2b442-c808-736a-9b4c-72454d733f8c": false
+        },
+        "id": "01a2b442-c808-736e-a524-30c2e34c8af1",
+        "source": "requirement",
+        "title": "「建立權杖」給初值",
+        "values": {
+          "01a2b442-c808-7369-892b-b35dad7f2574": [
+            {
+              "01a2b441-3c42-74bb-a5a8-cf4e8e8d01c9": "建立權杖",
+              "01a2b441-3c42-74bc-9d93-e055f46f9d66": false,
+              "01a2b441-3c42-74bd-bb04-a47d02e3abcd": true,
+              "01a2b441-3c42-74be-9ff2-eea21eea1316": false
+            }
+          ]
+        }
+      },
+      {
+        "expect": {
+          "01a2b442-c808-736a-9b4c-72454d733f8c": true
+        },
+        "id": "01a2b442-c808-736f-be28-4a48416e4f04",
+        "source": "requirement",
+        "title": "「建立權杖」的條件讀到舊的到期時間",
+        "values": {
+          "01a2b442-c808-7369-892b-b35dad7f2574": [
+            {
+              "01a2b441-3c42-74bb-a5a8-cf4e8e8d01c9": "建立權杖",
+              "01a2b441-3c42-74bc-9d93-e055f46f9d66": false,
+              "01a2b441-3c42-74bd-bb04-a47d02e3abcd": true,
+              "01a2b441-3c42-74be-9ff2-eea21eea1316": true
+            }
+          ]
+        }
+      },
+      {
+        "expect": {
+          "01a2b442-c808-736a-9b4c-72454d733f8c": true
+        },
+        "id": "01a2b442-c808-7370-9cfc-5f1a010a9d9d",
+        "source": "requirement",
+        "title": "建立的是別的 Lifecycle",
+        "values": {
+          "01a2b442-c808-7369-892b-b35dad7f2574": [
+            {
+              "01a2b441-3c42-74bb-a5a8-cf4e8e8d01c9": "建立帳號",
+              "01a2b441-3c42-74bc-9d93-e055f46f9d66": false,
+              "01a2b441-3c42-74bd-bb04-a47d02e3abcd": false,
+              "01a2b441-3c42-74be-9ff2-eea21eea1316": false
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "given": [
+    {
+      "text": [
+        {
+          "text": "「到期」的 guard 讀名詞「權杖到期時間」"
+        }
+      ]
+    }
+  ],
+  "id": "01a2b441-1d48-7589-81b2-e543eacc2102",
+  "then": [
+    {
+      "text": [
+        {
+          "text": "加一筆資訊："
+        },
+        {
+          "value": "01a2b442-c808-736a-9b4c-72454d733f8c"
+        }
+      ]
+    }
+  ],
+  "title": "權杖的到期時間會不會被改",
+  "when": [
+    {
+      "text": [
+        {
+          "text": "會改它的結果是 "
+        },
+        {
+          "value": "01a2b442-c808-7369-892b-b35dad7f2574"
+        }
+      ]
+    }
+  ]
+}

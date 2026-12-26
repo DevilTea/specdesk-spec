@@ -1,0 +1,120 @@
+{
+  "expression": {
+    "formulas": {
+      "01a2b442-b913-7120-8a76-0ba49085c6b6": {
+        "expression": {
+          "condition": {
+            "as": "a",
+            "holds": {
+              "args": [
+                {
+                  "args": [
+                    {
+                      "args": [
+                        {
+                          "field": "01a2b441-3c40-725c-9519-7c8d64c96dc8",
+                          "of": "a"
+                        }
+                      ],
+                      "op": "isPresent"
+                    }
+                  ],
+                  "op": "not"
+                },
+                {
+                  "as": "b",
+                  "holds": {
+                    "args": [
+                      {
+                        "args": [
+                          {
+                            "field": "01a2b441-3c40-725c-9519-7c8d64c96dc8",
+                            "of": "a"
+                          },
+                          {
+                            "literal": {
+                              "type": "text",
+                              "value": ""
+                            }
+                          }
+                        ],
+                        "op": "coalesce"
+                      },
+                      {
+                        "args": [
+                          {
+                            "field": "01a2b441-3c40-725c-9519-7c8d64c96dc8",
+                            "of": "b"
+                          },
+                          {
+                            "literal": {
+                              "type": "text",
+                              "value": ""
+                            }
+                          }
+                        ],
+                        "op": "coalesce"
+                      }
+                    ],
+                    "op": "neq"
+                  },
+                  "list": "01a2b441-1d48-756e-a4b0-6adcefb6a006",
+                  "op": "exists"
+                }
+              ],
+              "op": "any"
+            },
+            "list": "01a2b441-1d48-756e-a4b0-6adcefb6a006",
+            "op": "exists"
+          },
+          "else": {
+            "as": "c",
+            "first": true,
+            "list": "01a2b441-1d48-756e-a4b0-6adcefb6a006",
+            "of": {
+              "field": "01a2b441-3c40-725c-9519-7c8d64c96dc8",
+              "of": "c"
+            },
+            "op": "collect",
+            "orderBy": [
+              {
+                "by": {
+                  "field": "01a2b441-3c40-725b-a6c8-4aa5c959b6d2",
+                  "of": "c"
+                }
+              }
+            ],
+            "where": {
+              "args": [
+                {
+                  "field": "01a2b441-3c40-725c-9519-7c8d64c96dc8",
+                  "of": "c"
+                }
+              ],
+              "op": "isPresent"
+            }
+          },
+          "op": "if",
+          "then": {
+            "absent": true
+          }
+        },
+        "key": "outcomeOverStates",
+        "title": "這一列的結果",
+        "type": {
+          "optional": true,
+          "type": "text"
+        }
+      }
+    }
+  },
+  "id": "01a2b441-1d48-756f-ad5e-72b72b235796",
+  "notes": "出處：11 §2「受測的操作和結果」〔推得：D312、D381、D463 (3)、D493、D494〕。例如沒有狀態欄，一部分狀態停在第一個事件、一部分停在第二個，兩個的 whenUnavailable 是同一個結果時，算得出。公式走到取第一筆時，每一筆的結果都相同，取哪一筆都一樣。",
+  "parent": "01a2b441-1d48-756b-911e-fb3ea0fd27b4",
+  "rank": "a1",
+  "statement": [
+    {
+      "text": "操作之前可能不只一個狀態時，每個狀態各自看事件、換結果；全部得到同一個結果時，就是那個結果。得到不同的結果，或有一個算不出來時，這一列求不出結果，是未完成。"
+    }
+  ]
+}

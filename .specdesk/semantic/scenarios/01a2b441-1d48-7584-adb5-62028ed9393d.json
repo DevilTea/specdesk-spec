@@ -1,0 +1,92 @@
+{
+  "demonstrates": [
+    "01a2b441-1d48-7571-a6ef-715677d42a6b"
+  ],
+  "examples": {
+    "expects": [
+      {
+        "id": "01a2b442-c807-7642-a4ef-fb68160fd7c2",
+        "source": {
+          "predicate": "01a2b442-b913-7121-a1fe-bd8d5db9beae"
+        }
+      }
+    ],
+    "inputs": [
+      {
+        "id": "01a2b442-c807-7641-a537-365afa9099a6",
+        "source": {
+          "noun": "01a2b441-1d48-7570-b4a0-b0032e9206f1"
+        }
+      }
+    ],
+    "rows": [
+      {
+        "expect": {
+          "01a2b442-c807-7642-a4ef-fb68160fd7c2": true
+        },
+        "id": "01a2b442-c807-7643-bc76-bc3c6737d865",
+        "source": "requirement",
+        "title": "從 ready 走 mergeAccepted",
+        "values": {
+          "01a2b442-c807-7641-a537-365afa9099a6": [
+            "merged"
+          ]
+        }
+      },
+      {
+        "expect": {
+          "01a2b442-c807-7642-a4ef-fb68160fd7c2": true
+        },
+        "id": "01a2b442-c807-7644-9072-cfcecbb55aae",
+        "source": "requirement",
+        "title": "從兩個狀態走到同一個",
+        "values": {
+          "01a2b442-c807-7641-a537-365afa9099a6": [
+            "closed"
+          ]
+        }
+      },
+      {
+        "expect": {
+          "01a2b442-c807-7642-a4ef-fb68160fd7c2": false
+        },
+        "id": "01a2b442-c807-7645-bd0d-4502ce645678",
+        "source": "requirement",
+        "title": "兩個可能",
+        "values": {
+          "01a2b442-c807-7641-a537-365afa9099a6": [
+            "merged",
+            "closed"
+          ]
+        }
+      }
+    ]
+  },
+  "given": [],
+  "id": "01a2b441-1d48-7584-adb5-62028ed9393d",
+  "then": [
+    {
+      "text": [
+        {
+          "text": "知道操作之後的狀態："
+        },
+        {
+          "value": "01a2b442-c807-7642-a4ef-fb68160fd7c2"
+        }
+      ]
+    }
+  ],
+  "title": "操作之後在哪個狀態",
+  "when": [
+    {
+      "text": [
+        {
+          "text": "照結果的事件走完之後，可能的狀態是 "
+        },
+        {
+          "value": "01a2b442-c807-7641-a537-365afa9099a6"
+        }
+      ]
+    }
+  ]
+}

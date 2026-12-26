@@ -1,0 +1,138 @@
+{
+  "demonstrates": [
+    "01a2b441-1d48-7575-9387-f7dd945d64de"
+  ],
+  "examples": {
+    "expects": [
+      {
+        "id": "01a2b442-c808-7359-9437-6dabf454d827",
+        "source": {
+          "predicate": "01a2b442-b913-7122-8f91-67f80237c3e5"
+        }
+      }
+    ],
+    "inputs": [
+      {
+        "id": "01a2b442-c807-7646-8fe3-ad3fce0702f4",
+        "source": {
+          "noun": "01a2b441-1d48-7573-a69c-a4ee9c2d75b2"
+        }
+      },
+      {
+        "id": "01a2b442-c807-7647-b913-85a9510c3fe9",
+        "source": {
+          "noun": "01a2b441-1d48-7574-abf6-06a74076b294"
+        }
+      }
+    ],
+    "rows": [
+      {
+        "expect": {
+          "01a2b442-c808-7359-9437-6dabf454d827": true
+        },
+        "id": "01a2b442-c808-735a-ac3f-fb0eeb376e5d",
+        "source": "requirement",
+        "title": "沒有寫位置",
+        "values": {
+          "01a2b442-c807-7646-8fe3-ad3fce0702f4": [
+            "權杖"
+          ],
+          "01a2b442-c807-7647-b913-85a9510c3fe9": []
+        }
+      },
+      {
+        "expect": {
+          "01a2b442-c808-7359-9437-6dabf454d827": true
+        },
+        "id": "01a2b442-c808-735b-bf8d-e47d36090eff",
+        "source": "requirement",
+        "title": "寫了帳號的狀態",
+        "values": {
+          "01a2b442-c807-7646-8fe3-ad3fce0702f4": [
+            "權杖"
+          ],
+          "01a2b442-c807-7647-b913-85a9510c3fe9": [
+            {
+              "01a2b441-3c41-764a-a188-9fb9ca9edcd4": "帳號"
+            }
+          ]
+        }
+      },
+      {
+        "expect": {
+          "01a2b442-c808-7359-9437-6dabf454d827": false
+        },
+        "id": "01a2b442-c808-735c-a1d2-2d15d1e77ff1",
+        "source": "requirement",
+        "title": "寫了權杖的狀態",
+        "values": {
+          "01a2b442-c807-7646-8fe3-ad3fce0702f4": [
+            "權杖"
+          ],
+          "01a2b442-c807-7647-b913-85a9510c3fe9": [
+            {
+              "01a2b441-3c41-764a-a188-9fb9ca9edcd4": "帳號"
+            },
+            {
+              "01a2b441-3c41-764a-a188-9fb9ca9edcd4": "權杖"
+            }
+          ]
+        }
+      },
+      {
+        "expect": {
+          "01a2b442-c808-7359-9437-6dabf454d827": true
+        },
+        "id": "01a2b442-c808-735d-8561-52d1793b7ed6",
+        "source": "requirement",
+        "title": "操作沒有建立 Lifecycle",
+        "values": {
+          "01a2b442-c807-7646-8fe3-ad3fce0702f4": [],
+          "01a2b442-c807-7647-b913-85a9510c3fe9": [
+            {
+              "01a2b441-3c41-764a-a188-9fb9ca9edcd4": "權杖"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "given": [
+    {
+      "text": [
+        {
+          "text": "操作會建立的 Lifecycle 是 "
+        },
+        {
+          "value": "01a2b442-c807-7646-8fe3-ad3fce0702f4"
+        }
+      ]
+    }
+  ],
+  "id": "01a2b441-1d48-7586-adc8-8ed8914bc66f",
+  "then": [
+    {
+      "text": [
+        {
+          "text": "沒有寫還不存在的主體："
+        },
+        {
+          "value": "01a2b442-c808-7359-9437-6dabf454d827"
+        }
+      ]
+    }
+  ],
+  "title": "測試「建立權杖」",
+  "when": [
+    {
+      "text": [
+        {
+          "text": "例子表寫了位置的 Lifecycle 是 "
+        },
+        {
+          "value": "01a2b442-c807-7647-b913-85a9510c3fe9"
+        }
+      ]
+    }
+  ]
+}

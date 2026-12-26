@@ -1,0 +1,93 @@
+{
+  "demonstrates": [
+    "01a2b441-1d48-7577-80f4-f5b9f688f378"
+  ],
+  "examples": {
+    "expects": [
+      {
+        "id": "01a2b442-c808-735f-9a6f-3594ca60dc59",
+        "source": {
+          "output": "01a2b442-b93e-71f0-bbc6-8fafae23c414"
+        }
+      }
+    ],
+    "inputs": [
+      {
+        "id": "01a2b442-c808-735e-851b-bd3dfd70d626",
+        "source": {
+          "noun": "01a2b441-1d48-7576-b1a5-6bfdb2d03a33"
+        }
+      }
+    ],
+    "rows": [
+      {
+        "expect": {
+          "01a2b442-c808-735f-9a6f-3594ca60dc59": "01a2b442-b93e-71f1-871b-a0877cf32cd5"
+        },
+        "id": "01a2b442-c808-7360-8e11-03a94a154d8c",
+        "source": "requirement",
+        "title": "已核准",
+        "values": {
+          "01a2b442-c808-735e-851b-bd3dfd70d626": "01a2b441-3c41-764b-90cc-99f42ed90c14"
+        }
+      },
+      {
+        "expect": {
+          "01a2b442-c808-735f-9a6f-3594ca60dc59": "01a2b442-b93e-71f2-ab11-d140817b3839"
+        },
+        "id": "01a2b442-c808-7361-8901-477c648634e2",
+        "source": "requirement",
+        "title": "沒有核准",
+        "values": {
+          "01a2b442-c808-735e-851b-bd3dfd70d626": "01a2b441-3c41-764c-bd39-64c3725b0588"
+        }
+      },
+      {
+        "expect": {
+          "01a2b442-c808-735f-9a6f-3594ca60dc59": "01a2b442-b93e-71f3-8496-c0b73f7c8d14"
+        },
+        "id": "01a2b442-c808-7362-b919-3b699a87ea4f",
+        "source": "requirement",
+        "title": "列沒有給已核准",
+        "values": {
+          "01a2b442-c808-735e-851b-bd3dfd70d626": "01a2b441-3c41-764d-b069-cbe8239d494e"
+        }
+      }
+    ]
+  },
+  "given": [
+    {
+      "text": [
+        {
+          "text": "事件 mergeAccepted 由操作「merge」的結果 merged 觸發，條件是「已核准」"
+        }
+      ]
+    }
+  ],
+  "id": "01a2b441-1d48-7587-b6ca-64dc46d4d3cb",
+  "then": [
+    {
+      "text": [
+        {
+          "text": "報："
+        },
+        {
+          "value": "01a2b442-c808-735f-9a6f-3594ca60dc59"
+        }
+      ]
+    }
+  ],
+  "title": "路徑經過由操作觸發的事件",
+  "when": [
+    {
+      "text": [
+        {
+          "text": "eventPath 經過 mergeAccepted，那一步的條件："
+        },
+        {
+          "value": "01a2b442-c808-735e-851b-bd3dfd70d626"
+        }
+      ]
+    }
+  ]
+}
