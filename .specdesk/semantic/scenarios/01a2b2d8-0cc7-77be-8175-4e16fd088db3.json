@@ -1,0 +1,99 @@
+{
+  "demonstrates": [
+    "01a2b2d8-0cc6-74d3-aa76-c2cc5c5485fb"
+  ],
+  "examples": {
+    "expects": [
+      {
+        "id": "01a2b3f3-6f1b-755e-a930-d858ce6fe4b7",
+        "source": {
+          "predicate": "01a2b3f0-f0a0-76b5-8557-0b61c62f3450"
+        }
+      }
+    ],
+    "inputs": [
+      {
+        "id": "01a2b3f3-6f1b-755c-b286-4d00a7575794",
+        "source": {
+          "noun": "01a2b3f0-6dc5-7132-8a3a-9879211a31a3"
+        }
+      },
+      {
+        "id": "01a2b3f3-6f1b-755d-a03e-0521e6ef6846",
+        "source": {
+          "noun": "01a2b3f0-6dc5-7133-89a0-d6ec21de7d3a"
+        }
+      }
+    ],
+    "rows": [
+      {
+        "expect": {
+          "01a2b3f3-6f1b-755e-a930-d858ce6fe4b7": true
+        },
+        "id": "01a2b3f3-6f1b-755f-8b0d-050d5509a0d6",
+        "source": "requirement",
+        "title": "都是 bot",
+        "values": {
+          "01a2b3f3-6f1b-755c-b286-4d00a7575794": "規格 bot",
+          "01a2b3f3-6f1b-755d-a03e-0521e6ef6846": {
+            "01a2b3f0-7025-766d-ad92-fac68f98892c": "規格 bot",
+            "01a2b3f0-7025-766e-ba38-c4a7d3aead3d": "規格 bot"
+          }
+        }
+      },
+      {
+        "expect": {
+          "01a2b3f3-6f1b-755e-a930-d858ce6fe4b7": false
+        },
+        "id": "01a2b3f3-6f1b-7560-81af-0aa580c4cef4",
+        "source": "requirement",
+        "title": "author 寫成 merge 的人",
+        "values": {
+          "01a2b3f3-6f1b-755c-b286-4d00a7575794": "規格 bot",
+          "01a2b3f3-6f1b-755d-a03e-0521e6ef6846": {
+            "01a2b3f0-7025-766d-ad92-fac68f98892c": "阿傑",
+            "01a2b3f0-7025-766e-ba38-c4a7d3aead3d": "規格 bot"
+          }
+        }
+      }
+    ]
+  },
+  "given": [
+    {
+      "text": [
+        {
+          "text": "小美寫入、小明核准、阿傑 merge 的變更集；專案的 bot 是 "
+        },
+        {
+          "value": "01a2b3f3-6f1b-755c-b286-4d00a7575794"
+        }
+      ]
+    }
+  ],
+  "id": "01a2b2d8-0cc7-77be-8175-4e16fd088db3",
+  "then": [
+    {
+      "text": [
+        {
+          "text": "都是專案的 bot 是 "
+        },
+        {
+          "value": "01a2b3f3-6f1b-755e-a930-d858ce6fe4b7"
+        }
+      ]
+    }
+  ],
+  "title": "用 git log 看作者",
+  "when": [
+    {
+      "text": [
+        {
+          "text": "在規格 repo 執行 git log，看到的身分是 "
+        },
+        {
+          "value": "01a2b3f3-6f1b-755d-a03e-0521e6ef6846"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,104 @@
+{
+  "decisionTable": {
+    "hitPolicy": "unique",
+    "id": "01a2b2d8-1219-7629-9a92-37385e58e0ee",
+    "inputs": [
+      {
+        "id": "01a2b2d8-1219-762a-aec1-2eb433f314e9",
+        "source": {
+          "noun": "01a2b2d8-0cc6-74b8-99d6-b177f82a9334"
+        }
+      },
+      {
+        "id": "01a2b2d8-1219-762b-926a-129766e7740b",
+        "source": {
+          "noun": "01a2b2d8-0cc6-74b9-bdac-4beb558b6fe0"
+        }
+      }
+    ],
+    "key": "fetchRecord",
+    "outputs": [
+      {
+        "id": "01a2b2d8-1219-762c-ab44-48dceea5fe88",
+        "key": "record",
+        "title": "記什麼",
+        "type": {
+          "type": "enum",
+          "values": [
+            {
+              "id": "01a2b2d8-1219-762d-b379-971a00b36dd8",
+              "title": "開始失敗，帶分類",
+              "value": "startedFailing"
+            },
+            {
+              "id": "01a2b2d8-1219-762e-945d-c9601a1a69aa",
+              "title": "恢復",
+              "value": "recovered"
+            },
+            {
+              "id": "01a2b2d8-1219-762f-8450-9590971988a7",
+              "title": "不記",
+              "value": "none"
+            }
+          ]
+        }
+      }
+    ],
+    "rules": [
+      {
+        "id": "01a2b2d8-1219-7630-a3cb-2514d52c00db",
+        "key": "started",
+        "then": {
+          "01a2b2d8-1219-762c-ab44-48dceea5fe88": "01a2b2d8-1219-762d-b379-971a00b36dd8"
+        },
+        "when": {
+          "01a2b2d8-1219-762a-aec1-2eb433f314e9": false,
+          "01a2b2d8-1219-762b-926a-129766e7740b": false
+        }
+      },
+      {
+        "id": "01a2b2d8-1219-7631-80c0-0a8ed3bfa28f",
+        "key": "recovered",
+        "then": {
+          "01a2b2d8-1219-762c-ab44-48dceea5fe88": "01a2b2d8-1219-762e-945d-c9601a1a69aa"
+        },
+        "when": {
+          "01a2b2d8-1219-762a-aec1-2eb433f314e9": true,
+          "01a2b2d8-1219-762b-926a-129766e7740b": true
+        }
+      },
+      {
+        "id": "01a2b2d8-1219-7632-8579-f67ee88cdbfc",
+        "key": "unchanged",
+        "then": {
+          "01a2b2d8-1219-762c-ab44-48dceea5fe88": "01a2b2d8-1219-762f-8450-9590971988a7"
+        },
+        "when": {
+          "01a2b2d8-1219-762a-aec1-2eb433f314e9": false,
+          "01a2b2d8-1219-762b-926a-129766e7740b": true
+        }
+      },
+      {
+        "id": "01a2b2d8-1219-7633-b136-1b81986293d9",
+        "key": "stillFailing",
+        "then": {
+          "01a2b2d8-1219-762c-ab44-48dceea5fe88": "01a2b2d8-1219-762f-8450-9590971988a7"
+        },
+        "when": {
+          "01a2b2d8-1219-762a-aec1-2eb433f314e9": true,
+          "01a2b2d8-1219-762b-926a-129766e7740b": false
+        }
+      }
+    ],
+    "title": "這次 fetch 要記什麼"
+  },
+  "id": "01a2b2d8-0cc6-74c0-9d9d-5deacc615116",
+  "notes": "出處：22 §4；D202。認證失敗不算暫時性的錯誤，專案進入認證失效，記的是狀態轉換（29 §8）。失敗的分類有哪些屬於 23 §2。",
+  "parent": "01a2b2d8-0cc6-74bc-a5a6-5ca1b40f217c",
+  "rank": "a3",
+  "statement": [
+    {
+      "text": "定期 fetch 的暫時性錯誤只記狀態的轉換：開始失敗時記一筆，帶失敗的分類；恢復時記一筆；中間的每次重試都不記。"
+    }
+  ]
+}

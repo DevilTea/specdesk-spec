@@ -151,29 +151,7 @@
         "outcome": "01a2b2ce-cc73-77c3-abcd-2d7a509e4e0c",
         "set": {
           "01a2b2d2-23a3-722c-b8a1-bd1bb0a8be94": {
-            "edit": {
-              "add": [
-                {
-                  "record": {
-                    "01a2b2d2-23c6-729d-a329-e86ed605d517": {
-                      "literal": {
-                        "type": "enum",
-                        "value": "01a2b2d2-23c6-72a3-bdc5-3175961d5b1e"
-                      }
-                    },
-                    "01a2b2d2-23c6-72a5-a76c-9798a380cc05": {
-                      "absent": true
-                    },
-                    "01a2b2d2-23c6-72a6-bb10-c7f31049375b": {
-                      "noun": "01a2b2ce-ac9e-71c0-8380-696138fca1e2"
-                    },
-                    "01a2b2d2-23c6-72a7-a4e4-1eb9e97ae063": {
-                      "noun": "01a2b1cc-9914-71fa-9704-69e0e22ae658"
-                    }
-                  }
-                }
-              ]
-            }
+            "formula": "01a2b3f0-f0a0-76b8-a46e-44bf9f206ed1"
           }
         }
       },
@@ -397,6 +375,206 @@
         "type": {
           "noun": "01a2b2d2-23a3-722c-b8a1-bd1bb0a8be94"
         }
+      },
+      "01a2b3f0-f0a0-76b8-a46e-44bf9f206ed1": {
+        "expression": {
+          "args": [
+            {
+              "as": "l",
+              "list": "01a2b2d2-23a3-722c-b8a1-bd1bb0a8be94",
+              "op": "collect"
+            },
+            {
+              "as": "r",
+              "list": "01a2b1cc-9914-71f6-984f-9b7a4b363da3",
+              "of": {
+                "record": {
+                  "01a2b2d2-23c6-729d-a329-e86ed605d517": {
+                    "literal": {
+                      "type": "enum",
+                      "value": "01a2b2d2-23c6-72a3-bdc5-3175961d5b1e"
+                    }
+                  },
+                  "01a2b2d2-23c6-72a6-bb10-c7f31049375b": {
+                    "noun": "01a2b2ce-ac9e-71c0-8380-696138fca1e2"
+                  },
+                  "01a2b2d2-23c6-72a7-a4e4-1eb9e97ae063": {
+                    "noun": "01a2b1cc-9914-71fa-9704-69e0e22ae658"
+                  }
+                }
+              },
+              "op": "collect",
+              "where": {
+                "args": [
+                  {
+                    "args": [
+                      {
+                        "field": "01a2b1cc-993e-75ea-921d-9e6533d0da50",
+                        "of": "r"
+                      },
+                      {
+                        "noun": "01a2b2ce-ac9e-71c0-8380-696138fca1e2"
+                      }
+                    ],
+                    "op": "eq"
+                  },
+                  {
+                    "args": [
+                      {
+                        "args": [
+                          {
+                            "args": [
+                              {
+                                "field": "01a2b1cc-993e-75eb-99a6-fdbeb24085d4",
+                                "of": "r"
+                              },
+                              {
+                                "follow": [
+                                  "01a2b2ce-ae81-74d6-ba88-70137857b761"
+                                ],
+                                "noun": "01a2b2ce-ac9e-71c1-bd92-98656372da8b"
+                              }
+                            ],
+                            "op": "subset"
+                          }
+                        ],
+                        "op": "not"
+                      },
+                      {
+                        "args": [
+                          {
+                            "args": [
+                              {
+                                "follow": [
+                                  "01a2b2ce-ae81-74d6-ba88-70137857b761"
+                                ],
+                                "noun": "01a2b2ce-ac9e-71c1-bd92-98656372da8b"
+                              },
+                              {
+                                "field": "01a2b1cc-993e-75eb-99a6-fdbeb24085d4",
+                                "of": "r"
+                              }
+                            ],
+                            "op": "subset"
+                          }
+                        ],
+                        "op": "not"
+                      },
+                      {
+                        "args": [
+                          {
+                            "args": [
+                              {
+                                "field": "01a2b1cc-993f-7191-bbf1-e5e8454de2da",
+                                "of": "r"
+                              }
+                            ],
+                            "op": "isPresent"
+                          },
+                          {
+                            "args": [
+                              {
+                                "args": [
+                                  {
+                                    "follow": [
+                                      "01a2b2ce-ae81-74d7-ba2d-d82bb1bbd8da"
+                                    ],
+                                    "noun": "01a2b2ce-ac9e-71c1-bd92-98656372da8b"
+                                  }
+                                ],
+                                "op": "isPresent"
+                              }
+                            ],
+                            "op": "not"
+                          }
+                        ],
+                        "op": "all"
+                      },
+                      {
+                        "args": [
+                          {
+                            "args": [
+                              {
+                                "args": [
+                                  {
+                                    "field": "01a2b1cc-993f-7191-bbf1-e5e8454de2da",
+                                    "of": "r"
+                                  }
+                                ],
+                                "op": "isPresent"
+                              }
+                            ],
+                            "op": "not"
+                          },
+                          {
+                            "args": [
+                              {
+                                "follow": [
+                                  "01a2b2ce-ae81-74d7-ba2d-d82bb1bbd8da"
+                                ],
+                                "noun": "01a2b2ce-ac9e-71c1-bd92-98656372da8b"
+                              }
+                            ],
+                            "op": "isPresent"
+                          }
+                        ],
+                        "op": "all"
+                      },
+                      {
+                        "args": [
+                          {
+                            "args": [
+                              {
+                                "field": "01a2b1cc-993f-7191-bbf1-e5e8454de2da",
+                                "of": "r"
+                              }
+                            ],
+                            "op": "isPresent"
+                          },
+                          {
+                            "args": [
+                              {
+                                "follow": [
+                                  "01a2b2ce-ae81-74d7-ba2d-d82bb1bbd8da"
+                                ],
+                                "noun": "01a2b2ce-ac9e-71c1-bd92-98656372da8b"
+                              }
+                            ],
+                            "op": "isPresent"
+                          },
+                          {
+                            "args": [
+                              {
+                                "field": "01a2b1cc-993f-7191-bbf1-e5e8454de2da",
+                                "of": "r"
+                              },
+                              {
+                                "follow": [
+                                  "01a2b2ce-ae81-74d7-ba2d-d82bb1bbd8da"
+                                ],
+                                "noun": "01a2b2ce-ac9e-71c1-bd92-98656372da8b"
+                              }
+                            ],
+                            "op": "neq"
+                          }
+                        ],
+                        "op": "all"
+                      }
+                    ],
+                    "op": "any"
+                  }
+                ],
+                "op": "all"
+              }
+            }
+          ],
+          "op": "concat"
+        },
+        "key": "logAfterRoleChange",
+        "title": "修改職責之後的紀錄",
+        "type": {
+          "noun": "01a2b2d2-23a3-722c-b8a1-bd1bb0a8be94"
+        }
       }
     }
   },
@@ -406,7 +584,7 @@
   "rank": "a8",
   "statement": [
     {
-      "text": "成員和職責的每一次改動都記進專案的操作紀錄：做了什麼、對誰、哪個職責、誰做的。給一個他已經有的職責，或拿掉一個他沒有的職責，沒有改動，就不記。"
+      "text": "成員和職責的每一次改動都記進專案的操作紀錄：做了什麼、對誰、哪個職責、誰做的。給一個他已經有的職責、拿掉一個他沒有的職責，或把職責改成和原本一樣，沒有改動，就不記。"
     }
   ]
 }

@@ -1,0 +1,123 @@
+{
+  "expression": {
+    "predicates": {
+      "01a2b3f0-f09f-702c-a9a7-737b533c7276": {
+        "key": "trailerStartsWithFormatAndKind",
+        "predicate": {
+          "args": [
+            {
+              "as": "l",
+              "holds": {
+                "args": [
+                  {
+                    "args": [
+                      {
+                        "position": "l"
+                      },
+                      {
+                        "literal": {
+                          "type": "integer",
+                          "value": "1"
+                        }
+                      }
+                    ],
+                    "op": "eq"
+                  },
+                  {
+                    "args": [
+                      {
+                        "field": "01a2b3f0-7024-75f3-ab20-de9cdd7089e6",
+                        "of": "l"
+                      },
+                      {
+                        "literal": {
+                          "type": "enum",
+                          "value": "01a2b2d8-0dc9-74bb-90e8-601eeba88c5a"
+                        }
+                      }
+                    ],
+                    "op": "eq"
+                  },
+                  {
+                    "args": [
+                      {
+                        "field": "01a2b3f0-7024-75f4-97d9-af129461a525",
+                        "of": "l"
+                      },
+                      {
+                        "literal": {
+                          "type": "text",
+                          "value": "1"
+                        }
+                      }
+                    ],
+                    "op": "eq"
+                  }
+                ],
+                "op": "all"
+              },
+              "list": "01a2b3f0-6dc5-7131-862f-387c49a7b0cc",
+              "op": "exists"
+            },
+            {
+              "as": "l",
+              "holds": {
+                "args": [
+                  {
+                    "args": [
+                      {
+                        "position": "l"
+                      },
+                      {
+                        "literal": {
+                          "type": "integer",
+                          "value": "2"
+                        }
+                      }
+                    ],
+                    "op": "eq"
+                  },
+                  {
+                    "args": [
+                      {
+                        "field": "01a2b3f0-7024-75f3-ab20-de9cdd7089e6",
+                        "of": "l"
+                      },
+                      {
+                        "literal": {
+                          "type": "enum",
+                          "value": "01a2b2d8-0dc9-74bc-a9de-38cf9ef03f73"
+                        }
+                      }
+                    ],
+                    "op": "eq"
+                  }
+                ],
+                "op": "all"
+              },
+              "list": "01a2b3f0-6dc5-7131-862f-387c49a7b0cc",
+              "op": "exists"
+            }
+          ],
+          "op": "all"
+        },
+        "title": "第一行是格式版本 1，第二行是 Kind"
+      }
+    }
+  },
+  "id": "01a2b2d8-0cc6-74cb-97de-2c8003f87063",
+  "notes": "出處：22 §4.1；D128。會永久留在 Git 歷史裡，所以帶格式版本。順序照 22 §4.1 的例子。\n〔缺口 #347-10｜只檢查一部分〕補好後：用接文字的運算寫出整行 trailer，例子列直接比對整行文字，也檢查它是 commit message 的最後一段、每個 key 前面都有 Specdesk-。",
+  "parent": "01a2b2d8-0cc6-74ca-be62-89cf20170b80",
+  "rank": "a0",
+  "statement": [
+    {
+      "text": "trailer 是 commit message 最後一段的「Key: value」行，每個 key 都以 Specdesk- 開頭，第一行是格式版本 Specdesk-Format: "
+    },
+    {
+      "plain": "1"
+    },
+    {
+      "text": "，再來是 Specdesk-Kind。"
+    }
+  ]
+}

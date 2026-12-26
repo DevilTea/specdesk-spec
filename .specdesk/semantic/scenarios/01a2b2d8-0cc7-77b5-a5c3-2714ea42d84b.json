@@ -1,0 +1,117 @@
+{
+  "demonstrates": [
+    "01a2b2d8-0cc6-74c0-9d9d-5deacc615116"
+  ],
+  "examples": {
+    "expects": [
+      {
+        "id": "01a2b2d8-13b3-73ac-90d1-850181af4a8c",
+        "source": {
+          "output": "01a2b2d8-1219-762c-ab44-48dceea5fe88"
+        }
+      }
+    ],
+    "inputs": [
+      {
+        "id": "01a2b2d8-13b3-73aa-9c5f-dfc67fa06d98",
+        "source": {
+          "noun": "01a2b2d8-0cc6-74b8-99d6-b177f82a9334"
+        }
+      },
+      {
+        "id": "01a2b2d8-13b3-73ab-a21a-482f9acb893d",
+        "source": {
+          "noun": "01a2b2d8-0cc6-74b9-bdac-4beb558b6fe0"
+        }
+      }
+    ],
+    "rows": [
+      {
+        "expect": {
+          "01a2b2d8-13b3-73ac-90d1-850181af4a8c": "01a2b2d8-1219-762d-b379-971a00b36dd8"
+        },
+        "id": "01a2b2d8-13b3-73ad-8df3-5463ec49bb4e",
+        "source": "requirement",
+        "title": "第一次失敗",
+        "values": {
+          "01a2b2d8-13b3-73aa-9c5f-dfc67fa06d98": false,
+          "01a2b2d8-13b3-73ab-a21a-482f9acb893d": false
+        }
+      },
+      {
+        "expect": {
+          "01a2b2d8-13b3-73ac-90d1-850181af4a8c": "01a2b2d8-1219-762f-8450-9590971988a7"
+        },
+        "id": "01a2b2d8-13b3-73ae-8c52-93f76cf1fd8e",
+        "source": "requirement",
+        "title": "又失敗一次",
+        "values": {
+          "01a2b2d8-13b3-73aa-9c5f-dfc67fa06d98": true,
+          "01a2b2d8-13b3-73ab-a21a-482f9acb893d": false
+        }
+      },
+      {
+        "expect": {
+          "01a2b2d8-13b3-73ac-90d1-850181af4a8c": "01a2b2d8-1219-762e-945d-c9601a1a69aa"
+        },
+        "id": "01a2b2d8-13b3-73af-9ebf-de94dfedf477",
+        "source": "requirement",
+        "title": "恢復了",
+        "values": {
+          "01a2b2d8-13b3-73aa-9c5f-dfc67fa06d98": true,
+          "01a2b2d8-13b3-73ab-a21a-482f9acb893d": true
+        }
+      },
+      {
+        "expect": {
+          "01a2b2d8-13b3-73ac-90d1-850181af4a8c": "01a2b2d8-1219-762f-8450-9590971988a7"
+        },
+        "id": "01a2b2d8-13b3-73b0-a92c-d2689336c787",
+        "source": "requirement",
+        "title": "一直正常",
+        "values": {
+          "01a2b2d8-13b3-73aa-9c5f-dfc67fa06d98": false,
+          "01a2b2d8-13b3-73ab-a21a-482f9acb893d": true
+        }
+      }
+    ]
+  },
+  "given": [
+    {
+      "text": [
+        {
+          "text": "上一次定期 fetch 失敗是 "
+        },
+        {
+          "value": "01a2b2d8-13b3-73aa-9c5f-dfc67fa06d98"
+        }
+      ]
+    }
+  ],
+  "id": "01a2b2d8-0cc7-77b5-a5c3-2714ea42d84b",
+  "then": [
+    {
+      "text": [
+        {
+          "text": "記的是 "
+        },
+        {
+          "value": "01a2b2d8-13b3-73ac-90d1-850181af4a8c"
+        }
+      ]
+    }
+  ],
+  "title": "Git 主機斷線又恢復",
+  "when": [
+    {
+      "text": [
+        {
+          "text": "這次 fetch 成功是 "
+        },
+        {
+          "value": "01a2b2d8-13b3-73ab-a21a-482f9acb893d"
+        }
+      ]
+    }
+  ]
+}

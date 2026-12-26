@@ -1,0 +1,138 @@
+{
+  "decisionTable": {
+    "hitPolicy": "unique",
+    "id": "01a2b2d8-1218-7435-b1f2-9e6b8b493570",
+    "inputs": [
+      {
+        "id": "01a2b2d8-1219-7619-92ad-19617fe73f2a",
+        "source": {
+          "noun": "01a2b2d8-0cc6-74b5-84ea-80d9c31960fe"
+        }
+      }
+    ],
+    "key": "recordPlace",
+    "outputs": [
+      {
+        "id": "01a2b2d8-1219-761a-9f2c-6813e25e731a",
+        "key": "place",
+        "title": "記在哪裡",
+        "type": {
+          "type": "enum",
+          "values": [
+            {
+              "id": "01a2b2d8-1219-761b-b076-8ca91d2cd880",
+              "title": "merge commit 的 trailer",
+              "value": "mergeCommit"
+            },
+            {
+              "id": "01a2b2d8-1219-761c-9680-6cdd10179170",
+              "title": "專案的操作紀錄",
+              "value": "operationLog"
+            },
+            {
+              "id": "01a2b2d8-1219-761d-819e-78130df70a8c",
+              "title": "不記",
+              "value": "nowhere"
+            }
+          ]
+        }
+      }
+    ],
+    "rules": [
+      {
+        "id": "01a2b2d8-1219-761e-bc29-8ce8254f7161",
+        "key": "inGit",
+        "then": {
+          "01a2b2d8-1219-761a-9f2c-6813e25e731a": "01a2b2d8-1219-761b-b076-8ca91d2cd880"
+        },
+        "when": {
+          "01a2b2d8-1219-7619-92ad-19617fe73f2a": [
+            "01a2b2d8-0cd3-70e3-aea0-a6817ed00d5c",
+            "01a2b405-affc-774c-8834-92cddced6599"
+          ]
+        },
+        "why": [
+          {
+            "text": "Git 歷史不容易竄改，而且會跟著 repo 走（D128）。"
+          }
+        ]
+      },
+      {
+        "id": "01a2b2d8-1219-761f-b49b-a20a3da6b271",
+        "key": "inLog",
+        "then": {
+          "01a2b2d8-1219-761a-9f2c-6813e25e731a": "01a2b2d8-1219-761c-9680-6cdd10179170"
+        },
+        "when": {
+          "01a2b2d8-1219-7619-92ad-19617fe73f2a": [
+            "01a2b405-affc-7749-b592-47f217dcd51a",
+            "01a2b405-affc-774a-9b98-aba52a14a298",
+            "01a2b405-affc-774b-bd3a-f5f629db719e",
+            "01a2b2d8-0cd3-70e4-9176-a6a7a8bae54c",
+            "01a2b2d8-0cd3-70e5-92c4-507f2aa35913",
+            "01a2b2d8-0cd3-70e6-a5f9-e4eb10bae9e3",
+            "01a2b2d8-0cd3-70e7-aa3e-a025bb4a4835",
+            "01a2b2d8-0cd3-70e8-9e06-616b4ff9b461",
+            "01a2b2d8-0cd3-70e9-ab7c-e56dd338a06b",
+            "01a2b2d8-0cd3-70ea-ab0b-b7b57912b280",
+            "01a2b2d8-0cd3-70eb-a6a3-3197da2c28c6",
+            "01a2b2d8-0cd3-70ec-98f4-7e1994fe4449",
+            "01a2b2d8-0cd3-70ed-a17b-1eeacfab5d47",
+            "01a2b2d8-0cd3-70ee-bbd4-78122274e74d",
+            "01a2b2d8-0cd3-70ef-bf9a-9e56cf2dad07",
+            "01a2b2d8-0cd3-70f0-a72f-c03ef2d75de2",
+            "01a2b2d8-0cd3-70f1-861d-c77ec79d10be",
+            "01a2b2d8-0cd3-70f2-88dc-cd83ef40ef61",
+            "01a2b2d8-0cd3-70f3-98b8-e33914e7019f",
+            "01a2b2d8-0cd3-70f4-a94e-24c0054a909d",
+            "01a2b2d8-0cd3-70f5-b507-eb8f61723aa2"
+          ]
+        }
+      },
+      {
+        "id": "01a2b2d8-1219-7620-8b63-893233667622",
+        "key": "notAgain",
+        "then": {
+          "01a2b2d8-1219-761a-9f2c-6813e25e731a": "01a2b2d8-1219-761d-819e-78130df70a8c"
+        },
+        "when": {
+          "01a2b2d8-1219-7619-92ad-19617fe73f2a": [
+            "01a2b2d8-0cd3-70f6-b383-6b45928f0c26"
+          ]
+        },
+        "why": [
+          {
+            "text": "只記狀態的轉換，不是每次重試都記。"
+          }
+        ]
+      },
+      {
+        "id": "01a2b405-b608-7464-9272-4e2525638f86",
+        "key": "platformSetting",
+        "then": {
+          "01a2b2d8-1219-761a-9f2c-6813e25e731a": "01a2b2d8-1219-761d-819e-78130df70a8c"
+        },
+        "when": {
+          "01a2b2d8-1219-7619-92ad-19617fe73f2a": [
+            "01a2b405-affc-774d-91dd-c25999dbbd73"
+          ]
+        },
+        "why": [
+          {
+            "text": "平台設定是環境變數，改了要重新啟動，改的經過不在平台裡（29 §4）。"
+          }
+        ]
+      }
+    ],
+    "title": "記在哪裡"
+  },
+  "id": "01a2b2d8-0cc6-74bd-84a0-3261cdc594a7",
+  "notes": "出處：22 §4；D72、D86、D117、D120、D128、D166、D181、D202。變更集 squash 成一個 commit，trailer 和內容在同一個 commit。22 §4 的清單以「等」結尾，其他章節另外要求的紀錄（例如解除自稱已 merge 的標記、內容丟失、等檢查算完再 merge）寫在各自的 Rule。失敗的分類有哪些屬於 23 §2，沒有檢查。建立長期分支和建立 release tag 成功時也記，是 owner 2026-12-26 的原則（specdesk#347），由協調者定。Workspace 的個人 token 政策寫在 Workspace 設定，改它就是 merge 一個變更集，所以留在 merge commit；平台的政策是平台設定，22 §1.2、29 §4 寫明改了不進紀錄。每一筆要記哪些內容在 Rule「操作紀錄的每一筆都記下」。",
+  "parent": "01a2b2d8-0cc6-74bc-a5a6-5ca1b40f217c",
+  "rank": "a0",
+  "statement": [
+    {
+      "text": "核准紀錄寫在 merge commit 的 trailer，放在 Git 裡；不產生 commit 的事件記進專案的操作紀錄，存在平台資料庫。專案進入認證失效時，那筆紀錄帶失敗的分類。"
+    }
+  ]
+}

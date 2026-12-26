@@ -1,0 +1,28 @@
+{
+  "expression": {
+    "predicates": {
+      "01a2b2d8-1202-70d2-8c73-1ac8417d7605": {
+        "key": "trailerNameIsClean",
+        "predicate": {
+          "args": [
+            {
+              "noun": "01a2b2d8-0cc6-74c9-8f7b-c0520569f520"
+            }
+          ],
+          "op": "matches",
+          "pattern": "[^<>]*"
+        },
+        "title": "名稱沒有角括號"
+      }
+    }
+  },
+  "id": "01a2b2d8-0cc6-74d4-99fa-f9227d81ce49",
+  "notes": "出處：22 §4.1；D128、D129。Predicate 檢查清理之後的名稱沒有角括號；文字的名詞一律是一行，所以也沒有換行。怎麼清（刪掉還是換成空白）RFC 沒有定。別人直接 push 的 commit 可以偽造 trailer，所以認 merge 時看簽章（D216）。\n〔缺口 #347-62｜只檢查一部分〕補好後：用取代文字的運算寫出清理之後的名稱，不由例子直接給。\n〔缺口 #347-61｜只檢查一部分〕補好後：補一列帶換行的名稱。",
+  "parent": "01a2b2d8-0cc6-74ca-be62-89cf20170b80",
+  "rank": "a9",
+  "statement": [
+    {
+      "text": "trailer 只由 specdesk 寫入。顯示名稱和職責名稱裡的換行和「<」「>」會被清掉，所以名稱裝不出另一行 trailer。"
+    }
+  ]
+}

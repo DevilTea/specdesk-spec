@@ -1,0 +1,82 @@
+{
+  "demonstrates": [
+    "01a2b2d8-0cc6-74d4-99fa-f9227d81ce49"
+  ],
+  "examples": {
+    "expects": [
+      {
+        "id": "01a2b2d8-13b3-73c9-b6d0-00510de68e22",
+        "source": {
+          "predicate": "01a2b2d8-1202-70d2-8c73-1ac8417d7605"
+        }
+      }
+    ],
+    "inputs": [
+      {
+        "id": "01a2b2d8-13b3-73c8-857a-532c97579f08",
+        "source": {
+          "noun": "01a2b2d8-0cc6-74c9-8f7b-c0520569f520"
+        }
+      }
+    ],
+    "rows": [
+      {
+        "expect": {
+          "01a2b2d8-13b3-73c9-b6d0-00510de68e22": true
+        },
+        "id": "01a2b2d8-13b3-73ca-8ea8-3483ef43b009",
+        "source": "requirement",
+        "title": "清理過的名稱",
+        "values": {
+          "01a2b2d8-13b3-73c8-857a-532c97579f08": "王小明"
+        }
+      },
+      {
+        "expect": {
+          "01a2b2d8-13b3-73c9-b6d0-00510de68e22": false
+        },
+        "id": "01a2b2d8-13b3-73cb-abde-41fa7d36926d",
+        "source": "requirement",
+        "title": "還留著角括號",
+        "values": {
+          "01a2b2d8-13b3-73c8-857a-532c97579f08": "王小明 <admin>"
+        }
+      }
+    ]
+  },
+  "given": [
+    {
+      "text": [
+        {
+          "text": "成員的顯示名稱裡有換行或角括號"
+        }
+      ]
+    }
+  ],
+  "id": "01a2b2d8-0cc7-77bf-9fbb-7aefc6226a39",
+  "then": [
+    {
+      "text": [
+        {
+          "text": "名稱沒有角括號是 "
+        },
+        {
+          "value": "01a2b2d8-13b3-73c9-b6d0-00510de68e22"
+        }
+      ]
+    }
+  ],
+  "title": "顯示名稱裡有角括號",
+  "when": [
+    {
+      "text": [
+        {
+          "text": "specdesk 把名稱寫進 trailer，寫的是 "
+        },
+        {
+          "value": "01a2b2d8-13b3-73c8-857a-532c97579f08"
+        }
+      ]
+    }
+  ]
+}

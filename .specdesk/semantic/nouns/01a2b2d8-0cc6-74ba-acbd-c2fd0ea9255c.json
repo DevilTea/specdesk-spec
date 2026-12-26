@@ -1,0 +1,66 @@
+{
+  "definition": [
+    {
+      "text": "專案的操作紀錄裡，記下建立和調整 token 的那些紀錄：是哪一張、做了什麼、那時叫什麼名稱（22 §1.2、§4；D198）。撤銷的紀錄在 "
+    },
+    {
+      "ref": "01a2b1cc-9914-720d-bab6-08864b4cedd6"
+    },
+    {
+      "text": "。"
+    }
+  ],
+  "id": "01a2b2d8-0cc6-74ba-acbd-c2fd0ea9255c",
+  "key": "tokenChangeLog",
+  "title": "操作紀錄裡建立和調整 token 的紀錄",
+  "type": {
+    "fields": [
+      {
+        "id": "01a2b2d8-0cd3-70fd-92c6-d9577bade0d1",
+        "key": "token",
+        "title": "token 的 ID",
+        "type": {
+          "type": "text"
+        }
+      },
+      {
+        "id": "01a2b2d8-0cd3-70fe-8bbe-4a0fa958541a",
+        "key": "action",
+        "title": "做了什麼",
+        "type": {
+          "type": "enum",
+          "values": [
+            {
+              "id": "01a2b2d8-0cd3-70ff-921d-1324a4c23ba3",
+              "title": "建立",
+              "value": "created"
+            },
+            {
+              "id": "01a2b2d8-0cd3-7100-8814-f86ce8de104e",
+              "title": "調整",
+              "value": "adjusted"
+            }
+          ]
+        }
+      },
+      {
+        "id": "01a2b2d8-0cd3-7101-9c7b-6c7f86ed0e86",
+        "key": "name",
+        "title": "那時的名稱",
+        "type": {
+          "type": "text"
+        }
+      },
+      {
+        "id": "01a2b405-affd-7136-8b55-b0e8f5f57399",
+        "key": "actor",
+        "title": "誰做的",
+        "type": {
+          "optional": true,
+          "type": "text"
+        }
+      }
+    ],
+    "type": "list"
+  }
+}

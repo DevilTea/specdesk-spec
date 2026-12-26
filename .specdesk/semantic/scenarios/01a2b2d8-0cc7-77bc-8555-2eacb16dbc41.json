@@ -1,0 +1,139 @@
+{
+  "demonstrates": [
+    "01a2b2d8-0cc6-74d0-9f19-34d120ccf759"
+  ],
+  "examples": {
+    "expects": [
+      {
+        "id": "01a2b2d8-13b3-73c4-b391-b00c55234964",
+        "source": {
+          "predicate": "01a2b2d8-1202-70d1-a410-940d0d8aee0f"
+        }
+      }
+    ],
+    "inputs": [
+      {
+        "id": "01a2b2d8-13b3-73c3-849b-4260f7c14cff",
+        "source": {
+          "noun": "01a2b2d8-0cc6-74c8-80d2-9808fd7b60a6"
+        }
+      }
+    ],
+    "rows": [
+      {
+        "expect": {
+          "01a2b2d8-13b3-73c4-b391-b00c55234964": true
+        },
+        "id": "01a2b2d8-13b3-73c5-aec8-feb10849a50c",
+        "source": "requirement",
+        "title": "兩個人各一行",
+        "values": {
+          "01a2b2d8-13b3-73c3-849b-4260f7c14cff": [
+            {
+              "01a2b2d8-0dca-748b-a9f3-aa7f8a1081a8": "a1",
+              "01a2b2d8-0dca-748c-8a08-065884ed9caf": "t1"
+            },
+            {
+              "01a2b2d8-0dca-748b-a9f3-aa7f8a1081a8": "a2",
+              "01a2b2d8-0dca-748c-8a08-065884ed9caf": "t2"
+            }
+          ]
+        }
+      },
+      {
+        "expect": {
+          "01a2b2d8-13b3-73c4-b391-b00c55234964": true
+        },
+        "id": "01a2b2d8-13b3-73c6-8786-53bb18dbda61",
+        "source": "requirement",
+        "title": "同一個人在 Workbench 上傳過、Agent 也寫過，兩行",
+        "values": {
+          "01a2b2d8-13b3-73c3-849b-4260f7c14cff": [
+            {
+              "01a2b2d8-0dca-748b-a9f3-aa7f8a1081a8": "a1"
+            },
+            {
+              "01a2b2d8-0dca-748b-a9f3-aa7f8a1081a8": "a1",
+              "01a2b2d8-0dca-748c-8a08-065884ed9caf": "t1"
+            }
+          ]
+        }
+      },
+      {
+        "expect": {
+          "01a2b2d8-13b3-73c4-b391-b00c55234964": true
+        },
+        "id": "01a2b3f3-6f1b-755b-bd50-bcd85a811bf3",
+        "source": "requirement",
+        "title": "同一個人用兩張 Agent token 寫過，兩行",
+        "values": {
+          "01a2b2d8-13b3-73c3-849b-4260f7c14cff": [
+            {
+              "01a2b2d8-0dca-748b-a9f3-aa7f8a1081a8": "a1",
+              "01a2b2d8-0dca-748c-8a08-065884ed9caf": "t1"
+            },
+            {
+              "01a2b2d8-0dca-748b-a9f3-aa7f8a1081a8": "a1",
+              "01a2b2d8-0dca-748c-8a08-065884ed9caf": "t3"
+            }
+          ]
+        }
+      },
+      {
+        "expect": {
+          "01a2b2d8-13b3-73c4-b391-b00c55234964": false
+        },
+        "id": "01a2b2d8-13b3-73c7-87e7-ded078d72400",
+        "source": "requirement",
+        "title": "同一張 token 列了兩次",
+        "values": {
+          "01a2b2d8-13b3-73c3-849b-4260f7c14cff": [
+            {
+              "01a2b2d8-0dca-748b-a9f3-aa7f8a1081a8": "a1",
+              "01a2b2d8-0dca-748c-8a08-065884ed9caf": "t1"
+            },
+            {
+              "01a2b2d8-0dca-748b-a9f3-aa7f8a1081a8": "a1",
+              "01a2b2d8-0dca-748c-8a08-065884ed9caf": "t1"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "given": [
+    {
+      "text": [
+        {
+          "text": "變更集寫入過好幾次"
+        }
+      ]
+    }
+  ],
+  "id": "01a2b2d8-0cc7-77bc-8555-2eacb16dbc41",
+  "then": [
+    {
+      "text": [
+        {
+          "text": "沒有重複的行是 "
+        },
+        {
+          "value": "01a2b2d8-13b3-73c4-b391-b00c55234964"
+        }
+      ]
+    }
+  ],
+  "title": "同一個人寫入好幾次",
+  "when": [
+    {
+      "text": [
+        {
+          "text": "變更集 merge，trailer 的 Author 有 "
+        },
+        {
+          "value": "01a2b2d8-13b3-73c3-849b-4260f7c14cff"
+        }
+      ]
+    }
+  ]
+}

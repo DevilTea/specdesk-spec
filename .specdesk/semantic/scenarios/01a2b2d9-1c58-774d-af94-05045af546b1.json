@@ -1,0 +1,92 @@
+{
+  "demonstrates": [
+    "01a2b2d8-0cc6-74ce-84d0-c96d7d89ce25"
+  ],
+  "examples": {
+    "expects": [],
+    "inputs": [
+      {
+        "id": "01a2b2d9-1ea8-7762-90ef-8991b57188ad",
+        "source": {
+          "noun": "01a2b2d8-0cc6-74c6-87cd-7e3e797b03f0"
+        }
+      }
+    ],
+    "rows": [
+      {
+        "expect": {},
+        "id": "01a2b2d9-1ea8-7763-9f03-c2e6c49fdd5f",
+        "source": "requirement",
+        "title": "在 Workbench 按 merge",
+        "values": {
+          "01a2b2d9-1ea8-7762-90ef-8991b57188ad": {
+            "01a2b2d8-0dc9-74ca-975e-679dec86cbb1": "林小美",
+            "01a2b2d8-0dc9-74cb-9f03-6227173a9363": "a1",
+            "01a2b2d8-0dc9-74cc-8432-3f9b64170afe": "01a2b2d8-0dc9-74cd-9ba9-5d4f6ebc6ac0"
+          }
+        }
+      },
+      {
+        "expect": {},
+        "id": "01a2b2d9-1ea8-7764-812c-ce94ef84da8a",
+        "source": "requirement",
+        "title": "Agent 寫入",
+        "values": {
+          "01a2b2d9-1ea8-7762-90ef-8991b57188ad": {
+            "01a2b2d8-0dc9-74ca-975e-679dec86cbb1": "王小明",
+            "01a2b2d8-0dc9-74cb-9f03-6227173a9363": "a2",
+            "01a2b2d8-0dc9-74cc-8432-3f9b64170afe": "01a2b2d8-0dc9-74ce-b77b-13afd864a0d3",
+            "01a2b2d8-0dc9-74d0-973f-dd5c464c7ca8": "t1"
+          }
+        }
+      },
+      {
+        "expect": {},
+        "id": "01a2b2d9-1ea8-7765-b2f3-06f73ce36ae9",
+        "source": "requirement",
+        "title": "script 用個人 token 核准",
+        "values": {
+          "01a2b2d9-1ea8-7762-90ef-8991b57188ad": {
+            "01a2b2d8-0dc9-74ca-975e-679dec86cbb1": "林小美",
+            "01a2b2d8-0dc9-74cb-9f03-6227173a9363": "a1",
+            "01a2b2d8-0dc9-74cc-8432-3f9b64170afe": "01a2b2d8-0dc9-74cf-bccd-74a78b924dfc",
+            "01a2b2d8-0dc9-74d0-973f-dd5c464c7ca8": "t2"
+          }
+        }
+      }
+    ]
+  },
+  "given": [
+    {
+      "text": [
+        {
+          "text": "要寫進 trailer 的人是 "
+        },
+        {
+          "value": "01a2b2d9-1ea8-7762-90ef-8991b57188ad"
+        }
+      ]
+    }
+  ],
+  "id": "01a2b2d9-1c58-774d-af94-05045af546b1",
+  "notes": "第二個寫出來是「王小明 <account:a2> via agent-token:t1」。",
+  "then": [
+    {
+      "text": [
+        {
+          "text": "透過 token 的帶 token 的 ID，在 Workbench 操作的沒有"
+        }
+      ]
+    }
+  ],
+  "title": "trailer 裡的一個人",
+  "when": [
+    {
+      "text": [
+        {
+          "text": "變更集 merge"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,93 @@
+{
+  "definition": [
+    {
+      "text": "不管記的是哪一種事，每一筆都有的內容：時間、誰做的、透過什麼、關於什麼（22 §1.2、§4；D72、D85、D128）。"
+    }
+  ],
+  "id": "01a2b405-afc2-744c-9cfb-c24240f8ce83",
+  "key": "logEntry",
+  "title": "操作紀錄每一筆都有的內容",
+  "type": {
+    "fields": [
+      {
+        "id": "01a2b405-b0fa-74d9-8958-ec659f248f2c",
+        "key": "at",
+        "title": "時間，UTC",
+        "type": {
+          "type": "instant"
+        }
+      },
+      {
+        "id": "01a2b405-b0fa-74da-93ed-8c73cc6ec95f",
+        "key": "by",
+        "title": "誰做的",
+        "type": {
+          "type": "enum",
+          "values": [
+            {
+              "id": "01a2b405-b0fa-74db-849b-c26f88124172",
+              "title": "本人，登入 Workbench",
+              "value": "person"
+            },
+            {
+              "id": "01a2b405-b0fa-74dc-9199-9ccb928465e9",
+              "title": "本人的 Agent token",
+              "value": "agentToken"
+            },
+            {
+              "id": "01a2b405-b0fa-74dd-843f-1cfeff421752",
+              "title": "本人的個人 token",
+              "value": "personalToken"
+            },
+            {
+              "id": "01a2b405-b0fa-74de-95b2-30432f8e2f7c",
+              "title": "主機上的 CLI",
+              "value": "cli"
+            },
+            {
+              "id": "01a2b405-b0fa-74df-bd08-156c69ecbb2d",
+              "title": "服務自己",
+              "value": "service"
+            }
+          ]
+        }
+      },
+      {
+        "id": "01a2b405-b0fa-74e0-a84d-e7d64147f5cc",
+        "key": "account",
+        "title": "帳號；透過 token 時是擁有者，CLI 和服務沒有值",
+        "type": {
+          "optional": true,
+          "type": "text"
+        }
+      },
+      {
+        "id": "01a2b405-b0fa-74e1-9ca2-9ffbddccf209",
+        "key": "token",
+        "title": "哪一張 token；沒有透過 token 時沒有值",
+        "type": {
+          "optional": true,
+          "type": "text"
+        }
+      },
+      {
+        "id": "01a2b405-b0fa-74e2-b7f9-b8d987e4628c",
+        "key": "tokenName",
+        "title": "那張 token 當時的名稱",
+        "type": {
+          "optional": true,
+          "type": "text"
+        }
+      },
+      {
+        "id": "01a2b405-b0fa-74e3-b2cd-cbe1373e7654",
+        "key": "about",
+        "title": "關於什麼",
+        "type": {
+          "type": "text"
+        }
+      }
+    ],
+    "type": "record"
+  }
+}

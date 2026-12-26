@@ -1,0 +1,40 @@
+{
+  "definition": [
+    {
+      "text": "專案的操作紀錄裡，每次寫入這個變更集的紀錄：誰、寫到哪一個分類、寫入之後的寫入序號（23 §5 第 4 點；D72、D86、D178）。"
+    }
+  ],
+  "id": "01a2b405-afc2-744f-8463-788a8b55aad2",
+  "key": "contentWriteLog",
+  "title": "操作紀錄裡每次寫入的紀錄",
+  "type": {
+    "fields": [
+      {
+        "id": "01a2b405-b0fa-74ea-9031-0d07e231b82e",
+        "key": "account",
+        "title": "寫入的人",
+        "type": {
+          "type": "text"
+        }
+      },
+      {
+        "id": "01a2b405-b0fa-74eb-bb6c-64a8a781913d",
+        "key": "category",
+        "title": "寫到的分類；Asset 沒有值",
+        "type": {
+          "noun": "01a2b1fd-d11b-730a-8fbf-ae36529d674f",
+          "optional": true
+        }
+      },
+      {
+        "id": "01a2b405-b0fa-74ec-baf2-824cd5da6e8a",
+        "key": "writeSequence",
+        "title": "寫入之後的寫入序號",
+        "type": {
+          "noun": "01a2b1fd-d11b-7311-bb12-7645a01d71fb"
+        }
+      }
+    ],
+    "type": "list"
+  }
+}

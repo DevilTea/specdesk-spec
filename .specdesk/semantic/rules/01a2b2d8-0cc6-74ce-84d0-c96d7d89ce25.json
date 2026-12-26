@@ -1,0 +1,132 @@
+{
+  "anchors": [
+    {
+      "fields": [
+        [
+          "01a2b2d8-0dc9-74ca-975e-679dec86cbb1"
+        ],
+        [
+          "01a2b2d8-0dc9-74cb-9f03-6227173a9363"
+        ],
+        [
+          "01a2b2d8-0dc9-74cc-8432-3f9b64170afe"
+        ],
+        [
+          "01a2b2d8-0dc9-74d0-973f-dd5c464c7ca8"
+        ]
+      ],
+      "kind": "shape",
+      "nounId": "01a2b2d8-0cc6-74c6-87cd-7e3e797b03f0"
+    }
+  ],
+  "decisionTable": {
+    "hitPolicy": "unique",
+    "id": "01a2b2d8-1219-7634-8712-e6d3ea812779",
+    "inputs": [
+      {
+        "id": "01a2b2d8-1219-7635-a271-dc978603f28c",
+        "source": {
+          "noun": "01a2b1cc-9914-71f9-92f3-d545942af6e5"
+        }
+      },
+      {
+        "id": "01a2b2d8-1219-7636-9e1e-76144ebe33df",
+        "source": {
+          "noun": "01a2819e-c66b-75fb-a070-a3f3af33d069"
+        }
+      }
+    ],
+    "key": "trailerVia",
+    "outputs": [
+      {
+        "id": "01a2b2d8-1219-7637-9257-562a08743df7",
+        "key": "via",
+        "title": "加上什麼",
+        "type": {
+          "type": "enum",
+          "values": [
+            {
+              "id": "01a2b2d8-1219-7638-b636-5823dfccd8ca",
+              "title": "不加",
+              "value": "nothing"
+            },
+            {
+              "id": "01a2b2d8-1219-7639-b77d-4391a883c229",
+              "title": "via agent-token:ID",
+              "value": "agentToken"
+            },
+            {
+              "id": "01a2b2d8-1219-763a-abcb-c01d14c6c83b",
+              "title": "via personal-token:ID",
+              "value": "personalToken"
+            },
+            {
+              "id": "01a2b2d8-c212-7178-bcbd-c0d4a2656e6d",
+              "title": "不會寫進 trailer",
+              "value": "notWritten"
+            }
+          ]
+        }
+      }
+    ],
+    "rules": [
+      {
+        "id": "01a2b2d8-c212-7179-884b-50957c2668a7",
+        "key": "cli",
+        "then": {
+          "01a2b2d8-1219-7637-9257-562a08743df7": "01a2b2d8-c212-7178-bcbd-c0d4a2656e6d"
+        },
+        "when": {
+          "01a2b2d8-1219-7635-a271-dc978603f28c": "01a2b1cc-993f-7194-b221-e72acb031050"
+        },
+        "why": [
+          {
+            "text": "主機上的 CLI 不代表任何成員，不能寫入、核准或 merge（D193）。"
+          }
+        ]
+      },
+      {
+        "id": "01a2b2d8-1219-763b-9f1a-5afa243b8dce",
+        "key": "workbench",
+        "then": {
+          "01a2b2d8-1219-7637-9257-562a08743df7": "01a2b2d8-1219-7638-b636-5823dfccd8ca"
+        },
+        "when": {
+          "01a2b2d8-1219-7635-a271-dc978603f28c": "01a2b1cc-993f-7192-9ae5-ba2e0c4a0c99"
+        }
+      },
+      {
+        "id": "01a2b2d8-1219-763c-8510-91e3da33c35c",
+        "key": "agent",
+        "then": {
+          "01a2b2d8-1219-7637-9257-562a08743df7": "01a2b2d8-1219-7639-b77d-4391a883c229"
+        },
+        "when": {
+          "01a2b2d8-1219-7635-a271-dc978603f28c": "01a2b1cc-993f-7193-941a-402dbefab04a",
+          "01a2b2d8-1219-7636-9e1e-76144ebe33df": "01a2819e-c66e-705e-81db-70072955c424"
+        }
+      },
+      {
+        "id": "01a2b2d8-1219-763d-b319-b66615ab3bbe",
+        "key": "personal",
+        "then": {
+          "01a2b2d8-1219-7637-9257-562a08743df7": "01a2b2d8-1219-763a-abcb-c01d14c6c83b"
+        },
+        "when": {
+          "01a2b2d8-1219-7635-a271-dc978603f28c": "01a2b1cc-993f-7193-941a-402dbefab04a",
+          "01a2b2d8-1219-7636-9e1e-76144ebe33df": "01a2819e-c66e-705f-8315-7c3536fecde8"
+        }
+      }
+    ],
+    "title": "要不要加上 via，加哪一種"
+  },
+  "id": "01a2b2d8-0cc6-74ce-84d0-c96d7d89ce25",
+  "notes": "出處：22 §4.1「身分」、§2；D85、D129。寫顯示名稱，離開平台也看得懂；token 名稱可以改，也可能透露用途。所以用個人 token 核准或 merge 時，查紀錄分得出是本人在 Workbench 按的，還是 script 執行的（22 §2）。名詞「trailer 裡的一個人」沒有 email 和 token 名稱的欄位。整行的寫法沒有檢查：沒有接文字的寫法。\n〔缺口 #347-10｜只檢查一部分〕補好後：用接文字的運算寫出整行 trailer，例子列直接比對整行文字，例如「王小明 <account:a2> via agent-token:t1」。",
+  "parent": "01a2b2d8-0cc6-74ca-be62-89cf20170b80",
+  "rank": "a3",
+  "statement": [
+    {
+      "text": "trailer 裡的人寫成「顯示名稱 <account:內部 ID>」。透過 token 時，後面加上 via agent-token:ID 或 via personal-token:ID；在 Workbench 登入操作時不加。不寫 email，也不寫 token 的名稱。"
+    }
+  ]
+}

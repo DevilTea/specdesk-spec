@@ -1,0 +1,90 @@
+{
+  "demonstrates": [
+    "01a2b2d8-0cc6-74cf-be26-f4174b66c199"
+  ],
+  "examples": {
+    "expects": [],
+    "inputs": [
+      {
+        "id": "01a2b2d8-13b3-73c1-bf38-5bf65fb5c219",
+        "source": {
+          "noun": "01a2b2d8-0cc6-74c7-aeac-7e1be7f19e8a"
+        }
+      }
+    ],
+    "rows": [
+      {
+        "expect": {},
+        "id": "01a2b2d8-13b3-73c2-855b-8bb04dcabf88",
+        "source": "requirement",
+        "title": "以前端的身分核准",
+        "values": {
+          "01a2b2d8-13b3-73c1-bf38-5bf65fb5c219": {
+            "01a2b2d8-0dca-7488-823b-36f97c9accc0": {
+              "01a2b2d8-0dc9-74ca-975e-679dec86cbb1": "林小美",
+              "01a2b2d8-0dc9-74cb-9f03-6227173a9363": "a1",
+              "01a2b2d8-0dc9-74cc-8432-3f9b64170afe": "01a2b2d8-0dc9-74cd-9ba9-5d4f6ebc6ac0"
+            },
+            "01a2b2d8-0dca-7489-a14c-d0fb735846b1": "前端",
+            "01a2b2d8-0dca-748a-a924-98cb7ce8cd69": [
+              "01a2b1fd-d680-7740-b74c-679aae9d3216",
+              "01a2b1fd-d680-773d-abd6-32cfe91ab993"
+            ]
+          }
+        }
+      },
+      {
+        "expect": {},
+        "id": "01a2b3f3-6f1b-755a-b70a-8b910bd75498",
+        "source": "requirement",
+        "title": "同一次也勾了後端，另外一行",
+        "values": {
+          "01a2b2d8-13b3-73c1-bf38-5bf65fb5c219": {
+            "01a2b2d8-0dca-7488-823b-36f97c9accc0": {
+              "01a2b2d8-0dc9-74ca-975e-679dec86cbb1": "林小美",
+              "01a2b2d8-0dc9-74cb-9f03-6227173a9363": "a1",
+              "01a2b2d8-0dc9-74cc-8432-3f9b64170afe": "01a2b2d8-0dc9-74cd-9ba9-5d4f6ebc6ac0"
+            },
+            "01a2b2d8-0dca-7489-a14c-d0fb735846b1": "後端",
+            "01a2b2d8-0dca-748a-a924-98cb7ce8cd69": [
+              "01a2b1fd-d680-7740-b74c-679aae9d3216"
+            ]
+          }
+        }
+      }
+    ]
+  },
+  "given": [
+    {
+      "text": [
+        {
+          "text": "核准是 "
+        },
+        {
+          "value": "01a2b2d8-13b3-73c1-bf38-5bf65fb5c219"
+        }
+      ]
+    }
+  ],
+  "id": "01a2b2d8-0cc7-77bb-bda7-87b480317939",
+  "notes": "寫出來是「林小美 <account:a1> as 前端 for api,ui」。",
+  "then": [
+    {
+      "text": [
+        {
+          "text": "trailer 有對應的一行 Specdesk-Approved-By"
+        }
+      ]
+    }
+  ],
+  "title": "核准怎麼寫進 trailer",
+  "when": [
+    {
+      "text": [
+        {
+          "text": "變更集 merge"
+        }
+      ]
+    }
+  ]
+}

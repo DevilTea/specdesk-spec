@@ -1,0 +1,84 @@
+{
+  "anchors": [
+    {
+      "kind": "effect",
+      "operationId": "01a2b261-3879-77d8-b00c-68f465e11d13",
+      "outcome": "01a2b261-3b82-73e2-93da-c7d630574cb3"
+    },
+    {
+      "kind": "effect",
+      "operationId": "01a2b305-db5c-72da-b97b-a175dc0c7103",
+      "outcome": "01a2b305-db72-779f-abbc-757af40e0aa6"
+    }
+  ],
+  "expression": {
+    "effects": [
+      {
+        "outcome": "01a2b261-3b82-73e2-93da-c7d630574cb3",
+        "set": {
+          "01a2b405-afc2-7451-926b-e0b120bad07c": {
+            "edit": {
+              "add": [
+                {
+                  "record": {
+                    "01a2b405-b0fa-74ef-9673-21b2b9856f95": {
+                      "literal": {
+                        "type": "enum",
+                        "value": "01a2b405-b0fa-74f0-a46a-7a6f53d592b3"
+                      }
+                    },
+                    "01a2b405-b0fa-74f2-b393-4d82f6b05d96": {
+                      "noun": "01a2b261-3879-77d5-89f1-5224c4b3dbc0"
+                    },
+                    "01a2b405-b0fa-74f3-981c-cdc68ef02961": {
+                      "noun": "01a2b1cc-9914-71fa-9704-69e0e22ae658"
+                    }
+                  }
+                }
+              ]
+            }
+          }
+        }
+      },
+      {
+        "outcome": "01a2b305-db72-779f-abbc-757af40e0aa6",
+        "set": {
+          "01a2b405-afc2-7451-926b-e0b120bad07c": {
+            "edit": {
+              "add": [
+                {
+                  "record": {
+                    "01a2b405-b0fa-74ef-9673-21b2b9856f95": {
+                      "literal": {
+                        "type": "enum",
+                        "value": "01a2b405-b0fa-74f1-a7f8-c3fabffe2451"
+                      }
+                    },
+                    "01a2b405-b0fa-74f2-b393-4d82f6b05d96": {
+                      "follow": [
+                        "01a2b305-db72-7798-8054-0e29b94a879b"
+                      ],
+                      "noun": "01a2b305-db5c-72d8-bc2a-66991e61e64f"
+                    },
+                    "01a2b405-b0fa-74f3-981c-cdc68ef02961": {
+                      "noun": "01a2b1cc-9914-71fa-9704-69e0e22ae658"
+                    }
+                  }
+                }
+              ]
+            }
+          }
+        }
+      }
+    ]
+  },
+  "id": "01a2b405-afc2-7452-8439-78005381caab",
+  "notes": "出處：owner 2026-12-26 的原則（specdesk#347），由協調者定；22 §4、23 §5.1；D180。推一個 ref 不產生 commit，不記就查不到是誰做的。直接在 Git 平台上建立的，服務只看得到結果，不在這裡。",
+  "parent": "01a2b2d8-0cc6-74bc-a5a6-5ca1b40f217c",
+  "rank": "aA",
+  "statement": [
+    {
+      "text": "在 specdesk 建立長期分支或 release tag 成功時，記進操作紀錄：建立了什麼、誰做的。沒有建立成功時不記。"
+    }
+  ]
+}

@@ -1,0 +1,132 @@
+{
+  "expression": {
+    "predicates": {
+      "01a2b2d8-1202-70d1-a410-940d0d8aee0f": {
+        "key": "authorLinesAreDistinct",
+        "predicate": {
+          "as": "a",
+          "holds": {
+            "args": [
+              {
+                "as": "b",
+                "list": "01a2b2d8-0cc6-74c8-80d2-9808fd7b60a6",
+                "op": "count",
+                "where": {
+                  "args": [
+                    {
+                      "args": [
+                        {
+                          "field": "01a2b2d8-0dca-748b-a9f3-aa7f8a1081a8",
+                          "of": "a"
+                        },
+                        {
+                          "field": "01a2b2d8-0dca-748b-a9f3-aa7f8a1081a8",
+                          "of": "b"
+                        }
+                      ],
+                      "op": "eq"
+                    },
+                    {
+                      "args": [
+                        {
+                          "args": [
+                            {
+                              "args": [
+                                {
+                                  "args": [
+                                    {
+                                      "field": "01a2b2d8-0dca-748c-8a08-065884ed9caf",
+                                      "of": "a"
+                                    }
+                                  ],
+                                  "op": "isPresent"
+                                }
+                              ],
+                              "op": "not"
+                            },
+                            {
+                              "args": [
+                                {
+                                  "args": [
+                                    {
+                                      "field": "01a2b2d8-0dca-748c-8a08-065884ed9caf",
+                                      "of": "b"
+                                    }
+                                  ],
+                                  "op": "isPresent"
+                                }
+                              ],
+                              "op": "not"
+                            }
+                          ],
+                          "op": "all"
+                        },
+                        {
+                          "args": [
+                            {
+                              "args": [
+                                {
+                                  "field": "01a2b2d8-0dca-748c-8a08-065884ed9caf",
+                                  "of": "a"
+                                }
+                              ],
+                              "op": "isPresent"
+                            },
+                            {
+                              "args": [
+                                {
+                                  "field": "01a2b2d8-0dca-748c-8a08-065884ed9caf",
+                                  "of": "b"
+                                }
+                              ],
+                              "op": "isPresent"
+                            },
+                            {
+                              "args": [
+                                {
+                                  "field": "01a2b2d8-0dca-748c-8a08-065884ed9caf",
+                                  "of": "a"
+                                },
+                                {
+                                  "field": "01a2b2d8-0dca-748c-8a08-065884ed9caf",
+                                  "of": "b"
+                                }
+                              ],
+                              "op": "eq"
+                            }
+                          ],
+                          "op": "all"
+                        }
+                      ],
+                      "op": "any"
+                    }
+                  ],
+                  "op": "all"
+                }
+              },
+              {
+                "literal": {
+                  "type": "integer",
+                  "value": "1"
+                }
+              }
+            ],
+            "op": "eq"
+          },
+          "list": "01a2b2d8-0cc6-74c8-80d2-9808fd7b60a6",
+          "op": "forall"
+        },
+        "title": "沒有兩行完全相同"
+      }
+    }
+  },
+  "id": "01a2b2d8-0cc6-74d0-9f19-34d120ccf759",
+  "notes": "出處：22 §4.1「Author」；D128、D178。判斷作者時 token 寫的算擁有者寫的，而且依分類判斷，看的是操作紀錄，不是這幾行。用兩張不同的 Agent token 各列一行是 owner 2026-12-26 決定（specdesk#347）：via 寫了 token 的 ID，合成一行會少記一張。\n〔缺口 #347-36｜由例子直接給〕補好後：讓 Author 的每一行從名詞「變更集的寫入紀錄」逐筆算出並去掉重複。",
+  "parent": "01a2b2d8-0cc6-74ca-be62-89cf20170b80",
+  "rank": "a5",
+  "statement": [
+    {
+      "text": "所有寫入過這個變更集的人各有一行 Specdesk-Author；同一個人透過同一張 token，或都在 Workbench，只列一次；用兩張不同的 token 寫入就各一行。"
+    }
+  ]
+}

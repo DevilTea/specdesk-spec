@@ -1,0 +1,57 @@
+{
+  "expression": {
+    "predicates": {
+      "01a2b3f0-f0a0-76b4-a287-6645e7311265": {
+        "key": "signatureIsLast",
+        "predicate": {
+          "as": "l",
+          "holds": {
+            "args": [
+              {
+                "args": [
+                  {
+                    "field": "01a2b3f0-7024-75f3-ab20-de9cdd7089e6",
+                    "of": "l"
+                  },
+                  {
+                    "literal": {
+                      "type": "enum",
+                      "value": "01a2b2d8-0dc9-74c9-a7dd-78b05abd7138"
+                    }
+                  }
+                ],
+                "op": "neq"
+              },
+              {
+                "args": [
+                  {
+                    "position": "l"
+                  },
+                  {
+                    "as": "x",
+                    "list": "01a2b3f0-6dc5-7131-862f-387c49a7b0cc",
+                    "op": "count"
+                  }
+                ],
+                "op": "eq"
+              }
+            ],
+            "op": "any"
+          },
+          "list": "01a2b3f0-6dc5-7131-862f-387c49a7b0cc",
+          "op": "forall"
+        },
+        "title": "簽章只在最後一行"
+      }
+    }
+  },
+  "id": "01a2b2d8-0cc6-74cd-9e91-5b019dcc8426",
+  "notes": "出處：22 §4.1；D210、D216。哪幾種帶簽章由 Rule「每一種 commit 帶固定的欄位」檢查。",
+  "parent": "01a2b2d8-0cc6-74ca-be62-89cf20170b80",
+  "rank": "a2",
+  "statement": [
+    {
+      "text": "帶簽章的 commit，Specdesk-Signature 是最後一行。"
+    }
+  ]
+}

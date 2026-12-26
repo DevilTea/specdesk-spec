@@ -1,0 +1,106 @@
+{
+  "decisionTable": {
+    "hitPolicy": "unique",
+    "id": "01a2b2d8-1219-7621-8f16-e6b46570813f",
+    "inputs": [
+      {
+        "id": "01a2b2d8-1219-7622-9c9f-95fe6689c640",
+        "source": {
+          "noun": "01a2b2d8-0cc6-74b6-9098-f903f61d115a"
+        }
+      },
+      {
+        "id": "01a2b2d8-1219-7623-8e7e-e90dcabc3a1e",
+        "source": {
+          "noun": "01a2b2d8-0cc6-74b7-87a9-de68251ac4ce"
+        }
+      }
+    ],
+    "key": "logReadable",
+    "outputs": [
+      {
+        "id": "01a2b2d8-1219-7624-bffc-cfb40ed70400",
+        "key": "allowed",
+        "title": "可以讀",
+        "type": {
+          "type": "boolean"
+        }
+      }
+    ],
+    "rules": [
+      {
+        "id": "01a2b2d8-1219-7625-808c-2ccd1c4318da",
+        "key": "projectMembers",
+        "then": {
+          "01a2b2d8-1219-7624-bffc-cfb40ed70400": true
+        },
+        "when": {
+          "01a2b2d8-1219-7622-9c9f-95fe6689c640": "01a2b2d8-0cd3-70f7-8ed2-1b7f3b546649",
+          "01a2b2d8-1219-7623-8e7e-e90dcabc3a1e": [
+            "01a2b2d8-0cd3-70f9-92f0-241fc6222b6c",
+            "01a2b2d8-0cd3-70fa-85b5-5cc9b7b60c93"
+          ]
+        }
+      },
+      {
+        "id": "01a2b2d8-1219-7626-b7bc-e8fc9de54d5b",
+        "key": "projectOutsiders",
+        "then": {
+          "01a2b2d8-1219-7624-bffc-cfb40ed70400": false
+        },
+        "when": {
+          "01a2b2d8-1219-7622-9c9f-95fe6689c640": "01a2b2d8-0cd3-70f7-8ed2-1b7f3b546649",
+          "01a2b2d8-1219-7623-8e7e-e90dcabc3a1e": [
+            "01a2b2d8-0cd3-70fb-8392-bda6615d99fe",
+            "01a2b3f0-7024-75f2-873b-6570f1410ae0",
+            "01a2b2d8-0cd3-70fc-8610-e5ccc6dc153e"
+          ]
+        },
+        "why": [
+          {
+            "text": "平台管理員不會自動看到專案內容（D117）；CLI 只讀平台的 audit log（owner 2026-12-26 決定（specdesk#347））。"
+          }
+        ]
+      },
+      {
+        "id": "01a2b2d8-1219-7627-b3ae-3226214e9cdc",
+        "key": "platformAdmin",
+        "then": {
+          "01a2b2d8-1219-7624-bffc-cfb40ed70400": true
+        },
+        "when": {
+          "01a2b2d8-1219-7622-9c9f-95fe6689c640": "01a2b2d8-0cd3-70f8-89c7-d0d426a29cf9",
+          "01a2b2d8-1219-7623-8e7e-e90dcabc3a1e": [
+            "01a2b2d8-0cd3-70fb-8392-bda6615d99fe",
+            "01a2b3f0-7024-75f2-873b-6570f1410ae0"
+          ]
+        }
+      },
+      {
+        "id": "01a2b2d8-1219-7628-9828-8552a157457d",
+        "key": "platformOthers",
+        "then": {
+          "01a2b2d8-1219-7624-bffc-cfb40ed70400": false
+        },
+        "when": {
+          "01a2b2d8-1219-7622-9c9f-95fe6689c640": "01a2b2d8-0cd3-70f8-89c7-d0d426a29cf9",
+          "01a2b2d8-1219-7623-8e7e-e90dcabc3a1e": [
+            "01a2b2d8-0cd3-70f9-92f0-241fc6222b6c",
+            "01a2b2d8-0cd3-70fa-85b5-5cc9b7b60c93",
+            "01a2b2d8-0cd3-70fc-8610-e5ccc6dc153e"
+          ]
+        }
+      }
+    ],
+    "title": "能不能讀這種紀錄"
+  },
+  "id": "01a2b2d8-0cc6-74bf-85dc-cd578d15d92a",
+  "notes": "出處：22 §4「誰能讀」、§1.1、29 §2；D117、D122。讀專案的紀錄不用任何權限 key，選定權限是空的 token 也能讀。主機上的操作者要看專案的紀錄，就先用 CLI 把自己加進專案，那也會留下紀錄（owner 2026-12-26 決定（specdesk#347））。",
+  "parent": "01a2b2d8-0cc6-74bc-a5a6-5ca1b40f217c",
+  "rank": "a2",
+  "statement": [
+    {
+      "text": "專案的操作紀錄屬於專案內容：所有成員和這個專案的 token 都能讀，平台管理員要先加進專案。平台層級的 audit log 由平台管理員讀，主機上的 CLI 也只讀得到這一種。"
+    }
+  ]
+}
