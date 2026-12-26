@@ -1,0 +1,135 @@
+{
+  "decisionTable": {
+    "hitPolicy": "unique",
+    "id": "01a2b412-c1e7-7354-a654-376f6101d2b9",
+    "inputs": [
+      {
+        "id": "01a2b412-c1e7-7355-9ac0-c8f1dcf652d4",
+        "source": {
+          "noun": "01a2b411-ce6b-71a6-a977-5179272f5aaf"
+        }
+      }
+    ],
+    "key": "linkHandling",
+    "outputs": [
+      {
+        "id": "01a2b412-c1e7-7356-968c-bec4bba17658",
+        "key": "targetChecked",
+        "title": "照這一章的規則檢查目標",
+        "type": {
+          "type": "boolean"
+        }
+      },
+      {
+        "id": "01a2b412-c1e7-7357-bee1-14d2bde1766d",
+        "key": "carriesImpact",
+        "title": "目標改變時，引用的一方受影響",
+        "type": {
+          "type": "boolean"
+        }
+      },
+      {
+        "id": "01a2b412-c1e7-7358-a865-f2f916e1143b",
+        "key": "mayCountAsCoverage",
+        "title": "可以算覆蓋",
+        "type": {
+          "type": "boolean"
+        }
+      }
+    ],
+    "rules": [
+      {
+        "id": "01a2b412-c1e7-7359-aa96-67faf3aa3a33",
+        "key": "derivedFrom",
+        "then": {
+          "01a2b412-c1e7-7356-968c-bec4bba17658": true,
+          "01a2b412-c1e7-7357-bee1-14d2bde1766d": false,
+          "01a2b412-c1e7-7358-a865-f2f916e1143b": false
+        },
+        "when": {
+          "01a2b412-c1e7-7355-9ac0-c8f1dcf652d4": "01a2b412-79e6-7251-b9a6-8fc6432769c4"
+        },
+        "why": [
+          {
+            "text": "只記來源，來源改了不代表需求要改。"
+          }
+        ]
+      },
+      {
+        "id": "01a2b412-c1e7-735a-9402-b8a159b91657",
+        "key": "relation",
+        "then": {
+          "01a2b412-c1e7-7356-968c-bec4bba17658": true,
+          "01a2b412-c1e7-7357-bee1-14d2bde1766d": true,
+          "01a2b412-c1e7-7358-a865-f2f916e1143b": true
+        },
+        "when": {
+          "01a2b412-c1e7-7355-9ac0-c8f1dcf652d4": [
+            "01a2b412-79e6-7252-ae83-f818c68f7925",
+            "01a2b412-79e6-7255-b8c4-8d11f17fb513",
+            "01a2b412-79e6-7256-a127-ffb93d4aaf5c"
+          ]
+        }
+      },
+      {
+        "id": "01a2b412-c1e7-735b-b595-6841eeef4f12",
+        "key": "structural",
+        "then": {
+          "01a2b412-c1e7-7356-968c-bec4bba17658": true,
+          "01a2b412-c1e7-7357-bee1-14d2bde1766d": true,
+          "01a2b412-c1e7-7358-a865-f2f916e1143b": false
+        },
+        "when": {
+          "01a2b412-c1e7-7355-9ac0-c8f1dcf652d4": "01a2b412-79e6-7257-9d97-c8698e0191f8"
+        },
+        "why": [
+          {
+            "text": "是資源內容的一部分，不是「有沒有實現、有沒有測」的宣告。"
+          }
+        ]
+      },
+      {
+        "id": "01a2b412-c1e7-735c-97e9-b63d4fdcaa87",
+        "key": "notImpact",
+        "then": {
+          "01a2b412-c1e7-7356-968c-bec4bba17658": true,
+          "01a2b412-c1e7-7357-bee1-14d2bde1766d": false,
+          "01a2b412-c1e7-7358-a865-f2f916e1143b": false
+        },
+        "when": {
+          "01a2b412-c1e7-7355-9ac0-c8f1dcf652d4": [
+            "01a2b412-79e6-7253-ab92-716f6a647898",
+            "01a2b412-79e6-7254-913d-3451d0d02c29"
+          ]
+        }
+      },
+      {
+        "id": "01a2b412-c1e7-735d-b6d0-913d3b61e4cf",
+        "key": "review",
+        "then": {
+          "01a2b412-c1e7-7356-968c-bec4bba17658": false,
+          "01a2b412-c1e7-7357-bee1-14d2bde1766d": false,
+          "01a2b412-c1e7-7358-a865-f2f916e1143b": false
+        },
+        "when": {
+          "01a2b412-c1e7-7355-9ac0-c8f1dcf652d4": "01a2b412-79e6-7258-a2cb-6cd3a62e402b"
+        },
+        "why": [
+          {
+            "text": "由審查機制自己檢查：開留言串時目標找不到就拒絕（27 §3）。"
+          }
+        ]
+      }
+    ],
+    "title": "每一種引用拿來做什麼"
+  },
+  "id": "01a2b411-ce6b-71a7-a6b8-d8c19cbe4e02",
+  "notes": "出處：21 §2 的表和「例外」〔共識：D95、D250、D264〕、形狀錨點〔推得：D264、D496〕；錨在操作上的 invariant 比照錨在狀態和事件上的〔共識：D463〕（11 §6）；derivedFrom 不讓來源的一方受影響〔共識：D147〕；所屬的 Feature 不算 Impact 的關係〔推得：D247、D321〕；顯示提示〔共識：D460〕、目標不能用時照樣提示〔共識：D472〕。「可以算覆蓋」是有資格：demonstrates、verifies 和兩種錨點是測試依據，realizes 是 UI 需求，motivates、constrains、illustrates 不參加；真正算不算在 Feature「測試依據覆蓋」和 Rule 01a28667-ae25-7539-b44e-d7ade06cc279。影響怎麼走在 21 §5 的規則。決策表也是測試依據，但它是 Rule 自己的內容，不是引用。",
+  "parent": "01a2b411-ce6b-71a5-9641-083c1e62309d",
+  "rank": "a0",
+  "statement": [
+    {
+      "text": "關聯和結構性引用都檢查目標、都進索引，目標改變時引用的一方受影響。算覆蓋的只有關聯，加上 invariant 錨點和形狀錨點兩個例外。留言串的錨點兩種都不是，由審查自己處理。"
+    }
+  ]
+}

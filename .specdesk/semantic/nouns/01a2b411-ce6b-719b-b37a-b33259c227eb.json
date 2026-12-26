@@ -1,0 +1,51 @@
+{
+  "definition": [
+    {
+      "text": "規格之間的關聯只有這幾種，由宣告的那一方寫。"
+    }
+  ],
+  "id": "01a2b411-ce6b-719b-b37a-b33259c227eb",
+  "key": "relationKind",
+  "notes": "出處：21 §3〔共識：D95、D336、D463〕。除非有新的跨區塊語意、用這幾種都表達不了，不再增加。invokes 和 governedBy 已經拿掉（D463）。",
+  "title": "關聯的種類",
+  "type": {
+    "type": "enum",
+    "values": [
+      {
+        "id": "01a2b412-2165-7024-b196-b82b4184e087",
+        "title": "motivates：Story 推動這個 Feature",
+        "value": "motivates"
+      },
+      {
+        "id": "01a2b412-2165-7025-9ded-b30788b5d00e",
+        "title": "demonstrates：Scenario 示範這條 Rule 或這個 Feature",
+        "value": "demonstrates"
+      },
+      {
+        "id": "01a2b412-2165-7026-84d9-5a22f90095f7",
+        "title": "constrains：Rule 除了所屬的 Feature，也約束這裡",
+        "value": "constrains"
+      },
+      {
+        "id": "01a2b412-2165-7027-8a5f-8c8df5b93687",
+        "title": "realizes：這個 UI 實現了這裡的行為",
+        "value": "realizes"
+      },
+      {
+        "id": "01a2b412-2165-7028-a33e-1d5b8aa67f75",
+        "title": "illustrates：Flow 是這個 Scenario 的互動版本",
+        "value": "illustrates"
+      },
+      {
+        "id": "01a2b412-2165-7029-a8b7-77eb373f78e1",
+        "title": "derivedFrom：從哪裡來、為什麼這樣寫",
+        "value": "derivedFrom"
+      },
+      {
+        "id": "01a2b412-2166-7101-88bd-85f453f23331",
+        "title": "verifies：這個測試案例驗證這裡的行為",
+        "value": "verifies"
+      }
+    ]
+  }
+}

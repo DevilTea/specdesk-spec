@@ -1,0 +1,248 @@
+{
+  "decisionTable": {
+    "hitPolicy": "unique",
+    "id": "01a2b412-c1e7-735e-8bdc-9730892cc232",
+    "inputs": [
+      {
+        "id": "01a2b412-c1e7-735f-86a7-f7d082225859",
+        "source": {
+          "noun": "01a2b411-ce6b-71a9-a244-ec3cbab4f208"
+        }
+      }
+    ],
+    "key": "referenceStoredOn",
+    "outputs": [
+      {
+        "id": "01a2b412-c1e7-7360-8007-99ed6e8b1988",
+        "key": "storedOn",
+        "title": "存在哪一種資源上",
+        "type": {
+          "type": "enum",
+          "values": [
+            {
+              "id": "01a2b412-c1e7-7361-abdf-29878d00d995",
+              "title": "Rule",
+              "value": "rule"
+            },
+            {
+              "id": "01a2b434-e8f4-754c-979c-fa17af993507",
+              "title": "Feature",
+              "value": "feature"
+            },
+            {
+              "id": "01a2b434-e8f4-754d-b986-83c7d1251256",
+              "title": "主題",
+              "value": "topic"
+            },
+            {
+              "id": "01a2b412-c1e7-7362-9800-89fb3538d3fe",
+              "title": "名詞",
+              "value": "noun"
+            },
+            {
+              "id": "01a2b412-c1e7-7363-aee5-6f37dda8bc74",
+              "title": "操作",
+              "value": "operation"
+            },
+            {
+              "id": "01a2b412-c1e7-7364-9a7e-2faeb5251e35",
+              "title": "Scenario",
+              "value": "scenario"
+            },
+            {
+              "id": "01a2b412-c1e7-7365-8fb6-e239d845daf1",
+              "title": "View",
+              "value": "view"
+            },
+            {
+              "id": "01a2b412-c1e7-7366-b26e-334d868a4fba",
+              "title": "Flow",
+              "value": "flow"
+            },
+            {
+              "id": "01a2b412-c1e7-7367-9f36-9f9c9224a6b9",
+              "title": "應用",
+              "value": "app"
+            },
+            {
+              "id": "01a2b412-c1e7-7368-8cea-30ad3440927b",
+              "title": "測試案例",
+              "value": "testCase"
+            },
+            {
+              "id": "01a2b412-c1e7-7369-87d8-2d94fe532077",
+              "title": "API 契約文件",
+              "value": "apiDocument"
+            },
+            {
+              "id": "01a2b412-c1e7-736a-9e09-f02a91351baf",
+              "title": "字典",
+              "value": "dictionary"
+            },
+            {
+              "id": "01a2b412-c1e7-736b-8dff-6bf582749aad",
+              "title": "範例資料",
+              "value": "fixture"
+            }
+          ]
+        }
+      }
+    ],
+    "rules": [
+      {
+        "id": "01a2b412-c1e7-736c-aac4-afcbed908297",
+        "key": "rule",
+        "then": {
+          "01a2b412-c1e7-7360-8007-99ed6e8b1988": "01a2b412-c1e7-7361-abdf-29878d00d995"
+        },
+        "when": {
+          "01a2b412-c1e7-735f-86a7-f7d082225859": [
+            "01a2b434-e3b3-77f3-8264-efe7c2acd7dd",
+            "01a2b434-e3b3-77f4-b54c-28b52197cf73",
+            "01a2b412-79e7-72a9-bf13-3869242a44bd",
+            "01a2b412-79e7-72aa-a680-e284e2480d28",
+            "01a2b412-79e7-72ab-a604-04f44eae2631",
+            "01a2b412-79e7-72ac-b3ae-e0f1cd6cbd32"
+          ]
+        }
+      },
+      {
+        "id": "01a2b434-e8f4-754e-aedb-7a025dcf5944",
+        "key": "feature",
+        "then": {
+          "01a2b412-c1e7-7360-8007-99ed6e8b1988": "01a2b434-e8f4-754c-979c-fa17af993507"
+        },
+        "when": {
+          "01a2b412-c1e7-735f-86a7-f7d082225859": "01a2b434-e3b3-77f5-b922-39594611b759"
+        }
+      },
+      {
+        "id": "01a2b434-e8f4-754f-9c9b-261832e239b6",
+        "key": "topic",
+        "then": {
+          "01a2b412-c1e7-7360-8007-99ed6e8b1988": "01a2b434-e8f4-754d-b986-83c7d1251256"
+        },
+        "when": {
+          "01a2b412-c1e7-735f-86a7-f7d082225859": "01a2b434-e3b3-77f6-8b5d-49be65046e6b"
+        }
+      },
+      {
+        "id": "01a2b412-c1e7-736d-a3a0-6cae1f46891e",
+        "key": "noun",
+        "then": {
+          "01a2b412-c1e7-7360-8007-99ed6e8b1988": "01a2b412-c1e7-7362-9800-89fb3538d3fe"
+        },
+        "when": {
+          "01a2b412-c1e7-735f-86a7-f7d082225859": [
+            "01a2b412-79e7-72ad-98f2-8527f386a8ae",
+            "01a2b412-79e7-72ae-95f1-cdcf7bf459ec"
+          ]
+        }
+      },
+      {
+        "id": "01a2b412-c1e7-736e-a5f0-2b55e4bb366e",
+        "key": "operation",
+        "then": {
+          "01a2b412-c1e7-7360-8007-99ed6e8b1988": "01a2b412-c1e7-7363-aee5-6f37dda8bc74"
+        },
+        "when": {
+          "01a2b412-c1e7-735f-86a7-f7d082225859": "01a2b412-79e7-72af-a046-ca3fdf3c50ec"
+        }
+      },
+      {
+        "id": "01a2b412-c1e7-736f-b581-29efde2476ac",
+        "key": "scenario",
+        "then": {
+          "01a2b412-c1e7-7360-8007-99ed6e8b1988": "01a2b412-c1e7-7364-9a7e-2faeb5251e35"
+        },
+        "when": {
+          "01a2b412-c1e7-735f-86a7-f7d082225859": [
+            "01a2b412-79e7-72b0-a63a-21bfa9523e4c",
+            "01a2b412-79e7-72b1-bfec-e410fd8dbb1f",
+            "01a2b412-79e7-72b2-b6ee-5525f86f0fba"
+          ]
+        }
+      },
+      {
+        "id": "01a2b412-c1e7-7370-8354-aa012f6f4acb",
+        "key": "view",
+        "then": {
+          "01a2b412-c1e7-7360-8007-99ed6e8b1988": "01a2b412-c1e7-7365-8fb6-e239d845daf1"
+        },
+        "when": {
+          "01a2b412-c1e7-735f-86a7-f7d082225859": "01a2b412-79e7-72b3-a8ca-56bf1380a1e8"
+        }
+      },
+      {
+        "id": "01a2b412-c1e7-7371-b2bf-f6f92406f396",
+        "key": "flow",
+        "then": {
+          "01a2b412-c1e7-7360-8007-99ed6e8b1988": "01a2b412-c1e7-7366-b26e-334d868a4fba"
+        },
+        "when": {
+          "01a2b412-c1e7-735f-86a7-f7d082225859": "01a2b412-79e7-72b4-a0e1-65ef6280c641"
+        }
+      },
+      {
+        "id": "01a2b412-c1e7-7372-924d-1e837ea86cab",
+        "key": "app",
+        "then": {
+          "01a2b412-c1e7-7360-8007-99ed6e8b1988": "01a2b412-c1e7-7367-9f36-9f9c9224a6b9"
+        },
+        "when": {
+          "01a2b412-c1e7-735f-86a7-f7d082225859": "01a2b412-79e7-72b5-bbe1-542f7c003347"
+        }
+      },
+      {
+        "id": "01a2b412-c1e7-7373-ab57-3044b24dbe6d",
+        "key": "testCase",
+        "then": {
+          "01a2b412-c1e7-7360-8007-99ed6e8b1988": "01a2b412-c1e7-7368-8cea-30ad3440927b"
+        },
+        "when": {
+          "01a2b412-c1e7-735f-86a7-f7d082225859": "01a2b412-79e7-72b6-a4c4-9d5138e2d432"
+        }
+      },
+      {
+        "id": "01a2b412-c1e7-7374-9a1b-11e6841a19c5",
+        "key": "api",
+        "then": {
+          "01a2b412-c1e7-7360-8007-99ed6e8b1988": "01a2b412-c1e7-7369-87d8-2d94fe532077"
+        },
+        "when": {
+          "01a2b412-c1e7-735f-86a7-f7d082225859": "01a2b412-79e7-72b7-bc93-b0ec41f8aa2a"
+        }
+      },
+      {
+        "id": "01a2b412-c1e7-7375-b83b-0efe25f21abe",
+        "key": "dictionary",
+        "then": {
+          "01a2b412-c1e7-7360-8007-99ed6e8b1988": "01a2b412-c1e7-736a-9e09-f02a91351baf"
+        },
+        "when": {
+          "01a2b412-c1e7-735f-86a7-f7d082225859": "01a2b412-79e7-72b8-b92d-14f2b780c938"
+        }
+      },
+      {
+        "id": "01a2b412-c1e7-7376-b73d-d030bc0a1d9f",
+        "key": "fixture",
+        "then": {
+          "01a2b412-c1e7-7360-8007-99ed6e8b1988": "01a2b412-c1e7-736b-8dff-6bf582749aad"
+        },
+        "when": {
+          "01a2b412-c1e7-735f-86a7-f7d082225859": "01a2b412-79e7-72b9-b708-6f75fbcb6f06"
+        }
+      }
+    ],
+    "title": "每一種結構性引用存在哪裡"
+  },
+  "id": "01a2b411-ce6b-71aa-a7a4-f14e3567ac4c",
+  "notes": "出處：21 §2〔共識：D95、D250〕、各表的「存放位置」〔共識：D463–D470〕〔推得：D321、D324、D333〕。",
+  "parent": "01a2b411-ce6b-71a5-9641-083c1e62309d",
+  "rank": "a1",
+  "statement": [
+    {
+      "text": "結構性引用是資源內容的一部分，存在寫它的那個資源上，所以寫入、刪除和衝突都跟著那個資源。"
+    }
+  ]
+}

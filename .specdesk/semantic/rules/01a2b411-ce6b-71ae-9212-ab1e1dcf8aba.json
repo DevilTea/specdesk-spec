@@ -1,0 +1,90 @@
+{
+  "decisionTable": {
+    "hitPolicy": "unique",
+    "id": "01a2b412-c1e7-7377-9071-93c379edb0a3",
+    "inputs": [
+      {
+        "id": "01a2b412-c1e7-7378-9f1f-4adad5498f04",
+        "source": {
+          "noun": "01a2b411-ce6b-71ac-883b-fdb9523f5dc4"
+        }
+      },
+      {
+        "id": "01a2b412-c1e7-7379-8fb7-930244b9a1c6",
+        "source": {
+          "noun": "01a2b411-ce6b-71ad-ab78-4b629efafd47"
+        }
+      }
+    ],
+    "key": "elementTargetState",
+    "outputs": [
+      {
+        "id": "01a2b412-c1e7-737a-99c1-37b3a6b9d351",
+        "key": "state",
+        "title": "目標的情形",
+        "type": {
+          "noun": "01a28417-9ea6-7656-bf4b-1cc0fd3178fb"
+        }
+      }
+    ],
+    "rules": [
+      {
+        "id": "01a2b412-c1e7-737b-bace-34f0c29a611b",
+        "key": "resourceDeleted",
+        "then": {
+          "01a2b412-c1e7-737a-99c1-37b3a6b9d351": "01a28417-9ea8-70f3-b8a3-6eefc4aec737"
+        },
+        "when": {
+          "01a2b412-c1e7-7378-9f1f-4adad5498f04": "01a2b412-79e7-72bb-b2bc-7f93a6f517a6"
+        },
+        "why": [
+          {
+            "text": "整份都刪除了，不再問裡面有沒有。"
+          }
+        ]
+      },
+      {
+        "id": "01a2b412-c1e7-737c-8b13-2a6710980cc1",
+        "key": "resourceMissing",
+        "then": {
+          "01a2b412-c1e7-737a-99c1-37b3a6b9d351": "01a28417-9ea8-70f2-ba83-48469e926c4f"
+        },
+        "when": {
+          "01a2b412-c1e7-7378-9f1f-4adad5498f04": "01a2b412-79e7-72bc-b47c-e1e7ba2553fe"
+        }
+      },
+      {
+        "id": "01a2b412-c1e7-737d-88c9-69b35fd5daa6",
+        "key": "elementGone",
+        "then": {
+          "01a2b412-c1e7-737a-99c1-37b3a6b9d351": "01a28417-9ea8-70f2-ba83-48469e926c4f"
+        },
+        "when": {
+          "01a2b412-c1e7-7378-9f1f-4adad5498f04": "01a2b412-79e7-72ba-9409-2fccd6ea80e4",
+          "01a2b412-c1e7-7379-8fb7-930244b9a1c6": false
+        }
+      },
+      {
+        "id": "01a2b412-c1e7-737e-b357-feee848f3054",
+        "key": "found",
+        "then": {
+          "01a2b412-c1e7-737a-99c1-37b3a6b9d351": "01a28417-9ea8-70f0-8664-354c61042e24"
+        },
+        "when": {
+          "01a2b412-c1e7-7378-9f1f-4adad5498f04": "01a2b412-79e7-72ba-9409-2fccd6ea80e4",
+          "01a2b412-c1e7-7379-8fb7-930244b9a1c6": true
+        }
+      }
+    ],
+    "title": "指到裡面的元素時，目標算什麼"
+  },
+  "id": "01a2b411-ce6b-71ae-9212-ab1e1dcf8aba",
+  "notes": "出處：21 §2「兩層解析」〔共識：D250〕、「帶 ID 的內嵌元素」〔推得：D110、D323〕。算出來的情形照一般的引用處理：不存在擋 merge，已刪除只警告（Rule 01a28417-9ea6-7658-83ba-259959d6f921）。例子表拿掉的列就是不存在（Rule 01a2843a-f368-768f-b267-68217521d84c）。Lifecycle 的例子在 Rule 01a28463-11fd-7548-95ce-b330ad0e4ec4。",
+  "parent": "01a2b411-ce6b-71a5-9641-083c1e62309d",
+  "rank": "a2",
+  "statement": [
+    {
+      "text": "引用指到資源裡面的元素時，先看資源、再看元素：資源已刪除就算已刪除，資源或元素不在就算不存在。"
+    }
+  ]
+}

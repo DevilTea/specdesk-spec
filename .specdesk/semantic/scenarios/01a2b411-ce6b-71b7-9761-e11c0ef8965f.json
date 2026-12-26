@@ -1,0 +1,215 @@
+{
+  "demonstrates": [
+    "01a2b411-ce6b-71b6-a6ab-eb5001c6cd6a"
+  ],
+  "examples": {
+    "expects": [
+      {
+        "id": "01a2b412-cafb-7602-839d-c845433a0082",
+        "source": {
+          "predicate": "01a2b412-c1cd-72aa-b442-2bbcf1f3a308"
+        }
+      },
+      {
+        "id": "01a2b412-cafb-7603-9daf-4c2450582e60",
+        "source": {
+          "predicate": "01a2b412-c1cd-72ab-b609-d07a5c0c7ee2"
+        }
+      }
+    ],
+    "inputs": [
+      {
+        "id": "01a2b412-cafb-7601-acc6-20fefee0dfe7",
+        "source": {
+          "noun": "01a2b411-ce6b-71b5-b5f5-4ac26432c137"
+        }
+      }
+    ],
+    "rows": [
+      {
+        "expect": {
+          "01a2b412-cafb-7602-839d-c845433a0082": true,
+          "01a2b412-cafb-7603-9daf-4c2450582e60": true
+        },
+        "id": "01a2b412-cafb-7604-8cd0-dfae713edeb7",
+        "source": "requirement",
+        "title": "引用加上文字",
+        "values": {
+          "01a2b412-cafb-7601-acc6-20fefee0dfe7": [
+            {
+              "01a2b412-79e8-767b-a542-c0b71c6931b2": "01a2b412-79e7-72c2-8002-bf7f299702b3",
+              "01a2b412-79e8-767c-93a2-fcf5282ea6d3": "N1"
+            },
+            {
+              "01a2b412-79e8-767b-a542-c0b71c6931b2": "01a2b412-79e7-72c1-b975-868d9c1602b4",
+              "01a2b412-79e8-767c-93a2-fcf5282ea6d3": " 不能是空的。"
+            }
+          ]
+        }
+      },
+      {
+        "expect": {
+          "01a2b412-cafb-7602-839d-c845433a0082": false,
+          "01a2b412-cafb-7603-9daf-4c2450582e60": true
+        },
+        "id": "01a2b412-cafb-7605-909c-7d53072919cf",
+        "source": "requirement",
+        "title": "只有引用",
+        "values": {
+          "01a2b412-cafb-7601-acc6-20fefee0dfe7": [
+            {
+              "01a2b412-79e8-767b-a542-c0b71c6931b2": "01a2b412-79e7-72c2-8002-bf7f299702b3",
+              "01a2b412-79e8-767c-93a2-fcf5282ea6d3": "N1"
+            }
+          ]
+        }
+      },
+      {
+        "expect": {
+          "01a2b412-cafb-7602-839d-c845433a0082": false,
+          "01a2b412-cafb-7603-9daf-4c2450582e60": true
+        },
+        "id": "01a2b412-cafb-7606-b9f7-eed24c3d4d2f",
+        "source": "requirement",
+        "title": "只有引用和空白",
+        "values": {
+          "01a2b412-cafb-7601-acc6-20fefee0dfe7": [
+            {
+              "01a2b412-79e8-767b-a542-c0b71c6931b2": "01a2b412-79e7-72c2-8002-bf7f299702b3",
+              "01a2b412-79e8-767c-93a2-fcf5282ea6d3": "N1"
+            },
+            {
+              "01a2b412-79e8-767b-a542-c0b71c6931b2": "01a2b412-79e7-72c1-b975-868d9c1602b4",
+              "01a2b412-79e8-767c-93a2-fcf5282ea6d3": "  "
+            }
+          ]
+        }
+      },
+      {
+        "expect": {
+          "01a2b412-cafb-7602-839d-c845433a0082": false,
+          "01a2b412-cafb-7603-9daf-4c2450582e60": true
+        },
+        "id": "01a2b434-ec35-74d8-8bc5-aebf3b121272",
+        "source": "requirement",
+        "title": "只有引用和一個全形空白",
+        "values": {
+          "01a2b412-cafb-7601-acc6-20fefee0dfe7": [
+            {
+              "01a2b412-79e8-767b-a542-c0b71c6931b2": "01a2b412-79e7-72c2-8002-bf7f299702b3",
+              "01a2b412-79e8-767c-93a2-fcf5282ea6d3": "N1"
+            },
+            {
+              "01a2b412-79e8-767b-a542-c0b71c6931b2": "01a2b412-79e7-72c1-b975-868d9c1602b4",
+              "01a2b412-79e8-767c-93a2-fcf5282ea6d3": "　"
+            }
+          ]
+        }
+      },
+      {
+        "expect": {
+          "01a2b412-cafb-7602-839d-c845433a0082": true,
+          "01a2b412-cafb-7603-9daf-4c2450582e60": false
+        },
+        "id": "01a2b434-ec35-74d9-8253-17c62d082093",
+        "source": "requirement",
+        "title": "數值的原文是全形空白",
+        "values": {
+          "01a2b412-cafb-7601-acc6-20fefee0dfe7": [
+            {
+              "01a2b412-79e8-767b-a542-c0b71c6931b2": "01a2b412-79e7-72c1-b975-868d9c1602b4",
+              "01a2b412-79e8-767c-93a2-fcf5282ea6d3": "最多 "
+            },
+            {
+              "01a2b412-79e8-767b-a542-c0b71c6931b2": "01a2b412-79e7-72c3-8173-97f280e32e89",
+              "01a2b412-79e8-767c-93a2-fcf5282ea6d3": "　"
+            }
+          ]
+        }
+      },
+      {
+        "expect": {
+          "01a2b412-cafb-7602-839d-c845433a0082": false,
+          "01a2b412-cafb-7603-9daf-4c2450582e60": true
+        },
+        "id": "01a2b412-cafb-7607-8115-4f5b14d24a7b",
+        "source": "requirement",
+        "title": "只有數值",
+        "values": {
+          "01a2b412-cafb-7601-acc6-20fefee0dfe7": [
+            {
+              "01a2b412-79e8-767b-a542-c0b71c6931b2": "01a2b412-79e7-72c3-8173-97f280e32e89",
+              "01a2b412-79e8-767c-93a2-fcf5282ea6d3": "30 秒"
+            }
+          ]
+        }
+      },
+      {
+        "expect": {
+          "01a2b412-cafb-7602-839d-c845433a0082": true,
+          "01a2b412-cafb-7603-9daf-4c2450582e60": false
+        },
+        "id": "01a2b412-cafb-7608-9476-05dabdacf5bc",
+        "source": "requirement",
+        "title": "數值的原文是空白",
+        "values": {
+          "01a2b412-cafb-7601-acc6-20fefee0dfe7": [
+            {
+              "01a2b412-79e8-767b-a542-c0b71c6931b2": "01a2b412-79e7-72c1-b975-868d9c1602b4",
+              "01a2b412-79e8-767c-93a2-fcf5282ea6d3": "最多 "
+            },
+            {
+              "01a2b412-79e8-767b-a542-c0b71c6931b2": "01a2b412-79e7-72c3-8173-97f280e32e89",
+              "01a2b412-79e8-767c-93a2-fcf5282ea6d3": " "
+            }
+          ]
+        }
+      },
+      {
+        "expect": {
+          "01a2b412-cafb-7602-839d-c845433a0082": false,
+          "01a2b412-cafb-7603-9daf-4c2450582e60": true
+        },
+        "id": "01a2b412-cafb-7609-96fa-f0585ac685d9",
+        "source": "derived",
+        "title": "什麼都沒寫",
+        "values": {
+          "01a2b412-cafb-7601-acc6-20fefee0dfe7": []
+        }
+      }
+    ]
+  },
+  "given": [],
+  "id": "01a2b411-ce6b-71b7-9761-e11c0ef8965f",
+  "then": [
+    {
+      "text": [
+        {
+          "text": "是一句話："
+        },
+        {
+          "value": "01a2b412-cafb-7602-839d-c845433a0082"
+        },
+        {
+          "text": "，標示都有內容："
+        },
+        {
+          "value": "01a2b412-cafb-7603-9daf-4c2450582e60"
+        }
+      ]
+    }
+  ],
+  "title": "只有引用不是一句話",
+  "when": [
+    {
+      "text": [
+        {
+          "text": "Agent 寫入 Rule 的 statement，片段是 "
+        },
+        {
+          "value": "01a2b412-cafb-7601-acc6-20fefee0dfe7"
+        }
+      ]
+    }
+  ]
+}

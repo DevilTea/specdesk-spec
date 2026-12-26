@@ -1,0 +1,121 @@
+{
+  "expression": {
+    "predicates": {
+      "01a2b434-e8d4-714a-8b7e-1ec221478bea": {
+        "key": "storedFragmentsAreMerged",
+        "predicate": {
+          "as": "a",
+          "holds": {
+            "args": [
+              {
+                "args": [
+                  {
+                    "args": [
+                      {
+                        "field": "01a2b434-e3b4-721c-b356-d9769dcee54d",
+                        "of": "a"
+                      },
+                      {
+                        "literal": {
+                          "type": "enum",
+                          "value": "01a2b412-79e7-72c1-b975-868d9c1602b4"
+                        }
+                      }
+                    ],
+                    "op": "eq"
+                  }
+                ],
+                "op": "not"
+              },
+              {
+                "args": [
+                  {
+                    "args": [
+                      {
+                        "field": "01a2b434-e3b4-721d-b984-046ae35a32ff",
+                        "of": "a"
+                      },
+                      {
+                        "literal": {
+                          "type": "text",
+                          "value": ""
+                        }
+                      }
+                    ],
+                    "op": "neq"
+                  },
+                  {
+                    "args": [
+                      {
+                        "as": "b",
+                        "holds": {
+                          "args": [
+                            {
+                              "args": [
+                                {
+                                  "field": "01a2b434-e3b4-721c-b356-d9769dcee54d",
+                                  "of": "b"
+                                },
+                                {
+                                  "literal": {
+                                    "type": "enum",
+                                    "value": "01a2b412-79e7-72c1-b975-868d9c1602b4"
+                                  }
+                                }
+                              ],
+                              "op": "eq"
+                            },
+                            {
+                              "args": [
+                                {
+                                  "position": "b"
+                                },
+                                {
+                                  "args": [
+                                    {
+                                      "position": "a"
+                                    },
+                                    {
+                                      "literal": {
+                                        "type": "integer",
+                                        "value": "1"
+                                      }
+                                    }
+                                  ],
+                                  "op": "add"
+                                }
+                              ],
+                              "op": "eq"
+                            }
+                          ],
+                          "op": "all"
+                        },
+                        "list": "01a2b434-e390-7266-bb22-b7347a33d5d0",
+                        "op": "exists"
+                      }
+                    ],
+                    "op": "not"
+                  }
+                ],
+                "op": "all"
+              }
+            ],
+            "op": "any"
+          },
+          "list": "01a2b434-e390-7266-bb22-b7347a33d5d0",
+          "op": "forall"
+        },
+        "title": "沒有空的文字，也沒有相鄰的兩段文字"
+      }
+    }
+  },
+  "id": "01a2b411-ce6b-71b8-bab8-0f0b25184a6a",
+  "notes": "出處：21 §2「片段的形狀」〔推得：D324、D413〕。Predicate 只看存下的結果：沒有空的文字片段，也沒有兩段文字連在一起。〔缺口 #347-10｜只檢查一部分〕補好後：用公式把相鄰的文字接起來，算出存下的片段，例子列比對接好的內容和順序。",
+  "parent": "01a2b411-ce6b-71b0-91a3-236cf576a12e",
+  "rank": "a2",
+  "statement": [
+    {
+      "text": "存檔前，相鄰的文字片段合併成一段，空的文字片段拿掉；引用、數值和純文字標示不合併，順序照句子的順序。"
+    }
+  ]
+}

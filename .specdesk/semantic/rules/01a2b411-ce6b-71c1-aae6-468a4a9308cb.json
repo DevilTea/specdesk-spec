@@ -1,0 +1,189 @@
+{
+  "decisionTable": {
+    "hitPolicy": "unique",
+    "id": "01a2b412-c1e7-7398-8384-fae02100f892",
+    "infeasible": [
+      {
+        "id": "01a2b434-e8f5-7294-a7f1-0058a1a3b435",
+        "when": {
+          "01a2b412-c1e7-7399-bb29-f89cb49dfb83": "01a2b412-79e9-7459-87c8-ca1f4f67b291",
+          "01a2b434-e8f5-728b-b8f2-78d95a9caa20": true
+        },
+        "why": [
+          {
+            "text": "不存在的目標沒有刪除標記。"
+          }
+        ]
+      }
+    ],
+    "inputs": [
+      {
+        "id": "01a2b412-c1e7-7399-bb29-f89cb49dfb83",
+        "source": {
+          "noun": "01a2b411-ce6b-71c0-b0af-4309d8a82898"
+        }
+      },
+      {
+        "id": "01a2b434-e8f5-728b-b8f2-78d95a9caa20",
+        "source": {
+          "noun": "01a2b434-e390-7268-a6b2-851afd043b93"
+        }
+      }
+    ],
+    "key": "referenceDisplay",
+    "outputs": [
+      {
+        "id": "01a2b412-c1e7-739a-8561-f274c0f0f7e7",
+        "key": "shown",
+        "title": "寫什麼",
+        "type": {
+          "type": "enum",
+          "values": [
+            {
+              "id": "01a2b412-c1e7-739b-89ce-b97a5ee6aa9b",
+              "title": "title",
+              "value": "title"
+            },
+            {
+              "id": "01a2b412-c1e7-739c-8766-d8d88144ed2d",
+              "title": "敘述的第一行",
+              "value": "firstLine"
+            },
+            {
+              "id": "01a2b412-c1e7-739d-a584-31dd6d32e8e5",
+              "title": "內部 ID",
+              "value": "id"
+            }
+          ]
+        }
+      },
+      {
+        "id": "01a2b434-e8f5-728c-9426-3f7b176d599a",
+        "key": "mark",
+        "title": "旁邊標什麼",
+        "type": {
+          "type": "enum",
+          "values": [
+            {
+              "id": "01a2b434-e8f5-728d-b478-335f7e777e57",
+              "title": "不標",
+              "value": "none"
+            },
+            {
+              "id": "01a2b434-e8f5-728e-a05d-b5fab4bd5c60",
+              "title": "已刪除",
+              "value": "deleted"
+            },
+            {
+              "id": "01a2b434-e8f5-728f-ae5d-f03e85be8346",
+              "title": "不存在",
+              "value": "missing"
+            }
+          ]
+        }
+      }
+    ],
+    "rules": [
+      {
+        "id": "01a2b412-c1e7-739e-8e33-e354736c4aab",
+        "key": "rule",
+        "then": {
+          "01a2b412-c1e7-739a-8561-f274c0f0f7e7": "01a2b412-c1e7-739c-8766-d8d88144ed2d",
+          "01a2b434-e8f5-728c-9426-3f7b176d599a": "01a2b434-e8f5-728d-b478-335f7e777e57"
+        },
+        "when": {
+          "01a2b412-c1e7-7399-bb29-f89cb49dfb83": "01a2b412-79e9-7455-9a24-1247ea0c70e5",
+          "01a2b434-e8f5-728b-b8f2-78d95a9caa20": false
+        }
+      },
+      {
+        "id": "01a2b434-e8f5-7290-a726-2766a43f28f3",
+        "key": "ruleDeleted",
+        "then": {
+          "01a2b412-c1e7-739a-8561-f274c0f0f7e7": "01a2b412-c1e7-739c-8766-d8d88144ed2d",
+          "01a2b434-e8f5-728c-9426-3f7b176d599a": "01a2b434-e8f5-728e-a05d-b5fab4bd5c60"
+        },
+        "when": {
+          "01a2b412-c1e7-7399-bb29-f89cb49dfb83": "01a2b412-79e9-7455-9a24-1247ea0c70e5",
+          "01a2b434-e8f5-728b-b8f2-78d95a9caa20": true
+        }
+      },
+      {
+        "id": "01a2b412-c1e7-739f-9d79-b702b811066b",
+        "key": "titled",
+        "then": {
+          "01a2b412-c1e7-739a-8561-f274c0f0f7e7": "01a2b412-c1e7-739b-89ce-b97a5ee6aa9b",
+          "01a2b434-e8f5-728c-9426-3f7b176d599a": "01a2b434-e8f5-728d-b478-335f7e777e57"
+        },
+        "when": {
+          "01a2b412-c1e7-7399-bb29-f89cb49dfb83": [
+            "01a2b412-79e9-7456-b144-cf6027bf5fca",
+            "01a2b412-79e9-7457-abba-015f42159757"
+          ],
+          "01a2b434-e8f5-728b-b8f2-78d95a9caa20": false
+        }
+      },
+      {
+        "id": "01a2b434-e8f5-7291-a525-d65bbda069a6",
+        "key": "titledDeleted",
+        "then": {
+          "01a2b412-c1e7-739a-8561-f274c0f0f7e7": "01a2b412-c1e7-739b-89ce-b97a5ee6aa9b",
+          "01a2b434-e8f5-728c-9426-3f7b176d599a": "01a2b434-e8f5-728e-a05d-b5fab4bd5c60"
+        },
+        "when": {
+          "01a2b412-c1e7-7399-bb29-f89cb49dfb83": [
+            "01a2b412-79e9-7456-b144-cf6027bf5fca",
+            "01a2b412-79e9-7457-abba-015f42159757"
+          ],
+          "01a2b434-e8f5-728b-b8f2-78d95a9caa20": true
+        }
+      },
+      {
+        "id": "01a2b412-c1e7-73a0-bf65-aca4cdc9a5df",
+        "key": "untitled",
+        "then": {
+          "01a2b412-c1e7-739a-8561-f274c0f0f7e7": "01a2b412-c1e7-739d-a584-31dd6d32e8e5",
+          "01a2b434-e8f5-728c-9426-3f7b176d599a": "01a2b434-e8f5-728d-b478-335f7e777e57"
+        },
+        "when": {
+          "01a2b412-c1e7-7399-bb29-f89cb49dfb83": "01a2b412-79e9-7458-8226-0d3290644d6c",
+          "01a2b434-e8f5-728b-b8f2-78d95a9caa20": false
+        }
+      },
+      {
+        "id": "01a2b434-e8f5-7292-b48d-4b4865f02795",
+        "key": "untitledDeleted",
+        "then": {
+          "01a2b412-c1e7-739a-8561-f274c0f0f7e7": "01a2b412-c1e7-739d-a584-31dd6d32e8e5",
+          "01a2b434-e8f5-728c-9426-3f7b176d599a": "01a2b434-e8f5-728e-a05d-b5fab4bd5c60"
+        },
+        "when": {
+          "01a2b412-c1e7-7399-bb29-f89cb49dfb83": "01a2b412-79e9-7458-8226-0d3290644d6c",
+          "01a2b434-e8f5-728b-b8f2-78d95a9caa20": true
+        }
+      },
+      {
+        "id": "01a2b434-e8f5-7293-adc0-b9759b2f6d2a",
+        "key": "missing",
+        "then": {
+          "01a2b412-c1e7-739a-8561-f274c0f0f7e7": "01a2b412-c1e7-739d-a584-31dd6d32e8e5",
+          "01a2b434-e8f5-728c-9426-3f7b176d599a": "01a2b434-e8f5-728f-ae5d-f03e85be8346"
+        },
+        "when": {
+          "01a2b412-c1e7-7399-bb29-f89cb49dfb83": "01a2b412-79e9-7459-87c8-ca1f4f67b291",
+          "01a2b434-e8f5-728b-b8f2-78d95a9caa20": false
+        }
+      }
+    ],
+    "title": "引用的地方寫什麼、標什麼"
+  },
+  "id": "01a2b411-ce6b-71c1-aae6-468a4a9308cb",
+  "notes": "出處：21 §2「顯示」〔共識：D258〕〔推得：D250、D258、D324、D413〕。數值和純文字片段就寫原文，所以標不標示，看起來都一樣。狀態不寫進文字，另外帶在片段上。名詞的部分在 Rule 01a28428-8e7f-7689-b05f-a46e263c46bc。截短的長度是實作細節。",
+  "parent": "01a2b411-ce6b-71b0-91a3-236cf576a12e",
+  "rank": "a5",
+  "statement": [
+    {
+      "text": "顯示文字時，引用名詞的地方寫它的 title，引用 Rule 的地方寫它敘述的第一行，太長就截短，裡面再引用的 Rule 只寫「…」。目標不存在時寫 ID。目標不存在或已刪除時，Workbench 在旁邊標出來。"
+    }
+  ]
+}

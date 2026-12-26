@@ -1,0 +1,223 @@
+{
+  "decisionTable": {
+    "hitPolicy": "unique",
+    "id": "01a2b412-c1e7-7388-b94f-102afe49c110",
+    "inputs": [
+      {
+        "id": "01a2b412-c1e7-7389-b23d-ff4d0c9dff15",
+        "source": {
+          "noun": "01a2b411-ce6b-71bb-a59c-528579db4e37"
+        }
+      },
+      {
+        "id": "01a2b412-c1e7-738a-a787-ff9d824a942c",
+        "source": {
+          "noun": "01a2b411-ce6b-71b1-b3c0-037cfaa9eb30"
+        }
+      },
+      {
+        "id": "01a2b412-c1e7-738b-955b-1bd74f76e185",
+        "source": {
+          "noun": "01a2b411-ce6b-71bc-9938-c05a37857f90"
+        }
+      }
+    ],
+    "key": "markerResult",
+    "outputs": [
+      {
+        "id": "01a2b412-c1e7-738c-a4f1-32ab95a64e87",
+        "key": "result",
+        "title": "結果",
+        "type": {
+          "type": "enum",
+          "values": [
+            {
+              "id": "01a2b412-c1e7-738d-9d98-0fa9f1a2abd9",
+              "title": "換成片段",
+              "value": "fragment"
+            },
+            {
+              "id": "01a2b412-c1e7-738e-98ff-77e36f6f08f1",
+              "title": "照文字存，附提示",
+              "value": "textWithHint"
+            },
+            {
+              "id": "01a2b412-c1e7-738f-bab5-e67919e151d9",
+              "title": "整批拒絕",
+              "value": "refused"
+            }
+          ]
+        }
+      }
+    ],
+    "rules": [
+      {
+        "id": "01a2b412-c1e7-7390-90df-1e8482d96665",
+        "key": "refId",
+        "then": {
+          "01a2b412-c1e7-738c-a4f1-32ab95a64e87": "01a2b412-c1e7-738d-9d98-0fa9f1a2abd9"
+        },
+        "when": {
+          "01a2b412-c1e7-7389-b23d-ff4d0c9dff15": "01a2b412-79e8-767d-94e7-7bd5d8696122"
+        }
+      },
+      {
+        "id": "01a2b412-c1e7-7391-b904-fc9b629d11ae",
+        "key": "refKey",
+        "then": {
+          "01a2b412-c1e7-738c-a4f1-32ab95a64e87": "01a2b412-c1e7-738d-9d98-0fa9f1a2abd9"
+        },
+        "when": {
+          "01a2b412-c1e7-7389-b23d-ff4d0c9dff15": "01a2b412-79e8-767e-9ca1-449a013906ee",
+          "01a2b412-c1e7-738b-955b-1bd74f76e185": "01a2b412-79e8-7683-874b-4dc03cab4402"
+        }
+      },
+      {
+        "id": "01a2b434-e8f4-7550-b43b-7b1a73c9c99f",
+        "key": "refOperation",
+        "then": {
+          "01a2b412-c1e7-738c-a4f1-32ab95a64e87": "01a2b412-c1e7-738d-9d98-0fa9f1a2abd9"
+        },
+        "when": {
+          "01a2b412-c1e7-7389-b23d-ff4d0c9dff15": "01a2b412-79e8-767e-9ca1-449a013906ee",
+          "01a2b412-c1e7-738a-a787-ff9d824a942c": "01a2b434-e3b3-77f7-a613-f73c1f7c78b5",
+          "01a2b412-c1e7-738b-955b-1bd74f76e185": "01a2b434-e3b4-721e-b8e8-bacf2afbd937"
+        },
+        "why": [
+          {
+            "text": "when 裡的操作就是受測的操作。"
+          }
+        ]
+      },
+      {
+        "id": "01a2b434-e8f4-7551-81c8-238b8288c19d",
+        "key": "refOperationElsewhere",
+        "then": {
+          "01a2b412-c1e7-738c-a4f1-32ab95a64e87": "01a2b412-c1e7-738f-bab5-e67919e151d9"
+        },
+        "when": {
+          "01a2b412-c1e7-7389-b23d-ff4d0c9dff15": "01a2b412-79e8-767e-9ca1-449a013906ee",
+          "01a2b412-c1e7-738a-a787-ff9d824a942c": [
+            "01a2b412-79e7-72bd-aa21-aef17cc4105e",
+            "01a2b412-79e7-72be-a6f1-98350c044c75",
+            "01a2b412-79e7-72bf-8a05-adc95b706d10",
+            "01a2b412-79e7-72c0-9525-bc297869e7b8"
+          ],
+          "01a2b412-c1e7-738b-955b-1bd74f76e185": "01a2b434-e3b4-721e-b8e8-bacf2afbd937"
+        },
+        "why": [
+          {
+            "text": "只有 when 可以用 key 引用操作。"
+          }
+        ]
+      },
+      {
+        "id": "01a2b412-c1e7-7392-915e-aa9d4287972e",
+        "key": "refUnresolved",
+        "then": {
+          "01a2b412-c1e7-738c-a4f1-32ab95a64e87": "01a2b412-c1e7-738f-bab5-e67919e151d9"
+        },
+        "when": {
+          "01a2b412-c1e7-7389-b23d-ff4d0c9dff15": "01a2b412-79e8-767e-9ca1-449a013906ee",
+          "01a2b412-c1e7-738b-955b-1bd74f76e185": [
+            "01a2b412-79e8-7684-ad4f-8937e7c69a2a",
+            "01a2b412-79e8-7685-ad56-e0662dedc664",
+            "01a2b412-79e8-7686-b89c-91cd137ed70d"
+          ]
+        },
+        "why": [
+          {
+            "text": "沒有 ID 就存不成引用，也不能替呼叫的人挑一個。"
+          }
+        ]
+      },
+      {
+        "id": "01a2b412-c1e7-7393-ad63-8c0a30d8c55c",
+        "key": "markInStatement",
+        "then": {
+          "01a2b412-c1e7-738c-a4f1-32ab95a64e87": "01a2b412-c1e7-738d-9d98-0fa9f1a2abd9"
+        },
+        "when": {
+          "01a2b412-c1e7-7389-b23d-ff4d0c9dff15": [
+            "01a2b412-79e8-767f-ae3f-2f5439c5d6da",
+            "01a2b412-79e8-7680-8a25-e28bd6285563"
+          ],
+          "01a2b412-c1e7-738a-a787-ff9d824a942c": "01a2b412-79e7-72bd-aa21-aef17cc4105e"
+        }
+      },
+      {
+        "id": "01a2b412-c1e7-7394-80b0-8a2360c64bbf",
+        "key": "markElsewhere",
+        "then": {
+          "01a2b412-c1e7-738c-a4f1-32ab95a64e87": "01a2b412-c1e7-738e-98ff-77e36f6f08f1"
+        },
+        "when": {
+          "01a2b412-c1e7-7389-b23d-ff4d0c9dff15": [
+            "01a2b412-79e8-767f-ae3f-2f5439c5d6da",
+            "01a2b412-79e8-7680-8a25-e28bd6285563"
+          ],
+          "01a2b412-c1e7-738a-a787-ff9d824a942c": [
+            "01a2b412-79e7-72be-a6f1-98350c044c75",
+            "01a2b412-79e7-72bf-8a05-adc95b706d10",
+            "01a2b434-e3b3-77f7-a613-f73c1f7c78b5",
+            "01a2b412-79e7-72c0-9525-bc297869e7b8"
+          ]
+        },
+        "why": [
+          {
+            "text": "不會讓任何引用失去追蹤，所以不拒絕。"
+          }
+        ]
+      },
+      {
+        "id": "01a2b412-c1e7-7395-b41c-8fafeeeb1587",
+        "key": "valueInStep",
+        "then": {
+          "01a2b412-c1e7-738c-a4f1-32ab95a64e87": "01a2b412-c1e7-738d-9d98-0fa9f1a2abd9"
+        },
+        "when": {
+          "01a2b412-c1e7-7389-b23d-ff4d0c9dff15": "01a2b412-79e8-7681-aceb-cce22daa38dc",
+          "01a2b412-c1e7-738a-a787-ff9d824a942c": [
+            "01a2b412-79e7-72bf-8a05-adc95b706d10",
+            "01a2b434-e3b3-77f7-a613-f73c1f7c78b5"
+          ]
+        }
+      },
+      {
+        "id": "01a2b412-c1e7-7396-9ad5-e1130edd6e0f",
+        "key": "valueElsewhere",
+        "then": {
+          "01a2b412-c1e7-738c-a4f1-32ab95a64e87": "01a2b412-c1e7-738e-98ff-77e36f6f08f1"
+        },
+        "when": {
+          "01a2b412-c1e7-7389-b23d-ff4d0c9dff15": "01a2b412-79e8-7681-aceb-cce22daa38dc",
+          "01a2b412-c1e7-738a-a787-ff9d824a942c": [
+            "01a2b412-79e7-72bd-aa21-aef17cc4105e",
+            "01a2b412-79e7-72be-a6f1-98350c044c75",
+            "01a2b412-79e7-72c0-9525-bc297869e7b8"
+          ]
+        }
+      },
+      {
+        "id": "01a2b412-c1e7-7397-ae97-0df226e7fac1",
+        "key": "malformed",
+        "then": {
+          "01a2b412-c1e7-738c-a4f1-32ab95a64e87": "01a2b412-c1e7-738e-98ff-77e36f6f08f1"
+        },
+        "when": {
+          "01a2b412-c1e7-7389-b23d-ff4d0c9dff15": "01a2b412-79e8-7682-8361-eabcab40c208"
+        }
+      }
+    ],
+    "title": "字串裡的標記變成什麼"
+  },
+  "id": "01a2b411-ce6b-71bd-a7e0-bbd05372ef23",
+  "notes": "出處：21 §2「MCP 的字串寫法」〔共識：D342〕和細節〔推得：D250、D324、D341、D342、D413〕。用 key 找不到時拒絕，是因為照文字存會讓引用默默失去追蹤。引用了沒有定義的暫時代號時整批拒絕，在 Rule 01a28438-6612-7082-944d-2ab722cafdc5。提示是資訊，不擋寫入和 merge。例子的值寫在名詞的定義或決策表的 why 裡，RFC 只寫了 statement，照同一個做法推得。在 when 用 key 引用操作〔共識：D490〕（11 §2）。用內部 ID 引用時不看種類，種類不對由 validate 報 error，在 Rule 01a28439-d0c1-7320-85d4-e2fdf045da0f。",
+  "parent": "01a2b411-ce6b-71b0-91a3-236cf576a12e",
+  "rank": "a4",
+  "statement": [
+    {
+      "text": "字串裡的標記寫對了，就換成對應的片段。用 key 引用、卻找不到剛好一個沒刪除的名詞時，整批拒絕；Scenario 的 when 也可以用 key 引用一個操作，那就是受測的操作。寫法不完全對的，或寫在不能用的位置的，照文字存，附一則提示，不拒絕。"
+    }
+  ]
+}

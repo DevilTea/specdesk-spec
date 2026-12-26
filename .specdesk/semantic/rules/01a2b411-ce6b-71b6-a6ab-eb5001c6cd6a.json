@@ -1,0 +1,106 @@
+{
+  "expression": {
+    "predicates": {
+      "01a2b412-c1cd-72aa-b442-2bbcf1f3a308": {
+        "key": "fragmentsSayASentence",
+        "predicate": {
+          "as": "f",
+          "holds": {
+            "args": [
+              {
+                "args": [
+                  {
+                    "field": "01a2b412-79e8-767b-a542-c0b71c6931b2",
+                    "of": "f"
+                  },
+                  {
+                    "literal": {
+                      "type": "enum",
+                      "value": "01a2b412-79e7-72c1-b975-868d9c1602b4"
+                    }
+                  }
+                ],
+                "op": "eq"
+              },
+              {
+                "args": [
+                  {
+                    "field": "01a2b412-79e8-767c-93a2-fcf5282ea6d3",
+                    "of": "f"
+                  }
+                ],
+                "op": "matches",
+                "pattern": ".*\\S.*"
+              }
+            ],
+            "op": "all"
+          },
+          "list": "01a2b411-ce6b-71b5-b5f5-4ac26432c137",
+          "op": "exists"
+        },
+        "title": "有一個不是空白的文字片段"
+      },
+      "01a2b412-c1cd-72ab-b609-d07a5c0c7ee2": {
+        "key": "markedTextIsNotBlank",
+        "predicate": {
+          "as": "f",
+          "holds": {
+            "args": [
+              {
+                "args": [
+                  {
+                    "args": [
+                      {
+                        "field": "01a2b412-79e8-767b-a542-c0b71c6931b2",
+                        "of": "f"
+                      },
+                      [
+                        {
+                          "literal": {
+                            "type": "enum",
+                            "value": "01a2b412-79e7-72c3-8173-97f280e32e89"
+                          }
+                        },
+                        {
+                          "literal": {
+                            "type": "enum",
+                            "value": "01a2b412-79e7-72c4-a45a-4ce78b775c1a"
+                          }
+                        }
+                      ]
+                    ],
+                    "op": "in"
+                  }
+                ],
+                "op": "not"
+              },
+              {
+                "args": [
+                  {
+                    "field": "01a2b412-79e8-767c-93a2-fcf5282ea6d3",
+                    "of": "f"
+                  }
+                ],
+                "op": "matches",
+                "pattern": ".*\\S.*"
+              }
+            ],
+            "op": "any"
+          },
+          "list": "01a2b411-ce6b-71b5-b5f5-4ac26432c137",
+          "op": "forall"
+        },
+        "title": "數值和純文字的標示都有內容"
+      }
+    }
+  },
+  "id": "01a2b411-ce6b-71b6-a6ab-eb5001c6cd6a",
+  "notes": "出處：21 §2「片段的形狀」「數值片段和純文字片段」〔推得：D324、D413〕。空白包括全形空白和 tab。原文也不能換行，值本身只有一行，所以寫不出反例。〔缺口 #347-61｜只檢查一部分〕補好後：在 Predicate 加上數值和純文字片段的原文不能有換行，補一列有換行的。",
+  "parent": "01a2b411-ce6b-71b0-91a3-236cf576a12e",
+  "rank": "a1",
+  "statement": [
+    {
+      "text": "一段文字至少要有一個文字片段寫了空白以外的字：只有引用、數值或純文字標示，不算一句話。標示的原文也不能是空白。不合時寫入拒絕。"
+    }
+  ]
+}

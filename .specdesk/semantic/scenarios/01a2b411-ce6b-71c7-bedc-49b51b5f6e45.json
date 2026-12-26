@@ -1,0 +1,96 @@
+{
+  "demonstrates": [
+    "01a2b411-ce6b-71c6-b891-26fad6ab5593"
+  ],
+  "examples": {
+    "expects": [
+      {
+        "id": "01a2b412-cafc-716b-b19b-f7d018870248",
+        "source": {
+          "predicate": "01a2b412-c1cd-72ad-ad7b-2edfac6750b4"
+        }
+      }
+    ],
+    "inputs": [
+      {
+        "id": "01a2b412-cafc-716a-8c91-944ca6947c0c",
+        "source": {
+          "noun": "01a2b411-ce6b-71c5-ad95-772acc6fa033"
+        }
+      }
+    ],
+    "rows": [
+      {
+        "expect": {
+          "01a2b412-cafc-716b-b19b-f7d018870248": true
+        },
+        "id": "01a2b412-cafc-716c-9d2c-5052885d569b",
+        "source": "requirement",
+        "title": "句子中間有 ID",
+        "values": {
+          "01a2b412-cafc-716a-8c91-944ca6947c0c": "照 01a2b3f7-7835-722c-b28d-83046ec39911 的規定"
+        }
+      },
+      {
+        "expect": {
+          "01a2b412-cafc-716b-b19b-f7d018870248": true
+        },
+        "id": "01a2b412-cafc-716d-8367-e095a1af0ba4",
+        "source": "requirement",
+        "title": "大寫也算",
+        "values": {
+          "01a2b412-cafc-716a-8c91-944ca6947c0c": "01A2B3F7-7835-722C-B28D-83046EC39911"
+        }
+      },
+      {
+        "expect": {
+          "01a2b412-cafc-716b-b19b-f7d018870248": false
+        },
+        "id": "01a2b412-cafc-716e-887f-9e685ba2c5e8",
+        "source": "requirement",
+        "title": "最後一段少一碼",
+        "values": {
+          "01a2b412-cafc-716a-8c91-944ca6947c0c": "01a2b3f7-7835-722c-b28d-83046ec3991"
+        }
+      },
+      {
+        "expect": {
+          "01a2b412-cafc-716b-b19b-f7d018870248": false
+        },
+        "id": "01a2b412-cafc-716f-9f6c-a07ac3c16778",
+        "source": "requirement",
+        "title": "一般的文字",
+        "values": {
+          "01a2b412-cafc-716a-8c91-944ca6947c0c": "名稱不能重複。"
+        }
+      }
+    ]
+  },
+  "given": [],
+  "id": "01a2b411-ce6b-71c7-bedc-49b51b5f6e45",
+  "then": [
+    {
+      "text": [
+        {
+          "text": "提示像內部 ID："
+        },
+        {
+          "value": "01a2b412-cafc-716b-b19b-f7d018870248"
+        }
+      ]
+    }
+  ],
+  "title": "把 Rule 的 ID 直接寫在文字裡",
+  "when": [
+    {
+      "text": [
+        {
+          "text": "Agent 寫入一段文字："
+        },
+        {
+          "value": "01a2b412-cafc-716a-8c91-944ca6947c0c"
+        }
+      ]
+    }
+  ]
+}

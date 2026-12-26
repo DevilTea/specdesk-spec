@@ -1,0 +1,132 @@
+{
+  "demonstrates": [
+    "01a2b411-ce6b-71ae-9212-ab1e1dcf8aba"
+  ],
+  "examples": {
+    "expects": [
+      {
+        "id": "01a2b412-cafb-75f0-a623-da84c7e43f1d",
+        "source": {
+          "output": "01a2b412-c1e7-737a-99c1-37b3a6b9d351"
+        }
+      }
+    ],
+    "inputs": [
+      {
+        "id": "01a2b412-cafb-75ee-8620-2052aa0ddd51",
+        "source": {
+          "noun": "01a2b411-ce6b-71ac-883b-fdb9523f5dc4"
+        }
+      },
+      {
+        "id": "01a2b412-cafb-75ef-8f78-3233d0329774",
+        "source": {
+          "noun": "01a2b411-ce6b-71ad-ab78-4b629efafd47"
+        }
+      }
+    ],
+    "rows": [
+      {
+        "expect": {
+          "01a2b412-cafb-75f0-a623-da84c7e43f1d": "01a28417-9ea8-70f0-8664-354c61042e24"
+        },
+        "id": "01a2b412-cafb-75f1-888d-46acabe00fb9",
+        "source": "requirement",
+        "title": "都在",
+        "values": {
+          "01a2b412-cafb-75ee-8620-2052aa0ddd51": "01a2b412-79e7-72ba-9409-2fccd6ea80e4",
+          "01a2b412-cafb-75ef-8f78-3233d0329774": true
+        }
+      },
+      {
+        "expect": {
+          "01a2b412-cafb-75f0-a623-da84c7e43f1d": "01a28417-9ea8-70f2-ba83-48469e926c4f"
+        },
+        "id": "01a2b412-cafb-75f2-9860-5f169e77b2aa",
+        "source": "requirement",
+        "title": "狀態拿掉了",
+        "values": {
+          "01a2b412-cafb-75ee-8620-2052aa0ddd51": "01a2b412-79e7-72ba-9409-2fccd6ea80e4",
+          "01a2b412-cafb-75ef-8f78-3233d0329774": false
+        }
+      },
+      {
+        "expect": {
+          "01a2b412-cafb-75f0-a623-da84c7e43f1d": "01a28417-9ea8-70f3-b8a3-6eefc4aec737"
+        },
+        "id": "01a2b412-cafb-75f3-9b0f-7f83c4a9599c",
+        "source": "requirement",
+        "title": "Lifecycle 已刪除，狀態還在",
+        "values": {
+          "01a2b412-cafb-75ee-8620-2052aa0ddd51": "01a2b412-79e7-72bb-b2bc-7f93a6f517a6",
+          "01a2b412-cafb-75ef-8f78-3233d0329774": true
+        }
+      },
+      {
+        "expect": {
+          "01a2b412-cafb-75f0-a623-da84c7e43f1d": "01a28417-9ea8-70f3-b8a3-6eefc4aec737"
+        },
+        "id": "01a2b412-cafb-75f4-92fc-43d6297c7e72",
+        "source": "requirement",
+        "title": "Lifecycle 已刪除，狀態也不在",
+        "values": {
+          "01a2b412-cafb-75ee-8620-2052aa0ddd51": "01a2b412-79e7-72bb-b2bc-7f93a6f517a6",
+          "01a2b412-cafb-75ef-8f78-3233d0329774": false
+        }
+      },
+      {
+        "expect": {
+          "01a2b412-cafb-75f0-a623-da84c7e43f1d": "01a28417-9ea8-70f2-ba83-48469e926c4f"
+        },
+        "id": "01a2b412-cafb-75f5-a517-8fe40ec5a573",
+        "source": "requirement",
+        "title": "Lifecycle 不存在",
+        "values": {
+          "01a2b412-cafb-75ee-8620-2052aa0ddd51": "01a2b412-79e7-72bc-b47c-e1e7ba2553fe",
+          "01a2b412-cafb-75ef-8f78-3233d0329774": false
+        }
+      }
+    ]
+  },
+  "given": [
+    {
+      "text": [
+        {
+          "text": "Lifecycle 的情形是 "
+        },
+        {
+          "value": "01a2b412-cafb-75ee-8620-2052aa0ddd51"
+        },
+        {
+          "text": "，裡面還有這個狀態："
+        },
+        {
+          "value": "01a2b412-cafb-75ef-8f78-3233d0329774"
+        }
+      ]
+    }
+  ],
+  "id": "01a2b411-ce6b-71af-b7e6-a72b046793ab",
+  "then": [
+    {
+      "text": [
+        {
+          "text": "目標算 "
+        },
+        {
+          "value": "01a2b412-cafb-75f0-a623-da84c7e43f1d"
+        }
+      ]
+    }
+  ],
+  "title": "錨定的狀態從 Lifecycle 拿掉了",
+  "when": [
+    {
+      "text": [
+        {
+          "text": "服務檢查錨在這個狀態上的 Rule"
+        }
+      ]
+    }
+  ]
+}
