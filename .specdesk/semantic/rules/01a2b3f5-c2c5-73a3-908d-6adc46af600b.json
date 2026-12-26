@@ -1,0 +1,171 @@
+{
+  "anchors": [
+    {
+      "kind": "condition",
+      "operationId": "01a2b3f5-c2c6-72cb-a5c6-2a078364faaa",
+      "outcome": "01a2b439-a380-7340-9ae4-432550e8cc0d",
+      "predicate": "01a2b439-a761-7689-9398-ea8ba17af471"
+    }
+  ],
+  "expression": {
+    "formulas": {
+      "01a2b3f6-8ee5-713b-9fa8-468977c00db1": {
+        "expression": {
+          "as": "c",
+          "list": "01a2b3f5-c2c5-739f-8a34-8fe63791bc2a",
+          "of": {
+            "record": {
+              "01a2b3f6-8ee8-71a9-8d8d-7bb10a210f97": {
+                "field": "01a2b3f5-f8d6-7792-91f2-24214a6579c4",
+                "of": "c"
+              }
+            }
+          },
+          "op": "collect",
+          "where": {
+            "args": [
+              {
+                "args": [
+                  {
+                    "noun": "01a2b1fd-d11b-731d-b35b-3e2338f2da59"
+                  },
+                  {
+                    "literal": {
+                      "type": "boolean",
+                      "value": true
+                    }
+                  }
+                ],
+                "op": "eq"
+              },
+              {
+                "args": [
+                  {
+                    "noun": "01a2b3f5-c2c5-73a1-931b-fe9e7abcfcce"
+                  },
+                  {
+                    "literal": {
+                      "type": "boolean",
+                      "value": true
+                    }
+                  }
+                ],
+                "op": "eq"
+              },
+              {
+                "args": [
+                  {
+                    "args": [
+                      {
+                        "noun": "01a2b3f5-c2c5-73a2-a282-f8e46f4ea78f"
+                      },
+                      {
+                        "literal": {
+                          "type": "boolean",
+                          "value": true
+                        }
+                      }
+                    ],
+                    "op": "eq"
+                  },
+                  {
+                    "args": [
+                      {
+                        "args": [
+                          {
+                            "noun": "01a2b1cc-9914-71f8-92b0-bc9b59149f0b"
+                          },
+                          {
+                            "field": "01a2b3f5-f8d6-7793-aad8-f444d4d70302",
+                            "of": "c"
+                          }
+                        ],
+                        "op": "sub"
+                      },
+                      {
+                        "formula": "01a2b3f6-8ee5-7138-9ca4-8dc04b3b6b06"
+                      }
+                    ],
+                    "op": "gte"
+                  }
+                ],
+                "op": "any"
+              }
+            ],
+            "op": "all"
+          }
+        },
+        "key": "threadsToArchive",
+        "title": "這次要歸檔的留言串",
+        "type": {
+          "fields": [
+            {
+              "id": "01a2b3f6-8ee8-71a9-8d8d-7bb10a210f97",
+              "key": "thread",
+              "title": "留言串",
+              "type": {
+                "type": "text"
+              }
+            }
+          ],
+          "identity": "01a2b3f6-8ee8-71a9-8d8d-7bb10a210f97",
+          "type": "list"
+        }
+      }
+    },
+    "predicates": {
+      "01a2b3f6-8ee5-713c-8dc8-6dd8332b822a": {
+        "key": "archiveMakesCommit",
+        "predicate": {
+          "as": "a",
+          "holds": {
+            "args": [
+              {
+                "field": "01a2b3f6-8ee8-71a9-8d8d-7bb10a210f97",
+                "of": "a"
+              }
+            ],
+            "op": "isPresent"
+          },
+          "list": {
+            "formula": "01a2b3f6-8ee5-713b-9fa8-468977c00db1"
+          },
+          "op": "exists"
+        },
+        "title": "這次會產生 commit"
+      },
+      "01a2b439-a761-7689-9398-ea8ba17af471": {
+        "key": "candidateIsDue",
+        "predicate": {
+          "as": "a",
+          "holds": {
+            "args": [
+              {
+                "field": "01a2b3f6-8ee8-71a9-8d8d-7bb10a210f97",
+                "of": "a"
+              },
+              {
+                "noun": "01a2b3f5-c2c5-73a7-8214-c0fb51bf12db"
+              }
+            ],
+            "op": "eq"
+          },
+          "list": {
+            "formula": "01a2b3f6-8ee5-713b-9fa8-468977c00db1"
+          },
+          "op": "exists"
+        },
+        "title": "這次要歸檔這一串"
+      }
+    }
+  },
+  "id": "01a2b3f5-c2c5-73a3-908d-6adc46af600b",
+  "notes": "出處：27 §4 第 3、5、7、9 點（D73、D74、D99）、第 5 點〔推得：歸檔沿用 merge 變更集的專案狀態規則〕；22 §3、29 §7（D185）。封存流程的例外在名詞 projectAcceptsMerge 的定義裡。封存時讀不讀得到設定，RFC 沒有寫；這裡照同一條跳過，留言串保留在資料庫，和 29 §7「歸檔 merge 失敗時封存照常完成」的結果相同〔推得：D185〕。上次有問題的也重新判斷（D290），所以清單不看原因。",
+  "parent": "01a2b3f5-c2c5-739c-b61e-0306a32ce431",
+  "rank": "a1",
+  "statement": [
+    {
+      "text": "每次執行歸檔時，寫進 Git 的是定案之後已經滿等待時間的留言串，其他的不寫；專案封存時不等。錨點解析不到的照樣歸檔。讀不到設定的專案，這次跳過；專案的狀態不能 merge 時，例如已經封存或認證失效，也跳過，留言串留在資料庫。封存流程裡的那一次例外。沒有東西要歸檔時，不產生 commit。"
+    }
+  ]
+}

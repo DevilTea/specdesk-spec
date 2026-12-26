@@ -1,0 +1,120 @@
+{
+  "expression": {
+    "formulas": {
+      "01a2b3f6-8ee5-7138-9ca4-8dc04b3b6b06": {
+        "expression": {
+          "args": [
+            {
+              "literal": {
+                "type": "duration",
+                "value": "PT1H"
+              }
+            },
+            {
+              "args": [
+                {
+                  "follow": [
+                    "01a2b439-a37f-70e2-9f2f-9f08ba135d0c"
+                  ],
+                  "noun": "01a2b3f5-c2c5-739d-bcf0-70736b8484d2"
+                },
+                {
+                  "literal": {
+                    "type": "integer",
+                    "value": "24"
+                  }
+                }
+              ],
+              "op": "coalesce"
+            }
+          ],
+          "op": "mul"
+        },
+        "key": "effectiveArchiveWait",
+        "title": "定案之後等多久",
+        "type": {
+          "noun": "01a2b321-391a-7396-8ed7-c3cee9f36ae5"
+        }
+      },
+      "01a2b3f6-8ee5-7139-98bf-493536dee264": {
+        "expression": {
+          "args": [
+            {
+              "follow": [
+                "01a2b3f5-f8d5-72e3-a1f0-473aa1cf2c75"
+              ],
+              "noun": "01a2b3f5-c2c5-739d-bcf0-70736b8484d2"
+            },
+            {
+              "literal": {
+                "type": "integer",
+                "value": "3"
+              }
+            }
+          ],
+          "op": "coalesce"
+        },
+        "key": "effectiveOffPeakHour",
+        "title": "離峰時段",
+        "type": {
+          "max": "23",
+          "min": "0",
+          "type": "integer"
+        }
+      },
+      "01a2b3f6-8ee5-713a-a15f-8cbf68566f27": {
+        "expression": {
+          "args": [
+            {
+              "follow": [
+                "01a2b3f5-f8d5-72e4-bb81-856bdaa3851d"
+              ],
+              "noun": "01a2b3f5-c2c5-739d-bcf0-70736b8484d2"
+            },
+            {
+              "literal": {
+                "type": "integer",
+                "value": "1048576"
+              }
+            }
+          ],
+          "op": "coalesce"
+        },
+        "key": "effectiveMaxCommitBytes",
+        "title": "每個歸檔 commit 的大小上限",
+        "type": {
+          "max": "8388608",
+          "min": "262144",
+          "type": "integer"
+        }
+      }
+    }
+  },
+  "id": "01a2b3f5-c2c5-739e-863d-eeb563ef24aa",
+  "notes": "出處：27 §4 第 9 點〔共識：D99、D291〕。範圍寫在名詞 archiveSettings。離峰時段用 UTC，不看伺服器的時區。",
+  "parent": "01a2b3f5-c2c5-739c-b61e-0306a32ce431",
+  "rank": "a0",
+  "statement": [
+    {
+      "text": "歸檔的設定沒有寫時用預設值：等待 "
+    },
+    {
+      "number": "24"
+    },
+    {
+      "text": " 小時、離峰時段是 UTC "
+    },
+    {
+      "number": "3"
+    },
+    {
+      "text": " 點、每個 commit 最多 "
+    },
+    {
+      "number": "1"
+    },
+    {
+      "text": " MiB。"
+    }
+  ]
+}

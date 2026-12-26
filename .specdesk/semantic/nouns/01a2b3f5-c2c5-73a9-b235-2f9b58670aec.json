@@ -1,0 +1,53 @@
+{
+  "definition": [
+    {
+      "text": "專案的操作紀錄裡，每串留言歸檔或沒有歸檔的紀錄。"
+    }
+  ],
+  "id": "01a2b3f5-c2c5-73a9-b235-2f9b58670aec",
+  "key": "archiveLog",
+  "notes": "出處：27 §4 第 5 點（D74、D290）；22 §4。",
+  "title": "操作紀錄裡歸檔的紀錄",
+  "type": {
+    "fields": [
+      {
+        "id": "01a2b3f5-f8d7-7517-8748-27e18605d26b",
+        "key": "action",
+        "title": "做了什麼",
+        "type": {
+          "type": "enum",
+          "values": [
+            {
+              "id": "01a2b3f5-f8d7-7518-9d45-da6778630d6e",
+              "title": "已歸檔",
+              "value": "archived"
+            },
+            {
+              "id": "01a2b3f5-f8d7-7519-aac3-cccda6af6304",
+              "title": "沒有歸檔",
+              "value": "refused"
+            }
+          ]
+        }
+      },
+      {
+        "id": "01a2b3f5-f8d7-751a-b2b7-7f68c3652540",
+        "key": "thread",
+        "title": "留言串",
+        "type": {
+          "type": "text"
+        }
+      },
+      {
+        "id": "01a2b3f5-f8d7-751b-beb9-5c69405398bf",
+        "key": "problem",
+        "title": "沒有歸檔的原因",
+        "type": {
+          "noun": "01a2b3f5-c2c5-73a0-b641-f85b0edad3b9",
+          "optional": true
+        }
+      }
+    ],
+    "type": "list"
+  }
+}

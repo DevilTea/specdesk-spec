@@ -1,0 +1,117 @@
+{
+  "constrains": [
+    "01a276c4-ac9c-7101-a117-147770393b5f"
+  ],
+  "expression": {
+    "formulas": {
+      "01a2b3f6-8ee5-712f-805a-09ae9b1a4828": {
+        "expression": {
+          "as": "c",
+          "list": "01a2b3f5-c2c5-737f-b77d-8876e8754b27",
+          "of": {
+            "record": {
+              "01a2b3f6-8ee7-75e9-84f1-763b889dcd75": {
+                "field": "01a2b3f5-f8d3-75cf-b298-15d9eb19e591",
+                "of": "c"
+              }
+            }
+          },
+          "op": "collect",
+          "where": {
+            "args": [
+              {
+                "as": "h",
+                "holds": {
+                  "args": [
+                    {
+                      "args": [
+                        {
+                          "field": "01a2b2ce-ae81-74d4-b179-cc6b0aa5ae91",
+                          "follow": [
+                            "01a2b1cc-993e-75eb-99a6-fdbeb24085d4"
+                          ],
+                          "of": "h"
+                        },
+                        {
+                          "field": "01a2b3f5-f8d3-75d0-9f27-c7421e8d1e0c",
+                          "of": "c"
+                        }
+                      ],
+                      "op": "contains"
+                    },
+                    {
+                      "as": "m",
+                      "holds": {
+                        "args": [
+                          {
+                            "args": [
+                              {
+                                "field": "01a2b2ce-ae80-72cc-a10d-dafa24af9828",
+                                "of": "m"
+                              },
+                              {
+                                "field": "01a2b2ce-ae81-74d3-89de-ef8819e6247e",
+                                "of": "h"
+                              }
+                            ],
+                            "op": "eq"
+                          },
+                          {
+                            "args": [
+                              {
+                                "field": "01a2b2ce-ae80-72cd-b4fa-18f0ca837041",
+                                "of": "m"
+                              },
+                              {
+                                "literal": {
+                                  "type": "boolean",
+                                  "value": true
+                                }
+                              }
+                            ],
+                            "op": "eq"
+                          }
+                        ],
+                        "op": "all"
+                      },
+                      "list": "01a2b2ce-ac9e-71bd-8975-15ba07a9841d",
+                      "op": "exists"
+                    }
+                  ],
+                  "op": "all"
+                },
+                "list": "01a2b2ce-ac9e-71be-a769-d1699f9a72b5",
+                "op": "exists"
+              }
+            ],
+            "op": "not"
+          }
+        },
+        "key": "categoriesNobodyFinalizes",
+        "title": "沒有人能定案的受影響分類",
+        "type": {
+          "fields": [
+            {
+              "id": "01a2b3f6-8ee7-75e9-84f1-763b889dcd75",
+              "key": "category",
+              "title": "分類",
+              "type": {
+                "noun": "01a2b1fd-d11b-730a-8fbf-ae36529d674f"
+              }
+            }
+          ],
+          "type": "list"
+        }
+      }
+    }
+  },
+  "id": "01a2b3f5-c2c5-7380-9d42-e9aaaa261c2d",
+  "notes": "出處：27 §3.1〔共識：D149〕、22 §3。帳號停用的成員不算（22 §1）。這個清單的筆數就是名詞 categoriesWithoutFinalizer。〔缺口 #347-24｜換了寫法〕補好後：用 definedBy 把 categoriesWithoutFinalizer 連到這份清單的筆數。",
+  "parent": "01a2b3f5-c2c5-7374-8a1d-1a85d04634b0",
+  "rank": "a5",
+  "statement": [
+    {
+      "text": "受影響的分類裡，有任何一個分類沒有成員有定案權限時，擋 merge，Workbench 提示專案管理者補上職責。資源全部都由這個變更集改到的分類也要檢查。"
+    }
+  ]
+}

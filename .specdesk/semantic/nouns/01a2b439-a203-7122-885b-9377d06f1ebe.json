@@ -1,0 +1,44 @@
+{
+  "definition": [
+    {
+      "text": "已經歸檔進 Git 的每串留言：在哪些分支上讀得到，和在不在這個 release tag 的歷史裡。"
+    }
+  ],
+  "id": "01a2b439-a203-7122-885b-9377d06f1ebe",
+  "key": "archivedThreads",
+  "notes": "出處：27 §4 第 8 點（D60、D83）。〔缺口 #347-40｜由例子直接給〕補好後：inTagHistory 改成從 commit 的歷史算出來。",
+  "title": "Git 裡的歸檔",
+  "type": {
+    "fields": [
+      {
+        "id": "01a2b439-a380-7350-a8e3-9a63265fd65f",
+        "key": "thread",
+        "title": "留言串",
+        "type": {
+          "type": "text"
+        }
+      },
+      {
+        "id": "01a2b444-426d-77cc-a2ee-145fd3dc463b",
+        "key": "branches",
+        "title": "在哪些分支上",
+        "type": {
+          "of": {
+            "type": "text"
+          },
+          "type": "set"
+        }
+      },
+      {
+        "id": "01a2b439-a380-7352-9fd9-3ac3763fd8cc",
+        "key": "inTagHistory",
+        "title": "在這個 release tag 的歷史裡",
+        "type": {
+          "type": "boolean"
+        }
+      }
+    ],
+    "identity": "01a2b439-a380-7350-a8e3-9a63265fd65f",
+    "type": "list"
+  }
+}

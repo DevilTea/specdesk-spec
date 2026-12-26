@@ -1,0 +1,48 @@
+{
+  "definition": [
+    {
+      "text": "專案裡每個帳號收到的通知：哪一則訊息、什麼時候收到、讀過沒有。同一則訊息對同一個人只有一則通知。"
+    }
+  ],
+  "id": "01a2b3f5-c2c5-738e-81ba-c63d8a48745c",
+  "key": "inboxItems",
+  "notes": "出處：27 §5（D150、D295）。訊息標記刪除之後，通知照樣留著〔推得：D150、D297〕。",
+  "title": "收件匣的通知",
+  "type": {
+    "fields": [
+      {
+        "id": "01a2b3f5-f8d4-77f6-aa11-17a5a16a385e",
+        "key": "account",
+        "title": "收到的人",
+        "type": {
+          "type": "text"
+        }
+      },
+      {
+        "id": "01a2b3f5-f8d4-77f7-b2ce-80524013d569",
+        "key": "message",
+        "title": "哪一則訊息",
+        "type": {
+          "type": "text"
+        }
+      },
+      {
+        "id": "01a2b3f5-f8d4-77f8-9435-2ae6293ce422",
+        "key": "receivedAt",
+        "title": "收到的時間",
+        "type": {
+          "type": "instant"
+        }
+      },
+      {
+        "id": "01a2b3f5-f8d4-77f9-ba5b-62121fc865c9",
+        "key": "read",
+        "title": "已讀",
+        "type": {
+          "type": "boolean"
+        }
+      }
+    ],
+    "type": "list"
+  }
+}

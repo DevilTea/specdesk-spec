@@ -1,0 +1,33 @@
+{
+  "definition": [
+    {
+      "text": "這個變更集每次修改上游資源的紀錄：哪個資源、修改之後的寫入序號。"
+    }
+  ],
+  "id": "01a2b3f5-c2c5-7378-850e-ef84ac5c4dd2",
+  "key": "upstreamEdits",
+  "notes": "出處：27 §3.1（D152、D275）；21 §5。只算這個變更集自己的修改，同步帶進來的不算；只改備註、順序或 derivedFrom 不算。",
+  "title": "上游的修改",
+  "type": {
+    "fields": [
+      {
+        "id": "01a2b3f5-cff3-758d-a127-b24c196c8207",
+        "key": "upstream",
+        "title": "被改的資源",
+        "type": {
+          "type": "text"
+        }
+      },
+      {
+        "id": "01a2b3f5-cff3-758e-9f94-473d156624c4",
+        "key": "sequence",
+        "title": "寫入序號",
+        "type": {
+          "min": "0",
+          "type": "integer"
+        }
+      }
+    ],
+    "type": "list"
+  }
+}

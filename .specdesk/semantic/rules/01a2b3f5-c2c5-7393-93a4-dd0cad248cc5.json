@@ -1,0 +1,167 @@
+{
+  "expression": {
+    "formulas": {
+      "01a2b3f6-8ee5-7132-9bbd-46b878270b56": {
+        "expression": {
+          "as": "i",
+          "list": "01a2b3f5-c2c5-738e-81ba-c63d8a48745c",
+          "op": "collect",
+          "where": {
+            "args": [
+              {
+                "args": [
+                  {
+                    "noun": "01a2b3f5-c2c5-7392-abca-aa3266b9d173"
+                  },
+                  {
+                    "literal": {
+                      "type": "enum",
+                      "value": "01a2b3f5-f8d4-77fd-b323-ff73e229dc15"
+                    }
+                  }
+                ],
+                "op": "eq"
+              },
+              {
+                "args": [
+                  {
+                    "args": [
+                      {
+                        "noun": "01a2b1cc-9914-71fa-9704-69e0e22ae658"
+                      }
+                    ],
+                    "op": "isPresent"
+                  },
+                  {
+                    "args": [
+                      {
+                        "field": "01a2b3f5-f8d4-77f6-aa11-17a5a16a385e",
+                        "of": "i"
+                      },
+                      {
+                        "noun": "01a2b1cc-9914-71fa-9704-69e0e22ae658"
+                      }
+                    ],
+                    "op": "eq"
+                  },
+                  {
+                    "args": [
+                      {
+                        "field": "01a2b3f5-f8d4-77f8-9435-2ae6293ce422",
+                        "of": "i"
+                      },
+                      {
+                        "noun": "01a2b3f5-c2c5-738f-9b18-b69049ee63f2"
+                      }
+                    ],
+                    "op": "gte"
+                  }
+                ],
+                "op": "all"
+              }
+            ],
+            "op": "all"
+          }
+        },
+        "key": "visibleNotifications",
+        "title": "收件匣列出的通知",
+        "type": {
+          "noun": "01a2b3f5-c2c5-738e-81ba-c63d8a48745c"
+        }
+      },
+      "01a2b3f6-8ee5-7133-bd60-637a06f9f203": {
+        "expression": {
+          "as": "i",
+          "list": "01a2b3f5-c2c5-738e-81ba-c63d8a48745c",
+          "op": "count",
+          "where": {
+            "args": [
+              {
+                "args": [
+                  {
+                    "noun": "01a2b3f5-c2c5-7392-abca-aa3266b9d173"
+                  },
+                  {
+                    "literal": {
+                      "type": "enum",
+                      "value": "01a2b3f5-f8d4-77fd-b323-ff73e229dc15"
+                    }
+                  }
+                ],
+                "op": "eq"
+              },
+              {
+                "args": [
+                  {
+                    "args": [
+                      {
+                        "noun": "01a2b1cc-9914-71fa-9704-69e0e22ae658"
+                      }
+                    ],
+                    "op": "isPresent"
+                  },
+                  {
+                    "args": [
+                      {
+                        "field": "01a2b3f5-f8d4-77f6-aa11-17a5a16a385e",
+                        "of": "i"
+                      },
+                      {
+                        "noun": "01a2b1cc-9914-71fa-9704-69e0e22ae658"
+                      }
+                    ],
+                    "op": "eq"
+                  },
+                  {
+                    "args": [
+                      {
+                        "field": "01a2b3f5-f8d4-77f8-9435-2ae6293ce422",
+                        "of": "i"
+                      },
+                      {
+                        "noun": "01a2b3f5-c2c5-738f-9b18-b69049ee63f2"
+                      }
+                    ],
+                    "op": "gte"
+                  }
+                ],
+                "op": "all"
+              },
+              {
+                "args": [
+                  {
+                    "field": "01a2b3f5-f8d4-77f9-ba5b-62121fc865c9",
+                    "of": "i"
+                  },
+                  {
+                    "literal": {
+                      "type": "boolean",
+                      "value": false
+                    }
+                  }
+                ],
+                "op": "eq"
+              }
+            ],
+            "op": "all"
+          }
+        },
+        "key": "unreadCount",
+        "title": "未讀數量",
+        "type": {
+          "min": "0",
+          "type": "integer"
+        }
+      }
+    }
+  },
+  "id": "01a2b3f5-c2c5-7393-93a4-dd0cad248cc5",
+  "notes": "出處：27 §5（D150、D295）。拿掉職責不會收回已經收到的通知：清單只看帳號和時間，不看職責。",
+  "parent": "01a2b3f5-c2c5-738d-a55d-485f77e16b46",
+  "rank": "a0",
+  "statement": [
+    {
+      "text": "收件匣只列出自己這次成為成員之後收到的通知；移出專案又重新加入的人，看不到加入前的。未讀數量是其中還沒讀的筆數。Agent 讀到的是它擁有者的收件匣。"
+    }
+  ]
+}

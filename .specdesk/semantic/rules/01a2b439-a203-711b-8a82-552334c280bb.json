@@ -1,0 +1,213 @@
+{
+  "expression": {
+    "formulas": {
+      "01a2b439-a760-7364-8bdc-46f988afa8b5": {
+        "expression": {
+          "as": "t",
+          "list": "01a2b3f5-c2c5-7381-92d6-e24944e0ad83",
+          "of": {
+            "record": {
+              "01a2b439-a763-7216-b446-3feb4375ad6e": {
+                "field": "01a2b3f5-f8d3-75d1-8608-77173c2bb844",
+                "of": "t"
+              }
+            }
+          },
+          "op": "collect",
+          "where": {
+            "args": [
+              {
+                "args": [
+                  {
+                    "noun": "01a2b1fd-d11b-7318-8881-d2b808ac022c"
+                  },
+                  {
+                    "literal": {
+                      "type": "boolean",
+                      "value": false
+                    }
+                  }
+                ],
+                "op": "eq"
+              },
+              {
+                "as": "l",
+                "holds": {
+                  "args": [
+                    {
+                      "args": [
+                        {
+                          "field": "01a2b3f5-cff3-7586-87bf-6e48de7dfeac",
+                          "of": "l"
+                        },
+                        {
+                          "field": "01a2b3f5-f8d3-75d1-8608-77173c2bb844",
+                          "of": "t"
+                        }
+                      ],
+                      "op": "eq"
+                    },
+                    {
+                      "args": [
+                        {
+                          "field": "01a2b439-a241-7278-b771-50838b615e46",
+                          "of": "l"
+                        }
+                      ],
+                      "op": "isPresent"
+                    },
+                    {
+                      "as": "u",
+                      "holds": {
+                        "args": [
+                          {
+                            "args": [
+                              {
+                                "field": "01a2b439-a242-737f-af90-ded61ee7fc1e",
+                                "of": "u"
+                              },
+                              {
+                                "field": "01a2b3f5-cff3-7588-8d2c-f9a6cbe17273",
+                                "of": "l"
+                              }
+                            ],
+                            "op": "eq"
+                          },
+                          {
+                            "as": "v",
+                            "holds": {
+                              "args": [
+                                {
+                                  "args": [
+                                    {
+                                      "field": "01a2b1fd-d681-7098-ba4a-c1a394c5d2b7",
+                                      "of": "v"
+                                    },
+                                    {
+                                      "field": "01a2b439-a241-7278-b771-50838b615e46",
+                                      "of": "l"
+                                    }
+                                  ],
+                                  "op": "eq"
+                                },
+                                {
+                                  "args": [
+                                    {
+                                      "args": [
+                                        {
+                                          "args": [
+                                            {
+                                              "field": "01a2b240-a2b7-737b-9d85-180bdddf4666",
+                                              "of": "v"
+                                            }
+                                          ],
+                                          "op": "isPresent"
+                                        },
+                                        {
+                                          "args": [
+                                            {
+                                              "field": "01a2b240-a2b7-737b-9d85-180bdddf4666",
+                                              "of": "v"
+                                            },
+                                            {
+                                              "literal": {
+                                                "type": "boolean",
+                                                "value": true
+                                              }
+                                            }
+                                          ],
+                                          "op": "eq"
+                                        }
+                                      ],
+                                      "op": "all"
+                                    },
+                                    {
+                                      "args": [
+                                        {
+                                          "args": [
+                                            {
+                                              "field": "01a2b1fd-d681-7099-9a95-a20b8a9f38da",
+                                              "of": "v"
+                                            }
+                                          ],
+                                          "op": "isPresent"
+                                        },
+                                        {
+                                          "args": [
+                                            {
+                                              "field": "01a2b439-a242-7380-963b-afa36ce624ad",
+                                              "of": "u"
+                                            }
+                                          ],
+                                          "op": "isPresent"
+                                        },
+                                        {
+                                          "args": [
+                                            {
+                                              "field": "01a2b1fd-d681-7099-9a95-a20b8a9f38da",
+                                              "of": "v"
+                                            },
+                                            {
+                                              "field": "01a2b439-a242-7380-963b-afa36ce624ad",
+                                              "of": "u"
+                                            }
+                                          ],
+                                          "op": "eq"
+                                        }
+                                      ],
+                                      "op": "all"
+                                    }
+                                  ],
+                                  "op": "any"
+                                }
+                              ],
+                              "op": "all"
+                            },
+                            "list": "01a2b1fd-d11b-730b-9a55-426942ab5d32",
+                            "op": "exists"
+                          }
+                        ],
+                        "op": "all"
+                      },
+                      "list": "01a2b439-a203-711a-a55f-d987214ce6f2",
+                      "op": "exists"
+                    }
+                  ],
+                  "op": "all"
+                },
+                "list": "01a2b3f5-c2c5-7377-8099-4734859ea053",
+                "op": "exists"
+              }
+            ],
+            "op": "all"
+          }
+        },
+        "key": "selfConfirmedThreads",
+        "title": "改動者自己確認的影響確認串",
+        "type": {
+          "fields": [
+            {
+              "id": "01a2b439-a763-7216-b446-3feb4375ad6e",
+              "key": "id",
+              "title": "影響確認串",
+              "type": {
+                "type": "text"
+              }
+            }
+          ],
+          "identity": "01a2b439-a763-7216-b446-3feb4375ad6e",
+          "type": "list"
+        }
+      }
+    }
+  },
+  "id": "01a2b439-a203-711b-8a82-552334c280bb",
+  "notes": "出處：27 §3.1〔共識：D303〕〔推得：D23、D178〕。預設允許（D23）。從備份還原、不知道寫過哪個分類的人，當成每個分類都寫過，和核准一樣（23 §3 第 7 點，D184）。",
+  "parent": "01a2b3f5-c2c5-7374-8a1d-1a85d04634b0",
+  "rank": "a8",
+  "statement": [
+    {
+      "text": "Workspace 不允許核准自己的變更時，改動者自己的確認不算。改動者是在這一串列出的任何一個上游所屬的分類寫過資源的人。merge 前照當下的寫入者判斷：確認之後才寫過的，那次確認也失效。"
+    }
+  ]
+}

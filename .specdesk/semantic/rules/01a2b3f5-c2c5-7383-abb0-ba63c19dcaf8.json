@@ -1,0 +1,81 @@
+{
+  "expression": {
+    "formulas": {
+      "01a2b3f6-8ee5-7130-b154-473557f3ae9b": {
+        "expression": {
+          "as": "t",
+          "list": "01a2b3f5-c2c5-7381-92d6-e24944e0ad83",
+          "of": {
+            "record": {
+              "01a2b3f6-8ee7-75ea-ac03-bd793698511b": {
+                "field": "01a2b3f5-f8d3-75d1-8608-77173c2bb844",
+                "of": "t"
+              }
+            }
+          },
+          "op": "collect",
+          "where": {
+            "as": "l",
+            "holds": {
+              "args": [
+                {
+                  "args": [
+                    {
+                      "field": "01a2b3f5-cff3-7586-87bf-6e48de7dfeac",
+                      "of": "l"
+                    },
+                    {
+                      "field": "01a2b3f5-f8d3-75d1-8608-77173c2bb844",
+                      "of": "t"
+                    }
+                  ],
+                  "op": "eq"
+                },
+                {
+                  "args": [
+                    {
+                      "field": "01a2b3f5-cff3-7587-9a61-7b94191b07c3",
+                      "of": "l"
+                    },
+                    {
+                      "noun": "01a2b3f5-c2c5-7382-910c-e6cd7a9d9c8b"
+                    }
+                  ],
+                  "op": "eq"
+                }
+              ],
+              "op": "all"
+            },
+            "list": "01a2b3f5-c2c5-7377-8099-4734859ea053",
+            "op": "exists"
+          }
+        },
+        "key": "impactThreadsOnResource",
+        "title": "列出這個資源的影響確認串",
+        "type": {
+          "fields": [
+            {
+              "id": "01a2b3f6-8ee7-75ea-ac03-bd793698511b",
+              "key": "id",
+              "title": "影響確認串",
+              "type": {
+                "type": "text"
+              }
+            }
+          ],
+          "identity": "01a2b3f6-8ee7-75ea-ac03-bd793698511b",
+          "type": "list"
+        }
+      }
+    }
+  },
+  "id": "01a2b3f5-c2c5-7383-abb0-ba63c19dcaf8",
+  "notes": "出處：27 §3.1（D148）：下游的人打開自己的資源就看得到，不用先找到那個變更集。",
+  "parent": "01a2b3f5-c2c5-7374-8a1d-1a85d04634b0",
+  "rank": "a6",
+  "statement": [
+    {
+      "text": "每個受影響的資源上，都看得到列出它的影響確認串。"
+    }
+  ]
+}

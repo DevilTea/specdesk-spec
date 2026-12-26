@@ -1,0 +1,83 @@
+{
+  "expression": {
+    "formulas": {
+      "01a2b3f6-8ee5-712e-a0dc-050d3d3bb085": {
+        "expression": {
+          "condition": {
+            "args": [
+              {
+                "noun": "01a2b1cc-9914-71fa-9704-69e0e22ae658"
+              }
+            ],
+            "op": "isPresent"
+          },
+          "else": {
+            "condition": {
+              "as": "m",
+              "holds": {
+                "args": [
+                  {
+                    "args": [
+                      {
+                        "field": "01a2b2ce-ae80-72cc-a10d-dafa24af9828",
+                        "of": "m"
+                      },
+                      {
+                        "noun": "01a2b1fd-d11b-7309-9a93-83326ed9ccbe"
+                      }
+                    ],
+                    "op": "eq"
+                  },
+                  {
+                    "args": [
+                      {
+                        "field": "01a2b2ce-ae80-72cd-b4fa-18f0ca837041",
+                        "of": "m"
+                      },
+                      {
+                        "literal": {
+                          "type": "boolean",
+                          "value": true
+                        }
+                      }
+                    ],
+                    "op": "eq"
+                  }
+                ],
+                "op": "all"
+              },
+              "list": "01a2b2ce-ac9e-71bd-8975-15ba07a9841d",
+              "op": "exists"
+            },
+            "else": {
+              "absent": true
+            },
+            "op": "if",
+            "then": {
+              "noun": "01a2b1fd-d11b-7309-9a93-83326ed9ccbe"
+            }
+          },
+          "op": "if",
+          "then": {
+            "noun": "01a2b1cc-9914-71fa-9704-69e0e22ae658"
+          }
+        },
+        "key": "automaticImpactOpener",
+        "title": "記成誰開的",
+        "type": {
+          "optional": true,
+          "type": "text"
+        }
+      }
+    }
+  },
+  "id": "01a2b3f5-c2c5-737e-854d-b8552d2653d1",
+  "notes": "出處：27 §3.1〔推得：D152、D178〕。",
+  "parent": "01a2b3f5-c2c5-7374-8a1d-1a85d04634b0",
+  "rank": "a4",
+  "statement": [
+    {
+      "text": "系統自動開的影響確認串，記成觸發那次寫入的人開的。沒有執行的人時，例如 fetch 之後的自動同步，記成變更集的建立者開的；建立者已經不是成員時不開，由 merge 前的檢查擋下。"
+    }
+  ]
+}

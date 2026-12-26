@@ -1,0 +1,40 @@
+{
+  "definition": [
+    {
+      "text": "服務在 merge 之前檢查這次歸檔的結果。改到哪些檔案在名詞 archivedFiles。"
+    }
+  ],
+  "id": "01a2b3f5-c2c5-73a8-b1d3-1298874b6f77",
+  "key": "archiveChecks",
+  "notes": "出處：27 §4 第 5、6 點（D74、D290）。〔缺口 #347-40｜由例子直接給〕補好後：contentValid 和 existingMatches 改成從歸檔檔案的內容算出來。",
+  "title": "歸檔的檢查",
+  "type": {
+    "fields": [
+      {
+        "id": "01a2b3f5-f8d6-779b-9aac-7f73dd94ddcc",
+        "key": "fromService",
+        "title": "是服務自己產生的歸檔",
+        "type": {
+          "type": "boolean"
+        }
+      },
+      {
+        "id": "01a2b3f5-f8d6-779e-bea9-8f7f54ba87bd",
+        "key": "contentValid",
+        "title": "內容通過歸檔的格式驗證",
+        "type": {
+          "type": "boolean"
+        }
+      },
+      {
+        "id": "01a2b3f5-f8d6-779f-ba59-749860fe1ee1",
+        "key": "existingMatches",
+        "title": "遠端沒有這串的歸檔，或內容相同",
+        "type": {
+          "type": "boolean"
+        }
+      }
+    ],
+    "type": "record"
+  }
+}

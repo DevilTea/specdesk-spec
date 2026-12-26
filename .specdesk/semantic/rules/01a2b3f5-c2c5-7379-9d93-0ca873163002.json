@@ -1,0 +1,369 @@
+{
+  "constrains": [
+    "01a276c4-ac9c-7101-a117-147770393b5f"
+  ],
+  "expression": {
+    "formulas": {
+      "01a2b3f6-8ee5-712a-84bd-3c570e804c53": {
+        "expression": {
+          "as": "r",
+          "list": "01a2b3f5-c2c5-7375-994e-7989e03c3291",
+          "of": {
+            "record": {
+              "01a2b3f6-8ee5-7142-a289-8cf28965f4e6": {
+                "field": "01a2b3f5-cff2-7232-b08f-140a4e44da1d",
+                "of": "r"
+              }
+            }
+          },
+          "op": "collect",
+          "where": {
+            "args": [
+              {
+                "args": [
+                  {
+                    "field": "01a2b3f5-cff2-7234-b2e3-df3c72e40e49",
+                    "of": "r"
+                  },
+                  {
+                    "literal": {
+                      "type": "boolean",
+                      "value": false
+                    }
+                  }
+                ],
+                "op": "eq"
+              },
+              {
+                "as": "c",
+                "holds": {
+                  "args": [
+                    {
+                      "args": [
+                        {
+                          "field": "01a2b3f5-cff3-7583-a44a-e54204514451",
+                          "of": "c"
+                        },
+                        {
+                          "field": "01a2b3f5-cff2-7232-b08f-140a4e44da1d",
+                          "of": "r"
+                        }
+                      ],
+                      "op": "eq"
+                    },
+                    {
+                      "args": [
+                        {
+                          "as": "v",
+                          "holds": {
+                            "args": [
+                              {
+                                "args": [
+                                  {
+                                    "field": "01a2b3f5-cff3-7583-a44a-e54204514451",
+                                    "of": "v"
+                                  },
+                                  {
+                                    "field": "01a2b3f5-cff3-7583-a44a-e54204514451",
+                                    "of": "c"
+                                  }
+                                ],
+                                "op": "eq"
+                              },
+                              {
+                                "args": [
+                                  {
+                                    "field": "01a2b3f5-cff3-7584-ba72-b46661ebbf1f",
+                                    "of": "v"
+                                  },
+                                  {
+                                    "field": "01a2b3f5-cff3-7584-ba72-b46661ebbf1f",
+                                    "of": "c"
+                                  }
+                                ],
+                                "op": "eq"
+                              }
+                            ],
+                            "op": "all"
+                          },
+                          "list": {
+                            "formula": "01a2b439-a760-7363-97de-b4743ad5978b"
+                          },
+                          "op": "exists"
+                        }
+                      ],
+                      "op": "not"
+                    }
+                  ],
+                  "op": "all"
+                },
+                "list": "01a2b3f5-c2c5-7376-ac16-07fed69f23bb",
+                "op": "exists"
+              }
+            ],
+            "op": "all"
+          }
+        },
+        "key": "resourcesToConfirm",
+        "title": "還要確認的資源",
+        "type": {
+          "fields": [
+            {
+              "id": "01a2b3f6-8ee5-7142-a289-8cf28965f4e6",
+              "key": "id",
+              "title": "資源的 ID",
+              "type": {
+                "type": "text"
+              }
+            }
+          ],
+          "identity": "01a2b3f6-8ee5-7142-a289-8cf28965f4e6",
+          "type": "list"
+        }
+      },
+      "01a2b3f6-8ee5-712b-8811-94e712fab194": {
+        "expression": {
+          "as": "x",
+          "list": {
+            "formula": "01a2b3f6-8ee5-712a-84bd-3c570e804c53"
+          },
+          "op": "count"
+        },
+        "key": "unconfirmedResourceCount",
+        "title": "還要確認的資源數",
+        "type": {
+          "min": "0",
+          "type": "integer"
+        }
+      },
+      "01a2b439-a760-7363-97de-b4743ad5978b": {
+        "expression": {
+          "as": "l",
+          "list": "01a2b3f5-c2c5-7377-8099-4734859ea053",
+          "of": {
+            "record": {
+              "01a2b3f5-cff3-7583-a44a-e54204514451": {
+                "field": "01a2b3f5-cff3-7587-9a61-7b94191b07c3",
+                "of": "l"
+              },
+              "01a2b3f5-cff3-7584-ba72-b46661ebbf1f": {
+                "field": "01a2b3f5-cff3-7588-8d2c-f9a6cbe17273",
+                "of": "l"
+              }
+            }
+          },
+          "op": "collect",
+          "where": {
+            "args": [
+              {
+                "args": [
+                  {
+                    "args": [
+                      {
+                        "field": "01a2b3f5-cff3-7589-a1da-3a09159e56de",
+                        "of": "l"
+                      },
+                      {
+                        "literal": {
+                          "type": "boolean",
+                          "value": true
+                        }
+                      }
+                    ],
+                    "op": "eq"
+                  },
+                  {
+                    "args": [
+                      {
+                        "field": "01a2b3f5-cff3-758a-82eb-e9813f6a70bd",
+                        "of": "l"
+                      }
+                    ],
+                    "op": "isPresent"
+                  },
+                  {
+                    "args": [
+                      {
+                        "field": "01a2b3f5-cff3-758b-99ba-ee756fbd845d",
+                        "of": "l"
+                      }
+                    ],
+                    "op": "isPresent"
+                  },
+                  {
+                    "args": [
+                      {
+                        "field": "01a2b3f5-cff3-758b-99ba-ee756fbd845d",
+                        "of": "l"
+                      },
+                      {
+                        "noun": "01a2b1fd-d11b-7312-95bd-0c13b4a4cc2a"
+                      }
+                    ],
+                    "op": "eq"
+                  },
+                  {
+                    "args": [
+                      {
+                        "field": "01a2b3f5-cff3-758c-bfcd-e9798283655c",
+                        "of": "l"
+                      },
+                      {
+                        "literal": {
+                          "type": "boolean",
+                          "value": true
+                        }
+                      }
+                    ],
+                    "op": "eq"
+                  },
+                  {
+                    "args": [
+                      {
+                        "as": "e",
+                        "holds": {
+                          "args": [
+                            {
+                              "args": [
+                                {
+                                  "field": "01a2b3f5-cff3-758d-a127-b24c196c8207",
+                                  "of": "e"
+                                },
+                                {
+                                  "field": "01a2b3f5-cff3-7588-8d2c-f9a6cbe17273",
+                                  "of": "l"
+                                }
+                              ],
+                              "op": "eq"
+                            },
+                            {
+                              "args": [
+                                {
+                                  "field": "01a2b3f5-cff3-758e-9f94-473d156624c4",
+                                  "of": "e"
+                                },
+                                {
+                                  "field": "01a2b3f5-cff3-758a-82eb-e9813f6a70bd",
+                                  "of": "l"
+                                }
+                              ],
+                              "op": "gt"
+                            }
+                          ],
+                          "op": "all"
+                        },
+                        "list": "01a2b3f5-c2c5-7378-850e-ef84ac5c4dd2",
+                        "op": "exists"
+                      }
+                    ],
+                    "op": "not"
+                  },
+                  {
+                    "args": [
+                      {
+                        "as": "z",
+                        "holds": {
+                          "args": [
+                            {
+                              "args": [
+                                {
+                                  "args": [
+                                    {
+                                      "field": "01a2b3f5-cff3-7587-9a61-7b94191b07c3",
+                                      "of": "z"
+                                    },
+                                    {
+                                      "field": "01a2b3f5-cff3-7587-9a61-7b94191b07c3",
+                                      "of": "l"
+                                    }
+                                  ],
+                                  "op": "eq"
+                                },
+                                {
+                                  "args": [
+                                    {
+                                      "field": "01a2b3f5-cff3-7588-8d2c-f9a6cbe17273",
+                                      "of": "z"
+                                    },
+                                    {
+                                      "field": "01a2b3f5-cff3-7588-8d2c-f9a6cbe17273",
+                                      "of": "l"
+                                    }
+                                  ],
+                                  "op": "eq"
+                                }
+                              ],
+                              "op": "all"
+                            },
+                            {
+                              "args": [
+                                {
+                                  "field": "01a2b3f5-cff3-7585-9c49-15dac2de3d84",
+                                  "of": "z"
+                                },
+                                {
+                                  "field": "01a2b3f5-cff3-7585-9c49-15dac2de3d84",
+                                  "of": "l"
+                                }
+                              ],
+                              "op": "gt"
+                            }
+                          ],
+                          "op": "all"
+                        },
+                        "list": "01a2b3f5-c2c5-7377-8099-4734859ea053",
+                        "op": "exists"
+                      }
+                    ],
+                    "op": "not"
+                  }
+                ],
+                "op": "all"
+              },
+              {
+                "args": [
+                  {
+                    "as": "w",
+                    "holds": {
+                      "args": [
+                        {
+                          "field": "01a2b439-a763-7216-b446-3feb4375ad6e",
+                          "of": "w"
+                        },
+                        {
+                          "field": "01a2b3f5-cff3-7586-87bf-6e48de7dfeac",
+                          "of": "l"
+                        }
+                      ],
+                      "op": "eq"
+                    },
+                    "list": {
+                      "formula": "01a2b439-a760-7364-8bdc-46f988afa8b5"
+                    },
+                    "op": "exists"
+                  }
+                ],
+                "op": "not"
+              }
+            ],
+            "op": "all"
+          }
+        },
+        "key": "validConfirmations",
+        "title": "有效的確認",
+        "type": {
+          "noun": "01a2b3f5-c2c5-7376-ac16-07fed69f23bb"
+        }
+      }
+    }
+  },
+  "id": "01a2b3f5-c2c5-7379-9d93-0ca873163002",
+  "notes": "出處：27 §3.1（D149、D152、D182、D302）、22 §3。讀不到確認時的 commit，或已經 resolve 卻沒有確認內容，都當成沒有確認〔推得：D152、D182〕。確認的人可不可以，寫在 Rule 01a2b439-a203-711b-8a82-552334c280bb（D303）。沒有要確認的資源時，不用開影響確認串（27 §7，D449）。這個清單的筆數就是名詞 unconfirmedImpacts。〔缺口 #347-24｜換了寫法〕補好後：用 definedBy 把 unconfirmedImpacts 連到 unconfirmedResourceCount。",
+  "parent": "01a2b3f5-c2c5-7374-8a1d-1a85d04634b0",
+  "rank": "a0",
+  "statement": [
+    {
+      "text": "merge 之前，每個受影響的資源要嘛這個變更集也改到它，要嘛造成影響的每個上游都有有效的確認。有效的確認是：列出這一對的最新一串已經 resolve、留下了確認內容、確認之後這個上游沒有再被改、變更集沒有改過目標分支，而且確認的人可以確認它。"
+    }
+  ]
+}

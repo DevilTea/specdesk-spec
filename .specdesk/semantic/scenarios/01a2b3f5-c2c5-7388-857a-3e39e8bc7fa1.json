@@ -1,0 +1,161 @@
+{
+  "demonstrates": [
+    "01a2b3f5-c2c5-737e-854d-b8552d2653d1"
+  ],
+  "examples": {
+    "expects": [
+      {
+        "id": "01a2b3f6-a963-70a5-8c8a-fa6801d8552d",
+        "source": {
+          "noun": "01a2b3f5-c2c5-737d-92e6-ecaaade891fb"
+        }
+      }
+    ],
+    "inputs": [
+      {
+        "id": "01a2b3f6-a963-70a2-9b5a-af585213d31a",
+        "source": {
+          "noun": "01a2b1cc-9914-71fa-9704-69e0e22ae658"
+        }
+      },
+      {
+        "id": "01a2b3f6-a963-70a3-b72a-8b40b3bcd6ea",
+        "source": {
+          "noun": "01a2b1fd-d11b-7309-9a93-83326ed9ccbe"
+        }
+      },
+      {
+        "id": "01a2b3f6-a963-70a4-8886-a29a6e1ba5be",
+        "source": {
+          "noun": "01a2b2ce-ac9e-71bd-8975-15ba07a9841d"
+        }
+      }
+    ],
+    "rows": [
+      {
+        "expect": {
+          "01a2b3f6-a963-70a5-8c8a-fa6801d8552d": "小明"
+        },
+        "id": "01a2b3f6-a963-70a6-9509-8de59c5c416d",
+        "source": "derived",
+        "title": "小明的寫入觸發",
+        "values": {
+          "01a2b3f6-a963-70a2-9b5a-af585213d31a": "小明",
+          "01a2b3f6-a963-70a3-b72a-8b40b3bcd6ea": "小美",
+          "01a2b3f6-a963-70a4-8886-a29a6e1ba5be": [
+            {
+              "01a2b2ce-ae80-72cc-a10d-dafa24af9828": "小明",
+              "01a2b2ce-ae80-72cd-b4fa-18f0ca837041": true
+            },
+            {
+              "01a2b2ce-ae80-72cc-a10d-dafa24af9828": "小美",
+              "01a2b2ce-ae80-72cd-b4fa-18f0ca837041": true
+            }
+          ]
+        }
+      },
+      {
+        "expect": {
+          "01a2b3f6-a963-70a5-8c8a-fa6801d8552d": "小美"
+        },
+        "id": "01a2b3f6-a963-70a7-a329-0c944ba7036a",
+        "source": "derived",
+        "title": "自動同步觸發，建立者還是成員",
+        "values": {
+          "01a2b3f6-a963-70a2-9b5a-af585213d31a": null,
+          "01a2b3f6-a963-70a3-b72a-8b40b3bcd6ea": "小美",
+          "01a2b3f6-a963-70a4-8886-a29a6e1ba5be": [
+            {
+              "01a2b2ce-ae80-72cc-a10d-dafa24af9828": "小美",
+              "01a2b2ce-ae80-72cd-b4fa-18f0ca837041": true
+            }
+          ]
+        }
+      },
+      {
+        "expect": {
+          "01a2b3f6-a963-70a5-8c8a-fa6801d8552d": null
+        },
+        "id": "01a2b3f6-a963-70a8-b771-d5a4b980eb62",
+        "source": "derived",
+        "title": "自動同步觸發，建立者已經離開",
+        "values": {
+          "01a2b3f6-a963-70a2-9b5a-af585213d31a": null,
+          "01a2b3f6-a963-70a3-b72a-8b40b3bcd6ea": "小美",
+          "01a2b3f6-a963-70a4-8886-a29a6e1ba5be": [
+            {
+              "01a2b2ce-ae80-72cc-a10d-dafa24af9828": "小明",
+              "01a2b2ce-ae80-72cd-b4fa-18f0ca837041": true
+            }
+          ]
+        }
+      },
+      {
+        "expect": {
+          "01a2b3f6-a963-70a5-8c8a-fa6801d8552d": null
+        },
+        "id": "01a2b3f6-a963-70a9-a3e0-87cf68198377",
+        "source": "derived",
+        "title": "自動同步觸發，建立者的帳號停用",
+        "values": {
+          "01a2b3f6-a963-70a2-9b5a-af585213d31a": null,
+          "01a2b3f6-a963-70a3-b72a-8b40b3bcd6ea": "小美",
+          "01a2b3f6-a963-70a4-8886-a29a6e1ba5be": [
+            {
+              "01a2b2ce-ae80-72cc-a10d-dafa24af9828": "小美",
+              "01a2b2ce-ae80-72cd-b4fa-18f0ca837041": false
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "given": [
+    {
+      "text": [
+        {
+          "text": "變更集的建立者是 "
+        },
+        {
+          "value": "01a2b3f6-a963-70a3-b72a-8b40b3bcd6ea"
+        }
+      ]
+    },
+    {
+      "text": [
+        {
+          "text": "觸發的人是 "
+        },
+        {
+          "value": "01a2b3f6-a963-70a2-9b5a-af585213d31a"
+        }
+      ]
+    }
+  ],
+  "id": "01a2b3f5-c2c5-7388-857a-3e39e8bc7fa1",
+  "then": [
+    {
+      "text": [
+        {
+          "text": "記成 "
+        },
+        {
+          "value": "01a2b3f6-a963-70a5-8c8a-fa6801d8552d"
+        },
+        {
+          "text": " 開的"
+        }
+      ]
+    }
+  ],
+  "title": "自動開的影響確認串算誰開的",
+  "when": [
+    {
+      "text": [
+        {
+          "text": "系統自動開影響確認串"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,117 @@
+{
+  "demonstrates": [
+    "01a2b3f5-c2c5-739e-863d-eeb563ef24aa"
+  ],
+  "examples": {
+    "expects": [
+      {
+        "id": "01a2b3f6-a969-71e9-a609-a15908aab929",
+        "source": {
+          "formula": "01a2b3f6-8ee5-7138-9ca4-8dc04b3b6b06"
+        }
+      },
+      {
+        "id": "01a2b3f6-a969-71ea-99d8-fb69561a4372",
+        "source": {
+          "formula": "01a2b3f6-8ee5-7139-98bf-493536dee264"
+        }
+      },
+      {
+        "id": "01a2b3f6-a969-71eb-b9f2-699409df818c",
+        "source": {
+          "formula": "01a2b3f6-8ee5-713a-a15f-8cbf68566f27"
+        }
+      }
+    ],
+    "inputs": [
+      {
+        "id": "01a2b3f6-a965-760d-9c3d-28510176f7d8",
+        "source": {
+          "noun": "01a2b3f5-c2c5-739d-bcf0-70736b8484d2"
+        }
+      }
+    ],
+    "rows": [
+      {
+        "expect": {
+          "01a2b3f6-a969-71e9-a609-a15908aab929": "PT24H",
+          "01a2b3f6-a969-71ea-99d8-fb69561a4372": "3",
+          "01a2b3f6-a969-71eb-b9f2-699409df818c": "1048576"
+        },
+        "id": "01a2b3f6-a969-71ec-9d32-9103fbfac34e",
+        "source": "requirement",
+        "title": "都沒有寫",
+        "values": {
+          "01a2b3f6-a965-760d-9c3d-28510176f7d8": {}
+        }
+      },
+      {
+        "expect": {
+          "01a2b3f6-a969-71e9-a609-a15908aab929": "PT1H",
+          "01a2b3f6-a969-71ea-99d8-fb69561a4372": "23",
+          "01a2b3f6-a969-71eb-b9f2-699409df818c": "262144"
+        },
+        "id": "01a2b3f6-a969-71ed-a176-bb034ca3a1c1",
+        "source": "requirement",
+        "title": "三個都改了",
+        "values": {
+          "01a2b3f6-a965-760d-9c3d-28510176f7d8": {
+            "01a2b3f5-f8d5-72e3-a1f0-473aa1cf2c75": "23",
+            "01a2b3f5-f8d5-72e4-bb81-856bdaa3851d": "262144",
+            "01a2b439-a37f-70e2-9f2f-9f08ba135d0c": "1"
+          }
+        }
+      }
+    ]
+  },
+  "given": [
+    {
+      "text": [
+        {
+          "text": "Workspace 設定的 review.archive 是 "
+        },
+        {
+          "value": "01a2b3f6-a965-760d-9c3d-28510176f7d8"
+        }
+      ]
+    }
+  ],
+  "id": "01a2b3f5-c2c6-72d1-a74b-c674fe818600",
+  "then": [
+    {
+      "text": [
+        {
+          "text": "等待 "
+        },
+        {
+          "value": "01a2b3f6-a969-71e9-a609-a15908aab929"
+        },
+        {
+          "text": "，在 UTC "
+        },
+        {
+          "value": "01a2b3f6-a969-71ea-99d8-fb69561a4372"
+        },
+        {
+          "text": " 點執行，每個 commit 最多 "
+        },
+        {
+          "value": "01a2b3f6-a969-71eb-b9f2-699409df818c"
+        },
+        {
+          "text": " 位元組"
+        }
+      ]
+    }
+  ],
+  "title": "沒有寫歸檔設定時用預設值",
+  "when": [
+    {
+      "text": [
+        {
+          "text": "服務讀歸檔的設定"
+        }
+      ]
+    }
+  ]
+}

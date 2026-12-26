@@ -1,0 +1,207 @@
+{
+  "expression": {
+    "formulas": {
+      "01a2b439-a761-768a-a6b6-1969aa008b17": {
+        "expression": {
+          "condition": {
+            "args": [
+              {
+                "noun": "01a2b1cc-9914-71f8-92b0-bc9b59149f0b"
+              },
+              {
+                "literal": {
+                  "type": "instant",
+                  "value": "0001-01-02T00:00:00Z"
+                }
+              }
+            ],
+            "op": "lt"
+          },
+          "else": {
+            "args": [
+              {
+                "args": [
+                  {
+                    "literal": {
+                      "type": "instant",
+                      "value": "1970-01-01T00:00:00Z"
+                    }
+                  },
+                  {
+                    "args": [
+                      {
+                        "literal": {
+                          "type": "duration",
+                          "value": "PT24H"
+                        }
+                      },
+                      {
+                        "args": [
+                          {
+                            "args": [
+                              {
+                                "args": [
+                                  {
+                                    "noun": "01a2b1cc-9914-71f8-92b0-bc9b59149f0b"
+                                  },
+                                  {
+                                    "literal": {
+                                      "type": "instant",
+                                      "value": "1970-01-01T00:00:00Z"
+                                    }
+                                  }
+                                ],
+                                "op": "sub"
+                              },
+                              {
+                                "args": [
+                                  {
+                                    "literal": {
+                                      "type": "duration",
+                                      "value": "PT1H"
+                                    }
+                                  },
+                                  {
+                                    "formula": "01a2b3f6-8ee5-7139-98bf-493536dee264"
+                                  }
+                                ],
+                                "op": "mul"
+                              }
+                            ],
+                            "op": "sub"
+                          },
+                          {
+                            "literal": {
+                              "type": "duration",
+                              "value": "PT24H"
+                            }
+                          }
+                        ],
+                        "op": "div",
+                        "rounding": "floor",
+                        "scale": 0
+                      }
+                    ],
+                    "op": "mul"
+                  }
+                ],
+                "op": "add"
+              },
+              {
+                "args": [
+                  {
+                    "literal": {
+                      "type": "duration",
+                      "value": "PT1H"
+                    }
+                  },
+                  {
+                    "formula": "01a2b3f6-8ee5-7139-98bf-493536dee264"
+                  }
+                ],
+                "op": "mul"
+              }
+            ],
+            "op": "add"
+          },
+          "op": "if",
+          "then": {
+            "literal": {
+              "type": "instant",
+              "value": "0001-01-01T00:00:00Z"
+            }
+          }
+        },
+        "key": "archiveSlotStart",
+        "title": "最近一個離峰時段",
+        "type": {
+          "type": "instant"
+        }
+      }
+    },
+    "predicates": {
+      "01a2b3f6-8ee5-713d-9d42-e85f782e7b6c": {
+        "key": "archiveIsDue",
+        "predicate": {
+          "args": [
+            {
+              "args": [
+                {
+                  "args": [
+                    {
+                      "noun": "01a2b3f5-c2c5-73a5-9658-8e8a40a9f9a5"
+                    }
+                  ],
+                  "op": "isPresent"
+                },
+                {
+                  "args": [
+                    {
+                      "noun": "01a2b3f5-c2c5-73a4-a7b4-51ea5e1785bb"
+                    },
+                    {
+                      "noun": "01a2b3f5-c2c5-73a5-9658-8e8a40a9f9a5"
+                    }
+                  ],
+                  "op": "gt"
+                }
+              ],
+              "op": "all"
+            },
+            {
+              "args": [
+                {
+                  "args": [
+                    {
+                      "args": [
+                        {
+                          "noun": "01a2b3f5-c2c5-73a5-9658-8e8a40a9f9a5"
+                        }
+                      ],
+                      "op": "isPresent"
+                    }
+                  ],
+                  "op": "not"
+                },
+                {
+                  "args": [
+                    {
+                      "args": [
+                        {
+                          "noun": "01a2b1cc-9914-71f8-92b0-bc9b59149f0b"
+                        },
+                        {
+                          "noun": "01a2b3f5-c2c5-73a4-a7b4-51ea5e1785bb"
+                        }
+                      ],
+                      "op": "sub"
+                    },
+                    {
+                      "literal": {
+                        "type": "duration",
+                        "value": "PT1H"
+                      }
+                    }
+                  ],
+                  "op": "lt"
+                }
+              ],
+              "op": "all"
+            }
+          ],
+          "op": "any"
+        },
+        "title": "現在要執行歸檔"
+      }
+    }
+  },
+  "id": "01a2b3f5-c2c5-73a6-82ec-23f48390d8a4",
+  "notes": "出處：27 §4 第 9 點〔推得：D99、D291〕。錯過好幾天時只補一次：只看最近一個時段。剛好滿一小時算不算，RFC 沒有寫，照程式的做法不算。公式裡西元 1 年 1 月 1 日的那個分支沒有意義，只是因為那一天之前沒有時間可以表示。改設定之後同一天再執行一次，照owner 2026-12-26 的原則（specdesk#347），由協調者定（留言串 01a2b40b-79ab-7752-8e1f-0f05ac29c038）：多歸檔一次沒有壞處。",
+  "parent": "01a2b3f5-c2c5-739c-b61e-0306a32ce431",
+  "rank": "a2",
+  "statement": [
+    {
+      "text": "每個專案每天在離峰時段執行一次歸檔。處理過的時段不會因為重新啟動再執行一次；錯過的時段之後補上。第一次看到的專案，只有最近一小時內開始的時段才執行。改了離峰時段的設定，新的時段是另一個時段，所以同一天可能再執行一次。"
+    }
+  ]
+}

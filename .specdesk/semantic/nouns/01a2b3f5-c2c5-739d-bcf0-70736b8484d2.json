@@ -1,0 +1,49 @@
+{
+  "definition": [
+    {
+      "text": "Workspace 設定 review.archive 的三個欄位；沒有設定的欄位沒有值。"
+    }
+  ],
+  "id": "01a2b3f5-c2c5-739d-bcf0-70736b8484d2",
+  "key": "archiveSettings",
+  "notes": "出處：27 §4 第 9 點〔共識：D291〕。以專案預設分支上的版本為準（D166）。",
+  "title": "歸檔的設定",
+  "type": {
+    "fields": [
+      {
+        "id": "01a2b439-a37f-70e2-9f2f-9f08ba135d0c",
+        "key": "waitHours",
+        "title": "waitHours：定案之後等幾個小時",
+        "type": {
+          "max": "168",
+          "min": "1",
+          "optional": true,
+          "type": "integer"
+        }
+      },
+      {
+        "id": "01a2b3f5-f8d5-72e3-a1f0-473aa1cf2c75",
+        "key": "offPeakHour",
+        "title": "offPeakHour：離峰時段，UTC 的整點",
+        "type": {
+          "max": "23",
+          "min": "0",
+          "optional": true,
+          "type": "integer"
+        }
+      },
+      {
+        "id": "01a2b3f5-f8d5-72e4-bb81-856bdaa3851d",
+        "key": "maxCommitBytes",
+        "title": "maxCommitBytes：每個歸檔 commit 最多幾個位元組",
+        "type": {
+          "max": "8388608",
+          "min": "262144",
+          "optional": true,
+          "type": "integer"
+        }
+      }
+    ],
+    "type": "record"
+  }
+}

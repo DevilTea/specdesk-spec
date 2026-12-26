@@ -1,0 +1,263 @@
+{
+  "anchors": [
+    {
+      "kind": "permission",
+      "operationId": "01a2b3f5-c2c5-7395-b65c-c9b6169e605a",
+      "outcome": "01a2b439-a37f-70d8-b477-9e1f9f8bf9c7",
+      "predicate": "01a2b439-a760-7365-b278-503b80a95b08"
+    },
+    {
+      "kind": "permission",
+      "operationId": "01a2b3f5-c2c5-7395-b65c-c9b6169e605a",
+      "outcome": "01a2b3f5-f8d5-72d8-a444-2f805f0c5ac1",
+      "predicate": "01a2b3f6-8ee5-7135-a19c-b8ef2b1e7e5e"
+    },
+    {
+      "kind": "condition",
+      "operationId": "01a2b3f5-c2c5-7395-b65c-c9b6169e605a",
+      "outcome": "01a2b3f5-f8d5-72d9-bb89-f9e1bedc5828",
+      "predicate": "01a2b3f6-8ee5-7136-9961-aa7565d683fd"
+    },
+    {
+      "kind": "effect",
+      "operationId": "01a2b3f5-c2c5-7395-b65c-c9b6169e605a",
+      "outcome": "01a2b3f5-f8d5-72da-ac68-a7fdf53b409f"
+    }
+  ],
+  "expression": {
+    "effects": [
+      {
+        "outcome": "01a2b3f5-f8d5-72da-ac68-a7fdf53b409f",
+        "set": {
+          "01a2b3f5-c2c5-738e-81ba-c63d8a48745c": {
+            "as": "i",
+            "op": "map",
+            "set": {
+              "01a2b3f5-f8d4-77f9-ba5b-62121fc865c9": {
+                "condition": {
+                  "args": [
+                    {
+                      "args": [
+                        {
+                          "noun": "01a2b1cc-9914-71fa-9704-69e0e22ae658"
+                        }
+                      ],
+                      "op": "isPresent"
+                    },
+                    {
+                      "args": [
+                        {
+                          "field": "01a2b3f5-f8d4-77f6-aa11-17a5a16a385e",
+                          "of": "i"
+                        },
+                        {
+                          "noun": "01a2b1cc-9914-71fa-9704-69e0e22ae658"
+                        }
+                      ],
+                      "op": "eq"
+                    },
+                    {
+                      "as": "n",
+                      "holds": {
+                        "args": [
+                          {
+                            "field": "01a2b3f5-f8d4-77fa-bbd3-627a9b560a1a",
+                            "of": "n"
+                          },
+                          {
+                            "field": "01a2b3f5-f8d4-77f7-b2ce-80524013d569",
+                            "of": "i"
+                          }
+                        ],
+                        "op": "eq"
+                      },
+                      "list": "01a2b3f5-c2c5-7391-97be-76803d8e8cca",
+                      "op": "exists"
+                    }
+                  ],
+                  "op": "all"
+                },
+                "else": {
+                  "field": "01a2b3f5-f8d4-77f9-ba5b-62121fc865c9",
+                  "of": "i"
+                },
+                "op": "if",
+                "then": {
+                  "literal": {
+                    "type": "boolean",
+                    "value": true
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    ],
+    "predicates": {
+      "01a2b3f6-8ee5-7135-a19c-b8ef2b1e7e5e": {
+        "key": "callerIsNotAgentToken",
+        "predicate": {
+          "args": [
+            {
+              "args": [
+                {
+                  "args": [
+                    {
+                      "noun": "01a2b1cc-9914-71f9-92f3-d545942af6e5"
+                    },
+                    {
+                      "literal": {
+                        "type": "enum",
+                        "value": "01a2b1cc-993f-7193-941a-402dbefab04a"
+                      }
+                    }
+                  ],
+                  "op": "eq"
+                },
+                {
+                  "args": [
+                    {
+                      "noun": "01a2819e-c66b-75fb-a070-a3f3af33d069"
+                    },
+                    {
+                      "literal": {
+                        "type": "enum",
+                        "value": "01a2819e-c66e-705e-81db-70072955c424"
+                      }
+                    }
+                  ],
+                  "op": "eq"
+                }
+              ],
+              "op": "all"
+            }
+          ],
+          "op": "not"
+        },
+        "title": "不是 Agent token"
+      },
+      "01a2b3f6-8ee5-7136-9961-aa7565d683fd": {
+        "key": "notificationsFitOneCall",
+        "predicate": {
+          "args": [
+            {
+              "as": "n",
+              "list": "01a2b3f5-c2c5-7391-97be-76803d8e8cca",
+              "op": "count"
+            },
+            {
+              "literal": {
+                "type": "integer",
+                "value": "100"
+              }
+            }
+          ],
+          "op": "lte"
+        },
+        "title": "一次沒有超過上限"
+      },
+      "01a2b439-a760-7365-b278-503b80a95b08": {
+        "key": "callerMayMarkNotifications",
+        "predicate": {
+          "args": [
+            {
+              "args": [
+                {
+                  "noun": "01a2b1cc-9914-71fa-9704-69e0e22ae658"
+                }
+              ],
+              "op": "isPresent"
+            },
+            {
+              "as": "m",
+              "holds": {
+                "args": [
+                  {
+                    "args": [
+                      {
+                        "field": "01a2b2ce-ae80-72cc-a10d-dafa24af9828",
+                        "of": "m"
+                      },
+                      {
+                        "noun": "01a2b1cc-9914-71fa-9704-69e0e22ae658"
+                      }
+                    ],
+                    "op": "eq"
+                  },
+                  {
+                    "args": [
+                      {
+                        "field": "01a2b2ce-ae80-72cd-b4fa-18f0ca837041",
+                        "of": "m"
+                      },
+                      {
+                        "literal": {
+                          "type": "boolean",
+                          "value": true
+                        }
+                      }
+                    ],
+                    "op": "eq"
+                  }
+                ],
+                "op": "all"
+              },
+              "list": "01a2b2ce-ac9e-71bd-8975-15ba07a9841d",
+              "op": "exists"
+            },
+            {
+              "args": [
+                {
+                  "args": [
+                    {
+                      "noun": "01a2b1cc-9914-71f9-92f3-d545942af6e5"
+                    },
+                    {
+                      "literal": {
+                        "type": "enum",
+                        "value": "01a2b1cc-993f-7193-941a-402dbefab04a"
+                      }
+                    }
+                  ],
+                  "op": "neq"
+                },
+                {
+                  "args": [
+                    {
+                      "args": [
+                        {
+                          "noun": "01a2b1fd-d11b-7305-b0c7-3f92f6251e7f"
+                        }
+                      ],
+                      "op": "isEmpty"
+                    }
+                  ],
+                  "op": "not"
+                }
+              ],
+              "op": "any"
+            }
+          ],
+          "op": "all"
+        },
+        "title": "是專案成員，而且不是只能讀的 token"
+      }
+    }
+  },
+  "id": "01a2b3f5-c2c5-7396-a257-a7880067f5a3",
+  "notes": "出處：27 §5〔共識：D295〕〔推得：D150，一次的上限〕。個人 token 算本人（22 §1.2）。沒有有效權限的 token 只能讀：22 §1.2〔推得：D198〕，Rule 01a281a0-0f54-73c3-a0ac-a714027f65a8；和審查動作的條件相同。D294 說的「規則和讀取相同」講的是專案狀態，不是權限。",
+  "parent": "01a2b3f5-c2c5-738d-a55d-485f77e16b46",
+  "rank": "a2",
+  "statement": [
+    {
+      "text": "人可以把自己的通知標成已讀，一次最多 "
+    },
+    {
+      "number": "100"
+    },
+    {
+      "text": " 筆；別人的通知不受影響。Agent token 不能標。目前沒有任何有效權限的個人 token 只能讀，也不能標；不是專案成員和主機上的 CLI 也不行。"
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "definition": [
+    {
+      "text": "這個變更集現在的 Impact 裡，每個受影響的資源：它的分類，和這個變更集有沒有也改到它。"
+    }
+  ],
+  "id": "01a2b3f5-c2c5-7375-994e-7989e03c3291",
+  "key": "affectedResources",
+  "notes": "出處：27 §3.1、21 §5（D147、D149）。合併變更集只看外部 commit 改到的和在它裡面寫入過的造成的影響（D180，owner 2026-12-26 決定（specdesk#347））。只搬章或只改 rank 不算改到（D346，Rule 01a2b288-001c-7516-a754-008505569893）。",
+  "title": "受影響的資源",
+  "type": {
+    "fields": [
+      {
+        "id": "01a2b3f5-cff2-7232-b08f-140a4e44da1d",
+        "key": "id",
+        "title": "資源的 ID",
+        "type": {
+          "type": "text"
+        }
+      },
+      {
+        "id": "01a2b3f5-cff2-7233-b2cb-dfaa07d9b6d4",
+        "key": "category",
+        "title": "分類",
+        "type": {
+          "noun": "01a2b1fd-d11b-730a-8fbf-ae36529d674f"
+        }
+      },
+      {
+        "id": "01a2b3f5-cff2-7234-b2e3-df3c72e40e49",
+        "key": "changedHere",
+        "title": "這個變更集也改到它",
+        "type": {
+          "type": "boolean"
+        }
+      }
+    ],
+    "identity": "01a2b3f5-cff2-7232-b08f-140a4e44da1d",
+    "type": "list"
+  }
+}

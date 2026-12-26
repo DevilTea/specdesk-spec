@@ -1,0 +1,59 @@
+{
+  "id": "01a2b3f5-c2c6-72cb-a5c6-2a078364faaa",
+  "key": "archiveClosedThread",
+  "notes": "出處：27 §4 第 5、6 點（D74、D290）、29 §7（D185）；由服務執行，沒有人呼叫。代碼和失敗的先後不是需求，RFC 沒有寫。〔缺口 #347-8｜換了寫法〕補好後：標明失敗之間沒有規定先後。",
+  "outcomes": [
+    {
+      "changes": [],
+      "code": "ARCHIVE_NOT_DUE",
+      "id": "01a2b439-a380-7340-9ae4-432550e8cc0d",
+      "key": "notDue",
+      "kind": "failure",
+      "title": "這次不歸檔：還沒滿等待時間、專案不能 merge，或讀不到設定"
+    },
+    {
+      "changes": [
+        "01a2b3f5-c2c5-739f-8a34-8fe63791bc2a",
+        "01a2b3f5-c2c5-73a9-b235-2f9b58670aec"
+      ],
+      "code": "ARCHIVE_REFUSED",
+      "id": "01a2b3f5-f8d7-751c-be07-c7d936fc4d34",
+      "key": "refused",
+      "kind": "failure",
+      "title": "檢查沒有通過，留在資料庫"
+    },
+    {
+      "changes": [],
+      "code": "ARCHIVE_PUSH_FAILED",
+      "id": "01a2b439-a380-7341-8a01-4ba257afe5ba",
+      "key": "pushFailed",
+      "kind": "failure",
+      "source": "environment",
+      "title": "沒有 merge 成功，例如認證失效或遠端拒絕"
+    },
+    {
+      "changes": [],
+      "code": "ARCHIVE_RESULT_UNKNOWN",
+      "id": "01a2b439-a380-7342-acc6-c8c0f6e65d43",
+      "key": "resultUnknown",
+      "kind": "failure",
+      "source": "environment",
+      "title": "不知道有沒有 merge 成功"
+    },
+    {
+      "changes": [
+        "01a2b3f5-c2c5-739f-8a34-8fe63791bc2a",
+        "01a2b3f5-c2c5-73a9-b235-2f9b58670aec"
+      ],
+      "code": "ARCHIVED",
+      "id": "01a2b3f5-f8d7-751d-9757-cabaa79d081b",
+      "key": "archived",
+      "kind": "success",
+      "title": "已歸檔"
+    }
+  ],
+  "params": [
+    "01a2b3f5-c2c5-73a7-8214-c0fb51bf12db"
+  ],
+  "title": "把定案的留言串歸檔"
+}

@@ -1,0 +1,36 @@
+{
+  "expression": {
+    "predicates": {
+      "01a2b3f6-8ee5-7140-9411-717cd72bfe74": {
+        "key": "archiveCommitsFit",
+        "predicate": {
+          "as": "k",
+          "holds": {
+            "args": [
+              {
+                "field": "01a2b3f5-f8d7-7522-af8f-579e7a02bca3",
+                "of": "k"
+              },
+              {
+                "formula": "01a2b3f6-8ee5-713a-a15f-8cbf68566f27"
+              }
+            ],
+            "op": "lte"
+          },
+          "list": "01a2b3f5-c2c6-72ce-acce-b8118b849ce2",
+          "op": "forall"
+        },
+        "title": "每個歸檔 commit 都沒有超過上限"
+      }
+    }
+  },
+  "id": "01a2b3f5-c2c6-72cf-9820-fe8b2182cbe0",
+  "notes": "出處：27 §4 第 5、9 點（D74、D99、D236、D291）。怎麼分不是需求。",
+  "parent": "01a2b3f5-c2c5-739c-b61e-0306a32ce431",
+  "rank": "a5",
+  "statement": [
+    {
+      "text": "每個歸檔 commit 不超過設定的大小上限；一次要歸檔的放不下時，拆成好幾個 commit。"
+    }
+  ]
+}

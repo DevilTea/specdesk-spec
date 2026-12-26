@@ -1,0 +1,342 @@
+{
+  "anchors": [
+    {
+      "kind": "condition",
+      "operationId": "01a2b3f5-c2c6-72cb-a5c6-2a078364faaa",
+      "outcome": "01a2b3f5-f8d7-751c-be07-c7d936fc4d34",
+      "predicate": "01a2b3f6-8ee5-713f-b964-8ece0031e408"
+    },
+    {
+      "kind": "effect",
+      "operationId": "01a2b3f5-c2c6-72cb-a5c6-2a078364faaa",
+      "outcome": "01a2b3f5-f8d7-751c-be07-c7d936fc4d34"
+    }
+  ],
+  "constrains": [
+    "01a2b2ce-ac9e-71cf-a718-3e83e8063781"
+  ],
+  "expression": {
+    "effects": [
+      {
+        "outcome": "01a2b3f5-f8d7-751c-be07-c7d936fc4d34",
+        "set": {
+          "01a2b3f5-c2c5-739f-8a34-8fe63791bc2a": {
+            "as": "c",
+            "op": "map",
+            "set": {
+              "01a2b3f5-f8d6-7795-b698-0a18a5745c04": {
+                "condition": {
+                  "args": [
+                    {
+                      "field": "01a2b3f5-f8d6-7792-91f2-24214a6579c4",
+                      "of": "c"
+                    },
+                    {
+                      "noun": "01a2b3f5-c2c5-73a7-8214-c0fb51bf12db"
+                    }
+                  ],
+                  "op": "eq"
+                },
+                "else": {
+                  "condition": {
+                    "args": [
+                      {
+                        "field": "01a2b3f5-f8d6-7795-b698-0a18a5745c04",
+                        "of": "c"
+                      }
+                    ],
+                    "op": "isPresent"
+                  },
+                  "else": {
+                    "absent": true
+                  },
+                  "op": "if",
+                  "then": {
+                    "field": "01a2b3f5-f8d6-7795-b698-0a18a5745c04",
+                    "of": "c"
+                  }
+                },
+                "op": "if",
+                "then": {
+                  "formula": "01a2b3f6-8ee5-713e-91f9-e4d6414322de"
+                }
+              }
+            }
+          },
+          "01a2b3f5-c2c5-73a9-b235-2f9b58670aec": {
+            "edit": {
+              "add": [
+                {
+                  "record": {
+                    "01a2b3f5-f8d7-7517-8748-27e18605d26b": {
+                      "literal": {
+                        "type": "enum",
+                        "value": "01a2b3f5-f8d7-7519-aac3-cccda6af6304"
+                      }
+                    },
+                    "01a2b3f5-f8d7-751a-b2b7-7f68c3652540": {
+                      "noun": "01a2b3f5-c2c5-73a7-8214-c0fb51bf12db"
+                    },
+                    "01a2b3f5-f8d7-751b-beb9-5c69405398bf": {
+                      "formula": "01a2b3f6-8ee5-713e-91f9-e4d6414322de"
+                    }
+                  }
+                }
+              ]
+            }
+          }
+        }
+      }
+    ],
+    "formulas": {
+      "01a2b3f6-8ee5-713e-91f9-e4d6414322de": {
+        "expression": {
+          "condition": {
+            "args": [
+              {
+                "follow": [
+                  "01a2b3f5-f8d6-779b-9aac-7f73dd94ddcc"
+                ],
+                "noun": "01a2b3f5-c2c5-73a8-b1d3-1298874b6f77"
+              },
+              {
+                "literal": {
+                  "type": "boolean",
+                  "value": true
+                }
+              }
+            ],
+            "op": "eq"
+          },
+          "else": {
+            "literal": {
+              "type": "enum",
+              "value": "01a2b3f5-f8d6-7796-bcd3-b181df397e1e"
+            }
+          },
+          "op": "if",
+          "then": {
+            "condition": {
+              "as": "q",
+              "holds": {
+                "args": [
+                  {
+                    "field": "01a2b439-a380-733c-baa9-e8e9f6e4c2ec",
+                    "of": "q"
+                  },
+                  {
+                    "literal": {
+                      "type": "enum",
+                      "value": "01a2b439-a380-733d-b19f-7d745b11158c"
+                    }
+                  }
+                ],
+                "op": "eq"
+              },
+              "list": "01a2b439-a203-711d-b658-73570da1b39e",
+              "op": "forall"
+            },
+            "else": {
+              "literal": {
+                "type": "enum",
+                "value": "01a2b3f5-f8d6-7797-85a4-e9ea898bdc84"
+              }
+            },
+            "op": "if",
+            "then": {
+              "condition": {
+                "as": "q",
+                "holds": {
+                  "args": [
+                    {
+                      "field": "01a2b439-a380-733b-8011-3a32f1d6121f",
+                      "of": "q"
+                    }
+                  ],
+                  "op": "matches",
+                  "pattern": "reviews/.+"
+                },
+                "list": "01a2b439-a203-711d-b658-73570da1b39e",
+                "op": "forall"
+              },
+              "else": {
+                "literal": {
+                  "type": "enum",
+                  "value": "01a2b3f5-f8d6-7798-bd74-d3b171f67e44"
+                }
+              },
+              "op": "if",
+              "then": {
+                "condition": {
+                  "args": [
+                    {
+                      "follow": [
+                        "01a2b3f5-f8d6-779e-bea9-8f7f54ba87bd"
+                      ],
+                      "noun": "01a2b3f5-c2c5-73a8-b1d3-1298874b6f77"
+                    },
+                    {
+                      "literal": {
+                        "type": "boolean",
+                        "value": true
+                      }
+                    }
+                  ],
+                  "op": "eq"
+                },
+                "else": {
+                  "literal": {
+                    "type": "enum",
+                    "value": "01a2b3f5-f8d6-7799-994e-71ddddaa386f"
+                  }
+                },
+                "op": "if",
+                "then": {
+                  "condition": {
+                    "args": [
+                      {
+                        "follow": [
+                          "01a2b3f5-f8d6-779f-ba59-749860fe1ee1"
+                        ],
+                        "noun": "01a2b3f5-c2c5-73a8-b1d3-1298874b6f77"
+                      },
+                      {
+                        "literal": {
+                          "type": "boolean",
+                          "value": true
+                        }
+                      }
+                    ],
+                    "op": "eq"
+                  },
+                  "else": {
+                    "literal": {
+                      "type": "enum",
+                      "value": "01a2b3f5-f8d6-779a-b848-8f4e1cbe6fc5"
+                    }
+                  },
+                  "op": "if",
+                  "then": {
+                    "absent": true
+                  }
+                }
+              }
+            }
+          }
+        },
+        "key": "archiveProblemFound",
+        "title": "不能歸檔的原因",
+        "type": {
+          "noun": "01a2b3f5-c2c5-73a0-b641-f85b0edad3b9",
+          "optional": true
+        }
+      }
+    },
+    "predicates": {
+      "01a2b3f6-8ee5-713f-b964-8ece0031e408": {
+        "key": "archiveMayMerge",
+        "predicate": {
+          "args": [
+            {
+              "args": [
+                {
+                  "follow": [
+                    "01a2b3f5-f8d6-779b-9aac-7f73dd94ddcc"
+                  ],
+                  "noun": "01a2b3f5-c2c5-73a8-b1d3-1298874b6f77"
+                },
+                {
+                  "literal": {
+                    "type": "boolean",
+                    "value": true
+                  }
+                }
+              ],
+              "op": "eq"
+            },
+            {
+              "as": "q",
+              "holds": {
+                "args": [
+                  {
+                    "field": "01a2b439-a380-733c-baa9-e8e9f6e4c2ec",
+                    "of": "q"
+                  },
+                  {
+                    "literal": {
+                      "type": "enum",
+                      "value": "01a2b439-a380-733d-b19f-7d745b11158c"
+                    }
+                  }
+                ],
+                "op": "eq"
+              },
+              "list": "01a2b439-a203-711d-b658-73570da1b39e",
+              "op": "forall"
+            },
+            {
+              "as": "q",
+              "holds": {
+                "args": [
+                  {
+                    "field": "01a2b439-a380-733b-8011-3a32f1d6121f",
+                    "of": "q"
+                  }
+                ],
+                "op": "matches",
+                "pattern": "reviews/.+"
+              },
+              "list": "01a2b439-a203-711d-b658-73570da1b39e",
+              "op": "forall"
+            },
+            {
+              "args": [
+                {
+                  "follow": [
+                    "01a2b3f5-f8d6-779e-bea9-8f7f54ba87bd"
+                  ],
+                  "noun": "01a2b3f5-c2c5-73a8-b1d3-1298874b6f77"
+                },
+                {
+                  "literal": {
+                    "type": "boolean",
+                    "value": true
+                  }
+                }
+              ],
+              "op": "eq"
+            },
+            {
+              "args": [
+                {
+                  "follow": [
+                    "01a2b3f5-f8d6-779f-ba59-749860fe1ee1"
+                  ],
+                  "noun": "01a2b3f5-c2c5-73a8-b1d3-1298874b6f77"
+                },
+                {
+                  "literal": {
+                    "type": "boolean",
+                    "value": true
+                  }
+                }
+              ],
+              "op": "eq"
+            }
+          ],
+          "op": "all"
+        },
+        "title": "歸檔可以自動 merge"
+      }
+    }
+  },
+  "id": "01a2b3f5-c2c6-72cc-ae7e-855d6d991483",
+  "notes": "出處：27 §4 第 5 點〔共識：D74、D290〕、第 6 點〔推得：遠端的歸檔被改過時留在資料庫〕。好幾項同時不符合時標哪一個，RFC 沒有寫，順序不是需求。",
+  "parent": "01a2b3f5-c2c5-739c-b61e-0306a32ce431",
+  "rank": "a3",
+  "statement": [
+    {
+      "text": "服務自己產生、只在歸檔路徑下新增檔案、內容通過格式驗證的歸檔，才自動 merge。任何一項不符合時不 merge：留言串留在資料庫、標出原因、記進操作紀錄，並在 Workbench 提示管理者；原因排除之後，下一次自動歸檔。"
+    }
+  ]
+}

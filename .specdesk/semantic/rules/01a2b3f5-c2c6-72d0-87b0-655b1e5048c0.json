@@ -1,0 +1,148 @@
+{
+  "expression": {
+    "formulas": {
+      "01a2b439-a761-768d-8790-db5985b88144": {
+        "expression": {
+          "args": [
+            {
+              "as": "d",
+              "list": "01a2b439-a203-7121-9ace-7c0c305dc735",
+              "of": {
+                "record": {
+                  "01a2b439-a763-7217-97a6-c4ba4111a4d1": {
+                    "field": "01a2b439-a380-734f-8a23-a165fa83fde7",
+                    "of": "d"
+                  }
+                }
+              },
+              "op": "collect"
+            },
+            {
+              "as": "g",
+              "list": "01a2b439-a203-7122-885b-9377d06f1ebe",
+              "of": {
+                "record": {
+                  "01a2b439-a763-7217-97a6-c4ba4111a4d1": {
+                    "field": "01a2b439-a380-7350-a8e3-9a63265fd65f",
+                    "of": "g"
+                  }
+                }
+              },
+              "op": "collect",
+              "where": {
+                "args": [
+                  {
+                    "args": [
+                      {
+                        "field": "01a2b444-426d-77cc-a2ee-145fd3dc463b",
+                        "of": "g"
+                      },
+                      {
+                        "noun": "01a2b439-a203-7123-8389-d3a1f53d0532"
+                      }
+                    ],
+                    "op": "contains"
+                  },
+                  {
+                    "args": [
+                      {
+                        "as": "d",
+                        "holds": {
+                          "args": [
+                            {
+                              "field": "01a2b439-a380-734f-8a23-a165fa83fde7",
+                              "of": "d"
+                            },
+                            {
+                              "field": "01a2b439-a380-7350-a8e3-9a63265fd65f",
+                              "of": "g"
+                            }
+                          ],
+                          "op": "eq"
+                        },
+                        "list": "01a2b439-a203-7121-9ace-7c0c305dc735",
+                        "op": "exists"
+                      }
+                    ],
+                    "op": "not"
+                  }
+                ],
+                "op": "all"
+              }
+            }
+          ],
+          "op": "concat"
+        },
+        "key": "readableThreads",
+        "title": "讀得到的留言串",
+        "type": {
+          "fields": [
+            {
+              "id": "01a2b439-a763-7217-97a6-c4ba4111a4d1",
+              "key": "thread",
+              "title": "留言串",
+              "type": {
+                "type": "text"
+              }
+            }
+          ],
+          "type": "list"
+        }
+      },
+      "01a2b439-a761-768e-ad33-3b4bdc620813": {
+        "expression": {
+          "as": "g",
+          "list": "01a2b439-a203-7122-885b-9377d06f1ebe",
+          "of": {
+            "record": {
+              "01a2b439-a763-7218-b3c3-4f4f9cd88055": {
+                "field": "01a2b439-a380-7350-a8e3-9a63265fd65f",
+                "of": "g"
+              }
+            }
+          },
+          "op": "collect",
+          "where": {
+            "args": [
+              {
+                "field": "01a2b439-a380-7352-9fd9-3ac3763fd8cc",
+                "of": "g"
+              },
+              {
+                "literal": {
+                  "type": "boolean",
+                  "value": true
+                }
+              }
+            ],
+            "op": "eq"
+          }
+        },
+        "key": "threadsInSnapshot",
+        "title": "快照裡的留言串",
+        "type": {
+          "fields": [
+            {
+              "id": "01a2b439-a763-7218-b3c3-4f4f9cd88055",
+              "key": "thread",
+              "title": "留言串",
+              "type": {
+                "type": "text"
+              }
+            }
+          ],
+          "type": "list"
+        }
+      }
+    }
+  },
+  "id": "01a2b3f5-c2c6-72d0-87b0-655b1e5048c0",
+  "notes": "出處：27 §4 第 8 點（D60、D83）；快照見 Rule 01a2b305-db5c-72e5-88f8-562f347781e4。歸檔分支最好設成會打 tag 的分支，是建議，不是需求。",
+  "parent": "01a2b3f5-c2c5-739c-b61e-0306a32ce431",
+  "rank": "a6",
+  "statement": [
+    {
+      "text": "交接和 merge 前的檢查同時讀資料庫裡的留言串和已經歸檔的。已經歸檔的一律讀歸檔分支最新的狀態，不管當時看的是哪個分支。一串同時在資料庫和歸檔分支上時，只列一次。release 的快照只包含那個 tag 的歷史裡的歸檔，不管現在的歸檔分支是哪個。"
+    }
+  ]
+}

@@ -1,0 +1,117 @@
+{
+  "expression": {
+    "predicates": {
+      "01a2b3f6-8ee5-7131-8501-12c5413d3b61": {
+        "key": "splitListsEverything",
+        "predicate": {
+          "args": [
+            {
+              "as": "c",
+              "holds": {
+                "args": [
+                  {
+                    "as": "p",
+                    "list": "01a2b3f5-c2c5-7384-9b19-86adb18a4dc0",
+                    "op": "count",
+                    "where": {
+                      "args": [
+                        {
+                          "args": [
+                            {
+                              "field": "01a2b3f5-f8d3-75d4-99e9-793cc87ce82b",
+                              "of": "p"
+                            },
+                            {
+                              "field": "01a2b439-a37f-70d6-97a8-627dee25d6b6",
+                              "of": "c"
+                            }
+                          ],
+                          "op": "eq"
+                        },
+                        {
+                          "args": [
+                            {
+                              "field": "01a2b3f5-f8d3-75d5-bedc-09381acb133c",
+                              "of": "p"
+                            },
+                            {
+                              "field": "01a2b439-a37f-70d7-a1c2-2ed07565237f",
+                              "of": "c"
+                            }
+                          ],
+                          "op": "eq"
+                        }
+                      ],
+                      "op": "all"
+                    }
+                  },
+                  {
+                    "literal": {
+                      "type": "integer",
+                      "value": "1"
+                    }
+                  }
+                ],
+                "op": "eq"
+              },
+              "list": "01a2b439-a203-711c-b50c-00dff712a13d",
+              "op": "forall"
+            },
+            {
+              "as": "p",
+              "holds": {
+                "as": "c",
+                "holds": {
+                  "args": [
+                    {
+                      "args": [
+                        {
+                          "field": "01a2b439-a37f-70d6-97a8-627dee25d6b6",
+                          "of": "c"
+                        },
+                        {
+                          "field": "01a2b3f5-f8d3-75d4-99e9-793cc87ce82b",
+                          "of": "p"
+                        }
+                      ],
+                      "op": "eq"
+                    },
+                    {
+                      "args": [
+                        {
+                          "field": "01a2b439-a37f-70d7-a1c2-2ed07565237f",
+                          "of": "c"
+                        },
+                        {
+                          "field": "01a2b3f5-f8d3-75d5-bedc-09381acb133c",
+                          "of": "p"
+                        }
+                      ],
+                      "op": "eq"
+                    }
+                  ],
+                  "op": "all"
+                },
+                "list": "01a2b439-a203-711c-b50c-00dff712a13d",
+                "op": "exists"
+              },
+              "list": "01a2b3f5-c2c5-7384-9b19-86adb18a4dc0",
+              "op": "forall"
+            }
+          ],
+          "op": "all"
+        },
+        "title": "這次要列的影響都剛好列在一串裡，沒有多列"
+      }
+    }
+  },
+  "id": "01a2b3f5-c2c5-7385-a5b4-aa95febbdcdf",
+  "notes": "出處：27 §3.1〔推得：D74、D99、D291〕。大小的上限在 Rule 01a2b3f5-c2c6-72cf-9820-fe8b2182cbe0；影響確認串的大小要連確認之後的紀錄一起算。",
+  "parent": "01a2b3f5-c2c5-7374-8a1d-1a85d04634b0",
+  "rank": "a7",
+  "statement": [
+    {
+      "text": "清單大到放不進一個歸檔 commit 時，一次拆成好幾串。這次要列的每一對影響剛好在其中一串，不截斷，也不列別的影響。"
+    }
+  ]
+}

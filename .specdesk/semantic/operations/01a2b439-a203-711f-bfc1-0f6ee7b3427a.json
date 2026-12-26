@@ -1,0 +1,38 @@
+{
+  "id": "01a2b439-a203-711f-bfc1-0f6ee7b3427a",
+  "key": "settleArchiveResult",
+  "notes": "出處：27 §4 第 6 點〔推得：D183、D297〕；由服務在下一次歸檔之前 fetch 後執行，沒有人呼叫。代碼和失敗的先後不是需求，RFC 沒有寫。〔缺口 #347-8｜換了寫法〕補好後：標明失敗之間沒有規定先後。",
+  "outcomes": [
+    {
+      "changes": [],
+      "code": "ARCHIVE_ALREADY_SETTLED",
+      "id": "01a2b444-426c-76c4-8415-c29b36d45d54",
+      "key": "alreadyGone",
+      "kind": "failure",
+      "title": "這串已經不在資料庫"
+    },
+    {
+      "changes": [],
+      "code": "ARCHIVE_NOT_LANDED",
+      "id": "01a2b439-a380-7343-8d39-806b3efd35cc",
+      "key": "notLanded",
+      "kind": "failure",
+      "title": "遠端沒有這串的歸檔"
+    },
+    {
+      "changes": [
+        "01a2b3f5-c2c5-739f-8a34-8fe63791bc2a",
+        "01a2b3f5-c2c5-73a9-b235-2f9b58670aec"
+      ],
+      "code": "LANDED",
+      "id": "01a2b439-a380-7344-8132-a86c7a1ff6d6",
+      "key": "landed",
+      "kind": "success",
+      "title": "已經歸檔了"
+    }
+  ],
+  "params": [
+    "01a2b3f5-c2c5-73a7-8214-c0fb51bf12db"
+  ],
+  "title": "查明結果不明的歸檔"
+}
