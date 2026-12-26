@@ -1,6 +1,28 @@
 {
+  "expression": {
+    "predicates": {
+      "01a2b2eb-bfdd-77ce-b78c-18bf75d706a5": {
+        "key": "packageInterfaceIsSupported",
+        "predicate": {
+          "args": [
+            {
+              "noun": "01a2b2eb-a9ed-748e-a3ca-f7a9c100bfaf"
+            },
+            {
+              "follow": [
+                "01a2b2eb-b58a-7299-ad81-c72e9bf39b49"
+              ],
+              "noun": "01a2b2eb-a9ed-748a-804c-215a874bd799"
+            }
+          ],
+          "op": "contains"
+        },
+        "title": "支援套件的 export interface"
+      }
+    }
+  },
   "id": "01a28686-1d42-7469-9f7e-1a41eb04534f",
-  "notes": "出處：13 §3.1 的表 metadata 那一列「interface 版本用來判斷 specdesk 能不能載入」（D34）；p2-ds-manifest §2 interfaceVersion「specdesk 拒絕不支援的 major」（D448）。這裡的「拒絕」是拒絕上傳，還是存進變更集但不載入、G1 不通過，等留言串 01a28653-12c7 由 owner 決定；不論哪一種，specdesk 都不載入這個版本，這條只寫這一半。「minor 只能加選用欄位」是 specdesk 演進 export interface 時給自己的限制，不是對套件的要求，不寫成 Rule。",
+  "notes": "出處：13 §3.1 的表 metadata 那一列「interface 版本用來判斷 specdesk 能不能載入」（D34）；p2-ds-manifest §2 interfaceVersion「specdesk 拒絕不支援的 major」（D448）；owner 2026-12-26 決定（specdesk#347）：「拒絕」是存進變更集，但是不載入、檢查不通過。Predicate 讀的是上傳時的主版本，存進變更集的結果由 Rule 01a28650-37f7-70ef-902d-61789d75cf6b 的 effect 算；「不載入」發生在預覽和渲染，不是操作的結果，沒有另外的 Predicate。「minor 只能加選用欄位」是 specdesk 演進 export interface 時給自己的限制，不是對套件的要求，不寫成 Rule。",
   "parent": "01a28650-37f7-70ce-99d5-cff49a56e7d5",
   "rank": "a6V",
   "statement": [
@@ -8,13 +30,19 @@
       "ref": "01a28650-37f7-70c0-9c69-c2ef2fd8e98c"
     },
     {
-      "text": " 版本的 major 不在 specdesk 支援的範圍內時，specdesk 不載入那個 "
+      "text": " 版本的 major 不在 specdesk 支援的範圍內時，那個 "
     },
     {
       "ref": "01a28650-37f7-70bf-8ca4-fe4c1cc018b1"
     },
     {
-      "text": "。"
+      "text": " 照樣存進變更集，但是 "
+    },
+    {
+      "ref": "01a28650-37f7-70c8-afe4-e16f45a8bfa9"
+    },
+    {
+      "text": " 不成立，specdesk 不載入它；驗證報告寫明原因。"
     }
   ]
 }

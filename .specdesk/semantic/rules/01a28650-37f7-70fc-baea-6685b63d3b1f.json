@@ -1,14 +1,69 @@
 {
+  "anchors": [
+    {
+      "kind": "effect",
+      "operationId": "01a2b2eb-a9ed-7491-b176-4df2ba4db7ad",
+      "outcome": "01a2b2eb-b58a-729f-a5ff-e4a3b45bc98b"
+    }
+  ],
+  "expression": {
+    "effects": [
+      {
+        "outcome": "01a2b2eb-b58a-729f-a5ff-e4a3b45bc98b",
+        "set": {
+          "01a2b2eb-a9ed-7490-b3a5-5baa20945cd2": {
+            "record": {
+              "01a2b2eb-b58a-729d-8fe5-bb6ec9ea0db9": {
+                "condition": {
+                  "args": [
+                    {
+                      "follow": [
+                        "01a2b2eb-b58a-7296-ba92-448552f229b3"
+                      ],
+                      "noun": "01a2b2eb-a9ed-748a-804c-215a874bd799"
+                    },
+                    {
+                      "noun": "01a2b2eb-a9ed-748b-ba31-f371b7555011"
+                    }
+                  ],
+                  "op": "gt"
+                },
+                "else": {
+                  "literal": {
+                    "type": "boolean",
+                    "value": false
+                  }
+                },
+                "op": "if",
+                "then": {
+                  "literal": {
+                    "type": "boolean",
+                    "value": true
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    ]
+  },
   "id": "01a28650-37f7-70fc-baea-6685b63d3b1f",
-  "notes": "出處：13 §2（D42）「設定大小上限，超過就警告」。數值在實作時決定（D116）。這個上限和解開 tarball 時的大小上限（Rule「解開 Design System 套件 時不執行任何 npm 腳本…」）是不是同一個，RFC 沒有說，已回報。",
+  "notes": "出處：13 §2（D42）「設定大小上限，超過就警告」；owner 2026-12-26 決定（specdesk#347）：和解開之後的上限是兩個上限，偏大的套件只警告。數值在實作時決定（D116）。",
   "parent": "01a28650-37f7-70d0-ac75-f42236d18102",
   "rank": "a7",
   "statement": [
     {
-      "ref": "01a28650-37f7-70bf-8ca4-fe4c1cc018b1"
+      "ref": "01a28650-37f7-70be-9e82-5a4088eaecef"
     },
     {
-      "text": " 的套件檔超過設定的大小上限時，specdesk 發出警告。"
+      "text": " 的套件檔超過 "
+    },
+    {
+      "ref": "01a2b2eb-a9ed-748b-ba31-f371b7555011"
+    },
+    {
+      "text": " 時，specdesk 發出警告，照樣存進變更集。"
     }
   ]
 }

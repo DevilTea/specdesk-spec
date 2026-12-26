@@ -242,6 +242,10 @@
                       ],
                       "op": "coalesce"
                     }
+                  },
+                  "01a2b2eb-b587-77c5-8e56-d5cc0b40fb51": {
+                    "field": "01a2b2eb-b587-77c5-8e56-d5cc0b40fb51",
+                    "of": "w"
                   }
                 }
               },
@@ -360,6 +364,12 @@
                   "01a2b1e9-0979-7325-a542-1b9087184217": {
                     "field": "01a2b1e9-0979-7334-9d66-6b344a586247",
                     "of": "c"
+                  },
+                  "01a2b2eb-b587-77c5-8e56-d5cc0b40fb51": {
+                    "literal": {
+                      "type": "boolean",
+                      "value": false
+                    }
                   }
                 }
               },
@@ -518,7 +528,7 @@
     }
   },
   "id": "01a284fa-7287-7180-ac02-fd6364434ab2",
-  "notes": "出處：12 §3.1 的「輸入」表（D94）。Design System 裡找不到對應的 widget 時就先不指定（§3.1 第 1 列）。決策表判斷一個草圖 widget 的結果；公式 widgetsAfterPromotion 算整張草圖轉正之後有哪些 widget。子節點沒有配到 ID 的情況由 choice 的 Predicate 排除，公式裡的 coalesce 只是讓它在任何輸入下都有值。沒有查完的部分：系統對每一種輸入是不是都挑得到一組新的 ID（operation.choice_check_incomplete）。檢查器只能替單一的文字或整數挑新值，還不能替清單的每一項各挑一個，所以這一點只有例子列檢查。連帶沒有查完的：轉正之後 Widget ID 不重複（widgetIdsAreUnique）只在假設挑得到的前提下成立，沒有證明，報成 anchor.invariant_proof_incomplete，目前只有例子列支持；Rule 01a284fa-7287-7183-96b8-bf618928bc32 的 effect 也一樣。",
+  "notes": "出處：12 §3.1 的「輸入」表（D94）。Design System 裡找不到對應的 widget 時就先不指定（§3.1 第 1 列）。決策表判斷一個草圖 widget 的結果；公式 widgetsAfterPromotion 算整張草圖轉正之後有哪些 widget。子節點沒有配到 ID 的情況由 choice 的 Predicate 排除，公式裡的 coalesce 只是讓它在任何輸入下都有值。〔缺口 #347-18｜只檢查一部分〕補好後：拿掉 choice 的 Predicate newSubtreeWidgetIdsFit，改成替每個子節點挑一個 fresh 的 ID；確認 operation.choice_check_incomplete 和 widgetIdsAreUnique 的 anchor.invariant_proof_incomplete 都消失。現在系統是不是每種輸入都挑得到新的 ID、轉正之後 Widget ID 會不會重複，都只有例子列支持。",
   "parent": "01a284fa-7287-7166-8782-6bae930942f9",
   "rank": "a4",
   "statement": [

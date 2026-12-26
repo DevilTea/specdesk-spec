@@ -1,0 +1,171 @@
+{
+  "demonstrates": [
+    "01a28667-ae25-755b-a338-d58e12c351c7",
+    "01a2b1e9-0108-72a6-bae2-b404f08dbc83"
+  ],
+  "examples": {
+    "expects": [
+      {
+        "id": "01a2b2eb-c635-7449-b250-149d29fb3638",
+        "source": {
+          "predicate": "01a2b2eb-bfdd-77cb-ae3a-73279a2a3f25"
+        }
+      }
+    ],
+    "inputs": [
+      {
+        "id": "01a2b2eb-c635-7446-891e-cd1678f366ec",
+        "source": {
+          "noun": "01a28667-ae25-7510-83df-6a3658aea727"
+        }
+      },
+      {
+        "id": "01a2b2eb-c635-7447-a210-f61bcaa48c0b",
+        "source": {
+          "noun": "01a28667-ae25-7511-83c4-8cbd887358e4"
+        }
+      },
+      {
+        "id": "01a2b2eb-c635-7448-b615-98c8eea24470",
+        "source": {
+          "noun": "01a2b1e9-0108-7287-88f0-f7b85b00e73a"
+        }
+      }
+    ],
+    "rows": [
+      {
+        "expect": {
+          "01a2b2eb-c635-7449-b250-149d29fb3638": false
+        },
+        "id": "01a2b2eb-c635-744a-8b7f-7971144b9772",
+        "source": "requirement",
+        "title": "兩張沒擷取、三張過期，沒有設定",
+        "values": {
+          "01a2b2eb-c635-7446-891e-cd1678f366ec": "2",
+          "01a2b2eb-c635-7447-a210-f61bcaa48c0b": "3",
+          "01a2b2eb-c635-7448-b615-98c8eea24470": []
+        }
+      },
+      {
+        "expect": {
+          "01a2b2eb-c635-7449-b250-149d29fb3638": true
+        },
+        "id": "01a2b2eb-c635-744b-b377-dfc9bc539e2f",
+        "source": "requirement",
+        "title": "只有沒擷取的，設定改成擋",
+        "values": {
+          "01a2b2eb-c635-7446-891e-cd1678f366ec": "2",
+          "01a2b2eb-c635-7447-a210-f61bcaa48c0b": "0",
+          "01a2b2eb-c635-7448-b615-98c8eea24470": [
+            "01a2b1e9-097b-7558-9d51-9397788e0fb1"
+          ]
+        }
+      },
+      {
+        "expect": {
+          "01a2b2eb-c635-7449-b250-149d29fb3638": true
+        },
+        "id": "01a2b2eb-c635-744c-9f7a-bae4940d0bcc",
+        "source": "requirement",
+        "title": "只有過期的，設定改成擋",
+        "values": {
+          "01a2b2eb-c635-7446-891e-cd1678f366ec": "0",
+          "01a2b2eb-c635-7447-a210-f61bcaa48c0b": "3",
+          "01a2b2eb-c635-7448-b615-98c8eea24470": [
+            "01a2b1e9-097b-7558-9d51-9397788e0fb1"
+          ]
+        }
+      },
+      {
+        "expect": {
+          "01a2b2eb-c635-7449-b250-149d29fb3638": false
+        },
+        "id": "01a2b2eb-c635-744d-bf04-a1ea553623ce",
+        "source": "derived",
+        "title": "都是最新的，設定改成擋",
+        "values": {
+          "01a2b2eb-c635-7446-891e-cd1678f366ec": "0",
+          "01a2b2eb-c635-7447-a210-f61bcaa48c0b": "0",
+          "01a2b2eb-c635-7448-b615-98c8eea24470": [
+            "01a2b1e9-097b-7558-9d51-9397788e0fb1"
+          ]
+        }
+      },
+      {
+        "expect": {
+          "01a2b2eb-c635-7449-b250-149d29fb3638": false
+        },
+        "id": "01a2b2eb-c635-744e-a5cf-a1fbe99a49c8",
+        "source": "derived",
+        "title": "只設定了別的種類",
+        "values": {
+          "01a2b2eb-c635-7446-891e-cd1678f366ec": "2",
+          "01a2b2eb-c635-7447-a210-f61bcaa48c0b": "0",
+          "01a2b2eb-c635-7448-b615-98c8eea24470": [
+            "01a2b1e9-097b-7555-bc01-45290495dbd6"
+          ]
+        }
+      }
+    ]
+  },
+  "given": [
+    {
+      "text": [
+        {
+          "text": "交接範圍內必須擷取的 "
+        },
+        {
+          "ref": "01a28667-ae25-7509-986b-3ed701943e70"
+        },
+        {
+          "text": " 有 "
+        },
+        {
+          "value": "01a2b2eb-c635-7446-891e-cd1678f366ec"
+        },
+        {
+          "text": " 張從來沒有擷取過，"
+        },
+        {
+          "value": "01a2b2eb-c635-7447-a210-f61bcaa48c0b"
+        },
+        {
+          "text": " 張過期"
+        }
+      ]
+    },
+    {
+      "text": [
+        {
+          "text": "Workspace 設定改成擋 G2 的覆蓋缺口是 "
+        },
+        {
+          "value": "01a2b2eb-c635-7448-b615-98c8eea24470"
+        }
+      ]
+    }
+  ],
+  "id": "01a2b2eb-a9ed-7492-93e6-72d3fd3d28c3",
+  "then": [
+    {
+      "text": [
+        {
+          "text": "正式證據擋 G2："
+        },
+        {
+          "value": "01a2b2eb-c635-7449-b250-149d29fb3638"
+        }
+      ]
+    }
+  ],
+  "title": "從來沒有擷取過和過期的證據一起決定",
+  "when": [
+    {
+      "text": [
+        {
+          "text": "從 main 產生交接"
+        }
+      ]
+    }
+  ]
+}

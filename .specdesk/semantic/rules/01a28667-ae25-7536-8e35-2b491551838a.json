@@ -1,6 +1,47 @@
 {
+  "anchors": [
+    {
+      "kind": "condition",
+      "operationId": "01a2b2eb-a9ed-7485-898b-b68137bd8662",
+      "outcome": "01a2b2eb-b58a-728f-a22a-f3034d4fb55a",
+      "predicate": "01a2b2eb-bfdd-77cf-87c1-bf9f0a5aea04"
+    }
+  ],
+  "expression": {
+    "predicates": {
+      "01a2b2eb-bfdd-77cf-87c1-bf9f0a5aea04": {
+        "key": "elaboratedRulesAreRealized",
+        "predicate": {
+          "as": "e",
+          "holds": {
+            "args": [
+              {
+                "follow": [
+                  "01a2b2ec-6e2d-739c-b67c-fb831fe6cb84"
+                ],
+                "noun": "01a2b2eb-a9ed-7484-b97c-81d6fe964c78"
+              },
+              {
+                "field": "01a2b2eb-b589-7023-8fd8-da9dc6dab0c1",
+                "of": "e"
+              }
+            ],
+            "op": "contains"
+          },
+          "list": {
+            "follow": [
+              "01a2b2ec-6e2d-739d-b1e7-aba8229bb0e3"
+            ],
+            "noun": "01a2b2eb-a9ed-7484-b97c-81d6fe964c78"
+          },
+          "op": "forall"
+        },
+        "title": "補充說明的 Rule 都在 realizes 裡"
+      }
+    }
+  },
   "id": "01a28667-ae25-7536-8e35-2b491551838a",
-  "notes": "出處：14 §2.1 結構（D104）；21 §2（elaborates 是結構性引用）。不符合時是拒絕寫入、validate 報錯還是審查的 finding，RFC 沒有寫，已回報。",
+  "notes": "出處：14 §2.1 結構（D104）；21 §2（elaborates 是結構性引用）；owner 2026-12-26 決定（specdesk#347）：不符合時寫入就拒絕，拿掉 realizes 裡的 Rule 時要一起改說明。",
   "parent": "01a28667-ae25-751c-a29d-8459e034836c",
   "rank": "aA",
   "statement": [
@@ -8,13 +49,13 @@
       "ref": "01a28667-ae25-7502-a8ea-1943294fa8a3"
     },
     {
-      "text": " 的 elaborates 指向它補充說明的 Rule；那條 Rule 必須已經在同一個 "
+      "text": " 的 elaborates 指向它補充說明的 Rule；那條 Rule 必須在同一個 "
     },
     {
       "ref": "01a28667-ae24-74a3-958c-f70cf252cea8"
     },
     {
-      "text": " 的 realizes 裡。"
+      "text": " 的 realizes 裡，會讓它不在的寫入被拒絕，包括從 realizes 拿掉那條 Rule 的寫入。"
     }
   ]
 }

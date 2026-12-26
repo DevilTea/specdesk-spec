@@ -1,19 +1,13 @@
 {
   "definition": [
     {
-      "text": "用 realizes 指向一條 Rule 的每個 "
-    },
-    {
-      "ref": "01a28667-ae24-74a3-958c-f70cf252cea8"
-    },
-    {
-      "text": "。"
+      "text": "每一筆指向一條 Rule、或指向它所屬 Feature 的 realizes。"
     }
   ],
   "id": "01a2b1e9-0108-728e-befe-541fb799a2ea",
-  "key": "realizingViews",
-  "notes": "出處：01 §3（D84、D407 第 (1) 點、D475 第 (5) 點）。草圖、只限定在某些 Variant 或 widget 的 realizes、Flow 的 realizes、指向 Feature 的 realizes 算不算，是留言串 01a2866a-7bec-7727-91bc-abcb4e36889f 的問題，這裡不決定。",
-  "title": "實現這條 Rule 的 View",
+  "key": "ruleRealizations",
+  "notes": "出處：01 §3（D84、D407 第 (1) 點、D475 第 (5) 點）；21 §3（realizes 可以寫在 View 和 Flow，指向 Rule 或 Feature）。哪些算實現寫在 Rule 01a2b2eb-a9ed-7499-8ae5-84b5c8d50533。",
+  "title": "可能實現這條 Rule 的 realizes",
   "type": {
     "fields": [
       {
@@ -25,12 +19,90 @@
         }
       },
       {
+        "id": "01a2b2eb-b588-7496-916a-338574e01ac1",
+        "key": "source",
+        "title": "寫在哪裡",
+        "type": {
+          "type": "enum",
+          "values": [
+            {
+              "id": "01a2b2eb-b588-7497-a701-6773cf0e2d10",
+              "title": "View",
+              "value": "view"
+            },
+            {
+              "id": "01a2b2eb-b588-7498-b6d5-37c72f99773d",
+              "title": "Flow",
+              "value": "flow"
+            }
+          ]
+        }
+      },
+      {
+        "id": "01a2b2eb-b588-7499-8e11-d58aabd64420",
+        "key": "stage",
+        "title": "View 的 stage",
+        "type": {
+          "onlyIf": {
+            "01a2b2eb-b588-7496-916a-338574e01ac1": [
+              "01a2b2eb-b588-7497-a701-6773cf0e2d10"
+            ]
+          },
+          "type": "enum",
+          "values": [
+            {
+              "id": "01a2b2eb-b588-749a-a12a-009b049d671f",
+              "title": "草圖",
+              "value": "exploration"
+            },
+            {
+              "id": "01a2b2eb-b588-749b-9683-d05efef0ed20",
+              "title": "正式 View",
+              "value": "formal"
+            }
+          ]
+        }
+      },
+      {
         "id": "01a2b1e9-097b-7560-9762-786f0ba78214",
         "key": "app",
-        "title": "所屬的應用",
+        "title": "View 所屬的應用",
         "type": {
           "list": "01a2b1e9-0108-726c-8477-8245ec5652f2",
+          "onlyIf": {
+            "01a2b2eb-b588-7496-916a-338574e01ac1": [
+              "01a2b2eb-b588-7497-a701-6773cf0e2d10"
+            ]
+          },
           "type": "ref"
+        }
+      },
+      {
+        "id": "01a2b2eb-b588-749c-afd6-311ba68bf091",
+        "key": "target",
+        "title": "指向什麼",
+        "type": {
+          "type": "enum",
+          "values": [
+            {
+              "id": "01a2b2eb-b588-749d-90ae-c3174faf9ac8",
+              "title": "這條 Rule",
+              "value": "rule"
+            },
+            {
+              "id": "01a2b2eb-b588-749e-b24c-ab0942f4480c",
+              "title": "它所屬的 Feature",
+              "value": "feature"
+            }
+          ]
+        }
+      },
+      {
+        "id": "01a2b2eb-b588-749f-880a-9704fab284d9",
+        "key": "limited",
+        "title": "只限定在某些 Variant 或 widget",
+        "type": {
+          "type": "boolean"
         }
       }
     ],

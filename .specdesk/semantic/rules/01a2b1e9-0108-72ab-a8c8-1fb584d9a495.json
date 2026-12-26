@@ -126,7 +126,7 @@
         "title": "select 的分支都是 enum 的值"
       },
       "01a2b1e9-31c7-731a-b96c-0e909fb4866e": {
-        "key": "pluralVariablesAreNumeric",
+        "key": "numericFormsAreNumeric",
         "predicate": {
           "as": "v",
           "holds": {
@@ -151,17 +151,30 @@
                     {
                       "args": [
                         {
-                          "field": "01a2b1e9-097c-7770-8551-7814b6f91407",
-                          "of": "v"
-                        },
-                        {
-                          "literal": {
-                            "type": "enum",
-                            "value": "01a2b1e9-097c-7773-b189-0e91177b1560"
-                          }
+                          "args": [
+                            {
+                              "field": "01a2b1e9-097c-7770-8551-7814b6f91407",
+                              "of": "v"
+                            },
+                            [
+                              {
+                                "literal": {
+                                  "type": "enum",
+                                  "value": "01a2b1e9-097c-7772-aaf1-925387d225a0"
+                                }
+                              },
+                              {
+                                "literal": {
+                                  "type": "enum",
+                                  "value": "01a2b1e9-097c-7773-b189-0e91177b1560"
+                                }
+                              }
+                            ]
+                          ],
+                          "op": "in"
                         }
                       ],
-                      "op": "neq"
+                      "op": "not"
                     },
                     {
                       "args": [
@@ -198,12 +211,12 @@
           "list": "01a2b1e9-0108-7295-a8aa-544c363bd64e",
           "op": "forall"
         },
-        "title": "plural 的變數是數值"
+        "title": "number 和 plural 的變數是數值"
       }
     }
   },
   "id": "01a2b1e9-0108-72ab-a8c8-1fb584d9a495",
-  "notes": "出處：15 §2.2 檢查（D470）；21 §4 的 B 級（D472）。沒有解析的文字不檢查變數（Rule 01a28686-9afb-768b-8134-c733b9052a9c）：名詞 messageVariables 只列解析出來的，沒有解析時是空的，三個 Predicate 都成立。名稱拼錯就是用了沒有宣告的變數。other 是 ICU 的預設分支，不算 enum 的值，也不算錯（15 §2.2 允許用 other 涵蓋其餘的值）。擋 merge 由 merge 後的結果要通過檢查帶進合併前限制，所以 constrains Rule 01a276c4-ac9c-7101-a117-147770393b5f。select 綁不是 enum 的名詞怎麼算，RFC 沒有寫，Predicate 不把它算成違反，見留言串 01a2b1f0-dd2a-75d4-96f9-7ca58cb3afcc。",
+  "notes": "出處：15 §2.2 檢查（D470）；21 §4 的 B 級（D472）。沒有解析的文字不檢查變數（Rule 01a28686-9afb-768b-8134-c733b9052a9c）：名詞 messageVariables 只列解析出來的，沒有解析時是空的，三個 Predicate 都成立。名稱拼錯就是用了沒有宣告的變數。other 是 ICU 的預設分支，不算 enum 的值，也不算錯（15 §2.2 允許用 other 涵蓋其餘的值）。擋 merge 由 merge 後的結果要通過檢查帶進合併前限制，所以 constrains Rule 01a276c4-ac9c-7101-a117-147770393b5f。number 和 plural 一樣要綁數值、select 綁到不是 enum 的名詞時允許但不檢查分支、同一個值裡子集外的寫法不影響其他段的檢查：owner 2026-12-26 決定（specdesk#347）。",
   "parent": "01a2b1e9-0108-72a9-b0b4-d554f9335a72",
   "rank": "a1",
   "statement": [
@@ -214,13 +227,13 @@
       "ref": "01a28686-9afb-7671-9eaa-336f6a8f1c81"
     },
     {
-      "text": " 的文字用了沒有宣告的變數、select 的分支不是那個 enum 名詞的值，或 plural 的變數指向的名詞不是 integer 或 decimal 時，是資料不一致：不擋寫入，擋 merge 和 "
+      "text": " 的文字用了沒有宣告的變數、select 的分支不是那個 enum 名詞的值，或 number、plural 的變數指向的名詞不是 integer 或 decimal 時，是資料不一致：不擋寫入，擋 merge 和 "
     },
     {
       "plain": "G2"
     },
     {
-      "text": "。"
+      "text": "。select 的變數指向的名詞不是 enum 時可以用，只是不檢查分支。"
     }
   ]
 }

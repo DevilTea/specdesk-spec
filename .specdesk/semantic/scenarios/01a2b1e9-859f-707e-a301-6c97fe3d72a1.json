@@ -1,6 +1,7 @@
 {
   "demonstrates": [
-    "01a2b1e9-0108-72ad-b047-4f4c6f4664cf"
+    "01a2b1e9-0108-72ad-b047-4f4c6f4664cf",
+    "01a2b2eb-a9ed-749c-9e57-8de9e1af4d38"
   ],
   "examples": {
     "expects": [
@@ -8,6 +9,18 @@
         "id": "01a2b1e9-89f6-73f5-b423-abff80179366",
         "source": {
           "predicate": "01a2b1e9-31c7-731d-be66-d9b2177928ed"
+        }
+      },
+      {
+        "id": "01a2b2eb-c637-7046-af49-24c73281d807",
+        "source": {
+          "predicate": "01a2b2eb-bfdd-77d3-bb8f-77752a07f33f"
+        }
+      },
+      {
+        "id": "01a2b2eb-c637-7047-905d-1a3156c54d50",
+        "source": {
+          "predicate": "01a2b2eb-bfdd-77d4-a06f-815bd4a303c5"
         }
       }
     ],
@@ -28,7 +41,9 @@
     "rows": [
       {
         "expect": {
-          "01a2b1e9-89f6-73f5-b423-abff80179366": true
+          "01a2b1e9-89f6-73f5-b423-abff80179366": true,
+          "01a2b2eb-c637-7046-af49-24c73281d807": true,
+          "01a2b2eb-c637-7047-905d-1a3156c54d50": true
         },
         "id": "01a2b1e9-89f6-73f6-9eb7-dc58c5884d01",
         "source": "requirement",
@@ -49,14 +64,22 @@
             }
           ],
           "01a2b1e9-89f6-73f4-b9fd-e7083b5fe63d": [
-            "count",
-            "status"
+            {
+              "01a2b2eb-b589-701e-b2f1-ede53bc248a3": "count",
+              "01a2b2eb-b589-701f-956f-d04a57259ab0": true
+            },
+            {
+              "01a2b2eb-b589-701e-b2f1-ede53bc248a3": "status",
+              "01a2b2eb-b589-701f-956f-d04a57259ab0": true
+            }
           ]
         }
       },
       {
         "expect": {
-          "01a2b1e9-89f6-73f5-b423-abff80179366": false
+          "01a2b1e9-89f6-73f5-b423-abff80179366": false,
+          "01a2b2eb-c637-7046-af49-24c73281d807": true,
+          "01a2b2eb-c637-7047-905d-1a3156c54d50": true
         },
         "id": "01a2b1e9-89f6-73f7-8c55-9cbd74247ecc",
         "source": "requirement",
@@ -77,13 +100,94 @@
             }
           ],
           "01a2b1e9-89f6-73f4-b9fd-e7083b5fe63d": [
-            "count"
+            {
+              "01a2b2eb-b589-701e-b2f1-ede53bc248a3": "count",
+              "01a2b2eb-b589-701f-956f-d04a57259ab0": true
+            }
           ]
         }
       },
       {
         "expect": {
-          "01a2b1e9-89f6-73f5-b423-abff80179366": true
+          "01a2b1e9-89f6-73f5-b423-abff80179366": true,
+          "01a2b2eb-c637-7046-af49-24c73281d807": false,
+          "01a2b2eb-c637-7047-905d-1a3156c54d50": true
+        },
+        "id": "01a2b2eb-c637-7048-8586-64f35b754e48",
+        "source": "requirement",
+        "title": "多給沒有宣告的 date",
+        "values": {
+          "01a2b1e9-89f6-73f3-af78-953d5e40e79e": [
+            {
+              "01a2b1e9-097c-7767-83e0-120d0c3bb9f6": "count",
+              "01a2b1e9-097c-7768-962a-c3dd6a3f2dfa": "01a2b1e9-097c-7769-801a-f9a083bf9fa9"
+            },
+            {
+              "01a2b1e9-097c-7767-83e0-120d0c3bb9f6": "status",
+              "01a2b1e9-097c-7768-962a-c3dd6a3f2dfa": "01a2b1e9-097c-776b-ba15-01a91158b11b",
+              "01a2b1e9-097c-776e-9721-bc7c677ebdda": [
+                "PAID",
+                "UNPAID"
+              ]
+            }
+          ],
+          "01a2b1e9-89f6-73f4-b9fd-e7083b5fe63d": [
+            {
+              "01a2b2eb-b589-701e-b2f1-ede53bc248a3": "count",
+              "01a2b2eb-b589-701f-956f-d04a57259ab0": true
+            },
+            {
+              "01a2b2eb-b589-701e-b2f1-ede53bc248a3": "status",
+              "01a2b2eb-b589-701f-956f-d04a57259ab0": true
+            },
+            {
+              "01a2b2eb-b589-701e-b2f1-ede53bc248a3": "date",
+              "01a2b2eb-b589-701f-956f-d04a57259ab0": true
+            }
+          ]
+        }
+      },
+      {
+        "expect": {
+          "01a2b1e9-89f6-73f5-b423-abff80179366": true,
+          "01a2b2eb-c637-7046-af49-24c73281d807": true,
+          "01a2b2eb-c637-7047-905d-1a3156c54d50": false
+        },
+        "id": "01a2b2eb-c637-7049-a0c1-5bef0e844d22",
+        "source": "requirement",
+        "title": "count 給成文字",
+        "values": {
+          "01a2b1e9-89f6-73f3-af78-953d5e40e79e": [
+            {
+              "01a2b1e9-097c-7767-83e0-120d0c3bb9f6": "count",
+              "01a2b1e9-097c-7768-962a-c3dd6a3f2dfa": "01a2b1e9-097c-7769-801a-f9a083bf9fa9"
+            },
+            {
+              "01a2b1e9-097c-7767-83e0-120d0c3bb9f6": "status",
+              "01a2b1e9-097c-7768-962a-c3dd6a3f2dfa": "01a2b1e9-097c-776b-ba15-01a91158b11b",
+              "01a2b1e9-097c-776e-9721-bc7c677ebdda": [
+                "PAID",
+                "UNPAID"
+              ]
+            }
+          ],
+          "01a2b1e9-89f6-73f4-b9fd-e7083b5fe63d": [
+            {
+              "01a2b2eb-b589-701e-b2f1-ede53bc248a3": "count",
+              "01a2b2eb-b589-701f-956f-d04a57259ab0": false
+            },
+            {
+              "01a2b2eb-b589-701e-b2f1-ede53bc248a3": "status",
+              "01a2b2eb-b589-701f-956f-d04a57259ab0": true
+            }
+          ]
+        }
+      },
+      {
+        "expect": {
+          "01a2b1e9-89f6-73f5-b423-abff80179366": true,
+          "01a2b2eb-c637-7046-af49-24c73281d807": true,
+          "01a2b2eb-c637-7047-905d-1a3156c54d50": true
         },
         "id": "01a2b1e9-89f6-73f8-a301-dd3a3177b3bc",
         "source": "derived",
@@ -112,15 +216,37 @@
     {
       "text": [
         {
-          "text": "綁定給齊宣告的變數："
+          "text": "給齊宣告的變數："
         },
         {
           "value": "01a2b1e9-89f6-73f5-b423-abff80179366"
+        },
+        {
+          "text": "；不成立時是已知矛盾，可以豁免"
+        }
+      ]
+    },
+    {
+      "text": [
+        {
+          "text": "參數都有宣告："
+        },
+        {
+          "value": "01a2b2eb-c637-7046-af49-24c73281d807"
+        },
+        {
+          "text": "；型別都合："
+        },
+        {
+          "value": "01a2b2eb-c637-7047-905d-1a3156c54d50"
+        },
+        {
+          "text": "；任何一項不成立時不能 merge"
         }
       ]
     }
   ],
-  "title": "widget 的綁定有沒有給齊變數",
+  "title": "widget 的綁定和宣告的變數對不對得上",
   "when": [
     {
       "text": [

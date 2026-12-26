@@ -1,6 +1,55 @@
 {
+  "anchors": [
+    {
+      "kind": "condition",
+      "operationId": "01a2b2eb-a9ed-7491-b176-4df2ba4db7ad",
+      "outcome": "01a2b2eb-b58a-729e-945e-49f61427a84c",
+      "predicate": "01a2b2eb-bfdd-77cc-8a48-0e2cddb27b53"
+    }
+  ],
+  "expression": {
+    "predicates": {
+      "01a2b2eb-bfdd-77cc-8a48-0e2cddb27b53": {
+        "key": "unpackedPackageFits",
+        "predicate": {
+          "args": [
+            {
+              "args": [
+                {
+                  "follow": [
+                    "01a2b2eb-b58a-7297-85f4-37daa113462e"
+                  ],
+                  "noun": "01a2b2eb-a9ed-748a-804c-215a874bd799"
+                },
+                {
+                  "noun": "01a2b2eb-a9ed-748c-8395-22767ee6038f"
+                }
+              ],
+              "op": "lte"
+            },
+            {
+              "args": [
+                {
+                  "follow": [
+                    "01a2b2eb-b58a-7298-ad3b-6136f2679700"
+                  ],
+                  "noun": "01a2b2eb-a9ed-748a-804c-215a874bd799"
+                },
+                {
+                  "noun": "01a2b2eb-a9ed-748d-990d-9107975808e0"
+                }
+              ],
+              "op": "lte"
+            }
+          ],
+          "op": "all"
+        },
+        "title": "解開之後沒有超過上限"
+      }
+    }
+  },
   "id": "01a28650-37f7-70ed-a46a-3656ccfa7a35",
-  "notes": "出處：13 §2（D41）、§5 第一列（D101）；p2-ds-manifest §6 第 1 點（D448）。上限的數值在實作時決定（D116）。超過上限時是驗證不通過還是拒絕上傳，RFC 沒有明寫；照 p2-ds-manifest §6「檢查不通過的版本可以存進變更集」讀成驗證不通過，已回報。",
+  "notes": "出處：13 §2（D41）、§5 第一列（D101）；p2-ds-manifest §6 第 1 點（D448）；owner 2026-12-26 決定（specdesk#347）：有兩個上限，超過解開上限就拒絕上傳，解不開的套件不會存進 Git。決定講的是大小；檔案數和大小在 p2-ds-manifest §6 是同一項上限，所以一起拒絕〔推得：D448〕。上限的數值在實作時決定（D116）。套件檔本身太大只警告，是另一個上限，見 Rule 01a28650-37f7-70fc-baea-6685b63d3b1f。「不執行 npm 腳本、不接受 symlink、路徑不跑出目錄」是安全性需求，由人審查實作和測試，沒有寫成 Predicate；有 symlink 或跑出目錄的路徑算檢查沒有通過，照樣存進變更集（Rule 01a28650-37f7-70ef-902d-61789d75cf6b）。",
   "parent": "01a28650-37f7-70cf-b16c-149c06ab2ad9",
   "rank": "a1",
   "statement": [
@@ -11,7 +60,7 @@
       "ref": "01a28650-37f7-70be-9e82-5a4088eaecef"
     },
     {
-      "text": " 時不執行任何 npm 腳本、不接受 symlink、不讓路徑跑出解壓目錄，並限制檔案的大小和數量。"
+      "text": " 時不執行任何 npm 腳本、不接受 symlink、不讓路徑跑出解壓目錄；解開之後的總大小或檔案數超過上限時拒絕上傳，套件不存進變更集。"
     }
   ]
 }

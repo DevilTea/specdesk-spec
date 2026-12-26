@@ -1,4 +1,12 @@
 {
+  "anchors": [
+    {
+      "kind": "condition",
+      "operationId": "01a2b2eb-a9ed-7485-898b-b68137bd8662",
+      "outcome": "01a2b2eb-b58a-728e-b948-e791dc606b74",
+      "predicate": "01a2b1ee-d5a8-7495-b457-d0a4647d61a9"
+    }
+  ],
   "expression": {
     "predicates": {
       "01a2b1ee-d5a8-7495-b457-d0a4647d61a9": {
@@ -9,7 +17,12 @@
             "args": [
               {
                 "as": "b",
-                "list": "01a2b1ee-d2c7-7416-9ae2-fef8d3622846",
+                "list": {
+                  "follow": [
+                    "01a2b2ec-6e2d-739b-bf2e-7ceecbd14515"
+                  ],
+                  "noun": "01a2b2eb-a9ed-7484-b97c-81d6fe964c78"
+                },
                 "op": "count",
                 "where": {
                   "args": [
@@ -74,7 +87,12 @@
             ],
             "op": "eq"
           },
-          "list": "01a2b1ee-d2c7-7416-9ae2-fef8d3622846",
+          "list": {
+            "follow": [
+              "01a2b2ec-6e2d-739b-bf2e-7ceecbd14515"
+            ],
+            "noun": "01a2b2eb-a9ed-7484-b97c-81d6fe964c78"
+          },
           "op": "forall"
         },
         "title": "兄弟節點的名稱不重複"
@@ -82,7 +100,7 @@
     }
   },
   "id": "01a28667-ae25-753d-a734-e88d9d6ba5ef",
-  "notes": "出處：14 §2.2 的表（D108）；20 §3（D57 的 Variant 名稱部分由 D108 修訂）；D472 的 A 級（21 §4）：同一個資源內部的重複，寫入拒絕。 「寫入被拒絕」只有文字，理由和 Rule 01a28667-ae25-7525-96af-882540e8e138 相同。",
+  "notes": "出處：14 §2.2 的表（D108）；20 §3（D57 的 Variant 名稱部分由 D108 修訂）；D472 的 A 級（21 §4）：同一個資源內部的重複，寫入拒絕。操作 editFormalView 只管正式 View；草圖的寫法還是〔待討論〕（12 §2 第 3 點），草圖這一側沒有寫成操作。",
   "parent": "01a28667-ae25-751d-8d3d-bd3ba36bdcd2",
   "rank": "a3",
   "statement": [

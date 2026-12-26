@@ -7,17 +7,33 @@
       "ref": "01a28686-9afb-7673-a856-7ca1e5d6ae82"
     },
     {
-      "text": " 綁定時，params 給了哪些變數名稱。"
+      "text": " 綁定時，params 給的每個參數。"
     }
   ],
   "id": "01a2b1e9-0108-7296-988d-ac457bdaf0ce",
   "key": "bindingParams",
-  "notes": "出處：15 §2.2（D470）、§3。",
+  "notes": "出處：15 §2.2（D470）、§3。值的型別來自範例資料或 widget 的 state。沒有宣告的參數沒有名詞可以比，typeFits 一律寫 true。〔缺口 #347-37｜由例子直接給〕補好後：拿掉 typeFits，改成比對參數的值和變數指向的名詞的型別。",
   "title": "綁定給的參數",
   "type": {
-    "of": {
-      "type": "text"
-    },
-    "type": "set"
+    "fields": [
+      {
+        "id": "01a2b2eb-b589-701e-b2f1-ede53bc248a3",
+        "key": "name",
+        "title": "變數名稱",
+        "type": {
+          "type": "text"
+        }
+      },
+      {
+        "id": "01a2b2eb-b589-701f-956f-d04a57259ab0",
+        "key": "typeFits",
+        "title": "值的型別合宣告的名詞",
+        "type": {
+          "type": "boolean"
+        }
+      }
+    ],
+    "identity": "01a2b2eb-b589-701e-b2f1-ede53bc248a3",
+    "type": "list"
   }
 }

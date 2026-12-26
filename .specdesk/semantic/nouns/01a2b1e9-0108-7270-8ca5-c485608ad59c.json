@@ -18,7 +18,7 @@
   ],
   "id": "01a2b1e9-0108-7270-8ca5-c485608ad59c",
   "key": "viewWidgets",
-  "notes": "出處：14 §1（D445）。根節點是 specdesk 內建的 View widget（14 §2.2、D107）；它算不算在 G1 的檢查裡，是留言串 01a28653-117b-7369-953e-7dce84cce2f9 等 owner 回答的問題，例子列都沒有列出根節點，不替它決定。view 欄位寫成文字、不寫成 ref：轉正的公式要替新的子節點填這個欄位，清單公式還不能把參數的值放進 ref 欄位。沒有宣告 identity：Widget ID 不重複由 Rule 01a284fa-7287-7180-ac02-fd6364434ab2 的 invariant 檢查，因為轉正後的清單要先知道新配的 ID 沒有用過，才算得出不重複。",
+  "notes": "出處：14 §1（D445）、§2.2（D107：根節點固定是 specdesk 內建的 View widget）。〔缺口 #347-19｜換了寫法〕補好後：把 view 欄位從文字改成指向 views 的 ref（轉正的公式要替新的子節點填這個欄位）。〔缺口 #347-18｜換了寫法〕補好後：宣告 identity 是 id，拿掉 Rule 01a284fa-7287-7180-ac02-fd6364434ab2 的 widgetIdsAreUnique（現在的清單公式不知道新配的 ID 沒有用過，宣告了會報成可能重複）。",
   "title": "View 裡的 widget",
   "type": {
     "fields": [
@@ -44,6 +44,14 @@
         "title": "widget 的類型",
         "type": {
           "type": "text"
+        }
+      },
+      {
+        "id": "01a2b2eb-b587-77c5-8e56-d5cc0b40fb51",
+        "key": "isRoot",
+        "title": "是根節點",
+        "type": {
+          "type": "boolean"
         }
       }
     ],

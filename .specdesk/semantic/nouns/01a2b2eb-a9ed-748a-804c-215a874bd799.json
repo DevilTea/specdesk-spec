@@ -1,0 +1,80 @@
+{
+  "definition": [
+    {
+      "text": "一次上傳的 "
+    },
+    {
+      "ref": "01a28650-37f7-70be-9e82-5a4088eaecef"
+    },
+    {
+      "text": "：檔案的大小、解開之後的大小，和靜態檢查的結果。"
+    }
+  ],
+  "id": "01a2b2eb-a9ed-748a-804c-215a874bd799",
+  "key": "uploadedPackage",
+  "notes": "出處：13 §2（D41、D42）、§3.1（D34）；p2-ds-manifest §2、§6（D448）。otherChecksPassed 指 Rule 01a28650-37f7-70ee-8663-22c77e8aec99 列的、export interface 主版本以外的檢查。",
+  "title": "上傳的套件",
+  "type": {
+    "fields": [
+      {
+        "id": "01a2b2eb-b58a-7295-8b44-43bb30c4f3fd",
+        "key": "hash",
+        "title": "內容的 hash",
+        "type": {
+          "type": "text"
+        }
+      },
+      {
+        "id": "01a2b2eb-b58a-7296-ba92-448552f229b3",
+        "key": "packedSize",
+        "title": "套件檔的大小",
+        "type": {
+          "min": "0",
+          "type": "integer",
+          "unit": {
+            "B": 1
+          }
+        }
+      },
+      {
+        "id": "01a2b2eb-b58a-7297-85f4-37daa113462e",
+        "key": "unpackedSize",
+        "title": "解開之後的總大小",
+        "type": {
+          "min": "0",
+          "type": "integer",
+          "unit": {
+            "B": 1
+          }
+        }
+      },
+      {
+        "id": "01a2b2eb-b58a-7298-ad3b-6136f2679700",
+        "key": "fileCount",
+        "title": "解開之後的檔案數",
+        "type": {
+          "min": "0",
+          "type": "integer"
+        }
+      },
+      {
+        "id": "01a2b2eb-b58a-7299-ad81-c72e9bf39b49",
+        "key": "interfaceMajor",
+        "title": "export interface 的主版本",
+        "type": {
+          "min": "0",
+          "type": "integer"
+        }
+      },
+      {
+        "id": "01a2b2eb-b58a-729a-aeef-9997e5105b9a",
+        "key": "otherChecksPassed",
+        "title": "其他靜態檢查都通過",
+        "type": {
+          "type": "boolean"
+        }
+      }
+    ],
+    "type": "record"
+  }
+}

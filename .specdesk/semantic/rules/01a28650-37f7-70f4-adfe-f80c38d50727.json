@@ -82,6 +82,21 @@
                               {
                                 "args": [
                                   {
+                                    "field": "01a2b2eb-b587-77c5-8e56-d5cc0b40fb51",
+                                    "of": "w"
+                                  },
+                                  {
+                                    "literal": {
+                                      "type": "boolean",
+                                      "value": true
+                                    }
+                                  }
+                                ],
+                                "op": "eq"
+                              },
+                              {
+                                "args": [
+                                  {
                                     "field": "01a2b1e9-0979-7324-82c8-3c1dfb415513",
                                     "of": "w"
                                   },
@@ -131,7 +146,7 @@
     }
   },
   "id": "01a28650-37f7-70f4-adfe-f80c38d50727",
-  "notes": "出處：13 §1（2026-11-18 共識：畫正式 UI 之前必須先建立 Design System，它是 G1）、§6 G1 條件（D38、D52、D475）；01 §3（D81）；14 §2 第 1 點。G1 以應用為單位：只看 View 所屬應用指定的 Design System；應用沒有指定 Design System 時，正式 View 沒有 widget 可以用，不符合 G1。違反時寫入照樣進行、只產生診斷，merge 時必須沒有任何 G1 違反（D81），由名詞「merge 後的結果通過檢查」帶進合併前限制，所以 constrains Rule「merge 時一次檢查全部的合併前限制…」（01a276c4-ac9c-7101-a117-147770393b5f）。草圖不受 G1 限制，見 Rule 01a284fa-7287-716d-96ca-854cb21c255c。根 widget（名詞 rootViewWidget，14 §2.2、D107）算不算在 G1 裡，是留言串 01a28653-117b-7369-953e-7dce84cce2f9 等 owner 回答的問題，這條不替它決定；同一串的另一題：應用指定的版本不可用、底下沒有正式 View 時算不算違反 G1，這條只講正式 View，也不決定。",
+  "notes": "出處：13 §1（2026-11-18 共識：畫正式 UI 之前必須先建立 Design System，它是 G1）、§6 G1 條件（D38、D52、D475）；01 §3（D81）；14 §2 第 1 點。G1 以應用為單位：只看 View 所屬應用指定的 Design System；應用沒有指定 Design System 時，正式 View 沒有 widget 可以用，不符合 G1。違反時寫入照樣進行、只產生診斷，merge 時必須沒有任何 G1 違反（D81），由名詞「merge 後的結果通過檢查」帶進合併前限制，所以 constrains Rule「merge 時一次檢查全部的合併前限制…」（01a276c4-ac9c-7101-a117-147770393b5f）。草圖不受 G1 限制，見 Rule 01a284fa-7287-716d-96ca-854cb21c255c。根節點固定是 specdesk 內建的 View widget，不屬於任何 Design System（14 §2.2、D107），所以不受這條限制。應用指定的版本不可用、底下還沒有正式 View 時不擋 merge：owner 2026-12-26 決定（specdesk#347）。",
   "parent": "01a28650-37f7-70cf-b16c-149c06ab2ad9",
   "rank": "a8",
   "statement": [
@@ -148,7 +163,13 @@
       "plain": "G1"
     },
     {
-      "text": "：它的每個 widget 的類型都在所屬 "
+      "text": "：除了根節點 "
+    },
+    {
+      "ref": "01a28667-ae25-7500-af6c-28424bfcd335"
+    },
+    {
+      "text": "，它的每個 widget 的類型都在所屬 "
     },
     {
       "ref": "01a2b1e9-0108-726c-8477-8245ec5652f2"
@@ -170,6 +191,12 @@
     },
     {
       "ref": "01a284fa-7287-7161-87dc-27584dbc794e"
+    },
+    {
+      "text": "。應用底下沒有正式 View 時，不因為 Design System 的版本不可用而違反 "
+    },
+    {
+      "plain": "G1"
     },
     {
       "text": "。"

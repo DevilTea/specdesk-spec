@@ -1,0 +1,140 @@
+{
+  "expression": {
+    "formulas": {
+      "01a2b2eb-bfdd-77d1-86c5-d9652d705992": {
+        "expression": {
+          "as": "o",
+          "list": "01a2b1e9-0108-7283-920f-b5834483842a",
+          "of": {
+            "record": {
+              "01a2b2eb-bfdf-747b-8efb-210fe8d0bc88": {
+                "field": "01a2b1e9-097b-754f-b9e0-e69815367ee4",
+                "of": "o"
+              }
+            }
+          },
+          "op": "collect",
+          "where": {
+            "as": "d",
+            "holds": {
+              "args": [
+                {
+                  "args": [
+                    {
+                      "field": "01a2b2eb-b588-7494-b018-2c08ddc5a7ae",
+                      "of": "d"
+                    },
+                    {
+                      "field": "01a2b1e9-097b-7550-bc57-d5f61a6e37a7",
+                      "of": "o"
+                    }
+                  ],
+                  "op": "eq"
+                },
+                {
+                  "args": [
+                    {
+                      "args": [
+                        {
+                          "args": [
+                            {
+                              "field": "01a2b2eb-b588-7495-9ddc-24a4ec9cafbd",
+                              "of": "d"
+                            }
+                          ],
+                          "op": "isPresent"
+                        },
+                        {
+                          "args": [
+                            {
+                              "field": "01a2b2eb-b588-7495-9ddc-24a4ec9cafbd",
+                              "of": "d"
+                            },
+                            {
+                              "field": "01a2b1e9-097b-754f-b9e0-e69815367ee4",
+                              "of": "o"
+                            }
+                          ],
+                          "op": "eq"
+                        }
+                      ],
+                      "op": "all"
+                    },
+                    {
+                      "args": [
+                        {
+                          "args": [
+                            {
+                              "args": [
+                                {
+                                  "field": "01a2b2eb-b588-7495-9ddc-24a4ec9cafbd",
+                                  "of": "d"
+                                }
+                              ],
+                              "op": "isPresent"
+                            }
+                          ],
+                          "op": "not"
+                        },
+                        {
+                          "args": [
+                            {
+                              "field": "01a2b2eb-b588-7491-808f-b5c0f6caacbb",
+                              "of": "o"
+                            },
+                            {
+                              "literal": {
+                                "type": "enum",
+                                "value": "01a2b2eb-b588-7492-85f8-a169aa849ec5"
+                              }
+                            }
+                          ],
+                          "op": "eq"
+                        }
+                      ],
+                      "op": "all"
+                    }
+                  ],
+                  "op": "any"
+                }
+              ],
+              "op": "all"
+            },
+            "list": "01a2b2eb-a9ec-7710-8fb1-cf9c9317ec50",
+            "op": "exists"
+          }
+        },
+        "key": "outcomesWithDestination",
+        "title": "有去處的結果",
+        "type": {
+          "fields": [
+            {
+              "id": "01a2b2eb-bfdf-747b-8efb-210fe8d0bc88",
+              "key": "id",
+              "title": "結果 ID",
+              "type": {
+                "type": "text"
+              }
+            }
+          ],
+          "type": "list"
+        }
+      }
+    }
+  },
+  "id": "01a2b2eb-a9ed-749a-975d-37a05fe23c50",
+  "notes": "出處：14 §2.3 檢查第 3 點（D469）；owner 2026-12-26 決定（specdesk#347）。這項檢查要找出漏掉的錯誤畫面，失敗時也走到完成頁通常是漏寫。",
+  "parent": "01a2b1e9-0108-729e-bd6c-0c9de0b4c77c",
+  "rank": "a4V",
+  "statement": [
+    {
+      "text": "轉場或 "
+    },
+    {
+      "ref": "01a28667-ae24-74a3-958c-f70cf252cea8"
+    },
+    {
+      "text": " 的動作呼叫操作、只寫一個去處、沒有依結果分流時，只有成功的結果算有去處。"
+    }
+  ]
+}

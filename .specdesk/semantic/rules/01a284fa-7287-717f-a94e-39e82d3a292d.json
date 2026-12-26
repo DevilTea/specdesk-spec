@@ -6,8 +6,69 @@
       "outcome": "01a2b1e9-097a-761c-bf3d-26af5bf1ee22"
     }
   ],
+  "expression": {
+    "effects": [
+      {
+        "outcome": "01a2b1e9-097a-761c-bf3d-26af5bf1ee22",
+        "set": {
+          "01a2b1e9-0108-7272-aca0-8b281881293c": {
+            "formula": "01a2b2eb-bfdc-7754-adeb-de7a9be421d4"
+          }
+        }
+      }
+    ],
+    "formulas": {
+      "01a2b2eb-bfdc-7754-adeb-de7a9be421d4": {
+        "expression": {
+          "args": [
+            {
+              "as": "e",
+              "list": "01a2b1e9-0108-7272-aca0-8b281881293c",
+              "op": "collect"
+            },
+            {
+              "as": "t",
+              "list": {
+                "formula": "01a2b1e9-31c7-7307-b694-a4c3b8281dce"
+              },
+              "of": {
+                "record": {
+                  "01a2b1e9-0979-7329-b4d6-a679e7679373": {
+                    "field": "01a2b2eb-bfde-77ad-8851-00ca5dc2cee6",
+                    "of": "t"
+                  },
+                  "01a2b1e9-0979-732a-a2c1-943075bedefd": {
+                    "field": "01a2b2eb-bfde-77ad-8851-00ca5dc2cee6",
+                    "follow": [
+                      "01a2b1e9-0979-7327-8f94-57e0bb01447d"
+                    ],
+                    "of": "t"
+                  },
+                  "01a2b1e9-0979-732b-b70d-a767003ed7e7": {
+                    "field": "01a2b1e9-31c8-70ed-a6a4-af3f40fae437",
+                    "of": "t"
+                  },
+                  "01a2b1e9-0979-732c-842e-723c713586b6": {
+                    "field": "01a2b1e9-31c8-70ee-a078-b4d212054371",
+                    "of": "t"
+                  }
+                }
+              },
+              "op": "collect"
+            }
+          ],
+          "op": "concat"
+        },
+        "key": "dictionaryTextsAfterPromotion",
+        "title": "轉正之後字典裡的文字",
+        "type": {
+          "noun": "01a2b1e9-0108-7272-aca0-8b281881293c"
+        }
+      }
+    }
+  },
   "id": "01a284fa-7287-717f-a94e-39e82d3a292d",
-  "notes": "出處：12 §3（D49、D63、D64、D475）；15 §5。一個應用可以使用多份字典，抽出的 key 寫進哪一份，第 3 階段設計轉正時定〔待討論〕（留言串 01a2b1f0-d773-7576-8e44-8f3828b8640e），所以這個 effect 只有文字，沒有算出字典之後的內容；要新增哪些 key 由 Rule 01a284fa-7287-7184-8feb-a5d58c76f157 的公式 textsToAddOnPromotion 算。key 已經存在時怎麼處理也見那一條。",
+  "notes": "出處：12 §3（D49、D63、D64、D475）；15 §5；owner 2026-12-26 決定（specdesk#347）：一個應用使用多份字典時，Agent 每次指定新的 key 寫進哪一份。文字寫在那份字典的預設 Locale〔推得：D94 用預設 Locale 的文字比對〕，其他 Locale 之後再翻譯。要新增哪些 key 由 Rule 01a284fa-7287-7184-8feb-a5d58c76f157 的公式 textsToAddOnPromotion 算。指定了應用沒有使用的字典時怎麼回應，沒有寫，見留言串 01a2b2e5-c5a6-74c8-bd6d-393ba638fba4。",
   "parent": "01a284fa-7287-7166-8782-6bae930942f9",
   "rank": "a3",
   "statement": [
@@ -24,7 +85,7 @@
       "ref": "01a284fa-7287-715c-b3ef-60e1c0be25e3"
     },
     {
-      "text": " 把草圖的文字抽成 key，寫進草圖所屬 "
+      "text": " 把草圖的文字抽成 key；新的 key 寫進 Agent 替那筆文字指定的、草圖所屬 "
     },
     {
       "ref": "01a2b1e9-0108-726c-8477-8245ec5652f2"

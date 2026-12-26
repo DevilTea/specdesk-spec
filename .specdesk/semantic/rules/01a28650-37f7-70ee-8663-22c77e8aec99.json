@@ -1,6 +1,39 @@
 {
+  "expression": {
+    "predicates": {
+      "01a2b2eb-bfdd-77cd-9ac2-d8a3a818618a": {
+        "key": "uploadedPackagePassesValidation",
+        "predicate": {
+          "args": [
+            {
+              "predicate": "01a2b2eb-bfdd-77ce-b78c-18bf75d706a5"
+            },
+            {
+              "args": [
+                {
+                  "follow": [
+                    "01a2b2eb-b58a-729a-aeef-9997e5105b9a"
+                  ],
+                  "noun": "01a2b2eb-a9ed-748a-804c-215a874bd799"
+                },
+                {
+                  "literal": {
+                    "type": "boolean",
+                    "value": true
+                  }
+                }
+              ],
+              "op": "eq"
+            }
+          ],
+          "op": "all"
+        },
+        "title": "上傳的套件通過 manifest 驗證"
+      }
+    }
+  },
   "id": "01a28650-37f7-70ee-8663-22c77e8aec99",
-  "notes": "出處：p2-ds-manifest §6 第 1–7 點（D448）；13 §8 第 2 點（manifest schema 由 D448 定案）。範例能不能真的渲染不在這裡，見 Rule「所有範例都能渲染 由伺服器端在 headless Chromium 裡確認…」。",
+  "notes": "出處：p2-ds-manifest §6 第 1–7 點（D448）；13 §8 第 2 點（manifest schema 由 D448 定案）。範例能不能真的渲染不在這裡，見 Rule「所有範例都能渲染 由伺服器端在 headless Chromium 裡確認…」。 export interface 的主版本不支援也算檢查不通過：owner 2026-12-26 決定（specdesk#347），寫在 Rule 01a28686-1d42-7469-9f7e-1a41eb04534f。其他每一項檢查是對檔案內容的檢查，在 Predicate 裡合成一個結果（otherChecksPassed）；〔缺口 #347-40｜由例子直接給〕補好後：把 otherChecksPassed 拆成每一項檢查，從 manifest 和 tarball 的內容算。",
   "parent": "01a28650-37f7-70cf-b16c-149c06ab2ad9",
   "rank": "a2",
   "statement": [
@@ -8,7 +41,7 @@
       "ref": "01a28650-37f7-70c8-afe4-e16f45a8bfa9"
     },
     {
-      "text": " 要這些靜態檢查全部通過：解開 tarball 的檢查、package.json 的 specdesk 欄位存在、manifest 通過定案的 schema、manifest 提到的路徑都在 tarball 裡、tokens 和 Resolver 通過 DTCG 的格式檢查、每個主題的 id 都是 Resolver 裡的 context、每種 widget 的 JSON Schema 合法而且不參照外部、每份範例的 source 通過結構檢查、放 "
+      "text": " 要這些靜態檢查全部通過：解開 tarball 的檢查、package.json 的 specdesk 欄位存在、manifest 通過定案的 schema、export interface 的主版本在支援的範圍內、manifest 提到的路徑都在 tarball 裡、tokens 和 Resolver 通過 DTCG 的格式檢查、每個主題的 id 都是 Resolver 裡的 context、每種 widget 的 JSON Schema 合法而且不參照外部、每份範例的 source 通過結構檢查、放 "
     },
     {
       "plain": "i18n"

@@ -1,4 +1,27 @@
 {
+  "anchors": [
+    {
+      "kind": "condition",
+      "operationId": "01a2b2eb-a9ed-7488-8e27-4faba1792c2e",
+      "outcome": "01a2b2eb-b58a-7291-b875-81305dcf6c86",
+      "predicate": "01a2b2eb-bfdd-77c9-a87c-cd83b6828449"
+    },
+    {
+      "kind": "condition",
+      "operationId": "01a2b2eb-a9ed-7489-8a77-28ee7d41ffc6",
+      "outcome": "01a2b2eb-b58a-7293-aadb-c972740b170b",
+      "predicate": "01a2b2eb-bfdd-77ca-aa33-90490231db0b"
+    },
+    {
+      "kind": "invariant",
+      "operationId": "01a2b2eb-a9ed-7489-8a77-28ee7d41ffc6",
+      "outcome": "01a2b2eb-b58a-7294-85ff-dcd76c6155a0",
+      "predicate": "01a2b1e9-31c7-730d-bed9-cc1fbca4c056"
+    }
+  ],
+  "constrains": [
+    "01a276c4-ac9c-7101-a117-147770393b5f"
+  ],
   "expression": {
     "predicates": {
       "01a2b1e9-31c7-730d-bed9-cc1fbca4c056": {
@@ -46,11 +69,96 @@
           "op": "forall"
         },
         "title": "應用的名稱不重複"
+      },
+      "01a2b2eb-bfdd-77c9-a87c-cd83b6828449": {
+        "key": "createdAppNameIsFree",
+        "predicate": {
+          "args": [
+            {
+              "as": "a",
+              "holds": {
+                "args": [
+                  {
+                    "arg": {
+                      "field": "01a2b1e9-0978-7360-961b-9578f3a35aa4",
+                      "of": "a"
+                    },
+                    "letters": "unicode",
+                    "op": "foldCase"
+                  },
+                  {
+                    "arg": {
+                      "noun": "01a2b2eb-a9ed-7486-9082-dbfca274bfc9"
+                    },
+                    "letters": "unicode",
+                    "op": "foldCase"
+                  }
+                ],
+                "op": "eq"
+              },
+              "list": "01a2b1e9-0108-726c-8477-8245ec5652f2",
+              "op": "exists"
+            }
+          ],
+          "op": "not"
+        },
+        "title": "新應用的名稱沒有人用"
+      },
+      "01a2b2eb-bfdd-77ca-aa33-90490231db0b": {
+        "key": "renamedAppNameIsFree",
+        "predicate": {
+          "args": [
+            {
+              "as": "a",
+              "holds": {
+                "args": [
+                  {
+                    "args": [
+                      {
+                        "field": "01a2b1e9-0978-735f-942a-b36bf8f52409",
+                        "of": "a"
+                      },
+                      {
+                        "noun": "01a2b2eb-a9ed-7487-bfc8-2d5ecfe75502"
+                      }
+                    ],
+                    "op": "neq"
+                  },
+                  {
+                    "args": [
+                      {
+                        "arg": {
+                          "field": "01a2b1e9-0978-7360-961b-9578f3a35aa4",
+                          "of": "a"
+                        },
+                        "letters": "unicode",
+                        "op": "foldCase"
+                      },
+                      {
+                        "arg": {
+                          "noun": "01a2b2eb-a9ed-7486-9082-dbfca274bfc9"
+                        },
+                        "letters": "unicode",
+                        "op": "foldCase"
+                      }
+                    ],
+                    "op": "eq"
+                  }
+                ],
+                "op": "all"
+              },
+              "list": "01a2b1e9-0108-726c-8477-8245ec5652f2",
+              "op": "exists"
+            }
+          ],
+          "op": "not"
+        },
+        "title": "改成的名稱沒有別的應用在用"
       }
     }
   },
   "id": "01a2b1e9-0108-729a-a739-79d3640d26eb",
-  "notes": "出處：14 §2 第 0 點（D475）；D213、D238。Predicate 比對的是已經做過 NFKC 正規化的名稱：運算式沒有正規化的運算，這一步沒有檢查。名稱重複時怎麼處理，RFC 沒有寫，見留言串 01a2b1f0-e5a0-75a6-bf38-ea324ce6fedd。",
+  "notes": "出處：14 §2 第 0 點（D475）；D213、D238；owner 2026-12-26 決定（specdesk#347）：寫入時拒絕，merge 時才碰到的再擋。擋 merge 由 merge 後的結果要通過檢查帶進合併前限制（appNamesAreUnique 不成立是資料不一致，D472 的 B 級），所以 constrains Rule 01a276c4-ac9c-7101-a117-147770393b5f。〔缺口 #347-22｜只檢查一部分〕補好後：在 Predicate 裡先對兩邊的名稱做 NFKC 正規化，補一列全形和半形的名稱；現在假設名稱已經做過正規化。",
   "parent": "01a2b1e9-0108-7298-a7b5-21cfd32261a0",
   "rank": "a1",
   "statement": [
@@ -58,7 +166,7 @@
       "ref": "01a2b1e9-0108-726c-8477-8245ec5652f2"
     },
     {
-      "text": " 的名稱在 Workspace 內不重複；比對前先做 NFKC 正規化，不分大小寫。"
+      "text": " 的名稱在 Workspace 內不重複；比對前先做 NFKC 正規化，不分大小寫。建立或改名會和這個變更集裡已有的應用同名時，寫入被拒絕；兩個變更集各自加了同名的應用時，後 merge 的那一個不能 merge。"
     }
   ]
 }

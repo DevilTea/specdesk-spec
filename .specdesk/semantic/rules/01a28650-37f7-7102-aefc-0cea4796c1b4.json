@@ -1,4 +1,7 @@
 {
+  "constrains": [
+    "01a276c4-ac9c-7101-a117-147770393b5f"
+  ],
   "expression": {
     "predicates": {
       "01a2b1e9-31c7-730c-8a66-df651af3aa11": {
@@ -112,7 +115,7 @@
     }
   },
   "id": "01a28650-37f7-7102-aefc-0cea4796c1b4",
-  "notes": "出處：13 §3.4（D52、D475）；14 §4 第 3 點（D33、D52）。Locale 集合從應用使用的字典選（Rule 01a28667-ae25-755a-acd9-88e96232ad52）。選了沒有宣告的 viewport 或主題時怎麼處理，包括切換版本之後原本選用的不再有宣告，RFC 沒有寫；Predicate 只寫成立的條件，見留言串 01a2b1f0-e756-73f2-b2fb-648633ffa19c。",
+  "notes": "出處：13 §3.4（D52、D475）；14 §4 第 3 點（D33、D52）。Locale 集合從應用使用的字典選（Rule 01a28667-ae25-755a-acd9-88e96232ad52）。選用的不再有宣告時照樣換版本、merge 前要改掉選擇：owner 2026-12-26 決定（specdesk#347）；和新版本刪掉 widget 時一樣，是資料不一致（D472 的 B 級），所以 constrains Rule 01a276c4-ac9c-7101-a117-147770393b5f。改指定別的 Design System 是同一種情況〔推得〕。",
   "parent": "01a28650-37f7-70d0-ac75-f42236d18102",
   "rank": "aD",
   "statement": [
@@ -135,7 +138,7 @@
       "ref": "01a28667-ae25-7509-986b-3ed701943e70"
     },
     {
-      "text": " 用的 viewport 集合和主題集合。"
+      "text": " 用的 viewport 集合和主題集合。切換版本或改指定別的 Design System 之後，選用的不再有宣告時，切換照樣寫入，要在同一個變更集改掉選用的才能 merge。"
     }
   ]
 }

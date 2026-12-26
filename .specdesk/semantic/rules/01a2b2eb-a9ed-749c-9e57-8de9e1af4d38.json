@@ -1,0 +1,81 @@
+{
+  "constrains": [
+    "01a276c4-ac9c-7101-a117-147770393b5f"
+  ],
+  "expression": {
+    "predicates": {
+      "01a2b2eb-bfdd-77d3-bb8f-77752a07f33f": {
+        "key": "bindingParamsAreDeclared",
+        "predicate": {
+          "as": "b",
+          "holds": {
+            "as": "p",
+            "holds": {
+              "args": [
+                {
+                  "field": "01a2b1e9-097c-7767-83e0-120d0c3bb9f6",
+                  "of": "p"
+                },
+                {
+                  "field": "01a2b2eb-b589-701e-b2f1-ede53bc248a3",
+                  "of": "b"
+                }
+              ],
+              "op": "eq"
+            },
+            "list": "01a2b1e9-0108-7294-b057-3b3fc5d4eef3",
+            "op": "exists"
+          },
+          "list": "01a2b1e9-0108-7296-988d-ac457bdaf0ce",
+          "op": "forall"
+        },
+        "title": "綁定給的參數都有宣告"
+      },
+      "01a2b2eb-bfdd-77d4-a06f-815bd4a303c5": {
+        "key": "bindingParamTypesFit",
+        "predicate": {
+          "as": "b",
+          "holds": {
+            "args": [
+              {
+                "field": "01a2b2eb-b589-701f-956f-d04a57259ab0",
+                "of": "b"
+              },
+              {
+                "literal": {
+                  "type": "boolean",
+                  "value": true
+                }
+              }
+            ],
+            "op": "eq"
+          },
+          "list": "01a2b1e9-0108-7296-988d-ac457bdaf0ce",
+          "op": "forall"
+        },
+        "title": "綁定給的參數型別都合"
+      }
+    }
+  },
+  "id": "01a2b2eb-a9ed-749c-9e57-8de9e1af4d38",
+  "notes": "出處：15 §2.2（D470）；21 §4 的 B 級（D472）；owner 2026-12-26 決定（specdesk#347）：多給和型別錯一定要修。擋 merge 由 merge 後的結果要通過檢查帶進合併前限制，所以 constrains Rule 01a276c4-ac9c-7101-a117-147770393b5f。〔缺口 #347-37｜由例子直接給〕補好後：bindingParamTypesFit 改成比對參數的值和變數指向的名詞的型別，不再讀例子直接給的 typeFits。",
+  "parent": "01a2b1e9-0108-72a9-b0b4-d554f9335a72",
+  "rank": "a3V",
+  "statement": [
+    {
+      "text": "params 給了 "
+    },
+    {
+      "ref": "01a28686-9afb-7673-a856-7ca1e5d6ae82"
+    },
+    {
+      "text": " 沒有宣告的參數，或值的型別不合變數指向的名詞時，是資料不一致：不擋寫入，擋 merge 和 "
+    },
+    {
+      "plain": "G2"
+    },
+    {
+      "text": "。參數的型別來自範例資料或 widget 的 state。"
+    }
+  ]
+}

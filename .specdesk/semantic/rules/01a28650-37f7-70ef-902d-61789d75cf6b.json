@@ -1,6 +1,74 @@
 {
+  "anchors": [
+    {
+      "kind": "effect",
+      "operationId": "01a2b2eb-a9ed-7491-b176-4df2ba4db7ad",
+      "outcome": "01a2b2eb-b58a-729f-a5ff-e4a3b45bc98b"
+    }
+  ],
+  "expression": {
+    "effects": [
+      {
+        "outcome": "01a2b2eb-b58a-729f-a5ff-e4a3b45bc98b",
+        "set": {
+          "01a2b2eb-a9ed-748f-88c3-50dc6642c016": {
+            "edit": {
+              "add": [
+                {
+                  "record": {
+                    "01a2b2eb-b58a-729b-ae32-9abf135ead6e": {
+                      "follow": [
+                        "01a2b2eb-b58a-7295-8b44-43bb30c4f3fd"
+                      ],
+                      "noun": "01a2b2eb-a9ed-748a-804c-215a874bd799"
+                    },
+                    "01a2b2eb-b58a-729c-81c5-ef9620274bf4": {
+                      "condition": {
+                        "predicate": "01a2b2eb-bfdd-77cd-9ac2-d8a3a818618a"
+                      },
+                      "else": {
+                        "literal": {
+                          "type": "boolean",
+                          "value": false
+                        }
+                      },
+                      "op": "if",
+                      "then": {
+                        "literal": {
+                          "type": "boolean",
+                          "value": true
+                        }
+                      }
+                    }
+                  }
+                }
+              ],
+              "remove": {
+                "as": "p",
+                "where": {
+                  "args": [
+                    {
+                      "field": "01a2b2eb-b58a-729b-ae32-9abf135ead6e",
+                      "of": "p"
+                    },
+                    {
+                      "follow": [
+                        "01a2b2eb-b58a-7295-8b44-43bb30c4f3fd"
+                      ],
+                      "noun": "01a2b2eb-a9ed-748a-804c-215a874bd799"
+                    }
+                  ],
+                  "op": "eq"
+                }
+              }
+            }
+          }
+        }
+      }
+    ]
+  },
   "id": "01a28650-37f7-70ef-902d-61789d75cf6b",
-  "notes": "出處：p2-ds-manifest §6（D448）「檢查不通過的版本可以存進變更集，但驗證報告列出問題，G1 不通過（D38、D81）」；01 §3 G1「寫入時只產生診斷，merge 時才擋」。",
+  "notes": "出處：p2-ds-manifest §6（D448）「檢查不通過的版本可以存進變更集，但驗證報告列出問題，G1 不通過（D38、D81）」；01 §3 G1「寫入時只產生診斷，merge 時才擋」。有正式 View 用到它時才擋 merge，應用底下沒有正式 View 時不擋（owner 2026-12-26 決定（specdesk#347）），見 Rule 01a28650-37f7-70f4-adfe-f80c38d50727。解開之後超過上限的不存，見 Rule 01a28650-37f7-70ed-a46a-3656ccfa7a35。驗證報告列出哪些項目是畫面的內容，沒有寫成 effect。",
   "parent": "01a28650-37f7-70cf-b16c-149c06ab2ad9",
   "rank": "a3",
   "statement": [
@@ -11,13 +79,13 @@
       "ref": "01a28650-37f7-70bf-8ca4-fe4c1cc018b1"
     },
     {
-      "text": " 照樣存進變更集，驗證報告列出沒有通過的項目，那個版本不通過 "
+      "text": " 照樣存進變更集，驗證報告列出沒有通過的項目；那個版本不符合「"
     },
     {
-      "plain": "G1"
+      "ref": "01a284fa-7287-7161-87dc-27584dbc794e"
     },
     {
-      "text": "。"
+      "text": "」的條件。"
     }
   ]
 }

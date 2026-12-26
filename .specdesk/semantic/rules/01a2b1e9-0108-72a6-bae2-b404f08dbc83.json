@@ -34,22 +34,53 @@
           "op": "all"
         },
         "title": "覆蓋缺口擋 G2"
+      },
+      "01a2b2eb-bfdd-77cb-ae3a-73279a2a3f25": {
+        "key": "evidenceGapBlocksG2",
+        "predicate": {
+          "args": [
+            {
+              "args": [
+                {
+                  "predicate": "01a28667-b055-72d1-8b2a-96acadc98e47"
+                }
+              ],
+              "op": "not"
+            },
+            {
+              "args": [
+                {
+                  "noun": "01a2b1e9-0108-7287-88f0-f7b85b00e73a"
+                },
+                {
+                  "literal": {
+                    "type": "enum",
+                    "value": "01a2b1e9-097b-7558-9d51-9397788e0fb1"
+                  }
+                }
+              ],
+              "op": "contains"
+            }
+          ],
+          "op": "all"
+        },
+        "title": "正式證據缺少或過期而擋 G2"
       }
     }
   },
   "id": "01a2b1e9-0108-72a6-bae2-b404f08dbc83",
-  "notes": "出處：14 §2.3 檢查第 3 點（D469）、§4 第 5 點（D472）；01 §3 G2 的三列；21 §4 的 E 級；設定的名稱 handoff.blockingCoverageGaps 和種類見 D482 第 (1) 點。coverageGapKind 是整個設定的種類，這條只講 UI 模組的三種（uiRequirements、uiOutcomes、staleEvidence）；測試依據、範例的目標屬於核心，其他 Locale 的翻譯見 Rule 01a28686-9afb-7691-a78a-e03cb1dd49aa。「不擋寫入和 merge」沒有 Predicate：merge 的檢查只看 error 和新造成的已知矛盾（21 §4）。必須擷取的證據根本還沒有擷取時算不算這一種，RFC 只寫「過期」，見留言串 01a2b1f0-e240-7120-a185-942b311710ae。",
+  "notes": "出處：14 §2.3 檢查第 3 點（D469）、§4 第 5 點（D472）；01 §3 G2 的三列；21 §4 的 E 級；設定的名稱 handoff.blockingCoverageGaps 和種類見 D482 第 (1) 點。coverageGapKind 是整個設定的種類，這條只講 UI 模組的三種（uiRequirements、uiOutcomes、staleEvidence）；測試依據、範例的目標屬於核心，其他 Locale 的翻譯見 Rule 01a28686-9afb-7691-a78a-e03cb1dd49aa。「不擋寫入和 merge」沒有 Predicate：merge 的檢查只看 error 和新造成的已知矛盾（21 §4）。缺少和過期是同一種缺口（staleEvidence），由同一個設定決定：owner 2026-12-26 決定（specdesk#347）；evidenceGapBlocksG2 讀 Rule 01a28667-ae25-755b-a338-d58e12c351c7 的 Predicate。",
   "parent": "01a2b1e9-0108-729e-bd6c-0c9de0b4c77c",
   "rank": "a7",
   "statement": [
     {
-      "text": "UI 需求沒有覆蓋、操作的結果或 Lifecycle 的狀態沒有畫面、"
+      "text": "UI 需求沒有覆蓋、操作的結果或 Lifecycle 的狀態沒有畫面、必須擷取的 "
     },
     {
       "ref": "01a28667-ae25-7509-986b-3ed701943e70"
     },
     {
-      "text": " 過期，都是覆蓋缺口：只報告，不擋寫入和 merge，預設也不擋 "
+      "text": " 缺少或過期，都是覆蓋缺口：只報告，不擋寫入和 merge，預設也不擋 "
     },
     {
       "plain": "G2"

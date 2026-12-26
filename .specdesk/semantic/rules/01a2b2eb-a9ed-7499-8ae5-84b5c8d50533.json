@@ -1,0 +1,120 @@
+{
+  "expression": {
+    "formulas": {
+      "01a2b2eb-bfdd-77d0-b5f6-8d7d47fabf99": {
+        "expression": {
+          "as": "r",
+          "list": "01a2b1e9-0108-728e-befe-541fb799a2ea",
+          "of": {
+            "record": {
+              "01a2b2eb-bfdf-747a-b288-c4bbfdcee48c": {
+                "field": "01a2b1e9-097b-7560-9762-786f0ba78214",
+                "of": "r"
+              }
+            }
+          },
+          "op": "collect",
+          "where": {
+            "args": [
+              {
+                "args": [
+                  {
+                    "field": "01a2b2eb-b588-7496-916a-338574e01ac1",
+                    "of": "r"
+                  },
+                  {
+                    "literal": {
+                      "type": "enum",
+                      "value": "01a2b2eb-b588-7497-a701-6773cf0e2d10"
+                    }
+                  }
+                ],
+                "op": "eq"
+              },
+              {
+                "args": [
+                  {
+                    "field": "01a2b2eb-b588-7499-8e11-d58aabd64420",
+                    "of": "r"
+                  },
+                  {
+                    "literal": {
+                      "type": "enum",
+                      "value": "01a2b2eb-b588-749b-9683-d05efef0ed20"
+                    }
+                  }
+                ],
+                "op": "eq"
+              },
+              {
+                "args": [
+                  {
+                    "field": "01a2b2eb-b588-749c-afd6-311ba68bf091",
+                    "of": "r"
+                  },
+                  {
+                    "literal": {
+                      "type": "enum",
+                      "value": "01a2b2eb-b588-749d-90ae-c3174faf9ac8"
+                    }
+                  }
+                ],
+                "op": "eq"
+              }
+            ],
+            "op": "all"
+          }
+        },
+        "key": "countedRealizations",
+        "title": "算實現這條 Rule 的 View 所屬的應用",
+        "type": {
+          "fields": [
+            {
+              "id": "01a2b2eb-bfdf-747a-b288-c4bbfdcee48c",
+              "key": "app",
+              "title": "應用",
+              "type": {
+                "list": "01a2b1e9-0108-726c-8477-8245ec5652f2",
+                "type": "ref"
+              }
+            }
+          ],
+          "type": "list"
+        }
+      }
+    }
+  },
+  "id": "01a2b2eb-a9ed-7499-8ae5-84b5c8d50533",
+  "notes": "出處：01 §3 G2 的需求覆蓋（D84）；owner 2026-12-26 決定（specdesk#347）：Flow 不算、草圖不算、指向 Feature 的不算、只限定在 Variant 或 widget 的算。這條只管 UI 需求覆蓋；追溯矩陣列哪些 View 和 Flow 是另一件事（Feature「語意規格的畫面」）。",
+  "parent": "01a28667-ae25-751c-a29d-8459e034836c",
+  "rank": "aCl",
+  "statement": [
+    {
+      "text": "只有 "
+    },
+    {
+      "ref": "01a28667-ae24-74a4-93b2-5084c6913c58"
+    },
+    {
+      "text": " 用 realizes 直接指向一條 Rule，才算實現了那條 Rule；限定在某些 "
+    },
+    {
+      "ref": "01a28667-ae25-7504-9c49-bbee249bba2d"
+    },
+    {
+      "text": " 或 widget 的也算。"
+    },
+    {
+      "ref": "01a284fa-7286-752e-b328-6b5032959d4f"
+    },
+    {
+      "text": " 和 "
+    },
+    {
+      "ref": "01a28667-ae25-7506-b822-138f705b0c6b"
+    },
+    {
+      "text": " 的 realizes 不算；指向 Feature 的，也不算實現它底下的 Rule。"
+    }
+  ]
+}

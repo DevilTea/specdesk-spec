@@ -87,7 +87,7 @@
                         "holds": {
                           "args": [
                             {
-                              "field": "01a2b1e9-097b-7560-9762-786f0ba78214",
+                              "field": "01a2b2eb-bfdf-747a-b288-c4bbfdcee48c",
                               "of": "v"
                             },
                             {
@@ -97,7 +97,9 @@
                           ],
                           "op": "eq"
                         },
-                        "list": "01a2b1e9-0108-728e-befe-541fb799a2ea",
+                        "list": {
+                          "formula": "01a2b2eb-bfdd-77d0-b5f6-8d7d47fabf99"
+                        },
                         "op": "exists"
                       }
                     ],
@@ -117,7 +119,7 @@
     }
   },
   "id": "01a28667-ae25-7539-b44e-d7ade06cc279",
-  "notes": "出處：01 §3 G2 的需求覆蓋（D84、D407 第 (1) 點、D475 第 (5) 點）；14 §2 第 2 點的 realizes。「不需要 UI」是 Rule 上的欄位（Rule 01a28413-c7dd-72b6-b648-bdf851de5c9d）。沒有覆蓋是覆蓋缺口，擋不擋 G2 見 Rule 01a2b1e9-0108-72a6-bae2-b404f08dbc83。RFC 沒有寫清楚、這條沒有寫的（留言串 01a2866a-7bec-7727-91bc-abcb4e36889f）：Flow 的 realizes 算不算；realizes 指向 Feature 時，它底下的 Rule 算不算；草圖的 realizes 算不算；只限定在某些 Variant 或 widget 的 realizes 算不算。改寫成空的算覆蓋，是 D407「包括都不需要」的字面。Feature 沒有宣告任何應用、Rule 也沒有改寫或標示時算成沒有覆蓋，是〔推論〕：沿用這條原本的寫法（沒有 View 實現、也沒有標示就不算），RFC 沒有寫，見留言串 01a2b1f0-def8-773d-b03d-aaa7f4625615。",
+  "notes": "出處：01 §3 G2 的需求覆蓋（D84、D407 第 (1) 點、D475 第 (5) 點）；14 §2 第 2 點的 realizes；owner 2026-12-26 決定（specdesk#347）：沒有宣告算還沒有覆蓋，「都不需要」的兩種寫法都可以。「不需要 UI」是 Rule 上的欄位（Rule 01a28413-c7dd-72b6-b648-bdf851de5c9d）。哪些 realizes 算實現寫在 Rule 01a2b2eb-a9ed-7499-8ae5-84b5c8d50533。沒有覆蓋是覆蓋缺口，擋不擋 G2 見 Rule 01a2b1e9-0108-72a6-bae2-b404f08dbc83。",
   "parent": "01a28667-ae25-751c-a29d-8459e034836c",
   "rank": "aD",
   "statement": [
@@ -131,10 +133,10 @@
       "text": "，而且每個需要的應用都有屬於那個應用的 "
     },
     {
-      "ref": "01a28667-ae24-74a3-958c-f70cf252cea8"
+      "ref": "01a28667-ae24-74a4-93b2-5084c6913c58"
     },
     {
-      "text": " 用 realizes 實現它，才算覆蓋。"
+      "text": " 實現它，才算覆蓋。Feature 沒有宣告任何應用、Rule 也沒有改寫或標示時，算沒有覆蓋。"
     }
   ]
 }
