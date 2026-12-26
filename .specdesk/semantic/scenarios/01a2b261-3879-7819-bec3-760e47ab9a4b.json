@@ -1,0 +1,144 @@
+{
+  "demonstrates": [
+    "01a2b261-3879-7812-880a-fd9a757ec165"
+  ],
+  "examples": {
+    "expects": [
+      {
+        "id": "01a2b261-88df-7514-992b-c95e7b561f91",
+        "source": {
+          "output": "01a2b261-4c42-7049-a34a-5e04ea531294"
+        }
+      }
+    ],
+    "inputs": [
+      {
+        "id": "01a2b261-88df-7512-af1e-477fc2950f24",
+        "source": {
+          "noun": "01a2b261-3879-77f7-88eb-e7e46cc78aaa"
+        }
+      },
+      {
+        "id": "01a2b261-88df-7513-b58a-ef90be412f2c",
+        "source": {
+          "noun": "01a2b261-3879-77f8-8615-8d31df92c6e5"
+        }
+      }
+    ],
+    "rows": [
+      {
+        "expect": {
+          "01a2b261-88df-7514-992b-c95e7b561f91": true
+        },
+        "id": "01a2b261-88df-7515-a333-0ecc441db566",
+        "source": "requirement",
+        "title": "變更集的 merge",
+        "values": {
+          "01a2b261-88df-7512-af1e-477fc2950f24": "01a2b261-48c1-719d-ba64-26b65cf0eb43",
+          "01a2b261-88df-7513-b58a-ef90be412f2c": true
+        }
+      },
+      {
+        "expect": {
+          "01a2b261-88df-7514-992b-c95e7b561f91": true
+        },
+        "id": "01a2b261-88df-7516-8805-ceecea1f6deb",
+        "source": "requirement",
+        "title": "合併變更集的 merge",
+        "values": {
+          "01a2b261-88df-7512-af1e-477fc2950f24": "01a2b261-48c1-719e-b05d-95eb376a3fe6",
+          "01a2b261-88df-7513-b58a-ef90be412f2c": true
+        }
+      },
+      {
+        "expect": {
+          "01a2b261-88df-7514-992b-c95e7b561f91": true
+        },
+        "id": "01a2b261-88df-7517-a6cc-0cdce3bc4545",
+        "source": "requirement",
+        "title": "Review 歸檔",
+        "values": {
+          "01a2b261-88df-7512-af1e-477fc2950f24": "01a2b261-48c1-719f-afc8-86d4141b4c09",
+          "01a2b261-88df-7513-b58a-ef90be412f2c": true
+        }
+      },
+      {
+        "expect": {
+          "01a2b261-88df-7514-992b-c95e7b561f91": false
+        },
+        "id": "01a2b261-88df-7518-bf4b-c1112f8b6ef7",
+        "source": "requirement",
+        "title": "有人偽造 trailer",
+        "values": {
+          "01a2b261-88df-7512-af1e-477fc2950f24": "01a2b261-48c1-719d-ba64-26b65cf0eb43",
+          "01a2b261-88df-7513-b58a-ef90be412f2c": false
+        }
+      },
+      {
+        "expect": {
+          "01a2b261-88df-7514-992b-c95e7b561f91": false
+        },
+        "id": "01a2b261-88df-7519-b021-27ceb359c470",
+        "source": "requirement",
+        "title": "直接 push 的 commit",
+        "values": {
+          "01a2b261-88df-7512-af1e-477fc2950f24": "01a2b261-48c1-71a1-a900-b33b5bcf2b7e",
+          "01a2b261-88df-7513-b58a-ef90be412f2c": false
+        }
+      },
+      {
+        "expect": {
+          "01a2b261-88df-7514-992b-c95e7b561f91": false
+        },
+        "id": "01a2b261-88df-751a-853a-024bb93275a8",
+        "source": "requirement",
+        "title": "分支合併的 commit",
+        "values": {
+          "01a2b261-88df-7512-af1e-477fc2950f24": "01a2b261-48c1-71a0-b37e-2d8b88d4f9f3",
+          "01a2b261-88df-7513-b58a-ef90be412f2c": false
+        }
+      }
+    ]
+  },
+  "given": [
+    {
+      "text": [
+        {
+          "text": "來源分支上有一個 commit，Kind 是 "
+        },
+        {
+          "value": "01a2b261-88df-7512-af1e-477fc2950f24"
+        },
+        {
+          "text": "，簽章驗得過是 "
+        },
+        {
+          "value": "01a2b261-88df-7513-b58a-ef90be412f2c"
+        }
+      ]
+    }
+  ],
+  "id": "01a2b261-3879-7819-bec3-760e47ab9a4b",
+  "then": [
+    {
+      "text": [
+        {
+          "text": "算 specdesk 產生的是 "
+        },
+        {
+          "value": "01a2b261-88df-7514-992b-c95e7b561f91"
+        }
+      ]
+    }
+  ],
+  "title": "來源分支上的 commit 是誰產生的",
+  "when": [
+    {
+      "text": [
+        {
+          "text": "分支合併找外部 commit"
+        }
+      ]
+    }
+  ]
+}

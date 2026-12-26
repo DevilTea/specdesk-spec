@@ -1,0 +1,146 @@
+{
+  "anchors": [
+    {
+      "kind": "condition",
+      "operationId": "01a2b261-3879-77d8-b00c-68f465e11d13",
+      "outcome": "01a2b261-3b82-73dd-9819-f4c167a702ff",
+      "predicate": "01a2b261-4c31-7193-85f2-91f97a7b56dc"
+    },
+    {
+      "kind": "condition",
+      "operationId": "01a2b261-3879-77d8-b00c-68f465e11d13",
+      "outcome": "01a2b261-3b82-73de-82da-683e182c5aa5",
+      "predicate": "01a2b261-4c31-7194-a3c9-082a67807e50"
+    },
+    {
+      "kind": "condition",
+      "operationId": "01a2b261-3879-77d8-b00c-68f465e11d13",
+      "outcome": "01a2b261-3b82-73df-8b1e-07df121554a2",
+      "predicate": "01a2b261-4c31-7195-8128-31b48df74922"
+    },
+    {
+      "kind": "condition",
+      "operationId": "01a2b261-3879-77d8-b00c-68f465e11d13",
+      "outcome": "01a2b261-3b82-73e0-8a59-5c9416a27567",
+      "predicate": "01a2b261-4c31-7196-a661-92d37b553ca6"
+    },
+    {
+      "kind": "effect",
+      "operationId": "01a2b261-3879-77d8-b00c-68f465e11d13",
+      "outcome": "01a2b261-3b82-73e2-93da-c7d630574cb3"
+    }
+  ],
+  "expression": {
+    "effects": [
+      {
+        "outcome": "01a2b261-3b82-73e2-93da-c7d630574cb3",
+        "set": {
+          "01a2b261-3879-77d4-a854-b64d7f134f9d": {
+            "edit": {
+              "add": [
+                {
+                  "record": {
+                    "01a2b261-3b82-73d7-9f37-05f4bea44b83": {
+                      "noun": "01a2b261-3879-77d5-89f1-5224c4b3dbc0"
+                    }
+                  }
+                }
+              ]
+            }
+          }
+        }
+      }
+    ],
+    "predicates": {
+      "01a2b261-4c31-7193-85f2-91f97a7b56dc": {
+        "key": "newNameFitsPattern",
+        "predicate": {
+          "args": [
+            {
+              "noun": "01a2b261-3879-77d6-b81c-acebf30cd232"
+            },
+            {
+              "literal": {
+                "type": "boolean",
+                "value": true
+              }
+            }
+          ],
+          "op": "eq"
+        },
+        "title": "新名稱符合長期分支的樣式"
+      },
+      "01a2b261-4c31-7194-a3c9-082a67807e50": {
+        "key": "newNameIsFree",
+        "predicate": {
+          "args": [
+            {
+              "as": "b",
+              "holds": {
+                "args": [
+                  {
+                    "field": "01a2b261-3b82-73d7-9f37-05f4bea44b83",
+                    "of": "b"
+                  },
+                  {
+                    "noun": "01a2b261-3879-77d5-89f1-5224c4b3dbc0"
+                  }
+                ],
+                "op": "eq"
+              },
+              "list": "01a2b261-3879-77d4-a854-b64d7f134f9d",
+              "op": "exists"
+            }
+          ],
+          "op": "not"
+        },
+        "title": "還沒有同名的分支"
+      },
+      "01a2b261-4c31-7195-8128-31b48df74922": {
+        "key": "originIsNotOtherBranch",
+        "predicate": {
+          "args": [
+            {
+              "noun": "01a2b261-3879-77d7-8c82-4ca90e118ec8"
+            },
+            {
+              "literal": {
+                "type": "enum",
+                "value": "01a2b261-3b82-73db-ab86-58c6549b2def"
+              }
+            }
+          ],
+          "op": "neq"
+        },
+        "title": "來源是長期分支或 tag"
+      },
+      "01a2b261-4c31-7196-a661-92d37b553ca6": {
+        "key": "tagIsInLongLivedHistory",
+        "predicate": {
+          "args": [
+            {
+              "noun": "01a2b261-3879-77d7-8c82-4ca90e118ec8"
+            },
+            {
+              "literal": {
+                "type": "enum",
+                "value": "01a2b261-3b82-73da-86a8-84c2db0e0b47"
+              }
+            }
+          ],
+          "op": "neq"
+        },
+        "title": "來源不是長期分支歷史以外的 tag"
+      }
+    }
+  },
+  "id": "01a2b261-3879-77de-95a5-166f05af587b",
+  "notes": "出處：23 §5.1 第 5 點；D83。用意是維持「長期分支的內容都經過核准」。名稱和既有分支的階層衝突（已經有 a 時建立 a/b）RFC 沒有寫，Git 本身不允許，這裡沒有寫。",
+  "parent": "01a2b261-3879-77d9-a8ad-82bdca97ce34",
+  "rank": "a4",
+  "statement": [
+    {
+      "text": "新的長期分支從某條長期分支或 tag 開出來，名稱要符合長期分支的樣式；從 tag 建立時，tag 指到的 commit 要在某條長期分支的歷史裡。分支已經存在時拒絕。"
+    }
+  ]
+}

@@ -1,0 +1,147 @@
+{
+  "demonstrates": [
+    "01a2b261-3879-7815-9ded-6d887719cd2c"
+  ],
+  "examples": {
+    "expects": [
+      {
+        "id": "01a2b261-88e0-7668-9cc8-7ea0eebeb988",
+        "source": {
+          "output": "01a2b261-4c42-706d-a4b8-4c9e0533ad9f"
+        }
+      }
+    ],
+    "inputs": [
+      {
+        "id": "01a2b261-88e0-7665-9698-3fe54fb3c017",
+        "source": {
+          "noun": "01a2b261-3879-7802-9a22-a80054d169ed"
+        }
+      },
+      {
+        "id": "01a2b261-88e0-7666-b4e2-2cfae5d95805",
+        "source": {
+          "noun": "01a2b261-3879-7800-bc86-651a9771df20"
+        }
+      },
+      {
+        "id": "01a2b261-88e0-7667-b0cb-508c1318473a",
+        "source": {
+          "noun": "01a2b261-3879-7801-84ff-df6feac000df"
+        }
+      }
+    ],
+    "rows": [
+      {
+        "expect": {
+          "01a2b261-88e0-7668-9cc8-7ea0eebeb988": true
+        },
+        "id": "01a2b261-88e0-7669-8138-080b357f994d",
+        "source": "requirement",
+        "title": "重新撰寫過的衝突",
+        "values": {
+          "01a2b261-88e0-7665-9698-3fe54fb3c017": false,
+          "01a2b261-88e0-7666-b4e2-2cfae5d95805": false,
+          "01a2b261-88e0-7667-b0cb-508c1318473a": true
+        }
+      },
+      {
+        "expect": {
+          "01a2b261-88e0-7668-9cc8-7ea0eebeb988": false
+        },
+        "id": "01a2b261-88e0-766a-8719-9627fee167a6",
+        "source": "requirement",
+        "title": "採用目的分支版本的衝突",
+        "values": {
+          "01a2b261-88e0-7665-9698-3fe54fb3c017": true,
+          "01a2b261-88e0-7666-b4e2-2cfae5d95805": false,
+          "01a2b261-88e0-7667-b0cb-508c1318473a": false
+        }
+      },
+      {
+        "expect": {
+          "01a2b261-88e0-7668-9cc8-7ea0eebeb988": true
+        },
+        "id": "01a2b261-88e0-766b-b296-52c1da7dd5f6",
+        "source": "requirement",
+        "title": "外部 commit 改到，沒有衝突",
+        "values": {
+          "01a2b261-88e0-7665-9698-3fe54fb3c017": false,
+          "01a2b261-88e0-7666-b4e2-2cfae5d95805": true,
+          "01a2b261-88e0-7667-b0cb-508c1318473a": false
+        }
+      },
+      {
+        "expect": {
+          "01a2b261-88e0-7668-9cc8-7ea0eebeb988": false
+        },
+        "id": "01a2b261-88e0-766c-b80e-65ec7044633f",
+        "source": "requirement",
+        "title": "從來源分支來、已經核准過",
+        "values": {
+          "01a2b261-88e0-7665-9698-3fe54fb3c017": false,
+          "01a2b261-88e0-7666-b4e2-2cfae5d95805": false,
+          "01a2b261-88e0-7667-b0cb-508c1318473a": false
+        }
+      },
+      {
+        "expect": {
+          "01a2b261-88e0-7668-9cc8-7ea0eebeb988": true
+        },
+        "id": "01a2b261-88e0-766d-8e88-d1a897eab1e1",
+        "source": "requirement",
+        "title": "沒有衝突，另外多寫的",
+        "values": {
+          "01a2b261-88e0-7665-9698-3fe54fb3c017": false,
+          "01a2b261-88e0-7666-b4e2-2cfae5d95805": false,
+          "01a2b261-88e0-7667-b0cb-508c1318473a": true
+        }
+      },
+      {
+        "expect": {
+          "01a2b261-88e0-7668-9cc8-7ea0eebeb988": false
+        },
+        "id": "01a2b261-88e0-766e-b518-4178b450aa8e",
+        "source": "derived",
+        "title": "外部 commit 改到，採用目的分支的版本",
+        "values": {
+          "01a2b261-88e0-7665-9698-3fe54fb3c017": true,
+          "01a2b261-88e0-7666-b4e2-2cfae5d95805": true,
+          "01a2b261-88e0-7667-b0cb-508c1318473a": false
+        }
+      }
+    ]
+  },
+  "given": [
+    {
+      "text": [
+        {
+          "text": "合併變更集裡的一個資源"
+        }
+      ]
+    }
+  ],
+  "id": "01a2b261-3879-781c-b825-70f881462225",
+  "then": [
+    {
+      "text": [
+        {
+          "text": "要核准是 "
+        },
+        {
+          "value": "01a2b261-88e0-7668-9cc8-7ea0eebeb988"
+        }
+      ]
+    }
+  ],
+  "title": "合併變更集裡哪些資源要核准",
+  "when": [
+    {
+      "text": [
+        {
+          "text": "計算要核准的範圍"
+        }
+      ]
+    }
+  ]
+}

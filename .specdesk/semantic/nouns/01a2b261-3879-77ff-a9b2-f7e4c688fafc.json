@@ -1,0 +1,39 @@
+{
+  "definition": [
+    {
+      "text": "來源的範圍裡，一個簽章驗得過的合併變更集 commit，對這個 commit 和這個路徑的關係（23 §5.1；D180、D216）。validMergeChangeSet：是簽章驗得過的 merge-change-set。onlyFromSourceSide：這個 commit 從它來源那一邊的 parent 可以到達，從目的那一邊到達不了。adoptedSourceContent：這個路徑採用了來源那一邊的內容，也就是和目的那一邊的 parent 不同。"
+    }
+  ],
+  "id": "01a2b261-3879-77ff-a9b2-f7e4c688fafc",
+  "key": "coveringMerge",
+  "title": "已經檢查過這個 commit 的合併",
+  "type": {
+    "fields": [
+      {
+        "id": "01a2b261-48c1-71a5-8148-1948c8a54afe",
+        "key": "validMergeChangeSet",
+        "title": "簽章驗得過的 merge-change-set",
+        "type": {
+          "type": "boolean"
+        }
+      },
+      {
+        "id": "01a2b261-48c1-71a6-ba8f-76f65329e752",
+        "key": "onlyFromSourceSide",
+        "title": "只從來源那一邊到達",
+        "type": {
+          "type": "boolean"
+        }
+      },
+      {
+        "id": "01a2b261-48c1-71a7-8cd0-aa4dffcf43cf",
+        "key": "adoptedSourceContent",
+        "title": "採用來源那一邊的內容",
+        "type": {
+          "type": "boolean"
+        }
+      }
+    ],
+    "type": "record"
+  }
+}

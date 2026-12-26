@@ -1,0 +1,200 @@
+{
+  "decisionTable": {
+    "hitPolicy": "unique",
+    "id": "01a2b261-4c40-73d1-8353-1e87588141ef",
+    "inputs": [
+      {
+        "id": "01a2b261-4c41-7591-926b-a7ae7d174849",
+        "source": {
+          "noun": "01a2b261-3879-77d2-bce6-99abce33c5db"
+        }
+      }
+    ],
+    "key": "patternPartMeaning",
+    "outputs": [
+      {
+        "id": "01a2b261-4c41-7592-b2de-d7ddf487d526",
+        "key": "crosses",
+        "title": "可以符合 /",
+        "type": {
+          "type": "boolean"
+        }
+      },
+      {
+        "id": "01a2b261-4c41-7593-8d63-9c2a33d3373f",
+        "key": "length",
+        "title": "符合多少",
+        "type": {
+          "type": "enum",
+          "values": [
+            {
+              "id": "01a2b261-4c41-7594-bfa8-403c59ee4344",
+              "title": "一個字元",
+              "value": "oneChar"
+            },
+            {
+              "id": "01a2b261-4c41-7595-954c-23ae8fde87ec",
+              "title": "任意多個字元，包括沒有",
+              "value": "anyChars"
+            },
+            {
+              "id": "01a2b261-4c41-7596-9230-6e2e0a76bffc",
+              "title": "任意多層，包括零層",
+              "value": "anyLevels"
+            }
+          ]
+        }
+      }
+    ],
+    "rules": [
+      {
+        "id": "01a2b261-4c41-7597-962a-a725e36e09d7",
+        "key": "star",
+        "then": {
+          "01a2b261-4c41-7592-b2de-d7ddf487d526": false,
+          "01a2b261-4c41-7593-8d63-9c2a33d3373f": "01a2b261-4c41-7595-954c-23ae8fde87ec"
+        },
+        "when": {
+          "01a2b261-4c41-7591-926b-a7ae7d174849": "01a2b261-3b82-73cd-8e29-e9a6a4955e99"
+        }
+      },
+      {
+        "id": "01a2b261-4c41-7598-bfdc-ac5b2f66e4d1",
+        "key": "doubleStarSegment",
+        "then": {
+          "01a2b261-4c41-7592-b2de-d7ddf487d526": true,
+          "01a2b261-4c41-7593-8d63-9c2a33d3373f": "01a2b261-4c41-7596-9230-6e2e0a76bffc"
+        },
+        "when": {
+          "01a2b261-4c41-7591-926b-a7ae7d174849": "01a2b261-3b82-73ce-ad59-468bb2d19b48"
+        }
+      },
+      {
+        "id": "01a2b261-4c41-7599-a542-f1453a4110bf",
+        "key": "doubleStarInside",
+        "then": {
+          "01a2b261-4c41-7592-b2de-d7ddf487d526": false,
+          "01a2b261-4c41-7593-8d63-9c2a33d3373f": "01a2b261-4c41-7595-954c-23ae8fde87ec"
+        },
+        "when": {
+          "01a2b261-4c41-7591-926b-a7ae7d174849": "01a2b261-3b82-73cf-bdf7-cb81a089ddb4"
+        }
+      },
+      {
+        "id": "01a2b261-4c41-759a-8d63-8e9a7bc4ab89",
+        "key": "question",
+        "then": {
+          "01a2b261-4c41-7592-b2de-d7ddf487d526": false,
+          "01a2b261-4c41-7593-8d63-9c2a33d3373f": "01a2b261-4c41-7594-bfa8-403c59ee4344"
+        },
+        "when": {
+          "01a2b261-4c41-7591-926b-a7ae7d174849": "01a2b261-3b82-73d0-a8b6-5779104c5163"
+        }
+      },
+      {
+        "id": "01a2b261-4c41-759b-b24e-1f2eeda5c30c",
+        "key": "charClass",
+        "then": {
+          "01a2b261-4c41-7592-b2de-d7ddf487d526": false,
+          "01a2b261-4c41-7593-8d63-9c2a33d3373f": "01a2b261-4c41-7594-bfa8-403c59ee4344"
+        },
+        "when": {
+          "01a2b261-4c41-7591-926b-a7ae7d174849": "01a2b261-3b82-73d1-97d6-6f1ae9ec0377"
+        }
+      },
+      {
+        "id": "01a2b261-4c41-759c-a156-019d813c8e67",
+        "key": "negatedClass",
+        "then": {
+          "01a2b261-4c41-7592-b2de-d7ddf487d526": false,
+          "01a2b261-4c41-7593-8d63-9c2a33d3373f": "01a2b261-4c41-7594-bfa8-403c59ee4344"
+        },
+        "when": {
+          "01a2b261-4c41-7591-926b-a7ae7d174849": "01a2b261-3b82-73d2-a9d8-6edfec44005a"
+        }
+      },
+      {
+        "id": "01a2b261-4c41-759d-9f6c-d4babeabb265",
+        "key": "literal",
+        "then": {
+          "01a2b261-4c41-7592-b2de-d7ddf487d526": true,
+          "01a2b261-4c41-7593-8d63-9c2a33d3373f": "01a2b261-4c41-7594-bfa8-403c59ee4344"
+        },
+        "when": {
+          "01a2b261-4c41-7591-926b-a7ae7d174849": "01a2b261-3b82-73d3-b5ed-3e0973597cec"
+        },
+        "why": [
+          {
+            "text": "照字面：樣式裡的 / 符合名稱裡的 /，也只符合它自己。"
+          }
+        ]
+      }
+    ],
+    "title": "樣式的每一種寫法符合什麼"
+  },
+  "expression": {
+    "predicates": {
+      "01a2b261-4c31-718d-a913-a56d5b39624a": {
+        "key": "fitsVersionPattern",
+        "predicate": {
+          "args": [
+            {
+              "noun": "01a2b261-3879-77d1-96e0-775a7ea1b969"
+            }
+          ],
+          "op": "matches",
+          "pattern": "[0-9][^/]*"
+        },
+        "title": "符合 [0-9]*"
+      },
+      "01a2b261-4c31-718e-b532-f09891121d0c": {
+        "key": "fitsReleasePattern",
+        "predicate": {
+          "args": [
+            {
+              "noun": "01a2b261-3879-77d1-96e0-775a7ea1b969"
+            }
+          ],
+          "op": "matches",
+          "pattern": "release/[^/]+"
+        },
+        "title": "符合 release/*"
+      },
+      "01a2b261-4c31-718f-9b26-b946b4f7ba11": {
+        "key": "fitsReleaseTreePattern",
+        "predicate": {
+          "args": [
+            {
+              "noun": "01a2b261-3879-77d1-96e0-775a7ea1b969"
+            }
+          ],
+          "op": "matches",
+          "pattern": "release/[^/]+(/[^/]+)*"
+        },
+        "title": "符合 release/**"
+      },
+      "01a2b261-4c31-7190-81d8-c4bea33a5289": {
+        "key": "fitsAnyMainPattern",
+        "predicate": {
+          "args": [
+            {
+              "noun": "01a2b261-3879-77d1-96e0-775a7ea1b969"
+            }
+          ],
+          "op": "matches",
+          "pattern": "([^/]+/)*main"
+        },
+        "title": "符合 **/main"
+      }
+    }
+  },
+  "id": "01a2b261-3879-77db-a490-5a6a939c795b",
+  "notes": "出處：23 §5.1 第 2 點「分支樣式的語法」；D189。細節照 GitHub 用的 Ruby File.fnmatch 加 FNM_PATHNAME，但「** 可以跨 /」優先。結尾的 /** 不符合前面那一段本身，因為零層會是不合法的分支名稱，和 Git 的 wildmatch 一致。\n樣式是設定裡的資料，現在沒有「用資料裡的樣式比對」的寫法，所以四個 Predicate 是把 RFC 舉的樣式各自寫成固定的比對，用來檢查例子；一般的比對規則只有這張表和文字。其他邊界情況和線性時間沒有檢查，由實作的測試驗證。",
+  "parent": "01a2b261-3879-77d9-a8ad-82bdca97ce34",
+  "rank": "a1",
+  "statement": [
+    {
+      "text": "分支樣式比照 GitHub ruleset 的 fnmatch，比對分支的短名稱，大小寫有別：* 符合任意字元但不跨 /；** 單獨成一段時可以跨 /，符合任意多層，包括零層，在段落中間時只是兩個 *；? 和字元類別（包括 [!…] 和 [^…] 這兩種反向的）符合單一字元，但不符合 /；其餘照字面。結尾的 /** 只符合底下的分支。其他邊界情況照 Ruby 的 File.fnmatch 加 FNM_PATHNAME。比對要在線性時間內完成。"
+    }
+  ]
+}

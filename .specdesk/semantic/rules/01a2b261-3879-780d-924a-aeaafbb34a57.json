@@ -1,0 +1,68 @@
+{
+  "constrains": [
+    "01a2b261-3879-780e-88ed-cfdffb31e303"
+  ],
+  "expression": {
+    "predicates": {
+      "01a2b284-2464-71a7-9743-655b68f896e9": {
+        "key": "branchClaimsPending",
+        "predicate": {
+          "args": [
+            {
+              "args": [
+                {
+                  "predicate": "01a2b261-4c31-719e-871e-8b0924cd55ab"
+                }
+              ],
+              "op": "not"
+            },
+            {
+              "args": [
+                {
+                  "predicate": "01a2b1fd-db96-765f-b722-c4be79f421a9"
+                }
+              ],
+              "op": "not"
+            }
+          ],
+          "op": "all"
+        },
+        "title": "要直接合併，但是影響到的主張還沒算完"
+      },
+      "01a2b284-2464-71a8-8517-767d947b2130": {
+        "key": "branchClaimsWithoutResult",
+        "predicate": {
+          "args": [
+            {
+              "args": [
+                {
+                  "predicate": "01a2b261-4c31-719e-871e-8b0924cd55ab"
+                }
+              ],
+              "op": "not"
+            },
+            {
+              "args": [
+                {
+                  "predicate": "01a2b1fd-db96-7660-acca-bb93815a2daa"
+                }
+              ],
+              "op": "not"
+            }
+          ],
+          "op": "all"
+        },
+        "title": "要直接合併，但是影響到的主張沒有檢查結果"
+      }
+    }
+  },
+  "id": "01a2b261-3879-780d-924a-aeaafbb34a57",
+  "notes": "用在決策表「直接合併，還是開合併變更集」。出處：23 §5 第 7 點最後一項、22 §3；D472、D499、D506。改開合併變更集時不用等，那個變更集 merge 時再等。",
+  "parent": "01a2b261-3879-7804-8564-42e87cae41c1",
+  "rank": "a8",
+  "statement": [
+    {
+      "text": "分支合併影響到的主張還沒算完，或算過沒有結果時，不執行，回報哪一種；沒有「算完後 merge」，由人再執行一次。"
+    }
+  ]
+}

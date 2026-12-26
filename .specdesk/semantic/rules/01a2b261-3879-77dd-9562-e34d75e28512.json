@@ -1,0 +1,54 @@
+{
+  "anchors": [
+    {
+      "kind": "permission",
+      "operationId": "01a2b261-3879-77d8-b00c-68f465e11d13",
+      "outcome": "01a2b261-3b82-73dc-8999-110e8812d86c",
+      "predicate": "01a2b261-4c31-7192-a21e-e19a9bc2a3b3"
+    }
+  ],
+  "expression": {
+    "predicates": {
+      "01a2b261-4c31-7192-a21e-e19a9bc2a3b3": {
+        "key": "callerMayCreateBranches",
+        "predicate": {
+          "args": [
+            {
+              "args": [
+                {
+                  "noun": "01a2b1cc-9914-71fa-9704-69e0e22ae658"
+                }
+              ],
+              "op": "isPresent"
+            },
+            {
+              "args": [
+                {
+                  "noun": "01a2b1fd-d11b-7305-b0c7-3f92f6251e7f"
+                },
+                {
+                  "literal": {
+                    "type": "enum",
+                    "value": "01a2819e-c66e-7065-aa06-322ba8d26ff7"
+                  }
+                }
+              ],
+              "op": "contains"
+            }
+          ],
+          "op": "all"
+        },
+        "title": "有建立長期分支的權限"
+      }
+    }
+  },
+  "id": "01a2b261-3879-77dd-9562-e34d75e28512",
+  "notes": "出處：23 §5.1 第 5 點、22 §1.1、§1.2；D180。在 Workbench 建立，或用帶這個權限的個人 token 透過 API。直接在 Git 平台上建立的不經過這個操作，specdesk 不檢查誰建的，只寫文字。",
+  "parent": "01a2b261-3879-77d9-a8ad-82bdca97ce34",
+  "rank": "a3",
+  "statement": [
+    {
+      "text": "有「建立長期分支」權限的人可以在 specdesk 建立長期分支；Agent token 不能。直接在 Git 平台上建立也可以，服務 fetch 之後就看得到。"
+    }
+  ]
+}

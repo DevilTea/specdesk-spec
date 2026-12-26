@@ -1,0 +1,137 @@
+{
+  "demonstrates": [
+    "01a2b261-3879-77dc-950a-d8ef9dde24e6"
+  ],
+  "examples": {
+    "expects": [
+      {
+        "id": "01a2b261-88d8-73d0-af9c-3bcd5be2c93c",
+        "source": {
+          "predicate": "01a2b261-4c31-7191-99a3-e42d4d5a0665"
+        }
+      }
+    ],
+    "inputs": [
+      {
+        "id": "01a2b261-88d8-73cf-8929-905cd9232a13",
+        "source": {
+          "noun": "01a2b261-3879-77d3-8dda-2b860d84eeec"
+        }
+      }
+    ],
+    "rows": [
+      {
+        "expect": {
+          "01a2b261-88d8-73d0-af9c-3bcd5be2c93c": true
+        },
+        "id": "01a2b261-88d8-73d1-a448-11d98b0234f4",
+        "source": "requirement",
+        "title": "release/2.0 → main",
+        "values": {
+          "01a2b261-88d8-73cf-8929-905cd9232a13": [
+            {
+              "01a2b261-3b82-73d4-8188-136af110cfde": "release/* → main",
+              "01a2b261-3b82-73d5-a544-ce1dfe00ff05": true,
+              "01a2b261-3b82-73d6-9365-0c48edf2817f": true
+            },
+            {
+              "01a2b261-3b82-73d4-8188-136af110cfde": "hotfix/* → main",
+              "01a2b261-3b82-73d5-a544-ce1dfe00ff05": false,
+              "01a2b261-3b82-73d6-9365-0c48edf2817f": true
+            }
+          ]
+        }
+      },
+      {
+        "expect": {
+          "01a2b261-88d8-73d0-af9c-3bcd5be2c93c": false
+        },
+        "id": "01a2b261-88d8-73d2-98a2-99208689d5cc",
+        "source": "requirement",
+        "title": "main → release/2.0，反過來",
+        "values": {
+          "01a2b261-88d8-73cf-8929-905cd9232a13": [
+            {
+              "01a2b261-3b82-73d4-8188-136af110cfde": "release/* → main",
+              "01a2b261-3b82-73d5-a544-ce1dfe00ff05": false,
+              "01a2b261-3b82-73d6-9365-0c48edf2817f": false
+            },
+            {
+              "01a2b261-3b82-73d4-8188-136af110cfde": "hotfix/* → main",
+              "01a2b261-3b82-73d5-a544-ce1dfe00ff05": false,
+              "01a2b261-3b82-73d6-9365-0c48edf2817f": false
+            }
+          ]
+        }
+      },
+      {
+        "expect": {
+          "01a2b261-88d8-73d0-af9c-3bcd5be2c93c": false
+        },
+        "id": "01a2b261-88d8-73d3-bf73-982580256a4a",
+        "source": "derived",
+        "title": "一條符合來源、另一條符合目的",
+        "values": {
+          "01a2b261-88d8-73cf-8929-905cd9232a13": [
+            {
+              "01a2b261-3b82-73d4-8188-136af110cfde": "release/* → develop",
+              "01a2b261-3b82-73d5-a544-ce1dfe00ff05": true,
+              "01a2b261-3b82-73d6-9365-0c48edf2817f": false
+            },
+            {
+              "01a2b261-3b82-73d4-8188-136af110cfde": "hotfix/* → main",
+              "01a2b261-3b82-73d5-a544-ce1dfe00ff05": false,
+              "01a2b261-3b82-73d6-9365-0c48edf2817f": true
+            }
+          ]
+        }
+      },
+      {
+        "expect": {
+          "01a2b261-88d8-73d0-af9c-3bcd5be2c93c": false
+        },
+        "id": "01a2b261-88d8-73d4-bb01-7905ff8895e3",
+        "source": "requirement",
+        "title": "主幹開發，沒有允許任何分支合併",
+        "values": {
+          "01a2b261-88d8-73cf-8929-905cd9232a13": []
+        }
+      }
+    ]
+  },
+  "given": [
+    {
+      "text": [
+        {
+          "text": "Git flow 的設定，對照這次的來源和目的："
+        },
+        {
+          "value": "01a2b261-88d8-73cf-8929-905cd9232a13"
+        }
+      ]
+    }
+  ],
+  "id": "01a2b261-3879-77e4-8a40-e317658ff3b7",
+  "then": [
+    {
+      "text": [
+        {
+          "text": "方向在清單內是 "
+        },
+        {
+          "value": "01a2b261-88d8-73d0-af9c-3bcd5be2c93c"
+        }
+      ]
+    }
+  ],
+  "title": "分支合併的方向在不在清單內",
+  "when": [
+    {
+      "text": [
+        {
+          "text": "執行分支合併"
+        }
+      ]
+    }
+  ]
+}

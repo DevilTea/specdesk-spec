@@ -106,7 +106,7 @@
     ]
   },
   "id": "01a2b240-a083-77f3-a2bd-86e05d402371",
-  "notes": "出處：23 §5 第 5 點、§5.1；D183、D216、D224。資料庫比遠端舊時也一樣認得出來；結果不明時放棄的也算，那時同樣改成已 merge（D219）。只對開啟中的變更集標自稱已 merge，已經關閉的不用擋；這一點沒有檢查，因為操作的條件不能讀它觸發的狀態。23 §5 第 5 點只寫 Kind 是 change-set；合併變更集的 merge commit 是 merge-change-set（22 §4.1），一樣算，是推得的。擋住 merge 是合併前限制的 merge.claimed。",
+  "notes": "出處：23 §5 第 5 點、§5.1；D183、D216、D224。資料庫比遠端舊時也一樣認得出來；結果不明時放棄的也算，那時同樣改成已 merge（D219）。只對開啟中的變更集標自稱已 merge，已經關閉的不用擋；這一點沒有檢查，因為操作的條件不能讀它觸發的狀態。23 §5 第 5 點只寫 Kind 是 change-set；合併變更集的 merge commit 是 merge-change-set（22 §4.1），一樣算，是推得的。擋住 merge 是合併前限制的 merge.claimed。\n每次 fetch 比對的是目標分支上全部的 commit，不只這次 fetch 帶來的，這是推得的讀法：RFC 只寫「服務啟動和每次 fetch 後，比對目標分支上帶 trailer 的 commit」。只比對新的話，從備份還原的變更集和資料庫比遠端舊的情況會認不出早就 merge 的 commit。",
   "parent": "01a2b240-a083-77ef-b1b5-7d9d20b47d36",
   "rank": "a3",
   "statement": [

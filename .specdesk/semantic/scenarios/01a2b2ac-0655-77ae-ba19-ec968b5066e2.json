@@ -1,0 +1,120 @@
+{
+  "demonstrates": [
+    "01a2b2ac-0655-77ac-bfcc-51fdec767f40"
+  ],
+  "examples": {
+    "expects": [
+      {
+        "id": "01a2b2ac-1927-77f1-b7ef-45d20627acb6",
+        "source": {
+          "output": "01a2b2ac-12b0-72fb-8a71-63a50db1bf7c"
+        }
+      }
+    ],
+    "inputs": [
+      {
+        "id": "01a2b2ac-1926-71ba-ba98-271fefdb0b15",
+        "source": {
+          "noun": "01a2b2ac-0655-77aa-b0d4-ec5bdcdd0c8b"
+        }
+      },
+      {
+        "id": "01a2b2ac-1926-71bb-aefb-0a94fe86d10d",
+        "source": {
+          "noun": "01a2b2ac-0655-77ab-94eb-9bc4c93340f6"
+        }
+      }
+    ],
+    "rows": [
+      {
+        "expect": {
+          "01a2b2ac-1927-77f1-b7ef-45d20627acb6": "01a2b2ac-12b0-72fc-bbae-f8e4a683675b"
+        },
+        "id": "01a2b2ac-1927-77f2-bc45-f2fd3c4af206",
+        "source": "requirement",
+        "title": "設定正常",
+        "values": {
+          "01a2b2ac-1926-71ba-ba98-271fefdb0b15": "01a2b2ac-0784-74d3-bffb-7091379e001c",
+          "01a2b2ac-1926-71bb-aefb-0a94fe86d10d": true
+        }
+      },
+      {
+        "expect": {
+          "01a2b2ac-1927-77f1-b7ef-45d20627acb6": "01a2b2ac-12b0-72fd-99f9-10b662eac14f"
+        },
+        "id": "01a2b2ac-1927-77f3-b106-f3b326f1a931",
+        "source": "requirement",
+        "title": "有人直接 push 了壞掉的設定",
+        "values": {
+          "01a2b2ac-1926-71ba-ba98-271fefdb0b15": "01a2b2ac-0784-74d4-8793-d13c4052ebc3",
+          "01a2b2ac-1926-71bb-aefb-0a94fe86d10d": true
+        }
+      },
+      {
+        "expect": {
+          "01a2b2ac-1927-77f1-b7ef-45d20627acb6": "01a2b2ac-12b0-72ff-9ee6-523f44e2dd62"
+        },
+        "id": "01a2b2ac-1927-77f4-be8a-8db9d73aea5f",
+        "source": "requirement",
+        "title": "從來沒有讀到過有效的設定",
+        "values": {
+          "01a2b2ac-1926-71ba-ba98-271fefdb0b15": "01a2b2ac-0784-74d4-8793-d13c4052ebc3",
+          "01a2b2ac-1926-71bb-aefb-0a94fe86d10d": false
+        }
+      },
+      {
+        "expect": {
+          "01a2b2ac-1927-77f1-b7ef-45d20627acb6": "01a2b2ac-12b0-72fe-acae-0916f7d02c40"
+        },
+        "id": "01a2b2ac-1927-77f5-85f0-0de1a6af88dd",
+        "source": "requirement",
+        "title": "還是舊的 schema 版本",
+        "values": {
+          "01a2b2ac-1926-71ba-ba98-271fefdb0b15": "01a2b2ac-0784-74d5-80ad-648dc96b3575",
+          "01a2b2ac-1926-71bb-aefb-0a94fe86d10d": true
+        }
+      }
+    ]
+  },
+  "given": [
+    {
+      "text": [
+        {
+          "text": "分支上的 Workspace 設定現在是 "
+        },
+        {
+          "value": "01a2b2ac-1926-71ba-ba98-271fefdb0b15"
+        },
+        {
+          "text": "，記下過有效的設定是 "
+        },
+        {
+          "value": "01a2b2ac-1926-71bb-aefb-0a94fe86d10d"
+        }
+      ]
+    }
+  ],
+  "id": "01a2b2ac-0655-77ae-ba19-ec968b5066e2",
+  "then": [
+    {
+      "text": [
+        {
+          "text": "用的是 "
+        },
+        {
+          "value": "01a2b2ac-1927-77f1-b7ef-45d20627acb6"
+        }
+      ]
+    }
+  ],
+  "title": "分支上的設定壞掉時照哪一份判斷",
+  "when": [
+    {
+      "text": [
+        {
+          "text": "檢查核准規則、合併前的限制、長期分支和 merge 方向"
+        }
+      ]
+    }
+  ]
+}

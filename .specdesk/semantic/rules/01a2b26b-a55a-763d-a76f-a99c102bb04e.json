@@ -207,7 +207,7 @@
     }
   },
   "id": "01a2b26b-a55a-763d-a76f-a99c102bb04e",
-  "notes": "出處：23 §3 第 7 點「衝突也要備份」、22 §4.1；D87、D176。備份時記下幾個衝突，在 Rule「還沒 merge 或放棄的變更集，寫入之後服務稍微延遲再推一份備份」的 effect。還原從「沒有衝突」建立，同一個結果再觸發「同步到目標分支時出現衝突」，所以做完就是衝突中，不能 merge；重建由事件 rebuiltWithConflicts 表示。規格只有衝突的數量，沒有是哪些資源；我方的版本是備份 commit 的另一個 parent，這一點沒有檢查。",
+  "notes": "出處：23 §3 第 7 點「衝突也要備份」、22 §4.1；D87、D176。備份時記下幾個衝突，在 Rule「還沒 merge 或放棄的變更集，寫入之後服務稍微延遲再推一份備份」的 effect。還原從「沒有衝突」建立，同一個結果再觸發事件 restoredWithConflicts，所以做完就是衝突中，不能 merge；重建由事件 rebuiltWithConflicts 表示。規格只有衝突的數量，沒有是哪些資源；我方的版本是備份 commit 的另一個 parent，這一點沒有檢查。",
   "parent": "01a2b240-a083-77d1-bf9d-0d790b60d7a3",
   "rank": "aE",
   "statement": [

@@ -610,6 +610,21 @@
           "initiator": "service",
           "key": "rebuiltWithConflicts",
           "title": "資料目錄遺失後從備份重建，備份帶著還沒解的衝突"
+        },
+        "01a2b280-dfa1-7264-97f3-f4dd7b98081b": {
+          "dispatch": [
+            {
+              "event": "01a276c4-ac9d-76b6-ab5e-939274dc9b8e",
+              "member": "01a276c4-ac9d-7696-85f3-925208f354d9"
+            },
+            {
+              "event": "01a276c4-ac9d-76c3-8656-0eb5bcd12b43",
+              "member": "01a276c4-ac9d-7697-bb05-999333311bc1"
+            }
+          ],
+          "initiator": "service",
+          "key": "restoredWithConflicts",
+          "title": "還原的備份帶著還沒解的衝突"
         }
       },
       "finalMembers": [
@@ -802,7 +817,7 @@
       "title": "和目標分支的同步"
     }
   },
-  "notes": "出處：23 §3 第 1、6、8 點、§4、§5 第 2、5 點；D132、D133、D145、D182、D183、D219、D245。\n這裡只寫先後順序。markReady、write、abandon、mergeAccepted、mergeRefused、mergeHeld、mergeFetchFailed、mergeAgain、synced、syncConflicted、resolveConflicts、retargeted、rebuilt、rebuiltWithConflicts、contentReset、recognizedMerged 由操作觸發，誰能做、什麼時候被拒絕寫在錨在那些操作上的 Rule；push 的結果和 fetch 的判定是環境或服務的事件。\nmember sync 的狀態和名詞「衝突中的資源數」說的是同一件事：是 0 就是沒有衝突。操作的條件不能讀它觸發的狀態，所以條件讀這個數；兩邊一致由例子列的 Predicate conflictsFitSyncState 核對。\n資訊 lifecycle.user_cannot_finish 是事實，不是缺口：正在 push、結果不明和「已放棄、結果不明」都要等遠端或之後的 fetch 才有結論（D183、D219），使用者不能自己結束。\n資訊 lifecycle.guard_value_changed_by_operation 列的名詞（核准、寫入紀錄、寫入序號、目標世代、衝突中的資源數）：guard 的檢查假設它們沿著路徑不變，實際上開變更集、寫入、同步、改目標、核准和撤回會改。沒有查到的是「前一步改了值，使後一步變得可以或不可以」，例如寫入讓核准作廢之後不能 merge；這一部分由操作的 effect、invariant 和各 Scenario 的列檢查。例子的事件序列也用同一組值走完全程。",
+  "notes": "出處：23 §3 第 1、6、8 點、§4、§5 第 2、5 點；D132、D133、D145、D182、D183、D219、D245。\n這裡只寫先後順序。markReady、write、abandon、mergeAccepted、mergeRefused、mergeHeld、mergeFetchFailed、mergeAgain、synced、syncConflicted、resolveConflicts、retargeted、rebuilt、rebuiltWithConflicts、restoredWithConflicts、contentReset、recognizedMerged 由操作觸發，誰能做、什麼時候被拒絕寫在錨在那些操作上的 Rule；push 的結果和 fetch 的判定是環境或服務的事件。\nmember sync 的狀態和名詞「衝突中的資源數」說的是同一件事：是 0 就是沒有衝突。操作的條件不能讀它觸發的狀態，所以條件讀這個數；兩邊一致由例子列的 Predicate conflictsFitSyncState 核對。\n資訊 lifecycle.user_cannot_finish 是事實，不是缺口：正在 push、結果不明和「已放棄、結果不明」都要等遠端或之後的 fetch 才有結論（D183、D219），使用者不能自己結束。\n資訊 lifecycle.guard_value_changed_by_operation 列的名詞（核准、寫入紀錄、寫入序號、目標世代、衝突中的資源數）：guard 的檢查假設它們沿著路徑不變，實際上開變更集、寫入、同步、改目標、核准和撤回會改。沒有查到的是「前一步改了值，使後一步變得可以或不可以」，例如寫入讓核准作廢之後不能 merge；這一部分由操作的 effect、invariant 和各 Scenario 的列檢查。例子的事件序列也用同一組值走完全程。",
   "root": "01a276c4-ac9d-7695-acaf-f88825374c6a",
   "subject": {
     "summary": "一份變更集從開啟（草稿）、標成可以審查、merge 到長期分支或放棄的過程。RFC 的狀態是 open／merged／abandoned 加上草稿旗標（23 §3 第 1 點、D132）；這裡把 open 依草稿旗標分成 draft、ready，加上 merge 進行中（pushing）和結果不明（resultUnknown）兩個過程中的狀態（23 §5 第 2、5 點），以及「已放棄、帶著結果不明的紀錄」（abandonedPending，D219、D245）。",

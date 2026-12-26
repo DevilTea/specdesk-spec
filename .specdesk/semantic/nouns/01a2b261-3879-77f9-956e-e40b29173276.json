@@ -1,0 +1,30 @@
+{
+  "definition": [
+    {
+      "text": "來源分支上那個 commit 的 parent 數；沒有 parent 的當成 one，和空的內容比（23 §5.1）。"
+    }
+  ],
+  "id": "01a2b261-3879-77f9-956e-e40b29173276",
+  "key": "commitParentCount",
+  "title": "commit 有幾個 parent",
+  "type": {
+    "type": "enum",
+    "values": [
+      {
+        "id": "01a2b261-48c1-71a2-a8f4-225fa60d7a0c",
+        "title": "一個",
+        "value": "one"
+      },
+      {
+        "id": "01a2b261-48c1-71a3-af02-999b49cbec60",
+        "title": "兩個（merge commit）",
+        "value": "two"
+      },
+      {
+        "id": "01a2b261-48c1-71a4-bba7-5dde70006cfa",
+        "title": "超過兩個（octopus）",
+        "value": "more"
+      }
+    ]
+  }
+}

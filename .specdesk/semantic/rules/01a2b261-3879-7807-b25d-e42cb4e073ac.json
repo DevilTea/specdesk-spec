@@ -1,0 +1,71 @@
+{
+  "anchors": [
+    {
+      "kind": "condition",
+      "operationId": "01a2b261-3879-7803-bec4-fcc6a67a1e5a",
+      "outcome": "01a2b261-48c1-71aa-9e65-8e722ce5076a",
+      "predicate": "01a2b261-4c31-7198-9dc6-a979abbf82c2"
+    },
+    {
+      "kind": "effect",
+      "operationId": "01a2b261-3879-7803-bec4-fcc6a67a1e5a",
+      "outcome": "01a2b261-48c1-71ab-82eb-0bb5a5d913b0"
+    }
+  ],
+  "expression": {
+    "predicates": {
+      "01a2b261-4c31-7198-9dc6-a979abbf82c2": {
+        "key": "noUnconfirmedPair",
+        "predicate": {
+          "args": [
+            {
+              "as": "u",
+              "holds": {
+                "args": [
+                  {
+                    "args": [
+                      {
+                        "field": "01a2b261-48c0-76e7-a8ea-3acaa0fb867c",
+                        "of": "u"
+                      },
+                      {
+                        "noun": "01a2b261-3879-77ea-a2ec-d6bf8ba00c62"
+                      }
+                    ],
+                    "op": "eq"
+                  },
+                  {
+                    "args": [
+                      {
+                        "field": "01a2b261-48c0-76e8-a4ca-e804c5c98b0f",
+                        "of": "u"
+                      },
+                      {
+                        "noun": "01a2b261-3879-77eb-b8f6-671c65f72ad9"
+                      }
+                    ],
+                    "op": "eq"
+                  }
+                ],
+                "op": "all"
+              },
+              "list": "01a2b261-3879-77f1-8a93-01597cb594f4",
+              "op": "exists"
+            }
+          ],
+          "op": "not"
+        },
+        "title": "這一組沒有結果不明的紀錄"
+      }
+    }
+  },
+  "id": "01a2b261-3879-7807-b25d-e42cb4e073ac",
+  "notes": "出處：23 §5 第 2 點、§5.1 第 3 點；D183、D205、D244。結果不明排在 fetch 失敗前面，所以有紀錄時不會說「沒有合併」。fetch 失敗由環境決定，沒有例子列。重推時不重新檢查限制，照 23 §5 第 5 點推得。",
+  "parent": "01a2b261-3879-7804-8564-42e87cae41c1",
+  "rank": "a2",
+  "statement": [
+    {
+      "text": "同一組來源和目的的前一次分支合併結果不明時，再執行一次就是再推同一個 commit，回應結果不明；同一個目的、其他來源的紀錄不影響。fetch 因為認證以外的原因失敗時停止，沒有合併，回應只帶失敗的分類，由人重試；同一組已經有結果不明的紀錄時，照樣回應結果不明。"
+    }
+  ]
+}

@@ -1,7 +1,7 @@
 {
   "definition": [
     {
-      "text": "merge 之前檢查的每一項，值是沒通過時的診斷碼（22 §3；D127、D149、D216、D472）。"
+      "text": "merge 之前檢查的每一項，值是沒通過時的診斷碼（22 §3、23 §5.1；D127、D149、D216、D220、D472）。"
     }
   ],
   "id": "01a2b1fd-d11b-731b-89cb-c9ac37e457b6",
@@ -42,7 +42,7 @@
       },
       {
         "id": "01a2b1fd-d682-75d5-92f1-212702ed2739",
-        "title": "讀不到目標分支上的 Workspace 設定",
+        "title": "讀不到目標分支上有效的 Workspace 設定，也從來沒有讀到過",
         "value": "merge.target_unreadable"
       },
       {
@@ -84,6 +84,21 @@
         "id": "01a2b1fd-d682-75dd-bf06-58ccfcc604f2",
         "title": "受影響的分類沒有成員有定案權限",
         "value": "merge.impact_finalizers"
+      },
+      {
+        "id": "01a2b261-3b81-7403-96d7-ae56756ea719",
+        "title": "目的分支已經含有來源",
+        "value": "merge.source_merged"
+      },
+      {
+        "id": "01a2b261-3b81-7404-8e49-ef11aa8097ed",
+        "title": "Workspace 以外的檔案有衝突",
+        "value": "merge.outside_conflict"
+      },
+      {
+        "id": "01a2b27b-db20-71b1-bad9-7ad6ced6479e",
+        "title": "內容在資料目錄遺失時不見了",
+        "value": "merge.content_lost"
       }
     ]
   }

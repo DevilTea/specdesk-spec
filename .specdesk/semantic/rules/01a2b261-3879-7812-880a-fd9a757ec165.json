@@ -1,0 +1,103 @@
+{
+  "decisionTable": {
+    "hitPolicy": "unique",
+    "id": "01a2b261-4c42-7046-ac6b-b11ea16b4958",
+    "inputs": [
+      {
+        "id": "01a2b261-4c42-7047-bfed-c4b1761b02b1",
+        "source": {
+          "noun": "01a2b261-3879-77f7-88eb-e7e46cc78aaa"
+        }
+      },
+      {
+        "id": "01a2b261-4c42-7048-b423-a4c27b73a1f5",
+        "source": {
+          "noun": "01a2b261-3879-77f8-8615-8d31df92c6e5"
+        }
+      }
+    ],
+    "key": "sourceCommitOrigin",
+    "outputs": [
+      {
+        "id": "01a2b261-4c42-7049-a34a-5e04ea531294",
+        "key": "produced",
+        "title": "specdesk 產生的",
+        "type": {
+          "type": "boolean"
+        }
+      }
+    ],
+    "rules": [
+      {
+        "id": "01a2b261-4c42-704a-afce-77c8bb73f05d",
+        "key": "signed",
+        "then": {
+          "01a2b261-4c42-7049-a34a-5e04ea531294": true
+        },
+        "when": {
+          "01a2b261-4c42-7047-bfed-c4b1761b02b1": [
+            "01a2b261-48c1-719d-ba64-26b65cf0eb43",
+            "01a2b261-48c1-719e-b05d-95eb376a3fe6",
+            "01a2b261-48c1-719f-afc8-86d4141b4c09"
+          ],
+          "01a2b261-4c42-7048-b423-a4c27b73a1f5": true
+        }
+      },
+      {
+        "id": "01a2b261-4c42-704b-b8bc-97dab7839ba0",
+        "key": "unsigned",
+        "then": {
+          "01a2b261-4c42-7049-a34a-5e04ea531294": false
+        },
+        "when": {
+          "01a2b261-4c42-7047-bfed-c4b1761b02b1": [
+            "01a2b261-48c1-719d-ba64-26b65cf0eb43",
+            "01a2b261-48c1-719e-b05d-95eb376a3fe6",
+            "01a2b261-48c1-719f-afc8-86d4141b4c09"
+          ],
+          "01a2b261-4c42-7048-b423-a4c27b73a1f5": false
+        },
+        "why": [
+          {
+            "text": "trailer 可以偽造（D180、D216）。"
+          }
+        ]
+      },
+      {
+        "id": "01a2b261-4c42-704c-8815-8e454801b25b",
+        "key": "branchMerge",
+        "then": {
+          "01a2b261-4c42-7049-a34a-5e04ea531294": false
+        },
+        "when": {
+          "01a2b261-4c42-7047-bfed-c4b1761b02b1": "01a2b261-48c1-71a0-b37e-2d8b88d4f9f3"
+        },
+        "why": [
+          {
+            "text": "分支合併的 commit 不在這三種裡；它是 merge commit，只有自己改到內容時才算改到 Workspace。"
+          }
+        ]
+      },
+      {
+        "id": "01a2b261-4c42-704d-a0ef-2bf44ccf3813",
+        "key": "other",
+        "then": {
+          "01a2b261-4c42-7049-a34a-5e04ea531294": false
+        },
+        "when": {
+          "01a2b261-4c42-7047-bfed-c4b1761b02b1": "01a2b261-48c1-71a1-a900-b33b5bcf2b7e"
+        }
+      }
+    ],
+    "title": "是不是 specdesk 產生的"
+  },
+  "id": "01a2b261-3879-7812-880a-fd9a757ec165",
+  "notes": "出處：23 §5.1「specdesk 產生以簽章判斷」；D180、D216。平台金鑰遺失或換新平台之後，舊的簽章驗不過，原本由服務產生的 commit 都會當成外部 commit，要核准的量會變大。",
+  "parent": "01a2b261-3879-7804-8564-42e87cae41c1",
+  "rank": "aD",
+  "statement": [
+    {
+      "text": "來源分支上的 commit，Specdesk-Kind 是 change-set、merge-change-set 或 archive，而且簽章驗得過，才算 specdesk 產生的；其他都是外部 commit。所以 Review 歸檔的 commit 也要帶簽章。"
+    }
+  ]
+}

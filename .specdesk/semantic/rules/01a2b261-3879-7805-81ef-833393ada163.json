@@ -1,0 +1,54 @@
+{
+  "anchors": [
+    {
+      "kind": "permission",
+      "operationId": "01a2b261-3879-7803-bec4-fcc6a67a1e5a",
+      "outcome": "01a2b261-48c1-71a8-ae89-2a5ee18f0283",
+      "predicate": "01a2b261-4c31-7197-8c82-63131cdf993b"
+    }
+  ],
+  "expression": {
+    "predicates": {
+      "01a2b261-4c31-7197-8c82-63131cdf993b": {
+        "key": "callerMayMergeBranches",
+        "predicate": {
+          "args": [
+            {
+              "args": [
+                {
+                  "noun": "01a2b1cc-9914-71fa-9704-69e0e22ae658"
+                }
+              ],
+              "op": "isPresent"
+            },
+            {
+              "args": [
+                {
+                  "noun": "01a2b1fd-d11b-7305-b0c7-3f92f6251e7f"
+                },
+                {
+                  "literal": {
+                    "type": "enum",
+                    "value": "01a2819e-c66e-7064-b299-3bd6883e23d6"
+                  }
+                }
+              ],
+              "op": "contains"
+            }
+          ],
+          "op": "all"
+        },
+        "title": "有分支合併的權限"
+      }
+    }
+  },
+  "id": "01a2b261-3879-7805-81ef-833393ada163",
+  "notes": "出處：23 §5.1 第 3 點、22 §1.2、§2；D23、D83、D85、D122。在 Workbench 執行，或用帶這個權限的個人 token 透過 API；MCP 沒有這個工具，在 Rule「不能授予 Agent token 的動作，MCP 都不提供工具」。合併變更集的 merge 要的是「merge 變更集」權限（22 §3）。不看核准寫在 Rule「哪些合併前的限制要檢查」。",
+  "parent": "01a2b261-3879-7804-8564-42e87cae41c1",
+  "rank": "a0",
+  "statement": [
+    {
+      "text": "分支合併由有「分支合併」權限的人執行；Agent token 不能。分支合併沒有作者，也不套用核准規則。"
+    }
+  ]
+}

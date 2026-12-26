@@ -1,0 +1,60 @@
+{
+  "expression": {
+    "predicates": {
+      "01a2b27c-e9d0-7334-9386-263abf3d3812": {
+        "key": "sourceContentIsGone",
+        "predicate": {
+          "args": [
+            {
+              "args": [
+                {
+                  "noun": "01a2b1fd-d11b-731a-8a58-3e0fc6783179"
+                },
+                {
+                  "literal": {
+                    "type": "enum",
+                    "value": "01a2b1fd-d682-75cd-897b-b79844e08ee5"
+                  }
+                }
+              ],
+              "op": "eq"
+            },
+            {
+              "args": [
+                {
+                  "noun": "01a2b240-a083-77c8-9baf-a9751979b3b9"
+                }
+              ],
+              "op": "isPresent"
+            },
+            {
+              "args": [
+                {
+                  "noun": "01a2b240-a083-77c8-9baf-a9751979b3b9"
+                },
+                {
+                  "literal": {
+                    "type": "enum",
+                    "value": "01a2b240-a2bc-700d-ad1d-b9fc46583a0c"
+                  }
+                }
+              ],
+              "op": "eq"
+            }
+          ],
+          "op": "all"
+        },
+        "title": "是合併變更集，而且內容整個丟失"
+      }
+    }
+  },
+  "id": "01a2b27b-d8e0-7120-af8b-03c86005efd1",
+  "notes": "出處：23 §5.1「內容遺失」、22 §3；D208。是合併前限制的 merge.content_lost，由 Rule 01a276c4-ac9c-7101-a117-147770393b5f 檢查。標記不會因為再寫入而消失，所以重新撰寫之後也不能 merge。放棄之後，同一組就可以再執行分支合併。",
+  "parent": "01a2b261-3879-7804-8564-42e87cae41c1",
+  "rank": "aH",
+  "statement": [
+    {
+      "text": "合併變更集的內容整個回到目的分支的版本之後不能 merge：merge 會把來源記成已經合併，卻沒有帶上它的變更。只能放棄，再重新執行一次分支合併。只少了最後幾次寫入時，內容裡仍然有來源的變更，照常核准之後可以 merge。"
+    }
+  ]
+}

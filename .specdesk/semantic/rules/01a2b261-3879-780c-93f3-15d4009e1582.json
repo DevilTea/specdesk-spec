@@ -1,0 +1,137 @@
+{
+  "anchors": [
+    {
+      "kind": "condition",
+      "operationId": "01a2b261-3879-7803-bec4-fcc6a67a1e5a",
+      "outcome": "01a2b261-48c1-71af-865f-5793d132d347",
+      "predicate": "01a2b261-4c31-71a3-a372-55912c3af722"
+    },
+    {
+      "kind": "effect",
+      "operationId": "01a2b261-3879-7803-bec4-fcc6a67a1e5a",
+      "outcome": "01a2b261-48c1-71af-865f-5793d132d347"
+    }
+  ],
+  "expression": {
+    "effects": [
+      {
+        "outcome": "01a2b261-48c1-71af-865f-5793d132d347",
+        "set": {
+          "01a2b261-3879-77f3-a016-4b7b5dbeaf5e": {
+            "formula": "01a2b261-4c31-71a2-8936-31bb0607ac75"
+          }
+        }
+      }
+    ],
+    "formulas": {
+      "01a2b261-4c31-71a2-8936-31bb0607ac75": {
+        "expression": {
+          "as": "o",
+          "first": true,
+          "list": "01a2b261-3879-77f2-bd10-f88d1c9a3e3f",
+          "of": {
+            "field": "01a2b261-48c0-76e9-ab7c-9f29e5bb1e93",
+            "of": "o"
+          },
+          "op": "collect",
+          "orderBy": [
+            {
+              "by": {
+                "field": "01a2b261-48c0-76e9-ab7c-9f29e5bb1e93",
+                "of": "o"
+              }
+            }
+          ],
+          "where": {
+            "args": [
+              {
+                "args": [
+                  {
+                    "field": "01a2b261-48c0-76ea-9e26-8ec15e392667",
+                    "of": "o"
+                  },
+                  {
+                    "noun": "01a2b261-3879-77ea-a2ec-d6bf8ba00c62"
+                  }
+                ],
+                "op": "eq"
+              },
+              {
+                "args": [
+                  {
+                    "field": "01a2b261-48c0-76eb-9d2e-d7edab37d36f",
+                    "of": "o"
+                  },
+                  {
+                    "noun": "01a2b261-3879-77eb-b8f6-671c65f72ad9"
+                  }
+                ],
+                "op": "eq"
+              }
+            ],
+            "op": "all"
+          }
+        },
+        "key": "openPairId",
+        "title": "同一組開著的合併變更集",
+        "type": {
+          "noun": "01a2b261-3879-77f3-a016-4b7b5dbeaf5e"
+        }
+      }
+    },
+    "predicates": {
+      "01a2b261-4c31-71a3-a372-55912c3af722": {
+        "key": "noOpenPair",
+        "predicate": {
+          "args": [
+            {
+              "as": "o",
+              "holds": {
+                "args": [
+                  {
+                    "args": [
+                      {
+                        "field": "01a2b261-48c0-76ea-9e26-8ec15e392667",
+                        "of": "o"
+                      },
+                      {
+                        "noun": "01a2b261-3879-77ea-a2ec-d6bf8ba00c62"
+                      }
+                    ],
+                    "op": "eq"
+                  },
+                  {
+                    "args": [
+                      {
+                        "field": "01a2b261-48c0-76eb-9d2e-d7edab37d36f",
+                        "of": "o"
+                      },
+                      {
+                        "noun": "01a2b261-3879-77eb-b8f6-671c65f72ad9"
+                      }
+                    ],
+                    "op": "eq"
+                  }
+                ],
+                "op": "all"
+              },
+              "list": "01a2b261-3879-77f2-bd10-f88d1c9a3e3f",
+              "op": "exists"
+            }
+          ],
+          "op": "not"
+        },
+        "title": "這一組沒有開著的合併變更集"
+      }
+    }
+  },
+  "id": "01a2b261-3879-780c-93f3-15d4009e1582",
+  "notes": "出處：23 §5.1「有衝突時」；D83、D182。合併變更集不能改目標分支，寫在 Rule「merge 之前可以改目標分支」。",
+  "parent": "01a2b261-3879-7804-8564-42e87cae41c1",
+  "rank": "a7",
+  "statement": [
+    {
+      "text": "同一組來源和目的同時只能有一個開啟中的合併變更集；它開著時，同一組的分支合併不執行，告訴呼叫者是哪一個。"
+    }
+  ]
+}

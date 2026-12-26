@@ -1,0 +1,59 @@
+{
+  "expression": {
+    "predicates": {
+      "01a2b261-4c31-7191-99a3-e42d4d5a0665": {
+        "key": "directionIsListed",
+        "predicate": {
+          "as": "d",
+          "holds": {
+            "args": [
+              {
+                "args": [
+                  {
+                    "field": "01a2b261-3b82-73d5-a544-ce1dfe00ff05",
+                    "of": "d"
+                  },
+                  {
+                    "literal": {
+                      "type": "boolean",
+                      "value": true
+                    }
+                  }
+                ],
+                "op": "eq"
+              },
+              {
+                "args": [
+                  {
+                    "field": "01a2b261-3b82-73d6-9365-0c48edf2817f",
+                    "of": "d"
+                  },
+                  {
+                    "literal": {
+                      "type": "boolean",
+                      "value": true
+                    }
+                  }
+                ],
+                "op": "eq"
+              }
+            ],
+            "op": "all"
+          },
+          "list": "01a2b261-3879-77d3-8dda-2b860d84eeec",
+          "op": "exists"
+        },
+        "title": "有一條方向同時符合來源和目的"
+      }
+    }
+  },
+  "id": "01a2b261-3879-77dc-950a-d8ef9dde24e6",
+  "notes": "出處：23 §5.1 第 2、3 點、§1「允許的目標分支」；D28、D83、D166。變更集的方向只看目標分支符不符合一個樣式。目的分支上的設定讀不到或不合法時，照最後一份有效的判斷（D225），在 Rule「服務記下每個分支最後一次讀到的有效 Workspace 設定」。不在清單內時擋 merge，是合併前限制的 merge.direction。",
+  "parent": "01a2b261-3879-77d9-a8ad-82bdca97ce34",
+  "rank": "a2",
+  "statement": [
+    {
+      "text": "Workspace 設定用樣式列出允許的方向：變更集可以 merge 到哪些長期分支，以及哪些長期分支可以合併到哪些長期分支。分支合併要有一條方向同時符合來源和目的。方向讀目的分支上的設定，每次嘗試都重新檢查。"
+    }
+  ]
+}

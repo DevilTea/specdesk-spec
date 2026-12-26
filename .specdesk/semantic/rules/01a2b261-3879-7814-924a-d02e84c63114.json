@@ -1,0 +1,151 @@
+{
+  "expression": {
+    "predicates": {
+      "01a2b261-4c31-71a6-81bb-cf4ac4c14656": {
+        "key": "externalCommitNeedsApproval",
+        "predicate": {
+          "args": [
+            {
+              "args": [
+                {
+                  "args": [
+                    {
+                      "output": "01a2b261-4c42-7049-a34a-5e04ea531294"
+                    },
+                    {
+                      "literal": {
+                        "type": "boolean",
+                        "value": false
+                      }
+                    }
+                  ],
+                  "op": "eq"
+                },
+                {
+                  "args": [
+                    {
+                      "args": [
+                        {
+                          "noun": "01a2b261-3879-77f7-88eb-e7e46cc78aaa"
+                        },
+                        {
+                          "literal": {
+                            "type": "enum",
+                            "value": "01a2b261-48c1-719e-b05d-95eb376a3fe6"
+                          }
+                        }
+                      ],
+                      "op": "eq"
+                    },
+                    {
+                      "args": [
+                        {
+                          "noun": "01a2b2ac-0655-77b8-ab4a-683ca82112b6"
+                        },
+                        {
+                          "literal": {
+                            "type": "boolean",
+                            "value": true
+                          }
+                        }
+                      ],
+                      "op": "eq"
+                    }
+                  ],
+                  "op": "all"
+                }
+              ],
+              "op": "any"
+            },
+            {
+              "args": [
+                {
+                  "output": "01a2b261-4c42-7055-ad48-c8dd1791411f"
+                },
+                {
+                  "literal": {
+                    "type": "boolean",
+                    "value": true
+                  }
+                }
+              ],
+              "op": "eq"
+            },
+            {
+              "args": [
+                {
+                  "args": [
+                    {
+                      "args": [
+                        {
+                          "follow": [
+                            "01a2b261-48c1-71a5-8148-1948c8a54afe"
+                          ],
+                          "noun": "01a2b261-3879-77ff-a9b2-f7e4c688fafc"
+                        },
+                        {
+                          "literal": {
+                            "type": "boolean",
+                            "value": true
+                          }
+                        }
+                      ],
+                      "op": "eq"
+                    },
+                    {
+                      "args": [
+                        {
+                          "follow": [
+                            "01a2b261-48c1-71a6-ba8f-76f65329e752"
+                          ],
+                          "noun": "01a2b261-3879-77ff-a9b2-f7e4c688fafc"
+                        },
+                        {
+                          "literal": {
+                            "type": "boolean",
+                            "value": true
+                          }
+                        }
+                      ],
+                      "op": "eq"
+                    },
+                    {
+                      "args": [
+                        {
+                          "follow": [
+                            "01a2b261-48c1-71a7-8cd0-aa4dffcf43cf"
+                          ],
+                          "noun": "01a2b261-3879-77ff-a9b2-f7e4c688fafc"
+                        },
+                        {
+                          "literal": {
+                            "type": "boolean",
+                            "value": true
+                          }
+                        }
+                      ],
+                      "op": "eq"
+                    }
+                  ],
+                  "op": "all"
+                }
+              ],
+              "op": "not"
+            }
+          ],
+          "op": "all"
+        },
+        "title": "這個 commit 改到的這個路徑要另外核准"
+      }
+    }
+  },
+  "id": "01a2b261-3879-7814-924a-d02e84c63114",
+  "notes": "出處：23 §5.1「簽章驗得過的 merge-change-set commit M」；D180、D216。例如 main → staging → production 不會每一段都重新核准同一批外部 commit。specdesk 產生的 commit 只有一種還要檢查：M 自己，在它保留目的那一邊內容的路徑上。那個內容不一定核准過（可能是直接 push 進目的分支的），所以照一般 merge commit 的規則看算不算改到。名詞「外部 commit 改到的 Workspace 檔案數」就是這樣判斷要核准的有幾個；範圍是來源分支上自 merge base 以來的 commit。",
+  "parent": "01a2b261-3879-7804-8564-42e87cae41c1",
+  "rank": "aF",
+  "statement": [
+    {
+      "text": "之前的合併變更集已經核准過的外部 commit，不再核准一次：來源的範圍裡有簽章驗得過的合併變更集 commit，而且這個外部 commit 只從它來源那一邊到達、這個路徑又採用了來源那一邊的內容時，這個路徑不用再看。其他路徑照常檢查；那個合併保留目的那一邊內容的路徑，它自己也照一般 merge commit 的規則檢查。"
+    }
+  ]
+}

@@ -4,22 +4,175 @@
       "kind": "permission",
       "operationId": "01a2b240-a083-77ce-8b6b-43270552d1ba",
       "outcome": "01a2b240-a2bd-7649-8da4-027a01f4af41",
-      "predicate": "01a2b201-1b9b-722f-ba2e-8be08c5f10cf"
+      "predicate": "01a2b27b-e22d-71c8-a07b-f86ab6392504"
+    },
+    {
+      "kind": "effect",
+      "operationId": "01a2b240-a083-77ce-8b6b-43270552d1ba",
+      "outcome": "01a2b240-a2bd-764a-bc24-9a0098e59cce"
     },
     {
       "kind": "permission",
       "operationId": "01a2b240-a083-77cf-91e8-d5f4fb029859",
       "outcome": "01a2b240-a2bd-764b-beaf-bc7f6692bfa5",
-      "predicate": "01a2b201-1b9b-722f-ba2e-8be08c5f10cf"
+      "predicate": "01a2b27b-e22d-71c9-b561-4760cade8935"
+    },
+    {
+      "kind": "permission",
+      "operationId": "01a2b240-a083-77cf-91e8-d5f4fb029859",
+      "outcome": "01a2b27b-dbfe-71a2-8ddf-b0d1c6e5f140",
+      "predicate": "01a2b27b-e22d-71ca-a2ec-c31cb2d8ab70"
     }
   ],
+  "expression": {
+    "effects": [
+      {
+        "outcome": "01a2b240-a2bd-764a-bc24-9a0098e59cce",
+        "set": {
+          "01a2b27b-d8e0-7119-847e-90e2e2288090": {
+            "formula": "01a2b27b-e22d-71c7-a360-a3b60fd8bd7f"
+          }
+        }
+      }
+    ],
+    "formulas": {
+      "01a2b27b-e22d-71c7-a360-a3b60fd8bd7f": {
+        "expression": {
+          "as": "b",
+          "list": "01a2b27b-d8df-709d-a345-28a17b9f9d5a",
+          "of": {
+            "record": {
+              "01a2b27b-dbfe-719f-9d11-6db865803c67": {
+                "field": "01a2b27b-dbfe-719d-97bd-03df0e5414b3",
+                "of": "b"
+              },
+              "01a2b27b-dbfe-71a0-b62f-5e1702dbfc21": {
+                "field": "01a2b27b-dbfe-719e-a2c2-0526823ba7f3",
+                "of": "b"
+              }
+            }
+          },
+          "op": "collect",
+          "where": {
+            "args": [
+              {
+                "args": [
+                  {
+                    "noun": "01a2b27b-d8e0-711a-b562-e3ddb5dee054"
+                  },
+                  {
+                    "literal": {
+                      "type": "boolean",
+                      "value": true
+                    }
+                  }
+                ],
+                "op": "eq"
+              },
+              {
+                "args": [
+                  {
+                    "field": "01a2b27b-dbfe-719e-a2c2-0526823ba7f3",
+                    "of": "b"
+                  },
+                  {
+                    "literal": {
+                      "type": "boolean",
+                      "value": true
+                    }
+                  }
+                ],
+                "op": "eq"
+              }
+            ],
+            "op": "any"
+          }
+        },
+        "key": "backupsForCaller",
+        "title": "這個人看得到的備份",
+        "type": {
+          "noun": "01a2b27b-d8e0-7119-847e-90e2e2288090"
+        }
+      }
+    },
+    "predicates": {
+      "01a2b27b-e22d-71c8-a07b-f86ab6392504": {
+        "key": "callerMayListBackups",
+        "predicate": {
+          "args": [
+            {
+              "predicate": "01a2b201-1b9b-722f-ba2e-8be08c5f10cf"
+            },
+            {
+              "predicate": "01a2b261-4c31-7197-8c82-63131cdf993b"
+            }
+          ],
+          "op": "any"
+        },
+        "title": "可以列出備份"
+      },
+      "01a2b27b-e22d-71c9-b561-4760cade8935": {
+        "key": "callerMayRestoreSomeBackup",
+        "predicate": {
+          "args": [
+            {
+              "predicate": "01a2b201-1b9b-722f-ba2e-8be08c5f10cf"
+            },
+            {
+              "args": [
+                {
+                  "args": [
+                    {
+                      "noun": "01a2b27b-d8df-709c-a50d-81643d267047"
+                    }
+                  ],
+                  "op": "isPresent"
+                },
+                {
+                  "predicate": "01a2b261-4c31-7197-8c82-63131cdf993b"
+                }
+              ],
+              "op": "all"
+            }
+          ],
+          "op": "any"
+        },
+        "title": "可以寫入，或這是合併變更集的備份而且可以執行分支合併"
+      },
+      "01a2b27b-e22d-71ca-a2ec-c31cb2d8ab70": {
+        "key": "callerMayRestoreMergeBackup",
+        "predicate": {
+          "args": [
+            {
+              "args": [
+                {
+                  "args": [
+                    {
+                      "noun": "01a2b27b-d8df-709c-a50d-81643d267047"
+                    }
+                  ],
+                  "op": "isPresent"
+                }
+              ],
+              "op": "not"
+            },
+            {
+              "predicate": "01a2b261-4c31-7197-8c82-63131cdf993b"
+            }
+          ],
+          "op": "any"
+        },
+        "title": "不是合併變更集的備份，或可以執行分支合併"
+      }
+    }
+  },
   "id": "01a2b240-a083-77db-bd8f-0780c28ae995",
-  "notes": "出處：23 §3 第 7 點「誰能列出和還原備份、手動同步」；D83。Agent 是人指揮的工具，所以「讓人選擇」也包括透過 Agent。",
+  "notes": "出處：23 §3 第 7 點「誰能列出和還原備份、手動同步」、§5.1「還原合併變更集」；D83。Agent 是人指揮的工具，所以「讓人選擇」也包括透過 Agent；但是「分支合併」不能授予 Agent token（22 §1.2），所以 Agent token 還原不了合併變更集。有撰寫權限的人看得到全部的備份，包括他還原不了的合併變更集。兩種沒有權限分成兩個結果，看得出缺的是哪一個權限。",
   "parent": "01a2b240-a083-77d1-bf9d-0d790b60d7a3",
   "rank": "a9",
   "statement": [
     {
-      "text": "列出和還原備份的權限和開變更集相同：有任何一個分類「撰寫」權限的人或 token。"
+      "text": "列出和還原備份的權限和開變更集相同：有任何一個分類「撰寫」權限的人或 token。合併變更集的備份例外：還原要有「分支合併」權限，和執行分支合併相同；只有「分支合併」權限的人，也能列出合併變更集的備份。"
     }
   ]
 }

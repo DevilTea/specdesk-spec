@@ -1,0 +1,203 @@
+{
+  "anchors": [
+    {
+      "kind": "condition",
+      "operationId": "01a2b240-a083-77cf-91e8-d5f4fb029859",
+      "outcome": "01a2b27b-dbfe-71a3-ab99-3d3f80de3430",
+      "predicate": "01a2b27b-e22d-71cb-985c-3b88f50123fa"
+    },
+    {
+      "kind": "effect",
+      "operationId": "01a2b240-a083-77cf-91e8-d5f4fb029859",
+      "outcome": "01a2b240-a2bd-764e-84ae-223f64621a08"
+    },
+    {
+      "kind": "effect",
+      "operationId": "01a2b240-a083-77cf-91e8-d5f4fb029859",
+      "outcome": "01a2b26b-a5b4-72c3-b897-828776f52d72"
+    }
+  ],
+  "expression": {
+    "effects": [
+      {
+        "outcome": "01a2b240-a2bd-764e-84ae-223f64621a08",
+        "set": {
+          "01a2b1fd-d11b-731a-8a58-3e0fc6783179": {
+            "condition": {
+              "args": [
+                {
+                  "noun": "01a2b27b-d8df-709c-a50d-81643d267047"
+                }
+              ],
+              "op": "isPresent"
+            },
+            "else": {
+              "literal": {
+                "type": "enum",
+                "value": "01a2b1fd-d682-75cb-bfcd-c0d02014801d"
+              }
+            },
+            "op": "if",
+            "then": {
+              "literal": {
+                "type": "enum",
+                "value": "01a2b1fd-d682-75cd-897b-b79844e08ee5"
+              }
+            }
+          },
+          "01a2b261-3879-77f5-829d-ef23f00e0dca": {
+            "condition": {
+              "args": [
+                {
+                  "noun": "01a2b27b-d8df-709c-a50d-81643d267047"
+                }
+              ],
+              "op": "isPresent"
+            },
+            "else": {
+              "absent": true
+            },
+            "op": "if",
+            "then": {
+              "record": {
+                "01a2b261-48c0-76ec-8b78-e11861aea13b": {
+                  "follow": [
+                    "01a2b27b-dbfe-719b-91c8-eac231f617e8"
+                  ],
+                  "noun": "01a2b27b-d8df-709c-a50d-81643d267047"
+                },
+                "01a2b261-48c0-76ed-a6b7-3af9bef3c754": {
+                  "follow": [
+                    "01a2b27b-dbfe-719c-be0f-3359fadfa555"
+                  ],
+                  "noun": "01a2b27b-d8df-709c-a50d-81643d267047"
+                }
+              }
+            }
+          }
+        }
+      },
+      {
+        "outcome": "01a2b26b-a5b4-72c3-b897-828776f52d72",
+        "set": {
+          "01a2b1fd-d11b-731a-8a58-3e0fc6783179": {
+            "condition": {
+              "args": [
+                {
+                  "noun": "01a2b27b-d8df-709c-a50d-81643d267047"
+                }
+              ],
+              "op": "isPresent"
+            },
+            "else": {
+              "literal": {
+                "type": "enum",
+                "value": "01a2b1fd-d682-75cb-bfcd-c0d02014801d"
+              }
+            },
+            "op": "if",
+            "then": {
+              "literal": {
+                "type": "enum",
+                "value": "01a2b1fd-d682-75cd-897b-b79844e08ee5"
+              }
+            }
+          },
+          "01a2b261-3879-77f5-829d-ef23f00e0dca": {
+            "condition": {
+              "args": [
+                {
+                  "noun": "01a2b27b-d8df-709c-a50d-81643d267047"
+                }
+              ],
+              "op": "isPresent"
+            },
+            "else": {
+              "absent": true
+            },
+            "op": "if",
+            "then": {
+              "record": {
+                "01a2b261-48c0-76ec-8b78-e11861aea13b": {
+                  "follow": [
+                    "01a2b27b-dbfe-719b-91c8-eac231f617e8"
+                  ],
+                  "noun": "01a2b27b-d8df-709c-a50d-81643d267047"
+                },
+                "01a2b261-48c0-76ed-a6b7-3af9bef3c754": {
+                  "follow": [
+                    "01a2b27b-dbfe-719c-be0f-3359fadfa555"
+                  ],
+                  "noun": "01a2b27b-d8df-709c-a50d-81643d267047"
+                }
+              }
+            }
+          }
+        }
+      }
+    ],
+    "predicates": {
+      "01a2b27b-e22d-71cb-985c-3b88f50123fa": {
+        "key": "mergeBackupIsSigned",
+        "predicate": {
+          "args": [
+            {
+              "args": [
+                {
+                  "args": [
+                    {
+                      "noun": "01a2b27b-d8df-709c-a50d-81643d267047"
+                    }
+                  ],
+                  "op": "isPresent"
+                }
+              ],
+              "op": "not"
+            },
+            {
+              "args": [
+                {
+                  "args": [
+                    {
+                      "noun": "01a2b240-a082-7517-af70-c8d47a5d7171"
+                    }
+                  ],
+                  "op": "isPresent"
+                },
+                {
+                  "args": [
+                    {
+                      "follow": [
+                        "01a2b240-a2ba-727f-bae4-51a372df0062"
+                      ],
+                      "noun": "01a2b240-a082-7517-af70-c8d47a5d7171"
+                    },
+                    {
+                      "literal": {
+                        "type": "boolean",
+                        "value": true
+                      }
+                    }
+                  ],
+                  "op": "eq"
+                }
+              ],
+              "op": "all"
+            }
+          ],
+          "op": "any"
+        },
+        "title": "不是合併變更集的備份，或簽章驗得過"
+      }
+    }
+  },
+  "id": "01a2b27b-d8e0-711c-900d-64d081339e0c",
+  "notes": "出處：23 §5.1「備份」「還原合併變更集」；D83、D128、D184、D209、D210。來源 commit 決定哪些內容不需要核准，所以一般的變更集簽章驗不過也能還原，合併變更集不行。merge 時照樣產生兩個 parent 的 merge commit，在 Rule「限制都通過後，一般的變更集 squash 成一個 commit」。",
+  "parent": "01a2b240-a083-77d1-bf9d-0d790b60d7a3",
+  "rank": "aH",
+  "statement": [
+    {
+      "text": "只有簽章驗得過的備份能還原成合併變更集；驗不過的是外來的，不能還原，要重新執行分支合併。還原之後仍然是合併變更集，來源照備份。"
+    }
+  ]
+}

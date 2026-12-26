@@ -1,0 +1,121 @@
+{
+  "constrains": [
+    "01a276c4-ac9c-70ff-a51a-d5b23abebf64",
+    "01a276c4-ac9c-7101-a117-147770393b5f"
+  ],
+  "decisionTable": {
+    "hitPolicy": "unique",
+    "id": "01a2b2ac-12af-7310-93e0-6eeb72fabf31",
+    "inputs": [
+      {
+        "id": "01a2b2ac-12b0-72f9-a442-376b4c22b897",
+        "source": {
+          "noun": "01a2b2ac-0655-77aa-b0d4-ec5bdcdd0c8b"
+        }
+      },
+      {
+        "id": "01a2b2ac-12b0-72fa-9d50-f05e2a12d71b",
+        "source": {
+          "noun": "01a2b2ac-0655-77ab-94eb-9bc4c93340f6"
+        }
+      }
+    ],
+    "key": "settingsSource",
+    "outputs": [
+      {
+        "id": "01a2b2ac-12b0-72fb-8a71-63a50db1bf7c",
+        "key": "use",
+        "title": "用哪一份",
+        "type": {
+          "type": "enum",
+          "values": [
+            {
+              "id": "01a2b2ac-12b0-72fc-bbae-f8e4a683675b",
+              "title": "分支上現在的",
+              "value": "current"
+            },
+            {
+              "id": "01a2b2ac-12b0-72fd-99f9-10b662eac14f",
+              "title": "最後一份有效的",
+              "value": "lastValid"
+            },
+            {
+              "id": "01a2b2ac-12b0-72fe-acae-0916f7d02c40",
+              "title": "都不用，先升級 schema",
+              "value": "upgradeFirst"
+            },
+            {
+              "id": "01a2b2ac-12b0-72ff-9ee6-523f44e2dd62",
+              "title": "沒有可以用的，擋下",
+              "value": "none"
+            }
+          ]
+        }
+      }
+    ],
+    "rules": [
+      {
+        "id": "01a2b2ac-12b0-7300-8519-7233e5c703c8",
+        "key": "current",
+        "then": {
+          "01a2b2ac-12b0-72fb-8a71-63a50db1bf7c": "01a2b2ac-12b0-72fc-bbae-f8e4a683675b"
+        },
+        "when": {
+          "01a2b2ac-12b0-72f9-a442-376b4c22b897": "01a2b2ac-0784-74d3-bffb-7091379e001c"
+        }
+      },
+      {
+        "id": "01a2b2ac-12b0-7301-b2f0-97ad0c308589",
+        "key": "lastValid",
+        "then": {
+          "01a2b2ac-12b0-72fb-8a71-63a50db1bf7c": "01a2b2ac-12b0-72fd-99f9-10b662eac14f"
+        },
+        "when": {
+          "01a2b2ac-12b0-72f9-a442-376b4c22b897": "01a2b2ac-0784-74d4-8793-d13c4052ebc3",
+          "01a2b2ac-12b0-72fa-9d50-f05e2a12d71b": true
+        }
+      },
+      {
+        "id": "01a2b2ac-12b0-7302-a63c-f227c86e98f9",
+        "key": "none",
+        "then": {
+          "01a2b2ac-12b0-72fb-8a71-63a50db1bf7c": "01a2b2ac-12b0-72ff-9ee6-523f44e2dd62"
+        },
+        "when": {
+          "01a2b2ac-12b0-72f9-a442-376b4c22b897": "01a2b2ac-0784-74d4-8793-d13c4052ebc3",
+          "01a2b2ac-12b0-72fa-9d50-f05e2a12d71b": false
+        },
+        "why": [
+          {
+            "text": "沒有任何一份可以判斷，不能退回預設的規則。"
+          }
+        ]
+      },
+      {
+        "id": "01a2b2ac-12b0-7303-ae3c-bab9ccf62511",
+        "key": "otherSchema",
+        "then": {
+          "01a2b2ac-12b0-72fb-8a71-63a50db1bf7c": "01a2b2ac-12b0-72fe-acae-0916f7d02c40"
+        },
+        "when": {
+          "01a2b2ac-12b0-72f9-a442-376b4c22b897": "01a2b2ac-0784-74d5-80ad-648dc96b3575"
+        },
+        "why": [
+          {
+            "text": "別的版本號照 D62 先升級，不改用最後一份有效的設定。"
+          }
+        ]
+      }
+    ],
+    "title": "照哪一份設定判斷"
+  },
+  "id": "01a2b2ac-0655-77ac-bfcc-51fdec767f40",
+  "notes": "出處：23 §2「最後一份有效設定」；D62、D225。變更集的 merge 和分支合併都照這條。沒有可以用的設定時是限制 merge.target_unreadable，schema 版本不對時是 merge.target_schema。直接 push 合法、但比較寬鬆的設定會成為新的一份，這條只防壞掉的設定。還沒有 Workspace 的初始化變更集不在這張表裡（D181）。怎樣算不合法、merge 時驗證過的結果也算讀到、個人 token 政策仍然照禁止處理，屬於 23 §2，還沒有寫。",
+  "parent": "01a276c4-ac9c-70f4-8ab7-ddb8ba18e2e7",
+  "rank": "a38",
+  "statement": [
+    {
+      "text": "服務記下每個分支最後一次讀到的有效 Workspace 設定。分支上的設定讀不到或不合法時，核准規則、合併前的限制、長期分支和 merge 方向都改用這一份判斷，所以修正設定的變更集照常核准後可以 merge，直接 push 壞掉的設定放寬不了規則。從來沒有讀到有效設定的分支維持擋下。"
+    }
+  ]
+}

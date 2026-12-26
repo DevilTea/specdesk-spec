@@ -1,0 +1,73 @@
+{
+  "id": "01a2b261-3879-77d8-b00c-68f465e11d13",
+  "key": "createLongLivedBranch",
+  "notes": "出處：23 §5.1 第 5 點；D83、D180。失敗的順序和代碼照程式現在的做法，RFC 沒有定。",
+  "outcomes": [
+    {
+      "changes": [],
+      "code": "auth.scope_denied",
+      "id": "01a2b261-3b82-73dc-8999-110e8812d86c",
+      "key": "forbidden",
+      "kind": "failure",
+      "title": "不能做這個動作"
+    },
+    {
+      "changes": [],
+      "code": "branch.not_long_lived",
+      "id": "01a2b261-3b82-73dd-9819-f4c167a702ff",
+      "key": "nameNotLongLived",
+      "kind": "failure",
+      "title": "名稱不符合長期分支的樣式"
+    },
+    {
+      "changes": [],
+      "code": "branch.exists",
+      "id": "01a2b261-3b82-73de-82da-683e182c5aa5",
+      "key": "branchExists",
+      "kind": "failure",
+      "title": "分支已經存在"
+    },
+    {
+      "changes": [],
+      "code": "branch.source_not_long_lived",
+      "id": "01a2b261-3b82-73df-8b1e-07df121554a2",
+      "key": "sourceNotLongLived",
+      "kind": "failure",
+      "title": "來源分支不是長期分支"
+    },
+    {
+      "changes": [],
+      "code": "branch.tag_unreachable",
+      "id": "01a2b261-3b82-73e0-8a59-5c9416a27567",
+      "key": "tagUnreachable",
+      "kind": "failure",
+      "title": "tag 指到的 commit 不在任何長期分支的歷史裡"
+    },
+    {
+      "changes": [],
+      "code": "branch.push_failed",
+      "id": "01a2b261-3b82-73e1-9936-bf47626c681e",
+      "key": "branchPushFailed",
+      "kind": "failure",
+      "source": "environment",
+      "title": "推上去失敗，沒有建立"
+    },
+    {
+      "changes": [
+        "01a2b261-3879-77d4-a854-b64d7f134f9d"
+      ],
+      "code": "created",
+      "id": "01a2b261-3b82-73e2-93da-c7d630574cb3",
+      "key": "created",
+      "kind": "success",
+      "title": "建立了"
+    }
+  ],
+  "params": [
+    "01a2b1cc-9914-71f9-92f3-d545942af6e5",
+    "01a2b1cc-9914-71fa-9704-69e0e22ae658",
+    "01a2b261-3879-77d5-89f1-5224c4b3dbc0",
+    "01a2b261-3879-77d7-8c82-4ca90e118ec8"
+  ],
+  "title": "建立長期分支"
+}

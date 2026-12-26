@@ -1,7 +1,7 @@
 {
   "id": "01a2b240-a083-77cf-91e8-d5f4fb029859",
   "key": "restoreChangeSetBackup",
-  "notes": "出處：23 §3 第 7 點「還原」「還原的人」；D83、D87、D184、D210。用在新的服務、資料庫也遺失的時候，由人選擇。合併變更集的備份要另外的條件（23 §5.1），和分支合併一起寫。失敗的順序和代碼照程式現在的做法或這裡取的名稱，RFC 沒有定。",
+  "notes": "出處：23 §3 第 7 點「還原」「還原的人」；D83、D87、D184、D210。用在新的服務、資料庫也遺失的時候，由人選擇。合併變更集的備份另外看權限和簽章（23 §5.1）；auth.branch_merge_required 是這裡取的名稱。失敗的順序和代碼照程式現在的做法或這裡取的名稱，RFC 沒有定。",
   "outcomes": [
     {
       "changes": [],
@@ -10,6 +10,14 @@
       "key": "forbidden",
       "kind": "failure",
       "title": "不能做這個動作"
+    },
+    {
+      "changes": [],
+      "code": "auth.branch_merge_required",
+      "id": "01a2b27b-dbfe-71a2-8ddf-b0d1c6e5f140",
+      "key": "mergeBackupForbidden",
+      "kind": "failure",
+      "title": "這是合併變更集的備份，要有分支合併的權限"
     },
     {
       "changes": [],
@@ -36,6 +44,14 @@
       "title": "備份讀不出這個變更集的資料"
     },
     {
+      "changes": [],
+      "code": "change_set.backup_unverified",
+      "id": "01a2b27b-dbfe-71a3-ab99-3d3f80de3430",
+      "key": "mergeBackupUnsigned",
+      "kind": "failure",
+      "title": "這是合併變更集的備份，但是簽章驗不過，要重新執行分支合併"
+    },
+    {
       "changes": [
         "01a2b1fd-d11b-7307-91cd-1a0f8606628c",
         "01a2b1fd-d11b-730d-b127-891d83a2b040",
@@ -52,7 +68,9 @@
         "01a2b231-b7e6-70fa-826d-fc928faaf8fa",
         "01a2b231-b7e6-70fb-9a99-fe8648449130",
         "01a2b249-b805-7468-8efa-59624faa85fa",
-        "01a2b1fd-d11b-7322-8a58-8bb97e9f77b2"
+        "01a2b1fd-d11b-7322-8a58-8bb97e9f77b2",
+        "01a2b1fd-d11b-731a-8a58-3e0fc6783179",
+        "01a2b261-3879-77f5-829d-ef23f00e0dca"
       ],
       "code": "restored",
       "creates": "01a276c4-ac9c-70fd-87c9-77f4464ed568",
@@ -78,13 +96,15 @@
         "01a2b231-b7e6-70fa-826d-fc928faaf8fa",
         "01a2b231-b7e6-70fb-9a99-fe8648449130",
         "01a2b249-b805-7468-8efa-59624faa85fa",
-        "01a2b1fd-d11b-7322-8a58-8bb97e9f77b2"
+        "01a2b1fd-d11b-7322-8a58-8bb97e9f77b2",
+        "01a2b1fd-d11b-731a-8a58-3e0fc6783179",
+        "01a2b261-3879-77f5-829d-ef23f00e0dca"
       ],
       "code": "restored_with_conflicts",
       "creates": "01a276c4-ac9c-70fd-87c9-77f4464ed568",
       "events": [
         {
-          "event": "01a276c4-ac9d-769a-befc-bb67061cd882",
+          "event": "01a2b280-dfa1-7264-97f3-f4dd7b98081b",
           "lifecycleId": "01a276c4-ac9c-70fd-87c9-77f4464ed568"
         }
       ],

@@ -1,0 +1,49 @@
+{
+  "definition": [
+    {
+      "text": "分支合併準備 push 的 merge commit：有幾個 parent，和 trailer 記的來源、目的、執行的人（23 §5.1、22 §4.1；D83、D128）。"
+    }
+  ],
+  "id": "01a2b261-3879-77f6-ae21-d7963676dfa2",
+  "key": "branchMergeCommit",
+  "title": "分支合併產生的 commit",
+  "type": {
+    "fields": [
+      {
+        "id": "01a2b261-48c0-76ee-8227-6fb6e48d0846",
+        "key": "source",
+        "title": "來源分支",
+        "type": {
+          "type": "text"
+        }
+      },
+      {
+        "id": "01a2b261-48c0-76ef-806b-10cb60e33c61",
+        "key": "destination",
+        "title": "目的分支",
+        "type": {
+          "type": "text"
+        }
+      },
+      {
+        "id": "01a2b261-48c0-76f0-b1a9-5b942789b37f",
+        "key": "mergedBy",
+        "title": "執行的人",
+        "type": {
+          "type": "text"
+        }
+      },
+      {
+        "id": "01a2b261-48c0-76f1-b74f-9fb610d202c3",
+        "key": "parents",
+        "title": "有幾個 parent",
+        "type": {
+          "max": "2",
+          "min": "1",
+          "type": "integer"
+        }
+      }
+    ],
+    "type": "record"
+  }
+}

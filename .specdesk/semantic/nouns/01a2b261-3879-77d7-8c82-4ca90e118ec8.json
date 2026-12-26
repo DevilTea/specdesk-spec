@@ -1,0 +1,35 @@
+{
+  "definition": [
+    {
+      "text": "建立長期分支時指定的來源（23 §5.1 第 5 點；D83）。"
+    }
+  ],
+  "id": "01a2b261-3879-77d7-8c82-4ca90e118ec8",
+  "key": "branchOrigin",
+  "title": "新分支從哪裡開出來",
+  "type": {
+    "type": "enum",
+    "values": [
+      {
+        "id": "01a2b261-3b82-73d8-a220-d410d65f889a",
+        "title": "長期分支",
+        "value": "longLivedBranch"
+      },
+      {
+        "id": "01a2b261-3b82-73d9-8bdf-213f65398040",
+        "title": "tag，指到的 commit 在某條長期分支的歷史裡",
+        "value": "tagInLongLived"
+      },
+      {
+        "id": "01a2b261-3b82-73da-86a8-84c2db0e0b47",
+        "title": "tag，指到的 commit 不在任何長期分支的歷史裡",
+        "value": "tagOutside"
+      },
+      {
+        "id": "01a2b261-3b82-73db-ab86-58c6549b2def",
+        "title": "不是長期分支的分支",
+        "value": "otherBranch"
+      }
+    ]
+  }
+}

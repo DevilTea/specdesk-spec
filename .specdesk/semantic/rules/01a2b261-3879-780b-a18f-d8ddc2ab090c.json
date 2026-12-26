@@ -1,0 +1,41 @@
+{
+  "anchors": [
+    {
+      "kind": "condition",
+      "operationId": "01a2b261-3879-7803-bec4-fcc6a67a1e5a",
+      "outcome": "01a2b261-48c1-71ae-86b2-199eb72d7b8e",
+      "predicate": "01a2b261-4c31-71a1-9720-648d77ef4256"
+    }
+  ],
+  "expression": {
+    "predicates": {
+      "01a2b261-4c31-71a1-9720-648d77ef4256": {
+        "key": "sourceHasSomethingNew",
+        "predicate": {
+          "args": [
+            {
+              "noun": "01a2b261-3879-77ed-8857-5837b9301c95"
+            },
+            {
+              "literal": {
+                "type": "boolean",
+                "value": false
+              }
+            }
+          ],
+          "op": "eq"
+        },
+        "title": "來源有目的分支沒有的 commit"
+      }
+    }
+  },
+  "id": "01a2b261-3879-780b-a18f-d8ddc2ab090c",
+  "notes": "出處：23 §5.1 第 3 點、22 §3。分支合併已經含有來源時怎麼辦，RFC 沒有寫（22 §3 只寫合併變更集的 merge.source_merged），拒絕是推得的，和程式相同。",
+  "parent": "01a2b261-3879-7804-8564-42e87cae41c1",
+  "rank": "a6",
+  "statement": [
+    {
+      "text": "目的分支已經含有來源時，沒有東西可以合併，不產生 commit。"
+    }
+  ]
+}

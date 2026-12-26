@@ -1,0 +1,318 @@
+{
+  "demonstrates": [
+    "01a2b261-3879-7813-be4e-265ce836a1fc"
+  ],
+  "examples": {
+    "expects": [
+      {
+        "id": "01a2b261-88df-7521-995c-687628426029",
+        "source": {
+          "output": "01a2b261-4c42-7055-ad48-c8dd1791411f"
+        }
+      }
+    ],
+    "inputs": [
+      {
+        "id": "01a2b261-88df-751b-9b38-9983ad6214cd",
+        "source": {
+          "noun": "01a2b261-3879-77f9-956e-e40b29173276"
+        }
+      },
+      {
+        "id": "01a2b261-88df-751c-9c1f-b4d0a448ab7d",
+        "source": {
+          "noun": "01a2b261-3879-77fa-8359-14e2e4e369ba"
+        }
+      },
+      {
+        "id": "01a2b261-88df-751d-a13b-f27c1435d194",
+        "source": {
+          "noun": "01a2b261-3879-77fb-b6c5-e9e3a6eccb5c"
+        }
+      },
+      {
+        "id": "01a2b261-88df-751e-a28e-ce93a95ee6db",
+        "source": {
+          "noun": "01a2b261-3879-77fc-ac9e-2af522dc0b2a"
+        }
+      },
+      {
+        "id": "01a2b261-88df-751f-9c2f-265ea39aa047",
+        "source": {
+          "noun": "01a2b261-3879-77fd-b18b-9b3f5545c7a3"
+        }
+      },
+      {
+        "id": "01a2b261-88df-7520-84ad-91d806a58757",
+        "source": {
+          "noun": "01a2b261-3879-77fe-a7f3-d5dba7a0b716"
+        }
+      }
+    ],
+    "rows": [
+      {
+        "expect": {
+          "01a2b261-88df-7521-995c-687628426029": true
+        },
+        "id": "01a2b261-88df-7522-a0b7-4564beee6fc0",
+        "source": "requirement",
+        "title": "一般的 commit 改了檔案",
+        "values": {
+          "01a2b261-88df-751b-9b38-9983ad6214cd": "01a2b261-48c1-71a2-a8f4-225fa60d7a0c",
+          "01a2b261-88df-751c-9c1f-b4d0a448ab7d": true,
+          "01a2b261-88df-751d-a13b-f27c1435d194": false,
+          "01a2b261-88df-751e-a28e-ce93a95ee6db": false,
+          "01a2b261-88df-751f-9c2f-265ea39aa047": false,
+          "01a2b261-88df-7520-84ad-91d806a58757": false
+        }
+      },
+      {
+        "expect": {
+          "01a2b261-88df-7521-995c-687628426029": false
+        },
+        "id": "01a2b261-88df-7523-80f4-155262519327",
+        "source": "requirement",
+        "title": "一般的 commit 沒有改這個檔案",
+        "values": {
+          "01a2b261-88df-751b-9b38-9983ad6214cd": "01a2b261-48c1-71a2-a8f4-225fa60d7a0c",
+          "01a2b261-88df-751c-9c1f-b4d0a448ab7d": false,
+          "01a2b261-88df-751d-a13b-f27c1435d194": false,
+          "01a2b261-88df-751e-a28e-ce93a95ee6db": true,
+          "01a2b261-88df-751f-9c2f-265ea39aa047": true,
+          "01a2b261-88df-7520-84ad-91d806a58757": true
+        }
+      },
+      {
+        "expect": {
+          "01a2b261-88df-7521-995c-687628426029": false
+        },
+        "id": "01a2b261-88df-7524-8a4e-001e1b84d8da",
+        "source": "requirement",
+        "title": "merge：只有一邊改過，採用它",
+        "values": {
+          "01a2b261-88df-751b-9b38-9983ad6214cd": "01a2b261-48c1-71a3-af02-999b49cbec60",
+          "01a2b261-88df-751c-9c1f-b4d0a448ab7d": true,
+          "01a2b261-88df-751d-a13b-f27c1435d194": false,
+          "01a2b261-88df-751e-a28e-ce93a95ee6db": true,
+          "01a2b261-88df-751f-9c2f-265ea39aa047": false,
+          "01a2b261-88df-7520-84ad-91d806a58757": false
+        }
+      },
+      {
+        "expect": {
+          "01a2b261-88df-7521-995c-687628426029": false
+        },
+        "id": "01a2b261-88df-7525-8608-203d1deda91e",
+        "source": "requirement",
+        "title": "merge：只有第二邊改過，採用它",
+        "values": {
+          "01a2b261-88df-751b-9b38-9983ad6214cd": "01a2b261-48c1-71a3-af02-999b49cbec60",
+          "01a2b261-88df-751c-9c1f-b4d0a448ab7d": false,
+          "01a2b261-88df-751d-a13b-f27c1435d194": true,
+          "01a2b261-88df-751e-a28e-ce93a95ee6db": false,
+          "01a2b261-88df-751f-9c2f-265ea39aa047": true,
+          "01a2b261-88df-7520-84ad-91d806a58757": false
+        }
+      },
+      {
+        "expect": {
+          "01a2b261-88df-7521-995c-687628426029": false
+        },
+        "id": "01a2b261-88df-7526-82ab-3eef8e08ee9a",
+        "source": "requirement",
+        "title": "merge：兩邊改成相同的內容",
+        "values": {
+          "01a2b261-88df-751b-9b38-9983ad6214cd": "01a2b261-48c1-71a3-af02-999b49cbec60",
+          "01a2b261-88df-751c-9c1f-b4d0a448ab7d": true,
+          "01a2b261-88df-751d-a13b-f27c1435d194": true,
+          "01a2b261-88df-751e-a28e-ce93a95ee6db": true,
+          "01a2b261-88df-751f-9c2f-265ea39aa047": true,
+          "01a2b261-88df-7520-84ad-91d806a58757": true
+        }
+      },
+      {
+        "expect": {
+          "01a2b261-88df-7521-995c-687628426029": false
+        },
+        "id": "01a2b261-88df-7527-8471-3d9a0b450560",
+        "source": "requirement",
+        "title": "merge：沒有一邊改過，內容也沒變",
+        "values": {
+          "01a2b261-88df-751b-9b38-9983ad6214cd": "01a2b261-48c1-71a3-af02-999b49cbec60",
+          "01a2b261-88df-751c-9c1f-b4d0a448ab7d": false,
+          "01a2b261-88df-751d-a13b-f27c1435d194": false,
+          "01a2b261-88df-751e-a28e-ce93a95ee6db": true,
+          "01a2b261-88df-751f-9c2f-265ea39aa047": true,
+          "01a2b261-88df-7520-84ad-91d806a58757": true
+        }
+      },
+      {
+        "expect": {
+          "01a2b261-88df-7521-995c-687628426029": true
+        },
+        "id": "01a2b261-88df-7528-ba47-62a64ae082da",
+        "source": "requirement",
+        "title": "merge：沒有一邊改過，merge 自己改了",
+        "values": {
+          "01a2b261-88df-751b-9b38-9983ad6214cd": "01a2b261-48c1-71a3-af02-999b49cbec60",
+          "01a2b261-88df-751c-9c1f-b4d0a448ab7d": false,
+          "01a2b261-88df-751d-a13b-f27c1435d194": false,
+          "01a2b261-88df-751e-a28e-ce93a95ee6db": false,
+          "01a2b261-88df-751f-9c2f-265ea39aa047": false,
+          "01a2b261-88df-7520-84ad-91d806a58757": false
+        }
+      },
+      {
+        "expect": {
+          "01a2b261-88df-7521-995c-687628426029": true
+        },
+        "id": "01a2b261-88df-7529-a6fd-f8ab3e76ab65",
+        "source": "requirement",
+        "title": "merge：兩邊改得不同，選了第一邊",
+        "values": {
+          "01a2b261-88df-751b-9b38-9983ad6214cd": "01a2b261-48c1-71a3-af02-999b49cbec60",
+          "01a2b261-88df-751c-9c1f-b4d0a448ab7d": true,
+          "01a2b261-88df-751d-a13b-f27c1435d194": true,
+          "01a2b261-88df-751e-a28e-ce93a95ee6db": true,
+          "01a2b261-88df-751f-9c2f-265ea39aa047": false,
+          "01a2b261-88df-7520-84ad-91d806a58757": false
+        }
+      },
+      {
+        "expect": {
+          "01a2b261-88df-7521-995c-687628426029": true
+        },
+        "id": "01a2b261-88df-752a-ae6b-61cb8f06235f",
+        "source": "requirement",
+        "title": "merge：兩邊改得不同，選了第二邊",
+        "values": {
+          "01a2b261-88df-751b-9b38-9983ad6214cd": "01a2b261-48c1-71a3-af02-999b49cbec60",
+          "01a2b261-88df-751c-9c1f-b4d0a448ab7d": true,
+          "01a2b261-88df-751d-a13b-f27c1435d194": true,
+          "01a2b261-88df-751e-a28e-ce93a95ee6db": false,
+          "01a2b261-88df-751f-9c2f-265ea39aa047": true,
+          "01a2b261-88df-7520-84ad-91d806a58757": false
+        }
+      },
+      {
+        "expect": {
+          "01a2b261-88df-7521-995c-687628426029": true
+        },
+        "id": "01a2b261-88e0-7650-87bc-1e990886da57",
+        "source": "requirement",
+        "title": "merge：內容和兩邊都不同",
+        "values": {
+          "01a2b261-88df-751b-9b38-9983ad6214cd": "01a2b261-48c1-71a3-af02-999b49cbec60",
+          "01a2b261-88df-751c-9c1f-b4d0a448ab7d": true,
+          "01a2b261-88df-751d-a13b-f27c1435d194": true,
+          "01a2b261-88df-751e-a28e-ce93a95ee6db": false,
+          "01a2b261-88df-751f-9c2f-265ea39aa047": false,
+          "01a2b261-88df-7520-84ad-91d806a58757": false
+        }
+      },
+      {
+        "expect": {
+          "01a2b261-88df-7521-995c-687628426029": true
+        },
+        "id": "01a2b261-88e0-7651-8070-97206edfac74",
+        "source": "requirement",
+        "title": "merge：採用沒有改過的那一邊，丟掉第一邊的修改",
+        "values": {
+          "01a2b261-88df-751b-9b38-9983ad6214cd": "01a2b261-48c1-71a3-af02-999b49cbec60",
+          "01a2b261-88df-751c-9c1f-b4d0a448ab7d": true,
+          "01a2b261-88df-751d-a13b-f27c1435d194": false,
+          "01a2b261-88df-751e-a28e-ce93a95ee6db": false,
+          "01a2b261-88df-751f-9c2f-265ea39aa047": true,
+          "01a2b261-88df-7520-84ad-91d806a58757": false
+        }
+      },
+      {
+        "expect": {
+          "01a2b261-88df-7521-995c-687628426029": true
+        },
+        "id": "01a2b261-88e0-7652-9f77-8dc2ad79c919",
+        "source": "requirement",
+        "title": "merge：丟掉第二邊的修改",
+        "values": {
+          "01a2b261-88df-751b-9b38-9983ad6214cd": "01a2b261-48c1-71a3-af02-999b49cbec60",
+          "01a2b261-88df-751c-9c1f-b4d0a448ab7d": false,
+          "01a2b261-88df-751d-a13b-f27c1435d194": true,
+          "01a2b261-88df-751e-a28e-ce93a95ee6db": true,
+          "01a2b261-88df-751f-9c2f-265ea39aa047": false,
+          "01a2b261-88df-7520-84ad-91d806a58757": false
+        }
+      },
+      {
+        "expect": {
+          "01a2b261-88df-7521-995c-687628426029": true
+        },
+        "id": "01a2b261-88e0-7653-a44c-c36ac25b6dbd",
+        "source": "requirement",
+        "title": "octopus：和其中一個 parent 不同",
+        "values": {
+          "01a2b261-88df-751b-9b38-9983ad6214cd": "01a2b261-48c1-71a4-bba7-5dde70006cfa",
+          "01a2b261-88df-751c-9c1f-b4d0a448ab7d": true,
+          "01a2b261-88df-751d-a13b-f27c1435d194": false,
+          "01a2b261-88df-751e-a28e-ce93a95ee6db": true,
+          "01a2b261-88df-751f-9c2f-265ea39aa047": false,
+          "01a2b261-88df-7520-84ad-91d806a58757": false
+        }
+      },
+      {
+        "expect": {
+          "01a2b261-88df-7521-995c-687628426029": false
+        },
+        "id": "01a2b261-88e0-7654-b661-643b49a1709b",
+        "source": "requirement",
+        "title": "octopus：和每一個都相同",
+        "values": {
+          "01a2b261-88df-751b-9b38-9983ad6214cd": "01a2b261-48c1-71a4-bba7-5dde70006cfa",
+          "01a2b261-88df-751c-9c1f-b4d0a448ab7d": false,
+          "01a2b261-88df-751d-a13b-f27c1435d194": false,
+          "01a2b261-88df-751e-a28e-ce93a95ee6db": true,
+          "01a2b261-88df-751f-9c2f-265ea39aa047": true,
+          "01a2b261-88df-7520-84ad-91d806a58757": true
+        }
+      }
+    ]
+  },
+  "given": [
+    {
+      "text": [
+        {
+          "text": "來源分支上一個有 "
+        },
+        {
+          "value": "01a2b261-88df-751b-9b38-9983ad6214cd"
+        },
+        {
+          "text": " 個 parent 的 commit"
+        }
+      ]
+    }
+  ],
+  "id": "01a2b261-3879-781a-a4bd-a4ea310a1dbe",
+  "notes": "期望值出自 23 §5.1「merge commit 怎樣算改到 Workspace」。",
+  "then": [
+    {
+      "text": [
+        {
+          "text": "算改到是 "
+        },
+        {
+          "value": "01a2b261-88df-7521-995c-687628426029"
+        }
+      ]
+    }
+  ],
+  "title": "commit 有沒有改到這個 Workspace 檔案",
+  "when": [
+    {
+      "text": [
+        {
+          "text": "看它對一個 Workspace 檔案做了什麼"
+        }
+      ]
+    }
+  ]
+}

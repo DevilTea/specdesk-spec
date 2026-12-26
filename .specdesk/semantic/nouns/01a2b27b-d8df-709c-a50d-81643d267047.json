@@ -1,0 +1,32 @@
+{
+  "definition": [
+    {
+      "text": "備份 commit 的 trailer 記的來源分支和來源 commit；只有合併變更集的備份才有值，trailer 讀不出來時也沒有值（23 §5.1、22 §4.1；D128、D184）。"
+    }
+  ],
+  "id": "01a2b27b-d8df-709c-a50d-81643d267047",
+  "key": "backupSource",
+  "title": "備份記的合併來源",
+  "type": {
+    "fields": [
+      {
+        "id": "01a2b27b-dbfe-719b-91c8-eac231f617e8",
+        "key": "branch",
+        "title": "來源分支",
+        "type": {
+          "type": "text"
+        }
+      },
+      {
+        "id": "01a2b27b-dbfe-719c-be0f-3359fadfa555",
+        "key": "commit",
+        "title": "來源 commit",
+        "type": {
+          "type": "text"
+        }
+      }
+    ],
+    "optional": true,
+    "type": "record"
+  }
+}

@@ -1,0 +1,388 @@
+{
+  "anchors": [
+    {
+      "kind": "condition",
+      "operationId": "01a2b261-3879-7803-bec4-fcc6a67a1e5a"
+    },
+    {
+      "kind": "effect",
+      "operationId": "01a2b261-3879-7803-bec4-fcc6a67a1e5a",
+      "outcome": "01a2b261-48c1-71b2-8cc2-1410623bd44f"
+    },
+    {
+      "kind": "effect",
+      "operationId": "01a2b261-3879-7803-bec4-fcc6a67a1e5a",
+      "outcome": "01a2b261-48c1-71b3-a9c7-292050ed097b"
+    }
+  ],
+  "decisionTable": {
+    "hitPolicy": "unique",
+    "id": "01a2b261-4c41-759e-9071-13641da7ded4",
+    "inputs": [
+      {
+        "id": "01a2b261-4c41-759f-a403-b5439b9dfdd7",
+        "source": {
+          "noun": "01a2b261-3879-77ef-b55e-2eb5b10b2229"
+        }
+      },
+      {
+        "id": "01a2b261-4c42-7041-92f8-acecfdfefd58",
+        "source": {
+          "noun": "01a2b261-3879-77f0-ba72-2eb98a7dd2af"
+        }
+      },
+      {
+        "id": "01a2b284-2471-7598-8c76-4b0dc1ed1da5",
+        "source": {
+          "predicate": "01a2b284-2464-71a7-9743-655b68f896e9"
+        }
+      },
+      {
+        "id": "01a2b284-2471-7599-9f87-6928a217c9a0",
+        "source": {
+          "predicate": "01a2b284-2464-71a8-8517-767d947b2130"
+        }
+      }
+    ],
+    "key": "branchMergeOutcome",
+    "outputs": [
+      {
+        "id": "01a2b261-4c42-7042-90da-303463535e96",
+        "key": "result",
+        "title": "結果",
+        "type": {
+          "outcome": true
+        }
+      }
+    ],
+    "rules": [
+      {
+        "id": "01a2b261-4c42-7043-8956-6a283cb2b739",
+        "key": "conflicts",
+        "then": {
+          "01a2b261-4c42-7042-90da-303463535e96": "01a2b261-48c1-71b2-8cc2-1410623bd44f"
+        },
+        "when": {
+          "01a2b261-4c41-759f-a403-b5439b9dfdd7": {
+            "gt": "0"
+          }
+        },
+        "why": [
+          {
+            "text": "衝突要有人解，解完才標成可以審查（D222）。"
+          }
+        ]
+      },
+      {
+        "id": "01a2b261-4c42-7044-ba4a-269ff4ff8a03",
+        "key": "external",
+        "then": {
+          "01a2b261-4c42-7042-90da-303463535e96": "01a2b261-48c1-71b3-a9c7-292050ed097b"
+        },
+        "when": {
+          "01a2b261-4c41-759f-a403-b5439b9dfdd7": "0",
+          "01a2b261-4c42-7041-92f8-acecfdfefd58": {
+            "gt": "0"
+          }
+        },
+        "why": [
+          {
+            "text": "沒有東西要寫，直接等核准（D180、D222）。"
+          }
+        ]
+      },
+      {
+        "id": "01a2b284-2471-759a-827e-e30947986dcb",
+        "key": "pending",
+        "then": {
+          "01a2b261-4c42-7042-90da-303463535e96": "01a2b261-48c1-71b0-b44e-7ebd47de42aa"
+        },
+        "when": {
+          "01a2b261-4c41-759f-a403-b5439b9dfdd7": "0",
+          "01a2b261-4c42-7041-92f8-acecfdfefd58": "0",
+          "01a2b284-2471-7598-8c76-4b0dc1ed1da5": true
+        }
+      },
+      {
+        "id": "01a2b284-2471-759b-96ce-07079914b301",
+        "key": "noResult",
+        "then": {
+          "01a2b261-4c42-7042-90da-303463535e96": "01a2b261-48c1-71b1-84d7-8814e3f15a8d"
+        },
+        "when": {
+          "01a2b261-4c41-759f-a403-b5439b9dfdd7": "0",
+          "01a2b261-4c42-7041-92f8-acecfdfefd58": "0",
+          "01a2b284-2471-7598-8c76-4b0dc1ed1da5": false,
+          "01a2b284-2471-7599-9f87-6928a217c9a0": true
+        }
+      },
+      {
+        "id": "01a2b261-4c42-7045-b804-c6dcdf5f5bb2",
+        "key": "direct",
+        "then": {
+          "01a2b261-4c42-7042-90da-303463535e96": "01a2b261-48c1-71b4-8ca0-a769766cd2a3"
+        },
+        "when": {
+          "01a2b261-4c41-759f-a403-b5439b9dfdd7": "0",
+          "01a2b261-4c42-7041-92f8-acecfdfefd58": "0",
+          "01a2b284-2471-7598-8c76-4b0dc1ed1da5": false,
+          "01a2b284-2471-7599-9f87-6928a217c9a0": false
+        }
+      }
+    ],
+    "title": "直接合併，還是開合併變更集"
+  },
+  "expression": {
+    "effects": [
+      {
+        "outcome": "01a2b261-48c1-71b2-8cc2-1410623bd44f",
+        "set": {
+          "01a2b1fd-d11b-7309-9a93-83326ed9ccbe": {
+            "noun": "01a2b1cc-9914-71fa-9704-69e0e22ae658"
+          },
+          "01a2b1fd-d11b-730b-9a55-426942ab5d32": {
+            "edit": {
+              "remove": {
+                "as": "w",
+                "where": {
+                  "args": [
+                    {
+                      "field": "01a2b1fd-d681-7098-ba4a-c1a394c5d2b7",
+                      "of": "w"
+                    }
+                  ],
+                  "op": "isPresent"
+                }
+              }
+            }
+          },
+          "01a2b1fd-d11b-730d-b127-891d83a2b040": {
+            "noun": "01a2b261-3879-77eb-b8f6-671c65f72ad9"
+          },
+          "01a2b1fd-d11b-7311-bb12-7645a01d71fb": {
+            "literal": {
+              "type": "integer",
+              "value": "0"
+            }
+          },
+          "01a2b1fd-d11b-7312-95bd-0c13b4a4cc2a": {
+            "literal": {
+              "type": "integer",
+              "value": "0"
+            }
+          },
+          "01a2b1fd-d11b-7313-b247-99ed041d216f": {
+            "edit": {
+              "remove": {
+                "as": "l",
+                "where": {
+                  "args": [
+                    {
+                      "field": "01a2b1fd-d681-709b-b8d0-e66fe1889cef",
+                      "of": "l"
+                    }
+                  ],
+                  "op": "isPresent"
+                }
+              }
+            }
+          },
+          "01a2b1fd-d11b-7314-9705-77fcfd5ae17d": {
+            "edit": {
+              "remove": {
+                "as": "a",
+                "where": {
+                  "args": [
+                    {
+                      "field": "01a2b1fd-d681-70a0-b74c-39e9e22373de",
+                      "of": "a"
+                    }
+                  ],
+                  "op": "isPresent"
+                }
+              }
+            }
+          },
+          "01a2b1fd-d11b-731a-8a58-3e0fc6783179": {
+            "literal": {
+              "type": "enum",
+              "value": "01a2b1fd-d682-75cd-897b-b79844e08ee5"
+            }
+          },
+          "01a2b1fd-d11b-7322-8a58-8bb97e9f77b2": {
+            "literal": {
+              "type": "boolean",
+              "value": false
+            }
+          },
+          "01a2b231-b7e6-70d8-a206-21c3d74aa51f": {
+            "noun": "01a2b261-3879-77ef-b55e-2eb5b10b2229"
+          },
+          "01a2b231-b7e6-70fa-826d-fc928faaf8fa": {
+            "absent": true
+          },
+          "01a2b231-b7e6-70fb-9a99-fe8648449130": {
+            "absent": true
+          },
+          "01a2b240-a082-7517-af70-c8d47a5d7171": {
+            "absent": true
+          },
+          "01a2b240-a082-7518-9372-938b04c4c081": {
+            "absent": true
+          },
+          "01a2b240-a082-7519-bef3-c6508aa20256": {
+            "absent": true
+          },
+          "01a2b240-a083-77c8-9baf-a9751979b3b9": {
+            "absent": true
+          },
+          "01a2b249-b805-7468-8efa-59624faa85fa": {
+            "literal": {
+              "type": "set",
+              "values": []
+            }
+          },
+          "01a2b261-3879-77f5-829d-ef23f00e0dca": {
+            "record": {
+              "01a2b261-48c0-76ec-8b78-e11861aea13b": {
+                "noun": "01a2b261-3879-77ea-a2ec-d6bf8ba00c62"
+              },
+              "01a2b261-48c0-76ed-a6b7-3af9bef3c754": {
+                "noun": "01a2b261-3879-77f4-b15b-8548b4f55b12"
+              }
+            }
+          }
+        }
+      },
+      {
+        "outcome": "01a2b261-48c1-71b3-a9c7-292050ed097b",
+        "set": {
+          "01a2b1fd-d11b-7309-9a93-83326ed9ccbe": {
+            "noun": "01a2b1cc-9914-71fa-9704-69e0e22ae658"
+          },
+          "01a2b1fd-d11b-730b-9a55-426942ab5d32": {
+            "edit": {
+              "remove": {
+                "as": "w",
+                "where": {
+                  "args": [
+                    {
+                      "field": "01a2b1fd-d681-7098-ba4a-c1a394c5d2b7",
+                      "of": "w"
+                    }
+                  ],
+                  "op": "isPresent"
+                }
+              }
+            }
+          },
+          "01a2b1fd-d11b-730d-b127-891d83a2b040": {
+            "noun": "01a2b261-3879-77eb-b8f6-671c65f72ad9"
+          },
+          "01a2b1fd-d11b-7311-bb12-7645a01d71fb": {
+            "literal": {
+              "type": "integer",
+              "value": "0"
+            }
+          },
+          "01a2b1fd-d11b-7312-95bd-0c13b4a4cc2a": {
+            "literal": {
+              "type": "integer",
+              "value": "0"
+            }
+          },
+          "01a2b1fd-d11b-7313-b247-99ed041d216f": {
+            "edit": {
+              "remove": {
+                "as": "l",
+                "where": {
+                  "args": [
+                    {
+                      "field": "01a2b1fd-d681-709b-b8d0-e66fe1889cef",
+                      "of": "l"
+                    }
+                  ],
+                  "op": "isPresent"
+                }
+              }
+            }
+          },
+          "01a2b1fd-d11b-7314-9705-77fcfd5ae17d": {
+            "edit": {
+              "remove": {
+                "as": "a",
+                "where": {
+                  "args": [
+                    {
+                      "field": "01a2b1fd-d681-70a0-b74c-39e9e22373de",
+                      "of": "a"
+                    }
+                  ],
+                  "op": "isPresent"
+                }
+              }
+            }
+          },
+          "01a2b1fd-d11b-731a-8a58-3e0fc6783179": {
+            "literal": {
+              "type": "enum",
+              "value": "01a2b1fd-d682-75cd-897b-b79844e08ee5"
+            }
+          },
+          "01a2b1fd-d11b-7322-8a58-8bb97e9f77b2": {
+            "literal": {
+              "type": "boolean",
+              "value": false
+            }
+          },
+          "01a2b231-b7e6-70d8-a206-21c3d74aa51f": {
+            "noun": "01a2b261-3879-77ef-b55e-2eb5b10b2229"
+          },
+          "01a2b231-b7e6-70fa-826d-fc928faaf8fa": {
+            "absent": true
+          },
+          "01a2b231-b7e6-70fb-9a99-fe8648449130": {
+            "absent": true
+          },
+          "01a2b240-a082-7517-af70-c8d47a5d7171": {
+            "absent": true
+          },
+          "01a2b240-a082-7518-9372-938b04c4c081": {
+            "absent": true
+          },
+          "01a2b240-a082-7519-bef3-c6508aa20256": {
+            "absent": true
+          },
+          "01a2b240-a083-77c8-9baf-a9751979b3b9": {
+            "absent": true
+          },
+          "01a2b249-b805-7468-8efa-59624faa85fa": {
+            "literal": {
+              "type": "set",
+              "values": []
+            }
+          },
+          "01a2b261-3879-77f5-829d-ef23f00e0dca": {
+            "record": {
+              "01a2b261-48c0-76ec-8b78-e11861aea13b": {
+                "noun": "01a2b261-3879-77ea-a2ec-d6bf8ba00c62"
+              },
+              "01a2b261-48c0-76ed-a6b7-3af9bef3c754": {
+                "noun": "01a2b261-3879-77f4-b15b-8548b4f55b12"
+              }
+            }
+          }
+        }
+      }
+    ]
+  },
+  "id": "01a2b261-3879-780e-88ed-cfdffb31e303",
+  "notes": "出處：23 §5.1「外部 commit」「有衝突時」「初始狀態」；D83、D127、D176、D180、D222。衝突怎麼算和變更集的同步一樣（Rule「衝突以資源為單位判斷」；D221）。執行分支合併的人當建立者，是推得的；標題怎麼來 RFC 沒有寫，見討論串，這裡沒有寫出標題。",
+  "parent": "01a2b261-3879-7804-8564-42e87cae41c1",
+  "rank": "a9",
+  "statement": [
+    {
+      "text": "有衝突，或來源有要另外核准的外部 commit 時，不直接合併，改開合併變更集：以目的分支為基礎，併入來源分支，衝突以資源為單位處理。有衝突時它是草稿；沒有衝突、只因為外部 commit 而開的，一開始就是可以審查。"
+    }
+  ]
+}
