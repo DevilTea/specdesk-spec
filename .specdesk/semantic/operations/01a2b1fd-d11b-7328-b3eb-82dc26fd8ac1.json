@@ -1,7 +1,7 @@
 {
   "id": "01a2b1fd-d11b-7328-b3eb-82dc26fd8ac1",
   "key": "writeToChangeSet",
-  "notes": "出處：23 §3 第 3、8 點、§5；D178、D182、D223。這裡只寫一次內容寫入對變更集本身的影響；內容本身的檢查屬於各種資源自己的規則，同一個變更集內的並行寫入照各資源的 revision CAS（20）。寫入衝突中的資源要帶目標分支版本的 revision，並可能把衝突解完（23 §4；D230），還沒有寫進規格。失敗的順序和代碼照程式現在的做法，RFC 沒有定。",
+  "notes": "出處：23 §3 第 3、8 點、§4、§5；D178、D182、D223、D230。這裡只寫一次內容寫入對變更集本身的影響；內容本身的檢查屬於各種資源自己的規則。寫入衝突中的資源就是解那一個衝突。change_set.conflicted 是這裡取的名稱。失敗的順序和代碼照程式現在的做法，RFC 沒有定。",
   "outcomes": [
     {
       "changes": [],
@@ -10,6 +10,22 @@
       "key": "forbidden",
       "kind": "failure",
       "title": "不能做這個動作"
+    },
+    {
+      "changes": [],
+      "code": "change_set.conflicted",
+      "id": "01a2b231-b826-73ff-8f80-2d56c9674417",
+      "key": "conflictNeedsTarget",
+      "kind": "failure",
+      "title": "資源衝突中，要帶目標分支版本的 revision"
+    },
+    {
+      "changes": [],
+      "code": "revision_conflict",
+      "id": "01a2b231-b826-7400-9d36-b62d0f89df4b",
+      "key": "revisionConflict",
+      "kind": "failure",
+      "title": "資源已經不是呼叫者讀到的版本"
     },
     {
       "changes": [],
@@ -23,7 +39,8 @@
       "changes": [
         "01a2b1fd-d11b-7311-bb12-7645a01d71fb",
         "01a2b1fd-d11b-730b-9a55-426942ab5d32",
-        "01a2b1fd-d11b-7314-9705-77fcfd5ae17d"
+        "01a2b1fd-d11b-7314-9705-77fcfd5ae17d",
+        "01a2b231-b7e6-70d8-a206-21c3d74aa51f"
       ],
       "code": "written",
       "events": [
@@ -43,7 +60,8 @@
     "01a2b1cc-9914-71f9-92f3-d545942af6e5",
     "01a2b1cc-9914-71fa-9704-69e0e22ae658",
     "01a2b1fd-d11b-7306-aae3-ef145675f757",
-    "01a2b1fd-d11b-730c-a46a-9a393e8b6749"
+    "01a2b1fd-d11b-730c-a46a-9a393e8b6749",
+    "01a2b231-b7e6-70dd-ba32-cc5b7c105deb"
   ],
   "title": "寫入變更集"
 }

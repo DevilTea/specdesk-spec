@@ -1,0 +1,197 @@
+{
+  "anchors": [
+    {
+      "kind": "condition",
+      "operationId": "01a2b231-b7e6-70e1-8f39-dece3bb50f99"
+    },
+    {
+      "kind": "effect",
+      "operationId": "01a2b231-b7e6-70e1-8f39-dece3bb50f99",
+      "outcome": "01a2b231-b828-7415-add6-77c8e54dcb98"
+    },
+    {
+      "kind": "effect",
+      "operationId": "01a2b231-b7e6-70e2-8dc3-c6041186d821",
+      "outcome": "01a2b231-b828-7418-bc5b-9b6c580c9a27"
+    },
+    {
+      "kind": "effect",
+      "operationId": "01a2b1fd-d11b-732b-a668-5a62cc3911b8",
+      "outcome": "01a2b1fd-d74e-7025-8993-8e7a7cd0ab90"
+    }
+  ],
+  "decisionTable": {
+    "hitPolicy": "unique",
+    "id": "01a2b231-bbb7-7306-b94e-d70adbfe9a24",
+    "inputs": [
+      {
+        "id": "01a2b231-bbb7-7308-b735-5f27bbbe43aa",
+        "source": {
+          "predicate": "01a2b1fd-db96-7659-a059-5d35fdfbc0fe"
+        }
+      }
+    ],
+    "key": "syncOutcome",
+    "outputs": [
+      {
+        "id": "01a2b231-bbb7-7309-b38f-1e7a585db250",
+        "key": "result",
+        "title": "結果",
+        "type": {
+          "outcome": true
+        }
+      }
+    ],
+    "rules": [
+      {
+        "id": "01a2b234-9c98-7416-bef0-e02104541868",
+        "key": "holds",
+        "then": {
+          "01a2b231-bbb7-7309-b38f-1e7a585db250": "01a2b231-b828-7414-8e9e-94d010988d90"
+        },
+        "when": {
+          "01a2b231-bbb7-7308-b735-5f27bbbe43aa": true
+        }
+      },
+      {
+        "id": "01a2b234-9c98-7417-bd65-c68ad39d7e4c",
+        "key": "fails",
+        "then": {
+          "01a2b231-bbb7-7309-b38f-1e7a585db250": "01a2b231-b828-7415-add6-77c8e54dcb98"
+        },
+        "when": {
+          "01a2b231-bbb7-7308-b735-5f27bbbe43aa": false
+        }
+      }
+    ],
+    "title": "同步的結果"
+  },
+  "expression": {
+    "effects": [
+      {
+        "outcome": "01a2b231-b828-7415-add6-77c8e54dcb98",
+        "set": {
+          "01a2b231-b7e6-70d8-a206-21c3d74aa51f": {
+            "noun": "01a2b1fd-d11b-731e-a12f-41bad2e55f2e"
+          }
+        }
+      },
+      {
+        "outcome": "01a2b231-b828-7418-bc5b-9b6c580c9a27",
+        "set": {
+          "01a2b231-b7e6-70d8-a206-21c3d74aa51f": {
+            "noun": "01a2b1fd-d11b-731e-a12f-41bad2e55f2e"
+          }
+        }
+      },
+      {
+        "outcome": "01a2b1fd-d74e-7025-8993-8e7a7cd0ab90",
+        "set": {
+          "01a2b231-b7e6-70d8-a206-21c3d74aa51f": {
+            "noun": "01a2b1fd-d11b-731e-a12f-41bad2e55f2e"
+          }
+        }
+      }
+    ],
+    "formulas": {
+      "01a2b236-f516-708b-aead-896935199044": {
+        "expression": {
+          "args": [
+            {
+              "noun": "01a2b231-b7e6-70d8-a206-21c3d74aa51f"
+            },
+            {
+              "noun": "01a2b231-b7e6-70d9-8705-c26d5bb8cbd6"
+            }
+          ],
+          "op": "add"
+        },
+        "key": "conflictCountAfterReplay",
+        "title": "同步之後衝突中的資源數",
+        "type": {
+          "noun": "01a2b1fd-d11b-731e-a12f-41bad2e55f2e"
+        }
+      }
+    },
+    "predicates": {
+      "01a2b231-bba9-71eb-a612-f6990a1dbaf5": {
+        "key": "conflictsFitSyncState",
+        "predicate": {
+          "args": [
+            {
+              "args": [
+                {
+                  "in": [
+                    "01a276c4-ac9d-76c1-b587-f1d2d6184ec5"
+                  ],
+                  "state": {
+                    "lifecycleId": "01a276c4-ac9c-70fd-87c9-77f4464ed568",
+                    "member": [
+                      "01a276c4-ac9d-7697-bb05-999333311bc1"
+                    ]
+                  }
+                },
+                {
+                  "args": [
+                    {
+                      "noun": "01a2b231-b7e6-70d8-a206-21c3d74aa51f"
+                    },
+                    {
+                      "literal": {
+                        "type": "integer",
+                        "value": "0"
+                      }
+                    }
+                  ],
+                  "op": "eq"
+                }
+              ],
+              "op": "all"
+            },
+            {
+              "args": [
+                {
+                  "in": [
+                    "01a276c4-ac9d-76c2-b7a0-fd026b02dce9"
+                  ],
+                  "state": {
+                    "lifecycleId": "01a276c4-ac9c-70fd-87c9-77f4464ed568",
+                    "member": [
+                      "01a276c4-ac9d-7697-bb05-999333311bc1"
+                    ]
+                  }
+                },
+                {
+                  "args": [
+                    {
+                      "noun": "01a2b231-b7e6-70d8-a206-21c3d74aa51f"
+                    },
+                    {
+                      "literal": {
+                        "type": "integer",
+                        "value": "1"
+                      }
+                    }
+                  ],
+                  "op": "gte"
+                }
+              ],
+              "op": "all"
+            }
+          ],
+          "op": "any"
+        },
+        "title": "衝突中的資源數和 Lifecycle 的狀態一致"
+      }
+    }
+  },
+  "id": "01a2b231-b7e6-70e8-900d-f9d5f41eeaed",
+  "notes": "出處：23 §3 第 6、8 點、§4 第 1 點、§5 第 2 點；D133、D176、D182。核准針對的是變更集本身的差異，merge 時還會再驗證一次合併後的結果，所以沒有衝突的同步不讓核准作廢；同步出現衝突時核准也留著，解衝突才作廢。\n還沒定的：之前就衝突中的資源，目標分支後來改成和變更集自己的版本相同時，要不要自動解除（D221）；改目標分支時之前還沒解的衝突要不要留著。這裡都照樣留著，是推得的，見 Rule「merge 之前可以改目標分支」的討論串。\n正在 push 或 merge 結果不明時不同步，也是推得的：RFC 只寫這時擋住寫入（23 §5 第 5 點）。\n22 §4 還要把同步、衝突和核准作廢記進操作紀錄，這三種還沒有寫進名詞「操作紀錄裡這個變更集的紀錄」，和 22 §4 一起寫。\nconflictsFitSyncState 只用來核對例子列：這個數和狀態說的是同一件事，沒有東西檢查操作讓兩邊一致。",
+  "parent": "01a2b231-b7e6-70e5-92b2-ce6305fa9e21",
+  "rank": "a2",
+  "statement": [
+    {
+      "text": "同步把衝突的資源標成衝突中，之前還沒解的照樣留著；其他資源照常帶到新的基礎上。同步不加寫入序號，也不讓核准作廢。手動同步、自動同步、改目標分支和 merge 前的同步都一樣標。"
+    }
+  ]
+}

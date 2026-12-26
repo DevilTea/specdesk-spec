@@ -1,0 +1,71 @@
+{
+  "definition": [
+    {
+      "text": "伺服器從頭照一般的 merge 做一次的結果；沒有做時沒有值（23 §5 第 7 點；D499、D506）。"
+    }
+  ],
+  "id": "01a2b231-b7e6-70fc-9581-ae2b1302525b",
+  "key": "mergeAttempt",
+  "title": "剛做的那次一般的 merge 的結果",
+  "type": {
+    "optional": true,
+    "type": "enum",
+    "values": [
+      {
+        "id": "01a2b231-b8ed-70e0-a38a-0ef415bfa0db",
+        "title": "已經 merge",
+        "value": "merged"
+      },
+      {
+        "id": "01a2b231-b8ed-70e1-b5b2-4d3f6d4d54cf",
+        "title": "影響到的主張還沒算完",
+        "value": "checksPending"
+      },
+      {
+        "id": "01a2b231-b8ed-70e2-ae5d-64355d747ad9",
+        "title": "和內容無關的暫時失敗：fetch 失敗、Git 主機這次沒有收、目標分支一直在動",
+        "value": "temporaryFailure"
+      },
+      {
+        "id": "01a2b249-b833-772c-9253-140a466f0932",
+        "title": "變更集已經關閉",
+        "value": "closed"
+      },
+      {
+        "id": "01a2b249-b833-772d-b01a-f4a678f14160",
+        "title": "按的人已經沒有權限",
+        "value": "notPermitted"
+      },
+      {
+        "id": "01a2b249-b833-772e-9322-f308702d5bd7",
+        "title": "專案封存或認證失效",
+        "value": "projectNotReady"
+      },
+      {
+        "id": "01a2b249-b833-772f-8879-6b1405f9a8f6",
+        "title": "同步時有衝突",
+        "value": "conflicts"
+      },
+      {
+        "id": "01a2b249-b833-7730-b643-0701873c3c1c",
+        "title": "合併前的限制沒有通過，哪些見「那次 merge 沒通過的限制」",
+        "value": "restrictionsUnmet"
+      },
+      {
+        "id": "01a2b249-b833-7731-8f06-32e42d535e87",
+        "title": "影響到的主張沒有檢查結果",
+        "value": "checksUnavailable"
+      },
+      {
+        "id": "01a2b249-b833-7732-93bd-3c12ac2443f5",
+        "title": "push 被權限或分支保護拒絕",
+        "value": "pushRejected"
+      },
+      {
+        "id": "01a2b249-b833-7733-9166-cfddbdd93a29",
+        "title": "push 的結果不明，之後可能確認已經 merge",
+        "value": "resultUnknown"
+      }
+    ]
+  }
+}

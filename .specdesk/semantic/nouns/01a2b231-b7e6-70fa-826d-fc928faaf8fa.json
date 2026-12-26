@@ -1,0 +1,50 @@
+{
+  "definition": [
+    {
+      "text": "變更集上正在進行的那一次等待；沒有在等時沒有值。記下是誰按的、按的時候的寫入序號和目標世代，和已經因為暫時的失敗重試過幾次（23 §5 第 7 點；D506）。"
+    }
+  ],
+  "id": "01a2b231-b7e6-70fa-826d-fc928faaf8fa",
+  "key": "mergeWait",
+  "title": "等檢查算完再 merge 的等待",
+  "type": {
+    "fields": [
+      {
+        "id": "01a2b231-b8ed-70d9-a09a-29172778e280",
+        "key": "by",
+        "title": "按的人",
+        "type": {
+          "type": "text"
+        }
+      },
+      {
+        "id": "01a2b231-b8ed-70da-8d36-6ad973e79bff",
+        "key": "writeSequence",
+        "title": "按的時候的寫入序號",
+        "type": {
+          "noun": "01a2b1fd-d11b-7311-bb12-7645a01d71fb"
+        }
+      },
+      {
+        "id": "01a2b231-b8ed-70db-b61b-07c59450d8e4",
+        "key": "targetGeneration",
+        "title": "按的時候的目標世代",
+        "type": {
+          "noun": "01a2b1fd-d11b-7312-95bd-0c13b4a4cc2a"
+        }
+      },
+      {
+        "id": "01a2b231-b8ed-70dc-8886-e2dc9c95d885",
+        "key": "retries",
+        "title": "重試過幾次",
+        "type": {
+          "max": "5",
+          "min": "0",
+          "type": "integer"
+        }
+      }
+    ],
+    "optional": true,
+    "type": "record"
+  }
+}

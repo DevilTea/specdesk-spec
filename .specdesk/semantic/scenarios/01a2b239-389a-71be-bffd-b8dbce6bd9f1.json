@@ -1,0 +1,130 @@
+{
+  "demonstrates": [
+    "01a2b234-704c-7573-bf2b-e2d463108cb0"
+  ],
+  "examples": {
+    "expects": [
+      {
+        "id": "01a2b239-81b6-7579-809c-986ceb60fd58",
+        "source": {
+          "outcome": true
+        }
+      }
+    ],
+    "inputs": [
+      {
+        "id": "01a2b239-81b6-7577-9f5a-be929907e648",
+        "source": {
+          "noun": "01a2b231-b7e6-70d8-a206-21c3d74aa51f"
+        }
+      },
+      {
+        "id": "01a2b23a-6e25-7605-9eb2-e2792f73fcdb",
+        "source": {
+          "lifecycleId": "01a276c4-ac9c-70fd-87c9-77f4464ed568",
+          "member": [
+            "01a276c4-ac9d-7696-85f3-925208f354d9"
+          ]
+        }
+      },
+      {
+        "id": "01a2b239-81b6-7578-a70a-e7bd32bcac40",
+        "source": {
+          "lifecycleId": "01a276c4-ac9c-70fd-87c9-77f4464ed568",
+          "member": [
+            "01a276c4-ac9d-7697-bb05-999333311bc1"
+          ]
+        }
+      }
+    ],
+    "rows": [
+      {
+        "expect": {
+          "01a2b239-81b6-7579-809c-986ceb60fd58": "01a2b239-3dcf-71f3-a16a-ca43d52a29a5"
+        },
+        "id": "01a2b239-81b6-757a-9be6-d33b232cc820",
+        "source": "requirement",
+        "title": "最後一個解完",
+        "values": {
+          "01a2b239-81b6-7577-9f5a-be929907e648": "0",
+          "01a2b239-81b6-7578-a70a-e7bd32bcac40": "01a276c4-ac9d-76c2-b7a0-fd026b02dce9",
+          "01a2b23a-6e25-7605-9eb2-e2792f73fcdb": "01a276c4-ac9d-76ae-a398-835cb40b028c"
+        }
+      },
+      {
+        "expect": {
+          "01a2b239-81b6-7579-809c-986ceb60fd58": "01a2b239-3dcf-71f1-a7c5-fc5793a7cbaf"
+        },
+        "id": "01a2b239-81b6-757b-a5b2-79701ec95423",
+        "source": "requirement",
+        "title": "還有一個",
+        "values": {
+          "01a2b239-81b6-7577-9f5a-be929907e648": "1",
+          "01a2b239-81b6-7578-a70a-e7bd32bcac40": "01a276c4-ac9d-76c2-b7a0-fd026b02dce9",
+          "01a2b23a-6e25-7605-9eb2-e2792f73fcdb": "01a276c4-ac9d-76ae-a398-835cb40b028c"
+        }
+      },
+      {
+        "expect": {
+          "01a2b239-81b6-7579-809c-986ceb60fd58": "01a2b239-3dcf-71f2-95af-9438f2e5a25d"
+        },
+        "id": "01a2b239-81b6-757c-8c2a-8c181971f672",
+        "source": "requirement",
+        "title": "本來就沒有衝突",
+        "values": {
+          "01a2b239-81b6-7577-9f5a-be929907e648": "0",
+          "01a2b239-81b6-7578-a70a-e7bd32bcac40": "01a276c4-ac9d-76c1-b587-f1d2d6184ec5",
+          "01a2b23a-6e25-7605-9eb2-e2792f73fcdb": "01a276c4-ac9d-76ae-a398-835cb40b028c"
+        }
+      }
+    ]
+  },
+  "given": [
+    {
+      "text": [
+        {
+          "text": "同步的狀態是 "
+        },
+        {
+          "value": "01a2b239-81b6-7578-a70a-e7bd32bcac40"
+        },
+        {
+          "text": " 的變更集，衝突中的資源還有 "
+        },
+        {
+          "value": "01a2b239-81b6-7577-9f5a-be929907e648"
+        },
+        {
+          "text": " 個"
+        }
+      ]
+    }
+  ],
+  "id": "01a2b239-389a-71be-bffd-b8dbce6bd9f1",
+  "notes": "最後一個解完、服務還沒執行之前，數和狀態會暫時不同。",
+  "then": [
+    {
+      "text": [
+        {
+          "text": "結果是 "
+        },
+        {
+          "value": "01a2b239-81b6-7579-809c-986ceb60fd58"
+        }
+      ]
+    }
+  ],
+  "title": "解完最後一個衝突",
+  "when": [
+    {
+      "text": [
+        {
+          "text": "寫入或採用之後，服務執行"
+        },
+        {
+          "ref": "01a2b239-389a-71bd-ab31-56b4b541dee1"
+        }
+      ]
+    }
+  ]
+}

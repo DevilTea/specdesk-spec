@@ -1,0 +1,149 @@
+{
+  "demonstrates": [
+    "01a2b231-b7e6-70e7-90fa-7785bca67090"
+  ],
+  "examples": {
+    "expects": [
+      {
+        "id": "01a2b231-c14e-706a-bd2f-cee18378ace5",
+        "source": {
+          "output": "01a2b231-bbb6-711d-a66f-b54574fe6f1f"
+        }
+      }
+    ],
+    "inputs": [
+      {
+        "id": "01a2b231-c14c-709e-9a07-617887e0127a",
+        "source": {
+          "noun": "01a2b231-b7e6-70da-8bfd-f6ed8eb80e88"
+        }
+      },
+      {
+        "id": "01a2b231-c14c-709f-ae6b-3f5ee1e1061b",
+        "source": {
+          "noun": "01a2b231-b7e6-70db-9cc2-7bdfa1b3e3f4"
+        }
+      },
+      {
+        "id": "01a2b231-c14c-70a0-81bd-b775e09b040c",
+        "source": {
+          "noun": "01a2b231-b7e6-70dc-b0c0-4e5f267c48ba"
+        }
+      }
+    ],
+    "rows": [
+      {
+        "expect": {
+          "01a2b231-c14e-706a-bd2f-cee18378ace5": "01a2b231-bbb6-711e-9c69-328fd8a9d730"
+        },
+        "id": "01a2b231-c14e-706b-ad6d-31f00985b3dc",
+        "source": "requirement",
+        "title": "只有變更集改了",
+        "values": {
+          "01a2b231-c14c-709e-9a07-617887e0127a": true,
+          "01a2b231-c14c-709f-ae6b-3f5ee1e1061b": false,
+          "01a2b231-c14c-70a0-81bd-b775e09b040c": false
+        }
+      },
+      {
+        "expect": {
+          "01a2b231-c14e-706a-bd2f-cee18378ace5": "01a2b231-bbb6-711f-bc50-55df4c51792a"
+        },
+        "id": "01a2b231-c14e-706c-b9bc-e4d8274bf107",
+        "source": "requirement",
+        "title": "只有目標分支改了",
+        "values": {
+          "01a2b231-c14c-709e-9a07-617887e0127a": false,
+          "01a2b231-c14c-709f-ae6b-3f5ee1e1061b": true,
+          "01a2b231-c14c-70a0-81bd-b775e09b040c": false
+        }
+      },
+      {
+        "expect": {
+          "01a2b231-c14e-706a-bd2f-cee18378ace5": "01a2b231-bbb6-7120-b41e-eb131e822e35"
+        },
+        "id": "01a2b231-c14e-706d-9f94-ff7af28db9aa",
+        "source": "requirement",
+        "title": "改了同一個檔案的不同行",
+        "values": {
+          "01a2b231-c14c-709e-9a07-617887e0127a": true,
+          "01a2b231-c14c-709f-ae6b-3f5ee1e1061b": true,
+          "01a2b231-c14c-70a0-81bd-b775e09b040c": false
+        }
+      },
+      {
+        "expect": {
+          "01a2b231-c14e-706a-bd2f-cee18378ace5": "01a2b231-bbb6-711f-bc50-55df4c51792a"
+        },
+        "id": "01a2b231-c14e-706e-93b2-be3c2fca756e",
+        "source": "requirement",
+        "title": "改成相同的內容",
+        "values": {
+          "01a2b231-c14c-709e-9a07-617887e0127a": true,
+          "01a2b231-c14c-709f-ae6b-3f5ee1e1061b": true,
+          "01a2b231-c14c-70a0-81bd-b775e09b040c": true
+        }
+      },
+      {
+        "expect": {
+          "01a2b231-c14e-706a-bd2f-cee18378ace5": "01a2b231-bbb6-711f-bc50-55df4c51792a"
+        },
+        "id": "01a2b231-c14e-706f-9f9a-fd23d05312c6",
+        "source": "requirement",
+        "title": "兩邊都沒改",
+        "values": {
+          "01a2b231-c14c-709e-9a07-617887e0127a": false,
+          "01a2b231-c14c-709f-ae6b-3f5ee1e1061b": false,
+          "01a2b231-c14c-70a0-81bd-b775e09b040c": true
+        }
+      }
+    ]
+  },
+  "given": [
+    {
+      "text": [
+        {
+          "text": "變更集改過這個資源是 "
+        },
+        {
+          "value": "01a2b231-c14c-709e-9a07-617887e0127a"
+        },
+        {
+          "text": "，目標分支改過是 "
+        },
+        {
+          "value": "01a2b231-c14c-709f-ae6b-3f5ee1e1061b"
+        },
+        {
+          "text": "，內容相同是 "
+        },
+        {
+          "value": "01a2b231-c14c-70a0-81bd-b775e09b040c"
+        }
+      ]
+    }
+  ],
+  "id": "01a2b231-b7e6-70f0-b720-582c5a438b55",
+  "then": [
+    {
+      "text": [
+        {
+          "text": "用的是 "
+        },
+        {
+          "value": "01a2b231-c14e-706a-bd2f-cee18378ace5"
+        }
+      ]
+    }
+  ],
+  "title": "兩邊都改到同一個資源算不算衝突",
+  "when": [
+    {
+      "text": [
+        {
+          "text": "同步到最新的目標分支"
+        }
+      ]
+    }
+  ]
+}

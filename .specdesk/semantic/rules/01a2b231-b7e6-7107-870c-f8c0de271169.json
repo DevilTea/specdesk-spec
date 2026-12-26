@@ -1,0 +1,41 @@
+{
+  "anchors": [
+    {
+      "kind": "condition",
+      "operationId": "01a2b231-b7e6-70ff-9e6e-b4367201b5c0",
+      "outcome": "01a2b231-b8ee-7401-bce3-ccf353ca0d05",
+      "predicate": "01a2b231-bba9-71fa-b6fd-9f2335ceb0ae"
+    },
+    {
+      "kind": "condition",
+      "operationId": "01a2b231-b7e6-70fe-ba13-f75a98c01a77",
+      "outcome": "01a2b231-b8ee-73fb-b66d-174709695e21",
+      "predicate": "01a2b231-bba9-71fa-b6fd-9f2335ceb0ae"
+    }
+  ],
+  "expression": {
+    "predicates": {
+      "01a2b231-bba9-71fa-b6fd-9f2335ceb0ae": {
+        "key": "mergeIsWaiting",
+        "predicate": {
+          "args": [
+            {
+              "noun": "01a2b231-b7e6-70fa-826d-fc928faaf8fa"
+            }
+          ],
+          "op": "isPresent"
+        },
+        "title": "正在等"
+      }
+    }
+  },
+  "id": "01a2b231-b7e6-7107-870c-f8c0de271169",
+  "notes": "出處：23 §5 第 7 點；D506。等待取消之後，算完了也不再 merge。沒有在等時取消得到什麼，RFC 沒有寫，回失敗是推得的。",
+  "parent": "01a2b231-b7e6-7100-a73e-ada7a1a37c0f",
+  "rank": "a6",
+  "statement": [
+    {
+      "text": "沒有在等的時候，不能取消，也不會繼續 merge。"
+    }
+  ]
+}

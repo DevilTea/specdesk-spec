@@ -1,0 +1,104 @@
+{
+  "anchors": [
+    {
+      "kind": "permission",
+      "operationId": "01a2b231-b7e6-70ff-9e6e-b4367201b5c0",
+      "outcome": "01a2b231-b8ee-7402-8e90-b4e2ae9e3525",
+      "predicate": "01a2b231-bba9-71f9-9c98-c34dd9f87a08"
+    },
+    {
+      "kind": "effect",
+      "operationId": "01a2b231-b7e6-70ff-9e6e-b4367201b5c0",
+      "outcome": "01a2b231-b8ee-7403-8c79-ac6d05a71a3c"
+    }
+  ],
+  "expression": {
+    "effects": [
+      {
+        "outcome": "01a2b231-b8ee-7403-8c79-ac6d05a71a3c",
+        "set": {
+          "01a2b1fd-d11b-7313-b247-99ed041d216f": {
+            "edit": {
+              "add": [
+                {
+                  "record": {
+                    "01a2b1fd-d681-709b-b8d0-e66fe1889cef": {
+                      "literal": {
+                        "type": "enum",
+                        "value": "01a2b231-b826-73fc-b5fd-7f8e0eb4aed6"
+                      }
+                    },
+                    "01a2b1fd-d681-709f-bd74-78d9eeaa401d": {
+                      "noun": "01a2b1cc-9914-71fa-9704-69e0e22ae658"
+                    }
+                  }
+                }
+              ]
+            }
+          },
+          "01a2b231-b7e6-70fa-826d-fc928faaf8fa": {
+            "absent": true
+          }
+        }
+      }
+    ],
+    "predicates": {
+      "01a2b231-bba9-71f9-9c98-c34dd9f87a08": {
+        "key": "callerMayCancelWait",
+        "predicate": {
+          "args": [
+            {
+              "args": [
+                {
+                  "args": [
+                    {
+                      "noun": "01a2b231-b7e6-70fa-826d-fc928faaf8fa"
+                    }
+                  ],
+                  "op": "isPresent"
+                },
+                {
+                  "args": [
+                    {
+                      "noun": "01a2b1cc-9914-71fa-9704-69e0e22ae658"
+                    }
+                  ],
+                  "op": "isPresent"
+                },
+                {
+                  "args": [
+                    {
+                      "follow": [
+                        "01a2b231-b8ed-70d9-a09a-29172778e280"
+                      ],
+                      "noun": "01a2b231-b7e6-70fa-826d-fc928faaf8fa"
+                    },
+                    {
+                      "noun": "01a2b1cc-9914-71fa-9704-69e0e22ae658"
+                    }
+                  ],
+                  "op": "eq"
+                }
+              ],
+              "op": "all"
+            },
+            {
+              "predicate": "01a2b1fd-db96-764f-a913-4507bfea620b"
+            }
+          ],
+          "op": "any"
+        },
+        "title": "可以取消等待"
+      }
+    }
+  },
+  "id": "01a2b231-b7e6-7106-96b6-a42dfce6642c",
+  "notes": "出處：23 §5 第 7 點；D218、D506。可以透過 token 取消嗎，RFC 沒有寫；這裡照同樣的三種人判斷，見討論串。透過 token 時，token 至少要有一個撰寫權限或 merge 變更集權限，寫在 Rule 01a281a0-0f54-73c3-a0ac-a714027f65a8；沒有選定任何權限的 token 只能讀（22 §1.2；D198）。",
+  "parent": "01a2b231-b7e6-7100-a73e-ada7a1a37c0f",
+  "rank": "a5",
+  "statement": [
+    {
+      "text": "按的人、變更集的建立者和有「merge 變更集」權限的人都能取消等待，取消之後不會再 merge。"
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "expression": {
+    "predicates": {
+      "01a2b231-bba9-71f3-ac01-2ad36a1befd9": {
+        "key": "resourceEditedElsewhere",
+        "predicate": {
+          "as": "o",
+          "holds": {
+            "args": [
+              {
+                "args": [
+                  {
+                    "field": "01a2b231-b828-7411-b839-eee041c12299",
+                    "of": "o"
+                  },
+                  {
+                    "follow": [
+                      "01a2b231-b825-77f3-8ec9-94aabd7a3228"
+                    ],
+                    "noun": "01a2b1fd-d11b-730c-a46a-9a393e8b6749"
+                  }
+                ],
+                "op": "eq"
+              },
+              {
+                "args": [
+                  {
+                    "field": "01a2b231-b828-7410-a928-62c3bf9a481a",
+                    "of": "o"
+                  },
+                  {
+                    "noun": "01a2b1fd-d11b-7306-aae3-ef145675f757"
+                  }
+                ],
+                "op": "neq"
+              }
+            ],
+            "op": "all"
+          },
+          "list": "01a2b231-b7e6-70e0-8c89-197a80c0c766",
+          "op": "exists"
+        },
+        "title": "另一個開啟中的變更集也改到這個資源"
+      }
+    }
+  },
+  "id": "01a2b231-b7e6-70ee-9221-9cf19b18cbbc",
+  "notes": "出處：23 §4 第 3 點；D135。只提示，不擋寫入也不擋 merge；Workbench 和 MCP 都提示。只看不看目標分支相同的變更集，RFC 沒有寫，這裡照字面不限；程式只提示目標分支相同的，見討論串。",
+  "parent": "01a2b231-b7e6-70e5-92b2-ce6305fa9e21",
+  "rank": "a8",
+  "statement": [
+    {
+      "text": "同一個資源也在另一個開啟中的變更集裡被修改時，merge 之前就提示。"
+    }
+  ]
+}

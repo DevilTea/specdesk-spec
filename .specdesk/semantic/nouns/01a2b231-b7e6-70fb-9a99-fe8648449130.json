@@ -1,0 +1,61 @@
+{
+  "definition": [
+    {
+      "text": "上一次等待停下來或取消的原因，留在變更集上給 Workbench 列出來；沒有時沒有值。原因是結果不明時，不表示沒有 merge（23 §5 第 2、7 點；D244、D506）。"
+    }
+  ],
+  "id": "01a2b231-b7e6-70fb-9a99-fe8648449130",
+  "key": "mergeWaitStop",
+  "title": "等待為什麼停下來",
+  "type": {
+    "optional": true,
+    "type": "enum",
+    "values": [
+      {
+        "id": "01a2b231-b8ed-70dd-b342-fda58c1b853c",
+        "title": "內容或目標換了，已經取消",
+        "value": "contentChanged"
+      },
+      {
+        "id": "01a2b231-b8ed-70df-bfb1-38d891ad1bce",
+        "title": "暫時的失敗重試完還是不行",
+        "value": "retriesExhausted"
+      },
+      {
+        "id": "01a2b249-b833-7725-b484-f15e79eb007d",
+        "title": "按的人已經沒有權限",
+        "value": "notPermitted"
+      },
+      {
+        "id": "01a2b249-b833-7726-9714-bc2f81e710f1",
+        "title": "專案封存或認證失效",
+        "value": "projectNotReady"
+      },
+      {
+        "id": "01a2b249-b833-7727-97d5-54a82c101fec",
+        "title": "同步時有衝突",
+        "value": "conflicts"
+      },
+      {
+        "id": "01a2b249-b833-7728-b1c8-c7b499eaf254",
+        "title": "合併前的限制沒有通過，哪些見「那次 merge 沒通過的限制」",
+        "value": "restrictionsUnmet"
+      },
+      {
+        "id": "01a2b249-b833-7729-abfc-b421560403f2",
+        "title": "影響到的主張沒有檢查結果",
+        "value": "checksUnavailable"
+      },
+      {
+        "id": "01a2b249-b833-772a-bb14-2a0451da43a1",
+        "title": "push 被權限或分支保護拒絕",
+        "value": "pushRejected"
+      },
+      {
+        "id": "01a2b249-b833-772b-b9c3-9cf73d72c8b3",
+        "title": "push 的結果不明，之後可能確認已經 merge",
+        "value": "resultUnknown"
+      }
+    ]
+  }
+}

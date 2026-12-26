@@ -1,0 +1,267 @@
+{
+  "anchors": [
+    {
+      "kind": "condition",
+      "operationId": "01a2b231-b7e6-70fd-8213-bb1382898bdd"
+    },
+    {
+      "kind": "effect",
+      "operationId": "01a2b231-b7e6-70fd-8213-bb1382898bdd",
+      "outcome": "01a2b231-b8ed-70e7-b6ee-101bedaf71b5"
+    },
+    {
+      "kind": "effect",
+      "operationId": "01a2b231-b7e6-70fd-8213-bb1382898bdd",
+      "outcome": "01a2b231-b8ed-70e9-bdac-c5b9b89894e3"
+    }
+  ],
+  "decisionTable": {
+    "hitPolicy": "unique",
+    "id": "01a2b231-bbb7-7318-bb99-8aab0e94499b",
+    "inputs": [
+      {
+        "id": "01a2b231-bbb7-7319-b6dd-1c12770446f2",
+        "source": {
+          "noun": "01a2b231-b7e6-70fc-9581-ae2b1302525b"
+        }
+      },
+      {
+        "id": "01a2b231-bbb7-731a-9c03-5c0ee69ec7b7",
+        "source": {
+          "predicate": "01a2b231-bba9-71f5-acad-c8d7444054bf"
+        }
+      }
+    ],
+    "key": "pressOutcome",
+    "outputs": [
+      {
+        "id": "01a2b231-bbb7-731b-800a-f38f464b48e6",
+        "key": "result",
+        "title": "結果",
+        "type": {
+          "outcome": true
+        }
+      }
+    ],
+    "rules": [
+      {
+        "id": "01a2b231-bbb7-731c-9833-a2af8d2e861e",
+        "key": "done",
+        "then": {
+          "01a2b231-bbb7-731b-800a-f38f464b48e6": "01a2b231-b8ed-70e7-b6ee-101bedaf71b5"
+        },
+        "when": {
+          "01a2b231-bbb7-7319-b6dd-1c12770446f2": "01a2b231-b8ed-70e0-a38a-0ef415bfa0db"
+        }
+      },
+      {
+        "id": "01a2b231-bbb7-731d-b397-323d3b7b6d6a",
+        "key": "start",
+        "then": {
+          "01a2b231-bbb7-731b-800a-f38f464b48e6": "01a2b231-b8ed-70e9-bdac-c5b9b89894e3"
+        },
+        "when": {
+          "01a2b231-bbb7-7319-b6dd-1c12770446f2": "01a2b231-b8ed-70e1-b5b2-4d3f6d4d54cf",
+          "01a2b231-bbb7-731a-9c03-5c0ee69ec7b7": false
+        }
+      },
+      {
+        "id": "01a2b231-bbb7-731e-944a-3713632f6a5f",
+        "key": "again",
+        "then": {
+          "01a2b231-bbb7-731b-800a-f38f464b48e6": "01a2b231-b8ed-70e8-8e5d-bae2a5ef4649"
+        },
+        "when": {
+          "01a2b231-bbb7-7319-b6dd-1c12770446f2": "01a2b231-b8ed-70e1-b5b2-4d3f6d4d54cf",
+          "01a2b231-bbb7-731a-9c03-5c0ee69ec7b7": true
+        }
+      },
+      {
+        "id": "01a2b231-bbb7-731f-8e26-0c7e2b144c17",
+        "key": "refused",
+        "then": {
+          "01a2b231-bbb7-731b-800a-f38f464b48e6": "01a2b231-b8ed-70e6-960c-4401d421b56f"
+        },
+        "when": {
+          "01a2b231-bbb7-7319-b6dd-1c12770446f2": [
+            "01a2b231-b8ed-70e2-ae5d-64355d747ad9",
+            "01a2b249-b833-772c-9253-140a466f0932",
+            "01a2b249-b833-772d-b01a-f4a678f14160",
+            "01a2b249-b833-772e-9322-f308702d5bd7",
+            "01a2b249-b833-772f-8879-6b1405f9a8f6",
+            "01a2b249-b833-7730-b643-0701873c3c1c",
+            "01a2b249-b833-7731-8f06-32e42d535e87",
+            "01a2b249-b833-7732-93bd-3c12ac2443f5"
+          ]
+        },
+        "why": [
+          {
+            "text": "按的人就在畫面前，馬上知道原因、自己再按（23 §5 第 7 點）。"
+          }
+        ]
+      },
+      {
+        "id": "01a2b249-ba75-76b8-8f0b-1a330712b4f8",
+        "key": "unknown",
+        "then": {
+          "01a2b231-bbb7-731b-800a-f38f464b48e6": "01a2b249-b833-7734-aab1-a0fba8c855bd"
+        },
+        "when": {
+          "01a2b231-bbb7-7319-b6dd-1c12770446f2": "01a2b249-b833-7733-9166-cfddbdd93a29"
+        },
+        "why": [
+          {
+            "text": "那次 push 之後可能確認已經落地，不能說成沒有 merge（D244）。"
+          }
+        ]
+      },
+      {
+        "id": "01a2b231-bbb7-7320-bf31-badf7f5a6882",
+        "key": "notTried",
+        "then": {
+          "01a2b231-bbb7-731b-800a-f38f464b48e6": "01a2b231-b8ed-70e6-960c-4401d421b56f"
+        },
+        "when": {
+          "01a2b231-bbb7-7319-b6dd-1c12770446f2": {
+            "absent": true
+          }
+        },
+        "why": [
+          {
+            "text": "沒有權限或透過 token 時不會做那一次 merge，照那兩個原因拒絕。"
+          }
+        ]
+      }
+    ],
+    "title": "按下之後"
+  },
+  "expression": {
+    "effects": [
+      {
+        "outcome": "01a2b231-b8ed-70e7-b6ee-101bedaf71b5",
+        "set": {
+          "01a2b231-b7e6-70fa-826d-fc928faaf8fa": {
+            "absent": true
+          },
+          "01a2b231-b7e6-70fb-9a99-fe8648449130": {
+            "absent": true
+          },
+          "01a2b249-b805-7468-8efa-59624faa85fa": {
+            "literal": {
+              "type": "set",
+              "values": []
+            }
+          }
+        }
+      },
+      {
+        "outcome": "01a2b231-b8ed-70e9-bdac-c5b9b89894e3",
+        "set": {
+          "01a2b1fd-d11b-7313-b247-99ed041d216f": {
+            "edit": {
+              "add": [
+                {
+                  "record": {
+                    "01a2b1fd-d681-709b-b8d0-e66fe1889cef": {
+                      "literal": {
+                        "type": "enum",
+                        "value": "01a2b231-b826-73fb-9fa1-fdf45e4d1fd2"
+                      }
+                    },
+                    "01a2b1fd-d681-709f-bd74-78d9eeaa401d": {
+                      "noun": "01a2b1cc-9914-71fa-9704-69e0e22ae658"
+                    }
+                  }
+                }
+              ]
+            }
+          },
+          "01a2b231-b7e6-70fa-826d-fc928faaf8fa": {
+            "record": {
+              "01a2b231-b8ed-70d9-a09a-29172778e280": {
+                "noun": "01a2b1cc-9914-71fa-9704-69e0e22ae658"
+              },
+              "01a2b231-b8ed-70da-8d36-6ad973e79bff": {
+                "noun": "01a2b1fd-d11b-7311-bb12-7645a01d71fb"
+              },
+              "01a2b231-b8ed-70db-b61b-07c59450d8e4": {
+                "noun": "01a2b1fd-d11b-7312-95bd-0c13b4a4cc2a"
+              },
+              "01a2b231-b8ed-70dc-8886-e2dc9c95d885": {
+                "literal": {
+                  "type": "integer",
+                  "value": "0"
+                }
+              }
+            }
+          },
+          "01a2b231-b7e6-70fb-9a99-fe8648449130": {
+            "absent": true
+          },
+          "01a2b249-b805-7468-8efa-59624faa85fa": {
+            "literal": {
+              "type": "set",
+              "values": []
+            }
+          }
+        }
+      }
+    ],
+    "predicates": {
+      "01a2b231-bba9-71f5-acad-c8d7444054bf": {
+        "key": "mergeWaitSeesCurrentVersion",
+        "predicate": {
+          "args": [
+            {
+              "args": [
+                {
+                  "noun": "01a2b231-b7e6-70fa-826d-fc928faaf8fa"
+                }
+              ],
+              "op": "isPresent"
+            },
+            {
+              "args": [
+                {
+                  "follow": [
+                    "01a2b231-b8ed-70da-8d36-6ad973e79bff"
+                  ],
+                  "noun": "01a2b231-b7e6-70fa-826d-fc928faaf8fa"
+                },
+                {
+                  "noun": "01a2b1fd-d11b-7311-bb12-7645a01d71fb"
+                }
+              ],
+              "op": "eq"
+            },
+            {
+              "args": [
+                {
+                  "follow": [
+                    "01a2b231-b8ed-70db-b61b-07c59450d8e4"
+                  ],
+                  "noun": "01a2b231-b7e6-70fa-826d-fc928faaf8fa"
+                },
+                {
+                  "noun": "01a2b1fd-d11b-7312-95bd-0c13b4a4cc2a"
+                }
+              ],
+              "op": "eq"
+            }
+          ],
+          "op": "all"
+        },
+        "title": "等的是目前的內容和目標"
+      }
+    }
+  },
+  "id": "01a2b231-b7e6-7102-9e7c-52fda975d199",
+  "notes": "出處：23 §5 第 7 點；D499、D506。按的時候遇到暫時的失敗也拒絕、不重試，RFC 只說等的時候才重試，是推得的。沒有權限的人按時沒有做那一次 merge，所以沒有退回的紀錄，也是推得的；沒有權限算不算退回本身還在等 owner 決定（Rule 01a276c4-ac9c-7101-a117-147770393b5f）。之前的等待已經看不到目前的內容時，照沒有在等處理，重新開始一次；服務還沒來得及取消它，也是推得的。",
+  "parent": "01a2b231-b7e6-7100-a73e-ada7a1a37c0f",
+  "rank": "a1",
+  "statement": [
+    {
+      "text": "按的時候先照一般的 merge 做一次：已經算完就直接 merge；只差還沒算完才開始等，記下誰按的、當時的寫入序號和目標世代；其他合併前的限制沒過就馬上拒絕，不等。一個變更集同時只有一次等待，再按不會多等一次。"
+    }
+  ]
+}

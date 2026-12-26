@@ -1,0 +1,58 @@
+{
+  "id": "01a2b231-b7e6-70e3-81f0-d185e37eefdb",
+  "key": "acceptTargetVersion",
+  "notes": "出處：23 §4 第 1、2 點；D133、D230。包括目標分支刪掉了那個資源。代碼照程式或這裡取的名稱，RFC 沒有定。",
+  "outcomes": [
+    {
+      "changes": [],
+      "code": "auth.scope_denied",
+      "id": "01a2b231-b828-7419-893b-15ad24e43664",
+      "key": "forbidden",
+      "kind": "failure",
+      "title": "不能做這個動作"
+    },
+    {
+      "changes": [],
+      "code": "change_set.no_conflict",
+      "id": "01a2b231-b828-741a-ab5d-bf40b76e482a",
+      "key": "notConflicted",
+      "kind": "failure",
+      "title": "這個資源沒有衝突"
+    },
+    {
+      "changes": [],
+      "code": "change_set.closed",
+      "id": "01a2b231-b828-741b-8fe5-e9d995b0d895",
+      "key": "notOpen",
+      "kind": "failure",
+      "title": "變更集已經關閉，或 merge 還沒有結果"
+    },
+    {
+      "changes": [
+        "01a2b1fd-d11b-7311-bb12-7645a01d71fb",
+        "01a2b1fd-d11b-730b-9a55-426942ab5d32",
+        "01a2b1fd-d11b-7314-9705-77fcfd5ae17d",
+        "01a2b231-b7e6-70d8-a206-21c3d74aa51f"
+      ],
+      "code": "accepted",
+      "events": [
+        {
+          "event": "01a276c4-ac9d-7699-861e-7c20d9c89cb6",
+          "lifecycleId": "01a276c4-ac9c-70fd-87c9-77f4464ed568",
+          "whenUnavailable": "01a2b231-b828-741b-8fe5-e9d995b0d895"
+        }
+      ],
+      "id": "01a2b231-b828-741c-8354-b3a6884354b0",
+      "key": "accepted",
+      "kind": "success",
+      "title": "採用了目標分支的版本"
+    }
+  ],
+  "params": [
+    "01a2b1cc-9914-71f9-92f3-d545942af6e5",
+    "01a2b1cc-9914-71fa-9704-69e0e22ae658",
+    "01a2b1fd-d11b-7306-aae3-ef145675f757",
+    "01a2b1fd-d11b-730c-a46a-9a393e8b6749"
+  ],
+  "title": "採用目標分支的版本"
+}

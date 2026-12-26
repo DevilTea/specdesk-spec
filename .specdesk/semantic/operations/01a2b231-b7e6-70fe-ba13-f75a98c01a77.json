@@ -1,0 +1,83 @@
+{
+  "id": "01a2b231-b7e6-70fe-ba13-f75a98c01a77",
+  "key": "continueMergeWait",
+  "notes": "出處：23 §5 第 7 點；D499、D506。服務做的，沒有呼叫者。代碼是這裡取的名稱。",
+  "outcomes": [
+    {
+      "changes": [],
+      "code": "merge.no_wait",
+      "id": "01a2b231-b8ee-73fb-b66d-174709695e21",
+      "key": "noWait",
+      "kind": "failure",
+      "title": "沒有在等"
+    },
+    {
+      "changes": [
+        "01a2b231-b7e6-70fa-826d-fc928faaf8fa",
+        "01a2b231-b7e6-70fb-9a99-fe8648449130",
+        "01a2b249-b805-7468-8efa-59624faa85fa",
+        "01a2b1fd-d11b-7313-b247-99ed041d216f"
+      ],
+      "code": "cancelled",
+      "id": "01a2b231-b8ee-73fc-9578-02dfa548fa90",
+      "key": "cancelledByChange",
+      "kind": "success",
+      "title": "內容或目標換了，取消"
+    },
+    {
+      "changes": [
+        "01a2b231-b7e6-70fa-826d-fc928faaf8fa"
+      ],
+      "code": "merged",
+      "id": "01a2b231-b8ee-73fd-83de-9ad90cd65e33",
+      "key": "mergedAfterWait",
+      "kind": "success",
+      "title": "merge 了"
+    },
+    {
+      "changes": [
+        "01a2b231-b7e6-70fa-826d-fc928faaf8fa"
+      ],
+      "code": "closed",
+      "id": "01a2b249-b833-7735-a072-52f55e172990",
+      "key": "endedByClose",
+      "kind": "success",
+      "title": "變更集已經關閉，等待結束"
+    },
+    {
+      "changes": [],
+      "code": "still_waiting",
+      "id": "01a2b231-b8ee-73fe-8401-080aaad51481",
+      "key": "stillWaiting",
+      "kind": "success",
+      "title": "又有還沒算完的，繼續等"
+    },
+    {
+      "changes": [
+        "01a2b231-b7e6-70fa-826d-fc928faaf8fa"
+      ],
+      "code": "retry_later",
+      "id": "01a2b231-b8ee-73ff-98b9-c6b25517e5c7",
+      "key": "retryLater",
+      "kind": "success",
+      "title": "暫時的失敗，隔一段時間再試"
+    },
+    {
+      "changes": [
+        "01a2b231-b7e6-70fa-826d-fc928faaf8fa",
+        "01a2b231-b7e6-70fb-9a99-fe8648449130",
+        "01a2b249-b805-7468-8efa-59624faa85fa",
+        "01a2b1fd-d11b-7313-b247-99ed041d216f"
+      ],
+      "code": "stopped",
+      "id": "01a2b231-b8ee-7400-a913-92772775da15",
+      "key": "stopped",
+      "kind": "success",
+      "title": "停下來，等人處理"
+    }
+  ],
+  "params": [
+    "01a2b1fd-d11b-7306-aae3-ef145675f757"
+  ],
+  "title": "檢查算完或重試的時間到，繼續等待中的 merge"
+}

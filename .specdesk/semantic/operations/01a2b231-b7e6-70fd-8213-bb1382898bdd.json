@@ -1,0 +1,78 @@
+{
+  "id": "01a2b231-b7e6-70fd-8213-bb1382898bdd",
+  "key": "mergeWhenChecked",
+  "notes": "出處：23 §5 第 7 點；D499、D506。按的時候先照一般的 merge 做一次，那一次就是操作「merge 變更集」；這裡只讀它的結果，擋下的原因照它回。擋下的紀錄（退回）由那一次 merge 自己記，這裡不重複記。merge.wait_needs_session 和 merge.result_unknown 是產品的代碼，其他是這裡取的名稱。",
+  "outcomes": [
+    {
+      "changes": [],
+      "code": "auth.scope_denied",
+      "id": "01a2b231-b8ed-70e4-ba51-933751ca361a",
+      "key": "forbidden",
+      "kind": "failure",
+      "title": "不能做這個動作"
+    },
+    {
+      "changes": [],
+      "code": "merge.wait_needs_session",
+      "id": "01a2b231-b8ed-70e5-8eca-44064ec5141f",
+      "key": "needsSession",
+      "kind": "failure",
+      "title": "只有登入 Workbench 的人可以按"
+    },
+    {
+      "changes": [],
+      "code": "merge.refused",
+      "id": "01a2b231-b8ed-70e6-960c-4401d421b56f",
+      "key": "refusedNow",
+      "kind": "failure",
+      "title": "現在就不能 merge，不等"
+    },
+    {
+      "changes": [],
+      "code": "merge.result_unknown",
+      "id": "01a2b249-b833-7734-aab1-a0fba8c855bd",
+      "key": "unknownNow",
+      "kind": "failure",
+      "title": "push 的結果不明，不等"
+    },
+    {
+      "changes": [
+        "01a2b231-b7e6-70fa-826d-fc928faaf8fa",
+        "01a2b231-b7e6-70fb-9a99-fe8648449130",
+        "01a2b249-b805-7468-8efa-59624faa85fa"
+      ],
+      "code": "merged",
+      "id": "01a2b231-b8ed-70e7-b6ee-101bedaf71b5",
+      "key": "mergedNow",
+      "kind": "success",
+      "title": "已經算完，直接 merge 了"
+    },
+    {
+      "changes": [],
+      "code": "already_waiting",
+      "id": "01a2b231-b8ed-70e8-8e5d-bae2a5ef4649",
+      "key": "alreadyWaiting",
+      "kind": "success",
+      "title": "已經在等，不會多等一次"
+    },
+    {
+      "changes": [
+        "01a2b231-b7e6-70fa-826d-fc928faaf8fa",
+        "01a2b231-b7e6-70fb-9a99-fe8648449130",
+        "01a2b249-b805-7468-8efa-59624faa85fa",
+        "01a2b1fd-d11b-7313-b247-99ed041d216f"
+      ],
+      "code": "waiting",
+      "id": "01a2b231-b8ed-70e9-bdac-c5b9b89894e3",
+      "key": "waiting",
+      "kind": "success",
+      "title": "開始等"
+    }
+  ],
+  "params": [
+    "01a2b1cc-9914-71f9-92f3-d545942af6e5",
+    "01a2b1cc-9914-71fa-9704-69e0e22ae658",
+    "01a2b1fd-d11b-7306-aae3-ef145675f757"
+  ],
+  "title": "算完後 merge"
+}

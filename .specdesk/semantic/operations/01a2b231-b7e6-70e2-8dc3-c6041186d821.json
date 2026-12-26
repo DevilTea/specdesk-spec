@@ -1,0 +1,51 @@
+{
+  "id": "01a2b231-b7e6-70e2-8dc3-c6041186d821",
+  "key": "autoSyncChangeSet",
+  "notes": "出處：23 §4 第 1 點；D133。服務在 fetch 看到目標分支前進之後，對每個開啟中的變更集做；改目標分支之後也做一次。沒有呼叫者。",
+  "outcomes": [
+    {
+      "changes": [],
+      "code": "change_set.closed",
+      "id": "01a2b231-b828-7416-b965-219b5eb6da11",
+      "key": "notOpen",
+      "kind": "failure",
+      "title": "變更集已經關閉，或 merge 還沒有結果"
+    },
+    {
+      "changes": [],
+      "code": "synced",
+      "events": [
+        {
+          "event": "01a2b231-b7fa-71d8-8d66-7ae198ef6f14",
+          "lifecycleId": "01a276c4-ac9c-70fd-87c9-77f4464ed568",
+          "whenUnavailable": "01a2b231-b828-7416-b965-219b5eb6da11"
+        }
+      ],
+      "id": "01a2b231-b828-7417-b4fd-9365bc2dd82b",
+      "key": "autoSynced",
+      "kind": "success",
+      "title": "同步好了，沒有衝突"
+    },
+    {
+      "changes": [
+        "01a2b231-b7e6-70d8-a206-21c3d74aa51f"
+      ],
+      "code": "synced_with_conflicts",
+      "events": [
+        {
+          "event": "01a276c4-ac9d-769a-befc-bb67061cd882",
+          "lifecycleId": "01a276c4-ac9c-70fd-87c9-77f4464ed568",
+          "whenUnavailable": "01a2b231-b828-7416-b965-219b5eb6da11"
+        }
+      ],
+      "id": "01a2b231-b828-7418-bc5b-9b6c580c9a27",
+      "key": "autoSyncedWithConflicts",
+      "kind": "success",
+      "title": "同步了，有資源衝突"
+    }
+  ],
+  "params": [
+    "01a2b1fd-d11b-7306-aae3-ef145675f757"
+  ],
+  "title": "服務自動同步"
+}

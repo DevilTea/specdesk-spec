@@ -1,0 +1,267 @@
+{
+  "anchors": [
+    {
+      "kind": "effect",
+      "operationId": "01a2b231-b7e6-70fe-ba13-f75a98c01a77",
+      "outcome": "01a2b231-b8ee-73ff-98b9-c6b25517e5c7"
+    }
+  ],
+  "expression": {
+    "effects": [
+      {
+        "outcome": "01a2b231-b8ee-73ff-98b9-c6b25517e5c7",
+        "set": {
+          "01a2b231-b7e6-70fa-826d-fc928faaf8fa": {
+            "record": {
+              "01a2b231-b8ed-70d9-a09a-29172778e280": {
+                "follow": [
+                  "01a2b231-b8ed-70d9-a09a-29172778e280"
+                ],
+                "noun": "01a2b231-b7e6-70fa-826d-fc928faaf8fa"
+              },
+              "01a2b231-b8ed-70da-8d36-6ad973e79bff": {
+                "follow": [
+                  "01a2b231-b8ed-70da-8d36-6ad973e79bff"
+                ],
+                "noun": "01a2b231-b7e6-70fa-826d-fc928faaf8fa"
+              },
+              "01a2b231-b8ed-70db-b61b-07c59450d8e4": {
+                "follow": [
+                  "01a2b231-b8ed-70db-b61b-07c59450d8e4"
+                ],
+                "noun": "01a2b231-b7e6-70fa-826d-fc928faaf8fa"
+              },
+              "01a2b231-b8ed-70dc-8886-e2dc9c95d885": {
+                "args": [
+                  {
+                    "follow": [
+                      "01a2b231-b8ed-70dc-8886-e2dc9c95d885"
+                    ],
+                    "noun": "01a2b231-b7e6-70fa-826d-fc928faaf8fa"
+                  },
+                  {
+                    "literal": {
+                      "type": "integer",
+                      "value": "1"
+                    }
+                  }
+                ],
+                "op": "add"
+              }
+            }
+          }
+        }
+      }
+    ],
+    "formulas": {
+      "01a2b231-bba9-71f7-906f-7829531c33fa": {
+        "expression": {
+          "condition": {
+            "predicate": "01a2b231-bba9-71f8-88ad-a8d05d8598e4"
+          },
+          "else": {
+            "absent": true
+          },
+          "op": "if",
+          "then": {
+            "condition": {
+              "args": [
+                {
+                  "follow": [
+                    "01a2b231-b8ed-70dc-8886-e2dc9c95d885"
+                  ],
+                  "noun": "01a2b231-b7e6-70fa-826d-fc928faaf8fa"
+                },
+                {
+                  "literal": {
+                    "type": "integer",
+                    "value": "0"
+                  }
+                }
+              ],
+              "op": "eq"
+            },
+            "else": {
+              "condition": {
+                "args": [
+                  {
+                    "follow": [
+                      "01a2b231-b8ed-70dc-8886-e2dc9c95d885"
+                    ],
+                    "noun": "01a2b231-b7e6-70fa-826d-fc928faaf8fa"
+                  },
+                  {
+                    "literal": {
+                      "type": "integer",
+                      "value": "1"
+                    }
+                  }
+                ],
+                "op": "eq"
+              },
+              "else": {
+                "condition": {
+                  "args": [
+                    {
+                      "follow": [
+                        "01a2b231-b8ed-70dc-8886-e2dc9c95d885"
+                      ],
+                      "noun": "01a2b231-b7e6-70fa-826d-fc928faaf8fa"
+                    },
+                    {
+                      "literal": {
+                        "type": "integer",
+                        "value": "2"
+                      }
+                    }
+                  ],
+                  "op": "eq"
+                },
+                "else": {
+                  "condition": {
+                    "args": [
+                      {
+                        "follow": [
+                          "01a2b231-b8ed-70dc-8886-e2dc9c95d885"
+                        ],
+                        "noun": "01a2b231-b7e6-70fa-826d-fc928faaf8fa"
+                      },
+                      {
+                        "literal": {
+                          "type": "integer",
+                          "value": "3"
+                        }
+                      }
+                    ],
+                    "op": "eq"
+                  },
+                  "else": {
+                    "literal": {
+                      "type": "duration",
+                      "value": "PT15M"
+                    }
+                  },
+                  "op": "if",
+                  "then": {
+                    "literal": {
+                      "type": "duration",
+                      "value": "PT3M"
+                    }
+                  }
+                },
+                "op": "if",
+                "then": {
+                  "literal": {
+                    "type": "duration",
+                    "value": "PT1M"
+                  }
+                }
+              },
+              "op": "if",
+              "then": {
+                "literal": {
+                  "type": "duration",
+                  "value": "PT30S"
+                }
+              }
+            },
+            "op": "if",
+            "then": {
+              "literal": {
+                "type": "duration",
+                "value": "PT10S"
+              }
+            }
+          }
+        },
+        "key": "mergeRetryDelay",
+        "title": "下一次重試要隔多久",
+        "type": {
+          "optional": true,
+          "type": "duration"
+        }
+      }
+    },
+    "predicates": {
+      "01a2b231-bba9-71f8-88ad-a8d05d8598e4": {
+        "key": "mergeRetriesLeft",
+        "predicate": {
+          "args": [
+            {
+              "args": [
+                {
+                  "noun": "01a2b231-b7e6-70fa-826d-fc928faaf8fa"
+                }
+              ],
+              "op": "isPresent"
+            },
+            {
+              "args": [
+                {
+                  "follow": [
+                    "01a2b231-b8ed-70dc-8886-e2dc9c95d885"
+                  ],
+                  "noun": "01a2b231-b7e6-70fa-826d-fc928faaf8fa"
+                },
+                {
+                  "literal": {
+                    "type": "integer",
+                    "value": "5"
+                  }
+                }
+              ],
+              "op": "lt"
+            }
+          ],
+          "op": "all"
+        },
+        "title": "還可以重試"
+      }
+    }
+  },
+  "id": "01a2b231-b7e6-7105-a44f-31f294b58fab",
+  "notes": "出處：23 §5 第 7 點；D506。中間取消了或內容換了就不 merge：取消後沒有等待（結果 noWait），內容換了照 Rule「等的時候寫入序號或目標世代換了」。公式把 1、3、15 分鐘寫成 PT1M、PT3M、PT15M。",
+  "parent": "01a2b231-b7e6-7100-a73e-ada7a1a37c0f",
+  "rank": "a4",
+  "statement": [
+    {
+      "text": "和內容無關的暫時失敗先自己再試，最多 "
+    },
+    {
+      "number": "5"
+    },
+    {
+      "text": " 次，分別隔 "
+    },
+    {
+      "number": "10"
+    },
+    {
+      "text": " 秒、"
+    },
+    {
+      "number": "30"
+    },
+    {
+      "text": " 秒、"
+    },
+    {
+      "number": "1"
+    },
+    {
+      "text": " 分鐘、"
+    },
+    {
+      "number": "3"
+    },
+    {
+      "text": " 分鐘、"
+    },
+    {
+      "number": "15"
+    },
+    {
+      "text": " 分鐘；還是不行才停。每次都從頭檢查。"
+    }
+  ]
+}

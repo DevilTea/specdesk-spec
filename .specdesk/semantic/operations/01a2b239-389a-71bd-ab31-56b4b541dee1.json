@@ -1,0 +1,42 @@
+{
+  "id": "01a2b239-389a-71bd-ab31-56b4b541dee1",
+  "key": "finishConflicts",
+  "notes": "出處：23 §4 第 1 點；D133。每次寫入或採用目標分支的版本之後，服務自己做，沒有呼叫者；代碼只在規格裡用。分成另一個操作，是因為寫入有兩種成功的結果時，寫入之後的 invariant 檢查不完。",
+  "outcomes": [
+    {
+      "changes": [],
+      "code": "conflicts_remain",
+      "id": "01a2b239-3dcf-71f1-a7c5-fc5793a7cbaf",
+      "key": "conflictsRemain",
+      "kind": "failure",
+      "title": "還有衝突沒解"
+    },
+    {
+      "changes": [],
+      "code": "not_conflicted",
+      "id": "01a2b239-3dcf-71f2-95af-9438f2e5a25d",
+      "key": "wasNotConflicted",
+      "kind": "failure",
+      "title": "變更集本來就沒有衝突"
+    },
+    {
+      "changes": [],
+      "code": "conflicts_cleared",
+      "events": [
+        {
+          "event": "01a276c4-ac9d-769b-b5e6-41cb76bbfe07",
+          "lifecycleId": "01a276c4-ac9c-70fd-87c9-77f4464ed568",
+          "whenUnavailable": "01a2b239-3dcf-71f2-95af-9438f2e5a25d"
+        }
+      ],
+      "id": "01a2b239-3dcf-71f3-a16a-ca43d52a29a5",
+      "key": "conflictsCleared",
+      "kind": "success",
+      "title": "變更集不再衝突"
+    }
+  ],
+  "params": [
+    "01a2b1fd-d11b-7306-aae3-ef145675f757"
+  ],
+  "title": "衝突全部解完"
+}

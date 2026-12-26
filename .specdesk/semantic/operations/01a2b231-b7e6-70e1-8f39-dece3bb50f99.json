@@ -1,0 +1,61 @@
+{
+  "id": "01a2b231-b7e6-70e1-8f39-dece3bb50f99",
+  "key": "syncChangeSet",
+  "notes": "出處：23 §3 第 7 點「手動同步」、§4；D83、D133、D176、D221。成功的代碼是這裡取的名稱，產品兩種都回變更集和衝突的清單。",
+  "outcomes": [
+    {
+      "changes": [],
+      "code": "auth.scope_denied",
+      "id": "01a2b231-b828-7412-b2a0-12c62b961cd9",
+      "key": "forbidden",
+      "kind": "failure",
+      "title": "不能做這個動作"
+    },
+    {
+      "changes": [],
+      "code": "change_set.closed",
+      "id": "01a2b231-b828-7413-b223-29f73e72f6f4",
+      "key": "notOpen",
+      "kind": "failure",
+      "title": "變更集已經關閉，或 merge 還沒有結果"
+    },
+    {
+      "changes": [],
+      "code": "synced",
+      "events": [
+        {
+          "event": "01a2b231-b7fa-71d8-8d66-7ae198ef6f14",
+          "lifecycleId": "01a276c4-ac9c-70fd-87c9-77f4464ed568",
+          "whenUnavailable": "01a2b231-b828-7413-b223-29f73e72f6f4"
+        }
+      ],
+      "id": "01a2b231-b828-7414-8e9e-94d010988d90",
+      "key": "synced",
+      "kind": "success",
+      "title": "同步好了，沒有衝突"
+    },
+    {
+      "changes": [
+        "01a2b231-b7e6-70d8-a206-21c3d74aa51f"
+      ],
+      "code": "synced_with_conflicts",
+      "events": [
+        {
+          "event": "01a276c4-ac9d-769a-befc-bb67061cd882",
+          "lifecycleId": "01a276c4-ac9c-70fd-87c9-77f4464ed568",
+          "whenUnavailable": "01a2b231-b828-7413-b223-29f73e72f6f4"
+        }
+      ],
+      "id": "01a2b231-b828-7415-add6-77c8e54dcb98",
+      "key": "syncedWithConflicts",
+      "kind": "success",
+      "title": "同步了，有資源衝突"
+    }
+  ],
+  "params": [
+    "01a2b1cc-9914-71f9-92f3-d545942af6e5",
+    "01a2b1cc-9914-71fa-9704-69e0e22ae658",
+    "01a2b1fd-d11b-7306-aae3-ef145675f757"
+  ],
+  "title": "手動同步"
+}

@@ -1,0 +1,73 @@
+{
+  "id": "01a2b231-b7e6-70e4-a973-92e7894e7379",
+  "key": "retargetChangeSet",
+  "notes": "出處：23 §3 第 6、8 點、§4、§5.1 第 3 點；D83、D176、D182。改完之後服務接著同步到新的目標（操作「服務自動同步」）。失敗的順序和代碼照程式現在的做法，RFC 沒有定。",
+  "outcomes": [
+    {
+      "changes": [],
+      "code": "auth.scope_denied",
+      "id": "01a2b231-b828-741e-b66a-cab825ce6353",
+      "key": "forbidden",
+      "kind": "failure",
+      "title": "不能做這個動作"
+    },
+    {
+      "changes": [],
+      "code": "change_set.merge_change_set_retarget",
+      "id": "01a2b231-b828-741f-a8ad-aa34dc3ab3bd",
+      "key": "targetFixed",
+      "kind": "failure",
+      "title": "合併變更集不能改目標分支"
+    },
+    {
+      "changes": [],
+      "code": "change_set.same_target",
+      "id": "01a2b231-b828-7420-923d-00d0b4b15fe8",
+      "key": "sameTarget",
+      "kind": "failure",
+      "title": "已經是這個目標分支"
+    },
+    {
+      "changes": [],
+      "code": "change_set.not_long_lived",
+      "id": "01a2b231-b828-7421-8ed2-17570425c70d",
+      "key": "targetNotLongLived",
+      "kind": "failure",
+      "title": "目標分支不是長期分支"
+    },
+    {
+      "changes": [],
+      "code": "change_set.closed",
+      "id": "01a2b231-b828-7422-be7e-891bbd577212",
+      "key": "notOpen",
+      "kind": "failure",
+      "title": "變更集已經關閉，或 merge 還沒有結果"
+    },
+    {
+      "changes": [
+        "01a2b1fd-d11b-730d-b127-891d83a2b040",
+        "01a2b1fd-d11b-7312-95bd-0c13b4a4cc2a",
+        "01a2b1fd-d11b-7314-9705-77fcfd5ae17d"
+      ],
+      "code": "retargeted",
+      "events": [
+        {
+          "event": "01a2b231-b7fa-71d9-a11e-75730d7bc822",
+          "lifecycleId": "01a276c4-ac9c-70fd-87c9-77f4464ed568",
+          "whenUnavailable": "01a2b231-b828-7422-be7e-891bbd577212"
+        }
+      ],
+      "id": "01a2b231-b828-7423-9021-b3968a8329d8",
+      "key": "retargeted",
+      "kind": "success",
+      "title": "改好了"
+    }
+  ],
+  "params": [
+    "01a2b1cc-9914-71f9-92f3-d545942af6e5",
+    "01a2b1cc-9914-71fa-9704-69e0e22ae658",
+    "01a2b1fd-d11b-7306-aae3-ef145675f757",
+    "01a2b231-b7e6-70df-af46-8ce840165ecc"
+  ],
+  "title": "改目標分支"
+}

@@ -1,0 +1,63 @@
+{
+  "anchors": [
+    {
+      "kind": "condition",
+      "operationId": "01a2b231-b7e6-70e2-8dc3-c6041186d821"
+    }
+  ],
+  "decisionTable": {
+    "hitPolicy": "unique",
+    "id": "01a2b234-9c98-7418-9893-ff0f8fb343d7",
+    "inputs": [
+      {
+        "id": "01a2b234-9c98-7419-9848-826e45f68b30",
+        "source": {
+          "predicate": "01a2b1fd-db96-7659-a059-5d35fdfbc0fe"
+        }
+      }
+    ],
+    "key": "autoSyncOutcome",
+    "outputs": [
+      {
+        "id": "01a2b234-9c98-741a-8ea6-cf87c40c5715",
+        "key": "result",
+        "title": "結果",
+        "type": {
+          "outcome": true
+        }
+      }
+    ],
+    "rules": [
+      {
+        "id": "01a2b234-9c98-741b-a687-a0bd52f2e3ee",
+        "key": "holds",
+        "then": {
+          "01a2b234-9c98-741a-8ea6-cf87c40c5715": "01a2b231-b828-7417-b4fd-9365bc2dd82b"
+        },
+        "when": {
+          "01a2b234-9c98-7419-9848-826e45f68b30": true
+        }
+      },
+      {
+        "id": "01a2b234-9c98-741c-858e-e8da5ebc87c2",
+        "key": "fails",
+        "then": {
+          "01a2b234-9c98-741a-8ea6-cf87c40c5715": "01a2b231-b828-7418-bc5b-9b6c580c9a27"
+        },
+        "when": {
+          "01a2b234-9c98-7419-9848-826e45f68b30": false
+        }
+      }
+    ],
+    "title": "自動同步的結果"
+  },
+  "id": "01a2b234-704c-7572-821a-fe04517ee67c",
+  "notes": "出處：23 §3 第 6 點、§4 第 1、2 點；D83、D133、D176。例外：正在 push 或 merge 結果不明的變更集仍然是開啟的（23 §5 第 5 點），這時不同步，等有結果，是推得的。「每個開啟中的變更集都做」和「改完目標接著做」沒有檢查：操作寫成服務對一個變更集做一次。",
+  "parent": "01a2b231-b7e6-70e5-92b2-ce6305fa9e21",
+  "rank": "aA",
+  "statement": [
+    {
+      "text": "目標分支前進後，服務把每個開啟中的變更集同步到最新的目標分支，不用人要求；改目標分支之後，也接著同步到新的目標。"
+    }
+  ]
+}

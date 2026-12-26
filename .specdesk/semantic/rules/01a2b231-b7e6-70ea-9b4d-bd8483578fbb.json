@@ -1,0 +1,171 @@
+{
+  "anchors": [
+    {
+      "kind": "condition",
+      "operationId": "01a2b1fd-d11b-7328-b3eb-82dc26fd8ac1",
+      "outcome": "01a2b231-b826-73ff-8f80-2d56c9674417",
+      "predicate": "01a2b231-bba9-71ed-8153-131a91a39b3e"
+    },
+    {
+      "kind": "condition",
+      "operationId": "01a2b1fd-d11b-7328-b3eb-82dc26fd8ac1",
+      "outcome": "01a2b231-b826-7400-9d36-b62d0f89df4b",
+      "predicate": "01a2b231-bba9-71ee-ad22-2fc303a4493d"
+    }
+  ],
+  "expression": {
+    "predicates": {
+      "01a2b231-bba9-71ec-9065-2667f2633da6": {
+        "key": "writtenResourceIsConflicted",
+        "predicate": {
+          "args": [
+            {
+              "noun": "01a2b236-deff-705c-9eef-8291811a4ade"
+            },
+            {
+              "literal": {
+                "type": "boolean",
+                "value": true
+              }
+            }
+          ],
+          "op": "eq"
+        },
+        "title": "要寫的資源衝突中"
+      },
+      "01a2b231-bba9-71ed-8153-131a91a39b3e": {
+        "key": "conflictWrittenOnTarget",
+        "predicate": {
+          "args": [
+            {
+              "args": [
+                {
+                  "predicate": "01a2b231-bba9-71ec-9065-2667f2633da6"
+                }
+              ],
+              "op": "not"
+            },
+            {
+              "args": [
+                {
+                  "args": [
+                    {
+                      "noun": "01a2b231-b7e6-70dd-ba32-cc5b7c105deb"
+                    }
+                  ],
+                  "op": "isPresent"
+                },
+                {
+                  "args": [
+                    {
+                      "noun": "01a2b231-b7e6-70de-9a62-340587d7d2ec"
+                    }
+                  ],
+                  "op": "isPresent"
+                },
+                {
+                  "args": [
+                    {
+                      "noun": "01a2b231-b7e6-70dd-ba32-cc5b7c105deb"
+                    },
+                    {
+                      "noun": "01a2b231-b7e6-70de-9a62-340587d7d2ec"
+                    }
+                  ],
+                  "op": "eq"
+                }
+              ],
+              "op": "all"
+            }
+          ],
+          "op": "any"
+        },
+        "title": "不是衝突中的資源，或帶了目標分支版本的 revision"
+      },
+      "01a2b231-bba9-71ee-ad22-2fc303a4493d": {
+        "key": "revisionIsCurrent",
+        "predicate": {
+          "args": [
+            {
+              "predicate": "01a2b231-bba9-71ec-9065-2667f2633da6"
+            },
+            {
+              "args": [
+                {
+                  "args": [
+                    {
+                      "args": [
+                        {
+                          "noun": "01a2b231-b7e6-70dd-ba32-cc5b7c105deb"
+                        }
+                      ],
+                      "op": "isPresent"
+                    }
+                  ],
+                  "op": "not"
+                },
+                {
+                  "args": [
+                    {
+                      "args": [
+                        {
+                          "noun": "01a2b231-b7e6-70de-9a62-340587d7d2ec"
+                        }
+                      ],
+                      "op": "isPresent"
+                    }
+                  ],
+                  "op": "not"
+                }
+              ],
+              "op": "all"
+            },
+            {
+              "args": [
+                {
+                  "args": [
+                    {
+                      "noun": "01a2b231-b7e6-70dd-ba32-cc5b7c105deb"
+                    }
+                  ],
+                  "op": "isPresent"
+                },
+                {
+                  "args": [
+                    {
+                      "noun": "01a2b231-b7e6-70de-9a62-340587d7d2ec"
+                    }
+                  ],
+                  "op": "isPresent"
+                },
+                {
+                  "args": [
+                    {
+                      "noun": "01a2b231-b7e6-70dd-ba32-cc5b7c105deb"
+                    },
+                    {
+                      "noun": "01a2b231-b7e6-70de-9a62-340587d7d2ec"
+                    }
+                  ],
+                  "op": "eq"
+                }
+              ],
+              "op": "all"
+            }
+          ],
+          "op": "any"
+        },
+        "title": "衝突中的資源，或帶的 revision 是目前的；新建立的資源不用帶"
+      }
+    }
+  },
+  "id": "01a2b231-b7e6-70ea-9b4d-bd8483578fbb",
+  "notes": "出處：23 §3 第 3 點、§4 第 1 點；D133、D134、D230。用意是確定寫的人讀過目標分支的版本。一般的資源沒帶 revision 時拒絕、新建立的不用帶，是從「沿用各資源的 revision CAS」推得的；各種資源的寫入怎麼帶 revision 屬於 20。HTTP 和 MCP 相同（D230）。",
+  "parent": "01a2b231-b7e6-70e5-92b2-ce6305fa9e21",
+  "rank": "a4",
+  "statement": [
+    {
+      "text": "寫入一個資源要帶讀到的 revision，和目前的不同就拒絕，同一個變更集內的並行寫入靠它避免互相蓋掉。衝突中的資源一律要帶目標分支版本的 revision，沒帶或帶變更集自己的舊 revision 都拒絕，並回傳衝突的診斷；目標分支已經刪掉那個資源時沒有 revision 可以帶，寫入一律拒絕，要先採用目標分支的版本再重新建立。變更集的其他資源照常可以寫。"
+    }
+  ]
+}

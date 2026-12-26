@@ -1,0 +1,109 @@
+{
+  "anchors": [
+    {
+      "kind": "condition",
+      "operationId": "01a2b231-b7e6-70e4-a973-92e7894e7379",
+      "outcome": "01a2b231-b828-741f-a8ad-aa34dc3ab3bd",
+      "predicate": "01a2b231-bba9-71f1-8b32-40a18a5dc3f3"
+    },
+    {
+      "kind": "condition",
+      "operationId": "01a2b231-b7e6-70e4-a973-92e7894e7379",
+      "outcome": "01a2b231-b828-7420-923d-00d0b4b15fe8",
+      "predicate": "01a2b231-bba9-71f2-ae53-a195a8f31dc3"
+    },
+    {
+      "kind": "effect",
+      "operationId": "01a2b231-b7e6-70e4-a973-92e7894e7379",
+      "outcome": "01a2b231-b828-7423-9021-b3968a8329d8"
+    }
+  ],
+  "expression": {
+    "effects": [
+      {
+        "outcome": "01a2b231-b828-7423-9021-b3968a8329d8",
+        "set": {
+          "01a2b1fd-d11b-730d-b127-891d83a2b040": {
+            "noun": "01a2b231-b7e6-70df-af46-8ce840165ecc"
+          },
+          "01a2b1fd-d11b-7312-95bd-0c13b4a4cc2a": {
+            "formula": "01a2b231-bba9-71f0-9072-a04fae971e93"
+          }
+        }
+      }
+    ],
+    "formulas": {
+      "01a2b231-bba9-71f0-9072-a04fae971e93": {
+        "expression": {
+          "args": [
+            {
+              "noun": "01a2b1fd-d11b-7312-95bd-0c13b4a4cc2a"
+            },
+            {
+              "literal": {
+                "type": "integer",
+                "value": "1"
+              }
+            }
+          ],
+          "op": "add"
+        },
+        "key": "nextTargetGeneration",
+        "title": "改目標之後的目標世代",
+        "type": {
+          "noun": "01a2b1fd-d11b-7312-95bd-0c13b4a4cc2a"
+        }
+      }
+    },
+    "predicates": {
+      "01a2b231-bba9-71f1-8b32-40a18a5dc3f3": {
+        "key": "targetMayChange",
+        "predicate": {
+          "args": [
+            {
+              "noun": "01a2b1fd-d11b-731a-8a58-3e0fc6783179"
+            },
+            {
+              "literal": {
+                "type": "enum",
+                "value": "01a2b1fd-d682-75cd-897b-b79844e08ee5"
+              }
+            }
+          ],
+          "op": "neq"
+        },
+        "title": "不是合併變更集"
+      },
+      "01a2b231-bba9-71f2-ae53-a195a8f31dc3": {
+        "key": "targetIsDifferent",
+        "predicate": {
+          "args": [
+            {
+              "noun": "01a2b231-b7e6-70df-af46-8ce840165ecc"
+            },
+            {
+              "noun": "01a2b1fd-d11b-730d-b127-891d83a2b040"
+            }
+          ],
+          "op": "neq"
+        },
+        "title": "和目前的目標分支不同"
+      }
+    }
+  },
+  "id": "01a2b231-b7e6-70ed-a2d5-7feef955a8a6",
+  "notes": "出處：23 §3 第 6、8 點、§5.1 第 3 點；D83、D182。核准作廢寫在 Rule「寫入、解衝突和改目標分支讓已給出的核准全部作廢」，寫入序號不加。改成同一條分支時拒絕，RFC 沒有寫，照程式的做法，見討論串。允許的方向（D83）在 merge 時才檢查；改目標時只檢查是不是長期分支。",
+  "parent": "01a2b231-b7e6-70e5-92b2-ce6305fa9e21",
+  "rank": "a7",
+  "statement": [
+    {
+      "text": "merge 之前可以改目標分支，例如功能延到下一個版本：目標世代加 "
+    },
+    {
+      "number": "1"
+    },
+    {
+      "text": "，接著同步到新的目標，有衝突就照同步的規則處理。合併變更集不能改目標分支。"
+    }
+  ]
+}

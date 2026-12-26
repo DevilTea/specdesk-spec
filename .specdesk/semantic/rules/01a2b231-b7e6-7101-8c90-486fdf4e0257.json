@@ -1,0 +1,47 @@
+{
+  "anchors": [
+    {
+      "kind": "permission",
+      "operationId": "01a2b231-b7e6-70fd-8213-bb1382898bdd",
+      "outcome": "01a2b231-b8ed-70e4-ba51-933751ca361a",
+      "predicate": "01a2b1fd-db96-7657-a30e-f9d4ce2de594"
+    },
+    {
+      "kind": "permission",
+      "operationId": "01a2b231-b7e6-70fd-8213-bb1382898bdd",
+      "outcome": "01a2b231-b8ed-70e5-8eca-44064ec5141f",
+      "predicate": "01a2b231-bba9-71f4-b7d9-41d16593ec6f"
+    }
+  ],
+  "expression": {
+    "predicates": {
+      "01a2b231-bba9-71f4-b7d9-41d16593ec6f": {
+        "key": "callerIsSignedIn",
+        "predicate": {
+          "args": [
+            {
+              "noun": "01a2b1cc-9914-71f9-92f3-d545942af6e5"
+            },
+            {
+              "literal": {
+                "type": "enum",
+                "value": "01a2b1cc-993f-7192-9ae5-ba2e0c4a0c99"
+              }
+            }
+          ],
+          "op": "eq"
+        },
+        "title": "在 Workbench 登入"
+      }
+    }
+  },
+  "id": "01a2b231-b7e6-7101-8c90-486fdf4e0257",
+  "notes": "出處：23 §5 第 7 點；D218、D506。token 在等的時候可能被撤銷；自動化用 validate 的 wait 等到算完再 merge。",
+  "parent": "01a2b231-b7e6-7100-a73e-ada7a1a37c0f",
+  "rank": "a0",
+  "statement": [
+    {
+      "text": "按「算完後 merge」的人要有「merge 變更集」權限，而且是登入 Workbench 的人；透過 token 不行。"
+    }
+  ]
+}

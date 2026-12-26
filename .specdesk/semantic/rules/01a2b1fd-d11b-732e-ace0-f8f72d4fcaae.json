@@ -5,6 +5,18 @@
       "operationId": "01a2b1fd-d11b-7327-a45c-c29759d34cc5",
       "outcome": "01a2b1fd-d74e-7013-97b7-d88cd67e04c1",
       "predicate": "01a2b201-1b9b-722f-ba2e-8be08c5f10cf"
+    },
+    {
+      "kind": "permission",
+      "operationId": "01a2b231-b7e6-70e1-8f39-dece3bb50f99",
+      "outcome": "01a2b231-b828-7412-b2a0-12c62b961cd9",
+      "predicate": "01a2b201-1b9b-722f-ba2e-8be08c5f10cf"
+    },
+    {
+      "kind": "permission",
+      "operationId": "01a2b231-b7e6-70e4-a973-92e7894e7379",
+      "outcome": "01a2b231-b828-741e-b66a-cab825ce6353",
+      "predicate": "01a2b201-1b9b-722f-ba2e-8be08c5f10cf"
     }
   ],
   "expression": {
@@ -50,12 +62,12 @@
     }
   },
   "id": "01a2b1fd-d11b-732e-ace0-f8f72d4fcaae",
-  "notes": "出處：23 §3 第 1 點「誰能開」。改目標分支、手動同步、列出和還原備份的權限和開變更集相同（23 §3 第 6、7 點；D182），那些操作還沒有寫進規格。",
+  "notes": "出處：23 §3 第 1 點「誰能開」。改目標分支、手動同步、列出和還原備份的權限和開變更集相同（23 §3 第 6、7 點；D182）；備份的兩個操作還沒有寫進規格。merge 之前和 fetch 之後的同步由服務自己做，不看這個權限。",
   "parent": "01a276c4-ac9c-70f4-8ab7-ddb8ba18e2e7",
   "rank": "ZzV",
   "statement": [
     {
-      "text": "有任何一個分類「撰寫」權限的人或 token 可以開變更集。"
+      "text": "有任何一個分類「撰寫」權限的人或 token 可以開變更集、改目標分支和手動同步。"
     }
   ]
 }

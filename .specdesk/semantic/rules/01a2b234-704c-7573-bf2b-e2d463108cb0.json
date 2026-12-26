@@ -1,0 +1,41 @@
+{
+  "anchors": [
+    {
+      "kind": "condition",
+      "operationId": "01a2b239-389a-71bd-ab31-56b4b541dee1",
+      "outcome": "01a2b239-3dcf-71f1-a7c5-fc5793a7cbaf",
+      "predicate": "01a2b239-68d3-7436-a924-f12ea3a5b95f"
+    }
+  ],
+  "expression": {
+    "predicates": {
+      "01a2b239-68d3-7436-a924-f12ea3a5b95f": {
+        "key": "noConflictLeft",
+        "predicate": {
+          "args": [
+            {
+              "noun": "01a2b231-b7e6-70d8-a206-21c3d74aa51f"
+            },
+            {
+              "literal": {
+                "type": "integer",
+                "value": "0"
+              }
+            }
+          ],
+          "op": "eq"
+        },
+        "title": "沒有還沒解的衝突"
+      }
+    }
+  },
+  "id": "01a2b234-704c-7573-bf2b-e2d463108cb0",
+  "notes": "出處：23 §4 第 1 點；D127、D133。所有衝突解完之前不能 merge，由 Lifecycle 的 assertion conflictBlocksMerge 檢查。",
+  "parent": "01a2b231-b7e6-70e5-92b2-ce6305fa9e21",
+  "rank": "aB",
+  "statement": [
+    {
+      "text": "最後一個衝突解完，變更集才不再是衝突中。"
+    }
+  ]
+}

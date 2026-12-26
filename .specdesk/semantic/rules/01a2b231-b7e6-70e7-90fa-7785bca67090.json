@@ -1,0 +1,177 @@
+{
+  "decisionTable": {
+    "hitPolicy": "unique",
+    "id": "01a2b231-bbb5-77d2-95fb-6ec19831386a",
+    "infeasible": [
+      {
+        "id": "01a2b231-bbb7-7303-b8ea-7074cbdd5aeb",
+        "when": {
+          "01a2b231-bbb6-711a-9941-6f34a2192b68": false,
+          "01a2b231-bbb6-711b-967d-fc074541c23c": false,
+          "01a2b231-bbb6-711c-8c41-ad8c20b9fbe3": false
+        },
+        "why": [
+          {
+            "text": "兩邊都沒改過，內容一定相同。"
+          }
+        ]
+      },
+      {
+        "id": "01a2b231-bbb7-7304-9eff-e47c29524b9d",
+        "when": {
+          "01a2b231-bbb6-711a-9941-6f34a2192b68": true,
+          "01a2b231-bbb6-711b-967d-fc074541c23c": false,
+          "01a2b231-bbb6-711c-8c41-ad8c20b9fbe3": true
+        },
+        "why": [
+          {
+            "text": "只有一邊改過，內容一定不同。"
+          }
+        ]
+      },
+      {
+        "id": "01a2b231-bbb7-7305-8c6b-79f12308a6ab",
+        "when": {
+          "01a2b231-bbb6-711a-9941-6f34a2192b68": false,
+          "01a2b231-bbb6-711b-967d-fc074541c23c": true,
+          "01a2b231-bbb6-711c-8c41-ad8c20b9fbe3": true
+        },
+        "why": [
+          {
+            "text": "只有一邊改過，內容一定不同。"
+          }
+        ]
+      }
+    ],
+    "inputs": [
+      {
+        "id": "01a2b231-bbb6-711a-9941-6f34a2192b68",
+        "source": {
+          "noun": "01a2b231-b7e6-70da-8bfd-f6ed8eb80e88"
+        }
+      },
+      {
+        "id": "01a2b231-bbb6-711b-967d-fc074541c23c",
+        "source": {
+          "noun": "01a2b231-b7e6-70db-9cc2-7bdfa1b3e3f4"
+        }
+      },
+      {
+        "id": "01a2b231-bbb6-711c-8c41-ad8c20b9fbe3",
+        "source": {
+          "noun": "01a2b231-b7e6-70dc-b0c0-4e5f267c48ba"
+        }
+      }
+    ],
+    "key": "resourceReplay",
+    "outputs": [
+      {
+        "id": "01a2b231-bbb6-711d-a66f-b54574fe6f1f",
+        "key": "result",
+        "title": "結果",
+        "type": {
+          "type": "enum",
+          "values": [
+            {
+              "id": "01a2b231-bbb6-711e-9c69-328fd8a9d730",
+              "title": "變更集的版本",
+              "value": "ours"
+            },
+            {
+              "id": "01a2b231-bbb6-711f-bc50-55df4c51792a",
+              "title": "目標分支的版本",
+              "value": "theirs"
+            },
+            {
+              "id": "01a2b231-bbb6-7120-b41e-eb131e822e35",
+              "title": "衝突中",
+              "value": "conflict"
+            }
+          ]
+        }
+      }
+    ],
+    "rules": [
+      {
+        "id": "01a2b231-bbb6-7121-97a1-56c021df4773",
+        "key": "untouched",
+        "then": {
+          "01a2b231-bbb6-711d-a66f-b54574fe6f1f": "01a2b231-bbb6-711f-bc50-55df4c51792a"
+        },
+        "when": {
+          "01a2b231-bbb6-711a-9941-6f34a2192b68": false,
+          "01a2b231-bbb6-711b-967d-fc074541c23c": false,
+          "01a2b231-bbb6-711c-8c41-ad8c20b9fbe3": true
+        }
+      },
+      {
+        "id": "01a2b231-bbb6-7122-adca-d1bacf66c17e",
+        "key": "onlyHere",
+        "then": {
+          "01a2b231-bbb6-711d-a66f-b54574fe6f1f": "01a2b231-bbb6-711e-9c69-328fd8a9d730"
+        },
+        "when": {
+          "01a2b231-bbb6-711a-9941-6f34a2192b68": true,
+          "01a2b231-bbb6-711b-967d-fc074541c23c": false,
+          "01a2b231-bbb6-711c-8c41-ad8c20b9fbe3": false
+        }
+      },
+      {
+        "id": "01a2b231-bbb6-7123-a96d-73d4e16a6dca",
+        "key": "onlyTarget",
+        "then": {
+          "01a2b231-bbb6-711d-a66f-b54574fe6f1f": "01a2b231-bbb6-711f-bc50-55df4c51792a"
+        },
+        "when": {
+          "01a2b231-bbb6-711a-9941-6f34a2192b68": false,
+          "01a2b231-bbb6-711b-967d-fc074541c23c": true,
+          "01a2b231-bbb6-711c-8c41-ad8c20b9fbe3": false
+        }
+      },
+      {
+        "id": "01a2b231-bbb6-7124-89cf-5dc2759dc6fa",
+        "key": "sameEdit",
+        "then": {
+          "01a2b231-bbb6-711d-a66f-b54574fe6f1f": "01a2b231-bbb6-711f-bc50-55df4c51792a"
+        },
+        "when": {
+          "01a2b231-bbb6-711a-9941-6f34a2192b68": true,
+          "01a2b231-bbb6-711b-967d-fc074541c23c": true,
+          "01a2b231-bbb6-711c-8c41-ad8c20b9fbe3": true
+        },
+        "why": [
+          {
+            "text": "兩邊相同，用哪一邊都一樣（D221）。"
+          }
+        ]
+      },
+      {
+        "id": "01a2b231-bbb6-7125-9374-d101d00ea6b9",
+        "key": "bothChanged",
+        "then": {
+          "01a2b231-bbb6-711d-a66f-b54574fe6f1f": "01a2b231-bbb6-7120-b41e-eb131e822e35"
+        },
+        "when": {
+          "01a2b231-bbb6-711a-9941-6f34a2192b68": true,
+          "01a2b231-bbb6-711b-967d-fc074541c23c": true,
+          "01a2b231-bbb6-711c-8c41-ad8c20b9fbe3": false
+        },
+        "why": [
+          {
+            "text": "行層級合併可能產生語法壞掉或不合 schema 的 JSON，也會讓目標分支的修改悄悄混進已經核准的資源（23 §4；D176）。"
+          }
+        ]
+      }
+    ],
+    "title": "一個資源同步之後用哪個版本"
+  },
+  "id": "01a2b231-b7e6-70e7-90fa-7785bca67090",
+  "notes": "出處：23 §4 第 2 點；D176、D221。分支合併也適用（23 §5.1）。這裡判斷一個資源；名詞「這次同步新出現的衝突數」就是判斷成衝突的有幾個。Asset 的內容和中繼資料是同一個資源。",
+  "parent": "01a2b231-b7e6-70e5-92b2-ce6305fa9e21",
+  "rank": "a1",
+  "statement": [
+    {
+      "text": "衝突以資源為單位判斷：變更集和目標分支都改到同一個資源、內容又不同就是衝突，即使改的是不同的行；改成相同的內容不算。只有一邊改到時用改過的那一邊。"
+    }
+  ]
+}
