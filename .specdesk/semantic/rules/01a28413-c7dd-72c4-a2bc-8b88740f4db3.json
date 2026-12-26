@@ -1,17 +1,59 @@
 {
+  "expression": {
+    "predicates": {
+      "01a2b288-6213-7285-81ac-58c864e2327e": {
+        "key": "keyScenariosAreDistinct",
+        "predicate": {
+          "as": "a",
+          "holds": {
+            "args": [
+              {
+                "as": "b",
+                "list": "01a28413-c7dd-72aa-9208-c39bda24b50f",
+                "op": "count",
+                "where": {
+                  "args": [
+                    {
+                      "field": "01a2b288-079e-724e-a541-e528154ef9cf",
+                      "of": "b"
+                    },
+                    {
+                      "field": "01a2b288-079e-724e-a541-e528154ef9cf",
+                      "of": "a"
+                    }
+                  ],
+                  "op": "eq"
+                }
+              },
+              {
+                "literal": {
+                  "type": "integer",
+                  "value": "1"
+                }
+              }
+            ],
+            "op": "eq"
+          },
+          "list": "01a28413-c7dd-72aa-9208-c39bda24b50f",
+          "op": "forall"
+        },
+        "title": "關鍵情境沒有重複"
+      }
+    }
+  },
   "id": "01a28413-c7dd-72c4-a2bc-8b88740f4db3",
-  "notes": "出處：11 §2「Feature 的主情境」〔共識：D436〕和細節〔推得：D439〕；「沒有 Scenario 時主情境這一段寫『還沒有情境』」〔共識：D439〕，D453 補進 11 §2 本文。「沒有被拒絕」指重放沒有走不通，已經含在「重放走完」裡。",
+  "notes": "出處：11 §2「Feature 的關鍵情境」的欄位〔共識：D460〕；同一個清單裡重複是無法存放（21 §4〔共識：D472〕），gradeOfProblem 的 duplicateInResource，整批拒絕見 Rule 01a28417-9ea6-7657-bc78-f2b353a46510。這條原本寫主情境的後備，後備由 D457 取消。",
   "parent": "01a28413-c7dd-72a7-87d3-9c16e5e30d62",
   "rank": "aK",
   "statement": [
     {
-      "text": "Feature 沒有寫 "
+      "text": "同一個 Scenario 在"
     },
     {
       "ref": "01a28413-c7dd-72aa-9208-c39bda24b50f"
     },
     {
-      "text": " 或寫的用不了時，閱讀模式依 Scenario 的 ID 順序，用示範這個 Feature 或它的 Rule、eventPath 重放走完而且最後的快照是 final 的第一個 Scenario；沒有這樣的 Scenario 時用 ID 最小的那一個，沒有 Scenario 時寫「還沒有情境」。"
+      "text": "裡出現兩次時，寫入拒絕。"
     }
   ]
 }

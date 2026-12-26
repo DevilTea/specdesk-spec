@@ -1,22 +1,104 @@
 {
   "demonstrates": [
+    "01a28413-c7dd-72c2-baaa-69b1bea02283",
     "01a28413-c7dd-72c4-a2bc-8b88740f4db3"
   ],
+  "examples": {
+    "expects": [
+      {
+        "id": "01a2b288-9b43-72f4-8c97-9ec3ad763f0f",
+        "source": {
+          "predicate": "01a2b288-6213-7285-81ac-58c864e2327e"
+        }
+      }
+    ],
+    "inputs": [
+      {
+        "id": "01a2b288-9b43-72f3-a7f6-17d2ee19d9c1",
+        "source": {
+          "noun": "01a28413-c7dd-72aa-9208-c39bda24b50f"
+        }
+      }
+    ],
+    "rows": [
+      {
+        "expect": {
+          "01a2b288-9b43-72f4-8c97-9ec3ad763f0f": true
+        },
+        "id": "01a2b288-9b43-72f5-891c-1e1e6ec5e2c1",
+        "source": "requirement",
+        "title": "沒有重複",
+        "values": {
+          "01a2b288-9b43-72f3-a7f6-17d2ee19d9c1": [
+            {
+              "01a2b288-079e-724e-a541-e528154ef9cf": "S1"
+            },
+            {
+              "01a2b288-079e-724e-a541-e528154ef9cf": "S2"
+            },
+            {
+              "01a2b288-079e-724e-a541-e528154ef9cf": "S3"
+            }
+          ]
+        }
+      },
+      {
+        "expect": {
+          "01a2b288-9b43-72f4-8c97-9ec3ad763f0f": false
+        },
+        "id": "01a2b288-9b43-72f6-9f37-29946aaa33ef",
+        "source": "requirement",
+        "title": "同一個出現兩次",
+        "values": {
+          "01a2b288-9b43-72f3-a7f6-17d2ee19d9c1": [
+            {
+              "01a2b288-079e-724e-a541-e528154ef9cf": "S1"
+            },
+            {
+              "01a2b288-079e-724e-a541-e528154ef9cf": "S2"
+            },
+            {
+              "01a2b288-079e-724e-a541-e528154ef9cf": "S1"
+            }
+          ]
+        }
+      },
+      {
+        "expect": {
+          "01a2b288-9b43-72f4-8c97-9ec3ad763f0f": true
+        },
+        "id": "01a2b288-9b43-72f7-a78d-08400431c843",
+        "source": "requirement",
+        "title": "只有一項",
+        "values": {
+          "01a2b288-9b43-72f3-a7f6-17d2ee19d9c1": [
+            {
+              "01a2b288-079e-724e-a541-e528154ef9cf": "S1"
+            }
+          ]
+        }
+      },
+      {
+        "expect": {
+          "01a2b288-9b43-72f4-8c97-9ec3ad763f0f": true
+        },
+        "id": "01a2b288-9b43-72f8-a44d-89d44687be76",
+        "source": "derived",
+        "title": "清單是空的",
+        "values": {
+          "01a2b288-9b43-72f3-a7f6-17d2ee19d9c1": []
+        }
+      }
+    ]
+  },
   "given": [
     {
       "text": [
         {
-          "text": "Feature 沒有寫"
+          "text": "Feature 要寫的關鍵情境是 "
         },
         {
-          "ref": "01a28413-c7dd-72aa-9208-c39bda24b50f"
-        }
-      ]
-    },
-    {
-      "text": [
-        {
-          "text": "示範它的 Scenario 依 ID 順序是 S1、S2、S3：S1 的 eventPath 重放走不通，S2 重放走完停在 final 狀態"
+          "value": "01a2b288-9b43-72f3-a7f6-17d2ee19d9c1"
         }
       ]
     }
@@ -26,17 +108,23 @@
     {
       "text": [
         {
-          "text": "主情境是 S2"
+          "text": "可以寫入："
+        },
+        {
+          "value": "01a2b288-9b43-72f4-8c97-9ec3ad763f0f"
+        },
+        {
+          "text": "；不可以時整批拒絕"
         }
       ]
     }
   ],
-  "title": "沒有指定主情境時用第一個走到 final 的 Scenario",
+  "title": "關鍵情境的清單有沒有重複",
   "when": [
     {
       "text": [
         {
-          "text": "在閱讀模式打開這個 Feature"
+          "text": "Agent 寫入這個 Feature"
         }
       ]
     }

@@ -1,0 +1,52 @@
+{
+  "definition": [
+    {
+      "text": "沒有刪除的每條 Rule，和它所屬的 Feature、排序鍵、constrains。"
+    }
+  ],
+  "id": "01a2b288-001c-74f6-b476-11504a6aa020",
+  "key": "specRules",
+  "notes": "出處：11 §2〔共識：D321、D336〕。怎樣算已刪除見 Rule 01a28413-c7dd-72bc-83da-5625f6dfe81e。",
+  "title": "規格的 Rule",
+  "type": {
+    "fields": [
+      {
+        "id": "01a2b288-07a1-775b-af87-99a87c14a82b",
+        "key": "rule",
+        "title": "Rule 的 ID",
+        "type": {
+          "type": "text"
+        }
+      },
+      {
+        "id": "01a2b288-07a1-775c-9f4c-0307f83699ee",
+        "key": "feature",
+        "title": "所屬的 Feature",
+        "type": {
+          "type": "text"
+        }
+      },
+      {
+        "id": "01a2b288-07a1-775d-b775-a9a065af287c",
+        "key": "rank",
+        "title": "在 Feature 裡的排序鍵",
+        "type": {
+          "type": "text"
+        }
+      },
+      {
+        "id": "01a2b288-07a1-775e-b714-ac9cea357500",
+        "key": "constrains",
+        "title": "constrains 指向的 Feature 和 Rule；沒有寫時是空的",
+        "type": {
+          "of": {
+            "type": "text"
+          },
+          "type": "set"
+        }
+      }
+    ],
+    "identity": "01a2b288-07a1-775b-af87-99a87c14a82b",
+    "type": "list"
+  }
+}

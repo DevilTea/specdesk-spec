@@ -1,0 +1,112 @@
+{
+  "demonstrates": [
+    "01a2b288-001c-7516-a754-008505569893"
+  ],
+  "examples": {
+    "expects": [
+      {
+        "id": "01a2b288-9b40-70f9-99b7-6916c30a8c27",
+        "source": {
+          "predicate": "01a2b288-6213-726c-8703-37545c658d81"
+        }
+      }
+    ],
+    "inputs": [
+      {
+        "id": "01a2b288-9b40-70f8-9441-0bad1cac129d",
+        "source": {
+          "noun": "01a2b288-001c-74ee-8af5-ebf0f7ca3a32"
+        }
+      }
+    ],
+    "rows": [
+      {
+        "expect": {
+          "01a2b288-9b40-70f9-99b7-6916c30a8c27": true
+        },
+        "id": "01a2b288-9b40-70fa-958d-f4c54ac3d30a",
+        "source": "requirement",
+        "title": "只搬到另一章",
+        "values": {
+          "01a2b288-9b40-70f8-9441-0bad1cac129d": "01a2b288-07a1-7752-813e-3d451be40b08"
+        }
+      },
+      {
+        "expect": {
+          "01a2b288-9b40-70f9-99b7-6916c30a8c27": true
+        },
+        "id": "01a2b288-9b40-70fb-8661-2d53d441c81f",
+        "source": "requirement",
+        "title": "只重排",
+        "values": {
+          "01a2b288-9b40-70f8-9441-0bad1cac129d": "01a2b288-07a1-7753-9fd1-6742d410bbad"
+        }
+      },
+      {
+        "expect": {
+          "01a2b288-9b40-70f9-99b7-6916c30a8c27": false
+        },
+        "id": "01a2b288-9b40-70fc-ae2d-7d9745f91a4e",
+        "source": "requirement",
+        "title": "改了 summary",
+        "values": {
+          "01a2b288-9b40-70f8-9441-0bad1cac129d": "01a2b288-07a1-7754-b096-813919fdceb2"
+        }
+      },
+      {
+        "expect": {
+          "01a2b288-9b40-70f9-99b7-6916c30a8c27": false
+        },
+        "id": "01a2b288-9b40-70fd-9974-5fea11fbd5fe",
+        "source": "derived",
+        "title": "只改 notes",
+        "values": {
+          "01a2b288-9b40-70f8-9441-0bad1cac129d": "01a2b288-07a1-7750-9602-73ddeebb18c5"
+        }
+      }
+    ]
+  },
+  "given": [
+    {
+      "text": [
+        {
+          "text": "變更集改了 Feature F 引用的東西，F 受影響"
+        }
+      ]
+    },
+    {
+      "text": [
+        {
+          "text": "變更集另外對 F 做了這種修改："
+        },
+        {
+          "value": "01a2b288-9b40-70f8-9441-0bad1cac129d"
+        }
+      ]
+    }
+  ],
+  "id": "01a2b288-001c-7525-8b80-3bb525ece9f6",
+  "notes": "期望值出自 11 §6「變更集的差異」〔推得：D460、D477〕；只改 notes 照樣算改到（21 §5，D254）。",
+  "then": [
+    {
+      "text": [
+        {
+          "text": "F 只有位置改了，不算這個變更集也改到它："
+        },
+        {
+          "value": "01a2b288-9b40-70f9-99b7-6916c30a8c27"
+        }
+      ]
+    }
+  ],
+  "title": "搬章不算改到受影響的 Feature",
+  "when": [
+    {
+      "text": [
+        {
+          "text": "查詢 F 要不要確認"
+        }
+      ]
+    }
+  ]
+}

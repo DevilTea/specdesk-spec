@@ -1,0 +1,80 @@
+{
+  "expression": {
+    "formulas": {
+      "01a2b288-6213-7275-87f4-ceef3666b2ac": {
+        "expression": {
+          "as": "k",
+          "list": "01a28413-c7dd-72aa-9208-c39bda24b50f",
+          "of": {
+            "record": {
+              "01a2b288-6217-7391-8c8e-dab6deb7dddd": {
+                "field": "01a2b288-079e-724e-a541-e528154ef9cf",
+                "of": "k"
+              }
+            }
+          },
+          "op": "collect",
+          "where": {
+            "args": [
+              {
+                "as": "s",
+                "holds": {
+                  "args": [
+                    {
+                      "field": "01a2b288-6216-7792-8d82-1e43a65b2779",
+                      "of": "s"
+                    },
+                    {
+                      "field": "01a2b288-079e-724e-a541-e528154ef9cf",
+                      "of": "k"
+                    }
+                  ],
+                  "op": "eq"
+                },
+                "list": {
+                  "formula": "01a2b288-6213-726d-b9b4-86a072389631"
+                },
+                "op": "exists"
+              }
+            ],
+            "op": "not"
+          }
+        },
+        "key": "unusableKeyScenarios",
+        "title": "用不了的關鍵情境",
+        "type": {
+          "fields": [
+            {
+              "id": "01a2b288-6217-7391-8c8e-dab6deb7dddd",
+              "key": "scenario",
+              "title": "Scenario",
+              "type": {
+                "type": "text"
+              }
+            }
+          ],
+          "ordered": true,
+          "type": "list"
+        }
+      }
+    }
+  },
+  "id": "01a2b288-001c-752e-98cc-2f9c883b4578",
+  "notes": "出處：11 §2「Feature 的關鍵情境」的欄位〔共識：D460〕。哪些目標用不了、原因是什麼，見 Rule 01a28413-c7dd-72c3-ba56-7ea8baa10403；這裡和切換器用同一份「這一頁的情境」判斷。",
+  "parent": "01a2b288-001c-7526-b9b6-c99da920b8b2",
+  "rank": "a7",
+  "statement": [
+    {
+      "ref": "01a2844e-fdcc-755a-9c77-5455dd7b9643"
+    },
+    {
+      "text": "列出用不了的關鍵情境和原因，也就是 validate 的那一筆 warning；"
+    },
+    {
+      "ref": "01a2844e-fdcc-7559-95e4-0089f83a5725"
+    },
+    {
+      "text": "不提。"
+    }
+  ]
+}

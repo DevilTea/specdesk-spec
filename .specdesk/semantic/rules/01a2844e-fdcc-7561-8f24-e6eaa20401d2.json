@@ -1,6 +1,71 @@
 {
+  "expression": {
+    "formulas": {
+      "01a2b288-6213-7286-ba58-29c23642e110": {
+        "expression": {
+          "as": "r",
+          "list": "01a2b288-001c-74f6-b476-11504a6aa020",
+          "of": {
+            "record": {
+              "01a2b288-6217-7394-80c0-812d1e77ff77": {
+                "field": "01a2b288-07a1-775b-af87-99a87c14a82b",
+                "of": "r"
+              }
+            }
+          },
+          "op": "collect",
+          "where": {
+            "args": [
+              {
+                "args": [
+                  {
+                    "args": [
+                      {
+                        "noun": "01a2b288-001c-74f4-8d8d-b2c6e47e4b99"
+                      }
+                    ],
+                    "op": "isPresent"
+                  }
+                ],
+                "op": "not"
+              },
+              {
+                "args": [
+                  {
+                    "field": "01a2b288-07a1-775c-9f4c-0307f83699ee",
+                    "of": "r"
+                  },
+                  {
+                    "noun": "01a2b288-001c-74f4-8d8d-b2c6e47e4b99"
+                  }
+                ],
+                "op": "eq"
+              }
+            ],
+            "op": "any"
+          }
+        },
+        "key": "matrixRules",
+        "title": "追溯矩陣列出的 Rule",
+        "type": {
+          "fields": [
+            {
+              "id": "01a2b288-6217-7394-80c0-812d1e77ff77",
+              "key": "rule",
+              "title": "Rule",
+              "type": {
+                "type": "text"
+              }
+            }
+          ],
+          "identity": "01a2b288-6217-7394-80c0-812d1e77ff77",
+          "type": "list"
+        }
+      }
+    }
+  },
   "id": "01a2844e-fdcc-7561-8f24-e6eaa20401d2",
-  "notes": "出處：11 §6 的表（可以用 Feature、Partition 篩選）〔共識：D142〕；第 1 階段的語意節點沒有 Partition 欄位，只能用 Feature 篩選〔推得：D46、D84、D142〕。Partition 篩選等 D334。",
+  "notes": "出處：11 §6 的表〔共識：D142〕、W-03i1〔推得：D46、D84、D142〕。語意節點不分前後台，只能用 Feature 篩選〔共識：D475〕；啟用 UI 模組之後要不要能用應用篩選，第 2 階段設計時定（D116）。沒有選時每條 Rule 一列，見 Rule 01a2844e-fdcc-755e-ab18-1f477c50863c。",
   "parent": "01a2844e-fdcc-755b-b45e-ed0311eba914",
   "rank": "a5",
   "statement": [
@@ -8,7 +73,7 @@
       "ref": "01a2844e-fdcc-7557-ac95-79d95e0e2a52"
     },
     {
-      "text": " 可以只列一個 Feature 的 Rule。"
+      "text": "可以只列一個 Feature 的 Rule；沒有選 Feature 時列出全部的 Rule。"
     }
   ]
 }

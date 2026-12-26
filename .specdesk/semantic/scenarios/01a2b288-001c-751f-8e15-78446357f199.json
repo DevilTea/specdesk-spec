@@ -1,0 +1,124 @@
+{
+  "demonstrates": [
+    "01a2b288-001c-7512-ab7d-6befd9849530"
+  ],
+  "examples": {
+    "expects": [
+      {
+        "id": "01a2b288-9b40-70e0-8c5b-4844cfc27e0d",
+        "source": {
+          "predicate": "01a2b288-6213-7266-9a8f-33966d57d449"
+        }
+      }
+    ],
+    "inputs": [
+      {
+        "id": "01a2b288-9b40-70de-92c7-9b0a75a242c5",
+        "source": {
+          "noun": "01a2b288-001c-74ec-bb2a-2de5501268b5"
+        }
+      },
+      {
+        "id": "01a2b288-9b40-70df-a2fd-ae2c651f5708",
+        "source": {
+          "noun": "01a2b288-001c-74ed-93e6-2527ba505afd"
+        }
+      }
+    ],
+    "rows": [
+      {
+        "expect": {
+          "01a2b288-9b40-70e0-8c5b-4844cfc27e0d": false
+        },
+        "id": "01a2b288-9b40-70e1-a5f1-101559b47fbc",
+        "source": "requirement",
+        "title": "update 帶 chapter",
+        "values": {
+          "01a2b288-9b40-70de-92c7-9b0a75a242c5": "01a2b288-07a1-774f-a542-2507dcd6ef89",
+          "01a2b288-9b40-70df-a2fd-ae2c651f5708": true
+        }
+      },
+      {
+        "expect": {
+          "01a2b288-9b40-70e0-8c5b-4844cfc27e0d": true
+        },
+        "id": "01a2b288-9b40-70e2-9d81-4bfca38993d7",
+        "source": "requirement",
+        "title": "update 沒有帶 chapter",
+        "values": {
+          "01a2b288-9b40-70de-92c7-9b0a75a242c5": "01a2b288-07a1-774f-a542-2507dcd6ef89",
+          "01a2b288-9b40-70df-a2fd-ae2c651f5708": false
+        }
+      },
+      {
+        "expect": {
+          "01a2b288-9b40-70e0-8c5b-4844cfc27e0d": true
+        },
+        "id": "01a2b288-9b40-70e3-8955-c291792e01fa",
+        "source": "requirement",
+        "title": "move 改 chapter",
+        "values": {
+          "01a2b288-9b40-70de-92c7-9b0a75a242c5": "01a2b288-07a1-774e-9348-3472592fccc1",
+          "01a2b288-9b40-70df-a2fd-ae2c651f5708": false
+        }
+      },
+      {
+        "expect": {
+          "01a2b288-9b40-70e0-8c5b-4844cfc27e0d": true
+        },
+        "id": "01a2b288-9b40-70e4-a96e-619472218e76",
+        "source": "requirement",
+        "title": "建立",
+        "values": {
+          "01a2b288-9b40-70de-92c7-9b0a75a242c5": "01a2b288-07a1-774d-b7c6-cc40c1390086",
+          "01a2b288-9b40-70df-a2fd-ae2c651f5708": false
+        }
+      }
+    ]
+  },
+  "given": [
+    {
+      "text": [
+        {
+          "text": "Feature F 屬於「審查」"
+        }
+      ]
+    }
+  ],
+  "id": "01a2b288-001c-751f-8e15-78446357f199",
+  "notes": "期望值出自 11 §6「章」的 MCP（D460）。",
+  "then": [
+    {
+      "text": [
+        {
+          "text": "可以寫入："
+        },
+        {
+          "value": "01a2b288-9b40-70e0-8c5b-4844cfc27e0d"
+        },
+        {
+          "text": "；不可以時整批拒絕，F 還在「審查」"
+        }
+      ]
+    }
+  ],
+  "title": "改寫 Feature 時帶 chapter",
+  "when": [
+    {
+      "text": [
+        {
+          "text": "Agent 對 F 做 "
+        },
+        {
+          "value": "01a2b288-9b40-70de-92c7-9b0a75a242c5"
+        },
+        {
+          "text": "，data 帶了 chapter："
+        },
+        {
+          "value": "01a2b288-9b40-70df-a2fd-ae2c651f5708"
+        }
+      ]
+    }
+  ]
+}

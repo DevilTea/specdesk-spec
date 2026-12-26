@@ -1,0 +1,230 @@
+{
+  "decisionTable": {
+    "hitPolicy": "first",
+    "id": "01a2b288-622d-722f-bfc0-c968329f6c65",
+    "inputs": [
+      {
+        "id": "01a2b288-622d-7230-aeb0-83c5bde9b0bf",
+        "source": {
+          "predicate": "01a2b288-6213-7279-9648-ced64e2a297e"
+        }
+      },
+      {
+        "id": "01a2b288-622d-7231-a7f6-a515b0ea64c6",
+        "source": {
+          "predicate": "01a2b288-6213-727a-b56c-fb83ac3b185d"
+        }
+      },
+      {
+        "id": "01a2b288-622d-7232-876a-ba41a47928a0",
+        "source": {
+          "predicate": "01a2b288-6213-727b-983c-1c1fb78f8851"
+        }
+      },
+      {
+        "id": "01a2b288-622d-7233-a741-5c945f89fd3d",
+        "source": {
+          "predicate": "01a2b288-6213-727c-9ed2-9204221f96a8"
+        }
+      }
+    ],
+    "key": "markOfRule",
+    "outputs": [
+      {
+        "id": "01a2b288-622d-7234-aea3-fb73c64dbc30",
+        "key": "mark",
+        "title": "標記",
+        "type": {
+          "noun": "01a2b288-001c-7502-8022-8113b01c7061"
+        }
+      }
+    ],
+    "rules": [
+      {
+        "id": "01a2b288-622d-7235-907d-1e3b01d6545e",
+        "key": "mismatch",
+        "then": {
+          "01a2b288-622d-7234-aea3-fb73c64dbc30": "01a2b288-07a2-7202-a62c-640b1043dfeb"
+        },
+        "when": {
+          "01a2b288-622d-7230-aeb0-83c5bde9b0bf": true
+        },
+        "why": [
+          {
+            "text": "任何一列不符就要看得到，其他列通過蓋不掉（D460）。"
+          }
+        ]
+      },
+      {
+        "id": "01a2b288-622d-7236-a28e-54ae4a791a3c",
+        "key": "textOnly",
+        "then": {
+          "01a2b288-622d-7234-aea3-fb73c64dbc30": "01a2b288-07a2-7203-b3cf-9de4f32207a3"
+        },
+        "when": {
+          "01a2b288-622d-7231-a7f6-a515b0ea64c6": false
+        },
+        "why": [
+          {
+            "text": "沒有可以定位的目標（D460）。"
+          }
+        ]
+      },
+      {
+        "id": "01a2b288-622d-7237-b66e-d4a4eed22ca5",
+        "key": "nothingReachable",
+        "then": {
+          "01a2b288-622d-7234-aea3-fb73c64dbc30": "01a2b288-07a2-7204-9e6e-b924098bae69"
+        },
+        "when": {
+          "01a2b288-622d-7232-876a-ba41a47928a0": false
+        },
+        "why": [
+          {
+            "text": "全部的目標都經證實走不到，沒有任何例子驗證過它（D477）。"
+          }
+        ]
+      },
+      {
+        "id": "01a2b288-622d-7238-bbab-4625a76b1045",
+        "key": "verified",
+        "then": {
+          "01a2b288-622d-7234-aea3-fb73c64dbc30": "01a2b288-07a2-7201-b4fe-a2e8bed2969a"
+        },
+        "when": {
+          "01a2b288-622d-7233-a741-5c945f89fd3d": true
+        },
+        "why": [
+          {
+            "text": "每個目標都通過，走不到的不算缺口（D460）。"
+          }
+        ]
+      },
+      {
+        "id": "01a2b288-622d-7239-962d-1cf8fd52a6b4",
+        "key": "rest",
+        "then": {
+          "01a2b288-622d-7234-aea3-fb73c64dbc30": "01a2b288-07a2-7204-9e6e-b924098bae69"
+        },
+        "when": {},
+        "why": [
+          {
+            "text": "有建模，但有目標沒命中、缺預期值、求不出值、無法判斷或還沒檢查（D460、D476）。"
+          }
+        ]
+      }
+    ],
+    "title": "Rule 的標記是哪一種"
+  },
+  "expression": {
+    "predicates": {
+      "01a2b288-6213-7279-9648-ced64e2a297e": {
+        "key": "someTargetMismatched",
+        "predicate": {
+          "as": "t",
+          "holds": {
+            "args": [
+              {
+                "field": "01a2b288-07a2-7200-ab57-6418601a6338",
+                "of": "t"
+              },
+              {
+                "literal": {
+                  "type": "enum",
+                  "value": "01a2b288-07a2-71f8-9348-6e25ce117fc9"
+                }
+              }
+            ],
+            "op": "eq"
+          },
+          "list": "01a2b288-001c-7501-918b-d27d23f605e9",
+          "op": "exists"
+        },
+        "title": "有目標不符"
+      },
+      "01a2b288-6213-727a-b56c-fb83ac3b185d": {
+        "key": "ruleHasTarget",
+        "predicate": {
+          "as": "t",
+          "holds": {
+            "args": [
+              {
+                "field": "01a2b288-07a2-71ff-ba54-6125b5e9503b",
+                "of": "t"
+              }
+            ],
+            "op": "isPresent"
+          },
+          "list": "01a2b288-001c-7501-918b-d27d23f605e9",
+          "op": "exists"
+        },
+        "title": "有可以定位的目標"
+      },
+      "01a2b288-6213-727b-983c-1c1fb78f8851": {
+        "key": "someTargetReachable",
+        "predicate": {
+          "as": "t",
+          "holds": {
+            "args": [
+              {
+                "field": "01a2b288-07a2-7200-ab57-6418601a6338",
+                "of": "t"
+              },
+              {
+                "literal": {
+                  "type": "enum",
+                  "value": "01a2b288-07a2-71fd-976a-b6abe1020d2c"
+                }
+              }
+            ],
+            "op": "neq"
+          },
+          "list": "01a2b288-001c-7501-918b-d27d23f605e9",
+          "op": "exists"
+        },
+        "title": "有走得到的目標"
+      },
+      "01a2b288-6213-727c-9ed2-9204221f96a8": {
+        "key": "everyReachableTargetPassed",
+        "predicate": {
+          "as": "t",
+          "holds": {
+            "args": [
+              {
+                "field": "01a2b288-07a2-7200-ab57-6418601a6338",
+                "of": "t"
+              },
+              [
+                {
+                  "literal": {
+                    "type": "enum",
+                    "value": "01a2b288-07a2-71f7-a294-bf3c0b660992"
+                  }
+                },
+                {
+                  "literal": {
+                    "type": "enum",
+                    "value": "01a2b288-07a2-71fd-976a-b6abe1020d2c"
+                  }
+                }
+              ]
+            ],
+            "op": "in"
+          },
+          "list": "01a2b288-001c-7501-918b-d27d23f605e9",
+          "op": "forall"
+        },
+        "title": "走得到的目標都通過"
+      }
+    }
+  },
+  "id": "01a2b288-001c-7533-9b65-998066421216",
+  "notes": "出處：11 §6「Feature 頁」閱讀模式的標記〔共識：D460〕，全部走不到的〔共識：D477〕。「無法判斷」（D476）在 D460 之後才加，不是通過也不是不符，照「其他情況」算〔推得：D460、D476〕。hit policy 是 first：不符要先看，再看有沒有目標。目標的結果怎麼算不在這裡。",
+  "parent": "01a2b288-001c-7526-b9b6-c99da920b8b2",
+  "rank": "aC",
+  "statement": [
+    {
+      "text": "Feature 頁的每條 Rule 旁邊有一個標記，看這條 Rule 在例子覆蓋的報告裡的全部結果，不隨切換器選的情境改變。有任何一列不符是「有不符」；沒有可以定位的目標是「只有文字」；每個目標都通過是「已驗證」，經證實走不到的不算缺口；其他情況，包括全部的目標都走不到，是「部分驗證」。"
+    }
+  ]
+}

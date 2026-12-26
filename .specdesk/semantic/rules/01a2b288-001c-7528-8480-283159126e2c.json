@@ -1,0 +1,173 @@
+{
+  "expression": {
+    "formulas": {
+      "01a2b288-6213-726e-bec2-926013718691": {
+        "expression": {
+          "as": "r",
+          "list": "01a2b288-001c-74f6-b476-11504a6aa020",
+          "of": {
+            "record": {
+              "01a2b288-6216-7793-96d2-a488cffc7c61": {
+                "field": "01a2b288-07a1-775b-af87-99a87c14a82b",
+                "of": "r"
+              }
+            }
+          },
+          "op": "collect",
+          "orderBy": [
+            {
+              "by": {
+                "field": "01a2b288-07a1-775d-b775-a9a065af287c",
+                "of": "r"
+              }
+            },
+            {
+              "by": {
+                "field": "01a2b288-07a1-775b-af87-99a87c14a82b",
+                "of": "r"
+              }
+            }
+          ],
+          "where": {
+            "args": [
+              {
+                "field": "01a2b288-07a1-775c-9f4c-0307f83699ee",
+                "of": "r"
+              },
+              {
+                "noun": "01a2b288-001c-74f5-89ca-8cf7ca8d093a"
+              }
+            ],
+            "op": "eq"
+          }
+        },
+        "key": "ownRulesOnPage",
+        "title": "自己的 Rule，照順序",
+        "type": {
+          "fields": [
+            {
+              "id": "01a2b288-6216-7793-96d2-a488cffc7c61",
+              "key": "rule",
+              "title": "Rule",
+              "type": {
+                "type": "text"
+              }
+            }
+          ],
+          "identity": "01a2b288-6216-7793-96d2-a488cffc7c61",
+          "ordered": true,
+          "type": "list"
+        }
+      },
+      "01a2b288-6213-726f-9a64-0804b393bb81": {
+        "expression": {
+          "as": "r",
+          "list": "01a2b288-001c-74f6-b476-11504a6aa020",
+          "of": {
+            "record": {
+              "01a2b288-6216-7794-99e4-e80bf231c79f": {
+                "field": "01a2b288-07a1-775b-af87-99a87c14a82b",
+                "of": "r"
+              }
+            }
+          },
+          "op": "collect",
+          "where": {
+            "args": [
+              {
+                "args": [
+                  {
+                    "field": "01a2b288-07a1-775c-9f4c-0307f83699ee",
+                    "of": "r"
+                  },
+                  {
+                    "noun": "01a2b288-001c-74f5-89ca-8cf7ca8d093a"
+                  }
+                ],
+                "op": "neq"
+              },
+              {
+                "args": [
+                  {
+                    "args": [
+                      {
+                        "field": "01a2b288-07a1-775e-b714-ac9cea357500",
+                        "of": "r"
+                      },
+                      {
+                        "noun": "01a2b288-001c-74f5-89ca-8cf7ca8d093a"
+                      }
+                    ],
+                    "op": "contains"
+                  },
+                  {
+                    "as": "o",
+                    "holds": {
+                      "args": [
+                        {
+                          "args": [
+                            {
+                              "field": "01a2b288-07a1-775c-9f4c-0307f83699ee",
+                              "of": "o"
+                            },
+                            {
+                              "noun": "01a2b288-001c-74f5-89ca-8cf7ca8d093a"
+                            }
+                          ],
+                          "op": "eq"
+                        },
+                        {
+                          "args": [
+                            {
+                              "field": "01a2b288-07a1-775e-b714-ac9cea357500",
+                              "of": "r"
+                            },
+                            {
+                              "field": "01a2b288-07a1-775b-af87-99a87c14a82b",
+                              "of": "o"
+                            }
+                          ],
+                          "op": "contains"
+                        }
+                      ],
+                      "op": "all"
+                    },
+                    "list": "01a2b288-001c-74f6-b476-11504a6aa020",
+                    "op": "exists"
+                  }
+                ],
+                "op": "any"
+              }
+            ],
+            "op": "all"
+          }
+        },
+        "key": "constrainingRulesOnPage",
+        "title": "其他 Feature 的約束",
+        "type": {
+          "fields": [
+            {
+              "id": "01a2b288-6216-7794-99e4-e80bf231c79f",
+              "key": "rule",
+              "title": "Rule",
+              "type": {
+                "type": "text"
+              }
+            }
+          ],
+          "identity": "01a2b288-6216-7794-99e4-e80bf231c79f",
+          "type": "list"
+        }
+      }
+    }
+  },
+  "id": "01a2b288-001c-7528-8480-283159126e2c",
+  "notes": "出處：11 §6「Feature 頁」的範圍〔共識：D457、D460〕。rank 相同時照 ID，見 Rule 01a28413-c7dd-72b8-bf0e-23a844e6a86d。「其他 Feature 的約束」那一組怎麼排，RFC 沒有定，公式不說順序。",
+  "parent": "01a2b288-001c-7526-b9b6-c99da920b8b2",
+  "rank": "a1",
+  "statement": [
+    {
+      "text": "Feature 頁列出這個 Feature 自己的 Rule，照 rank 排；constrains 指向這個 Feature 或它的 Rule 的其他 Feature 的 Rule，另外列成一組「其他 Feature 的約束」。"
+    }
+  ]
+}

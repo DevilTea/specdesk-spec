@@ -1,0 +1,303 @@
+{
+  "expression": {
+    "formulas": {
+      "01a2b288-6213-7268-be62-8e248c202134": {
+        "expression": {
+          "as": "c",
+          "list": "01a2b288-001c-74e6-964c-a5bb3876f288",
+          "of": {
+            "record": {
+              "01a2b288-6216-778d-9d60-faab3a53332c": {
+                "field": "01a2b288-079f-7253-9ca3-eb4c15964eaf",
+                "of": "c"
+              },
+              "01a2b288-6216-778e-afd7-4a34432f742e": {
+                "field": "01a2b288-07a0-70fc-9a1d-71d238c3bb14",
+                "of": "c"
+              }
+            }
+          },
+          "op": "collect",
+          "where": {
+            "args": [
+              {
+                "as": "o",
+                "holds": {
+                  "args": [
+                    {
+                      "field": "01a2b288-07a1-7755-a2b4-7cccd2516eb3",
+                      "of": "o"
+                    },
+                    {
+                      "field": "01a2b288-079f-7253-9ca3-eb4c15964eaf",
+                      "of": "c"
+                    }
+                  ],
+                  "op": "eq"
+                },
+                "list": "01a2b288-001c-74f1-8151-8b162c18dec6",
+                "op": "exists"
+              }
+            ],
+            "op": "not"
+          }
+        },
+        "key": "addedChapters",
+        "title": "加了的章",
+        "type": {
+          "fields": [
+            {
+              "id": "01a2b288-6216-778d-9d60-faab3a53332c",
+              "key": "id",
+              "title": "章",
+              "type": {
+                "type": "text"
+              }
+            },
+            {
+              "id": "01a2b288-6216-778e-afd7-4a34432f742e",
+              "key": "title",
+              "title": "標題",
+              "type": {
+                "type": "text"
+              }
+            }
+          ],
+          "identity": "01a2b288-6216-778d-9d60-faab3a53332c",
+          "type": "list"
+        }
+      },
+      "01a2b288-6213-7269-8b53-7269c65b3048": {
+        "expression": {
+          "as": "o",
+          "list": "01a2b288-001c-74f1-8151-8b162c18dec6",
+          "of": {
+            "record": {
+              "01a2b288-6216-778f-9887-7aa5ae9a639e": {
+                "field": "01a2b288-07a1-7755-a2b4-7cccd2516eb3",
+                "of": "o"
+              },
+              "01a2b288-6216-7790-87be-c52c9aca8485": {
+                "field": "01a2b288-07a1-7756-bd40-9df020bb96b4",
+                "of": "o"
+              }
+            }
+          },
+          "op": "collect",
+          "where": {
+            "args": [
+              {
+                "as": "c",
+                "holds": {
+                  "args": [
+                    {
+                      "field": "01a2b288-079f-7253-9ca3-eb4c15964eaf",
+                      "of": "c"
+                    },
+                    {
+                      "field": "01a2b288-07a1-7755-a2b4-7cccd2516eb3",
+                      "of": "o"
+                    }
+                  ],
+                  "op": "eq"
+                },
+                "list": "01a2b288-001c-74e6-964c-a5bb3876f288",
+                "op": "exists"
+              }
+            ],
+            "op": "not"
+          }
+        },
+        "key": "removedChapters",
+        "title": "拿掉的章，帶 base 上的標題",
+        "type": {
+          "fields": [
+            {
+              "id": "01a2b288-6216-778f-9887-7aa5ae9a639e",
+              "key": "id",
+              "title": "章",
+              "type": {
+                "type": "text"
+              }
+            },
+            {
+              "id": "01a2b288-6216-7790-87be-c52c9aca8485",
+              "key": "title",
+              "title": "base 上的標題",
+              "type": {
+                "type": "text"
+              }
+            }
+          ],
+          "identity": "01a2b288-6216-778f-9887-7aa5ae9a639e",
+          "type": "list"
+        }
+      },
+      "01a2b288-6213-726a-8c1d-da2729e862e2": {
+        "expression": {
+          "as": "c",
+          "list": "01a2b288-001c-74e6-964c-a5bb3876f288",
+          "of": {
+            "record": {
+              "01a2b288-6216-7791-9741-46e8f34447dc": {
+                "field": "01a2b288-079f-7253-9ca3-eb4c15964eaf",
+                "of": "c"
+              }
+            }
+          },
+          "op": "collect",
+          "where": {
+            "as": "o",
+            "holds": {
+              "args": [
+                {
+                  "args": [
+                    {
+                      "field": "01a2b288-07a1-7755-a2b4-7cccd2516eb3",
+                      "of": "o"
+                    },
+                    {
+                      "field": "01a2b288-079f-7253-9ca3-eb4c15964eaf",
+                      "of": "c"
+                    }
+                  ],
+                  "op": "eq"
+                },
+                {
+                  "args": [
+                    {
+                      "field": "01a2b288-07a1-7756-bd40-9df020bb96b4",
+                      "of": "o"
+                    },
+                    {
+                      "field": "01a2b288-07a0-70fc-9a1d-71d238c3bb14",
+                      "of": "c"
+                    }
+                  ],
+                  "op": "neq"
+                }
+              ],
+              "op": "all"
+            },
+            "list": "01a2b288-001c-74f1-8151-8b162c18dec6",
+            "op": "exists"
+          }
+        },
+        "key": "renamedChapters",
+        "title": "改名的章",
+        "type": {
+          "fields": [
+            {
+              "id": "01a2b288-6216-7791-9741-46e8f34447dc",
+              "key": "id",
+              "title": "章",
+              "type": {
+                "type": "text"
+              }
+            }
+          ],
+          "identity": "01a2b288-6216-7791-9741-46e8f34447dc",
+          "type": "list"
+        }
+      }
+    },
+    "predicates": {
+      "01a2b288-6213-726b-8f3a-6108058f5406": {
+        "key": "chapterOrderChanged",
+        "predicate": {
+          "as": "o1",
+          "holds": {
+            "as": "o2",
+            "holds": {
+              "args": [
+                {
+                  "args": [
+                    {
+                      "position": "o1"
+                    },
+                    {
+                      "position": "o2"
+                    }
+                  ],
+                  "op": "lt"
+                },
+                {
+                  "as": "c1",
+                  "holds": {
+                    "args": [
+                      {
+                        "args": [
+                          {
+                            "field": "01a2b288-079f-7253-9ca3-eb4c15964eaf",
+                            "of": "c1"
+                          },
+                          {
+                            "field": "01a2b288-07a1-7755-a2b4-7cccd2516eb3",
+                            "of": "o1"
+                          }
+                        ],
+                        "op": "eq"
+                      },
+                      {
+                        "as": "c2",
+                        "holds": {
+                          "args": [
+                            {
+                              "args": [
+                                {
+                                  "field": "01a2b288-079f-7253-9ca3-eb4c15964eaf",
+                                  "of": "c2"
+                                },
+                                {
+                                  "field": "01a2b288-07a1-7755-a2b4-7cccd2516eb3",
+                                  "of": "o2"
+                                }
+                              ],
+                              "op": "eq"
+                            },
+                            {
+                              "args": [
+                                {
+                                  "position": "c2"
+                                },
+                                {
+                                  "position": "c1"
+                                }
+                              ],
+                              "op": "lt"
+                            }
+                          ],
+                          "op": "all"
+                        },
+                        "list": "01a2b288-001c-74e6-964c-a5bb3876f288",
+                        "op": "exists"
+                      }
+                    ],
+                    "op": "all"
+                  },
+                  "list": "01a2b288-001c-74e6-964c-a5bb3876f288",
+                  "op": "exists"
+                }
+              ],
+              "op": "all"
+            },
+            "list": "01a2b288-001c-74f1-8151-8b162c18dec6",
+            "op": "exists"
+          },
+          "list": "01a2b288-001c-74f1-8151-8b162c18dec6",
+          "op": "exists"
+        },
+        "title": "章的順序變了"
+      }
+    }
+  },
+  "id": "01a2b288-001c-7515-9e15-85e7c0ffa19b",
+  "notes": "出處：11 §6「變更集的差異」〔共識：D477〕。回應的欄位是 kind: chapters 和 affectsReferrers: false。「順序有沒有變」RFC 沒有定義，這裡讀成前後都在的兩章先後對調〔推得〕：只加一章或拿掉一章不算，見這條 Rule 的留言串。",
+  "parent": "01a2b288-001c-7507-8877-22157bdfcb9d",
+  "rank": "aD",
+  "statement": [
+    {
+      "text": "章的清單有改變時，變更集的差異另外列一筆：加了、拿掉和改名的章，和順序有沒有變；拿掉的章帶 base 上的標題。這一筆不讓任何引用方受影響，也不算進變更集頁「共 N 個語意節點」。"
+    }
+  ]
+}

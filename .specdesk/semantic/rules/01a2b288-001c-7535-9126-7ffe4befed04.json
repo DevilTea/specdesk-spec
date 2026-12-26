@@ -1,0 +1,130 @@
+{
+  "expression": {
+    "formulas": {
+      "01a2b288-6213-727d-8106-ddd3ad6e8604": {
+        "expression": {
+          "as": "r",
+          "list": "01a2b288-001c-7503-a2f7-f854833cd1f9",
+          "op": "count",
+          "where": {
+            "args": [
+              {
+                "field": "01a2b288-07a2-7206-ba4a-d1c8a6e65053",
+                "of": "r"
+              },
+              {
+                "literal": {
+                  "type": "enum",
+                  "value": "01a2b288-07a2-7201-b4fe-a2e8bed2969a"
+                }
+              }
+            ],
+            "op": "eq"
+          }
+        },
+        "key": "verifiedRuleCount",
+        "title": "已驗證的 Rule 數",
+        "type": {
+          "min": "0",
+          "type": "integer"
+        }
+      },
+      "01a2b288-6213-727e-a397-3d6597eb0dbe": {
+        "expression": {
+          "as": "r",
+          "list": "01a2b288-001c-7503-a2f7-f854833cd1f9",
+          "op": "count",
+          "where": {
+            "args": [
+              {
+                "field": "01a2b288-07a2-7206-ba4a-d1c8a6e65053",
+                "of": "r"
+              },
+              {
+                "literal": {
+                  "type": "enum",
+                  "value": "01a2b288-07a2-7202-a62c-640b1043dfeb"
+                }
+              }
+            ],
+            "op": "eq"
+          }
+        },
+        "key": "mismatchedRuleCount",
+        "title": "有不符的 Rule 數",
+        "type": {
+          "min": "0",
+          "type": "integer"
+        }
+      },
+      "01a2b288-6213-727f-9543-6736c2dadce2": {
+        "expression": {
+          "as": "r",
+          "list": "01a2b288-001c-7503-a2f7-f854833cd1f9",
+          "op": "count",
+          "where": {
+            "args": [
+              {
+                "field": "01a2b288-07a2-7206-ba4a-d1c8a6e65053",
+                "of": "r"
+              },
+              {
+                "literal": {
+                  "type": "enum",
+                  "value": "01a2b288-07a2-7204-9e6e-b924098bae69"
+                }
+              }
+            ],
+            "op": "eq"
+          }
+        },
+        "key": "partlyVerifiedRuleCount",
+        "title": "部分驗證的 Rule 數",
+        "type": {
+          "min": "0",
+          "type": "integer"
+        }
+      },
+      "01a2b288-6213-7280-b2ea-422e08564ba5": {
+        "expression": {
+          "as": "r",
+          "list": "01a2b288-001c-7503-a2f7-f854833cd1f9",
+          "op": "count",
+          "where": {
+            "args": [
+              {
+                "field": "01a2b288-07a2-7206-ba4a-d1c8a6e65053",
+                "of": "r"
+              },
+              {
+                "literal": {
+                  "type": "enum",
+                  "value": "01a2b288-07a2-7203-b3cf-9de4f32207a3"
+                }
+              }
+            ],
+            "op": "eq"
+          }
+        },
+        "key": "textOnlyRuleCount",
+        "title": "只有文字的 Rule 數",
+        "type": {
+          "min": "0",
+          "type": "integer"
+        }
+      }
+    }
+  },
+  "id": "01a2b288-001c-7535-9126-7ffe4befed04",
+  "notes": "出處：11 §6「Feature 頁」〔共識：D457、D460〕。數的是這個 Feature 自己的 Rule，不含「其他 Feature 的約束」〔推得〕，RFC 沒有寫，見這條 Rule 的留言串。先後的位置是畫面，由 UI 的驗收確認。",
+  "parent": "01a2b288-001c-7526-b9b6-c99da920b8b2",
+  "rank": "aE",
+  "statement": [
+    {
+      "ref": "01a2844e-fdcc-755a-9c77-5455dd7b9643"
+    },
+    {
+      "text": "的頁首摘要先寫正確性：已驗證、有不符、部分驗證和只有文字的 Rule 各幾條；測試依據覆蓋放在後面。"
+    }
+  ]
+}

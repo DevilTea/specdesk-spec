@@ -1,0 +1,56 @@
+{
+  "definition": [
+    {
+      "text": "例子覆蓋的報告對 Rule 的一個主張目標（例如一個公式、一個門檻、決策表的一條規則）得到的結果。"
+    }
+  ],
+  "id": "01a2b288-001c-7500-9585-e500f682010f",
+  "key": "exampleTargetResult",
+  "notes": "出處：11 §6「範例的目標、命中和斷言」〔共識：D455、D476〕。一列不符，其他列通過，結果還是不符。結果怎麼算出來隨那一段寫，這裡只用它。",
+  "title": "例子對一個主張目標的結果",
+  "type": {
+    "type": "enum",
+    "values": [
+      {
+        "id": "01a2b288-07a2-71f7-a294-bf3c0b660992",
+        "title": "通過",
+        "value": "passed"
+      },
+      {
+        "id": "01a2b288-07a2-71f8-9348-6e25ce117fc9",
+        "title": "不符",
+        "value": "mismatch"
+      },
+      {
+        "id": "01a2b288-07a2-71f9-8295-6a90d730e7b9",
+        "title": "無法判斷：有關的列不符，但看不出是不是這個目標錯",
+        "value": "inconclusive"
+      },
+      {
+        "id": "01a2b288-07a2-71fa-8ab0-56beaa41791b",
+        "title": "有預期值，但求不出值或分析沒有完成",
+        "value": "notEvaluable"
+      },
+      {
+        "id": "01a2b288-07a2-71fb-a1f7-3ee276929dd6",
+        "title": "命中了，缺對應的預期值",
+        "value": "noExpected"
+      },
+      {
+        "id": "01a2b288-07a2-71fc-bf9a-97770cb44c37",
+        "title": "沒命中",
+        "value": "notHit"
+      },
+      {
+        "id": "01a2b288-07a2-71fd-976a-b6abe1020d2c",
+        "title": "經證實走不到",
+        "value": "unreachable"
+      },
+      {
+        "id": "01a2b288-07a2-71fe-8dad-1bd51a0f0d11",
+        "title": "還沒檢查",
+        "value": "unchecked"
+      }
+    ]
+  }
+}

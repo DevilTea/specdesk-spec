@@ -1,0 +1,50 @@
+{
+  "definition": [
+    {
+      "text": "Workspace 裡沒有刪除的全部名詞，加上詞彙表排序和篩選要看的東西。"
+    }
+  ],
+  "id": "01a2b288-001c-74f2-8781-97d5dca10419",
+  "key": "glossaryNouns",
+  "notes": "出處：11 §6「規格大綱」的詞彙表〔共識：D457、D460〕。zh-TW 的排序規則和文字的部分比對還不能寫成運算式，所以把比完的結果直接給：titleOrder、titleMatches、keyMatches。比對分不分大小寫，RFC 沒有定。",
+  "title": "詞彙表的名詞",
+  "type": {
+    "fields": [
+      {
+        "id": "01a2b288-07a1-7757-8219-453b65483d20",
+        "key": "key",
+        "title": "名詞的 key",
+        "type": {
+          "type": "text"
+        }
+      },
+      {
+        "id": "01a2b288-07a1-7758-8b9d-624c9f7df952",
+        "key": "titleOrder",
+        "title": "title 在 zh-TW 的排序規則裡排第幾；title 相同的同一個數字",
+        "type": {
+          "min": "1",
+          "type": "integer"
+        }
+      },
+      {
+        "id": "01a2b288-07a1-7759-85c4-392ba5904f7d",
+        "key": "titleMatches",
+        "title": "title 比對得到篩選的文字",
+        "type": {
+          "type": "boolean"
+        }
+      },
+      {
+        "id": "01a2b288-07a1-775a-98b7-0123a4ad455b",
+        "key": "keyMatches",
+        "title": "key 比對得到篩選的文字",
+        "type": {
+          "type": "boolean"
+        }
+      }
+    ],
+    "identity": "01a2b288-07a1-7757-8219-453b65483d20",
+    "type": "list"
+  }
+}

@@ -1,0 +1,155 @@
+{
+  "demonstrates": [
+    "01a2b288-001c-7537-95d6-02a2801ad37d"
+  ],
+  "examples": {
+    "expects": [
+      {
+        "id": "01a2b288-9b43-72ed-b58f-3b532c2891c2",
+        "source": {
+          "predicate": "01a2b288-6213-7283-ab58-f2f85a5c48c7"
+        }
+      },
+      {
+        "id": "01a2b288-9b43-72ee-8c7f-17ec3b695706",
+        "source": {
+          "predicate": "01a2b288-6213-7284-a77d-7defd16b4fd6"
+        }
+      }
+    ],
+    "inputs": [
+      {
+        "id": "01a2b288-9b43-72eb-9cca-3229a72fdfc2",
+        "source": {
+          "noun": "01a2b288-001c-7501-918b-d27d23f605e9"
+        }
+      },
+      {
+        "id": "01a2b288-9b43-72ec-a5f1-106ed52b81bc",
+        "source": {
+          "noun": "01a2b288-001c-7506-a8f3-7dde1b1f27fb"
+        }
+      }
+    ],
+    "rows": [
+      {
+        "expect": {
+          "01a2b288-9b43-72ed-b58f-3b532c2891c2": true,
+          "01a2b288-9b43-72ee-8c7f-17ec3b695706": false
+        },
+        "id": "01a2b288-9b43-72ef-a370-aabd53536606",
+        "source": "requirement",
+        "title": "Rule 只有文字",
+        "values": {
+          "01a2b288-9b43-72eb-9cca-3229a72fdfc2": [],
+          "01a2b288-9b43-72ec-a5f1-106ed52b81bc": true
+        }
+      },
+      {
+        "expect": {
+          "01a2b288-9b43-72ed-b58f-3b532c2891c2": false,
+          "01a2b288-9b43-72ee-8c7f-17ec3b695706": true
+        },
+        "id": "01a2b288-9b43-72f0-a90b-b6684e8e7811",
+        "source": "requirement",
+        "title": "情境沒有 eventPath",
+        "values": {
+          "01a2b288-9b43-72eb-9cca-3229a72fdfc2": [
+            {
+              "01a2b288-07a2-71ff-ba54-6125b5e9503b": "目標 甲",
+              "01a2b288-07a2-7200-ab57-6418601a6338": "01a2b288-07a2-71f7-a294-bf3c0b660992"
+            }
+          ],
+          "01a2b288-9b43-72ec-a5f1-106ed52b81bc": false
+        }
+      },
+      {
+        "expect": {
+          "01a2b288-9b43-72ed-b58f-3b532c2891c2": true,
+          "01a2b288-9b43-72ee-8c7f-17ec3b695706": true
+        },
+        "id": "01a2b288-9b43-72f1-ba3e-5f041f6c8fd4",
+        "source": "requirement",
+        "title": "兩個都沒有",
+        "values": {
+          "01a2b288-9b43-72eb-9cca-3229a72fdfc2": [],
+          "01a2b288-9b43-72ec-a5f1-106ed52b81bc": false
+        }
+      },
+      {
+        "expect": {
+          "01a2b288-9b43-72ed-b58f-3b532c2891c2": false,
+          "01a2b288-9b43-72ee-8c7f-17ec3b695706": false
+        },
+        "id": "01a2b288-9b43-72f2-86fa-e64c3fc1c427",
+        "source": "requirement",
+        "title": "兩個都有，目標沒命中也不寫",
+        "values": {
+          "01a2b288-9b43-72eb-9cca-3229a72fdfc2": [
+            {
+              "01a2b288-07a2-71ff-ba54-6125b5e9503b": "目標 甲",
+              "01a2b288-07a2-7200-ab57-6418601a6338": "01a2b288-07a2-71fc-bf9a-97770cb44c37"
+            }
+          ],
+          "01a2b288-9b43-72ec-a5f1-106ed52b81bc": true
+        }
+      }
+    ]
+  },
+  "given": [
+    {
+      "text": [
+        {
+          "text": "這條 Rule 的目標和結果是 "
+        },
+        {
+          "value": "01a2b288-9b43-72eb-9cca-3229a72fdfc2"
+        }
+      ]
+    },
+    {
+      "text": [
+        {
+          "text": "選到的情境有 eventPath："
+        },
+        {
+          "value": "01a2b288-9b43-72ec-a5f1-106ed52b81bc"
+        }
+      ]
+    }
+  ],
+  "id": "01a2b288-001c-7544-8ec0-245b2d4004a8",
+  "notes": "期望值出自 11 §6「Feature 頁」的「不加必填」（D457）。",
+  "then": [
+    {
+      "text": [
+        {
+          "text": "寫「這條 Rule 只有文字，正確性沒有建模」："
+        },
+        {
+          "value": "01a2b288-9b43-72ed-b58f-3b532c2891c2"
+        }
+      ]
+    },
+    {
+      "text": [
+        {
+          "text": "寫「這個情境沒有 eventPath，狀態路徑沒有驗證」："
+        },
+        {
+          "value": "01a2b288-9b43-72ee-8c7f-17ec3b695706"
+        }
+      ]
+    }
+  ],
+  "title": "檢查不了的原因",
+  "when": [
+    {
+      "text": [
+        {
+          "text": "在作者模式打開 Feature 頁，選這個情境"
+        }
+      ]
+    }
+  ]
+}

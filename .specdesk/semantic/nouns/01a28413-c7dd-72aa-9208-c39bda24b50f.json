@@ -1,10 +1,25 @@
 {
   "definition": [
     {
-      "text": "Feature 指定的一個 Scenario，Workbench 閱讀模式拿它當這個 Feature 第一個完整的例子。"
+      "text": "Feature 帶的一份有順序的 Scenario 清單，由作者列出。Feature 頁的情境切換器把裡面用得了的每一項做成一個分頁。"
     }
   ],
   "id": "01a28413-c7dd-72aa-9208-c39bda24b50f",
-  "key": "mainScenario",
-  "title": "主情境"
+  "key": "keyScenarios",
+  "notes": "出處：11 §2「Feature 的關鍵情境」〔共識：D457、D460〕，取代只能放一個的主情境（D436）。欄位是 keyScenarios，存 Scenario 的 ID。",
+  "title": "關鍵情境",
+  "type": {
+    "fields": [
+      {
+        "id": "01a2b288-079e-724e-a541-e528154ef9cf",
+        "key": "scenario",
+        "title": "Scenario",
+        "type": {
+          "type": "text"
+        }
+      }
+    ],
+    "ordered": true,
+    "type": "list"
+  }
 }

@@ -1,0 +1,100 @@
+{
+  "anchors": [
+    {
+      "kind": "effect",
+      "operationId": "01a2b23a-272d-7399-a1a0-6738943b7496",
+      "outcome": "01a2b23a-28a9-73a8-a969-e26a9ca9fa45"
+    }
+  ],
+  "expression": {
+    "effects": [
+      {
+        "outcome": "01a2b23a-28a9-73a8-a969-e26a9ca9fa45",
+        "set": {
+          "01a2b288-001c-74e6-964c-a5bb3876f288": {
+            "formula": "01a2b288-6213-7261-8674-05ff6c6204e4"
+          }
+        }
+      }
+    ],
+    "formulas": {
+      "01a2b288-6213-7261-8674-05ff6c6204e4": {
+        "expression": {
+          "args": [
+            {
+              "as": "w",
+              "list": "01a2b288-001c-74e9-b8a5-211ca426f287",
+              "of": {
+                "record": {
+                  "01a2b288-079f-7253-9ca3-eb4c15964eaf": {
+                    "field": "01a2b288-07a0-7100-9bf1-4feeafb83b07",
+                    "of": "w"
+                  },
+                  "01a2b288-07a0-70fc-9a1d-71d238c3bb14": {
+                    "field": "01a2b288-07a0-7101-ba03-6486ad2f3c68",
+                    "of": "w"
+                  }
+                }
+              },
+              "op": "collect",
+              "where": {
+                "args": [
+                  {
+                    "noun": "01a2b288-001c-74e8-b3a8-bd0ab1adfd6b"
+                  },
+                  {
+                    "literal": {
+                      "type": "boolean",
+                      "value": true
+                    }
+                  }
+                ],
+                "op": "eq"
+              }
+            },
+            {
+              "as": "c",
+              "list": "01a2b288-001c-74e6-964c-a5bb3876f288",
+              "op": "collect",
+              "where": {
+                "args": [
+                  {
+                    "noun": "01a2b288-001c-74e8-b3a8-bd0ab1adfd6b"
+                  },
+                  {
+                    "literal": {
+                      "type": "boolean",
+                      "value": false
+                    }
+                  }
+                ],
+                "op": "eq"
+              }
+            }
+          ],
+          "op": "concat"
+        },
+        "key": "chaptersAfterWrite",
+        "title": "寫入之後的章的清單",
+        "type": {
+          "noun": "01a2b288-001c-74e6-964c-a5bb3876f288"
+        }
+      }
+    }
+  },
+  "id": "01a2b288-001c-750d-8c27-f531d5adf93b",
+  "notes": "出處：11 §6「章」的 MCP〔共識：D460〕：整份取代、帶 expectedRevision、沒有 id 的是新章；一批是一個交易（24 §1、D67）。expectedRevision 怎麼比見 Rule「章的清單整份是一個資源」。沒有檢查的：新章的 ID 真的沒有用過，因為替清單的每一項各挑一個新的 ID 還不能寫。",
+  "parent": "01a2b288-001c-7507-8877-22157bdfcb9d",
+  "rank": "a5",
+  "statement": [
+    {
+      "text": "一批寫入裡的 chapters 操作整份取代"
+    },
+    {
+      "ref": "01a2b288-001c-74e6-964c-a5bb3876f288"
+    },
+    {
+      "text": "：順序和標題照這次寫的，沒有列的章就拿掉，沒有給 ID 的是新章，由工具配發 ID。沒有 chapters 操作時，章的清單不變。整批被拒絕時也不變。"
+    }
+  ]
+}

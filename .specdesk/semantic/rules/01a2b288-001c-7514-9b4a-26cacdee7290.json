@@ -1,0 +1,108 @@
+{
+  "expression": {
+    "predicates": {
+      "01a2b288-6213-7267-85c4-15628bc14d0e": {
+        "key": "featureMovedToOtherChapter",
+        "predicate": {
+          "args": [
+            {
+              "args": [
+                {
+                  "args": [
+                    {
+                      "noun": "01a2b288-001c-74ef-ac18-d684e965a0da"
+                    }
+                  ],
+                  "op": "isPresent"
+                },
+                {
+                  "args": [
+                    {
+                      "noun": "01a2b288-001c-74f0-821f-da985ca884fb"
+                    }
+                  ],
+                  "op": "isPresent"
+                },
+                {
+                  "args": [
+                    {
+                      "noun": "01a2b288-001c-74ef-ac18-d684e965a0da"
+                    },
+                    {
+                      "noun": "01a2b288-001c-74f0-821f-da985ca884fb"
+                    }
+                  ],
+                  "op": "neq"
+                }
+              ],
+              "op": "all"
+            },
+            {
+              "args": [
+                {
+                  "args": [
+                    {
+                      "noun": "01a2b288-001c-74ef-ac18-d684e965a0da"
+                    }
+                  ],
+                  "op": "isPresent"
+                },
+                {
+                  "args": [
+                    {
+                      "args": [
+                        {
+                          "noun": "01a2b288-001c-74f0-821f-da985ca884fb"
+                        }
+                      ],
+                      "op": "isPresent"
+                    }
+                  ],
+                  "op": "not"
+                }
+              ],
+              "op": "all"
+            },
+            {
+              "args": [
+                {
+                  "args": [
+                    {
+                      "args": [
+                        {
+                          "noun": "01a2b288-001c-74ef-ac18-d684e965a0da"
+                        }
+                      ],
+                      "op": "isPresent"
+                    }
+                  ],
+                  "op": "not"
+                },
+                {
+                  "args": [
+                    {
+                      "noun": "01a2b288-001c-74f0-821f-da985ca884fb"
+                    }
+                  ],
+                  "op": "isPresent"
+                }
+              ],
+              "op": "all"
+            }
+          ],
+          "op": "any"
+        },
+        "title": "Feature 搬到另一章"
+      }
+    }
+  },
+  "id": "01a2b288-001c-7514-9b4a-26cacdee7290",
+  "notes": "出處：11 §6「變更集的差異」〔共識：D477〕：比照 Rule。回應的欄位是 movedFrom、reordered。哪幾個 Feature 算被重排（同一組裡先後變了，可以說搬的是這一個或那一個），RFC 沒有定，所以只寫搬章的條件。",
+  "parent": "01a2b288-001c-7507-8877-22157bdfcb9d",
+  "rank": "aC",
+  "statement": [
+    {
+      "text": "Feature 搬章和重排，get_changes 和 Workbench 的變更集頁都列出來：搬章寫出原本的章，從未分章搬來時原本的章是 null；重排另外標明。"
+    }
+  ]
+}

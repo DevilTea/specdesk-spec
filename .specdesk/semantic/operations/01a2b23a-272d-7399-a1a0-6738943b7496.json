@@ -1,7 +1,7 @@
 {
   "id": "01a2b23a-272d-7399-a1a0-6738943b7496",
   "key": "writeSemanticNodes",
-  "notes": "出處：11 §2「寫入時就拒絕的錯誤」、24 §1（D67、D250、D472）。呼叫端只給要寫的節點，名詞 batchProblems 是檢查得出的，不是參數。這裡只看內容有沒有問題；誰可以寫、變更集還開不開著、寫入序號和寫入紀錄在操作 writeToChangeSet，兩邊說的是同一次寫入。一個名詞的寫入檢查哪些東西在操作 writeNoun。代碼照程式，RFC 沒有定；程式對暫時代號寫錯這類整批的問題另外有代碼，這裡沒有分開。被拒絕時回應列哪些診斷，RFC 沒有寫清楚，見留言串。",
+  "notes": "出處：11 §2「寫入時就拒絕的錯誤」、24 §1（D67、D250、D472）。呼叫端只給要寫的節點，名詞 batchProblems 是檢查得出的，不是參數。這裡只看內容有沒有問題；誰可以寫、變更集還開不開著、寫入序號和寫入紀錄在操作 writeToChangeSet，兩邊說的是同一次寫入。一個名詞的寫入檢查哪些東西在操作 writeNoun。代碼照程式，RFC 沒有定；程式對暫時代號寫錯這類整批的問題另外有代碼，這裡沒有分開。章的清單也在這一批裡整份取代（11 §6「章」，D460）：參數 batchReplacesChapters、chaptersWrite，改的是名詞 chapters；章的清單帶的 expectedRevision 照一般資源的 revision 檢查，在操作 writeToChangeSet。被拒絕時回應列哪些診斷，RFC 沒有寫清楚，見留言串。",
   "outcomes": [
     {
       "changes": [],
@@ -13,7 +13,8 @@
     },
     {
       "changes": [
-        "01a2b23a-272d-7397-9e6c-287cca1b6eb4"
+        "01a2b23a-272d-7397-9e6c-287cca1b6eb4",
+        "01a2b288-001c-74e6-964c-a5bb3876f288"
       ],
       "code": "written",
       "id": "01a2b23a-28a9-73a8-a969-e26a9ca9fa45",
@@ -26,7 +27,9 @@
     }
   ],
   "params": [
-    "01a2b23a-272d-7395-986e-d52eafff620a"
+    "01a2b23a-272d-7395-986e-d52eafff620a",
+    "01a2b288-001c-74e8-b3a8-bd0ab1adfd6b",
+    "01a2b288-001c-74e9-b8a5-211ca426f287"
   ],
   "title": "寫入一批語意節點"
 }

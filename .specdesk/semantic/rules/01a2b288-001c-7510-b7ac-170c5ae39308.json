@@ -1,0 +1,89 @@
+{
+  "expression": {
+    "formulas": {
+      "01a2b288-6213-7262-9dd6-1c1b31daae50": {
+        "expression": {
+          "as": "p",
+          "list": "01a2b288-001c-74e7-8db1-e9cea3c24469",
+          "of": {
+            "record": {
+              "01a2b288-6215-736e-bc57-ba3a2f892d3f": {
+                "field": "01a2b288-07a0-70fd-8d8d-c5da60721e12",
+                "of": "p"
+              }
+            }
+          },
+          "op": "collect",
+          "where": {
+            "args": [
+              {
+                "args": [
+                  {
+                    "field": "01a2b288-07a0-70fe-93df-9aa2b699ced6",
+                    "of": "p"
+                  }
+                ],
+                "op": "isPresent"
+              },
+              {
+                "args": [
+                  {
+                    "as": "c",
+                    "holds": {
+                      "args": [
+                        {
+                          "field": "01a2b288-079f-7253-9ca3-eb4c15964eaf",
+                          "of": "c"
+                        },
+                        {
+                          "field": "01a2b288-07a0-70fe-93df-9aa2b699ced6",
+                          "of": "p"
+                        }
+                      ],
+                      "op": "eq"
+                    },
+                    "list": "01a2b288-001c-74e6-964c-a5bb3876f288",
+                    "op": "exists"
+                  }
+                ],
+                "op": "not"
+              }
+            ],
+            "op": "all"
+          }
+        },
+        "key": "featuresOfMissingChapter",
+        "title": "所屬的章不在清單裡的 Feature",
+        "type": {
+          "fields": [
+            {
+              "id": "01a2b288-6215-736e-bc57-ba3a2f892d3f",
+              "key": "feature",
+              "title": "Feature",
+              "type": {
+                "type": "text"
+              }
+            }
+          ],
+          "identity": "01a2b288-6215-736e-bc57-ba3a2f892d3f",
+          "type": "list"
+        }
+      }
+    }
+  },
+  "id": "01a2b288-001c-7510-b7ac-170c5ae39308",
+  "notes": "出處：11 §6「章」〔共識：D460〕；21 §4：顯示提示引用別的資源時一律是 warning〔共識：D472〕。這種問題是 gradeOfProblem 的 hintTargetUnusable。畫面怎麼列見 Rule「大綱樹的正文」。",
+  "parent": "01a2b288-001c-7507-8877-22157bdfcb9d",
+  "rank": "a8",
+  "statement": [
+    {
+      "text": "Feature 所屬的章不在"
+    },
+    {
+      "ref": "01a2b288-001c-74e6-964c-a5bb3876f288"
+    },
+    {
+      "text": "裡時，validate 給 warning，不擋寫入和 merge。"
+    }
+  ]
+}

@@ -1,0 +1,277 @@
+{
+  "expression": {
+    "formulas": {
+      "01a2b288-6213-7281-88f2-d129b75d5088": {
+        "expression": {
+          "as": "r",
+          "list": "01a2b288-001c-7504-95c3-9a312006af7f",
+          "of": {
+            "record": {
+              "01a2b288-6217-7392-908a-f81753e6bb09": {
+                "field": "01a2b288-07a2-7207-acfa-016ec6b368da",
+                "of": "r"
+              },
+              "01a2b288-6217-7393-8de6-3bd3601bb936": {
+                "args": [
+                  {
+                    "as": "h",
+                    "first": true,
+                    "list": "01a2b288-001c-7505-bfa2-6049275f31af",
+                    "of": {
+                      "field": "01a2b288-07a2-720a-beb7-5813aa849bc3",
+                      "of": "h"
+                    },
+                    "op": "collect",
+                    "orderBy": [
+                      {
+                        "by": {
+                          "condition": {
+                            "args": [
+                              {
+                                "field": "01a2b288-07a2-720a-beb7-5813aa849bc3",
+                                "of": "h"
+                              },
+                              {
+                                "literal": {
+                                  "type": "enum",
+                                  "value": "01a2b28b-dcd9-7624-b500-c760546afc33"
+                                }
+                              }
+                            ],
+                            "op": "eq"
+                          },
+                          "else": {
+                            "condition": {
+                              "args": [
+                                {
+                                  "field": "01a2b288-07a2-720a-beb7-5813aa849bc3",
+                                  "of": "h"
+                                },
+                                {
+                                  "literal": {
+                                    "type": "enum",
+                                    "value": "01a2b28b-dcd9-7623-9891-744e7a6a7a4d"
+                                  }
+                                }
+                              ],
+                              "op": "eq"
+                            },
+                            "else": {
+                              "condition": {
+                                "args": [
+                                  {
+                                    "field": "01a2b288-07a2-720a-beb7-5813aa849bc3",
+                                    "of": "h"
+                                  },
+                                  {
+                                    "literal": {
+                                      "type": "enum",
+                                      "value": "01a2b28b-dcd9-7625-8c96-810992e0728b"
+                                    }
+                                  }
+                                ],
+                                "op": "eq"
+                              },
+                              "else": {
+                                "condition": {
+                                  "args": [
+                                    {
+                                      "field": "01a2b288-07a2-720a-beb7-5813aa849bc3",
+                                      "of": "h"
+                                    },
+                                    {
+                                      "literal": {
+                                        "type": "enum",
+                                        "value": "01a2b28b-dcd9-7626-9f84-88c00741887f"
+                                      }
+                                    }
+                                  ],
+                                  "op": "eq"
+                                },
+                                "else": {
+                                  "condition": {
+                                    "args": [
+                                      {
+                                        "field": "01a2b288-07a2-720a-beb7-5813aa849bc3",
+                                        "of": "h"
+                                      },
+                                      {
+                                        "literal": {
+                                          "type": "enum",
+                                          "value": "01a2b28b-dcd9-7627-9559-a74d22ad4abe"
+                                        }
+                                      }
+                                    ],
+                                    "op": "eq"
+                                  },
+                                  "else": {
+                                    "literal": {
+                                      "type": "integer",
+                                      "value": "6"
+                                    }
+                                  },
+                                  "op": "if",
+                                  "then": {
+                                    "literal": {
+                                      "type": "integer",
+                                      "value": "5"
+                                    }
+                                  }
+                                },
+                                "op": "if",
+                                "then": {
+                                  "literal": {
+                                    "type": "integer",
+                                    "value": "4"
+                                  }
+                                }
+                              },
+                              "op": "if",
+                              "then": {
+                                "literal": {
+                                  "type": "integer",
+                                  "value": "3"
+                                }
+                              }
+                            },
+                            "op": "if",
+                            "then": {
+                              "literal": {
+                                "type": "integer",
+                                "value": "2"
+                              }
+                            }
+                          },
+                          "op": "if",
+                          "then": {
+                            "literal": {
+                              "type": "integer",
+                              "value": "1"
+                            }
+                          }
+                        }
+                      }
+                    ],
+                    "where": {
+                      "args": [
+                        {
+                          "field": "01a2b288-07a2-7208-83fe-2fd82cd76038",
+                          "of": "h"
+                        },
+                        {
+                          "field": "01a2b288-07a2-7207-acfa-016ec6b368da",
+                          "of": "r"
+                        }
+                      ],
+                      "op": "eq"
+                    }
+                  },
+                  {
+                    "literal": {
+                      "type": "enum",
+                      "value": "01a2b28b-dcd9-7628-9a0a-867ff8b676e1"
+                    }
+                  }
+                ],
+                "op": "coalesce"
+              }
+            }
+          },
+          "op": "collect",
+          "where": {
+            "as": "h",
+            "holds": {
+              "args": [
+                {
+                  "field": "01a2b288-07a2-7208-83fe-2fd82cd76038",
+                  "of": "h"
+                },
+                {
+                  "field": "01a2b288-07a2-7207-acfa-016ec6b368da",
+                  "of": "r"
+                }
+              ],
+              "op": "eq"
+            },
+            "list": "01a2b288-001c-7505-bfa2-6049275f31af",
+            "op": "exists"
+          }
+        },
+        "key": "rowResultsForRule",
+        "title": "碰到這條 Rule 的每一列和它的結果",
+        "type": {
+          "fields": [
+            {
+              "id": "01a2b288-6217-7392-908a-f81753e6bb09",
+              "key": "row",
+              "title": "列",
+              "type": {
+                "type": "text"
+              }
+            },
+            {
+              "id": "01a2b288-6217-7393-8de6-3bd3601bb936",
+              "key": "result",
+              "title": "結果",
+              "type": {
+                "noun": "01a2b28b-dc03-7518-b9d3-ed131573a50b"
+              }
+            }
+          ],
+          "identity": "01a2b288-6217-7392-908a-f81753e6bb09",
+          "ordered": true,
+          "type": "list"
+        }
+      }
+    },
+    "predicates": {
+      "01a2b288-6213-7282-9a70-c15a168b91b4": {
+        "key": "noRowReachesRule",
+        "predicate": {
+          "as": "r",
+          "holds": {
+            "args": [
+              {
+                "as": "h",
+                "holds": {
+                  "args": [
+                    {
+                      "field": "01a2b288-07a2-7208-83fe-2fd82cd76038",
+                      "of": "h"
+                    },
+                    {
+                      "field": "01a2b288-07a2-7207-acfa-016ec6b368da",
+                      "of": "r"
+                    }
+                  ],
+                  "op": "eq"
+                },
+                "list": "01a2b288-001c-7505-bfa2-6049275f31af",
+                "op": "exists"
+              }
+            ],
+            "op": "not"
+          },
+          "list": "01a2b288-001c-7504-95c3-9a312006af7f",
+          "op": "forall"
+        },
+        "title": "沒有列碰到這條 Rule"
+      }
+    }
+  },
+  "id": "01a2b288-001c-7536-bb22-fa940f43c218",
+  "notes": "出處：11 §6「Feature 頁」〔共識：D457〕，以列為單位和強弱的順序〔推得：D457、D476〕。公式給出每一列的結果，畫面再數每一種幾列，例如「這個情境的 2 列：通過 1 列、缺預期值 1 列」。公式裡的 coalesce 只是寫法：有碰到目標的列一定有結果。",
+  "parent": "01a2b288-001c-7526-b9b6-c99da920b8b2",
+  "rank": "aF",
+  "statement": [
+    {
+      "text": "在"
+    },
+    {
+      "ref": "01a2844e-fdcc-755a-9c77-5455dd7b9643"
+    },
+    {
+      "text": "選了一個情境時，每條亮起的 Rule 旁邊寫這個情境的例子列對它的結果，每一種結果幾列。每一列算一次，取它碰到的這條 Rule 的目標裡最強的結果：不符、通過、無法判斷、求不出值、缺預期值，依這個順序；只有可能碰到、還沒檢查的列是「還沒檢查」。沒有列碰到這條 Rule 時，寫「這個情境沒有列碰到這條規則」。"
+    }
+  ]
+}

@@ -1,0 +1,141 @@
+{
+  "demonstrates": [
+    "01a2b288-001c-752f-88fb-6cdb36884ba5"
+  ],
+  "examples": {
+    "expects": [
+      {
+        "id": "01a2b288-9b42-7525-ba61-1827a5d5e63f",
+        "source": {
+          "output": "01a2b288-622d-721a-8e71-3f48dca8040f"
+        }
+      },
+      {
+        "id": "01a2b288-9b42-7526-a718-2deeecffbb40",
+        "source": {
+          "output": "01a2b288-622d-721e-bf42-b50c10263672"
+        }
+      }
+    ],
+    "inputs": [
+      {
+        "id": "01a2b288-9b42-7523-952e-0ba3d2ee288a",
+        "source": {
+          "noun": "01a2b288-001c-74fc-a678-4d8a5544907c"
+        }
+      },
+      {
+        "id": "01a2b288-9b42-7524-b5c4-08c823d21ae2",
+        "source": {
+          "noun": "01a2b288-001c-74fd-beec-a3afda4df2af"
+        }
+      }
+    ],
+    "rows": [
+      {
+        "expect": {
+          "01a2b288-9b42-7525-ba61-1827a5d5e63f": "01a2b288-622d-721b-8118-3f94bf3f51b4",
+          "01a2b288-9b42-7526-a718-2deeecffbb40": false
+        },
+        "id": "01a2b288-9b42-7527-b771-ce91091c104d",
+        "source": "requirement",
+        "title": "示範它",
+        "values": {
+          "01a2b288-9b42-7523-952e-0ba3d2ee288a": true,
+          "01a2b288-9b42-7524-b5c4-08c823d21ae2": false
+        }
+      },
+      {
+        "expect": {
+          "01a2b288-9b42-7525-ba61-1827a5d5e63f": "01a2b288-622d-721c-af90-ba67bfedc484",
+          "01a2b288-9b42-7526-a718-2deeecffbb40": true
+        },
+        "id": "01a2b288-9b42-7528-b4d6-7d7de7eb6d8e",
+        "source": "requirement",
+        "title": "只有路徑經過",
+        "values": {
+          "01a2b288-9b42-7523-952e-0ba3d2ee288a": false,
+          "01a2b288-9b42-7524-b5c4-08c823d21ae2": true
+        }
+      },
+      {
+        "expect": {
+          "01a2b288-9b42-7525-ba61-1827a5d5e63f": "01a2b288-622d-721b-8118-3f94bf3f51b4",
+          "01a2b288-9b42-7526-a718-2deeecffbb40": false
+        },
+        "id": "01a2b288-9b42-7529-9300-938deea17866",
+        "source": "derived",
+        "title": "示範它，路徑也經過",
+        "values": {
+          "01a2b288-9b42-7523-952e-0ba3d2ee288a": true,
+          "01a2b288-9b42-7524-b5c4-08c823d21ae2": true
+        }
+      },
+      {
+        "expect": {
+          "01a2b288-9b42-7525-ba61-1827a5d5e63f": "01a2b288-622d-721d-b2f4-3de38ca33508",
+          "01a2b288-9b42-7526-a718-2deeecffbb40": false
+        },
+        "id": "01a2b288-9b42-752a-bcb5-bf0415424549",
+        "source": "requirement",
+        "title": "都沒有",
+        "values": {
+          "01a2b288-9b42-7523-952e-0ba3d2ee288a": false,
+          "01a2b288-9b42-7524-b5c4-08c823d21ae2": false
+        }
+      }
+    ]
+  },
+  "given": [
+    {
+      "text": [
+        {
+          "text": "選到的情境 demonstrates 這條 Rule："
+        },
+        {
+          "value": "01a2b288-9b42-7523-952e-0ba3d2ee288a"
+        }
+      ]
+    },
+    {
+      "text": [
+        {
+          "text": "這條 Rule 的錨點落在情境的 eventPath 上："
+        },
+        {
+          "value": "01a2b288-9b42-7524-b5c4-08c823d21ae2"
+        }
+      ]
+    }
+  ],
+  "id": "01a2b288-001c-753c-9581-bdd79440ce8c",
+  "notes": "期望值出自 11 §6「Feature 頁」（D457、D460）。",
+  "then": [
+    {
+      "text": [
+        {
+          "text": "關聯是 "
+        },
+        {
+          "value": "01a2b288-9b42-7525-ba61-1827a5d5e63f"
+        },
+        {
+          "text": "，帶「路徑經過」："
+        },
+        {
+          "value": "01a2b288-9b42-7526-a718-2deeecffbb40"
+        }
+      ]
+    }
+  ],
+  "title": "Rule 和情境的關聯",
+  "when": [
+    {
+      "text": [
+        {
+          "text": "在切換器選這個情境"
+        }
+      ]
+    }
+  ]
+}

@@ -2,6 +2,81 @@
   "demonstrates": [
     "01a28413-c7dd-72c5-baf0-4afd91a318bb"
   ],
+  "examples": {
+    "expects": [
+      {
+        "id": "01a2b288-9b43-72fa-9d6b-ade50b4037bd",
+        "source": {
+          "output": "01a2b288-622d-723c-863a-14d7dbaae218"
+        }
+      }
+    ],
+    "inputs": [
+      {
+        "id": "01a2b288-9b43-72f9-9afe-2d057f5e8aec",
+        "source": {
+          "noun": "01a2b288-001c-74ee-8af5-ebf0f7ca3a32"
+        }
+      }
+    ],
+    "rows": [
+      {
+        "expect": {
+          "01a2b288-9b43-72fa-9d6b-ade50b4037bd": false
+        },
+        "id": "01a2b288-9b43-72fb-8f63-750ef97273f3",
+        "source": "requirement",
+        "title": "只改關鍵情境",
+        "values": {
+          "01a2b288-9b43-72f9-9afe-2d057f5e8aec": "01a2b288-07a1-7751-9f47-230e15726944"
+        }
+      },
+      {
+        "expect": {
+          "01a2b288-9b43-72fa-9d6b-ade50b4037bd": false
+        },
+        "id": "01a2b288-9b43-72fc-8f2d-34b6eaa9a854",
+        "source": "requirement",
+        "title": "只搬到另一章",
+        "values": {
+          "01a2b288-9b43-72f9-9afe-2d057f5e8aec": "01a2b288-07a1-7752-813e-3d451be40b08"
+        }
+      },
+      {
+        "expect": {
+          "01a2b288-9b43-72fa-9d6b-ade50b4037bd": false
+        },
+        "id": "01a2b288-9b43-72fd-9956-c539501ebc5d",
+        "source": "requirement",
+        "title": "只在同一章裡重排",
+        "values": {
+          "01a2b288-9b43-72f9-9afe-2d057f5e8aec": "01a2b288-07a1-7753-9fd1-6742d410bbad"
+        }
+      },
+      {
+        "expect": {
+          "01a2b288-9b43-72fa-9d6b-ade50b4037bd": false
+        },
+        "id": "01a2b288-9b43-72fe-93f2-7514ab3a8945",
+        "source": "derived",
+        "title": "只改 notes",
+        "values": {
+          "01a2b288-9b43-72f9-9afe-2d057f5e8aec": "01a2b288-07a1-7750-9602-73ddeebb18c5"
+        }
+      },
+      {
+        "expect": {
+          "01a2b288-9b43-72fa-9d6b-ade50b4037bd": true
+        },
+        "id": "01a2b288-9b43-72ff-819a-70072deda225",
+        "source": "derived",
+        "title": "改了 summary",
+        "values": {
+          "01a2b288-9b43-72f9-9afe-2d057f5e8aec": "01a2b288-07a1-7754-b096-813919fdceb2"
+        }
+      }
+    ]
+  },
   "given": [
     {
       "text": [
@@ -16,27 +91,23 @@
     {
       "text": [
         {
-          "text": "沒有受影響的節點"
-        }
-      ]
-    },
-    {
-      "text": [
+          "text": "示範 A 的 Scenario 受影響、交接過期："
+        },
         {
-          "text": "交接沒有過期"
+          "value": "01a2b288-9b43-72fa-9d6b-ade50b4037bd"
         }
       ]
     }
   ],
-  "title": "只改主情境不讓交接過期",
+  "title": "改 Feature 的哪個部分讓引用方受影響",
   "when": [
     {
       "text": [
         {
-          "text": "變更集只改 Feature A 的"
+          "text": "變更集對 Feature A 只做這種修改："
         },
         {
-          "ref": "01a28413-c7dd-72aa-9208-c39bda24b50f"
+          "value": "01a2b288-9b43-72f9-9afe-2d057f5e8aec"
         }
       ]
     },

@@ -1,0 +1,61 @@
+{
+  "definition": [
+    {
+      "text": "建立或搬移 Feature 時說的位置：同一章裡的最前、最後，或某個 Feature 之前、之後。沒有說就沒有值。"
+    }
+  ],
+  "id": "01a2b288-001c-74eb-af57-e934e2dafc6e",
+  "key": "featurePlace",
+  "notes": "出處：11 §6「章」的 MCP〔共識：D460〕：照 Rule 的寫法帶 place。",
+  "title": "Feature 放的位置",
+  "type": {
+    "fields": [
+      {
+        "id": "01a2b288-07a0-7103-a732-618e841eef5e",
+        "key": "kind",
+        "title": "哪一種位置",
+        "type": {
+          "type": "enum",
+          "values": [
+            {
+              "id": "01a2b288-07a0-7104-b0df-85f67859729a",
+              "title": "最前",
+              "value": "first"
+            },
+            {
+              "id": "01a2b288-07a0-7105-9824-5f44989f934b",
+              "title": "最後",
+              "value": "last"
+            },
+            {
+              "id": "01a2b288-07a0-7106-8ca9-d7f11786f110",
+              "title": "某個 Feature 之前",
+              "value": "before"
+            },
+            {
+              "id": "01a2b288-07a0-7107-ac52-d27e5a22bd2a",
+              "title": "某個 Feature 之後",
+              "value": "after"
+            }
+          ]
+        }
+      },
+      {
+        "id": "01a2b288-07a0-7108-bbf2-8225f0f1fe08",
+        "key": "neighbour",
+        "title": "那個 Feature",
+        "type": {
+          "onlyIf": {
+            "01a2b288-07a0-7103-a732-618e841eef5e": [
+              "01a2b288-07a0-7106-8ca9-d7f11786f110",
+              "01a2b288-07a0-7107-ac52-d27e5a22bd2a"
+            ]
+          },
+          "type": "text"
+        }
+      }
+    ],
+    "optional": true,
+    "type": "record"
+  }
+}

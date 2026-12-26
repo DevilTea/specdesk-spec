@@ -1,0 +1,142 @@
+{
+  "decisionTable": {
+    "hitPolicy": "unique",
+    "id": "01a2b288-622d-7222-98e4-c3b72bc6240c",
+    "inputs": [
+      {
+        "id": "01a2b288-622d-7223-a080-d7e88e76086f",
+        "source": {
+          "predicate": "01a2b288-6213-7278-ab60-80f8bdde2d7e"
+        }
+      },
+      {
+        "id": "01a2b288-622d-7224-b14f-b7d042a2187a",
+        "source": {
+          "noun": "01a2b288-001c-74fe-8a35-74a7a7c73f8f"
+        }
+      },
+      {
+        "id": "01a2b288-622d-7225-acbe-8256205b440f",
+        "source": {
+          "noun": "01a2b288-001c-74ff-9f58-1843f00728f0"
+        }
+      }
+    ],
+    "key": "pageItemDisplay",
+    "outputs": [
+      {
+        "id": "01a2b288-622d-7226-aa65-f778eb3b95b8",
+        "key": "appearance",
+        "title": "顯示",
+        "type": {
+          "type": "enum",
+          "values": [
+            {
+              "id": "01a2b288-622d-7227-9ae9-b73f4c56e3fd",
+              "title": "照常",
+              "value": "normal"
+            },
+            {
+              "id": "01a2b288-622d-7228-896b-03cb55ff9908",
+              "title": "亮起",
+              "value": "lit"
+            },
+            {
+              "id": "01a2b288-622d-7229-a4a5-15a2916c18c0",
+              "title": "變淡",
+              "value": "dimmed"
+            },
+            {
+              "id": "01a2b288-622d-722a-9ed7-3b7f800e28d0",
+              "title": "收起來",
+              "value": "hidden"
+            }
+          ]
+        }
+      }
+    ],
+    "rules": [
+      {
+        "id": "01a2b288-622d-722b-b989-fef5782f5ce3",
+        "key": "all",
+        "then": {
+          "01a2b288-622d-7226-aa65-f778eb3b95b8": "01a2b288-622d-7227-9ae9-b73f4c56e3fd"
+        },
+        "when": {
+          "01a2b288-622d-7223-a080-d7e88e76086f": false
+        },
+        "why": [
+          {
+            "text": "沒有選情境，沒有有關或無關的分別。"
+          }
+        ]
+      },
+      {
+        "id": "01a2b288-622d-722c-bbe2-45da38dad37c",
+        "key": "related",
+        "then": {
+          "01a2b288-622d-7226-aa65-f778eb3b95b8": "01a2b288-622d-7228-896b-03cb55ff9908"
+        },
+        "when": {
+          "01a2b288-622d-7223-a080-d7e88e76086f": true,
+          "01a2b288-622d-7224-b14f-b7d042a2187a": true
+        }
+      },
+      {
+        "id": "01a2b288-622d-722d-86ed-b1ad1be430e4",
+        "key": "unrelated",
+        "then": {
+          "01a2b288-622d-7226-aa65-f778eb3b95b8": "01a2b288-622d-7229-a4a5-15a2916c18c0"
+        },
+        "when": {
+          "01a2b288-622d-7223-a080-d7e88e76086f": true,
+          "01a2b288-622d-7224-b14f-b7d042a2187a": false,
+          "01a2b288-622d-7225-acbe-8256205b440f": false
+        }
+      },
+      {
+        "id": "01a2b288-622d-722e-8a1b-2081cc4c3d7e",
+        "key": "onlyRelated",
+        "then": {
+          "01a2b288-622d-7226-aa65-f778eb3b95b8": "01a2b288-622d-722a-9ed7-3b7f800e28d0"
+        },
+        "when": {
+          "01a2b288-622d-7223-a080-d7e88e76086f": true,
+          "01a2b288-622d-7224-b14f-b7d042a2187a": false,
+          "01a2b288-622d-7225-acbe-8256205b440f": true
+        },
+        "why": [
+          {
+            "text": "「只看相關」把變淡的項目收起來（D457 的例子）。"
+          }
+        ]
+      }
+    ],
+    "title": "Feature 頁的一個項目怎麼顯示"
+  },
+  "expression": {
+    "predicates": {
+      "01a2b288-6213-7278-ab60-80f8bdde2d7e": {
+        "key": "scenarioIsSelected",
+        "predicate": {
+          "args": [
+            {
+              "noun": "01a2b288-001c-74fb-9b9d-e934bd2d4b59"
+            }
+          ],
+          "op": "isPresent"
+        },
+        "title": "選了一個情境"
+      }
+    }
+  },
+  "id": "01a2b288-001c-7531-9261-388d060dc8a1",
+  "notes": "出處：11 §6「Feature 頁」〔共識：D457、D460〕。選「全部」時「只看相關」沒有東西可以收〔推得：D457〕。",
+  "parent": "01a2b288-001c-7526-b9b6-c99da920b8b2",
+  "rank": "aA",
+  "statement": [
+    {
+      "text": "選「全部」時，每個項目照常顯示。選了一個情境時，和它有關的項目亮起，其他變淡；開了「只看相關」時，變淡的收起來。弱關聯的 Rule 也算有關，兩種都留。"
+    }
+  ]
+}

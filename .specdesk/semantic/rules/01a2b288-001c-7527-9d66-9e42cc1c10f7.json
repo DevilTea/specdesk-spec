@@ -1,0 +1,98 @@
+{
+  "expression": {
+    "formulas": {
+      "01a2b288-6213-726d-b9b4-86a072389631": {
+        "expression": {
+          "as": "s",
+          "list": "01a2b288-001c-74f7-9b7e-aeafc490bc28",
+          "of": {
+            "record": {
+              "01a2b288-6216-7792-8d82-1e43a65b2779": {
+                "field": "01a2b288-07a1-775f-842a-aa41a22eed9b",
+                "of": "s"
+              }
+            }
+          },
+          "op": "collect",
+          "where": {
+            "args": [
+              {
+                "args": [
+                  {
+                    "field": "01a2b288-07a1-7760-a06e-0ba36de533e4",
+                    "of": "s"
+                  },
+                  {
+                    "noun": "01a2b288-001c-74f5-89ca-8cf7ca8d093a"
+                  }
+                ],
+                "op": "contains"
+              },
+              {
+                "as": "o",
+                "holds": {
+                  "args": [
+                    {
+                      "args": [
+                        {
+                          "field": "01a2b288-07a1-775c-9f4c-0307f83699ee",
+                          "of": "o"
+                        },
+                        {
+                          "noun": "01a2b288-001c-74f5-89ca-8cf7ca8d093a"
+                        }
+                      ],
+                      "op": "eq"
+                    },
+                    {
+                      "args": [
+                        {
+                          "field": "01a2b288-07a1-7760-a06e-0ba36de533e4",
+                          "of": "s"
+                        },
+                        {
+                          "field": "01a2b288-07a1-775b-af87-99a87c14a82b",
+                          "of": "o"
+                        }
+                      ],
+                      "op": "contains"
+                    }
+                  ],
+                  "op": "all"
+                },
+                "list": "01a2b288-001c-74f6-b476-11504a6aa020",
+                "op": "exists"
+              }
+            ],
+            "op": "any"
+          }
+        },
+        "key": "scenariosOfPage",
+        "title": "Feature 頁的情境",
+        "type": {
+          "fields": [
+            {
+              "id": "01a2b288-6216-7792-8d82-1e43a65b2779",
+              "key": "scenario",
+              "title": "Scenario",
+              "type": {
+                "type": "text"
+              }
+            }
+          ],
+          "identity": "01a2b288-6216-7792-8d82-1e43a65b2779",
+          "type": "list"
+        }
+      }
+    }
+  },
+  "id": "01a2b288-001c-7527-9d66-9e42cc1c10f7",
+  "notes": "出處：11 §6「Feature 頁」的範圍〔共識：D460〕。只示範「其他 Feature 的約束」那些 Rule 的 Scenario 不算進來。",
+  "parent": "01a2b288-001c-7526-b9b6-c99da920b8b2",
+  "rank": "a0",
+  "statement": [
+    {
+      "text": "Feature 頁的情境是 demonstrates 這個 Feature 或它的 Rule 的 Scenario。"
+    }
+  ]
+}

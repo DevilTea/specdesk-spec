@@ -1,0 +1,128 @@
+{
+  "expression": {
+    "formulas": {
+      "01a2b288-6213-7272-ad9c-1ae815d1187b": {
+        "expression": {
+          "as": "k",
+          "list": "01a28413-c7dd-72aa-9208-c39bda24b50f",
+          "of": {
+            "record": {
+              "01a2b288-6216-7795-9f1d-f462eaaf937d": {
+                "field": "01a2b288-079e-724e-a541-e528154ef9cf",
+                "of": "k"
+              }
+            }
+          },
+          "op": "collect",
+          "where": {
+            "as": "s",
+            "holds": {
+              "args": [
+                {
+                  "field": "01a2b288-6216-7792-8d82-1e43a65b2779",
+                  "of": "s"
+                },
+                {
+                  "field": "01a2b288-079e-724e-a541-e528154ef9cf",
+                  "of": "k"
+                }
+              ],
+              "op": "eq"
+            },
+            "list": {
+              "formula": "01a2b288-6213-726d-b9b4-86a072389631"
+            },
+            "op": "exists"
+          }
+        },
+        "key": "scenarioTabs",
+        "title": "「全部」之外的分頁，照順序",
+        "type": {
+          "fields": [
+            {
+              "id": "01a2b288-6216-7795-9f1d-f462eaaf937d",
+              "key": "scenario",
+              "title": "Scenario",
+              "type": {
+                "type": "text"
+              }
+            }
+          ],
+          "ordered": true,
+          "type": "list"
+        }
+      },
+      "01a2b288-6213-7273-bada-1fc719baa9aa": {
+        "expression": {
+          "as": "s",
+          "list": {
+            "formula": "01a2b288-6213-726d-b9b4-86a072389631"
+          },
+          "of": {
+            "record": {
+              "01a2b288-6216-7796-857a-5d58cde1d8f2": {
+                "field": "01a2b288-6216-7792-8d82-1e43a65b2779",
+                "of": "s"
+              }
+            }
+          },
+          "op": "collect",
+          "where": {
+            "args": [
+              {
+                "as": "k",
+                "holds": {
+                  "args": [
+                    {
+                      "field": "01a2b288-079e-724e-a541-e528154ef9cf",
+                      "of": "k"
+                    },
+                    {
+                      "field": "01a2b288-6216-7792-8d82-1e43a65b2779",
+                      "of": "s"
+                    }
+                  ],
+                  "op": "eq"
+                },
+                "list": "01a28413-c7dd-72aa-9208-c39bda24b50f",
+                "op": "exists"
+              }
+            ],
+            "op": "not"
+          }
+        },
+        "key": "scenariosInMenu",
+        "title": "收進選單的情境",
+        "type": {
+          "fields": [
+            {
+              "id": "01a2b288-6216-7796-857a-5d58cde1d8f2",
+              "key": "scenario",
+              "title": "Scenario",
+              "type": {
+                "type": "text"
+              }
+            }
+          ],
+          "identity": "01a2b288-6216-7796-857a-5d58cde1d8f2",
+          "type": "list"
+        }
+      }
+    }
+  },
+  "id": "01a2b288-001c-752b-88b4-09d674b3591e",
+  "notes": "出處：11 §6「Feature 頁」、§2「Feature 的關鍵情境」〔共識：D457、D460〕。沒有設定關鍵情境、但是有 Scenario 時，選單照樣列出它們〔推得：D457〕：RFC 寫「只有「全部」」，D457 的例子又把沒有設成關鍵情境的 Scenario 放在選單裡，見這條 Rule 的留言串。選單裡怎麼排 RFC 沒有定。「一開始選全部」是宣告，由 UI 的驗收確認。",
+  "parent": "01a2b288-001c-7526-b9b6-c99da920b8b2",
+  "rank": "a4",
+  "statement": [
+    {
+      "text": "情境切換器一開始選「全部」。"
+    },
+    {
+      "ref": "01a28413-c7dd-72aa-9208-c39bda24b50f"
+    },
+    {
+      "text": "裡用得了的各做成一個分頁，照清單的順序；用不了的跳過。這一頁的其他情境收進選單。沒有設定關鍵情境時，分頁只有「全部」，工具不自動挑一個。"
+    }
+  ]
+}

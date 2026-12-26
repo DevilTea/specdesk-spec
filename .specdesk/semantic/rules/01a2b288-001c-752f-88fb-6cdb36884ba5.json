@@ -1,0 +1,113 @@
+{
+  "decisionTable": {
+    "hitPolicy": "unique",
+    "id": "01a2b288-622c-720b-a090-d3f0e8f21ef2",
+    "inputs": [
+      {
+        "id": "01a2b288-622d-7218-857c-2dabf33cbe3c",
+        "source": {
+          "noun": "01a2b288-001c-74fc-a678-4d8a5544907c"
+        }
+      },
+      {
+        "id": "01a2b288-622d-7219-9267-b4433a1a6664",
+        "source": {
+          "noun": "01a2b288-001c-74fd-beec-a3afda4df2af"
+        }
+      }
+    ],
+    "key": "scenarioRuleRelation",
+    "outputs": [
+      {
+        "id": "01a2b288-622d-721a-8e71-3f48dca8040f",
+        "key": "relation",
+        "title": "關聯",
+        "type": {
+          "type": "enum",
+          "values": [
+            {
+              "id": "01a2b288-622d-721b-8118-3f94bf3f51b4",
+              "title": "強關聯",
+              "value": "strong"
+            },
+            {
+              "id": "01a2b288-622d-721c-af90-ba67bfedc484",
+              "title": "弱關聯",
+              "value": "weak"
+            },
+            {
+              "id": "01a2b288-622d-721d-b2f4-3de38ca33508",
+              "title": "沒有關聯",
+              "value": "none"
+            }
+          ]
+        }
+      },
+      {
+        "id": "01a2b288-622d-721e-bf42-b50c10263672",
+        "key": "pathLabel",
+        "title": "帶小標「路徑經過」",
+        "type": {
+          "type": "boolean"
+        }
+      }
+    ],
+    "rules": [
+      {
+        "id": "01a2b288-622d-721f-a31a-9359876e4c9c",
+        "key": "strong",
+        "then": {
+          "01a2b288-622d-721a-8e71-3f48dca8040f": "01a2b288-622d-721b-8118-3f94bf3f51b4",
+          "01a2b288-622d-721e-bf42-b50c10263672": false
+        },
+        "when": {
+          "01a2b288-622d-7218-857c-2dabf33cbe3c": true
+        },
+        "why": [
+          {
+            "text": "情境宣告示範這條 Rule；錨點也在路徑上時還是強關聯（推得）。"
+          }
+        ]
+      },
+      {
+        "id": "01a2b288-622d-7220-87b1-f3a1e15f8903",
+        "key": "weak",
+        "then": {
+          "01a2b288-622d-721a-8e71-3f48dca8040f": "01a2b288-622d-721c-af90-ba67bfedc484",
+          "01a2b288-622d-721e-bf42-b50c10263672": true
+        },
+        "when": {
+          "01a2b288-622d-7218-857c-2dabf33cbe3c": false,
+          "01a2b288-622d-7219-9267-b4433a1a6664": true
+        },
+        "why": [
+          {
+            "text": "從錨點推出來的，情境沒有宣告示範它，所以要分得出來（D460）。"
+          }
+        ]
+      },
+      {
+        "id": "01a2b288-622d-7221-bf38-d1504fef2a0b",
+        "key": "none",
+        "then": {
+          "01a2b288-622d-721a-8e71-3f48dca8040f": "01a2b288-622d-721d-b2f4-3de38ca33508",
+          "01a2b288-622d-721e-bf42-b50c10263672": false
+        },
+        "when": {
+          "01a2b288-622d-7218-857c-2dabf33cbe3c": false,
+          "01a2b288-622d-7219-9267-b4433a1a6664": false
+        }
+      }
+    ],
+    "title": "選到的情境和一條 Rule 的關聯"
+  },
+  "id": "01a2b288-001c-752f-88fb-6cdb36884ba5",
+  "notes": "出處：11 §6「Feature 頁」和情境有關的判斷〔共識：D457〕、畫面〔共識：D460〕。兩種都符合時算強關聯〔推得：D460〕：小標是用來標出情境沒有宣告示範的 Rule。",
+  "parent": "01a2b288-001c-7526-b9b6-c99da920b8b2",
+  "rank": "a8",
+  "statement": [
+    {
+      "text": "選了一個情境之後，Rule 和它的關聯分兩種強度：情境 demonstrates 這條 Rule 是強關聯；只有 Rule 的錨點落在情境的 eventPath 上是弱關聯，帶小標「路徑經過」。"
+    }
+  ]
+}

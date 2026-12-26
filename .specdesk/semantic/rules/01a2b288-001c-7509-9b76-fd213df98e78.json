@@ -1,0 +1,220 @@
+{
+  "constrains": [
+    "01a28413-c7dd-72b8-bf0e-23a844e6a86d"
+  ],
+  "expression": {
+    "formulas": {
+      "01a2b288-6213-725f-b49e-030a06740b65": {
+        "expression": {
+          "as": "p",
+          "list": "01a2b288-001c-74e7-8db1-e9cea3c24469",
+          "of": {
+            "record": {
+              "01a2b288-6213-7287-ba33-5675ba62dd53": {
+                "field": "01a2b288-07a0-70fd-8d8d-c5da60721e12",
+                "of": "p"
+              },
+              "01a2b288-6213-7288-a5b2-ff3c1fcab75a": {
+                "as": "c",
+                "first": true,
+                "list": "01a2b288-001c-74e6-964c-a5bb3876f288",
+                "of": {
+                  "field": "01a2b288-07a0-70fc-9a1d-71d238c3bb14",
+                  "of": "c"
+                },
+                "op": "collect",
+                "where": {
+                  "args": [
+                    {
+                      "args": [
+                        {
+                          "field": "01a2b288-07a0-70fe-93df-9aa2b699ced6",
+                          "of": "p"
+                        }
+                      ],
+                      "op": "isPresent"
+                    },
+                    {
+                      "args": [
+                        {
+                          "field": "01a2b288-079f-7253-9ca3-eb4c15964eaf",
+                          "of": "c"
+                        },
+                        {
+                          "field": "01a2b288-07a0-70fe-93df-9aa2b699ced6",
+                          "of": "p"
+                        }
+                      ],
+                      "op": "eq"
+                    }
+                  ],
+                  "op": "all"
+                }
+              }
+            }
+          },
+          "op": "collect",
+          "orderBy": [
+            {
+              "by": {
+                "condition": {
+                  "as": "c",
+                  "holds": {
+                    "args": [
+                      {
+                        "args": [
+                          {
+                            "field": "01a2b288-07a0-70fe-93df-9aa2b699ced6",
+                            "of": "p"
+                          }
+                        ],
+                        "op": "isPresent"
+                      },
+                      {
+                        "args": [
+                          {
+                            "field": "01a2b288-079f-7253-9ca3-eb4c15964eaf",
+                            "of": "c"
+                          },
+                          {
+                            "field": "01a2b288-07a0-70fe-93df-9aa2b699ced6",
+                            "of": "p"
+                          }
+                        ],
+                        "op": "eq"
+                      }
+                    ],
+                    "op": "all"
+                  },
+                  "list": "01a2b288-001c-74e6-964c-a5bb3876f288",
+                  "op": "exists"
+                },
+                "else": {
+                  "literal": {
+                    "type": "integer",
+                    "value": "1"
+                  }
+                },
+                "op": "if",
+                "then": {
+                  "literal": {
+                    "type": "integer",
+                    "value": "0"
+                  }
+                }
+              }
+            },
+            {
+              "by": {
+                "args": [
+                  {
+                    "as": "c",
+                    "first": true,
+                    "list": "01a2b288-001c-74e6-964c-a5bb3876f288",
+                    "of": {
+                      "position": "c"
+                    },
+                    "op": "collect",
+                    "where": {
+                      "args": [
+                        {
+                          "args": [
+                            {
+                              "field": "01a2b288-07a0-70fe-93df-9aa2b699ced6",
+                              "of": "p"
+                            }
+                          ],
+                          "op": "isPresent"
+                        },
+                        {
+                          "args": [
+                            {
+                              "field": "01a2b288-079f-7253-9ca3-eb4c15964eaf",
+                              "of": "c"
+                            },
+                            {
+                              "field": "01a2b288-07a0-70fe-93df-9aa2b699ced6",
+                              "of": "p"
+                            }
+                          ],
+                          "op": "eq"
+                        }
+                      ],
+                      "op": "all"
+                    }
+                  },
+                  {
+                    "literal": {
+                      "type": "integer",
+                      "value": "0"
+                    }
+                  }
+                ],
+                "op": "coalesce"
+              }
+            },
+            {
+              "by": {
+                "field": "01a2b288-07a0-70ff-935f-f76c8f860e8e",
+                "of": "p"
+              }
+            },
+            {
+              "by": {
+                "field": "01a2b288-07a0-70fd-8d8d-c5da60721e12",
+                "of": "p"
+              }
+            }
+          ]
+        },
+        "key": "outlineBody",
+        "title": "大綱樹正文的 Feature，照順序",
+        "type": {
+          "fields": [
+            {
+              "id": "01a2b288-6213-7287-ba33-5675ba62dd53",
+              "key": "feature",
+              "title": "Feature",
+              "type": {
+                "type": "text"
+              }
+            },
+            {
+              "id": "01a2b288-6213-7288-a5b2-ff3c1fcab75a",
+              "key": "chapter",
+              "title": "列在哪一章底下（章的標題）；列在「未分章」時沒有值",
+              "type": {
+                "optional": true,
+                "type": "text"
+              }
+            }
+          ],
+          "identity": "01a2b288-6213-7287-ba33-5675ba62dd53",
+          "ordered": true,
+          "type": "list"
+        }
+      }
+    }
+  },
+  "id": "01a2b288-001c-7509-9b76-fd213df98e78",
+  "notes": "出處：11 §6「規格大綱」〔共識：D457〕、「章」的 Feature 的欄位和順序、MCP〔共識：D460〕。Feature 底下的 Rule 照 ruleRank 排，見 constrains 指的那一條。「公式一定求得出值、不會並列」只有抽樣通過（sampled），沒有證明：章和 Feature 兩份清單都沒有長度上限，RFC 也沒有定。",
+  "parent": "01a2b288-001c-7507-8877-22157bdfcb9d",
+  "rank": "a1",
+  "statement": [
+    {
+      "text": "大綱樹的正文依序列出每一章和章裡的 Feature，沒有分章的 Feature 放在最後的「未分章」；"
+    },
+    {
+      "ref": "01a2b288-001c-74e7-8db1-e9cea3c24469"
+    },
+    {
+      "text": "指到清單裡沒有的章時，也算沒有分章。章照"
+    },
+    {
+      "ref": "01a2b288-001c-74e6-964c-a5bb3876f288"
+    },
+    {
+      "text": "的順序；同一組裡的 Feature 照 rank 排，rank 相同時照 ID。get_semantic_outline 回傳的順序相同。"
+    }
+  ]
+}
