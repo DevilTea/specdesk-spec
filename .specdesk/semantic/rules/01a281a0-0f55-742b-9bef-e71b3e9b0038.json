@@ -17,7 +17,7 @@
     }
   ],
   "id": "01a281a0-0f55-742b-9bef-e71b3e9b0038",
-  "notes": "出處：22 §1.2、29 §2；D85、D123、D187。「一併失效」由兩個操作觸發的 Lifecycle 事件表達：做完之後 token 的狀態是「擁有者已不在專案」。「不會回來」由 Lifecycle「token」的 assertion「撤銷、到期、失效之後不會回到有效」檢查。這條 Rule 自己沒有 Predicate，所以證據只到 structure：操作後的狀態不能寫進操作的 invariant，工具也沒有辦法把 Rule 連到 assertion。一次移出成員或停用帳號會影響他的每一張 token；操作和 Lifecycle 只描述其中一張，「每一張都做」沒有檢查。",
+  "notes": "出處：22 §1.2、29 §2；D85、D123、D187。「一併失效」由兩個操作觸發的 Lifecycle 事件表達：做完之後 token 的狀態是「擁有者已不在專案」。「不會回來」由 Lifecycle「token」的 assertion「撤銷、到期、失效之後不會回到有效」檢查。這條 Rule 自己沒有 Predicate，所以證據只到 structure：操作後的狀態不能寫進操作的 invariant，工具也沒有辦法把 Rule 連到 assertion。一次移出成員或停用帳號會影響他的每一張 token；操作和 Lifecycle 只描述其中一張。\n〔缺口 #347-4｜只檢查一部分〕補好後：移出成員和停用帳號各寫成一個操作，一次讓那個人的每一張 token 失效，例子列放好幾張 token，有的早就撤銷。\n〔缺口 #347-5｜只檢查一部分〕補好後：把這條 Rule 連到 Lifecycle「token」的 assertion「撤銷、到期、失效之後不會回到有效」，並把「做完之後是擁有者已不在專案」寫成兩個操作的 invariant，拿掉錨在狀態上的那一個。",
   "parent": "01a2819e-c66b-75fa-bf00-b5395fd6cb00",
   "rank": "aB",
   "statement": [

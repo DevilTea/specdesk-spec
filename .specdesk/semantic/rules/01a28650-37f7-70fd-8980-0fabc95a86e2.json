@@ -50,7 +50,7 @@
     ]
   },
   "id": "01a28650-37f7-70fd-8980-0fabc95a86e2",
-  "notes": "出處：13 §6 生命週期「在 specdesk 之外建置 → 上傳到變更集 → 驗證 → 核准（D124）→ merge，成為目前使用的版本」、審查（D157）；01 §2 第 3 階段「權威（切換 Design System 版本的變更集 merge 進長期分支後）」。錨在 Lifecycle「變更集」的 pushLanded 和 confirmedLanded（兩種成為已 merge 的事件）。核准照一般的核准規則（D124，design-system 分類）。 effect 算的是變更集裡的內容：操作在變更集裡換掉那個 Design System 記錄的版本；長期分支的內容要等 merge（兩個 Lifecycle 事件）才改變，這一半沒有寫成可以檢查的形式：merge 是操作「merge 變更集」，但是它只算到開始 push，push 有沒有成功是環境的事件，事件不能寫改了什麼。",
+  "notes": "出處：13 §6 生命週期「在 specdesk 之外建置 → 上傳到變更集 → 驗證 → 核准（D124）→ merge，成為目前使用的版本」、審查（D157）；01 §2 第 3 階段「權威（切換 Design System 版本的變更集 merge 進長期分支後）」。錨在 Lifecycle「變更集」的 pushLanded 和 confirmedLanded（兩種成為已 merge 的事件）。核准照一般的核准規則（D124，design-system 分類）。 effect 算的是變更集裡的內容：操作在變更集裡換掉那個 Design System 記錄的版本；長期分支的內容要等 merge（兩個 Lifecycle 事件）才改變，這一半沒有寫成可以檢查的形式：merge 是操作「merge 變更集」，但是它只算到開始 push，push 有沒有成功是環境的事件。\n〔缺口 #347-43｜只檢查一部分〕補好後：替事件 pushLanded、confirmedLanded 寫 effect，把長期分支上這個 Design System 的版本換成變更集裡的。",
   "parent": "01a28650-37f7-70d0-ac75-f42236d18102",
   "rank": "a8",
   "statement": [

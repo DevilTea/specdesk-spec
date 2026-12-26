@@ -10,7 +10,7 @@
     }
   ],
   "id": "01a276c4-ac9c-7102-9252-872432ae3cce",
-  "notes": "出處：23 §5 第 5 點；D183、D212、D219。push 成功和被拒絕怎麼處理在 Rule「push 的結果照遠端的回答處理」。寫入擋住、可以放棄由 Lifecycle 的 assertion noWriteWhileMerging、unknownCanBeAbandoned 檢查，Rule 連不到 assertion，所以錨在 resultUnknown 狀態上；重按 merge 由操作 mergeChangeSet 的結果 resultUnknown 和它的例子檢查。fetch 怎麼判定、commit 在本機找不到時怎麼辦，在 Feature「merge 落地的判定和崩潰復原」。",
+  "notes": "出處：23 §5 第 5 點；D183、D212、D219。push 成功和被拒絕怎麼處理在 Rule「push 的結果照遠端的回答處理」。寫入擋住、可以放棄由 Lifecycle 的 assertion noWriteWhileMerging、unknownCanBeAbandoned 檢查，這條 Rule 錨在 resultUnknown 狀態上；重按 merge 由操作 mergeChangeSet 的結果 resultUnknown 和它的例子檢查。fetch 怎麼判定、commit 在本機找不到時怎麼辦，在 Feature「merge 落地的判定和崩潰復原」。\n〔缺口 #347-5｜換了寫法〕補好後：連到 assertion noWriteWhileMerging、unknownCanBeAbandoned，拿掉錨在 resultUnknown 狀態上的 invariant。",
   "parent": "01a276c4-ac9c-70f4-8ab7-ddb8ba18e2e7",
   "rank": "a4",
   "statement": [
