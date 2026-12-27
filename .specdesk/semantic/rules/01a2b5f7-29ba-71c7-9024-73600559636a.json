@@ -1,0 +1,69 @@
+{
+  "expression": {
+    "formulas": {
+      "01a2b5f7-41bc-7428-b822-b421aa8782c3": {
+        "expression": {
+          "condition": {
+            "args": [
+              {
+                "noun": "01a2b2ac-0655-77aa-b0d4-ec5bdcdd0c8b"
+              },
+              {
+                "literal": {
+                  "type": "enum",
+                  "value": "01a2b2ac-0784-74d3-bffb-7091379e001c"
+                }
+              }
+            ],
+            "op": "eq"
+          },
+          "else": {
+            "condition": {
+              "args": [
+                {
+                  "noun": "01a2b2ac-0655-77ab-94eb-9bc4c93340f6"
+                },
+                {
+                  "literal": {
+                    "type": "boolean",
+                    "value": true
+                  }
+                }
+              ],
+              "op": "eq"
+            },
+            "else": {
+              "literal": {
+                "type": "set",
+                "values": []
+              }
+            },
+            "op": "if",
+            "then": {
+              "noun": "01a2b5f7-29ba-71c6-b4aa-e5f83dd8d19d"
+            }
+          },
+          "op": "if",
+          "then": {
+            "noun": "01a2b3fb-ac9c-765b-8da0-7d5335960e3e"
+          }
+        },
+        "key": "modulesShownInProject",
+        "title": "專案的畫面和工具照哪些模組",
+        "type": {
+          "of": "01a2b3fb-ac9c-765a-9dcd-292cbb7704e3",
+          "type": "set"
+        }
+      }
+    }
+  },
+  "id": "01a2b5f7-29ba-71c7-9024-73600559636a",
+  "notes": "出處：owner 2026-12-26 的原則（specdesk#347），由協調者定，比照 D225（Rule 01a2b2ac-0655-77ac-bfcc-51fdec767f40）。設定壞掉不代表團隊要停用模組。schema 是別的版本時也讀不到啟用哪些，照同樣的做法，是推得的。這裡的 enabledModules 是預設分支上現在的；不能用時不看它。",
+  "parent": "01a2b3fb-ac9c-7659-a2c7-f700364752bc",
+  "rank": "a7",
+  "statement": [
+    {
+      "text": "專案預設分支上的設定不能用時，畫面和工具照最後一份有效設定啟用的模組；從來沒有讀到過有效的設定時，只有核心。"
+    }
+  ]
+}

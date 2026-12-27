@@ -4,7 +4,7 @@
       "kind": "condition",
       "operationId": "01a2b3fb-ac9c-762e-82a4-b3862af4e55a",
       "outcome": "01a2b432-6f32-766c-a636-242b3d059a7d",
-      "predicate": "01a2b432-758a-763e-bdf7-0c2b0e88f85e"
+      "predicate": "01a2b60c-e327-739e-a555-7da470f60cfe"
     },
     {
       "kind": "condition",
@@ -17,6 +17,12 @@
       "operationId": "01a2b3fb-ac9c-7630-a0d6-abf3b3e8a7e3",
       "outcome": "01a2b432-6f33-7406-9ba2-5012c0d24507",
       "predicate": "01a2b432-758a-763e-bdf7-0c2b0e88f85e"
+    },
+    {
+      "kind": "condition",
+      "operationId": "01a2b1fd-d11b-7328-b3eb-82dc26fd8ac1",
+      "outcome": "01a2b52c-4062-740b-8aa4-c3f7e53fcf47",
+      "predicate": "01a2b52c-a571-7442-b730-16c34c218baf"
     }
   ],
   "expression": {
@@ -24,23 +30,23 @@
       "01a2b432-758a-763e-bdf7-0c2b0e88f85e": {
         "key": "resourceModuleIsOn",
         "predicate": {
-          "as": "r",
-          "holds": {
-            "args": [
-              {
+          "args": [
+            {
+              "as": "r",
+              "holds": {
                 "args": [
                   {
-                    "field": "01a2b3fb-dbfc-776b-b141-32c211c7c206",
-                    "of": "r"
+                    "args": [
+                      {
+                        "field": "01a2b3fb-dbfc-776b-b141-32c211c7c206",
+                        "of": "r"
+                      },
+                      {
+                        "noun": "01a2b3fb-ac9c-762c-9dc7-9b6f9d5177c0"
+                      }
+                    ],
+                    "op": "eq"
                   },
-                  {
-                    "noun": "01a2b3fb-ac9c-762c-9dc7-9b6f9d5177c0"
-                  }
-                ],
-                "op": "eq"
-              },
-              {
-                "args": [
                   {
                     "args": [
                       {
@@ -48,45 +54,252 @@
                           {
                             "field": "01a2b432-6f32-766b-8dd8-31173646c646",
                             "of": "r"
+                          },
+                          {
+                            "literal": {
+                              "type": "enum",
+                              "value": "01a2b5f7-29f2-70cf-8741-58d697fd1ced"
+                            }
                           }
                         ],
-                        "op": "isPresent"
-                      }
-                    ],
-                    "op": "not"
-                  },
-                  {
-                    "args": [
-                      {
-                        "noun": "01a2b3fb-ac9c-765b-8da0-7d5335960e3e"
+                        "op": "eq"
                       },
                       {
-                        "field": "01a2b432-6f32-766b-8dd8-31173646c646",
-                        "of": "r"
+                        "args": [
+                          {
+                            "args": [
+                              {
+                                "field": "01a2b432-6f32-766b-8dd8-31173646c646",
+                                "of": "r"
+                              },
+                              {
+                                "literal": {
+                                  "type": "enum",
+                                  "value": "01a2b5f7-29f2-70d0-977d-6f4046ecbf50"
+                                }
+                              }
+                            ],
+                            "op": "eq"
+                          },
+                          {
+                            "args": [
+                              {
+                                "noun": "01a28686-9afb-7675-86aa-bf7759f1105e"
+                              },
+                              {
+                                "literal": {
+                                  "type": "boolean",
+                                  "value": true
+                                }
+                              }
+                            ],
+                            "op": "eq"
+                          }
+                        ],
+                        "op": "all"
+                      },
+                      {
+                        "args": [
+                          {
+                            "args": [
+                              {
+                                "field": "01a2b432-6f32-766b-8dd8-31173646c646",
+                                "of": "r"
+                              },
+                              {
+                                "literal": {
+                                  "type": "enum",
+                                  "value": "01a2b5f7-29f2-70d1-bdda-8633e4f8048b"
+                                }
+                              }
+                            ],
+                            "op": "eq"
+                          },
+                          {
+                            "args": [
+                              {
+                                "noun": "01a28686-9afb-7676-b81c-a3860b5416cc"
+                              },
+                              {
+                                "literal": {
+                                  "type": "boolean",
+                                  "value": true
+                                }
+                              }
+                            ],
+                            "op": "eq"
+                          }
+                        ],
+                        "op": "all"
+                      },
+                      {
+                        "args": [
+                          {
+                            "args": [
+                              {
+                                "field": "01a2b432-6f32-766b-8dd8-31173646c646",
+                                "of": "r"
+                              },
+                              {
+                                "literal": {
+                                  "type": "enum",
+                                  "value": "01a2b5f7-29f2-70d2-91f0-88a29595de17"
+                                }
+                              }
+                            ],
+                            "op": "eq"
+                          },
+                          {
+                            "args": [
+                              {
+                                "noun": "01a2b322-bf1e-775b-863e-3b776ee72e01"
+                              },
+                              {
+                                "literal": {
+                                  "type": "boolean",
+                                  "value": true
+                                }
+                              }
+                            ],
+                            "op": "eq"
+                          }
+                        ],
+                        "op": "all"
+                      },
+                      {
+                        "args": [
+                          {
+                            "args": [
+                              {
+                                "field": "01a2b432-6f32-766b-8dd8-31173646c646",
+                                "of": "r"
+                              },
+                              {
+                                "literal": {
+                                  "type": "enum",
+                                  "value": "01a2b5f7-29f2-70d3-915e-77e181666f15"
+                                }
+                              }
+                            ],
+                            "op": "eq"
+                          },
+                          {
+                            "args": [
+                              {
+                                "noun": "01a2b322-bf1e-775a-b059-32bc9ecf9171"
+                              },
+                              {
+                                "literal": {
+                                  "type": "boolean",
+                                  "value": true
+                                }
+                              }
+                            ],
+                            "op": "eq"
+                          }
+                        ],
+                        "op": "all"
                       }
                     ],
-                    "op": "contains"
+                    "op": "any"
                   }
                 ],
-                "op": "any"
-              }
-            ],
-            "op": "all"
-          },
-          "list": "01a2b3fb-ac9c-762b-bfb1-f3515a90a50b",
-          "op": "exists"
+                "op": "all"
+              },
+              "list": "01a2b3fb-ac9c-762b-bfb1-f3515a90a50b",
+              "op": "exists"
+            },
+            {
+              "args": [
+                {
+                  "noun": "01a2b5f7-29bb-7298-93b0-86217d55f32e"
+                },
+                {
+                  "literal": {
+                    "type": "boolean",
+                    "value": true
+                  }
+                }
+              ],
+              "op": "eq"
+            }
+          ],
+          "op": "any"
         },
-        "title": "資源屬於核心，或模組啟用中"
+        "title": "資源屬於核心或啟用中的模組，或是改回目標分支的狀態"
+      },
+      "01a2b52c-a571-7442-b730-16c34c218baf": {
+        "key": "writtenModuleIsOn",
+        "predicate": {
+          "args": [
+            {
+              "args": [
+                {
+                  "output": "01a2b3fc-2c3e-736b-b81e-95c110238739"
+                },
+                {
+                  "literal": {
+                    "type": "boolean",
+                    "value": true
+                  }
+                }
+              ],
+              "op": "eq"
+            },
+            {
+              "args": [
+                {
+                  "noun": "01a2b5f7-29bb-7298-93b0-86217d55f32e"
+                },
+                {
+                  "literal": {
+                    "type": "boolean",
+                    "value": true
+                  }
+                }
+              ],
+              "op": "eq"
+            }
+          ],
+          "op": "any"
+        },
+        "title": "模組這一關讓它寫，或是改回目標分支的狀態"
+      },
+      "01a2b60c-e327-739e-a555-7da470f60cfe": {
+        "key": "resourceMayBeDeletedHere",
+        "predicate": {
+          "args": [
+            {
+              "predicate": "01a2b432-758a-763e-bdf7-0c2b0e88f85e"
+            },
+            {
+              "args": [
+                {
+                  "noun": "01a2b60a-5e55-7665-b29a-2c4683c62ec9"
+                },
+                {
+                  "literal": {
+                    "type": "boolean",
+                    "value": true
+                  }
+                }
+              ],
+              "op": "eq"
+            }
+          ],
+          "op": "any"
+        },
+        "title": "模組這一關讓它刪除，或是這個變更集新建的"
       }
     }
   },
   "id": "01a2b432-6eed-7196-8316-b74493e64c5c",
-  "notes": "出處：02 §2「停用」〔共識：D82〕：資料隱藏、唯讀。Asset 屬於核心，上傳和替換不受影響。改資源的內容也一樣要拒絕，那是操作 01a2b1fd-d11b-7328-b3eb-82dc26fd8ac1，這裡還沒有接上，沒有檢查，留給之後的變更集。列表在 Rule「已刪除的資源預設不出現在列表和交接裡」。決策表 moduleHandling 的 editable 說的是同一件事；〔缺口 #347-36｜換了寫法〕補好後：Predicate 改成對每一個資源讀 moduleHandling 的 editable，不再自己比對啟用的模組。",
+  "notes": "出處：02 §2「停用」〔共識：D82〕：資料隱藏、唯讀。Asset 屬於核心，上傳和替換不受影響。改內容看決策表 moduleHandling，刪除、復原和改名看資源所屬的模組。模組自己的操作（例如轉正、上傳 Design System 套件）共同的部分也是操作 01a2b1fd-d11b-7328-b3eb-82dc26fd8ac1，所以一樣拒絕。採用目標分支的版本來解衝突時不拒絕，因為那是帶進已經核准的內容，不是修改；不然停用期間的衝突沒辦法解〔推得：D82、D133〕。改回目標分支的狀態也不拒絕，刪除、復原和改名都一樣：目標分支停用模組之後，作者才拿得掉之前的修改〔推得：D82〕。新建的資源在目標分支上沒有可以改回去的狀態，所以准許刪除；刪除一樣是加上標記（D58），沒有另外的「不留標記的移除」，RFC 沒有這個動作。這兩點都是owner 2026-12-26 的原則（specdesk#347），由協調者定。升級程式替停用的模組換格式不是這裡的寫入，也不拒絕。轉正、建立應用這些模組自己的操作，沒有把這個條件寫成自己的失敗結果，所以它們的例子就算寫成模組停用，工具也不會發現。列表在 Rule「已刪除的資源預設不出現在列表和交接裡」。決策表 moduleHandling 的 editable 說的是同一件事；〔缺口 #347-36｜換了寫法〕補好後：Predicate 和列表的公式改成對每一個資源讀 moduleHandling 的輸出，不再自己比對啟用的模組。",
   "parent": "01a2b3fb-ac9c-7659-a2c7-f700364752bc",
   "rank": "a5",
   "statement": [
     {
-      "text": "資源屬於沒有啟用的模組時，刪除、復原和改名都拒絕；核心的資源不受影響。重新啟用之後就可以。"
+      "text": "資源屬於沒有啟用的模組時，改內容、刪除、復原和改名都拒絕；核心的資源不受影響。重新啟用之後就可以。認不出屬於誰的資源也一樣拒絕。把內容、名稱或刪除標記改回目標分支的狀態，一律不拒絕；這個變更集新建的資源，也可以刪除。"
     }
   ]
 }

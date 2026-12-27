@@ -1,0 +1,127 @@
+{
+  "decisionTable": {
+    "hitPolicy": "unique",
+    "id": "01a2b5f7-41ea-754d-a1a3-77eb3e596c18",
+    "inputs": [
+      {
+        "id": "01a2b5f7-41ea-754e-b130-97f4d8ff3233",
+        "source": {
+          "noun": "01a2b411-ce6b-719c-bc79-30c49a909288"
+        }
+      }
+    ],
+    "key": "relationWriteCategory",
+    "outputs": [
+      {
+        "id": "01a2b5f7-41ea-754f-a08e-2c1f5994c01d",
+        "key": "category",
+        "title": "要哪個分類的撰寫權限",
+        "type": {
+          "type": "enum",
+          "values": [
+            {
+              "id": "01a2b5f7-41ea-7550-8842-9101ce7021ab",
+              "title": "語意規格",
+              "value": "semantic"
+            },
+            {
+              "id": "01a2b5f7-41ea-7551-9c8d-e283a308cae2",
+              "title": "草圖",
+              "value": "sketch"
+            },
+            {
+              "id": "01a2b5f7-41ea-7552-8efa-e7477e0a7311",
+              "title": "正式 UI",
+              "value": "ui"
+            },
+            {
+              "id": "01a2b5f7-41ea-7553-8f29-6885f6d87c10",
+              "title": "測試案例",
+              "value": "test"
+            },
+            {
+              "id": "01a2b5f7-41ea-7554-94c9-c97b61990205",
+              "title": "那個資源自己的分類",
+              "value": "itsOwn"
+            }
+          ]
+        }
+      }
+    ],
+    "rules": [
+      {
+        "id": "01a2b5f7-41ea-7555-926b-f0f5aa9f541e",
+        "key": "semantic",
+        "then": {
+          "01a2b5f7-41ea-754f-a08e-2c1f5994c01d": "01a2b5f7-41ea-7550-8842-9101ce7021ab"
+        },
+        "when": {
+          "01a2b5f7-41ea-754e-b130-97f4d8ff3233": [
+            "01a2b412-2166-7102-8a0c-f860940b1359",
+            "01a2b412-2166-7103-a571-71240c9efb76",
+            "01a2b412-2166-7104-b93d-87bc613a6c6c"
+          ]
+        }
+      },
+      {
+        "id": "01a2b5f7-41ea-7556-ae6e-e3f001b75c82",
+        "key": "sketch",
+        "then": {
+          "01a2b5f7-41ea-754f-a08e-2c1f5994c01d": "01a2b5f7-41ea-7551-9c8d-e283a308cae2"
+        },
+        "when": {
+          "01a2b5f7-41ea-754e-b130-97f4d8ff3233": "01a2b434-e3b3-77f2-a576-63d6b0346a8a"
+        }
+      },
+      {
+        "id": "01a2b5f7-41ea-7557-b93d-c7745d8b6226",
+        "key": "ui",
+        "then": {
+          "01a2b5f7-41ea-754f-a08e-2c1f5994c01d": "01a2b5f7-41ea-7552-8efa-e7477e0a7311"
+        },
+        "when": {
+          "01a2b5f7-41ea-754e-b130-97f4d8ff3233": [
+            "01a2b412-2166-7105-8f9d-caa95beb273f",
+            "01a2b412-2166-7106-a5d8-7d610b0ebf45",
+            "01a2b412-2166-7107-96df-be8bb9d44d7b"
+          ]
+        },
+        "why": [
+          {
+            "text": "Variant 的關聯存在它的 View 上。"
+          }
+        ]
+      },
+      {
+        "id": "01a2b5f7-41ea-7558-9f91-f371b832844d",
+        "key": "test",
+        "then": {
+          "01a2b5f7-41ea-754f-a08e-2c1f5994c01d": "01a2b5f7-41ea-7553-8f29-6885f6d87c10"
+        },
+        "when": {
+          "01a2b5f7-41ea-754e-b130-97f4d8ff3233": "01a2b412-2166-7108-8908-ff58e546e0c0"
+        }
+      },
+      {
+        "id": "01a2b5f7-41ea-7559-b83e-06b13ae963ec",
+        "key": "other",
+        "then": {
+          "01a2b5f7-41ea-754f-a08e-2c1f5994c01d": "01a2b5f7-41ea-7554-94c9-c97b61990205"
+        },
+        "when": {
+          "01a2b5f7-41ea-754e-b130-97f4d8ff3233": "01a2b412-2166-7109-a7a4-dc6490d3887a"
+        }
+      }
+    ],
+    "title": "寫關聯要哪個分類的撰寫權限"
+  },
+  "id": "01a2b5f7-29bb-729d-a9b1-c0e791333063",
+  "notes": "出處：02 §1〔共識：D95〕〔推得：D122、D463〕。例如 View 的 realizes 要正式 UI 的撰寫權限，不用語意規格的。其他資源看它自己的分類（Rule 01a2b2ce-ac9e-71d2-b0a1-ed0c6130cef0）；寫入時怎麼檢查在 Rule 01a2b1fd-d11b-7338-a582-609982730a17。",
+  "parent": "01a2b411-ce6b-719a-8382-522a2fa6e4a7",
+  "rank": "a3",
+  "statement": [
+    {
+      "text": "寫一個關聯，要的是宣告那一方所屬分類的撰寫權限，不用指到的那一方的：關聯存在宣告它的資源上。"
+    }
+  ]
+}

@@ -1,0 +1,182 @@
+{
+  "decisionTable": {
+    "hitPolicy": "unique",
+    "id": "01a2b52c-a5a4-7396-8b86-7d91a41ad9aa",
+    "inputs": [
+      {
+        "id": "01a2b52c-a5a4-7397-a8e2-d007ad3e2c6c",
+        "source": {
+          "noun": "01a2b1fd-d11b-730a-8fbf-ae36529d674f"
+        }
+      }
+    ],
+    "key": "workbenchForm",
+    "outputs": [
+      {
+        "id": "01a2b52c-a5a4-7398-a461-e24f2e0cc73b",
+        "key": "form",
+        "title": "怎麼看",
+        "type": {
+          "type": "enum",
+          "values": [
+            {
+              "id": "01a2b52c-a5a4-7399-914a-c03dbddf68bd",
+              "title": "大綱、追溯矩陣、局部關聯圖，和 Lifecycle 的狀態圖、可用事件表",
+              "value": "semanticViews"
+            },
+            {
+              "id": "01a2b52c-a5a4-739a-a0e9-437401660790",
+              "title": "畫布和草圖板",
+              "value": "canvas"
+            },
+            {
+              "id": "01a2b52c-a5a4-739b-bb8b-092e5c696a0b",
+              "title": "畫布、Variant 切換、Flow 播放器和正式證據",
+              "value": "uiViews"
+            },
+            {
+              "id": "01a2b52c-a5a4-739c-ab08-85e0caca3dcd",
+              "title": "瀏覽套件，直接渲染 widget 的範例",
+              "value": "packageBrowser"
+            },
+            {
+              "id": "01a2b52c-a5a4-739d-a1af-5383a1234030",
+              "title": "key 和 Locale 的表格",
+              "value": "keyTable"
+            },
+            {
+              "id": "01a2b52c-a5a4-739e-8897-9afeb37b453a",
+              "title": "OpenAPI 的文件畫面",
+              "value": "apiReader"
+            },
+            {
+              "id": "01a2b52c-a5a4-739f-b213-a6e8bfaa17db",
+              "title": "顯示 JSON，列出引用它的 Scenario、API operation、Variant 和測試案例",
+              "value": "jsonWithUses"
+            },
+            {
+              "id": "01a2b52c-a5a4-73a0-9c5e-52fb5da836bd",
+              "title": "步驟清單，每一步連到它引用的 Flow、API operation 或 Scenario",
+              "value": "stepList"
+            },
+            {
+              "id": "01a2b52c-a5a4-73a1-be53-a5598150fef0",
+              "title": "還沒定",
+              "value": "laterDecision"
+            }
+          ]
+        }
+      }
+    ],
+    "rules": [
+      {
+        "id": "01a2b52c-a5a4-73a2-88a6-9003e536a07b",
+        "key": "semantic",
+        "then": {
+          "01a2b52c-a5a4-7398-a461-e24f2e0cc73b": "01a2b52c-a5a4-7399-914a-c03dbddf68bd"
+        },
+        "when": {
+          "01a2b52c-a5a4-7397-a8e2-d007ad3e2c6c": "01a2b1fd-d680-773b-af1b-f19ca02dff19"
+        }
+      },
+      {
+        "id": "01a2b52c-a5a4-73a3-bbcb-a1e34da24eaa",
+        "key": "sketch",
+        "then": {
+          "01a2b52c-a5a4-7398-a461-e24f2e0cc73b": "01a2b52c-a5a4-739a-a0e9-437401660790"
+        },
+        "when": {
+          "01a2b52c-a5a4-7397-a8e2-d007ad3e2c6c": "01a2b1fd-d680-773c-9809-e0e236217334"
+        }
+      },
+      {
+        "id": "01a2b52c-a5a4-73a4-9ceb-24f496c42c83",
+        "key": "ui",
+        "then": {
+          "01a2b52c-a5a4-7398-a461-e24f2e0cc73b": "01a2b52c-a5a4-739b-bb8b-092e5c696a0b"
+        },
+        "when": {
+          "01a2b52c-a5a4-7397-a8e2-d007ad3e2c6c": "01a2b1fd-d680-773d-abd6-32cfe91ab993"
+        }
+      },
+      {
+        "id": "01a2b52c-a5a4-73a5-917c-bec2f56cbca6",
+        "key": "designSystem",
+        "then": {
+          "01a2b52c-a5a4-7398-a461-e24f2e0cc73b": "01a2b52c-a5a4-739c-ab08-85e0caca3dcd"
+        },
+        "when": {
+          "01a2b52c-a5a4-7397-a8e2-d007ad3e2c6c": "01a2b1fd-d680-773e-b33b-8ff58fc1cc61"
+        }
+      },
+      {
+        "id": "01a2b52c-a5a4-73a6-8726-6652a1fbee4d",
+        "key": "dictionary",
+        "then": {
+          "01a2b52c-a5a4-7398-a461-e24f2e0cc73b": "01a2b52c-a5a4-739d-a1af-5383a1234030"
+        },
+        "when": {
+          "01a2b52c-a5a4-7397-a8e2-d007ad3e2c6c": "01a2b1fd-d680-773f-8aef-9463c862336d"
+        }
+      },
+      {
+        "id": "01a2b52c-a5a4-73a7-87f7-67086fb56e62",
+        "key": "api",
+        "then": {
+          "01a2b52c-a5a4-7398-a461-e24f2e0cc73b": "01a2b52c-a5a4-739e-8897-9afeb37b453a"
+        },
+        "when": {
+          "01a2b52c-a5a4-7397-a8e2-d007ad3e2c6c": "01a2b1fd-d680-7740-b74c-679aae9d3216"
+        }
+      },
+      {
+        "id": "01a2b52c-a5a4-73a8-9967-0213a6b39773",
+        "key": "fixture",
+        "then": {
+          "01a2b52c-a5a4-7398-a461-e24f2e0cc73b": "01a2b52c-a5a4-739f-b213-a6e8bfaa17db"
+        },
+        "when": {
+          "01a2b52c-a5a4-7397-a8e2-d007ad3e2c6c": "01a2b1fd-d680-7742-ac2d-f471f204323f"
+        }
+      },
+      {
+        "id": "01a2b52c-a5a4-73a9-8837-3a8fbe746e83",
+        "key": "test",
+        "then": {
+          "01a2b52c-a5a4-7398-a461-e24f2e0cc73b": "01a2b52c-a5a4-73a0-9c5e-52fb5da836bd"
+        },
+        "when": {
+          "01a2b52c-a5a4-7397-a8e2-d007ad3e2c6c": "01a2b1fd-d680-7741-8c9c-dfc21f74a55e"
+        }
+      },
+      {
+        "id": "01a2b52c-a5a4-73aa-9005-3f558d8c02e4",
+        "key": "later",
+        "then": {
+          "01a2b52c-a5a4-7398-a461-e24f2e0cc73b": "01a2b52c-a5a4-73a1-be53-a5598150fef0"
+        },
+        "when": {
+          "01a2b52c-a5a4-7397-a8e2-d007ad3e2c6c": [
+            "01a2b1fd-d680-773a-81c6-2819a7e6df7f",
+            "01a2b1fd-d680-7743-91b0-e08a263aeec2"
+          ]
+        },
+        "why": [
+          {
+            "text": "做到那個區塊時再定（D116）。"
+          }
+        ]
+      }
+    ],
+    "title": "每種內容在 Workbench 怎麼看"
+  },
+  "id": "01a2b52c-2d51-7046-89ab-cec4fafb1ad8",
+  "notes": "出處：02 §1.2〔共識：D116、D142〕。語意規格的畫面在 Feature「語意規格的畫面」，草圖和 View 共用畫布在 Rule 01a284fa-7287-7167-8306-0b03cbf655ea，套件瀏覽在 Rule 01a28650-37f7-70e8-a5c4-849e02ca810e。只看 Workbench 怎麼呈現，實際的畫面由人審查。",
+  "parent": "01a2b52c-2d51-7042-a7b4-180bbd7cc890",
+  "rank": "a1",
+  "statement": [
+    {
+      "text": "每一種內容在 Workbench 用適合它的方式看，照這張表。細節和主題、Workspace 配置的畫面，做到那個區塊時再定。"
+    }
+  ]
+}

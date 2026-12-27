@@ -1,0 +1,105 @@
+{
+  "decisionTable": {
+    "hitPolicy": "unique",
+    "id": "01a2b52c-a5a4-738c-9076-1137b3f9327f",
+    "inputs": [
+      {
+        "id": "01a2b52c-a5a4-738d-873c-df2b47f31169",
+        "source": {
+          "noun": "01a2b52c-2d51-7043-982b-bc288e3175c7"
+        }
+      }
+    ],
+    "key": "stepResource",
+    "outputs": [
+      {
+        "id": "01a2b52c-a5a4-738e-af7b-dc271b45bb34",
+        "key": "resource",
+        "title": "寫成",
+        "type": {
+          "type": "enum",
+          "values": [
+            {
+              "id": "01a2b52c-a5a4-738f-ac40-a06e04d866ea",
+              "title": "Scenario",
+              "value": "scenario"
+            },
+            {
+              "id": "01a2b52c-a5a4-7390-ae2e-b56c16fdbabb",
+              "title": "Flow",
+              "value": "flow"
+            },
+            {
+              "id": "01a2b52c-a5a4-7391-8bd7-1f927b95a44d",
+              "title": "測試案例",
+              "value": "testCase"
+            }
+          ]
+        }
+      },
+      {
+        "id": "01a2b52c-a5a4-7392-af41-0b2e82c79f53",
+        "key": "dependsOnInterface",
+        "title": "換一套畫面就要改",
+        "type": {
+          "type": "boolean"
+        }
+      }
+    ],
+    "rules": [
+      {
+        "id": "01a2b52c-a5a4-7393-9c55-2bd515d7fbdb",
+        "key": "ruleHolds",
+        "then": {
+          "01a2b52c-a5a4-738e-af7b-dc271b45bb34": "01a2b52c-a5a4-738f-ac40-a06e04d866ea",
+          "01a2b52c-a5a4-7392-af41-0b2e82c79f53": false
+        },
+        "when": {
+          "01a2b52c-a5a4-738d-873c-df2b47f31169": "01a2b52c-40bf-72aa-8b15-a534b02eb406"
+        }
+      },
+      {
+        "id": "01a2b52c-a5a4-7394-b2e0-214335ef4d00",
+        "key": "screenWalk",
+        "then": {
+          "01a2b52c-a5a4-738e-af7b-dc271b45bb34": "01a2b52c-a5a4-7390-ae2e-b56c16fdbabb",
+          "01a2b52c-a5a4-7392-af41-0b2e82c79f53": true
+        },
+        "when": {
+          "01a2b52c-a5a4-738d-873c-df2b47f31169": "01a2b52c-40bf-72ab-a62e-cdafd70938c0"
+        },
+        "why": [
+          {
+            "text": "步驟指到 View 和 widget 的事件。"
+          }
+        ]
+      },
+      {
+        "id": "01a2b52c-a5a4-7395-8465-829458a4edd8",
+        "key": "testPath",
+        "then": {
+          "01a2b52c-a5a4-738e-af7b-dc271b45bb34": "01a2b52c-a5a4-7391-8bd7-1f927b95a44d",
+          "01a2b52c-a5a4-7392-af41-0b2e82c79f53": true
+        },
+        "when": {
+          "01a2b52c-a5a4-738d-873c-df2b47f31169": "01a2b52c-40bf-72ac-bdb7-2bc658d09372"
+        },
+        "why": [
+          {
+            "text": "步驟指到 Flow 和 API operation，那些改了就要跟著看。"
+          }
+        ]
+      }
+    ],
+    "title": "步驟寫成哪一種資源"
+  },
+  "id": "01a2b52c-2d51-7044-8913-0dbadb967d8e",
+  "notes": "出處：02 §1.1〔共識：D92、D140〕。寫得對不對由審查的人判斷，工具不檢查內容。Flow 用 illustrates 連到 Scenario（Rule 01a28667-ae25-7546-8bed-eb3427e51e7c），測試案例只引用在 Rule 01a2b322-bf1e-7762-9b97-814ea23165b2。",
+  "parent": "01a2b52c-2d51-7042-a7b4-180bbd7cc890",
+  "rank": "a0",
+  "statement": [
+    {
+      "text": "三種資源都寫步驟，照要說明的事選：規則在什麼情境下成立寫成 Scenario，不寫畫面怎麼操作，換一套畫面或 API 也成立；使用者在畫面上怎麼走寫成 Flow；要把好幾段串起來測才寫測試案例，只引用、不複製。只驗證規則時直接用 Scenario。"
+    }
+  ]
+}

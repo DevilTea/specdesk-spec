@@ -1,0 +1,132 @@
+{
+  "decisionTable": {
+    "hitPolicy": "unique",
+    "id": "01a2b60c-e352-76e0-abc3-f31531aece26",
+    "inputs": [
+      {
+        "id": "01a2b60c-e352-76e1-8351-7ccb4e5a2e97",
+        "source": {
+          "formula": "01a2b52c-a571-743c-baf8-f656d95d28a5"
+        }
+      }
+    ],
+    "key": "contentWriteInterface",
+    "outputs": [
+      {
+        "id": "01a2b60c-e352-76e2-94b9-2bac368c5808",
+        "key": "interface",
+        "title": "算哪一種介面",
+        "type": {
+          "noun": "01a2b50f-bf2c-7592-b7dd-0d00643f49da"
+        }
+      }
+    ],
+    "rules": [
+      {
+        "id": "01a2b60c-e352-76e3-9e86-ad8e0da8c1be",
+        "key": "initial",
+        "then": {
+          "01a2b60c-e352-76e2-94b9-2bac368c5808": "01a2b50f-d563-72c6-a24f-9876d4c8acac"
+        },
+        "when": {
+          "01a2b60c-e352-76e1-8351-7ccb4e5a2e97": [
+            "01a2b1fd-d680-7743-91b0-e08a263aeec2",
+            "01a2b1fd-d680-773e-b33b-8ff58fc1cc61",
+            "01a2b1fd-d680-773f-8aef-9463c862336d"
+          ]
+        },
+        "why": [
+          {
+            "text": "初始化流程的步驟 1 到 4 要寫的內容。"
+          }
+        ]
+      },
+      {
+        "id": "01a2b60c-e352-76e4-bae0-b661bbe5b784",
+        "key": "other",
+        "then": {
+          "01a2b60c-e352-76e2-94b9-2bac368c5808": "01a2b50f-d563-72c7-80df-ae37445f18dd"
+        },
+        "when": {
+          "01a2b60c-e352-76e1-8351-7ccb4e5a2e97": [
+            "01a2b1fd-d680-773a-81c6-2819a7e6df7f",
+            "01a2b1fd-d680-773b-af1b-f19ca02dff19",
+            "01a2b1fd-d680-7742-ac2d-f471f204323f",
+            "01a2b1fd-d680-773c-9809-e0e236217334",
+            "01a2b1fd-d680-773d-abd6-32cfe91ab993",
+            "01a2b1fd-d680-7740-b74c-679aae9d3216",
+            "01a2b1fd-d680-7741-8c9c-dfc21f74a55e"
+          ]
+        }
+      },
+      {
+        "id": "01a2b60c-e352-76e5-b74e-3891dcfd339c",
+        "key": "uncategorized",
+        "then": {
+          "01a2b60c-e352-76e2-94b9-2bac368c5808": "01a2b50f-d563-72c7-80df-ae37445f18dd"
+        },
+        "when": {
+          "01a2b60c-e352-76e1-8351-7ccb4e5a2e97": {
+            "absent": true
+          }
+        },
+        "why": [
+          {
+            "text": "Asset、應用和認不出屬於誰的內容。"
+          }
+        ]
+      }
+    ],
+    "title": "寫入一份內容，算專案的哪一種介面"
+  },
+  "expression": {
+    "predicates": {
+      "01a2b60c-e327-739d-ac14-c7cd20195afb": {
+        "key": "initialContentAccepted",
+        "predicate": {
+          "args": [
+            {
+              "args": [
+                {
+                  "output": "01a2b60c-e352-76e2-94b9-2bac368c5808"
+                },
+                {
+                  "literal": {
+                    "type": "enum",
+                    "value": "01a2b50f-d563-72c6-a24f-9876d4c8acac"
+                  }
+                }
+              ],
+              "op": "eq"
+            },
+            {
+              "args": [
+                {
+                  "output": "01a2b3fc-2c3e-736b-b81e-95c110238739"
+                },
+                {
+                  "literal": {
+                    "type": "boolean",
+                    "value": true
+                  }
+                }
+              ],
+              "op": "eq"
+            }
+          ],
+          "op": "all"
+        },
+        "title": "未初始化時，初始化變更集可以寫這份內容"
+      }
+    }
+  },
+  "id": "01a2b60a-5e55-7663-8c35-99fbb3edc1c4",
+  "notes": "出處：20 §6 的步驟 1 到 4〔共識：D56、D131〕。29 §8〔共識：D181〕寫未初始化時只開放 Workspace 配置的寫入，和 20 §6 不一致；採用 20 §6，因為它寫的就是這個流程，owner 2026-12-26 的原則（specdesk#347），由協調者定。程式照 29 §8：未初始化時擋下 Design System 和字典的寫入，和這裡不同，要改。專案狀態開放哪些介面在 Rule 01a2b50f-bf2c-7593-b021-5ddd4ffc143f，決策表 contentWriteInterface 只回答一份內容的寫入算哪一種介面；模組有沒有啟用看變更集自己的設定。要不要在初始化變更集建立應用，是 20 §6 步驟 5 的〔待討論〕，定之前不能寫。建立者沒有 Design System 或字典的權限時，初始化 merge 之後由別人另外開變更集處理。",
+  "parent": "01a2b3fb-ac9c-7659-a2c7-f700364752bc",
+  "rank": "a9",
+  "statement": [
+    {
+      "text": "未初始化時，初始化變更集可以寫 Workspace 設定，也可以建立這個變更集啟用的模組的 Design System 和字典；其他內容都要等初始化 merge 之後才能寫。"
+    }
+  ]
+}

@@ -1,0 +1,90 @@
+{
+  "expression": {
+    "formulas": {
+      "01a2b52c-a571-7443-aa37-faec060b52b9": {
+        "expression": {
+          "as": "n",
+          "list": {
+            "formula": "01a2b442-ca2b-742d-9ffc-c1d50590667e"
+          },
+          "of": {
+            "record": {
+              "01a2b52c-a575-7593-9d5d-e7ba965dd10f": {
+                "field": "01a2b442-ca2b-7433-912c-24c9b9a6ccfe",
+                "of": "n"
+              },
+              "01a2b52c-a575-7594-aaf8-5ce9c3f85c64": {
+                "field": "01a2b442-ca2b-7434-bfaf-f5bd3162c3e2",
+                "of": "n"
+              }
+            }
+          },
+          "op": "collect",
+          "where": {
+            "args": [
+              {
+                "args": [
+                  {
+                    "args": [
+                      {
+                        "noun": "01a2b52c-2d51-704c-b124-5f5211690784"
+                      }
+                    ],
+                    "op": "isPresent"
+                  }
+                ],
+                "op": "not"
+              },
+              {
+                "args": [
+                  {
+                    "noun": "01a2b52c-2d51-704c-b124-5f5211690784"
+                  },
+                  {
+                    "field": "01a2b442-ca2b-7433-912c-24c9b9a6ccfe",
+                    "of": "n"
+                  }
+                ],
+                "op": "contains"
+              }
+            ],
+            "op": "any"
+          }
+        },
+        "key": "affectedInScope",
+        "title": "範圍裡直接受影響的節點",
+        "type": {
+          "fields": [
+            {
+              "id": "01a2b52c-a575-7593-9d5d-e7ba965dd10f",
+              "key": "id",
+              "title": "內部 ID",
+              "type": {
+                "type": "text"
+              }
+            },
+            {
+              "id": "01a2b52c-a575-7594-aaf8-5ce9c3f85c64",
+              "key": "deleted",
+              "title": "已軟刪除",
+              "type": {
+                "type": "boolean"
+              }
+            }
+          ],
+          "identity": "01a2b52c-a575-7593-9d5d-e7ba965dd10f",
+          "type": "list"
+        }
+      }
+    }
+  },
+  "id": "01a2b52c-2d51-704d-96c4-fe5afc46fc87",
+  "notes": "出處：21 §5「以應用或服務為範圍」〔共識：D475〕；最後一句〔推得：D149〕。應用的範圍排在第 2 階段做，API 的服務排在第 4 階段（RFC 21 §5）。算式縮的是直接受影響的；沿值的改變傳過去的一樣縮。",
+  "parent": "01a2b441-acd3-70d6-b040-ba56f458aa9c",
+  "rank": "a6",
+  "statement": [
+    {
+      "text": "影響的清單可以只看一個應用，或 API 的一個服務：只列範圍裡受影響的節點。這只是縮小看的範圍，merge 前要確認的照樣是全部受影響的。"
+    }
+  ]
+}

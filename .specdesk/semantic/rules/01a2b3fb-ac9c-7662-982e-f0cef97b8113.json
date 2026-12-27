@@ -2,20 +2,76 @@
   "decisionTable": {
     "hitPolicy": "unique",
     "id": "01a2b3fc-2c3d-72f9-b0d9-fd79f59beb0a",
+    "infeasible": [
+      {
+        "id": "01a2b52c-a5a4-7384-9dca-955bbe49ab7b",
+        "when": {
+          "01a2b52c-a5a0-7464-b8af-9680b87f1e28": {
+            "absent": false
+          },
+          "01a2b52c-a5a0-7465-b9c9-27b54f44e13a": {
+            "absent": false
+          }
+        },
+        "why": [
+          {
+            "text": "有分類的內容不另外寫它是什麼。"
+          }
+        ]
+      }
+    ],
     "inputs": [
       {
-        "id": "01a2b3fc-2c3d-72fa-a52c-d03091c08feb",
+        "id": "01a2b52c-a5a0-7464-b8af-9680b87f1e28",
         "source": {
-          "predicate": "01a2b3fc-2c1f-737b-9daf-06a87bd06dbc"
+          "formula": "01a2b52c-a571-743c-baf8-f656d95d28a5"
+        }
+      },
+      {
+        "id": "01a2b52c-a5a0-7465-b9c9-27b54f44e13a",
+        "source": {
+          "formula": "01a2b52c-a571-743d-92f7-334457a5fea7"
+        }
+      },
+      {
+        "id": "01a2b52c-a5a3-7428-bd23-053f9c576ace",
+        "source": {
+          "noun": "01a28686-9afb-7675-86aa-bf7759f1105e"
+        }
+      },
+      {
+        "id": "01a2b52c-a5a3-7429-baef-1fe36d3f48b7",
+        "source": {
+          "noun": "01a28686-9afb-7676-b81c-a3860b5416cc"
+        }
+      },
+      {
+        "id": "01a2b52c-a5a3-742a-adf9-f441993b9899",
+        "source": {
+          "noun": "01a2b322-bf1e-775b-863e-3b776ee72e01"
+        }
+      },
+      {
+        "id": "01a2b52c-a5a3-742b-a524-118ec03c05c0",
+        "source": {
+          "noun": "01a2b322-bf1e-775a-b059-32bc9ecf9171"
         }
       }
     ],
     "key": "moduleHandling",
     "outputs": [
       {
+        "id": "01a2b52c-a5a3-742c-bddb-539055c87140",
+        "key": "module",
+        "title": "屬於哪個模組",
+        "type": {
+          "noun": "01a2b5f7-29ba-71c5-9f6f-f4d300c67cfd"
+        }
+      },
+      {
         "id": "01a2b3fc-2c3d-72fb-991c-dbe5c1f63583",
         "key": "shown",
-        "title": "顯示畫面、列 MCP 工具、進交接",
+        "title": "模組這一關讓它顯示畫面、列 MCP 工具、進交接",
         "type": {
           "type": "boolean"
         }
@@ -23,7 +79,7 @@
       {
         "id": "01a2b3fc-2c3e-736b-b81e-95c110238739",
         "key": "editable",
-        "title": "資料可以改",
+        "title": "模組這一關讓它可以改",
         "type": {
           "type": "boolean"
         }
@@ -47,29 +103,257 @@
     ],
     "rules": [
       {
-        "id": "01a2b3fc-2c3e-736e-ba06-0e36dde6133d",
-        "key": "on",
+        "id": "01a2b52c-a5a3-7433-b718-c5eca662ff63",
+        "key": "core",
         "then": {
           "01a2b3fc-2c3d-72fb-991c-dbe5c1f63583": true,
           "01a2b3fc-2c3e-736b-b81e-95c110238739": true,
           "01a2b3fc-2c3e-736c-ad29-2d3c41382ecc": true,
-          "01a2b3fc-2c3e-736d-ac21-e50d517367be": true
+          "01a2b3fc-2c3e-736d-ac21-e50d517367be": true,
+          "01a2b52c-a5a3-742c-bddb-539055c87140": "01a2b5f7-29f2-70cf-8741-58d697fd1ced"
         },
         "when": {
-          "01a2b3fc-2c3d-72fa-a52c-d03091c08feb": true
+          "01a2b52c-a5a0-7464-b8af-9680b87f1e28": [
+            "01a2b1fd-d680-773a-81c6-2819a7e6df7f",
+            "01a2b1fd-d680-773b-af1b-f19ca02dff19",
+            "01a2b1fd-d680-7742-ac2d-f471f204323f",
+            "01a2b1fd-d680-7743-91b0-e08a263aeec2"
+          ]
         }
       },
       {
-        "id": "01a2b3fc-2c3e-736f-8e8f-60aa8680df4f",
-        "key": "off",
+        "id": "01a2b52c-a5a4-7378-a367-b724573c28e7",
+        "key": "asset",
+        "then": {
+          "01a2b3fc-2c3d-72fb-991c-dbe5c1f63583": true,
+          "01a2b3fc-2c3e-736b-b81e-95c110238739": true,
+          "01a2b3fc-2c3e-736c-ad29-2d3c41382ecc": true,
+          "01a2b3fc-2c3e-736d-ac21-e50d517367be": true,
+          "01a2b52c-a5a3-742c-bddb-539055c87140": "01a2b5f7-29f2-70cf-8741-58d697fd1ced"
+        },
+        "when": {
+          "01a2b52c-a5a0-7464-b8af-9680b87f1e28": {
+            "absent": true
+          },
+          "01a2b52c-a5a0-7465-b9c9-27b54f44e13a": "01a2b52c-3047-7471-9936-f54658ec397a"
+        },
+        "why": [
+          {
+            "text": "Asset 不屬於任何分類，是核心的共用資源。"
+          }
+        ]
+      },
+      {
+        "id": "01a2b52c-a5a4-7379-a36f-ed4da3c06bcd",
+        "key": "appOn",
+        "then": {
+          "01a2b3fc-2c3d-72fb-991c-dbe5c1f63583": true,
+          "01a2b3fc-2c3e-736b-b81e-95c110238739": true,
+          "01a2b3fc-2c3e-736c-ad29-2d3c41382ecc": true,
+          "01a2b3fc-2c3e-736d-ac21-e50d517367be": true,
+          "01a2b52c-a5a3-742c-bddb-539055c87140": "01a2b5f7-29f2-70d0-977d-6f4046ecbf50"
+        },
+        "when": {
+          "01a2b52c-a5a0-7464-b8af-9680b87f1e28": {
+            "absent": true
+          },
+          "01a2b52c-a5a0-7465-b9c9-27b54f44e13a": "01a2b52c-3047-7472-9ffd-fc9d4582729c",
+          "01a2b52c-a5a3-7428-bd23-053f9c576ace": true
+        },
+        "why": [
+          {
+            "text": "應用是 UI 模組的資源，分類還沒有定。"
+          }
+        ]
+      },
+      {
+        "id": "01a2b52c-a5a4-737a-bd55-38e2a2485121",
+        "key": "appOff",
         "then": {
           "01a2b3fc-2c3d-72fb-991c-dbe5c1f63583": false,
           "01a2b3fc-2c3e-736b-b81e-95c110238739": false,
           "01a2b3fc-2c3e-736c-ad29-2d3c41382ecc": false,
-          "01a2b3fc-2c3e-736d-ac21-e50d517367be": true
+          "01a2b3fc-2c3e-736d-ac21-e50d517367be": true,
+          "01a2b52c-a5a3-742c-bddb-539055c87140": "01a2b5f7-29f2-70d0-977d-6f4046ecbf50"
         },
         "when": {
-          "01a2b3fc-2c3d-72fa-a52c-d03091c08feb": false
+          "01a2b52c-a5a0-7464-b8af-9680b87f1e28": {
+            "absent": true
+          },
+          "01a2b52c-a5a0-7465-b9c9-27b54f44e13a": "01a2b52c-3047-7472-9ffd-fc9d4582729c",
+          "01a2b52c-a5a3-7428-bd23-053f9c576ace": false
+        },
+        "why": [
+          {
+            "text": "停用只是藏起來，不丟資料。"
+          }
+        ]
+      },
+      {
+        "id": "01a2b52c-a5a4-737b-a116-4361e72c71b6",
+        "key": "unknown",
+        "then": {
+          "01a2b3fc-2c3d-72fb-991c-dbe5c1f63583": false,
+          "01a2b3fc-2c3e-736b-b81e-95c110238739": false,
+          "01a2b3fc-2c3e-736c-ad29-2d3c41382ecc": true,
+          "01a2b3fc-2c3e-736d-ac21-e50d517367be": true,
+          "01a2b52c-a5a3-742c-bddb-539055c87140": "01a2b5f7-29f2-70d4-a4a7-50e2aa317519"
+        },
+        "when": {
+          "01a2b52c-a5a0-7464-b8af-9680b87f1e28": {
+            "absent": true
+          },
+          "01a2b52c-a5a0-7465-b9c9-27b54f44e13a": {
+            "absent": true
+          }
+        },
+        "why": [
+          {
+            "text": "認不出屬於誰的內容不能放行：不顯示、不能改，照樣驗證。"
+          }
+        ]
+      },
+      {
+        "id": "01a2b52c-a5a4-737c-a5c4-c48e9000117f",
+        "key": "uiOn",
+        "then": {
+          "01a2b3fc-2c3d-72fb-991c-dbe5c1f63583": true,
+          "01a2b3fc-2c3e-736b-b81e-95c110238739": true,
+          "01a2b3fc-2c3e-736c-ad29-2d3c41382ecc": true,
+          "01a2b3fc-2c3e-736d-ac21-e50d517367be": true,
+          "01a2b52c-a5a3-742c-bddb-539055c87140": "01a2b5f7-29f2-70d0-977d-6f4046ecbf50"
+        },
+        "when": {
+          "01a2b52c-a5a0-7464-b8af-9680b87f1e28": [
+            "01a2b1fd-d680-773c-9809-e0e236217334",
+            "01a2b1fd-d680-773d-abd6-32cfe91ab993",
+            "01a2b1fd-d680-773e-b33b-8ff58fc1cc61"
+          ],
+          "01a2b52c-a5a3-7428-bd23-053f9c576ace": true
+        }
+      },
+      {
+        "id": "01a2b52c-a5a4-737d-8580-522d082532b2",
+        "key": "uiOff",
+        "then": {
+          "01a2b3fc-2c3d-72fb-991c-dbe5c1f63583": false,
+          "01a2b3fc-2c3e-736b-b81e-95c110238739": false,
+          "01a2b3fc-2c3e-736c-ad29-2d3c41382ecc": false,
+          "01a2b3fc-2c3e-736d-ac21-e50d517367be": true,
+          "01a2b52c-a5a3-742c-bddb-539055c87140": "01a2b5f7-29f2-70d0-977d-6f4046ecbf50"
+        },
+        "when": {
+          "01a2b52c-a5a0-7464-b8af-9680b87f1e28": [
+            "01a2b1fd-d680-773c-9809-e0e236217334",
+            "01a2b1fd-d680-773d-abd6-32cfe91ab993",
+            "01a2b1fd-d680-773e-b33b-8ff58fc1cc61"
+          ],
+          "01a2b52c-a5a3-7428-bd23-053f9c576ace": false
+        },
+        "why": [
+          {
+            "text": "停用只是藏起來，不丟資料。"
+          }
+        ]
+      },
+      {
+        "id": "01a2b52c-a5a4-737e-b34d-475bdbbfc871",
+        "key": "i18nOn",
+        "then": {
+          "01a2b3fc-2c3d-72fb-991c-dbe5c1f63583": true,
+          "01a2b3fc-2c3e-736b-b81e-95c110238739": true,
+          "01a2b3fc-2c3e-736c-ad29-2d3c41382ecc": true,
+          "01a2b3fc-2c3e-736d-ac21-e50d517367be": true,
+          "01a2b52c-a5a3-742c-bddb-539055c87140": "01a2b5f7-29f2-70d1-bdda-8633e4f8048b"
+        },
+        "when": {
+          "01a2b52c-a5a0-7464-b8af-9680b87f1e28": "01a2b1fd-d680-773f-8aef-9463c862336d",
+          "01a2b52c-a5a3-7429-baef-1fe36d3f48b7": true
+        }
+      },
+      {
+        "id": "01a2b52c-a5a4-737f-81a1-6fa3912116c5",
+        "key": "i18nOff",
+        "then": {
+          "01a2b3fc-2c3d-72fb-991c-dbe5c1f63583": false,
+          "01a2b3fc-2c3e-736b-b81e-95c110238739": false,
+          "01a2b3fc-2c3e-736c-ad29-2d3c41382ecc": false,
+          "01a2b3fc-2c3e-736d-ac21-e50d517367be": true,
+          "01a2b52c-a5a3-742c-bddb-539055c87140": "01a2b5f7-29f2-70d1-bdda-8633e4f8048b"
+        },
+        "when": {
+          "01a2b52c-a5a0-7464-b8af-9680b87f1e28": "01a2b1fd-d680-773f-8aef-9463c862336d",
+          "01a2b52c-a5a3-7429-baef-1fe36d3f48b7": false
+        },
+        "why": [
+          {
+            "text": "停用只是藏起來，不丟資料。"
+          }
+        ]
+      },
+      {
+        "id": "01a2b52c-a5a4-7380-94a5-056a1f364340",
+        "key": "apiOn",
+        "then": {
+          "01a2b3fc-2c3d-72fb-991c-dbe5c1f63583": true,
+          "01a2b3fc-2c3e-736b-b81e-95c110238739": true,
+          "01a2b3fc-2c3e-736c-ad29-2d3c41382ecc": true,
+          "01a2b3fc-2c3e-736d-ac21-e50d517367be": true,
+          "01a2b52c-a5a3-742c-bddb-539055c87140": "01a2b5f7-29f2-70d2-91f0-88a29595de17"
+        },
+        "when": {
+          "01a2b52c-a5a0-7464-b8af-9680b87f1e28": "01a2b1fd-d680-7740-b74c-679aae9d3216",
+          "01a2b52c-a5a3-742a-adf9-f441993b9899": true
+        }
+      },
+      {
+        "id": "01a2b52c-a5a4-7381-bd34-569a32964a96",
+        "key": "apiOff",
+        "then": {
+          "01a2b3fc-2c3d-72fb-991c-dbe5c1f63583": false,
+          "01a2b3fc-2c3e-736b-b81e-95c110238739": false,
+          "01a2b3fc-2c3e-736c-ad29-2d3c41382ecc": false,
+          "01a2b3fc-2c3e-736d-ac21-e50d517367be": true,
+          "01a2b52c-a5a3-742c-bddb-539055c87140": "01a2b5f7-29f2-70d2-91f0-88a29595de17"
+        },
+        "when": {
+          "01a2b52c-a5a0-7464-b8af-9680b87f1e28": "01a2b1fd-d680-7740-b74c-679aae9d3216",
+          "01a2b52c-a5a3-742a-adf9-f441993b9899": false
+        },
+        "why": [
+          {
+            "text": "停用只是藏起來，不丟資料。"
+          }
+        ]
+      },
+      {
+        "id": "01a2b52c-a5a4-7382-a3a7-20444334d56f",
+        "key": "testOn",
+        "then": {
+          "01a2b3fc-2c3d-72fb-991c-dbe5c1f63583": true,
+          "01a2b3fc-2c3e-736b-b81e-95c110238739": true,
+          "01a2b3fc-2c3e-736c-ad29-2d3c41382ecc": true,
+          "01a2b3fc-2c3e-736d-ac21-e50d517367be": true,
+          "01a2b52c-a5a3-742c-bddb-539055c87140": "01a2b5f7-29f2-70d3-915e-77e181666f15"
+        },
+        "when": {
+          "01a2b52c-a5a0-7464-b8af-9680b87f1e28": "01a2b1fd-d680-7741-8c9c-dfc21f74a55e",
+          "01a2b52c-a5a3-742b-a524-118ec03c05c0": true
+        }
+      },
+      {
+        "id": "01a2b52c-a5a4-7383-a98b-213f938abd65",
+        "key": "testOff",
+        "then": {
+          "01a2b3fc-2c3d-72fb-991c-dbe5c1f63583": false,
+          "01a2b3fc-2c3e-736b-b81e-95c110238739": false,
+          "01a2b3fc-2c3e-736c-ad29-2d3c41382ecc": false,
+          "01a2b3fc-2c3e-736d-ac21-e50d517367be": true,
+          "01a2b52c-a5a3-742c-bddb-539055c87140": "01a2b5f7-29f2-70d3-915e-77e181666f15"
+        },
+        "when": {
+          "01a2b52c-a5a0-7464-b8af-9680b87f1e28": "01a2b1fd-d680-7741-8c9c-dfc21f74a55e",
+          "01a2b52c-a5a3-742b-a524-118ec03c05c0": false
         },
         "why": [
           {
@@ -78,9 +362,39 @@
         ]
       }
     ],
-    "title": "模組啟用和沒有啟用時"
+    "title": "每種內容屬於哪個模組，模組這一關怎麼回答"
   },
   "expression": {
+    "formulas": {
+      "01a2b52c-a571-743c-baf8-f656d95d28a5": {
+        "expression": {
+          "follow": [
+            "01a2b1fd-d681-709a-9e7d-2778f154a856"
+          ],
+          "noun": "01a2b1fd-d11b-730c-a46a-9a393e8b6749"
+        },
+        "key": "writtenCategory",
+        "title": "這份內容的分類；Asset 沒有值",
+        "type": {
+          "noun": "01a2b1fd-d11b-730a-8fbf-ae36529d674f",
+          "optional": true
+        }
+      },
+      "01a2b52c-a571-743d-92f7-334457a5fea7": {
+        "expression": {
+          "follow": [
+            "01a2b52c-3047-7473-b340-32c03c7eb8fd"
+          ],
+          "noun": "01a2b1fd-d11b-730c-a46a-9a393e8b6749"
+        },
+        "key": "writtenWithoutCategory",
+        "title": "沒有分類時，它是什麼",
+        "type": {
+          "noun": "01a2b52c-2d51-703d-8559-b0076b9dc5c9",
+          "optional": true
+        }
+      }
+    },
     "predicates": {
       "01a2b3fc-2c1f-737b-9daf-06a87bd06dbc": {
         "key": "moduleIsOn",
@@ -96,16 +410,88 @@
           "op": "contains"
         },
         "title": "這個模組是啟用的"
+      },
+      "01a2b52c-a571-743e-a8de-eb039318e5c6": {
+        "key": "uiModuleIsOn",
+        "predicate": {
+          "args": [
+            {
+              "noun": "01a2b3fb-ac9c-765b-8da0-7d5335960e3e"
+            },
+            {
+              "literal": {
+                "type": "enum",
+                "value": "01a2b3fb-dc02-7494-9bc0-35cbb45332e4"
+              }
+            }
+          ],
+          "op": "contains"
+        },
+        "title": "UI 模組啟用中"
+      },
+      "01a2b52c-a571-743f-b009-32397cd319ae": {
+        "key": "i18nModuleIsOn",
+        "predicate": {
+          "args": [
+            {
+              "noun": "01a2b3fb-ac9c-765b-8da0-7d5335960e3e"
+            },
+            {
+              "literal": {
+                "type": "enum",
+                "value": "01a2b3fb-dc02-7495-b5ee-af982d4fbf23"
+              }
+            }
+          ],
+          "op": "contains"
+        },
+        "title": "i18n 模組啟用中"
+      },
+      "01a2b52c-a571-7440-87f0-8ea1339c5799": {
+        "key": "apiModuleIsOn",
+        "predicate": {
+          "args": [
+            {
+              "noun": "01a2b3fb-ac9c-765b-8da0-7d5335960e3e"
+            },
+            {
+              "literal": {
+                "type": "enum",
+                "value": "01a2b3fb-dc02-7496-985a-7ac32b7d78b4"
+              }
+            }
+          ],
+          "op": "contains"
+        },
+        "title": "API 模組啟用中"
+      },
+      "01a2b52c-a571-7441-90b7-5d8bdf38dfde": {
+        "key": "testModuleIsOn",
+        "predicate": {
+          "args": [
+            {
+              "noun": "01a2b3fb-ac9c-765b-8da0-7d5335960e3e"
+            },
+            {
+              "literal": {
+                "type": "enum",
+                "value": "01a2b3fb-dc02-7497-a8fb-41af051547e1"
+              }
+            }
+          ],
+          "op": "contains"
+        },
+        "title": "測試案例 模組啟用中"
       }
     }
   },
   "id": "01a2b3fb-ac9c-7662-982e-f0cef97b8113",
-  "notes": "出處：02 §2〔共識：D46、D82〕；20 §6。從來沒有啟用過和停用是同一種處理。清除停用模組的資料第一版不做（D82）。「恢復原狀」由資料留著推得：停用只改設定，不改資料。",
+  "notes": "出處：02 §2〔共識：D46、D82〕；20 §6。從來沒有啟用過和停用是同一種處理。清除停用模組的資料第一版不做（D82）。「恢復原狀」由資料留著推得：停用只改設定，不改資料。 這張表只回答模組這一關：權限、專案的狀態、變更集能不能寫，都另外判斷，這裡答可以不代表能做。啟用的模組讀哪一份設定，在 Rule「啟用哪些模組，看的設定依問題而定」。認不出的內容不放行〔推得：D472〕，資源資料夾裡的這種檔案由 Rule 01a2b3fb-ac9c-761f-be3f-84867094b1e1 擋。應用屬於 UI 模組〔共識：D475〕。哪一種內容屬於哪個模組出自 02 §1、§2 的表〔共識：D46、D138、D153〕；分類和模組的對應〔推得：D130〕。單獨的說法在 Rule 01a284fa-7287-7169-a1a2-a6136d83fab4（草圖）、01a28686-9afb-7684-bbfb-43c5f5499625（字典）、01a2b2d9-2632-731b-abc2-4e293b4551f0（API 契約）、01a2b322-bf1e-775c-95e0-29857f144ef2（測試案例）。",
   "parent": "01a2b3fb-ac9c-7659-a2c7-f700364752bc",
   "rank": "a2",
   "statement": [
     {
-      "text": "沒有啟用的模組不顯示畫面、不列 MCP 工具、不進交接，它的資料不能改、不驗證，相關的關卡也不適用。停用時資料留著，重新啟用就恢復原狀。"
+      "text": "每一種內容屬於核心或一個選配模組，照這張表；認不出屬於誰的內容不顯示、不能改，但是照樣驗證。沒有啟用的模組不顯示畫面、不列 MCP 工具、不進交接，它的資料不能改、不驗證，相關的關卡也不適用。停用時資料留著，重新啟用就恢復原狀。"
     }
   ]
 }

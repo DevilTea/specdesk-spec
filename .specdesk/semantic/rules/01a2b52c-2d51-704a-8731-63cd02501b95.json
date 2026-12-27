@@ -1,0 +1,99 @@
+{
+  "decisionTable": {
+    "hitPolicy": "unique",
+    "id": "01a2b52c-a5a4-73ab-9f2e-5be0c87a896c",
+    "inputs": [
+      {
+        "id": "01a2b52c-a5a4-73ac-99a8-0e042ac8d843",
+        "source": {
+          "noun": "01a2b52c-2d51-7049-80f7-0095ad6d14ba"
+        }
+      }
+    ],
+    "key": "consistencyCheckedBy",
+    "outputs": [
+      {
+        "id": "01a2b52c-a5a4-73ad-9922-7e30feef7d4d",
+        "key": "checkedBy",
+        "title": "由誰查",
+        "type": {
+          "type": "enum",
+          "values": [
+            {
+              "id": "01a2b52c-a5a4-73ae-a809-e83234aae437",
+              "title": "validate",
+              "value": "validate"
+            },
+            {
+              "id": "01a2b52c-a5a4-73af-988d-e31c7583d508",
+              "title": "Agent 審查",
+              "value": "agentReview"
+            }
+          ]
+        }
+      },
+      {
+        "id": "01a2b52c-a5a4-73b0-8773-c28b539cffcd",
+        "key": "reportedAs",
+        "title": "寫成什麼",
+        "type": {
+          "type": "enum",
+          "values": [
+            {
+              "id": "01a2b52c-a5a4-73b1-a8f5-b7e87d3b01da",
+              "title": "診斷",
+              "value": "diagnostic"
+            },
+            {
+              "id": "01a2b52c-a5a4-73b2-87c6-3e40dd7dcc5f",
+              "title": "審查意見",
+              "value": "reviewFinding"
+            }
+          ]
+        }
+      }
+    ],
+    "rules": [
+      {
+        "id": "01a2b52c-a5a5-7101-8a3b-74f4c0a70257",
+        "key": "computed",
+        "then": {
+          "01a2b52c-a5a4-73ad-9922-7e30feef7d4d": "01a2b52c-a5a4-73ae-a809-e83234aae437",
+          "01a2b52c-a5a4-73b0-8773-c28b539cffcd": "01a2b52c-a5a4-73b1-a8f5-b7e87d3b01da"
+        },
+        "when": {
+          "01a2b52c-a5a4-73ac-99a8-0e042ac8d843": [
+            "01a2b52c-40c0-702f-97e3-427321205a50",
+            "01a2b52c-40c0-7030-b7e1-0bc57fb5c9b5"
+          ]
+        }
+      },
+      {
+        "id": "01a2b52c-a5a5-7102-9a0c-8257c1d08ed8",
+        "key": "meaning",
+        "then": {
+          "01a2b52c-a5a4-73ad-9922-7e30feef7d4d": "01a2b52c-a5a4-73af-988d-e31c7583d508",
+          "01a2b52c-a5a4-73b0-8773-c28b539cffcd": "01a2b52c-a5a4-73b2-87c6-3e40dd7dcc5f"
+        },
+        "when": {
+          "01a2b52c-a5a4-73ac-99a8-0e042ac8d843": "01a2b52c-40c0-7031-b018-01e6730c592a"
+        },
+        "why": [
+          {
+            "text": "工具讀不懂文字的意思。"
+          }
+        ]
+      }
+    ],
+    "title": "哪一種一致由誰查"
+  },
+  "id": "01a2b52c-2d51-704a-8731-63cd02501b95",
+  "notes": "出處：21 §4「語意一致性」〔共識：D95、D165〕。審查意見是留言串，擋不擋 merge 照留言串的規則，不照問題的級別。個別的例子在 Rule 01a28461-30fd-734d-ad7c-a5e3707fd7ba（文字和 Lifecycle 的順序）、01a28471-820a-77a3-a8ea-13eb5a64c418（文字和決策表）。",
+  "parent": "01a28417-9ea6-7654-beab-931ef4bfb31a",
+  "rank": "a9",
+  "statement": [
+    {
+      "text": "算得出來的問題由 validate 報診斷。意思對不對得起來，工具判斷不了，由 Agent 審查；審出來的寫成審查意見，不是驗證的結果，所以「validate 沒有問題」不代表意思一致。"
+    }
+  ]
+}

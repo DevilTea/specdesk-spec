@@ -1,0 +1,49 @@
+{
+  "definition": [
+    {
+      "text": "變更集改到的每個資源：屬於哪個模組，是不是只由升級程式換了格式，是不是新建之後又刪除了。內容、名稱和刪除標記都和目標分支相同的資源不列。"
+    }
+  ],
+  "id": "01a2b5f7-29bb-7299-bd83-d0ac340f8583",
+  "key": "moduleContentChanges",
+  "notes": "出處：02 §2（D82）；28 §4。怎麼判斷是升級程式換的，在 Rule 01a2b3e5-4c8c-719c-ad2b-feea40859297。",
+  "title": "改到的內容和所屬的模組",
+  "type": {
+    "fields": [
+      {
+        "id": "01a2b5f7-2be8-70a6-be71-d2bec71ba47f",
+        "key": "resource",
+        "title": "資源",
+        "type": {
+          "type": "text"
+        }
+      },
+      {
+        "id": "01a2b5f7-2be8-70a7-a1ac-c4bffb2821e8",
+        "key": "module",
+        "title": "屬於哪個模組",
+        "type": {
+          "noun": "01a2b5f7-29ba-71c5-9f6f-f4d300c67cfd"
+        }
+      },
+      {
+        "id": "01a2b5f7-2be8-70a8-bca8-3d9f262dde99",
+        "key": "formatOnly",
+        "title": "只由升級程式換了格式",
+        "type": {
+          "type": "boolean"
+        }
+      },
+      {
+        "id": "01a2b60b-1d1b-7723-8d07-2ccc4c745d91",
+        "key": "newAndDeleted",
+        "title": "這個變更集新建之後又刪除了",
+        "type": {
+          "type": "boolean"
+        }
+      }
+    ],
+    "identity": "01a2b5f7-2be8-70a6-be71-d2bec71ba47f",
+    "type": "list"
+  }
+}
