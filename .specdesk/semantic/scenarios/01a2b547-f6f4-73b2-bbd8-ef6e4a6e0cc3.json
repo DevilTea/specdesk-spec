@@ -1,0 +1,294 @@
+{
+  "demonstrates": [
+    "01a2b547-f6f4-73aa-a8a0-e5d99bbe00dd"
+  ],
+  "examples": {
+    "expects": [
+      {
+        "id": "01a2b548-02b0-7290-b9ec-07fb579ad73c",
+        "source": {
+          "output": "01a2b547-ffa0-720e-b7b8-afc614a7faf2"
+        }
+      }
+    ],
+    "inputs": [
+      {
+        "id": "01a2b548-02af-7408-8b44-e4d232e66591",
+        "source": {
+          "noun": "01a2b547-f6f4-73a9-88f4-1daf671e0b4c"
+        }
+      }
+    ],
+    "rows": [
+      {
+        "expect": {
+          "01a2b548-02b0-7290-b9ec-07fb579ad73c": "01a2b547-ffa1-72f0-8928-911b06b89d17"
+        },
+        "id": "01a2b605-3767-72ef-9919-8bfa5b566f93",
+        "source": "requirement",
+        "title": "一列上兩個 effect 把餘額算成不同的值",
+        "values": {
+          "01a2b548-02af-7408-8b44-e4d232e66591": "01a2b605-2e44-7066-923a-129871bbce24"
+        }
+      },
+      {
+        "expect": {
+          "01a2b548-02b0-7290-b9ec-07fb579ad73c": "01a2b547-ffa1-72f0-8928-911b06b89d17"
+        },
+        "id": "01a2b605-3767-72f0-ae7c-9a3a5ed825ae",
+        "source": "requirement",
+        "title": "一列算出的餘額小於 0，名詞不收",
+        "values": {
+          "01a2b548-02af-7408-8b44-e4d232e66591": "01a2b605-2e44-7067-92a5-b7be18e69e38"
+        }
+      },
+      {
+        "expect": {
+          "01a2b548-02b0-7290-b9ec-07fb579ad73c": "01a2b547-ffa1-72f0-8928-911b06b89d17"
+        },
+        "id": "01a2b548-02b0-7295-bdb4-d7559d782f3a",
+        "source": "requirement",
+        "title": "例子列預期 conflict，算出 merged",
+        "values": {
+          "01a2b548-02af-7408-8b44-e4d232e66591": "01a2b547-f709-71b5-bb46-cafadee96349"
+        }
+      },
+      {
+        "expect": {
+          "01a2b548-02b0-7290-b9ec-07fb579ad73c": "01a2b547-ffa1-72f0-8928-911b06b89d17"
+        },
+        "id": "01a2b548-02b0-7296-a590-307165990363",
+        "source": "requirement",
+        "title": "沒有挑主持人，列卻寫了一個人",
+        "values": {
+          "01a2b548-02af-7408-8b44-e4d232e66591": "01a2b547-f709-71b6-8f20-a501ee7c1828"
+        }
+      },
+      {
+        "expect": {
+          "01a2b548-02b0-7290-b9ec-07fb579ad73c": "01a2b547-ffa1-72f0-8928-911b06b89d17"
+        },
+        "id": "01a2b605-3767-72f1-ac8d-74cdf88d133c",
+        "source": "requirement",
+        "title": "eventPath 經過「付款」，操作卻不會成功",
+        "values": {
+          "01a2b548-02af-7408-8b44-e4d232e66591": "01a2b605-2e44-7068-8973-3693c2cb311c"
+        }
+      },
+      {
+        "expect": {
+          "01a2b548-02b0-7290-b9ec-07fb579ad73c": "01a2b547-ffa1-72f1-86d4-c92f6d9a359b"
+        },
+        "id": "01a2b548-02b0-7297-9e4d-51a116cbcd8e",
+        "source": "requirement",
+        "title": "tooLate 沒有 Rule 給",
+        "values": {
+          "01a2b548-02af-7408-8b44-e4d232e66591": "01a2b547-f709-71b7-a722-14e1489925cb"
+        }
+      },
+      {
+        "expect": {
+          "01a2b548-02b0-7290-b9ec-07fb579ad73c": "01a2b547-ffa1-72f1-86d4-c92f6d9a359b"
+        },
+        "id": "01a2b548-02b0-7298-8a3b-0959894c1b23",
+        "source": "requirement",
+        "title": "tooMuch 永遠被 tooLate 蓋掉",
+        "values": {
+          "01a2b548-02af-7408-8b44-e4d232e66591": "01a2b547-f709-71b8-9bd6-302358de8732"
+        }
+      },
+      {
+        "expect": {
+          "01a2b548-02b0-7290-b9ec-07fb579ad73c": "01a2b547-ffa1-72f1-86d4-c92f6d9a359b"
+        },
+        "id": "01a2b548-02b0-7299-9837-cc7fe6cfd32d",
+        "source": "requirement",
+        "title": "退全部或退一部分，沒有表決定",
+        "values": {
+          "01a2b548-02af-7408-8b44-e4d232e66591": "01a2b547-f709-71b9-a7d8-110b43d71369"
+        }
+      },
+      {
+        "expect": {
+          "01a2b548-02b0-7290-b9ec-07fb579ad73c": "01a2b547-ffa1-72f1-86d4-c92f6d9a359b"
+        },
+        "id": "01a2b548-02b0-729a-924c-11c708360168",
+        "source": "requirement",
+        "title": "條件互相矛盾，成功得不到",
+        "values": {
+          "01a2b548-02af-7408-8b44-e4d232e66591": "01a2b547-f709-71ba-94f5-06a3278cccac"
+        }
+      },
+      {
+        "expect": {
+          "01a2b548-02b0-7290-b9ec-07fb579ad73c": "01a2b547-ffa1-72f1-86d4-c92f6d9a359b"
+        },
+        "id": "01a2b548-02b0-729b-8f82-cc0a04cb9c67",
+        "source": "requirement",
+        "title": "已關閉時不能 merge，沒有寫改回什麼",
+        "values": {
+          "01a2b548-02af-7408-8b44-e4d232e66591": "01a2b547-f709-71bb-a1d6-15b6fcffe754"
+        }
+      },
+      {
+        "expect": {
+          "01a2b548-02b0-7290-b9ec-07fb579ad73c": "01a2b547-ffa1-72f1-86d4-c92f6d9a359b"
+        },
+        "id": "01a2b548-02b0-729c-9c34-740c06fe844e",
+        "source": "requirement",
+        "title": "會改餘額，沒有寫改成多少",
+        "values": {
+          "01a2b548-02af-7408-8b44-e4d232e66591": "01a2b547-f709-71bc-b24c-c96beb6b3965"
+        }
+      },
+      {
+        "expect": {
+          "01a2b548-02b0-7290-b9ec-07fb579ad73c": "01a2b547-ffa1-72f1-86d4-c92f6d9a359b"
+        },
+        "id": "01a2b605-3767-72f2-9b4a-16b21e007307",
+        "source": "requirement",
+        "title": "invariant 讀到這個結果觸發的 Lifecycle 的狀態",
+        "values": {
+          "01a2b548-02af-7408-8b44-e4d232e66591": "01a2b547-f709-71bd-befe-8ee8083822c0"
+        }
+      },
+      {
+        "expect": {
+          "01a2b548-02b0-7290-b9ec-07fb579ad73c": "01a2b547-ffa1-72f1-86d4-c92f6d9a359b"
+        },
+        "id": "01a2b548-02b0-729f-ab31-7491b0c7074a",
+        "source": "requirement",
+        "title": "新編號加一才當識別值",
+        "values": {
+          "01a2b548-02af-7408-8b44-e4d232e66591": "01a2b547-f709-71bf-89b3-3acdb8fad605"
+        }
+      },
+      {
+        "expect": {
+          "01a2b548-02b0-7290-b9ec-07fb579ad73c": "01a2b547-ffa1-72f1-86d4-c92f6d9a359b"
+        },
+        "id": "01a2b548-02b0-72a0-b4f5-62748cfe9783",
+        "source": "requirement",
+        "title": "條件只寫成文字",
+        "values": {
+          "01a2b548-02af-7408-8b44-e4d232e66591": "01a2b547-f709-71c0-b205-bb8b43882fd4"
+        }
+      },
+      {
+        "expect": {
+          "01a2b548-02b0-7290-b9ec-07fb579ad73c": "01a2b547-ffa1-72f1-86d4-c92f6d9a359b"
+        },
+        "id": "01a2b548-02b0-72a1-839a-6ca611d9e87f",
+        "source": "requirement",
+        "title": "列沒有給操作要讀的餘額",
+        "values": {
+          "01a2b548-02af-7408-8b44-e4d232e66591": "01a2b547-f709-71c1-a73f-6ff034a52a4b"
+        }
+      },
+      {
+        "expect": {
+          "01a2b548-02b0-7290-b9ec-07fb579ad73c": "01a2b547-ffa1-72f2-b6d2-f4af0e5b647e"
+        },
+        "id": "01a2b605-3767-72f3-a1bc-5c3f1283d1d6",
+        "source": "requirement",
+        "title": "證不出得不到，也沒有找到輸入",
+        "values": {
+          "01a2b548-02af-7408-8b44-e4d232e66591": "01a2b605-2e44-7069-9128-a81ba0b2b8bb"
+        }
+      },
+      {
+        "expect": {
+          "01a2b548-02b0-7290-b9ec-07fb579ad73c": "01a2b547-ffa1-72f2-b6d2-f4af0e5b647e"
+        },
+        "id": "01a2b605-3767-72f4-aa0d-0df64fc2212e",
+        "source": "requirement",
+        "title": "主張超過數量的上限",
+        "values": {
+          "01a2b548-02af-7408-8b44-e4d232e66591": "01a2b605-2e44-706a-989d-9faab88db90d"
+        }
+      },
+      {
+        "expect": {
+          "01a2b548-02b0-7290-b9ec-07fb579ad73c": "01a2b547-ffa1-72f2-b6d2-f4af0e5b647e"
+        },
+        "id": "01a2b548-02b0-72a3-94bc-144cc222c468",
+        "source": "requirement",
+        "title": "列太多，預算用完",
+        "values": {
+          "01a2b548-02af-7408-8b44-e4d232e66591": "01a2b547-f709-71c3-b076-baea3800692f"
+        }
+      },
+      {
+        "expect": {
+          "01a2b548-02b0-7290-b9ec-07fb579ad73c": "01a2b547-ffa1-72f2-b6d2-f4af0e5b647e"
+        },
+        "id": "01a2b548-02b0-72a4-81a6-ba79c5bdb656",
+        "source": "requirement",
+        "title": "條件太多，結果合成超過預算",
+        "values": {
+          "01a2b548-02af-7408-8b44-e4d232e66591": "01a2b547-f709-71c4-a61e-36177dcb1852"
+        }
+      },
+      {
+        "expect": {
+          "01a2b548-02b0-7290-b9ec-07fb579ad73c": "01a2b547-ffa1-72f3-b9f1-9b3cc9906f1f"
+        },
+        "id": "01a2b548-02b0-72a5-a30c-abd0c5b2de6f",
+        "source": "requirement",
+        "title": "期限和額度可能同時不通過",
+        "values": {
+          "01a2b548-02af-7408-8b44-e4d232e66591": "01a2b547-f709-71c5-a4db-ea4b64d9c2cb"
+        }
+      },
+      {
+        "expect": {
+          "01a2b548-02b0-7290-b9ec-07fb579ad73c": "01a2b547-ffa1-72f3-b9f1-9b3cc9906f1f"
+        },
+        "id": "01a2b548-02b0-72a6-8557-b91434a37418",
+        "source": "requirement",
+        "title": "兩條 Rule 各記一筆相同的紀錄",
+        "values": {
+          "01a2b548-02af-7408-8b44-e4d232e66591": "01a2b547-f709-71c6-8396-0f09b9cf883d"
+        }
+      },
+      {
+        "expect": {
+          "01a2b548-02b0-7290-b9ec-07fb579ad73c": "01a2b547-ffa1-72f3-b9f1-9b3cc9906f1f"
+        },
+        "id": "01a2b548-02b0-72a7-a7ef-abf8b814c3a7",
+        "source": "requirement",
+        "title": "到期時間會被「延長」改掉",
+        "values": {
+          "01a2b548-02af-7408-8b44-e4d232e66591": "01a2b547-f709-71c7-ab9e-411837df56e6"
+        }
+      }
+    ]
+  },
+  "given": [],
+  "id": "01a2b547-f6f4-73b2-bbd8-ef6e4a6e0cc3",
+  "then": [
+    {
+      "text": [
+        {
+          "text": "種類："
+        },
+        {
+          "value": "01a2b548-02b0-7290-b9ec-07fb579ad73c"
+        }
+      ]
+    }
+  ],
+  "title": "操作上的問題是哪一種",
+  "when": [
+    {
+      "text": [
+        {
+          "text": "檢查操作「扣款」和測試它的例子列，找到："
+        },
+        {
+          "value": "01a2b548-02af-7408-8b44-e4d232e66591"
+        }
+      ]
+    }
+  ]
+}

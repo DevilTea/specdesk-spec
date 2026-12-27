@@ -1,0 +1,99 @@
+{
+  "definition": [
+    {
+      "text": "人在一個留言串要記錄的決定，和它在留言串指定的版本上的情形。可能不合規則。"
+    }
+  ],
+  "id": "01a2b547-f6f4-73b0-ba5a-822c907d85a3",
+  "key": "decisionRecord",
+  "notes": "沒有寫 finding 時，findingOnAnchor 填否。錨定在整個 Scenario 上時，它的每一列都算在那個節點上。",
+  "title": "要記錄的決定",
+  "type": {
+    "fields": [
+      {
+        "id": "01a2b547-f87f-732c-ae77-ba2799d0d9cd",
+        "key": "kind",
+        "title": "哪一種決定",
+        "type": {
+          "type": "enum",
+          "values": [
+            {
+              "id": "01a2b547-f87f-732d-be93-10d283f4cbcf",
+              "title": "豁免",
+              "value": "waive"
+            },
+            {
+              "id": "01a2b547-f87f-732e-ae36-13763b3c42ee",
+              "title": "接受為驗證依據",
+              "value": "accept"
+            }
+          ]
+        }
+      },
+      {
+        "id": "01a2b547-f87f-732f-843a-7c398fae65bf",
+        "key": "anchor",
+        "title": "留言串錨定在哪裡",
+        "type": {
+          "type": "enum",
+          "values": [
+            {
+              "id": "01a2b547-f880-75b1-8c5c-4b325261fddb",
+              "title": "Rule",
+              "value": "rule"
+            },
+            {
+              "id": "01a2b547-f880-75b2-a9e7-f73d6ac982d3",
+              "title": "別的節點",
+              "value": "otherNode"
+            },
+            {
+              "id": "01a2b547-f880-75b3-9760-222da62c07c5",
+              "title": "例子列",
+              "value": "row"
+            },
+            {
+              "id": "01a2b547-f880-75b4-8bb8-5e90098a2c5a",
+              "title": "不是節點，也不是例子列",
+              "value": "other"
+            }
+          ]
+        }
+      },
+      {
+        "id": "01a2b547-f880-75b5-bf3a-58a43612ae84",
+        "key": "hasFinding",
+        "title": "寫了 finding",
+        "type": {
+          "type": "boolean"
+        }
+      },
+      {
+        "id": "01a2b547-f880-75b6-b463-fc3a9c737262",
+        "key": "findingOnAnchor",
+        "title": "finding 的節點就是錨定的節點；錨定在例子列時，位置也在那一列",
+        "type": {
+          "type": "boolean"
+        }
+      },
+      {
+        "id": "01a2b547-f880-75b7-8721-9ab6e76e4406",
+        "key": "contradictionExists",
+        "title": "那個版本有這個已知矛盾；沒有寫 finding 時，是那個節點有只牽涉它自己的已知矛盾",
+        "type": {
+          "type": "boolean"
+        }
+      },
+      {
+        "id": "01a2b547-f880-75b8-a1ff-f31615b54029",
+        "key": "involvedCount",
+        "title": "牽涉幾個節點",
+        "type": {
+          "min": "0",
+          "type": "integer"
+        }
+      }
+    ],
+    "type": "record"
+  }
+}

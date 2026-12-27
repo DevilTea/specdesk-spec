@@ -95,6 +95,56 @@
         "id": "01a28465-18fc-7097-b895-1f3ce0e05994",
         "title": "折疊檢視的非決定性",
         "value": "FOLD_NONDETERMINISM"
+      },
+      {
+        "id": "01a2b547-f87e-72f3-b63a-921f3eed37af",
+        "title": "事件沒有出現在任何狀態的 on，也不是任何 signal filter 的 event",
+        "value": "UNUSED_EVENT"
+      },
+      {
+        "id": "01a2b547-f87e-72f4-ae3e-1c02a90c5a32",
+        "title": "由操作觸發的事件，推不出它的條件",
+        "value": "EVENT_CONDITION_UNKNOWN"
+      },
+      {
+        "id": "01a2b547-f87e-72f5-ae3e-b0d3c84c0f38",
+        "title": "fold 形成循環",
+        "value": "FOLD_CYCLE"
+      },
+      {
+        "id": "01a2b547-f87e-72f6-b106-408a54f133b0",
+        "title": "衍生的 Scenario 超過上限，截斷了",
+        "value": "DERIVED_SCENARIOS_CUT"
+      },
+      {
+        "id": "01a2b547-f87e-72f7-a82d-8b7122f6064f",
+        "title": "探索性 assertion 加上 guard 之後才被推翻",
+        "value": "EXPLORATORY_REFUTED_BY_GUARD"
+      },
+      {
+        "id": "01a2b547-f87e-72f8-bd78-c00c591aeb7e",
+        "title": "必要 assertion 加上 guard 之後才被推翻",
+        "value": "NECESSARY_REFUTED_BY_GUARD"
+      },
+      {
+        "id": "01a2b605-2fa9-7759-932c-006f54419bee",
+        "title": "加上 guard 之後走不到的狀態",
+        "value": "STATE_UNREACHABLE_WITH_GUARD"
+      },
+      {
+        "id": "01a2b605-2fa9-775a-b6d5-5d39b494f05e",
+        "title": "加上 guard 的分析沒有做完：超過上限、可達組合算不出來，或 guard 的決策表不能分析",
+        "value": "GUARD_CHECK_NOT_DONE"
+      },
+      {
+        "id": "01a2b605-2fa9-775b-abcd-7ac8f3451f34",
+        "title": "guard 在可達的狀態上永遠或永遠不產生事件，表沒有缺口也沒有矛盾",
+        "value": "GUARD_FIXED_ON_REACHABLE"
+      },
+      {
+        "id": "01a2b605-2fa9-775c-ba3f-1785cb800b71",
+        "title": "guard 在可達的狀態上永遠或永遠不產生事件，表還有缺口或矛盾",
+        "value": "GUARD_FIXED_TABLE_OPEN"
       }
     ]
   }

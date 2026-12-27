@@ -1,11 +1,128 @@
 {
+  "expression": {
+    "predicates": {
+      "01a2b605-3417-710a-b006-554d100b2b3a": {
+        "key": "waiverStillCovers",
+        "predicate": {
+          "args": [
+            {
+              "as": "n",
+              "holds": {
+                "args": [
+                  {
+                    "args": [
+                      {
+                        "args": [
+                          {
+                            "args": [
+                              {
+                                "field": "01a2b605-2fa9-775f-a325-04a894a9899c",
+                                "of": "n"
+                              },
+                              {
+                                "literal": {
+                                  "type": "boolean",
+                                  "value": true
+                                }
+                              }
+                            ],
+                            "op": "eq"
+                          }
+                        ],
+                        "op": "not"
+                      },
+                      {
+                        "args": [
+                          {
+                            "field": "01a2b605-2fa9-775e-aaf4-411f1d6c6c6b",
+                            "of": "n"
+                          },
+                          {
+                            "literal": {
+                              "type": "boolean",
+                              "value": true
+                            }
+                          }
+                        ],
+                        "op": "eq"
+                      }
+                    ],
+                    "op": "any"
+                  },
+                  {
+                    "args": [
+                      {
+                        "args": [
+                          {
+                            "args": [
+                              {
+                                "field": "01a2b605-2fa9-775e-aaf4-411f1d6c6c6b",
+                                "of": "n"
+                              },
+                              {
+                                "literal": {
+                                  "type": "boolean",
+                                  "value": true
+                                }
+                              }
+                            ],
+                            "op": "eq"
+                          }
+                        ],
+                        "op": "not"
+                      },
+                      {
+                        "args": [
+                          {
+                            "field": "01a2b605-2fa9-7760-b703-d6abbbd7240d",
+                            "of": "n"
+                          },
+                          {
+                            "literal": {
+                              "type": "boolean",
+                              "value": true
+                            }
+                          }
+                        ],
+                        "op": "eq"
+                      }
+                    ],
+                    "op": "any"
+                  }
+                ],
+                "op": "all"
+              },
+              "list": "01a2b605-2e2e-717f-8a26-de48feee771c",
+              "op": "forall"
+            },
+            {
+              "args": [
+                {
+                  "noun": "01a2b605-2e2e-7180-94f4-d3c2c61fe35f"
+                },
+                {
+                  "literal": {
+                    "type": "boolean",
+                    "value": true
+                  }
+                }
+              ],
+              "op": "eq"
+            }
+          ],
+          "op": "all"
+        },
+        "title": "豁免仍然涵蓋"
+      }
+    }
+  },
   "id": "01a28465-18fc-706d-9505-78793572d519",
-  "notes": "出處：11 §7.4〔共識：D265、D329〕。",
+  "notes": "出處：11 §7.4〔共識：D265、D329〕；牽涉到沒有綁定的節點〔推得：D329、D410〕，owner 2026-12-27 確認。",
   "parent": "01a28465-18fc-7067-89d2-0a9d6bfc28a3",
   "rank": "a5",
   "statement": [
     {
-      "text": "豁免綁定的任何一個 digest 改變，或那個 finding 不再出現時，豁免就失效。"
+      "text": "豁免綁定的任何一個 digest 改變、那個 finding 不再出現，或矛盾現在牽涉到沒有綁定的節點時，豁免就失效。"
     }
   ]
 }

@@ -1,0 +1,135 @@
+{
+  "decisionTable": {
+    "hitPolicy": "unique",
+    "id": "01a2b547-ff9e-76ff-b6c6-2b654d4eba3d",
+    "inputs": [
+      {
+        "id": "01a2b547-ffa0-720d-96ea-aaf148191337",
+        "source": {
+          "noun": "01a2b547-f6f4-73a9-88f4-1daf671e0b4c"
+        }
+      }
+    ],
+    "key": "operationFindingKind",
+    "outputs": [
+      {
+        "id": "01a2b547-ffa0-720e-b7b8-afc614a7faf2",
+        "key": "kind",
+        "title": "種類",
+        "type": {
+          "type": "enum",
+          "values": [
+            {
+              "id": "01a2b547-ffa1-72f0-8928-911b06b89d17",
+              "title": "已知矛盾",
+              "value": "knownContradiction"
+            },
+            {
+              "id": "01a2b547-ffa1-72f1-86d4-c92f6d9a359b",
+              "title": "未完成",
+              "value": "incomplete"
+            },
+            {
+              "id": "01a2b547-ffa1-72f2-b6d2-f4af0e5b647e",
+              "title": "檢查沒有完成",
+              "value": "checkIncomplete"
+            },
+            {
+              "id": "01a2b547-ffa1-72f3-b9f1-9b3cc9906f1f",
+              "title": "資訊，不屬於四種",
+              "value": "information"
+            }
+          ]
+        }
+      }
+    ],
+    "rules": [
+      {
+        "id": "01a2b547-ffa1-72f4-94be-b6e9e67565ec",
+        "key": "contradiction",
+        "then": {
+          "01a2b547-ffa0-720e-b7b8-afc614a7faf2": "01a2b547-ffa1-72f0-8928-911b06b89d17"
+        },
+        "when": {
+          "01a2b547-ffa0-720d-96ea-aaf148191337": [
+            "01a2b605-2e44-7066-923a-129871bbce24",
+            "01a2b605-2e44-7067-92a5-b7be18e69e38",
+            "01a2b547-f709-71b5-bb46-cafadee96349",
+            "01a2b547-f709-71b6-8f20-a501ee7c1828",
+            "01a2b605-2e44-7068-8973-3693c2cb311c"
+          ]
+        },
+        "why": [
+          {
+            "text": "規格的兩個地方各自寫得對，放在一起不成立。"
+          }
+        ]
+      },
+      {
+        "id": "01a2b547-ffa1-72f5-b24b-43d60bb0c9e7",
+        "key": "incomplete",
+        "then": {
+          "01a2b547-ffa0-720e-b7b8-afc614a7faf2": "01a2b547-ffa1-72f1-86d4-c92f6d9a359b"
+        },
+        "when": {
+          "01a2b547-ffa0-720d-96ea-aaf148191337": [
+            "01a2b547-f709-71b7-a722-14e1489925cb",
+            "01a2b547-f709-71b8-9bd6-302358de8732",
+            "01a2b547-f709-71b9-a7d8-110b43d71369",
+            "01a2b547-f709-71ba-94f5-06a3278cccac",
+            "01a2b547-f709-71bb-a1d6-15b6fcffe754",
+            "01a2b547-f709-71bc-b24c-c96beb6b3965",
+            "01a2b547-f709-71bd-befe-8ee8083822c0",
+            "01a2b547-f709-71bf-89b3-3acdb8fad605",
+            "01a2b547-f709-71c0-b205-bb8b43882fd4",
+            "01a2b547-f709-71c1-a73f-6ff034a52a4b"
+          ]
+        }
+      },
+      {
+        "id": "01a2b547-ffa1-72f6-96bb-2991bc8d14ba",
+        "key": "checkIncomplete",
+        "then": {
+          "01a2b547-ffa0-720e-b7b8-afc614a7faf2": "01a2b547-ffa1-72f2-b6d2-f4af0e5b647e"
+        },
+        "when": {
+          "01a2b547-ffa0-720d-96ea-aaf148191337": [
+            "01a2b605-2e44-7069-9128-a81ba0b2b8bb",
+            "01a2b605-2e44-706a-989d-9faab88db90d",
+            "01a2b547-f709-71c3-b076-baea3800692f",
+            "01a2b547-f709-71c4-a61e-36177dcb1852"
+          ]
+        }
+      },
+      {
+        "id": "01a2b547-ffa1-72f7-b2db-e8adcd42b8fe",
+        "key": "information",
+        "then": {
+          "01a2b547-ffa0-720e-b7b8-afc614a7faf2": "01a2b547-ffa1-72f3-b9f1-9b3cc9906f1f"
+        },
+        "when": {
+          "01a2b547-ffa0-720d-96ea-aaf148191337": [
+            "01a2b547-f709-71c5-a4db-ea4b64d9c2cb",
+            "01a2b547-f709-71c6-8396-0f09b9cf883d",
+            "01a2b547-f709-71c7-ab9e-411837df56e6"
+          ]
+        },
+        "why": [
+          {
+            "text": "寫法沒有錯，給作者確認是不是要這樣。"
+          }
+        ]
+      }
+    ],
+    "title": "操作上的問題是哪一種"
+  },
+  "id": "01a2b547-f6f4-73aa-a8a0-e5d99bbe00dd",
+  "notes": "出處：11 §7.4「建模擴充的新檢查」〔共識：D463、D464、D472、D518、D524、D530、D531〕〔推得：D276、D312、D360、D463 (4)、D472、D515、D533〕、超過上限〔共識：D507〕。這張表只說是哪一種；什麼時候算找到，寫在各自的 Feature：「操作得到哪個結果」（結果得不得得到見決策表 neverSelectedReport）「操作的事件不能發生時換結果」「好幾個 effect 合起來」「用例子表測試一個操作」。invariant 沒有辦法查的有五種，見決策表 invariantNotChecked。例子列上 invariant 不成立，見決策表 anchorScopeRowFinding。用證明和抽樣查的主張見「操作上的主張」那一條。引用和型別的錯是資料不一致，不在這裡，見 Rule 01a2b23a-272d-7393-ba78-d15ae1f5deea。",
+  "parent": "01a28465-18fb-715d-91f9-b4ed06a2da5e",
+  "rank": "a7V",
+  "statement": [
+    {
+      "text": "結構上的檢查和測試操作的例子列上找到的問題，照表歸類：規格自己打架的是已知矛盾，作者還沒寫完的是未完成，沒有查完的是檢查沒有完成，寫法沒有錯、只是要作者確認的列成資訊。"
+    }
+  ]
+}

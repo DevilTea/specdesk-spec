@@ -1,0 +1,125 @@
+{
+  "definition": [
+    {
+      "text": "檢查一個操作，或測試它的例子列時，找到的一種結果。用證明和抽樣查的主張另外看。"
+    }
+  ],
+  "id": "01a2b547-f6f4-73a9-88f4-1daf671e0b4c",
+  "key": "operationFindingCause",
+  "title": "操作上找到什麼",
+  "type": {
+    "type": "enum",
+    "values": [
+      {
+        "id": "01a2b605-2e44-7066-923a-129871bbce24",
+        "title": "例子列上兩個 effect 互相矛盾",
+        "value": "rowEffectsDisagree"
+      },
+      {
+        "id": "01a2b605-2e44-7067-92a5-b7be18e69e38",
+        "title": "例子列上 effect 算出名詞不收的值，或 ref 指不到",
+        "value": "rowValueRefused"
+      },
+      {
+        "id": "01a2b547-f709-71b5-bb46-cafadee96349",
+        "title": "例子列的結果或操作後的值不符",
+        "value": "rowMismatch"
+      },
+      {
+        "id": "01a2b547-f709-71b6-8f20-a501ee7c1828",
+        "title": "例子列寫的挑到的值不對",
+        "value": "rowBadPick"
+      },
+      {
+        "id": "01a2b605-2e44-7068-8973-3693c2cb311c",
+        "title": "例子列的 eventPath 經過的事件，觸發它的操作不會得到那個結果",
+        "value": "pathEventBlocked"
+      },
+      {
+        "id": "01a2b547-f709-71b7-a722-14e1489925cb",
+        "title": "失敗的結果沒有 Rule 給得出來",
+        "value": "outcomeNotGiven"
+      },
+      {
+        "id": "01a2b547-f709-71b8-9bd6-302358de8732",
+        "title": "失敗的結果被前面的蓋掉",
+        "value": "outcomeShadowed"
+      },
+      {
+        "id": "01a2b547-f709-71b9-a7d8-110b43d71369",
+        "title": "好幾個成功沒有決定是哪一個",
+        "value": "successUndecided"
+      },
+      {
+        "id": "01a2b547-f709-71ba-94f5-06a3278cccac",
+        "title": "證明結果沒有輸入得得到",
+        "value": "outcomeUnreachable"
+      },
+      {
+        "id": "01a2b547-f709-71bb-a1d6-15b6fcffe754",
+        "title": "事件不能發生，沒有寫改回哪個結果",
+        "value": "eventUnhandled"
+      },
+      {
+        "id": "01a2b547-f709-71bc-b24c-c96beb6b3965",
+        "title": "會改或回傳的名詞沒有寫怎麼算",
+        "value": "valueNotWritten"
+      },
+      {
+        "id": "01a2b547-f709-71bd-befe-8ee8083822c0",
+        "title": "invariant 沒有辦法查，原因也沒有被別的診斷說明",
+        "value": "invariantNotChecked"
+      },
+      {
+        "id": "01a2b547-f709-71bf-89b3-3acdb8fad605",
+        "title": "看不出 fresh 要和什麼不同",
+        "value": "freshNotCompared"
+      },
+      {
+        "id": "01a2b547-f709-71c0-b205-bb8b43882fd4",
+        "title": "已表達、模型不可驗",
+        "value": "notModelled"
+      },
+      {
+        "id": "01a2b547-f709-71c1-a73f-6ff034a52a4b",
+        "title": "例子列求不出結果，或求不出操作後的值",
+        "value": "rowUndecided"
+      },
+      {
+        "id": "01a2b605-2e44-7069-9128-a81ba0b2b8bb",
+        "title": "結果得不得得到沒有查完，也沒有例子列證明得得到",
+        "value": "outcomeUnknown"
+      },
+      {
+        "id": "01a2b605-2e44-706a-989d-9faab88db90d",
+        "title": "超過主張數量的上限，沒有查",
+        "value": "claimOverLimit"
+      },
+      {
+        "id": "01a2b547-f709-71c3-b076-baea3800692f",
+        "title": "求值預算用完，例子列沒有檢查",
+        "value": "rowNotChecked"
+      },
+      {
+        "id": "01a2b547-f709-71c4-a61e-36177dcb1852",
+        "title": "結果合成或事件的檢查超過預算",
+        "value": "compositionOverBudget"
+      },
+      {
+        "id": "01a2b547-f709-71c5-a4db-ea4b64d9c2cb",
+        "title": "不同的 Rule 可能同時給出不同的失敗",
+        "value": "failureOrder"
+      },
+      {
+        "id": "01a2b547-f709-71c6-8396-0f09b9cf883d",
+        "title": "兩個 effect 新增寫法相同的一筆",
+        "value": "addedTwice"
+      },
+      {
+        "id": "01a2b547-f709-71c7-ab9e-411837df56e6",
+        "title": "guard 讀的值會被操作改",
+        "value": "guardValueChanges"
+      }
+    ]
+  }
+}

@@ -1,0 +1,148 @@
+{
+  "demonstrates": [
+    "01a2b547-f6f4-73ac-b755-96074f3b9fbd"
+  ],
+  "examples": {
+    "expects": [
+      {
+        "id": "01a2b548-02b0-72af-b1ad-62f877e9c8b1",
+        "source": {
+          "output": "01a2b547-ffa1-7300-bbb8-45268d867335"
+        }
+      }
+    ],
+    "inputs": [
+      {
+        "id": "01a2b548-02b0-72ae-84ca-58ad24f5795c",
+        "source": {
+          "noun": "01a2b547-f6f4-73ab-ac33-83598aadc82e"
+        }
+      }
+    ],
+    "rows": [
+      {
+        "expect": {
+          "01a2b548-02b0-72af-b1ad-62f877e9c8b1": true
+        },
+        "id": "01a2b548-02b0-72b0-8edb-8673f40db57b",
+        "source": "requirement",
+        "title": "操作「移除使用者」",
+        "values": {
+          "01a2b548-02b0-72ae-84ca-58ad24f5795c": "01a2b547-f87e-72f9-a167-dcf1a57113b2"
+        }
+      },
+      {
+        "expect": {
+          "01a2b548-02b0-72af-b1ad-62f877e9c8b1": true
+        },
+        "id": "01a2b548-02b0-72b1-ae04-958821c1cb92",
+        "source": "requirement",
+        "title": "錨在它上面的條件",
+        "values": {
+          "01a2b548-02b0-72ae-84ca-58ad24f5795c": "01a2b547-f87e-72fa-a1ea-71dac90185f0"
+        }
+      },
+      {
+        "expect": {
+          "01a2b548-02b0-72af-b1ad-62f877e9c8b1": true
+        },
+        "id": "01a2b548-02b0-72b2-b1c3-ff90647a1d49",
+        "source": "requirement",
+        "title": "條件讀到的名詞",
+        "values": {
+          "01a2b548-02b0-72ae-84ca-58ad24f5795c": "01a2b547-f87e-72fb-80b9-0b23f094d5e6"
+        }
+      },
+      {
+        "expect": {
+          "01a2b548-02b0-72af-b1ad-62f877e9c8b1": true
+        },
+        "id": "01a2b548-02b0-72b3-8eee-a308753bbc12",
+        "source": "requirement",
+        "title": "結果觸發的 Lifecycle",
+        "values": {
+          "01a2b548-02b0-72ae-84ca-58ad24f5795c": "01a2b547-f87e-72fc-bf75-0f6010a16f8f"
+        }
+      },
+      {
+        "expect": {
+          "01a2b548-02b0-72af-b1ad-62f877e9c8b1": true
+        },
+        "id": "01a2b548-02b0-72b4-b1ad-2c000532cdad",
+        "source": "requirement",
+        "title": "「權限」有 ref 指到使用者清單",
+        "values": {
+          "01a2b548-02b0-72ae-84ca-58ad24f5795c": "01a2b547-f87e-72fd-85e3-338a62939377"
+        }
+      },
+      {
+        "expect": {
+          "01a2b548-02b0-72af-b1ad-62f877e9c8b1": true
+        },
+        "id": "01a2b548-02b0-72b5-9a93-97b1b77673b9",
+        "source": "requirement",
+        "title": "invariant 所在的 Rule",
+        "values": {
+          "01a2b548-02b0-72ae-84ca-58ad24f5795c": "01a2b547-f87e-72fe-b731-0112422b2b6c"
+        }
+      },
+      {
+        "expect": {
+          "01a2b548-02b0-72af-b1ad-62f877e9c8b1": false
+        },
+        "id": "01a2b548-02b0-72b6-a041-3c7abdd65557",
+        "source": "derived",
+        "title": "「改名」也用到使用者清單",
+        "values": {
+          "01a2b548-02b0-72ae-84ca-58ad24f5795c": "01a2b547-f87e-72ff-9085-8dca88fa0332"
+        }
+      },
+      {
+        "expect": {
+          "01a2b548-02b0-72af-b1ad-62f877e9c8b1": false
+        },
+        "id": "01a2b548-02b0-72b7-951f-0224751b23c7",
+        "source": "derived",
+        "title": "備註提到「移除使用者」的 Rule",
+        "values": {
+          "01a2b548-02b0-72ae-84ca-58ad24f5795c": "01a2b547-f87e-7300-b1f5-79f470f562d0"
+        }
+      }
+    ]
+  },
+  "given": [
+    {
+      "text": [
+        {
+          "text": "操作「移除使用者」之後，invariant「每筆權限都有人」不成立；審查的人記錄豁免"
+        }
+      ]
+    }
+  ],
+  "id": "01a2b547-f6f4-73b4-a3b1-9eb83f94a646",
+  "then": [
+    {
+      "text": [
+        {
+          "text": "豁免綁定它："
+        },
+        {
+          "value": "01a2b548-02b0-72af-b1ad-62f877e9c8b1"
+        }
+      ]
+    }
+  ],
+  "title": "豁免 invariant 不成立",
+  "when": [
+    {
+      "text": [
+        {
+          "text": "一個節點和這個矛盾的關係："
+        },
+        {
+          "value": "01a2b548-02b0-72ae-84ca-58ad24f5795c"
+        }
+      ]
+    }
+  ]
+}

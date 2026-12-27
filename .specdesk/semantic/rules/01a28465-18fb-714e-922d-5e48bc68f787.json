@@ -288,12 +288,162 @@
             "text": "D276：只列成資訊。"
           }
         ]
+      },
+      {
+        "id": "01a2b547-ffa1-72f8-bfe2-cf8f23816d90",
+        "key": "unusedEvent",
+        "then": {
+          "01a28465-1a59-72e3-8bdc-abaabfef49c6": "01a28465-1a59-72e5-b362-55512f8a9344"
+        },
+        "when": {
+          "01a28465-1a59-72e2-949a-78e0dba74500": "01a2b547-f87e-72f3-b63a-921f3eed37af"
+        },
+        "why": [
+          {
+            "text": "還沒有接上，不擋寫入（D349，2026-12-18 由 D472 修訂）。"
+          }
+        ]
+      },
+      {
+        "id": "01a2b547-ffa1-72f9-81a1-2b525c93fcae",
+        "key": "eventConditionUnknown",
+        "then": {
+          "01a28465-1a59-72e3-8bdc-abaabfef49c6": "01a28465-1a59-72e6-bd08-f2258b06f25d"
+        },
+        "when": {
+          "01a28465-1a59-72e2-949a-78e0dba74500": "01a2b547-f87e-72f4-ae3e-1c02a90c5a32"
+        },
+        "why": [
+          {
+            "text": "操作的結果合成沒有完成，條件就推不出來（D405、D463）。"
+          }
+        ]
+      },
+      {
+        "id": "01a2b547-ffa1-72fa-a0b2-eac76702a63a",
+        "key": "foldCycle",
+        "then": {
+          "01a28465-1a59-72e3-8bdc-abaabfef49c6": "01a28465-1a59-72e5-b362-55512f8a9344"
+        },
+        "when": {
+          "01a28465-1a59-72e2-949a-78e0dba74500": "01a2b547-f87e-72f5-ae3e-b0d3c84c0f38"
+        },
+        "why": [
+          {
+            "text": "Lifecycle 本身是對的，只是抽象圖畫不出來。"
+          }
+        ]
+      },
+      {
+        "id": "01a2b547-ffa1-72fb-af46-8e4d3926dc94",
+        "key": "derivedCut",
+        "then": {
+          "01a28465-1a59-72e3-8bdc-abaabfef49c6": "01a28465-1a59-72e6-bd08-f2258b06f25d"
+        },
+        "when": {
+          "01a28465-1a59-72e2-949a-78e0dba74500": "01a2b547-f87e-72f6-b106-408a54f133b0"
+        },
+        "why": [
+          {
+            "text": "用完上限，後面的沒有列出來。"
+          }
+        ]
+      },
+      {
+        "id": "01a2b547-ffa1-72fc-a84c-47e69b2233e7",
+        "key": "exploratoryByGuard",
+        "then": {
+          "01a28465-1a59-72e3-8bdc-abaabfef49c6": "01a28465-1a5a-76d6-8f32-dd6f67387066"
+        },
+        "when": {
+          "01a28465-1a59-72e2-949a-78e0dba74500": "01a2b547-f87e-72f7-a82d-8b7122f6064f"
+        },
+        "why": [
+          {
+            "text": "探索性的本來就只列資訊，加上 guard 不變嚴。"
+          }
+        ]
+      },
+      {
+        "id": "01a2b547-ffa1-72fd-b678-ea922578ce32",
+        "key": "necessaryByGuard",
+        "then": {
+          "01a28465-1a59-72e3-8bdc-abaabfef49c6": "01a28465-1a5a-76d5-a251-e0352286d0f1"
+        },
+        "when": {
+          "01a28465-1a59-72e2-949a-78e0dba74500": "01a2b547-f87e-72f8-bd78-c00c591aeb7e"
+        },
+        "why": [
+          {
+            "text": "D405 第 (2) 點、D265。"
+          }
+        ]
+      },
+      {
+        "id": "01a2b605-343d-7653-a47b-6c89c82a5134",
+        "key": "unreachableWithGuard",
+        "then": {
+          "01a28465-1a59-72e3-8bdc-abaabfef49c6": "01a28465-1a59-72e5-b362-55512f8a9344"
+        },
+        "when": {
+          "01a28465-1a59-72e2-949a-78e0dba74500": "01a2b605-2fa9-7759-932c-006f54419bee"
+        },
+        "why": [
+          {
+            "text": "原本走得到，條件加上去之後走不到。"
+          }
+        ]
+      },
+      {
+        "id": "01a2b605-343d-7654-bba7-fb5689397db3",
+        "key": "guardCheckNotDone",
+        "then": {
+          "01a28465-1a59-72e3-8bdc-abaabfef49c6": "01a28465-1a59-72e6-bd08-f2258b06f25d"
+        },
+        "when": {
+          "01a28465-1a59-72e2-949a-78e0dba74500": "01a2b605-2fa9-775a-b6d5-5d39b494f05e"
+        },
+        "why": [
+          {
+            "text": "原本的分析結果照舊。"
+          }
+        ]
+      },
+      {
+        "id": "01a2b605-343d-7655-90fe-9c77e06979f4",
+        "key": "guardFixed",
+        "then": {
+          "01a28465-1a59-72e3-8bdc-abaabfef49c6": "01a28465-1a5a-76d5-a251-e0352286d0f1"
+        },
+        "when": {
+          "01a28465-1a59-72e2-949a-78e0dba74500": "01a2b605-2fa9-775b-abcd-7ac8f3451f34"
+        },
+        "why": [
+          {
+            "text": "條件事件和 guard 互相打架（D263、D276）。"
+          }
+        ]
+      },
+      {
+        "id": "01a2b605-343d-7656-b8bb-1dbafca51f0e",
+        "key": "guardFixedTableOpen",
+        "then": {
+          "01a28465-1a59-72e3-8bdc-abaabfef49c6": "01a28465-1a59-72e5-b362-55512f8a9344"
+        },
+        "when": {
+          "01a28465-1a59-72e2-949a-78e0dba74500": "01a2b605-2fa9-775c-ba3f-1785cb800b71"
+        },
+        "why": [
+          {
+            "text": "作者補完之後結果會變（D388）。"
+          }
+        ]
       }
     ],
     "title": "Lifecycle 檢查結果的處理"
   },
   "id": "01a28465-18fb-714e-922d-5e48bc68f787",
-  "notes": "出處：11 §7.4 的檢查表和「各診斷的歸屬」〔共識：D241、D265、D276、D296〕及推得的各條；每一條規則的出處寫在 why。四種診斷擋不擋 merge 和 G2 在 Feature「四種診斷」。",
+  "notes": "出處：11 §7.4 的檢查表和「各診斷的歸屬」〔共識：D241、D265、D276、D296〕及推得的各條；每一條規則的出處寫在 why。四種診斷擋不擋 merge 和 G2 在 Feature「四種診斷」。 沒有用到的事件見 Rule 01a28461-30fd-7378-825f-4a3dc5749890；由操作推出條件見 Feature「guard 的跨模型檢查和 guard 抽象」。 fold 循環、衍生的 Scenario 截斷和加上 guard 才被推翻的探索性 assertion：owner 2026-12-26 的原則（specdesk#347），由協調者定。 加上 guard 之後的幾種，什麼時候算找到見 Feature「guard 的跨模型檢查和 guard 抽象」。",
   "parent": "01a28465-18fb-714d-9bbd-c12af5e2c597",
   "rank": "a0",
   "statement": [

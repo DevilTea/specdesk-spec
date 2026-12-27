@@ -1,0 +1,78 @@
+{
+  "decisionTable": {
+    "hitPolicy": "unique",
+    "id": "01a2b547-ffa1-72fe-8a65-0c5b61f786b9",
+    "inputs": [
+      {
+        "id": "01a2b547-ffa1-72ff-b701-ff0561af7879",
+        "source": {
+          "noun": "01a2b547-f6f4-73ab-ac33-83598aadc82e"
+        }
+      }
+    ],
+    "key": "operationWaiverNodes",
+    "outputs": [
+      {
+        "id": "01a2b547-ffa1-7300-bbb8-45268d867335",
+        "key": "bound",
+        "title": "綁定",
+        "type": {
+          "type": "boolean"
+        }
+      }
+    ],
+    "rules": [
+      {
+        "id": "01a2b547-ffa1-7301-b583-a293c4fd015f",
+        "key": "depends",
+        "then": {
+          "01a2b547-ffa1-7300-bbb8-45268d867335": true
+        },
+        "when": {
+          "01a2b547-ffa1-72ff-b701-ff0561af7879": [
+            "01a2b547-f87e-72f9-a167-dcf1a57113b2",
+            "01a2b547-f87e-72fa-a1ea-71dac90185f0",
+            "01a2b547-f87e-72fb-80b9-0b23f094d5e6",
+            "01a2b547-f87e-72fc-bf75-0f6010a16f8f",
+            "01a2b547-f87e-72fd-85e3-338a62939377",
+            "01a2b547-f87e-72fe-b731-0112422b2b6c"
+          ]
+        },
+        "why": [
+          {
+            "text": "改了它，那項檢查的結果可能跟著變。"
+          }
+        ]
+      },
+      {
+        "id": "01a2b547-ffa1-7302-8d2a-0c3ffc8f757f",
+        "key": "others",
+        "then": {
+          "01a2b547-ffa1-7300-bbb8-45268d867335": false
+        },
+        "when": {
+          "01a2b547-ffa1-72ff-b701-ff0561af7879": [
+            "01a2b547-f87e-72ff-9085-8dca88fa0332",
+            "01a2b547-f87e-7300-b1f5-79f470f562d0"
+          ]
+        }
+      }
+    ],
+    "title": "豁免綁不綁這個節點"
+  },
+  "id": "01a2b547-f6f4-73ac-b755-96074f3b9fbd",
+  "notes": "出處：11 §7.4「牽涉的節點」〔共識：D410〕〔推得：D329、D410、D464 (2)、D519〕：那項檢查依賴的全部節點。操作有哪些節點，RFC 只在〔實作〕段落列出，這裡照 D410 的原則寫。測試操作的例子列不符時照例子列的範圍，再加上受測的操作和這裡列的節點〔推得：D410、D464〕。",
+  "parent": "01a28465-18fc-7067-89d2-0a9d6bfc28a3",
+  "rank": "aG",
+  "statement": [
+    {
+      "text": "操作上的已知矛盾，"
+    },
+    {
+      "ref": "01a28465-18fb-714c-9af0-68dfd000e843"
+    },
+    {
+      "text": " 是那個操作、錨在它上面的 Rule 和它們讀到的定義、名詞，加上結果觸發或建立的 Lifecycle，和有 ref 指到它改的清單的名詞。invariant 不成立時再加上 invariant 所在的 Rule。"
+    }
+  ]
+}
