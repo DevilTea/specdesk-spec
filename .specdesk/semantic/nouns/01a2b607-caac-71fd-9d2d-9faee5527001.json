@@ -1,0 +1,50 @@
+{
+  "definition": [
+    {
+      "text": "平台設定裡改用檔案給的每一項機密，和服務啟動時讀不讀得到。直接給值的和沒有設定的不在裡面。"
+    }
+  ],
+  "id": "01a2b607-caac-71fd-9d2d-9faee5527001",
+  "key": "secretFiles",
+  "notes": "出處：29 §4〔共識：D121〕：機密可以改用檔案給。",
+  "title": "用檔案給的機密",
+  "type": {
+    "fields": [
+      {
+        "id": "01a2b607-cdc9-7142-a1ff-cd2ae27b5e5b",
+        "key": "setting",
+        "title": "哪一項設定",
+        "type": {
+          "noun": "01a2b607-caac-71fc-a301-ca09c41d8b70"
+        }
+      },
+      {
+        "id": "01a2b607-cdc9-7143-9a9d-fa600704adcb",
+        "key": "state",
+        "title": "檔案",
+        "type": {
+          "type": "enum",
+          "values": [
+            {
+              "id": "01a2b607-cdc9-7144-9bf2-e9675edee6d4",
+              "title": "讀到了內容",
+              "value": "read"
+            },
+            {
+              "id": "01a2b607-cdc9-7145-a956-2e7bb4858a31",
+              "title": "是空的",
+              "value": "empty"
+            },
+            {
+              "id": "01a2b607-cdc9-7146-8686-5bbd7ab51426",
+              "title": "讀不到",
+              "value": "unreadable"
+            }
+          ]
+        }
+      }
+    ],
+    "identity": "01a2b607-cdc9-7142-a1ff-cd2ae27b5e5b",
+    "type": "list"
+  }
+}

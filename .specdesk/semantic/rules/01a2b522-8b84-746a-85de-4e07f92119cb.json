@@ -43,18 +43,308 @@
                   {
                     "args": [
                       {
-                        "field": "01a2b548-8bcd-7586-9cc1-9722bd3cfba3",
-                        "of": "s"
+                        "args": [
+                          {
+                            "field": "01a2b607-cdc8-76c4-9326-05ea981e819f",
+                            "of": "s"
+                          }
+                        ],
+                        "op": "isPresent"
                       },
                       {
-                        "literal": {
-                          "type": "boolean",
-                          "value": true
-                        }
+                        "args": [
+                          {
+                            "field": "01a2b607-cdc8-76c4-9326-05ea981e819f",
+                            "of": "s"
+                          },
+                          {
+                            "literal": {
+                              "type": "enum",
+                              "value": "01a2b537-abeb-70d5-9955-28f08878bcb5"
+                            }
+                          }
+                        ],
+                        "op": "eq"
                       }
                     ],
-                    "op": "eq"
+                    "op": "all"
                   },
+                  {
+                    "args": [
+                      {
+                        "args": [
+                          {
+                            "args": [
+                              {
+                                "field": "01a2b607-cdc8-76c4-9326-05ea981e819f",
+                                "of": "s"
+                              }
+                            ],
+                            "op": "isPresent"
+                          }
+                        ],
+                        "op": "not"
+                      },
+                      {
+                        "args": [
+                          {
+                            "as": "e",
+                            "list": "01a2b522-8b84-7467-b272-e1136aae844a",
+                            "op": "count",
+                            "where": {
+                              "args": [
+                                {
+                                  "args": [
+                                    {
+                                      "field": "01a2b522-b6eb-714c-a8e7-f4d285ff727b",
+                                      "of": "e"
+                                    },
+                                    {
+                                      "field": "01a2b522-b6eb-714c-a8e7-f4d285ff727b",
+                                      "of": "s"
+                                    }
+                                  ],
+                                  "op": "eq"
+                                },
+                                {
+                                  "args": [
+                                    {
+                                      "position": "e"
+                                    },
+                                    {
+                                      "position": "s"
+                                    }
+                                  ],
+                                  "op": "lt"
+                                }
+                              ],
+                              "op": "all"
+                            }
+                          },
+                          {
+                            "as": "b",
+                            "list": "01a2b522-8b84-7468-a1c9-ce8a3d61807c",
+                            "op": "count",
+                            "where": {
+                              "args": [
+                                {
+                                  "field": "01a2b522-b6eb-714d-a93c-b5e120879a2b",
+                                  "of": "b"
+                                },
+                                {
+                                  "field": "01a2b522-b6eb-714c-a8e7-f4d285ff727b",
+                                  "of": "s"
+                                }
+                              ],
+                              "op": "eq"
+                            }
+                          }
+                        ],
+                        "op": "lt"
+                      }
+                    ],
+                    "op": "all"
+                  }
+                ],
+                "op": "any"
+              }
+            ],
+            "op": "all"
+          }
+        },
+        "key": "preExistingItems",
+        "title": "標成 base 上就有的",
+        "type": {
+          "fields": [
+            {
+              "id": "01a2b522-c197-7248-ae82-09d8e865105a",
+              "key": "item",
+              "title": "哪一筆",
+              "type": {
+                "type": "text"
+              }
+            }
+          ],
+          "type": "list"
+        }
+      },
+      "01a2b607-d51d-7095-83d6-732c8ad32255": {
+        "expression": {
+          "as": "s",
+          "list": "01a2b522-8b84-7467-b272-e1136aae844a",
+          "of": {
+            "record": {
+              "01a2b607-d51d-7099-8006-a7db2edc957c": {
+                "field": "01a2b522-b6eb-714b-9f08-82d5d282da2d",
+                "of": "s"
+              }
+            }
+          },
+          "op": "collect",
+          "where": {
+            "args": [
+              {
+                "args": [
+                  {
+                    "noun": "01a2b321-391a-739b-9822-3921ee99c216"
+                  }
+                ],
+                "op": "isPresent"
+              },
+              {
+                "args": [
+                  {
+                    "noun": "01a2b522-8b84-7469-9a47-153c81eadc06"
+                  },
+                  {
+                    "literal": {
+                      "type": "boolean",
+                      "value": true
+                    }
+                  }
+                ],
+                "op": "eq"
+              },
+              {
+                "args": [
+                  {
+                    "field": "01a2b607-cdc8-76c4-9326-05ea981e819f",
+                    "of": "s"
+                  }
+                ],
+                "op": "isPresent"
+              },
+              {
+                "args": [
+                  {
+                    "field": "01a2b607-cdc8-76c4-9326-05ea981e819f",
+                    "of": "s"
+                  },
+                  [
+                    {
+                      "literal": {
+                        "type": "enum",
+                        "value": "01a2b537-abeb-70d7-8144-309064519255"
+                      }
+                    },
+                    {
+                      "literal": {
+                        "type": "enum",
+                        "value": "01a2b537-abeb-70d8-b74e-560d31017e36"
+                      }
+                    },
+                    {
+                      "literal": {
+                        "type": "enum",
+                        "value": "01a2b5f8-0960-708d-bbb6-2f210605bc39"
+                      }
+                    }
+                  ]
+                ],
+                "op": "in"
+              }
+            ],
+            "op": "all"
+          }
+        },
+        "key": "originUnknownItems",
+        "title": "不知道是不是本來就有的",
+        "type": {
+          "fields": [
+            {
+              "id": "01a2b607-d51d-7099-8006-a7db2edc957c",
+              "key": "item",
+              "title": "哪一筆",
+              "type": {
+                "type": "text"
+              }
+            }
+          ],
+          "type": "list"
+        }
+      }
+    },
+    "predicates": {
+      "01a2b522-c196-73c7-bfdc-21e82eeafd66": {
+        "key": "baseCouldNotBeCompared",
+        "predicate": {
+          "args": [
+            {
+              "args": [
+                {
+                  "noun": "01a2b321-391a-739b-9822-3921ee99c216"
+                }
+              ],
+              "op": "isPresent"
+            },
+            {
+              "args": [
+                {
+                  "noun": "01a2b522-8b84-7469-9a47-153c81eadc06"
+                },
+                {
+                  "literal": {
+                    "type": "boolean",
+                    "value": false
+                  }
+                }
+              ],
+              "op": "eq"
+            }
+          ],
+          "op": "all"
+        },
+        "title": "寫明沒有比對"
+      },
+      "01a2b615-2a13-73b0-bb55-37c5b0ecbef9": {
+        "key": "givenOriginsFitBase",
+        "predicate": {
+          "as": "s",
+          "holds": {
+            "args": [
+              {
+                "args": [
+                  {
+                    "args": [
+                      {
+                        "noun": "01a2b321-391a-739b-9822-3921ee99c216"
+                      }
+                    ],
+                    "op": "isPresent"
+                  }
+                ],
+                "op": "not"
+              },
+              {
+                "args": [
+                  {
+                    "noun": "01a2b522-8b84-7469-9a47-153c81eadc06"
+                  },
+                  {
+                    "literal": {
+                      "type": "boolean",
+                      "value": true
+                    }
+                  }
+                ],
+                "op": "neq"
+              },
+              {
+                "args": [
+                  {
+                    "args": [
+                      {
+                        "field": "01a2b607-cdc8-76c4-9326-05ea981e819f",
+                        "of": "s"
+                      }
+                    ],
+                    "op": "isPresent"
+                  }
+                ],
+                "op": "not"
+              },
+              {
+                "args": [
                   {
                     "args": [
                       {
@@ -113,70 +403,40 @@
                     "op": "lt"
                   }
                 ],
-                "op": "any"
+                "op": "not"
+              },
+              {
+                "args": [
+                  {
+                    "field": "01a2b607-cdc8-76c4-9326-05ea981e819f",
+                    "of": "s"
+                  },
+                  {
+                    "literal": {
+                      "type": "enum",
+                      "value": "01a2b537-abeb-70d5-9955-28f08878bcb5"
+                    }
+                  }
+                ],
+                "op": "eq"
               }
             ],
-            "op": "all"
-          }
+            "op": "any"
+          },
+          "list": "01a2b522-8b84-7467-b272-e1136aae844a",
+          "op": "forall"
         },
-        "key": "preExistingItems",
-        "title": "標成 base 上就有的",
-        "type": {
-          "fields": [
-            {
-              "id": "01a2b522-c197-7248-ae82-09d8e865105a",
-              "key": "item",
-              "title": "哪一筆",
-              "type": {
-                "type": "text"
-              }
-            }
-          ],
-          "type": "list"
-        }
-      }
-    },
-    "predicates": {
-      "01a2b522-c196-73c7-bfdc-21e82eeafd66": {
-        "key": "baseCouldNotBeCompared",
-        "predicate": {
-          "args": [
-            {
-              "args": [
-                {
-                  "noun": "01a2b321-391a-739b-9822-3921ee99c216"
-                }
-              ],
-              "op": "isPresent"
-            },
-            {
-              "args": [
-                {
-                  "noun": "01a2b522-8b84-7469-9a47-153c81eadc06"
-                },
-                {
-                  "literal": {
-                    "type": "boolean",
-                    "value": false
-                  }
-                }
-              ],
-              "op": "eq"
-            }
-          ],
-          "op": "all"
-        },
-        "title": "寫明沒有比對"
+        "title": "給的答案和 base 上的同一筆對得起來"
       }
     }
   },
   "id": "01a2b522-8b84-746a-85de-4e07f92119cb",
-  "notes": "出處：18 §2「base 上就有的項目」〔共識：D459〕〔推得：D459、D499、D505〕。再算一次時分不出來、或沒有輸入可以再算的，不標。怎樣算同一筆、怎麼再算，和 merge 判斷「新造成的」是同一套，寫在第 11 章的 Feature「反例是不是這個 merge 新造成的」：那裡答「本來就有」的才標，答新造成的、分不出來的都不標。那個 Feature merge 之後，failsOnBaseToo 改成讀它的決策表 contradictionOrigin，不在這裡另外寫。base 上的覆蓋用和來源相同的留言串、Decision 和 Workspace 設定算，只換成 base 的內容：它們不是 Git 的內容，沒有 base 的版本。材料寫出比對的是哪個 commit。",
+  "notes": "出處：18 §2「base 上就有的項目」〔共識：D459〕〔推得：D459、D499、D505〕。已知矛盾的表是 Rule 01a2b537-a6ff-7215-824c-243dd61dd3bc 的 contradictionOrigin，每一種答案怎麼用是 Rule 01a2b5f7-ce5a-7770-b0a9-86a2ce9a8271 的 originUse，怎樣算同一筆見 Rule 01a2b537-a6ff-721b-babb-d3cbd97d6d11。覆蓋缺口和其他問題沒有反例，照內容比對。分不出來的也寫明不知道，因為沒有標記讀起來像這次造成的：owner 2026-12-26 的原則（specdesk#347），由協調者定。Predicate givenOriginsFitBase 只核對最簡單的情形：base 上還有對得到的同一筆時，答案一定是本來就有。〔缺口 #347-36｜由例子直接給〕補好後：答案由表算出，拿掉這個 Predicate。base 上的覆蓋用和來源相同的留言串、Decision 和 Workspace 設定算，只換成 base 的內容：它們不是 Git 的內容，沒有 base 的版本。材料寫出比對的是哪個 commit。",
   "parent": "01a2b522-8b84-745e-81cb-7127c03a5bd2",
   "rank": "a3",
   "statement": [
     {
-      "text": "從變更集預覽時，base 上就有的問題標出來，看得出哪些是這次造成的。同樣的問題 base 上有幾筆，就最多標幾筆。base 上沒有同一筆的已知矛盾，把同一組反例拿到 base 再算一次，那裡也不成立的照樣標：只是那次沒有查到。擋不擋的分法不變。讀不到 base 時都不標，並寫明這次沒有比對；從長期分支取用時沒有 base，也不標。留言串不標。"
+      "text": "從變更集預覽時，base 上就有的問題標出來，看得出哪些是這次造成的。同樣的問題 base 上有幾筆，就最多標幾筆。已知矛盾用和 merge 相同的判斷，把 base 當成目標分支：本來就有的才標；新造成的不標。分不出來、還沒算完，或算過沒有結果的，也不標，但是寫明不知道是不是本來就有。擋不擋的分法不變。讀不到 base 時都不標，並寫明這次沒有比對；從長期分支取用時沒有 base，也不標。留言串不標。"
     }
   ]
 }

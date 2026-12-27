@@ -1,0 +1,118 @@
+{
+  "expression": {
+    "properties": {
+      "01a2b607-d51d-7094-b600-446bb8b0486d": {
+        "holds": {
+          "as": "e",
+          "holds": {
+            "args": [
+              {
+                "args": [
+                  {
+                    "args": [
+                      {
+                        "noun": "01a2b414-937a-71f6-bdef-e2b0c6520d9d"
+                      }
+                    ],
+                    "op": "isPresent"
+                  }
+                ],
+                "op": "not"
+              },
+              {
+                "args": [
+                  {
+                    "noun": "01a2b414-937a-71f6-bdef-e2b0c6520d9d"
+                  },
+                  {
+                    "literal": {
+                      "type": "enum",
+                      "value": "01a2b414-94b0-7426-8cc3-889beebe902d"
+                    }
+                  }
+                ],
+                "op": "contains"
+              },
+              {
+                "args": [
+                  {
+                    "args": [
+                      {
+                        "field": "01a2b414-94b4-7608-abdd-ec2d9172c311",
+                        "of": "e"
+                      }
+                    ],
+                    "op": "isPresent"
+                  }
+                ],
+                "op": "not"
+              },
+              {
+                "args": [
+                  {
+                    "noun": "01a2b414-937a-71f6-bdef-e2b0c6520d9d"
+                  },
+                  {
+                    "args": [
+                      {
+                        "field": "01a2b414-94b4-7608-abdd-ec2d9172c311",
+                        "of": "e"
+                      },
+                      {
+                        "literal": {
+                          "type": "enum",
+                          "value": "01a2b414-94b0-7420-a106-0146f0ae0d27"
+                        }
+                      }
+                    ],
+                    "op": "coalesce"
+                  }
+                ],
+                "op": "contains"
+              },
+              {
+                "args": [
+                  {
+                    "as": "p",
+                    "holds": {
+                      "args": [
+                        {
+                          "field": "01a2b414-981d-7632-af27-ad7cacd6490e",
+                          "of": "p"
+                        },
+                        {
+                          "field": "01a2b414-94b4-7606-ab08-d05c986991dd",
+                          "of": "e"
+                        }
+                      ],
+                      "op": "eq"
+                    },
+                    "list": {
+                      "formula": "01a2b414-981c-73b0-8a6b-9ed9d696f61b"
+                    },
+                    "op": "exists"
+                  }
+                ],
+                "op": "not"
+              }
+            ],
+            "op": "any"
+          },
+          "list": "01a2b414-937a-7216-b90f-273596a6d537",
+          "op": "forall"
+        },
+        "key": "unrequestedIsNotPinned",
+        "title": "沒有要的那幾類不鎖定，它們改了不讓材料過期"
+      }
+    }
+  },
+  "id": "01a2b607-caac-71fa-aee5-33000a8e2ca1",
+  "notes": "出處：18 §2「材料種類」〔共識：D478 (3)〕。鎖定哪些資源見 Rule 01a2b414-937a-7217-aca1-4e661463a268；留言和 Decision 的改變不讓材料過期，見 Rule 01a2b414-937a-721c-bef2-8286dd3ee258。",
+  "parent": "01a2b414-937a-71ef-8f00-ff3cf0d3b77d",
+  "rank": "a7",
+  "statement": [
+    {
+      "text": "從別種材料推出來的欄位照樣給，例如 Rule 的覆蓋和證據來自 Scenario。但是要了來源的那一類，或要了準備度，材料才會因為來源改變而過期。文件要寫明這一點：只要 rules 時，覆蓋可能已經變了，材料仍然算沒有過期。"
+    }
+  ]
+}

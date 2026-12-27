@@ -1,0 +1,105 @@
+{
+  "anchors": [
+    {
+      "kind": "condition",
+      "operationId": "01a2b3fb-ac9c-766e-8178-02d400334a6e",
+      "outcome": "01a2b607-cdc9-7149-b765-e7ebb6dacfc8",
+      "predicate": "01a2b607-d51d-7097-a768-d5a6b7bcf9ea"
+    }
+  ],
+  "expression": {
+    "formulas": {
+      "01a2b607-d51d-7096-890a-79054a117f49": {
+        "expression": {
+          "as": "f",
+          "list": "01a2b607-caac-71fd-9d2d-9faee5527001",
+          "of": {
+            "record": {
+              "01a2b607-d51d-709a-b16b-d768892e40c1": {
+                "field": "01a2b607-cdc9-7142-a1ff-cd2ae27b5e5b",
+                "of": "f"
+              }
+            }
+          },
+          "op": "collect",
+          "where": {
+            "args": [
+              {
+                "field": "01a2b607-cdc9-7143-9a9d-fa600704adcb",
+                "of": "f"
+              },
+              {
+                "literal": {
+                  "type": "enum",
+                  "value": "01a2b607-cdc9-7144-9bf2-e9675edee6d4"
+                }
+              }
+            ],
+            "op": "neq"
+          }
+        },
+        "key": "unusableSecretFiles",
+        "title": "讀不到的機密設定",
+        "type": {
+          "fields": [
+            {
+              "id": "01a2b607-d51d-709a-b16b-d768892e40c1",
+              "key": "setting",
+              "title": "哪一項設定",
+              "type": {
+                "noun": "01a2b607-caac-71fc-a301-ca09c41d8b70"
+              }
+            }
+          ],
+          "type": "list"
+        }
+      }
+    },
+    "predicates": {
+      "01a2b607-d51d-7097-a768-d5a6b7bcf9ea": {
+        "key": "secretFilesAreUsable",
+        "predicate": {
+          "args": [
+            {
+              "as": "f",
+              "list": "01a2b607-caac-71fd-9d2d-9faee5527001",
+              "op": "count",
+              "where": {
+                "args": [
+                  {
+                    "field": "01a2b607-cdc9-7143-9a9d-fa600704adcb",
+                    "of": "f"
+                  },
+                  {
+                    "literal": {
+                      "type": "enum",
+                      "value": "01a2b607-cdc9-7144-9bf2-e9675edee6d4"
+                    }
+                  }
+                ],
+                "op": "neq"
+              }
+            },
+            {
+              "literal": {
+                "type": "integer",
+                "value": "0"
+              }
+            }
+          ],
+          "op": "eq"
+        },
+        "title": "用檔案給的機密都讀到了"
+      }
+    }
+  },
+  "id": "01a2b607-caac-71fe-a30a-a730a2777b7b",
+  "notes": "出處：29 §4、25 §2。RFC 沒有逐字寫〔推得：D121、D190〕，和程式相同。沒有設定目前的金鑰時另外拒絕，見 Rule 01a2b448-1ce7-765b-8f6e-d6bd29000c3b。",
+  "parent": "01a2b52c-4363-7755-81ee-1af53648389e",
+  "rank": "a9",
+  "statement": [
+    {
+      "text": "任何一項機密用檔案給、檔案卻讀不到或是空的時，服務拒絕啟動，並說明是哪一項設定，不帶出內容。不能當成沒有設定就繼續：資料庫的位置會變成一個空的 SQLite，看起來像帳號都不見了；舊金鑰會讓存著的 Git 認證解不開。"
+    }
+  ]
+}

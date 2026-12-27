@@ -1,0 +1,70 @@
+{
+  "expression": {
+    "formulas": {
+      "01a2b607-d51d-7093-b300-d24873f2ae2e": {
+        "expression": {
+          "as": "r",
+          "list": {
+            "formula": "01a2b414-981c-73a5-9ee1-0c069e28ec4d"
+          },
+          "of": {
+            "record": {
+              "01a2b607-d51d-7098-9520-d8093c45701d": {
+                "field": "01a2b414-981c-73bb-9825-20999c8358fb",
+                "of": "r"
+              }
+            }
+          },
+          "op": "collect",
+          "where": {
+            "args": [
+              {
+                "as": "a",
+                "holds": {
+                  "args": [
+                    {
+                      "field": "01a2b607-cab9-737c-b008-140804824ac0",
+                      "of": "a"
+                    },
+                    {
+                      "field": "01a2b414-981c-73bb-9825-20999c8358fb",
+                      "of": "r"
+                    }
+                  ],
+                  "op": "eq"
+                },
+                "list": "01a2b607-caac-71f8-a3a3-0fd0b8b683e6",
+                "op": "exists"
+              }
+            ],
+            "op": "not"
+          }
+        },
+        "key": "rulesWithoutBasis",
+        "title": "沒有依據的 Rule",
+        "type": {
+          "fields": [
+            {
+              "id": "01a2b607-d51d-7098-9520-d8093c45701d",
+              "key": "node",
+              "title": "Rule",
+              "type": {
+                "type": "text"
+              }
+            }
+          ],
+          "type": "list"
+        }
+      }
+    }
+  },
+  "id": "01a2b607-caac-71f9-ac4f-b706d859fd36",
+  "notes": "出處：18 §2「材料種類」〔共識：D478〕〔推得：D387、D391、D394、D461〕。哪些 Rule 帶進來用 Rule 01a2b414-937a-720b-8d8b-f79631949208 的公式 materialRules，範圍本身就是一條 Rule 時也算在內。公式不讀「要的材料種類」，所以同一個範圍不管要了哪幾類，算出來都相同。留言串、Decision 和準備度的項目怎麼來在它們自己的 Rule，那些公式也不讀要的種類。",
+  "parent": "01a2b414-937a-71ed-800e-42721c64f879",
+  "rank": "aB",
+  "statement": [
+    {
+      "text": "不管要了哪幾類，留言串、Decision 和準備度都照整個範圍算。帶進來的 Rule，它的覆蓋和證據也照整個範圍算：依據的來源沒有帶在材料裡，不能因此說這條 Rule 沒有依據。"
+    }
+  ]
+}
