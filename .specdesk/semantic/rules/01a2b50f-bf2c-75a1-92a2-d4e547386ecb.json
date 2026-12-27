@@ -1,0 +1,61 @@
+{
+  "anchors": [
+    {
+      "kind": "permission",
+      "operationId": "01a2b50f-bf2c-759e-9d6f-79d40552b129",
+      "outcome": "01a2b50f-d564-719c-ad72-932167aa3fd1",
+      "predicate": "01a2b50f-fc77-76e4-9f75-ca0dee90391c"
+    },
+    {
+      "kind": "permission",
+      "operationId": "01a2b50f-bf2c-759f-a4f3-f87c8ae24c3d",
+      "outcome": "01a2b50f-d564-719f-a3eb-2285f59e34e9",
+      "predicate": "01a2b50f-fc77-76e4-9f75-ca0dee90391c"
+    },
+    {
+      "kind": "permission",
+      "operationId": "01a2b50f-bf2c-75a0-9e9b-87dd3c39bb4b",
+      "outcome": "01a2b50f-d565-719c-ab34-3b321d0bc0d5",
+      "predicate": "01a2b501-1e4d-709c-bb9b-985c3e5cd497"
+    }
+  ],
+  "expression": {
+    "predicates": {
+      "01a2b50f-fc77-76e4-9f75-ca0dee90391c": {
+        "key": "callerMayShelveProject",
+        "predicate": {
+          "args": [
+            {
+              "args": [
+                {
+                  "noun": "01a2b1cc-9914-71fb-8d60-2467fae4b635"
+                },
+                {
+                  "literal": {
+                    "type": "boolean",
+                    "value": true
+                  }
+                }
+              ],
+              "op": "eq"
+            },
+            {
+              "predicate": "01a2b501-1e4d-709c-bb9b-985c3e5cd497"
+            }
+          ],
+          "op": "any"
+        },
+        "title": "可以封存和解除封存"
+      }
+    }
+  },
+  "id": "01a2b50f-bf2c-75a1-92a2-d4e547386ecb",
+  "notes": "出處：29 §7〔共識：D136〕、22 §1.1（專案管理包括封存）、§1.2（D85、D123）。CLI 不行是〔推得：D193〕：CLI 只寫資料庫，不碰 clone 和 merge，封存和刪除都要動到它們。",
+  "parent": "01a2b50f-bf2c-7597-b114-886d4fd366c3",
+  "rank": "a0",
+  "statement": [
+    {
+      "text": "有「專案管理」權限的成員和平台管理員都能封存和解除封存；帶著「專案管理」權限的個人 token 也可以。刪除只有在 Workbench 登入的平台管理員能做。平台管理員的 token 不帶平台的身分。主機上的 CLI 都不行。"
+    }
+  ]
+}

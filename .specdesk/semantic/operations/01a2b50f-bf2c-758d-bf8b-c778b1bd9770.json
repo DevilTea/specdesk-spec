@@ -1,0 +1,42 @@
+{
+  "id": "01a2b50f-bf2c-758d-bf8b-c778b1bd9770",
+  "key": "noticeWorkspace",
+  "notes": "出處：29 §8（D181）；服務在 clone、fetch 和初始化變更集 merge 之後執行，沒有人呼叫。代碼和失敗的先後不是需求，RFC 沒有寫。〔缺口 #347-8｜換了寫法〕補好後：標明失敗之間沒有規定先後。",
+  "outcomes": [
+    {
+      "changes": [],
+      "code": "WORKSPACE_NOT_FOUND",
+      "id": "01a2b50f-d562-7451-ae73-c57c5b05b01b",
+      "key": "noWorkspace",
+      "kind": "failure",
+      "title": "預設分支上還沒有 Workspace"
+    },
+    {
+      "changes": [],
+      "code": "NOT_WAITING",
+      "id": "01a2b50f-d562-7452-be9a-59be21776bdd",
+      "key": "notWaiting",
+      "kind": "failure",
+      "title": "專案不是未初始化，或封存中"
+    },
+    {
+      "changes": [
+        "01a2b3f5-c2c5-7392-abca-aa3266b9d173",
+        "01a2b521-ecbc-740d-83c5-28de3fdec679"
+      ],
+      "code": "FOUND",
+      "events": [
+        {
+          "event": "01a2b50f-bfb3-7741-bdec-6bf8f6a6b229",
+          "lifecycleId": "01a2b50f-bf2c-758a-a55d-4ce57438531f",
+          "whenUnavailable": "01a2b50f-d562-7452-be9a-59be21776bdd"
+        }
+      ],
+      "id": "01a2b50f-d562-7453-b0fb-36daa7677a97",
+      "key": "found",
+      "kind": "success",
+      "title": "專案可以用了"
+    }
+  ],
+  "title": "發現預設分支上有 Workspace"
+}

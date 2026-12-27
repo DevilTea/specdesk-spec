@@ -1,0 +1,81 @@
+{
+  "id": "01a2b50f-bf2c-7584-a309-1d35761b6037",
+  "key": "createProject",
+  "notes": "出處：29 §6（D117、D131、D196）。代碼和失敗的先後不是需求，RFC 沒有寫。〔缺口 #347-8｜換了寫法〕補好後：標明失敗之間沒有規定先後。",
+  "outcomes": [
+    {
+      "changes": [],
+      "code": "FORBIDDEN",
+      "id": "01a2b50f-d560-76d3-aae1-b509f078b372",
+      "key": "forbidden",
+      "kind": "failure",
+      "title": "不能建立專案"
+    },
+    {
+      "changes": [],
+      "code": "NAME_EMPTY",
+      "id": "01a2b521-ed71-729d-90cc-ffe1c6480c88",
+      "key": "nameEmpty",
+      "kind": "failure",
+      "title": "名稱是空的"
+    },
+    {
+      "changes": [],
+      "code": "SLUG_INVALID",
+      "id": "01a2b50f-d560-76d4-b111-180769804253",
+      "key": "slugInvalid",
+      "kind": "failure",
+      "title": "slug 的寫法不對"
+    },
+    {
+      "changes": [],
+      "code": "SLUG_TAKEN",
+      "id": "01a2b50f-d560-76d5-bfb3-ae5bd6ec9bf2",
+      "key": "slugTaken",
+      "kind": "failure",
+      "title": "slug 已經有專案在用"
+    },
+    {
+      "changes": [],
+      "code": "ACCOUNT_UNUSABLE",
+      "id": "01a2b521-ed71-729e-a9a7-0a135bafa9f8",
+      "key": "accountUnusable",
+      "kind": "failure",
+      "title": "指派的帳號不存在，或停用了"
+    },
+    {
+      "changes": [],
+      "code": "NOBODY_MANAGES",
+      "id": "01a2b50f-d560-76d6-bee6-e097d9ad3ddf",
+      "key": "nobodyManages",
+      "kind": "failure",
+      "title": "沒有人得到「專案管理」"
+    },
+    {
+      "changes": [
+        "01a2b50f-bf2c-757e-a315-200448308780",
+        "01a2b2ce-ac9e-71bd-8975-15ba07a9841d",
+        "01a2b2ce-ac9e-71be-a769-d1699f9a72b5"
+      ],
+      "choices": [
+        {
+          "fresh": true,
+          "noun": "01a2b50f-bf2c-7581-ad33-d56103429bda"
+        }
+      ],
+      "code": "CREATED",
+      "creates": "01a2b50f-bf2c-758a-a55d-4ce57438531f",
+      "id": "01a2b50f-d560-76d7-8a23-604a35adb3a3",
+      "key": "created",
+      "kind": "success",
+      "title": "專案建立好了"
+    }
+  ],
+  "params": [
+    "01a2b50f-bf2c-757f-a7b1-18cda2b3304c",
+    "01a2b50f-bf2c-7580-b6b4-38b954b09a58",
+    "01a2b521-ecbc-740b-a2d6-97e44db87411",
+    "01a2b50f-bf2c-7582-8b80-9f6b454eb3d5"
+  ],
+  "title": "建立專案"
+}

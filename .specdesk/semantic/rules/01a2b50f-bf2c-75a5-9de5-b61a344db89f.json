@@ -1,0 +1,111 @@
+{
+  "anchors": [
+    {
+      "kind": "condition",
+      "operationId": "01a2b50f-bf2c-75a0-9e9b-87dd3c39bb4b",
+      "outcome": "01a2b50f-d565-719d-a044-e5757077539b",
+      "predicate": "01a2b50f-fc77-76e6-b0c4-447192ca5671"
+    },
+    {
+      "kind": "effect",
+      "operationId": "01a2b50f-bf2c-75a0-9e9b-87dd3c39bb4b",
+      "outcome": "01a2b50f-d565-719f-8f22-e84387a63fb5"
+    }
+  ],
+  "expression": {
+    "effects": [
+      {
+        "outcome": "01a2b50f-d565-719f-8f22-e84387a63fb5",
+        "set": {
+          "01a2b446-b42a-719e-b591-705269f76dd4": {
+            "edit": {
+              "remove": {
+                "as": "q",
+                "where": {
+                  "args": [
+                    {
+                      "field": "01a2b446-b431-76e9-88be-e827f114dbd3",
+                      "of": "q"
+                    },
+                    {
+                      "noun": "01a2b50f-bf2c-7598-b7ec-fcd07330cf52"
+                    }
+                  ],
+                  "op": "eq"
+                }
+              }
+            }
+          },
+          "01a2b50f-bf2c-757e-a315-200448308780": {
+            "edit": {
+              "remove": {
+                "as": "p",
+                "where": {
+                  "args": [
+                    {
+                      "field": "01a2b50f-d55f-770b-ab53-e59cdaf83a83",
+                      "of": "p"
+                    },
+                    {
+                      "noun": "01a2b50f-bf2c-7598-b7ec-fcd07330cf52"
+                    }
+                  ],
+                  "op": "eq"
+                }
+              }
+            }
+          }
+        }
+      }
+    ],
+    "predicates": {
+      "01a2b50f-fc77-76e6-b0c4-447192ca5671": {
+        "key": "projectNameIsConfirmed",
+        "predicate": {
+          "as": "p",
+          "holds": {
+            "args": [
+              {
+                "args": [
+                  {
+                    "field": "01a2b50f-d55f-770b-ab53-e59cdaf83a83",
+                    "of": "p"
+                  },
+                  {
+                    "noun": "01a2b50f-bf2c-7598-b7ec-fcd07330cf52"
+                  }
+                ],
+                "op": "eq"
+              },
+              {
+                "args": [
+                  {
+                    "field": "01a2b50f-d55f-770d-a889-d76244b567e0",
+                    "of": "p"
+                  },
+                  {
+                    "noun": "01a2b50f-bf2c-7599-a0c7-c16904154fc6"
+                  }
+                ],
+                "op": "eq"
+              }
+            ],
+            "op": "all"
+          },
+          "list": "01a2b50f-bf2c-757e-a315-200448308780",
+          "op": "exists"
+        },
+        "title": "輸入的名稱和專案相同"
+      }
+    }
+  },
+  "id": "01a2b50f-bf2c-75a5-9de5-b61a344db89f",
+  "notes": "出處：29 §7〔共識：D136〕、§6（D196）。規格 repo 可以再綁定，和 Rule 01a2b446-b42a-71b2-a8d1-003ec507aded 相同：刪除時拿掉綁定。",
+  "parent": "01a2b50f-bf2c-7597-b114-886d4fd366c3",
+  "rank": "a4",
+  "statement": [
+    {
+      "text": "刪除只能用在封存中的專案，要輸入一樣的專案名稱。刪除之後專案從平台消失，slug 和規格 repo 都可以再用在新的專案。"
+    }
+  ]
+}

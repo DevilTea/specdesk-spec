@@ -1,0 +1,53 @@
+{
+  "definition": [
+    {
+      "text": "專案的操作紀錄裡，記下成員的帳號停用和恢復的那些紀錄：哪個帳號、停用還是恢復、誰做的。"
+    }
+  ],
+  "id": "01a2b50f-bf2c-757a-8f77-aea1abf38a75",
+  "key": "memberAccountLog",
+  "notes": "出處：22 §4（D72）、29 §2（D187）；就是 Rule 01a2b2d8-0cc6-74bd-84a0-3261cdc594a7 的「成員的帳號停用或恢復」。每一筆都有的內容在名詞 logEntry。",
+  "title": "操作紀錄裡成員帳號停用和恢復的紀錄",
+  "type": {
+    "fields": [
+      {
+        "id": "01a2b50f-bfcd-739d-8692-bcd6e74240ac",
+        "key": "action",
+        "title": "做了什麼",
+        "type": {
+          "type": "enum",
+          "values": [
+            {
+              "id": "01a2b50f-bfcd-739e-b7d9-44e8d55f0614",
+              "title": "停用帳號",
+              "value": "deactivated"
+            },
+            {
+              "id": "01a2b50f-bfcd-739f-9e29-74d4d6e6f499",
+              "title": "恢復帳號",
+              "value": "restored"
+            }
+          ]
+        }
+      },
+      {
+        "id": "01a2b50f-bfcd-73a0-bdf9-a16829be0272",
+        "key": "account",
+        "title": "哪個帳號",
+        "type": {
+          "type": "text"
+        }
+      },
+      {
+        "id": "01a2b50f-bfcd-73a1-b7cd-43c7212991e5",
+        "key": "actor",
+        "title": "誰做的；主機上的 CLI 沒有值",
+        "type": {
+          "optional": true,
+          "type": "text"
+        }
+      }
+    ],
+    "type": "list"
+  }
+}

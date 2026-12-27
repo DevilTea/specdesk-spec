@@ -1,0 +1,61 @@
+{
+  "definition": [
+    {
+      "text": "請求要用專案的哪一種功能，照狀態開放的方式分類。"
+    }
+  ],
+  "id": "01a2b50f-bf2c-7592-b7dd-0d00643f49da",
+  "key": "projectInterface",
+  "notes": "出處：29 §8（D181、D197、D236、D246、D294）。正式交付沒有列，見 Feature 的 notes。",
+  "title": "要用專案的哪一種介面",
+  "type": {
+    "type": "enum",
+    "values": [
+      {
+        "id": "01a2b50f-d563-72c4-b749-f95df54e4574",
+        "title": "讀取規格內容、留言串、交接、收件匣和操作紀錄",
+        "value": "read"
+      },
+      {
+        "id": "01a2b50f-d563-72c5-b56c-ecc46dfdfad1",
+        "title": "讀取變更集和 Workspace 設定",
+        "value": "readSetup"
+      },
+      {
+        "id": "01a2b50f-d563-72c6-a24f-9876d4c8acac",
+        "title": "寫入 Workspace 配置，和變更集的開啟、核准、merge",
+        "value": "initialize"
+      },
+      {
+        "id": "01a2b50f-d563-72c7-80df-ae37445f18dd",
+        "title": "其他寫入、留言、定案、分支合併、建立長期分支和 release tag",
+        "value": "write"
+      },
+      {
+        "id": "01a2b50f-d563-72c8-a98b-a3649f8a5067",
+        "title": "新增成員、給職責、建立和修改職責、發 token",
+        "value": "grantAccess"
+      },
+      {
+        "id": "01a2b50f-d563-72ca-abc0-c5a2d6f44e5c",
+        "title": "移出成員、拿掉職責、撤銷 token",
+        "value": "reduceAccess"
+      },
+      {
+        "id": "01a2b50f-d563-72cb-ae07-67451988b3a0",
+        "title": "設定規格 repo 和認證",
+        "value": "connectRepo"
+      },
+      {
+        "id": "01a2b50f-d563-72cc-8182-ce2e71b9ec4d",
+        "title": "定期 fetch",
+        "value": "fetch"
+      },
+      {
+        "id": "01a2b50f-d563-72cd-a9cc-3e3a8ad0a8ca",
+        "title": "MCP 的連線",
+        "value": "mcp"
+      }
+    ]
+  }
+}

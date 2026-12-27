@@ -1,0 +1,73 @@
+{
+  "id": "01a2b50f-bf2c-75a0-9e9b-87dd3c39bb4b",
+  "key": "deleteProject",
+  "notes": "出處：29 §7（D136）。代碼和失敗的先後不是需求，RFC 沒有寫。〔缺口 #347-8｜換了寫法〕補好後：標明失敗之間沒有規定先後。",
+  "outcomes": [
+    {
+      "changes": [],
+      "code": "FORBIDDEN",
+      "id": "01a2b50f-d565-719c-ab34-3b321d0bc0d5",
+      "key": "forbidden",
+      "kind": "failure",
+      "title": "不是在 Workbench 登入的平台管理員"
+    },
+    {
+      "changes": [],
+      "code": "NAME_MISMATCH",
+      "id": "01a2b50f-d565-719d-a044-e5757077539b",
+      "key": "nameMismatch",
+      "kind": "failure",
+      "title": "輸入的名稱和專案名稱不同"
+    },
+    {
+      "changes": [],
+      "code": "NOT_ARCHIVED",
+      "id": "01a2b50f-d565-719e-a0b2-30960023ce03",
+      "key": "notArchived",
+      "kind": "failure",
+      "title": "只能刪除封存中的專案"
+    },
+    {
+      "changes": [
+        "01a2b50f-bf2c-757e-a315-200448308780",
+        "01a2b3f5-c2c5-7392-abca-aa3266b9d173",
+        "01a2b446-b42a-719e-b591-705269f76dd4",
+        "01a2b2ce-ac9e-71bd-8975-15ba07a9841d",
+        "01a2b2ce-ac9e-71be-a769-d1699f9a72b5",
+        "01a2b1cc-9914-71f6-984f-9b7a4b363da3",
+        "01a2b521-ecbc-7411-b5ba-9b3d94aa91a7",
+        "01a2b439-a203-7121-9ace-7c0c305dc735",
+        "01a2b1fd-d11b-7314-9705-77fcfd5ae17d",
+        "01a2b2d2-23a3-722c-b8a1-bd1bb0a8be94",
+        "01a2b50f-bf2c-757a-8f77-aea1abf38a75",
+        "01a2b521-ecbc-740d-83c5-28de3fdec679",
+        "01a2b446-b42a-71c6-a47a-b8df7bd438b8",
+        "01a2b50f-bf2c-7583-827c-77afbeda2a94",
+        "01a2b1cc-9914-71f7-8320-ea3731d131e7",
+        "01a2b2ce-ac9e-71c2-8f2a-b74d2b7296b4",
+        "01a2b1cc-9914-7201-b3c0-63c90ed7247a",
+        "01a2b448-1ce7-761b-80f9-a1407b809916"
+      ],
+      "code": "DELETED",
+      "events": [
+        {
+          "event": "01a2b50f-bfb3-7746-be5d-0bb30f72c4c0",
+          "lifecycleId": "01a2b50f-bf2c-758a-a55d-4ce57438531f",
+          "whenUnavailable": "01a2b50f-d565-719e-a0b2-30960023ce03"
+        }
+      ],
+      "id": "01a2b50f-d565-719f-8f22-e84387a63fb5",
+      "key": "deleted",
+      "kind": "success",
+      "returns": [
+        "01a2b50f-bf2c-759b-817e-2673ee1aa810"
+      ],
+      "title": "刪除了"
+    }
+  ],
+  "params": [
+    "01a2b50f-bf2c-7598-b7ec-fcd07330cf52",
+    "01a2b50f-bf2c-7599-a0c7-c16904154fc6"
+  ],
+  "title": "刪除專案"
+}

@@ -218,12 +218,12 @@
     "title": "這個介面收不收這種憑證"
   },
   "id": "01a2b448-1ce7-7649-8595-97bf9ea6ac17",
-  "notes": "出處：29 §3 的表〔共識：D186〕〔推得：D123，平台層級的 API〕。cookie 的 HttpOnly、SameSite=Lax 和預覽憑證（D101）由人審查實作。Workbench 改變狀態時走 API，所以 Origin 只寫在 API。三件事在還沒有 session 時送出，不照這張表：登入、用設定連結設定密碼、建立第一位平台管理員；它們的條件在各自的操作。",
+  "notes": "出處：29 §3 的表〔共識：D186〕〔推得：D123，平台層級的 API〕。cookie 的屬性和預覽憑證（D101）由人審查實作。Workbench 改變狀態時走 API，所以 Origin 只寫在 API。三件事在還沒有 session 時送出，不照這張表：登入、用設定連結設定密碼、建立第一位平台管理員；它們的條件在各自的操作。",
   "parent": "01a2b448-1ce7-7643-aec5-9e3db948f694",
   "rank": "a1",
   "statement": [
     {
-      "text": "每種介面收哪一種憑證是固定的：Workbench 收 session；專案的 API 收 token 或 session；平台層級的 API 只收 session；MCP 只收 token；預覽資源只收短期的預覽憑證。用 session 送 API 的請求會改變狀態時，Origin 還要在允許清單內。"
+      "text": "每種介面收哪一種憑證是固定的：Workbench 收 session，放在 HttpOnly、SameSite=Lax 的 cookie；專案的 API 收 token 或 session；平台層級的 API 只收 session；MCP 只收 token；預覽資源只收短期的預覽憑證。用 session 送 API 的請求會改變狀態時，Origin 還要在允許清單內。"
     }
   ]
 }

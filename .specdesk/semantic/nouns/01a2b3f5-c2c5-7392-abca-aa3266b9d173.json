@@ -1,13 +1,13 @@
 {
   "definition": [
     {
-      "text": "專案目前的設定階段：還在設定、連得到 repo 但是還沒有 Workspace，或已經有 Workspace。"
+      "text": "專案目前進行到哪一步：還在設定、連得到 repo 但是還沒有 Workspace、已經有 Workspace，或已經刪除。不看有沒有封存或認證失效。"
     }
   ],
   "id": "01a2b3f5-c2c5-7392-abca-aa3266b9d173",
   "key": "projectSetupStage",
-  "notes": "出處：29 §8。認證失效和封存是另外的情況，可以同時成立，這裡不列。狀態本身隨第 29 章寫。",
-  "title": "專案設定到哪裡",
+  "notes": "出處：29 §8〔共識：D181〕。專案怎麼從一步到下一步，在 Lifecycle「專案」；認證失效在名詞 credentialsFailed，封存在名詞 projectArchived。三個名詞說的就是那份 Lifecycle 三個部分現在的狀態，由改變狀態的操作一起更新。〔缺口 #347-24｜換了寫法〕補好後：用 definedBy 連到 Lifecycle 的狀態。",
+  "title": "專案進行到哪裡",
   "type": {
     "type": "enum",
     "values": [
@@ -25,6 +25,11 @@
         "id": "01a2b3f5-f8d4-77fd-b323-ff73e229dc15",
         "title": "已經有 Workspace",
         "value": "initialized"
+      },
+      {
+        "id": "01a2b50f-d563-72c3-9938-f56f38d06e8e",
+        "title": "已刪除",
+        "value": "deleted"
       }
     ]
   }

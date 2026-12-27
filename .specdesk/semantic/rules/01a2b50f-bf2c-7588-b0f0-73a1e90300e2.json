@@ -1,0 +1,334 @@
+{
+  "anchors": [
+    {
+      "kind": "condition",
+      "operationId": "01a2b50f-bf2c-7584-a309-1d35761b6037",
+      "outcome": "01a2b521-ed71-729e-a9a7-0a135bafa9f8",
+      "predicate": "01a2b522-5018-72d4-9c1f-3319b08155d6"
+    },
+    {
+      "kind": "condition",
+      "operationId": "01a2b50f-bf2c-7584-a309-1d35761b6037",
+      "outcome": "01a2b50f-d560-76d6-bee6-e097d9ad3ddf",
+      "predicate": "01a2b50f-fc77-76e1-ac05-f3982a408ca1"
+    },
+    {
+      "kind": "effect",
+      "operationId": "01a2b50f-bf2c-7584-a309-1d35761b6037",
+      "outcome": "01a2b50f-d560-76d7-8a23-604a35adb3a3"
+    }
+  ],
+  "constrains": [
+    "01a2b2ce-ac9f-73c6-a08a-70e352b16871",
+    "01a2b2ce-ac9f-73d9-bfaf-be14cbe75381"
+  ],
+  "expression": {
+    "effects": [
+      {
+        "outcome": "01a2b50f-d560-76d7-8a23-604a35adb3a3",
+        "set": {
+          "01a2b2ce-ac9e-71bd-8975-15ba07a9841d": {
+            "formula": "01a2b50f-fc77-76e0-876c-b19517de5664"
+          },
+          "01a2b2ce-ac9e-71be-a769-d1699f9a72b5": {
+            "formula": "01a2b50f-fc77-76df-bb53-ed573b7670a0"
+          },
+          "01a2b50f-bf2c-757e-a315-200448308780": {
+            "edit": {
+              "add": [
+                {
+                  "record": {
+                    "01a2b50f-d55f-770b-ab53-e59cdaf83a83": {
+                      "noun": "01a2b50f-bf2c-7581-ad33-d56103429bda"
+                    },
+                    "01a2b50f-d55f-770c-b5c3-41ac0a2738bb": {
+                      "noun": "01a2b50f-bf2c-757f-a7b1-18cda2b3304c"
+                    },
+                    "01a2b50f-d55f-770d-a889-d76244b567e0": {
+                      "noun": "01a2b50f-bf2c-7580-b6b4-38b954b09a58"
+                    }
+                  }
+                }
+              ]
+            }
+          }
+        }
+      }
+    ],
+    "formulas": {
+      "01a2b50f-fc77-76df-bb53-ed573b7670a0": {
+        "expression": {
+          "args": [
+            {
+              "as": "g",
+              "list": "01a2b50f-bf2c-7582-8b80-9f6b454eb3d5",
+              "of": {
+                "record": {
+                  "01a2b2ce-ae81-74d3-89de-ef8819e6247e": {
+                    "field": "01a2b50f-d55f-770e-adc2-db3252edafe6",
+                    "of": "g"
+                  },
+                  "01a2b2ce-ae81-74d4-b179-cc6b0aa5ae91": {
+                    "field": "01a2b50f-d55f-770f-b853-44aa9f880259",
+                    "of": "g"
+                  }
+                }
+              },
+              "op": "collect",
+              "where": {
+                "args": [
+                  {
+                    "noun": "01a2b521-ecbc-740b-a2d6-97e44db87411"
+                  },
+                  {
+                    "literal": {
+                      "type": "boolean",
+                      "value": true
+                    }
+                  }
+                ],
+                "op": "eq"
+              }
+            },
+            {
+              "as": "p",
+              "list": "01a2b50f-bf2c-7583-827c-77afbeda2a94",
+              "of": {
+                "record": {
+                  "01a2b2ce-ae81-74d3-89de-ef8819e6247e": {
+                    "args": [
+                      {
+                        "noun": "01a2b1cc-9914-71fa-9704-69e0e22ae658"
+                      },
+                      {
+                        "literal": {
+                          "type": "text",
+                          "value": ""
+                        }
+                      }
+                    ],
+                    "op": "coalesce"
+                  },
+                  "01a2b2ce-ae81-74d4-b179-cc6b0aa5ae91": {
+                    "field": "01a2b50f-d55f-7710-97e6-b57f54875739",
+                    "of": "p"
+                  }
+                }
+              },
+              "op": "collect",
+              "where": {
+                "args": [
+                  {
+                    "args": [
+                      {
+                        "noun": "01a2b521-ecbc-740b-a2d6-97e44db87411"
+                      },
+                      {
+                        "literal": {
+                          "type": "boolean",
+                          "value": false
+                        }
+                      }
+                    ],
+                    "op": "eq"
+                  },
+                  {
+                    "args": [
+                      {
+                        "noun": "01a2b1cc-9914-71fa-9704-69e0e22ae658"
+                      }
+                    ],
+                    "op": "isPresent"
+                  }
+                ],
+                "op": "all"
+              }
+            }
+          ],
+          "op": "concat"
+        },
+        "key": "firstRoles",
+        "title": "專案一開始誰有哪個職責",
+        "type": {
+          "noun": "01a2b2ce-ac9e-71be-a769-d1699f9a72b5"
+        }
+      },
+      "01a2b50f-fc77-76e0-876c-b19517de5664": {
+        "expression": {
+          "as": "a",
+          "list": "01a2b448-1ce7-7618-aabe-da193451e574",
+          "of": {
+            "record": {
+              "01a2b2ce-ae80-72cc-a10d-dafa24af9828": {
+                "field": "01a2b449-660f-7278-923e-ee686ef29cdf",
+                "of": "a"
+              },
+              "01a2b2ce-ae80-72cd-b4fa-18f0ca837041": {
+                "field": "01a2b449-660f-727b-bee2-f8f503f43d9a",
+                "of": "a"
+              }
+            }
+          },
+          "op": "collect",
+          "where": {
+            "as": "g",
+            "holds": {
+              "args": [
+                {
+                  "field": "01a2b2ce-ae81-74d3-89de-ef8819e6247e",
+                  "of": "g"
+                },
+                {
+                  "field": "01a2b449-660f-7278-923e-ee686ef29cdf",
+                  "of": "a"
+                }
+              ],
+              "op": "eq"
+            },
+            "list": {
+              "formula": "01a2b50f-fc77-76df-bb53-ed573b7670a0"
+            },
+            "op": "exists"
+          }
+        },
+        "key": "firstMembers",
+        "title": "專案一開始的成員",
+        "type": {
+          "noun": "01a2b2ce-ac9e-71bd-8975-15ba07a9841d"
+        }
+      }
+    },
+    "predicates": {
+      "01a2b50f-fc77-76e1-ac05-f3982a408ca1": {
+        "key": "someoneWillManage",
+        "predicate": {
+          "as": "g",
+          "holds": {
+            "args": [
+              {
+                "args": [
+                  {
+                    "field": "01a2b2ce-ae81-74d4-b179-cc6b0aa5ae91",
+                    "follow": [
+                      "01a2b1cc-993e-75eb-99a6-fdbeb24085d4"
+                    ],
+                    "of": "g"
+                  },
+                  {
+                    "literal": {
+                      "type": "enum",
+                      "value": "01a2819e-c66e-7068-881c-c981b725be83"
+                    }
+                  }
+                ],
+                "op": "contains"
+              },
+              {
+                "as": "a",
+                "holds": {
+                  "args": [
+                    {
+                      "args": [
+                        {
+                          "field": "01a2b449-660f-7278-923e-ee686ef29cdf",
+                          "of": "a"
+                        },
+                        {
+                          "field": "01a2b2ce-ae81-74d3-89de-ef8819e6247e",
+                          "of": "g"
+                        }
+                      ],
+                      "op": "eq"
+                    },
+                    {
+                      "args": [
+                        {
+                          "field": "01a2b449-660f-727b-bee2-f8f503f43d9a",
+                          "of": "a"
+                        },
+                        {
+                          "literal": {
+                            "type": "boolean",
+                            "value": true
+                          }
+                        }
+                      ],
+                      "op": "eq"
+                    }
+                  ],
+                  "op": "all"
+                },
+                "list": "01a2b448-1ce7-7618-aabe-da193451e574",
+                "op": "exists"
+              }
+            ],
+            "op": "all"
+          },
+          "list": {
+            "formula": "01a2b50f-fc77-76df-bb53-ed573b7670a0"
+          },
+          "op": "exists"
+        },
+        "title": "有人得到「專案管理」"
+      },
+      "01a2b522-5018-72d4-9c1f-3319b08155d6": {
+        "key": "grantedAccountsAreUsable",
+        "predicate": {
+          "as": "g",
+          "holds": {
+            "as": "a",
+            "holds": {
+              "args": [
+                {
+                  "args": [
+                    {
+                      "field": "01a2b449-660f-7278-923e-ee686ef29cdf",
+                      "of": "a"
+                    },
+                    {
+                      "field": "01a2b2ce-ae81-74d3-89de-ef8819e6247e",
+                      "of": "g"
+                    }
+                  ],
+                  "op": "eq"
+                },
+                {
+                  "args": [
+                    {
+                      "field": "01a2b449-660f-727b-bee2-f8f503f43d9a",
+                      "of": "a"
+                    },
+                    {
+                      "literal": {
+                        "type": "boolean",
+                        "value": true
+                      }
+                    }
+                  ],
+                  "op": "eq"
+                }
+              ],
+              "op": "all"
+            },
+            "list": "01a2b448-1ce7-7618-aabe-da193451e574",
+            "op": "exists"
+          },
+          "list": {
+            "formula": "01a2b50f-fc77-76df-bb53-ed573b7670a0"
+          },
+          "op": "forall"
+        },
+        "title": "指派的帳號都還在用"
+      }
+    }
+  },
+  "id": "01a2b50f-bf2c-7588-b0f0-73a1e90300e2",
+  "notes": "出處：29 §6〔共識：D131〕；至少一位在 Rule 01a2b2ce-ac9f-73d9-bfaf-be14cbe75381。用 CLI 建立時沒有建立的帳號，要指派給人。停用的帳號不能指派，和 Rule 01a2b500-964b-77c7-855b-6adc3e470426 相同〔推得：D187〕。新專案的職責照平台的範本建立，每個由平台配一個內部 ID；這裡從已經建立好的職責開始寫，不用名稱代替 ID。〔缺口 #347-18｜換了寫法〕補好後：createProject 的結果直接加進照範本建立的職責，每個挑一個新的 ID，拿掉由例子給的 defaultCreatorRoles。",
+  "parent": "01a2b50f-bf2c-757d-a93b-9dac0069df40",
+  "rank": "a3",
+  "statement": [
+    {
+      "text": "建立專案的人預設得到「專案管理」和「專案設定」兩個職責，可以在精靈裡取消，或改成指派給別人；取消了就不給。指派的帳號不存在或停用時，不能建立。至少要有一個帳號得到「專案管理」，否則不能建立。"
+    }
+  ]
+}

@@ -1,0 +1,110 @@
+{
+  "anchors": [
+    {
+      "kind": "condition",
+      "operationId": "01a2b50f-bf2c-758d-bf8b-c778b1bd9770",
+      "outcome": "01a2b50f-d562-7451-ae73-c57c5b05b01b",
+      "predicate": "01a2b50f-fc77-76e2-b16c-bc0218f0a13e"
+    },
+    {
+      "kind": "effect",
+      "operationId": "01a2b50f-bf2c-758d-bf8b-c778b1bd9770",
+      "outcome": "01a2b50f-d562-7453-b0fb-36daa7677a97"
+    },
+    {
+      "kind": "effect",
+      "operationId": "01a2b446-b42a-71ae-bab9-fb3fa6d68ea1",
+      "outcome": "01a2b446-b44c-7638-8150-ba7d576b73ca"
+    }
+  ],
+  "expression": {
+    "effects": [
+      {
+        "outcome": "01a2b50f-d562-7453-b0fb-36daa7677a97",
+        "set": {
+          "01a2b3f5-c2c5-7392-abca-aa3266b9d173": {
+            "literal": {
+              "type": "enum",
+              "value": "01a2b3f5-f8d4-77fd-b323-ff73e229dc15"
+            }
+          },
+          "01a2b521-ecbc-740d-83c5-28de3fdec679": {
+            "edit": {
+              "add": [
+                {
+                  "record": {
+                    "01a2b521-fc0f-76dc-b0d7-fb5dec628432": {
+                      "literal": {
+                        "type": "enum",
+                        "value": "01a2b521-fc0f-76de-98ae-23f78a859b8e"
+                      }
+                    }
+                  }
+                }
+              ]
+            }
+          }
+        }
+      },
+      {
+        "outcome": "01a2b446-b44c-7638-8150-ba7d576b73ca",
+        "set": {
+          "01a2b3f5-c2c5-7392-abca-aa3266b9d173": {
+            "literal": {
+              "type": "enum",
+              "value": "01a2b3f5-f8d4-77fc-8571-fd14091a2810"
+            }
+          },
+          "01a2b521-ecbc-740d-83c5-28de3fdec679": {
+            "edit": {
+              "add": [
+                {
+                  "record": {
+                    "01a2b521-fc0f-76dc-b0d7-fb5dec628432": {
+                      "literal": {
+                        "type": "enum",
+                        "value": "01a2b521-fc0f-76dd-9f37-92d3287f5151"
+                      }
+                    },
+                    "01a2b521-fc0f-76e3-b00f-9e2ddb9025c2": {
+                      "noun": "01a2b1cc-9914-71fa-9704-69e0e22ae658"
+                    }
+                  }
+                }
+              ]
+            }
+          }
+        }
+      }
+    ],
+    "predicates": {
+      "01a2b50f-fc77-76e2-b16c-bc0218f0a13e": {
+        "key": "workspaceIsThere",
+        "predicate": {
+          "args": [
+            {
+              "noun": "01a2b50f-bf2c-758c-9e16-9ec346aeef8c"
+            },
+            {
+              "literal": {
+                "type": "boolean",
+                "value": true
+              }
+            }
+          ],
+          "op": "eq"
+        },
+        "title": "預設分支上有 Workspace"
+      }
+    }
+  },
+  "id": "01a2b50f-bf2c-758e-b95d-69d6546cc281",
+  "notes": "出處：29 §8〔共識：D181〕、23 §2 第 3 點。順序由 Lifecycle「專案」表達。每一筆都有的內容在第 22 章。",
+  "parent": "01a2b50f-bf2c-758b-ab77-980061acb795",
+  "rank": "a0",
+  "statement": [
+    {
+      "text": "專案建立之後是設定中；規格 repo clone 成功就變成未初始化，預設分支上有 Workspace 時變成正常。clone 的 repo 裡本來就有 Workspace 時，接著就是正常。每次狀態改變都記進專案的操作紀錄。"
+    }
+  ]
+}

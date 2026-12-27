@@ -1,0 +1,10 @@
+{
+  "id": "01a2b50f-bf2c-758b-ab77-980061acb795",
+  "keyScenarios": [
+    "01a2b50f-bf2c-7594-84cd-a05c81210331"
+  ],
+  "notes": "出處：RFC 29 §8〔共識：D181、D197、D236、D246、D294〕、§6。沒有寫的：認證失效和封存時能不能正式交付，第 6 階段做正式交付時才決定〔時機已定：D250〕。收件匣在 Feature「收件匣」（第 27 章）。能不能 merge 在 Rule 01a2b521-ecbc-740e-92b8-acfcec9d02a1，也是從同樣的三個名詞算；要不要定期 fetch 和收件匣開不開放，在 Rule 01a2b50f-bf2c-758f-b9ba-45aba184c0e8 和 01a2b3f5-c2c5-7397-800a-de7661a301a9，讀的也是這三個名詞。還沒有專案狀態條件的操作：openChangeSet、writeToChangeSet、approveChangeSet 等變更集的操作、createReleaseTag、createLongLivedBranch 和留言的操作；createToken 只看封存。〔缺口 #347-36｜只檢查一部分〕補好後：這些操作各加一個條件，照決策表 interfaceRefusal 的輸出拒絕。",
+  "rank": "b0H",
+  "summary": "專案依序是設定中、未初始化和正常。另外可能認證失效或封存，兩者可以同時成立，回到正常要都解除。每種狀態開放哪些介面是固定的，沒有列出的一律關閉。",
+  "title": "專案的狀態"
+}

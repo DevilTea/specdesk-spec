@@ -1,0 +1,310 @@
+{
+  "decisionTable": {
+    "hitPolicy": "unique",
+    "id": "01a2b50f-fc9b-75c3-8849-a9657f38179a",
+    "inputs": [
+      {
+        "id": "01a2b50f-fc9b-75c4-b3e0-64b174ab0e5a",
+        "source": {
+          "noun": "01a2b3f5-c2c5-7392-abca-aa3266b9d173"
+        }
+      },
+      {
+        "id": "01a2b50f-fc9b-75c5-90b1-56959d6ef369",
+        "source": {
+          "noun": "01a2b1cc-9914-71fc-bb18-2464d0e43cdc"
+        }
+      },
+      {
+        "id": "01a2b50f-fc9b-75c6-8784-a74a93b2be6f",
+        "source": {
+          "noun": "01a2b50f-bf2c-7591-a094-7553eb36c032"
+        }
+      },
+      {
+        "id": "01a2b50f-fc9b-75c7-8323-009fa78e759b",
+        "source": {
+          "noun": "01a2b50f-bf2c-7592-b7dd-0d00643f49da"
+        }
+      }
+    ],
+    "key": "interfaceRefusal",
+    "outputs": [
+      {
+        "id": "01a2b50f-fc9b-75c8-8de4-a89e06ded514",
+        "key": "refusal",
+        "title": "不開放的原因",
+        "type": {
+          "type": "enum",
+          "values": [
+            {
+              "id": "01a2b50f-fc9b-75c9-a7cc-d60a0b7f105b",
+              "title": "開放",
+              "value": "open"
+            },
+            {
+              "id": "01a2b50f-fc9b-75ca-9fe9-3223a6141e1e",
+              "title": "已刪除",
+              "value": "deleted"
+            },
+            {
+              "id": "01a2b50f-fc9b-75cb-b98c-91f87fd0260d",
+              "title": "封存中",
+              "value": "archived"
+            },
+            {
+              "id": "01a2b50f-fc9b-75cc-91d2-886e6cfd269e",
+              "title": "尚未設定",
+              "value": "notConfigured"
+            },
+            {
+              "id": "01a2b50f-fc9b-75cd-91d4-118f1c1e4847",
+              "title": "還沒有 Workspace",
+              "value": "uninitialized"
+            },
+            {
+              "id": "01a2b50f-fc9b-75ce-9edc-ac884c269c5e",
+              "title": "認證失效",
+              "value": "credentialsFailed"
+            }
+          ]
+        }
+      }
+    ],
+    "rules": [
+      {
+        "id": "01a2b50f-fc9b-75cf-b5fd-4eaef37350fb",
+        "key": "deleted",
+        "then": {
+          "01a2b50f-fc9b-75c8-8de4-a89e06ded514": "01a2b50f-fc9b-75ca-9fe9-3223a6141e1e"
+        },
+        "when": {
+          "01a2b50f-fc9b-75c4-b3e0-64b174ab0e5a": "01a2b50f-d563-72c3-9938-f56f38d06e8e"
+        },
+        "why": [
+          {
+            "text": "端點消失（29 §7）。"
+          }
+        ]
+      },
+      {
+        "id": "01a2b50f-fc9b-75d0-9964-e18f7ee24486",
+        "key": "reduce",
+        "then": {
+          "01a2b50f-fc9b-75c8-8de4-a89e06ded514": "01a2b50f-fc9b-75c9-a7cc-d60a0b7f105b"
+        },
+        "when": {
+          "01a2b50f-fc9b-75c4-b3e0-64b174ab0e5a": [
+            "01a2b3f5-f8d4-77fb-8eb7-fc54ee65c579",
+            "01a2b3f5-f8d4-77fc-8571-fd14091a2810",
+            "01a2b3f5-f8d4-77fd-b323-ff73e229dc15"
+          ],
+          "01a2b50f-fc9b-75c7-8323-009fa78e759b": "01a2b50f-d563-72ca-abc0-c5a2d6f44e5c"
+        },
+        "why": [
+          {
+            "text": "縮減存取不會讓人多做什麼（D197、D246）。"
+          }
+        ]
+      },
+      {
+        "id": "01a2b50f-fc9b-75d1-b5b3-e61ef765ffa2",
+        "key": "archived",
+        "then": {
+          "01a2b50f-fc9b-75c8-8de4-a89e06ded514": "01a2b50f-fc9b-75cb-b98c-91f87fd0260d"
+        },
+        "when": {
+          "01a2b50f-fc9b-75c4-b3e0-64b174ab0e5a": [
+            "01a2b3f5-f8d4-77fb-8eb7-fc54ee65c579",
+            "01a2b3f5-f8d4-77fc-8571-fd14091a2810",
+            "01a2b3f5-f8d4-77fd-b323-ff73e229dc15"
+          ],
+          "01a2b50f-fc9b-75c5-90b1-56959d6ef369": true,
+          "01a2b50f-fc9b-75c7-8323-009fa78e759b": [
+            "01a2b50f-d563-72c6-a24f-9876d4c8acac",
+            "01a2b50f-d563-72c7-80df-ae37445f18dd",
+            "01a2b50f-d563-72c8-a98b-a3649f8a5067",
+            "01a2b50f-d563-72cb-ae07-67451988b3a0",
+            "01a2b50f-d563-72cc-8182-ce2e71b9ec4d"
+          ]
+        }
+      },
+      {
+        "id": "01a2b50f-fc9b-75d2-8580-5454ae1f718b",
+        "key": "readBeforeSetup",
+        "then": {
+          "01a2b50f-fc9b-75c8-8de4-a89e06ded514": "01a2b50f-fc9b-75cc-91d2-886e6cfd269e"
+        },
+        "when": {
+          "01a2b50f-fc9b-75c4-b3e0-64b174ab0e5a": "01a2b3f5-f8d4-77fb-8eb7-fc54ee65c579",
+          "01a2b50f-fc9b-75c7-8323-009fa78e759b": [
+            "01a2b50f-d563-72c4-b749-f95df54e4574",
+            "01a2b50f-d563-72c5-b56c-ecc46dfdfad1",
+            "01a2b50f-d563-72cd-a9cc-3e3a8ad0a8ca"
+          ]
+        }
+      },
+      {
+        "id": "01a2b50f-fc9b-75d3-9855-3a6a266b7368",
+        "key": "readContentUninitialized",
+        "then": {
+          "01a2b50f-fc9b-75c8-8de4-a89e06ded514": "01a2b50f-fc9b-75cd-91d4-118f1c1e4847"
+        },
+        "when": {
+          "01a2b50f-fc9b-75c4-b3e0-64b174ab0e5a": "01a2b3f5-f8d4-77fc-8571-fd14091a2810",
+          "01a2b50f-fc9b-75c7-8323-009fa78e759b": "01a2b50f-d563-72c4-b749-f95df54e4574"
+        }
+      },
+      {
+        "id": "01a2b50f-fc9b-75d4-b66d-ab2b0c4d2711",
+        "key": "readSetupUninitialized",
+        "then": {
+          "01a2b50f-fc9b-75c8-8de4-a89e06ded514": "01a2b50f-fc9b-75c9-a7cc-d60a0b7f105b"
+        },
+        "when": {
+          "01a2b50f-fc9b-75c4-b3e0-64b174ab0e5a": "01a2b3f5-f8d4-77fc-8571-fd14091a2810",
+          "01a2b50f-fc9b-75c7-8323-009fa78e759b": [
+            "01a2b50f-d563-72c5-b56c-ecc46dfdfad1",
+            "01a2b50f-d563-72cd-a9cc-3e3a8ad0a8ca"
+          ]
+        }
+      },
+      {
+        "id": "01a2b50f-fc9b-75d5-be36-7b1dc6c0098d",
+        "key": "readReady",
+        "then": {
+          "01a2b50f-fc9b-75c8-8de4-a89e06ded514": "01a2b50f-fc9b-75c9-a7cc-d60a0b7f105b"
+        },
+        "when": {
+          "01a2b50f-fc9b-75c4-b3e0-64b174ab0e5a": "01a2b3f5-f8d4-77fd-b323-ff73e229dc15",
+          "01a2b50f-fc9b-75c7-8323-009fa78e759b": [
+            "01a2b50f-d563-72c4-b749-f95df54e4574",
+            "01a2b50f-d563-72c5-b56c-ecc46dfdfad1",
+            "01a2b50f-d563-72cd-a9cc-3e3a8ad0a8ca"
+          ]
+        }
+      },
+      {
+        "id": "01a2b50f-fc9b-75d6-8288-93f5d5aca6cc",
+        "key": "alwaysWhileInUse",
+        "then": {
+          "01a2b50f-fc9b-75c8-8de4-a89e06ded514": "01a2b50f-fc9b-75c9-a7cc-d60a0b7f105b"
+        },
+        "when": {
+          "01a2b50f-fc9b-75c4-b3e0-64b174ab0e5a": [
+            "01a2b3f5-f8d4-77fb-8eb7-fc54ee65c579",
+            "01a2b3f5-f8d4-77fc-8571-fd14091a2810",
+            "01a2b3f5-f8d4-77fd-b323-ff73e229dc15"
+          ],
+          "01a2b50f-fc9b-75c5-90b1-56959d6ef369": false,
+          "01a2b50f-fc9b-75c7-8323-009fa78e759b": [
+            "01a2b50f-d563-72c8-a98b-a3649f8a5067",
+            "01a2b50f-d563-72cb-ae07-67451988b3a0"
+          ]
+        }
+      },
+      {
+        "id": "01a2b50f-fc9b-75d7-a15a-7dcc59f12a9a",
+        "key": "workSettingUp",
+        "then": {
+          "01a2b50f-fc9b-75c8-8de4-a89e06ded514": "01a2b50f-fc9b-75cc-91d2-886e6cfd269e"
+        },
+        "when": {
+          "01a2b50f-fc9b-75c4-b3e0-64b174ab0e5a": "01a2b3f5-f8d4-77fb-8eb7-fc54ee65c579",
+          "01a2b50f-fc9b-75c5-90b1-56959d6ef369": false,
+          "01a2b50f-fc9b-75c7-8323-009fa78e759b": [
+            "01a2b50f-d563-72c6-a24f-9876d4c8acac",
+            "01a2b50f-d563-72c7-80df-ae37445f18dd",
+            "01a2b50f-d563-72cc-8182-ce2e71b9ec4d"
+          ]
+        }
+      },
+      {
+        "id": "01a2b50f-fc9b-75d8-af91-63f72bc99ca4",
+        "key": "writeUninitialized",
+        "then": {
+          "01a2b50f-fc9b-75c8-8de4-a89e06ded514": "01a2b50f-fc9b-75cd-91d4-118f1c1e4847"
+        },
+        "when": {
+          "01a2b50f-fc9b-75c4-b3e0-64b174ab0e5a": "01a2b3f5-f8d4-77fc-8571-fd14091a2810",
+          "01a2b50f-fc9b-75c5-90b1-56959d6ef369": false,
+          "01a2b50f-fc9b-75c7-8323-009fa78e759b": "01a2b50f-d563-72c7-80df-ae37445f18dd"
+        }
+      },
+      {
+        "id": "01a2b50f-fc9b-75da-8bd9-03b534da594c",
+        "key": "writeReady",
+        "then": {
+          "01a2b50f-fc9b-75c8-8de4-a89e06ded514": "01a2b50f-fc9b-75c9-a7cc-d60a0b7f105b"
+        },
+        "when": {
+          "01a2b50f-fc9b-75c4-b3e0-64b174ab0e5a": "01a2b3f5-f8d4-77fd-b323-ff73e229dc15",
+          "01a2b50f-fc9b-75c5-90b1-56959d6ef369": false,
+          "01a2b50f-fc9b-75c6-8784-a74a93b2be6f": false,
+          "01a2b50f-fc9b-75c7-8323-009fa78e759b": "01a2b50f-d563-72c7-80df-ae37445f18dd"
+        }
+      },
+      {
+        "id": "01a2b50f-fc9b-75db-9439-41f960567388",
+        "key": "writeFailed",
+        "then": {
+          "01a2b50f-fc9b-75c8-8de4-a89e06ded514": "01a2b50f-fc9b-75ce-9edc-ac884c269c5e"
+        },
+        "when": {
+          "01a2b50f-fc9b-75c4-b3e0-64b174ab0e5a": "01a2b3f5-f8d4-77fd-b323-ff73e229dc15",
+          "01a2b50f-fc9b-75c5-90b1-56959d6ef369": false,
+          "01a2b50f-fc9b-75c6-8784-a74a93b2be6f": true,
+          "01a2b50f-fc9b-75c7-8323-009fa78e759b": "01a2b50f-d563-72c7-80df-ae37445f18dd"
+        }
+      },
+      {
+        "id": "01a2b50f-fc9b-75dc-a26a-feb9c431b3c1",
+        "key": "workWorking",
+        "then": {
+          "01a2b50f-fc9b-75c8-8de4-a89e06ded514": "01a2b50f-fc9b-75c9-a7cc-d60a0b7f105b"
+        },
+        "when": {
+          "01a2b50f-fc9b-75c4-b3e0-64b174ab0e5a": [
+            "01a2b3f5-f8d4-77fc-8571-fd14091a2810",
+            "01a2b3f5-f8d4-77fd-b323-ff73e229dc15"
+          ],
+          "01a2b50f-fc9b-75c5-90b1-56959d6ef369": false,
+          "01a2b50f-fc9b-75c6-8784-a74a93b2be6f": false,
+          "01a2b50f-fc9b-75c7-8323-009fa78e759b": [
+            "01a2b50f-d563-72c6-a24f-9876d4c8acac",
+            "01a2b50f-d563-72cc-8182-ce2e71b9ec4d"
+          ]
+        }
+      },
+      {
+        "id": "01a2b50f-fc9b-75dd-a13b-a67f4eb0cf4b",
+        "key": "workFailed",
+        "then": {
+          "01a2b50f-fc9b-75c8-8de4-a89e06ded514": "01a2b50f-fc9b-75ce-9edc-ac884c269c5e"
+        },
+        "when": {
+          "01a2b50f-fc9b-75c4-b3e0-64b174ab0e5a": [
+            "01a2b3f5-f8d4-77fc-8571-fd14091a2810",
+            "01a2b3f5-f8d4-77fd-b323-ff73e229dc15"
+          ],
+          "01a2b50f-fc9b-75c5-90b1-56959d6ef369": false,
+          "01a2b50f-fc9b-75c6-8784-a74a93b2be6f": true,
+          "01a2b50f-fc9b-75c7-8323-009fa78e759b": [
+            "01a2b50f-d563-72c6-a24f-9876d4c8acac",
+            "01a2b50f-d563-72cc-8182-ce2e71b9ec4d"
+          ]
+        }
+      }
+    ],
+    "title": "這種介面為什麼不開放"
+  },
+  "id": "01a2b50f-bf2c-7593-b021-5ddd4ffc143f",
+  "notes": "出處：29 §8〔共識：D181、D197、D236、D246、D294〕〔推得：D119，不 fetch〕〔推得：D236，讀取交接〕。讀取變更集和設定在未初始化時開放是〔推得：D181〕：要看得到初始化變更集才能審查。發 token 和成員、職責同一類，設定中和未初始化時也開放〔推得：D246〕：沒有 token，Agent 就寫不了初始化變更集。D236 只列了成員和職責，沒有列 token；main 的操作 createToken 只擋封存中的，和這裡一致。封存時 MCP 只列讀取工具。",
+  "parent": "01a2b50f-bf2c-758b-ab77-980061acb795",
+  "rank": "a2",
+  "statement": [
+    {
+      "text": "各種狀態開放哪些介面照表。封存時唯讀，但是可以縮減存取，也不能改規格 repo 和認證。認證失效時，暫停寫入、留言、核准和 merge，也不定期 fetch；讀取、成員和職責、token 照常。未初始化時只開放初始化變更集需要的，還有成員、職責、token 和規格 repo 的設定。設定中只開放設定畫面需要的，還有成員、職責和 token，MCP 一律回應「尚未設定」。不開放時，原因依已刪除、封存、設定中或未初始化、認證失效的順序回報。"
+    }
+  ]
+}

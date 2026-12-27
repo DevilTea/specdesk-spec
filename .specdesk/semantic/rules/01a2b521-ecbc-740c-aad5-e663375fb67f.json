@@ -1,0 +1,36 @@
+{
+  "anchors": [
+    {
+      "kind": "condition",
+      "operationId": "01a2b50f-bf2c-7584-a309-1d35761b6037",
+      "outcome": "01a2b521-ed71-729d-90cc-ffe1c6480c88",
+      "predicate": "01a2b522-5018-72d3-8dce-474ba030878d"
+    }
+  ],
+  "expression": {
+    "predicates": {
+      "01a2b522-5018-72d3-8dce-474ba030878d": {
+        "key": "projectNameIsNotBlank",
+        "predicate": {
+          "args": [
+            {
+              "noun": "01a2b50f-bf2c-7580-b6b4-38b954b09a58"
+            }
+          ],
+          "op": "matches",
+          "pattern": ".*[^\\s].*"
+        },
+        "title": "名稱不是空白"
+      }
+    }
+  },
+  "id": "01a2b521-ecbc-740c-aad5-e663375fb67f",
+  "notes": "RFC 沒有寫，〔推得：D136〕：刪除時要輸入一樣的名稱確認，名稱是空的，確認就沒有作用。",
+  "parent": "01a2b50f-bf2c-757d-a93b-9dac0069df40",
+  "rank": "a4",
+  "statement": [
+    {
+      "text": "專案的名稱不能是空的，也不能只有空白。"
+    }
+  ]
+}

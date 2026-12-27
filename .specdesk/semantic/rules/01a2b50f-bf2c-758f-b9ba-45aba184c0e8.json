@@ -1,0 +1,181 @@
+{
+  "anchors": [
+    {
+      "kind": "condition",
+      "operationId": "01a2b446-b42a-71db-9241-d43e8001df5b",
+      "outcome": "01a2b50f-d563-72c2-afd1-5b4e93fac0d2",
+      "predicate": "01a2b50f-fc77-76e3-aa0f-114ced388c9d"
+    },
+    {
+      "kind": "effect",
+      "operationId": "01a2b446-b42a-71db-9241-d43e8001df5b",
+      "outcome": "01a2b446-b587-7443-b519-ee22ad1437ae"
+    },
+    {
+      "kind": "effect",
+      "operationId": "01a2b446-b42a-71ad-b179-fca17b9546ca",
+      "outcome": "01a2b446-b44c-7631-8853-0dfb4b4bffd7"
+    }
+  ],
+  "expression": {
+    "effects": [
+      {
+        "outcome": "01a2b446-b587-7443-b519-ee22ad1437ae",
+        "set": {
+          "01a2b50f-bf2c-7591-a094-7553eb36c032": {
+            "literal": {
+              "type": "boolean",
+              "value": true
+            }
+          },
+          "01a2b521-ecbc-740d-83c5-28de3fdec679": {
+            "edit": {
+              "add": [
+                {
+                  "record": {
+                    "01a2b521-fc0f-76dc-b0d7-fb5dec628432": {
+                      "literal": {
+                        "type": "enum",
+                        "value": "01a2b521-fc0f-76df-887e-738cbeb526e9"
+                      }
+                    }
+                  }
+                }
+              ]
+            }
+          }
+        }
+      },
+      {
+        "outcome": "01a2b446-b44c-7631-8853-0dfb4b4bffd7",
+        "set": {
+          "01a2b50f-bf2c-7591-a094-7553eb36c032": {
+            "literal": {
+              "type": "boolean",
+              "value": false
+            }
+          },
+          "01a2b521-ecbc-740d-83c5-28de3fdec679": {
+            "formula": "01a2b522-5018-72d5-9104-a58f5d903df9"
+          }
+        }
+      }
+    ],
+    "formulas": {
+      "01a2b522-5018-72d5-9104-a58f5d903df9": {
+        "expression": {
+          "args": [
+            {
+              "as": "l",
+              "list": "01a2b521-ecbc-740d-83c5-28de3fdec679",
+              "op": "collect"
+            },
+            {
+              "as": "q",
+              "list": "01a2b446-b42a-719e-b591-705269f76dd4",
+              "of": {
+                "record": {
+                  "01a2b521-fc0f-76dc-b0d7-fb5dec628432": {
+                    "literal": {
+                      "type": "enum",
+                      "value": "01a2b521-fc0f-76e0-b7b0-cc1602a0ca40"
+                    }
+                  },
+                  "01a2b521-fc0f-76e3-b00f-9e2ddb9025c2": {
+                    "noun": "01a2b1cc-9914-71fa-9704-69e0e22ae658"
+                  }
+                }
+              },
+              "op": "collect",
+              "where": {
+                "args": [
+                  {
+                    "args": [
+                      {
+                        "noun": "01a2b50f-bf2c-7591-a094-7553eb36c032"
+                      },
+                      {
+                        "literal": {
+                          "type": "boolean",
+                          "value": true
+                        }
+                      }
+                    ],
+                    "op": "eq"
+                  },
+                  {
+                    "args": [
+                      {
+                        "field": "01a2b446-b431-76e9-88be-e827f114dbd3",
+                        "of": "q"
+                      },
+                      {
+                        "noun": "01a2b446-b42a-7199-9e37-970cdc4285b1"
+                      }
+                    ],
+                    "op": "eq"
+                  }
+                ],
+                "op": "all"
+              }
+            }
+          ],
+          "op": "concat"
+        },
+        "key": "stateLogAfterVerifying",
+        "title": "驗證通過之後的狀態紀錄",
+        "type": {
+          "noun": "01a2b521-ecbc-740d-83c5-28de3fdec679"
+        }
+      }
+    },
+    "predicates": {
+      "01a2b50f-fc77-76e3-aa0f-114ced388c9d": {
+        "key": "periodicFetchRuns",
+        "predicate": {
+          "args": [
+            {
+              "args": [
+                {
+                  "noun": "01a2b1cc-9914-71fc-bb18-2464d0e43cdc"
+                },
+                {
+                  "literal": {
+                    "type": "boolean",
+                    "value": false
+                  }
+                }
+              ],
+              "op": "eq"
+            },
+            {
+              "args": [
+                {
+                  "noun": "01a2b50f-bf2c-7591-a094-7553eb36c032"
+                },
+                {
+                  "literal": {
+                    "type": "boolean",
+                    "value": false
+                  }
+                }
+              ],
+              "op": "eq"
+            }
+          ],
+          "op": "all"
+        },
+        "title": "現在要定期 fetch"
+      }
+    }
+  },
+  "id": "01a2b50f-bf2c-758f-b9ba-45aba184c0e8",
+  "notes": "出處：29 §8〔共識：D119、D181、D202、D227〕〔推得：D119、D181，認證失效時不 fetch〕、§7（D136，封存時停止 fetch）。哪些失敗算認證失效在第 23 章的 Feature「repo 的認證」。push 的部分還沒有接上 merge 的操作。",
+  "parent": "01a2b50f-bf2c-758b-ab77-980061acb795",
+  "rank": "a1",
+  "statement": [
+    {
+      "text": "fetch 或 push 因為認證失敗時，專案進入認證失效；找不到 repo 和主機金鑰改變也算。認證通過、只是沒有寫入權限，和暫時性的錯誤都不算。專案管理者更新認證、驗證通過之後，回到原本的狀態。封存中和認證失效時不定期 fetch。進入認證失效和恢復都記進專案的操作紀錄；本來就沒有失效時，驗證通過不記。"
+    }
+  ]
+}

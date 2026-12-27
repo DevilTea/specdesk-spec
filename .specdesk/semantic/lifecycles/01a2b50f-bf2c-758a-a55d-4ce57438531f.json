@@ -1,0 +1,293 @@
+{
+  "id": "01a2b50f-bf2c-758a-a55d-4ce57438531f",
+  "machines": {
+    "01a2b50f-bfb3-773c-853a-5249b513cbba": {
+      "assertions": {
+        "01a2b50f-bfb3-7747-acbc-dba90f98af7d": {
+          "assert": {
+            "kind": "not",
+            "of": {
+              "event": "01a2b50f-bfb3-7746-be5d-0bb30f72c4c0",
+              "kind": "enabled"
+            }
+          },
+          "key": "onlyArchivedIsRemoved",
+          "kind": "invariant",
+          "necessary": true,
+          "title": "只有封存中的能刪除",
+          "when": {
+            "is": "01a2b50f-bfb3-7757-bdd2-b42d9aa6a440",
+            "kind": "state",
+            "member": "01a2b50f-bfb3-773f-b09b-d8b9e725b9d2"
+          }
+        },
+        "01a2b50f-bfb3-7749-9e74-4e5b101346c2": {
+          "assert": {
+            "kind": "not",
+            "of": {
+              "event": "01a2b50f-bfb3-7745-97ae-97e83de2df4d",
+              "kind": "enabled"
+            }
+          },
+          "key": "removedIsFinal",
+          "kind": "invariant",
+          "necessary": true,
+          "title": "刪除之後不能復原",
+          "when": {
+            "is": "01a2b50f-bfb3-7759-82d6-104a58e2d2dc",
+            "kind": "state",
+            "member": "01a2b50f-bfb3-773f-b09b-d8b9e725b9d2"
+          }
+        }
+      },
+      "events": {
+        "01a2b50f-bfb3-7740-8a21-cfb8974a979a": {
+          "dispatch": [
+            {
+              "event": "01a2b50f-bfb3-774e-bedb-416f9f1a3614",
+              "member": "01a2b50f-bfb3-773d-8411-d5efc6ec5352"
+            },
+            {
+              "event": "01a2b50f-bfb3-775d-ad85-3a6644d45d82",
+              "member": "01a2b50f-bfb3-773f-b09b-d8b9e725b9d2"
+            }
+          ],
+          "initiator": "service",
+          "key": "cloned",
+          "title": "規格 repo clone 好了"
+        },
+        "01a2b50f-bfb3-7741-bdec-6bf8f6a6b229": {
+          "dispatch": [
+            {
+              "event": "01a2b50f-bfb3-774f-9563-3930d59f06a5",
+              "member": "01a2b50f-bfb3-773d-8411-d5efc6ec5352"
+            },
+            {
+              "event": "01a2b50f-bfb3-775d-ad85-3a6644d45d82",
+              "member": "01a2b50f-bfb3-773f-b09b-d8b9e725b9d2"
+            }
+          ],
+          "initiator": "service",
+          "key": "workspaceFound",
+          "title": "預設分支上有 Workspace 了"
+        },
+        "01a2b50f-bfb3-7742-9f21-ca93b0ca7fc5": {
+          "dispatch": [
+            {
+              "event": "01a2b50f-bfb3-7754-b5db-10c3324685f7",
+              "member": "01a2b50f-bfb3-773e-ac72-d605d1ad8ce0"
+            },
+            {
+              "event": "01a2b50f-bfb3-7750-9405-60a7c537fbd4",
+              "member": "01a2b50f-bfb3-773d-8411-d5efc6ec5352"
+            },
+            {
+              "event": "01a2b50f-bfb3-775d-ad85-3a6644d45d82",
+              "member": "01a2b50f-bfb3-773f-b09b-d8b9e725b9d2"
+            }
+          ],
+          "initiator": "environment",
+          "key": "credentialsRejected",
+          "title": "遠端不接受認證"
+        },
+        "01a2b50f-bfb3-7743-a0a4-e4c37ad6f7b4": {
+          "dispatch": [
+            {
+              "event": "01a2b50f-bfb3-7755-888a-e6b0d0d26584",
+              "member": "01a2b50f-bfb3-773e-ac72-d605d1ad8ce0"
+            },
+            {
+              "event": "01a2b50f-bfb3-775d-ad85-3a6644d45d82",
+              "member": "01a2b50f-bfb3-773f-b09b-d8b9e725b9d2"
+            }
+          ],
+          "initiator": "service",
+          "key": "credentialsVerified",
+          "title": "更新的認證驗證通過"
+        },
+        "01a2b50f-bfb3-7744-a09c-e6fe2b0aa09b": {
+          "condition": true,
+          "dispatch": [
+            {
+              "event": "01a2b50f-bfb3-775a-addb-e50b8edcc8b3",
+              "member": "01a2b50f-bfb3-773f-b09b-d8b9e725b9d2"
+            }
+          ],
+          "initiator": "user",
+          "key": "archive",
+          "title": "封存"
+        },
+        "01a2b50f-bfb3-7745-97ae-97e83de2df4d": {
+          "condition": true,
+          "dispatch": [
+            {
+              "event": "01a2b50f-bfb3-775b-8c7c-0465d1c409b9",
+              "member": "01a2b50f-bfb3-773f-b09b-d8b9e725b9d2"
+            }
+          ],
+          "initiator": "user",
+          "key": "unarchive",
+          "title": "解除封存"
+        },
+        "01a2b50f-bfb3-7746-be5d-0bb30f72c4c0": {
+          "condition": true,
+          "dispatch": [
+            {
+              "event": "01a2b50f-bfb3-775c-a79a-06f5404c01d4",
+              "member": "01a2b50f-bfb3-773f-b09b-d8b9e725b9d2"
+            }
+          ],
+          "initiator": "user",
+          "key": "remove",
+          "title": "刪除"
+        }
+      },
+      "finalMembers": [
+        "01a2b50f-bfb3-773f-b09b-d8b9e725b9d2"
+      ],
+      "key": "project",
+      "kind": "composition",
+      "members": {
+        "01a2b50f-bfb3-773d-8411-d5efc6ec5352": {
+          "key": "setup",
+          "machine": "01a2b50f-bfb3-774a-b313-803059180feb"
+        },
+        "01a2b50f-bfb3-773e-ac72-d605d1ad8ce0": {
+          "key": "auth",
+          "machine": "01a2b50f-bfb3-7751-b547-9bd24aacd7e5"
+        },
+        "01a2b50f-bfb3-773f-b09b-d8b9e725b9d2": {
+          "key": "shelf",
+          "machine": "01a2b50f-bfb3-7756-9ce1-0b8cd55c943c"
+        }
+      }
+    },
+    "01a2b50f-bfb3-774a-b313-803059180feb": {
+      "events": {
+        "01a2b50f-bfb3-774e-bedb-416f9f1a3614": {
+          "key": "clone"
+        },
+        "01a2b50f-bfb3-774f-9563-3930d59f06a5": {
+          "key": "findWorkspace"
+        },
+        "01a2b50f-bfb3-7750-9405-60a7c537fbd4": {
+          "key": "afterClone"
+        }
+      },
+      "initial": "01a2b50f-bfb3-774b-93f4-b8bda18c621f",
+      "key": "setupStage",
+      "kind": "fsm",
+      "states": {
+        "01a2b50f-bfb3-774b-93f4-b8bda18c621f": {
+          "key": "settingUp",
+          "narrative": "還沒有接上規格 repo",
+          "on": {
+            "01a2b50f-bfb3-774e-bedb-416f9f1a3614": "01a2b50f-bfb3-774c-9e80-3d98cfe51b9e"
+          },
+          "title": "設定中"
+        },
+        "01a2b50f-bfb3-774c-9e80-3d98cfe51b9e": {
+          "key": "uninitialized",
+          "narrative": "接上了 repo，還沒有 Workspace",
+          "on": {
+            "01a2b50f-bfb3-774f-9563-3930d59f06a5": "01a2b50f-bfb3-774d-8f2d-6ce5f2218f9d",
+            "01a2b50f-bfb3-7750-9405-60a7c537fbd4": "01a2b50f-bfb3-774c-9e80-3d98cfe51b9e"
+          },
+          "title": "未初始化"
+        },
+        "01a2b50f-bfb3-774d-8f2d-6ce5f2218f9d": {
+          "key": "initialized",
+          "narrative": "預設分支上有 Workspace",
+          "on": {
+            "01a2b50f-bfb3-7750-9405-60a7c537fbd4": "01a2b50f-bfb3-774d-8f2d-6ce5f2218f9d"
+          },
+          "title": "有 Workspace"
+        }
+      }
+    },
+    "01a2b50f-bfb3-7751-b547-9bd24aacd7e5": {
+      "events": {
+        "01a2b50f-bfb3-7754-b5db-10c3324685f7": {
+          "key": "fail"
+        },
+        "01a2b50f-bfb3-7755-888a-e6b0d0d26584": {
+          "key": "recover"
+        }
+      },
+      "initial": "01a2b50f-bfb3-7752-84c6-f6877aebcc5a",
+      "key": "authState",
+      "kind": "fsm",
+      "states": {
+        "01a2b50f-bfb3-7752-84c6-f6877aebcc5a": {
+          "key": "working",
+          "narrative": "連得到遠端，或還沒有連過",
+          "on": {
+            "01a2b50f-bfb3-7754-b5db-10c3324685f7": "01a2b50f-bfb3-7753-8e23-a8c3f2eb766d",
+            "01a2b50f-bfb3-7755-888a-e6b0d0d26584": "01a2b50f-bfb3-7752-84c6-f6877aebcc5a"
+          },
+          "title": "認證沒有問題"
+        },
+        "01a2b50f-bfb3-7753-8e23-a8c3f2eb766d": {
+          "key": "failed",
+          "narrative": "遠端不接受目前的認證",
+          "on": {
+            "01a2b50f-bfb3-7754-b5db-10c3324685f7": "01a2b50f-bfb3-7753-8e23-a8c3f2eb766d",
+            "01a2b50f-bfb3-7755-888a-e6b0d0d26584": "01a2b50f-bfb3-7752-84c6-f6877aebcc5a"
+          },
+          "title": "認證失效"
+        }
+      }
+    },
+    "01a2b50f-bfb3-7756-9ce1-0b8cd55c943c": {
+      "events": {
+        "01a2b50f-bfb3-775a-addb-e50b8edcc8b3": {
+          "key": "archive"
+        },
+        "01a2b50f-bfb3-775b-8c7c-0465d1c409b9": {
+          "key": "unarchive"
+        },
+        "01a2b50f-bfb3-775c-a79a-06f5404c01d4": {
+          "key": "remove"
+        },
+        "01a2b50f-bfb3-775d-ad85-3a6644d45d82": {
+          "key": "whileInUse"
+        }
+      },
+      "initial": "01a2b50f-bfb3-7757-bdd2-b42d9aa6a440",
+      "key": "shelfState",
+      "kind": "fsm",
+      "states": {
+        "01a2b50f-bfb3-7757-bdd2-b42d9aa6a440": {
+          "key": "inUse",
+          "narrative": "沒有封存",
+          "on": {
+            "01a2b50f-bfb3-775a-addb-e50b8edcc8b3": "01a2b50f-bfb3-7758-8fba-e84ca31e7003",
+            "01a2b50f-bfb3-775d-ad85-3a6644d45d82": "01a2b50f-bfb3-7757-bdd2-b42d9aa6a440"
+          },
+          "title": "使用中"
+        },
+        "01a2b50f-bfb3-7758-8fba-e84ca31e7003": {
+          "key": "archived",
+          "narrative": "唯讀，可以解除封存或刪除",
+          "on": {
+            "01a2b50f-bfb3-775b-8c7c-0465d1c409b9": "01a2b50f-bfb3-7757-bdd2-b42d9aa6a440",
+            "01a2b50f-bfb3-775c-a79a-06f5404c01d4": "01a2b50f-bfb3-7759-82d6-104a58e2d2dc"
+          },
+          "title": "封存中"
+        },
+        "01a2b50f-bfb3-7759-82d6-104a58e2d2dc": {
+          "final": true,
+          "key": "deleted",
+          "narrative": "平台上的專案資料都刪掉了",
+          "title": "已刪除"
+        }
+      }
+    }
+  },
+  "notes": "出處：29 §7（D136）、§8〔共識：D181、D197〕。認證失效和封存可以同時成立，所以分成三個部分；「正常」就是有 Workspace、認證沒有問題、沒有封存。cloned、credentialsRejected、credentialsVerified 由第 23 章的操作 cloneRepository、fetchRepository、verifyConnection 觸發，workspaceFound 由操作 noticeWorkspace 觸發。merge 的 push 被遠端拒絕認證時也會進入認證失效（23 §7），那個操作還沒有接上。預設分支上的 Workspace 之後不見了會怎樣，在第 23 章：正常的專案不會回到未初始化，所以這裡沒有那個轉換。",
+  "root": "01a2b50f-bfb3-773c-853a-5249b513cbba",
+  "subject": {
+    "summary": "一個專案從建立、接上 repo、可以使用，到封存和刪除的過程（29 §7、§8）",
+    "title": "專案"
+  }
+}

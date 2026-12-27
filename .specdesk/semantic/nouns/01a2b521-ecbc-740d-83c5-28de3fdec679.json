@@ -1,0 +1,65 @@
+{
+  "definition": [
+    {
+      "text": "專案的操作紀錄裡，專案狀態每次改變的紀錄。"
+    }
+  ],
+  "id": "01a2b521-ecbc-740d-83c5-28de3fdec679",
+  "key": "projectStateLog",
+  "notes": "出處：29 §8（D181）、22 §4。就是 Rule 01a2b2d8-0cc6-74bd-84a0-3261cdc594a7 的「專案狀態轉換」；每一筆都有的時間等內容在名詞 logEntry。刪除只記在平台的 audit log。",
+  "title": "操作紀錄裡專案狀態的紀錄",
+  "type": {
+    "fields": [
+      {
+        "id": "01a2b521-fc0f-76dc-b0d7-fb5dec628432",
+        "key": "change",
+        "title": "怎麼改變",
+        "type": {
+          "type": "enum",
+          "values": [
+            {
+              "id": "01a2b521-fc0f-76dd-9f37-92d3287f5151",
+              "title": "接上規格 repo，變成未初始化",
+              "value": "cloned"
+            },
+            {
+              "id": "01a2b521-fc0f-76de-98ae-23f78a859b8e",
+              "title": "有 Workspace 了，變成正常",
+              "value": "workspaceFound"
+            },
+            {
+              "id": "01a2b521-fc0f-76df-887e-738cbeb526e9",
+              "title": "進入認證失效",
+              "value": "credentialsFailed"
+            },
+            {
+              "id": "01a2b521-fc0f-76e0-b7b0-cc1602a0ca40",
+              "title": "認證恢復",
+              "value": "credentialsRecovered"
+            },
+            {
+              "id": "01a2b521-fc0f-76e1-88ac-1260f555df69",
+              "title": "封存",
+              "value": "archived"
+            },
+            {
+              "id": "01a2b521-fc0f-76e2-a58e-d9eaf72bf6c8",
+              "title": "解除封存",
+              "value": "unarchived"
+            }
+          ]
+        }
+      },
+      {
+        "id": "01a2b521-fc0f-76e3-b00f-9e2ddb9025c2",
+        "key": "actor",
+        "title": "誰做的；服務自己做的沒有值",
+        "type": {
+          "optional": true,
+          "type": "text"
+        }
+      }
+    ],
+    "type": "list"
+  }
+}

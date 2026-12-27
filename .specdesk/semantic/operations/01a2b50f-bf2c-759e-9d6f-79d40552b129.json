@@ -1,0 +1,49 @@
+{
+  "id": "01a2b50f-bf2c-759e-9d6f-79d40552b129",
+  "key": "archiveProject",
+  "notes": "出處：29 §7（D136、D185）。代碼和失敗的先後不是需求，RFC 沒有寫。〔缺口 #347-8｜換了寫法〕補好後：標明失敗之間沒有規定先後。",
+  "outcomes": [
+    {
+      "changes": [],
+      "code": "FORBIDDEN",
+      "id": "01a2b50f-d564-719c-ad72-932167aa3fd1",
+      "key": "forbidden",
+      "kind": "failure",
+      "title": "沒有「專案管理」權限，也不是在 Workbench 登入的平台管理員"
+    },
+    {
+      "changes": [],
+      "code": "ALREADY_ARCHIVED",
+      "id": "01a2b50f-d564-719d-a9f5-235b9a63214c",
+      "key": "alreadyArchived",
+      "kind": "failure",
+      "title": "已經封存，或已經刪除"
+    },
+    {
+      "changes": [
+        "01a2b1cc-9914-71fc-bb18-2464d0e43cdc",
+        "01a2b521-ecbc-740d-83c5-28de3fdec679",
+        "01a2b448-1ce7-761b-80f9-a1407b809916"
+      ],
+      "code": "ARCHIVED",
+      "events": [
+        {
+          "event": "01a2b50f-bfb3-7744-a09c-e6fe2b0aa09b",
+          "lifecycleId": "01a2b50f-bf2c-758a-a55d-4ce57438531f",
+          "whenUnavailable": "01a2b50f-d564-719d-a9f5-235b9a63214c"
+        }
+      ],
+      "id": "01a2b50f-d564-719e-90e8-4be1849a979c",
+      "key": "archived",
+      "kind": "success",
+      "returns": [
+        "01a2b50f-bf2c-759a-840d-c617a2337fef"
+      ],
+      "title": "封存了"
+    }
+  ],
+  "params": [
+    "01a2b50f-bf2c-7598-b7ec-fcd07330cf52"
+  ],
+  "title": "封存專案"
+}

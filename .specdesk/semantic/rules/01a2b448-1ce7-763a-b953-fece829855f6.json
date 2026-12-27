@@ -153,6 +153,9 @@
                 }
               ]
             }
+          },
+          "01a2b50f-bf2c-757a-8f77-aea1abf38a75": {
+            "formula": "01a2b50f-fc77-76d9-94af-377fa507073a"
           }
         }
       },
@@ -242,10 +245,117 @@
                 }
               ]
             }
+          },
+          "01a2b50f-bf2c-757a-8f77-aea1abf38a75": {
+            "formula": "01a2b50f-fc77-76da-bf3a-94ab3a9e7d6e"
           }
         }
       }
     ],
+    "formulas": {
+      "01a2b50f-fc77-76d9-94af-377fa507073a": {
+        "expression": {
+          "args": [
+            {
+              "as": "l",
+              "list": "01a2b50f-bf2c-757a-8f77-aea1abf38a75",
+              "op": "collect"
+            },
+            {
+              "as": "m",
+              "list": "01a2b2ce-ac9e-71bd-8975-15ba07a9841d",
+              "of": {
+                "record": {
+                  "01a2b50f-bfcd-739d-8692-bcd6e74240ac": {
+                    "literal": {
+                      "type": "enum",
+                      "value": "01a2b50f-bfcd-739e-b7d9-44e8d55f0614"
+                    }
+                  },
+                  "01a2b50f-bfcd-73a0-bdf9-a16829be0272": {
+                    "field": "01a2b2ce-ae80-72cc-a10d-dafa24af9828",
+                    "of": "m"
+                  },
+                  "01a2b50f-bfcd-73a1-b7cd-43c7212991e5": {
+                    "noun": "01a2b1cc-9914-71fa-9704-69e0e22ae658"
+                  }
+                }
+              },
+              "op": "collect",
+              "where": {
+                "args": [
+                  {
+                    "field": "01a2b2ce-ae80-72cc-a10d-dafa24af9828",
+                    "of": "m"
+                  },
+                  {
+                    "noun": "01a2b448-1ce7-761c-81f8-3c9ca9d96e63"
+                  }
+                ],
+                "op": "eq"
+              }
+            }
+          ],
+          "op": "concat"
+        },
+        "key": "memberAccountLogAfterDeactivating",
+        "title": "停用之後的紀錄",
+        "type": {
+          "noun": "01a2b50f-bf2c-757a-8f77-aea1abf38a75"
+        }
+      },
+      "01a2b50f-fc77-76da-bf3a-94ab3a9e7d6e": {
+        "expression": {
+          "args": [
+            {
+              "as": "l",
+              "list": "01a2b50f-bf2c-757a-8f77-aea1abf38a75",
+              "op": "collect"
+            },
+            {
+              "as": "m",
+              "list": "01a2b2ce-ac9e-71bd-8975-15ba07a9841d",
+              "of": {
+                "record": {
+                  "01a2b50f-bfcd-739d-8692-bcd6e74240ac": {
+                    "literal": {
+                      "type": "enum",
+                      "value": "01a2b50f-bfcd-739f-9e29-74d4d6e6f499"
+                    }
+                  },
+                  "01a2b50f-bfcd-73a0-bdf9-a16829be0272": {
+                    "field": "01a2b2ce-ae80-72cc-a10d-dafa24af9828",
+                    "of": "m"
+                  },
+                  "01a2b50f-bfcd-73a1-b7cd-43c7212991e5": {
+                    "noun": "01a2b1cc-9914-71fa-9704-69e0e22ae658"
+                  }
+                }
+              },
+              "op": "collect",
+              "where": {
+                "args": [
+                  {
+                    "field": "01a2b2ce-ae80-72cc-a10d-dafa24af9828",
+                    "of": "m"
+                  },
+                  {
+                    "noun": "01a2b448-1ce7-761c-81f8-3c9ca9d96e63"
+                  }
+                ],
+                "op": "eq"
+              }
+            }
+          ],
+          "op": "concat"
+        },
+        "key": "memberAccountLogAfterRestoring",
+        "title": "恢復之後的紀錄",
+        "type": {
+          "noun": "01a2b50f-bf2c-757a-8f77-aea1abf38a75"
+        }
+      }
+    },
     "predicates": {
       "01a2b501-1e4d-709a-a232-c79cf52e479c": {
         "key": "managedAccountIsInactive",
@@ -291,7 +401,7 @@
     }
   },
   "id": "01a2b448-1ce7-763a-b953-fece829855f6",
-  "notes": "出處：29 §2〔共識：D117、D187〕〔推得：D434，帳號不會刪除〕。模型裡的成員清單是其中一個專案，每個專案都一樣。token 的部分在操作 01a2b1cc-9914-7217-a96d-3975c3996640 和 Rule 01a281a0-0f55-742b-9bef-e71b3e9b0038。〔缺口 #347-35｜換了寫法〕補好後：停用帳號直接接著讓他的每一張 token 失效。記進 audit log 是〔推得：D187〕；專案那一邊的紀錄在 Rule 01a2b2d8-0cc6-74bd-84a0-3261cdc594a7 的表。設定連結永久作廢和重複停用、恢復時拒絕，照owner 2026-12-26 的原則（specdesk#347），由協調者定（留言串 01a2b4f0-2e8f-770c-9023-c8f157f5a3f4）。他給過的核准一併刪除，寫在 Rule 01a2b2ce-ac9f-73db-9692-d205bdb5996a。",
+  "notes": "出處：29 §2〔共識：D117、D187〕〔推得：D434，帳號不會刪除〕。模型裡的成員清單是其中一個專案，每個專案都一樣。token 的部分在操作 01a2b1cc-9914-7217-a96d-3975c3996640 和 Rule 01a281a0-0f55-742b-9bef-e71b3e9b0038。〔缺口 #347-35｜換了寫法〕補好後：停用帳號直接接著讓他的每一張 token 失效。記進 audit log 是〔推得：D187〕；專案那一邊只記他參加的專案，寫成公式。設定連結永久作廢和重複停用、恢復時拒絕，照owner 2026-12-26 的原則（specdesk#347），由協調者定（留言串 01a2b4f0-2e8f-770c-9023-c8f157f5a3f4）。已知的差異：重複停用或恢復時，程式（specdesk 5c44f6a8）回應成功、標明沒有改變，也不留紀錄；規格要拒絕，要由實作改。他給過的核准一併刪除，寫在 Rule 01a2b2ce-ac9f-73db-9692-d205bdb5996a。",
   "parent": "01a2b448-1ce7-762e-ada6-ad19af0a1987",
   "rank": "a6",
   "statement": [

@@ -1,0 +1,67 @@
+{
+  "anchors": [
+    {
+      "kind": "condition",
+      "operationId": "01a2b50f-bf2c-7584-a309-1d35761b6037",
+      "outcome": "01a2b50f-d560-76d4-b111-180769804253",
+      "predicate": "01a2b50f-fc77-76dd-be76-6a2913007bab"
+    }
+  ],
+  "expression": {
+    "predicates": {
+      "01a2b50f-fc77-76dd-be76-6a2913007bab": {
+        "key": "slugIsWellFormed",
+        "predicate": {
+          "args": [
+            {
+              "args": [
+                {
+                  "noun": "01a2b50f-bf2c-757f-a7b1-18cda2b3304c"
+                }
+              ],
+              "op": "matches",
+              "pattern": "[a-z0-9]([a-z0-9-]{0,38}[a-z0-9])?"
+            },
+            {
+              "args": [
+                {
+                  "args": [
+                    {
+                      "noun": "01a2b50f-bf2c-757f-a7b1-18cda2b3304c"
+                    }
+                  ],
+                  "op": "matches",
+                  "pattern": "[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}"
+                }
+              ],
+              "op": "not"
+            }
+          ],
+          "op": "all"
+        },
+        "title": "slug 的寫法對"
+      }
+    }
+  },
+  "id": "01a2b50f-bf2c-7586-aaca-7397e51fa7db",
+  "notes": "出處：29 §6〔共識：D196、D238〕。比對前先去掉前後空白。〔缺口 #347-62｜由例子直接給〕補好後：從填的原文去掉前後空白再比對，requestedSlug 改成原文。",
+  "parent": "01a2b50f-bf2c-757d-a93b-9dac0069df40",
+  "rank": "a1",
+  "statement": [
+    {
+      "text": "slug 是 "
+    },
+    {
+      "number": "1"
+    },
+    {
+      "text": " 到 "
+    },
+    {
+      "number": "40"
+    },
+    {
+      "text": " 個小寫英數字和「-」，開頭和結尾是英數字，不能是 UUID 的樣式。"
+    }
+  ]
+}

@@ -1,0 +1,88 @@
+{
+  "constrains": [
+    "01a2b1fd-d11b-7340-ba1d-b75bcaf2cd1c"
+  ],
+  "expression": {
+    "predicates": {
+      "01a2b522-5018-72d6-a88f-3abbb3f4a91e": {
+        "key": "projectStateAllowsMerge",
+        "predicate": {
+          "args": [
+            {
+              "args": [
+                {
+                  "args": [
+                    {
+                      "noun": "01a2b3f5-c2c5-7392-abca-aa3266b9d173"
+                    },
+                    {
+                      "literal": {
+                        "type": "enum",
+                        "value": "01a2b3f5-f8d4-77fc-8571-fd14091a2810"
+                      }
+                    }
+                  ],
+                  "op": "eq"
+                },
+                {
+                  "args": [
+                    {
+                      "noun": "01a2b3f5-c2c5-7392-abca-aa3266b9d173"
+                    },
+                    {
+                      "literal": {
+                        "type": "enum",
+                        "value": "01a2b3f5-f8d4-77fd-b323-ff73e229dc15"
+                      }
+                    }
+                  ],
+                  "op": "eq"
+                }
+              ],
+              "op": "any"
+            },
+            {
+              "args": [
+                {
+                  "noun": "01a2b50f-bf2c-7591-a094-7553eb36c032"
+                },
+                {
+                  "literal": {
+                    "type": "boolean",
+                    "value": false
+                  }
+                }
+              ],
+              "op": "eq"
+            },
+            {
+              "args": [
+                {
+                  "noun": "01a2b1cc-9914-71fc-bb18-2464d0e43cdc"
+                },
+                {
+                  "literal": {
+                    "type": "boolean",
+                    "value": false
+                  }
+                }
+              ],
+              "op": "eq"
+            }
+          ],
+          "op": "all"
+        },
+        "title": "專案狀態可以 merge"
+      }
+    }
+  },
+  "id": "01a2b521-ecbc-740e-92b8-acfcec9d02a1",
+  "notes": "出處：29 §8〔共識：D181〕、22 §3、§7（D185）。和這個 Feature 的狀態表是同一件事。",
+  "parent": "01a2b50f-bf2c-758b-ab77-980061acb795",
+  "rank": "a3",
+  "statement": [
+    {
+      "text": "接上規格 repo 之後、認證沒有失效、也沒有封存時，專案才能 merge；未初始化時也可以，那時只有初始化變更集。"
+    }
+  ]
+}

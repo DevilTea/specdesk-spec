@@ -6,6 +6,7 @@
   ],
   "id": "01a2b1fd-d11b-731d-b35b-3e2338f2da59",
   "key": "projectAcceptsMerge",
+  "notes": "值要和 Rule 01a2b521-ecbc-740e-92b8-acfcec9d02a1 的 Predicate projectStateAllowsMerge 相同，它從名詞 projectSetupStage、credentialsFailed 和 projectArchived 算出來。封存流程裡的那一次歸檔，專案還沒有設成封存，所以照樣可以。現在沒有連起來：連了之後，Scenario 01a276c4-ac9c-7106-b7ea-cb283fecda87 的例子表會超過 64 欄。〔缺口 #347-24｜換了寫法〕補好後：用 definedBy 連到 projectStateAllowsMerge，13 張給 projectAcceptsMerge 的例子表改給那三個名詞。",
   "title": "專案狀態可以 merge",
   "type": {
     "type": "boolean"

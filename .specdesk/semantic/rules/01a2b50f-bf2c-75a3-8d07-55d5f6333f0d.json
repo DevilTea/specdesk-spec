@@ -1,0 +1,52 @@
+{
+  "anchors": [
+    {
+      "kind": "effect",
+      "operationId": "01a2b50f-bf2c-759e-9d6f-79d40552b129",
+      "outcome": "01a2b50f-d564-719e-90e8-4be1849a979c"
+    }
+  ],
+  "expression": {
+    "effects": [
+      {
+        "outcome": "01a2b50f-d564-719e-90e8-4be1849a979c",
+        "set": {
+          "01a2b50f-bf2c-759a-840d-c617a2337fef": {
+            "formula": "01a2b50f-fc77-76e5-bd71-ed5363bb4b62"
+          }
+        }
+      }
+    ],
+    "formulas": {
+      "01a2b50f-fc77-76e5-bd71-ed5363bb4b62": {
+        "expression": {
+          "as": "t",
+          "list": "01a2b50f-bf2c-759c-87bc-463884ca0eb8",
+          "of": {
+            "record": {
+              "01a2b50f-d564-7198-94d1-43f8c62d1781": {
+                "field": "01a2b50f-d564-719a-8f95-13762c96a029",
+                "of": "t"
+              }
+            }
+          },
+          "op": "collect"
+        },
+        "key": "unarchivedToReport",
+        "title": "要告知的留言串",
+        "type": {
+          "noun": "01a2b50f-bf2c-759a-840d-c617a2337fef"
+        }
+      }
+    }
+  },
+  "id": "01a2b50f-bf2c-75a3-8d07-55d5f6333f0d",
+  "notes": "出處：29 §7〔共識：D185〕。先後的步驟只寫文字：〔缺口 #347-58｜只寫文字〕補好後：寫出四個步驟和中途還在 merge 的變更集。平台重試之後剩下哪些由歸檔決定。結果不明的 merge 和中途失敗，RFC 沒有寫，照owner 2026-12-26 的原則（specdesk#347），由協調者定（留言串 01a2b51a-63e4-75cb-9647-d7181f898508）。",
+  "parent": "01a2b50f-bf2c-7597-b114-886d4fd366c3",
+  "rank": "a2",
+  "statement": [
+    {
+      "text": "封存依序做：不再接受新的 merge，等專案的 merge 佇列清空，把已經定案的留言串歸檔一次，再設成唯讀並停止 fetch。歸檔沒有成功時封存照常完成，留言串留在資料庫，Workbench 列出哪些還沒歸檔。有結果不明的 merge 時，先再確認一次，還是不明就照常封存，解除封存之後再確認。設成唯讀之前失敗時，專案維持使用中，恢復接受 merge。"
+    }
+  ]
+}

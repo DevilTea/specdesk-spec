@@ -1,8 +1,16 @@
 {
   "id": "01a2b446-b42a-71db-9241-d43e8001df5b",
   "key": "fetchRepository",
-  "notes": "出處：23 §2 第 1、6 點、§7；D166、D202、D204。服務自己做，沒有呼叫者。封存中和認證失效時不做，屬於 29 §8。fetch 只讀不寫，所以不會得到「沒有寫入權限」。失敗的先後順序，和 RFC 沒有給的代碼、名稱，都不是需求（owner 2026-12-26 決定的原則，specdesk#347）。",
+  "notes": "出處：23 §2 第 1、6 點、§7；D166、D202、D204。服務自己做，沒有呼叫者。封存中和認證失效時不做，在 Rule 01a2b50f-bf2c-758f-b9ba-45aba184c0e8。fetch 只讀不寫，所以不會得到「沒有寫入權限」。失敗的先後順序，和 RFC 沒有給的代碼、名稱，都不是需求（owner 2026-12-26 決定的原則，specdesk#347）。",
   "outcomes": [
+    {
+      "changes": [],
+      "code": "repository.fetch_paused",
+      "id": "01a2b50f-d563-72c2-afd1-5b4e93fac0d2",
+      "key": "paused",
+      "kind": "failure",
+      "title": "封存中或認證失效，不 fetch"
+    },
     {
       "changes": [],
       "code": "repository.not_cloned",
@@ -13,9 +21,18 @@
     },
     {
       "changes": [
-        "01a2b446-b42a-71d9-a1fe-f536a6cf5c15"
+        "01a2b446-b42a-71d9-a1fe-f536a6cf5c15",
+        "01a2b50f-bf2c-7591-a094-7553eb36c032",
+        "01a2b521-ecbc-740d-83c5-28de3fdec679"
       ],
       "code": "repository.credentials_rejected",
+      "events": [
+        {
+          "event": "01a2b50f-bfb3-7742-9f21-ca93b0ca7fc5",
+          "lifecycleId": "01a2b50f-bf2c-758a-a55d-4ce57438531f",
+          "whenUnavailable": "01a2b50f-d563-72c2-afd1-5b4e93fac0d2"
+        }
+      ],
       "id": "01a2b446-b587-7443-b519-ee22ad1437ae",
       "key": "credentialsRejected",
       "kind": "failure",

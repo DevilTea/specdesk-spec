@@ -1,0 +1,182 @@
+{
+  "anchors": [
+    {
+      "kind": "permission",
+      "operationId": "01a2b50f-bf2c-7584-a309-1d35761b6037",
+      "outcome": "01a2b50f-d560-76d3-aae1-b509f078b372",
+      "predicate": "01a2b50f-fc77-76dc-8173-eb0d8b53f8c8"
+    }
+  ],
+  "expression": {
+    "formulas": {
+      "01a2b50f-fc77-76db-8d24-f6776eff2170": {
+        "expression": {
+          "condition": {
+            "args": [
+              {
+                "args": [
+                  {
+                    "follow": [
+                      "01a2b449-6610-7470-8d12-d62923218ff7"
+                    ],
+                    "noun": "01a2b448-1ce7-7620-8e88-9c9ab7c3db9b"
+                  }
+                ],
+                "op": "isPresent"
+              },
+              {
+                "args": [
+                  {
+                    "follow": [
+                      "01a2b449-6610-7470-8d12-d62923218ff7"
+                    ],
+                    "noun": "01a2b448-1ce7-7620-8e88-9c9ab7c3db9b"
+                  },
+                  {
+                    "literal": {
+                      "type": "enum",
+                      "value": "01a2b449-6610-7472-ba7a-771dd1612c11"
+                    }
+                  }
+                ],
+                "op": "eq"
+              }
+            ],
+            "op": "all"
+          },
+          "else": {
+            "literal": {
+              "type": "enum",
+              "value": "01a2b50f-fc79-749b-9c7c-87f629602d09"
+            }
+          },
+          "op": "if",
+          "then": {
+            "literal": {
+              "type": "enum",
+              "value": "01a2b50f-fc79-749c-91ea-8079ce984bdb"
+            }
+          }
+        },
+        "key": "effectiveProjectCreators",
+        "title": "誰能建立專案",
+        "type": {
+          "type": "enum",
+          "values": [
+            {
+              "id": "01a2b50f-fc79-749b-9c7c-87f629602d09",
+              "title": "只有平台管理員",
+              "value": "admins"
+            },
+            {
+              "id": "01a2b50f-fc79-749c-91ea-8079ce984bdb",
+              "title": "每個帳號",
+              "value": "everyone"
+            }
+          ]
+        }
+      }
+    },
+    "predicates": {
+      "01a2b50f-fc77-76dc-8173-eb0d8b53f8c8": {
+        "key": "callerMayCreateProjects",
+        "predicate": {
+          "args": [
+            {
+              "predicate": "01a2b449-72f6-726f-9712-2234965a5334"
+            },
+            {
+              "args": [
+                {
+                  "args": [
+                    {
+                      "noun": "01a2b1cc-9914-71f9-92f3-d545942af6e5"
+                    },
+                    {
+                      "literal": {
+                        "type": "enum",
+                        "value": "01a2b1cc-993f-7192-9ae5-ba2e0c4a0c99"
+                      }
+                    }
+                  ],
+                  "op": "eq"
+                },
+                {
+                  "args": [
+                    {
+                      "formula": "01a2b50f-fc77-76db-8d24-f6776eff2170"
+                    },
+                    {
+                      "literal": {
+                        "type": "enum",
+                        "value": "01a2b50f-fc79-749c-91ea-8079ce984bdb"
+                      }
+                    }
+                  ],
+                  "op": "eq"
+                },
+                {
+                  "as": "a",
+                  "holds": {
+                    "args": [
+                      {
+                        "args": [
+                          {
+                            "noun": "01a2b1cc-9914-71fa-9704-69e0e22ae658"
+                          }
+                        ],
+                        "op": "isPresent"
+                      },
+                      {
+                        "args": [
+                          {
+                            "field": "01a2b449-660f-7278-923e-ee686ef29cdf",
+                            "of": "a"
+                          },
+                          {
+                            "noun": "01a2b1cc-9914-71fa-9704-69e0e22ae658"
+                          }
+                        ],
+                        "op": "eq"
+                      },
+                      {
+                        "args": [
+                          {
+                            "field": "01a2b449-660f-727b-bee2-f8f503f43d9a",
+                            "of": "a"
+                          },
+                          {
+                            "literal": {
+                              "type": "boolean",
+                              "value": true
+                            }
+                          }
+                        ],
+                        "op": "eq"
+                      }
+                    ],
+                    "op": "all"
+                  },
+                  "list": "01a2b448-1ce7-7618-aabe-da193451e574",
+                  "op": "exists"
+                }
+              ],
+              "op": "all"
+            }
+          ],
+          "op": "any"
+        },
+        "title": "可以建立專案"
+      }
+    }
+  },
+  "id": "01a2b50f-bf2c-7585-aaff-fdbb6c4d7c12",
+  "notes": "出處：29 §2（D117）、§4〔共識：D192〕、§3 的表〔推得：D123，token〕、§5（D193，CLI）。",
+  "parent": "01a2b50f-bf2c-757d-a93b-9dac0069df40",
+  "rank": "a0",
+  "statement": [
+    {
+      "text": "預設只有平台管理員能建立專案；平台設定可以改成每個帳號都能。要登入 Workbench，透過 token 不行；主機上的 CLI 也可以建立。"
+    }
+  ]
+}
