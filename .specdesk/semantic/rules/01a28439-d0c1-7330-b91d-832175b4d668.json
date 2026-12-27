@@ -1,4 +1,90 @@
 {
+  "expression": {
+    "formulas": {
+      "01a2b643-28cf-7482-b2bf-4d3a962d206a": {
+        "expression": {
+          "as": "s",
+          "list": "01a2b288-001c-74f7-9b7e-aeafc490bc28",
+          "of": {
+            "record": {
+              "01a2b643-28d0-745f-8836-9da5d870eca3": {
+                "field": "01a2b288-07a1-775f-842a-aa41a22eed9b",
+                "of": "s"
+              }
+            }
+          },
+          "op": "collect",
+          "where": {
+            "args": [
+              {
+                "args": [
+                  {
+                    "field": "01a2b288-07a1-7760-a06e-0ba36de533e4",
+                    "of": "s"
+                  },
+                  {
+                    "noun": "01a2b643-1d2d-72d7-afe2-ffa182e9820a"
+                  }
+                ],
+                "op": "contains"
+              },
+              {
+                "as": "r",
+                "holds": {
+                  "args": [
+                    {
+                      "args": [
+                        {
+                          "field": "01a2b288-07a1-775c-9f4c-0307f83699ee",
+                          "of": "r"
+                        },
+                        {
+                          "noun": "01a2b643-1d2d-72d7-afe2-ffa182e9820a"
+                        }
+                      ],
+                      "op": "eq"
+                    },
+                    {
+                      "args": [
+                        {
+                          "field": "01a2b288-07a1-7760-a06e-0ba36de533e4",
+                          "of": "s"
+                        },
+                        {
+                          "field": "01a2b288-07a1-775b-af87-99a87c14a82b",
+                          "of": "r"
+                        }
+                      ],
+                      "op": "contains"
+                    }
+                  ],
+                  "op": "all"
+                },
+                "list": "01a2b288-001c-74f6-b476-11504a6aa020",
+                "op": "exists"
+              }
+            ],
+            "op": "any"
+          }
+        },
+        "key": "exportedScenarios",
+        "title": "匯出的手寫 Scenario",
+        "type": {
+          "fields": [
+            {
+              "id": "01a2b643-28d0-745f-8836-9da5d870eca3",
+              "key": "scenario",
+              "title": "Scenario",
+              "type": {
+                "type": "text"
+              }
+            }
+          ],
+          "type": "list"
+        }
+      }
+    }
+  },
   "id": "01a28439-d0c1-7330-b91d-832175b4d668",
   "notes": "出處：11 §2「第 1 階段的最小匯出」〔共識：D250〕（D336：範圍是 Feature 本身和它的 Rule）。模型衍生的 Scenario 另外要求，見 Rule「衍生 Scenario 檔」。",
   "parent": "01a28439-d0c1-732d-b487-2e4db0ff8ec2",

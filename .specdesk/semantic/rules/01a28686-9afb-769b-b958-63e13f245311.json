@@ -1,6 +1,81 @@
 {
+  "expression": {
+    "formulas": {
+      "01a2b643-28d0-745a-a5f7-34810216dbf5": {
+        "expression": {
+          "as": "u",
+          "list": {
+            "formula": "01a2b643-28d0-7459-9251-196c41653d54"
+          },
+          "of": {
+            "record": {
+              "01a2b643-28d5-741b-9faa-222e7b761543": {
+                "field": "01a2b643-28d5-7419-97f7-ebed9619f08d",
+                "of": "u"
+              },
+              "01a2b643-28d5-741c-a1ad-4f05a5492a36": {
+                "field": "01a2b643-28d5-7418-a195-f20752a6f722",
+                "of": "u"
+              }
+            }
+          },
+          "op": "collect",
+          "where": {
+            "args": [
+              {
+                "args": [
+                  {
+                    "field": "01a2b643-28d5-741a-9de3-3f6bd25f5f30",
+                    "of": "u"
+                  }
+                ],
+                "op": "isPresent"
+              },
+              {
+                "args": [
+                  {
+                    "field": "01a2b643-28d5-741a-9de3-3f6bd25f5f30",
+                    "of": "u"
+                  },
+                  {
+                    "noun": "01a2b643-1d2d-72e4-a571-740a34c35fab"
+                  }
+                ],
+                "op": "eq"
+              }
+            ],
+            "op": "all"
+          }
+        },
+        "key": "keyUsagesInOutput",
+        "title": "輸出時附上的使用位置：哪個 key 被哪個 View 使用",
+        "type": {
+          "fields": [
+            {
+              "id": "01a2b643-28d5-741b-9faa-222e7b761543",
+              "key": "key",
+              "title": "i18n key",
+              "type": {
+                "type": "text"
+              }
+            },
+            {
+              "id": "01a2b643-28d5-741c-a1ad-4f05a5492a36",
+              "key": "view",
+              "title": "View",
+              "type": {
+                "list": "01a2b1e9-0108-726f-a6bb-cd520352ffc3",
+                "type": "ref"
+              }
+            }
+          ],
+          "type": "list"
+        }
+      }
+    }
+  },
   "id": "01a28686-9afb-769b-b958-63e13f245311",
-  "notes": "出處：15 §2「translator 需要的上下文，例如這個 key 出現在哪個畫面，由 View 的使用位置推導，在 MCP 和 API 的輸出裡附上」（D157）。沒有啟用 UI 模組時沒有 View，這份資訊是空的（推論）。",
+  "notes": "出處：15 §2「translator 需要的上下文，例如這個 key 出現在哪個畫面，由 View 的使用位置推導，在 MCP 和 API 的輸出裡附上」（D157）。沒有啟用 UI 模組時沒有 View，這份資訊是空的（推論）。公式從 View 的綁定算出來，不讀字典裡存的東西。沒有 View 使用的 key 沒有任何一筆。",
   "parent": "01a28686-9afb-7682-b122-949c1d24635a",
   "rank": "a4",
   "statement": [

@@ -1,6 +1,87 @@
 {
+  "expression": {
+    "formulas": {
+      "01a2b643-28d0-7457-b13a-f075ae3945c9": {
+        "expression": {
+          "as": "v",
+          "list": "01a2b643-1d2d-72e1-b0cd-57fb1d49fb25",
+          "of": {
+            "record": {
+              "01a2b643-28d5-7417-a5c8-c69bda9963b4": {
+                "field": "01a2b643-1d52-7040-bfb6-2e734cfbfec1",
+                "of": "v"
+              }
+            }
+          },
+          "op": "collect",
+          "where": {
+            "args": [
+              {
+                "args": [
+                  {
+                    "field": "01a2b643-1d52-7041-90af-58de53e17036",
+                    "of": "v"
+                  },
+                  {
+                    "literal": {
+                      "type": "boolean",
+                      "value": true
+                    }
+                  }
+                ],
+                "op": "coalesce"
+              },
+              {
+                "literal": {
+                  "type": "boolean",
+                  "value": true
+                }
+              }
+            ],
+            "op": "eq"
+          }
+        },
+        "key": "capturedVariants",
+        "title": "要擷取的 Variant",
+        "type": {
+          "fields": [
+            {
+              "id": "01a2b643-28d5-7417-a5c8-c69bda9963b4",
+              "key": "variant",
+              "title": "Variant",
+              "type": {
+                "type": "text"
+              }
+            }
+          ],
+          "type": "list"
+        }
+      }
+    },
+    "predicates": {
+      "01a2b643-28d0-7458-be96-04b9c703a7b2": {
+        "key": "capturedCountFits",
+        "predicate": {
+          "args": [
+            {
+              "as": "v",
+              "list": {
+                "formula": "01a2b643-28d0-7457-b13a-f075ae3945c9"
+              },
+              "op": "count"
+            },
+            {
+              "noun": "01a28667-ae25-750b-9731-c28fd00fd415"
+            }
+          ],
+          "op": "eq"
+        },
+        "title": "capture 沒有關掉的 Variant 數，和要擷取的一樣多"
+      }
+    }
+  },
   "id": "01a28667-ae25-7543-8299-2fd0d939dc5e",
-  "notes": "出處：14 §2.2 的表（D108）、§4 第 1 點（D170）。撰寫建議（14 §2.2「證據數量」）：轉場中的過渡狀態、只用來分組的節點可以關掉 capture，應用的渲染情境選擇（D52、D475）也能縮小範圍。",
+  "notes": "出處：14 §2.2 的表（D108）、§4 第 1 點（D170）。撰寫建議（14 §2.2「證據數量」）：轉場中的過渡狀態、只用來分組的節點可以關掉 capture，應用的渲染情境選擇（D52、D475）也能縮小範圍。Predicate capturedCountFits 核對 Rule 01a28667-ae25-7559-a062-8f7582cd0bfb 用的個數。",
   "parent": "01a28667-ae25-751d-8d3d-bd3ba36bdcd2",
   "rank": "a9",
   "statement": [

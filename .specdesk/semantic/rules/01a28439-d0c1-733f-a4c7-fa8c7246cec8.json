@@ -1,6 +1,171 @@
 {
+  "expression": {
+    "formulas": {
+      "01a2b643-28d0-7451-badc-5cff475d9931": {
+        "expression": {
+          "as": "l",
+          "list": "01a2b414-937a-7211-9778-c1b8b117ce4e",
+          "of": {
+            "record": {
+              "01a2b643-28d1-723a-9af2-d3fb48f343d8": {
+                "field": "01a2b414-94b3-75d8-a1a7-c70fb42e15b9",
+                "of": "l"
+              }
+            }
+          },
+          "op": "collect",
+          "where": {
+            "as": "d",
+            "holds": {
+              "args": [
+                {
+                  "args": [
+                    {
+                      "field": "01a2b288-07a2-71f6-9382-c300f6bdf1ae",
+                      "of": "d"
+                    },
+                    {
+                      "field": "01a2b414-94b3-75d8-a1a7-c70fb42e15b9",
+                      "of": "l"
+                    }
+                  ],
+                  "op": "eq"
+                },
+                {
+                  "args": [
+                    {
+                      "args": [
+                        {
+                          "args": [
+                            {
+                              "field": "01a2b288-07a2-71f5-8f38-67b1b6928737",
+                              "of": "d"
+                            },
+                            [
+                              {
+                                "literal": {
+                                  "type": "enum",
+                                  "value": "01a2b288-07a1-7765-8232-36ab3af246d8"
+                                }
+                              },
+                              {
+                                "literal": {
+                                  "type": "enum",
+                                  "value": "01a2b288-07a1-7766-b3e7-affefa558d97"
+                                }
+                              }
+                            ]
+                          ],
+                          "op": "in"
+                        },
+                        {
+                          "as": "r",
+                          "holds": {
+                            "args": [
+                              {
+                                "args": [
+                                  {
+                                    "field": "01a2b288-07a1-775c-9f4c-0307f83699ee",
+                                    "of": "r"
+                                  },
+                                  {
+                                    "noun": "01a2b643-1d2d-72d7-afe2-ffa182e9820a"
+                                  }
+                                ],
+                                "op": "eq"
+                              },
+                              {
+                                "args": [
+                                  {
+                                    "field": "01a2b288-07a1-775b-af87-99a87c14a82b",
+                                    "of": "r"
+                                  },
+                                  {
+                                    "field": "01a2b288-07a2-71f4-ba5f-670c47786851",
+                                    "of": "d"
+                                  }
+                                ],
+                                "op": "eq"
+                              }
+                            ],
+                            "op": "all"
+                          },
+                          "list": "01a2b288-001c-74f6-b476-11504a6aa020",
+                          "op": "exists"
+                        }
+                      ],
+                      "op": "all"
+                    },
+                    {
+                      "args": [
+                        {
+                          "args": [
+                            {
+                              "field": "01a2b288-07a2-71f5-8f38-67b1b6928737",
+                              "of": "d"
+                            },
+                            {
+                              "literal": {
+                                "type": "enum",
+                                "value": "01a2b288-07a1-7769-8e84-1667e179c2ec"
+                              }
+                            }
+                          ],
+                          "op": "eq"
+                        },
+                        {
+                          "as": "s",
+                          "holds": {
+                            "args": [
+                              {
+                                "field": "01a2b643-28d0-745f-8836-9da5d870eca3",
+                                "of": "s"
+                              },
+                              {
+                                "field": "01a2b288-07a2-71f4-ba5f-670c47786851",
+                                "of": "d"
+                              }
+                            ],
+                            "op": "eq"
+                          },
+                          "list": {
+                            "formula": "01a2b643-28cf-7482-b2bf-4d3a962d206a"
+                          },
+                          "op": "exists"
+                        }
+                      ],
+                      "op": "all"
+                    }
+                  ],
+                  "op": "any"
+                }
+              ],
+              "op": "all"
+            },
+            "list": "01a2b288-001c-74f9-95eb-7da6175bb399",
+            "op": "exists"
+          }
+        },
+        "key": "derivedLifecycles",
+        "title": "衍生檔涵蓋的 Lifecycle",
+        "type": {
+          "fields": [
+            {
+              "id": "01a2b643-28d1-723a-9af2-d3fb48f343d8",
+              "key": "lifecycle",
+              "title": "Lifecycle",
+              "type": {
+                "type": "text"
+              }
+            }
+          ],
+          "type": "list"
+        }
+      }
+    }
+  },
   "id": "01a28439-d0c1-733f-a4c7-fa8c7246cec8",
-  "notes": "出處：11 §2〔共識：D285〕，照 RFC 18 §2.1 交接的展開規則。",
+  "notes": "出處：11 §2〔共識：D285〕，照 RFC 18 §2.1 交接的展開規則。名詞 specRules 只有沒刪除的 Rule。",
   "parent": "01a28439-d0c1-732d-b487-2e4db0ff8ec2",
   "rank": "aH",
   "statement": [

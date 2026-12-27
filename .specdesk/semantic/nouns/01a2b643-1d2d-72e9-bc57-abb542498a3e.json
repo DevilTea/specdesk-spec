@@ -1,0 +1,68 @@
+{
+  "definition": [
+    {
+      "text": "從歸檔檔案讀回來的一個 Decision，和它的留言串錨定在哪裡。"
+    }
+  ],
+  "deleted": true,
+  "id": "01a2b643-1d2d-72e9-bc57-abb542498a3e",
+  "key": "readBackDecision",
+  "notes": "出處：27 §4 第 4 點〔推得：D278、D329〕。",
+  "title": "讀回來的 Decision",
+  "type": {
+    "fields": [
+      {
+        "id": "01a2b643-1d53-76fc-9b63-edf4dca55e69",
+        "key": "kind",
+        "title": "種類",
+        "type": {
+          "noun": "01a2b327-de2e-74d1-8056-7257e8a8d465"
+        }
+      },
+      {
+        "id": "01a2b643-1d53-76fd-8184-61b5eee68814",
+        "key": "anchorKind",
+        "title": "錨定在哪一種東西上",
+        "type": {
+          "type": "enum",
+          "values": [
+            {
+              "id": "01a2b643-1d53-76fe-afdc-3b275077fbf8",
+              "title": "Rule",
+              "value": "rule"
+            },
+            {
+              "id": "01a2b643-1d53-76ff-8f17-eb5308d024ba",
+              "title": "例子列",
+              "value": "exampleRow"
+            },
+            {
+              "id": "01a2b643-1d53-7700-9b5a-73500e3506c5",
+              "title": "別的東西",
+              "value": "other"
+            }
+          ]
+        }
+      },
+      {
+        "id": "01a2b643-1d53-7701-828e-822347901da9",
+        "key": "anchorRow",
+        "title": "錨定的例子列；不是例子列時沒有值",
+        "type": {
+          "optional": true,
+          "type": "text"
+        }
+      },
+      {
+        "id": "01a2b643-1d53-7702-b5c6-cceaac59f85f",
+        "key": "findingRow",
+        "title": "finding 指的例子列；沒有指例子列時沒有值",
+        "type": {
+          "optional": true,
+          "type": "text"
+        }
+      }
+    ],
+    "type": "record"
+  }
+}

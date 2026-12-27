@@ -1,6 +1,145 @@
 {
+  "expression": {
+    "formulas": {
+      "01a2b643-28d0-744e-b141-1ff065b56f40": {
+        "expression": {
+          "as": "s",
+          "list": "01a2b643-1d2d-72d8-bb57-30565a49820b",
+          "of": {
+            "record": {
+              "01a2b643-28d0-7460-a36b-a07e20bbca63": {
+                "field": "01a2b643-1d50-72e3-8a5c-25e6c14f27f4",
+                "of": "s"
+              },
+              "01a2b643-28d0-7461-8084-3f3a494d2257": {
+                "condition": {
+                  "as": "e",
+                  "holds": {
+                    "args": [
+                      {
+                        "args": [
+                          {
+                            "field": "01a2b643-1d50-72e4-95e7-0236a42f7052",
+                            "of": "e"
+                          },
+                          {
+                            "field": "01a2b643-1d50-72e4-95e7-0236a42f7052",
+                            "of": "s"
+                          }
+                        ],
+                        "op": "eq"
+                      },
+                      {
+                        "args": [
+                          {
+                            "position": "e"
+                          },
+                          {
+                            "position": "s"
+                          }
+                        ],
+                        "op": "lt"
+                      }
+                    ],
+                    "op": "all"
+                  },
+                  "list": "01a2b643-1d2d-72d8-bb57-30565a49820b",
+                  "op": "exists"
+                },
+                "else": {
+                  "condition": {
+                    "args": [
+                      {
+                        "field": "01a2b643-1d50-72e4-95e7-0236a42f7052",
+                        "of": "s"
+                      },
+                      {
+                        "literal": {
+                          "type": "enum",
+                          "value": "01a2b643-1d50-72e5-9476-12f93238ad33"
+                        }
+                      }
+                    ],
+                    "op": "eq"
+                  },
+                  "else": {
+                    "condition": {
+                      "args": [
+                        {
+                          "field": "01a2b643-1d50-72e4-95e7-0236a42f7052",
+                          "of": "s"
+                        },
+                        {
+                          "literal": {
+                            "type": "enum",
+                            "value": "01a2b643-1d50-72e6-8463-d8cdb3972ca8"
+                          }
+                        }
+                      ],
+                      "op": "eq"
+                    },
+                    "else": {
+                      "literal": {
+                        "type": "text",
+                        "value": "Then"
+                      }
+                    },
+                    "op": "if",
+                    "then": {
+                      "literal": {
+                        "type": "text",
+                        "value": "When"
+                      }
+                    }
+                  },
+                  "op": "if",
+                  "then": {
+                    "literal": {
+                      "type": "text",
+                      "value": "Given"
+                    }
+                  }
+                },
+                "op": "if",
+                "then": {
+                  "literal": {
+                    "type": "text",
+                    "value": "And"
+                  }
+                }
+              }
+            }
+          },
+          "op": "collect"
+        },
+        "key": "exportedStepKeywords",
+        "title": "每一步的關鍵字",
+        "type": {
+          "fields": [
+            {
+              "id": "01a2b643-28d0-7460-a36b-a07e20bbca63",
+              "key": "step",
+              "title": "步驟",
+              "type": {
+                "type": "text"
+              }
+            },
+            {
+              "id": "01a2b643-28d0-7461-8084-3f3a494d2257",
+              "key": "keyword",
+              "title": "關鍵字",
+              "type": {
+                "type": "text"
+              }
+            }
+          ],
+          "type": "list"
+        }
+      }
+    }
+  },
   "id": "01a28439-d0c1-7331-8cc7-a435bb895911",
-  "notes": "出處：11 §2〔推得：D66、D331〕。given 是空的時，Scenario 從 When 開始，所以匯出的順序是 Given* → When+ → Then+。",
+  "notes": "出處：11 §2〔推得：D66、D331〕。given 是空的時，Scenario 從 When 開始，所以匯出的順序是 Given* → When+ → Then+。關鍵字用英文算；換語言見 Rule 01a28439-d0c1-7339-b3fb-6669cef86dfa。",
   "parent": "01a28439-d0c1-732d-b487-2e4db0ff8ec2",
   "rank": "a3",
   "statement": [

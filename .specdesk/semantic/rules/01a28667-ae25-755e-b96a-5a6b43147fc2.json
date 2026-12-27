@@ -1,6 +1,141 @@
 {
+  "anchors": [
+    {
+      "kind": "effect",
+      "operationId": "01a2b643-1d2d-72de-a08d-dc0f8850be3e",
+      "outcome": "01a2b643-1d51-71ec-a41b-71797b2bb43b"
+    }
+  ],
+  "expression": {
+    "effects": [
+      {
+        "outcome": "01a2b643-1d51-71ec-a41b-71797b2bb43b",
+        "set": {
+          "01a2b643-1d2d-72dd-bd5e-ced8405311b6": {
+            "formula": "01a2b643-28d0-7455-9cf9-8ad957fb9d25"
+          }
+        }
+      }
+    ],
+    "formulas": {
+      "01a2b643-28d0-7454-bebc-a4c20fbe6276": {
+        "expression": {
+          "as": "n",
+          "list": "01a2b643-1d2d-72dc-98db-8c34cd3101d2",
+          "of": {
+            "record": {
+              "01a2b643-28d1-723c-aba3-9ea8394b357e": {
+                "field": "01a2b643-1d51-71e8-a24f-b66b36ce701a",
+                "of": "n"
+              }
+            }
+          },
+          "op": "collect",
+          "where": {
+            "args": [
+              {
+                "as": "s",
+                "holds": {
+                  "args": [
+                    {
+                      "field": "01a2b643-1d51-71ea-b9a6-4a0e6fdb80a0",
+                      "of": "s"
+                    },
+                    {
+                      "field": "01a2b643-1d51-71e9-bdbe-c1f7f500145b",
+                      "of": "n"
+                    }
+                  ],
+                  "op": "eq"
+                },
+                "list": "01a2b643-1d2d-72dd-bd5e-ced8405311b6",
+                "op": "exists"
+              }
+            ],
+            "op": "not"
+          }
+        },
+        "key": "evidenceToCapture",
+        "title": "要重新擷取的組合",
+        "type": {
+          "fields": [
+            {
+              "id": "01a2b643-28d1-723c-aba3-9ea8394b357e",
+              "key": "context",
+              "title": "組合",
+              "type": {
+                "type": "text"
+              }
+            }
+          ],
+          "type": "list"
+        }
+      },
+      "01a2b643-28d0-7455-9cf9-8ad957fb9d25": {
+        "expression": {
+          "args": [
+            {
+              "as": "o",
+              "list": "01a2b643-1d2d-72dd-bd5e-ced8405311b6",
+              "of": {
+                "record": {
+                  "01a2b643-1d51-71ea-b9a6-4a0e6fdb80a0": {
+                    "field": "01a2b643-1d51-71ea-b9a6-4a0e6fdb80a0",
+                    "of": "o"
+                  }
+                }
+              },
+              "op": "collect"
+            },
+            {
+              "as": "n",
+              "list": "01a2b643-1d2d-72dc-98db-8c34cd3101d2",
+              "of": {
+                "record": {
+                  "01a2b643-1d51-71ea-b9a6-4a0e6fdb80a0": {
+                    "field": "01a2b643-1d51-71e9-bdbe-c1f7f500145b",
+                    "of": "n"
+                  }
+                }
+              },
+              "op": "collect",
+              "where": {
+                "args": [
+                  {
+                    "as": "s",
+                    "holds": {
+                      "args": [
+                        {
+                          "field": "01a2b643-1d51-71ea-b9a6-4a0e6fdb80a0",
+                          "of": "s"
+                        },
+                        {
+                          "field": "01a2b643-1d51-71e9-bdbe-c1f7f500145b",
+                          "of": "n"
+                        }
+                      ],
+                      "op": "eq"
+                    },
+                    "list": "01a2b643-1d2d-72dd-bd5e-ced8405311b6",
+                    "op": "exists"
+                  }
+                ],
+                "op": "not"
+              }
+            }
+          ],
+          "op": "concat"
+        },
+        "key": "evidenceAfterCapture",
+        "title": "擷取之後存著的證據",
+        "type": {
+          "noun": "01a2b643-1d2d-72dd-bd5e-ced8405311b6"
+        }
+      }
+    }
+  },
   "id": "01a28667-ae25-755e-b96a-5a6b43147fc2",
-  "notes": "出處：14 §4 第 1 點（D170）。",
+  "notes": "出處：14 §4 第 1 點（D170）。merge 之後對長期分支再擷取時，摘要相同的不重新擷取。每個組合的摘要由例子直接給；渲染輸入和摘要一起變，由 Predicate digestFollowsInputs 核對。",
   "parent": "01a28667-ae25-7521-8e27-166da3ceb66d",
   "rank": "a5",
   "statement": [

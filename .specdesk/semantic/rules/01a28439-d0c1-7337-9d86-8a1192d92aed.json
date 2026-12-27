@@ -1,6 +1,116 @@
 {
+  "expression": {
+    "formulas": {
+      "01a2b643-28d0-7450-9edb-2053be64b2ec": {
+        "expression": {
+          "args": [
+            {
+              "as": "s",
+              "list": {
+                "formula": "01a2b643-28cf-7482-b2bf-4d3a962d206a"
+              },
+              "of": {
+                "record": {
+                  "01a2b643-28d0-7463-835f-fd4055f0f2ea": {
+                    "field": "01a2b643-28d0-745f-8836-9da5d870eca3",
+                    "of": "s"
+                  }
+                }
+              },
+              "op": "collect",
+              "where": {
+                "args": [
+                  {
+                    "as": "r",
+                    "holds": {
+                      "args": [
+                        {
+                          "field": "01a2b312-b3ba-72bc-b7ca-d6312bf9a3b8",
+                          "of": "r"
+                        },
+                        {
+                          "field": "01a2b643-28d0-745f-8836-9da5d870eca3",
+                          "of": "s"
+                        }
+                      ],
+                      "op": "eq"
+                    },
+                    "list": "01a2b312-9968-7397-8716-d7dfe82aada2",
+                    "op": "exists"
+                  }
+                ],
+                "op": "not"
+              }
+            },
+            {
+              "as": "r",
+              "list": "01a2b312-9968-7397-8716-d7dfe82aada2",
+              "of": {
+                "record": {
+                  "01a2b643-28d0-7463-835f-fd4055f0f2ea": {
+                    "field": "01a2b312-b3ba-72bd-8c5f-3076d77a9639",
+                    "of": "r"
+                  },
+                  "01a2b643-28d0-7464-be6c-dc491e245794": {
+                    "field": "01a2b312-b3ba-72bc-b7ca-d6312bf9a3b8",
+                    "of": "r"
+                  }
+                }
+              },
+              "op": "collect",
+              "where": {
+                "as": "s",
+                "holds": {
+                  "args": [
+                    {
+                      "field": "01a2b643-28d0-745f-8836-9da5d870eca3",
+                      "of": "s"
+                    },
+                    {
+                      "field": "01a2b312-b3ba-72bc-b7ca-d6312bf9a3b8",
+                      "of": "r"
+                    }
+                  ],
+                  "op": "eq"
+                },
+                "list": {
+                  "formula": "01a2b643-28cf-7482-b2bf-4d3a962d206a"
+                },
+                "op": "exists"
+              }
+            }
+          ],
+          "op": "concat"
+        },
+        "key": "exportedBlocks",
+        "title": "匯出成哪些 Scenario",
+        "type": {
+          "fields": [
+            {
+              "id": "01a2b643-28d0-7463-835f-fd4055f0f2ea",
+              "key": "id",
+              "title": "@spec:id 的 ID",
+              "type": {
+                "type": "text"
+              }
+            },
+            {
+              "id": "01a2b643-28d0-7464-be6c-dc491e245794",
+              "key": "examplesOf",
+              "title": "@spec:examples 的 Scenario；不是例子列時沒有值",
+              "type": {
+                "optional": true,
+                "type": "text"
+              }
+            }
+          ],
+          "type": "list"
+        }
+      }
+    }
+  },
   "id": "01a28439-d0c1-7337-9d86-8a1192d92aed",
-  "notes": "出處：11 §2「例子表」〔共識：D312、D321〕：維持不支援表格和 Outline 的限制。",
+  "notes": "出處：11 §2「例子表」〔共識：D312、D321〕：維持不支援表格和 Outline 的限制。公式算出每一段帶的 ID。",
   "parent": "01a28439-d0c1-732d-b487-2e4db0ff8ec2",
   "rank": "a9",
   "statement": [

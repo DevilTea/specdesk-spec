@@ -1,6 +1,71 @@
 {
+  "expression": {
+    "formulas": {
+      "01a2b643-28d0-745d-8ce9-a7a321da1e6b": {
+        "expression": {
+          "as": "c",
+          "list": "01a2b643-1d2d-72e8-b286-4bc9b05f29cd",
+          "of": {
+            "record": {
+              "01a2b643-28d6-7150-883c-4685cb7d1779": {
+                "field": "01a2b643-1d53-76fa-846b-377b942f1070",
+                "of": "c"
+              }
+            }
+          },
+          "op": "collect",
+          "where": {
+            "args": [
+              {
+                "args": [
+                  {
+                    "args": [
+                      {
+                        "field": "01a2b643-1d53-76fb-86a8-eaea5e5f9e52",
+                        "of": "c"
+                      }
+                    ],
+                    "op": "isPresent"
+                  }
+                ],
+                "op": "not"
+              },
+              {
+                "args": [
+                  {
+                    "noun": "01a2b3fb-ac9c-765b-8da0-7d5335960e3e"
+                  },
+                  {
+                    "field": "01a2b643-1d53-76fb-86a8-eaea5e5f9e52",
+                    "of": "c"
+                  }
+                ],
+                "op": "contains"
+              }
+            ],
+            "op": "any"
+          }
+        },
+        "key": "shownMatrixColumns",
+        "title": "顯示的欄",
+        "type": {
+          "fields": [
+            {
+              "id": "01a2b643-28d6-7150-883c-4685cb7d1779",
+              "key": "column",
+              "title": "欄",
+              "type": {
+                "type": "text"
+              }
+            }
+          ],
+          "type": "list"
+        }
+      }
+    }
+  },
   "id": "01a2844e-fdcc-7562-8464-5bfc1cb8ac5c",
-  "notes": "出處：11 §6〔共識：D46〕。",
+  "notes": "出處：11 §6〔共識：D46〕。哪一欄屬於哪個模組由例子直接給，照矩陣有哪些欄的 Rule 寫。",
   "parent": "01a2844e-fdcc-755b-b45e-ed0311eba914",
   "rank": "a6",
   "statement": [
