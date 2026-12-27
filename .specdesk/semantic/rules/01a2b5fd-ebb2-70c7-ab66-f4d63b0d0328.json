@@ -1,0 +1,144 @@
+{
+  "anchors": [
+    {
+      "kind": "condition",
+      "operationId": "01a2b312-9968-7399-9ea8-957ebb261a6f",
+      "outcome": "01a2b312-b3ba-72c2-a9ec-f1f3cf0417bf",
+      "predicate": "01a2b62b-9ad1-7777-81a6-b5f535c2d3af"
+    },
+    {
+      "kind": "effect",
+      "operationId": "01a2b312-9968-7399-9ea8-957ebb261a6f",
+      "outcome": "01a2b312-b3ba-72c2-a9ec-f1f3cf0417bf"
+    }
+  ],
+  "expression": {
+    "effects": [
+      {
+        "outcome": "01a2b312-b3ba-72c2-a9ec-f1f3cf0417bf",
+        "set": {
+          "01a2b62b-8bf5-712e-9436-9599dfd2df52": {
+            "formula": "01a2b601-30b0-73e9-ac13-e5f1a72e1135"
+          }
+        }
+      }
+    ],
+    "formulas": {
+      "01a2b601-30b0-73e9-ac13-e5f1a72e1135": {
+        "expression": {
+          "as": "f",
+          "list": "01a2b5fd-ebb2-70c6-8ad7-2c2764dc7450",
+          "of": {
+            "record": {
+              "01a2b62b-8dd7-74c3-8911-c7d4cc491098": {
+                "field": "01a2b600-9983-7460-aa2a-88b13ccc5a2b",
+                "of": "f"
+              }
+            }
+          },
+          "op": "collect",
+          "where": {
+            "args": [
+              {
+                "args": [
+                  {
+                    "field": "01a2b600-9983-7461-b082-e0f6ad1c43b0",
+                    "of": "f"
+                  },
+                  {
+                    "literal": {
+                      "type": "enum",
+                      "value": "01a2b600-9983-7464-b9d6-d50320cf7e77"
+                    }
+                  }
+                ],
+                "op": "eq"
+              },
+              {
+                "args": [
+                  {
+                    "field": "01a2b600-9983-7461-b082-e0f6ad1c43b0",
+                    "of": "f"
+                  },
+                  {
+                    "literal": {
+                      "type": "enum",
+                      "value": "01a2b600-9983-7465-bbc3-5554096eab42"
+                    }
+                  }
+                ],
+                "op": "eq"
+              }
+            ],
+            "op": "any"
+          }
+        },
+        "key": "filesBlockingExport",
+        "title": "擋下匯出的檔案",
+        "type": {
+          "noun": "01a2b62b-8bf5-712e-9436-9599dfd2df52"
+        }
+      }
+    },
+    "predicates": {
+      "01a2b62b-9ad1-7777-81a6-b5f535c2d3af": {
+        "key": "exportFilesAreUsable",
+        "predicate": {
+          "args": [
+            {
+              "as": "f",
+              "holds": {
+                "args": [
+                  {
+                    "args": [
+                      {
+                        "field": "01a2b600-9983-7461-b082-e0f6ad1c43b0",
+                        "of": "f"
+                      },
+                      {
+                        "literal": {
+                          "type": "enum",
+                          "value": "01a2b600-9983-7464-b9d6-d50320cf7e77"
+                        }
+                      }
+                    ],
+                    "op": "eq"
+                  },
+                  {
+                    "args": [
+                      {
+                        "field": "01a2b600-9983-7461-b082-e0f6ad1c43b0",
+                        "of": "f"
+                      },
+                      {
+                        "literal": {
+                          "type": "enum",
+                          "value": "01a2b600-9983-7465-bbc3-5554096eab42"
+                        }
+                      }
+                    ],
+                    "op": "eq"
+                  }
+                ],
+                "op": "any"
+              },
+              "list": "01a2b5fd-ebb2-70c6-8ad7-2c2764dc7450",
+              "op": "exists"
+            }
+          ],
+          "op": "not"
+        },
+        "title": "沒有擋下匯出的檔案"
+      }
+    }
+  },
+  "id": "01a2b5fd-ebb2-70c7-ab66-f4d63b0d0328",
+  "notes": "出處：〔owner 2026-12-26 的原則（specdesk#347），由協調者定〕；11 §2「第 1 階段的最小匯出」的「和範圍內的 Scenario 不合法時一樣」〔推得：D331〕。經過服務寫入的內容不會不合法，要繞過服務改檔案才會碰到。少了 Scenario 的檔案會被當成完整的，所以不略過。目標不存在時步驟寫 ID，見 Rule 01a28439-d0c1-7332-bd79-dad3adc67ebf。和程式不同：讀不懂的 Scenario 現在是略過，只列在診斷裡。",
+  "parent": "01a28439-d0c1-732d-b487-2e4db0ff8ec2",
+  "rank": "a5G",
+  "statement": [
+    {
+      "text": "匯出範圍內有讀不懂或內容存不進去的檔案時，整個匯出拒絕，不產生檔案，並列出是哪些。看不出屬於哪個 Feature 的 Scenario 檔案也算在範圍內。只是引用的目標不存在、已刪除或種類不對時，照樣匯出。"
+    }
+  ]
+}

@@ -1,0 +1,115 @@
+{
+  "definition": [
+    {
+      "text": "測試這個操作的每一列例子，和它能不能證明一個結果得得到。"
+    }
+  ],
+  "id": "01a2b5fd-ebb2-70bb-8479-01cf03e62f44",
+  "key": "outcomeRows",
+  "notes": "出處：11 §7.4「沒有輸入選得到的結果」〔推得：D355、D379、D517、D531〕。預期欄寫的和算出的不同，不算別的矛盾：看的是算出什麼。不可能的組合只看這個操作自己的決策表，和條件讀到輸出的上游表。例子表不合法、Scenario 已軟刪除、求值預算用完、沒有結果欄也沒有操作之後的值的欄，都是沒有算出。",
+  "title": "看有沒有算出這個結果的例子列",
+  "type": {
+    "fields": [
+      {
+        "id": "01a2b600-997b-73b2-ba16-562c6b03214c",
+        "key": "row",
+        "title": "哪一列",
+        "type": {
+          "type": "text"
+        }
+      },
+      {
+        "id": "01a2b600-997b-73b3-94c8-d7fb0ac9b202",
+        "key": "computed",
+        "title": "模型算出的結果",
+        "type": {
+          "type": "enum",
+          "values": [
+            {
+              "id": "01a2b600-997b-73b4-9e41-6782bcbf1770",
+              "title": "就是它",
+              "value": "thisOutcome"
+            },
+            {
+              "id": "01a2b600-997b-73b5-8146-e9973af40591",
+              "title": "別的結果",
+              "value": "another"
+            },
+            {
+              "id": "01a2b600-997b-73b6-8e32-aeba572a9abd",
+              "title": "沒有算出，或沒有檢查到",
+              "value": "notComputed"
+            }
+          ]
+        }
+      },
+      {
+        "id": "01a2b600-997b-73b7-90c5-4965948c7ebb",
+        "key": "inputsValid",
+        "title": "輸入合法",
+        "type": {
+          "type": "boolean"
+        }
+      },
+      {
+        "id": "01a2b600-997b-73b8-bece-a9879f8de585",
+        "key": "states",
+        "title": "寫的 Lifecycle 狀態",
+        "type": {
+          "type": "enum",
+          "values": [
+            {
+              "id": "01a2b600-997b-73b9-bd06-26c42aad9b30",
+              "title": "沒有寫狀態",
+              "value": "none"
+            },
+            {
+              "id": "01a2b600-997b-73ba-8845-9d3239edfa47",
+              "title": "一起落在一個可達的快照",
+              "value": "reachable"
+            },
+            {
+              "id": "01a2b600-997b-73bb-a52d-12454b7e1169",
+              "title": "走不到，或可達的快照列不出來",
+              "value": "notShown"
+            }
+          ]
+        }
+      },
+      {
+        "id": "01a2b600-997b-73bc-b76f-ab9ce03213af",
+        "key": "infeasible",
+        "title": "宣告不可能的組合",
+        "type": {
+          "type": "enum",
+          "values": [
+            {
+              "id": "01a2b600-997b-73bd-8a18-88bb16fbe4ae",
+              "title": "確定不在裡面",
+              "value": "outside"
+            },
+            {
+              "id": "01a2b600-997b-73be-b5d8-37df90c90ae1",
+              "title": "在裡面",
+              "value": "inside"
+            },
+            {
+              "id": "01a2b600-997b-73bf-88b5-becad50f6224",
+              "title": "宣告寫到的欄沒有給齊，不知道",
+              "value": "unknown"
+            }
+          ]
+        }
+      },
+      {
+        "id": "01a2b600-997b-73c0-9801-b3bdd326ccbc",
+        "key": "otherContradiction",
+        "title": "有別的矛盾",
+        "type": {
+          "type": "boolean"
+        }
+      }
+    ],
+    "type": "list"
+  }
+}

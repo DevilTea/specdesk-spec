@@ -1,0 +1,137 @@
+{
+  "decisionTable": {
+    "hitPolicy": "unique",
+    "id": "01a2b601-30fa-77ec-8d79-f1e0fe78dda7",
+    "inputs": [
+      {
+        "id": "01a2b601-30fa-77ed-8a6d-4d28f90e538b",
+        "source": {
+          "noun": "01a2b5fd-ebb2-70bd-be2a-313cd186a866"
+        }
+      }
+    ],
+    "key": "gapStates",
+    "outputs": [
+      {
+        "id": "01a2b601-30fa-77ee-9b08-cb0389d71616",
+        "key": "states",
+        "title": "看哪些",
+        "type": {
+          "type": "enum",
+          "values": [
+            {
+              "id": "01a2b601-30fa-77ef-ad7d-10a66b5559d8",
+              "title": "可達的組合",
+              "value": "reachable"
+            },
+            {
+              "id": "01a2b601-30fa-77f0-8443-f14df59d4a36",
+              "title": "那份 Lifecycle 的全部狀態",
+              "value": "written"
+            }
+          ]
+        }
+      }
+    ],
+    "rules": [
+      {
+        "id": "01a2b601-30fa-77f1-8c3e-ba623b7869de",
+        "key": "listed",
+        "then": {
+          "01a2b601-30fa-77ee-9b08-cb0389d71616": "01a2b601-30fa-77ef-ad7d-10a66b5559d8"
+        },
+        "when": {
+          "01a2b601-30fa-77ed-8a6d-4d28f90e538b": "01a2b600-9980-7377-a412-e8a7101f06cb"
+        }
+      },
+      {
+        "id": "01a2b601-30fa-77f2-bdd1-46bf134d7bf5",
+        "key": "others",
+        "then": {
+          "01a2b601-30fa-77ee-9b08-cb0389d71616": "01a2b601-30fa-77f0-8443-f14df59d4a36"
+        },
+        "when": {
+          "01a2b601-30fa-77ed-8a6d-4d28f90e538b": [
+            "01a2b600-9980-7378-b7c4-483ecb7feaad",
+            "01a2b600-9980-7379-a811-db02aee1a685"
+          ]
+        },
+        "why": [
+          {
+            "text": "不能因為看不到就說沒有缺口。"
+          }
+        ]
+      }
+    ],
+    "title": "缺口看哪些狀態"
+  },
+  "expression": {
+    "predicates": {
+      "01a2b62b-9ad1-7776-965c-351696e168ec": {
+        "key": "gapIsReported",
+        "predicate": {
+          "args": [
+            {
+              "args": [
+                {
+                  "noun": "01a2b62b-8bf6-71ac-af09-c21f773f2090"
+                },
+                {
+                  "literal": {
+                    "type": "enum",
+                    "value": "01a2b62b-8dd8-7419-9dd2-2769bfb46c68"
+                  }
+                }
+              ],
+              "op": "eq"
+            },
+            {
+              "args": [
+                {
+                  "args": [
+                    {
+                      "noun": "01a2b62b-8bf6-71ac-af09-c21f773f2090"
+                    },
+                    {
+                      "literal": {
+                        "type": "enum",
+                        "value": "01a2b62b-8dd8-7418-8826-09ddd0aabbca"
+                      }
+                    }
+                  ],
+                  "op": "eq"
+                },
+                {
+                  "args": [
+                    {
+                      "output": "01a2b601-30fa-77ee-9b08-cb0389d71616"
+                    },
+                    {
+                      "literal": {
+                        "type": "enum",
+                        "value": "01a2b601-30fa-77f0-8443-f14df59d4a36"
+                      }
+                    }
+                  ],
+                  "op": "eq"
+                }
+              ],
+              "op": "all"
+            }
+          ],
+          "op": "any"
+        },
+        "title": "有要回報的缺口"
+      }
+    }
+  },
+  "id": "01a2b5fd-ebb2-70be-abf9-2cc1e852446c",
+  "notes": "出處：11 §8「檢查」的 P1-33 讀法〔推得：D263、D282〕，owner 2026-12-27 決定。已刪除時和 RFC 原本的讀法不同：RFC 說照樣限制可達的組合，那樣可能藏住缺口。列不出來見 Rule 01a28467-08b4-7610-bacd-5adafa69640c。矛盾多看走不到的組合，只會多報，不會少報。",
+  "parent": "01a28473-e032-7100-a77b-04ffe0ad92b2",
+  "rank": "a7V",
+  "statement": [
+    {
+      "text": "決策表讀 Lifecycle 的狀態時，只有缺口改看可達的組合；矛盾、重疊、到不了和不會生效的規則，和輸出值的區域，照那份 Lifecycle 的全部狀態看，包括沒有任何規則寫到的狀態。Lifecycle 已刪除，或可達的狀態列不出來時，缺口也看全部狀態。表讀兩份 Lifecycle 時，每一份各自這樣決定。覆蓋的「通過檢查器」、Workbench、交接，和 guard 的問題算哪一種，都用同一份缺口。"
+    }
+  ]
+}

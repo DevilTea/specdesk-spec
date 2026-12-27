@@ -1,0 +1,52 @@
+{
+  "anchors": [
+    {
+      "kind": "condition",
+      "operationId": "01a2b312-9968-7399-9ea8-957ebb261a6f",
+      "outcome": "01a2b312-b3ba-72c2-a9ec-f1f3cf0417bf",
+      "predicate": "01a2b62b-9ad1-7778-9f16-af376c70d751"
+    }
+  ],
+  "expression": {
+    "predicates": {
+      "01a2b62b-9ad1-7778-9f16-af376c70d751": {
+        "key": "noStepReadsAsOtherKeyword",
+        "predicate": {
+          "args": [
+            {
+              "as": "s",
+              "holds": {
+                "args": [
+                  {
+                    "field": "01a2b62b-8dd7-74c4-b92d-0a5725bec0a5",
+                    "of": "s"
+                  },
+                  {
+                    "literal": {
+                      "type": "boolean",
+                      "value": true
+                    }
+                  }
+                ],
+                "op": "eq"
+              },
+              "list": "01a2b312-9968-7396-a517-b45506d1664d",
+              "op": "exists"
+            }
+          ],
+          "op": "not"
+        },
+        "title": "沒有步驟會被讀成別的關鍵字"
+      }
+    }
+  },
+  "id": "01a2b5fd-ebb2-70c8-ad34-38d047752aad",
+  "notes": "出處：〔owner 2026-12-26 的原則（specdesk#347），由協調者定〕；11 §2「第 1 階段的最小匯出」〔推得：D165、D250、D331〕。照樣匯出的話，讀回來的意思會變。例子：海地克里奧爾語的 When 是「Lè 」，接上以「sa a 」開頭的文字，會讀成 Then 的「Lè sa a 」。改寫步驟的開頭，或換一種關鍵字語言就可以。衍生檔也一樣。 寫出是哪一步，沒有檢查。",
+  "parent": "01a28439-d0c1-732d-b487-2e4db0ff8ec2",
+  "rank": "a5O",
+  "statement": [
+    {
+      "text": "步驟的文字接在關鍵字後面，會被讀成另一個更長的關鍵字時，整個匯出拒絕，並寫出是哪一步。看的是引用和佔位都換好、接起來之後的文字。"
+    }
+  ]
+}

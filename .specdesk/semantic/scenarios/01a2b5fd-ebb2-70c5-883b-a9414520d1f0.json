@@ -1,0 +1,150 @@
+{
+  "demonstrates": [
+    "01a2b5fd-ebb2-70be-abf9-2cc1e852446c"
+  ],
+  "examples": {
+    "expects": [
+      {
+        "id": "01a2b601-b283-730f-93b0-0c69f784709e",
+        "source": {
+          "output": "01a2b601-30fa-77ee-9b08-cb0389d71616"
+        }
+      },
+      {
+        "id": "01a2b62b-a3db-703f-97d5-eef75994742b",
+        "source": {
+          "predicate": "01a2b62b-9ad1-7776-965c-351696e168ec"
+        }
+      }
+    ],
+    "inputs": [
+      {
+        "id": "01a2b601-b283-730e-907c-b4095901b074",
+        "source": {
+          "noun": "01a2b5fd-ebb2-70bd-be2a-313cd186a866"
+        }
+      },
+      {
+        "id": "01a2b62b-a3da-7277-8f34-cdcfcbb41f62",
+        "source": {
+          "noun": "01a2b62b-8bf6-71ac-af09-c21f773f2090"
+        }
+      }
+    ],
+    "rows": [
+      {
+        "expect": {
+          "01a2b601-b283-730f-93b0-0c69f784709e": "01a2b601-30fa-77ef-ad7d-10a66b5559d8",
+          "01a2b62b-a3db-703f-97d5-eef75994742b": false
+        },
+        "id": "01a2b601-b283-7310-a33d-03923d1ab885",
+        "source": "requirement",
+        "title": "列得出來",
+        "values": {
+          "01a2b601-b283-730e-907c-b4095901b074": "01a2b600-9980-7377-a412-e8a7101f06cb",
+          "01a2b62b-a3da-7277-8f34-cdcfcbb41f62": "01a2b62b-8dd8-7418-8826-09ddd0aabbca"
+        }
+      },
+      {
+        "expect": {
+          "01a2b601-b283-730f-93b0-0c69f784709e": "01a2b601-30fa-77f0-8443-f14df59d4a36",
+          "01a2b62b-a3db-703f-97d5-eef75994742b": true
+        },
+        "id": "01a2b601-b283-7311-a086-85cf3fcd6e6f",
+        "source": "requirement",
+        "title": "可達的狀態太多，列不完",
+        "values": {
+          "01a2b601-b283-730e-907c-b4095901b074": "01a2b600-9980-7378-b7c4-483ecb7feaad",
+          "01a2b62b-a3da-7277-8f34-cdcfcbb41f62": "01a2b62b-8dd8-7419-9dd2-2769bfb46c68"
+        }
+      },
+      {
+        "expect": {
+          "01a2b601-b283-730f-93b0-0c69f784709e": "01a2b601-30fa-77f0-8443-f14df59d4a36",
+          "01a2b62b-a3db-703f-97d5-eef75994742b": true
+        },
+        "id": "01a2b601-b283-7312-ac7b-20adbd781313",
+        "source": "requirement",
+        "title": "「訂單」已經刪除",
+        "values": {
+          "01a2b601-b283-730e-907c-b4095901b074": "01a2b600-9980-7379-a811-db02aee1a685",
+          "01a2b62b-a3da-7277-8f34-cdcfcbb41f62": "01a2b62b-8dd8-7418-8826-09ddd0aabbca"
+        }
+      },
+      {
+        "expect": {
+          "01a2b601-b283-730f-93b0-0c69f784709e": "01a2b601-30fa-77ef-ad7d-10a66b5559d8",
+          "01a2b62b-a3db-703f-97d5-eef75994742b": true
+        },
+        "id": "01a2b62b-a3dc-72ba-9b47-9543145ea539",
+        "source": "requirement",
+        "title": "列得出來，走得到的狀態沒有規則",
+        "values": {
+          "01a2b601-b283-730e-907c-b4095901b074": "01a2b600-9980-7377-a412-e8a7101f06cb",
+          "01a2b62b-a3da-7277-8f34-cdcfcbb41f62": "01a2b62b-8dd8-7419-9dd2-2769bfb46c68"
+        }
+      },
+      {
+        "expect": {
+          "01a2b601-b283-730f-93b0-0c69f784709e": "01a2b601-30fa-77f0-8443-f14df59d4a36",
+          "01a2b62b-a3db-703f-97d5-eef75994742b": false
+        },
+        "id": "01a2b62b-a3dc-72bb-8414-8617696e3632",
+        "source": "derived",
+        "title": "已經刪除，每個狀態都有規則",
+        "values": {
+          "01a2b601-b283-730e-907c-b4095901b074": "01a2b600-9980-7379-a811-db02aee1a685",
+          "01a2b62b-a3da-7277-8f34-cdcfcbb41f62": "01a2b62b-8dd8-7417-834b-6194529017db"
+        }
+      }
+    ]
+  },
+  "given": [
+    {
+      "text": [
+        {
+          "text": "決策表讀「訂單」的狀態；「訂單」："
+        },
+        {
+          "value": "01a2b601-b283-730e-907c-b4095901b074"
+        }
+      ]
+    }
+  ],
+  "id": "01a2b5fd-ebb2-70c5-883b-a9414520d1f0",
+  "then": [
+    {
+      "text": [
+        {
+          "text": "看的是"
+        },
+        {
+          "value": "01a2b601-b283-730f-93b0-0c69f784709e"
+        }
+      ]
+    },
+    {
+      "text": [
+        {
+          "text": "有要回報的缺口："
+        },
+        {
+          "value": "01a2b62b-a3db-703f-97d5-eef75994742b"
+        }
+      ]
+    }
+  ],
+  "title": "缺口看哪些狀態",
+  "when": [
+    {
+      "text": [
+        {
+          "text": "檢查這張表；沒有規則處理的情形："
+        },
+        {
+          "value": "01a2b62b-a3da-7277-8f34-cdcfcbb41f62"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,111 @@
+{
+  "demonstrates": [
+    "01a2b62b-8bf6-71b0-9554-ee407ae8663c"
+  ],
+  "examples": {
+    "expects": [
+      {
+        "id": "01a2b62b-a3de-74fe-bc5d-73363d1d835e",
+        "source": {
+          "predicate": "01a2b62b-9ad1-7779-8466-a33fe3b98b55"
+        }
+      }
+    ],
+    "inputs": [
+      {
+        "id": "01a2b62b-a3de-74fc-8afc-f1a8c9eab482",
+        "source": {
+          "noun": "01a2b62b-8bf6-71ac-af09-c21f773f2090"
+        }
+      },
+      {
+        "id": "01a2b62b-a3de-74fd-944b-4f834a6bc4fe",
+        "source": {
+          "noun": "01a2b62b-8bf6-71af-8233-9d4bbc75c23f"
+        }
+      }
+    ],
+    "rows": [
+      {
+        "expect": {
+          "01a2b62b-a3de-74fe-bc5d-73363d1d835e": false
+        },
+        "id": "01a2b62b-a3de-74ff-be8b-bb2199bf6d34",
+        "source": "requirement",
+        "title": "每個狀態都有規則，沒有 guard",
+        "values": {
+          "01a2b62b-a3de-74fc-8afc-f1a8c9eab482": "01a2b62b-8dd8-7417-834b-6194529017db",
+          "01a2b62b-a3de-74fd-944b-4f834a6bc4fe": false
+        }
+      },
+      {
+        "expect": {
+          "01a2b62b-a3de-74fe-bc5d-73363d1d835e": true
+        },
+        "id": "01a2b62b-a3de-7500-afdf-34d46b4eba5f",
+        "source": "requirement",
+        "title": "有狀態沒有規則",
+        "values": {
+          "01a2b62b-a3de-74fc-8afc-f1a8c9eab482": "01a2b62b-8dd8-7419-9dd2-2769bfb46c68",
+          "01a2b62b-a3de-74fd-944b-4f834a6bc4fe": false
+        }
+      },
+      {
+        "expect": {
+          "01a2b62b-a3de-74fe-bc5d-73363d1d835e": true
+        },
+        "id": "01a2b62b-a3de-7501-963d-6510568d1f51",
+        "source": "requirement",
+        "title": "每個狀態都有規則，有 guard",
+        "values": {
+          "01a2b62b-a3de-74fc-8afc-f1a8c9eab482": "01a2b62b-8dd8-7417-834b-6194529017db",
+          "01a2b62b-a3de-74fd-944b-4f834a6bc4fe": true
+        }
+      }
+    ]
+  },
+  "given": [
+    {
+      "text": [
+        {
+          "text": "決策表沒有規則處理的情形："
+        },
+        {
+          "value": "01a2b62b-a3de-74fc-8afc-f1a8c9eab482"
+        },
+        {
+          "text": "；有 guard："
+        },
+        {
+          "value": "01a2b62b-a3de-74fd-944b-4f834a6bc4fe"
+        }
+      ]
+    }
+  ],
+  "id": "01a2b62b-8bf6-71b1-a5ec-26fd90f979f1",
+  "then": [
+    {
+      "text": [
+        {
+          "text": "要列可達的狀態："
+        },
+        {
+          "value": "01a2b62b-a3de-74fe-bc5d-73363d1d835e"
+        },
+        {
+          "text": "；要列而列不完時，報檢查沒有完成"
+        }
+      ]
+    }
+  ],
+  "title": "可達的狀態列不完",
+  "when": [
+    {
+      "text": [
+        {
+          "text": "「訂單」的可達狀態太多，列不完"
+        }
+      ]
+    }
+  ]
+}

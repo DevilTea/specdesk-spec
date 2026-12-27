@@ -1,0 +1,54 @@
+{
+  "definition": [
+    {
+      "text": "這次匯出要讀的每個檔案：Feature、它的 Rule、要匯出的 Scenario 和步驟引用的名詞，要衍生檔時加上那些 Lifecycle。看不出屬於哪個 Feature 的 Scenario 檔案也算。"
+    }
+  ],
+  "id": "01a2b5fd-ebb2-70c6-8ad7-2c2764dc7450",
+  "key": "exportScopeFiles",
+  "notes": "看不出屬於哪個 Feature：整個檔案讀不懂，或 demonstrates 讀不出來。不算進來的話，會少一個 Scenario，沒有人知道。內容存不進去的是形狀不對、解析不了這一類，經過服務寫不出來；資料不一致的 error 照原本的寫法匯出。",
+  "title": "匯出範圍內的檔案",
+  "type": {
+    "fields": [
+      {
+        "id": "01a2b600-9983-7460-aa2a-88b13ccc5a2b",
+        "key": "file",
+        "title": "哪個檔案",
+        "type": {
+          "type": "text"
+        }
+      },
+      {
+        "id": "01a2b600-9983-7461-b082-e0f6ad1c43b0",
+        "key": "state",
+        "title": "檔案的情形",
+        "type": {
+          "type": "enum",
+          "values": [
+            {
+              "id": "01a2b600-9983-7462-9e30-497af78989cc",
+              "title": "讀得懂，內容也合法",
+              "value": "valid"
+            },
+            {
+              "id": "01a2b62b-8dd5-70a0-9b01-10dd7daedd11",
+              "title": "存得進去，只是 validate 有 error，例如引用的目標不存在",
+              "value": "hasErrors"
+            },
+            {
+              "id": "01a2b600-9983-7464-b9d6-d50320cf7e77",
+              "title": "讀不懂",
+              "value": "unreadable"
+            },
+            {
+              "id": "01a2b600-9983-7465-bbc3-5554096eab42",
+              "title": "讀得懂，但是內容存不進去",
+              "value": "invalid"
+            }
+          ]
+        }
+      }
+    ],
+    "type": "list"
+  }
+}

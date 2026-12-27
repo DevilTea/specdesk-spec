@@ -1,0 +1,57 @@
+{
+  "expression": {
+    "predicates": {
+      "01a2b62b-9ad1-7779-8466-a33fe3b98b55": {
+        "key": "reachableStatesNeeded",
+        "predicate": {
+          "args": [
+            {
+              "args": [
+                {
+                  "args": [
+                    {
+                      "noun": "01a2b62b-8bf6-71ac-af09-c21f773f2090"
+                    },
+                    {
+                      "literal": {
+                        "type": "enum",
+                        "value": "01a2b62b-8dd8-7417-834b-6194529017db"
+                      }
+                    }
+                  ],
+                  "op": "eq"
+                }
+              ],
+              "op": "not"
+            },
+            {
+              "args": [
+                {
+                  "noun": "01a2b62b-8bf6-71af-8233-9d4bbc75c23f"
+                },
+                {
+                  "literal": {
+                    "type": "boolean",
+                    "value": true
+                  }
+                }
+              ],
+              "op": "eq"
+            }
+          ],
+          "op": "any"
+        },
+        "title": "要列可達的狀態"
+      }
+    }
+  },
+  "id": "01a2b62b-8bf6-71b0-9554-ee407ae8663c",
+  "notes": "出處：11 §8「檢查」的 P1-33 讀法〔推得：D263、D282〕，owner 2026-12-27 決定。",
+  "parent": "01a28473-e032-7100-a77b-04ffe0ad92b2",
+  "rank": "a7l",
+  "statement": [
+    {
+      "text": "決策表照全部狀態看本來就沒有缺口、也沒有 guard 時，用不到可達的狀態：那份 Lifecycle 的可達狀態列不出來，也不報這張表的檢查沒有完成。"
+    }
+  ]
+}

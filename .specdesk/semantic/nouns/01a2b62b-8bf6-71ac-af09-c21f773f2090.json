@@ -1,0 +1,31 @@
+{
+  "definition": [
+    {
+      "text": "把那份 Lifecycle 的全部狀態都算進來時，決策表沒有規則命中的輸入落在哪裡。"
+    }
+  ],
+  "id": "01a2b62b-8bf6-71ac-af09-c21f773f2090",
+  "key": "tableGapPlace",
+  "notes": "走不走得到算不出來時，只要有就填「走得到的狀態也有」。沒有讀 Lifecycle 狀態的表，有就是走得到的。",
+  "title": "沒有規則處理的情形在哪裡",
+  "type": {
+    "type": "enum",
+    "values": [
+      {
+        "id": "01a2b62b-8dd8-7417-834b-6194529017db",
+        "title": "沒有",
+        "value": "none"
+      },
+      {
+        "id": "01a2b62b-8dd8-7418-8826-09ddd0aabbca",
+        "title": "只在走不到的狀態",
+        "value": "unreachableOnly"
+      },
+      {
+        "id": "01a2b62b-8dd8-7419-9dd2-2769bfb46c68",
+        "title": "走得到的狀態也有",
+        "value": "reachable"
+      }
+    ]
+  }
+}
