@@ -1,0 +1,146 @@
+{
+  "anchors": [
+    {
+      "kind": "condition",
+      "operationId": "01a2b448-1ce7-762a-bf6f-423745d5be26",
+      "outcome": "01a2b501-10b2-71a5-859c-959d8dfe0190",
+      "predicate": "01a2b501-1e4d-7098-b7be-53bf37729c4a"
+    },
+    {
+      "kind": "effect",
+      "operationId": "01a2b448-1ce7-762a-bf6f-423745d5be26",
+      "outcome": "01a2b449-6612-77e1-9457-2952e850f073"
+    }
+  ],
+  "expression": {
+    "effects": [
+      {
+        "outcome": "01a2b449-6612-77e1-9457-2952e850f073",
+        "set": {
+          "01a2b448-1ce7-7618-aabe-da193451e574": {
+            "as": "a",
+            "op": "map",
+            "set": {
+              "01a2b449-660f-727a-a9fe-09ae315a3cb0": {
+                "condition": {
+                  "args": [
+                    {
+                      "field": "01a2b449-660f-7278-923e-ee686ef29cdf",
+                      "of": "a"
+                    },
+                    {
+                      "noun": "01a2b448-1ce7-761c-81f8-3c9ca9d96e63"
+                    }
+                  ],
+                  "op": "eq"
+                },
+                "else": {
+                  "field": "01a2b449-660f-727a-a9fe-09ae315a3cb0",
+                  "of": "a"
+                },
+                "op": "if",
+                "then": {
+                  "noun": "01a2b448-1ce7-7629-85be-f9fa16bed4f5"
+                }
+              }
+            }
+          },
+          "01a2b448-1ce7-761b-80f9-a1407b809916": {
+            "edit": {
+              "add": [
+                {
+                  "record": {
+                    "01a2b449-6610-7460-b1b3-a93a03900e49": {
+                      "condition": {
+                        "args": [
+                          {
+                            "noun": "01a2b448-1ce7-7629-85be-f9fa16bed4f5"
+                          },
+                          {
+                            "literal": {
+                              "type": "boolean",
+                              "value": true
+                            }
+                          }
+                        ],
+                        "op": "eq"
+                      },
+                      "else": {
+                        "literal": {
+                          "type": "enum",
+                          "value": "01a2b449-6610-7466-a515-54a64de12998"
+                        }
+                      },
+                      "op": "if",
+                      "then": {
+                        "literal": {
+                          "type": "enum",
+                          "value": "01a2b449-6610-7465-ace8-52c60eb9c78c"
+                        }
+                      }
+                    },
+                    "01a2b449-6610-746b-bdd2-0e88cdbe245f": {
+                      "noun": "01a2b448-1ce7-761c-81f8-3c9ca9d96e63"
+                    },
+                    "01a2b449-6610-746c-8fbc-37fd38212bf4": {
+                      "noun": "01a2b1cc-9914-71fa-9704-69e0e22ae658"
+                    }
+                  }
+                }
+              ]
+            }
+          }
+        }
+      }
+    ],
+    "predicates": {
+      "01a2b501-1e4d-7098-b7be-53bf37729c4a": {
+        "key": "adminWouldChange",
+        "predicate": {
+          "as": "a",
+          "holds": {
+            "args": [
+              {
+                "args": [
+                  {
+                    "field": "01a2b449-660f-7278-923e-ee686ef29cdf",
+                    "of": "a"
+                  },
+                  {
+                    "noun": "01a2b448-1ce7-761c-81f8-3c9ca9d96e63"
+                  }
+                ],
+                "op": "eq"
+              },
+              {
+                "args": [
+                  {
+                    "field": "01a2b449-660f-727a-a9fe-09ae315a3cb0",
+                    "of": "a"
+                  },
+                  {
+                    "noun": "01a2b448-1ce7-7629-85be-f9fa16bed4f5"
+                  }
+                ],
+                "op": "neq"
+              }
+            ],
+            "op": "all"
+          },
+          "list": "01a2b448-1ce7-7618-aabe-da193451e574",
+          "op": "exists"
+        },
+        "title": "真的會改變"
+      }
+    }
+  },
+  "id": "01a2b448-1ce7-762b-8ce4-b7104dda6dda",
+  "notes": "出處：29 §3〔共識：D195〕。和專案的最後一位「專案管理」不同（Rule 01a2b2ce-ac9f-73d9-bfaf-be14cbe75381）。記進 audit log 是〔推得：D117、D187〕；沒有改變時拒絕，照owner 2026-12-26 的原則（specdesk#347），由協調者定（留言串 01a2b4f0-2e8f-770c-9023-c8f157f5a3f4）。",
+  "parent": "01a2b448-1ce7-7621-a538-0c9f0cc937d3",
+  "rank": "a5",
+  "statement": [
+    {
+      "text": "停用最後一位平台管理員，或拿掉他的平台管理員身分，都不擋；之後由主機上的 CLI 補救。給和拿掉平台管理員都記進平台的 audit log；本來就是這樣時拒絕，也不記。"
+    }
+  ]
+}

@@ -1,0 +1,302 @@
+{
+  "anchors": [
+    {
+      "kind": "condition",
+      "operationId": "01a2b448-1ce7-7638-8658-c840e78fe2fe",
+      "outcome": "01a2b501-10b3-7059-88d8-bcea4751cb78",
+      "predicate": "01a2b449-72f6-7275-93d1-31d8e5573330"
+    },
+    {
+      "kind": "condition",
+      "operationId": "01a2b448-1ce7-7639-8113-41405df315bd",
+      "outcome": "01a2b501-10b3-705b-b488-fc378dd9b8d2",
+      "predicate": "01a2b501-1e4d-709a-a232-c79cf52e479c"
+    },
+    {
+      "kind": "effect",
+      "operationId": "01a2b448-1ce7-7638-8658-c840e78fe2fe",
+      "outcome": "01a2b449-6614-763f-a6c3-87b4a0bb805f"
+    },
+    {
+      "kind": "effect",
+      "operationId": "01a2b448-1ce7-7639-8113-41405df315bd",
+      "outcome": "01a2b449-6614-7641-838d-f519a22f8a0d"
+    }
+  ],
+  "constrains": [
+    "01a281a0-0f55-742b-9bef-e71b3e9b0038",
+    "01a2b2ce-ac9f-73db-9692-d205bdb5996a"
+  ],
+  "expression": {
+    "effects": [
+      {
+        "outcome": "01a2b449-6614-763f-a6c3-87b4a0bb805f",
+        "set": {
+          "01a2b2ce-ac9e-71bd-8975-15ba07a9841d": {
+            "as": "m",
+            "op": "map",
+            "set": {
+              "01a2b2ce-ae80-72cd-b4fa-18f0ca837041": {
+                "condition": {
+                  "args": [
+                    {
+                      "field": "01a2b2ce-ae80-72cc-a10d-dafa24af9828",
+                      "of": "m"
+                    },
+                    {
+                      "noun": "01a2b448-1ce7-761c-81f8-3c9ca9d96e63"
+                    }
+                  ],
+                  "op": "eq"
+                },
+                "else": {
+                  "field": "01a2b2ce-ae80-72cd-b4fa-18f0ca837041",
+                  "of": "m"
+                },
+                "op": "if",
+                "then": {
+                  "literal": {
+                    "type": "boolean",
+                    "value": false
+                  }
+                }
+              }
+            }
+          },
+          "01a2b448-1ce7-7618-aabe-da193451e574": {
+            "as": "a",
+            "op": "map",
+            "set": {
+              "01a2b449-660f-727b-bee2-f8f503f43d9a": {
+                "condition": {
+                  "args": [
+                    {
+                      "field": "01a2b449-660f-7278-923e-ee686ef29cdf",
+                      "of": "a"
+                    },
+                    {
+                      "noun": "01a2b448-1ce7-761c-81f8-3c9ca9d96e63"
+                    }
+                  ],
+                  "op": "eq"
+                },
+                "else": {
+                  "field": "01a2b449-660f-727b-bee2-f8f503f43d9a",
+                  "of": "a"
+                },
+                "op": "if",
+                "then": {
+                  "literal": {
+                    "type": "boolean",
+                    "value": false
+                  }
+                }
+              }
+            }
+          },
+          "01a2b448-1ce7-7619-96c1-ed385e160a5c": {
+            "edit": {
+              "remove": {
+                "as": "k",
+                "where": {
+                  "args": [
+                    {
+                      "field": "01a2b449-6610-745a-9f4a-cb06bde4a398",
+                      "of": "k"
+                    },
+                    {
+                      "noun": "01a2b448-1ce7-761c-81f8-3c9ca9d96e63"
+                    }
+                  ],
+                  "op": "eq"
+                }
+              }
+            }
+          },
+          "01a2b448-1ce7-761a-a252-12829693ec3e": {
+            "edit": {
+              "remove": {
+                "as": "s",
+                "where": {
+                  "args": [
+                    {
+                      "field": "01a2b449-6610-745d-94cf-08dfd35d0184",
+                      "of": "s"
+                    },
+                    {
+                      "noun": "01a2b448-1ce7-761c-81f8-3c9ca9d96e63"
+                    }
+                  ],
+                  "op": "eq"
+                }
+              }
+            }
+          },
+          "01a2b448-1ce7-761b-80f9-a1407b809916": {
+            "edit": {
+              "add": [
+                {
+                  "record": {
+                    "01a2b449-6610-7460-b1b3-a93a03900e49": {
+                      "literal": {
+                        "type": "enum",
+                        "value": "01a2b449-6610-7463-80dc-214f74e63179"
+                      }
+                    },
+                    "01a2b449-6610-746b-bdd2-0e88cdbe245f": {
+                      "noun": "01a2b448-1ce7-761c-81f8-3c9ca9d96e63"
+                    },
+                    "01a2b449-6610-746c-8fbc-37fd38212bf4": {
+                      "noun": "01a2b1cc-9914-71fa-9704-69e0e22ae658"
+                    }
+                  }
+                }
+              ]
+            }
+          }
+        }
+      },
+      {
+        "outcome": "01a2b449-6614-7641-838d-f519a22f8a0d",
+        "set": {
+          "01a2b2ce-ac9e-71bd-8975-15ba07a9841d": {
+            "as": "m",
+            "op": "map",
+            "set": {
+              "01a2b2ce-ae80-72cd-b4fa-18f0ca837041": {
+                "condition": {
+                  "args": [
+                    {
+                      "field": "01a2b2ce-ae80-72cc-a10d-dafa24af9828",
+                      "of": "m"
+                    },
+                    {
+                      "noun": "01a2b448-1ce7-761c-81f8-3c9ca9d96e63"
+                    }
+                  ],
+                  "op": "eq"
+                },
+                "else": {
+                  "field": "01a2b2ce-ae80-72cd-b4fa-18f0ca837041",
+                  "of": "m"
+                },
+                "op": "if",
+                "then": {
+                  "literal": {
+                    "type": "boolean",
+                    "value": true
+                  }
+                }
+              }
+            }
+          },
+          "01a2b448-1ce7-7618-aabe-da193451e574": {
+            "as": "a",
+            "op": "map",
+            "set": {
+              "01a2b449-660f-727b-bee2-f8f503f43d9a": {
+                "condition": {
+                  "args": [
+                    {
+                      "field": "01a2b449-660f-7278-923e-ee686ef29cdf",
+                      "of": "a"
+                    },
+                    {
+                      "noun": "01a2b448-1ce7-761c-81f8-3c9ca9d96e63"
+                    }
+                  ],
+                  "op": "eq"
+                },
+                "else": {
+                  "field": "01a2b449-660f-727b-bee2-f8f503f43d9a",
+                  "of": "a"
+                },
+                "op": "if",
+                "then": {
+                  "literal": {
+                    "type": "boolean",
+                    "value": true
+                  }
+                }
+              }
+            }
+          },
+          "01a2b448-1ce7-761b-80f9-a1407b809916": {
+            "edit": {
+              "add": [
+                {
+                  "record": {
+                    "01a2b449-6610-7460-b1b3-a93a03900e49": {
+                      "literal": {
+                        "type": "enum",
+                        "value": "01a2b449-6610-7464-8014-d8c7152012d1"
+                      }
+                    },
+                    "01a2b449-6610-746b-bdd2-0e88cdbe245f": {
+                      "noun": "01a2b448-1ce7-761c-81f8-3c9ca9d96e63"
+                    },
+                    "01a2b449-6610-746c-8fbc-37fd38212bf4": {
+                      "noun": "01a2b1cc-9914-71fa-9704-69e0e22ae658"
+                    }
+                  }
+                }
+              ]
+            }
+          }
+        }
+      }
+    ],
+    "predicates": {
+      "01a2b501-1e4d-709a-a232-c79cf52e479c": {
+        "key": "managedAccountIsInactive",
+        "predicate": {
+          "as": "a",
+          "holds": {
+            "args": [
+              {
+                "args": [
+                  {
+                    "field": "01a2b449-660f-7278-923e-ee686ef29cdf",
+                    "of": "a"
+                  },
+                  {
+                    "noun": "01a2b448-1ce7-761c-81f8-3c9ca9d96e63"
+                  }
+                ],
+                "op": "eq"
+              },
+              {
+                "args": [
+                  {
+                    "field": "01a2b449-660f-727b-bee2-f8f503f43d9a",
+                    "of": "a"
+                  },
+                  {
+                    "literal": {
+                      "type": "boolean",
+                      "value": false
+                    }
+                  }
+                ],
+                "op": "eq"
+              }
+            ],
+            "op": "all"
+          },
+          "list": "01a2b448-1ce7-7618-aabe-da193451e574",
+          "op": "exists"
+        },
+        "title": "帳號停用了"
+      }
+    }
+  },
+  "id": "01a2b448-1ce7-763a-b953-fece829855f6",
+  "notes": "出處：29 §2〔共識：D117、D187〕〔推得：D434，帳號不會刪除〕。模型裡的成員清單是其中一個專案，每個專案都一樣。token 的部分在操作 01a2b1cc-9914-7217-a96d-3975c3996640 和 Rule 01a281a0-0f55-742b-9bef-e71b3e9b0038。〔缺口 #347-35｜換了寫法〕補好後：停用帳號直接接著讓他的每一張 token 失效。記進 audit log 是〔推得：D187〕；專案那一邊的紀錄在 Rule 01a2b2d8-0cc6-74bd-84a0-3261cdc594a7 的表。設定連結永久作廢和重複停用、恢復時拒絕，照owner 2026-12-26 的原則（specdesk#347），由協調者定（留言串 01a2b4f0-2e8f-770c-9023-c8f157f5a3f4）。他給過的核准一併刪除，寫在 Rule 01a2b2ce-ac9f-73db-9692-d205bdb5996a。",
+  "parent": "01a2b448-1ce7-762e-ada6-ad19af0a1987",
+  "rank": "a6",
+  "statement": [
+    {
+      "text": "停用帳號時，這個人在所有專案的成員關係、session、token 和設定連結一起失效。恢復之後成員關係回來，session、token 和設定連結不會回來。停用只是標記，帳號不會刪除。已經停用的再停用，或沒有停用的恢復，都被拒絕，也不留紀錄。停用和恢復都記進平台的 audit log，也記進他所屬專案的操作紀錄。"
+    }
+  ]
+}

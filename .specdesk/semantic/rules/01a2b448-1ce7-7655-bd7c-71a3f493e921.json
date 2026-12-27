@@ -1,0 +1,80 @@
+{
+  "expression": {
+    "predicates": {
+      "01a2b449-72f6-727e-850d-f99107db0968": {
+        "key": "sessionIsAlive",
+        "predicate": {
+          "args": [
+            {
+              "args": [
+                {
+                  "args": [
+                    {
+                      "noun": "01a2b1cc-9914-71f8-92b0-bc9b59149f0b"
+                    },
+                    {
+                      "noun": "01a2b448-1ce7-7654-980f-129726d2be9d"
+                    }
+                  ],
+                  "op": "sub"
+                },
+                {
+                  "literal": {
+                    "type": "duration",
+                    "value": "P14D"
+                  }
+                }
+              ],
+              "op": "lt"
+            },
+            {
+              "args": [
+                {
+                  "args": [
+                    {
+                      "noun": "01a2b1cc-9914-71f8-92b0-bc9b59149f0b"
+                    },
+                    {
+                      "noun": "01a2b448-1ce7-7653-8691-00dcf09cd232"
+                    }
+                  ],
+                  "op": "sub"
+                },
+                {
+                  "literal": {
+                    "type": "duration",
+                    "value": "P30D"
+                  }
+                }
+              ],
+              "op": "lt"
+            }
+          ],
+          "op": "all"
+        },
+        "title": "session 還有效"
+      }
+    }
+  },
+  "id": "01a2b448-1ce7-7655-bd7c-71a3f493e921",
+  "notes": "出處：29 §3〔共識：D195〕。",
+  "parent": "01a2b448-1ce7-7643-aec5-9e3db948f694",
+  "rank": "a4",
+  "statement": [
+    {
+      "text": "session 閒置 "
+    },
+    {
+      "number": "14 天"
+    },
+    {
+      "text": "，或登入滿 "
+    },
+    {
+      "number": "30 天"
+    },
+    {
+      "text": "，就失效，要重新登入。"
+    }
+  ]
+}

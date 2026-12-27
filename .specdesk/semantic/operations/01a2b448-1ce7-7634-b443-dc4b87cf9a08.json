@@ -1,0 +1,51 @@
+{
+  "id": "01a2b448-1ce7-7634-b443-dc4b87cf9a08",
+  "key": "setPassword",
+  "notes": "出處：29 §3（D118、D195）。代碼和失敗的先後不是需求，RFC 沒有寫。〔缺口 #347-8｜換了寫法〕補好後：標明失敗之間沒有規定先後。",
+  "outcomes": [
+    {
+      "changes": [],
+      "code": "RATE_LIMITED",
+      "id": "01a2b501-10b3-704c-ac5f-ac05938a3e77",
+      "key": "rateLimited",
+      "kind": "failure",
+      "title": "這個來源試了太多次，稍後再試"
+    },
+    {
+      "changes": [
+        "01a2b500-964b-77bc-9c5d-fa420d7a1886"
+      ],
+      "code": "LINK_INVALID",
+      "id": "01a2b449-6613-741d-941c-77495d8f96bd",
+      "key": "linkInvalid",
+      "kind": "failure",
+      "title": "連結不對、作廢、用過、過期，或帳號停用了"
+    },
+    {
+      "changes": [],
+      "code": "PASSWORD_TOO_SHORT",
+      "id": "01a2b449-6613-741e-b3ff-72204b953301",
+      "key": "passwordTooShort",
+      "kind": "failure",
+      "title": "密碼太短"
+    },
+    {
+      "changes": [
+        "01a2b448-1ce7-7618-aabe-da193451e574",
+        "01a2b448-1ce7-7619-96c1-ed385e160a5c"
+      ],
+      "code": "PASSWORD_SET",
+      "id": "01a2b449-6613-741f-80e9-6ff81d6fe2ca",
+      "key": "passwordSet",
+      "kind": "success",
+      "title": "密碼設定好了"
+    }
+  ],
+  "params": [
+    "01a2b500-964b-77ba-b307-1f3b21e0f1f8",
+    "01a2b500-964b-77bb-a9f7-8a8f7e0a1c83",
+    "01a2b448-1ce7-761f-9919-f488ae0947b5",
+    "01a2b1cc-9914-71f8-92b0-bc9b59149f0b"
+  ],
+  "title": "用設定連結設定密碼"
+}

@@ -1,0 +1,99 @@
+{
+  "demonstrates": [
+    "01a2b500-964b-77c3-ac2f-8a95d92169d0"
+  ],
+  "examples": {
+    "expects": [
+      {
+        "id": "01a2b501-41ad-74f4-ad26-9f19bfb1b9ed",
+        "source": {
+          "formula": "01a2b501-1e4c-77c5-b7c9-1b05e07f50a0"
+        }
+      }
+    ],
+    "inputs": [
+      {
+        "id": "01a2b501-41ad-74f2-9be6-0d5347b5c510",
+        "source": {
+          "noun": "01a2b500-964b-77c1-8faa-30982ce69f89"
+        }
+      },
+      {
+        "id": "01a2b501-41ad-74f3-9085-b7aed3b65699",
+        "source": {
+          "noun": "01a2b500-964b-77c2-9ac5-f5f7c111a86d"
+        }
+      }
+    ],
+    "rows": [
+      {
+        "expect": {
+          "01a2b501-41ad-74f4-ad26-9f19bfb1b9ed": "https://a.example"
+        },
+        "id": "01a2b501-41ad-74f5-bf78-7a71b38a3ebb",
+        "source": "derived",
+        "title": "設定了兩個，用第一個",
+        "values": {
+          "01a2b501-41ad-74f2-9be6-0d5347b5c510": [
+            {
+              "01a2b501-10b1-7395-bee4-c35e3d9fd605": "2",
+              "01a2b501-10b1-7396-8163-acdea501e50a": "https://b.example"
+            },
+            {
+              "01a2b501-10b1-7395-bee4-c35e3d9fd605": "1",
+              "01a2b501-10b1-7396-8163-acdea501e50a": "https://a.example"
+            }
+          ],
+          "01a2b501-41ad-74f3-9085-b7aed3b65699": "http://localhost:3000"
+        }
+      },
+      {
+        "expect": {
+          "01a2b501-41ad-74f4-ad26-9f19bfb1b9ed": "http://localhost:3000"
+        },
+        "id": "01a2b501-41ad-74f6-af20-1578a68aeb1e",
+        "source": "derived",
+        "title": "沒有設定",
+        "values": {
+          "01a2b501-41ad-74f2-9be6-0d5347b5c510": [],
+          "01a2b501-41ad-74f3-9085-b7aed3b65699": "http://localhost:3000"
+        }
+      }
+    ]
+  },
+  "given": [
+    {
+      "text": [
+        {
+          "text": "平台設定的公開網址是 "
+        },
+        {
+          "value": "01a2b501-41ad-74f2-9be6-0d5347b5c510"
+        }
+      ]
+    }
+  ],
+  "id": "01a2b500-964b-77c9-8e5f-0b7bd658a7ce",
+  "then": [
+    {
+      "text": [
+        {
+          "text": "連結的網址是 "
+        },
+        {
+          "value": "01a2b501-41ad-74f4-ad26-9f19bfb1b9ed"
+        }
+      ]
+    }
+  ],
+  "title": "連結用哪個網址",
+  "when": [
+    {
+      "text": [
+        {
+          "text": "伺服器印出建立第一位平台管理員的連結"
+        }
+      ]
+    }
+  ]
+}

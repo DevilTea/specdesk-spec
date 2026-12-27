@@ -1,0 +1,102 @@
+{
+  "definition": [
+    {
+      "text": "平台層級的 audit log 裡，帳號和專案的紀錄：做了什麼、對哪個帳號或專案、誰做的。"
+    }
+  ],
+  "id": "01a2b448-1ce7-761b-80f9-a1407b809916",
+  "key": "platformLog",
+  "notes": "出處：29 §2、§3、§7（D117、D136、D187、D434）。每一筆都有的時間等內容、誰能讀和留多久在 Feature「操作紀錄」（01a2b2d8-0cc6-74bc-a5a6-5ca1b40f217c，第 22 章）。",
+  "title": "平台 audit log 的紀錄",
+  "type": {
+    "fields": [
+      {
+        "id": "01a2b449-6610-7460-b1b3-a93a03900e49",
+        "key": "action",
+        "title": "做了什麼",
+        "type": {
+          "type": "enum",
+          "values": [
+            {
+              "id": "01a2b449-6610-7461-93fc-e8f4bccc1e75",
+              "title": "建立帳號",
+              "value": "accountCreated"
+            },
+            {
+              "id": "01a2b449-6610-7462-9be6-d1cdd170352e",
+              "title": "重新產生設定連結",
+              "value": "setupLinkIssued"
+            },
+            {
+              "id": "01a2b449-6610-7463-80dc-214f74e63179",
+              "title": "停用帳號",
+              "value": "accountDeactivated"
+            },
+            {
+              "id": "01a2b449-6610-7464-8014-d8c7152012d1",
+              "title": "恢復帳號",
+              "value": "accountRestored"
+            },
+            {
+              "id": "01a2b449-6610-7465-ace8-52c60eb9c78c",
+              "title": "給平台管理員",
+              "value": "adminGranted"
+            },
+            {
+              "id": "01a2b449-6610-7466-a515-54a64de12998",
+              "title": "拿掉平台管理員",
+              "value": "adminRevoked"
+            },
+            {
+              "id": "01a2b449-6610-7467-9986-b14baa11a979",
+              "title": "指派專案管理",
+              "value": "projectAdminAssigned"
+            },
+            {
+              "id": "01a2b449-6610-7468-8e92-23ecf0f9fc24",
+              "title": "封存專案",
+              "value": "projectArchived"
+            },
+            {
+              "id": "01a2b449-6610-7469-bf06-92f892cc17d8",
+              "title": "解除封存",
+              "value": "projectUnarchived"
+            },
+            {
+              "id": "01a2b449-6610-746a-8812-f2c6b69321bc",
+              "title": "刪除專案",
+              "value": "projectDeleted"
+            }
+          ]
+        }
+      },
+      {
+        "id": "01a2b449-6610-746b-bdd2-0e88cdbe245f",
+        "key": "target",
+        "title": "對哪個帳號或專案",
+        "type": {
+          "type": "text"
+        }
+      },
+      {
+        "id": "01a2b449-6610-746c-8fbc-37fd38212bf4",
+        "key": "actor",
+        "title": "誰做的；CLI 和用連結的人沒有值",
+        "type": {
+          "optional": true,
+          "type": "text"
+        }
+      },
+      {
+        "id": "01a2b449-6610-746d-bc4e-7ebda5e1332e",
+        "key": "viaFirstAdminLink",
+        "title": "透過建立第一位平台管理員的連結",
+        "type": {
+          "optional": true,
+          "type": "boolean"
+        }
+      }
+    ],
+    "type": "list"
+  }
+}

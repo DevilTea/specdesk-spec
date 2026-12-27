@@ -1,0 +1,57 @@
+{
+  "definition": [
+    {
+      "text": "平台上的每個帳號：內部 ID、登入用的名稱、是不是平台管理員、有沒有停用，和設定過密碼沒有。"
+    }
+  ],
+  "id": "01a2b448-1ce7-7618-aabe-da193451e574",
+  "key": "accounts",
+  "notes": "出處：29 §2、§3（D117、D118、D187）。停用寫成欄位，不寫成 Lifecycle：好幾條 Rule 要在全部的帳號裡找還有效的平台管理員，而且停用和恢復可以一直來回，沒有順序上的主張。",
+  "title": "平台的帳號",
+  "type": {
+    "fields": [
+      {
+        "id": "01a2b449-660f-7278-923e-ee686ef29cdf",
+        "key": "id",
+        "title": "帳號的內部 ID",
+        "type": {
+          "type": "text"
+        }
+      },
+      {
+        "id": "01a2b449-660f-7279-ab93-e32226adaa29",
+        "key": "username",
+        "title": "帳號名稱",
+        "type": {
+          "type": "text"
+        }
+      },
+      {
+        "id": "01a2b449-660f-727a-a9fe-09ae315a3cb0",
+        "key": "admin",
+        "title": "平台管理員",
+        "type": {
+          "type": "boolean"
+        }
+      },
+      {
+        "id": "01a2b449-660f-727b-bee2-f8f503f43d9a",
+        "key": "active",
+        "title": "沒有停用",
+        "type": {
+          "type": "boolean"
+        }
+      },
+      {
+        "id": "01a2b449-660f-727c-b7fc-6d00c480bfd8",
+        "key": "hasPassword",
+        "title": "設定過密碼",
+        "type": {
+          "type": "boolean"
+        }
+      }
+    ],
+    "identity": "01a2b449-660f-7278-923e-ee686ef29cdf",
+    "type": "list"
+  }
+}

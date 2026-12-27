@@ -1,0 +1,40 @@
+{
+  "definition": [
+    {
+      "text": "每一次登入失敗的來源位址、填的帳號名稱和時間。"
+    }
+  ],
+  "id": "01a2b500-964b-77cc-beb2-bfa393fe5a22",
+  "key": "failedLogins",
+  "notes": "出處：29 §4（D192）、§3（D195：失敗由頻率限制處理）。只用來算頻率限制，不是 audit log。",
+  "title": "登入失敗的紀錄",
+  "type": {
+    "fields": [
+      {
+        "id": "01a2b501-10b3-7062-b8cc-497b2d5b59be",
+        "key": "source",
+        "title": "來源位址",
+        "type": {
+          "type": "text"
+        }
+      },
+      {
+        "id": "01a2b501-10b3-7063-9921-61d842e31036",
+        "key": "username",
+        "title": "帳號名稱",
+        "type": {
+          "type": "text"
+        }
+      },
+      {
+        "id": "01a2b501-10b3-7064-9cbf-00ad2ebe4fca",
+        "key": "at",
+        "title": "時間",
+        "type": {
+          "type": "instant"
+        }
+      }
+    ],
+    "type": "list"
+  }
+}

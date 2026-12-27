@@ -1,0 +1,57 @@
+{
+  "definition": [
+    {
+      "text": "平台設定裡的政策；沒有設定的欄位沒有值。"
+    }
+  ],
+  "id": "01a2b448-1ce7-7620-8e88-9c9ab7c3db9b",
+  "key": "platformPolicies",
+  "notes": "出處：29 §4（D121、D192）。token 最長效期和個人 token 的政策是另外的名詞（maxLifetimeDays、platformAllowsElevated）。密碼長度和次數至少是 1，照owner 2026-12-26 的原則（specdesk#347），由協調者定（留言串 01a2b4f0-2cff-7385-9368-0f8aeeaae402）。",
+  "title": "平台的政策",
+  "type": {
+    "fields": [
+      {
+        "id": "01a2b449-6610-7470-8d12-d62923218ff7",
+        "key": "projectCreators",
+        "title": "誰能建立專案",
+        "type": {
+          "optional": true,
+          "type": "enum",
+          "values": [
+            {
+              "id": "01a2b449-6610-7471-97fa-d6979aba8f29",
+              "title": "只有平台管理員",
+              "value": "admins"
+            },
+            {
+              "id": "01a2b449-6610-7472-ba7a-771dd1612c11",
+              "title": "每個帳號",
+              "value": "everyone"
+            }
+          ]
+        }
+      },
+      {
+        "id": "01a2b449-6610-7473-9bec-74a27b764b7c",
+        "key": "passwordMinLength",
+        "title": "密碼最短長度",
+        "type": {
+          "min": "1",
+          "optional": true,
+          "type": "integer"
+        }
+      },
+      {
+        "id": "01a2b449-6610-7474-92c2-b1e683a20e97",
+        "key": "loginAttemptsPerMinute",
+        "title": "60 秒內可以失敗幾次",
+        "type": {
+          "min": "1",
+          "optional": true,
+          "type": "integer"
+        }
+      }
+    ],
+    "type": "record"
+  }
+}

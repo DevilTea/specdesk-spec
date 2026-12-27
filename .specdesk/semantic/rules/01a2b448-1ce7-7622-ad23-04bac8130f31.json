@@ -1,0 +1,155 @@
+{
+  "anchors": [
+    {
+      "kind": "permission",
+      "operationId": "01a2b448-1ce7-762f-8abc-028d49c56829",
+      "outcome": "01a2b449-6613-7414-a23b-15d0190b5aae",
+      "predicate": "01a2b449-72f6-726f-9712-2234965a5334"
+    },
+    {
+      "kind": "permission",
+      "operationId": "01a2b448-1ce7-7632-afbd-7005e561513e",
+      "outcome": "01a2b449-6613-741a-8dc2-ca1664f46d00",
+      "predicate": "01a2b449-72f6-726f-9712-2234965a5334"
+    },
+    {
+      "kind": "permission",
+      "operationId": "01a2b448-1ce7-7638-8658-c840e78fe2fe",
+      "outcome": "01a2b449-6614-763e-ad97-6b580ff44f33",
+      "predicate": "01a2b449-72f6-726f-9712-2234965a5334"
+    },
+    {
+      "kind": "permission",
+      "operationId": "01a2b448-1ce7-7639-8113-41405df315bd",
+      "outcome": "01a2b449-6614-7640-a167-48562ef03562",
+      "predicate": "01a2b449-72f6-726f-9712-2234965a5334"
+    },
+    {
+      "kind": "permission",
+      "operationId": "01a2b448-1ce7-762a-bf6f-423745d5be26",
+      "outcome": "01a2b449-6612-77e0-8f7e-5112d2169cac",
+      "predicate": "01a2b449-72f6-726f-9712-2234965a5334"
+    },
+    {
+      "kind": "permission",
+      "operationId": "01a2b500-964b-77c6-b086-c83b43dec9d0",
+      "outcome": "01a2b501-10b2-7198-b014-d3936542be2e",
+      "predicate": "01a2b449-72f6-726f-9712-2234965a5334"
+    }
+  ],
+  "expression": {
+    "predicates": {
+      "01a2b449-72f6-726f-9712-2234965a5334": {
+        "key": "callerManagesPlatform",
+        "predicate": {
+          "args": [
+            {
+              "args": [
+                {
+                  "noun": "01a2b1cc-9914-71f9-92f3-d545942af6e5"
+                },
+                {
+                  "literal": {
+                    "type": "enum",
+                    "value": "01a2b1cc-993f-7194-b221-e72acb031050"
+                  }
+                }
+              ],
+              "op": "eq"
+            },
+            {
+              "args": [
+                {
+                  "args": [
+                    {
+                      "noun": "01a2b1cc-9914-71f9-92f3-d545942af6e5"
+                    },
+                    {
+                      "literal": {
+                        "type": "enum",
+                        "value": "01a2b1cc-993f-7192-9ae5-ba2e0c4a0c99"
+                      }
+                    }
+                  ],
+                  "op": "eq"
+                },
+                {
+                  "as": "a",
+                  "holds": {
+                    "args": [
+                      {
+                        "args": [
+                          {
+                            "noun": "01a2b1cc-9914-71fa-9704-69e0e22ae658"
+                          }
+                        ],
+                        "op": "isPresent"
+                      },
+                      {
+                        "args": [
+                          {
+                            "field": "01a2b449-660f-7278-923e-ee686ef29cdf",
+                            "of": "a"
+                          },
+                          {
+                            "noun": "01a2b1cc-9914-71fa-9704-69e0e22ae658"
+                          }
+                        ],
+                        "op": "eq"
+                      },
+                      {
+                        "args": [
+                          {
+                            "field": "01a2b449-660f-727b-bee2-f8f503f43d9a",
+                            "of": "a"
+                          },
+                          {
+                            "literal": {
+                              "type": "boolean",
+                              "value": true
+                            }
+                          }
+                        ],
+                        "op": "eq"
+                      },
+                      {
+                        "args": [
+                          {
+                            "field": "01a2b449-660f-727a-a9fe-09ae315a3cb0",
+                            "of": "a"
+                          },
+                          {
+                            "literal": {
+                              "type": "boolean",
+                              "value": true
+                            }
+                          }
+                        ],
+                        "op": "eq"
+                      }
+                    ],
+                    "op": "all"
+                  },
+                  "list": "01a2b448-1ce7-7618-aabe-da193451e574",
+                  "op": "exists"
+                }
+              ],
+              "op": "all"
+            }
+          ],
+          "op": "any"
+        },
+        "title": "在 Workbench 登入的平台管理員，或主機上的 CLI"
+      }
+    }
+  },
+  "id": "01a2b448-1ce7-7622-ad23-04bac8130f31",
+  "notes": "出處：29 §2（D117）、§3 的憑證表〔推得：D123〕「平台層級的 API 只接受 session cookie」、§5（D193）。能執行 CLI 的人就能存取資料庫，不另外限制他。",
+  "parent": "01a2b448-1ce7-7621-a538-0c9f0cc937d3",
+  "rank": "a0",
+  "statement": [
+    {
+      "text": "建立、停用和恢復帳號、重新產生設定連結、給和拿掉平台管理員、指派專案管理，只有在 Workbench 登入的平台管理員能做，主機上的 CLI 也可以。透過 token 一律不行，平台管理員自己的 token 也一樣。"
+    }
+  ]
+}

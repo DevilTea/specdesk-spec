@@ -1,0 +1,174 @@
+{
+  "demonstrates": [
+    "01a2b448-1ce7-765b-8f6e-d6bd29000c3b",
+    "01a2b448-1ce7-765c-8639-38c0dab4309a"
+  ],
+  "examples": {
+    "expects": [
+      {
+        "id": "01a2b44c-3f1a-74ce-9fef-3aa9e6e50790",
+        "source": {
+          "predicate": "01a2b449-72f6-727f-b191-5ab4e7944f84"
+        }
+      },
+      {
+        "id": "01a2b44c-3f1a-74cf-8f46-33c1fbd993fe",
+        "source": {
+          "predicate": "01a2b449-72f6-7280-a8a6-ff0954fb7d59"
+        }
+      },
+      {
+        "id": "01a2b44c-3f1a-74d0-acfb-492b715c4226",
+        "source": {
+          "predicate": "01a2b449-72f6-7281-992d-2d5035df7a74"
+        }
+      }
+    ],
+    "inputs": [
+      {
+        "id": "01a2b44c-3f1a-74cc-b2c0-0d66ff01e043",
+        "source": {
+          "noun": "01a2b448-1ce7-7659-b7a8-ac3deb1d2987"
+        }
+      },
+      {
+        "id": "01a2b44c-3f1a-74cd-9794-183891adee31",
+        "source": {
+          "noun": "01a2b448-1ce7-765a-acac-d3354f9f3f91"
+        }
+      }
+    ],
+    "rows": [
+      {
+        "expect": {
+          "01a2b44c-3f1a-74ce-9fef-3aa9e6e50790": true,
+          "01a2b44c-3f1a-74cf-8f46-33c1fbd993fe": true,
+          "01a2b44c-3f1a-74d0-acfb-492b715c4226": true
+        },
+        "id": "01a2b44c-3f1a-74d1-ae2e-bfa58f34ab4b",
+        "source": "requirement",
+        "title": "沒有換",
+        "values": {
+          "01a2b44c-3f1a-74cc-b2c0-0d66ff01e043": {
+            "01a2b449-6616-768b-8ebb-964141c117ba": "K1",
+            "01a2b449-6616-768c-af54-142f2a206416": []
+          },
+          "01a2b44c-3f1a-74cd-9794-183891adee31": "K1"
+        }
+      },
+      {
+        "expect": {
+          "01a2b44c-3f1a-74ce-9fef-3aa9e6e50790": true,
+          "01a2b44c-3f1a-74cf-8f46-33c1fbd993fe": false,
+          "01a2b44c-3f1a-74d0-acfb-492b715c4226": true
+        },
+        "id": "01a2b44c-3f1a-74d2-bf85-99534da93459",
+        "source": "requirement",
+        "title": "換成 K2，留著 K1",
+        "values": {
+          "01a2b44c-3f1a-74cc-b2c0-0d66ff01e043": {
+            "01a2b449-6616-768b-8ebb-964141c117ba": "K2",
+            "01a2b449-6616-768c-af54-142f2a206416": [
+              "K1"
+            ]
+          },
+          "01a2b44c-3f1a-74cd-9794-183891adee31": "K1"
+        }
+      },
+      {
+        "expect": {
+          "01a2b44c-3f1a-74ce-9fef-3aa9e6e50790": true,
+          "01a2b44c-3f1a-74cf-8f46-33c1fbd993fe": false,
+          "01a2b44c-3f1a-74d0-acfb-492b715c4226": false
+        },
+        "id": "01a2b44c-3f1a-74d3-b901-433e611cda94",
+        "source": "requirement",
+        "title": "換成 K2，沒有留 K1",
+        "values": {
+          "01a2b44c-3f1a-74cc-b2c0-0d66ff01e043": {
+            "01a2b449-6616-768b-8ebb-964141c117ba": "K2",
+            "01a2b449-6616-768c-af54-142f2a206416": []
+          },
+          "01a2b44c-3f1a-74cd-9794-183891adee31": "K1"
+        }
+      },
+      {
+        "expect": {
+          "01a2b44c-3f1a-74ce-9fef-3aa9e6e50790": false,
+          "01a2b44c-3f1a-74cf-8f46-33c1fbd993fe": false,
+          "01a2b44c-3f1a-74d0-acfb-492b715c4226": false
+        },
+        "id": "01a2b44c-3f1a-74d4-a9f2-0aad02701c64",
+        "source": "requirement",
+        "title": "沒有設定金鑰",
+        "values": {
+          "01a2b44c-3f1a-74cc-b2c0-0d66ff01e043": {
+            "01a2b449-6616-768c-af54-142f2a206416": []
+          },
+          "01a2b44c-3f1a-74cd-9794-183891adee31": "K1"
+        }
+      }
+    ]
+  },
+  "given": [
+    {
+      "text": [
+        {
+          "text": "平台的金鑰是 "
+        },
+        {
+          "value": "01a2b44c-3f1a-74cc-b2c0-0d66ff01e043"
+        }
+      ]
+    }
+  ],
+  "id": "01a2b448-1ce7-765d-9977-4d09ea2cfff0",
+  "then": [
+    {
+      "text": [
+        {
+          "text": "可以啟動："
+        },
+        {
+          "value": "01a2b44c-3f1a-74ce-9fef-3aa9e6e50790"
+        }
+      ]
+    },
+    {
+      "text": [
+        {
+          "text": "session 還有效："
+        },
+        {
+          "value": "01a2b44c-3f1a-74cf-8f46-33c1fbd993fe"
+        }
+      ]
+    },
+    {
+      "text": [
+        {
+          "text": "Git 認證解得開："
+        },
+        {
+          "value": "01a2b44c-3f1a-74d0-acfb-492b715c4226"
+        }
+      ]
+    }
+  ],
+  "title": "換金鑰之後要重新登入，Git 認證還在",
+  "when": [
+    {
+      "text": [
+        {
+          "text": "伺服器重新啟動，讀到用 "
+        },
+        {
+          "value": "01a2b44c-3f1a-74cd-9794-183891adee31"
+        },
+        {
+          "text": " 簽的 session 和加密的 Git 認證"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,146 @@
+{
+  "anchors": [
+    {
+      "kind": "condition",
+      "operationId": "01a2b448-1ce7-7634-b443-dc4b87cf9a08",
+      "outcome": "01a2b501-10b3-704c-ac5f-ac05938a3e77",
+      "predicate": "01a2b501-1e4d-7099-9365-2b68237c3547"
+    },
+    {
+      "kind": "effect",
+      "operationId": "01a2b448-1ce7-7634-b443-dc4b87cf9a08",
+      "outcome": "01a2b449-6613-741d-941c-77495d8f96bd"
+    },
+    {
+      "kind": "condition",
+      "operationId": "01a2b448-1ce7-7626-9ba7-bb515a216c0e",
+      "outcome": "01a2b501-10b2-7192-8db5-3bb6cbdf9604",
+      "predicate": "01a2b501-1e4d-7099-9365-2b68237c3547"
+    },
+    {
+      "kind": "effect",
+      "operationId": "01a2b448-1ce7-7626-9ba7-bb515a216c0e",
+      "outcome": "01a2b449-6612-77d8-9336-c5022f6344e5"
+    }
+  ],
+  "expression": {
+    "effects": [
+      {
+        "outcome": "01a2b449-6613-741d-941c-77495d8f96bd",
+        "set": {
+          "01a2b500-964b-77bc-9c5d-fa420d7a1886": {
+            "edit": {
+              "add": [
+                {
+                  "record": {
+                    "01a2b500-a4c2-720c-a02c-1455d81926c7": {
+                      "noun": "01a2b500-964b-77bb-a9f7-8a8f7e0a1c83"
+                    },
+                    "01a2b500-a4c2-720d-a91b-af4cf58f194d": {
+                      "noun": "01a2b1cc-9914-71f8-92b0-bc9b59149f0b"
+                    }
+                  }
+                }
+              ]
+            }
+          }
+        }
+      },
+      {
+        "outcome": "01a2b449-6612-77d8-9336-c5022f6344e5",
+        "set": {
+          "01a2b500-964b-77bc-9c5d-fa420d7a1886": {
+            "edit": {
+              "add": [
+                {
+                  "record": {
+                    "01a2b500-a4c2-720c-a02c-1455d81926c7": {
+                      "noun": "01a2b500-964b-77bb-a9f7-8a8f7e0a1c83"
+                    },
+                    "01a2b500-a4c2-720d-a91b-af4cf58f194d": {
+                      "noun": "01a2b1cc-9914-71f8-92b0-bc9b59149f0b"
+                    }
+                  }
+                }
+              ]
+            }
+          }
+        }
+      }
+    ],
+    "predicates": {
+      "01a2b501-1e4d-7099-9365-2b68237c3547": {
+        "key": "linkAttemptIsAllowed",
+        "predicate": {
+          "args": [
+            {
+              "as": "w",
+              "list": "01a2b500-964b-77bc-9c5d-fa420d7a1886",
+              "op": "count",
+              "where": {
+                "args": [
+                  {
+                    "args": [
+                      {
+                        "field": "01a2b500-a4c2-720c-a02c-1455d81926c7",
+                        "of": "w"
+                      },
+                      {
+                        "noun": "01a2b500-964b-77bb-a9f7-8a8f7e0a1c83"
+                      }
+                    ],
+                    "op": "eq"
+                  },
+                  {
+                    "args": [
+                      {
+                        "args": [
+                          {
+                            "noun": "01a2b1cc-9914-71f8-92b0-bc9b59149f0b"
+                          },
+                          {
+                            "field": "01a2b500-a4c2-720d-a91b-af4cf58f194d",
+                            "of": "w"
+                          }
+                        ],
+                        "op": "sub"
+                      },
+                      {
+                        "literal": {
+                          "type": "duration",
+                          "value": "PT60S"
+                        }
+                      }
+                    ],
+                    "op": "lt"
+                  }
+                ],
+                "op": "all"
+              }
+            },
+            {
+              "formula": "01a2b449-72f6-727c-9ac8-45a177997c45"
+            }
+          ],
+          "op": "lt"
+        },
+        "title": "這個來源還沒到上限"
+      }
+    }
+  },
+  "id": "01a2b500-964b-77cb-a461-1661ea2d380a",
+  "notes": "出處：29 §2〔推得：D434〕，第 (7) 點。次數的上限 RFC 沒有寫，和登入用同一個設定；60 秒是固定的，照owner 2026-12-26 的原則（specdesk#347），由協調者定（留言串 01a2b4f0-2cff-7385-9368-0f8aeeaae402）。過期和用過的連結也算不對。",
+  "parent": "01a2b448-1ce7-762e-ada6-ad19af0a1987",
+  "rank": "a8",
+  "statement": [
+    {
+      "text": "用不對的設定連結，或不對的建立第一位平台管理員的連結，算進來源位址的次數。同一個來源在 "
+    },
+    {
+      "number": "60 秒"
+    },
+    {
+      "text": " 內錯的次數到了上限，就不能再試；上限和登入用同一個設定。"
+    }
+  ]
+}

@@ -1,0 +1,466 @@
+{
+  "anchors": [
+    {
+      "kind": "condition",
+      "operationId": "01a2b500-964b-77c6-b086-c83b43dec9d0",
+      "outcome": "01a2b501-10b2-7199-9c75-071e66267223",
+      "predicate": "01a2b501-1e4c-77c9-bbd1-6e0432efbea9"
+    },
+    {
+      "kind": "condition",
+      "operationId": "01a2b500-964b-77c6-b086-c83b43dec9d0",
+      "outcome": "01a2b501-10b2-719a-b0f7-de50d12d97fa",
+      "predicate": "01a2b449-72f6-7275-93d1-31d8e5573330"
+    },
+    {
+      "kind": "condition",
+      "operationId": "01a2b500-964b-77c6-b086-c83b43dec9d0",
+      "outcome": "01a2b501-10b2-719b-93e3-5607e4ae4cd3",
+      "predicate": "01a2b501-1e4d-7097-845c-4d7a4d46f840"
+    },
+    {
+      "kind": "effect",
+      "operationId": "01a2b500-964b-77c6-b086-c83b43dec9d0",
+      "outcome": "01a2b501-10b2-719c-91d7-5707d9eba747"
+    }
+  ],
+  "expression": {
+    "effects": [
+      {
+        "outcome": "01a2b501-10b2-719c-91d7-5707d9eba747",
+        "set": {
+          "01a2b2ce-ac9e-71bd-8975-15ba07a9841d": {
+            "formula": "01a2b501-1e4c-77c6-9f52-82cef22a5bf1"
+          },
+          "01a2b2ce-ac9e-71be-a769-d1699f9a72b5": {
+            "formula": "01a2b501-1e4c-77c7-af71-50f25411f845"
+          },
+          "01a2b2d2-23a3-722c-b8a1-bd1bb0a8be94": {
+            "formula": "01a2b501-1e4c-77c8-94bf-d1b4aa0d8b2f"
+          },
+          "01a2b448-1ce7-761b-80f9-a1407b809916": {
+            "edit": {
+              "add": [
+                {
+                  "record": {
+                    "01a2b449-6610-7460-b1b3-a93a03900e49": {
+                      "literal": {
+                        "type": "enum",
+                        "value": "01a2b449-6610-7467-9986-b14baa11a979"
+                      }
+                    },
+                    "01a2b449-6610-746b-bdd2-0e88cdbe245f": {
+                      "noun": "01a2b448-1ce7-761c-81f8-3c9ca9d96e63"
+                    },
+                    "01a2b449-6610-746c-8fbc-37fd38212bf4": {
+                      "noun": "01a2b1cc-9914-71fa-9704-69e0e22ae658"
+                    }
+                  }
+                }
+              ]
+            }
+          }
+        }
+      }
+    ],
+    "formulas": {
+      "01a2b501-1e4c-77c6-9f52-82cef22a5bf1": {
+        "expression": {
+          "args": [
+            {
+              "as": "m",
+              "list": "01a2b2ce-ac9e-71bd-8975-15ba07a9841d",
+              "op": "collect"
+            },
+            {
+              "as": "a",
+              "list": "01a2b448-1ce7-7618-aabe-da193451e574",
+              "of": {
+                "record": {
+                  "01a2b2ce-ae80-72cc-a10d-dafa24af9828": {
+                    "field": "01a2b449-660f-7278-923e-ee686ef29cdf",
+                    "of": "a"
+                  },
+                  "01a2b2ce-ae80-72cd-b4fa-18f0ca837041": {
+                    "field": "01a2b449-660f-727b-bee2-f8f503f43d9a",
+                    "of": "a"
+                  }
+                }
+              },
+              "op": "collect",
+              "where": {
+                "args": [
+                  {
+                    "args": [
+                      {
+                        "field": "01a2b449-660f-7278-923e-ee686ef29cdf",
+                        "of": "a"
+                      },
+                      {
+                        "noun": "01a2b448-1ce7-761c-81f8-3c9ca9d96e63"
+                      }
+                    ],
+                    "op": "eq"
+                  },
+                  {
+                    "args": [
+                      {
+                        "as": "m",
+                        "holds": {
+                          "args": [
+                            {
+                              "field": "01a2b2ce-ae80-72cc-a10d-dafa24af9828",
+                              "of": "m"
+                            },
+                            {
+                              "noun": "01a2b448-1ce7-761c-81f8-3c9ca9d96e63"
+                            }
+                          ],
+                          "op": "eq"
+                        },
+                        "list": "01a2b2ce-ac9e-71bd-8975-15ba07a9841d",
+                        "op": "exists"
+                      }
+                    ],
+                    "op": "not"
+                  }
+                ],
+                "op": "all"
+              }
+            }
+          ],
+          "op": "concat"
+        },
+        "key": "membersAfterAssigning",
+        "title": "指派之後的成員",
+        "type": {
+          "noun": "01a2b2ce-ac9e-71bd-8975-15ba07a9841d"
+        }
+      },
+      "01a2b501-1e4c-77c7-af71-50f25411f845": {
+        "expression": {
+          "args": [
+            {
+              "as": "h",
+              "list": "01a2b2ce-ac9e-71be-a769-d1699f9a72b5",
+              "op": "collect"
+            },
+            {
+              "as": "p",
+              "list": "01a2b1cc-9914-71f6-984f-9b7a4b363da3",
+              "of": {
+                "record": {
+                  "01a2b2ce-ae81-74d3-89de-ef8819e6247e": {
+                    "noun": "01a2b448-1ce7-761c-81f8-3c9ca9d96e63"
+                  },
+                  "01a2b2ce-ae81-74d4-b179-cc6b0aa5ae91": {
+                    "field": "01a2b1cc-993e-75ea-921d-9e6533d0da50",
+                    "of": "p"
+                  }
+                }
+              },
+              "op": "collect",
+              "where": {
+                "args": [
+                  {
+                    "args": [
+                      {
+                        "field": "01a2b1cc-993e-75ea-921d-9e6533d0da50",
+                        "of": "p"
+                      },
+                      {
+                        "noun": "01a2b500-964b-77c5-9a55-19310b773d49"
+                      }
+                    ],
+                    "op": "eq"
+                  },
+                  {
+                    "args": [
+                      {
+                        "as": "h",
+                        "holds": {
+                          "args": [
+                            {
+                              "args": [
+                                {
+                                  "field": "01a2b2ce-ae81-74d3-89de-ef8819e6247e",
+                                  "of": "h"
+                                },
+                                {
+                                  "noun": "01a2b448-1ce7-761c-81f8-3c9ca9d96e63"
+                                }
+                              ],
+                              "op": "eq"
+                            },
+                            {
+                              "args": [
+                                {
+                                  "field": "01a2b2ce-ae81-74d4-b179-cc6b0aa5ae91",
+                                  "follow": [
+                                    "01a2b1cc-993e-75ea-921d-9e6533d0da50"
+                                  ],
+                                  "of": "h"
+                                },
+                                {
+                                  "noun": "01a2b500-964b-77c5-9a55-19310b773d49"
+                                }
+                              ],
+                              "op": "eq"
+                            }
+                          ],
+                          "op": "all"
+                        },
+                        "list": "01a2b2ce-ac9e-71be-a769-d1699f9a72b5",
+                        "op": "exists"
+                      }
+                    ],
+                    "op": "not"
+                  }
+                ],
+                "op": "all"
+              }
+            }
+          ],
+          "op": "concat"
+        },
+        "key": "rolesAfterAssigning",
+        "title": "指派之後成員的職責",
+        "type": {
+          "noun": "01a2b2ce-ac9e-71be-a769-d1699f9a72b5"
+        }
+      },
+      "01a2b501-1e4c-77c8-94bf-d1b4aa0d8b2f": {
+        "expression": {
+          "args": [
+            {
+              "as": "l",
+              "list": "01a2b2d2-23a3-722c-b8a1-bd1bb0a8be94",
+              "op": "collect"
+            },
+            {
+              "as": "a",
+              "list": "01a2b448-1ce7-7618-aabe-da193451e574",
+              "of": {
+                "record": {
+                  "01a2b2d2-23c6-729d-a329-e86ed605d517": {
+                    "literal": {
+                      "type": "enum",
+                      "value": "01a2b2d2-23c6-729e-b5c8-daeda5dfd8fc"
+                    }
+                  },
+                  "01a2b2d2-23c6-72a5-a76c-9798a380cc05": {
+                    "field": "01a2b449-660f-7278-923e-ee686ef29cdf",
+                    "of": "a"
+                  },
+                  "01a2b2d2-23c6-72a7-a4e4-1eb9e97ae063": {
+                    "noun": "01a2b1cc-9914-71fa-9704-69e0e22ae658"
+                  }
+                }
+              },
+              "op": "collect",
+              "where": {
+                "args": [
+                  {
+                    "args": [
+                      {
+                        "field": "01a2b449-660f-7278-923e-ee686ef29cdf",
+                        "of": "a"
+                      },
+                      {
+                        "noun": "01a2b448-1ce7-761c-81f8-3c9ca9d96e63"
+                      }
+                    ],
+                    "op": "eq"
+                  },
+                  {
+                    "args": [
+                      {
+                        "as": "m",
+                        "holds": {
+                          "args": [
+                            {
+                              "field": "01a2b2ce-ae80-72cc-a10d-dafa24af9828",
+                              "of": "m"
+                            },
+                            {
+                              "noun": "01a2b448-1ce7-761c-81f8-3c9ca9d96e63"
+                            }
+                          ],
+                          "op": "eq"
+                        },
+                        "list": "01a2b2ce-ac9e-71bd-8975-15ba07a9841d",
+                        "op": "exists"
+                      }
+                    ],
+                    "op": "not"
+                  }
+                ],
+                "op": "all"
+              }
+            },
+            {
+              "as": "p",
+              "list": "01a2b1cc-9914-71f6-984f-9b7a4b363da3",
+              "of": {
+                "record": {
+                  "01a2b2d2-23c6-729d-a329-e86ed605d517": {
+                    "literal": {
+                      "type": "enum",
+                      "value": "01a2b2d2-23c6-72a0-bf2c-14d3cefd7c9e"
+                    }
+                  },
+                  "01a2b2d2-23c6-72a5-a76c-9798a380cc05": {
+                    "noun": "01a2b448-1ce7-761c-81f8-3c9ca9d96e63"
+                  },
+                  "01a2b2d2-23c6-72a6-bb10-c7f31049375b": {
+                    "field": "01a2b1cc-993e-75ea-921d-9e6533d0da50",
+                    "of": "p"
+                  },
+                  "01a2b2d2-23c6-72a7-a4e4-1eb9e97ae063": {
+                    "noun": "01a2b1cc-9914-71fa-9704-69e0e22ae658"
+                  }
+                }
+              },
+              "op": "collect",
+              "where": {
+                "args": [
+                  {
+                    "args": [
+                      {
+                        "field": "01a2b1cc-993e-75ea-921d-9e6533d0da50",
+                        "of": "p"
+                      },
+                      {
+                        "noun": "01a2b500-964b-77c5-9a55-19310b773d49"
+                      }
+                    ],
+                    "op": "eq"
+                  },
+                  {
+                    "args": [
+                      {
+                        "as": "h",
+                        "holds": {
+                          "args": [
+                            {
+                              "args": [
+                                {
+                                  "field": "01a2b2ce-ae81-74d3-89de-ef8819e6247e",
+                                  "of": "h"
+                                },
+                                {
+                                  "noun": "01a2b448-1ce7-761c-81f8-3c9ca9d96e63"
+                                }
+                              ],
+                              "op": "eq"
+                            },
+                            {
+                              "args": [
+                                {
+                                  "field": "01a2b2ce-ae81-74d4-b179-cc6b0aa5ae91",
+                                  "follow": [
+                                    "01a2b1cc-993e-75ea-921d-9e6533d0da50"
+                                  ],
+                                  "of": "h"
+                                },
+                                {
+                                  "noun": "01a2b500-964b-77c5-9a55-19310b773d49"
+                                }
+                              ],
+                              "op": "eq"
+                            }
+                          ],
+                          "op": "all"
+                        },
+                        "list": "01a2b2ce-ac9e-71be-a769-d1699f9a72b5",
+                        "op": "exists"
+                      }
+                    ],
+                    "op": "not"
+                  }
+                ],
+                "op": "all"
+              }
+            }
+          ],
+          "op": "concat"
+        },
+        "key": "memberLogAfterAssigning",
+        "title": "指派之後成員和職責的紀錄",
+        "type": {
+          "noun": "01a2b2d2-23a3-722c-b8a1-bd1bb0a8be94"
+        }
+      }
+    },
+    "predicates": {
+      "01a2b501-1e4c-77c9-bbd1-6e0432efbea9": {
+        "key": "projectIsStillInUse",
+        "predicate": {
+          "args": [
+            {
+              "noun": "01a2b1cc-9914-71fc-bb18-2464d0e43cdc"
+            },
+            {
+              "literal": {
+                "type": "boolean",
+                "value": false
+              }
+            }
+          ],
+          "op": "eq"
+        },
+        "title": "專案沒有封存"
+      },
+      "01a2b501-1e4d-7097-845c-4d7a4d46f840": {
+        "key": "roleGivesProjectAdmin",
+        "predicate": {
+          "as": "p",
+          "holds": {
+            "args": [
+              {
+                "args": [
+                  {
+                    "field": "01a2b1cc-993e-75ea-921d-9e6533d0da50",
+                    "of": "p"
+                  },
+                  {
+                    "noun": "01a2b500-964b-77c5-9a55-19310b773d49"
+                  }
+                ],
+                "op": "eq"
+              },
+              {
+                "args": [
+                  {
+                    "field": "01a2b1cc-993e-75eb-99a6-fdbeb24085d4",
+                    "of": "p"
+                  },
+                  {
+                    "literal": {
+                      "type": "enum",
+                      "value": "01a2819e-c66e-7068-881c-c981b725be83"
+                    }
+                  }
+                ],
+                "op": "contains"
+              }
+            ],
+            "op": "all"
+          },
+          "list": "01a2b1cc-9914-71f6-984f-9b7a4b363da3",
+          "op": "exists"
+        },
+        "title": "職責有「專案管理」權限"
+      }
+    }
+  },
+  "id": "01a2b500-964b-77c7-855b-6adc3e470426",
+  "notes": "出處：29 §2〔共識：D117〕、§8〔共識：D197〕。停用的帳號不能指派是〔推得：D187〕：停用時成員關係不算數，指派了還是沒有人管。已經有這個職責時不會多一筆。專案的操作紀錄和其他成員改動相同（Rule 01a2b2d2-23a3-722d-a1b9-73c2a4292672），專案的成員看得到誰加進了專案。",
+  "parent": "01a2b448-1ce7-7621-a538-0c9f0cc937d3",
+  "rank": "aA",
+  "statement": [
+    {
+      "text": "平台管理員可以把自己或別人加進專案，並給有「專案管理」權限的職責，用來處理沒有人管的專案。每次都記進平台的 audit log，成員和職責真的有改時也記進專案的操作紀錄。專案封存時不行，要先解除封存；停用的帳號也不能指派。"
+    }
+  ]
+}

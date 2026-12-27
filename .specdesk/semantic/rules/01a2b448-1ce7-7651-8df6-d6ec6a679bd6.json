@@ -1,0 +1,208 @@
+{
+  "anchors": [
+    {
+      "kind": "condition",
+      "operationId": "01a2b448-1ce7-764f-8243-185fc8521fc4",
+      "outcome": "01a2b449-6615-7237-a1b8-d055f40dce2a",
+      "predicate": "01a2b449-72f6-727d-b56e-220edfd04b7d"
+    },
+    {
+      "kind": "effect",
+      "operationId": "01a2b448-1ce7-764f-8243-185fc8521fc4",
+      "outcome": "01a2b449-6615-7238-bd90-76eb3af41c94"
+    }
+  ],
+  "expression": {
+    "effects": [
+      {
+        "outcome": "01a2b449-6615-7238-bd90-76eb3af41c94",
+        "set": {
+          "01a2b500-964b-77cc-beb2-bfa393fe5a22": {
+            "edit": {
+              "add": [
+                {
+                  "record": {
+                    "01a2b501-10b3-7062-b8cc-497b2d5b59be": {
+                      "noun": "01a2b500-964b-77bb-a9f7-8a8f7e0a1c83"
+                    },
+                    "01a2b501-10b3-7063-9921-61d842e31036": {
+                      "noun": "01a2b448-1ce7-764b-b957-9c1a19a8184b"
+                    },
+                    "01a2b501-10b3-7064-9cbf-00ad2ebe4fca": {
+                      "noun": "01a2b1cc-9914-71f8-92b0-bc9b59149f0b"
+                    }
+                  }
+                }
+              ]
+            }
+          }
+        }
+      }
+    ],
+    "formulas": {
+      "01a2b449-72f6-727c-9ac8-45a177997c45": {
+        "expression": {
+          "args": [
+            {
+              "follow": [
+                "01a2b449-6610-7474-92c2-b1e683a20e97"
+              ],
+              "noun": "01a2b448-1ce7-7620-8e88-9c9ab7c3db9b"
+            },
+            {
+              "literal": {
+                "type": "integer",
+                "value": "10"
+              }
+            }
+          ],
+          "op": "coalesce"
+        },
+        "key": "effectiveLoginLimit",
+        "title": "60 秒內可以失敗幾次",
+        "type": {
+          "min": "1",
+          "type": "integer"
+        }
+      }
+    },
+    "predicates": {
+      "01a2b449-72f6-727d-b56e-220edfd04b7d": {
+        "key": "loginIsNotLimited",
+        "predicate": {
+          "args": [
+            {
+              "args": [
+                {
+                  "as": "w",
+                  "list": "01a2b500-964b-77cc-beb2-bfa393fe5a22",
+                  "op": "count",
+                  "where": {
+                    "args": [
+                      {
+                        "args": [
+                          {
+                            "field": "01a2b501-10b3-7062-b8cc-497b2d5b59be",
+                            "of": "w"
+                          },
+                          {
+                            "noun": "01a2b500-964b-77bb-a9f7-8a8f7e0a1c83"
+                          }
+                        ],
+                        "op": "eq"
+                      },
+                      {
+                        "args": [
+                          {
+                            "args": [
+                              {
+                                "noun": "01a2b1cc-9914-71f8-92b0-bc9b59149f0b"
+                              },
+                              {
+                                "field": "01a2b501-10b3-7064-9cbf-00ad2ebe4fca",
+                                "of": "w"
+                              }
+                            ],
+                            "op": "sub"
+                          },
+                          {
+                            "literal": {
+                              "type": "duration",
+                              "value": "PT60S"
+                            }
+                          }
+                        ],
+                        "op": "lt"
+                      }
+                    ],
+                    "op": "all"
+                  }
+                },
+                {
+                  "formula": "01a2b449-72f6-727c-9ac8-45a177997c45"
+                }
+              ],
+              "op": "lt"
+            },
+            {
+              "args": [
+                {
+                  "as": "w",
+                  "list": "01a2b500-964b-77cc-beb2-bfa393fe5a22",
+                  "op": "count",
+                  "where": {
+                    "args": [
+                      {
+                        "args": [
+                          {
+                            "field": "01a2b501-10b3-7063-9921-61d842e31036",
+                            "of": "w"
+                          },
+                          {
+                            "noun": "01a2b448-1ce7-764b-b957-9c1a19a8184b"
+                          }
+                        ],
+                        "op": "eq"
+                      },
+                      {
+                        "args": [
+                          {
+                            "args": [
+                              {
+                                "noun": "01a2b1cc-9914-71f8-92b0-bc9b59149f0b"
+                              },
+                              {
+                                "field": "01a2b501-10b3-7064-9cbf-00ad2ebe4fca",
+                                "of": "w"
+                              }
+                            ],
+                            "op": "sub"
+                          },
+                          {
+                            "literal": {
+                              "type": "duration",
+                              "value": "PT60S"
+                            }
+                          }
+                        ],
+                        "op": "lt"
+                      }
+                    ],
+                    "op": "all"
+                  }
+                },
+                {
+                  "formula": "01a2b449-72f6-727c-9ac8-45a177997c45"
+                }
+              ],
+              "op": "lt"
+            }
+          ],
+          "op": "all"
+        },
+        "title": "還沒到頻率限制"
+      }
+    }
+  },
+  "id": "01a2b448-1ce7-7651-8df6-d6ec6a679bd6",
+  "notes": "出處：29 §3（D118）、§4〔共識：D192〕。算的是失敗的次數〔推得：D195「失敗由頻率限制處理」〕。來源位址和帳號各自算、60 秒固定不能調，照owner 2026-12-26 的原則（specdesk#347），由協調者定（留言串 01a2b4f0-2cff-7385-9368-0f8aeeaae402）。登入成功之後要不要重新算，RFC 沒有寫，這裡不重新算。",
+  "parent": "01a2b448-1ce7-7643-aec5-9e3db948f694",
+  "rank": "a3",
+  "statement": [
+    {
+      "text": "登入有頻率限制：來源位址和帳號各自算 "
+    },
+    {
+      "number": "60 秒"
+    },
+    {
+      "text": " 內失敗幾次，任何一個到了上限就不能登入，密碼對也一樣。上限由平台設定決定，預設 "
+    },
+    {
+      "number": "10"
+    },
+    {
+      "text": " 次。"
+    }
+  ]
+}

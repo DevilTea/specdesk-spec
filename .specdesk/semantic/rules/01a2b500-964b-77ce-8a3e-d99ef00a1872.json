@@ -1,0 +1,210 @@
+{
+  "expression": {
+    "formulas": {
+      "01a2b501-1e4d-709b-96a5-0f5369a690f9": {
+        "expression": {
+          "as": "g",
+          "list": "01a2b500-964b-77cd-9830-6ccfc3561984",
+          "of": {
+            "record": {
+              "01a2b501-1e4e-7252-b1b5-e0ed0fe8e288": {
+                "field": "01a2b501-10b4-76e9-aeda-1f354983ed1e",
+                "of": "g"
+              },
+              "01a2b501-1e4e-7253-b534-8dbe0370c241": {
+                "condition": {
+                  "args": [
+                    {
+                      "field": "01a2b501-10b4-76eb-82b2-b03677ac9ab5",
+                      "of": "g"
+                    }
+                  ],
+                  "op": "isPresent"
+                },
+                "else": {
+                  "literal": {
+                    "type": "boolean",
+                    "value": false
+                  }
+                },
+                "op": "if",
+                "then": {
+                  "literal": {
+                    "type": "boolean",
+                    "value": true
+                  }
+                }
+              },
+              "01a2b501-1e4e-7254-a308-16dd95380314": {
+                "condition": {
+                  "args": [
+                    {
+                      "args": [
+                        {
+                          "field": "01a2b501-10b4-76ea-8b66-0f848856c38a",
+                          "of": "g"
+                        },
+                        {
+                          "literal": {
+                            "type": "boolean",
+                            "value": false
+                          }
+                        }
+                      ],
+                      "op": "eq"
+                    },
+                    {
+                      "args": [
+                        {
+                          "field": "01a2b501-10b4-76eb-82b2-b03677ac9ab5",
+                          "of": "g"
+                        }
+                      ],
+                      "op": "isPresent"
+                    }
+                  ],
+                  "op": "all"
+                },
+                "else": {
+                  "absent": true
+                },
+                "op": "if",
+                "then": {
+                  "field": "01a2b501-10b4-76eb-82b2-b03677ac9ab5",
+                  "of": "g"
+                }
+              }
+            }
+          },
+          "op": "collect"
+        },
+        "key": "settingsShown",
+        "title": "頁面上顯示的設定",
+        "type": {
+          "fields": [
+            {
+              "id": "01a2b501-1e4e-7252-b1b5-e0ed0fe8e288",
+              "key": "name",
+              "title": "名稱",
+              "type": {
+                "type": "text"
+              }
+            },
+            {
+              "id": "01a2b501-1e4e-7253-b534-8dbe0370c241",
+              "key": "isSet",
+              "title": "有沒有設定",
+              "type": {
+                "type": "boolean"
+              }
+            },
+            {
+              "id": "01a2b501-1e4e-7254-a308-16dd95380314",
+              "key": "value",
+              "title": "值；機密和沒有設定的沒有值",
+              "type": {
+                "optional": true,
+                "type": "text"
+              }
+            }
+          ],
+          "type": "list"
+        }
+      }
+    },
+    "predicates": {
+      "01a2b501-1e4d-709c-bb9b-985c3e5cd497": {
+        "key": "callerIsSignedInAdmin",
+        "predicate": {
+          "args": [
+            {
+              "args": [
+                {
+                  "noun": "01a2b1cc-9914-71f9-92f3-d545942af6e5"
+                },
+                {
+                  "literal": {
+                    "type": "enum",
+                    "value": "01a2b1cc-993f-7192-9ae5-ba2e0c4a0c99"
+                  }
+                }
+              ],
+              "op": "eq"
+            },
+            {
+              "as": "a",
+              "holds": {
+                "args": [
+                  {
+                    "args": [
+                      {
+                        "noun": "01a2b1cc-9914-71fa-9704-69e0e22ae658"
+                      }
+                    ],
+                    "op": "isPresent"
+                  },
+                  {
+                    "args": [
+                      {
+                        "field": "01a2b449-660f-7278-923e-ee686ef29cdf",
+                        "of": "a"
+                      },
+                      {
+                        "noun": "01a2b1cc-9914-71fa-9704-69e0e22ae658"
+                      }
+                    ],
+                    "op": "eq"
+                  },
+                  {
+                    "args": [
+                      {
+                        "field": "01a2b449-660f-727b-bee2-f8f503f43d9a",
+                        "of": "a"
+                      },
+                      {
+                        "literal": {
+                          "type": "boolean",
+                          "value": true
+                        }
+                      }
+                    ],
+                    "op": "eq"
+                  },
+                  {
+                    "args": [
+                      {
+                        "field": "01a2b449-660f-727a-a9fe-09ae315a3cb0",
+                        "of": "a"
+                      },
+                      {
+                        "literal": {
+                          "type": "boolean",
+                          "value": true
+                        }
+                      }
+                    ],
+                    "op": "eq"
+                  }
+                ],
+                "op": "all"
+              },
+              "list": "01a2b448-1ce7-7618-aabe-da193451e574",
+              "op": "exists"
+            }
+          ],
+          "op": "all"
+        },
+        "title": "在 Workbench 登入的平台管理員"
+      }
+    }
+  },
+  "id": "01a2b500-964b-77ce-8a3e-d99ef00a1872",
+  "notes": "出處：29 §2〔共識：D117〕，平台管理員查看平台設定；§3 的表〔推得：D123〕，token 不行。機密不顯示值是〔推得：D121、D190〕，照owner 2026-12-26 的原則（specdesk#347），由協調者定（留言串 01a2b4f0-2b51-777d-8b8b-d2999095604e）。錯誤訊息的部分只寫文字。",
+  "parent": "01a2b448-1ce7-7657-b13a-5ccc2a2a99d6",
+  "rank": "a3",
+  "statement": [
+    {
+      "text": "平台設定的頁面只有平台管理員看得到，要登入 Workbench。機密只顯示有沒有設定，不顯示值；啟動失敗的錯誤訊息也不帶值。"
+    }
+  ]
+}

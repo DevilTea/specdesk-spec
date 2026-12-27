@@ -1,0 +1,102 @@
+{
+  "expression": {
+    "predicates": {
+      "01a2b449-72f6-7280-a8a6-ff0954fb7d59": {
+        "key": "sessionKeyIsCurrent",
+        "predicate": {
+          "args": [
+            {
+              "args": [
+                {
+                  "follow": [
+                    "01a2b449-6616-768b-8ebb-964141c117ba"
+                  ],
+                  "noun": "01a2b448-1ce7-7659-b7a8-ac3deb1d2987"
+                }
+              ],
+              "op": "isPresent"
+            },
+            {
+              "args": [
+                {
+                  "noun": "01a2b448-1ce7-765a-acac-d3354f9f3f91"
+                },
+                {
+                  "follow": [
+                    "01a2b449-6616-768b-8ebb-964141c117ba"
+                  ],
+                  "noun": "01a2b448-1ce7-7659-b7a8-ac3deb1d2987"
+                }
+              ],
+              "op": "eq"
+            }
+          ],
+          "op": "all"
+        },
+        "title": "session 的金鑰還有效"
+      },
+      "01a2b449-72f6-7281-992d-2d5035df7a74": {
+        "key": "gitCredentialOpens",
+        "predicate": {
+          "args": [
+            {
+              "args": [
+                {
+                  "args": [
+                    {
+                      "follow": [
+                        "01a2b449-6616-768b-8ebb-964141c117ba"
+                      ],
+                      "noun": "01a2b448-1ce7-7659-b7a8-ac3deb1d2987"
+                    }
+                  ],
+                  "op": "isPresent"
+                },
+                {
+                  "args": [
+                    {
+                      "noun": "01a2b448-1ce7-765a-acac-d3354f9f3f91"
+                    },
+                    {
+                      "follow": [
+                        "01a2b449-6616-768b-8ebb-964141c117ba"
+                      ],
+                      "noun": "01a2b448-1ce7-7659-b7a8-ac3deb1d2987"
+                    }
+                  ],
+                  "op": "eq"
+                }
+              ],
+              "op": "all"
+            },
+            {
+              "args": [
+                {
+                  "follow": [
+                    "01a2b449-6616-768c-af54-142f2a206416"
+                  ],
+                  "noun": "01a2b448-1ce7-7659-b7a8-ac3deb1d2987"
+                },
+                {
+                  "noun": "01a2b448-1ce7-765a-acac-d3354f9f3f91"
+                }
+              ],
+              "op": "contains"
+            }
+          ],
+          "op": "any"
+        },
+        "title": "Git 認證解得開"
+      }
+    }
+  },
+  "id": "01a2b448-1ce7-765c-8639-38c0dab4309a",
+  "notes": "出處：29 §4〔共識：D187〕〔推得：D187〕。重新加密只寫文字：看不到的儲存方式。",
+  "parent": "01a2b448-1ce7-7657-b13a-5ccc2a2a99d6",
+  "rank": "a2",
+  "statement": [
+    {
+      "text": "換金鑰之後，所有人都要重新登入：session 只認目前的金鑰。Git 認證用目前或舊的金鑰都解得開，用舊的解開時改用目前的重新加密。金鑰全部遺失時，Git 認證解不開，要重新設定。"
+    }
+  ]
+}

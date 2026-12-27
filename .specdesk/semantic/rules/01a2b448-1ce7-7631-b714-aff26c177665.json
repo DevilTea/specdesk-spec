@@ -1,0 +1,52 @@
+{
+  "anchors": [
+    {
+      "kind": "condition",
+      "operationId": "01a2b448-1ce7-762f-8abc-028d49c56829",
+      "outcome": "01a2b449-6613-7415-b025-350def5d1b26",
+      "predicate": "01a2b449-72f6-7273-b90b-4c9722980c16"
+    }
+  ],
+  "expression": {
+    "predicates": {
+      "01a2b449-72f6-7273-b90b-4c9722980c16": {
+        "key": "usernameIsFree",
+        "predicate": {
+          "args": [
+            {
+              "as": "a",
+              "holds": {
+                "args": [
+                  {
+                    "field": "01a2b449-660f-7279-ab93-e32226adaa29",
+                    "of": "a"
+                  },
+                  {
+                    "follow": [
+                      "01a2b449-6610-746e-a7f9-0b90163ae79c"
+                    ],
+                    "noun": "01a2b448-1ce7-761d-b07d-4294b784addd"
+                  }
+                ],
+                "op": "eq"
+              },
+              "list": "01a2b448-1ce7-7618-aabe-da193451e574",
+              "op": "exists"
+            }
+          ],
+          "op": "not"
+        },
+        "title": "帳號名稱沒有人用"
+      }
+    }
+  },
+  "id": "01a2b448-1ce7-7631-b714-aff26c177665",
+  "notes": "RFC 沒有寫，照owner 2026-12-26 的原則（specdesk#347），由協調者定。用帳號名稱登入（29 §3），重複就不知道是誰。",
+  "parent": "01a2b448-1ce7-762e-ada6-ad19af0a1987",
+  "rank": "a1",
+  "statement": [
+    {
+      "text": "帳號名稱在平台內不重複，停用的帳號也算；已經有人用時，建立被拒絕。"
+    }
+  ]
+}

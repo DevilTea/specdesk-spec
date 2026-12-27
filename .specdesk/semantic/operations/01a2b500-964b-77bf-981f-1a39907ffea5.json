@@ -1,0 +1,43 @@
+{
+  "id": "01a2b500-964b-77bf-981f-1a39907ffea5",
+  "key": "renewFirstAdminLink",
+  "notes": "出處：29 §2（D433、D434）；由伺服器在啟動時和連結到期時執行，沒有人呼叫。代碼和失敗的先後不是需求，RFC 沒有寫。〔缺口 #347-8｜換了寫法〕補好後：標明失敗之間沒有規定先後。",
+  "outcomes": [
+    {
+      "changes": [],
+      "code": "LINK_NOT_OFFERED",
+      "id": "01a2b501-10b1-738b-ab93-2aadee7e95b7",
+      "key": "notOffered",
+      "kind": "failure",
+      "title": "平台已經有帳號，不產生"
+    },
+    {
+      "changes": [],
+      "code": "LINK_STILL_VALID",
+      "id": "01a2b501-10b1-738c-a73a-02cc41e463c5",
+      "key": "stillValid",
+      "kind": "failure",
+      "title": "目前的連結還有效"
+    },
+    {
+      "changes": [
+        "01a2b448-1ce7-7623-a56e-20d91ff44326"
+      ],
+      "choices": [
+        {
+          "noun": "01a2b500-964b-77b9-b8d2-c153e29358ba"
+        }
+      ],
+      "code": "RENEWED",
+      "id": "01a2b501-10b1-738d-9a85-274c31d2c726",
+      "key": "renewed",
+      "kind": "success",
+      "title": "印出新的連結"
+    }
+  ],
+  "params": [
+    "01a2b500-964b-77be-b99c-4922237e6dd1",
+    "01a2b1cc-9914-71f8-92b0-bc9b59149f0b"
+  ],
+  "title": "換一個建立第一位平台管理員的連結"
+}

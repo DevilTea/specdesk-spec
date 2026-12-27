@@ -1,0 +1,62 @@
+{
+  "anchors": [
+    {
+      "kind": "condition",
+      "operationId": "01a2b448-1ce7-7632-afbd-7005e561513e",
+      "outcome": "01a2b501-10b2-71aa-9175-18fe62a44cc8",
+      "predicate": "01a2b501-1e4c-77c2-9071-c3d2ff42f2ca"
+    },
+    {
+      "kind": "condition",
+      "operationId": "01a2b448-1ce7-7638-8658-c840e78fe2fe",
+      "outcome": "01a2b501-10b3-7058-aa13-ec9b554d7d6e",
+      "predicate": "01a2b501-1e4c-77c2-9071-c3d2ff42f2ca"
+    },
+    {
+      "kind": "condition",
+      "operationId": "01a2b448-1ce7-7639-8113-41405df315bd",
+      "outcome": "01a2b501-10b3-705a-8dd5-640a12de6594",
+      "predicate": "01a2b501-1e4c-77c2-9071-c3d2ff42f2ca"
+    },
+    {
+      "kind": "condition",
+      "operationId": "01a2b448-1ce7-762a-bf6f-423745d5be26",
+      "outcome": "01a2b501-10b2-71a4-950c-7c8f0b47ffd4",
+      "predicate": "01a2b501-1e4c-77c2-9071-c3d2ff42f2ca"
+    }
+  ],
+  "expression": {
+    "predicates": {
+      "01a2b501-1e4c-77c2-9071-c3d2ff42f2ca": {
+        "key": "managedAccountExists",
+        "predicate": {
+          "as": "a",
+          "holds": {
+            "args": [
+              {
+                "field": "01a2b449-660f-7278-923e-ee686ef29cdf",
+                "of": "a"
+              },
+              {
+                "noun": "01a2b448-1ce7-761c-81f8-3c9ca9d96e63"
+              }
+            ],
+            "op": "eq"
+          },
+          "list": "01a2b448-1ce7-7618-aabe-da193451e574",
+          "op": "exists"
+        },
+        "title": "有這個帳號"
+      }
+    }
+  },
+  "id": "01a2b500-964b-77bd-a357-6b8ed7795f06",
+  "notes": "RFC 沒有寫，照owner 2026-12-26 的原則（specdesk#347），由協調者定（留言串 01a2b4f0-2e8f-770c-9023-c8f157f5a3f4）。",
+  "parent": "01a2b448-1ce7-7621-a538-0c9f0cc937d3",
+  "rank": "a6",
+  "statement": [
+    {
+      "text": "對不存在的帳號重新產生連結、停用、恢復或改平台管理員，都被拒絕，也不留紀錄。"
+    }
+  ]
+}

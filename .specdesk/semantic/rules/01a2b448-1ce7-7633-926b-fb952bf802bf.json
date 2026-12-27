@@ -1,0 +1,139 @@
+{
+  "anchors": [
+    {
+      "kind": "condition",
+      "operationId": "01a2b448-1ce7-7632-afbd-7005e561513e",
+      "outcome": "01a2b501-10b2-71ab-a6a8-1b49e584532a",
+      "predicate": "01a2b449-72f6-7275-93d1-31d8e5573330"
+    },
+    {
+      "kind": "effect",
+      "operationId": "01a2b448-1ce7-7632-afbd-7005e561513e",
+      "outcome": "01a2b449-6613-741b-a238-54852ead5ae8"
+    }
+  ],
+  "expression": {
+    "effects": [
+      {
+        "outcome": "01a2b449-6613-741b-a238-54852ead5ae8",
+        "set": {
+          "01a2b448-1ce7-7618-aabe-da193451e574": {
+            "as": "a",
+            "op": "map",
+            "set": {
+              "01a2b449-660f-727c-b7fc-6d00c480bfd8": {
+                "condition": {
+                  "args": [
+                    {
+                      "field": "01a2b449-660f-7278-923e-ee686ef29cdf",
+                      "of": "a"
+                    },
+                    {
+                      "noun": "01a2b448-1ce7-761c-81f8-3c9ca9d96e63"
+                    }
+                  ],
+                  "op": "eq"
+                },
+                "else": {
+                  "field": "01a2b449-660f-727c-b7fc-6d00c480bfd8",
+                  "of": "a"
+                },
+                "op": "if",
+                "then": {
+                  "literal": {
+                    "type": "boolean",
+                    "value": false
+                  }
+                }
+              }
+            }
+          },
+          "01a2b448-1ce7-7619-96c1-ed385e160a5c": {
+            "edit": {
+              "add": [
+                {
+                  "record": {
+                    "01a2b449-6610-745a-9f4a-cb06bde4a398": {
+                      "noun": "01a2b448-1ce7-761c-81f8-3c9ca9d96e63"
+                    },
+                    "01a2b449-6610-745b-af89-ed3821333530": {
+                      "noun": "01a2b1cc-9914-71f8-92b0-bc9b59149f0b"
+                    },
+                    "01a2b500-a4c1-760c-bcb5-30b8fb2497a8": {
+                      "noun": "01a2b500-964b-77b9-b8d2-c153e29358ba"
+                    }
+                  }
+                }
+              ],
+              "remove": {
+                "as": "k",
+                "where": {
+                  "args": [
+                    {
+                      "field": "01a2b449-6610-745a-9f4a-cb06bde4a398",
+                      "of": "k"
+                    },
+                    {
+                      "noun": "01a2b448-1ce7-761c-81f8-3c9ca9d96e63"
+                    }
+                  ],
+                  "op": "eq"
+                }
+              }
+            }
+          },
+          "01a2b448-1ce7-761a-a252-12829693ec3e": {
+            "edit": {
+              "remove": {
+                "as": "s",
+                "where": {
+                  "args": [
+                    {
+                      "field": "01a2b449-6610-745d-94cf-08dfd35d0184",
+                      "of": "s"
+                    },
+                    {
+                      "noun": "01a2b448-1ce7-761c-81f8-3c9ca9d96e63"
+                    }
+                  ],
+                  "op": "eq"
+                }
+              }
+            }
+          },
+          "01a2b448-1ce7-761b-80f9-a1407b809916": {
+            "edit": {
+              "add": [
+                {
+                  "record": {
+                    "01a2b449-6610-7460-b1b3-a93a03900e49": {
+                      "literal": {
+                        "type": "enum",
+                        "value": "01a2b449-6610-7462-9be6-d1cdd170352e"
+                      }
+                    },
+                    "01a2b449-6610-746b-bdd2-0e88cdbe245f": {
+                      "noun": "01a2b448-1ce7-761c-81f8-3c9ca9d96e63"
+                    },
+                    "01a2b449-6610-746c-8fbc-37fd38212bf4": {
+                      "noun": "01a2b1cc-9914-71fa-9704-69e0e22ae658"
+                    }
+                  }
+                }
+              ]
+            }
+          }
+        }
+      }
+    ]
+  },
+  "id": "01a2b448-1ce7-7633-926b-fb952bf802bf",
+  "notes": "出處：29 §3〔共識：D187、D195〕。平台管理員可以藉此接管帳號，所以要留下紀錄。token 不失效：RFC 只列了 session。停用的帳號要先恢復，照owner 2026-12-26 的原則（specdesk#347），由協調者定（留言串 01a2b4f0-2e8f-770c-9023-c8f157f5a3f4）：停用讓連結永久作廢，停用中產生的也不該留到恢復之後。",
+  "parent": "01a2b448-1ce7-762e-ada6-ad19af0a1987",
+  "rank": "a2",
+  "statement": [
+    {
+      "text": "重新產生設定連結就是重設密碼：清掉目前的密碼，舊的連結作廢，那個人登入中的 session 全部失效，並記進平台的 audit log。帳號停用時要先恢復。"
+    }
+  ]
+}

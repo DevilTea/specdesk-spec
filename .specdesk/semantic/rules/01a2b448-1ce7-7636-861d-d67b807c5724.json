@@ -1,0 +1,71 @@
+{
+  "anchors": [
+    {
+      "kind": "condition",
+      "operationId": "01a2b448-1ce7-7634-b443-dc4b87cf9a08",
+      "outcome": "01a2b449-6613-741e-b3ff-72204b953301",
+      "predicate": "01a2b449-72f6-7278-94df-8c370ca5ebd6"
+    }
+  ],
+  "expression": {
+    "formulas": {
+      "01a2b449-72f6-7277-a070-a2b4d7ee50a2": {
+        "expression": {
+          "args": [
+            {
+              "follow": [
+                "01a2b449-6610-7473-9bec-74a27b764b7c"
+              ],
+              "noun": "01a2b448-1ce7-7620-8e88-9c9ab7c3db9b"
+            },
+            {
+              "literal": {
+                "type": "integer",
+                "value": "12"
+              }
+            }
+          ],
+          "op": "coalesce"
+        },
+        "key": "effectivePasswordMinLength",
+        "title": "密碼最短長度",
+        "type": {
+          "min": "1",
+          "type": "integer"
+        }
+      }
+    },
+    "predicates": {
+      "01a2b449-72f6-7278-94df-8c370ca5ebd6": {
+        "key": "passwordIsLongEnough",
+        "predicate": {
+          "args": [
+            {
+              "noun": "01a2b448-1ce7-761f-9919-f488ae0947b5"
+            },
+            {
+              "formula": "01a2b449-72f6-7277-a070-a2b4d7ee50a2"
+            }
+          ],
+          "op": "gte"
+        },
+        "title": "密碼夠長"
+      }
+    }
+  },
+  "id": "01a2b448-1ce7-7636-861d-d67b807c5724",
+  "notes": "出處：29 §4〔共識：D192〕、§2〔推得：D434，連結不會用掉〕。",
+  "parent": "01a2b448-1ce7-762e-ada6-ad19af0a1987",
+  "rank": "a4",
+  "statement": [
+    {
+      "text": "密碼最短的長度由平台設定決定，預設 "
+    },
+    {
+      "number": "12"
+    },
+    {
+      "text": " 個字元；太短時拒絕，連結不會用掉。"
+    }
+  ]
+}

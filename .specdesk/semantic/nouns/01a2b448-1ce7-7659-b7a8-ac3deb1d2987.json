@@ -1,0 +1,36 @@
+{
+  "definition": [
+    {
+      "text": "平台設定裡的金鑰：目前的一把，和輪替時還接受的舊的。"
+    }
+  ],
+  "id": "01a2b448-1ce7-7659-b7a8-ac3deb1d2987",
+  "key": "masterKeys",
+  "notes": "出處：29 §4（D187、D190）：SPECDESK_SECRET_KEY。值用代號表示。",
+  "title": "平台的金鑰",
+  "type": {
+    "fields": [
+      {
+        "id": "01a2b449-6616-768b-8ebb-964141c117ba",
+        "key": "current",
+        "title": "目前的金鑰",
+        "type": {
+          "optional": true,
+          "type": "text"
+        }
+      },
+      {
+        "id": "01a2b449-6616-768c-af54-142f2a206416",
+        "key": "previous",
+        "title": "還接受的舊金鑰",
+        "type": {
+          "of": {
+            "type": "text"
+          },
+          "type": "set"
+        }
+      }
+    ],
+    "type": "record"
+  }
+}

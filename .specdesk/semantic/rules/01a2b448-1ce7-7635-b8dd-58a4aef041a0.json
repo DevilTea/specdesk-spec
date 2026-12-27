@@ -1,0 +1,242 @@
+{
+  "anchors": [
+    {
+      "kind": "condition",
+      "operationId": "01a2b448-1ce7-7634-b443-dc4b87cf9a08",
+      "outcome": "01a2b449-6613-741d-941c-77495d8f96bd",
+      "predicate": "01a2b449-72f6-7276-a121-871c6f43c846"
+    },
+    {
+      "kind": "effect",
+      "operationId": "01a2b448-1ce7-7634-b443-dc4b87cf9a08",
+      "outcome": "01a2b449-6613-741f-80e9-6ff81d6fe2ca"
+    }
+  ],
+  "expression": {
+    "effects": [
+      {
+        "outcome": "01a2b449-6613-741f-80e9-6ff81d6fe2ca",
+        "set": {
+          "01a2b448-1ce7-7618-aabe-da193451e574": {
+            "as": "a",
+            "op": "map",
+            "set": {
+              "01a2b449-660f-727c-b7fc-6d00c480bfd8": {
+                "condition": {
+                  "as": "k",
+                  "holds": {
+                    "args": [
+                      {
+                        "args": [
+                          {
+                            "field": "01a2b500-a4c1-760c-bcb5-30b8fb2497a8",
+                            "of": "k"
+                          },
+                          {
+                            "noun": "01a2b500-964b-77ba-b307-1f3b21e0f1f8"
+                          }
+                        ],
+                        "op": "eq"
+                      },
+                      {
+                        "args": [
+                          {
+                            "field": "01a2b449-6610-745a-9f4a-cb06bde4a398",
+                            "of": "k"
+                          },
+                          {
+                            "field": "01a2b449-660f-7278-923e-ee686ef29cdf",
+                            "of": "a"
+                          }
+                        ],
+                        "op": "eq"
+                      }
+                    ],
+                    "op": "all"
+                  },
+                  "list": "01a2b448-1ce7-7619-96c1-ed385e160a5c",
+                  "op": "exists"
+                },
+                "else": {
+                  "field": "01a2b449-660f-727c-b7fc-6d00c480bfd8",
+                  "of": "a"
+                },
+                "op": "if",
+                "then": {
+                  "literal": {
+                    "type": "boolean",
+                    "value": true
+                  }
+                }
+              }
+            }
+          },
+          "01a2b448-1ce7-7619-96c1-ed385e160a5c": {
+            "edit": {
+              "remove": {
+                "as": "k",
+                "where": {
+                  "args": [
+                    {
+                      "field": "01a2b500-a4c1-760c-bcb5-30b8fb2497a8",
+                      "of": "k"
+                    },
+                    {
+                      "noun": "01a2b500-964b-77ba-b307-1f3b21e0f1f8"
+                    }
+                  ],
+                  "op": "eq"
+                }
+              }
+            }
+          }
+        }
+      }
+    ],
+    "predicates": {
+      "01a2b449-72f6-7275-93d1-31d8e5573330": {
+        "key": "managedAccountIsActive",
+        "predicate": {
+          "as": "a",
+          "holds": {
+            "args": [
+              {
+                "args": [
+                  {
+                    "field": "01a2b449-660f-7278-923e-ee686ef29cdf",
+                    "of": "a"
+                  },
+                  {
+                    "noun": "01a2b448-1ce7-761c-81f8-3c9ca9d96e63"
+                  }
+                ],
+                "op": "eq"
+              },
+              {
+                "args": [
+                  {
+                    "field": "01a2b449-660f-727b-bee2-f8f503f43d9a",
+                    "of": "a"
+                  },
+                  {
+                    "literal": {
+                      "type": "boolean",
+                      "value": true
+                    }
+                  }
+                ],
+                "op": "eq"
+              }
+            ],
+            "op": "all"
+          },
+          "list": "01a2b448-1ce7-7618-aabe-da193451e574",
+          "op": "exists"
+        },
+        "title": "帳號還在用"
+      },
+      "01a2b449-72f6-7276-a121-871c6f43c846": {
+        "key": "setupLinkIsUsable",
+        "predicate": {
+          "as": "k",
+          "holds": {
+            "args": [
+              {
+                "args": [
+                  {
+                    "field": "01a2b500-a4c1-760c-bcb5-30b8fb2497a8",
+                    "of": "k"
+                  },
+                  {
+                    "noun": "01a2b500-964b-77ba-b307-1f3b21e0f1f8"
+                  }
+                ],
+                "op": "eq"
+              },
+              {
+                "args": [
+                  {
+                    "args": [
+                      {
+                        "noun": "01a2b1cc-9914-71f8-92b0-bc9b59149f0b"
+                      },
+                      {
+                        "field": "01a2b449-6610-745b-af89-ed3821333530",
+                        "of": "k"
+                      }
+                    ],
+                    "op": "sub"
+                  },
+                  {
+                    "literal": {
+                      "type": "duration",
+                      "value": "PT24H"
+                    }
+                  }
+                ],
+                "op": "lt"
+              },
+              {
+                "as": "a",
+                "holds": {
+                  "args": [
+                    {
+                      "args": [
+                        {
+                          "field": "01a2b449-660f-7278-923e-ee686ef29cdf",
+                          "of": "a"
+                        },
+                        {
+                          "field": "01a2b449-6610-745a-9f4a-cb06bde4a398",
+                          "of": "k"
+                        }
+                      ],
+                      "op": "eq"
+                    },
+                    {
+                      "args": [
+                        {
+                          "field": "01a2b449-660f-727b-bee2-f8f503f43d9a",
+                          "of": "a"
+                        },
+                        {
+                          "literal": {
+                            "type": "boolean",
+                            "value": true
+                          }
+                        }
+                      ],
+                      "op": "eq"
+                    }
+                  ],
+                  "op": "all"
+                },
+                "list": "01a2b448-1ce7-7618-aabe-da193451e574",
+                "op": "exists"
+              }
+            ],
+            "op": "all"
+          },
+          "list": "01a2b448-1ce7-7619-96c1-ed385e160a5c",
+          "op": "exists"
+        },
+        "title": "打開的設定連結還能用"
+      }
+    }
+  },
+  "id": "01a2b448-1ce7-7635-b8dd-58a4aef041a0",
+  "notes": "出處：29 §3〔共識：D118、D195〕。24 小時是預設；RFC 沒有寫可不可以改，這裡不寫。停用時不能用是〔推得：D187〕；停用之後連結永久作廢，寫在 Rule 01a2b448-1ce7-763a-b953-fece829855f6。比對的是打開的那一個連結，所以舊的連結不會因為有新的就能用。",
+  "parent": "01a2b448-1ce7-762e-ada6-ad19af0a1987",
+  "rank": "a3",
+  "statement": [
+    {
+      "text": "設定連結 "
+    },
+    {
+      "number": "24"
+    },
+    {
+      "text": " 小時內有效，只能用一次。過期、用過、被新的連結取代，或帳號停用時不能用。"
+    }
+  ]
+}

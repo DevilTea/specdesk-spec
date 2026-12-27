@@ -1,0 +1,49 @@
+{
+  "definition": [
+    {
+      "text": "每個登入中的 session 屬於哪個帳號、什麼時候登入、最後一次使用的時間。"
+    }
+  ],
+  "id": "01a2b448-1ce7-761a-a252-12829693ec3e",
+  "key": "sessions",
+  "notes": "出處：29 §3（D118、D195）。",
+  "title": "登入中的 session",
+  "type": {
+    "fields": [
+      {
+        "id": "01a2b449-6610-745c-85ad-3cf30e607cdc",
+        "key": "id",
+        "title": "session",
+        "type": {
+          "type": "text"
+        }
+      },
+      {
+        "id": "01a2b449-6610-745d-94cf-08dfd35d0184",
+        "key": "account",
+        "title": "帳號",
+        "type": {
+          "type": "text"
+        }
+      },
+      {
+        "id": "01a2b449-6610-745e-a786-4adf24ccf66f",
+        "key": "startedAt",
+        "title": "登入的時間",
+        "type": {
+          "type": "instant"
+        }
+      },
+      {
+        "id": "01a2b449-6610-745f-9fee-9669903010b3",
+        "key": "lastUsedAt",
+        "title": "最後使用的時間",
+        "type": {
+          "type": "instant"
+        }
+      }
+    ],
+    "identity": "01a2b449-6610-745c-85ad-3cf30e607cdc",
+    "type": "list"
+  }
+}

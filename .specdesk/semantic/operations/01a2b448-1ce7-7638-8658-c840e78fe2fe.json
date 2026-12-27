@@ -1,0 +1,49 @@
+{
+  "id": "01a2b448-1ce7-7638-8658-c840e78fe2fe",
+  "key": "deactivateAccount",
+  "notes": "出處：29 §2（D117、D187）。代碼和失敗的先後不是需求，RFC 沒有寫。〔缺口 #347-8｜換了寫法〕補好後：標明失敗之間沒有規定先後。",
+  "outcomes": [
+    {
+      "changes": [],
+      "code": "FORBIDDEN",
+      "id": "01a2b449-6614-763e-ad97-6b580ff44f33",
+      "key": "forbidden",
+      "kind": "failure",
+      "title": "不是在 Workbench 登入的平台管理員"
+    },
+    {
+      "changes": [],
+      "code": "ACCOUNT_MISSING",
+      "id": "01a2b501-10b3-7058-aa13-ec9b554d7d6e",
+      "key": "accountMissing",
+      "kind": "failure",
+      "title": "沒有這個帳號"
+    },
+    {
+      "changes": [],
+      "code": "ALREADY_INACTIVE",
+      "id": "01a2b501-10b3-7059-88d8-bcea4751cb78",
+      "key": "alreadyInactive",
+      "kind": "failure",
+      "title": "已經停用了"
+    },
+    {
+      "changes": [
+        "01a2b448-1ce7-7618-aabe-da193451e574",
+        "01a2b448-1ce7-761a-a252-12829693ec3e",
+        "01a2b448-1ce7-7619-96c1-ed385e160a5c",
+        "01a2b2ce-ac9e-71bd-8975-15ba07a9841d",
+        "01a2b448-1ce7-761b-80f9-a1407b809916"
+      ],
+      "code": "DEACTIVATED",
+      "id": "01a2b449-6614-763f-a6c3-87b4a0bb805f",
+      "key": "deactivated",
+      "kind": "success",
+      "title": "帳號停用了"
+    }
+  ],
+  "params": [
+    "01a2b448-1ce7-761c-81f8-3c9ca9d96e63"
+  ],
+  "title": "停用帳號"
+}

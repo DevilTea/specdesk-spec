@@ -1,0 +1,160 @@
+{
+  "anchors": [
+    {
+      "kind": "condition",
+      "operationId": "01a2b500-964b-77bf-981f-1a39907ffea5",
+      "outcome": "01a2b501-10b1-738b-ab93-2aadee7e95b7",
+      "predicate": "01a2b449-72f6-7270-80ca-8271d504631f"
+    },
+    {
+      "kind": "condition",
+      "operationId": "01a2b500-964b-77bf-981f-1a39907ffea5",
+      "outcome": "01a2b501-10b1-738c-a73a-02cc41e463c5",
+      "predicate": "01a2b501-1e4c-77c3-a03f-9be6fd611b42"
+    },
+    {
+      "kind": "choice",
+      "operationId": "01a2b500-964b-77bf-981f-1a39907ffea5",
+      "outcome": "01a2b501-10b1-738d-9a85-274c31d2c726",
+      "predicate": "01a2b501-1e4c-77c4-95ed-e968abb7fd36"
+    },
+    {
+      "kind": "effect",
+      "operationId": "01a2b500-964b-77bf-981f-1a39907ffea5",
+      "outcome": "01a2b501-10b1-738d-9a85-274c31d2c726"
+    }
+  ],
+  "expression": {
+    "effects": [
+      {
+        "outcome": "01a2b501-10b1-738d-9a85-274c31d2c726",
+        "set": {
+          "01a2b448-1ce7-7623-a56e-20d91ff44326": {
+            "record": {
+              "01a2b449-6611-77fa-95b7-2ffa9919c6c1": {
+                "noun": "01a2b1cc-9914-71f8-92b0-bc9b59149f0b"
+              },
+              "01a2b500-a4c2-721a-a905-24c01c3142ae": {
+                "noun": "01a2b500-964b-77b9-b8d2-c153e29358ba"
+              }
+            }
+          }
+        }
+      }
+    ],
+    "predicates": {
+      "01a2b501-1e4c-77c3-a03f-9be6fd611b42": {
+        "key": "firstAdminLinkMustChange",
+        "predicate": {
+          "args": [
+            {
+              "args": [
+                {
+                  "noun": "01a2b500-964b-77be-b99c-4922237e6dd1"
+                },
+                {
+                  "literal": {
+                    "type": "boolean",
+                    "value": true
+                  }
+                }
+              ],
+              "op": "eq"
+            },
+            {
+              "args": [
+                {
+                  "args": [
+                    {
+                      "noun": "01a2b448-1ce7-7623-a56e-20d91ff44326"
+                    }
+                  ],
+                  "op": "isPresent"
+                }
+              ],
+              "op": "not"
+            },
+            {
+              "args": [
+                {
+                  "args": [
+                    {
+                      "noun": "01a2b1cc-9914-71f8-92b0-bc9b59149f0b"
+                    },
+                    {
+                      "follow": [
+                        "01a2b449-6611-77fa-95b7-2ffa9919c6c1"
+                      ],
+                      "noun": "01a2b448-1ce7-7623-a56e-20d91ff44326"
+                    }
+                  ],
+                  "op": "sub"
+                },
+                {
+                  "literal": {
+                    "type": "duration",
+                    "value": "PT24H"
+                  }
+                }
+              ],
+              "op": "gte"
+            }
+          ],
+          "op": "any"
+        },
+        "title": "要換新的連結"
+      },
+      "01a2b501-1e4c-77c4-95ed-e968abb7fd36": {
+        "key": "newLinkDiffers",
+        "predicate": {
+          "args": [
+            {
+              "args": [
+                {
+                  "args": [
+                    {
+                      "noun": "01a2b448-1ce7-7623-a56e-20d91ff44326"
+                    }
+                  ],
+                  "op": "isPresent"
+                }
+              ],
+              "op": "not"
+            },
+            {
+              "args": [
+                {
+                  "noun": "01a2b500-964b-77b9-b8d2-c153e29358ba"
+                },
+                {
+                  "follow": [
+                    "01a2b500-a4c2-721a-a905-24c01c3142ae"
+                  ],
+                  "noun": "01a2b448-1ce7-7623-a56e-20d91ff44326"
+                }
+              ],
+              "op": "neq"
+            }
+          ],
+          "op": "any"
+        },
+        "title": "新連結和舊的不同"
+      }
+    }
+  },
+  "id": "01a2b500-964b-77c0-aff5-b06badda07c6",
+  "notes": "出處：29 §2〔推得：D434〕。",
+  "parent": "01a2b448-1ce7-7621-a538-0c9f0cc937d3",
+  "rank": "a7",
+  "statement": [
+    {
+      "text": "伺服器啟動時，或連結滿 "
+    },
+    {
+      "number": "24"
+    },
+    {
+      "text": " 小時時，平台還是沒有帳號就換一個新的連結，舊的作廢。平台已經有帳號時不再產生。"
+    }
+  ]
+}

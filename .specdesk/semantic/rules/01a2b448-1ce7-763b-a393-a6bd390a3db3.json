@@ -1,0 +1,90 @@
+{
+  "expression": {
+    "predicates": {
+      "01a2b449-72f6-7279-ae4a-f2540ebc2820": {
+        "key": "projectHasNobodyManaging",
+        "predicate": {
+          "args": [
+            {
+              "as": "h",
+              "holds": {
+                "args": [
+                  {
+                    "args": [
+                      {
+                        "field": "01a2b2ce-ae81-74d4-b179-cc6b0aa5ae91",
+                        "follow": [
+                          "01a2b1cc-993e-75eb-99a6-fdbeb24085d4"
+                        ],
+                        "of": "h"
+                      },
+                      {
+                        "literal": {
+                          "type": "enum",
+                          "value": "01a2819e-c66e-7068-881c-c981b725be83"
+                        }
+                      }
+                    ],
+                    "op": "contains"
+                  },
+                  {
+                    "as": "m",
+                    "holds": {
+                      "args": [
+                        {
+                          "args": [
+                            {
+                              "field": "01a2b2ce-ae80-72cc-a10d-dafa24af9828",
+                              "of": "m"
+                            },
+                            {
+                              "field": "01a2b2ce-ae81-74d3-89de-ef8819e6247e",
+                              "of": "h"
+                            }
+                          ],
+                          "op": "eq"
+                        },
+                        {
+                          "args": [
+                            {
+                              "field": "01a2b2ce-ae80-72cd-b4fa-18f0ca837041",
+                              "of": "m"
+                            },
+                            {
+                              "literal": {
+                                "type": "boolean",
+                                "value": true
+                              }
+                            }
+                          ],
+                          "op": "eq"
+                        }
+                      ],
+                      "op": "all"
+                    },
+                    "list": "01a2b2ce-ac9e-71bd-8975-15ba07a9841d",
+                    "op": "exists"
+                  }
+                ],
+                "op": "all"
+              },
+              "list": "01a2b2ce-ac9e-71be-a769-d1699f9a72b5",
+              "op": "exists"
+            }
+          ],
+          "op": "not"
+        },
+        "title": "專案沒有人管理"
+      }
+    }
+  },
+  "id": "01a2b448-1ce7-763b-a393-a6bd390a3db3",
+  "notes": "出處：29 §2〔共識：D187〕。停用不受「至少一位專案管理」的限制（Rule 01a2b2ce-ac9f-73d9-bfaf-be14cbe75381），那條只管成員和職責的改動。",
+  "parent": "01a2b448-1ce7-762e-ada6-ad19af0a1987",
+  "rank": "a7",
+  "statement": [
+    {
+      "text": "停用帳號讓某個專案沒有任何「專案管理」時照樣允許；那個專案標成「沒有人管理」，提示平台管理員處理。"
+    }
+  ]
+}

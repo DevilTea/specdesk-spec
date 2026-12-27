@@ -1,0 +1,171 @@
+{
+  "anchors": [
+    {
+      "kind": "condition",
+      "operationId": "01a2b448-1ce7-7626-9ba7-bb515a216c0e",
+      "outcome": "01a2b449-6612-77d8-9336-c5022f6344e5",
+      "predicate": "01a2b449-72f6-7271-9773-2f629065ea36"
+    },
+    {
+      "kind": "condition",
+      "operationId": "01a2b448-1ce7-7626-9ba7-bb515a216c0e",
+      "outcome": "01a2b449-6612-77d9-9d36-025c15758780",
+      "predicate": "01a2b449-72f6-7278-94df-8c370ca5ebd6"
+    },
+    {
+      "kind": "effect",
+      "operationId": "01a2b448-1ce7-7626-9ba7-bb515a216c0e",
+      "outcome": "01a2b449-6612-77da-8649-21707273ccec"
+    }
+  ],
+  "expression": {
+    "effects": [
+      {
+        "outcome": "01a2b449-6612-77da-8649-21707273ccec",
+        "set": {
+          "01a2b448-1ce7-7618-aabe-da193451e574": {
+            "edit": {
+              "add": [
+                {
+                  "record": {
+                    "01a2b449-660f-7278-923e-ee686ef29cdf": {
+                      "noun": "01a2b448-1ce7-761e-929b-20f64d4092f3"
+                    },
+                    "01a2b449-660f-7279-ab93-e32226adaa29": {
+                      "follow": [
+                        "01a2b449-6610-746e-a7f9-0b90163ae79c"
+                      ],
+                      "noun": "01a2b448-1ce7-761d-b07d-4294b784addd"
+                    },
+                    "01a2b449-660f-727a-a9fe-09ae315a3cb0": {
+                      "literal": {
+                        "type": "boolean",
+                        "value": true
+                      }
+                    },
+                    "01a2b449-660f-727b-bee2-f8f503f43d9a": {
+                      "literal": {
+                        "type": "boolean",
+                        "value": true
+                      }
+                    },
+                    "01a2b449-660f-727c-b7fc-6d00c480bfd8": {
+                      "literal": {
+                        "type": "boolean",
+                        "value": true
+                      }
+                    }
+                  }
+                }
+              ]
+            }
+          },
+          "01a2b448-1ce7-761b-80f9-a1407b809916": {
+            "edit": {
+              "add": [
+                {
+                  "record": {
+                    "01a2b449-6610-7460-b1b3-a93a03900e49": {
+                      "literal": {
+                        "type": "enum",
+                        "value": "01a2b449-6610-7461-93fc-e8f4bccc1e75"
+                      }
+                    },
+                    "01a2b449-6610-746b-bdd2-0e88cdbe245f": {
+                      "noun": "01a2b448-1ce7-761e-929b-20f64d4092f3"
+                    },
+                    "01a2b449-6610-746d-bc4e-7ebda5e1332e": {
+                      "literal": {
+                        "type": "boolean",
+                        "value": true
+                      }
+                    }
+                  }
+                }
+              ]
+            }
+          },
+          "01a2b448-1ce7-7623-a56e-20d91ff44326": {
+            "absent": true
+          }
+        }
+      }
+    ],
+    "predicates": {
+      "01a2b449-72f6-7271-9773-2f629065ea36": {
+        "key": "firstAdminLinkIsUsable",
+        "predicate": {
+          "args": [
+            {
+              "predicate": "01a2b449-72f6-7270-80ca-8271d504631f"
+            },
+            {
+              "args": [
+                {
+                  "noun": "01a2b448-1ce7-7623-a56e-20d91ff44326"
+                }
+              ],
+              "op": "isPresent"
+            },
+            {
+              "args": [
+                {
+                  "follow": [
+                    "01a2b500-a4c2-721a-a905-24c01c3142ae"
+                  ],
+                  "noun": "01a2b448-1ce7-7623-a56e-20d91ff44326"
+                },
+                {
+                  "noun": "01a2b500-964b-77ba-b307-1f3b21e0f1f8"
+                }
+              ],
+              "op": "eq"
+            },
+            {
+              "args": [
+                {
+                  "args": [
+                    {
+                      "noun": "01a2b1cc-9914-71f8-92b0-bc9b59149f0b"
+                    },
+                    {
+                      "follow": [
+                        "01a2b449-6611-77fa-95b7-2ffa9919c6c1"
+                      ],
+                      "noun": "01a2b448-1ce7-7623-a56e-20d91ff44326"
+                    }
+                  ],
+                  "op": "sub"
+                },
+                {
+                  "literal": {
+                    "type": "duration",
+                    "value": "PT24H"
+                  }
+                }
+              ],
+              "op": "lt"
+            }
+          ],
+          "op": "all"
+        },
+        "title": "建立第一位平台管理員的連結還能用"
+      }
+    }
+  },
+  "id": "01a2b448-1ce7-7627-83f3-b965e1382c02",
+  "notes": "出處：29 §2〔共識：D433〕〔推得：D434〕。「同時送出」只寫文字：〔缺口 #347-58｜只寫文字〕補好後：主張兩個同時送出的請求只有一個成立。欄位不合法時的結果屬於畫面，不列。",
+  "parent": "01a2b448-1ce7-7621-a538-0c9f0cc937d3",
+  "rank": "a3",
+  "statement": [
+    {
+      "text": "打開連結的人填帳號名稱和密碼，建立的帳號就是平台管理員。連結 "
+    },
+    {
+      "number": "24"
+    },
+    {
+      "text": " 小時內有效，用過，或平台已經用任何方式有了帳號，就作廢。填得不對時，連結不會用掉。同時送出的請求只有一個成立。"
+    }
+  ]
+}

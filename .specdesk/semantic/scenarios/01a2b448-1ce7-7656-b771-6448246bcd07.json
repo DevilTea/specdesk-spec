@@ -1,0 +1,136 @@
+{
+  "demonstrates": [
+    "01a2b448-1ce7-7655-bd7c-71a3f493e921"
+  ],
+  "examples": {
+    "expects": [
+      {
+        "id": "01a2b44c-3f1a-74c7-a2e4-6f090a56b6ad",
+        "source": {
+          "predicate": "01a2b449-72f6-727e-850d-f99107db0968"
+        }
+      }
+    ],
+    "inputs": [
+      {
+        "id": "01a2b44c-3f1a-74c4-817f-d67941bc6a62",
+        "source": {
+          "noun": "01a2b448-1ce7-7653-8691-00dcf09cd232"
+        }
+      },
+      {
+        "id": "01a2b44c-3f1a-74c5-aa37-d04490e99ddf",
+        "source": {
+          "noun": "01a2b448-1ce7-7654-980f-129726d2be9d"
+        }
+      },
+      {
+        "id": "01a2b44c-3f1a-74c6-bf6e-ab8e7c69eb3d",
+        "source": {
+          "noun": "01a2b1cc-9914-71f8-92b0-bc9b59149f0b"
+        }
+      }
+    ],
+    "rows": [
+      {
+        "expect": {
+          "01a2b44c-3f1a-74c7-a2e4-6f090a56b6ad": true
+        },
+        "id": "01a2b44c-3f1a-74c8-8ff3-de265315a70d",
+        "source": "requirement",
+        "title": "閒置差一秒滿 14 天",
+        "values": {
+          "01a2b44c-3f1a-74c4-817f-d67941bc6a62": "2026-03-01T00:00:00Z",
+          "01a2b44c-3f1a-74c5-aa37-d04490e99ddf": "2026-03-01T00:00:00Z",
+          "01a2b44c-3f1a-74c6-bf6e-ab8e7c69eb3d": "2026-03-14T23:59:59Z"
+        }
+      },
+      {
+        "expect": {
+          "01a2b44c-3f1a-74c7-a2e4-6f090a56b6ad": false
+        },
+        "id": "01a2b44c-3f1a-74c9-bc18-cf05703a5365",
+        "source": "requirement",
+        "title": "閒置滿 14 天",
+        "values": {
+          "01a2b44c-3f1a-74c4-817f-d67941bc6a62": "2026-03-01T00:00:00Z",
+          "01a2b44c-3f1a-74c5-aa37-d04490e99ddf": "2026-03-01T00:00:00Z",
+          "01a2b44c-3f1a-74c6-bf6e-ab8e7c69eb3d": "2026-03-15T00:00:00Z"
+        }
+      },
+      {
+        "expect": {
+          "01a2b44c-3f1a-74c7-a2e4-6f090a56b6ad": true
+        },
+        "id": "01a2b44c-3f1a-74ca-b756-cb7a3cc2b915",
+        "source": "requirement",
+        "title": "每天都用，差一秒滿 30 天",
+        "values": {
+          "01a2b44c-3f1a-74c4-817f-d67941bc6a62": "2026-03-01T00:00:00Z",
+          "01a2b44c-3f1a-74c5-aa37-d04490e99ddf": "2026-03-30T00:00:00Z",
+          "01a2b44c-3f1a-74c6-bf6e-ab8e7c69eb3d": "2026-03-30T23:59:59Z"
+        }
+      },
+      {
+        "expect": {
+          "01a2b44c-3f1a-74c7-a2e4-6f090a56b6ad": false
+        },
+        "id": "01a2b44c-3f1a-74cb-b9ac-551c830ad949",
+        "source": "requirement",
+        "title": "每天都用，登入滿 30 天",
+        "values": {
+          "01a2b44c-3f1a-74c4-817f-d67941bc6a62": "2026-03-01T00:00:00Z",
+          "01a2b44c-3f1a-74c5-aa37-d04490e99ddf": "2026-03-30T00:00:00Z",
+          "01a2b44c-3f1a-74c6-bf6e-ab8e7c69eb3d": "2026-03-31T00:00:00Z"
+        }
+      }
+    ]
+  },
+  "given": [
+    {
+      "text": [
+        {
+          "text": "小美在 "
+        },
+        {
+          "value": "01a2b44c-3f1a-74c4-817f-d67941bc6a62"
+        },
+        {
+          "text": " 登入，上次使用是 "
+        },
+        {
+          "value": "01a2b44c-3f1a-74c5-aa37-d04490e99ddf"
+        }
+      ]
+    }
+  ],
+  "id": "01a2b448-1ce7-7656-b771-6448246bcd07",
+  "then": [
+    {
+      "text": [
+        {
+          "text": "還登入著："
+        },
+        {
+          "value": "01a2b44c-3f1a-74c7-a2e4-6f090a56b6ad"
+        }
+      ]
+    }
+  ],
+  "title": "多久沒用要重新登入",
+  "when": [
+    {
+      "text": [
+        {
+          "text": "小美在 "
+        },
+        {
+          "value": "01a2b44c-3f1a-74c6-bf6e-ab8e7c69eb3d"
+        },
+        {
+          "text": " 打開 Workbench"
+        }
+      ]
+    }
+  ]
+}

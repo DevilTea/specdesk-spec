@@ -1,0 +1,154 @@
+{
+  "demonstrates": [
+    "01a2b448-1ce7-763b-a393-a6bd390a3db3"
+  ],
+  "examples": {
+    "expects": [
+      {
+        "id": "01a2b44c-3f19-751e-bcb9-2b45c163e3d6",
+        "source": {
+          "predicate": "01a2b449-72f6-7279-ae4a-f2540ebc2820"
+        }
+      }
+    ],
+    "inputs": [
+      {
+        "id": "01a2b44c-3f19-751b-9b0f-6abc5cdc581e",
+        "source": {
+          "noun": "01a2b2ce-ac9e-71bd-8975-15ba07a9841d"
+        }
+      },
+      {
+        "id": "01a2b44c-3f19-751c-a415-47c410b6ede3",
+        "source": {
+          "noun": "01a2b2ce-ac9e-71be-a769-d1699f9a72b5"
+        }
+      },
+      {
+        "id": "01a2b44c-3f19-751d-a802-a091e607babb",
+        "source": {
+          "noun": "01a2b1cc-9914-71f6-984f-9b7a4b363da3"
+        }
+      }
+    ],
+    "rows": [
+      {
+        "expect": {
+          "01a2b44c-3f19-751e-bcb9-2b45c163e3d6": false
+        },
+        "id": "01a2b44c-3f19-751f-8ec6-631caa991939",
+        "source": "requirement",
+        "title": "有一位還在用的",
+        "values": {
+          "01a2b44c-3f19-751b-9b0f-6abc5cdc581e": [
+            {
+              "01a2b2ce-ae80-72cc-a10d-dafa24af9828": "a2",
+              "01a2b2ce-ae80-72cd-b4fa-18f0ca837041": true
+            }
+          ],
+          "01a2b44c-3f19-751c-a415-47c410b6ede3": [
+            {
+              "01a2b2ce-ae81-74d3-89de-ef8819e6247e": "a2",
+              "01a2b2ce-ae81-74d4-b179-cc6b0aa5ae91": "管理"
+            }
+          ],
+          "01a2b44c-3f19-751d-a802-a091e607babb": [
+            {
+              "01a2b1cc-993e-75ea-921d-9e6533d0da50": "管理",
+              "01a2b1cc-993e-75eb-99a6-fdbeb24085d4": [
+                "01a2819e-c66e-7068-881c-c981b725be83"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "expect": {
+          "01a2b44c-3f19-751e-bcb9-2b45c163e3d6": true
+        },
+        "id": "01a2b44c-3f19-7520-8c0b-5e62e3e64c02",
+        "source": "requirement",
+        "title": "唯一的一位停用了",
+        "values": {
+          "01a2b44c-3f19-751b-9b0f-6abc5cdc581e": [
+            {
+              "01a2b2ce-ae80-72cc-a10d-dafa24af9828": "a2",
+              "01a2b2ce-ae80-72cd-b4fa-18f0ca837041": false
+            }
+          ],
+          "01a2b44c-3f19-751c-a415-47c410b6ede3": [
+            {
+              "01a2b2ce-ae81-74d3-89de-ef8819e6247e": "a2",
+              "01a2b2ce-ae81-74d4-b179-cc6b0aa5ae91": "管理"
+            }
+          ],
+          "01a2b44c-3f19-751d-a802-a091e607babb": [
+            {
+              "01a2b1cc-993e-75ea-921d-9e6533d0da50": "管理",
+              "01a2b1cc-993e-75eb-99a6-fdbeb24085d4": [
+                "01a2819e-c66e-7068-881c-c981b725be83"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "expect": {
+          "01a2b44c-3f19-751e-bcb9-2b45c163e3d6": true
+        },
+        "id": "01a2b44c-3f19-7521-bcb1-cc3cba85360f",
+        "source": "requirement",
+        "title": "成員都沒有這個職責",
+        "values": {
+          "01a2b44c-3f19-751b-9b0f-6abc5cdc581e": [
+            {
+              "01a2b2ce-ae80-72cc-a10d-dafa24af9828": "a2",
+              "01a2b2ce-ae80-72cd-b4fa-18f0ca837041": true
+            }
+          ],
+          "01a2b44c-3f19-751c-a415-47c410b6ede3": [],
+          "01a2b44c-3f19-751d-a802-a091e607babb": [
+            {
+              "01a2b1cc-993e-75ea-921d-9e6533d0da50": "管理",
+              "01a2b1cc-993e-75eb-99a6-fdbeb24085d4": [
+                "01a2819e-c66e-7068-881c-c981b725be83"
+              ]
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "given": [
+    {
+      "text": [
+        {
+          "text": "職責「管理」有「專案管理」權限"
+        }
+      ]
+    }
+  ],
+  "id": "01a2b448-1ce7-7640-8a81-21f5cca0ea97",
+  "then": [
+    {
+      "text": [
+        {
+          "text": "標成沒有人管理："
+        },
+        {
+          "value": "01a2b44c-3f19-751e-bcb9-2b45c163e3d6"
+        }
+      ]
+    }
+  ],
+  "title": "哪些專案標成沒有人管理",
+  "when": [
+    {
+      "text": [
+        {
+          "text": "平台管理員看專案清單"
+        }
+      ]
+    }
+  ]
+}

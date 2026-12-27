@@ -1,0 +1,175 @@
+{
+  "demonstrates": [
+    "01a2b448-1ce7-7628-92bb-aa7cded4fd90"
+  ],
+  "examples": {
+    "expects": [
+      {
+        "id": "01a2b501-41af-722a-a05c-f1d5c17bed0c",
+        "source": {
+          "predicate": "01a2b312-c5e5-7532-97aa-90a3ec27b86d"
+        }
+      }
+    ],
+    "inputs": [
+      {
+        "id": "01a2b44f-93de-7304-b313-56252c5a47db",
+        "source": {
+          "noun": "01a2b1cc-9914-71fa-9704-69e0e22ae658"
+        }
+      },
+      {
+        "id": "01a2b44f-93de-7305-8f34-5912b99441b6",
+        "source": {
+          "noun": "01a2b2ce-ac9e-71bd-8975-15ba07a9841d"
+        }
+      }
+    ],
+    "rows": [
+      {
+        "expect": {
+          "01a2b501-41af-722a-a05c-f1d5c17bed0c": false
+        },
+        "id": "01a2b44f-93de-7307-b7f8-b5b6fb7f5495",
+        "source": "requirement",
+        "title": "平台管理員，不是成員",
+        "values": {
+          "01a2b44f-93de-7304-b313-56252c5a47db": "a1",
+          "01a2b44f-93de-7305-8f34-5912b99441b6": [
+            {
+              "01a2b2ce-ae80-72cc-a10d-dafa24af9828": "a2",
+              "01a2b2ce-ae80-72cd-b4fa-18f0ca837041": true
+            },
+            {
+              "01a2b2ce-ae80-72cc-a10d-dafa24af9828": "a3",
+              "01a2b2ce-ae80-72cd-b4fa-18f0ca837041": false
+            }
+          ]
+        }
+      },
+      {
+        "expect": {
+          "01a2b501-41af-722a-a05c-f1d5c17bed0c": true
+        },
+        "id": "01a2b501-41af-722b-8723-359577021ee6",
+        "source": "requirement",
+        "title": "平台管理員，把自己加進來之後",
+        "values": {
+          "01a2b44f-93de-7304-b313-56252c5a47db": "a1",
+          "01a2b44f-93de-7305-8f34-5912b99441b6": [
+            {
+              "01a2b2ce-ae80-72cc-a10d-dafa24af9828": "a2",
+              "01a2b2ce-ae80-72cd-b4fa-18f0ca837041": true
+            },
+            {
+              "01a2b2ce-ae80-72cc-a10d-dafa24af9828": "a3",
+              "01a2b2ce-ae80-72cd-b4fa-18f0ca837041": false
+            },
+            {
+              "01a2b2ce-ae80-72cc-a10d-dafa24af9828": "a1",
+              "01a2b2ce-ae80-72cd-b4fa-18f0ca837041": true
+            }
+          ]
+        }
+      },
+      {
+        "expect": {
+          "01a2b501-41af-722a-a05c-f1d5c17bed0c": true
+        },
+        "id": "01a2b44f-93de-7308-ab0e-3754b5669329",
+        "source": "requirement",
+        "title": "成員",
+        "values": {
+          "01a2b44f-93de-7304-b313-56252c5a47db": "a2",
+          "01a2b44f-93de-7305-8f34-5912b99441b6": [
+            {
+              "01a2b2ce-ae80-72cc-a10d-dafa24af9828": "a2",
+              "01a2b2ce-ae80-72cd-b4fa-18f0ca837041": true
+            },
+            {
+              "01a2b2ce-ae80-72cc-a10d-dafa24af9828": "a3",
+              "01a2b2ce-ae80-72cd-b4fa-18f0ca837041": false
+            }
+          ]
+        }
+      },
+      {
+        "expect": {
+          "01a2b501-41af-722a-a05c-f1d5c17bed0c": false
+        },
+        "id": "01a2b44f-93de-7309-81e9-ff2d043af4e4",
+        "source": "requirement",
+        "title": "帳號停用的成員",
+        "values": {
+          "01a2b44f-93de-7304-b313-56252c5a47db": "a3",
+          "01a2b44f-93de-7305-8f34-5912b99441b6": [
+            {
+              "01a2b2ce-ae80-72cc-a10d-dafa24af9828": "a2",
+              "01a2b2ce-ae80-72cd-b4fa-18f0ca837041": true
+            },
+            {
+              "01a2b2ce-ae80-72cc-a10d-dafa24af9828": "a3",
+              "01a2b2ce-ae80-72cd-b4fa-18f0ca837041": false
+            }
+          ]
+        }
+      },
+      {
+        "expect": {
+          "01a2b501-41af-722a-a05c-f1d5c17bed0c": false
+        },
+        "id": "01a2b44f-93de-730a-a58e-f286d093e913",
+        "source": "requirement",
+        "title": "主機上的 CLI",
+        "values": {
+          "01a2b44f-93de-7304-b313-56252c5a47db": null,
+          "01a2b44f-93de-7305-8f34-5912b99441b6": [
+            {
+              "01a2b2ce-ae80-72cc-a10d-dafa24af9828": "a2",
+              "01a2b2ce-ae80-72cd-b4fa-18f0ca837041": true
+            },
+            {
+              "01a2b2ce-ae80-72cc-a10d-dafa24af9828": "a3",
+              "01a2b2ce-ae80-72cd-b4fa-18f0ca837041": false
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "given": [
+    {
+      "text": [
+        {
+          "text": "專案「商店」的成員是小美（a2），還有一位帳號停用的成員"
+        }
+      ]
+    }
+  ],
+  "id": "01a2b44f-8462-7405-b219-2d4f822f2146",
+  "then": [
+    {
+      "text": [
+        {
+          "text": "看得到內容："
+        },
+        {
+          "value": "01a2b501-41af-722a-a05c-f1d5c17bed0c"
+        }
+      ]
+    }
+  ],
+  "title": "平台管理員打開沒有參加的專案",
+  "when": [
+    {
+      "text": [
+        {
+          "value": "01a2b44f-93de-7304-b313-56252c5a47db"
+        },
+        {
+          "text": " 打開「商店」"
+        }
+      ]
+    }
+  ]
+}

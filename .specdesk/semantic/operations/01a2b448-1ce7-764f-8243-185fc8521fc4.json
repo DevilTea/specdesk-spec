@@ -1,0 +1,48 @@
+{
+  "id": "01a2b448-1ce7-764f-8243-185fc8521fc4",
+  "key": "logIn",
+  "notes": "出處：29 §3（D118、D195）。代碼和失敗的先後不是需求，RFC 沒有寫。〔缺口 #347-8｜換了寫法〕補好後：標明失敗之間沒有規定先後。",
+  "outcomes": [
+    {
+      "changes": [],
+      "code": "RATE_LIMITED",
+      "id": "01a2b449-6615-7237-a1b8-d055f40dce2a",
+      "key": "rateLimited",
+      "kind": "failure",
+      "title": "失敗太多次，稍後再試"
+    },
+    {
+      "changes": [
+        "01a2b500-964b-77cc-beb2-bfa393fe5a22"
+      ],
+      "code": "BAD_CREDENTIALS",
+      "id": "01a2b449-6615-7238-bd90-76eb3af41c94",
+      "key": "badCredentials",
+      "kind": "failure",
+      "title": "帳號名稱或密碼不對"
+    },
+    {
+      "changes": [
+        "01a2b448-1ce7-761a-a252-12829693ec3e"
+      ],
+      "choices": [
+        {
+          "fresh": true,
+          "noun": "01a2b448-1ce7-764e-9c00-7640d6a23938"
+        }
+      ],
+      "code": "LOGGED_IN",
+      "id": "01a2b449-6615-7239-a801-0d0f9f4b3129",
+      "key": "loggedIn",
+      "kind": "success",
+      "title": "登入了"
+    }
+  ],
+  "params": [
+    "01a2b448-1ce7-764b-b957-9c1a19a8184b",
+    "01a2b448-1ce7-764c-a7b5-728512fa73d9",
+    "01a2b500-964b-77bb-a9f7-8a8f7e0a1c83",
+    "01a2b1cc-9914-71f8-92b0-bc9b59149f0b"
+  ],
+  "title": "登入"
+}

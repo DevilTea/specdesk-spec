@@ -1,0 +1,183 @@
+{
+  "anchors": [
+    {
+      "kind": "condition",
+      "operationId": "01a2b448-1ce7-764f-8243-185fc8521fc4",
+      "outcome": "01a2b449-6615-7238-bd90-76eb3af41c94",
+      "predicate": "01a2b449-72f6-727b-8f8b-8faec060b7c9"
+    },
+    {
+      "kind": "effect",
+      "operationId": "01a2b448-1ce7-764f-8243-185fc8521fc4",
+      "outcome": "01a2b449-6615-7239-a801-0d0f9f4b3129"
+    }
+  ],
+  "expression": {
+    "effects": [
+      {
+        "outcome": "01a2b449-6615-7239-a801-0d0f9f4b3129",
+        "set": {
+          "01a2b448-1ce7-761a-a252-12829693ec3e": {
+            "edit": {
+              "add": [
+                {
+                  "record": {
+                    "01a2b449-6610-745c-85ad-3cf30e607cdc": {
+                      "noun": "01a2b448-1ce7-764e-9c00-7640d6a23938"
+                    },
+                    "01a2b449-6610-745d-94cf-08dfd35d0184": {
+                      "args": [
+                        {
+                          "formula": "01a2b44c-d631-7335-9572-d9c012b4e878"
+                        },
+                        {
+                          "literal": {
+                            "type": "text",
+                            "value": ""
+                          }
+                        }
+                      ],
+                      "op": "coalesce"
+                    },
+                    "01a2b449-6610-745e-a786-4adf24ccf66f": {
+                      "noun": "01a2b1cc-9914-71f8-92b0-bc9b59149f0b"
+                    },
+                    "01a2b449-6610-745f-9fee-9669903010b3": {
+                      "noun": "01a2b1cc-9914-71f8-92b0-bc9b59149f0b"
+                    }
+                  }
+                }
+              ]
+            }
+          }
+        }
+      }
+    ],
+    "formulas": {
+      "01a2b44c-d631-7335-9572-d9c012b4e878": {
+        "expression": {
+          "as": "a",
+          "first": true,
+          "list": "01a2b448-1ce7-7618-aabe-da193451e574",
+          "of": {
+            "field": "01a2b449-660f-7278-923e-ee686ef29cdf",
+            "of": "a"
+          },
+          "op": "collect",
+          "orderBy": [
+            {
+              "by": {
+                "field": "01a2b449-660f-7278-923e-ee686ef29cdf",
+                "of": "a"
+              }
+            }
+          ],
+          "where": {
+            "args": [
+              {
+                "field": "01a2b449-660f-7279-ab93-e32226adaa29",
+                "of": "a"
+              },
+              {
+                "noun": "01a2b448-1ce7-764b-b957-9c1a19a8184b"
+              }
+            ],
+            "op": "eq"
+          }
+        },
+        "key": "signedInAccount",
+        "title": "登入的是哪個帳號",
+        "type": {
+          "optional": true,
+          "type": "text"
+        }
+      }
+    },
+    "predicates": {
+      "01a2b449-72f6-727b-8f8b-8faec060b7c9": {
+        "key": "credentialsAreRight",
+        "predicate": {
+          "args": [
+            {
+              "args": [
+                {
+                  "noun": "01a2b448-1ce7-764c-a7b5-728512fa73d9"
+                },
+                {
+                  "literal": {
+                    "type": "boolean",
+                    "value": true
+                  }
+                }
+              ],
+              "op": "eq"
+            },
+            {
+              "as": "a",
+              "holds": {
+                "args": [
+                  {
+                    "args": [
+                      {
+                        "field": "01a2b449-660f-7279-ab93-e32226adaa29",
+                        "of": "a"
+                      },
+                      {
+                        "noun": "01a2b448-1ce7-764b-b957-9c1a19a8184b"
+                      }
+                    ],
+                    "op": "eq"
+                  },
+                  {
+                    "args": [
+                      {
+                        "field": "01a2b449-660f-727b-bee2-f8f503f43d9a",
+                        "of": "a"
+                      },
+                      {
+                        "literal": {
+                          "type": "boolean",
+                          "value": true
+                        }
+                      }
+                    ],
+                    "op": "eq"
+                  },
+                  {
+                    "args": [
+                      {
+                        "field": "01a2b449-660f-727c-b7fc-6d00c480bfd8",
+                        "of": "a"
+                      },
+                      {
+                        "literal": {
+                          "type": "boolean",
+                          "value": true
+                        }
+                      }
+                    ],
+                    "op": "eq"
+                  }
+                ],
+                "op": "all"
+              },
+              "list": "01a2b448-1ce7-7618-aabe-da193451e574",
+              "op": "exists"
+            }
+          ],
+          "op": "all"
+        },
+        "title": "帳號和密碼對，帳號還在用"
+      }
+    }
+  },
+  "id": "01a2b448-1ce7-7650-a28b-7df6ba5af245",
+  "notes": "出處：29 §3〔共識：D118、D195〕、§2（D187）。停用的帳號登入時回哪一種錯誤，RFC 沒有寫，這裡和密碼不對相同。",
+  "parent": "01a2b448-1ce7-7643-aec5-9e3db948f694",
+  "rank": "a2",
+  "statement": [
+    {
+      "text": "帳號名稱和密碼都對、帳號沒有停用、也設定過密碼時才能登入。登入成功或失敗都不記進平台的 audit log。"
+    }
+  ]
+}
