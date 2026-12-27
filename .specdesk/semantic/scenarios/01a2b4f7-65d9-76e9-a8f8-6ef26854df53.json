@@ -1,0 +1,100 @@
+{
+  "demonstrates": [
+    "01a2b4f7-65d9-76cc-8701-51838047f0b4"
+  ],
+  "examples": {
+    "expects": [
+      {
+        "id": "01a2b4f7-70dd-7759-b83e-3abbdfe934c5",
+        "source": {
+          "predicate": "01a2b4f7-6e1b-77a2-9a1c-fd75e55c8e38"
+        }
+      }
+    ],
+    "inputs": [
+      {
+        "id": "01a2b4f7-70dd-7757-baa9-86238bbd4656",
+        "source": {
+          "noun": "01a2b4f7-65d9-76ca-9dfb-107d3535d1b3"
+        }
+      },
+      {
+        "id": "01a2b4f7-70dd-7758-8d0d-37354cef11ad",
+        "source": {
+          "noun": "01a2b4f7-65d9-76cb-ac58-c83a9fd4ee84"
+        }
+      }
+    ],
+    "rows": [
+      {
+        "expect": {
+          "01a2b4f7-70dd-7759-b83e-3abbdfe934c5": true
+        },
+        "id": "01a2b4f7-70dd-775a-8d83-b5af154620a5",
+        "source": "requirement",
+        "title": "範圍內的 Rule 錨在它上面",
+        "values": {
+          "01a2b4f7-70dd-7757-baa9-86238bbd4656": [
+            "merge"
+          ],
+          "01a2b4f7-70dd-7758-8d0d-37354cef11ad": "merge"
+        }
+      },
+      {
+        "expect": {
+          "01a2b4f7-70dd-7759-b83e-3abbdfe934c5": false
+        },
+        "id": "01a2b4f7-70dd-775b-8a0d-9d1bae08d2c9",
+        "source": "requirement",
+        "title": "只因為被引用才帶進來",
+        "values": {
+          "01a2b4f7-70dd-7757-baa9-86238bbd4656": [
+            "merge"
+          ],
+          "01a2b4f7-70dd-7758-8d0d-37354cef11ad": "fetch"
+        }
+      }
+    ]
+  },
+  "given": [
+    {
+      "text": [
+        {
+          "text": "交接範圍內的操作是 "
+        },
+        {
+          "value": "01a2b4f7-70dd-7757-baa9-86238bbd4656"
+        }
+      ]
+    }
+  ],
+  "id": "01a2b4f7-65d9-76e9-a8f8-6ef26854df53",
+  "then": [
+    {
+      "text": [
+        {
+          "text": "算進交接："
+        },
+        {
+          "value": "01a2b4f7-70dd-7759-b83e-3abbdfe934c5"
+        }
+      ]
+    }
+  ],
+  "title": "操作的缺口算不算進交接",
+  "when": [
+    {
+      "text": [
+        {
+          "text": "操作 "
+        },
+        {
+          "value": "01a2b4f7-70dd-7758-8d0d-37354cef11ad"
+        },
+        {
+          "text": " 有一個結果沒有例子"
+        }
+      ]
+    }
+  ]
+}

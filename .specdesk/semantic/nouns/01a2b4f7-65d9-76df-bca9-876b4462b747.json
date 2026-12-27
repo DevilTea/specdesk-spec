@@ -1,0 +1,49 @@
+{
+  "definition": [
+    {
+      "text": "原本一致的每一列例子，在改過的規格上變成怎樣。"
+    }
+  ],
+  "id": "01a2b4f7-65d9-76df-bca9-876b4462b747",
+  "key": "mutantRows",
+  "notes": "原本就不一致、或求不出值的列不在這裡。",
+  "title": "每一列在改過的規格上",
+  "type": {
+    "fields": [
+      {
+        "id": "01a2b4f7-676a-72c9-a5ef-0ad31c69ee24",
+        "key": "row",
+        "title": "哪一列",
+        "type": {
+          "type": "text"
+        }
+      },
+      {
+        "id": "01a2b4f7-676a-72ca-b9d0-7eb6d0d1b86f",
+        "key": "after",
+        "title": "變成",
+        "type": {
+          "type": "enum",
+          "values": [
+            {
+              "id": "01a2b4f7-676a-72cb-97c5-fcf04ffcd143",
+              "title": "照樣一致",
+              "value": "consistent"
+            },
+            {
+              "id": "01a2b4f7-676a-72cc-abfb-899b03141aff",
+              "title": "變成矛盾",
+              "value": "contradiction"
+            },
+            {
+              "id": "01a2b4f7-676a-72cd-8d09-18077034fc91",
+              "title": "變成求不出值",
+              "value": "notEvaluable"
+            }
+          ]
+        }
+      }
+    ],
+    "type": "list"
+  }
+}

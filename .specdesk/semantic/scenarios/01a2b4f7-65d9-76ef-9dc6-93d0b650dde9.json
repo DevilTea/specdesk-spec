@@ -1,0 +1,136 @@
+{
+  "demonstrates": [
+    "01a2b4f7-65d9-76d7-845c-4dba9216912f"
+  ],
+  "examples": {
+    "expects": [
+      {
+        "id": "01a2b4f7-70dd-776c-aedd-9771929bff05",
+        "source": {
+          "predicate": "01a2b4f7-6e1b-77a5-b66b-5ea2fc3aa968"
+        }
+      }
+    ],
+    "inputs": [
+      {
+        "id": "01a2b4f7-70dd-776b-9695-593e0dd11d15",
+        "source": {
+          "noun": "01a2b4f7-65d9-76d6-8f47-3dd148ab08c8"
+        }
+      }
+    ],
+    "rows": [
+      {
+        "expect": {
+          "01a2b4f7-70dd-776c-aedd-9771929bff05": true
+        },
+        "id": "01a2b4f7-70dd-776d-acc9-2b317b5e2567",
+        "source": "requirement",
+        "title": "一份範例資料寫了理由",
+        "values": {
+          "01a2b4f7-70dd-776b-9695-593e0dd11d15": [
+            {
+              "01a2b4f7-6767-740f-bf74-a957b59eb23b": "範例 A",
+              "01a2b4f7-6767-7410-867a-3e59fe52e217": true,
+              "01a2b4f7-6767-7411-8171-a3c3d7882c79": true
+            }
+          ]
+        }
+      },
+      {
+        "expect": {
+          "01a2b4f7-70dd-776c-aedd-9771929bff05": false
+        },
+        "id": "01a2b4f7-70dd-776e-a063-f740936670a5",
+        "source": "requirement",
+        "title": "只有一列寫了，但是值不合型別",
+        "values": {
+          "01a2b4f7-70dd-776b-9695-593e0dd11d15": [
+            {
+              "01a2b4f7-6767-740f-bf74-a957b59eb23b": "例子列 1",
+              "01a2b4f7-6767-7410-867a-3e59fe52e217": true,
+              "01a2b4f7-6767-7411-8171-a3c3d7882c79": false
+            }
+          ]
+        }
+      },
+      {
+        "expect": {
+          "01a2b4f7-70dd-776c-aedd-9771929bff05": false
+        },
+        "id": "01a2b4f7-70dd-776f-a1c9-009f82f2c695",
+        "source": "requirement",
+        "title": "可以不給，沒有一處給",
+        "values": {
+          "01a2b4f7-70dd-776b-9695-593e0dd11d15": [
+            {
+              "01a2b4f7-6767-740f-bf74-a957b59eb23b": "範例 A",
+              "01a2b4f7-6767-7410-867a-3e59fe52e217": false,
+              "01a2b4f7-6767-7411-8171-a3c3d7882c79": true
+            }
+          ]
+        }
+      },
+      {
+        "expect": {
+          "01a2b4f7-70dd-776c-aedd-9771929bff05": false
+        },
+        "id": "01a2b4f7-70dd-7770-9ed5-4993234a7ac4",
+        "source": "requirement",
+        "title": "所在的清單是空的",
+        "values": {
+          "01a2b4f7-70dd-776b-9695-593e0dd11d15": []
+        }
+      },
+      {
+        "expect": {
+          "01a2b4f7-70dd-776c-aedd-9771929bff05": true
+        },
+        "id": "01a2b4f7-70dd-7771-b3aa-cc8e34f6a85d",
+        "source": "derived",
+        "title": "一處不合，另一處合",
+        "values": {
+          "01a2b4f7-70dd-776b-9695-593e0dd11d15": [
+            {
+              "01a2b4f7-6767-740f-bf74-a957b59eb23b": "例子列 1",
+              "01a2b4f7-6767-7410-867a-3e59fe52e217": true,
+              "01a2b4f7-6767-7411-8171-a3c3d7882c79": false
+            },
+            {
+              "01a2b4f7-6767-740f-bf74-a957b59eb23b": "範例 A",
+              "01a2b4f7-6767-7410-867a-3e59fe52e217": true,
+              "01a2b4f7-6767-7411-8171-a3c3d7882c79": true
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "given": [],
+  "id": "01a2b4f7-65d9-76ef-9dc6-93d0b650dde9",
+  "then": [
+    {
+      "text": [
+        {
+          "text": "有用到："
+        },
+        {
+          "value": "01a2b4f7-70dd-776c-aedd-9771929bff05"
+        }
+      ]
+    }
+  ],
+  "title": "why 有沒有用到",
+  "when": [
+    {
+      "text": [
+        {
+          "text": "欄位 why 出現的地方是 "
+        },
+        {
+          "value": "01a2b4f7-70dd-776b-9695-593e0dd11d15"
+        }
+      ]
+    }
+  ]
+}

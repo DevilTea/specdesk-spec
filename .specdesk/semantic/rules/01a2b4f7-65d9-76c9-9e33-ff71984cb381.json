@@ -1,0 +1,260 @@
+{
+  "expression": {
+    "formulas": {
+      "01a2b4f7-6e1b-77a1-be41-9a5ef3c30499": {
+        "expression": {
+          "condition": {
+            "args": [
+              {
+                "predicate": "01a2b3f4-5247-703b-9439-e820312f8484"
+              },
+              {
+                "args": [
+                  {
+                    "args": [
+                      {
+                        "noun": "01a2b3f4-4c96-7111-95f6-b6e1a2109bb1"
+                      }
+                    ],
+                    "op": "isPresent"
+                  }
+                ],
+                "op": "not"
+              }
+            ],
+            "op": "any"
+          },
+          "else": {
+            "condition": {
+              "args": [
+                {
+                  "args": [
+                    {
+                      "noun": "01a2b3f4-4c96-710f-9fd9-f04516a740a1"
+                    }
+                  ],
+                  "op": "isPresent"
+                },
+                {
+                  "args": [
+                    {
+                      "args": [
+                        {
+                          "noun": "01a2b3f4-4c96-710f-9fd9-f04516a740a1"
+                        },
+                        {
+                          "literal": {
+                            "type": "text",
+                            "value": ""
+                          }
+                        }
+                      ],
+                      "op": "coalesce"
+                    },
+                    {
+                      "args": [
+                        {
+                          "noun": "01a2b3f4-4c96-7111-95f6-b6e1a2109bb1"
+                        },
+                        {
+                          "literal": {
+                            "type": "text",
+                            "value": ""
+                          }
+                        }
+                      ],
+                      "op": "coalesce"
+                    }
+                  ],
+                  "op": "neq"
+                }
+              ],
+              "op": "all"
+            },
+            "else": {
+              "condition": {
+                "args": [
+                  {
+                    "args": [
+                      {
+                        "noun": "01a2b3f4-4c96-7111-95f6-b6e1a2109bb1"
+                      },
+                      {
+                        "literal": {
+                          "type": "text",
+                          "value": ""
+                        }
+                      }
+                    ],
+                    "op": "coalesce"
+                  },
+                  {
+                    "noun": "01a2b4f7-65d8-74bf-82ed-56f7b23b40f0"
+                  }
+                ],
+                "op": "eq"
+              },
+              "else": {
+                "absent": true
+              },
+              "op": "if",
+              "then": {
+                "condition": {
+                  "args": [
+                    {
+                      "args": [
+                        {
+                          "noun": "01a2b3f4-4c96-710f-9fd9-f04516a740a1"
+                        }
+                      ],
+                      "op": "isPresent"
+                    }
+                  ],
+                  "op": "not"
+                },
+                "else": {
+                  "literal": {
+                    "type": "enum",
+                    "value": "01a2b28b-dcd9-7623-9891-744e7a6a7a4d"
+                  }
+                },
+                "op": "if",
+                "then": {
+                  "literal": {
+                    "type": "enum",
+                    "value": "01a2b28b-dcd9-7627-9559-a74d22ad4abe"
+                  }
+                }
+              }
+            },
+            "op": "if",
+            "then": {
+              "condition": {
+                "args": [
+                  {
+                    "args": [
+                      {
+                        "args": [
+                          {
+                            "noun": "01a2b3f4-4c96-710f-9fd9-f04516a740a1"
+                          },
+                          {
+                            "literal": {
+                              "type": "text",
+                              "value": ""
+                            }
+                          }
+                        ],
+                        "op": "coalesce"
+                      },
+                      {
+                        "noun": "01a2b4f7-65d8-74bf-82ed-56f7b23b40f0"
+                      }
+                    ],
+                    "op": "eq"
+                  },
+                  {
+                    "args": [
+                      {
+                        "args": [
+                          {
+                            "noun": "01a2b3f4-4c96-7111-95f6-b6e1a2109bb1"
+                          },
+                          {
+                            "literal": {
+                              "type": "text",
+                              "value": ""
+                            }
+                          }
+                        ],
+                        "op": "coalesce"
+                      },
+                      {
+                        "noun": "01a2b4f7-65d8-74bf-82ed-56f7b23b40f0"
+                      }
+                    ],
+                    "op": "eq"
+                  }
+                ],
+                "op": "any"
+              },
+              "else": {
+                "absent": true
+              },
+              "op": "if",
+              "then": {
+                "literal": {
+                  "type": "enum",
+                  "value": "01a2b28b-dcd9-7624-b500-c760546afc33"
+                }
+              }
+            }
+          },
+          "op": "if",
+          "then": {
+            "condition": {
+              "args": [
+                {
+                  "args": [
+                    {
+                      "noun": "01a2b3f4-4c96-710f-9fd9-f04516a740a1"
+                    }
+                  ],
+                  "op": "isPresent"
+                },
+                {
+                  "args": [
+                    {
+                      "args": [
+                        {
+                          "noun": "01a2b3f4-4c96-710f-9fd9-f04516a740a1"
+                        },
+                        {
+                          "literal": {
+                            "type": "text",
+                            "value": ""
+                          }
+                        }
+                      ],
+                      "op": "coalesce"
+                    },
+                    {
+                      "noun": "01a2b4f7-65d8-74bf-82ed-56f7b23b40f0"
+                    }
+                  ],
+                  "op": "eq"
+                }
+              ],
+              "op": "all"
+            },
+            "else": {
+              "absent": true
+            },
+            "op": "if",
+            "then": {
+              "literal": {
+                "type": "enum",
+                "value": "01a2b28b-dcd9-7626-9f84-88c00741887f"
+              }
+            }
+          }
+        },
+        "key": "outcomeResultOnTarget",
+        "title": "這一列對結果的結果；沒有碰到時沒有值",
+        "type": {
+          "noun": "01a2b28b-dc03-7518-b9d3-ed131573a50b",
+          "optional": true
+        }
+      }
+    }
+  },
+  "id": "01a2b4f7-65d9-76c9-9e33-ff71984cb381",
+  "notes": "出處：11 §6「範例的目標、命中和斷言」〔共識：D491 (2)〕、兩個都不符〔推得：D476 (C)、D491 (2)〕、外部系統決定的〔推得：D455 (3)、D463 (1)、D491 (2)〕、算不出結果〔推得：D491 (2)〕。這裡的 claimTarget 是結果的 key。求值預算跳過的列可能得到任何一個結果，對每個結果都是還沒檢查〔推得：D491 (2)〕，沒有寫進公式。沒有結果欄的列照樣命中合成結果時讀到的錨點、Predicate 和門檻〔推得：D455、D491 (2)〕。",
+  "parent": "01a2b4f7-65d8-74bc-b2f0-d0f4c244921d",
+  "rank": "a7",
+  "statement": [
+    {
+      "text": "操作的結果當成目標時，看這一列模型算出的結果：算出的就是它，沒有寫結果欄是缺預期值，寫的也是它是通過。寫的和算出的不同時，兩個結果都是不符。算不出結果，或寫的由外部系統決定、模型算出的是別的時，只碰到寫的那個結果，是求不出。"
+    }
+  ]
+}

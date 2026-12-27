@@ -1,0 +1,185 @@
+{
+  "demonstrates": [
+    "01a2b4f7-65d9-76dd-836c-b37afa8c634b"
+  ],
+  "examples": {
+    "expects": [
+      {
+        "id": "01a2b4f7-70dd-7779-b975-afb71d2feeec",
+        "source": {
+          "formula": "01a2b4f7-6e1b-77a7-b451-d31d669b9ed4"
+        }
+      },
+      {
+        "id": "01a2b4f7-70dd-777a-be3b-60479502545a",
+        "source": {
+          "predicate": "01a2b4f7-6e1b-77a8-9cc1-bfd47b480816"
+        }
+      }
+    ],
+    "inputs": [
+      {
+        "id": "01a2b4f7-70dd-7777-93f1-2550b05bd82c",
+        "source": {
+          "noun": "01a2b4f7-65d9-76dc-aca3-e9ef02141fa5"
+        }
+      },
+      {
+        "id": "01a2b4f7-70dd-7778-a8ee-f55164b0dc3d",
+        "source": {
+          "noun": "01a2b4f7-65d9-76db-a429-f133924445e0"
+        }
+      }
+    ],
+    "rows": [
+      {
+        "expect": {
+          "01a2b4f7-70dd-7779-b975-afb71d2feeec": [
+            {
+              "01a2b4f7-6e1e-76cb-8d0e-c5fc4dfe6f2c": "A"
+            }
+          ],
+          "01a2b4f7-70dd-777a-be3b-60479502545a": true
+        },
+        "id": "01a2b4f7-70dd-777b-9bc5-2ad27e8dca4b",
+        "source": "requirement",
+        "title": "一列得到 merged，一列得到 conflict",
+        "values": {
+          "01a2b4f7-70dd-7777-93f1-2550b05bd82c": {
+            "01a2b4f7-6769-7728-b3c0-947ddf4acff7": "merge",
+            "01a2b4f7-6769-7729-b0ff-a24679ae90c8": "merged"
+          },
+          "01a2b4f7-70dd-7778-a8ee-f55164b0dc3d": [
+            {
+              "01a2b4f7-6768-7764-aa86-de1737a38835": "A",
+              "01a2b4f7-6768-7765-9222-55197407afa2": "merge",
+              "01a2b4f7-6768-7766-a0b5-28e913a6a023": "merged"
+            },
+            {
+              "01a2b4f7-6768-7764-aa86-de1737a38835": "B",
+              "01a2b4f7-6768-7765-9222-55197407afa2": "merge",
+              "01a2b4f7-6768-7766-a0b5-28e913a6a023": "conflict"
+            }
+          ]
+        }
+      },
+      {
+        "expect": {
+          "01a2b4f7-70dd-7779-b975-afb71d2feeec": [],
+          "01a2b4f7-70dd-777a-be3b-60479502545a": false
+        },
+        "id": "01a2b4f7-70de-74f7-a171-b927bc50a6ed",
+        "source": "requirement",
+        "title": "只有別的操作的列",
+        "values": {
+          "01a2b4f7-70dd-7777-93f1-2550b05bd82c": {
+            "01a2b4f7-6769-7728-b3c0-947ddf4acff7": "merge",
+            "01a2b4f7-6769-7729-b0ff-a24679ae90c8": "merged"
+          },
+          "01a2b4f7-70dd-7778-a8ee-f55164b0dc3d": [
+            {
+              "01a2b4f7-6768-7764-aa86-de1737a38835": "A",
+              "01a2b4f7-6768-7765-9222-55197407afa2": "push",
+              "01a2b4f7-6768-7766-a0b5-28e913a6a023": "merged"
+            }
+          ]
+        }
+      },
+      {
+        "expect": {
+          "01a2b4f7-70dd-7779-b975-afb71d2feeec": [
+            {
+              "01a2b4f7-6e1e-76cb-8d0e-c5fc4dfe6f2c": "B"
+            }
+          ],
+          "01a2b4f7-70dd-777a-be3b-60479502545a": true
+        },
+        "id": "01a2b4f7-70de-74f8-b020-02272631baa3",
+        "source": "requirement",
+        "title": "算不出結果的列不算",
+        "values": {
+          "01a2b4f7-70dd-7777-93f1-2550b05bd82c": {
+            "01a2b4f7-6769-7728-b3c0-947ddf4acff7": "merge",
+            "01a2b4f7-6769-7729-b0ff-a24679ae90c8": "merged"
+          },
+          "01a2b4f7-70dd-7778-a8ee-f55164b0dc3d": [
+            {
+              "01a2b4f7-6768-7764-aa86-de1737a38835": "A",
+              "01a2b4f7-6768-7765-9222-55197407afa2": "merge"
+            },
+            {
+              "01a2b4f7-6768-7764-aa86-de1737a38835": "B",
+              "01a2b4f7-6768-7765-9222-55197407afa2": "merge",
+              "01a2b4f7-6768-7766-a0b5-28e913a6a023": "merged"
+            }
+          ]
+        }
+      },
+      {
+        "expect": {
+          "01a2b4f7-70dd-7779-b975-afb71d2feeec": [],
+          "01a2b4f7-70dd-777a-be3b-60479502545a": false
+        },
+        "id": "01a2b4f7-70de-74f9-840f-80a0c528c09a",
+        "source": "requirement",
+        "title": "只有算不出結果的列",
+        "values": {
+          "01a2b4f7-70dd-7777-93f1-2550b05bd82c": {
+            "01a2b4f7-6769-7728-b3c0-947ddf4acff7": "merge",
+            "01a2b4f7-6769-7729-b0ff-a24679ae90c8": "merged"
+          },
+          "01a2b4f7-70dd-7778-a8ee-f55164b0dc3d": [
+            {
+              "01a2b4f7-6768-7764-aa86-de1737a38835": "A",
+              "01a2b4f7-6768-7765-9222-55197407afa2": "merge"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "given": [
+    {
+      "text": [
+        {
+          "text": "invariant「草稿是空的」錨在 "
+        },
+        {
+          "value": "01a2b4f7-70dd-7777-93f1-2550b05bd82c"
+        }
+      ]
+    }
+  ],
+  "id": "01a2b4f7-65d9-76f1-a5c6-08a97cf5788d",
+  "then": [
+    {
+      "text": [
+        {
+          "text": "要看的列是 "
+        },
+        {
+          "value": "01a2b4f7-70dd-7779-b975-afb71d2feeec"
+        },
+        {
+          "text": "；有列可以看："
+        },
+        {
+          "value": "01a2b4f7-70dd-777a-be3b-60479502545a"
+        }
+      ]
+    }
+  ],
+  "title": "merge 之後草稿是空的",
+  "when": [
+    {
+      "text": [
+        {
+          "text": "測試操作的例子列是 "
+        },
+        {
+          "value": "01a2b4f7-70dd-7778-a8ee-f55164b0dc3d"
+        }
+      ]
+    }
+  ]
+}

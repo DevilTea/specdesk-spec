@@ -1,0 +1,177 @@
+{
+  "expression": {
+    "formulas": {
+      "01a2b4f7-6e1b-77a3-affb-fd12d87bf86e": {
+        "expression": {
+          "condition": {
+            "args": [
+              {
+                "args": [
+                  {
+                    "noun": "01a2b4f7-65d9-76d3-826f-cd3a00376d37"
+                  },
+                  {
+                    "literal": {
+                      "type": "boolean",
+                      "value": true
+                    }
+                  }
+                ],
+                "op": "eq"
+              },
+              {
+                "args": [
+                  {
+                    "as": "f",
+                    "holds": {
+                      "args": [
+                        {
+                          "field": "01a2b4f7-6767-740a-8718-5c07460199ac",
+                          "of": "f"
+                        },
+                        {
+                          "literal": {
+                            "type": "boolean",
+                            "value": true
+                          }
+                        }
+                      ],
+                      "op": "eq"
+                    },
+                    "list": "01a2b4f7-65d9-76d2-82ea-fa7168a73c60",
+                    "op": "forall"
+                  }
+                ],
+                "op": "not"
+              }
+            ],
+            "op": "any"
+          },
+          "else": {
+            "condition": {
+              "as": "f",
+              "holds": {
+                "args": [
+                  {
+                    "field": "01a2b4f7-6767-740b-93f1-1a14a839cc4d",
+                    "of": "f"
+                  },
+                  {
+                    "literal": {
+                      "type": "boolean",
+                      "value": true
+                    }
+                  }
+                ],
+                "op": "eq"
+              },
+              "list": "01a2b4f7-65d9-76d2-82ea-fa7168a73c60",
+              "op": "forall"
+            },
+            "else": {
+              "literal": {
+                "type": "enum",
+                "value": "01a2b4f7-6767-740d-858d-29cf3fa31e6a"
+              }
+            },
+            "op": "if",
+            "then": {
+              "literal": {
+                "type": "enum",
+                "value": "01a2b4f7-6767-740e-8921-8104170724db"
+              }
+            }
+          },
+          "op": "if",
+          "then": {
+            "literal": {
+              "type": "enum",
+              "value": "01a2b4f7-6767-740c-8b7e-423639586047"
+            }
+          }
+        },
+        "key": "shapeBasis",
+        "title": "形狀當依據",
+        "type": {
+          "noun": "01a2b4f7-65d9-76d4-ad1d-8d303d18a619"
+        }
+      },
+      "01a2b4f7-6e1b-77a4-ae5b-4b0bd9a633da": {
+        "expression": {
+          "condition": {
+            "args": [
+              {
+                "args": [
+                  {
+                    "noun": "01a2b4f7-65d9-76d3-826f-cd3a00376d37"
+                  },
+                  {
+                    "literal": {
+                      "type": "boolean",
+                      "value": false
+                    }
+                  }
+                ],
+                "op": "eq"
+              },
+              {
+                "as": "f",
+                "holds": {
+                  "args": [
+                    {
+                      "field": "01a2b4f7-6767-740b-93f1-1a14a839cc4d",
+                      "of": "f"
+                    },
+                    {
+                      "literal": {
+                        "type": "boolean",
+                        "value": true
+                      }
+                    }
+                  ],
+                  "op": "eq"
+                },
+                "list": "01a2b4f7-65d9-76d2-82ea-fa7168a73c60",
+                "op": "forall"
+              }
+            ],
+            "op": "all"
+          },
+          "else": {
+            "literal": {
+              "type": "enum",
+              "value": "01a2b288-07a2-71fc-bf9a-97770cb44c37"
+            }
+          },
+          "op": "if",
+          "then": {
+            "literal": {
+              "type": "enum",
+              "value": "01a2b288-07a2-71f7-a294-bf3c0b660992"
+            }
+          }
+        },
+        "key": "shapeTargetResult",
+        "title": "形狀當主張目標的結果",
+        "type": {
+          "noun": "01a2b288-001c-7500-9585-e500f682010f"
+        }
+      }
+    }
+  },
+  "id": "01a2b4f7-65d9-76d5-8fc7-341bee84a5a2",
+  "notes": "出處：11 §6「形狀的錨點」〔推得：D264、D265、D455、D472、D496〕。shape 錨點怎麼寫見 Rule 01a2b2eb-e7cf-740c-b3be-be07c312b74c，至少指一個欄位。它也是一個主張目標：每個欄位都用到是通過，否則是沒命中；範例資料也算，所以可以通過而沒有列出情境。名詞已刪除時沒有欄位可以用到，算沒命中〔推得：D455、D496〕。",
+  "parent": "01a28451-0f5b-7541-b28f-0f60a41fed0f",
+  "rank": "a5V",
+  "statement": [
+    {
+      "text": "Rule 說的是資料的形狀、用 shape 錨定名詞的欄位時，指到的欄位都存在，它就是這條 Rule 的 "
+    },
+    {
+      "ref": "01a28451-0f5b-7539-aab4-c3758d123942"
+    },
+    {
+      "text": "，種類是形狀，層級是結構正確；每個欄位都有範例資料或例子列用到時，層級是例子求值一致。指到不存在的欄位，或名詞已刪除時，不算依據。"
+    }
+  ]
+}

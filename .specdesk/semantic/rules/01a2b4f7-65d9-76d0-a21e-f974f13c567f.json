@@ -1,0 +1,98 @@
+{
+  "decisionTable": {
+    "hitPolicy": "unique",
+    "id": "01a2b4f7-6e42-75f2-bdb5-393c89722273",
+    "inputs": [
+      {
+        "id": "01a2b4f7-6e42-75f3-b259-9c95820d1451",
+        "source": {
+          "noun": "01a2b4f7-65d9-76cf-bfb6-d53db9ee9e82"
+        }
+      }
+    ],
+    "key": "suggestionForCause",
+    "outputs": [
+      {
+        "id": "01a2b4f7-6e42-75f4-9d6d-50bab78e1ed4",
+        "key": "give",
+        "title": "附上什麼",
+        "type": {
+          "type": "enum",
+          "values": [
+            {
+              "id": "01a2b4f7-6e42-75f5-bc05-2e27fbf8ec5b",
+              "title": "一列建議，預期留空",
+              "value": "row"
+            },
+            {
+              "id": "01a2b4f7-6e42-75f6-8462-4e4701cee51a",
+              "title": "只指出目標",
+              "value": "pointToTarget"
+            },
+            {
+              "id": "01a2b4f7-6e42-75f7-ab75-f7a1cd3e469e",
+              "title": "指到沒有例子的邊界",
+              "value": "pointToBoundary"
+            }
+          ]
+        }
+      }
+    ],
+    "rules": [
+      {
+        "id": "01a2b4f7-6e42-75f8-999b-863456b678b8",
+        "key": "row",
+        "then": {
+          "01a2b4f7-6e42-75f4-9d6d-50bab78e1ed4": "01a2b4f7-6e42-75f5-bc05-2e27fbf8ec5b"
+        },
+        "when": {
+          "01a2b4f7-6e42-75f3-b259-9c95820d1451": [
+            "01a2b4f7-6766-7220-bbfe-69b93623d683",
+            "01a2b4f7-6766-7221-97c5-bd3a8a674140",
+            "01a2b4f7-6766-7222-bf8e-dbd8efb146de"
+          ]
+        },
+        "why": [
+          {
+            "text": "公式可能寫錯，照抄算出的值就把錯的當成需求。"
+          }
+        ]
+      },
+      {
+        "id": "01a2b4f7-6e42-75f9-90e1-fa4063b45d01",
+        "key": "tableRule",
+        "then": {
+          "01a2b4f7-6e42-75f4-9d6d-50bab78e1ed4": "01a2b4f7-6e42-75f6-8462-4e4701cee51a"
+        },
+        "when": {
+          "01a2b4f7-6e42-75f3-b259-9c95820d1451": "01a2b4f7-6766-7223-87fc-c598376502c3"
+        },
+        "why": [
+          {
+            "text": "現在推不出會命中那條規則的輸入。"
+          }
+        ]
+      },
+      {
+        "id": "01a2b4f7-6e42-75fa-a8a9-19bbfddfa24c",
+        "key": "threshold",
+        "then": {
+          "01a2b4f7-6e42-75f4-9d6d-50bab78e1ed4": "01a2b4f7-6e42-75f7-ab75-f7a1cd3e469e"
+        },
+        "when": {
+          "01a2b4f7-6e42-75f3-b259-9c95820d1451": "01a2b4f7-6766-7224-9912-6f8114c3d49d"
+        }
+      }
+    ],
+    "title": "要不要附建議"
+  },
+  "id": "01a2b4f7-65d9-76d0-a21e-f974f13c567f",
+  "notes": "出處：11 §7.4〔共識：D347〕〔推得：D347〕、沒有命中的規則和門檻〔共識：D476 (B)〕。反例先縮成最小的輸入，見 Rule 01a28454-36c6-7639-ac06-8410dae42984。",
+  "parent": "01a2b4f7-65d9-76ce-a65e-8f46fc37dd75",
+  "rank": "a0",
+  "statement": [
+    {
+      "text": "反例、沒有例子的邊界和例子分辨不出的改動，都附同一種建議：輸入的值填好，寫明原因，預期值留空，不填公式算出的值。沒有命中的決策表規則只指出是哪一條，不附建議；沒有命中的門檻指到同一條 Rule 沒有例子的邊界。"
+    }
+  ]
+}

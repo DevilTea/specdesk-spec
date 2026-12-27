@@ -1,11 +1,103 @@
 {
+  "expression": {
+    "formulas": {
+      "01a2b4f7-6e1b-77a9-a177-73e5e36c0633": {
+        "expression": {
+          "condition": {
+            "args": [
+              {
+                "noun": "01a2b4f7-65d9-76e0-947f-35ad68614998"
+              },
+              {
+                "literal": {
+                  "type": "enum",
+                  "value": "01a2b4f7-676a-72cf-a02c-7ead2cb03e32"
+                }
+              }
+            ],
+            "op": "eq"
+          },
+          "else": {
+            "condition": {
+              "as": "r",
+              "holds": {
+                "args": [
+                  {
+                    "field": "01a2b4f7-676a-72ca-b9d0-7eb6d0d1b86f",
+                    "of": "r"
+                  },
+                  {
+                    "literal": {
+                      "type": "enum",
+                      "value": "01a2b4f7-676a-72cb-97c5-fcf04ffcd143"
+                    }
+                  }
+                ],
+                "op": "neq"
+              },
+              "list": "01a2b4f7-65d9-76df-bca9-876b4462b747",
+              "op": "exists"
+            },
+            "else": {
+              "condition": {
+                "args": [
+                  {
+                    "noun": "01a2b4f7-65d9-76e0-947f-35ad68614998"
+                  },
+                  {
+                    "literal": {
+                      "type": "enum",
+                      "value": "01a2b4f7-676a-72d0-8b24-cb999d9bdcac"
+                    }
+                  }
+                ],
+                "op": "eq"
+              },
+              "else": {
+                "literal": {
+                  "type": "enum",
+                  "value": "01a2b4f7-676a-72d3-aa3b-8fbf28738381"
+                }
+              },
+              "op": "if",
+              "then": {
+                "literal": {
+                  "type": "enum",
+                  "value": "01a2b4f7-676a-72d4-9908-f36c5cdba32a"
+                }
+              }
+            },
+            "op": "if",
+            "then": {
+              "literal": {
+                "type": "enum",
+                "value": "01a2b4f7-676a-72d1-9de0-d191a71f59e9"
+              }
+            }
+          },
+          "op": "if",
+          "then": {
+            "literal": {
+              "type": "enum",
+              "value": "01a2b4f7-676a-72d2-9357-a369661d9ac3"
+            }
+          }
+        },
+        "key": "mutantVerdict",
+        "title": "改動有沒有被抓到",
+        "type": {
+          "noun": "01a2b4f7-65d9-76e1-977c-9e2fe06dbe41"
+        }
+      }
+    }
+  },
   "id": "01a28454-36c5-77ef-b390-7a2c71fef9ea",
-  "notes": "出處：11 §6〔推得：D345、D360〕：例子一樣分辨得出這個改動。",
+  "notes": "出處：11 §6〔推得：D345、D360〕：例子一樣分辨得出這個改動。沒有算完〔推得：D345、D497〕。排除的見 Rule 01a28454-36c5-77f0-9dc8-212b08ed2ca5，存活的見 Rule 01a28454-36c5-77f1-9479-30ea7f97f76f。",
   "parent": "01a28454-36c5-77e9-92d7-8029bc97a229",
   "rank": "a5",
   "statement": [
     {
-      "text": "至少有一列例子在改過的規格上從一致變成矛盾，或從一致變成求不出值時，這個 mutant 算被抓到。"
+      "text": "至少有一列例子在改過的規格上從一致變成矛盾，或從一致變成求不出值時，這個 mutant 算被抓到。沒有算完、又還沒有列抓到它時，不知道有沒有存活。"
     }
   ]
 }

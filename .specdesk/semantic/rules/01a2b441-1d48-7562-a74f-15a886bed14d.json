@@ -6,109 +6,128 @@
           "condition": {
             "args": [
               {
-                "list": "01a2b441-1d48-7561-9a1c-c5582df765cf",
-                "op": "count"
-              },
-              {
-                "literal": {
-                  "type": "integer",
-                  "value": "0"
-                }
+                "args": [
+                  {
+                    "noun": "01a2b441-1d48-7560-93d4-6f810337b6b0"
+                  }
+                ],
+                "op": "isPresent"
               }
             ],
-            "op": "eq"
+            "op": "not"
           },
           "else": {
             "condition": {
-              "as": "e",
-              "holds": {
-                "args": [
-                  {
-                    "as": "o",
-                    "holds": {
-                      "args": [
-                        {
-                          "args": [
-                            {
-                              "field": "01a2b441-3c3e-74bd-a87e-7cc676ab9327",
-                              "of": "e"
-                            },
-                            {
-                              "literal": {
-                                "type": "text",
-                                "value": ""
-                              }
-                            }
-                          ],
-                          "op": "coalesce"
-                        },
-                        {
-                          "field": "01a2b253-8dac-7380-add6-daefcf6808c6",
-                          "of": "o"
-                        }
-                      ],
-                      "op": "eq"
-                    },
-                    "list": "01a2b253-86ba-733d-961e-60318599b365",
-                    "op": "exists"
+              "args": [
+                {
+                  "list": "01a2b441-1d48-7561-9a1c-c5582df765cf",
+                  "op": "count"
+                },
+                {
+                  "literal": {
+                    "type": "integer",
+                    "value": "0"
                   }
-                ],
-                "op": "not"
-              },
-              "list": "01a2b441-1d48-7561-9a1c-c5582df765cf",
-              "op": "exists"
+                }
+              ],
+              "op": "eq"
             },
             "else": {
-              "as": "o",
-              "first": true,
-              "list": "01a2b253-86ba-733d-961e-60318599b365",
-              "of": {
-                "field": "01a2b253-8dac-7380-add6-daefcf6808c6",
-                "of": "o"
-              },
-              "op": "collect",
-              "where": {
+              "condition": {
                 "as": "e",
                 "holds": {
                   "args": [
                     {
-                      "args": [
-                        {
-                          "field": "01a2b441-3c3e-74bd-a87e-7cc676ab9327",
-                          "of": "e"
-                        },
-                        {
-                          "literal": {
-                            "type": "text",
-                            "value": ""
+                      "as": "o",
+                      "holds": {
+                        "args": [
+                          {
+                            "args": [
+                              {
+                                "field": "01a2b441-3c3e-74bd-a87e-7cc676ab9327",
+                                "of": "e"
+                              },
+                              {
+                                "literal": {
+                                  "type": "text",
+                                  "value": ""
+                                }
+                              }
+                            ],
+                            "op": "coalesce"
+                          },
+                          {
+                            "field": "01a2b253-8dac-7380-add6-daefcf6808c6",
+                            "of": "o"
                           }
-                        }
-                      ],
-                      "op": "coalesce"
-                    },
-                    {
-                      "field": "01a2b253-8dac-7380-add6-daefcf6808c6",
-                      "of": "o"
+                        ],
+                        "op": "eq"
+                      },
+                      "list": "01a2b253-86ba-733d-961e-60318599b365",
+                      "op": "exists"
                     }
                   ],
-                  "op": "eq"
+                  "op": "not"
                 },
                 "list": "01a2b441-1d48-7561-9a1c-c5582df765cf",
                 "op": "exists"
+              },
+              "else": {
+                "as": "o",
+                "first": true,
+                "list": "01a2b253-86ba-733d-961e-60318599b365",
+                "of": {
+                  "field": "01a2b253-8dac-7380-add6-daefcf6808c6",
+                  "of": "o"
+                },
+                "op": "collect",
+                "where": {
+                  "as": "e",
+                  "holds": {
+                    "args": [
+                      {
+                        "args": [
+                          {
+                            "field": "01a2b441-3c3e-74bd-a87e-7cc676ab9327",
+                            "of": "e"
+                          },
+                          {
+                            "literal": {
+                              "type": "text",
+                              "value": ""
+                            }
+                          }
+                        ],
+                        "op": "coalesce"
+                      },
+                      {
+                        "field": "01a2b253-8dac-7380-add6-daefcf6808c6",
+                        "of": "o"
+                      }
+                    ],
+                    "op": "eq"
+                  },
+                  "list": "01a2b441-1d48-7561-9a1c-c5582df765cf",
+                  "op": "exists"
+                }
+              },
+              "op": "if",
+              "then": {
+                "absent": true
               }
             },
             "op": "if",
             "then": {
-              "absent": true
+              "noun": "01a2b441-1d48-7560-93d4-6f810337b6b0"
             }
           },
           "op": "if",
           "then": {
-            "noun": "01a2b441-1d48-7560-93d4-6f810337b6b0"
+            "absent": true
           }
         },
         "key": "outcomeAfterEvents",
-        "title": "看過事件之後的結果",
+        "title": "換一次之後的結果",
         "type": {
           "optional": true,
           "type": "text"
@@ -117,7 +136,7 @@
     }
   },
   "id": "01a2b441-1d48-7562-a74f-15a886bed14d",
-  "notes": "出處：11 §2「受測的操作和結果」〔共識：D463 (3)、D493 (2)〕、沒有寫 whenUnavailable〔推得：D463 (3)、D495 (1)〕。whenUnavailable 指到同一個操作的失敗結果，見 Rule 01a2b253-86ba-734f-8187-a73f3fd0faf1。例子：對已經 merge 的變更集再 merge，事件不能發生，改回 alreadyMerged。",
+  "notes": "出處：11 §2「受測的操作和結果」〔共識：D463 (3)、D493 (2)〕、沒有寫 whenUnavailable〔推得：D463 (3)、D495 (1)〕。whenUnavailable 指到同一個操作的失敗結果，見 Rule 01a2b253-86ba-734f-8187-a73f3fd0faf1。例子：對已經 merge 的變更集再 merge，事件不能發生，改回 alreadyMerged。 公式 outcomeAfterEvents 只換一次；換成的結果自己也有不能發生的事件時，它是中間的結果，見下一條「照同一條規則再看一次」。Rule 合成就不知道得到哪個結果時，這裡也不知道〔推得：D463 (3)、D495 (1)〕。",
   "parent": "01a2b441-1d48-755d-a62d-081431759da0",
   "rank": "a1",
   "statement": [

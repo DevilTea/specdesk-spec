@@ -1,0 +1,88 @@
+{
+  "definition": [
+    {
+      "text": "一列例子做的每個檢查：一個預期欄、eventPath 上的一個 guard，或一個錨在它經過的位置的 invariant；沒有預期欄的計算，例如只為了得到操作的結果，也列一筆。"
+    }
+  ],
+  "id": "01a2b4f7-65d8-74c0-8d83-dfbed7130b34",
+  "key": "rowChecks",
+  "notes": "出處：11 §6「範例的目標、命中和斷言」〔共識：D476〕。guard 和 invariant 錨點沒有寫預期值，隱含的預期是成立，所以算有預期值。reads 只算這一列真的讀到值的定義：if 沒走到的一邊、any 和 all 短路之後沒有算的都不算；決策表讀到每一欄，和決定結果的那條規則。effect 算那個值時讀到的，和計算讀到別張表的輸出時那張表決定結果的規則，也算〔推得：D476 (A)(C)〕。〔缺口 #347-21｜由例子直接給〕補好後：reads 改成從那個檢查的定義，沿公式、Predicate 和決策表的輸出展開，再依這一列的值去掉沒有走到的。",
+  "title": "一列做的檢查",
+  "type": {
+    "fields": [
+      {
+        "id": "01a2b4f7-6761-738a-aed5-d04e27714d26",
+        "key": "check",
+        "title": "哪個檢查",
+        "type": {
+          "type": "text"
+        }
+      },
+      {
+        "id": "01a2b4f7-6761-738b-b5a3-0b51c3cbfb44",
+        "key": "hasExpectation",
+        "title": "有預期值",
+        "type": {
+          "type": "boolean"
+        }
+      },
+      {
+        "id": "01a2b4f7-6761-738c-86b0-6160e7dbd89d",
+        "key": "result",
+        "title": "比對的結果",
+        "type": {
+          "type": "enum",
+          "values": [
+            {
+              "id": "01a2b4f7-6761-738d-a6df-ff84cbfd7ca7",
+              "title": "相符",
+              "value": "matches"
+            },
+            {
+              "id": "01a2b4f7-6761-738e-b7a4-ab730ded3c17",
+              "title": "不符",
+              "value": "mismatch"
+            },
+            {
+              "id": "01a2b4f7-6761-738f-8a5b-55784b07e8a5",
+              "title": "求不出值，或分析沒有完成",
+              "value": "notEvaluable"
+            },
+            {
+              "id": "01a2b4f7-6761-7390-a0bf-9db5f0dc72b4",
+              "title": "求值預算用完，還沒檢查",
+              "value": "notChecked"
+            }
+          ]
+        }
+      },
+      {
+        "id": "01a2b4f7-6761-7391-8d73-7a916954a2e3",
+        "key": "reads",
+        "title": "計算實際讀到的目標；還沒檢查時是可能讀到的",
+        "type": {
+          "fields": [
+            {
+              "id": "01a2b4fc-3454-72f2-a419-11a04dde6072",
+              "key": "target",
+              "title": "哪個目標",
+              "type": {
+                "type": "text"
+              }
+            },
+            {
+              "id": "01a2b4fc-3454-72f3-8bf0-798a9857b000",
+              "key": "place",
+              "title": "在這個檢查的哪裡",
+              "type": {
+                "noun": "01a2b4f7-65d8-74c2-acd8-f79408a188e8"
+              }
+            }
+          ],
+          "type": "list"
+        }
+      }
+    ],
+    "type": "list"
+  }
+}
