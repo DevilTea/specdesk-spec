@@ -1,0 +1,41 @@
+{
+  "expression": {
+    "predicates": {
+      "01a2b513-d5b2-7160-8f17-14b39184cc41": {
+        "key": "refusalCountsAreVisible",
+        "predicate": {
+          "args": [
+            {
+              "predicate": "01a2b449-72f6-726f-9712-2234965a5334"
+            },
+            {
+              "args": [
+                {
+                  "noun": "01a2b1cc-9914-71f9-92f3-d545942af6e5"
+                },
+                {
+                  "literal": {
+                    "type": "enum",
+                    "value": "01a2b1cc-993f-7194-b221-e72acb031050"
+                  }
+                }
+              ],
+              "op": "neq"
+            }
+          ],
+          "op": "all"
+        },
+        "title": "看得到被拒的次數"
+      }
+    }
+  },
+  "id": "01a2b513-c86a-7360-b2c3-e4a3e784c19a",
+  "notes": "出處：26 §3；D283、D480。RFC 只寫給平台管理員看、讀取的出口先只有 HTTP；token 看不到是從 Rule 01a2b448-1ce7-7622-ad23-04bac8130f31 推得的，CLI 不提供是從「先只有 HTTP」推得的。刪除專案時刪掉哪些東西屬於第 29 章，這裡只寫文字。",
+  "parent": "01a2b513-c86a-7359-896a-b0b0de8cca42",
+  "rank": "a2",
+  "statement": [
+    {
+      "text": "只有登入的平台管理員看得到這些次數；專案的成員和 token 都看不到，主機上的 CLI 也不提供。專案刪除時，它的次數一起刪掉。"
+    }
+  ]
+}

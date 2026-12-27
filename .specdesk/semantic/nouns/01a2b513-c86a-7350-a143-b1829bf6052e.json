@@ -1,0 +1,35 @@
+{
+  "definition": [
+    {
+      "text": "服務啟動或重新 clone 之後，一個變更集在資料目錄裡的 ref，和資料庫記的 head 比（23 §6；D87）。資料庫記的 commit 在本機找不到時，算比較舊；資料庫沒有這個變更集時，這一欄沒有意思。"
+    }
+  ],
+  "id": "01a2b513-c86a-7350-a143-b1829bf6052e",
+  "key": "localCopy",
+  "title": "本機的變更集和資料庫比",
+  "type": {
+    "type": "enum",
+    "values": [
+      {
+        "id": "01a2b513-ca06-71d5-aca9-bc61c5f813dd",
+        "title": "相同",
+        "value": "same"
+      },
+      {
+        "id": "01a2b513-ca06-71d6-8c67-a7e11d567369",
+        "title": "比資料庫記的舊",
+        "value": "older"
+      },
+      {
+        "id": "01a2b513-ca06-71d7-b1a7-68e4d3ca3a23",
+        "title": "比資料庫記的新",
+        "value": "newer"
+      },
+      {
+        "id": "01a2b513-ca06-71d8-9885-79c7600f9bdd",
+        "title": "ref 不見了",
+        "value": "missing"
+      }
+    ]
+  }
+}

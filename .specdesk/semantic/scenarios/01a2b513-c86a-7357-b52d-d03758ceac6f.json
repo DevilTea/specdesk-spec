@@ -1,0 +1,261 @@
+{
+  "demonstrates": [
+    "01a2b513-c86a-7355-9a79-f36dc950feaf"
+  ],
+  "examples": {
+    "expects": [
+      {
+        "id": "01a2b51f-7a0c-75ea-8f6d-18f9f04b6253",
+        "source": {
+          "formula": "01a2b51f-6100-768b-9ecf-176ee916d633"
+        }
+      },
+      {
+        "id": "01a2b51f-7a0c-75eb-abcd-99b004fc2f77",
+        "source": {
+          "predicate": "01a2b51f-6100-768d-b009-46c2fbb8810e"
+        }
+      },
+      {
+        "id": "01a2b51f-7a0c-75ec-832a-bced0145f3cc",
+        "source": {
+          "predicate": "01a2b51f-6100-768e-a475-5fa22809207f"
+        }
+      }
+    ],
+    "inputs": [
+      {
+        "id": "01a2b513-d989-77c6-8215-38a6163d7f0a",
+        "source": {
+          "noun": "01a2b513-c86a-7351-aa77-db2097932fb3"
+        }
+      },
+      {
+        "id": "01a2b513-d989-77c7-b30b-349b37fa30b6",
+        "source": {
+          "noun": "01a2b513-c86a-7350-a143-b1829bf6052e"
+        }
+      },
+      {
+        "id": "01a2b513-d989-77c8-99f9-dc8e52c4c37e",
+        "source": {
+          "noun": "01a2b513-c86a-7352-944b-1cbeb8e03458"
+        }
+      },
+      {
+        "id": "01a2b513-d989-77c9-b5c5-afa10d86e924",
+        "source": {
+          "noun": "01a2b513-c86a-7353-ac21-7b24ee6c7f44"
+        }
+      }
+    ],
+    "rows": [
+      {
+        "expect": {
+          "01a2b51f-7a0c-75ea-8f6d-18f9f04b6253": "01a2b51f-6100-768f-b1e9-5293d9ac1a56",
+          "01a2b51f-7a0c-75eb-abcd-99b004fc2f77": false,
+          "01a2b51f-7a0c-75ec-832a-bced0145f3cc": false
+        },
+        "id": "01a2b51f-7a0c-75ed-a845-91d8e6de3dca",
+        "source": "requirement",
+        "title": "一切正常，最後的寫入還沒備份",
+        "values": {
+          "01a2b513-d989-77c6-8215-38a6163d7f0a": true,
+          "01a2b513-d989-77c7-b30b-349b37fa30b6": "01a2b513-ca06-71d5-aca9-bc61c5f813dd",
+          "01a2b513-d989-77c8-99f9-dc8e52c4c37e": false,
+          "01a2b513-d989-77c9-b5c5-afa10d86e924": true
+        }
+      },
+      {
+        "expect": {
+          "01a2b51f-7a0c-75ea-8f6d-18f9f04b6253": "01a2b51f-6100-768f-b1e9-5293d9ac1a56",
+          "01a2b51f-7a0c-75eb-abcd-99b004fc2f77": false,
+          "01a2b51f-7a0c-75ec-832a-bced0145f3cc": true
+        },
+        "id": "01a2b51f-7a0c-75ee-a4e9-7e70381ac3ba",
+        "source": "requirement",
+        "title": "資料庫的備份比較舊，核准沒看過後來的寫入",
+        "values": {
+          "01a2b513-d989-77c6-8215-38a6163d7f0a": true,
+          "01a2b513-d989-77c7-b30b-349b37fa30b6": "01a2b513-ca06-71d7-b1a7-68e4d3ca3a23",
+          "01a2b513-d989-77c8-99f9-dc8e52c4c37e": false,
+          "01a2b513-d989-77c9-b5c5-afa10d86e924": true
+        }
+      },
+      {
+        "expect": {
+          "01a2b51f-7a0c-75ea-8f6d-18f9f04b6253": "01a2b51f-6100-7690-94fe-57ce3d3ada5e",
+          "01a2b51f-7a0c-75eb-abcd-99b004fc2f77": false,
+          "01a2b51f-7a0c-75ec-832a-bced0145f3cc": true
+        },
+        "id": "01a2b51f-7a0c-75ef-a288-2ed01a3c60fa",
+        "source": "requirement",
+        "title": "資料目錄的備份比較舊，遠端有全部的寫入",
+        "values": {
+          "01a2b513-d989-77c6-8215-38a6163d7f0a": true,
+          "01a2b513-d989-77c7-b30b-349b37fa30b6": "01a2b513-ca06-71d6-8c67-a7e11d567369",
+          "01a2b513-d989-77c8-99f9-dc8e52c4c37e": true,
+          "01a2b513-d989-77c9-b5c5-afa10d86e924": false
+        }
+      },
+      {
+        "expect": {
+          "01a2b51f-7a0c-75ea-8f6d-18f9f04b6253": "01a2b51f-6100-7690-94fe-57ce3d3ada5e",
+          "01a2b51f-7a0c-75eb-abcd-99b004fc2f77": true,
+          "01a2b51f-7a0c-75ec-832a-bced0145f3cc": true
+        },
+        "id": "01a2b51f-7a0c-75f0-8f8e-2b1a6f696e6d",
+        "source": "requirement",
+        "title": "資料庫到第 10 次、本機到第 8 次、遠端只到第 5 次",
+        "values": {
+          "01a2b513-d989-77c6-8215-38a6163d7f0a": true,
+          "01a2b513-d989-77c7-b30b-349b37fa30b6": "01a2b513-ca06-71d6-8c67-a7e11d567369",
+          "01a2b513-d989-77c8-99f9-dc8e52c4c37e": false,
+          "01a2b513-d989-77c9-b5c5-afa10d86e924": true
+        }
+      },
+      {
+        "expect": {
+          "01a2b51f-7a0c-75ea-8f6d-18f9f04b6253": "01a2b51f-6100-7690-94fe-57ce3d3ada5e",
+          "01a2b51f-7a0c-75eb-abcd-99b004fc2f77": true,
+          "01a2b51f-7a0c-75ec-832a-bced0145f3cc": true
+        },
+        "id": "01a2b51f-7a0c-75f1-baf7-ab9e934d5246",
+        "source": "requirement",
+        "title": "遠端比較新，本機也有遠端沒有的寫入",
+        "values": {
+          "01a2b513-d989-77c6-8215-38a6163d7f0a": true,
+          "01a2b513-d989-77c7-b30b-349b37fa30b6": "01a2b513-ca06-71d7-b1a7-68e4d3ca3a23",
+          "01a2b513-d989-77c8-99f9-dc8e52c4c37e": true,
+          "01a2b513-d989-77c9-b5c5-afa10d86e924": true
+        }
+      },
+      {
+        "expect": {
+          "01a2b51f-7a0c-75ea-8f6d-18f9f04b6253": "01a2b51f-6100-7690-94fe-57ce3d3ada5e",
+          "01a2b51f-7a0c-75eb-abcd-99b004fc2f77": false,
+          "01a2b51f-7a0c-75ec-832a-bced0145f3cc": true
+        },
+        "id": "01a2b51f-7a0c-75f2-b113-6654432fb663",
+        "source": "requirement",
+        "title": "遠端比較新，本機沒有別的",
+        "values": {
+          "01a2b513-d989-77c6-8215-38a6163d7f0a": true,
+          "01a2b513-d989-77c7-b30b-349b37fa30b6": "01a2b513-ca06-71d5-aca9-bc61c5f813dd",
+          "01a2b513-d989-77c8-99f9-dc8e52c4c37e": true,
+          "01a2b513-d989-77c9-b5c5-afa10d86e924": false
+        }
+      },
+      {
+        "expect": {
+          "01a2b51f-7a0c-75ea-8f6d-18f9f04b6253": "01a2b51f-6100-7690-94fe-57ce3d3ada5e",
+          "01a2b51f-7a0c-75eb-abcd-99b004fc2f77": false,
+          "01a2b51f-7a0c-75ec-832a-bced0145f3cc": true
+        },
+        "id": "01a2b513-d989-77cf-a2d4-b5ffae472313",
+        "source": "requirement",
+        "title": "資料目錄整個不見了",
+        "values": {
+          "01a2b513-d989-77c6-8215-38a6163d7f0a": true,
+          "01a2b513-d989-77c7-b30b-349b37fa30b6": "01a2b513-ca06-71d8-9885-79c7600f9bdd",
+          "01a2b513-d989-77c8-99f9-dc8e52c4c37e": true,
+          "01a2b513-d989-77c9-b5c5-afa10d86e924": false
+        }
+      },
+      {
+        "expect": {
+          "01a2b51f-7a0c-75ea-8f6d-18f9f04b6253": "01a2b51f-6100-7690-94fe-57ce3d3ada5e",
+          "01a2b51f-7a0c-75eb-abcd-99b004fc2f77": true,
+          "01a2b51f-7a0c-75ec-832a-bced0145f3cc": true
+        },
+        "id": "01a2b51f-7a0c-75f3-9199-fd0004de9d5f",
+        "source": "requirement",
+        "title": "ref 不見了，工作目錄還在，有還沒備份的寫入",
+        "values": {
+          "01a2b513-d989-77c6-8215-38a6163d7f0a": true,
+          "01a2b513-d989-77c7-b30b-349b37fa30b6": "01a2b513-ca06-71d8-9885-79c7600f9bdd",
+          "01a2b513-d989-77c8-99f9-dc8e52c4c37e": true,
+          "01a2b513-d989-77c9-b5c5-afa10d86e924": true
+        }
+      },
+      {
+        "expect": {
+          "01a2b51f-7a0c-75ea-8f6d-18f9f04b6253": "01a2b51f-6100-7691-bc0c-60f6ea1abce6",
+          "01a2b51f-7a0c-75eb-abcd-99b004fc2f77": true,
+          "01a2b51f-7a0c-75ec-832a-bced0145f3cc": false
+        },
+        "id": "01a2b51f-7a0c-75f4-9b5e-c8f6eaf86aee",
+        "source": "requirement",
+        "title": "資料庫不認得這個變更集",
+        "values": {
+          "01a2b513-d989-77c6-8215-38a6163d7f0a": false,
+          "01a2b513-d989-77c7-b30b-349b37fa30b6": "01a2b513-ca06-71d7-b1a7-68e4d3ca3a23",
+          "01a2b513-d989-77c8-99f9-dc8e52c4c37e": false,
+          "01a2b513-d989-77c9-b5c5-afa10d86e924": true
+        }
+      }
+    ]
+  },
+  "given": [
+    {
+      "text": [
+        {
+          "text": "資料庫有這個變更集是 "
+        },
+        {
+          "value": "01a2b513-d989-77c6-8215-38a6163d7f0a"
+        },
+        {
+          "text": "，本機的"
+        },
+        {
+          "value": "01a2b513-d989-77c7-b30b-349b37fa30b6"
+        }
+      ]
+    }
+  ],
+  "id": "01a2b513-c86a-7357-b52d-d03758ceac6f",
+  "then": [
+    {
+      "text": [
+        {
+          "text": "內容來自"
+        },
+        {
+          "value": "01a2b51f-7a0c-75ea-8f6d-18f9f04b6253"
+        },
+        {
+          "text": "，搬到旁邊保留是 "
+        },
+        {
+          "value": "01a2b51f-7a0c-75eb-abcd-99b004fc2f77"
+        },
+        {
+          "text": "，核准作廢是 "
+        },
+        {
+          "value": "01a2b51f-7a0c-75ec-832a-bced0145f3cc"
+        }
+      ]
+    }
+  ],
+  "title": "從不同時間的備份還原之後啟動",
+  "when": [
+    {
+      "text": [
+        {
+          "text": "服務啟動；遠端有自己推過、更新的備份是 "
+        },
+        {
+          "value": "01a2b513-d989-77c8-99f9-dc8e52c4c37e"
+        },
+        {
+          "text": "，本機有遠端沒有的寫入是 "
+        },
+        {
+          "value": "01a2b513-d989-77c9-b5c5-afa10d86e924"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,127 @@
+{
+  "decisionTable": {
+    "hitPolicy": "unique",
+    "id": "01a2b513-d5e5-701a-8bb6-0b2d7fd1b4cd",
+    "inputs": [
+      {
+        "id": "01a2b513-d5e5-701b-96c9-9e455d572d25",
+        "source": {
+          "noun": "01a2b513-c86a-735a-9766-8437cb0ecec6"
+        }
+      },
+      {
+        "id": "01a2b513-d5e5-701c-977e-d6c56623bcfa",
+        "source": {
+          "noun": "01a2b513-c86a-735b-9dea-824869b7c831"
+        }
+      }
+    ],
+    "key": "refusalCounted",
+    "outputs": [
+      {
+        "id": "01a2b513-d5e5-701d-b6b4-72e756f68afa",
+        "key": "group",
+        "title": "哪一組",
+        "type": {
+          "type": "enum",
+          "values": [
+            {
+              "id": "01a2b513-d5e5-701e-a9f6-aa1b550fbe2a",
+              "title": "寫入",
+              "value": "writes"
+            },
+            {
+              "id": "01a2b513-d5e5-701f-ad7d-b35e5cdd4cea",
+              "title": "merge",
+              "value": "merges"
+            },
+            {
+              "id": "01a2b513-d5e5-7020-a9f3-4b6f3d66f7e2",
+              "title": "分支合併",
+              "value": "branchMerges"
+            },
+            {
+              "id": "01a2b513-d5e5-7021-b62e-5b9391134cd6",
+              "title": "不記",
+              "value": "notCounted"
+            }
+          ]
+        }
+      }
+    ],
+    "rules": [
+      {
+        "id": "01a2b513-d5e5-7022-a195-2b7ce0d5ac94",
+        "key": "writes",
+        "then": {
+          "01a2b513-d5e5-701d-b6b4-72e756f68afa": "01a2b513-d5e5-701e-a9f6-aa1b550fbe2a"
+        },
+        "when": {
+          "01a2b513-d5e5-701b-96c9-9e455d572d25": [
+            "01a2b513-ca2d-7101-885d-75895231d607",
+            "01a2b513-ca2d-7102-ac47-b9336abdfac6"
+          ],
+          "01a2b513-d5e5-701c-977e-d6c56623bcfa": "01a2b513-ca2d-7106-b0a8-60c45c825dd2"
+        }
+      },
+      {
+        "id": "01a2b513-d5e5-7023-962f-f14fb2995fe6",
+        "key": "merges",
+        "then": {
+          "01a2b513-d5e5-701d-b6b4-72e756f68afa": "01a2b513-d5e5-701f-ad7d-b35e5cdd4cea"
+        },
+        "when": {
+          "01a2b513-d5e5-701b-96c9-9e455d572d25": "01a2b513-ca2d-7103-933a-15f1eddaa163",
+          "01a2b513-d5e5-701c-977e-d6c56623bcfa": "01a2b513-ca2d-7106-b0a8-60c45c825dd2"
+        }
+      },
+      {
+        "id": "01a2b513-d5e5-7024-9486-a5455abac75a",
+        "key": "branchMerges",
+        "then": {
+          "01a2b513-d5e5-701d-b6b4-72e756f68afa": "01a2b513-d5e5-7020-a9f3-4b6f3d66f7e2"
+        },
+        "when": {
+          "01a2b513-d5e5-701b-96c9-9e455d572d25": "01a2b513-ca2d-7104-a923-31433d5c1ab0",
+          "01a2b513-d5e5-701c-977e-d6c56623bcfa": "01a2b513-ca2d-7106-b0a8-60c45c825dd2"
+        }
+      },
+      {
+        "id": "01a2b513-d5e5-7025-858c-aa6818070ae6",
+        "key": "otherAction",
+        "then": {
+          "01a2b513-d5e5-701d-b6b4-72e756f68afa": "01a2b513-d5e5-7021-b62e-5b9391134cd6"
+        },
+        "when": {
+          "01a2b513-d5e5-701b-96c9-9e455d572d25": "01a2b513-ca2d-7105-9dc0-a3dbb7158602",
+          "01a2b513-d5e5-701c-977e-d6c56623bcfa": "01a2b513-ca2d-7106-b0a8-60c45c825dd2"
+        }
+      },
+      {
+        "id": "01a2b513-d5e5-7026-af19-b83330fe617a",
+        "key": "otherCause",
+        "then": {
+          "01a2b513-d5e5-701d-b6b4-72e756f68afa": "01a2b513-d5e5-7021-b62e-5b9391134cd6"
+        },
+        "when": {
+          "01a2b513-d5e5-701c-977e-d6c56623bcfa": [
+            "01a2b513-ca2d-7107-a46b-1027de6ec7f3",
+            "01a2b513-ca2d-7108-a636-25c582769ad1",
+            "01a2b513-ca2d-7109-94a3-4d38bcf9110a",
+            "01a2b513-ca2d-710a-b492-06a11c0d98c2"
+          ]
+        }
+      }
+    ],
+    "title": "記進哪一組"
+  },
+  "id": "01a2b513-c86a-735e-ae6e-8595318a4cc4",
+  "notes": "出處：26 §3；D283、D462、D480。哪一個代碼算哪一種原因，用允許清單列，新的代碼預設不算。",
+  "parent": "01a2b513-c86a-7359-896a-b0b0de8cca42",
+  "rank": "a0",
+  "statement": [
+    {
+      "text": "寫規格內容、寫 Workspace 設定、merge 變更集和分支合併，因為規格內容或規則被拒時，各記一次。登入、權限、輸入格式、狀態不對、找不到和暫時的失敗不記，其他動作也不記。故意試寫的照記，服務不分辨。"
+    }
+  ]
+}

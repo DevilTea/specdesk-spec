@@ -1,0 +1,293 @@
+{
+  "constrains": [
+    "01a2b240-a083-77d8-9bcd-ae6ad9876c50",
+    "01a2b240-a083-77d9-b0dd-8c6ef0b072d6"
+  ],
+  "expression": {
+    "formulas": {
+      "01a2b51f-6100-768b-9ecf-176ee916d633": {
+        "expression": {
+          "condition": {
+            "args": [
+              {
+                "noun": "01a2b513-c86a-7351-aa77-db2097932fb3"
+              },
+              {
+                "literal": {
+                  "type": "boolean",
+                  "value": false
+                }
+              }
+            ],
+            "op": "eq"
+          },
+          "else": {
+            "condition": {
+              "predicate": "01a2b51f-6100-768c-a357-6cf17ee52124"
+            },
+            "else": {
+              "literal": {
+                "type": "enum",
+                "value": "01a2b51f-6100-7690-94fe-57ce3d3ada5e"
+              }
+            },
+            "op": "if",
+            "then": {
+              "literal": {
+                "type": "enum",
+                "value": "01a2b51f-6100-768f-b1e9-5293d9ac1a56"
+              }
+            }
+          },
+          "op": "if",
+          "then": {
+            "literal": {
+              "type": "enum",
+              "value": "01a2b51f-6100-7691-bc0c-60f6ea1abce6"
+            }
+          }
+        },
+        "key": "contentAtStart",
+        "title": "內容從哪裡來",
+        "type": {
+          "type": "enum",
+          "values": [
+            {
+              "id": "01a2b51f-6100-768f-b1e9-5293d9ac1a56",
+              "title": "本機",
+              "value": "local"
+            },
+            {
+              "id": "01a2b51f-6100-7690-94fe-57ce3d3ada5e",
+              "title": "從遠端重建",
+              "value": "remote"
+            },
+            {
+              "id": "01a2b51f-6100-7691-bc0c-60f6ea1abce6",
+              "title": "不使用",
+              "value": "none"
+            }
+          ]
+        }
+      }
+    },
+    "predicates": {
+      "01a2b51f-6100-768c-a357-6cf17ee52124": {
+        "key": "localIsUsed",
+        "predicate": {
+          "args": [
+            {
+              "args": [
+                {
+                  "noun": "01a2b513-c86a-7351-aa77-db2097932fb3"
+                },
+                {
+                  "literal": {
+                    "type": "boolean",
+                    "value": true
+                  }
+                }
+              ],
+              "op": "eq"
+            },
+            {
+              "args": [
+                {
+                  "args": [
+                    {
+                      "noun": "01a2b513-c86a-7350-a143-b1829bf6052e"
+                    },
+                    {
+                      "literal": {
+                        "type": "enum",
+                        "value": "01a2b513-ca06-71d5-aca9-bc61c5f813dd"
+                      }
+                    }
+                  ],
+                  "op": "eq"
+                },
+                {
+                  "args": [
+                    {
+                      "noun": "01a2b513-c86a-7350-a143-b1829bf6052e"
+                    },
+                    {
+                      "literal": {
+                        "type": "enum",
+                        "value": "01a2b513-ca06-71d7-b1a7-68e4d3ca3a23"
+                      }
+                    }
+                  ],
+                  "op": "eq"
+                }
+              ],
+              "op": "any"
+            },
+            {
+              "args": [
+                {
+                  "noun": "01a2b513-c86a-7352-944b-1cbeb8e03458"
+                },
+                {
+                  "literal": {
+                    "type": "boolean",
+                    "value": false
+                  }
+                }
+              ],
+              "op": "eq"
+            }
+          ],
+          "op": "all"
+        },
+        "title": "照常使用本機的內容"
+      },
+      "01a2b51f-6100-768d-b009-46c2fbb8810e": {
+        "key": "localIsSetAside",
+        "predicate": {
+          "args": [
+            {
+              "args": [
+                {
+                  "noun": "01a2b513-c86a-7351-aa77-db2097932fb3"
+                },
+                {
+                  "literal": {
+                    "type": "boolean",
+                    "value": false
+                  }
+                }
+              ],
+              "op": "eq"
+            },
+            {
+              "args": [
+                {
+                  "args": [
+                    {
+                      "noun": "01a2b513-c86a-7353-ac21-7b24ee6c7f44"
+                    },
+                    {
+                      "literal": {
+                        "type": "boolean",
+                        "value": true
+                      }
+                    }
+                  ],
+                  "op": "eq"
+                },
+                {
+                  "args": [
+                    {
+                      "predicate": "01a2b51f-6100-768c-a357-6cf17ee52124"
+                    }
+                  ],
+                  "op": "not"
+                }
+              ],
+              "op": "all"
+            }
+          ],
+          "op": "any"
+        },
+        "title": "本機的內容搬到旁邊保留、標明丟失"
+      },
+      "01a2b51f-6100-768e-a475-5fa22809207f": {
+        "key": "approvalsVoidAtStart",
+        "predicate": {
+          "args": [
+            {
+              "args": [
+                {
+                  "noun": "01a2b513-c86a-7351-aa77-db2097932fb3"
+                },
+                {
+                  "literal": {
+                    "type": "boolean",
+                    "value": true
+                  }
+                }
+              ],
+              "op": "eq"
+            },
+            {
+              "args": [
+                {
+                  "args": [
+                    {
+                      "predicate": "01a2b51f-6100-768c-a357-6cf17ee52124"
+                    }
+                  ],
+                  "op": "not"
+                },
+                {
+                  "args": [
+                    {
+                      "noun": "01a2b513-c86a-7350-a143-b1829bf6052e"
+                    },
+                    {
+                      "literal": {
+                        "type": "enum",
+                        "value": "01a2b513-ca06-71d7-b1a7-68e4d3ca3a23"
+                      }
+                    }
+                  ],
+                  "op": "eq"
+                }
+              ],
+              "op": "any"
+            }
+          ],
+          "op": "all"
+        },
+        "title": "寫入序號加一，核准作廢"
+      }
+    },
+    "properties": {
+      "01a2b51f-6100-768a-815a-148c65ff7ba5": {
+        "assume": {
+          "args": [
+            {
+              "noun": "01a2b513-c86a-7353-ac21-7b24ee6c7f44"
+            },
+            {
+              "literal": {
+                "type": "boolean",
+                "value": true
+              }
+            }
+          ],
+          "op": "eq"
+        },
+        "holds": {
+          "args": [
+            {
+              "predicate": "01a2b51f-6100-768c-a357-6cf17ee52124"
+            },
+            {
+              "predicate": "01a2b51f-6100-768d-b009-46c2fbb8810e"
+            }
+          ],
+          "op": "any"
+        },
+        "key": "nothingIsDropped",
+        "title": "只有本機有的寫入，不是照常使用，就是搬到旁邊保留"
+      }
+    }
+  },
+  "id": "01a2b513-c86a-7355-9a79-f36dc950feaf",
+  "notes": "出處：23 §6「服務的資料目錄遺失」；D87、D208。本機比資料庫舊、又有遠端沒有的寫入時也搬到旁邊保留，是從同一節推得的〔推得：D87、D208〕。用比較新的本機時序號加一、核准作廢，是從 D182 推得的，和重建的做法相同（Rule 01a2b240-a083-77d9-b0dd-8c6ef0b072d6）。遠端也沒有備份時，照沒有備份的規則標明內容丟失（D208）。遠端有沒有備份、是不是自己的，在 Rule 01a2b240-a083-77d8-9bcd-ae6ad9876c50 和 01a2b240-a083-77d6-9c6b-338176a35055。ref 不見、工作目錄還在時，搬到旁邊之後怎麼套用回來，在下一條 Rule「clone 壞掉、但是變更集的工作目錄還在時」。\n〔缺口 #347-67｜換了寫法〕補好後：改回一張決策表，性質 nothingIsDropped 直接讀表的輸出。",
+  "parent": "01a2b240-a083-77d1-bf9d-0d790b60d7a3",
+  "rank": "aO",
+  "statement": [
+    {
+      "text": "資料目錄和資料庫來自不同時間的備份時，以遠端 Git 和兩邊比較新的一方為準，不倒退：本機比資料庫舊，或遠端有自己推過、更新的備份時，從遠端重建；本機比資料庫新、遠端也沒有更新的時，用本機的，並改正資料庫，寫入序號加 "
+    },
+    {
+      "number": "1"
+    },
+    {
+      "text": "，核准作廢。沒有用上、別的地方也沒有的寫入，搬到旁邊保留、標明丟失，由人決定，不刪掉；資料庫沒有的變更集也搬到旁邊保留。"
+    }
+  ]
+}

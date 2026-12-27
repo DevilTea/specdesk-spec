@@ -1,0 +1,65 @@
+{
+  "definition": [
+    {
+      "text": "平台資料庫裡的計數，每一筆是一個專案、一天、一組、一個代碼的次數（26 §3；D283、D462、D480）。diagnostic：這個代碼是回應底下的診斷碼，不是回應本身的代碼。"
+    }
+  ],
+  "id": "01a2b513-c86a-735c-91f2-8edf19433bca",
+  "key": "refusalCounts",
+  "title": "被拒的次數",
+  "type": {
+    "fields": [
+      {
+        "id": "01a2b513-ca2d-710b-9465-b680a8787ea1",
+        "key": "project",
+        "title": "專案",
+        "type": {
+          "type": "text"
+        }
+      },
+      {
+        "id": "01a2b513-ca2d-710c-a21a-af96031447e8",
+        "key": "date",
+        "title": "日期，UTC",
+        "type": {
+          "pattern": "[0-9]{4}-[0-9]{2}-[0-9]{2}",
+          "type": "text"
+        }
+      },
+      {
+        "id": "01a2b513-ca2d-710d-af40-489525839279",
+        "key": "group",
+        "title": "哪一組",
+        "type": {
+          "noun": "01a2b513-c86a-735d-aa37-c06486861920"
+        }
+      },
+      {
+        "id": "01a2b513-ca2d-710e-b92e-d1824f9dae34",
+        "key": "code",
+        "title": "代碼",
+        "type": {
+          "type": "text"
+        }
+      },
+      {
+        "id": "01a2b513-ca2d-710f-b800-29234bd73423",
+        "key": "diagnostic",
+        "title": "是診斷碼",
+        "type": {
+          "type": "boolean"
+        }
+      },
+      {
+        "id": "01a2b513-ca2d-7110-86f3-02b6c5bcf42a",
+        "key": "count",
+        "title": "次數",
+        "type": {
+          "min": "1",
+          "type": "integer"
+        }
+      }
+    ],
+    "type": "list"
+  }
+}
