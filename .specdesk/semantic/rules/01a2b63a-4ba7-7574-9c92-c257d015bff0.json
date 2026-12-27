@@ -1,0 +1,122 @@
+{
+  "expression": {
+    "formulas": {
+      "01a2b63a-ebce-7239-abd0-13848c2a0563": {
+        "expression": {
+          "condition": {
+            "as": "c",
+            "holds": {
+              "as": "p",
+              "holds": {
+                "args": [
+                  {
+                    "as": "q",
+                    "list": {
+                      "field": "01a2b63a-50ca-71c0-8a24-aad946d0c36d",
+                      "of": "c"
+                    },
+                    "op": "count",
+                    "where": {
+                      "args": [
+                        {
+                          "field": "01a2b63a-50ca-71c1-b49e-5e9c144a722d",
+                          "of": "q"
+                        },
+                        {
+                          "field": "01a2b63a-50ca-71c1-b49e-5e9c144a722d",
+                          "of": "p"
+                        }
+                      ],
+                      "op": "eq"
+                    }
+                  },
+                  {
+                    "literal": {
+                      "type": "integer",
+                      "value": "2"
+                    }
+                  }
+                ],
+                "op": "gte"
+              },
+              "list": {
+                "field": "01a2b63a-50ca-71c0-8a24-aad946d0c36d",
+                "of": "c"
+              },
+              "op": "exists"
+            },
+            "list": "01a2b63a-4ba7-7573-abea-e621052437ea",
+            "op": "exists"
+          },
+          "else": {
+            "condition": {
+              "args": [
+                {
+                  "noun": "01a2b441-1d48-7565-91b6-aa42100df82e"
+                },
+                {
+                  "literal": {
+                    "type": "enum",
+                    "value": "01a2b441-3c3f-7056-8680-a463f688d38c"
+                  }
+                }
+              ],
+              "op": "eq"
+            },
+            "else": {
+              "literal": {
+                "type": "enum",
+                "value": "01a2b63a-ebd2-76ea-b64c-c0b5c9dcc8eb"
+              }
+            },
+            "op": "if",
+            "then": {
+              "literal": {
+                "type": "enum",
+                "value": "01a2b63a-ebd2-76ec-94b0-521b6d7a1e74"
+              }
+            }
+          },
+          "op": "if",
+          "then": {
+            "literal": {
+              "type": "enum",
+              "value": "01a2b63a-ebd2-76eb-b0e4-347ce489e12d"
+            }
+          }
+        },
+        "key": "fallbackCircleCheck",
+        "title": "有沒有繞回自己",
+        "type": {
+          "type": "enum",
+          "values": [
+            {
+              "id": "01a2b63a-ebd2-76ea-b64c-c0b5c9dcc8eb",
+              "title": "沒有",
+              "value": "none"
+            },
+            {
+              "id": "01a2b63a-ebd2-76eb-b0e4-347ce489e12d",
+              "title": "有，報 error",
+              "value": "error"
+            },
+            {
+              "id": "01a2b63a-ebd2-76ec-94b0-521b6d7a1e74",
+              "title": "檢查沒有完成",
+              "value": "checkIncomplete"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "id": "01a2b63a-4ba7-7574-9c92-c257d015bff0",
+  "notes": "出處：由協調者定，依 owner 2026-12-26 的原則（specdesk#347）：從寫的內容就看得出來，是資料不一致（D472）。例子列走到這種狀態時是不知道得到哪個結果〔共識：D493 (2)〕，見上一條。在不同的狀態互相改回不算：各自都有結果。可達的狀態列不完的處理，和「事件在一個可達的狀態上不能發生」那一條相同。平台還做不到。〔缺口 #347-25｜只檢查一部分〕補好後：對照平台的行為，拿掉這一句。",
+  "parent": "01a2b441-1d48-755d-a62d-081431759da0",
+  "rank": "a2V",
+  "statement": [
+    {
+      "text": "在同一個可達的狀態，結果照 whenUnavailable 換下去會繞回走過的結果時，操作在那裡永遠沒有結果：照樣寫入，validate 在操作上報 error、擋 merge。沒有找到、可達的狀態又列不完時，是檢查沒有完成。"
+    }
+  ]
+}

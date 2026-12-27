@@ -1,0 +1,128 @@
+{
+  "expression": {
+    "predicates": {
+      "01a2b610-f102-750d-8f27-05060230d09e": {
+        "key": "freshMustBeProved",
+        "predicate": {
+          "args": [
+            {
+              "args": [
+                {
+                  "args": [
+                    {
+                      "noun": "01a2b40f-1274-7647-a7f1-70d0e502841e"
+                    }
+                  ],
+                  "op": "isPresent"
+                }
+              ],
+              "op": "not"
+            },
+            {
+              "args": [
+                {
+                  "args": [
+                    {
+                      "noun": "01a2b40f-1274-7647-a7f1-70d0e502841e"
+                    },
+                    {
+                      "literal": {
+                        "type": "integer",
+                        "value": "0"
+                      }
+                    }
+                  ],
+                  "op": "coalesce"
+                },
+                {
+                  "literal": {
+                    "type": "integer",
+                    "value": "9223372036854775808"
+                  }
+                }
+              ],
+              "op": "gte"
+            },
+            {
+              "args": [
+                {
+                  "args": [
+                    {
+                      "noun": "01a2b610-df4e-7547-8d38-c0dc1dcd06ae"
+                    }
+                  ],
+                  "op": "isPresent"
+                },
+                {
+                  "args": [
+                    {
+                      "args": [
+                        {
+                          "args": [
+                            {
+                              "noun": "01a2b610-df4e-7547-8d38-c0dc1dcd06ae"
+                            },
+                            {
+                              "literal": {
+                                "type": "integer",
+                                "value": "0"
+                              }
+                            }
+                          ],
+                          "op": "coalesce"
+                        },
+                        {
+                          "noun": "01a2b40f-1274-7649-81d2-de1054e2ef0f"
+                        }
+                      ],
+                      "op": "add"
+                    },
+                    {
+                      "args": [
+                        {
+                          "noun": "01a2b40f-1274-7647-a7f1-70d0e502841e"
+                        },
+                        {
+                          "literal": {
+                            "type": "integer",
+                            "value": "0"
+                          }
+                        }
+                      ],
+                      "op": "coalesce"
+                    }
+                  ],
+                  "op": "lte"
+                }
+              ],
+              "op": "all"
+            }
+          ],
+          "op": "any"
+        },
+        "title": "一定要證得出挑得到"
+      }
+    }
+  },
+  "id": "01a2b610-df4e-7548-bb9e-be30a49aff4c",
+  "notes": "出處：owner 2026-12-27 決定（specdesk#347）；當成用不完的界線照 11 §7.4「系統自己挑的值」對整數的寫法〔推得：D524〕。只有 fresh 這個限制時才這樣算；另外有 choice 時照一般的檢查。例子：小寫的 UUIDv7 樣式收得下的遠比 2 的 63 次方多。不夠多時照舊檢查，可能真的用完，見 Rule 01a2b40f-1274-764a-9a7f-17da603b8cae。 平台還做不到。〔缺口 #347-68｜只檢查一部分〕補好後：寫一個有樣式的 fresh，確認不再報檢查沒有完成。",
+  "parent": "01a2b40f-1274-7643-ba14-6af2157dfb0e",
+  "rank": "a1V",
+  "statement": [
+    {
+      "text": "寫 fresh 的名詞，型別照範圍、長度和樣式收得下的值夠多時，檢查要證得出一定挑得到，不能停在檢查沒有完成。夠多有兩種：沒有上限，或至少有 "
+    },
+    {
+      "plain": "2"
+    },
+    {
+      "text": " 的 "
+    },
+    {
+      "plain": "63"
+    },
+    {
+      "text": " 次方種，當成用不完；清單有筆數上限時，收得下的比清單最多用掉的加上這次要的還多，或剛好一樣多。"
+    }
+  ]
+}

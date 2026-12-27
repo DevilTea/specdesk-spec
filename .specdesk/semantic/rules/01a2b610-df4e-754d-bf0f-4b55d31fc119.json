@@ -1,0 +1,145 @@
+{
+  "expression": {
+    "formulas": {
+      "01a2b610-f102-750f-a943-1daa972d146f": {
+        "expression": {
+          "as": "w",
+          "list": "01a2b610-df4e-7549-96dc-921d7ac9f316",
+          "of": {
+            "record": {
+              "01a2b610-f10c-7775-b6b6-10ab0d1b4983": {
+                "field": "01a2b610-e422-75a6-aecc-d8eeeda35632",
+                "of": "w"
+              }
+            }
+          },
+          "op": "collect",
+          "where": {
+            "args": [
+              {
+                "as": "e",
+                "holds": {
+                  "args": [
+                    {
+                      "args": [
+                        {
+                          "position": "e"
+                        },
+                        {
+                          "position": "w"
+                        }
+                      ],
+                      "op": "lt"
+                    },
+                    {
+                      "args": [
+                        {
+                          "field": "01a2b610-e422-75a5-bb5f-ac24b1986c60",
+                          "of": "e"
+                        }
+                      ],
+                      "op": "isEmpty"
+                    }
+                  ],
+                  "op": "all"
+                },
+                "list": "01a2b610-df4e-7549-96dc-921d7ac9f316",
+                "op": "exists"
+              },
+              {
+                "args": [
+                  {
+                    "args": [
+                      {
+                        "args": [
+                          {
+                            "field": "01a2b610-e422-75a5-bb5f-ac24b1986c60",
+                            "of": "w"
+                          }
+                        ],
+                        "op": "isEmpty"
+                      }
+                    ],
+                    "op": "not"
+                  },
+                  {
+                    "args": [
+                      {
+                        "field": "01a2b610-e422-75a5-bb5f-ac24b1986c60",
+                        "of": "w"
+                      },
+                      {
+                        "args": [
+                          {
+                            "as": "e",
+                            "list": "01a2b610-df4e-7549-96dc-921d7ac9f316",
+                            "of": {
+                              "condition": {
+                                "args": [
+                                  {
+                                    "position": "e"
+                                  },
+                                  {
+                                    "position": "w"
+                                  }
+                                ],
+                                "op": "lt"
+                              },
+                              "else": {
+                                "literal": {
+                                  "type": "set",
+                                  "values": []
+                                }
+                              },
+                              "op": "if",
+                              "then": {
+                                "field": "01a2b610-e422-75a5-bb5f-ac24b1986c60",
+                                "of": "e"
+                              }
+                            },
+                            "op": "unionOver"
+                          },
+                          {
+                            "noun": "01a2b63a-4ba7-7576-8068-45e6ee274b3a"
+                          }
+                        ],
+                        "op": "union"
+                      }
+                    ],
+                    "op": "subset"
+                  }
+                ],
+                "op": "all"
+              }
+            ],
+            "op": "any"
+          }
+        },
+        "key": "deadFallbacks",
+        "title": "永遠輪不到的項目",
+        "type": {
+          "fields": [
+            {
+              "id": "01a2b610-f10c-7775-b6b6-10ab0d1b4983",
+              "key": "outcome",
+              "title": "改回哪個結果",
+              "type": {
+                "type": "text"
+              }
+            }
+          ],
+          "type": "list"
+        }
+      }
+    }
+  },
+  "id": "01a2b610-df4e-754d-bf0f-4b55d31fc119",
+  "notes": "出處：由協調者定，依 owner 2026-12-26 的原則（specdesk#347）：和決策表到不了的規則同一種提醒。作者多半寫錯順序。 事件本來就能發生的狀態：同上。沒有寫狀態的一項是預防用的，只在前面已經有一項沒寫狀態時才算。走不到的狀態由 Lifecycle 的檢查報，這裡不重複。",
+  "parent": "01a2b441-1d48-755d-a62d-081431759da0",
+  "rank": "a0l",
+  "statement": [
+    {
+      "text": "whenUnavailable 有一項永遠輪不到時，validate 報未完成，不擋 merge，寫出是哪一項：前面已經有一項沒有寫狀態，或它寫的每個狀態，不是前面寫過了，就是那個事件在那裡本來就能發生。"
+    }
+  ]
+}

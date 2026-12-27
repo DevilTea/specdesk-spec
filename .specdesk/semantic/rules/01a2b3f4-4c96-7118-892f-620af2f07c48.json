@@ -39,7 +39,7 @@
                   {
                     "args": [
                       {
-                        "noun": "01a2b3f4-4c96-7111-95f6-b6e1a2109bb1"
+                        "formula": "01a2b610-f101-742b-857f-10ac6dbfd970"
                       }
                     ],
                     "op": "isPresent"
@@ -61,7 +61,7 @@
                           {
                             "args": [
                               {
-                                "noun": "01a2b3f4-4c96-7111-95f6-b6e1a2109bb1"
+                                "formula": "01a2b610-f101-742b-857f-10ac6dbfd970"
                               },
                               {
                                 "literal": {
@@ -110,7 +110,7 @@
                             {
                               "args": [
                                 {
-                                  "noun": "01a2b3f4-4c96-7111-95f6-b6e1a2109bb1"
+                                  "formula": "01a2b610-f101-742b-857f-10ac6dbfd970"
                                 },
                                 {
                                   "literal": {
@@ -152,9 +152,54 @@
                       "op": "exists"
                     },
                     "else": {
-                      "literal": {
-                        "type": "enum",
-                        "value": "01a2b3f4-4ef2-7441-bb6c-fbcd171489b7"
+                      "condition": {
+                        "args": [
+                          {
+                            "noun": "01a2b63a-4ba7-7572-b39d-95eb3b74188e"
+                          },
+                          {
+                            "literal": {
+                              "type": "boolean",
+                              "value": true
+                            }
+                          }
+                        ],
+                        "op": "eq"
+                      },
+                      "else": {
+                        "condition": {
+                          "args": [
+                            {
+                              "args": [
+                                {
+                                  "noun": "01a2b64a-9d1c-7628-87cc-fe8923705405"
+                                }
+                              ],
+                              "op": "isEmpty"
+                            }
+                          ],
+                          "op": "not"
+                        },
+                        "else": {
+                          "literal": {
+                            "type": "enum",
+                            "value": "01a2b3f4-4ef2-7444-adee-94075ea931dd"
+                          }
+                        },
+                        "op": "if",
+                        "then": {
+                          "literal": {
+                            "type": "enum",
+                            "value": "01a2b64a-9d32-7038-8642-ce462b30ddc0"
+                          }
+                        }
+                      },
+                      "op": "if",
+                      "then": {
+                        "literal": {
+                          "type": "enum",
+                          "value": "01a2b3f4-4ef2-7441-bb6c-fbcd171489b7"
+                        }
                       }
                     },
                     "op": "if",
@@ -175,9 +220,54 @@
                 },
                 "op": "if",
                 "then": {
-                  "literal": {
-                    "type": "enum",
-                    "value": "01a2b3f4-4ef2-7440-be7b-bab20994b9e4"
+                  "condition": {
+                    "args": [
+                      {
+                        "noun": "01a2b63a-4ba7-7572-b39d-95eb3b74188e"
+                      },
+                      {
+                        "literal": {
+                          "type": "boolean",
+                          "value": true
+                        }
+                      }
+                    ],
+                    "op": "eq"
+                  },
+                  "else": {
+                    "condition": {
+                      "args": [
+                        {
+                          "args": [
+                            {
+                              "noun": "01a2b64a-9d1c-7628-87cc-fe8923705405"
+                            }
+                          ],
+                          "op": "isEmpty"
+                        }
+                      ],
+                      "op": "not"
+                    },
+                    "else": {
+                      "literal": {
+                        "type": "enum",
+                        "value": "01a2b3f4-4ef2-7444-adee-94075ea931dd"
+                      }
+                    },
+                    "op": "if",
+                    "then": {
+                      "literal": {
+                        "type": "enum",
+                        "value": "01a2b64a-9d32-7038-8642-ce462b30ddc0"
+                      }
+                    }
+                  },
+                  "op": "if",
+                  "then": {
+                    "literal": {
+                      "type": "enum",
+                      "value": "01a2b3f4-4ef2-7440-be7b-bab20994b9e4"
+                    }
                   }
                 }
               },
@@ -198,9 +288,31 @@
                   "op": "eq"
                 },
                 "else": {
-                  "literal": {
-                    "type": "enum",
-                    "value": "01a2b3f4-4ef2-7444-adee-94075ea931dd"
+                  "condition": {
+                    "args": [
+                      {
+                        "args": [
+                          {
+                            "noun": "01a2b64a-9d1c-7628-87cc-fe8923705405"
+                          }
+                        ],
+                        "op": "isEmpty"
+                      }
+                    ],
+                    "op": "not"
+                  },
+                  "else": {
+                    "literal": {
+                      "type": "enum",
+                      "value": "01a2b3f4-4ef2-7444-adee-94075ea931dd"
+                    }
+                  },
+                  "op": "if",
+                  "then": {
+                    "literal": {
+                      "type": "enum",
+                      "value": "01a2b64a-9d32-7038-8642-ce462b30ddc0"
+                    }
                   }
                 },
                 "op": "if",
@@ -214,17 +326,107 @@
             },
             "op": "if",
             "then": {
-              "literal": {
-                "type": "enum",
-                "value": "01a2b3f4-4ef2-7441-bb6c-fbcd171489b7"
+              "condition": {
+                "args": [
+                  {
+                    "noun": "01a2b63a-4ba7-7572-b39d-95eb3b74188e"
+                  },
+                  {
+                    "literal": {
+                      "type": "boolean",
+                      "value": true
+                    }
+                  }
+                ],
+                "op": "eq"
+              },
+              "else": {
+                "condition": {
+                  "args": [
+                    {
+                      "args": [
+                        {
+                          "noun": "01a2b64a-9d1c-7628-87cc-fe8923705405"
+                        }
+                      ],
+                      "op": "isEmpty"
+                    }
+                  ],
+                  "op": "not"
+                },
+                "else": {
+                  "literal": {
+                    "type": "enum",
+                    "value": "01a2b3f4-4ef2-7444-adee-94075ea931dd"
+                  }
+                },
+                "op": "if",
+                "then": {
+                  "literal": {
+                    "type": "enum",
+                    "value": "01a2b64a-9d32-7038-8642-ce462b30ddc0"
+                  }
+                }
+              },
+              "op": "if",
+              "then": {
+                "literal": {
+                  "type": "enum",
+                  "value": "01a2b3f4-4ef2-7441-bb6c-fbcd171489b7"
+                }
               }
             }
           },
           "op": "if",
           "then": {
-            "literal": {
-              "type": "enum",
-              "value": "01a2b3f4-4ef2-743f-9ff2-fc125562be82"
+            "condition": {
+              "args": [
+                {
+                  "noun": "01a2b63a-4ba7-7572-b39d-95eb3b74188e"
+                },
+                {
+                  "literal": {
+                    "type": "boolean",
+                    "value": true
+                  }
+                }
+              ],
+              "op": "eq"
+            },
+            "else": {
+              "condition": {
+                "args": [
+                  {
+                    "args": [
+                      {
+                        "noun": "01a2b64a-9d1c-7628-87cc-fe8923705405"
+                      }
+                    ],
+                    "op": "isEmpty"
+                  }
+                ],
+                "op": "not"
+              },
+              "else": {
+                "literal": {
+                  "type": "enum",
+                  "value": "01a2b3f4-4ef2-7444-adee-94075ea931dd"
+                }
+              },
+              "op": "if",
+              "then": {
+                "literal": {
+                  "type": "enum",
+                  "value": "01a2b64a-9d32-7038-8642-ce462b30ddc0"
+                }
+              }
+            },
+            "op": "if",
+            "then": {
+              "literal": {
+                "type": "enum",
+                "value": "01a2b3f4-4ef2-743f-9ff2-fc125562be82"
+              }
             }
           }
         },
@@ -237,12 +439,12 @@
     }
   },
   "id": "01a2b3f4-4c96-7118-892f-620af2f07c48",
-  "notes": "出處：11 §2「受測的操作和結果」〔共識：D464 (1)〕；跟著算出的結果、有 definedBy 的重算〔推得：D464、D468、D490〕；回傳的名詞〔推得：D464 (1)、D515〕；沒有任何結果會改的名詞〔推得：D463 (1)〕，RFC 只在〔實作〕段落寫明。list 名詞的 effect 用 map 時逐項算，寫法見 Feature「effect 的寫法」。重算定義時要用到的值求不出，定義也求不出，照一般的公式。",
+  "notes": "出處：11 §2「受測的操作和結果」〔共識：D464 (1)〕；跟著算出的結果、有 definedBy 的重算〔推得：D464、D468、D490〕；回傳的名詞〔推得：D464 (1)、D515〕；沒有任何結果會改的名詞〔推得：D463 (1)〕，RFC 只在〔實作〕段落寫明。list 名詞的 effect 用 map 時逐項算，寫法見 Feature「effect 的寫法」。effect 或定義求不出〔共識：D312、D464〕，例如除以 0，見名詞 afterValueComputable。 填的由外部系統決定時：owner 2026-12-27 決定（specdesk#347）。 表裡沒有欄〔共識：D312〕，見名詞 columnsNotInTable。",
   "parent": "01a2b3f4-4c96-7103-b271-5c41b806b728",
   "rank": "a6",
   "statement": [
     {
-      "text": "操作之後的值由模型算，看的是模型算出的結果，不是列填的結果。這個結果的 changes 或 returns 列了名詞時，是 effect 算出的值，沒有 effect 就是「已表達、模型不可驗」；changes 沒有列的名詞和操作之前相同；別的結果才回傳的名詞沒有值。有 definedBy 的名詞不論哪個結果，都用操作後的值重算定義。沒有任何結果會改或回傳的名詞，不知道是哪個結果時也和操作之前相同。"
+      "text": "操作之後的值由模型算，看的是模型算出的結果，不是列填的結果；填的由外部系統決定時，看填的那一個。這個結果的 changes 或 returns 列了名詞時，是 effect 算出的值，沒有 effect 就是「已表達、模型不可驗」；changes 沒有列的名詞和操作之前相同；別的結果才回傳的名詞沒有值。有 definedBy 的名詞不論哪個結果，都用操作後的值重算定義。沒有任何結果會改或回傳的名詞，不知道是哪個結果時也和操作之前相同。effect、定義或操作之前的值自己算不出來時，操作後的值就是求不出；要讀的東西在表裡沒有欄時，另外算一種，還不知道。"
     }
   ]
 }

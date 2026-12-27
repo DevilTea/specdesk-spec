@@ -1,0 +1,100 @@
+{
+  "decisionTable": {
+    "hitPolicy": "unique",
+    "id": "01a2b610-f139-70be-b967-ef0c691681b6",
+    "inputs": [
+      {
+        "id": "01a2b610-f139-70bf-adc2-72368b08bbe7",
+        "source": {
+          "noun": "01a2b610-df4e-754e-861e-8b6ecfa02cd0"
+        }
+      }
+    ],
+    "key": "fallbackReferenceCheck",
+    "outputs": [
+      {
+        "id": "01a2b610-f139-70c0-ab04-0ae1b56dfe12",
+        "key": "result",
+        "title": "結果",
+        "type": {
+          "type": "enum",
+          "values": [
+            {
+              "id": "01a2b610-f139-70c1-bd9e-20dfacbd1622",
+              "title": "照收",
+              "value": "accepted"
+            },
+            {
+              "id": "01a2b610-f139-70c2-a23f-4f2634fe9538",
+              "title": "寫入拒絕",
+              "value": "refused"
+            },
+            {
+              "id": "01a2b610-f139-70c3-b617-3744a1773561",
+              "title": "照樣寫入，validate 報 error",
+              "value": "error"
+            }
+          ]
+        }
+      }
+    ],
+    "rules": [
+      {
+        "id": "01a2b610-f139-70c4-82ff-b41a09388035",
+        "key": "fine",
+        "then": {
+          "01a2b610-f139-70c0-ab04-0ae1b56dfe12": "01a2b610-f139-70c1-bd9e-20dfacbd1622"
+        },
+        "when": {
+          "01a2b610-f139-70bf-adc2-72368b08bbe7": "01a2b610-e423-76f7-bc09-2e448e830e74"
+        }
+      },
+      {
+        "id": "01a2b610-f139-70c5-8446-b5993add81a1",
+        "key": "refused",
+        "then": {
+          "01a2b610-f139-70c0-ab04-0ae1b56dfe12": "01a2b610-f139-70c2-a23f-4f2634fe9538"
+        },
+        "when": {
+          "01a2b610-f139-70bf-adc2-72368b08bbe7": [
+            "01a2b610-e423-76f8-ac4d-d3657e95f459",
+            "01a2b610-e423-76f9-af53-c016b4759222"
+          ]
+        },
+        "why": [
+          {
+            "text": "沒有 ID 可以存；結果和操作在同一個資源裡。"
+          }
+        ]
+      },
+      {
+        "id": "01a2b610-f139-70c6-b419-b8e07023aa55",
+        "key": "error",
+        "then": {
+          "01a2b610-f139-70c0-ab04-0ae1b56dfe12": "01a2b610-f139-70c3-b617-3744a1773561"
+        },
+        "when": {
+          "01a2b610-f139-70bf-adc2-72368b08bbe7": [
+            "01a2b610-e423-76fa-841e-0762bc1f1cdb",
+            "01a2b610-e423-76fb-889d-d4712c237d56"
+          ]
+        },
+        "why": [
+          {
+            "text": "存得下來，是資料不一致。"
+          }
+        ]
+      }
+    ],
+    "title": "whenUnavailable 寫錯時怎麼辦"
+  },
+  "id": "01a2b610-df4e-754f-a21d-b11c8d17dd6f",
+  "notes": "出處：結果不存在〔共識：D489 (3)〕；狀態和外部系統的結果：由協調者定，依 owner 2026-12-26 的原則（specdesk#347），分法照 D472，見 Rule 01a28417-9ea6-7657-bc78-f2b353a46510。模型不能決定外部系統回什麼，所以不能改回那種結果。",
+  "parent": "01a2b253-86ba-7344-84ad-164db29c7450",
+  "rank": "aAV",
+  "statement": [
+    {
+      "text": "whenUnavailable 的狀態用 key 寫而找不到，或改回的結果不存在時，寫入拒絕。狀態用 ID 寫而不存在，或改回的結果由外部系統決定時，照樣寫入，validate 報 error、擋 merge。"
+    }
+  ]
+}

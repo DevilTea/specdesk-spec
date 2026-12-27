@@ -6,23 +6,15 @@
           "condition": {
             "args": [
               {
-                "predicate": "01a2b3f4-5247-703b-9439-e820312f8484"
-              },
-              {
                 "args": [
                   {
-                    "args": [
-                      {
-                        "noun": "01a2b3f4-4c96-7111-95f6-b6e1a2109bb1"
-                      }
-                    ],
-                    "op": "isPresent"
+                    "formula": "01a2b610-f101-742b-857f-10ac6dbfd970"
                   }
                 ],
-                "op": "not"
+                "op": "isPresent"
               }
             ],
-            "op": "any"
+            "op": "not"
           },
           "else": {
             "condition": {
@@ -30,10 +22,16 @@
                 {
                   "args": [
                     {
-                      "noun": "01a2b3f4-4c96-710f-9fd9-f04516a740a1"
+                      "noun": "01a2b610-df4e-7544-8378-e002f95fc172"
+                    },
+                    {
+                      "literal": {
+                        "type": "boolean",
+                        "value": true
+                      }
                     }
                   ],
-                  "op": "isPresent"
+                  "op": "eq"
                 },
                 {
                   "args": [
@@ -41,35 +39,48 @@
                       "args": [
                         {
                           "noun": "01a2b3f4-4c96-710f-9fd9-f04516a740a1"
-                        },
-                        {
-                          "literal": {
-                            "type": "text",
-                            "value": ""
-                          }
                         }
                       ],
-                      "op": "coalesce"
+                      "op": "isPresent"
                     },
                     {
                       "args": [
                         {
-                          "noun": "01a2b3f4-4c96-7111-95f6-b6e1a2109bb1"
+                          "args": [
+                            {
+                              "noun": "01a2b3f4-4c96-710f-9fd9-f04516a740a1"
+                            },
+                            {
+                              "literal": {
+                                "type": "text",
+                                "value": ""
+                              }
+                            }
+                          ],
+                          "op": "coalesce"
                         },
                         {
-                          "literal": {
-                            "type": "text",
-                            "value": ""
-                          }
+                          "args": [
+                            {
+                              "formula": "01a2b610-f101-742b-857f-10ac6dbfd970"
+                            },
+                            {
+                              "literal": {
+                                "type": "text",
+                                "value": ""
+                              }
+                            }
+                          ],
+                          "op": "coalesce"
                         }
                       ],
-                      "op": "coalesce"
+                      "op": "neq"
                     }
                   ],
-                  "op": "neq"
+                  "op": "all"
                 }
               ],
-              "op": "all"
+              "op": "any"
             },
             "else": {
               "condition": {
@@ -77,7 +88,7 @@
                   {
                     "args": [
                       {
-                        "noun": "01a2b3f4-4c96-7111-95f6-b6e1a2109bb1"
+                        "formula": "01a2b610-f101-742b-857f-10ac6dbfd970"
                       },
                       {
                         "literal": {
@@ -100,29 +111,82 @@
               "op": "if",
               "then": {
                 "condition": {
-                  "args": [
-                    {
-                      "args": [
-                        {
-                          "noun": "01a2b3f4-4c96-710f-9fd9-f04516a740a1"
-                        }
-                      ],
-                      "op": "isPresent"
-                    }
-                  ],
-                  "op": "not"
+                  "predicate": "01a2b3f4-5247-703b-9439-e820312f8484"
                 },
                 "else": {
-                  "literal": {
-                    "type": "enum",
-                    "value": "01a2b28b-dcd9-7623-9891-744e7a6a7a4d"
+                  "condition": {
+                    "args": [
+                      {
+                        "noun": "01a2b3f4-4c96-710f-9fd9-f04516a740a1"
+                      }
+                    ],
+                    "op": "isPresent"
+                  },
+                  "else": {
+                    "literal": {
+                      "type": "enum",
+                      "value": "01a2b28b-dcd9-7627-9559-a74d22ad4abe"
+                    }
+                  },
+                  "op": "if",
+                  "then": {
+                    "literal": {
+                      "type": "enum",
+                      "value": "01a2b28b-dcd9-7623-9891-744e7a6a7a4d"
+                    }
                   }
                 },
                 "op": "if",
                 "then": {
-                  "literal": {
-                    "type": "enum",
-                    "value": "01a2b28b-dcd9-7627-9559-a74d22ad4abe"
+                  "condition": {
+                    "args": [
+                      {
+                        "noun": "01a2b610-df4e-7546-9187-17d782d41493"
+                      },
+                      {
+                        "literal": {
+                          "type": "enum",
+                          "value": "01a2b610-e421-76c7-9700-57368f37e7b5"
+                        }
+                      }
+                    ],
+                    "op": "eq"
+                  },
+                  "else": {
+                    "condition": {
+                      "args": [
+                        {
+                          "noun": "01a2b610-df4e-7546-9187-17d782d41493"
+                        },
+                        {
+                          "literal": {
+                            "type": "enum",
+                            "value": "01a2b610-e421-76c6-aa25-a879d248c70f"
+                          }
+                        }
+                      ],
+                      "op": "eq"
+                    },
+                    "else": {
+                      "literal": {
+                        "type": "enum",
+                        "value": "01a2b28b-dcd9-7625-8c96-810992e0728b"
+                      }
+                    },
+                    "op": "if",
+                    "then": {
+                      "literal": {
+                        "type": "enum",
+                        "value": "01a2b28b-dcd9-7627-9559-a74d22ad4abe"
+                      }
+                    }
+                  },
+                  "op": "if",
+                  "then": {
+                    "literal": {
+                      "type": "enum",
+                      "value": "01a2b28b-dcd9-7623-9891-744e7a6a7a4d"
+                    }
                   }
                 }
               }
@@ -137,28 +201,41 @@
                         "args": [
                           {
                             "noun": "01a2b3f4-4c96-710f-9fd9-f04516a740a1"
-                          },
-                          {
-                            "literal": {
-                              "type": "text",
-                              "value": ""
-                            }
                           }
                         ],
-                        "op": "coalesce"
+                        "op": "isPresent"
                       },
                       {
-                        "noun": "01a2b4f7-65d8-74bf-82ed-56f7b23b40f0"
+                        "args": [
+                          {
+                            "args": [
+                              {
+                                "noun": "01a2b3f4-4c96-710f-9fd9-f04516a740a1"
+                              },
+                              {
+                                "literal": {
+                                  "type": "text",
+                                  "value": ""
+                                }
+                              }
+                            ],
+                            "op": "coalesce"
+                          },
+                          {
+                            "noun": "01a2b4f7-65d8-74bf-82ed-56f7b23b40f0"
+                          }
+                        ],
+                        "op": "eq"
                       }
                     ],
-                    "op": "eq"
+                    "op": "all"
                   },
                   {
                     "args": [
                       {
                         "args": [
                           {
-                            "noun": "01a2b3f4-4c96-7111-95f6-b6e1a2109bb1"
+                            "formula": "01a2b610-f101-742b-857f-10ac6dbfd970"
                           },
                           {
                             "literal": {
@@ -249,12 +326,12 @@
     }
   },
   "id": "01a2b4f7-65d9-76c9-9e33-ff71984cb381",
-  "notes": "出處：11 §6「範例的目標、命中和斷言」〔共識：D491 (2)〕、兩個都不符〔推得：D476 (C)、D491 (2)〕、外部系統決定的〔推得：D455 (3)、D463 (1)、D491 (2)〕、算不出結果〔推得：D491 (2)〕。這裡的 claimTarget 是結果的 key。求值預算跳過的列可能得到任何一個結果，對每個結果都是還沒檢查〔推得：D491 (2)〕，沒有寫進公式。沒有結果欄的列照樣命中合成結果時讀到的錨點、Predicate 和門檻〔推得：D455、D491 (2)〕。",
+  "notes": "出處：11 §6「範例的目標、命中和斷言」〔共識：D491 (2)〕、兩個都不符〔推得：D476 (C)、D491 (2)〕、算不出結果〔推得：D491 (2)〕。這裡的 claimTarget 是結果的 key。求值預算跳過的列可能得到任何一個結果，對每個結果都是還沒檢查〔推得：D491 (2)〕，沒有寫進公式。沒有結果欄的列照樣命中合成結果時讀到的錨點、Predicate 和門檻〔推得：D455、D491 (2)〕。 外部系統決定的：owner 2026-12-27 決定（specdesk#347），只寫「它發生了」沒有檢查任何事，所以要有相符的 after 欄才算通過（由協調者定，依 owner 2026-12-26 的原則（specdesk#347））。 得到的結果見公式 outcomeOfRow：平常是模型算出的，寫的由外部系統決定時是寫的那個看過事件之後的結果。它的事件不能發生而換成別的時，兩個都是不符：由協調者定，依 owner 2026-12-26 的原則（specdesk#347）。",
   "parent": "01a2b4f7-65d8-74bc-b2f0-d0f4c244921d",
   "rank": "a7",
   "statement": [
     {
-      "text": "操作的結果當成目標時，看這一列模型算出的結果：算出的就是它，沒有寫結果欄是缺預期值，寫的也是它是通過。寫的和算出的不同時，兩個結果都是不符。算不出結果，或寫的由外部系統決定、模型算出的是別的時，只碰到寫的那個結果，是求不出。"
+      "text": "操作的結果當成目標時，看這一列得到的結果：得到的就是它，沒有寫結果欄是缺預期值，寫的也是它是通過。寫的和得到的不同時，兩個結果都是不符；填的是「求不出值」卻得到一個結果時，得到的那個是不符。不知道得到哪個結果時，只碰到寫的那個結果，是求不出。寫的由外部系統決定、得到的也就是它時，要看 after 欄：都相符是通過，沒有填是缺預期值，其他是無法判斷。"
     }
   ]
 }

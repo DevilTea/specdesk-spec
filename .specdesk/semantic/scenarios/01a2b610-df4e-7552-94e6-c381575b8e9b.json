@@ -1,0 +1,237 @@
+{
+  "demonstrates": [
+    "01a2b610-df4e-754b-9795-f9d91d0ffc33"
+  ],
+  "examples": {
+    "expects": [
+      {
+        "id": "01a2b611-20e1-705c-9d2c-8d4257ea06ea",
+        "source": {
+          "formula": "01a2b610-f102-750e-9095-ad55d4674c80"
+        }
+      }
+    ],
+    "inputs": [
+      {
+        "id": "01a2b611-20e1-705a-bf13-657c0862cee3",
+        "source": {
+          "noun": "01a2b610-df4e-7549-96dc-921d7ac9f316"
+        }
+      },
+      {
+        "id": "01a2b611-20e1-705b-81b6-e917d019d758",
+        "source": {
+          "noun": "01a2b610-df4e-754a-b92a-2ab40b1d0961"
+        }
+      }
+    ],
+    "rows": [
+      {
+        "expect": {
+          "01a2b611-20e1-705c-9d2c-8d4257ea06ea": "alreadyClosed"
+        },
+        "id": "01a2b611-20e1-705d-b1af-d93802266e02",
+        "source": "requirement",
+        "title": "已經關閉",
+        "values": {
+          "01a2b611-20e1-705a-bf13-657c0862cee3": [
+            {
+              "01a2b610-e422-75a5-bb5f-ac24b1986c60": [
+                "已關閉",
+                "已 merge"
+              ],
+              "01a2b610-e422-75a6-aecc-d8eeeda35632": "alreadyClosed"
+            },
+            {
+              "01a2b610-e422-75a5-bb5f-ac24b1986c60": [
+                "正在 push"
+              ],
+              "01a2b610-e422-75a6-aecc-d8eeeda35632": "waitForResult"
+            }
+          ],
+          "01a2b611-20e1-705b-81b6-e917d019d758": "已關閉"
+        }
+      },
+      {
+        "expect": {
+          "01a2b611-20e1-705c-9d2c-8d4257ea06ea": "waitForResult"
+        },
+        "id": "01a2b611-20e1-705e-9d36-85c7ab5a8cf1",
+        "source": "requirement",
+        "title": "正在 push",
+        "values": {
+          "01a2b611-20e1-705a-bf13-657c0862cee3": [
+            {
+              "01a2b610-e422-75a5-bb5f-ac24b1986c60": [
+                "已關閉",
+                "已 merge"
+              ],
+              "01a2b610-e422-75a6-aecc-d8eeeda35632": "alreadyClosed"
+            },
+            {
+              "01a2b610-e422-75a5-bb5f-ac24b1986c60": [
+                "正在 push"
+              ],
+              "01a2b610-e422-75a6-aecc-d8eeeda35632": "waitForResult"
+            }
+          ],
+          "01a2b611-20e1-705b-81b6-e917d019d758": "正在 push"
+        }
+      },
+      {
+        "expect": {
+          "01a2b611-20e1-705c-9d2c-8d4257ea06ea": null
+        },
+        "id": "01a2b611-20e1-705f-87fb-eddd08348567",
+        "source": "requirement",
+        "title": "沒有寫到草稿",
+        "values": {
+          "01a2b611-20e1-705a-bf13-657c0862cee3": [
+            {
+              "01a2b610-e422-75a5-bb5f-ac24b1986c60": [
+                "已關閉",
+                "已 merge"
+              ],
+              "01a2b610-e422-75a6-aecc-d8eeeda35632": "alreadyClosed"
+            },
+            {
+              "01a2b610-e422-75a5-bb5f-ac24b1986c60": [
+                "正在 push"
+              ],
+              "01a2b610-e422-75a6-aecc-d8eeeda35632": "waitForResult"
+            }
+          ],
+          "01a2b611-20e1-705b-81b6-e917d019d758": "草稿"
+        }
+      },
+      {
+        "expect": {
+          "01a2b611-20e1-705c-9d2c-8d4257ea06ea": "notReady"
+        },
+        "id": "01a2b611-20e1-7060-bee7-e0f758a864b5",
+        "source": "requirement",
+        "title": "草稿照其他狀態算",
+        "values": {
+          "01a2b611-20e1-705a-bf13-657c0862cee3": [
+            {
+              "01a2b610-e422-75a5-bb5f-ac24b1986c60": [
+                "已關閉",
+                "已 merge"
+              ],
+              "01a2b610-e422-75a6-aecc-d8eeeda35632": "alreadyClosed"
+            },
+            {
+              "01a2b610-e422-75a5-bb5f-ac24b1986c60": [
+                "正在 push"
+              ],
+              "01a2b610-e422-75a6-aecc-d8eeeda35632": "waitForResult"
+            },
+            {
+              "01a2b610-e422-75a5-bb5f-ac24b1986c60": [],
+              "01a2b610-e422-75a6-aecc-d8eeeda35632": "notReady"
+            }
+          ],
+          "01a2b611-20e1-705b-81b6-e917d019d758": "草稿"
+        }
+      },
+      {
+        "expect": {
+          "01a2b611-20e1-705c-9d2c-8d4257ea06ea": "alreadyClosed"
+        },
+        "id": "01a2b611-20e1-7061-b9ef-1213b210713d",
+        "source": "derived",
+        "title": "兩項都寫到，先寫的算",
+        "values": {
+          "01a2b611-20e1-705a-bf13-657c0862cee3": [
+            {
+              "01a2b610-e422-75a5-bb5f-ac24b1986c60": [
+                "已關閉"
+              ],
+              "01a2b610-e422-75a6-aecc-d8eeeda35632": "alreadyClosed"
+            },
+            {
+              "01a2b610-e422-75a5-bb5f-ac24b1986c60": [
+                "已關閉"
+              ],
+              "01a2b610-e422-75a6-aecc-d8eeeda35632": "notReady"
+            }
+          ],
+          "01a2b611-20e1-705b-81b6-e917d019d758": "已關閉"
+        }
+      },
+      {
+        "expect": {
+          "01a2b611-20e1-705c-9d2c-8d4257ea06ea": "notReady"
+        },
+        "id": "01a2b611-20e1-7062-b86d-ecc431f17047",
+        "source": "derived",
+        "title": "沒有寫狀態的一項放在前面",
+        "values": {
+          "01a2b611-20e1-705a-bf13-657c0862cee3": [
+            {
+              "01a2b610-e422-75a5-bb5f-ac24b1986c60": [],
+              "01a2b610-e422-75a6-aecc-d8eeeda35632": "notReady"
+            },
+            {
+              "01a2b610-e422-75a5-bb5f-ac24b1986c60": [
+                "已關閉"
+              ],
+              "01a2b610-e422-75a6-aecc-d8eeeda35632": "alreadyClosed"
+            }
+          ],
+          "01a2b611-20e1-705b-81b6-e917d019d758": "已關閉"
+        }
+      },
+      {
+        "expect": {
+          "01a2b611-20e1-705c-9d2c-8d4257ea06ea": null
+        },
+        "id": "01a2b611-20e1-7063-9d6b-41f89f9ad28b",
+        "source": "requirement",
+        "title": "沒有寫 whenUnavailable",
+        "values": {
+          "01a2b611-20e1-705a-bf13-657c0862cee3": [],
+          "01a2b611-20e1-705b-81b6-e917d019d758": "已關閉"
+        }
+      }
+    ]
+  },
+  "given": [
+    {
+      "text": [
+        {
+          "text": "事件 mergeAccepted 的 whenUnavailable 是 "
+        },
+        {
+          "value": "01a2b611-20e1-705a-bf13-657c0862cee3"
+        }
+      ]
+    }
+  ],
+  "id": "01a2b610-df4e-7552-94e6-c381575b8e9b",
+  "then": [
+    {
+      "text": [
+        {
+          "text": "改回 "
+        },
+        {
+          "value": "01a2b611-20e1-705c-9d2c-8d4257ea06ea"
+        }
+      ]
+    }
+  ],
+  "title": "merge 時變更集在哪個狀態",
+  "when": [
+    {
+      "text": [
+        {
+          "text": "事件不能發生，那時的狀態是 "
+        },
+        {
+          "value": "01a2b611-20e1-705b-81b6-e917d019d758"
+        }
+      ]
+    }
+  ]
+}

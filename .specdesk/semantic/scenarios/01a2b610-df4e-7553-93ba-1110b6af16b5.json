@@ -1,0 +1,311 @@
+{
+  "demonstrates": [
+    "01a2b610-df4e-754d-bf0f-4b55d31fc119"
+  ],
+  "examples": {
+    "expects": [
+      {
+        "id": "01a2b611-20e2-7738-be01-c6c606dbe9e4",
+        "source": {
+          "formula": "01a2b610-f102-750f-a943-1daa972d146f"
+        }
+      }
+    ],
+    "inputs": [
+      {
+        "id": "01a2b611-20e2-7737-aa31-a3bc0cec6791",
+        "source": {
+          "noun": "01a2b610-df4e-7549-96dc-921d7ac9f316"
+        }
+      },
+      {
+        "id": "01a2b63a-f3d2-7040-ad81-5cc6d33af362",
+        "source": {
+          "noun": "01a2b63a-4ba7-7576-8068-45e6ee274b3a"
+        }
+      }
+    ],
+    "rows": [
+      {
+        "expect": {
+          "01a2b611-20e2-7738-be01-c6c606dbe9e4": []
+        },
+        "id": "01a2b611-20e2-7739-aa92-62f867e4944c",
+        "source": "requirement",
+        "title": "其他狀態寫在最後",
+        "values": {
+          "01a2b611-20e2-7737-aa31-a3bc0cec6791": [
+            {
+              "01a2b610-e422-75a5-bb5f-ac24b1986c60": [
+                "已關閉"
+              ],
+              "01a2b610-e422-75a6-aecc-d8eeeda35632": "alreadyClosed"
+            },
+            {
+              "01a2b610-e422-75a5-bb5f-ac24b1986c60": [],
+              "01a2b610-e422-75a6-aecc-d8eeeda35632": "notReady"
+            }
+          ],
+          "01a2b63a-f3d2-7040-ad81-5cc6d33af362": []
+        }
+      },
+      {
+        "expect": {
+          "01a2b611-20e2-7738-be01-c6c606dbe9e4": [
+            {
+              "01a2b610-f10c-7775-b6b6-10ab0d1b4983": "alreadyClosed"
+            }
+          ]
+        },
+        "id": "01a2b611-20e2-773a-8a94-c3334a58384d",
+        "source": "requirement",
+        "title": "其他狀態寫在前面",
+        "values": {
+          "01a2b611-20e2-7737-aa31-a3bc0cec6791": [
+            {
+              "01a2b610-e422-75a5-bb5f-ac24b1986c60": [],
+              "01a2b610-e422-75a6-aecc-d8eeeda35632": "notReady"
+            },
+            {
+              "01a2b610-e422-75a5-bb5f-ac24b1986c60": [
+                "已關閉"
+              ],
+              "01a2b610-e422-75a6-aecc-d8eeeda35632": "alreadyClosed"
+            }
+          ],
+          "01a2b63a-f3d2-7040-ad81-5cc6d33af362": []
+        }
+      },
+      {
+        "expect": {
+          "01a2b611-20e2-7738-be01-c6c606dbe9e4": [
+            {
+              "01a2b610-f10c-7775-b6b6-10ab0d1b4983": "notReady"
+            }
+          ]
+        },
+        "id": "01a2b611-20e2-773b-a9b9-ede138b495b0",
+        "source": "requirement",
+        "title": "同一個狀態寫兩次",
+        "values": {
+          "01a2b611-20e2-7737-aa31-a3bc0cec6791": [
+            {
+              "01a2b610-e422-75a5-bb5f-ac24b1986c60": [
+                "已關閉"
+              ],
+              "01a2b610-e422-75a6-aecc-d8eeeda35632": "alreadyClosed"
+            },
+            {
+              "01a2b610-e422-75a5-bb5f-ac24b1986c60": [
+                "已關閉"
+              ],
+              "01a2b610-e422-75a6-aecc-d8eeeda35632": "notReady"
+            }
+          ],
+          "01a2b63a-f3d2-7040-ad81-5cc6d33af362": []
+        }
+      },
+      {
+        "expect": {
+          "01a2b611-20e2-7738-be01-c6c606dbe9e4": []
+        },
+        "id": "01a2b611-20e2-773c-80f6-1914a2f045cb",
+        "source": "derived",
+        "title": "只有一部分前面寫過",
+        "values": {
+          "01a2b611-20e2-7737-aa31-a3bc0cec6791": [
+            {
+              "01a2b610-e422-75a5-bb5f-ac24b1986c60": [
+                "已關閉"
+              ],
+              "01a2b610-e422-75a6-aecc-d8eeeda35632": "alreadyClosed"
+            },
+            {
+              "01a2b610-e422-75a5-bb5f-ac24b1986c60": [
+                "已關閉",
+                "正在 push"
+              ],
+              "01a2b610-e422-75a6-aecc-d8eeeda35632": "notReady"
+            }
+          ],
+          "01a2b63a-f3d2-7040-ad81-5cc6d33af362": []
+        }
+      },
+      {
+        "expect": {
+          "01a2b611-20e2-7738-be01-c6c606dbe9e4": [
+            {
+              "01a2b610-f10c-7775-b6b6-10ab0d1b4983": "notReady"
+            }
+          ]
+        },
+        "id": "01a2b611-20e2-773d-9824-79f9bfbb9ab0",
+        "source": "derived",
+        "title": "分成兩項，合起來都寫過了",
+        "values": {
+          "01a2b611-20e2-7737-aa31-a3bc0cec6791": [
+            {
+              "01a2b610-e422-75a5-bb5f-ac24b1986c60": [
+                "已關閉"
+              ],
+              "01a2b610-e422-75a6-aecc-d8eeeda35632": "alreadyClosed"
+            },
+            {
+              "01a2b610-e422-75a5-bb5f-ac24b1986c60": [
+                "正在 push"
+              ],
+              "01a2b610-e422-75a6-aecc-d8eeeda35632": "waitForResult"
+            },
+            {
+              "01a2b610-e422-75a5-bb5f-ac24b1986c60": [
+                "已關閉",
+                "正在 push"
+              ],
+              "01a2b610-e422-75a6-aecc-d8eeeda35632": "notReady"
+            }
+          ],
+          "01a2b63a-f3d2-7040-ad81-5cc6d33af362": []
+        }
+      },
+      {
+        "expect": {
+          "01a2b611-20e2-7738-be01-c6c606dbe9e4": []
+        },
+        "id": "01a2b611-20e2-773e-ac3b-530129d14129",
+        "source": "derived",
+        "title": "沒有寫",
+        "values": {
+          "01a2b611-20e2-7737-aa31-a3bc0cec6791": [],
+          "01a2b63a-f3d2-7040-ad81-5cc6d33af362": []
+        }
+      },
+      {
+        "expect": {
+          "01a2b611-20e2-7738-be01-c6c606dbe9e4": [
+            {
+              "01a2b610-f10c-7775-b6b6-10ab0d1b4983": "tooLate"
+            }
+          ]
+        },
+        "id": "01a2b63a-f3d2-7041-8f81-7d5088ce36ee",
+        "source": "requirement",
+        "title": "已付款時本來就能退款",
+        "values": {
+          "01a2b611-20e2-7737-aa31-a3bc0cec6791": [
+            {
+              "01a2b610-e422-75a5-bb5f-ac24b1986c60": [
+                "已付款"
+              ],
+              "01a2b610-e422-75a6-aecc-d8eeeda35632": "tooLate"
+            }
+          ],
+          "01a2b63a-f3d2-7040-ad81-5cc6d33af362": [
+            "已付款"
+          ]
+        }
+      },
+      {
+        "expect": {
+          "01a2b611-20e2-7738-be01-c6c606dbe9e4": []
+        },
+        "id": "01a2b63a-f3d2-7042-b893-26ec4ff765f4",
+        "source": "requirement",
+        "title": "兩個狀態裡只有一個能退款",
+        "values": {
+          "01a2b611-20e2-7737-aa31-a3bc0cec6791": [
+            {
+              "01a2b610-e422-75a5-bb5f-ac24b1986c60": [
+                "已付款",
+                "已取消"
+              ],
+              "01a2b610-e422-75a6-aecc-d8eeeda35632": "tooLate"
+            }
+          ],
+          "01a2b63a-f3d2-7040-ad81-5cc6d33af362": [
+            "已付款"
+          ]
+        }
+      },
+      {
+        "expect": {
+          "01a2b611-20e2-7738-be01-c6c606dbe9e4": [
+            {
+              "01a2b610-f10c-7775-b6b6-10ab0d1b4983": "tooLate"
+            }
+          ]
+        },
+        "id": "01a2b63a-f3d2-7043-8e06-955e921efcd0",
+        "source": "derived",
+        "title": "一個前面寫過，另一個能退款",
+        "values": {
+          "01a2b611-20e2-7737-aa31-a3bc0cec6791": [
+            {
+              "01a2b610-e422-75a5-bb5f-ac24b1986c60": [
+                "已取消"
+              ],
+              "01a2b610-e422-75a6-aecc-d8eeeda35632": "cancelled"
+            },
+            {
+              "01a2b610-e422-75a5-bb5f-ac24b1986c60": [
+                "已付款",
+                "已取消"
+              ],
+              "01a2b610-e422-75a6-aecc-d8eeeda35632": "tooLate"
+            }
+          ],
+          "01a2b63a-f3d2-7040-ad81-5cc6d33af362": [
+            "已付款"
+          ]
+        }
+      }
+    ]
+  },
+  "given": [
+    {
+      "text": [
+        {
+          "text": "事件 mergeAccepted 的 whenUnavailable 是 "
+        },
+        {
+          "value": "01a2b611-20e2-7737-aa31-a3bc0cec6791"
+        }
+      ]
+    },
+    {
+      "text": [
+        {
+          "text": "那個事件能發生的狀態有 "
+        },
+        {
+          "value": "01a2b63a-f3d2-7040-ad81-5cc6d33af362"
+        }
+      ]
+    }
+  ],
+  "id": "01a2b610-df4e-7553-93ba-1110b6af16b5",
+  "then": [
+    {
+      "text": [
+        {
+          "text": "永遠輪不到的是 "
+        },
+        {
+          "value": "01a2b611-20e2-7738-be01-c6c606dbe9e4"
+        },
+        {
+          "text": "；有的話報未完成"
+        }
+      ]
+    }
+  ],
+  "title": "先寫了其他狀態",
+  "when": [
+    {
+      "text": [
+        {
+          "text": "執行 validate"
+        }
+      ]
+    }
+  ]
+}

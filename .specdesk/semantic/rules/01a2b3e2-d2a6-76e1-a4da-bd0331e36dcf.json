@@ -166,17 +166,39 @@
                       "where": {
                         "args": [
                           {
-                            "field": "01a2b253-8dac-7382-8aa9-b2410a7e5135",
-                            "of": "s"
+                            "args": [
+                              {
+                                "field": "01a2b253-8dac-7382-8aa9-b2410a7e5135",
+                                "of": "s"
+                              },
+                              {
+                                "literal": {
+                                  "type": "enum",
+                                  "value": "01a2b253-8daa-7532-92cc-e8c9cd0e249a"
+                                }
+                              }
+                            ],
+                            "op": "eq"
                           },
                           {
-                            "literal": {
-                              "type": "enum",
-                              "value": "01a2b253-8daa-7532-92cc-e8c9cd0e249a"
-                            }
+                            "args": [
+                              {
+                                "args": [
+                                  {
+                                    "noun": "01a2b610-df4e-754c-a511-b1efe248901e"
+                                  },
+                                  {
+                                    "field": "01a2b253-8dac-7380-add6-daefcf6808c6",
+                                    "of": "s"
+                                  }
+                                ],
+                                "op": "contains"
+                              }
+                            ],
+                            "op": "not"
                           }
                         ],
-                        "op": "eq"
+                        "op": "all"
                       }
                     },
                     {
@@ -197,17 +219,39 @@
                           {
                             "args": [
                               {
-                                "field": "01a2b253-8dac-7382-8aa9-b2410a7e5135",
-                                "of": "s"
+                                "args": [
+                                  {
+                                    "field": "01a2b253-8dac-7382-8aa9-b2410a7e5135",
+                                    "of": "s"
+                                  },
+                                  {
+                                    "literal": {
+                                      "type": "enum",
+                                      "value": "01a2b253-8daa-7532-92cc-e8c9cd0e249a"
+                                    }
+                                  }
+                                ],
+                                "op": "eq"
                               },
                               {
-                                "literal": {
-                                  "type": "enum",
-                                  "value": "01a2b253-8daa-7532-92cc-e8c9cd0e249a"
-                                }
+                                "args": [
+                                  {
+                                    "args": [
+                                      {
+                                        "noun": "01a2b610-df4e-754c-a511-b1efe248901e"
+                                      },
+                                      {
+                                        "field": "01a2b253-8dac-7380-add6-daefcf6808c6",
+                                        "of": "s"
+                                      }
+                                    ],
+                                    "op": "contains"
+                                  }
+                                ],
+                                "op": "not"
                               }
                             ],
-                            "op": "eq"
+                            "op": "all"
                           },
                           {
                             "args": [
@@ -249,17 +293,39 @@
                                 {
                                   "args": [
                                     {
-                                      "field": "01a2b253-8dac-7382-8aa9-b2410a7e5135",
-                                      "of": "s"
+                                      "args": [
+                                        {
+                                          "field": "01a2b253-8dac-7382-8aa9-b2410a7e5135",
+                                          "of": "s"
+                                        },
+                                        {
+                                          "literal": {
+                                            "type": "enum",
+                                            "value": "01a2b253-8daa-7532-92cc-e8c9cd0e249a"
+                                          }
+                                        }
+                                      ],
+                                      "op": "eq"
                                     },
                                     {
-                                      "literal": {
-                                        "type": "enum",
-                                        "value": "01a2b253-8daa-7532-92cc-e8c9cd0e249a"
-                                      }
+                                      "args": [
+                                        {
+                                          "args": [
+                                            {
+                                              "noun": "01a2b610-df4e-754c-a511-b1efe248901e"
+                                            },
+                                            {
+                                              "field": "01a2b253-8dac-7380-add6-daefcf6808c6",
+                                              "of": "s"
+                                            }
+                                          ],
+                                          "op": "contains"
+                                        }
+                                      ],
+                                      "op": "not"
                                     }
                                   ],
-                                  "op": "eq"
+                                  "op": "all"
                                 },
                                 {
                                   "args": [
@@ -343,7 +409,7 @@
     }
   },
   "id": "01a2b3e2-d2a6-76e1-a4da-bd0331e36dcf",
-  "notes": "出處：11 §7.4「給結果的表沒有答案的輸入」〔推得：D388、D463 (3)、D489 (2)、D495 (1)、D498 (1)〕。算不出就當成通過的話，作者還沒寫完的地方會被報成確定的矛盾。這三種都是求不出〔推得：D463 (3)、D489 (2)〕。錨點的 outcome 不是這個操作的失敗結果時，錨點自己另外報 error。",
+  "notes": "出處：11 §7.4「給結果的表沒有答案的輸入」〔推得：D388、D463 (3)、D489 (2)、D495 (1)、D498 (1)〕。算不出就當成通過的話，作者還沒寫完的地方會被報成確定的矛盾。這三種都是求不出〔推得：D463 (3)、D489 (2)〕。錨點的 outcome 不是這個操作的失敗結果時，錨點自己另外報 error。 只在事件不能發生時得到的成功不算在內，見名詞 fallbackOnlySuccesses（owner 2026-12-27 決定（specdesk#347））。",
   "parent": "01a2b317-6745-7520-933c-897422ca168f",
   "rank": "a9",
   "statement": [

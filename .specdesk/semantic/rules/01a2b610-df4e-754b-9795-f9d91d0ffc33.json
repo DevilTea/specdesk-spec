@@ -1,0 +1,59 @@
+{
+  "expression": {
+    "formulas": {
+      "01a2b610-f102-750e-9095-ad55d4674c80": {
+        "expression": {
+          "as": "w",
+          "first": true,
+          "list": "01a2b610-df4e-7549-96dc-921d7ac9f316",
+          "of": {
+            "field": "01a2b610-e422-75a6-aecc-d8eeeda35632",
+            "of": "w"
+          },
+          "op": "collect",
+          "where": {
+            "args": [
+              {
+                "args": [
+                  {
+                    "field": "01a2b610-e422-75a5-bb5f-ac24b1986c60",
+                    "of": "w"
+                  }
+                ],
+                "op": "isEmpty"
+              },
+              {
+                "args": [
+                  {
+                    "field": "01a2b610-e422-75a5-bb5f-ac24b1986c60",
+                    "of": "w"
+                  },
+                  {
+                    "noun": "01a2b610-df4e-754a-b92a-2ab40b1d0961"
+                  }
+                ],
+                "op": "contains"
+              }
+            ],
+            "op": "any"
+          }
+        },
+        "key": "fallbackForState",
+        "title": "改回的結果",
+        "type": {
+          "optional": true,
+          "type": "text"
+        }
+      }
+    }
+  },
+  "id": "01a2b610-df4e-754b-9795-f9d91d0ffc33",
+  "notes": "出處：owner 2026-12-27 決定（specdesk#347）。順序和決策表的 first 相同：先寫的先看。沒有寫狀態的一項放在中間時，後面的永遠輪不到。例子：merge 變更集，已關閉時改回「已經關閉」，正在 push 時改回「等結果」。 平台還做不到。〔缺口 #347-25｜只檢查一部分〕補好後：對照平台的行為，拿掉這一句。",
+  "parent": "01a2b441-1d48-755d-a62d-081431759da0",
+  "rank": "a0V",
+  "statement": [
+    {
+      "text": "事件不能發生時，照主體那時的狀態看 whenUnavailable：照寫的順序，第一個寫到這個狀態的，或沒有寫狀態的，就是改回的結果。都沒有寫到這個狀態時，和沒有寫 whenUnavailable 一樣。"
+    }
+  ]
+}

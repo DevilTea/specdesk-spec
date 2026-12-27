@@ -1,0 +1,40 @@
+{
+  "definition": [
+    {
+      "text": "呼叫端寫的一項 whenUnavailable，它寫的狀態和結果對不對得上。"
+    }
+  ],
+  "id": "01a2b610-df4e-754e-861e-8b6ecfa02cd0",
+  "key": "fallbackReferenceProblem",
+  "title": "whenUnavailable 寫錯了什麼",
+  "type": {
+    "type": "enum",
+    "values": [
+      {
+        "id": "01a2b610-e423-76f7-bc09-2e448e830e74",
+        "title": "都對",
+        "value": "none"
+      },
+      {
+        "id": "01a2b610-e423-76f8-ac4d-d3657e95f459",
+        "title": "同一個操作沒有這個結果",
+        "value": "outcomeMissing"
+      },
+      {
+        "id": "01a2b610-e423-76f9-af53-c016b4759222",
+        "title": "狀態用 key 寫，找不到",
+        "value": "stateKeyUnresolved"
+      },
+      {
+        "id": "01a2b610-e423-76fa-841e-0762bc1f1cdb",
+        "title": "狀態用 ID 寫，那個狀態不存在",
+        "value": "stateIdMissing"
+      },
+      {
+        "id": "01a2b610-e423-76fb-889d-d4712c237d56",
+        "title": "改回的結果由外部系統決定",
+        "value": "outcomeFromEnvironment"
+      }
+    ]
+  }
+}

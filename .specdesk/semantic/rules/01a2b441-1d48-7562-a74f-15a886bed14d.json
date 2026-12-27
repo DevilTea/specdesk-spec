@@ -136,12 +136,12 @@
     }
   },
   "id": "01a2b441-1d48-7562-a74f-15a886bed14d",
-  "notes": "出處：11 §2「受測的操作和結果」〔共識：D463 (3)、D493 (2)〕、沒有寫 whenUnavailable〔推得：D463 (3)、D495 (1)〕。whenUnavailable 指到同一個操作的失敗結果，見 Rule 01a2b253-86ba-734f-8187-a73f3fd0faf1。例子：對已經 merge 的變更集再 merge，事件不能發生，改回 alreadyMerged。 公式 outcomeAfterEvents 只換一次；換成的結果自己也有不能發生的事件時，它是中間的結果，見下一條「照同一條規則再看一次」。Rule 合成就不知道得到哪個結果時，這裡也不知道〔推得：D463 (3)、D495 (1)〕。",
+  "notes": "出處：11 §2「受測的操作和結果」〔共識：D463 (3)、D493 (2)〕、沒有寫 whenUnavailable〔推得：D463 (3)、D495 (1)〕。whenUnavailable 指到同一個操作的結果，見 Rule 01a2b253-86ba-734f-8187-a73f3fd0faf1。例子：對已經 merge 的變更集再 merge，事件不能發生，改回 alreadyMerged。 公式 outcomeAfterEvents 只換一次；換成的結果自己也有不能發生的事件時，它是中間的結果，見下一條「照同一條規則再看一次」。Rule 合成就不知道得到哪個結果時，這裡也不知道〔推得：D463 (3)、D495 (1)〕。 照狀態改回、可以是成功的：owner 2026-12-27 決定（specdesk#347）。",
   "parent": "01a2b441-1d48-755d-a62d-081431759da0",
   "rank": "a1",
   "statement": [
     {
-      "text": "結果觸發的事件都能發生時，結果不變。有任何一個不能發生時，整個結果換成那個事件的 whenUnavailable，原本的事件全部不發生；好幾個不能發生時，取它們的 whenUnavailable 在 outcomes 裡排最前面的。有一個沒有寫 whenUnavailable，或指到不存在的結果時，不知道得到哪個結果。"
+      "text": "結果觸發的事件都能發生時，結果不變。有任何一個不能發生時，整個結果換成那個事件的 whenUnavailable 照那時的狀態改回的結果，成功和失敗都可以，原本的事件和 effect 全部不發生；好幾個不能發生時，取它們的 whenUnavailable 在 outcomes 裡排最前面的。有一個沒有寫到那時的狀態，或指到不存在的結果時，不知道得到哪個結果。"
     }
   ]
 }

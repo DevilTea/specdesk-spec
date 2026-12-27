@@ -1,0 +1,137 @@
+{
+  "demonstrates": [
+    "01a2b610-df4e-7543-bd99-e664ccc0305a"
+  ],
+  "examples": {
+    "expects": [
+      {
+        "id": "01a2b611-20dc-738b-b6b6-9b89c886c6ad",
+        "source": {
+          "output": "01a2b610-f138-74a2-8f2d-0f749a3c1886"
+        }
+      }
+    ],
+    "inputs": [
+      {
+        "id": "01a2b611-20dc-738a-a927-0cc143926dad",
+        "source": {
+          "noun": "01a2b610-df4e-7542-bf84-bb48af1cb1df"
+        }
+      }
+    ],
+    "rows": [
+      {
+        "expect": {
+          "01a2b611-20dc-738b-b6b6-9b89c886c6ad": "01a2b610-f138-74a3-a607-a4edd11da57b"
+        },
+        "id": "01a2b611-20dc-738c-998b-fe45579998e5",
+        "source": "requirement",
+        "title": "到期日沒有值",
+        "values": {
+          "01a2b611-20dc-738a-a927-0cc143926dad": "01a2b610-dfa7-711d-8ae4-2bae1087fbef"
+        }
+      },
+      {
+        "expect": {
+          "01a2b611-20dc-738b-b6b6-9b89c886c6ad": "01a2b610-f138-74a4-85e8-bf18112b8e3a"
+        },
+        "id": "01a2b611-20dc-738d-83e6-3eca2ae1beb2",
+        "source": "requirement",
+        "title": "先問有沒有值，算出不成立",
+        "values": {
+          "01a2b611-20dc-738a-a927-0cc143926dad": "01a2b610-dfa6-7275-943f-5415ba2cba1a"
+        }
+      },
+      {
+        "expect": {
+          "01a2b611-20dc-738b-b6b6-9b89c886c6ad": "01a2b610-f138-74a4-85e8-bf18112b8e3a"
+        },
+        "id": "01a2b611-20dc-738e-96e7-ec24b011a9c5",
+        "source": "requirement",
+        "title": "可以沒有值的公式，算出沒有值",
+        "values": {
+          "01a2b611-20dc-738a-a927-0cc143926dad": "01a2b610-dfa7-711c-99d8-72fad43ac267"
+        }
+      },
+      {
+        "expect": {
+          "01a2b611-20dc-738b-b6b6-9b89c886c6ad": "01a2b610-f138-74a5-b4ce-24748d60b178"
+        },
+        "id": "01a2b611-20dc-738f-a86e-8a1705de1f74",
+        "source": "derived",
+        "title": "條件只寫成文字",
+        "values": {
+          "01a2b611-20dc-738a-a927-0cc143926dad": "01a2b610-dfa7-711e-bf9f-4399788389ea"
+        }
+      },
+      {
+        "expect": {
+          "01a2b611-20dc-738b-b6b6-9b89c886c6ad": "01a2b610-f138-74a6-8474-07958568f9b8"
+        },
+        "id": "01a2b611-20dc-7390-942d-7ad11bd1fcab",
+        "source": "derived",
+        "title": "預算用完，還沒檢查",
+        "values": {
+          "01a2b611-20dc-738a-a927-0cc143926dad": "01a2b610-dfa7-711f-90ee-a4ae493f8974"
+        }
+      },
+      {
+        "expect": {
+          "01a2b611-20dc-738b-b6b6-9b89c886c6ad": "01a2b64a-a1da-7359-84d7-0d4fa70a2f01"
+        },
+        "id": "01a2b64a-a5ec-7371-9331-4d987d6f1ddc",
+        "source": "requirement",
+        "title": "表沒有「到期日」這一欄",
+        "values": {
+          "01a2b611-20dc-738a-a927-0cc143926dad": "01a2b64a-9d32-7037-a4e7-b02d08d782b8"
+        }
+      },
+      {
+        "expect": {
+          "01a2b611-20dc-738b-b6b6-9b89c886c6ad": "01a2b64a-a1da-7359-84d7-0d4fa70a2f01"
+        },
+        "id": "01a2b652-abae-7516-8d40-4c168a28c3aa",
+        "source": "requirement",
+        "title": "Predicate 讀公式「剩餘天數」，公式讀的「到期日」沒有欄",
+        "values": {
+          "01a2b611-20dc-738a-a927-0cc143926dad": "01a2b64a-9d32-7037-a4e7-b02d08d782b8"
+        }
+      }
+    ]
+  },
+  "given": [
+    {
+      "text": [
+        {
+          "text": "Predicate「現在早於到期日」；一列預期它「求不出值」"
+        }
+      ]
+    }
+  ],
+  "id": "01a2b610-df4e-7550-aad1-845f8c1e0c03",
+  "then": [
+    {
+      "text": [
+        {
+          "text": "結論："
+        },
+        {
+          "value": "01a2b611-20dc-738b-b6b6-9b89c886c6ad"
+        }
+      ]
+    }
+  ],
+  "title": "到期日沒有值時",
+  "when": [
+    {
+      "text": [
+        {
+          "text": "模型算出的是"
+        },
+        {
+          "value": "01a2b611-20dc-738a-a927-0cc143926dad"
+        }
+      ]
+    }
+  ]
+}

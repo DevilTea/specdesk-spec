@@ -6,33 +6,34 @@
           "condition": {
             "args": [
               {
-                "args": [
-                  {
-                    "noun": "01a2b3f4-4c96-710f-9fd9-f04516a740a1"
-                  }
-                ],
-                "op": "isPresent"
+                "noun": "01a2b610-df4e-7544-8378-e002f95fc172"
+              },
+              {
+                "literal": {
+                  "type": "boolean",
+                  "value": true
+                }
               }
             ],
-            "op": "not"
+            "op": "eq"
           },
           "else": {
             "condition": {
-              "predicate": "01a2b3f4-5247-703b-9439-e820312f8484"
+              "args": [
+                {
+                  "args": [
+                    {
+                      "noun": "01a2b3f4-4c96-710f-9fd9-f04516a740a1"
+                    }
+                  ],
+                  "op": "isPresent"
+                }
+              ],
+              "op": "not"
             },
             "else": {
               "condition": {
-                "args": [
-                  {
-                    "args": [
-                      {
-                        "noun": "01a2b3f4-4c96-7111-95f6-b6e1a2109bb1"
-                      }
-                    ],
-                    "op": "isPresent"
-                  }
-                ],
-                "op": "not"
+                "predicate": "01a2b3f4-5247-703b-9439-e820312f8484"
               },
               "else": {
                 "condition": {
@@ -41,44 +42,89 @@
                       "args": [
                         {
                           "noun": "01a2b3f4-4c96-7111-95f6-b6e1a2109bb1"
-                        },
-                        {
-                          "literal": {
-                            "type": "text",
-                            "value": ""
-                          }
                         }
                       ],
-                      "op": "coalesce"
-                    },
-                    {
-                      "args": [
-                        {
-                          "noun": "01a2b3f4-4c96-710f-9fd9-f04516a740a1"
-                        },
-                        {
-                          "literal": {
-                            "type": "text",
-                            "value": ""
-                          }
-                        }
-                      ],
-                      "op": "coalesce"
+                      "op": "isPresent"
                     }
                   ],
-                  "op": "eq"
+                  "op": "not"
                 },
                 "else": {
-                  "literal": {
-                    "type": "enum",
-                    "value": "01a2b3f4-4ef1-720d-84cb-8ec65d6a618a"
+                  "condition": {
+                    "args": [
+                      {
+                        "args": [
+                          {
+                            "noun": "01a2b3f4-4c96-7111-95f6-b6e1a2109bb1"
+                          },
+                          {
+                            "literal": {
+                              "type": "text",
+                              "value": ""
+                            }
+                          }
+                        ],
+                        "op": "coalesce"
+                      },
+                      {
+                        "args": [
+                          {
+                            "noun": "01a2b3f4-4c96-710f-9fd9-f04516a740a1"
+                          },
+                          {
+                            "literal": {
+                              "type": "text",
+                              "value": ""
+                            }
+                          }
+                        ],
+                        "op": "coalesce"
+                      }
+                    ],
+                    "op": "eq"
+                  },
+                  "else": {
+                    "literal": {
+                      "type": "enum",
+                      "value": "01a2b3f4-4ef1-720d-84cb-8ec65d6a618a"
+                    }
+                  },
+                  "op": "if",
+                  "then": {
+                    "literal": {
+                      "type": "enum",
+                      "value": "01a2b3f4-4ef1-720c-ac20-c226f6deea05"
+                    }
                   }
                 },
                 "op": "if",
                 "then": {
-                  "literal": {
-                    "type": "enum",
-                    "value": "01a2b3f4-4ef1-720c-ac20-c226f6deea05"
+                  "condition": {
+                    "args": [
+                      {
+                        "noun": "01a2b3f4-4c96-7112-9334-02c4416af353"
+                      },
+                      {
+                        "literal": {
+                          "type": "boolean",
+                          "value": true
+                        }
+                      }
+                    ],
+                    "op": "eq"
+                  },
+                  "else": {
+                    "literal": {
+                      "type": "enum",
+                      "value": "01a2b3f4-4ef1-720e-bf87-b74dc529318b"
+                    }
+                  },
+                  "op": "if",
+                  "then": {
+                    "literal": {
+                      "type": "enum",
+                      "value": "01a2b3f4-4ef1-720f-9438-df68d82fa3b5"
+                    }
                   }
                 }
               },
@@ -87,28 +133,69 @@
                 "condition": {
                   "args": [
                     {
-                      "noun": "01a2b3f4-4c96-7112-9334-02c4416af353"
-                    },
-                    {
-                      "literal": {
-                        "type": "boolean",
-                        "value": true
-                      }
+                      "args": [
+                        {
+                          "formula": "01a2b610-f101-742b-857f-10ac6dbfd970"
+                        }
+                      ],
+                      "op": "isPresent"
                     }
                   ],
-                  "op": "eq"
+                  "op": "not"
                 },
                 "else": {
-                  "literal": {
-                    "type": "enum",
-                    "value": "01a2b3f4-4ef1-720e-bf87-b74dc529318b"
+                  "condition": {
+                    "args": [
+                      {
+                        "args": [
+                          {
+                            "formula": "01a2b610-f101-742b-857f-10ac6dbfd970"
+                          },
+                          {
+                            "literal": {
+                              "type": "text",
+                              "value": ""
+                            }
+                          }
+                        ],
+                        "op": "coalesce"
+                      },
+                      {
+                        "args": [
+                          {
+                            "noun": "01a2b3f4-4c96-710f-9fd9-f04516a740a1"
+                          },
+                          {
+                            "literal": {
+                              "type": "text",
+                              "value": ""
+                            }
+                          }
+                        ],
+                        "op": "coalesce"
+                      }
+                    ],
+                    "op": "eq"
+                  },
+                  "else": {
+                    "literal": {
+                      "type": "enum",
+                      "value": "01a2b3f4-4ef1-720d-84cb-8ec65d6a618a"
+                    }
+                  },
+                  "op": "if",
+                  "then": {
+                    "literal": {
+                      "type": "enum",
+                      "value": "01a2b610-e420-74d2-ae8a-7ae2b5d70219"
+                    }
                   }
                 },
                 "op": "if",
                 "then": {
                   "literal": {
                     "type": "enum",
-                    "value": "01a2b3f4-4ef1-720f-9438-df68d82fa3b5"
+                    "value": "01a2b3f4-4ef1-720e-bf87-b74dc529318b"
                   }
                 }
               }
@@ -117,15 +204,77 @@
             "then": {
               "literal": {
                 "type": "enum",
-                "value": "01a2b3f4-4ef1-720f-9438-df68d82fa3b5"
+                "value": "01a2b3f4-4ef1-720b-9278-e0973450e095"
               }
             }
           },
           "op": "if",
           "then": {
-            "literal": {
-              "type": "enum",
-              "value": "01a2b3f4-4ef1-720b-9278-e0973450e095"
+            "condition": {
+              "args": [
+                {
+                  "noun": "01a2b3f4-4c96-7111-95f6-b6e1a2109bb1"
+                }
+              ],
+              "op": "isPresent"
+            },
+            "else": {
+              "condition": {
+                "args": [
+                  {
+                    "noun": "01a2b3f4-4c96-7112-9334-02c4416af353"
+                  },
+                  {
+                    "literal": {
+                      "type": "boolean",
+                      "value": true
+                    }
+                  }
+                ],
+                "op": "eq"
+              },
+              "else": {
+                "condition": {
+                  "args": [
+                    {
+                      "args": [
+                        {
+                          "noun": "01a2b64a-9d1c-7628-87cc-fe8923705405"
+                        }
+                      ],
+                      "op": "isEmpty"
+                    }
+                  ],
+                  "op": "not"
+                },
+                "else": {
+                  "literal": {
+                    "type": "enum",
+                    "value": "01a2b3f4-4ef1-720c-ac20-c226f6deea05"
+                  }
+                },
+                "op": "if",
+                "then": {
+                  "literal": {
+                    "type": "enum",
+                    "value": "01a2b3f4-4ef1-720e-bf87-b74dc529318b"
+                  }
+                }
+              },
+              "op": "if",
+              "then": {
+                "literal": {
+                  "type": "enum",
+                  "value": "01a2b3f4-4ef1-720f-9438-df68d82fa3b5"
+                }
+              }
+            },
+            "op": "if",
+            "then": {
+              "literal": {
+                "type": "enum",
+                "value": "01a2b3f4-4ef1-720d-84cb-8ec65d6a618a"
+              }
             }
           }
         },
@@ -138,12 +287,12 @@
     }
   },
   "id": "01a2b3f4-4c96-7115-b7f1-f974630e5a6d",
-  "notes": "出處：11 §2「受測的操作和結果」、§7.4「建模擴充的新檢查」：例子列的結果不符是已知矛盾〔共識：D464〕；求不出值是未完成〔共識：D312〕。寫成文字的條件：只寫得出 expected 時明示「已表達、模型不可驗」〔推得：D455 (3)、D489 (1)〕，RFC 只在〔實作〕段落寫明例子列照這樣報。一列不能預期「求不出值」，RFC 沒有說要能寫，見留言串。",
+  "notes": "出處：11 §2「受測的操作和結果」、§7.4「建模擴充的新檢查」：例子列的結果不符是已知矛盾〔共識：D464〕；求不出值是未完成〔共識：D312〕。寫成文字的條件：只寫得出 expected 時明示「已表達、模型不可驗」〔推得：D455 (3)、D489 (1)〕，RFC 只在〔實作〕段落寫明例子列照這樣報。填「求不出值」和外部系統決定的結果：owner 2026-12-27 決定（specdesk#347），見 Rule 01a2b3f4-4c96-7114-85a0-d0f6be9527b2 和 Feature「例子表」。 表裡沒有要讀的欄時，不論填什麼都是未完成〔共識：D312〕。",
   "parent": "01a2b3f4-4c96-7103-b271-5c41b806b728",
   "rank": "a5",
   "statement": [
     {
-      "text": "結果欄拿填的結果和模型算出的結果比：相同就是相符，不同是已知矛盾。模型算不出結果時是未完成；擋住它的只有寫成文字的條件時，是「已表達、模型不可驗」。沒有填的不比。"
+      "text": "結果欄拿填的結果和模型算出的結果比：相同就是相符，不同是已知矛盾。填的由外部系統決定、模型算出的不是它時不比。模型算不出結果時是未完成，填的是「求不出值」、而且要讀的欄都在表裡時是相符；擋住它的只有寫成文字的條件時，一律是「已表達、模型不可驗」。沒有填的不比。"
     }
   ]
 }

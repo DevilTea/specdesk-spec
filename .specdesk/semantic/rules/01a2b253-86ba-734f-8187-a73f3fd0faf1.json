@@ -28,86 +28,55 @@
   "expression": {
     "predicates": {
       "01a2b253-c43b-701a-ac1a-11b21a0cac11": {
-        "key": "fallbackOutcomesAreFailures",
+        "key": "fallbackOutcomesExist",
         "predicate": {
           "as": "e",
           "holds": {
-            "args": [
-              {
+            "as": "w",
+            "holds": {
+              "as": "o",
+              "holds": {
                 "args": [
                   {
-                    "args": [
-                      {
-                        "field": "01a2b253-8dac-737f-894c-4817d0e80cca",
-                        "of": "e"
-                      }
-                    ],
-                    "op": "isPresent"
+                    "field": "01a2b253-8daa-753a-aa9e-1ec6dcf5d300",
+                    "of": "o"
+                  },
+                  {
+                    "field": "01a2b610-e421-76ca-8a82-3480f3c6b7d5",
+                    "of": "w"
                   }
                 ],
-                "op": "not"
+                "op": "eq"
               },
-              {
-                "as": "o",
-                "holds": {
-                  "args": [
-                    {
-                      "args": [
-                        {
-                          "field": "01a2b253-8daa-753a-aa9e-1ec6dcf5d300",
-                          "of": "o"
-                        },
-                        {
-                          "field": "01a2b253-8dac-737f-894c-4817d0e80cca",
-                          "of": "e"
-                        }
-                      ],
-                      "op": "eq"
-                    },
-                    {
-                      "args": [
-                        {
-                          "field": "01a2b253-8daa-753d-ae70-a5baca085c30",
-                          "of": "o"
-                        },
-                        {
-                          "literal": {
-                            "type": "enum",
-                            "value": "01a2b253-8daa-7533-a200-fafbefe7aa8b"
-                          }
-                        }
-                      ],
-                      "op": "eq"
-                    }
-                  ],
-                  "op": "all"
-                },
-                "list": "01a2b253-86ba-733a-9536-e7ab5e75ff45",
-                "op": "exists"
-              }
-            ],
-            "op": "any"
+              "list": "01a2b253-86ba-733a-9536-e7ab5e75ff45",
+              "op": "exists"
+            },
+            "list": {
+              "field": "01a2b253-8dac-737f-894c-4817d0e80cca",
+              "of": "e"
+            },
+            "op": "forall"
           },
           "list": "01a2b253-86ba-733c-9cd3-a94cc70f117a",
           "op": "forall"
         },
-        "title": "whenUnavailable 都是這個操作的失敗結果"
+        "title": "whenUnavailable 都是這個操作的結果"
       }
     }
   },
   "id": "01a2b253-86ba-734f-8187-a73f3fd0faf1",
-  "notes": "出處：11 §2「操作」〔共識：D463〕；whenUnavailable 指錯是 A 級〔共識：D489 (3)〕：引用同一個資源裡不存在或種類不對的元素。事件不能發生時怎麼換結果、好幾個事件怎麼依序走，屬於 §6、§7.4（D463 (3)、D493、D494）。",
+  "notes": "出處：11 §2「操作」〔共識：D463〕；whenUnavailable 指錯是 A 級〔共識：D489 (3)〕：引用同一個資源裡不存在的元素。事件不能發生時怎麼換結果、好幾個事件怎麼依序走，屬於 §6、§7.4（D463 (3)、D493、D494）。 照狀態分開、可以是成功的結果：owner 2026-12-27 決定（specdesk#347）。例子：token 已經結束時再撤銷，照樣成功，什麼都不變。 平台還做不到。〔缺口 #347-25｜只檢查一部分〕補好後：對照平台的行為，並把用名詞重複記狀態的操作改掉。",
   "parent": "01a2b253-86ba-7344-84ad-164db29c7450",
   "rank": "aA",
   "statement": [
     {
-      "text": "結果可以用 events 觸發 Lifecycle 的事件，成功和失敗的結果都可以，一個結果也可以觸發好幾份 Lifecycle 的事件。每一項可以用 whenUnavailable 寫明事件不能發生時改回哪個結果；它要是同一個"
+      "text": "結果可以用 events 觸發 Lifecycle 的事件，成功和失敗的結果都可以，一個結果也可以觸發好幾份 Lifecycle 的事件。每一項可以用 whenUnavailable 寫明事件不能發生時改回哪個結果，可以照主體那時的狀態分開寫；沒有寫狀態的一項，其他狀態都算。改回的成功和失敗都可以，但是要是同一個"
     },
     {
       "ref": "01a2b253-86ba-7335-9984-a1f4de07d133"
     },
     {
-      "text": "的失敗結果，不是時寫入拒絕。"
+      "text": "的結果，不是時寫入拒絕。"
     }
   ]
 }

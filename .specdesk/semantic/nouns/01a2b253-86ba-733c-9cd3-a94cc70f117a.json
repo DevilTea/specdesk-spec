@@ -12,7 +12,7 @@
   ],
   "id": "01a2b253-86ba-733c-9cd3-a94cc70f117a",
   "key": "writtenEvents",
-  "notes": "出處：11 §2「操作」〔共識：D463、D489 (3)〕。outcomeKey 是 writtenOutcomes 裡某個結果的 key。",
+  "notes": "出處：11 §2「操作」〔共識：D463、D489 (3)〕。outcomeKey 是 writtenOutcomes 裡某個結果的 key。 whenUnavailable 照狀態分開寫：owner 2026-12-27 決定（specdesk#347）。",
   "title": "寫入的操作觸發的事件",
   "type": {
     "fields": [
@@ -43,10 +43,31 @@
       {
         "id": "01a2b253-8dac-737f-894c-4817d0e80cca",
         "key": "whenUnavailable",
-        "title": "事件不能發生時改回的結果的 key；沒有寫就沒有值",
+        "title": "事件不能發生時改回哪個結果，照寫的順序；沒有寫就是空的",
         "type": {
-          "optional": true,
-          "type": "text"
+          "fields": [
+            {
+              "id": "01a2b610-e421-76c9-b232-77868c121fd1",
+              "key": "states",
+              "title": "主體在哪些狀態時；空的是其他狀態",
+              "type": {
+                "of": {
+                  "type": "text"
+                },
+                "type": "set"
+              }
+            },
+            {
+              "id": "01a2b610-e421-76ca-8a82-3480f3c6b7d5",
+              "key": "outcome",
+              "title": "改回的結果的 key",
+              "type": {
+                "type": "text"
+              }
+            }
+          ],
+          "ordered": true,
+          "type": "list"
         }
       }
     ],
