@@ -53,6 +53,21 @@
                   {
                     "args": [
                       {
+                        "field": "01a2b504-121b-70d4-b6b8-5baad3b26d12",
+                        "of": "r"
+                      },
+                      {
+                        "follow": [
+                          "01a2b2ce-ae81-74d5-9f2b-5eff256cf875"
+                        ],
+                        "noun": "01a2b2ce-ac9e-71c1-bd92-98656372da8b"
+                      }
+                    ],
+                    "op": "eq"
+                  },
+                  {
+                    "args": [
+                      {
                         "follow": [
                           "01a2b2ce-ae81-74d6-ba88-70137857b761"
                         ],
@@ -68,82 +83,101 @@
                   {
                     "args": [
                       {
-                        "args": [
-                          {
-                            "args": [
-                              {
-                                "args": [
-                                  {
-                                    "field": "01a2b1cc-993f-7191-bbf1-e5e8454de2da",
-                                    "of": "r"
+                        "condition": {
+                          "args": [
+                            {
+                              "args": [
+                                {
+                                  "field": "01a2b1cc-993f-7191-bbf1-e5e8454de2da",
+                                  "of": "r"
+                                },
+                                {
+                                  "literal": {
+                                    "type": "text",
+                                    "value": ""
                                   }
-                                ],
-                                "op": "isPresent"
-                              }
-                            ],
-                            "op": "not"
-                          },
-                          {
-                            "args": [
-                              {
-                                "args": [
-                                  {
-                                    "follow": [
-                                      "01a2b2ce-ae81-74d7-ba2d-d82bb1bbd8da"
-                                    ],
-                                    "noun": "01a2b2ce-ac9e-71c1-bd92-98656372da8b"
-                                  }
-                                ],
-                                "op": "isPresent"
-                              }
-                            ],
-                            "op": "not"
+                                }
+                              ],
+                              "op": "coalesce"
+                            }
+                          ],
+                          "op": "matches",
+                          "pattern": ".*\\S.*"
+                        },
+                        "else": {
+                          "literal": {
+                            "type": "text",
+                            "value": ""
                           }
-                        ],
-                        "op": "all"
+                        },
+                        "op": "if",
+                        "then": {
+                          "args": [
+                            {
+                              "field": "01a2b1cc-993f-7191-bbf1-e5e8454de2da",
+                              "of": "r"
+                            },
+                            {
+                              "literal": {
+                                "type": "text",
+                                "value": ""
+                              }
+                            }
+                          ],
+                          "op": "coalesce"
+                        }
                       },
                       {
-                        "args": [
-                          {
-                            "args": [
-                              {
-                                "field": "01a2b1cc-993f-7191-bbf1-e5e8454de2da",
-                                "of": "r"
-                              }
-                            ],
-                            "op": "isPresent"
-                          },
-                          {
-                            "args": [
-                              {
-                                "follow": [
-                                  "01a2b2ce-ae81-74d7-ba2d-d82bb1bbd8da"
-                                ],
-                                "noun": "01a2b2ce-ac9e-71c1-bd92-98656372da8b"
-                              }
-                            ],
-                            "op": "isPresent"
-                          },
-                          {
-                            "args": [
-                              {
-                                "field": "01a2b1cc-993f-7191-bbf1-e5e8454de2da",
-                                "of": "r"
-                              },
-                              {
-                                "follow": [
-                                  "01a2b2ce-ae81-74d7-ba2d-d82bb1bbd8da"
-                                ],
-                                "noun": "01a2b2ce-ac9e-71c1-bd92-98656372da8b"
-                              }
-                            ],
-                            "op": "eq"
+                        "condition": {
+                          "args": [
+                            {
+                              "args": [
+                                {
+                                  "follow": [
+                                    "01a2b2ce-ae81-74d7-ba2d-d82bb1bbd8da"
+                                  ],
+                                  "noun": "01a2b2ce-ac9e-71c1-bd92-98656372da8b"
+                                },
+                                {
+                                  "literal": {
+                                    "type": "text",
+                                    "value": ""
+                                  }
+                                }
+                              ],
+                              "op": "coalesce"
+                            }
+                          ],
+                          "op": "matches",
+                          "pattern": ".*\\S.*"
+                        },
+                        "else": {
+                          "literal": {
+                            "type": "text",
+                            "value": ""
                           }
-                        ],
-                        "op": "all"
+                        },
+                        "op": "if",
+                        "then": {
+                          "args": [
+                            {
+                              "follow": [
+                                "01a2b2ce-ae81-74d7-ba2d-d82bb1bbd8da"
+                              ],
+                              "noun": "01a2b2ce-ac9e-71c1-bd92-98656372da8b"
+                            },
+                            {
+                              "literal": {
+                                "type": "text",
+                                "value": ""
+                              }
+                            }
+                          ],
+                          "op": "coalesce"
+                        }
                       }
                     ],
-                    "op": "any"
+                    "op": "eq"
                   }
                 ],
                 "op": "all"
@@ -164,7 +198,7 @@
   "rank": "a5",
   "statement": [
     {
-      "text": "封存中的專案不能新增成員，也不能給成員職責，要先解除封存；仍然可以移出成員和拿掉職責。職責本身也只能縮減：可以刪除職責和從職責拿掉權限，不能建立職責、加權限或改撰寫指引。"
+      "text": "封存中的專案不能新增成員，也不能給成員職責，要先解除封存；仍然可以移出成員和拿掉職責。職責本身也只能縮減：可以刪除職責和從職責拿掉權限，不能建立職責、加權限、改名或改撰寫指引。"
     }
   ]
 }

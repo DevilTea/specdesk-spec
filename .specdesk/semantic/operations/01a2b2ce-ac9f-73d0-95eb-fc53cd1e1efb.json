@@ -1,7 +1,7 @@
 {
   "id": "01a2b2ce-ac9f-73d0-95eb-fc53cd1e1efb",
   "key": "changeRole",
-  "notes": "出處：22 §1.1；D122。改的是權限和撰寫指引；改名沒有另外寫：規格用名稱指出職責，沒有內部 ID 的名詞。失敗的順序和代碼照程式現在的做法，RFC 沒有定。\n〔缺口 #347-8｜換了寫法〕補好後：標明失敗的先後順序不是需求。",
+  "notes": "出處：22 §1.1；D122。改的是名稱、權限和撰寫指引；內部 ID 不變，所以改名之後，成員、token、核准和核准條件指到的還是它。失敗的順序和代碼照程式現在的做法，RFC 沒有定。\n〔缺口 #347-8｜換了寫法〕補好後：標明失敗的先後順序不是需求。",
   "outcomes": [
     {
       "changes": [],
@@ -18,6 +18,14 @@
       "key": "roleMissing",
       "kind": "failure",
       "title": "沒有這個職責"
+    },
+    {
+      "changes": [],
+      "code": "project.role_name_taken",
+      "id": "01a2b504-121b-70d6-a055-40f57f3aec57",
+      "key": "roleNameTaken",
+      "kind": "failure",
+      "title": "已經有同名的職責"
     },
     {
       "changes": [],

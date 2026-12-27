@@ -132,13 +132,16 @@
                       "absent": true
                     },
                     "01a2b2d2-23c6-72a6-bb10-c7f31049375b": {
+                      "noun": "01a2b504-1078-70a5-ab8c-b61f47ff2154"
+                    },
+                    "01a2b2d2-23c6-72a7-a4e4-1eb9e97ae063": {
+                      "noun": "01a2b1cc-9914-71fa-9704-69e0e22ae658"
+                    },
+                    "01a2b504-121b-70d5-97bc-d9e29ba33bfb": {
                       "follow": [
                         "01a2b2ce-ae81-74d5-9f2b-5eff256cf875"
                       ],
                       "noun": "01a2b2ce-ac9e-71c1-bd92-98656372da8b"
-                    },
-                    "01a2b2d2-23c6-72a7-a4e4-1eb9e97ae063": {
-                      "noun": "01a2b1cc-9914-71fa-9704-69e0e22ae658"
                     }
                   }
                 }
@@ -177,6 +180,36 @@
                     },
                     "01a2b2d2-23c6-72a7-a4e4-1eb9e97ae063": {
                       "noun": "01a2b1cc-9914-71fa-9704-69e0e22ae658"
+                    },
+                    "01a2b504-121b-70d5-97bc-d9e29ba33bfb": {
+                      "as": "n",
+                      "first": true,
+                      "list": "01a2b1cc-9914-71f6-984f-9b7a4b363da3",
+                      "of": {
+                        "field": "01a2b504-121b-70d4-b6b8-5baad3b26d12",
+                        "of": "n"
+                      },
+                      "op": "collect",
+                      "orderBy": [
+                        {
+                          "by": {
+                            "field": "01a2b1cc-993e-75ea-921d-9e6533d0da50",
+                            "of": "n"
+                          }
+                        }
+                      ],
+                      "where": {
+                        "args": [
+                          {
+                            "field": "01a2b1cc-993e-75ea-921d-9e6533d0da50",
+                            "of": "n"
+                          },
+                          {
+                            "noun": "01a2b2ce-ac9e-71c0-8380-696138fca1e2"
+                          }
+                        ],
+                        "op": "eq"
+                      }
                     }
                   }
                 }
@@ -400,6 +433,12 @@
                   },
                   "01a2b2d2-23c6-72a7-a4e4-1eb9e97ae063": {
                     "noun": "01a2b1cc-9914-71fa-9704-69e0e22ae658"
+                  },
+                  "01a2b504-121b-70d5-97bc-d9e29ba33bfb": {
+                    "follow": [
+                      "01a2b2ce-ae81-74d5-9f2b-5eff256cf875"
+                    ],
+                    "noun": "01a2b2ce-ac9e-71c1-bd92-98656372da8b"
                   }
                 }
               },
@@ -423,6 +462,21 @@
                       {
                         "args": [
                           {
+                            "field": "01a2b504-121b-70d4-b6b8-5baad3b26d12",
+                            "of": "r"
+                          },
+                          {
+                            "follow": [
+                              "01a2b2ce-ae81-74d5-9f2b-5eff256cf875"
+                            ],
+                            "noun": "01a2b2ce-ac9e-71c1-bd92-98656372da8b"
+                          }
+                        ],
+                        "op": "neq"
+                      },
+                      {
+                        "args": [
+                          {
                             "args": [
                               {
                                 "field": "01a2b1cc-993e-75eb-99a6-fdbeb24085d4",
@@ -463,102 +517,101 @@
                       {
                         "args": [
                           {
-                            "args": [
-                              {
-                                "field": "01a2b1cc-993f-7191-bbf1-e5e8454de2da",
-                                "of": "r"
+                            "condition": {
+                              "args": [
+                                {
+                                  "args": [
+                                    {
+                                      "field": "01a2b1cc-993f-7191-bbf1-e5e8454de2da",
+                                      "of": "r"
+                                    },
+                                    {
+                                      "literal": {
+                                        "type": "text",
+                                        "value": ""
+                                      }
+                                    }
+                                  ],
+                                  "op": "coalesce"
+                                }
+                              ],
+                              "op": "matches",
+                              "pattern": ".*\\S.*"
+                            },
+                            "else": {
+                              "literal": {
+                                "type": "text",
+                                "value": ""
                               }
-                            ],
-                            "op": "isPresent"
-                          },
-                          {
-                            "args": [
-                              {
-                                "args": [
-                                  {
-                                    "follow": [
-                                      "01a2b2ce-ae81-74d7-ba2d-d82bb1bbd8da"
-                                    ],
-                                    "noun": "01a2b2ce-ac9e-71c1-bd92-98656372da8b"
+                            },
+                            "op": "if",
+                            "then": {
+                              "args": [
+                                {
+                                  "field": "01a2b1cc-993f-7191-bbf1-e5e8454de2da",
+                                  "of": "r"
+                                },
+                                {
+                                  "literal": {
+                                    "type": "text",
+                                    "value": ""
                                   }
-                                ],
-                                "op": "isPresent"
-                              }
-                            ],
-                            "op": "not"
-                          }
-                        ],
-                        "op": "all"
-                      },
-                      {
-                        "args": [
+                                }
+                              ],
+                              "op": "coalesce"
+                            }
+                          },
                           {
-                            "args": [
-                              {
-                                "args": [
-                                  {
-                                    "field": "01a2b1cc-993f-7191-bbf1-e5e8454de2da",
-                                    "of": "r"
+                            "condition": {
+                              "args": [
+                                {
+                                  "args": [
+                                    {
+                                      "follow": [
+                                        "01a2b2ce-ae81-74d7-ba2d-d82bb1bbd8da"
+                                      ],
+                                      "noun": "01a2b2ce-ac9e-71c1-bd92-98656372da8b"
+                                    },
+                                    {
+                                      "literal": {
+                                        "type": "text",
+                                        "value": ""
+                                      }
+                                    }
+                                  ],
+                                  "op": "coalesce"
+                                }
+                              ],
+                              "op": "matches",
+                              "pattern": ".*\\S.*"
+                            },
+                            "else": {
+                              "literal": {
+                                "type": "text",
+                                "value": ""
+                              }
+                            },
+                            "op": "if",
+                            "then": {
+                              "args": [
+                                {
+                                  "follow": [
+                                    "01a2b2ce-ae81-74d7-ba2d-d82bb1bbd8da"
+                                  ],
+                                  "noun": "01a2b2ce-ac9e-71c1-bd92-98656372da8b"
+                                },
+                                {
+                                  "literal": {
+                                    "type": "text",
+                                    "value": ""
                                   }
-                                ],
-                                "op": "isPresent"
-                              }
-                            ],
-                            "op": "not"
-                          },
-                          {
-                            "args": [
-                              {
-                                "follow": [
-                                  "01a2b2ce-ae81-74d7-ba2d-d82bb1bbd8da"
-                                ],
-                                "noun": "01a2b2ce-ac9e-71c1-bd92-98656372da8b"
-                              }
-                            ],
-                            "op": "isPresent"
+                                }
+                              ],
+                              "op": "coalesce"
+                            }
                           }
                         ],
-                        "op": "all"
-                      },
-                      {
-                        "args": [
-                          {
-                            "args": [
-                              {
-                                "field": "01a2b1cc-993f-7191-bbf1-e5e8454de2da",
-                                "of": "r"
-                              }
-                            ],
-                            "op": "isPresent"
-                          },
-                          {
-                            "args": [
-                              {
-                                "follow": [
-                                  "01a2b2ce-ae81-74d7-ba2d-d82bb1bbd8da"
-                                ],
-                                "noun": "01a2b2ce-ac9e-71c1-bd92-98656372da8b"
-                              }
-                            ],
-                            "op": "isPresent"
-                          },
-                          {
-                            "args": [
-                              {
-                                "field": "01a2b1cc-993f-7191-bbf1-e5e8454de2da",
-                                "of": "r"
-                              },
-                              {
-                                "follow": [
-                                  "01a2b2ce-ae81-74d7-ba2d-d82bb1bbd8da"
-                                ],
-                                "noun": "01a2b2ce-ac9e-71c1-bd92-98656372da8b"
-                              }
-                            ],
-                            "op": "neq"
-                          }
-                        ],
-                        "op": "all"
+                        "op": "neq"
                       }
                     ],
                     "op": "any"
@@ -579,7 +632,7 @@
     }
   },
   "id": "01a2b2d2-23a3-722d-a1b9-73c2a4292672",
-  "notes": "出處：22 §1.1「存放位置」、§4；D72、D122。要記哪些欄位 RFC 沒有寫，是推得的。被拒絕時沒有改動，所以沒有紀錄。",
+  "notes": "出處：22 §1.1「存放位置」、§4；D72、D122。要記哪些欄位 RFC 沒有寫，是推得的。被拒絕時沒有改動，所以沒有紀錄。\n紀錄用內部 ID 指出職責；建立、修改和刪除時另外記那時的名稱，職責刪掉之後仍然看得出是哪一個。撰寫指引是空的、只有空白，和沒有附，算同一回事，是推得的：對 Agent 都是沒有指引。",
   "parent": "01a2b2ce-ac9e-71c6-9d49-fae3c31946e3",
   "rank": "a8",
   "statement": [

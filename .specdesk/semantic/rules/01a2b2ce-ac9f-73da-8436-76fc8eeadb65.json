@@ -20,6 +20,12 @@
       "kind": "effect",
       "operationId": "01a2b2ce-ac9f-73d1-955e-45ccfdc94a82",
       "outcome": "01a2b2ce-cc73-77c7-b7b8-9f5845c2017f"
+    },
+    {
+      "kind": "condition",
+      "operationId": "01a2b2ce-ac9f-73d0-95eb-fc53cd1e1efb",
+      "outcome": "01a2b504-121b-70d6-a055-40f57f3aec57",
+      "predicate": "01a2b505-4d79-761d-ade6-9125658b31ed"
     }
   ],
   "expression": {
@@ -33,10 +39,7 @@
                 {
                   "record": {
                     "01a2b1cc-993e-75ea-921d-9e6533d0da50": {
-                      "follow": [
-                        "01a2b2ce-ae81-74d5-9f2b-5eff256cf875"
-                      ],
-                      "noun": "01a2b2ce-ac9e-71c1-bd92-98656372da8b"
+                      "noun": "01a2b504-1078-70a5-ab8c-b61f47ff2154"
                     },
                     "01a2b1cc-993e-75eb-99a6-fdbeb24085d4": {
                       "follow": [
@@ -47,6 +50,12 @@
                     "01a2b1cc-993f-7191-bbf1-e5e8454de2da": {
                       "follow": [
                         "01a2b2ce-ae81-74d7-ba2d-d82bb1bbd8da"
+                      ],
+                      "noun": "01a2b2ce-ac9e-71c1-bd92-98656372da8b"
+                    },
+                    "01a2b504-121b-70d4-b6b8-5baad3b26d12": {
+                      "follow": [
+                        "01a2b2ce-ae81-74d5-9f2b-5eff256cf875"
                       ],
                       "noun": "01a2b2ce-ac9e-71c1-bd92-98656372da8b"
                     }
@@ -74,6 +83,12 @@
                   "01a2b1cc-993f-7191-bbf1-e5e8454de2da": {
                     "follow": [
                       "01a2b2ce-ae81-74d7-ba2d-d82bb1bbd8da"
+                    ],
+                    "noun": "01a2b2ce-ac9e-71c1-bd92-98656372da8b"
+                  },
+                  "01a2b504-121b-70d4-b6b8-5baad3b26d12": {
+                    "follow": [
+                      "01a2b2ce-ae81-74d5-9f2b-5eff256cf875"
                     ],
                     "noun": "01a2b2ce-ac9e-71c1-bd92-98656372da8b"
                   }
@@ -130,14 +145,22 @@
               "holds": {
                 "args": [
                   {
-                    "field": "01a2b1cc-993e-75ea-921d-9e6533d0da50",
-                    "of": "r"
+                    "arg": {
+                      "field": "01a2b504-121b-70d4-b6b8-5baad3b26d12",
+                      "of": "r"
+                    },
+                    "letters": "unicode",
+                    "op": "foldCase"
                   },
                   {
-                    "follow": [
-                      "01a2b2ce-ae81-74d5-9f2b-5eff256cf875"
-                    ],
-                    "noun": "01a2b2ce-ac9e-71c1-bd92-98656372da8b"
+                    "arg": {
+                      "follow": [
+                        "01a2b2ce-ae81-74d5-9f2b-5eff256cf875"
+                      ],
+                      "noun": "01a2b2ce-ac9e-71c1-bd92-98656372da8b"
+                    },
+                    "letters": "unicode",
+                    "op": "foldCase"
                   }
                 ],
                 "op": "eq"
@@ -149,16 +172,70 @@
           "op": "not"
         },
         "title": "還沒有同名的職責"
+      },
+      "01a2b505-4d79-761d-ade6-9125658b31ed": {
+        "key": "newRoleNameIsFree",
+        "predicate": {
+          "args": [
+            {
+              "as": "r",
+              "holds": {
+                "args": [
+                  {
+                    "args": [
+                      {
+                        "field": "01a2b1cc-993e-75ea-921d-9e6533d0da50",
+                        "of": "r"
+                      },
+                      {
+                        "noun": "01a2b2ce-ac9e-71c0-8380-696138fca1e2"
+                      }
+                    ],
+                    "op": "neq"
+                  },
+                  {
+                    "args": [
+                      {
+                        "arg": {
+                          "field": "01a2b504-121b-70d4-b6b8-5baad3b26d12",
+                          "of": "r"
+                        },
+                        "letters": "unicode",
+                        "op": "foldCase"
+                      },
+                      {
+                        "arg": {
+                          "follow": [
+                            "01a2b2ce-ae81-74d5-9f2b-5eff256cf875"
+                          ],
+                          "noun": "01a2b2ce-ac9e-71c1-bd92-98656372da8b"
+                        },
+                        "letters": "unicode",
+                        "op": "foldCase"
+                      }
+                    ],
+                    "op": "eq"
+                  }
+                ],
+                "op": "all"
+              },
+              "list": "01a2b1cc-9914-71f6-984f-9b7a4b363da3",
+              "op": "exists"
+            }
+          ],
+          "op": "not"
+        },
+        "title": "沒有別的職責叫這個名稱"
       }
     }
   },
   "id": "01a2b2ce-ac9f-73da-8436-76fc8eeadb65",
-  "notes": "出處：22 §1.1「職責是一組權限」；D122、D173。撰寫指引透過 MCP 交給這個人的 Agent，只是軟約束，在 Rule 01a283f0-52a3-7159-a561-830abfbe085a。名稱不能重複 RFC 沒有直接寫，是推得的：核准時勾選、操作紀錄和 trailer 的 as 都用名稱指出職責（22 §2.1、§4.1），重複就分不出是哪一個。刪除職責時，把它從「專案的職責」拿掉沒有寫成 effect：token 擁有者的職責和 token 限定的職責是一組職責的名稱，留著就會指到不存在的職責。成員失去它有檢查；token 照「擁有者失去限定職責」處理（22 §1.2；D450）。核准規則引用的職責被刪除時怎麼辦（D173）在 Rule 01a2b3ff-a6a3-7148-bf25-a33762ea39b6，「有某個職責的 N 位」在 Rule 01a2b3ff-a6a3-7145-8393-f866dc0caacf。\n〔缺口 #347-63｜只寫文字〕補好後：替操作「刪除職責」加 effect：從「專案的職責」移除那一個，也從「擁有者目前的職責」和「token 限定的職責」去掉它；例子列加上刪除之後的職責，並把「有一位啟用中的成員擁有專案管理」錨成這個結果的 invariant。",
+  "notes": "出處：22 §1.1「職責是一組權限」；D122、D173。撰寫指引透過 MCP 交給這個人的 Agent，只是軟約束，在 Rule 01a283f0-52a3-7159-a561-830abfbe085a。名稱不能重複 RFC 沒有直接寫，是推得的：畫面、操作紀錄和 trailer 的 as 都顯示名稱（22 §2.1、§4.1），重複時人分不出是哪一個。一律用內部 ID 指出職責是 owner 2026-12-26 的原則（specdesk#347），由協調者定；RFC 只對核准規則寫明（D173）。名稱怎樣算相同，也是同一個原則定的，比照應用（D238、D475）：只差大小寫時，在畫面和 trailer 裡分不出來；程式現在是逐字比，和這裡不同。用過的內部 ID 不再配發沒有檢查：規格只比對現有的職責。token 限定的職責刪掉之後，ID 也從 token 拿掉，所以之後同名的職責不會讓舊 token 恢復權限。刪除職責時，把它從「專案的職責」拿掉沒有寫成 effect：token 擁有者的職責和 token 限定的職責是一組職責的 ID，留著就會指到不存在的職責。成員失去它有檢查；token 照「擁有者失去限定職責」處理（22 §1.2；D450）。核准規則引用的職責被刪除時怎麼辦（D173）在 Rule 01a2b3ff-a6a3-7148-bf25-a33762ea39b6，「有某個職責的 N 位」在 Rule 01a2b3ff-a6a3-7145-8393-f866dc0caacf。\n〔缺口 #347-63｜只寫文字〕補好後：替操作「刪除職責」加 effect：從「專案的職責」移除那一個，也從「擁有者目前的職責」和「token 限定的職責」去掉它；例子列加上刪除之後的職責，並把「有一位啟用中的成員擁有專案管理」錨成這個結果的 invariant。\n〔缺口 #347-22｜只檢查一部分〕補好後：比對職責名稱之前先做 NFKC 正規化，補一列只差全形半形的名稱。",
   "parent": "01a2b2ce-ac9e-71c6-9d49-fae3c31946e3",
   "rank": "a7",
   "statement": [
     {
-      "text": "職責的名稱、權限和撰寫指引由專案自己定，同一個專案裡名稱不能重複。刪除職責時，擁有它的成員跟著失去它。"
+      "text": "職責的名稱、權限和撰寫指引由專案自己定，之後都可以改；同一個專案裡名稱不能重複，只差大小寫、或全形半形的，也算同一個名稱。每個職責有平台配發的內部 ID，規格裡指到職責的地方都用它：改名不影響，刪掉再建立同名的職責不是同一個。刪除職責時，擁有它的成員跟著失去它。"
     }
   ]
 }
