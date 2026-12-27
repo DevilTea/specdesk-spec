@@ -1,0 +1,50 @@
+{
+  "definition": [
+    {
+      "text": "查看或處理衝突的當時，變更集改到的每個資源：是不是衝突中、變更集自己的版本，和目標分支的版本。某一邊的版本沒有值，就是那一邊刪掉了它（23 §4；D133、D176）。"
+    }
+  ],
+  "id": "01a2b635-ae97-7089-ac2a-958a14c58e75",
+  "key": "changeSetResources",
+  "title": "變更集改到的資源和兩邊的版本",
+  "type": {
+    "fields": [
+      {
+        "id": "01a2b635-aeb0-7461-8656-0788895dc73d",
+        "key": "resource",
+        "title": "資源",
+        "type": {
+          "type": "text"
+        }
+      },
+      {
+        "id": "01a2b635-aeb0-7462-b4a5-1503ab8ba4ef",
+        "key": "conflicted",
+        "title": "衝突中",
+        "type": {
+          "type": "boolean"
+        }
+      },
+      {
+        "id": "01a2b635-aeb0-7463-9893-90f5a517e56f",
+        "key": "ours",
+        "title": "變更集的版本",
+        "type": {
+          "optional": true,
+          "type": "text"
+        }
+      },
+      {
+        "id": "01a2b635-aeb0-7464-95fe-0589b5477d07",
+        "key": "theirs",
+        "title": "目標分支的版本",
+        "type": {
+          "optional": true,
+          "type": "text"
+        }
+      }
+    ],
+    "identity": "01a2b635-aeb0-7461-8656-0788895dc73d",
+    "type": "list"
+  }
+}

@@ -1,7 +1,65 @@
 {
+  "expression": {
+    "formulas": {
+      "01a2b635-b3e0-7453-949d-faa12bf54c71": {
+        "expression": {
+          "condition": {
+            "args": [
+              {
+                "args": [
+                  {
+                    "noun": "01a2b1fd-d11b-730a-8fbf-ae36529d674f"
+                  },
+                  {
+                    "literal": {
+                      "type": "enum",
+                      "value": "01a2b1fd-d680-773a-81c6-2819a7e6df7f"
+                    }
+                  }
+                ],
+                "op": "eq"
+              },
+              {
+                "args": [
+                  {
+                    "noun": "01a2b1fd-d11b-730a-8fbf-ae36529d674f"
+                  },
+                  {
+                    "literal": {
+                      "type": "enum",
+                      "value": "01a2b1fd-d680-773c-9809-e0e236217334"
+                    }
+                  }
+                ],
+                "op": "eq"
+              }
+            ],
+            "op": "any"
+          },
+          "else": {
+            "literal": {
+              "type": "integer",
+              "value": "1"
+            }
+          },
+          "op": "if",
+          "then": {
+            "literal": {
+              "type": "integer",
+              "value": "0"
+            }
+          }
+        },
+        "key": "defaultApprovals",
+        "title": "沒有調整過時需要幾位核准",
+        "type": {
+          "noun": "01a276c4-ac9c-70f5-9b48-60755a406160"
+        }
+      }
+    }
+  },
   "id": "01a284fc-23f7-729e-b3f1-562fa464c1be",
-  "normalizationNotNeeded": true,
-  "notes": "出處：22 §2.1「預設」〔共識：D124〕。原本寫在名詞「這個分類需要的核准數」的 definition，照 authoring §13（名詞只放定義）搬到這裡。主題分類的預設值（0）在 Feature「想法與主題」的 Rule 01a28402-5a2b-7639-b6c3-b09b43c011e1，草圖分類的預設值（0）在 Feature「線框草圖」的 Rule 01a284fa-7287-717b-bd92-12f34d80bca2（22 §2.1「主題和草圖預設是 0」，D143）。預設值是設定，寫不成結構化內文，所以標「不需要正規化」（D402、D413）。",
+  "notes": "出處：22 §2.1「預設」〔共識：D124〕。原本寫在名詞「這個分類需要的核准數」的 definition，照 authoring §13（名詞只放定義）搬到這裡。主題分類的預設值（0）在 Feature「想法與主題」的 Rule 01a28402-5a2b-7639-b6c3-b09b43c011e1，草圖分類的預設值（0）在 Feature「線框草圖」的 Rule 01a284fa-7287-717b-bd92-12f34d80bca2（22 §2.1「主題和草圖預設是 0」，D143）。十個分類的預設值都由公式 defaultApprovals 算，主題和草圖那兩條 Rule 用性質核對同一個公式。",
   "parent": "01a2b1fd-d11b-732c-82bf-53143b953511",
   "rank": "ZzV",
   "statement": [

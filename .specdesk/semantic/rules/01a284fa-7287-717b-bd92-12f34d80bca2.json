@@ -2,8 +2,105 @@
   "constrains": [
     "01a276c4-ac9c-70ff-a51a-d5b23abebf64"
   ],
+  "expression": {
+    "properties": {
+      "01a2b635-b3e0-7455-a665-5720dec78fc1": {
+        "assume": {
+          "args": [
+            {
+              "args": [
+                {
+                  "noun": "01a2b1fd-d11b-730a-8fbf-ae36529d674f"
+                },
+                {
+                  "literal": {
+                    "type": "enum",
+                    "value": "01a2b1fd-d680-773c-9809-e0e236217334"
+                  }
+                }
+              ],
+              "op": "eq"
+            },
+            {
+              "args": [
+                {
+                  "noun": "01a2b1fd-d11b-7319-8620-5863d751b2fe"
+                },
+                {
+                  "literal": {
+                    "type": "integer",
+                    "value": "0"
+                  }
+                }
+              ],
+              "op": "eq"
+            },
+            {
+              "as": "k",
+              "holds": {
+                "args": [
+                  {
+                    "args": [
+                      {
+                        "field": "01a2b1fd-d682-75c7-a58a-931229a53a14",
+                        "of": "k"
+                      },
+                      {
+                        "noun": "01a2b1fd-d11b-730a-8fbf-ae36529d674f"
+                      }
+                    ],
+                    "op": "eq"
+                  },
+                  {
+                    "args": [
+                      {
+                        "field": "01a2b1fd-d682-75c8-8c5b-7ee90a156741",
+                        "of": "k"
+                      },
+                      {
+                        "formula": "01a2b635-b3e0-7453-949d-faa12bf54c71"
+                      }
+                    ],
+                    "op": "eq"
+                  }
+                ],
+                "op": "all"
+              },
+              "list": "01a2b1fd-d11b-7316-9f27-34d61d62ecce",
+              "op": "forall"
+            }
+          ],
+          "op": "all"
+        },
+        "holds": {
+          "args": [
+            {
+              "args": [
+                {
+                  "formula": "01a2b635-b3e0-7453-949d-faa12bf54c71"
+                },
+                {
+                  "literal": {
+                    "type": "integer",
+                    "value": "0"
+                  }
+                }
+              ],
+              "op": "eq"
+            },
+            {
+              "predicate": "01a276c4-aca4-749c-b9b3-326df97c67c1"
+            }
+          ],
+          "op": "all"
+        },
+        "key": "sketchOnlyNeedsNobody",
+        "title": "只改到草圖、照預設值，沒有人核准也滿足"
+      }
+    }
+  },
   "id": "01a284fa-7287-717b-bd92-12f34d80bca2",
-  "notes": "出處：22 §2.1（D143）「主題和草圖預設是 0」；02 §1 的表「草圖預設不需要」。核准數怎麼算是既有的 Rule「每個被改到的分類各要…位有效的核准」；這條只定草圖分類的預設值，和 Feature「想法與主題」裡主題分類那條對稱。預設值沒有結構化內文可以檢查，保留正規化提示。轉正了草圖的變更集另外照正式 UI 的規則核准，寫在 Feature「草圖轉正」。",
+  "notes": "出處：22 §2.1（D143）「主題和草圖預設是 0」；02 §1 的表「草圖預設不需要」。核准數怎麼算是既有的 Rule「每個被改到的分類各要…位有效的核准」；這條只定草圖分類的預設值，和 Feature「想法與主題」裡主題分類那條對稱。預設值由 Rule 01a284fc-23f7-729e-b3f1-562fa464c1be 的公式 defaultApprovals 算。轉正了草圖的變更集另外照正式 UI 的規則核准，寫在 Feature「草圖轉正」。",
   "parent": "01a284fa-7287-7165-9fbb-4620f107df92",
   "rank": "aK",
   "statement": [

@@ -1,6 +1,109 @@
 {
+  "expression": {
+    "formulas": {
+      "01a2b635-b3e0-745b-9027-8435b358ac66": {
+        "expression": {
+          "as": "r",
+          "first": true,
+          "list": "01a2b635-ae97-7089-ac2a-958a14c58e75",
+          "of": {
+            "field": "01a2b635-aeb0-7464-95fe-0589b5477d07",
+            "of": "r"
+          },
+          "op": "collect",
+          "orderBy": [
+            {
+              "by": {
+                "field": "01a2b635-aeb0-7461-8656-0788895dc73d",
+                "of": "r"
+              }
+            }
+          ],
+          "where": {
+            "args": [
+              {
+                "field": "01a2b635-aeb0-7461-8656-0788895dc73d",
+                "of": "r"
+              },
+              {
+                "follow": [
+                  "01a2b231-b825-77f3-8ec9-94aabd7a3228"
+                ],
+                "noun": "01a2b1fd-d11b-730c-a46a-9a393e8b6749"
+              }
+            ],
+            "op": "eq"
+          }
+        },
+        "key": "acceptedVersion",
+        "title": "採用之後變更集裡的版本",
+        "type": {
+          "optional": true,
+          "type": "text"
+        }
+      }
+    },
+    "properties": {
+      "01a2b635-b3e0-745a-be2d-a25d5c666d1c": {
+        "assume": {
+          "as": "r",
+          "holds": {
+            "args": [
+              {
+                "args": [
+                  {
+                    "field": "01a2b635-aeb0-7461-8656-0788895dc73d",
+                    "of": "r"
+                  },
+                  {
+                    "follow": [
+                      "01a2b231-b825-77f3-8ec9-94aabd7a3228"
+                    ],
+                    "noun": "01a2b1fd-d11b-730c-a46a-9a393e8b6749"
+                  }
+                ],
+                "op": "eq"
+              },
+              {
+                "args": [
+                  {
+                    "args": [
+                      {
+                        "field": "01a2b635-aeb0-7464-95fe-0589b5477d07",
+                        "of": "r"
+                      }
+                    ],
+                    "op": "isPresent"
+                  }
+                ],
+                "op": "not"
+              }
+            ],
+            "op": "all"
+          },
+          "list": "01a2b635-ae97-7089-ac2a-958a14c58e75",
+          "op": "exists"
+        },
+        "holds": {
+          "args": [
+            {
+              "args": [
+                {
+                  "formula": "01a2b635-b3e0-745b-9027-8435b358ac66"
+                }
+              ],
+              "op": "isPresent"
+            }
+          ],
+          "op": "not"
+        },
+        "key": "deletionIsTakenOver",
+        "title": "目標分支刪掉的，採用之後也沒有"
+      }
+    }
+  },
   "id": "01a2b234-704c-7574-825a-b56d7521ae9a",
-  "notes": "出處：23 §4 第 1、2 點；D133、D230。只寫文字：規格這裡沒有資源內容的名詞，寫不出採用之後的內容；採用之後重新建立的寫入有例子。",
+  "notes": "出處：23 §4 第 1、2 點；D133、D230。採用之後的版本由公式 acceptedVersion 算。檢查的是算法，沒有接到操作「採用目標分支的版本」：操作的 changes 還沒有資源的內容，操作做錯不會被抓到，等之後寫了資源的內容再接。採用之後重新建立的寫入，例子在 Scenario 01a2b231-b7e6-70f3-ba04-6aa244ced48d。",
   "parent": "01a2b231-b7e6-70e5-92b2-ce6305fa9e21",
   "rank": "aC",
   "statement": [

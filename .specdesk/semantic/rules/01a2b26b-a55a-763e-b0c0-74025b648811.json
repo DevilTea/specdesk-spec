@@ -1,6 +1,166 @@
 {
+  "expression": {
+    "formulas": {
+      "01a2b635-b3e0-7462-a0a1-3c6ce2cabb15": {
+        "expression": {
+          "as": "p",
+          "list": "01a2b26c-f811-70d3-ac67-eaae751ad292",
+          "of": {
+            "record": {
+              "01a2b635-b3e3-763c-8836-fbcb809655a9": {
+                "field": "01a2b26c-f81c-7775-9e59-bf980eaa18d6",
+                "of": "p"
+              },
+              "01a2b635-b3e3-763d-9015-b77098db5e9a": {
+                "condition": {
+                  "as": "a",
+                  "holds": {
+                    "args": [
+                      {
+                        "field": "01a2b449-660f-7278-923e-ee686ef29cdf",
+                        "of": "a"
+                      },
+                      {
+                        "field": "01a2b26c-f81c-7775-9e59-bf980eaa18d6",
+                        "of": "p"
+                      }
+                    ],
+                    "op": "eq"
+                  },
+                  "list": "01a2b448-1ce7-7618-aabe-da193451e574",
+                  "op": "exists"
+                },
+                "else": {
+                  "field": "01a2b635-aeb1-7559-a31b-4f9def0ea9dc",
+                  "of": "p"
+                },
+                "op": "if",
+                "then": {
+                  "as": "a",
+                  "first": true,
+                  "list": "01a2b448-1ce7-7618-aabe-da193451e574",
+                  "of": {
+                    "field": "01a2b449-660f-7279-ab93-e32226adaa29",
+                    "of": "a"
+                  },
+                  "op": "collect",
+                  "orderBy": [
+                    {
+                      "by": {
+                        "field": "01a2b449-660f-7278-923e-ee686ef29cdf",
+                        "of": "a"
+                      }
+                    }
+                  ],
+                  "where": {
+                    "args": [
+                      {
+                        "field": "01a2b449-660f-7278-923e-ee686ef29cdf",
+                        "of": "a"
+                      },
+                      {
+                        "field": "01a2b26c-f81c-7775-9e59-bf980eaa18d6",
+                        "of": "p"
+                      }
+                    ],
+                    "op": "eq"
+                  }
+                }
+              }
+            }
+          },
+          "op": "collect"
+        },
+        "key": "shownBackupWriters",
+        "title": "顯示的寫入者",
+        "type": {
+          "fields": [
+            {
+              "id": "01a2b635-b3e3-763c-8836-fbcb809655a9",
+              "key": "account",
+              "title": "帳號 ID",
+              "type": {
+                "type": "text"
+              }
+            },
+            {
+              "id": "01a2b635-b3e3-763d-9015-b77098db5e9a",
+              "key": "name",
+              "title": "顯示的名稱",
+              "type": {
+                "optional": true,
+                "type": "text"
+              }
+            }
+          ],
+          "type": "list"
+        }
+      }
+    },
+    "properties": {
+      "01a2b635-b3e0-7461-a3ca-397cd1b549b6": {
+        "holds": {
+          "args": [
+            {
+              "as": "s",
+              "holds": {
+                "as": "p",
+                "holds": {
+                  "args": [
+                    {
+                      "field": "01a2b26c-f81c-7775-9e59-bf980eaa18d6",
+                      "of": "p"
+                    },
+                    {
+                      "field": "01a2b635-b3e3-763c-8836-fbcb809655a9",
+                      "of": "s"
+                    }
+                  ],
+                  "op": "eq"
+                },
+                "list": "01a2b26c-f811-70d3-ac67-eaae751ad292",
+                "op": "exists"
+              },
+              "list": {
+                "formula": "01a2b635-b3e0-7462-a0a1-3c6ce2cabb15"
+              },
+              "op": "forall"
+            },
+            {
+              "as": "p",
+              "holds": {
+                "as": "s",
+                "holds": {
+                  "args": [
+                    {
+                      "field": "01a2b635-b3e3-763c-8836-fbcb809655a9",
+                      "of": "s"
+                    },
+                    {
+                      "field": "01a2b26c-f81c-7775-9e59-bf980eaa18d6",
+                      "of": "p"
+                    }
+                  ],
+                  "op": "eq"
+                },
+                "list": {
+                  "formula": "01a2b635-b3e0-7462-a0a1-3c6ce2cabb15"
+                },
+                "op": "exists"
+              },
+              "list": "01a2b26c-f811-70d3-ac67-eaae751ad292",
+              "op": "forall"
+            }
+          ],
+          "op": "all"
+        },
+        "key": "writerIdIsKept",
+        "title": "帳號 ID 照備份記的，不換成別人"
+      }
+    }
+  },
   "id": "01a2b26b-a55a-763e-b0c0-74025b648811",
-  "notes": "出處：23 §3 第 7 點「還原」；D23、D184。怎麼顯示只寫文字：規格沒有帳號名冊的名詞。依帳號 ID 判斷由 Scenario「還原的寫入者核准自己的變更」檢查。",
+  "notes": "出處：23 §3 第 7 點「還原」；D23、D184。對應得到時顯示平台上的帳號名稱，是推得的。名稱相同、帳號 ID 不同的，不當成同一個人。依帳號 ID 判斷由 Scenario「還原的寫入者核准自己的變更」檢查。",
   "parent": "01a2b240-a083-77d1-bf9d-0d790b60d7a3",
   "rank": "aF",
   "statement": [

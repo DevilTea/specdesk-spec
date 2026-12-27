@@ -1,6 +1,116 @@
 {
+  "expression": {
+    "formulas": {
+      "01a2b635-b3e0-7459-ba58-241143421ffc": {
+        "expression": {
+          "condition": {
+            "args": [
+              {
+                "args": [
+                  {
+                    "output": "01a2b240-cfdd-7387-b5d4-6fb8aa4accd1"
+                  },
+                  {
+                    "literal": {
+                      "type": "enum",
+                      "value": "01a2b240-cfdd-738a-8fa6-631bb9da3668"
+                    }
+                  }
+                ],
+                "op": "eq"
+              },
+              {
+                "args": [
+                  {
+                    "noun": "01a2b635-ae97-7088-9346-551e2fc9479e"
+                  },
+                  {
+                    "literal": {
+                      "type": "boolean",
+                      "value": true
+                    }
+                  }
+                ],
+                "op": "eq"
+              }
+            ],
+            "op": "all"
+          },
+          "else": {
+            "absent": true
+          },
+          "op": "if",
+          "then": {
+            "noun": "01a2b635-ae97-7087-b40c-11bfcccf0cf5"
+          }
+        },
+        "key": "commitPushedAgain",
+        "title": "重按 merge 時再推的 commit",
+        "type": {
+          "optional": true,
+          "type": "text"
+        }
+      }
+    },
+    "properties": {
+      "01a2b635-b3e0-7457-bb31-6af2a4834ed8": {
+        "holds": {
+          "args": [
+            {
+              "args": [
+                {
+                  "formula": "01a2b635-b3e0-7459-ba58-241143421ffc"
+                },
+                {
+                  "noun": "01a2b635-ae97-7087-b40c-11bfcccf0cf5"
+                }
+              ],
+              "op": "coalesce"
+            },
+            {
+              "noun": "01a2b635-ae97-7087-b40c-11bfcccf0cf5"
+            }
+          ],
+          "op": "eq"
+        },
+        "key": "neverAnotherCommit",
+        "title": "有推的話，推的就是記下的那一個"
+      },
+      "01a2b635-b3e0-7458-8614-0c0ec904a7a4": {
+        "assume": {
+          "args": [
+            {
+              "noun": "01a2b635-ae97-7088-9346-551e2fc9479e"
+            },
+            {
+              "literal": {
+                "type": "boolean",
+                "value": false
+              }
+            }
+          ],
+          "op": "eq"
+        },
+        "holds": {
+          "args": [
+            {
+              "args": [
+                {
+                  "formula": "01a2b635-b3e0-7459-ba58-241143421ffc"
+                }
+              ],
+              "op": "isPresent"
+            }
+          ],
+          "op": "not"
+        },
+        "key": "lostCommitIsNotRebuilt",
+        "title": "本機找不到時什麼都不推"
+      }
+    }
+  },
   "id": "01a2b240-a083-77f2-b2d2-476bd8b8e74b",
-  "notes": "出處：23 §5 第 5 點；D183。fetch 目標分支會帶回所有祖先，所以目標分支不是 base 就判定得出來，用 Rule「結果不明的 merge 有沒有落地」的同一張表。重按 merge 時對呼叫者的回答和平常一樣是結果不明（操作 mergeChangeSet 的 resultUnknown）；不重建 commit 這一半只寫文字。",
+  "notes": "出處：23 §5 第 5 點；D183。fetch 目標分支會帶回所有祖先，所以目標分支不是 base 就判定得出來，用 Rule「結果不明的 merge 有沒有落地」的同一張表。重按 merge 時對呼叫者的回答和平常一樣是結果不明（操作 mergeChangeSet 的 resultUnknown）。結論不看本機找不找得到，因為那張表沒有這一欄；重按時推什麼由公式 commitPushedAgain 檢查。",
   "parent": "01a2b240-a083-77ef-b1b5-7d9d20b47d36",
   "rank": "a2",
   "statement": [

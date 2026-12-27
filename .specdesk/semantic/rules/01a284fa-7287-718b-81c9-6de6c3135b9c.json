@@ -2,8 +2,102 @@
   "constrains": [
     "01a276c4-ac9c-70ff-a51a-d5b23abebf64"
   ],
+  "expression": {
+    "properties": {
+      "01a2b635-b3e0-7456-9c34-f67da0aa15ba": {
+        "assume": {
+          "args": [
+            {
+              "args": [
+                {
+                  "noun": "01a2b1fd-d11b-730a-8fbf-ae36529d674f"
+                },
+                {
+                  "literal": {
+                    "type": "enum",
+                    "value": "01a2b1fd-d680-773d-abd6-32cfe91ab993"
+                  }
+                }
+              ],
+              "op": "eq"
+            },
+            {
+              "as": "k",
+              "holds": {
+                "args": [
+                  {
+                    "args": [
+                      {
+                        "field": "01a2b1fd-d682-75c7-a58a-931229a53a14",
+                        "of": "k"
+                      },
+                      {
+                        "noun": "01a2b1fd-d11b-730a-8fbf-ae36529d674f"
+                      }
+                    ],
+                    "op": "eq"
+                  },
+                  {
+                    "args": [
+                      {
+                        "field": "01a2b1fd-d682-75c8-8c5b-7ee90a156741",
+                        "of": "k"
+                      },
+                      {
+                        "formula": "01a2b635-b3e0-7453-949d-faa12bf54c71"
+                      }
+                    ],
+                    "op": "eq"
+                  }
+                ],
+                "op": "all"
+              },
+              "list": "01a2b1fd-d11b-7316-9f27-34d61d62ecce",
+              "op": "exists"
+            },
+            {
+              "args": [
+                {
+                  "as": "a",
+                  "holds": {
+                    "args": [
+                      {
+                        "field": "01a2b1fd-d681-70a1-9411-ee5aa0aad0b5",
+                        "of": "a"
+                      },
+                      {
+                        "literal": {
+                          "type": "enum",
+                          "value": "01a2b1fd-d680-773d-abd6-32cfe91ab993"
+                        }
+                      }
+                    ],
+                    "op": "contains"
+                  },
+                  "list": "01a2b1fd-d11b-7314-9705-77fcfd5ae17d",
+                  "op": "exists"
+                }
+              ],
+              "op": "not"
+            }
+          ],
+          "op": "all"
+        },
+        "holds": {
+          "args": [
+            {
+              "predicate": "01a276c4-aca4-749c-b9b3-326df97c67c1"
+            }
+          ],
+          "op": "not"
+        },
+        "key": "promotionNeedsUiApproval",
+        "title": "改到正式 UI、照預設值，沒有人核准正式 UI 就不滿足"
+      }
+    }
+  },
   "id": "01a284fa-7287-718b-81c9-6de6c3135b9c",
-  "notes": "出處：22 §2.1（D143）「草圖轉正會改到正式 UI，照正式 UI 的規則核准」。正式 UI 分類的預設是 1 位有核准權限的人（22 §2.1，既有的 Rule「每個被改到的分類各要…位有效的核准」）。",
+  "notes": "出處：22 §2.1（D143）「草圖轉正會改到正式 UI，照正式 UI 的規則核准」。正式 UI 分類的預設是 1 位有核准權限的人（22 §2.1，既有的 Rule「每個被改到的分類各要…位有效的核准」）。 View 屬於正式 UI 分類由 Rule 01a2b2ce-ac9e-71d2-b0a1-ed0c6130cef0 的表檢查；預設值由 Rule 01a284fc-23f7-729e-b3f1-562fa464c1be 的公式算。",
   "parent": "01a284fa-7287-7166-8782-6bae930942f9",
   "rank": "aF",
   "statement": [

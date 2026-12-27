@@ -1,6 +1,221 @@
 {
+  "expression": {
+    "formulas": {
+      "01a2b635-b3e0-7460-abd7-8919e441685c": {
+        "expression": {
+          "as": "f",
+          "list": "01a2b635-ae97-708a-8d66-8395d88ddfee",
+          "of": {
+            "record": {
+              "01a2b635-b3e3-763b-b836-dc8d9d2d5daa": {
+                "field": "01a2b635-aeb1-7556-b191-2bd44b7733ed",
+                "of": "f"
+              }
+            }
+          },
+          "op": "collect",
+          "where": {
+            "args": [
+              {
+                "args": [
+                  {
+                    "field": "01a2b635-aeb1-7557-88aa-7e7b3440fe99",
+                    "of": "f"
+                  },
+                  {
+                    "literal": {
+                      "type": "boolean",
+                      "value": true
+                    }
+                  }
+                ],
+                "op": "eq"
+              },
+              {
+                "args": [
+                  {
+                    "field": "01a2b635-aeb1-7558-8ffe-7e500addeab4",
+                    "of": "f"
+                  },
+                  {
+                    "literal": {
+                      "type": "boolean",
+                      "value": true
+                    }
+                  }
+                ],
+                "op": "eq"
+              }
+            ],
+            "op": "all"
+          }
+        },
+        "key": "adoptedBackupFiles",
+        "title": "從備份採用的檔案",
+        "type": {
+          "fields": [
+            {
+              "id": "01a2b635-b3e3-763b-b836-dc8d9d2d5daa",
+              "key": "path",
+              "title": "路徑",
+              "type": {
+                "type": "text"
+              }
+            }
+          ],
+          "type": "list"
+        }
+      }
+    },
+    "properties": {
+      "01a2b635-b3e0-745f-b6d5-1f5515a03700": {
+        "holds": {
+          "args": [
+            {
+              "as": "a",
+              "holds": {
+                "as": "f",
+                "holds": {
+                  "args": [
+                    {
+                      "args": [
+                        {
+                          "field": "01a2b635-aeb1-7556-b191-2bd44b7733ed",
+                          "of": "f"
+                        },
+                        {
+                          "field": "01a2b635-b3e3-763b-b836-dc8d9d2d5daa",
+                          "of": "a"
+                        }
+                      ],
+                      "op": "eq"
+                    },
+                    {
+                      "args": [
+                        {
+                          "args": [
+                            {
+                              "field": "01a2b635-aeb1-7557-88aa-7e7b3440fe99",
+                              "of": "f"
+                            },
+                            {
+                              "literal": {
+                                "type": "boolean",
+                                "value": true
+                              }
+                            }
+                          ],
+                          "op": "eq"
+                        },
+                        {
+                          "args": [
+                            {
+                              "field": "01a2b635-aeb1-7558-8ffe-7e500addeab4",
+                              "of": "f"
+                            },
+                            {
+                              "literal": {
+                                "type": "boolean",
+                                "value": true
+                              }
+                            }
+                          ],
+                          "op": "eq"
+                        }
+                      ],
+                      "op": "all"
+                    }
+                  ],
+                  "op": "all"
+                },
+                "list": "01a2b635-ae97-708a-8d66-8395d88ddfee",
+                "op": "exists"
+              },
+              "list": {
+                "formula": "01a2b635-b3e0-7460-abd7-8919e441685c"
+              },
+              "op": "forall"
+            },
+            {
+              "as": "f",
+              "holds": {
+                "args": [
+                  {
+                    "args": [
+                      {
+                        "args": [
+                          {
+                            "args": [
+                              {
+                                "field": "01a2b635-aeb1-7557-88aa-7e7b3440fe99",
+                                "of": "f"
+                              },
+                              {
+                                "literal": {
+                                  "type": "boolean",
+                                  "value": true
+                                }
+                              }
+                            ],
+                            "op": "eq"
+                          },
+                          {
+                            "args": [
+                              {
+                                "field": "01a2b635-aeb1-7558-8ffe-7e500addeab4",
+                                "of": "f"
+                              },
+                              {
+                                "literal": {
+                                  "type": "boolean",
+                                  "value": true
+                                }
+                              }
+                            ],
+                            "op": "eq"
+                          }
+                        ],
+                        "op": "all"
+                      }
+                    ],
+                    "op": "not"
+                  },
+                  {
+                    "as": "a",
+                    "holds": {
+                      "args": [
+                        {
+                          "field": "01a2b635-b3e3-763b-b836-dc8d9d2d5daa",
+                          "of": "a"
+                        },
+                        {
+                          "field": "01a2b635-aeb1-7556-b191-2bd44b7733ed",
+                          "of": "f"
+                        }
+                      ],
+                      "op": "eq"
+                    },
+                    "list": {
+                      "formula": "01a2b635-b3e0-7460-abd7-8919e441685c"
+                    },
+                    "op": "exists"
+                  }
+                ],
+                "op": "any"
+              },
+              "list": "01a2b635-ae97-708a-8d66-8395d88ddfee",
+              "op": "forall"
+            }
+          ],
+          "op": "all"
+        },
+        "key": "nothingElseIsAdopted",
+        "title": "採用的都在 Workspace 資料夾裡，也真的改過；該採用的沒有漏"
+      }
+    }
+  },
   "id": "01a2b240-a083-77da-b96f-571c80ac6cf3",
-  "notes": "出處：23 §3 第 7 點「只採用 Workspace 資料夾內的變更」；D70。只寫文字：規格沒有檔案內容的名詞。備份 ref 有 push 權限的人就能寫，不能讓它把 Workspace 以外的檔案帶進 merge。",
+  "notes": "出處：23 §3 第 7 點「只採用 Workspace 資料夾內的變更」；D70。檢查的是怎麼挑，沒有接到還原和重建的操作：那兩個操作的 changes 還沒有檔案，採用錯了不會被抓到，等之後寫了檔案的內容再接。備份 ref 有 push 權限的人就能寫，不能讓它把 Workspace 以外的檔案帶進 merge。",
   "parent": "01a2b240-a083-77d1-bf9d-0d790b60d7a3",
   "rank": "a8",
   "statement": [

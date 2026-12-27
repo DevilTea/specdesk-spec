@@ -1,6 +1,216 @@
 {
+  "expression": {
+    "formulas": {
+      "01a2b635-b3e0-745d-a6b9-748a8f113950": {
+        "expression": {
+          "as": "r",
+          "list": "01a2b635-ae97-7089-ac2a-958a14c58e75",
+          "of": {
+            "record": {
+              "01a2b635-b3e3-7638-86a7-55b693c5402b": {
+                "field": "01a2b635-aeb0-7461-8656-0788895dc73d",
+                "of": "r"
+              },
+              "01a2b635-b3e3-7639-ba6f-3e288b5be52c": {
+                "field": "01a2b635-aeb0-7463-9893-90f5a517e56f",
+                "of": "r"
+              },
+              "01a2b635-b3e3-763a-94b9-2ad925db594a": {
+                "field": "01a2b635-aeb0-7464-95fe-0589b5477d07",
+                "of": "r"
+              }
+            }
+          },
+          "op": "collect",
+          "where": {
+            "args": [
+              {
+                "field": "01a2b635-aeb0-7462-b4a5-1503ab8ba4ef",
+                "of": "r"
+              },
+              {
+                "literal": {
+                  "type": "boolean",
+                  "value": true
+                }
+              }
+            ],
+            "op": "eq"
+          }
+        },
+        "key": "listedConflicts",
+        "title": "列出來的衝突",
+        "type": {
+          "fields": [
+            {
+              "id": "01a2b635-b3e3-7638-86a7-55b693c5402b",
+              "key": "resource",
+              "title": "資源",
+              "type": {
+                "type": "text"
+              }
+            },
+            {
+              "id": "01a2b635-b3e3-7639-ba6f-3e288b5be52c",
+              "key": "ours",
+              "title": "變更集的版本",
+              "type": {
+                "optional": true,
+                "type": "text"
+              }
+            },
+            {
+              "id": "01a2b635-b3e3-763a-94b9-2ad925db594a",
+              "key": "theirs",
+              "title": "目標分支的版本",
+              "type": {
+                "optional": true,
+                "type": "text"
+              }
+            }
+          ],
+          "type": "list"
+        }
+      }
+    },
+    "predicates": {
+      "01a2b635-b3e0-745e-8f1e-111e3f812e48": {
+        "key": "everyConflictCounts",
+        "predicate": {
+          "args": [
+            {
+              "as": "r",
+              "list": "01a2b635-ae97-7089-ac2a-958a14c58e75",
+              "op": "count",
+              "where": {
+                "args": [
+                  {
+                    "field": "01a2b635-aeb0-7462-b4a5-1503ab8ba4ef",
+                    "of": "r"
+                  },
+                  {
+                    "literal": {
+                      "type": "boolean",
+                      "value": true
+                    }
+                  }
+                ],
+                "op": "eq"
+              }
+            },
+            {
+              "noun": "01a2b231-b7e6-70d8-a206-21c3d74aa51f"
+            }
+          ],
+          "op": "eq"
+        },
+        "title": "衝突的筆數和衝突中的資源數一致"
+      }
+    },
+    "properties": {
+      "01a2b635-b3e0-745c-a945-c33ed121c115": {
+        "holds": {
+          "args": [
+            {
+              "as": "r",
+              "holds": {
+                "args": [
+                  {
+                    "args": [
+                      {
+                        "field": "01a2b635-aeb0-7462-b4a5-1503ab8ba4ef",
+                        "of": "r"
+                      },
+                      {
+                        "literal": {
+                          "type": "boolean",
+                          "value": false
+                        }
+                      }
+                    ],
+                    "op": "eq"
+                  },
+                  {
+                    "as": "c",
+                    "holds": {
+                      "args": [
+                        {
+                          "field": "01a2b635-b3e3-7638-86a7-55b693c5402b",
+                          "of": "c"
+                        },
+                        {
+                          "field": "01a2b635-aeb0-7461-8656-0788895dc73d",
+                          "of": "r"
+                        }
+                      ],
+                      "op": "eq"
+                    },
+                    "list": {
+                      "formula": "01a2b635-b3e0-745d-a6b9-748a8f113950"
+                    },
+                    "op": "exists"
+                  }
+                ],
+                "op": "any"
+              },
+              "list": "01a2b635-ae97-7089-ac2a-958a14c58e75",
+              "op": "forall"
+            },
+            {
+              "as": "c",
+              "holds": {
+                "as": "r",
+                "holds": {
+                  "args": [
+                    {
+                      "args": [
+                        {
+                          "field": "01a2b635-aeb0-7461-8656-0788895dc73d",
+                          "of": "r"
+                        },
+                        {
+                          "field": "01a2b635-b3e3-7638-86a7-55b693c5402b",
+                          "of": "c"
+                        }
+                      ],
+                      "op": "eq"
+                    },
+                    {
+                      "args": [
+                        {
+                          "field": "01a2b635-aeb0-7462-b4a5-1503ab8ba4ef",
+                          "of": "r"
+                        },
+                        {
+                          "literal": {
+                            "type": "boolean",
+                            "value": true
+                          }
+                        }
+                      ],
+                      "op": "eq"
+                    }
+                  ],
+                  "op": "all"
+                },
+                "list": "01a2b635-ae97-7089-ac2a-958a14c58e75",
+                "op": "exists"
+              },
+              "list": {
+                "formula": "01a2b635-b3e0-745d-a6b9-748a8f113950"
+              },
+              "op": "forall"
+            }
+          ],
+          "op": "all"
+        },
+        "key": "noConflictIsHidden",
+        "title": "衝突中的每一個都列出來，其他的都不列"
+      }
+    }
+  },
   "id": "01a2b2ac-0655-77b0-8bf5-9b4ec4718dbe",
-  "notes": "出處：23 §4 第 2 點；D133、D176。只寫文字：規格只有衝突的數量，沒有資源的清單。Workbench 和 MCP 都看得到。",
+  "notes": "出處：23 §4 第 2 點；D133、D176。兩邊的版本都列，一邊刪掉的也列。檢查的是怎麼列，沒有接到讀取的操作：現在沒有操作回傳這份清單，回傳錯了不會被抓到，等之後寫了那個操作再接。everyConflictCounts 只用來核對例子列。Workbench 和 MCP 都看得到。",
   "parent": "01a2b231-b7e6-70e5-92b2-ce6305fa9e21",
   "rank": "aD",
   "statement": [

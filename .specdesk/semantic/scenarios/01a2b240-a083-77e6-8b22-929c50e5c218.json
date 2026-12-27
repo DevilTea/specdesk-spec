@@ -2,11 +2,103 @@
   "demonstrates": [
     "01a2b240-a083-77da-b96f-571c80ac6cf3"
   ],
+  "examples": {
+    "expects": [
+      {
+        "id": "01a2b635-b837-76fa-b3d0-a0c6dd7e3c00",
+        "source": {
+          "formula": "01a2b635-b3e0-7460-abd7-8919e441685c"
+        }
+      }
+    ],
+    "inputs": [
+      {
+        "id": "01a2b635-b837-76f9-aa89-d93ee0809a88",
+        "source": {
+          "noun": "01a2b635-ae97-708a-8d66-8395d88ddfee"
+        }
+      }
+    ],
+    "rows": [
+      {
+        "expect": {
+          "01a2b635-b837-76fa-b3d0-a0c6dd7e3c00": [
+            {
+              "01a2b635-b3e3-763b-b836-dc8d9d2d5daa": ".specdesk/semantic/a.json"
+            }
+          ]
+        },
+        "id": "01a2b635-b837-76fb-9b92-8cc50d891aaa",
+        "source": "requirement",
+        "title": "有人把 CI 設定也寫進備份",
+        "values": {
+          "01a2b635-b837-76f9-aa89-d93ee0809a88": [
+            {
+              "01a2b635-aeb1-7556-b191-2bd44b7733ed": ".specdesk/semantic/a.json",
+              "01a2b635-aeb1-7557-88aa-7e7b3440fe99": true,
+              "01a2b635-aeb1-7558-8ffe-7e500addeab4": true
+            },
+            {
+              "01a2b635-aeb1-7556-b191-2bd44b7733ed": ".github/workflows/release.yml",
+              "01a2b635-aeb1-7557-88aa-7e7b3440fe99": false,
+              "01a2b635-aeb1-7558-8ffe-7e500addeab4": true
+            }
+          ]
+        }
+      },
+      {
+        "expect": {
+          "01a2b635-b837-76fa-b3d0-a0c6dd7e3c00": [
+            {
+              "01a2b635-b3e3-763b-b836-dc8d9d2d5daa": ".specdesk/semantic/a.json"
+            }
+          ]
+        },
+        "id": "01a2b635-b837-76fc-8e52-d83dd2f3896b",
+        "source": "requirement",
+        "title": "沒有改過的不採用",
+        "values": {
+          "01a2b635-b837-76f9-aa89-d93ee0809a88": [
+            {
+              "01a2b635-aeb1-7556-b191-2bd44b7733ed": ".specdesk/semantic/a.json",
+              "01a2b635-aeb1-7557-88aa-7e7b3440fe99": true,
+              "01a2b635-aeb1-7558-8ffe-7e500addeab4": true
+            },
+            {
+              "01a2b635-aeb1-7556-b191-2bd44b7733ed": ".specdesk/semantic/b.json",
+              "01a2b635-aeb1-7557-88aa-7e7b3440fe99": true,
+              "01a2b635-aeb1-7558-8ffe-7e500addeab4": false
+            }
+          ]
+        }
+      },
+      {
+        "expect": {
+          "01a2b635-b837-76fa-b3d0-a0c6dd7e3c00": []
+        },
+        "id": "01a2b635-b837-76fd-b66d-762e93475607",
+        "source": "requirement",
+        "title": "只改到外面的檔案",
+        "values": {
+          "01a2b635-b837-76f9-aa89-d93ee0809a88": [
+            {
+              "01a2b635-aeb1-7556-b191-2bd44b7733ed": "README.md",
+              "01a2b635-aeb1-7557-88aa-7e7b3440fe99": false,
+              "01a2b635-aeb1-7558-8ffe-7e500addeab4": true
+            }
+          ]
+        }
+      }
+    ]
+  },
   "given": [
     {
       "text": [
         {
-          "text": "有 push 權限的人把一個備份改成同時改了 Workspace 裡的一條 Rule 和 repo 的 build.sh"
+          "text": "備份 commit 裡的檔案是 "
+        },
+        {
+          "value": "01a2b635-b837-76f9-aa89-d93ee0809a88"
         }
       ]
     }
@@ -16,7 +108,10 @@
     {
       "text": [
         {
-          "text": "變更集只有那條 Rule 的變更，build.sh 沒有改"
+          "text": "採用的檔案是 "
+        },
+        {
+          "value": "01a2b635-b837-76fa-b3d0-a0c6dd7e3c00"
         }
       ]
     }
@@ -26,7 +121,7 @@
     {
       "text": [
         {
-          "text": "還原這個備份"
+          "text": "服務從備份還原或重建變更集"
         }
       ]
     }
