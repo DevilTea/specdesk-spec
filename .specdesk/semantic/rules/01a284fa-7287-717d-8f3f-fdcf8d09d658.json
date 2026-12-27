@@ -1,6 +1,100 @@
 {
+  "expression": {
+    "properties": {
+      "01a2b63e-c928-70b2-8ad3-df178ef0077f": {
+        "holds": {
+          "as": "w",
+          "holds": {
+            "args": [
+              {
+                "as": "p",
+                "holds": {
+                  "args": [
+                    {
+                      "args": [
+                        {
+                          "field": "01a2b1e9-0979-732e-9209-7b1ec2240b9a",
+                          "of": "p"
+                        },
+                        {
+                          "field": "01a2b1e9-0979-7323-9da6-dff653ba7970",
+                          "of": "w"
+                        }
+                      ],
+                      "op": "eq"
+                    },
+                    {
+                      "args": [
+                        {
+                          "field": "01a2b1e9-0979-732f-b00f-9ceb1cc682cc",
+                          "of": "p"
+                        },
+                        {
+                          "literal": {
+                            "type": "enum",
+                            "value": "01a284fa-7288-763c-90cf-c001c2c5105c"
+                          }
+                        }
+                      ],
+                      "op": "eq"
+                    }
+                  ],
+                  "op": "all"
+                },
+                "list": "01a2b1e9-0108-7277-87b6-608f53cdc440",
+                "op": "exists"
+              },
+              {
+                "as": "a",
+                "holds": {
+                  "args": [
+                    {
+                      "args": [
+                        {
+                          "field": "01a2b1e9-0979-7323-9da6-dff653ba7970",
+                          "of": "a"
+                        },
+                        {
+                          "field": "01a2b1e9-0979-7323-9da6-dff653ba7970",
+                          "of": "w"
+                        }
+                      ],
+                      "op": "eq"
+                    },
+                    {
+                      "args": [
+                        {
+                          "field": "01a2b1e9-0979-7324-82c8-3c1dfb415513",
+                          "of": "a"
+                        },
+                        {
+                          "field": "01a2b1e9-0979-7324-82c8-3c1dfb415513",
+                          "of": "w"
+                        }
+                      ],
+                      "op": "eq"
+                    }
+                  ],
+                  "op": "all"
+                },
+                "list": {
+                  "formula": "01a2b1e9-31c7-7302-ad95-c900deb9795e"
+                },
+                "op": "exists"
+              }
+            ],
+            "op": "any"
+          },
+          "list": "01a2b1e9-0108-7270-8ca5-c485608ad59c",
+          "op": "forall"
+        },
+        "key": "keptWidgetsKeepIds",
+        "title": "沒有指定刪除的 widget，轉正之後都還在同一個 View，ID 相同"
+      }
+    }
+  },
   "id": "01a284fa-7287-717d-8f3f-fdcf8d09d658",
-  "notes": "出處：12 §3（D63）、§3.1 Flow 那一列「View 的 ID 不變」（D94）。哪些 widget 保留 ID，見同一個 Feature 的 Rule「對每個草圖 widget 照指定的轉正處理…」。",
+  "notes": "出處：12 §3（D63）、§3.1 Flow 那一列「View 的 ID 不變」（D94）。哪些 widget 保留 ID，見同一個 Feature 的 Rule「對每個草圖 widget 照指定的轉正處理…」。View 的 ID 不變：操作 promoteSketch 對 View 只改 stage，見 Rule 01a284fa-7287-717c-9bf1-53a4148520cc。性質只有抽樣，沒有證明，因為清單的長度沒有上限。",
   "parent": "01a284fa-7287-7166-8782-6bae930942f9",
   "rank": "a1",
   "statement": [

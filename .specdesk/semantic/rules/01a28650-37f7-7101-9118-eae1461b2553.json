@@ -2,8 +2,167 @@
   "constrains": [
     "01a276c4-ac9c-7101-a117-147770393b5f"
   ],
+  "expression": {
+    "formulas": {
+      "01a2b63e-c928-70bb-83de-02dc9310b2ed": {
+        "expression": {
+          "as": "v",
+          "list": "01a2b1e9-0108-726f-a6bb-cd520352ffc3",
+          "of": {
+            "record": {
+              "01a2b63e-c92c-7056-8d58-95923ac55c7d": {
+                "field": "01a2b1e9-0978-736c-afbb-4e8af4ab62ba",
+                "of": "v"
+              }
+            }
+          },
+          "op": "collect",
+          "where": {
+            "args": [
+              {
+                "args": [
+                  {
+                    "field": "01a2b1e9-0978-736e-8375-cd81f341c221",
+                    "of": "v"
+                  },
+                  {
+                    "literal": {
+                      "type": "enum",
+                      "value": "01a28667-ae26-74e7-a71c-099246a1b603"
+                    }
+                  }
+                ],
+                "op": "eq"
+              },
+              {
+                "args": [
+                  {
+                    "field": "01a2b1e9-0978-736d-a68c-64972dc33a25",
+                    "follow": [
+                      "01a2b1e9-0978-7361-b3ea-634df969357c"
+                    ],
+                    "of": "v"
+                  }
+                ],
+                "op": "isPresent"
+              },
+              {
+                "args": [
+                  {
+                    "field": "01a2b1e9-0978-736d-a68c-64972dc33a25",
+                    "follow": [
+                      "01a2b1e9-0978-7361-b3ea-634df969357c"
+                    ],
+                    "of": "v"
+                  },
+                  {
+                    "noun": "01a2b1e9-0108-7273-b56f-4af62a78f9de"
+                  }
+                ],
+                "op": "eq"
+              },
+              {
+                "as": "w",
+                "holds": {
+                  "args": [
+                    {
+                      "args": [
+                        {
+                          "field": "01a2b1e9-0979-7324-82c8-3c1dfb415513",
+                          "of": "w"
+                        },
+                        {
+                          "field": "01a2b1e9-0978-736c-afbb-4e8af4ab62ba",
+                          "of": "v"
+                        }
+                      ],
+                      "op": "eq"
+                    },
+                    {
+                      "args": [
+                        {
+                          "field": "01a2b2eb-b587-77c5-8e56-d5cc0b40fb51",
+                          "of": "w"
+                        },
+                        {
+                          "literal": {
+                            "type": "boolean",
+                            "value": false
+                          }
+                        }
+                      ],
+                      "op": "eq"
+                    },
+                    {
+                      "args": [
+                        {
+                          "as": "s",
+                          "holds": {
+                            "args": [
+                              {
+                                "args": [
+                                  {
+                                    "field": "01a2b1e9-0978-7367-8c76-2fe3b524a495",
+                                    "of": "s"
+                                  },
+                                  {
+                                    "noun": "01a2b1e9-0108-7274-8db0-6e4a3649290d"
+                                  }
+                                ],
+                                "op": "eq"
+                              },
+                              {
+                                "args": [
+                                  {
+                                    "field": "01a2b1e9-0978-7369-a22b-d20ccf1cd23c",
+                                    "of": "s"
+                                  },
+                                  {
+                                    "field": "01a2b1e9-0979-7325-a542-1b9087184217",
+                                    "of": "w"
+                                  }
+                                ],
+                                "op": "contains"
+                              }
+                            ],
+                            "op": "all"
+                          },
+                          "list": "01a2b1e9-0108-726e-b408-f57f9a0509c4",
+                          "op": "exists"
+                        }
+                      ],
+                      "op": "not"
+                    }
+                  ],
+                  "op": "all"
+                },
+                "list": "01a2b1e9-0108-7270-8ca5-c485608ad59c",
+                "op": "exists"
+              }
+            ],
+            "op": "all"
+          }
+        },
+        "key": "viewsMissingWidgetAfterSwitch",
+        "title": "切換之後用到不存在的 widget 的正式 View",
+        "type": {
+          "fields": [
+            {
+              "id": "01a2b63e-c92c-7056-8d58-95923ac55c7d",
+              "key": "view",
+              "title": "View",
+              "type": {
+                "type": "text"
+              }
+            }
+          ],
+          "type": "list"
+        }
+      }
+    }
+  },
   "id": "01a28650-37f7-7101-9118-eae1461b2553",
-  "notes": "出處：13 §6 演進時的影響（D81、D161）；01 §3 G1 是不變式「切換 Design System 版本」那一點（01 寫的是「刪掉或改名」，從套件看改名就是刪掉舊類型、加上新類型）。切換照樣寫入，不拒絕。修好的 View 算這個變更集改到的資源（D149），是 22 §3 的通用規則。",
+  "notes": "出處：13 §6 演進時的影響（D81、D161）；01 §3 G1 是不變式「切換 Design System 版本」那一點（01 寫的是「刪掉或改名」，從套件看改名就是刪掉舊類型、加上新類型）。切換照樣寫入，不拒絕。修好的 View 算這個變更集改到的資源（D149），是 22 §3 的通用規則。公式算出要列在報告裡的 View。擋 merge 是 G1 的 Predicate formalViewsMeetG1（Rule 01a28650-37f7-70f4-adfe-f80c38d50727）。",
   "parent": "01a28650-37f7-70d0-ac75-f42236d18102",
   "rank": "aC",
   "statement": [

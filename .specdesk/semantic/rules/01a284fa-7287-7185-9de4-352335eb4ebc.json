@@ -1,6 +1,327 @@
 {
+  "anchors": [
+    {
+      "kind": "effect",
+      "operationId": "01a2b1e9-0108-727d-8c32-0d66e37602c6",
+      "outcome": "01a2b1e9-097a-761c-bf3d-26af5bf1ee22"
+    }
+  ],
+  "expression": {
+    "effects": [
+      {
+        "outcome": "01a2b1e9-097a-761c-bf3d-26af5bf1ee22",
+        "set": {
+          "01a2b63e-c1d3-73fb-9df4-509b67187666": {
+            "formula": "01a2b63e-c928-70b4-a9ca-1a6d02b8bc6f"
+          },
+          "01a2b652-8d7d-716f-9824-64f5abd6e151": {
+            "formula": "01a2b652-a364-7073-91a4-57f3db55cf36"
+          }
+        }
+      }
+    ],
+    "formulas": {
+      "01a2b63e-c928-70b4-a9ca-1a6d02b8bc6f": {
+        "expression": {
+          "as": "o",
+          "list": "01a2b63e-c1d3-73fb-9df4-509b67187666",
+          "of": {
+            "record": {
+              "01a2b63e-c1ef-7718-b1d2-98a2c5e83343": {
+                "field": "01a2b63e-c1ef-7718-b1d2-98a2c5e83343",
+                "of": "o"
+              },
+              "01a2b63e-c1ef-7719-a1e4-51fd3e6246f2": {
+                "field": "01a2b63e-c1ef-7719-a1e4-51fd3e6246f2",
+                "of": "o"
+              },
+              "01a2b63e-c1ef-771a-8bf5-817f154517ea": {
+                "args": [
+                  {
+                    "as": "m",
+                    "first": true,
+                    "list": "01a2b63e-c1d3-73fc-8a12-77b6214db266",
+                    "of": {
+                      "field": "01a2b63e-c1ef-771d-9362-6e35386eecf9",
+                      "of": "m"
+                    },
+                    "op": "collect",
+                    "orderBy": [
+                      {
+                        "by": {
+                          "field": "01a2b63e-c1ef-771d-9362-6e35386eecf9",
+                          "of": "m"
+                        }
+                      }
+                    ],
+                    "where": {
+                      "args": [
+                        {
+                          "args": [
+                            {
+                              "field": "01a2b63e-c1ef-771b-91c9-256a1f66b45a",
+                              "of": "m"
+                            },
+                            {
+                              "field": "01a2b63e-c1ef-7719-a1e4-51fd3e6246f2",
+                              "of": "o"
+                            }
+                          ],
+                          "op": "eq"
+                        },
+                        {
+                          "args": [
+                            {
+                              "field": "01a2b63e-c1ef-771c-8f0f-734b4b45e686",
+                              "of": "m"
+                            },
+                            {
+                              "field": "01a2b63e-c1ef-771a-8bf5-817f154517ea",
+                              "of": "o"
+                            }
+                          ],
+                          "op": "eq"
+                        }
+                      ],
+                      "op": "all"
+                    }
+                  },
+                  {
+                    "field": "01a2b63e-c1ef-771a-8bf5-817f154517ea",
+                    "of": "o"
+                  }
+                ],
+                "op": "coalesce"
+              }
+            }
+          },
+          "op": "collect",
+          "where": {
+            "as": "s",
+            "holds": {
+              "args": [
+                {
+                  "field": "01a2b1e9-0979-7323-9da6-dff653ba7970",
+                  "of": "s"
+                },
+                {
+                  "field": "01a2b63e-c1ef-7719-a1e4-51fd3e6246f2",
+                  "of": "o"
+                }
+              ],
+              "op": "eq"
+            },
+            "list": {
+              "formula": "01a2b1e9-31c7-7302-ad95-c900deb9795e"
+            },
+            "op": "exists"
+          }
+        },
+        "key": "overridesAfterPromotion",
+        "title": "轉正之後的覆寫",
+        "type": {
+          "noun": "01a2b63e-c1d3-73fb-9df4-509b67187666"
+        }
+      },
+      "01a2b63e-c928-70b5-981e-438f6ad5e46f": {
+        "expression": {
+          "as": "o",
+          "list": {
+            "formula": "01a2b63e-c928-70b4-a9ca-1a6d02b8bc6f"
+          },
+          "op": "collect",
+          "where": {
+            "as": "a",
+            "holds": {
+              "args": [
+                {
+                  "args": [
+                    {
+                      "field": "01a2b1e9-0979-7323-9da6-dff653ba7970",
+                      "of": "a"
+                    },
+                    {
+                      "field": "01a2b63e-c1ef-7719-a1e4-51fd3e6246f2",
+                      "of": "o"
+                    }
+                  ],
+                  "op": "eq"
+                },
+                {
+                  "args": [
+                    {
+                      "field": "01a2b1e9-0979-7324-82c8-3c1dfb415513",
+                      "of": "a"
+                    },
+                    {
+                      "noun": "01a2b1e9-0108-7276-b33a-ba83fa67c7ff"
+                    }
+                  ],
+                  "op": "eq"
+                },
+                {
+                  "args": [
+                    {
+                      "args": [
+                        {
+                          "field": "01a2b1e9-0979-7325-a542-1b9087184217",
+                          "of": "a"
+                        }
+                      ],
+                      "op": "matches",
+                      "pattern": "sketch\\..+"
+                    }
+                  ],
+                  "op": "not"
+                },
+                {
+                  "args": [
+                    {
+                      "as": "c",
+                      "holds": {
+                        "args": [
+                          {
+                            "args": [
+                              {
+                                "field": "01a2b63e-c1f0-711a-980a-2a9fb659bb4f",
+                                "of": "c"
+                              },
+                              {
+                                "field": "01a2b1e9-0979-7325-a542-1b9087184217",
+                                "of": "a"
+                              }
+                            ],
+                            "op": "eq"
+                          },
+                          {
+                            "args": [
+                              {
+                                "field": "01a2b63e-c1f0-711b-a37f-ae26fb994633",
+                                "of": "c"
+                              },
+                              {
+                                "field": "01a2b63e-c1ef-771a-8bf5-817f154517ea",
+                                "of": "o"
+                              }
+                            ],
+                            "op": "eq"
+                          }
+                        ],
+                        "op": "all"
+                      },
+                      "list": "01a2b63e-c1d3-73fd-b644-7f126c10b565",
+                      "op": "exists"
+                    }
+                  ],
+                  "op": "not"
+                }
+              ],
+              "op": "all"
+            },
+            "list": {
+              "formula": "01a2b1e9-31c7-7302-ad95-c900deb9795e"
+            },
+            "op": "exists"
+          }
+        },
+        "key": "overridesWithoutProp",
+        "title": "新 widget 沒有的屬性，列為診斷",
+        "type": {
+          "noun": "01a2b63e-c1d3-73fb-9df4-509b67187666"
+        }
+      },
+      "01a2b652-a364-7073-91a4-57f3db55cf36": {
+        "expression": {
+          "as": "o",
+          "list": "01a2b63e-c1d3-73fb-9df4-509b67187666",
+          "of": {
+            "record": {
+              "01a2b652-9086-7304-bc6c-868dce99e523": {
+                "field": "01a2b63e-c1ef-7718-b1d2-98a2c5e83343",
+                "of": "o"
+              },
+              "01a2b652-9086-7305-a257-9fb6dafa7d77": {
+                "field": "01a2b63e-c1ef-7719-a1e4-51fd3e6246f2",
+                "of": "o"
+              },
+              "01a2b652-9086-7306-8bab-01116d709dfb": {
+                "field": "01a2b63e-c1ef-771a-8bf5-817f154517ea",
+                "of": "o"
+              }
+            }
+          },
+          "op": "collect",
+          "where": {
+            "args": [
+              {
+                "as": "s",
+                "holds": {
+                  "args": [
+                    {
+                      "field": "01a2b1e9-0979-7323-9da6-dff653ba7970",
+                      "of": "s"
+                    },
+                    {
+                      "field": "01a2b63e-c1ef-7719-a1e4-51fd3e6246f2",
+                      "of": "o"
+                    }
+                  ],
+                  "op": "eq"
+                },
+                "list": {
+                  "formula": "01a2b1e9-31c7-7302-ad95-c900deb9795e"
+                },
+                "op": "exists"
+              }
+            ],
+            "op": "not"
+          }
+        },
+        "key": "overridesOfRemovedWidgets",
+        "title": "跟著 widget 刪掉的覆寫",
+        "type": {
+          "noun": "01a2b652-8d7d-716f-9824-64f5abd6e151"
+        }
+      }
+    },
+    "properties": {
+      "01a2b63e-c928-70b3-87e0-2dec4d64f5e3": {
+        "holds": {
+          "args": [
+            {
+              "args": [
+                {
+                  "as": "o",
+                  "list": {
+                    "formula": "01a2b63e-c928-70b4-a9ca-1a6d02b8bc6f"
+                  },
+                  "op": "count"
+                },
+                {
+                  "as": "o",
+                  "list": {
+                    "formula": "01a2b652-a364-7073-91a4-57f3db55cf36"
+                  },
+                  "op": "count"
+                }
+              ],
+              "op": "add"
+            },
+            {
+              "as": "o",
+              "list": "01a2b63e-c1d3-73fb-9df4-509b67187666",
+              "op": "count"
+            }
+          ],
+          "op": "eq"
+        },
+        "key": "noOverrideIsLost",
+        "title": "留下的加上列出來刪掉的，就是原本的全部"
+      }
+    }
+  },
   "id": "01a284fa-7287-7185-9de4-352335eb4ebc",
-  "notes": "出處：12 §3.1 Variant 那一列（D94）。覆寫跟著保留，是因為 Widget ID 保留。",
+  "notes": "出處：12 §3.1 Variant 那一列（D94）。覆寫跟著保留，是因為 Widget ID 保留。仍然是草圖 widget 的不列診斷，等它換掉時再看。widget 被刪除時，它的覆寫一起刪掉，並列在回應裡：引用同一個資源裡不存在的元素存不進去（21 §4〔共識：D472〕）；怎麼處理是 owner 2026-12-26 的原則（specdesk#347），由協調者定。覆寫的值不在模型裡，只看屬性。名稱和樹狀結構不變沒有檢查：操作 promoteSketch 沒有把 Variant 列在會改的資料裡，所以改不到。性質只有抽樣，沒有證明，因為清單的長度沒有上限。",
   "parent": "01a284fa-7287-7166-8782-6bae930942f9",
   "rank": "a9",
   "statement": [

@@ -1,0 +1,89 @@
+{
+  "demonstrates": [
+    "01a28650-37f7-70fa-98c2-51aa3910635d"
+  ],
+  "examples": {
+    "expects": [
+      {
+        "id": "01a2b63e-ce77-7070-8e94-bba0b65fa50a",
+        "source": {
+          "predicate": "01a2b63e-c928-70b9-ad7e-ab615a570028"
+        }
+      }
+    ],
+    "inputs": [
+      {
+        "id": "01a2b63e-ce77-706f-8cd5-46871a761599",
+        "source": {
+          "noun": "01a2b63e-c1d3-7400-bf5e-aed3f87cd1bb"
+        }
+      }
+    ],
+    "rows": [
+      {
+        "expect": {
+          "01a2b63e-ce77-7070-8e94-bba0b65fa50a": true
+        },
+        "id": "01a2b63e-ce77-7071-a2c7-f9fa2e2e58b8",
+        "source": "requirement",
+        "title": "相符",
+        "values": {
+          "01a2b63e-ce77-706f-8cd5-46871a761599": {
+            "01a2b63e-c1f0-7122-ad3b-b307af4f45a0": "A",
+            "01a2b63e-c1f0-7123-af61-cecbe53bd640": "A"
+          }
+        }
+      },
+      {
+        "expect": {
+          "01a2b63e-ce77-7070-8e94-bba0b65fa50a": false
+        },
+        "id": "01a2b63e-ce77-7072-aa1a-bf885010274e",
+        "source": "requirement",
+        "title": "檔案被改過",
+        "values": {
+          "01a2b63e-ce77-706f-8cd5-46871a761599": {
+            "01a2b63e-c1f0-7122-ad3b-b307af4f45a0": "A",
+            "01a2b63e-c1f0-7123-af61-cecbe53bd640": "X"
+          }
+        }
+      }
+    ]
+  },
+  "given": [
+    {
+      "text": [
+        {
+          "text": "Design System 記錄的 hash 和檔案內容的 hash 是 "
+        },
+        {
+          "value": "01a2b63e-ce77-706f-8cd5-46871a761599"
+        }
+      ]
+    }
+  ],
+  "id": "01a2b63e-c1d3-7413-8feb-2ffe56f50a95",
+  "notes": "期望值出自 13 §2（D52）。",
+  "then": [
+    {
+      "text": [
+        {
+          "text": "內容和記錄相符："
+        },
+        {
+          "value": "01a2b63e-ce77-7070-8e94-bba0b65fa50a"
+        }
+      ]
+    }
+  ],
+  "title": "載入時核對套件檔",
+  "when": [
+    {
+      "text": [
+        {
+          "text": "specdesk 載入這個版本"
+        }
+      ]
+    }
+  ]
+}

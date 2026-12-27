@@ -1,0 +1,150 @@
+{
+  "demonstrates": [
+    "01a28650-37f7-710a-8243-7f8bb787d1bf"
+  ],
+  "examples": {
+    "expects": [
+      {
+        "id": "01a2b63e-ce78-7765-9c0f-67a6e6babacd",
+        "source": {
+          "predicate": "01a2b63e-c928-70c0-9e59-f092e5570806"
+        }
+      }
+    ],
+    "inputs": [
+      {
+        "id": "01a2b63e-ce78-7763-b9fa-e22ff154c187",
+        "source": {
+          "noun": "01a2b63e-c1d3-740b-911c-616a4bc8fd75"
+        }
+      },
+      {
+        "id": "01a2b63e-ce78-7764-9e64-918a045b3f9d",
+        "source": {
+          "noun": "01a2b63e-c1d3-740a-bcbb-87a50d576e1a"
+        }
+      }
+    ],
+    "rows": [
+      {
+        "expect": {
+          "01a2b63e-ce78-7765-9c0f-67a6e6babacd": true
+        },
+        "id": "01a2b63e-ce78-7766-8c13-d8f00428aef9",
+        "source": "requirement",
+        "title": "預覽 iframe 的渲染完成",
+        "values": {
+          "01a2b63e-ce78-7763-b9fa-e22ff154c187": "1000",
+          "01a2b63e-ce78-7764-9e64-918a045b3f9d": {
+            "01a2b63e-c1f1-7177-ac47-ed0abd5837fb": true,
+            "01a2b63e-c1f1-7178-a14f-643146b3d88b": true,
+            "01a2b63e-c1f1-7179-9315-2e20cba50018": "20"
+          }
+        }
+      },
+      {
+        "expect": {
+          "01a2b63e-ce78-7765-9c0f-67a6e6babacd": false
+        },
+        "id": "01a2b63e-ce78-7767-a9a6-b49f579f3557",
+        "source": "requirement",
+        "title": "另一個視窗送來，格式正確",
+        "values": {
+          "01a2b63e-ce78-7763-b9fa-e22ff154c187": "1000",
+          "01a2b63e-ce78-7764-9e64-918a045b3f9d": {
+            "01a2b63e-c1f1-7177-ac47-ed0abd5837fb": false,
+            "01a2b63e-c1f1-7178-a14f-643146b3d88b": true,
+            "01a2b63e-c1f1-7179-9315-2e20cba50018": "20"
+          }
+        }
+      },
+      {
+        "expect": {
+          "01a2b63e-ce78-7765-9c0f-67a6e6babacd": false
+        },
+        "id": "01a2b63e-ce78-7768-a220-88d3c4c88b0a",
+        "source": "requirement",
+        "title": "格式不對",
+        "values": {
+          "01a2b63e-ce78-7763-b9fa-e22ff154c187": "1000",
+          "01a2b63e-ce78-7764-9e64-918a045b3f9d": {
+            "01a2b63e-c1f1-7177-ac47-ed0abd5837fb": true,
+            "01a2b63e-c1f1-7178-a14f-643146b3d88b": false,
+            "01a2b63e-c1f1-7179-9315-2e20cba50018": "20"
+          }
+        }
+      },
+      {
+        "expect": {
+          "01a2b63e-ce78-7765-9c0f-67a6e6babacd": true
+        },
+        "id": "01a2b63e-ce78-7769-aad2-f2694221c8c0",
+        "source": "derived",
+        "title": "剛好到上限",
+        "values": {
+          "01a2b63e-ce78-7763-b9fa-e22ff154c187": "1000",
+          "01a2b63e-ce78-7764-9e64-918a045b3f9d": {
+            "01a2b63e-c1f1-7177-ac47-ed0abd5837fb": true,
+            "01a2b63e-c1f1-7178-a14f-643146b3d88b": true,
+            "01a2b63e-c1f1-7179-9315-2e20cba50018": "1000"
+          }
+        }
+      },
+      {
+        "expect": {
+          "01a2b63e-ce78-7765-9c0f-67a6e6babacd": false
+        },
+        "id": "01a2b63e-ce78-776a-a492-2676b5d8a13d",
+        "source": "requirement",
+        "title": "超過上限",
+        "values": {
+          "01a2b63e-ce78-7763-b9fa-e22ff154c187": "1000",
+          "01a2b63e-ce78-7764-9e64-918a045b3f9d": {
+            "01a2b63e-c1f1-7177-ac47-ed0abd5837fb": true,
+            "01a2b63e-c1f1-7178-a14f-643146b3d88b": true,
+            "01a2b63e-c1f1-7179-9315-2e20cba50018": "1001"
+          }
+        }
+      }
+    ]
+  },
+  "given": [
+    {
+      "text": [
+        {
+          "text": "Workbench 開著一個預覽 iframe，訊息的大小上限是 "
+        },
+        {
+          "value": "01a2b63e-ce78-7763-b9fa-e22ff154c187"
+        }
+      ]
+    }
+  ],
+  "id": "01a2b63e-c1d3-7418-b37c-19d60966bbc2",
+  "notes": "期望值出自 13 §5（D101）。上限的數字只是例子。",
+  "then": [
+    {
+      "text": [
+        {
+          "text": "接受："
+        },
+        {
+          "value": "01a2b63e-ce78-7765-9c0f-67a6e6babacd"
+        }
+      ]
+    }
+  ],
+  "title": "Workbench 收到訊息",
+  "when": [
+    {
+      "text": [
+        {
+          "text": "Workbench 收到一則訊息："
+        },
+        {
+          "value": "01a2b63e-ce78-7764-9e64-918a045b3f9d"
+        }
+      ]
+    }
+  ]
+}

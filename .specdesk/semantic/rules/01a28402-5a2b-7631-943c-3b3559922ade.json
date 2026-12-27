@@ -1,6 +1,138 @@
 {
+  "anchors": [
+    {
+      "kind": "condition",
+      "operationId": "01a2b63e-c1d3-73f9-8cf8-222017128d06",
+      "outcome": "01a2b63e-c1ef-770c-b02e-85f6e1feef54",
+      "predicate": "01a2b63e-c928-70af-b4cd-0a62ea2ad016"
+    },
+    {
+      "kind": "condition",
+      "operationId": "01a2b63e-c1d3-73f9-8cf8-222017128d06",
+      "outcome": "01a2b63e-c1ef-770d-83ee-cc1a4ffa4b36",
+      "predicate": "01a2b63e-c928-70b0-a8f6-ffd660f81125"
+    }
+  ],
+  "expression": {
+    "predicates": {
+      "01a2b63e-c928-70af-b4cd-0a62ea2ad016": {
+        "key": "topicLinksAreUsable",
+        "predicate": {
+          "args": [
+            {
+              "args": [
+                {
+                  "args": [
+                    {
+                      "follow": [
+                        "01a2b63e-c1ee-7014-ae04-6aeb6384acb0"
+                      ],
+                      "noun": "01a2b63e-c1d2-701e-9f2e-01953b4840e8"
+                    }
+                  ],
+                  "op": "isPresent"
+                }
+              ],
+              "op": "not"
+            },
+            {
+              "as": "l",
+              "holds": {
+                "args": [
+                  {
+                    "field": "01a2b63e-c1ee-700f-9ebd-8c06272959b4",
+                    "of": "l"
+                  }
+                ],
+                "op": "matches",
+                "pattern": "[Hh][Tt][Tt][Pp][Ss]://[^\\s@/?#]+([/?#]\\S*)?"
+              },
+              "list": {
+                "follow": [
+                  "01a2b63e-c1ee-7014-ae04-6aeb6384acb0"
+                ],
+                "noun": "01a2b63e-c1d2-701e-9f2e-01953b4840e8"
+              },
+              "op": "forall"
+            }
+          ],
+          "op": "any"
+        },
+        "title": "連結都是 https，沒有帶帳號密碼"
+      },
+      "01a2b63e-c928-70b0-a8f6-ffd660f81125": {
+        "key": "topicLinksAreDistinct",
+        "predicate": {
+          "args": [
+            {
+              "args": [
+                {
+                  "args": [
+                    {
+                      "follow": [
+                        "01a2b63e-c1ee-7014-ae04-6aeb6384acb0"
+                      ],
+                      "noun": "01a2b63e-c1d2-701e-9f2e-01953b4840e8"
+                    }
+                  ],
+                  "op": "isPresent"
+                }
+              ],
+              "op": "not"
+            },
+            {
+              "as": "l",
+              "holds": {
+                "args": [
+                  {
+                    "as": "m",
+                    "list": {
+                      "follow": [
+                        "01a2b63e-c1ee-7014-ae04-6aeb6384acb0"
+                      ],
+                      "noun": "01a2b63e-c1d2-701e-9f2e-01953b4840e8"
+                    },
+                    "op": "count",
+                    "where": {
+                      "args": [
+                        {
+                          "field": "01a2b63e-c1ee-700f-9ebd-8c06272959b4",
+                          "of": "m"
+                        },
+                        {
+                          "field": "01a2b63e-c1ee-700f-9ebd-8c06272959b4",
+                          "of": "l"
+                        }
+                      ],
+                      "op": "eq"
+                    }
+                  },
+                  {
+                    "literal": {
+                      "type": "integer",
+                      "value": "1"
+                    }
+                  }
+                ],
+                "op": "eq"
+              },
+              "list": {
+                "follow": [
+                  "01a2b63e-c1ee-7014-ae04-6aeb6384acb0"
+                ],
+                "noun": "01a2b63e-c1d2-701e-9f2e-01953b4840e8"
+              },
+              "op": "forall"
+            }
+          ],
+          "op": "any"
+        },
+        "title": "連結沒有重複"
+      }
+    }
+  },
   "id": "01a28402-5a2b-7631-943c-3b3559922ade",
-  "notes": "出處：10 §2「參考資料讀成兩部分」〔推得：D64、D153〕和它下面的連結檢查；D454 第 (7) 點。寫入拒絕時整次寫入不算。和程式一致（src/platform/topics/topic.ts 的 topic.invalid_link、topic.duplicate_link）。",
+  "notes": "出處：10 §2「參考資料讀成兩部分」〔推得：D64、D153〕和它下面的連結檢查；D454 第 (7) 點。寫入拒絕時整次寫入不算。和程式一致（src/platform/topics/topic.ts 的 topic.invalid_link、topic.duplicate_link）。重複照網址的文字比對；寫法不同、指到同一頁的算不算重複，RFC 沒有寫。scheme 不分大小寫。只檢查建立主題的時候；修改既有主題的內容時條件相同，修改還沒有寫成操作。",
   "parent": "01a28402-5a2b-762f-ac43-d3216bb956c9",
   "rank": "a1",
   "statement": [

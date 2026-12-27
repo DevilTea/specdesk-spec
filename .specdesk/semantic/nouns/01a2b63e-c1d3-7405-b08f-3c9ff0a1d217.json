@@ -1,0 +1,43 @@
+{
+  "definition": [
+    {
+      "text": "每個 Design System 版本的 manifest 替每個執行環境套件宣告的版本範圍。"
+    }
+  ],
+  "id": "01a2b63e-c1d3-7405-b08f-3c9ff0a1d217",
+  "key": "declaredRuntimeRanges",
+  "notes": "出處：13 §4 第 4 點（D446）。範圍寫成它包含的版本，例子只列用得到的；範圍的語法和怎麼比較版本由 manifest 的 schema 決定。",
+  "title": "manifest 宣告的相容範圍",
+  "type": {
+    "fields": [
+      {
+        "id": "01a2b63e-c1f1-7174-94f9-5e6fe12d9b24",
+        "key": "hash",
+        "title": "Design System 版本的 hash",
+        "type": {
+          "type": "text"
+        }
+      },
+      {
+        "id": "01a2b63e-c1f1-7175-9e32-f1fc7a416ff7",
+        "key": "runtime",
+        "title": "哪一個套件",
+        "type": {
+          "noun": "01a2b63e-c1d3-7402-9b9f-8c614e0f5ef7"
+        }
+      },
+      {
+        "id": "01a2b63e-c1f1-7176-bc1d-6c44b56ae752",
+        "key": "versions",
+        "title": "在範圍內的版本",
+        "type": {
+          "of": {
+            "type": "text"
+          },
+          "type": "set"
+        }
+      }
+    ],
+    "type": "list"
+  }
+}

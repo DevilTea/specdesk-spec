@@ -7,13 +7,96 @@
         "01a276c4-ac9d-7696-85f3-925208f354d9"
       ],
       "state": "01a276c4-ac9d-76b3-96cd-4f59cab68d04"
+    },
+    {
+      "kind": "effect",
+      "operationId": "01a2b1cc-9914-721c-8fb9-d1e3c3e32854",
+      "outcome": "01a2b1cc-9940-77ab-a22b-4c91440a58fb"
     }
   ],
   "constrains": [
     "01a276c4-ac9c-70f4-8ab7-ddb8ba18e2e7"
   ],
+  "expression": {
+    "effects": [
+      {
+        "outcome": "01a2b1cc-9940-77ab-a22b-4c91440a58fb",
+        "set": {
+          "01a2b63e-c1d3-73f8-b64d-1357f6f52f10": {
+            "edit": {
+              "remove": {
+                "as": "t",
+                "where": {
+                  "args": [
+                    {
+                      "field": "01a2b63e-c1ef-7707-acd9-89f4aacedf01",
+                      "of": "t"
+                    },
+                    {
+                      "literal": {
+                        "type": "enum",
+                        "value": "01a2b63e-c1ef-7709-9ffa-7ce01e71cec9"
+                      }
+                    }
+                  ],
+                  "op": "eq"
+                }
+              }
+            }
+          }
+        }
+      }
+    ],
+    "formulas": {
+      "01a2b63e-c928-70b1-bcca-87d38e53ba03": {
+        "expression": {
+          "as": "t",
+          "list": "01a2b63e-c1d3-73f8-b64d-1357f6f52f10",
+          "of": {
+            "record": {
+              "01a2b63e-c928-70c3-9333-88395e8dbccc": {
+                "field": "01a2b63e-c1ef-7706-b80f-34816dfe60e5",
+                "of": "t"
+              }
+            }
+          },
+          "op": "collect",
+          "where": {
+            "args": [
+              {
+                "field": "01a2b63e-c1ef-7707-acd9-89f4aacedf01",
+                "of": "t"
+              },
+              {
+                "literal": {
+                  "type": "enum",
+                  "value": "01a2b63e-c1ef-7709-9ffa-7ce01e71cec9"
+                }
+              }
+            ],
+            "op": "neq"
+          }
+        },
+        "key": "topicsAfterAbandon",
+        "title": "放棄之後還在的主題",
+        "type": {
+          "fields": [
+            {
+              "id": "01a2b63e-c928-70c3-9333-88395e8dbccc",
+              "key": "topic",
+              "title": "主題",
+              "type": {
+                "type": "text"
+              }
+            }
+          ],
+          "type": "list"
+        }
+      }
+    }
+  },
   "id": "01a28402-5a2b-763a-bf5d-7e178db2cdf5",
-  "notes": "出處：10 §4「先保留主題」（D132、D144）。錨在「變更集」Lifecycle 的 abandoned 狀態，不錨在放棄事件：merge 結果不明時放棄的變更集，之後確認已經落地就改成已 merge（D219），主題也就留下來。先開只含主題的變更集 merge 掉、再讓各變更集用 derivedFrom 指向它，是寫進 skill 的撰寫指引（D144），不是產品行為，所以不另寫 Rule；Scenario「先 merge 的主題不受放棄影響」示範它的效果。",
+  "notes": "出處：10 §4「先保留主題」（D132、D144）。錨在「變更集」Lifecycle 的 abandoned 狀態，不錨在放棄事件：merge 結果不明時放棄的變更集，之後確認已經落地就改成已 merge（D219），主題也就留下來。先開只含主題的變更集 merge 掉、再讓各變更集用 derivedFrom 指向它，是寫進 skill 的撰寫指引（D144），不是產品行為，所以不另寫 Rule；Scenario「先 merge 的主題不受放棄影響」示範它的效果。公式和操作 abandonChangeSet 的 effect 用同一個條件。主題在哪裡（place）由例子直接給。",
   "parent": "01a28402-5a2b-762f-ac43-d3216bb956c9",
   "rank": "aA",
   "statement": [

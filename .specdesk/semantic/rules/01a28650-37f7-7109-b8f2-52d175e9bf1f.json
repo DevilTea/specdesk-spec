@@ -1,6 +1,73 @@
 {
+  "expression": {
+    "predicates": {
+      "01a2b63e-c928-70bf-9d21-42e874596e4c": {
+        "key": "apiOriginIsNotNull",
+        "predicate": {
+          "args": [
+            {
+              "args": [
+                {
+                  "args": [
+                    {
+                      "noun": "01a2b448-1ce7-7645-9571-c43a252a2664"
+                    },
+                    [
+                      {
+                        "literal": {
+                          "type": "enum",
+                          "value": "01a2b449-6614-7645-917d-cab158658122"
+                        }
+                      },
+                      {
+                        "literal": {
+                          "type": "enum",
+                          "value": "01a2b449-6614-7646-a5eb-1912bda144ed"
+                        }
+                      }
+                    ]
+                  ],
+                  "op": "in"
+                }
+              ],
+              "op": "not"
+            },
+            {
+              "args": [
+                {
+                  "args": [
+                    {
+                      "noun": "01a2b63e-c1d3-7409-941a-4f094dff793f"
+                    }
+                  ],
+                  "op": "isPresent"
+                }
+              ],
+              "op": "not"
+            },
+            {
+              "args": [
+                {
+                  "noun": "01a2b63e-c1d3-7409-941a-4f094dff793f"
+                },
+                {
+                  "literal": {
+                    "type": "text",
+                    "value": "null"
+                  }
+                }
+              ],
+              "op": "neq"
+            }
+          ],
+          "op": "any"
+        },
+        "title": "不是 Origin 是 null 的 API 請求"
+      }
+    }
+  },
   "id": "01a28650-37f7-7109-b8f2-52d175e9bf1f",
-  "notes": "出處：13 §5 預覽資源不靠 cookie 那一列（D101），作為額外的一層防護。",
+  "notes": "出處：13 §5 預覽資源不靠 cookie 那一列（D101），作為額外的一層防護。帶哪一種憑證都一樣拒絕，在 Rule 01a2b448-1ce7-7649-8595-97bf9ea6ac17 的表 credentialAccepted 之外另外檢查，兩邊都通過才收。MCP 不是這條說的 API。",
   "parent": "01a28650-37f7-70d1-a2f4-1a22fef5c1e4",
   "rank": "a5",
   "statement": [

@@ -1,6 +1,103 @@
 {
+  "anchors": [
+    {
+      "kind": "effect",
+      "operationId": "01a2b1e9-0108-7275-8645-6b0e14ba52a1",
+      "outcome": "01a2b1e9-0979-732d-b11e-cd13b481a03a"
+    }
+  ],
+  "expression": {
+    "effects": [
+      {
+        "outcome": "01a2b1e9-0979-732d-b11e-cd13b481a03a",
+        "set": {
+          "01a2b2eb-a9ed-748f-88c3-50dc6642c016": {
+            "formula": "01a2b652-a364-7074-bb46-4b1e86f6e9f4"
+          }
+        }
+      }
+    ],
+    "formulas": {
+      "01a2b652-a364-7074-bb46-4b1e86f6e9f4": {
+        "expression": {
+          "as": "f",
+          "list": "01a2b2eb-a9ed-748f-88c3-50dc6642c016",
+          "op": "collect",
+          "where": {
+            "args": [
+              {
+                "as": "d",
+                "holds": {
+                  "args": [
+                    {
+                      "condition": {
+                        "args": [
+                          {
+                            "field": "01a2b1e9-0978-7365-afd6-ae5391cbaef2",
+                            "of": "d"
+                          },
+                          {
+                            "noun": "01a2b1e9-0108-7273-b56f-4af62a78f9de"
+                          }
+                        ],
+                        "op": "eq"
+                      },
+                      "else": {
+                        "field": "01a2b1e9-0978-7366-9f4f-ccf974bd212f",
+                        "of": "d"
+                      },
+                      "op": "if",
+                      "then": {
+                        "noun": "01a2b1e9-0108-7274-8db0-6e4a3649290d"
+                      }
+                    },
+                    {
+                      "field": "01a2b2eb-b58a-729b-ae32-9abf135ead6e",
+                      "of": "f"
+                    }
+                  ],
+                  "op": "eq"
+                },
+                "list": "01a2b1e9-0108-726d-835d-b5152082da55",
+                "op": "exists"
+              },
+              {
+                "args": [
+                  {
+                    "as": "d",
+                    "holds": {
+                      "args": [
+                        {
+                          "field": "01a2b1e9-0978-7366-9f4f-ccf974bd212f",
+                          "of": "d"
+                        },
+                        {
+                          "field": "01a2b2eb-b58a-729b-ae32-9abf135ead6e",
+                          "of": "f"
+                        }
+                      ],
+                      "op": "eq"
+                    },
+                    "list": "01a2b1e9-0108-726d-835d-b5152082da55",
+                    "op": "exists"
+                  }
+                ],
+                "op": "not"
+              }
+            ],
+            "op": "any"
+          }
+        },
+        "key": "packagesAfterSwitch",
+        "title": "切換之後留下的套件檔",
+        "type": {
+          "noun": "01a2b2eb-a9ed-748f-88c3-50dc6642c016"
+        }
+      }
+    }
+  },
   "id": "01a28650-37f7-70fb-81f6-314da155ab8f",
-  "notes": "出處：13 §2（D42、D52）。",
+  "notes": "出處：13 §2（D42、D52）。只刪切換之前有人引用、切換之後沒有人引用的舊檔。上傳了、還沒有人引用的留著：owner 2026-12-26 的原則（specdesk#347），由協調者定。舊版本留在 Git 歷史裡是 Git 的性質，沒有檢查。",
   "parent": "01a28650-37f7-70d0-ac75-f42236d18102",
   "rank": "a6",
   "statement": [

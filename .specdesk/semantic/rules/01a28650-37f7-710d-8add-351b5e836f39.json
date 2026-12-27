@@ -1,6 +1,86 @@
 {
+  "expression": {
+    "predicates": {
+      "01a2b63e-c928-70c1-8c17-43a54cab8dc1": {
+        "key": "renderJobsAreIsolated",
+        "predicate": {
+          "as": "j",
+          "holds": {
+            "args": [
+              {
+                "args": [
+                  {
+                    "field": "01a2b63e-c1f1-717c-a45f-5b735919fc4e",
+                    "of": "j"
+                  },
+                  {
+                    "literal": {
+                      "type": "boolean",
+                      "value": false
+                    }
+                  }
+                ],
+                "op": "eq"
+              },
+              {
+                "args": [
+                  {
+                    "as": "k",
+                    "list": "01a2b63e-c1d3-740c-b12f-18dfd70b869d",
+                    "op": "count",
+                    "where": {
+                      "args": [
+                        {
+                          "field": "01a2b63e-c1f1-717b-986a-08638115fd34",
+                          "of": "k"
+                        },
+                        {
+                          "field": "01a2b63e-c1f1-717b-986a-08638115fd34",
+                          "of": "j"
+                        }
+                      ],
+                      "op": "eq"
+                    }
+                  },
+                  {
+                    "literal": {
+                      "type": "integer",
+                      "value": "1"
+                    }
+                  }
+                ],
+                "op": "eq"
+              }
+            ],
+            "op": "all"
+          },
+          "list": "01a2b63e-c1d3-740c-b12f-18dfd70b869d",
+          "op": "forall"
+        },
+        "title": "每個工作用自己的 browser context，不帶憑證"
+      },
+      "01a2b63e-c928-70c2-975f-ed81243ed4f2": {
+        "key": "renderRequestIsAllowed",
+        "predicate": {
+          "args": [
+            {
+              "noun": "01a2b63e-c1d3-740d-b56b-dc82ddd9a0ac"
+            },
+            {
+              "literal": {
+                "type": "enum",
+                "value": "01a2b63e-c1f1-717d-b0e7-80427ecd0ee2"
+              }
+            }
+          ],
+          "op": "eq"
+        },
+        "title": "放行這個網路請求"
+      }
+    }
+  },
   "id": "01a28650-37f7-710d-8add-351b5e836f39",
-  "notes": "出處：13 §5 伺服器端渲染那一列（D101）。",
+  "notes": "出處：13 §5 伺服器端渲染那一列（D101）。工作有沒有帶憑證、請求送到哪裡由例子直接給。",
   "parent": "01a28650-37f7-70d1-a2f4-1a22fef5c1e4",
   "rank": "a9",
   "statement": [

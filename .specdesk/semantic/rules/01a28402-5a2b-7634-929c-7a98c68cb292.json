@@ -1,4 +1,53 @@
 {
+  "anchors": [
+    {
+      "kind": "effect",
+      "operationId": "01a2b63e-c1d3-73f9-8cf8-222017128d06",
+      "outcome": "01a2b63e-c1ef-770e-a273-6b1a0bb0b29b"
+    },
+    {
+      "kind": "effect",
+      "operationId": "01a2b63e-c1d3-73fa-b745-0e7fac61f4ce",
+      "outcome": "01a2b63e-c1ef-770f-b75c-fc8c82daa534"
+    }
+  ],
+  "expression": {
+    "effects": [
+      {
+        "outcome": "01a2b63e-c1ef-770e-a273-6b1a0bb0b29b",
+        "set": {
+          "01a28402-5a2b-762c-b1fd-4d6aec7e00fd": {
+            "args": [
+              {
+                "follow": [
+                  "01a2b63e-c1ee-7016-9b79-b01026ef8b0a"
+                ],
+                "noun": "01a2b63e-c1d2-701e-9f2e-01953b4840e8"
+              },
+              {
+                "literal": {
+                  "type": "enum",
+                  "value": "01a28402-5a2d-73d4-bd2b-baac2ed5857d"
+                }
+              }
+            ],
+            "op": "coalesce"
+          }
+        }
+      },
+      {
+        "outcome": "01a2b63e-c1ef-770f-b75c-fc8c82daa534",
+        "set": {
+          "01a28402-5a2b-762c-b1fd-4d6aec7e00fd": {
+            "follow": [
+              "01a2b63e-c1ee-7017-81ab-3d5146fd1b5f"
+            ],
+            "noun": "01a2b63e-c1d3-73f7-a907-176838b609a2"
+          }
+        }
+      }
+    ]
+  },
   "id": "01a28402-5a2b-7634-929c-7a98c68cb292",
   "notes": "出處：10 §3（D64、D454 第 (5) 點）、02 §2 的生命週期欄；人只透過留言給回饋、規格由 Agent 透過 MCP 撰寫（D9）。和程式一致（src/server/projects/topics.ts 的 create、update）。主題不是權威內容，所以有狀態不違反「語意節點沒有 lifecycle」的原則（10 §3）。",
   "parent": "01a28402-5a2b-762f-ac43-d3216bb956c9",

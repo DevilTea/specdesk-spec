@@ -1,4 +1,97 @@
 {
+  "expression": {
+    "formulas": {
+      "01a2b63e-c928-70bd-90db-b1cb8ee866ec": {
+        "expression": {
+          "as": "d",
+          "list": "01a2b1e9-0108-726d-835d-b5152082da55",
+          "of": {
+            "record": {
+              "01a2b63e-c92c-7057-b087-96ccfe3450a5": {
+                "field": "01a2b1e9-0978-7365-afd6-ae5391cbaef2",
+                "of": "d"
+              }
+            }
+          },
+          "op": "collect",
+          "where": {
+            "args": [
+              {
+                "as": "p",
+                "holds": {
+                  "as": "r",
+                  "holds": {
+                    "args": [
+                      {
+                        "args": [
+                          {
+                            "field": "01a2b63e-c1f1-7174-94f9-5e6fe12d9b24",
+                            "of": "r"
+                          },
+                          {
+                            "field": "01a2b1e9-0978-7366-9f4f-ccf974bd212f",
+                            "of": "d"
+                          }
+                        ],
+                        "op": "eq"
+                      },
+                      {
+                        "args": [
+                          {
+                            "field": "01a2b63e-c1f1-7175-9e32-f1fc7a416ff7",
+                            "of": "r"
+                          },
+                          {
+                            "field": "01a2b63e-c1f1-7172-98c3-54264220f7a5",
+                            "of": "p"
+                          }
+                        ],
+                        "op": "eq"
+                      },
+                      {
+                        "args": [
+                          {
+                            "field": "01a2b63e-c1f1-7176-bc1d-6c44b56ae752",
+                            "of": "r"
+                          },
+                          {
+                            "field": "01a2b63e-c1f1-7173-80f2-14c25cee041e",
+                            "of": "p"
+                          }
+                        ],
+                        "op": "contains"
+                      }
+                    ],
+                    "op": "all"
+                  },
+                  "list": "01a2b63e-c1d3-7405-b08f-3c9ff0a1d217",
+                  "op": "exists"
+                },
+                "list": "01a2b63e-c1d3-7404-b742-9ea521602b34",
+                "op": "forall"
+              }
+            ],
+            "op": "not"
+          }
+        },
+        "key": "designSystemsAffectedByUpgrade",
+        "title": "升級之後不能載入的 Design System",
+        "type": {
+          "fields": [
+            {
+              "id": "01a2b63e-c92c-7057-b087-96ccfe3450a5",
+              "key": "id",
+              "title": "Design System",
+              "type": {
+                "type": "text"
+              }
+            }
+          ],
+          "type": "list"
+        }
+      }
+    }
+  },
   "id": "01a28650-37f7-7103-891f-f514e8beadc1",
   "notes": "出處：13 §4 第 4 點（D446）。受影響指 manifest 宣告的版本範圍不包含新版本的 Design System，這些版本之後不載入（見 Rule「manifest 宣告相容的 widget-core、widget-vue 和 Vue 版本範圍…」）。重新建置由套件的維護者在自己的 repo 做，再上傳新版本（D446、13 §1）。",
   "parent": "01a28650-37f7-70d0-ac75-f42236d18102",

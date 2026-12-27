@@ -1,0 +1,125 @@
+{
+  "demonstrates": [
+    "01a28650-37f7-70f1-9fca-fdae8f35d7c3"
+  ],
+  "examples": {
+    "expects": [
+      {
+        "id": "01a2b63e-ce78-7757-aef8-16e1f966bc90",
+        "source": {
+          "predicate": "01a2b63e-c928-70be-b5ef-3f932fd842e4"
+        }
+      }
+    ],
+    "inputs": [
+      {
+        "id": "01a2b63e-ce78-7755-9f4c-f05f0cf02d93",
+        "source": {
+          "noun": "01a2b63e-c1d3-7408-aa8e-fae61eef4b55"
+        }
+      },
+      {
+        "id": "01a2b63e-ce78-7756-be1f-9696f33efd8e",
+        "source": {
+          "noun": "01a2b63e-c1d3-7407-bcac-f30c35c5e851"
+        }
+      }
+    ],
+    "rows": [
+      {
+        "expect": {
+          "01a2b63e-ce78-7757-aef8-16e1f966bc90": true
+        },
+        "id": "01a2b63e-ce78-7758-bbc3-1d0572318239",
+        "source": "requirement",
+        "title": "一致",
+        "values": {
+          "01a2b63e-ce78-7755-9f4c-f05f0cf02d93": [
+            "Table",
+            "DatePicker"
+          ],
+          "01a2b63e-ce78-7756-be1f-9696f33efd8e": [
+            "DatePicker",
+            "Table"
+          ]
+        }
+      },
+      {
+        "expect": {
+          "01a2b63e-ce78-7757-aef8-16e1f966bc90": false
+        },
+        "id": "01a2b63e-ce78-7759-b3b7-9c878fc305fe",
+        "source": "requirement",
+        "title": "少了一種",
+        "values": {
+          "01a2b63e-ce78-7755-9f4c-f05f0cf02d93": [
+            "Table",
+            "DatePicker"
+          ],
+          "01a2b63e-ce78-7756-be1f-9696f33efd8e": [
+            "Table"
+          ]
+        }
+      },
+      {
+        "expect": {
+          "01a2b63e-ce78-7757-aef8-16e1f966bc90": false
+        },
+        "id": "01a2b63e-ce78-775a-984b-f40d3e84c3fd",
+        "source": "requirement",
+        "title": "多了一種",
+        "values": {
+          "01a2b63e-ce78-7755-9f4c-f05f0cf02d93": [
+            "Table"
+          ],
+          "01a2b63e-ce78-7756-be1f-9696f33efd8e": [
+            "Table",
+            "DatePicker"
+          ]
+        }
+      }
+    ]
+  },
+  "given": [
+    {
+      "text": [
+        {
+          "text": "catalog 宣告 "
+        },
+        {
+          "value": "01a2b63e-ce78-7755-9f4c-f05f0cf02d93"
+        }
+      ]
+    }
+  ],
+  "id": "01a2b63e-c1d3-7416-bb01-9a9f95622e27",
+  "notes": "期望值出自 p2-ds-manifest §4（D448）。",
+  "then": [
+    {
+      "text": [
+        {
+          "text": "一致："
+        },
+        {
+          "value": "01a2b63e-ce78-7757-aef8-16e1f966bc90"
+        },
+        {
+          "text": "；不一致就算載入失敗"
+        }
+      ]
+    }
+  ],
+  "title": "plugin 和 catalog 一不一致",
+  "when": [
+    {
+      "text": [
+        {
+          "text": "預覽 iframe 啟動這個套件，plugin 輸出 "
+        },
+        {
+          "value": "01a2b63e-ce78-7756-be1f-9696f33efd8e"
+        }
+      ]
+    }
+  ]
+}

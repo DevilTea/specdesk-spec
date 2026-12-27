@@ -1,6 +1,41 @@
 {
+  "expression": {
+    "predicates": {
+      "01a2b63e-c928-70be-b5ef-3f932fd842e4": {
+        "key": "pluginMatchesCatalog",
+        "predicate": {
+          "args": [
+            {
+              "args": [
+                {
+                  "noun": "01a2b63e-c1d3-7407-bcac-f30c35c5e851"
+                },
+                {
+                  "noun": "01a2b63e-c1d3-7408-aa8e-fae61eef4b55"
+                }
+              ],
+              "op": "subset"
+            },
+            {
+              "args": [
+                {
+                  "noun": "01a2b63e-c1d3-7408-aa8e-fae61eef4b55"
+                },
+                {
+                  "noun": "01a2b63e-c1d3-7407-bcac-f30c35c5e851"
+                }
+              ],
+              "op": "subset"
+            }
+          ],
+          "op": "all"
+        },
+        "title": "plugin 和 catalog 的 widget 類型一致"
+      }
+    }
+  },
   "id": "01a28650-37f7-70f1-9fca-fdae8f35d7c3",
-  "notes": "出處：p2-ds-manifest §4（D448）「這是 manifest 是否誠實的唯一執行期檢查；伺服器端看不到 plugin」。",
+  "notes": "出處：p2-ds-manifest §4（D448）「這是 manifest 是否誠實的唯一執行期檢查；伺服器端看不到 plugin」。載入失敗時範例渲染不了，所以「所有範例都能渲染」不成立，那個版本就不可用（Rule 01a28650-37f7-70f3-af3e-a81fc8848963）；這一步是執行的結果，沒有檢查。",
   "parent": "01a28650-37f7-70cf-b16c-149c06ab2ad9",
   "rank": "a5",
   "statement": [

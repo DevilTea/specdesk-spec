@@ -1,0 +1,125 @@
+{
+  "demonstrates": [
+    "01a28402-5a2b-763a-bf5d-7e178db2cdf5"
+  ],
+  "examples": {
+    "expects": [
+      {
+        "id": "01a2b63e-ce76-7475-b99d-b2007b7ded3e",
+        "source": {
+          "formula": "01a2b63e-c928-70b1-bcca-87d38e53ba03"
+        }
+      }
+    ],
+    "inputs": [
+      {
+        "id": "01a2b63e-ce76-7474-8137-8186b7f8e250",
+        "source": {
+          "noun": "01a2b63e-c1d3-73f8-b64d-1357f6f52f10"
+        }
+      }
+    ],
+    "rows": [
+      {
+        "expect": {
+          "01a2b63e-ce76-7475-b99d-b2007b7ded3e": []
+        },
+        "id": "01a2b63e-ce76-7476-bf96-2d24f90209cb",
+        "source": "requirement",
+        "title": "只在被放棄的變更集裡",
+        "values": {
+          "01a2b63e-ce76-7474-8137-8186b7f8e250": [
+            {
+              "01a2b63e-c1ef-7706-b80f-34816dfe60e5": "離線閱讀",
+              "01a2b63e-c1ef-7707-acd9-89f4aacedf01": "01a2b63e-c1ef-7709-9ffa-7ce01e71cec9"
+            }
+          ]
+        }
+      },
+      {
+        "expect": {
+          "01a2b63e-ce76-7475-b99d-b2007b7ded3e": [
+            {
+              "01a2b63e-c928-70c3-9333-88395e8dbccc": "離線閱讀"
+            }
+          ]
+        },
+        "id": "01a2b63e-ce76-7477-9062-bdcc2abcb17b",
+        "source": "requirement",
+        "title": "已經 merge 進長期分支",
+        "values": {
+          "01a2b63e-ce76-7474-8137-8186b7f8e250": [
+            {
+              "01a2b63e-c1ef-7706-b80f-34816dfe60e5": "離線閱讀",
+              "01a2b63e-c1ef-7707-acd9-89f4aacedf01": "01a2b63e-c1ef-7708-832c-aa1aaab72311"
+            },
+            {
+              "01a2b63e-c1ef-7706-b80f-34816dfe60e5": "離線閱讀",
+              "01a2b63e-c1ef-7707-acd9-89f4aacedf01": "01a2b63e-c1ef-7709-9ffa-7ce01e71cec9"
+            }
+          ]
+        }
+      },
+      {
+        "expect": {
+          "01a2b63e-ce76-7475-b99d-b2007b7ded3e": [
+            {
+              "01a2b63e-c928-70c3-9333-88395e8dbccc": "深色模式"
+            }
+          ]
+        },
+        "id": "01a2b63e-ce76-7478-a55f-4f1a9fcf10cd",
+        "source": "derived",
+        "title": "別的變更集的主題不受影響",
+        "values": {
+          "01a2b63e-ce76-7474-8137-8186b7f8e250": [
+            {
+              "01a2b63e-c1ef-7706-b80f-34816dfe60e5": "離線閱讀",
+              "01a2b63e-c1ef-7707-acd9-89f4aacedf01": "01a2b63e-c1ef-7709-9ffa-7ce01e71cec9"
+            },
+            {
+              "01a2b63e-c1ef-7706-b80f-34816dfe60e5": "深色模式",
+              "01a2b63e-c1ef-7707-acd9-89f4aacedf01": "01a2b63e-c1ef-770a-81d6-5aa4a7a6370a"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "given": [
+    {
+      "text": [
+        {
+          "text": "放棄之前，主題在這些地方："
+        },
+        {
+          "value": "01a2b63e-ce76-7474-8137-8186b7f8e250"
+        }
+      ]
+    }
+  ],
+  "id": "01a2b63e-c1d3-7410-8f4c-4db1fef32e61",
+  "notes": "期望值出自 10 §4（D132、D144）。",
+  "then": [
+    {
+      "text": [
+        {
+          "text": "還在的主題是 "
+        },
+        {
+          "value": "01a2b63e-ce76-7475-b99d-b2007b7ded3e"
+        }
+      ]
+    }
+  ],
+  "title": "放棄變更集之後，哪些主題還在",
+  "when": [
+    {
+      "text": [
+        {
+          "text": "建立者放棄變更集"
+        }
+      ]
+    }
+  ]
+}

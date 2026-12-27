@@ -1,0 +1,49 @@
+{
+  "definition": [
+    {
+      "text": "放棄變更集的時候，每個主題出現在哪裡；同一個主題可以出現在幾個地方，各一筆。"
+    }
+  ],
+  "id": "01a2b63e-c1d3-73f8-b64d-1357f6f52f10",
+  "key": "topicHomes",
+  "notes": "出處：10 §4（D132、D144）。",
+  "title": "主題在哪裡",
+  "type": {
+    "fields": [
+      {
+        "id": "01a2b63e-c1ef-7706-b80f-34816dfe60e5",
+        "key": "topic",
+        "title": "主題",
+        "type": {
+          "type": "text"
+        }
+      },
+      {
+        "id": "01a2b63e-c1ef-7707-acd9-89f4aacedf01",
+        "key": "place",
+        "title": "在哪裡",
+        "type": {
+          "type": "enum",
+          "values": [
+            {
+              "id": "01a2b63e-c1ef-7708-832c-aa1aaab72311",
+              "title": "長期分支",
+              "value": "longLivedBranch"
+            },
+            {
+              "id": "01a2b63e-c1ef-7709-9ffa-7ce01e71cec9",
+              "title": "被放棄的變更集",
+              "value": "abandonedChangeSet"
+            },
+            {
+              "id": "01a2b63e-c1ef-770a-81d6-5aa4a7a6370a",
+              "title": "別的開啟中的變更集",
+              "value": "otherChangeSet"
+            }
+          ]
+        }
+      }
+    ],
+    "type": "list"
+  }
+}

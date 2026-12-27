@@ -1,0 +1,89 @@
+{
+  "expression": {
+    "formulas": {
+      "01a2b652-a364-7075-9610-bfe763eb9c30": {
+        "expression": {
+          "as": "d",
+          "list": "01a2b1e9-0108-726d-835d-b5152082da55",
+          "of": {
+            "record": {
+              "01a2b652-a366-7019-aedf-73322c313707": {
+                "field": "01a2b1e9-0978-7365-afd6-ae5391cbaef2",
+                "of": "d"
+              }
+            }
+          },
+          "op": "collect",
+          "where": {
+            "args": [
+              {
+                "as": "p",
+                "holds": {
+                  "args": [
+                    {
+                      "field": "01a2b2eb-b58a-729b-ae32-9abf135ead6e",
+                      "of": "p"
+                    },
+                    {
+                      "condition": {
+                        "args": [
+                          {
+                            "field": "01a2b1e9-0978-7365-afd6-ae5391cbaef2",
+                            "of": "d"
+                          },
+                          {
+                            "noun": "01a2b1e9-0108-7273-b56f-4af62a78f9de"
+                          }
+                        ],
+                        "op": "eq"
+                      },
+                      "else": {
+                        "field": "01a2b1e9-0978-7366-9f4f-ccf974bd212f",
+                        "of": "d"
+                      },
+                      "op": "if",
+                      "then": {
+                        "noun": "01a2b1e9-0108-7274-8db0-6e4a3649290d"
+                      }
+                    }
+                  ],
+                  "op": "eq"
+                },
+                "list": "01a2b2eb-a9ed-748f-88c3-50dc6642c016",
+                "op": "exists"
+              }
+            ],
+            "op": "not"
+          }
+        },
+        "key": "systemsWithoutPackage",
+        "title": "切換之後沒有套件檔的 Design System",
+        "type": {
+          "fields": [
+            {
+              "id": "01a2b652-a366-7019-aedf-73322c313707",
+              "key": "id",
+              "title": "Design System",
+              "type": {
+                "type": "text"
+              }
+            }
+          ],
+          "type": "list"
+        }
+      }
+    }
+  },
+  "id": "01a2b652-8d7d-7170-897e-6c99860ed683",
+  "notes": "出處：13 §2（D42、D52）；21 §4〔共識：D472〕：目標不存在是資料不一致，不擋寫入、擋 merge。13 沒有另外寫切換到沒有上傳過的版本時怎麼辦，照這個通則〔推得〕。",
+  "parent": "01a28650-37f7-70d0-ac75-f42236d18102",
+  "rank": "aF",
+  "statement": [
+    {
+      "ref": "01a28650-37f7-70bd-a515-bf1c35c4ca8d"
+    },
+    {
+      "text": " 記錄的版本在 Workspace 裡沒有套件檔時，照樣寫入，列為診斷；補上套件檔或換成別的版本之前不能 merge。"
+    }
+  ]
+}

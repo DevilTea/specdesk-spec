@@ -1,0 +1,130 @@
+{
+  "demonstrates": [
+    "01a28650-37f7-7109-b8f2-52d175e9bf1f"
+  ],
+  "examples": {
+    "expects": [
+      {
+        "id": "01a2b63e-ce78-775d-9223-2b712e01294b",
+        "source": {
+          "predicate": "01a2b63e-c928-70bf-9d21-42e874596e4c"
+        }
+      }
+    ],
+    "inputs": [
+      {
+        "id": "01a2b63e-ce78-775b-a076-11a90df2ea32",
+        "source": {
+          "noun": "01a2b448-1ce7-7645-9571-c43a252a2664"
+        }
+      },
+      {
+        "id": "01a2b63e-ce78-775c-b726-db5696634eba",
+        "source": {
+          "noun": "01a2b63e-c1d3-7409-941a-4f094dff793f"
+        }
+      }
+    ],
+    "rows": [
+      {
+        "expect": {
+          "01a2b63e-ce78-775d-9223-2b712e01294b": false
+        },
+        "id": "01a2b63e-ce78-775e-837d-aed578a90633",
+        "source": "requirement",
+        "title": "預覽 iframe 裡的程式呼叫專案的 API",
+        "values": {
+          "01a2b63e-ce78-775b-a076-11a90df2ea32": "01a2b449-6614-7645-917d-cab158658122",
+          "01a2b63e-ce78-775c-b726-db5696634eba": "null"
+        }
+      },
+      {
+        "expect": {
+          "01a2b63e-ce78-775d-9223-2b712e01294b": false
+        },
+        "id": "01a2b63e-ce78-775f-9922-7b20bf8a8fef",
+        "source": "derived",
+        "title": "呼叫平台層級的 API",
+        "values": {
+          "01a2b63e-ce78-775b-a076-11a90df2ea32": "01a2b449-6614-7646-a5eb-1912bda144ed",
+          "01a2b63e-ce78-775c-b726-db5696634eba": "null"
+        }
+      },
+      {
+        "expect": {
+          "01a2b63e-ce78-775d-9223-2b712e01294b": true
+        },
+        "id": "01a2b63e-ce78-7760-8a5c-c9bb86ecd7eb",
+        "source": "requirement",
+        "title": "Workbench 呼叫 API",
+        "values": {
+          "01a2b63e-ce78-775b-a076-11a90df2ea32": "01a2b449-6614-7645-917d-cab158658122",
+          "01a2b63e-ce78-775c-b726-db5696634eba": "https://specdesk.example.com"
+        }
+      },
+      {
+        "expect": {
+          "01a2b63e-ce78-775d-9223-2b712e01294b": true
+        },
+        "id": "01a2b63e-ce78-7761-8a72-46bc6fd08c7d",
+        "source": "derived",
+        "title": "CI 呼叫 API，沒有帶 Origin",
+        "values": {
+          "01a2b63e-ce78-775b-a076-11a90df2ea32": "01a2b449-6614-7645-917d-cab158658122",
+          "01a2b63e-ce78-775c-b726-db5696634eba": null
+        }
+      },
+      {
+        "expect": {
+          "01a2b63e-ce78-775d-9223-2b712e01294b": true
+        },
+        "id": "01a2b63e-ce78-7762-acb5-05aa7a0b6e14",
+        "source": "derived",
+        "title": "載入預覽資源不看這一條",
+        "values": {
+          "01a2b63e-ce78-775b-a076-11a90df2ea32": "01a2b449-6614-7648-941b-ea58a71fb60e",
+          "01a2b63e-ce78-775c-b726-db5696634eba": "null"
+        }
+      }
+    ]
+  },
+  "given": [
+    {
+      "text": [
+        {
+          "text": "請求送到 "
+        },
+        {
+          "value": "01a2b63e-ce78-775b-a076-11a90df2ea32"
+        }
+      ]
+    }
+  ],
+  "id": "01a2b63e-c1d3-7417-8c70-b9acb40f67f0",
+  "notes": "期望值出自 13 §5（D101）。",
+  "then": [
+    {
+      "text": [
+        {
+          "text": "沒有因為 Origin 是 null 而拒絕："
+        },
+        {
+          "value": "01a2b63e-ce78-775d-9223-2b712e01294b"
+        }
+      ]
+    }
+  ],
+  "title": "Origin 是 null 的 API 請求",
+  "when": [
+    {
+      "text": [
+        {
+          "text": "平台看請求的 Origin："
+        },
+        {
+          "value": "01a2b63e-ce78-775c-b726-db5696634eba"
+        }
+      ]
+    }
+  ]
+}

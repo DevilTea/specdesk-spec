@@ -1,6 +1,359 @@
 {
+  "anchors": [
+    {
+      "kind": "effect",
+      "operationId": "01a2b1e9-0108-727d-8c32-0d66e37602c6",
+      "outcome": "01a2b1e9-097a-761c-bf3d-26af5bf1ee22"
+    }
+  ],
+  "expression": {
+    "effects": [
+      {
+        "outcome": "01a2b1e9-097a-761c-bf3d-26af5bf1ee22",
+        "set": {
+          "01a2b63e-c1d3-73fe-be90-f4c0f49f23b9": {
+            "formula": "01a2b63e-c928-70b7-a09a-c5b47c34f32e"
+          }
+        }
+      }
+    ],
+    "formulas": {
+      "01a2b63e-c928-70b7-a09a-c5b47c34f32e": {
+        "expression": {
+          "as": "t",
+          "list": "01a2b63e-c1d3-73fe-be90-f4c0f49f23b9",
+          "of": {
+            "record": {
+              "01a2b63e-c1f0-711c-8d5b-750fdae6cf1e": {
+                "field": "01a2b63e-c1f0-711c-8d5b-750fdae6cf1e",
+                "of": "t"
+              },
+              "01a2b63e-c1f0-711d-8257-861230516c30": {
+                "field": "01a2b63e-c1f0-711d-8257-861230516c30",
+                "of": "t"
+              },
+              "01a2b63e-c1f0-711e-9ef6-a9c977084478": {
+                "args": [
+                  {
+                    "as": "m",
+                    "first": true,
+                    "list": "01a2b63e-c1d3-73ff-ad35-b09071acfb12",
+                    "of": {
+                      "field": "01a2b63e-c1f0-7121-af68-0467ecee8f7c",
+                      "of": "m"
+                    },
+                    "op": "collect",
+                    "orderBy": [
+                      {
+                        "by": {
+                          "field": "01a2b63e-c1f0-7121-af68-0467ecee8f7c",
+                          "of": "m"
+                        }
+                      }
+                    ],
+                    "where": {
+                      "args": [
+                        {
+                          "args": [
+                            {
+                              "field": "01a2b63e-c1f0-711f-9273-1750344af906",
+                              "of": "m"
+                            },
+                            {
+                              "field": "01a2b63e-c1f0-711d-8257-861230516c30",
+                              "of": "t"
+                            }
+                          ],
+                          "op": "eq"
+                        },
+                        {
+                          "args": [
+                            {
+                              "field": "01a2b63e-c1f0-7120-902a-8bb88e909b52",
+                              "of": "m"
+                            },
+                            {
+                              "field": "01a2b63e-c1f0-711e-9ef6-a9c977084478",
+                              "of": "t"
+                            }
+                          ],
+                          "op": "eq"
+                        }
+                      ],
+                      "op": "all"
+                    }
+                  },
+                  {
+                    "field": "01a2b63e-c1f0-711e-9ef6-a9c977084478",
+                    "of": "t"
+                  }
+                ],
+                "op": "coalesce"
+              }
+            }
+          },
+          "op": "collect"
+        },
+        "key": "transitionsAfterPromotion",
+        "title": "轉正之後的轉場",
+        "type": {
+          "noun": "01a2b63e-c1d3-73fe-be90-f4c0f49f23b9"
+        }
+      },
+      "01a2b63e-c928-70b8-a0dd-76ebb961f262": {
+        "expression": {
+          "as": "t",
+          "list": {
+            "formula": "01a2b63e-c928-70b7-a09a-c5b47c34f32e"
+          },
+          "op": "collect",
+          "where": {
+            "args": [
+              {
+                "args": [
+                  {
+                    "as": "w",
+                    "holds": {
+                      "args": [
+                        {
+                          "args": [
+                            {
+                              "field": "01a2b1e9-0979-7323-9da6-dff653ba7970",
+                              "of": "w"
+                            },
+                            {
+                              "field": "01a2b63e-c1f0-711d-8257-861230516c30",
+                              "of": "t"
+                            }
+                          ],
+                          "op": "eq"
+                        },
+                        {
+                          "args": [
+                            {
+                              "field": "01a2b1e9-0979-7324-82c8-3c1dfb415513",
+                              "of": "w"
+                            },
+                            {
+                              "noun": "01a2b1e9-0108-7276-b33a-ba83fa67c7ff"
+                            }
+                          ],
+                          "op": "eq"
+                        }
+                      ],
+                      "op": "all"
+                    },
+                    "list": "01a2b1e9-0108-7270-8ca5-c485608ad59c",
+                    "op": "exists"
+                  },
+                  {
+                    "args": [
+                      {
+                        "as": "s",
+                        "holds": {
+                          "args": [
+                            {
+                              "field": "01a2b1e9-0979-7323-9da6-dff653ba7970",
+                              "of": "s"
+                            },
+                            {
+                              "field": "01a2b63e-c1f0-711d-8257-861230516c30",
+                              "of": "t"
+                            }
+                          ],
+                          "op": "eq"
+                        },
+                        "list": {
+                          "formula": "01a2b1e9-31c7-7302-ad95-c900deb9795e"
+                        },
+                        "op": "exists"
+                      }
+                    ],
+                    "op": "not"
+                  }
+                ],
+                "op": "all"
+              },
+              {
+                "as": "a",
+                "holds": {
+                  "args": [
+                    {
+                      "args": [
+                        {
+                          "field": "01a2b1e9-0979-7323-9da6-dff653ba7970",
+                          "of": "a"
+                        },
+                        {
+                          "field": "01a2b63e-c1f0-711d-8257-861230516c30",
+                          "of": "t"
+                        }
+                      ],
+                      "op": "eq"
+                    },
+                    {
+                      "args": [
+                        {
+                          "field": "01a2b1e9-0979-7324-82c8-3c1dfb415513",
+                          "of": "a"
+                        },
+                        {
+                          "noun": "01a2b1e9-0108-7276-b33a-ba83fa67c7ff"
+                        }
+                      ],
+                      "op": "eq"
+                    },
+                    {
+                      "args": [
+                        {
+                          "args": [
+                            {
+                              "field": "01a2b1e9-0979-7325-a542-1b9087184217",
+                              "of": "a"
+                            }
+                          ],
+                          "op": "matches",
+                          "pattern": "sketch\\..+"
+                        }
+                      ],
+                      "op": "not"
+                    },
+                    {
+                      "args": [
+                        {
+                          "as": "e",
+                          "holds": {
+                            "args": [
+                              {
+                                "args": [
+                                  {
+                                    "field": "01a2b1ee-d2d8-7585-b1da-56653715cfdd",
+                                    "of": "e"
+                                  },
+                                  {
+                                    "field": "01a2b1e9-0979-7325-a542-1b9087184217",
+                                    "of": "a"
+                                  }
+                                ],
+                                "op": "eq"
+                              },
+                              {
+                                "args": [
+                                  {
+                                    "field": "01a2b1ee-d2d8-7586-aaba-4960741e7f43",
+                                    "of": "e"
+                                  },
+                                  {
+                                    "field": "01a2b63e-c1f0-711e-9ef6-a9c977084478",
+                                    "of": "t"
+                                  }
+                                ],
+                                "op": "eq"
+                              },
+                              {
+                                "as": "v",
+                                "holds": {
+                                  "args": [
+                                    {
+                                      "args": [
+                                        {
+                                          "field": "01a2b1e9-0978-736c-afbb-4e8af4ab62ba",
+                                          "of": "v"
+                                        },
+                                        {
+                                          "noun": "01a2b1e9-0108-7276-b33a-ba83fa67c7ff"
+                                        }
+                                      ],
+                                      "op": "eq"
+                                    },
+                                    {
+                                      "args": [
+                                        {
+                                          "field": "01a2b1e9-0978-736d-a68c-64972dc33a25",
+                                          "follow": [
+                                            "01a2b1e9-0978-7361-b3ea-634df969357c"
+                                          ],
+                                          "of": "v"
+                                        }
+                                      ],
+                                      "op": "isPresent"
+                                    },
+                                    {
+                                      "args": [
+                                        {
+                                          "field": "01a2b1e9-0978-736d-a68c-64972dc33a25",
+                                          "follow": [
+                                            "01a2b1e9-0978-7361-b3ea-634df969357c"
+                                          ],
+                                          "of": "v"
+                                        },
+                                        {
+                                          "field": "01a2b207-740d-71a7-b793-ce7375c322bf",
+                                          "of": "e"
+                                        }
+                                      ],
+                                      "op": "eq"
+                                    }
+                                  ],
+                                  "op": "all"
+                                },
+                                "list": "01a2b1e9-0108-726f-a6bb-cd520352ffc3",
+                                "op": "exists"
+                              }
+                            ],
+                            "op": "all"
+                          },
+                          "list": "01a2b1ee-d2c7-7413-8ee9-4758507df3c7",
+                          "op": "exists"
+                        }
+                      ],
+                      "op": "not"
+                    }
+                  ],
+                  "op": "all"
+                },
+                "list": {
+                  "formula": "01a2b1e9-31c7-7302-ad95-c900deb9795e"
+                },
+                "op": "exists"
+              }
+            ],
+            "op": "any"
+          }
+        },
+        "key": "transitionsWithoutEvent",
+        "title": "接不上的轉場，列為診斷",
+        "type": {
+          "noun": "01a2b63e-c1d3-73fe-be90-f4c0f49f23b9"
+        }
+      }
+    },
+    "properties": {
+      "01a2b63e-c928-70b6-9889-6d78b4b81df6": {
+        "holds": {
+          "args": [
+            {
+              "as": "t",
+              "list": {
+                "formula": "01a2b63e-c928-70b7-a09a-c5b47c34f32e"
+              },
+              "op": "count"
+            },
+            {
+              "as": "t",
+              "list": "01a2b63e-c1d3-73fe-be90-f4c0f49f23b9",
+              "op": "count"
+            }
+          ],
+          "op": "eq"
+        },
+        "key": "noTransitionIsLost",
+        "title": "轉場一筆都沒有少"
+      }
+    }
+  },
   "id": "01a284fa-7287-7186-98e6-43ad30423f8e",
-  "notes": "出處：12 §3.1 Flow 那一列（D94）。轉場由 (widgetId, event) 觸發，新 widget 的事件名稱可能不同。",
+  "notes": "出處：12 §3.1 Flow 那一列（D94）。轉場由 (widgetId, event) 觸發，新 widget 的事件名稱可能不同。步驟照樣指向那個 View，是因為 View 的 ID 不變（Rule 01a284fa-7287-717d-8f3f-fdcf8d09d658）。catalog 宣告的事件和 Rule 01a28667-ae25-754c-b5e6-f82574559689 用同一個名詞。widget 被刪除的轉場留著、列為診斷：目標不存在是資料不一致，不擋寫入、擋 merge（21 §2、§4〔共識：D472〕）。性質只有抽樣，沒有證明，因為清單的長度沒有上限。",
   "parent": "01a284fa-7287-7166-8782-6bae930942f9",
   "rank": "aA",
   "statement": [
