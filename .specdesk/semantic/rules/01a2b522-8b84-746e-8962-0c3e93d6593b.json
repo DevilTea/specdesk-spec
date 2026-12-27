@@ -1,0 +1,69 @@
+{
+  "expression": {
+    "formulas": {
+      "01a2b522-c196-73c8-b817-8662fb8919cb": {
+        "expression": {
+          "condition": {
+            "args": [
+              {
+                "noun": "01a2b522-8b84-746d-81ca-5f252bf31d2a"
+              },
+              {
+                "literal": {
+                  "type": "boolean",
+                  "value": true
+                }
+              }
+            ],
+            "op": "eq"
+          },
+          "else": {
+            "literal": {
+              "type": "set",
+              "values": []
+            }
+          },
+          "op": "if",
+          "then": {
+            "noun": "01a2b1e9-0108-7287-88f0-f7b85b00e73a"
+          }
+        },
+        "key": "gapsThatBlock",
+        "title": "擋交付的覆蓋缺口",
+        "type": {
+          "of": "01a2b1e9-0108-7286-a430-56ee1374c1b7",
+          "type": "set"
+        }
+      }
+    },
+    "predicates": {
+      "01a2b522-c196-73c9-a838-456c0f6c7021": {
+        "key": "settingsWarningIsListed",
+        "predicate": {
+          "args": [
+            {
+              "noun": "01a2b522-8b84-746d-81ca-5f252bf31d2a"
+            },
+            {
+              "literal": {
+                "type": "boolean",
+                "value": false
+              }
+            }
+          ],
+          "op": "eq"
+        },
+        "title": "建議裡說明設定讀不到"
+      }
+    }
+  },
+  "id": "01a2b522-8b84-746e-8962-0c3e93d6593b",
+  "notes": "出處：20 §2〔共識：D482 (3)〕、18 §2「readiness」〔共識：D483 (4)〕。和 merge 用目標分支最後一份有效設定的規則不同。正式交付時拒絕是 owner 2026-12-27（修訂 D483 (4)）。設定讀不到的那一筆不屬於任何節點，寫出是哪個檔案。",
+  "parent": "01a2b522-8b84-745e-81cb-7127c03a5bd2",
+  "rank": "a5",
+  "statement": [
+    {
+      "text": "哪些覆蓋缺口擋正式交付，照來源的 commit 上的 Workspace 設定。那裡的設定讀不到或不合法時，覆蓋缺口都不擋，並在建議裡多一筆說明設定讀不到；這時材料照樣拿得到，正式交付會被拒絕。"
+    }
+  ]
+}

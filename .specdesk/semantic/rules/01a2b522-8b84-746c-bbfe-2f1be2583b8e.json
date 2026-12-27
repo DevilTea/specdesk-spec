@@ -1,0 +1,97 @@
+{
+  "decisionTable": {
+    "hitPolicy": "unique",
+    "id": "01a2b522-c1df-70e9-b1f3-b7bd2e879a8e",
+    "inputs": [
+      {
+        "id": "01a2b522-c1df-70ea-9562-ec6ed56487ef",
+        "source": {
+          "noun": "01a2b522-8b84-746b-beee-f312c8a9c44a"
+        }
+      }
+    ],
+    "key": "threadInScope",
+    "outputs": [
+      {
+        "id": "01a2b522-c1df-70eb-9ba6-f28151526cc1",
+        "key": "threadCounts",
+        "title": "算進開著的留言串",
+        "type": {
+          "type": "boolean"
+        }
+      },
+      {
+        "id": "01a2b522-c1df-70ec-adcf-f409d5e3efc1",
+        "key": "decisionCounts",
+        "title": "算進 Decision",
+        "type": {
+          "type": "boolean"
+        }
+      }
+    ],
+    "rules": [
+      {
+        "id": "01a2b522-c1df-70ed-836c-163545dcab53",
+        "key": "pinned",
+        "then": {
+          "01a2b522-c1df-70eb-9ba6-f28151526cc1": true,
+          "01a2b522-c1df-70ec-adcf-f409d5e3efc1": true
+        },
+        "when": {
+          "01a2b522-c1df-70ea-9562-ec6ed56487ef": [
+            "01a2b522-b6eb-714e-b03c-f732f81fed1f",
+            "01a2b522-b6eb-714f-9145-fb66a543f159",
+            "01a2b522-b6eb-7150-89c5-3a8c3898b905",
+            "01a2b522-b6eb-7151-bd52-d7c09a1d0597",
+            "01a2b522-b6eb-7152-b529-bb085794075f",
+            "01a2b522-b6eb-7153-82e1-0bb3c4724eee"
+          ]
+        }
+      },
+      {
+        "id": "01a2b522-c1df-70ee-9c5f-9b0baa513054",
+        "key": "waiver",
+        "then": {
+          "01a2b522-c1df-70eb-9ba6-f28151526cc1": false,
+          "01a2b522-c1df-70ec-adcf-f409d5e3efc1": true
+        },
+        "when": {
+          "01a2b522-c1df-70ea-9562-ec6ed56487ef": [
+            "01a2b548-8bce-77b2-b1ac-4d0ecc41b986",
+            "01a2b548-8bce-77b3-89a7-0d53ff8db553"
+          ]
+        },
+        "why": [
+          {
+            "text": "沒有這一條，豁免就記不上去（D411）。"
+          }
+        ]
+      },
+      {
+        "id": "01a2b522-c1df-70ef-97ad-564e99f29dc1",
+        "key": "not",
+        "then": {
+          "01a2b522-c1df-70eb-9ba6-f28151526cc1": false,
+          "01a2b522-c1df-70ec-adcf-f409d5e3efc1": false
+        },
+        "when": {
+          "01a2b522-c1df-70ea-9562-ec6ed56487ef": [
+            "01a2b548-8bce-77b4-a67f-634a5964f0c0",
+            "01a2b522-b6eb-7155-9ffa-49cfbbb76374",
+            "01a2b522-b6eb-7156-8ad7-27ddeb4743d7"
+          ]
+        }
+      }
+    ],
+    "title": "留言串算不算在範圍內"
+  },
+  "id": "01a2b522-8b84-746c-bbfe-2f1be2583b8e",
+  "notes": "出處：18 §2「算進交接的留言串」〔共識：D387、D411、D423〕〔推得：D126、D362、D387、D411〕。開在哪個變更集的留言串算不算，見 Rule 01a2b323-1e32-7396-8897-416a8e05d8a6，Decision 用同樣的規則〔共識：D391、D394〕。",
+  "parent": "01a2b522-8b84-745e-81cb-7127c03a5bd2",
+  "rank": "a4",
+  "statement": [
+    {
+      "text": "留言串錨在材料鎖定的資源上，才算在範圍內：範圍內的節點和例子列、附了摘要的 Story、範例資料、整份帶進來的 Lifecycle 和帶進來的名詞。持有定義的範圍外 Rule 上，只算記錄那個定義的豁免的；豁免失效之後，寫明是哪一筆問題的照樣列，沒有寫明的認不出和這個定義有關，不再列。只列參照的節點上的不算。判斷不出一串留言的變更集有沒有 merge 進來源時，回報讀不到來源，不當成沒有這串留言。"
+    }
+  ]
+}

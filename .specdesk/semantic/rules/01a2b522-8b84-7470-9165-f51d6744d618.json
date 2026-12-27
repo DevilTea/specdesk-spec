@@ -1,0 +1,54 @@
+{
+  "anchors": [
+    {
+      "kind": "permission",
+      "operationId": "01a2b522-8b84-746f-bd97-d1a3ef31b52b",
+      "outcome": "01a2b522-b6ec-753e-8911-b0b0a5b011e0",
+      "predicate": "01a2b522-c196-73ca-8964-068340fe2443"
+    }
+  ],
+  "expression": {
+    "predicates": {
+      "01a2b522-c196-73ca-8964-068340fe2443": {
+        "key": "callerMayDeliver",
+        "predicate": {
+          "args": [
+            {
+              "args": [
+                {
+                  "noun": "01a2b1cc-9914-71fa-9704-69e0e22ae658"
+                }
+              ],
+              "op": "isPresent"
+            },
+            {
+              "args": [
+                {
+                  "noun": "01a2b1fd-d11b-7305-b0c7-3f92f6251e7f"
+                },
+                {
+                  "literal": {
+                    "type": "enum",
+                    "value": "01a2819e-c66e-7067-8003-a66b1093ce10"
+                  }
+                }
+              ],
+              "op": "contains"
+            }
+          ],
+          "op": "all"
+        },
+        "title": "有正式交付的權限"
+      }
+    }
+  },
+  "id": "01a2b522-8b84-7470-9165-f51d6744d618",
+  "notes": "出處：22 §1.1〔共識：D180〕。Agent token 可以帶這個權限見 Rule 01a281a0-0f54-73c0-93c9-1bb4e92d9631。",
+  "parent": "01a2b522-8b84-745f-b95e-d3fd53bb9ce1",
+  "rank": "a0",
+  "statement": [
+    {
+      "text": "有正式交付權限的人和他的 Agent token 才能正式交付。"
+    }
+  ]
+}

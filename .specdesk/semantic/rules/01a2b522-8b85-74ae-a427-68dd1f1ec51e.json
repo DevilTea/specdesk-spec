@@ -1,0 +1,233 @@
+{
+  "expression": {
+    "formulas": {
+      "01a2b522-c197-7244-a94e-d7ed1885c237": {
+        "expression": {
+          "as": "k",
+          "list": "01a2b414-937a-7209-a6f0-dd25d8243315",
+          "of": {
+            "record": {
+              "01a2b522-c19a-70dc-a9a3-6c1766b9ce98": {
+                "field": "01a2b414-94b2-7395-89d7-7ff740096b29",
+                "of": "k"
+              }
+            }
+          },
+          "op": "collect",
+          "where": {
+            "args": [
+              {
+                "args": [
+                  {
+                    "field": "01a2b414-94b2-7391-bbe5-df8b9a7b05e0",
+                    "of": "k"
+                  },
+                  {
+                    "literal": {
+                      "type": "enum",
+                      "value": "01a2b414-94b2-7394-8ff6-d2a5788378fd"
+                    }
+                  }
+                ],
+                "op": "eq"
+              },
+              {
+                "as": "w",
+                "holds": {
+                  "args": [
+                    {
+                      "args": [
+                        {
+                          "field": "01a2b414-94b2-7390-80c3-9fe5190b3b98",
+                          "of": "w"
+                        },
+                        {
+                          "noun": "01a2b414-937a-7207-8d8a-6d2d731c459e"
+                        }
+                      ],
+                      "op": "eq"
+                    },
+                    {
+                      "args": [
+                        {
+                          "field": "01a2b414-94b2-7391-bbe5-df8b9a7b05e0",
+                          "of": "w"
+                        },
+                        {
+                          "literal": {
+                            "type": "enum",
+                            "value": "01a2b500-5f48-7536-b882-9e9336ccf0a7"
+                          }
+                        }
+                      ],
+                      "op": "eq"
+                    },
+                    {
+                      "args": [
+                        {
+                          "field": "01a2b414-94b2-7395-89d7-7ff740096b29",
+                          "of": "w"
+                        },
+                        {
+                          "field": "01a2b414-94b2-7390-80c3-9fe5190b3b98",
+                          "of": "k"
+                        }
+                      ],
+                      "op": "eq"
+                    }
+                  ],
+                  "op": "all"
+                },
+                "list": "01a2b414-937a-7209-a6f0-dd25d8243315",
+                "op": "exists"
+              }
+            ],
+            "op": "all"
+          }
+        },
+        "key": "passedViewOperations",
+        "title": "走過的 View 呼叫的操作",
+        "type": {
+          "fields": [
+            {
+              "id": "01a2b522-c19a-70dc-a9a3-6c1766b9ce98",
+              "key": "id",
+              "title": "語意操作",
+              "type": {
+                "type": "text"
+              }
+            }
+          ],
+          "type": "list"
+        }
+      },
+      "01a2b522-c197-7245-8850-c59b9546ad17": {
+        "expression": {
+          "as": "d",
+          "list": "01a2b414-937a-7213-8fdc-a72c1c8fc368",
+          "of": {
+            "record": {
+              "01a2b522-c19a-70dd-a518-73c6ccb11114": {
+                "field": "01a2b414-94b3-75d9-86b4-bd45c7879dcd",
+                "of": "d"
+              }
+            }
+          },
+          "op": "collect",
+          "where": {
+            "args": [
+              {
+                "args": [
+                  {
+                    "as": "zz",
+                    "holds": {
+                      "args": [
+                        {
+                          "field": "01a2b414-981d-762d-8bc8-410d566954f2",
+                          "of": "zz"
+                        },
+                        {
+                          "field": "01a2b414-94b3-75d9-86b4-bd45c7879dcd",
+                          "of": "d"
+                        }
+                      ],
+                      "op": "eq"
+                    },
+                    "list": {
+                      "formula": "01a2b414-981c-73ac-8a38-89f530e384b6"
+                    },
+                    "op": "exists"
+                  }
+                ],
+                "op": "not"
+              },
+              {
+                "as": "k",
+                "holds": {
+                  "args": [
+                    {
+                      "args": [
+                        {
+                          "field": "01a2b414-94b2-7391-bbe5-df8b9a7b05e0",
+                          "of": "k"
+                        },
+                        {
+                          "literal": {
+                            "type": "enum",
+                            "value": "01a2b414-94b2-7394-8ff6-d2a5788378fd"
+                          }
+                        }
+                      ],
+                      "op": "eq"
+                    },
+                    {
+                      "args": [
+                        {
+                          "field": "01a2b414-94b2-7395-89d7-7ff740096b29",
+                          "of": "k"
+                        },
+                        {
+                          "field": "01a2b414-94b3-75d9-86b4-bd45c7879dcd",
+                          "of": "d"
+                        }
+                      ],
+                      "op": "eq"
+                    },
+                    {
+                      "as": "zz",
+                      "holds": {
+                        "args": [
+                          {
+                            "field": "01a2b414-981d-7630-be9d-67e4da41a872",
+                            "of": "zz"
+                          },
+                          {
+                            "field": "01a2b414-94b2-7390-80c3-9fe5190b3b98",
+                            "of": "k"
+                          }
+                        ],
+                        "op": "eq"
+                      },
+                      "list": {
+                        "formula": "01a2b414-981c-73ae-a224-2f2b5305119e"
+                      },
+                      "op": "exists"
+                    }
+                  ],
+                  "op": "all"
+                },
+                "list": "01a2b414-937a-7209-a6f0-dd25d8243315",
+                "op": "exists"
+              }
+            ],
+            "op": "all"
+          }
+        },
+        "key": "referencedOperations",
+        "title": "只列參照的操作",
+        "type": {
+          "fields": [
+            {
+              "id": "01a2b522-c19a-70dd-a518-73c6ccb11114",
+              "key": "id",
+              "title": "語意操作",
+              "type": {
+                "type": "text"
+              }
+            }
+          ],
+          "type": "list"
+        }
+      }
+    }
+  },
+  "id": "01a2b522-8b85-74ae-a427-68dd1f1ec51e",
+  "notes": "出處：owner 2026-12-26 的原則（specdesk#347），由協調者定；補充 18 §2 展開規則第 0、1 步〔共識：D156、D463〕。照著 Flow 做時，View 的內容也在材料裡，它呼叫的操作少了就不知道怎麼做。這些操作上的 Rule 只列參照：Flow 自己的轉場呼叫的操作，上面的 Rule 才帶進來。",
+  "parent": "01a2b414-937a-71ee-847e-1d4371c7daff",
+  "rank": "a8V",
+  "statement": [
+    {
+      "text": "範圍是 Flow 時，它走過的 View 呼叫的操作都當成定義帶進來，上面還沒有 Rule 也一樣。其他範圍帶進來的畫面和 Flow 用到、卻沒有帶進來的操作，至少列參照，看得出畫面還做了什麼。"
+    }
+  ]
+}

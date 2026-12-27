@@ -1,0 +1,79 @@
+{
+  "decisionTable": {
+    "hitPolicy": "unique",
+    "id": "01a2b522-c1db-7443-b367-e468f0633551",
+    "inputs": [
+      {
+        "id": "01a2b522-c1de-7377-a6cc-f6f6c6884ed3",
+        "source": {
+          "noun": "01a2b522-8b84-7463-bb29-f25d5dd35a52"
+        }
+      }
+    ],
+    "key": "readinessCounts",
+    "outputs": [
+      {
+        "id": "01a2b522-c1df-70d6-92f9-fbbf1f312d0c",
+        "key": "counted",
+        "title": "算進準備度",
+        "type": {
+          "type": "boolean"
+        }
+      }
+    ],
+    "rules": [
+      {
+        "id": "01a2b522-c1df-70d7-946e-7221171e596d",
+        "key": "counted",
+        "then": {
+          "01a2b522-c1df-70d6-92f9-fbbf1f312d0c": true
+        },
+        "when": {
+          "01a2b522-c1de-7377-a6cc-f6f6c6884ed3": [
+            "01a2b522-b6ea-766b-9dee-adc0d4aa7df2",
+            "01a2b522-b6ea-766c-9dd2-ad7ecc0d8f49",
+            "01a2b522-b6ea-766d-aaf2-b07c6c82bd14",
+            "01a2b522-b6ea-766e-816f-367e08b00c9e",
+            "01a2b548-8bcd-7585-89e1-15ad8217f574"
+          ]
+        },
+        "why": [
+          {
+            "text": "材料帶了這些內容，做的人會照著它做（D411、D423、D486）。"
+          }
+        ]
+      },
+      {
+        "id": "01a2b522-c1df-70d8-bcd6-a2cf1b359b00",
+        "key": "notCounted",
+        "then": {
+          "01a2b522-c1df-70d6-92f9-fbbf1f312d0c": false
+        },
+        "when": {
+          "01a2b522-c1de-7377-a6cc-f6f6c6884ed3": [
+            "01a2b522-b6ea-766f-8f9e-22039476bcdd",
+            "01a2b522-b6ea-7670-920c-f2e47dd5d907",
+            "01a2b522-b6ea-7671-9fd3-30c074977441",
+            "01a2b522-b6ea-7672-bc76-181ded66ccf9",
+            "01a2b522-b6ea-7673-b2c4-9815d47c9302"
+          ]
+        },
+        "why": [
+          {
+            "text": "材料沒有帶這些內容，要看時用 uri 讀。"
+          }
+        ]
+      }
+    ],
+    "title": "這個問題算不算進準備度"
+  },
+  "id": "01a2b522-8b84-7464-b4df-fdab5df2195a",
+  "notes": "出處：18 §2.1〔共識：D411、D423、D486〕〔推得：D314、D411、D423、D519〕。檢查沒有做完也列是 owner 2026-12-26 的原則（specdesk#347），由協調者定，和 18 §2.1 的推得（D411）不同，RFC 要改。「自己位置上的」包括公式超出值域、決策表在 unique 或 deny-overrides 下的矛盾、完整的表 guard 永遠或永遠不產生事件（D388）、展開的操作上兩個 effect 不一致。",
+  "parent": "01a2b522-8b84-745e-81cb-7127c03a5bd2",
+  "rank": "a1",
+  "statement": [
+    {
+      "text": "準備度看的是範圍內的節點、整份帶進來的 Lifecycle，和一路帶進來的定義自己位置上的已知矛盾和資料不一致。帶進來的定義檢查沒有做完時也列，只是建議：做的人會照著它做，沒查完要看得見。還沒寫完的不列；持有它的範圍外 Rule、只列參照的節點和名詞說明文字裡的引用，上面的問題也不列。"
+    }
+  ]
+}

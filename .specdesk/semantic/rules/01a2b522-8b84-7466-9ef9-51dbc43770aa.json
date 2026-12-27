@@ -1,0 +1,144 @@
+{
+  "decisionTable": {
+    "hitPolicy": "unique",
+    "id": "01a2b522-c1df-70d9-a3a8-a26122ad9e21",
+    "inputs": [
+      {
+        "id": "01a2b522-c1df-70da-9fb5-63175556f972",
+        "source": {
+          "noun": "01a2b522-8b84-7465-8fbb-989538009177"
+        }
+      }
+    ],
+    "key": "unresolvedListing",
+    "outputs": [
+      {
+        "id": "01a2b522-c1df-70db-b3a1-7c383573611e",
+        "key": "kind",
+        "title": "寫成哪一種",
+        "type": {
+          "type": "enum",
+          "values": [
+            {
+              "id": "01a2b522-c1df-70dc-b7e2-dcf85781fb7e",
+              "title": "失效的關聯",
+              "value": "danglingLink"
+            },
+            {
+              "id": "01a2b522-c1df-70dd-8e4e-92c593ae879b",
+              "title": "驗證錯誤",
+              "value": "validationError"
+            },
+            {
+              "id": "01a2b522-c1df-70de-9b60-daf70f839b24",
+              "title": "已知矛盾",
+              "value": "knownContradiction"
+            },
+            {
+              "id": "01a2b522-c1df-70df-a681-7753958b26d3",
+              "title": "開著的留言串",
+              "value": "openThread"
+            }
+          ]
+        }
+      },
+      {
+        "id": "01a2b522-c1df-70e0-9578-dec090c511b9",
+        "key": "listedAs",
+        "title": "在「還沒解決」列在",
+        "type": {
+          "type": "enum",
+          "values": [
+            {
+              "id": "01a2b522-c1df-70e1-8e60-581470e7174f",
+              "title": "關聯",
+              "value": "danglingLinks"
+            },
+            {
+              "id": "01a2b522-c1df-70e2-bcdf-46e708e27570",
+              "title": "驗證錯誤",
+              "value": "validation"
+            },
+            {
+              "id": "01a2b522-c1df-70e3-b163-5db233467828",
+              "title": "留言串",
+              "value": "openThreads"
+            },
+            {
+              "id": "01a2b522-c1df-70e4-9e09-44cba87e0222",
+              "title": "不列",
+              "value": "none"
+            }
+          ]
+        }
+      }
+    ],
+    "rules": [
+      {
+        "id": "01a2b522-c1df-70e5-8939-c4e3435c61e0",
+        "key": "dangling",
+        "then": {
+          "01a2b522-c1df-70db-b3a1-7c383573611e": "01a2b522-c1df-70dc-b7e2-dcf85781fb7e",
+          "01a2b522-c1df-70e0-9578-dec090c511b9": "01a2b522-c1df-70e1-8e60-581470e7174f"
+        },
+        "when": {
+          "01a2b522-c1df-70da-9fb5-63175556f972": [
+            "01a2b522-b6ea-7674-8c37-e99851ad686c",
+            "01a2b522-b6ea-7675-bf38-125cf1bad77b"
+          ]
+        }
+      },
+      {
+        "id": "01a2b522-c1df-70e6-af49-d186cdd5d628",
+        "key": "validation",
+        "then": {
+          "01a2b522-c1df-70db-b3a1-7c383573611e": "01a2b522-c1df-70dd-8e4e-92c593ae879b",
+          "01a2b522-c1df-70e0-9578-dec090c511b9": "01a2b522-c1df-70e2-bcdf-46e708e27570"
+        },
+        "when": {
+          "01a2b522-c1df-70da-9fb5-63175556f972": [
+            "01a2b522-b6ea-7676-9645-6620595a8de1",
+            "01a2b522-b6ea-7677-8a99-cb204300ccb1"
+          ]
+        },
+        "why": [
+          {
+            "text": "通常只有繞過 specdesk 直接改檔案才會出現（D393）。"
+          }
+        ]
+      },
+      {
+        "id": "01a2b522-c1df-70e7-bc3b-7bb8a00da313",
+        "key": "contradiction",
+        "then": {
+          "01a2b522-c1df-70db-b3a1-7c383573611e": "01a2b522-c1df-70de-9b60-daf70f839b24",
+          "01a2b522-c1df-70e0-9578-dec090c511b9": "01a2b522-c1df-70e4-9e09-44cba87e0222"
+        },
+        "when": {
+          "01a2b522-c1df-70da-9fb5-63175556f972": "01a2b522-b6ea-7678-b510-4b14d507d4a3"
+        }
+      },
+      {
+        "id": "01a2b522-c1df-70e8-b478-df9240f8f7a0",
+        "key": "thread",
+        "then": {
+          "01a2b522-c1df-70db-b3a1-7c383573611e": "01a2b522-c1df-70df-a681-7753958b26d3",
+          "01a2b522-c1df-70e0-9578-dec090c511b9": "01a2b522-c1df-70e3-b163-5db233467828"
+        },
+        "when": {
+          "01a2b522-c1df-70da-9fb5-63175556f972": "01a2b522-b6ea-7679-9a43-020f54a45554"
+        }
+      }
+    ],
+    "title": "還沒解決的列在哪裡"
+  },
+  "id": "01a2b522-8b84-7466-9ef9-51dbc43770aa",
+  "notes": "出處：18 §2「unresolved」〔共識：D393〕〔推得：D58、D110、D126、D265〕。不擋的開著的留言串也列在留言串，但是不在 blocking。",
+  "parent": "01a2b522-8b84-745e-81cb-7127c03a5bd2",
+  "rank": "a2",
+  "statement": [
+    {
+      "text": "失效的關聯只算目標不存在或已軟刪除的。目標還在、只是種類不對，和其他 merge 本來就會擋的錯誤，自成一種「驗證錯誤」。兩種都另外列在「還沒解決」裡，方便一次看完。"
+    }
+  ]
+}

@@ -1,0 +1,127 @@
+{
+  "id": "01a2b522-8b84-746f-bd97-d1a3ef31b52b",
+  "key": "prepareWorkItems",
+  "notes": "出處：01 §3〔共識：D84〕、24 §1 的 prepare_work_items。代碼 RFC 沒有定，是模型用的名稱。〔缺口 #347-8｜換了寫法〕補好後：標明這些失敗的先後不是需求。〔缺口 #347-59｜沒有寫〕補好後：加一列讀不到來源時沒有給草稿的例子。",
+  "outcomes": [
+    {
+      "changes": [],
+      "code": "auth.scope_denied",
+      "id": "01a2b522-b6ec-753e-8911-b0b0a5b011e0",
+      "key": "forbidden",
+      "kind": "failure",
+      "title": "沒有正式交付的權限"
+    },
+    {
+      "changes": [],
+      "code": "project.not_initialized",
+      "id": "01a2b548-8fd8-7372-9f8e-a4025432279d",
+      "key": "projectNotReady",
+      "kind": "failure",
+      "title": "專案還在設定，或還沒有 Workspace"
+    },
+    {
+      "changes": [],
+      "code": "handoff.invalid_input",
+      "id": "01a2b548-8fd8-7373-99cf-c58336b493e2",
+      "key": "invalidRequest",
+      "kind": "failure",
+      "title": "沒有指定來源"
+    },
+    {
+      "changes": [],
+      "code": "handoff.source_not_found",
+      "id": "01a2b548-8fd8-7374-9930-9bd9a1197dd3",
+      "key": "sourceNotFound",
+      "kind": "failure",
+      "title": "來源不存在"
+    },
+    {
+      "changes": [],
+      "code": "handoff.source_unapproved",
+      "id": "01a2b522-b6ec-753f-bf8e-fb1b27ac31ba",
+      "key": "previewRefused",
+      "kind": "failure",
+      "title": "還沒有核准，不能正式交付"
+    },
+    {
+      "changes": [],
+      "code": "handoff.scope_not_found",
+      "id": "01a2b548-8fd8-7375-af67-6fd6cc255c7e",
+      "key": "scopeNotFound",
+      "kind": "failure",
+      "title": "範圍的節點不存在"
+    },
+    {
+      "changes": [],
+      "code": "handoff.scope_deleted",
+      "id": "01a2b548-8fd8-7376-8361-fdc34a148afd",
+      "key": "scopeDeleted",
+      "kind": "failure",
+      "title": "範圍的節點已刪除"
+    },
+    {
+      "changes": [],
+      "code": "handoff.scope_kind",
+      "id": "01a2b548-8fd8-7377-a259-32b20cbd0fee",
+      "key": "scopeKindRefused",
+      "kind": "failure",
+      "title": "這種節點不能當範圍"
+    },
+    {
+      "changes": [],
+      "code": "handoff.settings_unreadable",
+      "id": "01a2b5f5-d07d-7238-b72b-3ac52183d9a1",
+      "key": "settingsUnreadable",
+      "kind": "failure",
+      "title": "來源上的 Workspace 設定讀不到"
+    },
+    {
+      "changes": [],
+      "code": "handoff.checks_pending",
+      "id": "01a2b522-b6ec-7540-a3c6-37dad029aed0",
+      "key": "checksPending",
+      "kind": "failure",
+      "title": "範圍內的檢查還沒算完"
+    },
+    {
+      "changes": [],
+      "code": "handoff.checks_unavailable",
+      "id": "01a2b522-b6ec-7541-956f-e5aaae00a802",
+      "key": "checksUnavailable",
+      "kind": "failure",
+      "title": "有檢查算不出結果"
+    },
+    {
+      "changes": [],
+      "code": "handoff.not_ready",
+      "id": "01a2b522-b6ec-7542-a182-a70ae8dd1165",
+      "key": "notReady",
+      "kind": "failure",
+      "title": "還有擋住的問題"
+    },
+    {
+      "changes": [],
+      "code": "handoff.source_unavailable",
+      "id": "01a2b522-b6ec-7543-934d-ca7865cb65d1",
+      "key": "sourceUnavailable",
+      "kind": "failure",
+      "source": "environment",
+      "title": "現在讀不到來源"
+    },
+    {
+      "changes": [],
+      "code": "prepared",
+      "id": "01a2b522-b6ec-7544-ba68-ace51e8fc693",
+      "key": "prepared",
+      "kind": "success",
+      "title": "給了草稿"
+    }
+  ],
+  "params": [
+    "01a2b1cc-9914-71f9-92f3-d545942af6e5",
+    "01a2b1cc-9914-71fa-9704-69e0e22ae658",
+    "01a2b414-937a-71f0-98cf-76ce89078442",
+    "01a2b414-937a-71f2-a1f2-7b666ecb497f"
+  ],
+  "title": "準備工作項目"
+}

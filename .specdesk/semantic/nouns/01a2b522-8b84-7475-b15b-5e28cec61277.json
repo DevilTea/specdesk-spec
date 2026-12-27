@@ -1,0 +1,50 @@
+{
+  "definition": [
+    {
+      "text": "材料附的一句說明，寫明檢查的結果在什麼假設下成立。"
+    }
+  ],
+  "id": "01a2b522-8b84-7475-b15b-5e28cec61277",
+  "key": "assumption",
+  "title": "一句假設說明",
+  "type": {
+    "type": "enum",
+    "values": [
+      {
+        "id": "01a2b522-b6ee-77fc-82a2-5dc952b2ecd2",
+        "title": "條件事件由環境自由選擇；不含資料；不算次數，除非次數寫成狀態；沒有時間",
+        "value": "lifecycleBasics"
+      },
+      {
+        "id": "01a2b522-b6ee-77fd-b572-c512a283648b",
+        "title": "決策表的欄各自獨立取值，不推論它們之間的關聯",
+        "value": "columnsIndependent"
+      },
+      {
+        "id": "01a2b522-b6ee-77fe-a693-69e7f23447f8",
+        "title": "抽樣通過不是證明",
+        "value": "sampledIsNotProved"
+      },
+      {
+        "id": "01a2b522-b6ee-77ff-ada3-2e91fd859b99",
+        "title": "eventPath 上的值不變；受測的操作照 effect 改值",
+        "value": "exampleValues"
+      },
+      {
+        "id": "01a2b522-b6ee-7800-986d-aa3392c2a241",
+        "title": "兩份 Lifecycle 的可達狀態直接相乘，不推論關聯",
+        "value": "twoLifecycles"
+      },
+      {
+        "id": "01a2b522-b6ee-7801-b23a-8e6adbea8335",
+        "title": "Lifecycle 的欄只取可達的狀態組合",
+        "value": "reachableOnly"
+      },
+      {
+        "id": "01a2b522-b6ee-7802-bb4e-a70c0a52a600",
+        "title": "由操作觸發的事件，只在操作的條件選到那個結果時發生",
+        "value": "derivedGuard"
+      }
+    ]
+  }
+}

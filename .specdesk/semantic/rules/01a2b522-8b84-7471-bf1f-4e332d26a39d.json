@@ -1,0 +1,71 @@
+{
+  "anchors": [
+    {
+      "kind": "condition",
+      "operationId": "01a2b522-8b84-746f-bd97-d1a3ef31b52b",
+      "outcome": "01a2b548-8fd8-7373-99cf-c58336b493e2",
+      "predicate": "01a2b548-b952-72de-991d-1aa7d348125e"
+    },
+    {
+      "kind": "condition",
+      "operationId": "01a2b522-8b84-746f-bd97-d1a3ef31b52b",
+      "outcome": "01a2b548-8fd8-7374-9930-9bd9a1197dd3",
+      "predicate": "01a2b414-981c-73a1-8fc3-9e2bd075eae6"
+    },
+    {
+      "kind": "condition",
+      "operationId": "01a2b522-8b84-746f-bd97-d1a3ef31b52b",
+      "outcome": "01a2b522-b6ec-753f-bf8e-fb1b27ac31ba",
+      "predicate": "01a2b548-b952-72df-8fd7-ca24ff81c5ab"
+    }
+  ],
+  "expression": {
+    "predicates": {
+      "01a2b548-b952-72de-991d-1aa7d348125e": {
+        "key": "deliverySourceIsGiven",
+        "predicate": {
+          "args": [
+            {
+              "noun": "01a2b414-937a-71f0-98cf-76ce89078442"
+            },
+            {
+              "literal": {
+                "type": "enum",
+                "value": "01a2b414-93a4-75e0-a739-7e89c3e8c47f"
+              }
+            }
+          ],
+          "op": "neq"
+        },
+        "title": "指定了來源"
+      },
+      "01a2b548-b952-72df-8fd7-ca24ff81c5ab": {
+        "key": "deliverySourceIsNotPreview",
+        "predicate": {
+          "args": [
+            {
+              "noun": "01a2b414-937a-71f0-98cf-76ce89078442"
+            },
+            {
+              "literal": {
+                "type": "enum",
+                "value": "01a2b414-93a4-75db-b080-7f78ef9c869f"
+              }
+            }
+          ],
+          "op": "neq"
+        },
+        "title": "來源不是變更集"
+      }
+    }
+  },
+  "id": "01a2b522-8b84-7471-bf1f-4e332d26a39d",
+  "notes": "出處：01 §3「交接讀哪裡」〔推得：D83、D84〕。哪些算來源不存在見 Rule 01a2b414-937a-71f1-82ce-17dabe248809。",
+  "parent": "01a2b522-8b84-745f-b95e-d3fd53bb9ce1",
+  "rank": "a1",
+  "statement": [
+    {
+      "text": "正式交付要指定來源，只能是長期分支或 release tag。變更集的內容還沒有核准，只能預覽。沒有指定、不存在，或不是長期分支的分支，都拒絕，不改用別的。"
+    }
+  ]
+}

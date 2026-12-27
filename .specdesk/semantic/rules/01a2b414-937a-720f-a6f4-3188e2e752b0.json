@@ -423,6 +423,49 @@
                     },
                     "list": "01a2b288-001c-74f9-95eb-7da6175bb399",
                     "op": "exists"
+                  },
+                  {
+                    "as": "g",
+                    "holds": {
+                      "args": [
+                        {
+                          "args": [
+                            {
+                              "field": "01a2b2d9-273c-772f-ad4c-26a3a69c7b3a",
+                              "of": "g"
+                            },
+                            {
+                              "field": "01a2b288-07a1-775b-af87-99a87c14a82b",
+                              "of": "r"
+                            }
+                          ],
+                          "op": "eq"
+                        },
+                        {
+                          "as": "zz",
+                          "holds": {
+                            "args": [
+                              {
+                                "field": "01a2b522-c19a-70dc-a9a3-6c1766b9ce98",
+                                "of": "zz"
+                              },
+                              {
+                                "field": "01a2b2d9-273c-7730-82a9-965b7d3e46c9",
+                                "of": "g"
+                              }
+                            ],
+                            "op": "eq"
+                          },
+                          "list": {
+                            "formula": "01a2b522-c197-7244-a94e-d7ed1885c237"
+                          },
+                          "op": "exists"
+                        }
+                      ],
+                      "op": "all"
+                    },
+                    "list": "01a2b2d9-2632-732d-80dc-010f6625b127",
+                    "op": "exists"
                   }
                 ],
                 "op": "any"
@@ -450,12 +493,12 @@
     }
   },
   "id": "01a2b414-937a-720f-a6f4-3188e2e752b0",
-  "notes": "出處：18 §2 展開規則第 1 步〔共識：D156、D389、D463〕〔推得：D156、D389〕、§2「references」〔推得：D250、D324、D362〕。觸發一份 Lifecycle 的事件的操作，和那個操作上的 condition、permission Rule 也列參照〔推得：D463 (4)〕，這部分沒有算進公式：現有的名詞沒有記哪個操作觸發哪份 Lifecycle 的事件，寫準備度和 Lifecycle 的內容時一起補。持有定義的 Rule 見定義那一條。",
+  "notes": "出處：18 §2 展開規則第 1 步〔共識：D156、D389、D463〕〔推得：D156、D389〕、§2「references」〔推得：D250、D324、D362〕。觸發一份 Lifecycle 的事件的操作，和那個操作上的條件，另外寫成一條 Rule，在同一個 Feature。持有定義的 Rule 見定義那一條。",
   "parent": "01a2b414-937a-71ee-847e-1d4371c7daff",
   "rank": "a4",
   "statement": [
     {
-      "text": "有關係但不在範圍裡的節點只列參照：名稱、種類、從哪裡讀，和是什麼關係把它帶進來，不放內容，也不從它再往下找。包括：帶進來的 Rule 所屬、不是從它開始的 Feature；帶進來的 Scenario 另外示範的 Feature 和 Rule；帶進來的 Rule 用 constrains 指到的 Feature 和 Rule；和帶進來的 Rule 錨在同一個操作或同一份 Lifecycle 上的別的 Rule。"
+      "text": "有關係但不在範圍裡的節點只列參照：名稱、種類、從哪裡讀，和是什麼關係把它帶進來，不放內容，也不從它再往下找。包括：帶進來的 Rule 所屬、不是從它開始的 Feature；帶進來的 Scenario 另外示範的 Feature 和 Rule；帶進來的 Rule 用 constrains 指到的 Feature 和 Rule；和帶進來的 Rule 錨在同一個操作或同一份 Lifecycle 上的別的 Rule；範圍是 Flow 時，錨在它走過的 View 呼叫的操作上的別的 Rule。"
     }
   ]
 }
