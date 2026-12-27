@@ -1,0 +1,217 @@
+{
+  "anchors": [
+    {
+      "kind": "condition",
+      "operationId": "01a2b446-b42a-71ad-b179-fca17b9546ca"
+    }
+  ],
+  "constrains": [
+    "01a2b446-b42a-71b2-a8d1-003ec507aded",
+    "01a2b446-b42a-71d4-8408-5acf922de3dc"
+  ],
+  "decisionTable": {
+    "hitPolicy": "first",
+    "id": "01a2b446-bf77-76bd-855e-a56acc3b462a",
+    "inputs": [
+      {
+        "id": "01a2b446-bf78-772e-aa48-7000b622bea1",
+        "source": {
+          "predicate": "01a2b446-bf57-762b-90e4-6e52c62d7214"
+        }
+      },
+      {
+        "id": "01a2b446-bf79-729d-afdf-cd313ba1899a",
+        "source": {
+          "noun": "01a2b446-b42a-71a5-9878-384522de93b9"
+        }
+      },
+      {
+        "id": "01a2b446-bf79-729c-b3c9-35cf72462bed",
+        "source": {
+          "predicate": "01a2b446-bf58-766f-878c-59813ae978ad"
+        }
+      },
+      {
+        "id": "01a2b446-bf79-729e-a44c-f33842544b2c",
+        "source": {
+          "noun": "01a2b446-b42a-71a3-9f5d-a518a5c217c2"
+        }
+      },
+      {
+        "id": "01a2b446-bf79-729f-a805-7dd4d855ecf2",
+        "source": {
+          "predicate": "01a2b446-bf57-7626-a248-7a6875cc6701"
+        }
+      },
+      {
+        "id": "01a2b446-bf79-72a0-a518-1c792e73faed",
+        "source": {
+          "noun": "01a2b446-b42a-71a4-b6ca-4b5d46e7b4f4"
+        }
+      }
+    ],
+    "key": "verifyResult",
+    "outputs": [
+      {
+        "id": "01a2b446-bf79-72a1-98e8-8e8aed12e28f",
+        "key": "result",
+        "title": "結果",
+        "type": {
+          "outcome": true
+        }
+      }
+    ],
+    "rules": [
+      {
+        "id": "01a2b446-bf79-72a2-90bb-03377e807827",
+        "key": "notConfigured",
+        "then": {
+          "01a2b446-bf79-72a1-98e8-8e8aed12e28f": "01a2b446-b44c-762b-ad84-cbb5e83d6a90"
+        },
+        "when": {
+          "01a2b446-bf78-772e-aa48-7000b622bea1": false
+        }
+      },
+      {
+        "id": "01a2b446-bf7a-7012-8818-142210955030",
+        "key": "read",
+        "then": {
+          "01a2b446-bf79-72a1-98e8-8e8aed12e28f": "01a2b446-b44c-762d-aeb3-8b72429fcab9"
+        },
+        "when": {
+          "01a2b446-bf79-729d-afdf-cd313ba1899a": [
+            "01a2b446-b431-76ef-b323-72b92d18048f",
+            "01a2b446-b431-76f0-875c-a1afbc9b42de",
+            "01a2b446-b431-76f2-8e2e-f04cbc094f82",
+            "01a2b446-b431-76f3-809d-6a8dde21bf4d",
+            "01a2b446-b431-76f4-af41-b5ab22c4e028"
+          ]
+        },
+        "why": [
+          {
+            "text": "網路斷線時還沒有看到主機的金鑰，要說讀不到遠端，不是金鑰沒有確認。"
+          }
+        ]
+      },
+      {
+        "id": "01a2b4ff-4e90-74e5-a1e3-41bdde960a77",
+        "key": "keyChanged",
+        "then": {
+          "01a2b446-bf79-72a1-98e8-8e8aed12e28f": "01a2b446-b44c-762c-9bad-46d5b94661fa"
+        },
+        "when": {
+          "01a2b446-bf79-729d-afdf-cd313ba1899a": "01a2b446-b431-76f1-bc2c-037eaac2c4a2"
+        }
+      },
+      {
+        "id": "01a2b446-bf7a-7011-bec2-106a37b9576c",
+        "key": "hostKey",
+        "then": {
+          "01a2b446-bf79-72a1-98e8-8e8aed12e28f": "01a2b446-b44c-762c-9bad-46d5b94661fa"
+        },
+        "when": {
+          "01a2b446-bf79-729c-b3c9-35cf72462bed": false
+        }
+      },
+      {
+        "id": "01a2b446-bf7a-7013-ab93-52ee21b01235",
+        "key": "empty",
+        "then": {
+          "01a2b446-bf79-72a1-98e8-8e8aed12e28f": "01a2b446-b44c-762e-b95c-6596b63881b5"
+        },
+        "when": {
+          "01a2b446-bf79-729e-a44c-f33842544b2c": true
+        }
+      },
+      {
+        "id": "01a2b446-bf7a-7014-9afd-606af3c94b74",
+        "key": "bound",
+        "then": {
+          "01a2b446-bf79-72a1-98e8-8e8aed12e28f": "01a2b446-b44c-762f-832f-7bfba2c360a2"
+        },
+        "when": {
+          "01a2b446-bf79-729f-a805-7dd4d855ecf2": false
+        }
+      },
+      {
+        "id": "01a2b446-bf7a-7015-9f49-c7e0fc1fdcf6",
+        "key": "write",
+        "then": {
+          "01a2b446-bf79-72a1-98e8-8e8aed12e28f": "01a2b446-b44c-7630-802e-b8ea51717289"
+        },
+        "when": {
+          "01a2b446-bf79-72a0-a518-1c792e73faed": "01a2b446-b431-76ee-8866-63d6597f62ad"
+        }
+      },
+      {
+        "id": "01a2b446-bf7a-7016-91f5-2d4ddab65cb2",
+        "key": "ok",
+        "then": {
+          "01a2b446-bf79-72a1-98e8-8e8aed12e28f": "01a2b446-b44c-7631-8853-0dfb4b4bffd7"
+        },
+        "when": {}
+      }
+    ],
+    "title": "驗證的結果"
+  },
+  "expression": {
+    "predicates": {
+      "01a2b446-bf57-762b-90e4-6e52c62d7214": {
+        "key": "connectionIsConfigured",
+        "predicate": {
+          "args": [
+            {
+              "args": [
+                {
+                  "noun": "01a2b446-b42a-719c-a530-82f65decc1c3"
+                }
+              ],
+              "op": "isPresent"
+            },
+            {
+              "args": [
+                {
+                  "args": [
+                    {
+                      "follow": [
+                        "01a2b446-b431-76e4-a910-4f0e114470ab"
+                      ],
+                      "noun": "01a2b446-b42a-719c-a530-82f65decc1c3"
+                    },
+                    {
+                      "literal": {
+                        "type": "enum",
+                        "value": "01a2b446-b431-76e0-b17c-f05e913b4904"
+                      }
+                    }
+                  ],
+                  "op": "eq"
+                },
+                {
+                  "args": [
+                    {
+                      "noun": "01a2b446-b42a-71c6-a47a-b8df7bd438b8"
+                    }
+                  ],
+                  "op": "isPresent"
+                }
+              ],
+              "op": "any"
+            }
+          ],
+          "op": "all"
+        },
+        "title": "設定了遠端，也有認證"
+      }
+    }
+  },
+  "id": "01a2b446-b42a-71b6-b436-c114f435ad35",
+  "notes": "出處：23 §2 第 1 點之 3、4；D26、D136、D175、D201。本機路徑不用認證。這張表的先後只決定同時有好幾項沒過時先說哪一項，不是需求。",
+  "parent": "01a2b446-b42a-71aa-be95-bd620930b015",
+  "rank": "a7",
+  "statement": [
+    {
+      "text": "驗證連線先確認讀得到，再確認寫得進去：主機金鑰要確認過、讀得到遠端、repo 不是空的、沒有被別的專案綁定，寫入測試也要通過。任何一項沒過就不算通過，並說明是哪一項。"
+    }
+  ]
+}

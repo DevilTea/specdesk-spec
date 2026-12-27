@@ -1,0 +1,47 @@
+{
+  "id": "01a2b446-b42a-71ac-b1af-a426264dc870",
+  "key": "changeRepositorySettings",
+  "notes": "出處：23 §2 第 4、6 點；D204、D217。變更集備份的開關也是這一類設定，在名詞「專案的變更集備份開著」。失敗的先後順序，和 RFC 沒有給的代碼、名稱，都不是需求（owner 2026-12-26 決定的原則，specdesk#347）。",
+  "outcomes": [
+    {
+      "changes": [],
+      "code": "auth.scope_denied",
+      "id": "01a2b446-b44c-7625-977c-5a80cb643989",
+      "key": "forbidden",
+      "kind": "failure",
+      "title": "不能設定這個專案的連線"
+    },
+    {
+      "changes": [],
+      "code": "project.archived",
+      "id": "01a2b446-b44c-7626-bb41-fd30282b9318",
+      "key": "archived",
+      "kind": "failure",
+      "title": "專案封存中，要先解除封存"
+    },
+    {
+      "changes": [],
+      "code": "repository.interval_too_short",
+      "id": "01a2b446-b44c-7627-8e93-885e67ad0865",
+      "key": "intervalTooShort",
+      "kind": "failure",
+      "title": "fetch 的間隔太短"
+    },
+    {
+      "changes": [
+        "01a2b446-b42a-71a9-9fdf-42db1693f9be"
+      ],
+      "code": "settings_saved",
+      "id": "01a2b446-b44c-7628-bf4d-328a89f5781f",
+      "key": "saved",
+      "kind": "success",
+      "title": "存好了"
+    }
+  ],
+  "params": [
+    "01a2b1cc-9914-71f9-92f3-d545942af6e5",
+    "01a2b1cc-9914-71fa-9704-69e0e22ae658",
+    "01a2b446-b42a-71a8-9d06-299a155a8786"
+  ],
+  "title": "改連線設定"
+}

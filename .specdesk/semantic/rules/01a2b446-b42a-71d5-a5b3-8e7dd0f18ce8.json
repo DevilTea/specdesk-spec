@@ -1,0 +1,139 @@
+{
+  "decisionTable": {
+    "hitPolicy": "unique",
+    "id": "01a2b446-bf7a-7023-916a-b565557e5b55",
+    "inputs": [
+      {
+        "id": "01a2b446-bf7a-7024-b1e4-00dc51e31952",
+        "source": {
+          "noun": "01a2b446-b42a-71a1-a3a0-aeebc9510738"
+        }
+      },
+      {
+        "id": "01a2b446-bf7a-7025-bb33-62698a880390",
+        "source": {
+          "noun": "01a2b446-b42a-71a5-9878-384522de93b9"
+        }
+      }
+    ],
+    "key": "failureMeaning",
+    "outputs": [
+      {
+        "id": "01a2b446-bf7a-7026-a923-50bc24b42b93",
+        "key": "meaning",
+        "title": "代表",
+        "type": {
+          "type": "enum",
+          "values": [
+            {
+              "id": "01a2b446-bf7a-7027-b4a7-4e8a57aba1a3",
+              "title": "認證失效",
+              "value": "credentialsInvalid"
+            },
+            {
+              "id": "01a2b446-bf7a-7028-93b0-e4d9d826379f",
+              "title": "沒有寫入權限",
+              "value": "writeRefused"
+            },
+            {
+              "id": "01a2b446-bf7a-7029-9eeb-c21a604b6b45",
+              "title": "暫時性的錯誤，之後再試",
+              "value": "retryLater"
+            },
+            {
+              "id": "01a2b446-bf7a-702a-8327-423756280a4c",
+              "title": "還在設定，這次沒有通過",
+              "value": "setupIncomplete"
+            },
+            {
+              "id": "01a2b446-bf7a-702b-9c2b-d4901ea459ee",
+              "title": "沒有失敗",
+              "value": "connected"
+            }
+          ]
+        }
+      }
+    ],
+    "rules": [
+      {
+        "id": "01a2b446-bf7a-702c-86af-682fd3f62a3f",
+        "key": "connected",
+        "then": {
+          "01a2b446-bf7a-7026-a923-50bc24b42b93": "01a2b446-bf7a-702b-9c2b-d4901ea459ee"
+        },
+        "when": {
+          "01a2b446-bf7a-7025-bb33-62698a880390": {
+            "absent": true
+          }
+        }
+      },
+      {
+        "id": "01a2b446-bf7a-702d-9282-2df7071fec77",
+        "key": "credentials",
+        "then": {
+          "01a2b446-bf7a-7026-a923-50bc24b42b93": "01a2b446-bf7a-7027-b4a7-4e8a57aba1a3"
+        },
+        "when": {
+          "01a2b446-bf7a-7024-b1e4-00dc51e31952": true,
+          "01a2b446-bf7a-7025-bb33-62698a880390": [
+            "01a2b446-b431-76ef-b323-72b92d18048f",
+            "01a2b446-b431-76f0-875c-a1afbc9b42de",
+            "01a2b446-b431-76f1-bc2c-037eaac2c4a2",
+            "01a2b446-b431-76f2-8e2e-f04cbc094f82"
+          ]
+        },
+        "why": [
+          {
+            "text": "Git 平台對撤銷的 token 常常回「找不到 repo」（D202）。"
+          }
+        ]
+      },
+      {
+        "id": "01a2b446-bf7a-702e-9045-c9c261f5ec7e",
+        "key": "settingUp",
+        "then": {
+          "01a2b446-bf7a-7026-a923-50bc24b42b93": "01a2b446-bf7a-702a-8327-423756280a4c"
+        },
+        "when": {
+          "01a2b446-bf7a-7024-b1e4-00dc51e31952": false,
+          "01a2b446-bf7a-7025-bb33-62698a880390": [
+            "01a2b446-b431-76ef-b323-72b92d18048f",
+            "01a2b446-b431-76f0-875c-a1afbc9b42de",
+            "01a2b446-b431-76f1-bc2c-037eaac2c4a2",
+            "01a2b446-b431-76f2-8e2e-f04cbc094f82"
+          ]
+        }
+      },
+      {
+        "id": "01a2b446-bf7a-702f-8516-dfbe379ef2c5",
+        "key": "noWrite",
+        "then": {
+          "01a2b446-bf7a-7026-a923-50bc24b42b93": "01a2b446-bf7a-7028-93b0-e4d9d826379f"
+        },
+        "when": {
+          "01a2b446-bf7a-7025-bb33-62698a880390": "01a2b446-b431-76f3-809d-6a8dde21bf4d"
+        }
+      },
+      {
+        "id": "01a2b446-bf7a-7030-8d33-143833454159",
+        "key": "temporary",
+        "then": {
+          "01a2b446-bf7a-7026-a923-50bc24b42b93": "01a2b446-bf7a-7029-9eeb-c21a604b6b45"
+        },
+        "when": {
+          "01a2b446-bf7a-7025-bb33-62698a880390": "01a2b446-b431-76f4-af41-b5ab22c4e028"
+        }
+      }
+    ],
+    "title": "連遠端失敗代表什麼"
+  },
+  "id": "01a2b446-b42a-71d5-a5b3-8e7dd0f18ce8",
+  "notes": "出處：23 §7「認證失效」；D119、D187、D202、D227。驗證通過才恢復是 owner 2026-12-26 的原則（specdesk#347），由協調者定：貼錯認證時馬上知道，不會先放行寫入又停下來。專案進入和離開認證失效的狀態、那時還開放哪些介面，屬於 29 §8；通知屬於 27。沒有寫入權限時 merge 怎麼停，在 Rule 01a2b1fd-d11b-7347-9ccb-5e9d51ceeb42。",
+  "parent": "01a2b446-b42a-71cc-96ef-355dfec01fde",
+  "rank": "a6",
+  "statement": [
+    {
+      "text": "已經 clone 的專案，fetch 或 push 時認證沒有通過、找不到 repo、主機金鑰改變，或存著的認證解不開，都算認證失效：通知專案管理者，寫入暫停，直到他重新設定認證、或重新確認主機金鑰，而且連線驗證通過。認證通過、只是沒有寫入權限的不算。網路斷線這類暫時性的錯誤只記錄，繼續重試。"
+    }
+  ]
+}

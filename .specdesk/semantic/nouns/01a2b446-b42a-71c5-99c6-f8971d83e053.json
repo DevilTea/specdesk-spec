@@ -1,0 +1,45 @@
+{
+  "definition": [
+    {
+      "text": "專案管理者選的認證。hasPassphrase：匯入的私鑰有沒有 passphrase。expiresAt：認證的到期日，由人填（23 §7 第 1 點；D27、D226）。"
+    }
+  ],
+  "id": "01a2b446-b42a-71c5-99c6-f8971d83e053",
+  "key": "requestedCredential",
+  "title": "要設定的認證",
+  "type": {
+    "fields": [
+      {
+        "id": "01a2b446-b584-77ab-8683-df884bf82110",
+        "key": "kind",
+        "title": "種類",
+        "type": {
+          "noun": "01a2b446-b42a-71c4-b1f1-3a9129e9ed7d"
+        }
+      },
+      {
+        "id": "01a2b446-b584-77ac-985a-c3398a312456",
+        "key": "hasPassphrase",
+        "title": "私鑰有 passphrase",
+        "type": {
+          "onlyIf": {
+            "01a2b446-b584-77ab-8683-df884bf82110": [
+              "01a2b446-b584-77a9-ab04-b04b24e188c8"
+            ]
+          },
+          "type": "boolean"
+        }
+      },
+      {
+        "id": "01a2b446-b584-77ad-8ad7-bc5fe1338e72",
+        "key": "expiresAt",
+        "title": "到期日",
+        "type": {
+          "optional": true,
+          "type": "instant"
+        }
+      }
+    ],
+    "type": "record"
+  }
+}

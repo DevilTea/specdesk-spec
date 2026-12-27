@@ -1,0 +1,46 @@
+{
+  "definition": [
+    {
+      "text": "服務連規格 repo 的遠端時，這次失敗的分類；成功時沒有值（23 §2 第 6 點、§7；D202、D205、D227）。"
+    }
+  ],
+  "id": "01a2b446-b42a-71a5-9878-384522de93b9",
+  "key": "gitFailure",
+  "title": "連遠端失敗的原因",
+  "type": {
+    "optional": true,
+    "type": "enum",
+    "values": [
+      {
+        "id": "01a2b446-b431-76ef-b323-72b92d18048f",
+        "title": "認證沒有通過",
+        "value": "authentication"
+      },
+      {
+        "id": "01a2b446-b431-76f0-875c-a1afbc9b42de",
+        "title": "找不到 repo",
+        "value": "repositoryNotFound"
+      },
+      {
+        "id": "01a2b446-b431-76f1-bc2c-037eaac2c4a2",
+        "title": "SSH 主機金鑰和確認過的不同",
+        "value": "hostKeyChanged"
+      },
+      {
+        "id": "01a2b446-b431-76f2-8e2e-f04cbc094f82",
+        "title": "存著的認證解不開",
+        "value": "credentialUnreadable"
+      },
+      {
+        "id": "01a2b446-b431-76f3-809d-6a8dde21bf4d",
+        "title": "認證通過，但是沒有寫入權限",
+        "value": "noWritePermission"
+      },
+      {
+        "id": "01a2b446-b431-76f4-af41-b5ab22c4e028",
+        "title": "網路斷線這類暫時性的錯誤",
+        "value": "temporary"
+      }
+    ]
+  }
+}

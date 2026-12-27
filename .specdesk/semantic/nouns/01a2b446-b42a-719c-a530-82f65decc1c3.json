@@ -1,0 +1,61 @@
+{
+  "definition": [
+    {
+      "text": "這個專案設定好的規格 repo 位置；還沒有設定時沒有值（23 §2 第 1、4 點；D120）。"
+    }
+  ],
+  "id": "01a2b446-b42a-719c-a530-82f65decc1c3",
+  "key": "projectRemote",
+  "title": "專案的遠端",
+  "type": {
+    "fields": [
+      {
+        "id": "01a2b446-b431-76e4-a910-4f0e114470ab",
+        "key": "transport",
+        "title": "怎麼連",
+        "type": {
+          "noun": "01a2b446-b42a-719a-8979-694b4511038a"
+        }
+      },
+      {
+        "id": "01a2b4ff-47fc-7431-a456-7a4a0a363ae0",
+        "key": "userName",
+        "title": "使用者名稱；沒有寫就沒有值",
+        "type": {
+          "optional": true,
+          "type": "text"
+        }
+      },
+      {
+        "id": "01a2b446-b431-76e5-a7db-a12e50ca4dcd",
+        "key": "host",
+        "title": "主機；本機路徑沒有值",
+        "type": {
+          "optional": true,
+          "type": "text"
+        }
+      },
+      {
+        "id": "01a2b4ff-47fc-7432-a0a0-3e455696a0a8",
+        "key": "port",
+        "title": "port；沒有寫就沒有值，用那種連法的預設值",
+        "type": {
+          "max": "65535",
+          "min": "1",
+          "optional": true,
+          "type": "integer"
+        }
+      },
+      {
+        "id": "01a2b446-b431-76e6-bd0b-30e1ed16f818",
+        "key": "path",
+        "title": "repo 的路徑，已經去掉結尾的 .git 和 /",
+        "type": {
+          "type": "text"
+        }
+      }
+    ],
+    "optional": true,
+    "type": "record"
+  }
+}

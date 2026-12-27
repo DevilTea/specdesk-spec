@@ -1,0 +1,131 @@
+{
+  "decisionTable": {
+    "hitPolicy": "unique",
+    "id": "01a2b446-bf7a-7017-a114-9f5fae95b65d",
+    "inputs": [
+      {
+        "id": "01a2b446-bf7a-7018-ba7e-75725109d5ff",
+        "source": {
+          "noun": "01a2b446-b42a-71bc-b37d-40b97ed5cbf3"
+        }
+      }
+    ],
+    "key": "settingPlace",
+    "outputs": [
+      {
+        "id": "01a2b446-bf7a-7019-bf2f-b67b7b14d617",
+        "key": "place",
+        "title": "存在哪裡",
+        "type": {
+          "type": "enum",
+          "values": [
+            {
+              "id": "01a2b446-bf7a-701a-99f0-37b268970f6d",
+              "title": "平台資料庫",
+              "value": "platform"
+            },
+            {
+              "id": "01a2b446-bf7a-701b-986d-caa6ab71f440",
+              "title": "Workspace 設定",
+              "value": "workspace"
+            }
+          ]
+        }
+      },
+      {
+        "id": "01a2b446-bf7a-701c-bc56-2fc135803ede",
+        "key": "version",
+        "title": "以哪個分支的版本為準",
+        "type": {
+          "type": "enum",
+          "values": [
+            {
+              "id": "01a2b446-bf7a-701d-bc2a-516f670a2af4",
+              "title": "不分分支",
+              "value": "noBranch"
+            },
+            {
+              "id": "01a2b446-bf7a-701e-847f-87153464fc89",
+              "title": "目標分支",
+              "value": "target"
+            },
+            {
+              "id": "01a2b446-bf7a-701f-b7b4-dbca0a47cca7",
+              "title": "專案預設分支",
+              "value": "projectDefault"
+            }
+          ]
+        }
+      }
+    ],
+    "rules": [
+      {
+        "id": "01a2b446-bf7a-7020-92d4-f3df3e8ca136",
+        "key": "connection",
+        "then": {
+          "01a2b446-bf7a-7019-bf2f-b67b7b14d617": "01a2b446-bf7a-701a-99f0-37b268970f6d",
+          "01a2b446-bf7a-701c-bc56-2fc135803ede": "01a2b446-bf7a-701d-bc2a-516f670a2af4"
+        },
+        "when": {
+          "01a2b446-bf7a-7018-ba7e-75725109d5ff": [
+            "01a2b446-b583-7090-96f9-4dacec0bea41",
+            "01a2b446-b583-7091-8b94-424e57817be2",
+            "01a2b446-b583-7092-b76d-e17b53abdc33",
+            "01a2b446-b583-7093-a1fb-5882deec890f",
+            "01a2b446-b583-7094-9788-8ebb92e1e531",
+            "01a2b446-b583-7095-92b3-c140cb08a461",
+            "01a2b446-b583-7096-b8bc-1481802b6e20"
+          ]
+        },
+        "why": [
+          {
+            "text": "屬於這個專案在這個平台上的連線。"
+          }
+        ]
+      },
+      {
+        "id": "01a2b446-bf7a-7021-a49d-36071f7499fa",
+        "key": "perChangeSet",
+        "then": {
+          "01a2b446-bf7a-7019-bf2f-b67b7b14d617": "01a2b446-bf7a-701b-986d-caa6ab71f440",
+          "01a2b446-bf7a-701c-bc56-2fc135803ede": "01a2b446-bf7a-701e-847f-87153464fc89"
+        },
+        "when": {
+          "01a2b446-bf7a-7018-ba7e-75725109d5ff": [
+            "01a2b446-b583-7097-8f1b-a269f5d9cd78",
+            "01a2b446-b583-7098-b4f9-0121edd2b0ec",
+            "01a2b446-b583-7099-aab8-8173a3558209"
+          ]
+        }
+      },
+      {
+        "id": "01a2b446-bf7a-7022-8947-48e18a99504c",
+        "key": "shared",
+        "then": {
+          "01a2b446-bf7a-7019-bf2f-b67b7b14d617": "01a2b446-bf7a-701b-986d-caa6ab71f440",
+          "01a2b446-bf7a-701c-bc56-2fc135803ede": "01a2b446-bf7a-701f-b7b4-dbca0a47cca7"
+        },
+        "when": {
+          "01a2b446-bf7a-7018-ba7e-75725109d5ff": [
+            "01a2b446-b583-709a-9622-9714a055cdbc",
+            "01a2b446-b583-709b-a020-81f874308e8f",
+            "01a2b446-b583-709c-90af-17c2f231c865",
+            "01a2b446-b583-709d-ae6c-829de1e004e6",
+            "01a2b446-b583-709e-a3d4-405979fb25bf",
+            "01a2b446-b583-709f-a77f-3ca790924935"
+          ]
+        }
+      }
+    ],
+    "title": "設定存在哪裡，以哪個版本為準"
+  },
+  "id": "01a2b446-b42a-71bd-8c44-4ef8f3f21206",
+  "notes": "出處：23 §2 第 4 點；D28、D83、D85、D87、D99、D120、D124、D166。merge 前的驗證用 merge 結果本身的設定，不看這張表。",
+  "parent": "01a2b446-b42a-71aa-be95-bd620930b015",
+  "rank": "aD",
+  "statement": [
+    {
+      "text": "連線和營運的設定存在平台資料庫；團隊的政策寫在 Workspace 設定，進 repo，修改也要核准和 merge。跟著變更集判斷的政策，以目標分支上的版本為準；整個專案共用的，以專案預設分支上的版本為準。"
+    }
+  ]
+}

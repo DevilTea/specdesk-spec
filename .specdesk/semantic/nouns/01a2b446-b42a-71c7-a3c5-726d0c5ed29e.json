@@ -1,0 +1,54 @@
+{
+  "definition": [
+    {
+      "text": "專案管理者在 Workbench 看得到的認證資料（23 §2 第 4 點、§7）。publicKey：只有 SSH 金鑰才有。"
+    }
+  ],
+  "id": "01a2b446-b42a-71c7-a3c5-726d0c5ed29e",
+  "key": "shownCredential",
+  "title": "畫面上看得到的認證",
+  "type": {
+    "fields": [
+      {
+        "id": "01a2b446-b584-77b1-89c4-50146cc98159",
+        "key": "kind",
+        "title": "種類",
+        "type": {
+          "noun": "01a2b446-b42a-71c4-b1f1-3a9129e9ed7d"
+        }
+      },
+      {
+        "id": "01a2b446-b584-77b2-bab3-efcea9b60fa7",
+        "key": "fingerprint",
+        "title": "指紋",
+        "type": {
+          "type": "text"
+        }
+      },
+      {
+        "id": "01a2b446-b584-77b3-98dc-41f94470de94",
+        "key": "publicKey",
+        "title": "公鑰",
+        "type": {
+          "onlyIf": {
+            "01a2b446-b584-77b1-89c4-50146cc98159": [
+              "01a2b446-b584-77a8-9e8d-fed7fe5ca2b1",
+              "01a2b446-b584-77a9-ab04-b04b24e188c8"
+            ]
+          },
+          "type": "text"
+        }
+      },
+      {
+        "id": "01a2b446-b584-77b4-a84a-b62de3fad463",
+        "key": "expiresAt",
+        "title": "到期日",
+        "type": {
+          "optional": true,
+          "type": "instant"
+        }
+      }
+    ],
+    "type": "record"
+  }
+}

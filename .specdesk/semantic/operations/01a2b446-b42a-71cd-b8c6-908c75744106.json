@@ -1,0 +1,48 @@
+{
+  "id": "01a2b446-b42a-71cd-b8c6-908c75744106",
+  "key": "setCredential",
+  "notes": "出處：23 §7 第 1 點；D27、D119、D171。失敗的先後順序，和 RFC 沒有給的代碼、名稱，都不是需求（owner 2026-12-26 決定的原則，specdesk#347）。",
+  "outcomes": [
+    {
+      "changes": [],
+      "code": "auth.scope_denied",
+      "id": "01a2b446-b585-7308-8824-ac2e50c6e1a5",
+      "key": "forbidden",
+      "kind": "failure",
+      "title": "不能設定這個專案的連線"
+    },
+    {
+      "changes": [],
+      "code": "project.archived",
+      "id": "01a2b446-b585-7309-a247-82fecdb80824",
+      "key": "archived",
+      "kind": "failure",
+      "title": "專案封存中，要先解除封存"
+    },
+    {
+      "changes": [],
+      "code": "credential.passphrase_not_supported",
+      "id": "01a2b446-b585-730a-b4db-de424fa0f062",
+      "key": "passphraseNotSupported",
+      "kind": "failure",
+      "title": "不支援有 passphrase 的私鑰"
+    },
+    {
+      "changes": [
+        "01a2b446-b42a-71c6-a47a-b8df7bd438b8",
+        "01a2b446-b42a-71a2-8cab-8a40dd1bf903"
+      ],
+      "code": "credential_saved",
+      "id": "01a2b446-b585-730b-bc07-be4e8039041c",
+      "key": "saved",
+      "kind": "success",
+      "title": "存好了"
+    }
+  ],
+  "params": [
+    "01a2b1cc-9914-71f9-92f3-d545942af6e5",
+    "01a2b1cc-9914-71fa-9704-69e0e22ae658",
+    "01a2b446-b42a-71c5-99c6-f8971d83e053"
+  ],
+  "title": "設定認證"
+}

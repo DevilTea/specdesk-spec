@@ -1,0 +1,183 @@
+{
+  "expression": {
+    "formulas": {
+      "01a2b446-bf57-7624-a650-3fad20e37599": {
+        "expression": {
+          "args": [
+            {
+              "as": "h",
+              "first": true,
+              "list": "01a2b446-b42a-719d-82c2-6ac9e0f41507",
+              "of": {
+                "field": "01a2b446-b431-76e8-af0d-78bb62193b8d",
+                "of": "h"
+              },
+              "op": "collect",
+              "orderBy": [
+                {
+                  "by": {
+                    "field": "01a2b446-b431-76e7-b3c3-6df50a14564e",
+                    "of": "h"
+                  }
+                }
+              ],
+              "where": {
+                "args": [
+                  {
+                    "arg": {
+                      "field": "01a2b446-b431-76e7-b3c3-6df50a14564e",
+                      "of": "h"
+                    },
+                    "letters": "ascii",
+                    "op": "foldCase"
+                  },
+                  {
+                    "arg": {
+                      "args": [
+                        {
+                          "follow": [
+                            "01a2b446-b431-76e2-9508-ef0c1eec9ee1"
+                          ],
+                          "noun": "01a2b446-b42a-719b-889d-6ec623ccf5da"
+                        },
+                        {
+                          "literal": {
+                            "type": "text",
+                            "value": "本機"
+                          }
+                        }
+                      ],
+                      "op": "coalesce"
+                    },
+                    "letters": "ascii",
+                    "op": "foldCase"
+                  }
+                ],
+                "op": "eq"
+              }
+            },
+            {
+              "args": [
+                {
+                  "follow": [
+                    "01a2b446-b431-76e2-9508-ef0c1eec9ee1"
+                  ],
+                  "noun": "01a2b446-b42a-719b-889d-6ec623ccf5da"
+                },
+                {
+                  "literal": {
+                    "type": "text",
+                    "value": "本機"
+                  }
+                }
+              ],
+              "op": "coalesce"
+            }
+          ],
+          "op": "coalesce"
+        },
+        "key": "knownHost",
+        "title": "要設定的主機，替代主機換成原本的",
+        "type": {
+          "type": "text"
+        }
+      }
+    },
+    "predicates": {
+      "01a2b446-bf57-7625-861d-11ebf071e03e": {
+        "key": "repositoryIsFree",
+        "predicate": {
+          "args": [
+            {
+              "as": "b",
+              "holds": {
+                "args": [
+                  {
+                    "args": [
+                      {
+                        "field": "01a2b446-b431-76e9-88be-e827f114dbd3",
+                        "of": "b"
+                      },
+                      {
+                        "noun": "01a2b446-b42a-7199-9e37-970cdc4285b1"
+                      }
+                    ],
+                    "op": "neq"
+                  },
+                  {
+                    "args": [
+                      {
+                        "arg": {
+                          "args": [
+                            {
+                              "field": "01a2b446-b431-76ea-a185-53e9096fece6",
+                              "of": "b"
+                            },
+                            {
+                              "literal": {
+                                "type": "text",
+                                "value": "本機"
+                              }
+                            }
+                          ],
+                          "op": "coalesce"
+                        },
+                        "letters": "ascii",
+                        "op": "foldCase"
+                      },
+                      {
+                        "arg": {
+                          "formula": "01a2b446-bf57-7624-a650-3fad20e37599"
+                        },
+                        "letters": "ascii",
+                        "op": "foldCase"
+                      }
+                    ],
+                    "op": "eq"
+                  },
+                  {
+                    "args": [
+                      {
+                        "arg": {
+                          "field": "01a2b446-b431-76eb-bc10-b5b7ba197bcb",
+                          "of": "b"
+                        },
+                        "letters": "ascii",
+                        "op": "foldCase"
+                      },
+                      {
+                        "arg": {
+                          "follow": [
+                            "01a2b446-b431-76e3-b15e-53cb4fd6bdee"
+                          ],
+                          "noun": "01a2b446-b42a-719b-889d-6ec623ccf5da"
+                        },
+                        "letters": "ascii",
+                        "op": "foldCase"
+                      }
+                    ],
+                    "op": "eq"
+                  }
+                ],
+                "op": "all"
+              },
+              "list": "01a2b446-b42a-719e-b591-705269f76dd4",
+              "op": "exists"
+            }
+          ],
+          "op": "not"
+        },
+        "title": "沒有別的專案綁定這個 repo"
+      }
+    }
+  },
+  "id": "01a2b446-b42a-71b1-9e22-5e7097769569",
+  "notes": "出處：23 §2 第 1 點「正規化」；D136。使用者名稱和 port 記在遠端裡，比對的時候不看。路徑結尾怎麼去掉沒有檢查。\n〔缺口 #347-62｜只檢查一部分〕補好後：從填的路徑算出去掉結尾 .git 和 / 的路徑，不靠名詞的定義；例子列補上兩種寫法。",
+  "parent": "01a2b446-b42a-71aa-be95-bd620930b015",
+  "rank": "a2",
+  "statement": [
+    {
+      "text": "兩個位置是不是同一個 repo，看主機和路徑，都不分大小寫；平台公布的替代主機，當成它代表的那一個主機：GitHub 的 ssh.github.com 代表 github.com，GitLab 的 altssh.gitlab.com 代表 gitlab.com。路徑結尾的 .git 和 / 不看，怎麼連、使用者名稱和 port 也不看。寧可把不同的 repo 誤認成同一個而拒絕。"
+    }
+  ]
+}

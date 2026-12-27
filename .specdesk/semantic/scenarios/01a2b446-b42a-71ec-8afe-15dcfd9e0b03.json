@@ -1,0 +1,115 @@
+{
+  "demonstrates": [
+    "01a2b446-b42a-71e0-9889-2f1cb6f1a38d"
+  ],
+  "examples": {
+    "expects": [
+      {
+        "id": "01a2b446-c433-714e-a6a9-c74618607787",
+        "source": {
+          "output": "01a2b446-bf7a-703b-bbbc-3914fea3bb06"
+        }
+      }
+    ],
+    "inputs": [
+      {
+        "id": "01a2b446-c433-714d-804e-65054c2474ca",
+        "source": {
+          "noun": "01a2b446-b42a-71da-8a9a-5a186b4bb681"
+        }
+      }
+    ],
+    "rows": [
+      {
+        "expect": {
+          "01a2b446-c433-714e-a6a9-c74618607787": "01a2b2ac-0784-74d3-bffb-7091379e001c"
+        },
+        "id": "01a2b446-c433-714f-bebb-24fa48a15e07",
+        "source": "requirement",
+        "title": "設定合法",
+        "values": {
+          "01a2b446-c433-714d-804e-65054c2474ca": "01a2b446-b587-743b-98a0-5db0c2976b0f"
+        }
+      },
+      {
+        "expect": {
+          "01a2b446-c433-714e-a6a9-c74618607787": "01a2b2ac-0784-74d4-8793-d13c4052ebc3"
+        },
+        "id": "01a2b446-c433-7150-bf57-0aee1a1f80da",
+        "source": "requirement",
+        "title": "有人直接刪了 Workspace",
+        "values": {
+          "01a2b446-c433-714d-804e-65054c2474ca": "01a2b446-b587-743c-8300-1e883e698183"
+        }
+      },
+      {
+        "expect": {
+          "01a2b446-c433-714e-a6a9-c74618607787": "01a2b2ac-0784-74d4-8793-d13c4052ebc3"
+        },
+        "id": "01a2b446-c433-7151-a40a-0464b4a2dbc2",
+        "source": "requirement",
+        "title": "schemaVersion 寫成文字",
+        "values": {
+          "01a2b446-c433-714d-804e-65054c2474ca": "01a2b446-b587-743f-8701-1b03f0686887"
+        }
+      },
+      {
+        "expect": {
+          "01a2b446-c433-714e-a6a9-c74618607787": "01a2b2ac-0784-74d4-8793-d13c4052ebc3"
+        },
+        "id": "01a2b446-c433-7152-9bb8-38dd1c0d8fee",
+        "source": "requirement",
+        "title": "沒有 schemaVersion",
+        "values": {
+          "01a2b446-c433-714d-804e-65054c2474ca": "01a2b446-b587-743e-b7f9-b0a38cc8b173"
+        }
+      },
+      {
+        "expect": {
+          "01a2b446-c433-714e-a6a9-c74618607787": "01a2b2ac-0784-74d5-80ad-648dc96b3575"
+        },
+        "id": "01a2b446-c433-7153-83f4-9e63f8c7a07b",
+        "source": "requirement",
+        "title": "比較舊的版本號",
+        "values": {
+          "01a2b446-c433-714d-804e-65054c2474ca": "01a2b446-b587-7440-8b5a-52630d2b3e5f"
+        }
+      }
+    ]
+  },
+  "given": [
+    {
+      "text": [
+        {
+          "text": "分支上的 manifest 是 "
+        },
+        {
+          "value": "01a2b446-c433-714d-804e-65054c2474ca"
+        }
+      ]
+    }
+  ],
+  "id": "01a2b446-b42a-71ec-8afe-15dcfd9e0b03",
+  "then": [
+    {
+      "text": [
+        {
+          "text": "設定是 "
+        },
+        {
+          "value": "01a2b446-c433-714e-a6a9-c74618607787"
+        }
+      ]
+    }
+  ],
+  "title": "讀到壞掉的 Workspace 設定",
+  "when": [
+    {
+      "text": [
+        {
+          "text": "服務讀這條分支"
+        }
+      ]
+    }
+  ]
+}

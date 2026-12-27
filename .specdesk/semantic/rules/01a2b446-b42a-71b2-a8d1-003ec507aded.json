@@ -1,0 +1,341 @@
+{
+  "anchors": [
+    {
+      "kind": "condition",
+      "operationId": "01a2b446-b42a-71ab-90f4-c440bbfafb16",
+      "outcome": "01a2b446-b44c-7623-93e3-f458190eeafe",
+      "predicate": "01a2b446-bf57-7625-861d-11ebf071e03e"
+    },
+    {
+      "kind": "condition",
+      "operationId": "01a2b446-b42a-71ae-bab9-fb3fa6d68ea1",
+      "outcome": "01a2b446-b44c-7636-8547-1023e4a01bbb",
+      "predicate": "01a2b446-bf57-7626-a248-7a6875cc6701"
+    },
+    {
+      "kind": "effect",
+      "operationId": "01a2b446-b42a-71ad-b179-fca17b9546ca",
+      "outcome": "01a2b446-b44c-7631-8853-0dfb4b4bffd7"
+    }
+  ],
+  "expression": {
+    "effects": [
+      {
+        "outcome": "01a2b446-b44c-7631-8853-0dfb4b4bffd7",
+        "set": {
+          "01a2b446-b42a-719e-b591-705269f76dd4": {
+            "edit": {
+              "add": [
+                {
+                  "record": {
+                    "01a2b446-b431-76e9-88be-e827f114dbd3": {
+                      "noun": "01a2b446-b42a-7199-9e37-970cdc4285b1"
+                    },
+                    "01a2b446-b431-76ea-a185-53e9096fece6": {
+                      "condition": {
+                        "args": [
+                          {
+                            "follow": [
+                              "01a2b446-b431-76e5-a7db-a12e50ca4dcd"
+                            ],
+                            "noun": "01a2b446-b42a-719c-a530-82f65decc1c3"
+                          }
+                        ],
+                        "op": "isPresent"
+                      },
+                      "else": {
+                        "absent": true
+                      },
+                      "op": "if",
+                      "then": {
+                        "args": [
+                          {
+                            "as": "h",
+                            "first": true,
+                            "list": "01a2b446-b42a-719d-82c2-6ac9e0f41507",
+                            "of": {
+                              "field": "01a2b446-b431-76e8-af0d-78bb62193b8d",
+                              "of": "h"
+                            },
+                            "op": "collect",
+                            "orderBy": [
+                              {
+                                "by": {
+                                  "field": "01a2b446-b431-76e7-b3c3-6df50a14564e",
+                                  "of": "h"
+                                }
+                              }
+                            ],
+                            "where": {
+                              "args": [
+                                {
+                                  "arg": {
+                                    "field": "01a2b446-b431-76e7-b3c3-6df50a14564e",
+                                    "of": "h"
+                                  },
+                                  "letters": "ascii",
+                                  "op": "foldCase"
+                                },
+                                {
+                                  "arg": {
+                                    "args": [
+                                      {
+                                        "follow": [
+                                          "01a2b446-b431-76e5-a7db-a12e50ca4dcd"
+                                        ],
+                                        "noun": "01a2b446-b42a-719c-a530-82f65decc1c3"
+                                      },
+                                      {
+                                        "literal": {
+                                          "type": "text",
+                                          "value": "本機"
+                                        }
+                                      }
+                                    ],
+                                    "op": "coalesce"
+                                  },
+                                  "letters": "ascii",
+                                  "op": "foldCase"
+                                }
+                              ],
+                              "op": "eq"
+                            }
+                          },
+                          {
+                            "args": [
+                              {
+                                "follow": [
+                                  "01a2b446-b431-76e5-a7db-a12e50ca4dcd"
+                                ],
+                                "noun": "01a2b446-b42a-719c-a530-82f65decc1c3"
+                              },
+                              {
+                                "literal": {
+                                  "type": "text",
+                                  "value": "本機"
+                                }
+                              }
+                            ],
+                            "op": "coalesce"
+                          }
+                        ],
+                        "op": "coalesce"
+                      }
+                    },
+                    "01a2b446-b431-76eb-bc10-b5b7ba197bcb": {
+                      "follow": [
+                        "01a2b446-b431-76e6-bd0b-30e1ed16f818"
+                      ],
+                      "noun": "01a2b446-b42a-719c-a530-82f65decc1c3"
+                    }
+                  }
+                }
+              ],
+              "remove": {
+                "as": "b",
+                "where": {
+                  "args": [
+                    {
+                      "field": "01a2b446-b431-76e9-88be-e827f114dbd3",
+                      "of": "b"
+                    },
+                    {
+                      "noun": "01a2b446-b42a-7199-9e37-970cdc4285b1"
+                    }
+                  ],
+                  "op": "eq"
+                }
+              }
+            }
+          },
+          "01a2b446-b42a-71a2-8cab-8a40dd1bf903": {
+            "literal": {
+              "type": "boolean",
+              "value": true
+            }
+          }
+        }
+      }
+    ],
+    "predicates": {
+      "01a2b446-bf57-7626-a248-7a6875cc6701": {
+        "key": "configuredRepositoryIsFree",
+        "predicate": {
+          "args": [
+            {
+              "args": [
+                {
+                  "noun": "01a2b446-b42a-719c-a530-82f65decc1c3"
+                }
+              ],
+              "op": "isPresent"
+            },
+            {
+              "args": [
+                {
+                  "as": "b",
+                  "holds": {
+                    "args": [
+                      {
+                        "args": [
+                          {
+                            "field": "01a2b446-b431-76e9-88be-e827f114dbd3",
+                            "of": "b"
+                          },
+                          {
+                            "noun": "01a2b446-b42a-7199-9e37-970cdc4285b1"
+                          }
+                        ],
+                        "op": "neq"
+                      },
+                      {
+                        "args": [
+                          {
+                            "arg": {
+                              "args": [
+                                {
+                                  "field": "01a2b446-b431-76ea-a185-53e9096fece6",
+                                  "of": "b"
+                                },
+                                {
+                                  "literal": {
+                                    "type": "text",
+                                    "value": "本機"
+                                  }
+                                }
+                              ],
+                              "op": "coalesce"
+                            },
+                            "letters": "ascii",
+                            "op": "foldCase"
+                          },
+                          {
+                            "arg": {
+                              "args": [
+                                {
+                                  "as": "h",
+                                  "first": true,
+                                  "list": "01a2b446-b42a-719d-82c2-6ac9e0f41507",
+                                  "of": {
+                                    "field": "01a2b446-b431-76e8-af0d-78bb62193b8d",
+                                    "of": "h"
+                                  },
+                                  "op": "collect",
+                                  "orderBy": [
+                                    {
+                                      "by": {
+                                        "field": "01a2b446-b431-76e7-b3c3-6df50a14564e",
+                                        "of": "h"
+                                      }
+                                    }
+                                  ],
+                                  "where": {
+                                    "args": [
+                                      {
+                                        "arg": {
+                                          "field": "01a2b446-b431-76e7-b3c3-6df50a14564e",
+                                          "of": "h"
+                                        },
+                                        "letters": "ascii",
+                                        "op": "foldCase"
+                                      },
+                                      {
+                                        "arg": {
+                                          "args": [
+                                            {
+                                              "follow": [
+                                                "01a2b446-b431-76e5-a7db-a12e50ca4dcd"
+                                              ],
+                                              "noun": "01a2b446-b42a-719c-a530-82f65decc1c3"
+                                            },
+                                            {
+                                              "literal": {
+                                                "type": "text",
+                                                "value": "本機"
+                                              }
+                                            }
+                                          ],
+                                          "op": "coalesce"
+                                        },
+                                        "letters": "ascii",
+                                        "op": "foldCase"
+                                      }
+                                    ],
+                                    "op": "eq"
+                                  }
+                                },
+                                {
+                                  "args": [
+                                    {
+                                      "follow": [
+                                        "01a2b446-b431-76e5-a7db-a12e50ca4dcd"
+                                      ],
+                                      "noun": "01a2b446-b42a-719c-a530-82f65decc1c3"
+                                    },
+                                    {
+                                      "literal": {
+                                        "type": "text",
+                                        "value": "本機"
+                                      }
+                                    }
+                                  ],
+                                  "op": "coalesce"
+                                }
+                              ],
+                              "op": "coalesce"
+                            },
+                            "letters": "ascii",
+                            "op": "foldCase"
+                          }
+                        ],
+                        "op": "eq"
+                      },
+                      {
+                        "args": [
+                          {
+                            "arg": {
+                              "field": "01a2b446-b431-76eb-bc10-b5b7ba197bcb",
+                              "of": "b"
+                            },
+                            "letters": "ascii",
+                            "op": "foldCase"
+                          },
+                          {
+                            "arg": {
+                              "follow": [
+                                "01a2b446-b431-76e6-bd0b-30e1ed16f818"
+                              ],
+                              "noun": "01a2b446-b42a-719c-a530-82f65decc1c3"
+                            },
+                            "letters": "ascii",
+                            "op": "foldCase"
+                          }
+                        ],
+                        "op": "eq"
+                      }
+                    ],
+                    "op": "all"
+                  },
+                  "list": "01a2b446-b42a-719e-b591-705269f76dd4",
+                  "op": "exists"
+                }
+              ],
+              "op": "not"
+            }
+          ],
+          "op": "all"
+        },
+        "title": "目前設定的 repo 沒有被別的專案綁定"
+      }
+    }
+  },
+  "id": "01a2b446-b42a-71b2-a8d1-003ec507aded",
+  "notes": "出處：23 §2 第 1 點之 2；D117、D136。否則能建立專案的人，可以先佔住別人的 repo。刪除專案時從名詞「平台上已經綁定的規格 repo」拿掉，屬於 29 §7。兩個平台接同一個 repo 防不了，在 Rule 01a2b2ac-0655-77b3-bc6f-f223c8e5aa45。",
+  "parent": "01a2b446-b42a-71aa-be95-bd620930b015",
+  "rank": "a3",
+  "statement": [
+    {
+      "text": "平台上一個規格 repo 同時只能給一個專案用：已經被別的專案綁定的 repo 不能設定。只填位置不佔住 repo，驗證通過、證明有讀寫權限時才算綁定，clone 之前再檢查一次。綁定它的專案刪除之後，可以重新綁定。"
+    }
+  ]
+}

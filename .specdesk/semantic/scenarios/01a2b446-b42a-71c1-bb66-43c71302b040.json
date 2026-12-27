@@ -1,0 +1,115 @@
+{
+  "demonstrates": [
+    "01a2b446-b42a-71bb-afb4-2a22dffa4704"
+  ],
+  "examples": {
+    "expects": [
+      {
+        "id": "01a2b446-c431-7096-a2de-47f297fc2d13",
+        "source": {
+          "predicate": "01a2b446-bf58-766b-8656-ba18eb8dadd5"
+        }
+      },
+      {
+        "id": "01a2b446-c431-7097-b011-3b5e4231684e",
+        "source": {
+          "formula": "01a2b446-bf58-7674-b03d-4015362be55c"
+        }
+      }
+    ],
+    "inputs": [
+      {
+        "id": "01a2b446-c431-7093-9a8e-648572f7cb46",
+        "source": {
+          "noun": "01a2b446-b42a-71a7-a1b6-a4c2eff5825d"
+        }
+      },
+      {
+        "id": "01a2b446-c431-7094-9416-4898f9d2c31b",
+        "source": {
+          "noun": "01a2b446-b42a-71a9-9fdf-42db1693f9be"
+        }
+      },
+      {
+        "id": "01a2b446-c431-7095-9e16-ea74616a3cd1",
+        "source": {
+          "noun": "01a2b1fd-d11b-730d-b127-891d83a2b040"
+        }
+      }
+    ],
+    "rows": [
+      {
+        "expect": {
+          "01a2b446-c431-7096-a2de-47f297fc2d13": true,
+          "01a2b446-c431-7097-b011-3b5e4231684e": "main"
+        },
+        "id": "01a2b446-c431-7098-bc02-3ad01315f857",
+        "source": "requirement",
+        "title": "以預設分支為目標",
+        "values": {
+          "01a2b446-c431-7093-9a8e-648572f7cb46": "main",
+          "01a2b446-c431-7094-9416-4898f9d2c31b": {},
+          "01a2b446-c431-7095-9e16-ea74616a3cd1": "main"
+        }
+      },
+      {
+        "expect": {
+          "01a2b446-c431-7096-a2de-47f297fc2d13": false,
+          "01a2b446-c431-7097-b011-3b5e4231684e": "main"
+        },
+        "id": "01a2b446-c431-7099-80a0-3c0e082f3355",
+        "source": "requirement",
+        "title": "以別的分支為目標",
+        "values": {
+          "01a2b446-c431-7093-9a8e-648572f7cb46": "main",
+          "01a2b446-c431-7094-9416-4898f9d2c31b": {},
+          "01a2b446-c431-7095-9e16-ea74616a3cd1": "2.0"
+        }
+      }
+    ]
+  },
+  "given": [
+    {
+      "text": [
+        {
+          "text": "專案預設分支是 "
+        },
+        {
+          "value": "01a2b446-c431-7097-b011-3b5e4231684e"
+        },
+        {
+          "text": "，repo 裡還沒有 Workspace"
+        }
+      ]
+    }
+  ],
+  "id": "01a2b446-b42a-71c1-bb66-43c71302b040",
+  "then": [
+    {
+      "text": [
+        {
+          "text": "可以 merge 到這條分支是 "
+        },
+        {
+          "value": "01a2b446-c431-7096-a2de-47f297fc2d13"
+        }
+      ]
+    }
+  ],
+  "title": "還沒有 Workspace 的專案開變更集",
+  "when": [
+    {
+      "text": [
+        {
+          "text": "變更集以 "
+        },
+        {
+          "value": "01a2b446-c431-7095-9e16-ea74616a3cd1"
+        },
+        {
+          "text": " 為目標"
+        }
+      ]
+    }
+  ]
+}

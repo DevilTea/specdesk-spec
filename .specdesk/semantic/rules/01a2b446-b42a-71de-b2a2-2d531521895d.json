@@ -1,0 +1,53 @@
+{
+  "anchors": [
+    {
+      "kind": "effect",
+      "operationId": "01a2b446-b42a-71ad-b179-fca17b9546ca",
+      "outcome": "01a2b446-b44c-7631-8853-0dfb4b4bffd7"
+    }
+  ],
+  "expression": {
+    "effects": [
+      {
+        "outcome": "01a2b446-b44c-7631-8853-0dfb4b4bffd7",
+        "set": {
+          "01a2b446-b42a-71a7-a1b6-a4c2eff5825d": {
+            "noun": "01a2b446-b42a-71a6-86d7-bd25f8566e6a"
+          }
+        }
+      }
+    ],
+    "formulas": {
+      "01a2b446-bf58-7674-b03d-4015362be55c": {
+        "expression": {
+          "args": [
+            {
+              "follow": [
+                "01a2b446-b432-7138-a56f-625e908b87dd"
+              ],
+              "noun": "01a2b446-b42a-71a9-9fdf-42db1693f9be"
+            },
+            {
+              "noun": "01a2b446-b42a-71a7-a1b6-a4c2eff5825d"
+            }
+          ],
+          "op": "coalesce"
+        },
+        "key": "projectDefaultBranch",
+        "title": "專案預設分支",
+        "type": {
+          "type": "text"
+        }
+      }
+    }
+  },
+  "id": "01a2b446-b42a-71de-b2a2-2d531521895d",
+  "notes": "出處：23 §2 第 1 點之 4、第 4 點；D166。改了會留下操作紀錄，在 Rule「fetch 成功時，記下遠端現在的預設分支」。",
+  "parent": "01a2b446-b42a-71d8-acb8-8a487714e37c",
+  "rank": "a2",
+  "statement": [
+    {
+      "text": "專案預設分支是遠端的預設分支；有設定覆寫時用覆寫的。每次 fetch 都重新讀遠端的，遠端改了，專案預設分支就跟著改。"
+    }
+  ]
+}

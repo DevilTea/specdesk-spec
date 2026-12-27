@@ -1,0 +1,71 @@
+{
+  "id": "01a2b446-b42a-71ae-bab9-fb3fa6d68ea1",
+  "key": "cloneRepository",
+  "notes": "出處：23 §2 第 1、3 點；D25、D181。失敗的先後順序，和 RFC 沒有給的代碼、名稱，都不是需求（owner 2026-12-26 決定的原則，specdesk#347）。",
+  "outcomes": [
+    {
+      "changes": [],
+      "code": "auth.scope_denied",
+      "id": "01a2b446-b44c-7632-b1d0-1ebfc4d142c7",
+      "key": "forbidden",
+      "kind": "failure",
+      "title": "不能設定這個專案的連線"
+    },
+    {
+      "changes": [],
+      "code": "project.archived",
+      "id": "01a2b446-b44c-7633-a526-b8c420fad876",
+      "key": "archived",
+      "kind": "failure",
+      "title": "專案封存中，要先解除封存"
+    },
+    {
+      "changes": [],
+      "code": "repository.already_cloned",
+      "id": "01a2b446-b44c-7634-b321-90bdf92e608c",
+      "key": "alreadyCloned",
+      "kind": "failure",
+      "title": "已經 clone 過"
+    },
+    {
+      "changes": [],
+      "code": "repository.not_verified",
+      "id": "01a2b446-b44c-7635-8e5a-9297d5e0844f",
+      "key": "notVerified",
+      "kind": "failure",
+      "title": "連線還沒有驗證"
+    },
+    {
+      "changes": [],
+      "code": "repository.already_bound",
+      "id": "01a2b446-b44c-7636-8547-1023e4a01bbb",
+      "key": "alreadyBound",
+      "kind": "failure",
+      "title": "這個 repo 已經是別的專案的規格 repo"
+    },
+    {
+      "changes": [],
+      "code": "repository.clone_failed",
+      "id": "01a2b446-b44c-7637-8485-001cfc2bfd0d",
+      "key": "cloneFailed",
+      "kind": "failure",
+      "source": "environment",
+      "title": "這次沒有 clone 成功"
+    },
+    {
+      "changes": [
+        "01a2b446-b42a-71a1-a3a0-aeebc9510738"
+      ],
+      "code": "setup_completed",
+      "id": "01a2b446-b44c-7638-8150-ba7d576b73ca",
+      "key": "completed",
+      "kind": "success",
+      "title": "接好了"
+    }
+  ],
+  "params": [
+    "01a2b1cc-9914-71f9-92f3-d545942af6e5",
+    "01a2b1cc-9914-71fa-9704-69e0e22ae658"
+  ],
+  "title": "clone 規格 repo"
+}

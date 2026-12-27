@@ -1,0 +1,89 @@
+{
+  "anchors": [
+    {
+      "kind": "condition",
+      "operationId": "01a2b446-b42a-71ae-bab9-fb3fa6d68ea1",
+      "outcome": "01a2b446-b44c-7634-b321-90bdf92e608c",
+      "predicate": "01a2b446-bf57-762c-a165-35e4b210eb0d"
+    },
+    {
+      "kind": "condition",
+      "operationId": "01a2b446-b42a-71ae-bab9-fb3fa6d68ea1",
+      "outcome": "01a2b446-b44c-7635-8e5a-9297d5e0844f",
+      "predicate": "01a2b446-bf58-766a-a727-e96f6f8d2b07"
+    },
+    {
+      "kind": "effect",
+      "operationId": "01a2b446-b42a-71ae-bab9-fb3fa6d68ea1",
+      "outcome": "01a2b446-b44c-7638-8150-ba7d576b73ca"
+    }
+  ],
+  "expression": {
+    "effects": [
+      {
+        "outcome": "01a2b446-b44c-7638-8150-ba7d576b73ca",
+        "set": {
+          "01a2b446-b42a-71a1-a3a0-aeebc9510738": {
+            "literal": {
+              "type": "boolean",
+              "value": true
+            }
+          }
+        }
+      }
+    ],
+    "predicates": {
+      "01a2b446-bf57-762c-a165-35e4b210eb0d": {
+        "key": "repositoryIsNotCloned",
+        "predicate": {
+          "args": [
+            {
+              "noun": "01a2b446-b42a-71a1-a3a0-aeebc9510738"
+            },
+            {
+              "literal": {
+                "type": "boolean",
+                "value": false
+              }
+            }
+          ],
+          "op": "eq"
+        },
+        "title": "還沒有 clone"
+      },
+      "01a2b446-bf58-766a-a727-e96f6f8d2b07": {
+        "key": "connectionIsVerified",
+        "predicate": {
+          "args": [
+            {
+              "noun": "01a2b446-b42a-71a2-8cab-8a40dd1bf903"
+            },
+            {
+              "literal": {
+                "type": "boolean",
+                "value": true
+              }
+            }
+          ],
+          "op": "eq"
+        },
+        "title": "目前的連線設定驗證過"
+      }
+    }
+  },
+  "id": "01a2b446-b42a-71ba-8573-c22feda700c7",
+  "notes": "出處：23 §1、§2 第 1、3 點；D25、D181。完成之後專案進入哪一個狀態，看 repo 裡有沒有 Workspace，屬於 29 §8。資料目錄之後遺失時重新 clone，不是這個操作（23 §6）。",
+  "parent": "01a2b446-b42a-71aa-be95-bd620930b015",
+  "rank": "aB",
+  "statement": [
+    {
+      "text": "連線驗證過才能 clone。服務自己把 repo clone 到資料目錄，不使用、也不碰任何人現有的 checkout；部署在本機或團隊伺服器都一樣。clone 成功，專案的 "
+    },
+    {
+      "plain": "G0"
+    },
+    {
+      "text": " 就完成。"
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "definition": [
+    {
+      "text": "專案的操作紀錄裡，定期 fetch 開始失敗、恢復，和遠端換了預設分支的紀錄（22 §4；D166、D202）。"
+    }
+  ],
+  "id": "01a2b4ff-47d4-7550-b5b9-4a66bcec7377",
+  "key": "fetchLog",
+  "title": "操作紀錄裡 fetch 和預設分支的紀錄",
+  "type": {
+    "fields": [
+      {
+        "id": "01a2b4ff-47fd-76e9-ae82-5d9987f9680f",
+        "key": "action",
+        "title": "發生什麼事",
+        "type": {
+          "type": "enum",
+          "values": [
+            {
+              "id": "01a2b4ff-47fd-76ea-a72e-9e457e5ef712",
+              "title": "定期 fetch 開始失敗",
+              "value": "startedFailing"
+            },
+            {
+              "id": "01a2b4ff-47fd-76eb-811f-bac871638e81",
+              "title": "定期 fetch 恢復",
+              "value": "recovered"
+            },
+            {
+              "id": "01a2b4ff-47fd-76ec-89bb-7966d6ba9038",
+              "title": "遠端換了預設分支",
+              "value": "defaultBranchChanged"
+            }
+          ]
+        }
+      },
+      {
+        "id": "01a2b4ff-47fd-76ed-9c59-4ece2b6c23b4",
+        "key": "failure",
+        "title": "失敗的分類；只有開始失敗才有值",
+        "type": {
+          "optional": true,
+          "type": "text"
+        }
+      },
+      {
+        "id": "01a2b4ff-47fd-76ee-9623-de92fa525a7c",
+        "key": "branch",
+        "title": "新的預設分支；只有換了預設分支才有值",
+        "type": {
+          "optional": true,
+          "type": "text"
+        }
+      }
+    ],
+    "type": "list"
+  }
+}

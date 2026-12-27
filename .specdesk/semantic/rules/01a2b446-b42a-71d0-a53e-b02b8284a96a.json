@@ -1,0 +1,77 @@
+{
+  "anchors": [
+    {
+      "kind": "condition",
+      "operationId": "01a2b446-b42a-71cd-b8c6-908c75744106",
+      "outcome": "01a2b446-b585-730a-b4db-de424fa0f062",
+      "predicate": "01a2b446-bf58-766c-aca4-646bb60bba62"
+    }
+  ],
+  "expression": {
+    "predicates": {
+      "01a2b446-bf58-766c-aca4-646bb60bba62": {
+        "key": "keyHasNoPassphrase",
+        "predicate": {
+          "args": [
+            {
+              "args": [
+                {
+                  "follow": [
+                    "01a2b446-b584-77ab-8683-df884bf82110"
+                  ],
+                  "noun": "01a2b446-b42a-71c5-99c6-f8971d83e053"
+                },
+                {
+                  "literal": {
+                    "type": "enum",
+                    "value": "01a2b446-b584-77a9-ab04-b04b24e188c8"
+                  }
+                }
+              ],
+              "op": "neq"
+            },
+            {
+              "args": [
+                {
+                  "args": [
+                    {
+                      "follow": [
+                        "01a2b446-b584-77ac-985a-c3398a312456"
+                      ],
+                      "noun": "01a2b446-b42a-71c5-99c6-f8971d83e053"
+                    },
+                    {
+                      "literal": {
+                        "type": "boolean",
+                        "value": false
+                      }
+                    }
+                  ],
+                  "op": "coalesce"
+                },
+                {
+                  "literal": {
+                    "type": "boolean",
+                    "value": false
+                  }
+                }
+              ],
+              "op": "eq"
+            }
+          ],
+          "op": "any"
+        },
+        "title": "沒有 passphrase"
+      }
+    }
+  },
+  "id": "01a2b446-b42a-71d0-a53e-b02b8284a96a",
+  "notes": "出處：23 §7 第 1 點；D27。警告是送出之前畫面顯示的，沒有檢查。",
+  "parent": "01a2b446-b42a-71cc-96ef-355dfec01fde",
+  "rank": "a1",
+  "statement": [
+    {
+      "text": "匯入的私鑰不能有 passphrase。匯入之前，Workbench 明確警告：這把金鑰可能能存取帳號下所有的 repo，服務被入侵時整個帳號都會暴露，要停用 specdesk 的存取，就得把其他地方用的同一把一起換掉。"
+    }
+  ]
+}

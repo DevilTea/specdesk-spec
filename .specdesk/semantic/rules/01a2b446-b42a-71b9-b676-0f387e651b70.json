@@ -1,0 +1,79 @@
+{
+  "anchors": [
+    {
+      "kind": "effect",
+      "operationId": "01a2b446-b42a-71ad-b179-fca17b9546ca",
+      "outcome": "01a2b446-b44c-7631-8853-0dfb4b4bffd7"
+    }
+  ],
+  "constrains": [
+    "01a2b240-a083-77d2-9923-fd9aaef8f59a"
+  ],
+  "expression": {
+    "effects": [
+      {
+        "outcome": "01a2b446-b44c-7631-8853-0dfb4b4bffd7",
+        "set": {
+          "01a2b240-a082-751c-8343-9c625ebe9d87": {
+            "condition": {
+              "args": [
+                {
+                  "noun": "01a2b446-b42a-71a1-a3a0-aeebc9510738"
+                },
+                {
+                  "literal": {
+                    "type": "boolean",
+                    "value": true
+                  }
+                }
+              ],
+              "op": "eq"
+            },
+            "else": {
+              "condition": {
+                "args": [
+                  {
+                    "noun": "01a2b446-b42a-71a4-b6ca-4b5d46e7b4f4"
+                  },
+                  {
+                    "literal": {
+                      "type": "enum",
+                      "value": "01a2b446-b431-76ec-b7ac-b554a425755b"
+                    }
+                  }
+                ],
+                "op": "eq"
+              },
+              "else": {
+                "literal": {
+                  "type": "boolean",
+                  "value": false
+                }
+              },
+              "op": "if",
+              "then": {
+                "literal": {
+                  "type": "boolean",
+                  "value": true
+                }
+              }
+            },
+            "op": "if",
+            "then": {
+              "noun": "01a2b240-a082-751c-8343-9c625ebe9d87"
+            }
+          }
+        }
+      }
+    ]
+  },
+  "id": "01a2b446-b42a-71b9-b676-0f387e651b70",
+  "notes": "出處：23 §2 第 1 點之 3、第 6 點；D87。",
+  "parent": "01a2b446-b42a-71aa-be95-bd620930b015",
+  "rank": "aA",
+  "statement": [
+    {
+      "text": "寫入測試的結果決定變更集備份用哪一種 ref。clone 之後就定下來，之後重新驗證也不會改，否則找不到已經有的備份。"
+    }
+  ]
+}

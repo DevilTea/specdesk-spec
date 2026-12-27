@@ -1,0 +1,89 @@
+{
+  "id": "01a2b446-b42a-71ad-b179-fca17b9546ca",
+  "key": "verifyConnection",
+  "notes": "出處：23 §2 第 1 點；D87、D136、D175、D201、D205。讀不到時只回失敗的分類。失敗的先後順序，和 RFC 沒有給的代碼、名稱，都不是需求（owner 2026-12-26 決定的原則，specdesk#347）。",
+  "outcomes": [
+    {
+      "changes": [],
+      "code": "auth.scope_denied",
+      "id": "01a2b446-b44c-7629-9c82-4722948c84a9",
+      "key": "forbidden",
+      "kind": "failure",
+      "title": "不能設定這個專案的連線"
+    },
+    {
+      "changes": [],
+      "code": "project.archived",
+      "id": "01a2b446-b44c-762a-a2bc-d835b78cad66",
+      "key": "archived",
+      "kind": "failure",
+      "title": "專案封存中，要先解除封存"
+    },
+    {
+      "changes": [],
+      "code": "repository.not_configured",
+      "id": "01a2b446-b44c-762b-ad84-cbb5e83d6a90",
+      "key": "notConfigured",
+      "kind": "failure",
+      "title": "還沒有設定遠端或認證"
+    },
+    {
+      "changes": [],
+      "code": "repository.host_key_not_trusted",
+      "id": "01a2b446-b44c-762c-9bad-46d5b94661fa",
+      "key": "hostKeyNotTrusted",
+      "kind": "failure",
+      "title": "主機金鑰還沒有確認，或和確認過的不同"
+    },
+    {
+      "changes": [],
+      "code": "repository.read_failed",
+      "id": "01a2b446-b44c-762d-aeb3-8b72429fcab9",
+      "key": "readFailed",
+      "kind": "failure",
+      "title": "讀不到遠端"
+    },
+    {
+      "changes": [],
+      "code": "repository.empty",
+      "id": "01a2b446-b44c-762e-b95c-6596b63881b5",
+      "key": "emptyRepository",
+      "kind": "failure",
+      "title": "repo 裡沒有任何 commit"
+    },
+    {
+      "changes": [],
+      "code": "repository.already_bound",
+      "id": "01a2b446-b44c-762f-832f-7bfba2c360a2",
+      "key": "alreadyBound",
+      "kind": "failure",
+      "title": "這個 repo 已經是別的專案的規格 repo"
+    },
+    {
+      "changes": [],
+      "code": "repository.write_refused",
+      "id": "01a2b446-b44c-7630-802e-b8ea51717289",
+      "key": "writeRefused",
+      "kind": "failure",
+      "title": "沒有寫入權限"
+    },
+    {
+      "changes": [
+        "01a2b446-b42a-71a2-8cab-8a40dd1bf903",
+        "01a2b446-b42a-719e-b591-705269f76dd4",
+        "01a2b446-b42a-71a7-a1b6-a4c2eff5825d",
+        "01a2b240-a082-751c-8343-9c625ebe9d87"
+      ],
+      "code": "connection_verified",
+      "id": "01a2b446-b44c-7631-8853-0dfb4b4bffd7",
+      "key": "verified",
+      "kind": "success",
+      "title": "連線可以用"
+    }
+  ],
+  "params": [
+    "01a2b1cc-9914-71f9-92f3-d545942af6e5",
+    "01a2b1cc-9914-71fa-9704-69e0e22ae658"
+  ],
+  "title": "驗證連線"
+}

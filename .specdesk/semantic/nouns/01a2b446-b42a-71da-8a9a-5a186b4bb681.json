@@ -1,0 +1,50 @@
+{
+  "definition": [
+    {
+      "text": "服務讀一條分支時，Workspace 的 manifest 和設定是什麼情況（23 §2「最後一份有效設定」；D62、D225）。"
+    }
+  ],
+  "id": "01a2b446-b42a-71da-8a9a-5a186b4bb681",
+  "key": "branchManifest",
+  "title": "分支上的 Workspace manifest",
+  "type": {
+    "type": "enum",
+    "values": [
+      {
+        "id": "01a2b446-b587-743b-98a0-5db0c2976b0f",
+        "title": "讀得到，設定合法",
+        "value": "valid"
+      },
+      {
+        "id": "01a2b446-b587-743c-8300-1e883e698183",
+        "title": "Workspace 不見了",
+        "value": "workspaceMissing"
+      },
+      {
+        "id": "01a2b446-b587-743d-8350-97309d85fffa",
+        "title": "manifest 不是 object",
+        "value": "notAnObject"
+      },
+      {
+        "id": "01a2b446-b587-743e-b7f9-b0a38cc8b173",
+        "title": "沒有 schemaVersion",
+        "value": "versionMissing"
+      },
+      {
+        "id": "01a2b446-b587-743f-8701-1b03f0686887",
+        "title": "schemaVersion 不是整數",
+        "value": "versionNotInteger"
+      },
+      {
+        "id": "01a2b446-b587-7440-8b5a-52630d2b3e5f",
+        "title": "schemaVersion 是別的版本號",
+        "value": "otherVersion"
+      },
+      {
+        "id": "01a2b446-b587-7441-80f4-ebaa2d24145f",
+        "title": "設定不合法",
+        "value": "settingsInvalid"
+      }
+    ]
+  }
+}

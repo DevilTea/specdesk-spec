@@ -1,0 +1,74 @@
+{
+  "expression": {
+    "predicates": {
+      "01a2b446-bf58-7670-ba32-27ecd389a9a6": {
+        "key": "credentialReminderIsDue",
+        "predicate": {
+          "args": [
+            {
+              "args": [
+                {
+                  "noun": "01a2b446-b42a-71c6-a47a-b8df7bd438b8"
+                }
+              ],
+              "op": "isPresent"
+            },
+            {
+              "args": [
+                {
+                  "follow": [
+                    "01a2b446-b584-77b0-9b27-4b617ddda144"
+                  ],
+                  "noun": "01a2b446-b42a-71c6-a47a-b8df7bd438b8"
+                }
+              ],
+              "op": "isPresent"
+            },
+            {
+              "args": [
+                {
+                  "args": [
+                    {
+                      "follow": [
+                        "01a2b446-b584-77b0-9b27-4b617ddda144"
+                      ],
+                      "noun": "01a2b446-b42a-71c6-a47a-b8df7bd438b8"
+                    },
+                    {
+                      "noun": "01a2b1cc-9914-71f8-92b0-bc9b59149f0b"
+                    }
+                  ],
+                  "op": "sub"
+                },
+                {
+                  "literal": {
+                    "type": "duration",
+                    "value": "P14D"
+                  }
+                }
+              ],
+              "op": "lte"
+            }
+          ],
+          "op": "all"
+        },
+        "title": "要提醒"
+      }
+    }
+  },
+  "id": "01a2b446-b42a-71d7-84ac-222085282078",
+  "notes": "出處：23 §7 第 1 點；D119、D226。D226 說的是 HTTPS token，到期日由人填。換了認證之後看新的到期日；過期之後還沒有換也照樣提醒，是推得的。在哪裡提醒屬於 27。",
+  "parent": "01a2b446-b42a-71cc-96ef-355dfec01fde",
+  "rank": "a8",
+  "statement": [
+    {
+      "text": "填了到期日的認證，到期前 "
+    },
+    {
+      "number": "14"
+    },
+    {
+      "text": " 天開始提醒專案管理者。"
+    }
+  ]
+}

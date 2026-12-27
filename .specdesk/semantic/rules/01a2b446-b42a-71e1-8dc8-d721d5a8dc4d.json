@@ -1,0 +1,55 @@
+{
+  "constrains": [
+    "01a281a0-0f54-73c2-943d-45821371f811"
+  ],
+  "expression": {
+    "predicates": {
+      "01a2b446-bf58-7676-9227-9f889af8cf72": {
+        "key": "workspacePolicyAllows",
+        "predicate": {
+          "args": [
+            {
+              "args": [
+                {
+                  "noun": "01a2b2ac-0655-77aa-b0d4-ec5bdcdd0c8b"
+                },
+                {
+                  "literal": {
+                    "type": "enum",
+                    "value": "01a2b2ac-0784-74d3-bffb-7091379e001c"
+                  }
+                }
+              ],
+              "op": "eq"
+            },
+            {
+              "args": [
+                {
+                  "noun": "01a2819e-c66b-7600-8b2f-0bd78d6b865c"
+                },
+                {
+                  "literal": {
+                    "type": "boolean",
+                    "value": true
+                  }
+                }
+              ],
+              "op": "eq"
+            }
+          ],
+          "op": "all"
+        },
+        "title": "Workspace 的政策允許個人 token 帶那些權限"
+      }
+    }
+  },
+  "id": "01a2b446-b42a-71e1-8dc8-d721d5a8dc4d",
+  "notes": "出處：23 §2 第 1 點、「最後一份有效設定」；D85、D166、D181、D225。schema 是別的版本時也照禁止處理，是推得的：讀不到這個版本的政策。這裡的 「這條分支的設定」 是專案預設分支的。\n〔缺口 #347-24｜由例子直接給〕補好後：計算 token 權限的公式改讀 workspacePolicyAllows，不直接讀例子給的「Workspace 允許個人 token 帶不能授予 Agent token 的權限」。",
+  "parent": "01a2b446-b42a-71d8-acb8-8a487714e37c",
+  "rank": "a5",
+  "statement": [
+    {
+      "text": "專案預設分支上的 Workspace 設定不能用時，個人 token 的政策照禁止處理，不改用最後一份有效的設定；Workbench 把這個情況標出來。"
+    }
+  ]
+}

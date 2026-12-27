@@ -1,0 +1,117 @@
+{
+  "demonstrates": [
+    "01a2b446-b42a-71d3-8503-f631b688b0d4"
+  ],
+  "examples": {
+    "expects": [
+      {
+        "id": "01a2b446-c432-7811-8e4c-e4330f36dd0a",
+        "source": {
+          "predicate": "01a2b446-bf58-766d-9334-162510ebc0ac"
+        }
+      }
+    ],
+    "inputs": [
+      {
+        "id": "01a2b446-c432-780f-bff0-4a2696db2ddd",
+        "source": {
+          "noun": "01a2b446-b42a-719c-a530-82f65decc1c3"
+        }
+      },
+      {
+        "id": "01a2b446-c432-7810-a5aa-dd3e6c94b8e8",
+        "source": {
+          "noun": "01a2b446-b42a-71cb-aa50-e0cd174f76e6"
+        }
+      }
+    ],
+    "rows": [
+      {
+        "expect": {
+          "01a2b446-c432-7811-8e4c-e4330f36dd0a": true
+        },
+        "id": "01a2b446-c432-7812-aefa-89396f57c6cc",
+        "source": "requirement",
+        "title": "沒有轉址",
+        "values": {
+          "01a2b446-c432-780f-bff0-4a2696db2ddd": {
+            "01a2b446-b431-76e4-a910-4f0e114470ab": "01a2b446-b431-76df-880f-d95ba29e5340",
+            "01a2b446-b431-76e5-a7db-a12e50ca4dcd": "host-a",
+            "01a2b446-b431-76e6-bd0b-30e1ed16f818": "team/spec"
+          },
+          "01a2b446-c432-7810-a5aa-dd3e6c94b8e8": "host-a"
+        }
+      },
+      {
+        "expect": {
+          "01a2b446-c432-7811-8e4c-e4330f36dd0a": true
+        },
+        "id": "01a2b446-c432-7813-8ade-3186e20882c3",
+        "source": "requirement",
+        "title": "repo 改名，還是同一台主機",
+        "values": {
+          "01a2b446-c432-780f-bff0-4a2696db2ddd": {
+            "01a2b446-b431-76e4-a910-4f0e114470ab": "01a2b446-b431-76df-880f-d95ba29e5340",
+            "01a2b446-b431-76e5-a7db-a12e50ca4dcd": "host-a",
+            "01a2b446-b431-76e6-bd0b-30e1ed16f818": "team/spec"
+          },
+          "01a2b446-c432-7810-a5aa-dd3e6c94b8e8": "HOST-A"
+        }
+      },
+      {
+        "expect": {
+          "01a2b446-c432-7811-8e4c-e4330f36dd0a": false
+        },
+        "id": "01a2b446-c432-7814-b3e8-6e51f018cb59",
+        "source": "requirement",
+        "title": "轉到別的主機",
+        "values": {
+          "01a2b446-c432-780f-bff0-4a2696db2ddd": {
+            "01a2b446-b431-76e4-a910-4f0e114470ab": "01a2b446-b431-76df-880f-d95ba29e5340",
+            "01a2b446-b431-76e5-a7db-a12e50ca4dcd": "host-a",
+            "01a2b446-b431-76e6-bd0b-30e1ed16f818": "team/spec"
+          },
+          "01a2b446-c432-7810-a5aa-dd3e6c94b8e8": "host-b"
+        }
+      }
+    ]
+  },
+  "given": [
+    {
+      "text": [
+        {
+          "text": "遠端是 "
+        },
+        {
+          "value": "01a2b446-c432-780f-bff0-4a2696db2ddd"
+        }
+      ]
+    }
+  ],
+  "id": "01a2b446-b42a-71e5-b60f-7e75ffee3f6e",
+  "then": [
+    {
+      "text": [
+        {
+          "text": "送 token 是 "
+        },
+        {
+          "value": "01a2b446-c432-7811-8e4c-e4330f36dd0a"
+        }
+      ]
+    }
+  ],
+  "title": "HTTPS 的請求被轉址",
+  "when": [
+    {
+      "text": [
+        {
+          "text": "請求要送到 "
+        },
+        {
+          "value": "01a2b446-c432-7810-a5aa-dd3e6c94b8e8"
+        }
+      ]
+    }
+  ]
+}

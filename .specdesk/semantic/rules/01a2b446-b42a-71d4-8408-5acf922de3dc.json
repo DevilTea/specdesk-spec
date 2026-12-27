@@ -1,0 +1,157 @@
+{
+  "anchors": [
+    {
+      "kind": "condition",
+      "operationId": "01a2b446-b42a-71ce-a0b3-497dd3f638e8",
+      "outcome": "01a2b446-b585-730e-9ecd-3be4ac8b4032",
+      "predicate": "01a2b446-bf58-766e-b66e-2197b21bd04a"
+    },
+    {
+      "kind": "effect",
+      "operationId": "01a2b446-b42a-71ce-a0b3-497dd3f638e8",
+      "outcome": "01a2b446-b585-730f-a7b7-22cac07b0515"
+    }
+  ],
+  "expression": {
+    "effects": [
+      {
+        "outcome": "01a2b446-b585-730f-a7b7-22cac07b0515",
+        "set": {
+          "01a2b446-b42a-71a2-8cab-8a40dd1bf903": {
+            "literal": {
+              "type": "boolean",
+              "value": false
+            }
+          },
+          "01a2b446-b42a-71c8-afcb-c700c8e6b5b7": {
+            "noun": "01a2b446-b42a-71ca-8f16-8a5c85cbd2ed"
+          }
+        }
+      }
+    ],
+    "predicates": {
+      "01a2b446-bf58-766e-b66e-2197b21bd04a": {
+        "key": "hostStillPresentsThisKey",
+        "predicate": {
+          "args": [
+            {
+              "args": [
+                {
+                  "noun": "01a2b446-b42a-71c9-b2c5-e08b79ecfab1"
+                }
+              ],
+              "op": "isPresent"
+            },
+            {
+              "args": [
+                {
+                  "noun": "01a2b446-b42a-71ca-8f16-8a5c85cbd2ed"
+                },
+                {
+                  "args": [
+                    {
+                      "noun": "01a2b446-b42a-71c9-b2c5-e08b79ecfab1"
+                    },
+                    {
+                      "literal": {
+                        "type": "text",
+                        "value": ""
+                      }
+                    }
+                  ],
+                  "op": "coalesce"
+                }
+              ],
+              "op": "contains"
+            }
+          ],
+          "op": "all"
+        },
+        "title": "主機給的在確認的那些裡"
+      },
+      "01a2b446-bf58-766f-878c-59813ae978ad": {
+        "key": "hostKeyIsTrusted",
+        "predicate": {
+          "args": [
+            {
+              "args": [
+                {
+                  "args": [
+                    {
+                      "noun": "01a2b446-b42a-719c-a530-82f65decc1c3"
+                    }
+                  ],
+                  "op": "isPresent"
+                }
+              ],
+              "op": "not"
+            },
+            {
+              "args": [
+                {
+                  "follow": [
+                    "01a2b446-b431-76e4-a910-4f0e114470ab"
+                  ],
+                  "noun": "01a2b446-b42a-719c-a530-82f65decc1c3"
+                },
+                {
+                  "literal": {
+                    "type": "enum",
+                    "value": "01a2b446-b431-76de-9179-cbda33cbb64b"
+                  }
+                }
+              ],
+              "op": "neq"
+            },
+            {
+              "args": [
+                {
+                  "args": [
+                    {
+                      "noun": "01a2b446-b42a-71c9-b2c5-e08b79ecfab1"
+                    }
+                  ],
+                  "op": "isPresent"
+                },
+                {
+                  "args": [
+                    {
+                      "noun": "01a2b446-b42a-71c8-afcb-c700c8e6b5b7"
+                    },
+                    {
+                      "args": [
+                        {
+                          "noun": "01a2b446-b42a-71c9-b2c5-e08b79ecfab1"
+                        },
+                        {
+                          "literal": {
+                            "type": "text",
+                            "value": ""
+                          }
+                        }
+                      ],
+                      "op": "coalesce"
+                    }
+                  ],
+                  "op": "contains"
+                }
+              ],
+              "op": "all"
+            }
+          ],
+          "op": "any"
+        },
+        "title": "可以連線：不是用 SSH，或金鑰是確認過的"
+      }
+    }
+  },
+  "id": "01a2b446-b42a-71d4-8408-5acf922de3dc",
+  "notes": "出處：23 §2 第 1 點之 3、§7；D201、D202。確認時再連線一次、不同就不記，是推得的（D201）：確認的要是服務之後真的會連到的那一把。重新確認之後連線要重新驗證，是 owner 2026-12-26 的原則（specdesk#347），由協調者定。",
+  "parent": "01a2b446-b42a-71cc-96ef-355dfec01fde",
+  "rank": "a5",
+  "statement": [
+    {
+      "text": "用 SSH 連線時，主機金鑰要先由專案管理者確認：服務連線取得金鑰、顯示指紋，由他對照平台公布的指紋，也可以直接貼上 known_hosts。服務不自動信任第一次連線；一台主機有好幾把金鑰時全部記下。確認的時候主機給的不在裡面，就不記。之後主機給的金鑰不在確認過的裡面，就停止連線，要重新確認；重新確認取代原本的，連線也要重新驗證。"
+    }
+  ]
+}

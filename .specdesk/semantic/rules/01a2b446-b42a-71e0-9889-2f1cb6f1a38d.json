@@ -1,0 +1,76 @@
+{
+  "constrains": [
+    "01a2b2ac-0655-77ac-bfcc-51fdec767f40"
+  ],
+  "decisionTable": {
+    "hitPolicy": "unique",
+    "id": "01a2b446-bf7a-7039-8dfc-8ffbbe154d95",
+    "inputs": [
+      {
+        "id": "01a2b446-bf7a-703a-9019-c56ef1bfd1a1",
+        "source": {
+          "noun": "01a2b446-b42a-71da-8a9a-5a186b4bb681"
+        }
+      }
+    ],
+    "key": "manifestReading",
+    "outputs": [
+      {
+        "id": "01a2b446-bf7a-703b-bbbc-3914fea3bb06",
+        "key": "settings",
+        "title": "設定",
+        "type": {
+          "noun": "01a2b2ac-0655-77aa-b0d4-ec5bdcdd0c8b"
+        }
+      }
+    ],
+    "rules": [
+      {
+        "id": "01a2b446-bf7a-703c-a461-94bd88e68623",
+        "key": "valid",
+        "then": {
+          "01a2b446-bf7a-703b-bbbc-3914fea3bb06": "01a2b2ac-0784-74d3-bffb-7091379e001c"
+        },
+        "when": {
+          "01a2b446-bf7a-703a-9019-c56ef1bfd1a1": "01a2b446-b587-743b-98a0-5db0c2976b0f"
+        }
+      },
+      {
+        "id": "01a2b446-bf7a-703d-a8e9-c7db492bcf10",
+        "key": "broken",
+        "then": {
+          "01a2b446-bf7a-703b-bbbc-3914fea3bb06": "01a2b2ac-0784-74d4-8793-d13c4052ebc3"
+        },
+        "when": {
+          "01a2b446-bf7a-703a-9019-c56ef1bfd1a1": [
+            "01a2b446-b587-743c-8300-1e883e698183",
+            "01a2b446-b587-743d-8350-97309d85fffa",
+            "01a2b446-b587-743e-b7f9-b0a38cc8b173",
+            "01a2b446-b587-743f-8701-1b03f0686887",
+            "01a2b446-b587-7441-80f4-ebaa2d24145f"
+          ]
+        }
+      },
+      {
+        "id": "01a2b446-bf7a-703e-aeb7-435749ba6c18",
+        "key": "other",
+        "then": {
+          "01a2b446-bf7a-703b-bbbc-3914fea3bb06": "01a2b2ac-0784-74d5-80ad-648dc96b3575"
+        },
+        "when": {
+          "01a2b446-bf7a-703a-9019-c56ef1bfd1a1": "01a2b446-b587-7440-8b5a-52630d2b3e5f"
+        }
+      }
+    ],
+    "title": "這條分支的設定能不能用"
+  },
+  "id": "01a2b446-b42a-71e0-9889-2f1cb6f1a38d",
+  "notes": "出處：23 §2「最後一份有效設定」；D62、D181、D225。設定不能用時改用哪一份，在 Rule 01a2b2ac-0655-77ac-bfcc-51fdec767f40。從來沒有 Workspace 的專案（未初始化）不看這張表；已經正常的專案，預設分支上的 Workspace 不見了，也不會回到未初始化。merge 驗證過的結果也算讀到，沒有檢查。",
+  "parent": "01a2b446-b42a-71d8-acb8-8a487714e37c",
+  "rank": "a4",
+  "statement": [
+    {
+      "text": "服務讀一條分支時，Workspace 不見了、manifest 不是 object、沒有 schemaVersion、schemaVersion 不是整數，或設定不合法，都算設定不能用；schemaVersion 是別的版本號時先升級。服務 merge 時驗證過的結果，也算讀到一份有效的設定。"
+    }
+  ]
+}

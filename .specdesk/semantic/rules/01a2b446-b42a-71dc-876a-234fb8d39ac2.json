@@ -1,0 +1,186 @@
+{
+  "anchors": [
+    {
+      "kind": "condition",
+      "operationId": "01a2b446-b42a-71ac-b1af-a426264dc870",
+      "outcome": "01a2b446-b44c-7627-8e93-885e67ad0865",
+      "predicate": "01a2b446-bf58-7672-8d00-2106f8a0ea49"
+    },
+    {
+      "kind": "effect",
+      "operationId": "01a2b446-b42a-71ac-b1af-a426264dc870",
+      "outcome": "01a2b446-b44c-7628-bf4d-328a89f5781f"
+    }
+  ],
+  "expression": {
+    "effects": [
+      {
+        "outcome": "01a2b446-b44c-7628-bf4d-328a89f5781f",
+        "set": {
+          "01a2b446-b42a-71a9-9fdf-42db1693f9be": {
+            "record": {
+              "01a2b446-b432-7138-a56f-625e908b87dd": {
+                "follow": [
+                  "01a2b446-b431-76f5-8cd1-3b70ef96467a"
+                ],
+                "noun": "01a2b446-b42a-71a8-9d06-299a155a8786"
+              },
+              "01a2b446-b432-7139-9690-45980a08b11b": {
+                "follow": [
+                  "01a2b446-b431-76f6-a9ff-f04b23a380a7"
+                ],
+                "noun": "01a2b446-b42a-71a8-9d06-299a155a8786"
+              },
+              "01a2b446-b432-713a-809b-f02250251c30": {
+                "follow": [
+                  "01a2b446-b431-76f7-b3c6-d56cc82d7c56"
+                ],
+                "noun": "01a2b446-b42a-71a8-9d06-299a155a8786"
+              }
+            }
+          }
+        }
+      }
+    ],
+    "formulas": {
+      "01a2b446-bf58-7671-964f-ed869348bb9a": {
+        "expression": {
+          "args": [
+            {
+              "follow": [
+                "01a2b446-b432-7139-9690-45980a08b11b"
+              ],
+              "noun": "01a2b446-b42a-71a9-9fdf-42db1693f9be"
+            },
+            {
+              "literal": {
+                "type": "duration",
+                "value": "PT5M"
+              }
+            }
+          ],
+          "op": "coalesce"
+        },
+        "key": "fetchIntervalInUse",
+        "title": "fetch 的間隔",
+        "type": {
+          "type": "duration"
+        }
+      }
+    },
+    "predicates": {
+      "01a2b446-bf58-7672-8d00-2106f8a0ea49": {
+        "key": "intervalIsLongEnough",
+        "predicate": {
+          "args": [
+            {
+              "args": [
+                {
+                  "args": [
+                    {
+                      "follow": [
+                        "01a2b446-b431-76f6-a9ff-f04b23a380a7"
+                      ],
+                      "noun": "01a2b446-b42a-71a8-9d06-299a155a8786"
+                    }
+                  ],
+                  "op": "isPresent"
+                }
+              ],
+              "op": "not"
+            },
+            {
+              "args": [
+                {
+                  "follow": [
+                    "01a2b446-b431-76f6-a9ff-f04b23a380a7"
+                  ],
+                  "noun": "01a2b446-b42a-71a8-9d06-299a155a8786"
+                },
+                {
+                  "literal": {
+                    "type": "duration",
+                    "value": "PT1M"
+                  }
+                }
+              ],
+              "op": "gte"
+            }
+          ],
+          "op": "any"
+        },
+        "title": "間隔不短於下限"
+      },
+      "01a2b446-bf58-7673-894a-4d187f88e23e": {
+        "key": "fetchIsDue",
+        "predicate": {
+          "args": [
+            {
+              "args": [
+                {
+                  "args": [
+                    {
+                      "noun": "01a2b446-b42a-71d9-a1fe-f536a6cf5c15"
+                    }
+                  ],
+                  "op": "isPresent"
+                }
+              ],
+              "op": "not"
+            },
+            {
+              "args": [
+                {
+                  "args": [
+                    {
+                      "noun": "01a2b1cc-9914-71f8-92b0-bc9b59149f0b"
+                    },
+                    {
+                      "args": [
+                        {
+                          "noun": "01a2b446-b42a-71d9-a1fe-f536a6cf5c15"
+                        },
+                        {
+                          "noun": "01a2b1cc-9914-71f8-92b0-bc9b59149f0b"
+                        }
+                      ],
+                      "op": "coalesce"
+                    }
+                  ],
+                  "op": "sub"
+                },
+                {
+                  "formula": "01a2b446-bf58-7671-964f-ed869348bb9a"
+                }
+              ],
+              "op": "gte"
+            }
+          ],
+          "op": "any"
+        },
+        "title": "該 fetch 了"
+      }
+    }
+  },
+  "id": "01a2b446-b42a-71dc-876a-234fb8d39ac2",
+  "notes": "出處：23 §2 第 6 點；D22、D204。最短一分鐘是 owner 2026-12-26 的原則（specdesk#347），由協調者定：太頻繁可能被 Git 平台限流，而且 merge 之前本來就會 fetch。",
+  "parent": "01a2b446-b42a-71d8-acb8-8a487714e37c",
+  "rank": "a0",
+  "statement": [
+    {
+      "text": "服務定期 fetch 每個專案的規格 repo，間隔預設 "
+    },
+    {
+      "number": "5"
+    },
+    {
+      "text": " 分鐘，各專案可以調整，最短 "
+    },
+    {
+      "number": "1"
+    },
+    {
+      "text": " 分鐘。間隔從上一次開始的時間算，那一次失敗也算。"
+    }
+  ]
+}

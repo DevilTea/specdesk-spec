@@ -1,0 +1,43 @@
+{
+  "definition": [
+    {
+      "text": "這個專案存在平台資料庫的營運設定；沒有值的項目用預設值（23 §2 第 4 點；D120、D204、D217）。"
+    }
+  ],
+  "id": "01a2b446-b42a-71a9-9fdf-42db1693f9be",
+  "key": "repositorySettings",
+  "title": "連線設定",
+  "type": {
+    "fields": [
+      {
+        "id": "01a2b446-b432-7138-a56f-625e908b87dd",
+        "key": "defaultBranchOverride",
+        "title": "預設分支的覆寫",
+        "type": {
+          "optional": true,
+          "type": "text"
+        }
+      },
+      {
+        "id": "01a2b446-b432-7139-9690-45980a08b11b",
+        "key": "fetchInterval",
+        "title": "fetch 的間隔",
+        "type": {
+          "min": "PT1M",
+          "optional": true,
+          "type": "duration"
+        }
+      },
+      {
+        "id": "01a2b446-b432-713a-809b-f02250251c30",
+        "key": "commitIdentity",
+        "title": "服務的 commit 用的身分",
+        "type": {
+          "optional": true,
+          "type": "text"
+        }
+      }
+    ],
+    "type": "record"
+  }
+}

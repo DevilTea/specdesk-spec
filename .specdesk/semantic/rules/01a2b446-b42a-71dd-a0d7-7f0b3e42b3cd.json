@@ -1,0 +1,334 @@
+{
+  "anchors": [
+    {
+      "kind": "condition",
+      "operationId": "01a2b446-b42a-71db-9241-d43e8001df5b"
+    },
+    {
+      "kind": "effect",
+      "operationId": "01a2b446-b42a-71db-9241-d43e8001df5b",
+      "outcome": "01a2b446-b587-7445-8e30-878e9734730a"
+    },
+    {
+      "kind": "effect",
+      "operationId": "01a2b446-b42a-71db-9241-d43e8001df5b",
+      "outcome": "01a2b446-b587-7444-ab97-3ff5679a6a72"
+    },
+    {
+      "kind": "effect",
+      "operationId": "01a2b446-b42a-71db-9241-d43e8001df5b",
+      "outcome": "01a2b446-b587-7443-b519-ee22ad1437ae"
+    }
+  ],
+  "constrains": [
+    "01a2b446-b42a-71d5-a5b3-8e7dd0f18ce8"
+  ],
+  "decisionTable": {
+    "hitPolicy": "first",
+    "id": "01a2b446-bf7a-7031-80a8-0448f34af3ca",
+    "inputs": [
+      {
+        "id": "01a2b446-bf7a-7032-a1d2-62ee3df92968",
+        "source": {
+          "noun": "01a2b446-b42a-71a1-a3a0-aeebc9510738"
+        }
+      },
+      {
+        "id": "01a2b446-bfbc-74fd-9cb4-1bd7507eeeaa",
+        "source": {
+          "output": "01a2b446-bf7a-7026-a923-50bc24b42b93"
+        }
+      }
+    ],
+    "key": "fetchResult",
+    "outputs": [
+      {
+        "id": "01a2b446-bf7a-7034-8a0f-8d678411ec94",
+        "key": "result",
+        "title": "結果",
+        "type": {
+          "outcome": true
+        }
+      }
+    ],
+    "rules": [
+      {
+        "id": "01a2b446-bf7a-7035-aa00-dea9a29e2c6e",
+        "key": "notCloned",
+        "then": {
+          "01a2b446-bf7a-7034-8a0f-8d678411ec94": "01a2b446-b587-7442-87ec-0b080ab4374e"
+        },
+        "when": {
+          "01a2b446-bf7a-7032-a1d2-62ee3df92968": false
+        }
+      },
+      {
+        "id": "01a2b446-bf7a-7036-b1b0-44051162b2ff",
+        "key": "credentials",
+        "then": {
+          "01a2b446-bf7a-7034-8a0f-8d678411ec94": "01a2b446-b587-7443-b519-ee22ad1437ae"
+        },
+        "when": {
+          "01a2b446-bfbc-74fd-9cb4-1bd7507eeeaa": "01a2b446-bf7a-7027-b4a7-4e8a57aba1a3"
+        }
+      },
+      {
+        "id": "01a2b446-bf7a-7037-adf1-ba31b8f17818",
+        "key": "ok",
+        "then": {
+          "01a2b446-bf7a-7034-8a0f-8d678411ec94": "01a2b446-b587-7445-8e30-878e9734730a"
+        },
+        "when": {
+          "01a2b446-bfbc-74fd-9cb4-1bd7507eeeaa": "01a2b446-bf7a-702b-9c2b-d4901ea459ee"
+        }
+      },
+      {
+        "id": "01a2b446-bf7a-7038-9269-720bfc77659c",
+        "key": "temporary",
+        "then": {
+          "01a2b446-bf7a-7034-8a0f-8d678411ec94": "01a2b446-b587-7444-ab97-3ff5679a6a72"
+        },
+        "when": {}
+      }
+    ],
+    "title": "這次 fetch 的結果"
+  },
+  "expression": {
+    "effects": [
+      {
+        "outcome": "01a2b446-b587-7445-8e30-878e9734730a",
+        "set": {
+          "01a2b2d8-0cc6-74b8-99d6-b177f82a9334": {
+            "literal": {
+              "type": "boolean",
+              "value": false
+            }
+          },
+          "01a2b446-b42a-71a7-a1b6-a4c2eff5825d": {
+            "noun": "01a2b446-b42a-71a6-86d7-bd25f8566e6a"
+          },
+          "01a2b446-b42a-71d9-a1fe-f536a6cf5c15": {
+            "noun": "01a2b1cc-9914-71f8-92b0-bc9b59149f0b"
+          },
+          "01a2b4ff-47d4-7550-b5b9-4a66bcec7377": {
+            "formula": "01a2b4ff-4e6a-708d-8df1-9c6e1ee60706"
+          }
+        }
+      },
+      {
+        "outcome": "01a2b446-b587-7444-ab97-3ff5679a6a72",
+        "set": {
+          "01a2b2d8-0cc6-74b8-99d6-b177f82a9334": {
+            "literal": {
+              "type": "boolean",
+              "value": true
+            }
+          },
+          "01a2b446-b42a-71d9-a1fe-f536a6cf5c15": {
+            "noun": "01a2b1cc-9914-71f8-92b0-bc9b59149f0b"
+          },
+          "01a2b4ff-47d4-7550-b5b9-4a66bcec7377": {
+            "formula": "01a2b4ff-4e6a-708e-b01a-ffbc6fe92b4e"
+          }
+        }
+      },
+      {
+        "outcome": "01a2b446-b587-7443-b519-ee22ad1437ae",
+        "set": {
+          "01a2b446-b42a-71d9-a1fe-f536a6cf5c15": {
+            "noun": "01a2b1cc-9914-71f8-92b0-bc9b59149f0b"
+          }
+        }
+      }
+    ],
+    "formulas": {
+      "01a2b4ff-4e6a-708d-8df1-9c6e1ee60706": {
+        "expression": {
+          "args": [
+            {
+              "as": "l",
+              "list": "01a2b4ff-47d4-7550-b5b9-4a66bcec7377",
+              "op": "collect"
+            },
+            {
+              "as": "b",
+              "list": "01a2b446-b42a-719e-b591-705269f76dd4",
+              "of": {
+                "record": {
+                  "01a2b4ff-47fd-76e9-ae82-5d9987f9680f": {
+                    "literal": {
+                      "type": "enum",
+                      "value": "01a2b4ff-47fd-76eb-811f-bac871638e81"
+                    }
+                  }
+                }
+              },
+              "op": "collect",
+              "where": {
+                "args": [
+                  {
+                    "args": [
+                      {
+                        "field": "01a2b446-b431-76e9-88be-e827f114dbd3",
+                        "of": "b"
+                      },
+                      {
+                        "noun": "01a2b446-b42a-7199-9e37-970cdc4285b1"
+                      }
+                    ],
+                    "op": "eq"
+                  },
+                  {
+                    "args": [
+                      {
+                        "noun": "01a2b2d8-0cc6-74b8-99d6-b177f82a9334"
+                      },
+                      {
+                        "literal": {
+                          "type": "boolean",
+                          "value": true
+                        }
+                      }
+                    ],
+                    "op": "eq"
+                  }
+                ],
+                "op": "all"
+              }
+            },
+            {
+              "as": "b",
+              "list": "01a2b446-b42a-719e-b591-705269f76dd4",
+              "of": {
+                "record": {
+                  "01a2b4ff-47fd-76e9-ae82-5d9987f9680f": {
+                    "literal": {
+                      "type": "enum",
+                      "value": "01a2b4ff-47fd-76ec-89bb-7966d6ba9038"
+                    }
+                  },
+                  "01a2b4ff-47fd-76ee-9623-de92fa525a7c": {
+                    "noun": "01a2b446-b42a-71a6-86d7-bd25f8566e6a"
+                  }
+                }
+              },
+              "op": "collect",
+              "where": {
+                "args": [
+                  {
+                    "args": [
+                      {
+                        "field": "01a2b446-b431-76e9-88be-e827f114dbd3",
+                        "of": "b"
+                      },
+                      {
+                        "noun": "01a2b446-b42a-7199-9e37-970cdc4285b1"
+                      }
+                    ],
+                    "op": "eq"
+                  },
+                  {
+                    "args": [
+                      {
+                        "noun": "01a2b446-b42a-71a6-86d7-bd25f8566e6a"
+                      },
+                      {
+                        "noun": "01a2b446-b42a-71a7-a1b6-a4c2eff5825d"
+                      }
+                    ],
+                    "op": "neq"
+                  }
+                ],
+                "op": "all"
+              }
+            }
+          ],
+          "op": "concat"
+        },
+        "key": "logAfterFetch",
+        "title": "fetch 成功之後的紀錄",
+        "type": {
+          "noun": "01a2b4ff-47d4-7550-b5b9-4a66bcec7377"
+        }
+      },
+      "01a2b4ff-4e6a-708e-b01a-ffbc6fe92b4e": {
+        "expression": {
+          "args": [
+            {
+              "as": "l",
+              "list": "01a2b4ff-47d4-7550-b5b9-4a66bcec7377",
+              "op": "collect"
+            },
+            {
+              "as": "b",
+              "list": "01a2b446-b42a-719e-b591-705269f76dd4",
+              "of": {
+                "record": {
+                  "01a2b4ff-47fd-76e9-ae82-5d9987f9680f": {
+                    "literal": {
+                      "type": "enum",
+                      "value": "01a2b4ff-47fd-76ea-a72e-9e457e5ef712"
+                    }
+                  },
+                  "01a2b4ff-47fd-76ed-9c59-4ece2b6c23b4": {
+                    "literal": {
+                      "type": "text",
+                      "value": "temporary"
+                    }
+                  }
+                }
+              },
+              "op": "collect",
+              "where": {
+                "args": [
+                  {
+                    "args": [
+                      {
+                        "field": "01a2b446-b431-76e9-88be-e827f114dbd3",
+                        "of": "b"
+                      },
+                      {
+                        "noun": "01a2b446-b42a-7199-9e37-970cdc4285b1"
+                      }
+                    ],
+                    "op": "eq"
+                  },
+                  {
+                    "args": [
+                      {
+                        "noun": "01a2b2d8-0cc6-74b8-99d6-b177f82a9334"
+                      },
+                      {
+                        "literal": {
+                          "type": "boolean",
+                          "value": false
+                        }
+                      }
+                    ],
+                    "op": "eq"
+                  }
+                ],
+                "op": "all"
+              }
+            }
+          ],
+          "op": "concat"
+        },
+        "key": "logAfterFailure",
+        "title": "fetch 失敗之後的紀錄",
+        "type": {
+          "noun": "01a2b4ff-47d4-7550-b5b9-4a66bcec7377"
+        }
+      }
+    }
+  },
+  "id": "01a2b446-b42a-71dd-a0d7-7f0b3e42b3cd",
+  "notes": "出處：22 §4、23 §2 第 1、6 點、§7；D166、D202、D204。什麼時候記在 Rule 01a2b2d8-0cc6-74c0-9d9d-5deacc615116 的表。認證失效的紀錄是狀態轉換，屬於第 29 章。\n〔缺口 #347-66｜換了寫法〕補好後：改成帶條件的 edit.add，不從「平台上已經綁定的規格 repo」算出要加的那一筆。\n〔缺口 #347-4｜換了寫法〕補好後：改成一次定期 fetch 處理每一個該 fetch 的專案的一個操作。",
+  "parent": "01a2b446-b42a-71d8-acb8-8a487714e37c",
+  "rank": "a1",
+  "statement": [
+    {
+      "text": "fetch 成功時，記下遠端現在的預設分支。失敗時預設分支不變：是認證的問題，專案進入認證失效；暫時性的錯誤，等到下一個間隔再試。開始失敗、恢復，和遠端換了預設分支，各記一筆操作紀錄；連續失敗時不重複記。"
+    }
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "id": "01a2b446-b42a-71ab-90f4-c440bbfafb16",
+  "key": "setRemote",
+  "notes": "出處：23 §2 第 1、7 點；D26、D136、D171、D203。Workspace 資料夾的路徑也在這一步指定，在 Rule 01a2b3fb-ac9c-7612-a732-affc9a7e6179。失敗的先後順序，和 RFC 沒有給的代碼、名稱，都不是需求（owner 2026-12-26 決定的原則，specdesk#347）。",
+  "outcomes": [
+    {
+      "changes": [],
+      "code": "auth.scope_denied",
+      "id": "01a2b446-b44c-761e-b644-ccfaecf67dd8",
+      "key": "forbidden",
+      "kind": "failure",
+      "title": "不能設定這個專案的連線"
+    },
+    {
+      "changes": [],
+      "code": "project.archived",
+      "id": "01a2b446-b44c-761f-85c6-3e3269c4f8c5",
+      "key": "archived",
+      "kind": "failure",
+      "title": "專案封存中，要先解除封存"
+    },
+    {
+      "changes": [],
+      "code": "repository.remote_fixed",
+      "id": "01a2b446-b44c-7620-87a7-c7f177b79cf2",
+      "key": "remoteFixed",
+      "kind": "failure",
+      "title": "已經 clone，不能換 repo"
+    },
+    {
+      "changes": [],
+      "code": "repository.local_not_allowed",
+      "id": "01a2b446-b44c-7621-8c06-31e87922740a",
+      "key": "localNotAllowed",
+      "kind": "failure",
+      "title": "平台沒有允許本機路徑"
+    },
+    {
+      "changes": [],
+      "code": "repository.inside_data_directory",
+      "id": "01a2b446-b44c-7622-9e97-a84054b60c6a",
+      "key": "insideDataDirectory",
+      "kind": "failure",
+      "title": "路徑在服務的資料目錄底下"
+    },
+    {
+      "changes": [],
+      "code": "repository.already_bound",
+      "id": "01a2b446-b44c-7623-93e3-f458190eeafe",
+      "key": "alreadyBound",
+      "kind": "failure",
+      "title": "這個 repo 已經是別的專案的規格 repo"
+    },
+    {
+      "changes": [
+        "01a2b446-b42a-719c-a530-82f65decc1c3",
+        "01a2b446-b42a-71c6-a47a-b8df7bd438b8",
+        "01a2b446-b42a-71a2-8cab-8a40dd1bf903",
+        "01a2b446-b42a-719e-b591-705269f76dd4"
+      ],
+      "code": "repository_saved",
+      "id": "01a2b446-b44c-7624-9084-e6012499213c",
+      "key": "saved",
+      "kind": "success",
+      "title": "存好了"
+    }
+  ],
+  "params": [
+    "01a2b1cc-9914-71f9-92f3-d545942af6e5",
+    "01a2b1cc-9914-71fa-9704-69e0e22ae658",
+    "01a2b446-b42a-719b-889d-6ec623ccf5da"
+  ],
+  "title": "設定規格 repo 的位置"
+}

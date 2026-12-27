@@ -1,0 +1,109 @@
+{
+  "anchors": [
+    {
+      "kind": "condition",
+      "operationId": "01a2b446-b42a-71ab-90f4-c440bbfafb16",
+      "outcome": "01a2b446-b44c-7621-8c06-31e87922740a",
+      "predicate": "01a2b446-bf57-7627-8a91-22cd86ca0e6e"
+    },
+    {
+      "kind": "condition",
+      "operationId": "01a2b446-b42a-71ab-90f4-c440bbfafb16",
+      "outcome": "01a2b446-b44c-7622-9e97-a84054b60c6a",
+      "predicate": "01a2b446-bf57-7628-921f-97afafca143f"
+    }
+  ],
+  "expression": {
+    "predicates": {
+      "01a2b446-bf57-7627-8a91-22cd86ca0e6e": {
+        "key": "localRemoteIsAllowed",
+        "predicate": {
+          "args": [
+            {
+              "args": [
+                {
+                  "follow": [
+                    "01a2b446-b431-76e1-bfe4-bedcf3f30dba"
+                  ],
+                  "noun": "01a2b446-b42a-719b-889d-6ec623ccf5da"
+                },
+                {
+                  "literal": {
+                    "type": "enum",
+                    "value": "01a2b446-b431-76e0-b17c-f05e913b4904"
+                  }
+                }
+              ],
+              "op": "neq"
+            },
+            {
+              "args": [
+                {
+                  "noun": "01a2b446-b42a-719f-962b-9ab004eb4133"
+                },
+                {
+                  "literal": {
+                    "type": "boolean",
+                    "value": true
+                  }
+                }
+              ],
+              "op": "eq"
+            }
+          ],
+          "op": "any"
+        },
+        "title": "不是本機路徑，或平台允許"
+      },
+      "01a2b446-bf57-7628-921f-97afafca143f": {
+        "key": "remoteIsOutsideDataDirectory",
+        "predicate": {
+          "args": [
+            {
+              "args": [
+                {
+                  "follow": [
+                    "01a2b446-b431-76e1-bfe4-bedcf3f30dba"
+                  ],
+                  "noun": "01a2b446-b42a-719b-889d-6ec623ccf5da"
+                },
+                {
+                  "literal": {
+                    "type": "enum",
+                    "value": "01a2b446-b431-76e0-b17c-f05e913b4904"
+                  }
+                }
+              ],
+              "op": "neq"
+            },
+            {
+              "args": [
+                {
+                  "noun": "01a2b446-b42a-71a0-be9c-f8dded25f4f2"
+                },
+                {
+                  "literal": {
+                    "type": "boolean",
+                    "value": false
+                  }
+                }
+              ],
+              "op": "eq"
+            }
+          ],
+          "op": "any"
+        },
+        "title": "不是資料目錄底下的本機路徑"
+      }
+    }
+  },
+  "id": "01a2b446-b42a-71b3-8b59-096413f172c0",
+  "notes": "出處：23 §1「本機來源」、§2 第 1 點；D26。避免讀到其他專案的 clone。只防誤用：外部的 repo 用 alternates 或符號連結指進資料目錄時擋不住，所以團隊伺服器不要打開這個設定。",
+  "parent": "01a2b446-b42a-71aa-be95-bd620930b015",
+  "rank": "a4",
+  "statement": [
+    {
+      "text": "本機的 repo 路徑和 file:// 位置也可以當遠端，只給試用和自動化測試用：要平台設定打開才行，正式部署預設關閉。打開時，也不接受服務資料目錄底下的路徑。"
+    }
+  ]
+}

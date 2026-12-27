@@ -1,0 +1,48 @@
+{
+  "id": "01a2b446-b42a-71ce-a0b3-497dd3f638e8",
+  "key": "trustHostKey",
+  "notes": "出處：23 §2 第 1 點之 3；D201。失敗的先後順序，和 RFC 沒有給的代碼、名稱，都不是需求（owner 2026-12-26 決定的原則，specdesk#347）。",
+  "outcomes": [
+    {
+      "changes": [],
+      "code": "auth.scope_denied",
+      "id": "01a2b446-b585-730c-9274-565da9662a0c",
+      "key": "forbidden",
+      "kind": "failure",
+      "title": "不能設定這個專案的連線"
+    },
+    {
+      "changes": [],
+      "code": "project.archived",
+      "id": "01a2b446-b585-730d-9faa-b2f8cf15b78a",
+      "key": "archived",
+      "kind": "failure",
+      "title": "專案封存中，要先解除封存"
+    },
+    {
+      "changes": [],
+      "code": "credential.host_key_differs",
+      "id": "01a2b446-b585-730e-9ecd-3be4ac8b4032",
+      "key": "hostKeyDiffers",
+      "kind": "failure",
+      "title": "主機現在給的金鑰不在確認的那些裡"
+    },
+    {
+      "changes": [
+        "01a2b446-b42a-71c8-afcb-c700c8e6b5b7",
+        "01a2b446-b42a-71a2-8cab-8a40dd1bf903"
+      ],
+      "code": "host_key_trusted",
+      "id": "01a2b446-b585-730f-a7b7-22cac07b0515",
+      "key": "trusted",
+      "kind": "success",
+      "title": "記住了"
+    }
+  ],
+  "params": [
+    "01a2b1cc-9914-71f9-92f3-d545942af6e5",
+    "01a2b1cc-9914-71fa-9704-69e0e22ae658",
+    "01a2b446-b42a-71ca-8f16-8a5c85cbd2ed"
+  ],
+  "title": "確認主機金鑰"
+}

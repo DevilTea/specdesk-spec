@@ -1,0 +1,98 @@
+{
+  "demonstrates": [
+    "01a2b446-b42a-71de-b2a2-2d531521895d"
+  ],
+  "examples": {
+    "expects": [
+      {
+        "id": "01a2b446-c433-7146-aee7-434e8aba6519",
+        "source": {
+          "formula": "01a2b446-bf58-7674-b03d-4015362be55c"
+        }
+      }
+    ],
+    "inputs": [
+      {
+        "id": "01a2b446-c433-7144-9b83-5975fc953ef3",
+        "source": {
+          "noun": "01a2b446-b42a-71a7-a1b6-a4c2eff5825d"
+        }
+      },
+      {
+        "id": "01a2b446-c433-7145-b29f-94d6c640c830",
+        "source": {
+          "noun": "01a2b446-b42a-71a9-9fdf-42db1693f9be"
+        }
+      }
+    ],
+    "rows": [
+      {
+        "expect": {
+          "01a2b446-c433-7146-aee7-434e8aba6519": "main"
+        },
+        "id": "01a2b446-c433-7147-87d9-6de62471fbda",
+        "source": "requirement",
+        "title": "沒有覆寫",
+        "values": {
+          "01a2b446-c433-7144-9b83-5975fc953ef3": "main",
+          "01a2b446-c433-7145-b29f-94d6c640c830": {}
+        }
+      },
+      {
+        "expect": {
+          "01a2b446-c433-7146-aee7-434e8aba6519": "develop"
+        },
+        "id": "01a2b446-c433-7148-aa94-b828249a5321",
+        "source": "requirement",
+        "title": "有覆寫",
+        "values": {
+          "01a2b446-c433-7144-9b83-5975fc953ef3": "main",
+          "01a2b446-c433-7145-b29f-94d6c640c830": {
+            "01a2b446-b432-7138-a56f-625e908b87dd": "develop"
+          }
+        }
+      }
+    ]
+  },
+  "given": [
+    {
+      "text": [
+        {
+          "text": "遠端的預設分支是 "
+        },
+        {
+          "value": "01a2b446-c433-7144-9b83-5975fc953ef3"
+        },
+        {
+          "text": "，連線設定是 "
+        },
+        {
+          "value": "01a2b446-c433-7145-b29f-94d6c640c830"
+        }
+      ]
+    }
+  ],
+  "id": "01a2b446-b42a-71ea-ba34-45253b5b85ea",
+  "then": [
+    {
+      "text": [
+        {
+          "text": "讀的是 "
+        },
+        {
+          "value": "01a2b446-c433-7146-aee7-434e8aba6519"
+        }
+      ]
+    }
+  ],
+  "title": "專案預設分支是哪一條",
+  "when": [
+    {
+      "text": [
+        {
+          "text": "服務要讀整個專案共用的設定"
+        }
+      ]
+    }
+  ]
+}

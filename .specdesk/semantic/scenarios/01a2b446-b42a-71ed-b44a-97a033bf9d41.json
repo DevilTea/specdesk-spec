@@ -1,0 +1,105 @@
+{
+  "demonstrates": [
+    "01a2b446-b42a-71e1-8dc8-d721d5a8dc4d"
+  ],
+  "examples": {
+    "expects": [
+      {
+        "id": "01a2b446-c433-7156-803a-760603e96aa6",
+        "source": {
+          "predicate": "01a2b446-bf58-7676-9227-9f889af8cf72"
+        }
+      }
+    ],
+    "inputs": [
+      {
+        "id": "01a2b446-c433-7154-95ad-2abc437413d2",
+        "source": {
+          "noun": "01a2b2ac-0655-77aa-b0d4-ec5bdcdd0c8b"
+        }
+      },
+      {
+        "id": "01a2b446-c433-7155-8644-d946c5348c78",
+        "source": {
+          "noun": "01a2819e-c66b-7600-8b2f-0bd78d6b865c"
+        }
+      }
+    ],
+    "rows": [
+      {
+        "expect": {
+          "01a2b446-c433-7156-803a-760603e96aa6": true
+        },
+        "id": "01a2b446-c433-7157-a20a-ffcd76918b9c",
+        "source": "requirement",
+        "title": "設定正常",
+        "values": {
+          "01a2b446-c433-7154-95ad-2abc437413d2": "01a2b2ac-0784-74d3-bffb-7091379e001c",
+          "01a2b446-c433-7155-8644-d946c5348c78": true
+        }
+      },
+      {
+        "expect": {
+          "01a2b446-c433-7156-803a-760603e96aa6": false
+        },
+        "id": "01a2b446-c433-7158-828c-8dbb481ec8b7",
+        "source": "requirement",
+        "title": "設定壞掉",
+        "values": {
+          "01a2b446-c433-7154-95ad-2abc437413d2": "01a2b2ac-0784-74d4-8793-d13c4052ebc3",
+          "01a2b446-c433-7155-8644-d946c5348c78": true
+        }
+      },
+      {
+        "expect": {
+          "01a2b446-c433-7156-803a-760603e96aa6": false
+        },
+        "id": "01a2b446-c433-7159-9637-9b64cff81d2d",
+        "source": "requirement",
+        "title": "設定正常，政策禁止",
+        "values": {
+          "01a2b446-c433-7154-95ad-2abc437413d2": "01a2b2ac-0784-74d3-bffb-7091379e001c",
+          "01a2b446-c433-7155-8644-d946c5348c78": false
+        }
+      }
+    ]
+  },
+  "given": [
+    {
+      "text": [
+        {
+          "text": "專案預設分支的設定是 "
+        },
+        {
+          "value": "01a2b446-c433-7154-95ad-2abc437413d2"
+        },
+        {
+          "text": "，寫的政策是允許"
+        }
+      ]
+    }
+  ],
+  "id": "01a2b446-b42a-71ed-b44a-97a033bf9d41",
+  "then": [
+    {
+      "text": [
+        {
+          "text": "Workspace 的政策允許是 "
+        },
+        {
+          "value": "01a2b446-c433-7156-803a-760603e96aa6"
+        }
+      ]
+    }
+  ],
+  "title": "設定壞掉時的個人 token 政策",
+  "when": [
+    {
+      "text": [
+        {
+          "text": "個人 token 送出核准"
+        }
+      ]
+    }
+  ]
+}

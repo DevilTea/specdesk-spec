@@ -1,0 +1,65 @@
+{
+  "expression": {
+    "predicates": {
+      "01a2b446-bf58-766d-9334-162510ebc0ac": {
+        "key": "tokenGoesToThisHost",
+        "predicate": {
+          "args": [
+            {
+              "args": [
+                {
+                  "noun": "01a2b446-b42a-719c-a530-82f65decc1c3"
+                }
+              ],
+              "op": "isPresent"
+            },
+            {
+              "args": [
+                {
+                  "follow": [
+                    "01a2b446-b431-76e5-a7db-a12e50ca4dcd"
+                  ],
+                  "noun": "01a2b446-b42a-719c-a530-82f65decc1c3"
+                }
+              ],
+              "op": "isPresent"
+            },
+            {
+              "args": [
+                {
+                  "arg": {
+                    "noun": "01a2b446-b42a-71cb-aa50-e0cd174f76e6"
+                  },
+                  "letters": "ascii",
+                  "op": "foldCase"
+                },
+                {
+                  "arg": {
+                    "follow": [
+                      "01a2b446-b431-76e5-a7db-a12e50ca4dcd"
+                    ],
+                    "noun": "01a2b446-b42a-719c-a530-82f65decc1c3"
+                  },
+                  "letters": "ascii",
+                  "op": "foldCase"
+                }
+              ],
+              "op": "eq"
+            }
+          ],
+          "op": "all"
+        },
+        "title": "要送 token"
+      }
+    }
+  },
+  "id": "01a2b446-b42a-71d3-8503-f631b688b0d4",
+  "notes": "出處：23 §2 第 1 點；D171、D203。",
+  "parent": "01a2b446-b42a-71cc-96ef-355dfec01fde",
+  "rank": "a4",
+  "statement": [
+    {
+      "text": "HTTPS token 只送給遠端所在的主機。遇到轉址照樣跟著走，所以改名的 repo 仍然能用，但是轉到別的主機時不送 token。"
+    }
+  ]
+}
