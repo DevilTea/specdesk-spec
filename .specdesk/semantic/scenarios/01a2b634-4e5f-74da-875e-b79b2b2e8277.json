@@ -1,0 +1,135 @@
+{
+  "demonstrates": [
+    "01a2b634-4e5f-74d6-9fd9-4e5194e08ee5"
+  ],
+  "examples": {
+    "expects": [
+      {
+        "id": "01a2b634-5c20-77e4-a849-3b768b80227f",
+        "source": {
+          "predicate": "01a2b634-5880-70fd-8b3a-0121824d21da"
+        }
+      }
+    ],
+    "inputs": [
+      {
+        "id": "01a2b634-5c20-77e3-bc25-d3e35ff481a8",
+        "source": {
+          "noun": "01a2b634-4e5f-74d5-bbaa-fdd8552f588f"
+        }
+      }
+    ],
+    "rows": [
+      {
+        "expect": {
+          "01a2b634-5c20-77e4-a849-3b768b80227f": true
+        },
+        "id": "01a2b634-5c20-77e5-913c-aa0a7349dbef",
+        "source": "requirement",
+        "title": "一個輸出是結果",
+        "values": {
+          "01a2b634-5c20-77e3-bc25-d3e35ff481a8": [
+            {
+              "01a2b634-5072-723e-9998-72cdf6fd66fe": "result",
+              "01a2b634-5072-723f-8e60-ffb1651b99d3": true
+            }
+          ]
+        }
+      },
+      {
+        "expect": {
+          "01a2b634-5c20-77e4-a849-3b768b80227f": false
+        },
+        "id": "01a2b634-5c20-77e6-a0e6-c5ccaa204b43",
+        "source": "requirement",
+        "title": "兩個輸出都是結果",
+        "values": {
+          "01a2b634-5c20-77e3-bc25-d3e35ff481a8": [
+            {
+              "01a2b634-5072-723e-9998-72cdf6fd66fe": "result",
+              "01a2b634-5072-723f-8e60-ffb1651b99d3": true
+            },
+            {
+              "01a2b634-5072-723e-9998-72cdf6fd66fe": "fallback",
+              "01a2b634-5072-723f-8e60-ffb1651b99d3": true
+            }
+          ]
+        }
+      },
+      {
+        "expect": {
+          "01a2b634-5c20-77e4-a849-3b768b80227f": true
+        },
+        "id": "01a2b634-5c20-77e7-907d-06ce6a16b9ba",
+        "source": "requirement",
+        "title": "一個是結果，一個是金額",
+        "values": {
+          "01a2b634-5c20-77e3-bc25-d3e35ff481a8": [
+            {
+              "01a2b634-5072-723e-9998-72cdf6fd66fe": "result",
+              "01a2b634-5072-723f-8e60-ffb1651b99d3": true
+            },
+            {
+              "01a2b634-5072-723e-9998-72cdf6fd66fe": "amount",
+              "01a2b634-5072-723f-8e60-ffb1651b99d3": false
+            }
+          ]
+        }
+      },
+      {
+        "expect": {
+          "01a2b634-5c20-77e4-a849-3b768b80227f": true
+        },
+        "id": "01a2b634-5c20-77e8-846d-a41cb31c9028",
+        "source": "derived",
+        "title": "沒有輸出是結果",
+        "values": {
+          "01a2b634-5c20-77e3-bc25-d3e35ff481a8": [
+            {
+              "01a2b634-5072-723e-9998-72cdf6fd66fe": "amount",
+              "01a2b634-5072-723f-8e60-ffb1651b99d3": false
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "given": [
+    {
+      "text": [
+        {
+          "text": "Rule 錨在操作「退款」上"
+        }
+      ]
+    }
+  ],
+  "id": "01a2b634-4e5f-74da-875e-b79b2b2e8277",
+  "then": [
+    {
+      "text": [
+        {
+          "text": "最多一個輸出是操作的結果："
+        },
+        {
+          "value": "01a2b634-5c20-77e4-a849-3b768b80227f"
+        },
+        {
+          "text": "；不是時寫入拒絕"
+        }
+      ]
+    }
+  ],
+  "title": "兩個輸出都寫操作的結果",
+  "when": [
+    {
+      "text": [
+        {
+          "text": "Agent 寫入決策表，輸出是 "
+        },
+        {
+          "value": "01a2b634-5c20-77e3-bc25-d3e35ff481a8"
+        }
+      ]
+    }
+  ]
+}

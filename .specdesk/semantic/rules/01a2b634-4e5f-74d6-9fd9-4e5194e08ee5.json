@@ -1,0 +1,50 @@
+{
+  "expression": {
+    "predicates": {
+      "01a2b634-5880-70fd-8b3a-0121824d21da": {
+        "key": "atMostOneOutcomeOutput",
+        "predicate": {
+          "args": [
+            {
+              "as": "o",
+              "list": "01a2b634-4e5f-74d5-bbaa-fdd8552f588f",
+              "op": "count",
+              "where": {
+                "args": [
+                  {
+                    "field": "01a2b634-5072-723f-8e60-ffb1651b99d3",
+                    "of": "o"
+                  },
+                  {
+                    "literal": {
+                      "type": "boolean",
+                      "value": true
+                    }
+                  }
+                ],
+                "op": "eq"
+              }
+            },
+            {
+              "literal": {
+                "type": "integer",
+                "value": "1"
+              }
+            }
+          ],
+          "op": "lte"
+        },
+        "title": "最多一個輸出是操作的結果"
+      }
+    }
+  },
+  "id": "01a2b634-4e5f-74d6-9fd9-4e5194e08ee5",
+  "notes": "出處：11 §7.3 的欄的值和輸出〔共識：D463、D489 (2)〕；最多一個，RFC 只在〔實作〕段落寫明，由協調者定，依 owner 2026-12-26 的原則（specdesk#347）。一次呼叫只得到一個結果，兩個輸出可能互相矛盾。表自己就看得出來，是欄位的組合不允許，見 Rule 01a28417-9ea6-7657-bc78-f2b353a46510。別的型別的輸出不限。和上面兩條一樣沒有接到操作 writeRuleAnchors，只檢查決策表自己的內容。",
+  "parent": "01a2b2eb-e7cf-73e8-b9d3-e53d49233809",
+  "rank": "aCV",
+  "statement": [
+    {
+      "text": "一張決策表最多一個輸出的型別是操作的結果；寫了兩個以上時，寫入拒絕。"
+    }
+  ]
+}
