@@ -1,12 +1,12 @@
 {
   "definition": [
     {
-      "text": "專案的操作紀錄裡，在 specdesk 建立長期分支和 release tag 的紀錄（22 §4、23 §5.1）。"
+      "text": "專案的操作紀錄裡，在 specdesk 建立長期分支和 release tag，以及分支合併被退回的紀錄（22 §4、23 §5.1）。"
     }
   ],
   "id": "01a2b405-afc2-7451-926b-e0b120bad07c",
   "key": "branchLog",
-  "title": "操作紀錄裡建立長期分支和 release tag 的紀錄",
+  "title": "操作紀錄裡長期分支、分支合併和 release tag 的紀錄",
   "type": {
     "fields": [
       {
@@ -25,6 +25,11 @@
               "id": "01a2b405-b0fa-74f1-a7f8-c3fabffe2451",
               "title": "建立 release tag",
               "value": "tagCreated"
+            },
+            {
+              "id": "01a2b44c-a3ae-7435-b23e-8676cde4cac7",
+              "title": "分支合併被退回",
+              "value": "branchMergeRefused"
             }
           ]
         }
@@ -32,7 +37,7 @@
       {
         "id": "01a2b405-b0fa-74f2-b393-4d82f6b05d96",
         "key": "name",
-        "title": "分支或 tag 的名稱",
+        "title": "分支或 tag 的名稱；分支合併是目的分支",
         "type": {
           "type": "text"
         }
@@ -41,6 +46,15 @@
         "id": "01a2b405-b0fa-74f3-981c-cdc68ef02961",
         "key": "actor",
         "title": "誰做的",
+        "type": {
+          "optional": true,
+          "type": "text"
+        }
+      },
+      {
+        "id": "01a2b44c-a3ae-7436-8e8c-a14db87f7d9d",
+        "key": "source",
+        "title": "來源分支；只有分支合併才有值",
         "type": {
           "optional": true,
           "type": "text"

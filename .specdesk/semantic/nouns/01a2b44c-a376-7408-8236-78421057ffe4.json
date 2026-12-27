@@ -1,0 +1,32 @@
+{
+  "definition": [
+    {
+      "text": "一個變更集備份的 commit：parent，和 trailer 裡指到 commit 的欄位（22 §4.1；D87、D176、D182、D184）。"
+    }
+  ],
+  "id": "01a2b44c-a376-7408-8236-78421057ffe4",
+  "key": "backupTrailer",
+  "title": "備份 commit 的內容和 trailer",
+  "type": {
+    "fields": [
+      {
+        "id": "01a2b44c-a539-758c-a0d6-24a68a714e30",
+        "key": "sequence",
+        "title": "Specdesk-Sequence",
+        "type": {
+          "noun": "01a2b1fd-d11b-7311-bb12-7645a01d71fb"
+        }
+      },
+      {
+        "id": "01a2b44c-a539-758d-933d-4318a6a45cf1",
+        "key": "sourceCommit",
+        "title": "Specdesk-Source-Commit；只有合併變更集才有值",
+        "type": {
+          "optional": true,
+          "type": "text"
+        }
+      }
+    ],
+    "type": "record"
+  }
+}

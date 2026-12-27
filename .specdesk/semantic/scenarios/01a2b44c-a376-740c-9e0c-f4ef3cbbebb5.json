@@ -1,0 +1,287 @@
+{
+  "demonstrates": [
+    "01a2b44c-a376-740b-8fb9-ca69c488b0e9"
+  ],
+  "examples": {
+    "expects": [
+      {
+        "id": "01a2b44c-b32a-74dd-aca0-a08ce534a097",
+        "source": {
+          "predicate": "01a2b44c-abf8-7045-bb18-b389cdf0ab34"
+        }
+      },
+      {
+        "id": "01a2b44c-b32a-74de-96d2-96a4551404d0",
+        "source": {
+          "predicate": "01a2b44c-abf8-7046-81a0-232d56220483"
+        }
+      },
+      {
+        "id": "01a2b44c-b32a-74df-aaf0-7d82ffb6b634",
+        "source": {
+          "predicate": "01a2b44c-abf8-7047-b7ec-b61831cbe757"
+        }
+      }
+    ],
+    "inputs": [
+      {
+        "id": "01a2b44c-b329-745f-8669-cb5546e0d5c6",
+        "source": {
+          "noun": "01a2b1fd-d11b-7311-bb12-7645a01d71fb"
+        }
+      },
+      {
+        "id": "01a2b44c-b32a-74d9-b199-a838d0a62244",
+        "source": {
+          "noun": "01a2b231-b7e6-70d8-a206-21c3d74aa51f"
+        }
+      },
+      {
+        "id": "01a2b44c-b32a-74da-9234-88e3617d8960",
+        "source": {
+          "noun": "01a2b44c-a376-7409-a201-d0c5efdce055"
+        }
+      },
+      {
+        "id": "01a2b44c-b32a-74db-b031-0f5b44a3da15",
+        "source": {
+          "noun": "01a2b44c-a376-740a-b995-98712fc1652c"
+        }
+      },
+      {
+        "id": "01a2b44c-b32a-74dc-9195-96728d8b5b69",
+        "source": {
+          "noun": "01a2b44c-a376-7408-8236-78421057ffe4"
+        }
+      }
+    ],
+    "rows": [
+      {
+        "expect": {
+          "01a2b44c-b32a-74dd-aca0-a08ce534a097": true,
+          "01a2b44c-b32a-74de-96d2-96a4551404d0": true,
+          "01a2b44c-b32a-74df-aaf0-7d82ffb6b634": true
+        },
+        "id": "01a2b44c-b32a-74e0-ba15-e3dcc4deb5b3",
+        "source": "requirement",
+        "title": "沒有衝突",
+        "values": {
+          "01a2b44c-b329-745f-8669-cb5546e0d5c6": "3",
+          "01a2b44c-b32a-74d9-b199-a838d0a62244": "0",
+          "01a2b44c-b32a-74da-9234-88e3617d8960": [
+            {
+              "01a2b44c-a53a-7390-b888-524f2385ad3e": "c1"
+            }
+          ],
+          "01a2b44c-b32a-74db-b031-0f5b44a3da15": [],
+          "01a2b44c-b32a-74dc-9195-96728d8b5b69": {
+            "01a2b44c-a539-758c-a0d6-24a68a714e30": "3"
+          }
+        }
+      },
+      {
+        "expect": {
+          "01a2b44c-b32a-74dd-aca0-a08ce534a097": true,
+          "01a2b44c-b32a-74de-96d2-96a4551404d0": true,
+          "01a2b44c-b32a-74df-aaf0-7d82ffb6b634": true
+        },
+        "id": "01a2b44c-b32a-74e1-b2bb-11710a1bd388",
+        "source": "requirement",
+        "title": "兩個衝突，我方的版本在同一個 commit",
+        "values": {
+          "01a2b44c-b329-745f-8669-cb5546e0d5c6": "3",
+          "01a2b44c-b32a-74d9-b199-a838d0a62244": "2",
+          "01a2b44c-b32a-74da-9234-88e3617d8960": [
+            {
+              "01a2b44c-a53a-7390-b888-524f2385ad3e": "c1"
+            },
+            {
+              "01a2b44c-a53a-7390-b888-524f2385ad3e": "m2"
+            }
+          ],
+          "01a2b44c-b32a-74db-b031-0f5b44a3da15": [
+            {
+              "01a2b44c-a53a-7391-93cd-9fa2a6d81043": "m2",
+              "01a2b44c-a53a-7392-98fd-3e2b13630dbc": "semantic/rules/退款金額.json"
+            },
+            {
+              "01a2b44c-a53a-7391-93cd-9fa2a6d81043": "m2",
+              "01a2b44c-a53a-7392-98fd-3e2b13630dbc": "semantic/rules/退款期限.json"
+            }
+          ],
+          "01a2b44c-b32a-74dc-9195-96728d8b5b69": {
+            "01a2b44c-a539-758c-a0d6-24a68a714e30": "3"
+          }
+        }
+      },
+      {
+        "expect": {
+          "01a2b44c-b32a-74dd-aca0-a08ce534a097": true,
+          "01a2b44c-b32a-74de-96d2-96a4551404d0": true,
+          "01a2b44c-b32a-74df-aaf0-7d82ffb6b634": true
+        },
+        "id": "01a2b44c-b32a-74e2-b871-945b87d00f60",
+        "source": "requirement",
+        "title": "合併變更集，帶著來源的 commit",
+        "values": {
+          "01a2b44c-b329-745f-8669-cb5546e0d5c6": "3",
+          "01a2b44c-b32a-74d9-b199-a838d0a62244": "0",
+          "01a2b44c-b32a-74da-9234-88e3617d8960": [
+            {
+              "01a2b44c-a53a-7390-b888-524f2385ad3e": "c1"
+            },
+            {
+              "01a2b44c-a53a-7390-b888-524f2385ad3e": "s7"
+            }
+          ],
+          "01a2b44c-b32a-74db-b031-0f5b44a3da15": [],
+          "01a2b44c-b32a-74dc-9195-96728d8b5b69": {
+            "01a2b44c-a539-758c-a0d6-24a68a714e30": "3",
+            "01a2b44c-a539-758d-933d-4318a6a45cf1": "s7"
+          }
+        }
+      },
+      {
+        "expect": {
+          "01a2b44c-b32a-74dd-aca0-a08ce534a097": false,
+          "01a2b44c-b32a-74de-96d2-96a4551404d0": true,
+          "01a2b44c-b32a-74df-aaf0-7d82ffb6b634": true
+        },
+        "id": "01a2b44c-b32a-74e3-8842-3a0c7a4a5060",
+        "source": "requirement",
+        "title": "我方的版本沒有帶成 parent",
+        "values": {
+          "01a2b44c-b329-745f-8669-cb5546e0d5c6": "3",
+          "01a2b44c-b32a-74d9-b199-a838d0a62244": "1",
+          "01a2b44c-b32a-74da-9234-88e3617d8960": [
+            {
+              "01a2b44c-a53a-7390-b888-524f2385ad3e": "c1"
+            }
+          ],
+          "01a2b44c-b32a-74db-b031-0f5b44a3da15": [
+            {
+              "01a2b44c-a53a-7391-93cd-9fa2a6d81043": "m2",
+              "01a2b44c-a53a-7392-98fd-3e2b13630dbc": "semantic/rules/退款金額.json"
+            }
+          ],
+          "01a2b44c-b32a-74dc-9195-96728d8b5b69": {
+            "01a2b44c-a539-758c-a0d6-24a68a714e30": "3"
+          }
+        }
+      },
+      {
+        "expect": {
+          "01a2b44c-b32a-74dd-aca0-a08ce534a097": true,
+          "01a2b44c-b32a-74de-96d2-96a4551404d0": false,
+          "01a2b44c-b32a-74df-aaf0-7d82ffb6b634": true
+        },
+        "id": "01a2b44c-b32a-74e4-a0d6-6bd4f569b039",
+        "source": "requirement",
+        "title": "少寫一個衝突",
+        "values": {
+          "01a2b44c-b329-745f-8669-cb5546e0d5c6": "3",
+          "01a2b44c-b32a-74d9-b199-a838d0a62244": "2",
+          "01a2b44c-b32a-74da-9234-88e3617d8960": [
+            {
+              "01a2b44c-a53a-7390-b888-524f2385ad3e": "c1"
+            },
+            {
+              "01a2b44c-a53a-7390-b888-524f2385ad3e": "m2"
+            }
+          ],
+          "01a2b44c-b32a-74db-b031-0f5b44a3da15": [
+            {
+              "01a2b44c-a53a-7391-93cd-9fa2a6d81043": "m2",
+              "01a2b44c-a53a-7392-98fd-3e2b13630dbc": "semantic/rules/退款金額.json"
+            }
+          ],
+          "01a2b44c-b32a-74dc-9195-96728d8b5b69": {
+            "01a2b44c-a539-758c-a0d6-24a68a714e30": "3"
+          }
+        }
+      },
+      {
+        "expect": {
+          "01a2b44c-b32a-74dd-aca0-a08ce534a097": true,
+          "01a2b44c-b32a-74de-96d2-96a4551404d0": true,
+          "01a2b44c-b32a-74df-aaf0-7d82ffb6b634": false
+        },
+        "id": "01a2b44c-b32a-74e5-803c-76b9d5c9b742",
+        "source": "requirement",
+        "title": "序號不是備份當時的",
+        "values": {
+          "01a2b44c-b329-745f-8669-cb5546e0d5c6": "3",
+          "01a2b44c-b32a-74d9-b199-a838d0a62244": "0",
+          "01a2b44c-b32a-74da-9234-88e3617d8960": [
+            {
+              "01a2b44c-a53a-7390-b888-524f2385ad3e": "c1"
+            }
+          ],
+          "01a2b44c-b32a-74db-b031-0f5b44a3da15": [],
+          "01a2b44c-b32a-74dc-9195-96728d8b5b69": {
+            "01a2b44c-a539-758c-a0d6-24a68a714e30": "2"
+          }
+        }
+      }
+    ]
+  },
+  "given": [
+    {
+      "text": [
+        {
+          "text": "變更集的寫入序號是 "
+        },
+        {
+          "value": "01a2b44c-b329-745f-8669-cb5546e0d5c6"
+        },
+        {
+          "text": "，有 "
+        },
+        {
+          "value": "01a2b44c-b32a-74d9-b199-a838d0a62244"
+        },
+        {
+          "text": " 個衝突還沒解"
+        }
+      ]
+    }
+  ],
+  "id": "01a2b44c-a376-740c-9e0c-f4ef3cbbebb5",
+  "then": [
+    {
+      "text": [
+        {
+          "text": "trailer 指到的 commit 都是 parent 是 "
+        },
+        {
+          "value": "01a2b44c-b32a-74dd-aca0-a08ce534a097"
+        }
+      ]
+    }
+  ],
+  "title": "看一個備份 commit 的 trailer",
+  "when": [
+    {
+      "text": [
+        {
+          "text": "看它的備份：parent 是 "
+        },
+        {
+          "value": "01a2b44c-b32a-74da-9234-88e3617d8960"
+        },
+        {
+          "text": "，衝突的行是 "
+        },
+        {
+          "value": "01a2b44c-b32a-74db-b031-0f5b44a3da15"
+        },
+        {
+          "text": "，其他欄位是 "
+        },
+        {
+          "value": "01a2b44c-b32a-74dc-9195-96728d8b5b69"
+        }
+      ]
+    }
+  ]
+}

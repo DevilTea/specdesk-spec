@@ -1,0 +1,123 @@
+{
+  "expression": {
+    "predicates": {
+      "01a2b44c-abf8-7045-bb18-b389cdf0ab34": {
+        "key": "backupParentsHoldTheCommits",
+        "predicate": {
+          "args": [
+            {
+              "as": "c",
+              "holds": {
+                "as": "p",
+                "holds": {
+                  "args": [
+                    {
+                      "field": "01a2b44c-a53a-7390-b888-524f2385ad3e",
+                      "of": "p"
+                    },
+                    {
+                      "field": "01a2b44c-a53a-7391-93cd-9fa2a6d81043",
+                      "of": "c"
+                    }
+                  ],
+                  "op": "eq"
+                },
+                "list": "01a2b44c-a376-7409-a201-d0c5efdce055",
+                "op": "exists"
+              },
+              "list": "01a2b44c-a376-740a-b995-98712fc1652c",
+              "op": "forall"
+            },
+            {
+              "args": [
+                {
+                  "args": [
+                    {
+                      "args": [
+                        {
+                          "follow": [
+                            "01a2b44c-a539-758d-933d-4318a6a45cf1"
+                          ],
+                          "noun": "01a2b44c-a376-7408-8236-78421057ffe4"
+                        }
+                      ],
+                      "op": "isPresent"
+                    }
+                  ],
+                  "op": "not"
+                },
+                {
+                  "as": "p",
+                  "holds": {
+                    "args": [
+                      {
+                        "field": "01a2b44c-a53a-7390-b888-524f2385ad3e",
+                        "of": "p"
+                      },
+                      {
+                        "follow": [
+                          "01a2b44c-a539-758d-933d-4318a6a45cf1"
+                        ],
+                        "noun": "01a2b44c-a376-7408-8236-78421057ffe4"
+                      }
+                    ],
+                    "op": "eq"
+                  },
+                  "list": "01a2b44c-a376-7409-a201-d0c5efdce055",
+                  "op": "exists"
+                }
+              ],
+              "op": "any"
+            }
+          ],
+          "op": "all"
+        },
+        "title": "trailer 指到的 commit 都是 parent"
+      },
+      "01a2b44c-abf8-7046-81a0-232d56220483": {
+        "key": "oneLinePerConflict",
+        "predicate": {
+          "args": [
+            {
+              "as": "c",
+              "list": "01a2b44c-a376-740a-b995-98712fc1652c",
+              "op": "count"
+            },
+            {
+              "noun": "01a2b231-b7e6-70d8-a206-21c3d74aa51f"
+            }
+          ],
+          "op": "eq"
+        },
+        "title": "每個衝突一行"
+      },
+      "01a2b44c-abf8-7047-b7ec-b61831cbe757": {
+        "key": "backupKeepsTheSequence",
+        "predicate": {
+          "args": [
+            {
+              "follow": [
+                "01a2b44c-a539-758c-a0d6-24a68a714e30"
+              ],
+              "noun": "01a2b44c-a376-7408-8236-78421057ffe4"
+            },
+            {
+              "noun": "01a2b1fd-d11b-7311-bb12-7645a01d71fb"
+            }
+          ],
+          "op": "eq"
+        },
+        "title": "記的是當時的寫入序號"
+      }
+    }
+  },
+  "id": "01a2b44c-a376-740b-8fb9-ca69c488b0e9",
+  "notes": "出處：22 §4.1；D87、D176、D182、D184。commit 帶成 parent，內容才會跟著備份一起推上去。哪一種 commit 有哪些欄位在 Rule 01a2b2d8-0cc6-74cc-9d1c-033e76853167。\n〔缺口 #347-10｜只檢查一部分〕補好後：用接文字的運算寫出 Specdesk-Conflict 整行，例子列核對整行文字。",
+  "parent": "01a2b2d8-0cc6-74ca-be62-89cf20170b80",
+  "rank": "aA",
+  "statement": [
+    {
+      "text": "變更集備份的 trailer：每個還沒解的衝突寫一行 Specdesk-Conflict，內容是我方版本的 commit、一個空格，和資源在 Workspace 內的路徑。Specdesk-Sequence 是備份當時的寫入序號。Specdesk-Conflict 和 Specdesk-Source-Commit 指到的 commit，也都是這個備份 commit 的 parent。"
+    }
+  ]
+}

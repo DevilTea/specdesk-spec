@@ -1,0 +1,55 @@
+{
+  "anchors": [
+    {
+      "kind": "effect",
+      "operationId": "01a2b261-3879-7803-bec4-fcc6a67a1e5a",
+      "outcome": "01a2b261-48c1-71ad-9f59-47273f9c66db"
+    }
+  ],
+  "constrains": [
+    "01a2b2d8-0cc6-74be-a885-27900a80d624"
+  ],
+  "expression": {
+    "effects": [
+      {
+        "outcome": "01a2b261-48c1-71ad-9f59-47273f9c66db",
+        "set": {
+          "01a2b405-afc2-7451-926b-e0b120bad07c": {
+            "edit": {
+              "add": [
+                {
+                  "record": {
+                    "01a2b405-b0fa-74ef-9673-21b2b9856f95": {
+                      "literal": {
+                        "type": "enum",
+                        "value": "01a2b44c-a3ae-7435-b23e-8676cde4cac7"
+                      }
+                    },
+                    "01a2b405-b0fa-74f2-b393-4d82f6b05d96": {
+                      "noun": "01a2b261-3879-77eb-b8f6-671c65f72ad9"
+                    },
+                    "01a2b405-b0fa-74f3-981c-cdc68ef02961": {
+                      "noun": "01a2b1cc-9914-71fa-9704-69e0e22ae658"
+                    },
+                    "01a2b44c-a3ae-7436-8e8c-a14db87f7d9d": {
+                      "noun": "01a2b261-3879-77ea-a2ec-d6bf8ba00c62"
+                    }
+                  }
+                }
+              ]
+            }
+          }
+        }
+      }
+    ]
+  },
+  "id": "01a2b44c-a376-7406-a7e3-c8e85afd9327",
+  "notes": "出處：22 §4〔推得：D128〕、23 §5.1；D206。成功的分支合併產生 merge commit，留在 trailer。改開合併變更集時，記的是開變更集。push 被遠端拒絕是環境的事件，沒有檢查。\n〔缺口 #347-43｜只檢查一部分〕補好後：替分支合併的 push 被遠端拒絕加上在操作紀錄加一筆退回的 effect。",
+  "parent": "01a2b2d8-0cc6-74bc-a5a6-5ca1b40f217c",
+  "rank": "aE",
+  "statement": [
+    {
+      "text": "分支合併被退回時記進操作紀錄：來源、目的和執行的人。「退回」和變更集的 merge 一樣，是合併前的限制沒過，或 push 被遠端拒絕；沒有權限和專案狀態不正常的不記。"
+    }
+  ]
+}
