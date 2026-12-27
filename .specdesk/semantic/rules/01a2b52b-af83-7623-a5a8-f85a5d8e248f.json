@@ -1,0 +1,305 @@
+{
+  "constrains": [
+    "01a28465-18fc-7067-89d2-0a9d6bfc28a3"
+  ],
+  "expression": {
+    "formulas": {
+      "01a2b52b-ba02-763b-88eb-83f908b5afa8": {
+        "expression": {
+          "as": "m",
+          "list": "01a2b321-391a-738b-a945-47b0def03122",
+          "of": {
+            "record": {
+              "01a2b52b-b2ec-721e-b610-dd552441173d": {
+                "field": "01a2b321-391f-71cd-a863-a396650a4abf",
+                "of": "m"
+              },
+              "01a2b52b-b2ec-721f-aef9-6820e61cb6f0": {
+                "condition": {
+                  "args": [
+                    {
+                      "field": "01a2b321-391f-71d4-8072-14cb3554ba88",
+                      "of": "m"
+                    }
+                  ],
+                  "op": "isPresent"
+                },
+                "else": {
+                  "absent": true
+                },
+                "op": "if",
+                "then": {
+                  "field": "01a2b321-391f-71d4-8072-14cb3554ba88",
+                  "of": "m"
+                }
+              },
+              "01a2b52b-b2ec-7220-8702-78007518774b": {
+                "field": "01a2b321-391f-71d5-ba8c-1523e78420f1",
+                "of": "m"
+              },
+              "01a2b52b-b2ec-7221-9aa6-29ff661ffb64": {
+                "condition": {
+                  "args": [
+                    {
+                      "args": [
+                        {
+                          "args": [
+                            {
+                              "field": "01a2b321-391f-71d7-b0e4-bda1959b2f0c",
+                              "of": "m"
+                            }
+                          ],
+                          "op": "isPresent"
+                        }
+                      ],
+                      "op": "not"
+                    },
+                    {
+                      "args": [
+                        {
+                          "field": "01a2b321-391f-71d6-9f88-00d488d7ebcf",
+                          "of": "m"
+                        }
+                      ],
+                      "op": "isPresent"
+                    }
+                  ],
+                  "op": "all"
+                },
+                "else": {
+                  "absent": true
+                },
+                "op": "if",
+                "then": {
+                  "field": "01a2b321-391f-71d6-9f88-00d488d7ebcf",
+                  "of": "m"
+                }
+              },
+              "01a2b52b-b2ec-7222-b2aa-667b613f1e61": {
+                "condition": {
+                  "args": [
+                    {
+                      "field": "01a2b321-391f-71d7-b0e4-bda1959b2f0c",
+                      "of": "m"
+                    }
+                  ],
+                  "op": "isPresent"
+                },
+                "else": {
+                  "absent": true
+                },
+                "op": "if",
+                "then": {
+                  "field": "01a2b321-391f-71d7-b0e4-bda1959b2f0c",
+                  "of": "m"
+                }
+              }
+            }
+          },
+          "op": "collect"
+        },
+        "key": "messagesInArchive",
+        "title": "歸檔檔案裡的訊息",
+        "type": {
+          "noun": "01a2b52b-af83-7622-ba14-7049fcd694ff"
+        }
+      },
+      "01a2b52b-ba02-763c-bf5d-c0ac78978cee": {
+        "expression": {
+          "as": "x",
+          "list": "01a2b52b-af83-7602-9365-ed20c89bebb3",
+          "op": "collect",
+          "where": {
+            "as": "m",
+            "holds": {
+              "args": [
+                {
+                  "args": [
+                    {
+                      "field": "01a2b321-391f-71cd-a863-a396650a4abf",
+                      "of": "m"
+                    },
+                    {
+                      "field": "01a2b52b-b2cb-76c3-a044-9ccaaecf7e68",
+                      "of": "x"
+                    }
+                  ],
+                  "op": "eq"
+                },
+                {
+                  "args": [
+                    {
+                      "args": [
+                        {
+                          "field": "01a2b321-391f-71d7-b0e4-bda1959b2f0c",
+                          "of": "m"
+                        }
+                      ],
+                      "op": "isPresent"
+                    }
+                  ],
+                  "op": "not"
+                }
+              ],
+              "op": "all"
+            },
+            "list": "01a2b321-391a-738b-a945-47b0def03122",
+            "op": "exists"
+          }
+        },
+        "key": "mentionsInArchive",
+        "title": "歸檔檔案裡的 mention",
+        "type": {
+          "noun": "01a2b52b-af83-7602-9365-ed20c89bebb3"
+        }
+      },
+      "01a2b53a-4b2a-76f2-adcf-d83f3375f44b": {
+        "expression": {
+          "condition": {
+            "args": [
+              {
+                "noun": "01a2b321-391a-7393-93b7-dd6c190df719"
+              }
+            ],
+            "op": "isPresent"
+          },
+          "else": {
+            "absent": true
+          },
+          "op": "if",
+          "then": {
+            "record": {
+              "01a2b321-3920-7258-8084-fd571bbd29e4": {
+                "condition": {
+                  "args": [
+                    {
+                      "follow": [
+                        "01a2b321-3920-7258-8084-fd571bbd29e4"
+                      ],
+                      "noun": "01a2b321-391a-7393-93b7-dd6c190df719"
+                    }
+                  ],
+                  "op": "isPresent"
+                },
+                "else": {
+                  "absent": true
+                },
+                "op": "if",
+                "then": {
+                  "follow": [
+                    "01a2b321-3920-7258-8084-fd571bbd29e4"
+                  ],
+                  "noun": "01a2b321-391a-7393-93b7-dd6c190df719"
+                }
+              },
+              "01a2b321-3920-725b-89ad-3f01ec25cb24": {
+                "condition": {
+                  "args": [
+                    {
+                      "args": [
+                        {
+                          "args": [
+                            {
+                              "follow": [
+                                "01a2b321-3920-725d-9e1b-d79271b22926"
+                              ],
+                              "noun": "01a2b321-391a-7393-93b7-dd6c190df719"
+                            }
+                          ],
+                          "op": "isPresent"
+                        }
+                      ],
+                      "op": "not"
+                    },
+                    {
+                      "args": [
+                        {
+                          "follow": [
+                            "01a2b321-3920-725b-89ad-3f01ec25cb24"
+                          ],
+                          "noun": "01a2b321-391a-7393-93b7-dd6c190df719"
+                        }
+                      ],
+                      "op": "isPresent"
+                    }
+                  ],
+                  "op": "all"
+                },
+                "else": {
+                  "absent": true
+                },
+                "op": "if",
+                "then": {
+                  "follow": [
+                    "01a2b321-3920-725b-89ad-3f01ec25cb24"
+                  ],
+                  "noun": "01a2b321-391a-7393-93b7-dd6c190df719"
+                }
+              },
+              "01a2b321-3920-725c-bdaf-26804bc00a47": {
+                "condition": {
+                  "args": [
+                    {
+                      "follow": [
+                        "01a2b321-3920-725c-bdaf-26804bc00a47"
+                      ],
+                      "noun": "01a2b321-391a-7393-93b7-dd6c190df719"
+                    }
+                  ],
+                  "op": "isPresent"
+                },
+                "else": {
+                  "absent": true
+                },
+                "op": "if",
+                "then": {
+                  "follow": [
+                    "01a2b321-3920-725c-bdaf-26804bc00a47"
+                  ],
+                  "noun": "01a2b321-391a-7393-93b7-dd6c190df719"
+                }
+              },
+              "01a2b321-3920-725d-9e1b-d79271b22926": {
+                "condition": {
+                  "args": [
+                    {
+                      "follow": [
+                        "01a2b321-3920-725d-9e1b-d79271b22926"
+                      ],
+                      "noun": "01a2b321-391a-7393-93b7-dd6c190df719"
+                    }
+                  ],
+                  "op": "isPresent"
+                },
+                "else": {
+                  "absent": true
+                },
+                "op": "if",
+                "then": {
+                  "follow": [
+                    "01a2b321-3920-725d-9e1b-d79271b22926"
+                  ],
+                  "noun": "01a2b321-391a-7393-93b7-dd6c190df719"
+                }
+              }
+            }
+          }
+        },
+        "key": "decisionInArchive",
+        "title": "歸檔檔案裡的 Decision",
+        "type": {
+          "noun": "01a2b321-391a-7393-93b7-dd6c190df719"
+        }
+      }
+    }
+  },
+  "id": "01a2b52b-af83-7623-a5a8-f85a5d8e248f",
+  "notes": "出處：27 §4 第 3、6 點〔共識：D73、D76、D297、D298〕〔推得：D297，mention〕。時間在模型裡沒有列。Decision 的種類、binds 和 finding 一起寫進去，形狀在 Feature「豁免已知矛盾」。",
+  "parent": "01a2b3f5-c2c5-739c-b61e-0306a32ce431",
+  "rank": "a8",
+  "statement": [
+    {
+      "text": "歸檔檔案寫的是整串留言：每則訊息、resolve 或 dismiss 的結果和 Decision。歸檔前就標記刪除的訊息，不寫內容也不寫 mention，只寫已經刪除、誰刪的和時間。標記刪除的 Decision 說明也不寫，種類、binds 和 finding 照寫。"
+    }
+  ]
+}

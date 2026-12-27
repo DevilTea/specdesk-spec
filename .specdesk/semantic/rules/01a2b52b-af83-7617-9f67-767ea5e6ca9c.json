@@ -1,0 +1,154 @@
+{
+  "anchors": [
+    {
+      "kind": "effect",
+      "operationId": "01a2b321-391a-73a5-9b11-a549962c0f70",
+      "outcome": "01a2b321-3922-7070-8061-51b66d82a142"
+    }
+  ],
+  "expression": {
+    "effects": [
+      {
+        "outcome": "01a2b321-3922-7070-8061-51b66d82a142",
+        "set": {
+          "01a2b52b-af83-7615-999f-3903da8618c1": {
+            "formula": "01a2b52b-ba02-7638-9775-31c0affde521"
+          }
+        }
+      }
+    ],
+    "formulas": {
+      "01a2b52b-ba02-7638-9775-31c0affde521": {
+        "expression": {
+          "args": [
+            {
+              "as": "x",
+              "list": "01a2b52b-af83-7615-999f-3903da8618c1",
+              "op": "collect"
+            },
+            {
+              "as": "l",
+              "list": "01a2b3f5-c2c5-7377-8099-4734859ea053",
+              "of": {
+                "record": {
+                  "01a2b52b-b2eb-7092-8179-a09344281694": {
+                    "field": "01a2b3f5-cff3-7586-87bf-6e48de7dfeac",
+                    "of": "l"
+                  },
+                  "01a2b52b-b2eb-7093-b843-46b36ba9bbe1": {
+                    "field": "01a2b3f5-cff3-7587-9a61-7b94191b07c3",
+                    "of": "l"
+                  },
+                  "01a2b52b-b2eb-7094-8cef-a3752a14e64c": {
+                    "field": "01a2b3f5-cff3-7588-8d2c-f9a6cbe17273",
+                    "of": "l"
+                  },
+                  "01a2b52b-b2eb-7095-a5a6-cc1533b3b55f": {
+                    "condition": {
+                      "as": "d",
+                      "holds": {
+                        "args": [
+                          {
+                            "args": [
+                              {
+                                "field": "01a2b442-c1fd-708b-a592-5e1e6bcb681e",
+                                "of": "d"
+                              },
+                              {
+                                "field": "01a2b3f5-cff3-7587-9a61-7b94191b07c3",
+                                "of": "l"
+                              }
+                            ],
+                            "op": "eq"
+                          },
+                          {
+                            "args": [
+                              {
+                                "field": "01a2b442-c1fd-708c-82db-59c4ca3a1845",
+                                "of": "d"
+                              },
+                              {
+                                "literal": {
+                                  "type": "boolean",
+                                  "value": true
+                                }
+                              }
+                            ],
+                            "op": "eq"
+                          }
+                        ],
+                        "op": "all"
+                      },
+                      "list": "01a2b441-acd3-70d7-9cf3-bb1a66d0b1aa",
+                      "op": "exists"
+                    },
+                    "else": {
+                      "literal": {
+                        "type": "enum",
+                        "value": "01a2b52b-b2eb-7096-b6d3-75c90890d9da"
+                      }
+                    },
+                    "op": "if",
+                    "then": {
+                      "literal": {
+                        "type": "enum",
+                        "value": "01a2b52b-b2eb-7097-831e-e7a09c2a5860"
+                      }
+                    }
+                  }
+                }
+              },
+              "op": "collect",
+              "where": {
+                "args": [
+                  {
+                    "args": [
+                      {
+                        "noun": "01a2b321-391a-7384-9abe-b19f6c856ad4"
+                      },
+                      {
+                        "literal": {
+                          "type": "enum",
+                          "value": "01a2b321-391f-71c3-ab2e-a125688e1017"
+                        }
+                      }
+                    ],
+                    "op": "eq"
+                  },
+                  {
+                    "args": [
+                      {
+                        "field": "01a2b3f5-cff3-7586-87bf-6e48de7dfeac",
+                        "of": "l"
+                      },
+                      {
+                        "noun": "01a2b52b-af83-760f-86b3-bcbe439ca34c"
+                      }
+                    ],
+                    "op": "eq"
+                  }
+                ],
+                "op": "all"
+              }
+            }
+          ],
+          "op": "concat"
+        },
+        "key": "impactResultsAfterResolving",
+        "title": "確認之後的結果",
+        "type": {
+          "noun": "01a2b52b-af83-7615-999f-3903da8618c1"
+        }
+      }
+    }
+  },
+  "id": "01a2b52b-af83-7617-9f67-767ea5e6ca9c",
+  "notes": "出處：27 §3.1〔共識：D151〕。改過沒有看名詞 changedNodes，不看現在的影響：拿掉對上游的引用之後，資源就不在影響裡了，但是它是調整過的。只改 notes 不算改過，和 Impact 用同一個判斷（D275）。",
+  "parent": "01a2b3f5-c2c5-7374-8a1d-1a85d04634b0",
+  "rank": "aB",
+  "statement": [
+    {
+      "text": "確認的結果只有兩種：「已知道，沒有影響」和「已知道，已調整完畢」。結果不讓人選，由系統判斷：這個變更集改過的資源是已調整，沒改過的是沒有影響，改過之後不再受影響的也是已調整；兩組都記進影響確認串，清單上的每一對都有結果。"
+    }
+  ]
+}

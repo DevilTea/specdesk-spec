@@ -1,0 +1,118 @@
+{
+  "anchors": [
+    {
+      "kind": "effect",
+      "operationId": "01a2b321-391a-73aa-985e-77b69b9d2f20",
+      "outcome": "01a2b321-3922-7086-a973-1674d049497f"
+    },
+    {
+      "kind": "effect",
+      "operationId": "01a2b321-391a-73a9-802c-e10688c06601",
+      "outcome": "01a2b321-3922-7083-a660-45b83cf8e54f"
+    }
+  ],
+  "expression": {
+    "effects": [
+      {
+        "outcome": "01a2b321-3922-7086-a973-1674d049497f",
+        "set": {
+          "01a2b52b-af83-7602-9365-ed20c89bebb3": {
+            "formula": "01a2b52b-ba02-762d-9ea6-288c4b007ceb"
+          }
+        }
+      },
+      {
+        "outcome": "01a2b321-3922-7083-a660-45b83cf8e54f",
+        "set": {
+          "01a2b52b-af83-7602-9365-ed20c89bebb3": {
+            "edit": {
+              "remove": {
+                "as": "x",
+                "where": {
+                  "args": [
+                    {
+                      "field": "01a2b52b-b2cb-76c3-a044-9ccaaecf7e68",
+                      "of": "x"
+                    },
+                    {
+                      "noun": "01a2b321-391a-7394-9235-0bfabef84b3e"
+                    }
+                  ],
+                  "op": "eq"
+                }
+              }
+            }
+          }
+        }
+      }
+    ],
+    "formulas": {
+      "01a2b52b-ba02-762d-9ea6-288c4b007ceb": {
+        "expression": {
+          "as": "x",
+          "list": "01a2b52b-af83-7602-9365-ed20c89bebb3",
+          "op": "collect",
+          "where": {
+            "args": [
+              {
+                "args": [
+                  {
+                    "field": "01a2b52b-b2cb-76c3-a044-9ccaaecf7e68",
+                    "of": "x"
+                  },
+                  {
+                    "noun": "01a2b321-391a-7394-9235-0bfabef84b3e"
+                  }
+                ],
+                "op": "neq"
+              },
+              {
+                "args": [
+                  {
+                    "noun": "01a2b321-391a-7389-9d39-69417c385d85"
+                  },
+                  {
+                    "literal": {
+                      "type": "boolean",
+                      "value": true
+                    }
+                  }
+                ],
+                "op": "eq"
+              },
+              {
+                "args": [
+                  {
+                    "noun": "01a2b52b-af83-761f-86e5-4b7e0bdbd813"
+                  },
+                  {
+                    "literal": {
+                      "type": "boolean",
+                      "value": true
+                    }
+                  }
+                ],
+                "op": "eq"
+              }
+            ],
+            "op": "any"
+          }
+        },
+        "key": "mentionsAfterDeletion",
+        "title": "標記刪除之後的 mention",
+        "type": {
+          "noun": "01a2b52b-af83-7602-9365-ed20c89bebb3"
+        }
+      }
+    }
+  },
+  "id": "01a2b52b-af83-7606-b78b-ef75cf30e026",
+  "notes": "出處：27 §5、§4 第 6 點〔推得：D75、D292、D297〕。撤回的那一句是〔推得：D75〕：整則訊息都拿掉了。撤回之後通知怎麼辦，見 Rule 01a2b52b-af83-760a-8fd2-470786ef8b7c。通知留著：標記刪除的操作沒有列出收件匣，所以不會改到它。",
+  "parent": "01a2b52b-af83-7603-bc2f-cccec038aaa8",
+  "rank": "a2",
+  "statement": [
+    {
+      "text": "歸檔前標記刪除訊息時，它的 mention 一起刪掉，已經送出的通知留著，指向已刪除的訊息；撤回訊息時 mention 也一起刪掉。歸檔之後才標記刪除的，Git 裡的 mention 不變；上次歸檔的結果不明時先留著，查明沒有歸檔成功才刪掉。"
+    }
+  ]
+}

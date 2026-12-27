@@ -38,16 +38,35 @@
                 "condition": {
                   "args": [
                     {
-                      "noun": "01a2b321-391a-7389-9d39-69417c385d85"
+                      "args": [
+                        {
+                          "noun": "01a2b321-391a-7389-9d39-69417c385d85"
+                        },
+                        {
+                          "literal": {
+                            "type": "boolean",
+                            "value": true
+                          }
+                        }
+                      ],
+                      "op": "eq"
                     },
                     {
-                      "literal": {
-                        "type": "boolean",
-                        "value": true
-                      }
+                      "args": [
+                        {
+                          "noun": "01a2b52b-af83-761f-86e5-4b7e0bdbd813"
+                        },
+                        {
+                          "literal": {
+                            "type": "boolean",
+                            "value": true
+                          }
+                        }
+                      ],
+                      "op": "eq"
                     }
                   ],
-                  "op": "eq"
+                  "op": "any"
                 },
                 "else": {
                   "absent": true
@@ -68,6 +87,54 @@
               },
               "01a2b321-3920-725d-9e1b-d79271b22926": {
                 "noun": "01a2b1cc-9914-71fa-9704-69e0e22ae658"
+              }
+            }
+          },
+          "01a2b539-abbd-7362-8b30-4483b0cc5390": {
+            "condition": {
+              "args": [
+                {
+                  "args": [
+                    {
+                      "noun": "01a2b321-391a-7389-9d39-69417c385d85"
+                    },
+                    {
+                      "literal": {
+                        "type": "boolean",
+                        "value": true
+                      }
+                    }
+                  ],
+                  "op": "eq"
+                },
+                {
+                  "args": [
+                    {
+                      "noun": "01a2b52b-af83-761f-86e5-4b7e0bdbd813"
+                    },
+                    {
+                      "literal": {
+                        "type": "boolean",
+                        "value": true
+                      }
+                    }
+                  ],
+                  "op": "eq"
+                }
+              ],
+              "op": "any"
+            },
+            "else": {
+              "literal": {
+                "type": "boolean",
+                "value": false
+              }
+            },
+            "op": "if",
+            "then": {
+              "literal": {
+                "type": "boolean",
+                "value": true
               }
             }
           }
@@ -217,7 +284,7 @@
   "rank": "a8",
   "statement": [
     {
-      "text": "標記刪除 Decision 只清掉或隱藏說明；種類、綁定的 digest 和效力不變，豁免照樣有效。記錄的人和管理者都可以做，平台管理員的 token 不行；管理者刪別人的要記進操作紀錄。"
+      "text": "標記刪除 Decision 只清掉或隱藏說明；種類、綁定的 digest 和效力不變，豁免照樣有效。記錄的人和管理者都可以做，平台管理員的 token 不行；管理者刪別人的要記進操作紀錄。說明已經寫進 Git，或不知道有沒有寫進去時，回應一樣提醒輪換機密。"
     }
   ]
 }

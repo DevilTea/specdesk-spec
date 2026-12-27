@@ -1,0 +1,101 @@
+{
+  "expression": {
+    "formulas": {
+      "01a2b52b-ba02-763f-a089-95652d2f512f": {
+        "expression": {
+          "as": "p",
+          "list": "01a2b52b-af83-762a-9776-1b93d664b321",
+          "op": "count",
+          "where": {
+            "args": [
+              {
+                "args": [
+                  {
+                    "field": "01a2b52b-b2ed-70ac-8150-d63fadf0c2f8",
+                    "of": "p"
+                  },
+                  {
+                    "noun": "01a2b52b-af83-762b-b457-217ac3dc8ee5"
+                  }
+                ],
+                "op": "eq"
+              },
+              {
+                "args": [
+                  {
+                    "field": "01a2b52b-b2ed-70ad-b05b-dddf1da66385",
+                    "of": "p"
+                  }
+                ],
+                "op": "isPresent"
+              },
+              {
+                "args": [
+                  {
+                    "field": "01a2b52b-b2ed-70ad-b05b-dddf1da66385",
+                    "of": "p"
+                  },
+                  {
+                    "noun": "01a2b1fd-d11b-7306-aae3-ef145675f757"
+                  }
+                ],
+                "op": "eq"
+              },
+              {
+                "args": [
+                  {
+                    "args": [
+                      {
+                        "field": "01a2b539-b5dc-7724-8d7a-c400b0c76633",
+                        "of": "p"
+                      },
+                      {
+                        "literal": {
+                          "type": "enum",
+                          "value": "01a2b539-b5dc-7725-8ba1-6775729b38ea"
+                        }
+                      }
+                    ],
+                    "op": "eq"
+                  },
+                  {
+                    "args": [
+                      {
+                        "field": "01a2b539-b5dc-7724-8d7a-c400b0c76633",
+                        "of": "p"
+                      },
+                      {
+                        "literal": {
+                          "type": "enum",
+                          "value": "01a2b539-b5dc-7726-a8c9-bc8fdb8162ac"
+                        }
+                      }
+                    ],
+                    "op": "eq"
+                  }
+                ],
+                "op": "any"
+              }
+            ],
+            "op": "all"
+          }
+        },
+        "key": "pinCount",
+        "title": "pin 上的數量",
+        "type": {
+          "min": "0",
+          "type": "integer"
+        }
+      }
+    }
+  },
+  "id": "01a2b52b-af83-762c-af8f-11dbec750417",
+  "notes": "出處：27 §7（D449）。",
+  "parent": "01a2b3f5-c2c6-72d8-bbf9-81efbe5c536e",
+  "rank": "a6",
+  "statement": [
+    {
+      "text": "變更集頁的 pin 上的數量，只算在這個變更集的版本上開、還開著的留言串；已經 resolve 或 dismiss 的不算，標成 ready 的還算。"
+    }
+  ]
+}

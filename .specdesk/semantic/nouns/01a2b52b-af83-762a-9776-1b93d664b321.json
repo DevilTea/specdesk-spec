@@ -1,0 +1,77 @@
+{
+  "definition": [
+    {
+      "text": "每串錨在語意節點上的 "
+    },
+    {
+      "ref": "01a2b321-391a-7383-a945-7e3f5f7ccf2c"
+    },
+    {
+      "text": "：哪個節點、在哪個變更集的版本上開的，和現在的狀態。"
+    }
+  ],
+  "id": "01a2b52b-af83-762a-9776-1b93d664b321",
+  "key": "pagePins",
+  "title": "節點上的留言串和變更集",
+  "type": {
+    "fields": [
+      {
+        "id": "01a2b52b-b2ed-70ab-b761-e0b66486e87f",
+        "key": "thread",
+        "title": "留言串",
+        "type": {
+          "type": "text"
+        }
+      },
+      {
+        "id": "01a2b52b-b2ed-70ac-8150-d63fadf0c2f8",
+        "key": "node",
+        "title": "節點",
+        "type": {
+          "type": "text"
+        }
+      },
+      {
+        "id": "01a2b52b-b2ed-70ad-b05b-dddf1da66385",
+        "key": "changeSet",
+        "title": "變更集；開在長期分支上時沒有值",
+        "type": {
+          "optional": true,
+          "type": "text"
+        }
+      },
+      {
+        "id": "01a2b539-b5dc-7724-8d7a-c400b0c76633",
+        "key": "state",
+        "title": "現在的狀態",
+        "type": {
+          "type": "enum",
+          "values": [
+            {
+              "id": "01a2b539-b5dc-7725-8ba1-6775729b38ea",
+              "title": "開啟",
+              "value": "open"
+            },
+            {
+              "id": "01a2b539-b5dc-7726-a8c9-bc8fdb8162ac",
+              "title": "等人確認",
+              "value": "ready"
+            },
+            {
+              "id": "01a2b539-b5dc-7727-8b21-8fd472b756a0",
+              "title": "已處理",
+              "value": "resolved"
+            },
+            {
+              "id": "01a2b539-b5dc-7728-97b4-3487264406d5",
+              "title": "不處理",
+              "value": "dismissed"
+            }
+          ]
+        }
+      }
+    ],
+    "identity": "01a2b52b-b2ed-70ab-b761-e0b66486e87f",
+    "type": "list"
+  }
+}

@@ -1,0 +1,63 @@
+{
+  "anchors": [
+    {
+      "kind": "condition",
+      "operationId": "01a2b321-391a-73a1-9b2a-112005e9165f",
+      "outcome": "01a2b52b-b165-778f-b736-c555e3a814c9",
+      "predicate": "01a2b52b-ba02-7628-9327-e612f7f64467"
+    },
+    {
+      "kind": "condition",
+      "operationId": "01a2b321-391a-73a2-b99c-2d1449f42ec0",
+      "outcome": "01a2b52b-b165-7792-87c1-229ce99a0bd1",
+      "predicate": "01a2b52b-ba02-7628-9327-e612f7f64467"
+    },
+    {
+      "kind": "condition",
+      "operationId": "01a2b321-391a-73a8-883f-d14dd330eb3c",
+      "outcome": "01a2b52b-b165-77a4-9017-f2518522d7e0",
+      "predicate": "01a2b52b-ba02-7628-9327-e612f7f64467"
+    },
+    {
+      "kind": "condition",
+      "operationId": "01a2b321-391a-73ac-987f-1ff424b3c80b",
+      "outcome": "01a2b52b-b166-7209-84b1-621a9e61687b",
+      "predicate": "01a2b52b-ba02-7628-9327-e612f7f64467"
+    },
+    {
+      "kind": "condition",
+      "operationId": "01a2b52b-af83-7610-8f04-b46547fa11eb",
+      "outcome": "01a2b52b-b2ea-7546-8a58-b792528d7aac",
+      "predicate": "01a2b52b-ba02-7628-9327-e612f7f64467"
+    }
+  ],
+  "expression": {
+    "predicates": {
+      "01a2b52b-ba02-7628-9327-e612f7f64467": {
+        "key": "commentIsNotBlank",
+        "predicate": {
+          "args": [
+            {
+              "follow": [
+                "01a2b321-3920-7250-a58f-ea8121631163"
+              ],
+              "noun": "01a2b321-391a-738d-82ed-e7ed25d8bb0c"
+            }
+          ],
+          "op": "matches",
+          "pattern": ".*[^\\s].*"
+        },
+        "title": "內容不是空白"
+      }
+    }
+  },
+  "id": "01a2b52b-af83-75fe-920f-a1790af01034",
+  "notes": "RFC 沒有寫，照owner 2026-12-26 的原則（specdesk#347），由協調者定（留言串 01a2b3fe-c2ab-758c-80f6-d3c42d2a0c09）。標成 ready、resolve 和 dismiss 的說明是選填，沒有附就是沒有。退回的說明一定要有，見 Rule 01a2b323-1e31-728f-afbf-ef8e7e769d00。",
+  "parent": "01a2b323-1e31-7280-92b7-62096c79b154",
+  "rank": "aE",
+  "statement": [
+    {
+      "text": "開留言串、回覆、修改訊息和修改 Decision 的說明時，內容是空的或只有空白就拒絕。"
+    }
+  ]
+}

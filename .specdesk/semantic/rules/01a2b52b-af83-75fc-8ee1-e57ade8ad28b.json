@@ -1,0 +1,131 @@
+{
+  "constrains": [
+    "01a28686-9afb-768c-bb90-0bc0303e6ae3"
+  ],
+  "expression": {
+    "formulas": {
+      "01a2b52b-ba02-7627-b0d9-fc80ce0841d6": {
+        "expression": {
+          "condition": {
+            "args": [
+              {
+                "follow": [
+                  "01a2b321-391e-7170-bbbc-2532990fb144"
+                ],
+                "noun": "01a2b321-391a-7382-bca0-34c5fb25ec9c"
+              },
+              {
+                "literal": {
+                  "type": "enum",
+                  "value": "01a2b321-391e-7179-a891-d49f516e0c4c"
+                }
+              }
+            ],
+            "op": "eq"
+          },
+          "else": {
+            "absent": true
+          },
+          "op": "if",
+          "then": {
+            "args": [
+              {
+                "as": "r",
+                "first": true,
+                "list": "01a2b52b-af83-75fb-9ba7-861bad3dc671",
+                "of": {
+                  "field": "01a2b52b-b167-7065-b66c-6af952fbbef1",
+                  "of": "r"
+                },
+                "op": "collect",
+                "orderBy": [
+                  {
+                    "by": {
+                      "field": "01a2b52b-b167-7065-b66c-6af952fbbef1",
+                      "of": "r"
+                    }
+                  }
+                ],
+                "where": {
+                  "args": [
+                    {
+                      "args": [
+                        {
+                          "field": "01a2b52b-b167-7063-99bc-6221252d9cb9",
+                          "of": "r"
+                        },
+                        {
+                          "follow": [
+                            "01a2b321-391e-717b-80d1-333b3471a950"
+                          ],
+                          "noun": "01a2b321-391a-7382-bca0-34c5fb25ec9c"
+                        }
+                      ],
+                      "op": "eq"
+                    },
+                    {
+                      "args": [
+                        {
+                          "field": "01a2b52b-b167-7064-9a7b-20cc61a32ab6",
+                          "of": "r"
+                        },
+                        {
+                          "follow": [
+                            "01a2b321-391e-717c-aae6-943f5c2d36e6"
+                          ],
+                          "noun": "01a2b321-391a-7382-bca0-34c5fb25ec9c"
+                        }
+                      ],
+                      "op": "eq"
+                    },
+                    {
+                      "args": [
+                        {
+                          "field": "01a2b539-b5db-71d8-8c64-81590e573e8f",
+                          "of": "r"
+                        },
+                        {
+                          "noun": "01a2b539-abbd-7360-8150-e9f9a1806a0b"
+                        }
+                      ],
+                      "op": "gte"
+                    }
+                  ],
+                  "op": "all"
+                }
+              },
+              {
+                "follow": [
+                  "01a2b321-391e-717c-aae6-943f5c2d36e6"
+                ],
+                "noun": "01a2b321-391a-7382-bca0-34c5fb25ec9c"
+              }
+            ],
+            "op": "coalesce"
+          }
+        },
+        "key": "currentDictionaryKey",
+        "title": "現在的 key",
+        "type": {
+          "optional": true,
+          "type": "text"
+        }
+      }
+    }
+  },
+  "id": "01a2b52b-af83-75fc-8ee1-e57ade8ad28b",
+  "notes": "RFC 沒有寫，照owner 2026-12-26 的原則（specdesk#347），由協調者定（留言串 01a2b3fe-bff1-71b8-a2b6-aabd81284f72）；和 API operation 改名同一種做法（Rule 01a2b323-1e31-7287-a015-ef8231ce545a）。改 key 的原子操作在 Rule 01a28686-9afb-768c-bb90-0bc0303e6ae3，那裡沒有寫成操作，所以留下紀錄這件事只寫文字。〔缺口 #347-21｜只檢查一部分〕補好後：改成沿著每一次改名一路對到現在的 key，補一列改過兩次名的例子。",
+  "parent": "01a2b323-1e31-727f-bbe3-87e052795b17",
+  "rank": "a6",
+  "statement": [
+    {
+      "text": "錨在字典 key 上的 "
+    },
+    {
+      "ref": "01a2b321-391a-7383-a945-7e3f5f7ccf2c"
+    },
+    {
+      "text": "，key 改名之後錨點不改寫。改名時記下原本和新的 key，顯示時照這份紀錄對到現在的 key，並標明已經改名。改名之後才開的留言串，錨點上的就是現在的 key，不照之前的改名對。"
+    }
+  ]
+}

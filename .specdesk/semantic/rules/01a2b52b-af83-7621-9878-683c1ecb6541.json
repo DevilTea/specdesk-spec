@@ -1,0 +1,108 @@
+{
+  "anchors": [
+    {
+      "kind": "condition",
+      "operationId": "01a2b321-391a-73aa-985e-77b69b9d2f20",
+      "outcome": "01a2b52b-b166-7208-b87d-a59749fa1ffd",
+      "predicate": "01a2b52b-ba02-763a-8d17-dfc947764164"
+    },
+    {
+      "kind": "condition",
+      "operationId": "01a2b321-391a-73ad-a61c-f4d2a6b95f43",
+      "outcome": "01a2b52b-b166-720a-848d-13fdba73555b",
+      "predicate": "01a2b52b-ba02-763a-8d17-dfc947764164"
+    },
+    {
+      "kind": "condition",
+      "operationId": "01a2b321-391a-73a8-883f-d14dd330eb3c",
+      "outcome": "01a2b539-b5d8-7173-8c64-5bbe02298458",
+      "predicate": "01a2b53a-4b2a-76f1-89ca-0558f4d1d512"
+    },
+    {
+      "kind": "condition",
+      "operationId": "01a2b321-391a-73a9-802c-e10688c06601",
+      "outcome": "01a2b539-b5d8-7174-a033-7c4dd96858f1",
+      "predicate": "01a2b53a-4b2a-76f1-89ca-0558f4d1d512"
+    },
+    {
+      "kind": "condition",
+      "operationId": "01a2b321-391a-73ac-987f-1ff424b3c80b",
+      "outcome": "01a2b539-b5d8-7176-8050-6d2d9db81cbb",
+      "predicate": "01a2b53a-4b2a-76f1-89ca-0558f4d1d512"
+    },
+    {
+      "kind": "condition",
+      "operationId": "01a2b321-391a-73ab-a3af-473b193d8d84",
+      "outcome": "01a2b539-b5d8-7175-b168-2be09f5ba46d",
+      "predicate": "01a2b53a-4b2a-76f1-89ca-0558f4d1d512"
+    }
+  ],
+  "expression": {
+    "predicates": {
+      "01a2b52b-ba02-763a-8d17-dfc947764164": {
+        "key": "archiveIsNotRunning",
+        "predicate": {
+          "args": [
+            {
+              "noun": "01a2b52b-af83-7620-a539-c849d4d11980"
+            },
+            {
+              "literal": {
+                "type": "boolean",
+                "value": false
+              }
+            }
+          ],
+          "op": "eq"
+        },
+        "title": "沒有正在歸檔"
+      },
+      "01a2b53a-4b2a-76f1-89ca-0558f4d1d512": {
+        "key": "archiveIsSettled",
+        "predicate": {
+          "args": [
+            {
+              "args": [
+                {
+                  "noun": "01a2b52b-af83-7620-a539-c849d4d11980"
+                },
+                {
+                  "literal": {
+                    "type": "boolean",
+                    "value": false
+                  }
+                }
+              ],
+              "op": "eq"
+            },
+            {
+              "args": [
+                {
+                  "noun": "01a2b52b-af83-761f-86e5-4b7e0bdbd813"
+                },
+                {
+                  "literal": {
+                    "type": "boolean",
+                    "value": false
+                  }
+                }
+              ],
+              "op": "eq"
+            }
+          ],
+          "op": "all"
+        },
+        "title": "沒有正在歸檔，上次的結果也查明了"
+      }
+    }
+  },
+  "id": "01a2b52b-af83-7621-9878-683c1ecb6541",
+  "notes": "出處：27 §4 第 6 點〔推得：D75、D292、D297〕。結果不明時標記了怎麼處理，在 Rule 01a2b323-1e32-739b-8333-590378531341 和 01a2b52b-af83-7625-8a7b-e54756f84319。專案封存時不等等待時間，所以還能修改的留言也可能正在歸檔。修改和撤回 RFC 沒有寫，照owner 2026-12-26 的原則（specdesk#347），由協調者定（留言串 01a2b532-9778-71f5-a7f3-6c506be7687b），Decision 的撤回和修改也一樣。",
+  "parent": "01a2b323-1e31-7282-9c47-5875533aa3b0",
+  "rank": "aA",
+  "statement": [
+    {
+      "text": "歸檔正在執行時，不能修改、撤回或標記刪除訊息和 Decision 的說明，要稍後再試。前一次歸檔的結果不明時，可以標記刪除，不能修改和撤回。"
+    }
+  ]
+}

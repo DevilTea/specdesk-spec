@@ -13,6 +13,12 @@
       "predicate": "01a2b439-a761-768b-81ab-dc24107ba374"
     },
     {
+      "kind": "invariant",
+      "operationId": "01a2b439-a203-711f-bfc1-0f6ee7b3427a",
+      "outcome": "01a2b52b-b167-7055-a90e-7744e33c14b1",
+      "predicate": "01a2b439-a761-768b-81ab-dc24107ba374"
+    },
+    {
       "kind": "condition",
       "operationId": "01a2b439-a203-711f-bfc1-0f6ee7b3427a",
       "outcome": "01a2b444-426c-76c4-8415-c29b36d45d54",
@@ -25,9 +31,20 @@
       "predicate": "01a2b439-a761-768c-a5c6-482734e2f616"
     },
     {
+      "kind": "condition",
+      "operationId": "01a2b3f5-c2c6-72cb-a5c6-2a078364faaa",
+      "outcome": "01a2b539-b5da-77d6-a741-ed5b1fc9b3f2",
+      "predicate": "01a2b53a-4b2a-76f0-91ea-9986021ead94"
+    },
+    {
       "kind": "effect",
       "operationId": "01a2b439-a203-711f-bfc1-0f6ee7b3427a",
       "outcome": "01a2b439-a380-7344-8132-a86c7a1ff6d6"
+    },
+    {
+      "kind": "effect",
+      "operationId": "01a2b3f5-c2c6-72cb-a5c6-2a078364faaa",
+      "outcome": "01a2b439-a380-7342-acc6-c8c0f6e65d43"
     }
   ],
   "constrains": [
@@ -77,6 +94,17 @@
             }
           }
         }
+      },
+      {
+        "outcome": "01a2b439-a380-7342-acc6-c8c0f6e65d43",
+        "set": {
+          "01a2b52b-af83-761f-86e5-4b7e0bdbd813": {
+            "literal": {
+              "type": "boolean",
+              "value": true
+            }
+          }
+        }
       }
     ],
     "predicates": {
@@ -110,14 +138,32 @@
             },
             {
               "literal": {
+                "type": "enum",
+                "value": "01a2b539-b5da-77d3-a342-968d3330de6c"
+              }
+            }
+          ],
+          "op": "neq"
+        },
+        "title": "遠端有這串的歸檔"
+      },
+      "01a2b53a-4b2a-76f0-91ea-9986021ead94": {
+        "key": "previousResultIsKnown",
+        "predicate": {
+          "args": [
+            {
+              "noun": "01a2b52b-af83-761f-86e5-4b7e0bdbd813"
+            },
+            {
+              "literal": {
                 "type": "boolean",
-                "value": true
+                "value": false
               }
             }
           ],
           "op": "eq"
         },
-        "title": "遠端有這串的歸檔"
+        "title": "上次的結果已經查明"
       }
     }
   },
@@ -127,7 +173,7 @@
   "rank": "a7",
   "statement": [
     {
-      "text": "歸檔沒有 merge 成功，或不知道有沒有成功時，留言串原樣留在資料庫，下一次再試。結果不明的，以遠端 Git 為準：fetch 之後遠端已經有這串的歸檔，才從資料庫拿掉；沒有的話照一般的留言串再歸檔一次。已經拿掉的不會再記一次。"
+      "text": "歸檔沒有 merge 成功，或不知道有沒有成功時，留言串原樣留在資料庫，下一次再試。結果不明的，以遠端 Git 為準：fetch 之後遠端已經有這串的歸檔、內容也相同，才從資料庫拿掉；沒有的話照一般的留言串再歸檔一次。讀不到遠端時不下結論，留著等下一次；結果不明這件事會記著，查明之前不再歸檔。已經拿掉的不會再記一次。"
     }
   ]
 }

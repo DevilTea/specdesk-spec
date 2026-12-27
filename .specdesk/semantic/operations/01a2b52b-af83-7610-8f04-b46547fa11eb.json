@@ -1,0 +1,112 @@
+{
+  "id": "01a2b52b-af83-7610-8f04-b46547fa11eb",
+  "key": "openImpactThread",
+  "notes": "出處：27 §3.1（D148、D149）。代碼和失敗的先後不是需求，RFC 沒有寫。〔缺口 #347-8｜換了寫法〕補好後：標明失敗之間沒有規定先後。",
+  "outcomes": [
+    {
+      "changes": [],
+      "code": "READ_ONLY",
+      "id": "01a2b52b-b2ea-7545-bee6-44209d8afccc",
+      "key": "readOnly",
+      "kind": "failure",
+      "title": "這次請求只能讀：token 沒有可用的權限，或不是專案成員送的"
+    },
+    {
+      "changes": [],
+      "code": "EMPTY_COMMENT",
+      "id": "01a2b52b-b2ea-7546-8a58-b792528d7aac",
+      "key": "emptyComment",
+      "kind": "failure",
+      "title": "內容是空的"
+    },
+    {
+      "changes": [],
+      "code": "MESSAGE_TOO_LONG",
+      "id": "01a2b52b-b2ea-7547-b06d-6963edcc656a",
+      "key": "messageTooLong",
+      "kind": "failure",
+      "title": "內容超過長度上限"
+    },
+    {
+      "changes": [],
+      "code": "MENTION_NOT_FOUND",
+      "id": "01a2b52b-b2ea-7548-8515-2f8d322d5117",
+      "key": "mentionNotFound",
+      "kind": "failure",
+      "title": "mention 的對象不是目前的成員或職責"
+    },
+    {
+      "changes": [],
+      "code": "TOO_MANY_MENTIONS",
+      "id": "01a2b52b-b2ea-7549-941a-c49fc3af86a6",
+      "key": "tooManyMentions",
+      "kind": "failure",
+      "title": "mention 超過 50 個"
+    },
+    {
+      "changes": [],
+      "code": "CHANGE_SET_CLOSED",
+      "id": "01a2b539-b5db-71d9-8265-d38ac061e518",
+      "key": "notOpen",
+      "kind": "failure",
+      "title": "變更集已經關閉，或 merge 還沒有結果"
+    },
+    {
+      "changes": [],
+      "code": "IMPACT_UNAVAILABLE",
+      "id": "01a2b52b-b2ea-754a-9868-81ecb6e8626a",
+      "key": "impactUnavailable",
+      "kind": "failure",
+      "title": "現在算不出影響，稍後再試"
+    },
+    {
+      "changes": [],
+      "code": "NOTHING_TO_CONFIRM",
+      "id": "01a2b52b-b2ea-754b-ba2a-5d6dea2f286c",
+      "key": "nothingToConfirm",
+      "kind": "failure",
+      "title": "這個分類沒有要確認的影響"
+    },
+    {
+      "changes": [
+        "01a2b321-391a-7384-9abe-b19f6c856ad4",
+        "01a2b321-391a-7385-93df-9ead04cc9e44",
+        "01a2b321-391a-7386-a0df-9d099de33387",
+        "01a2b321-391a-7387-91fe-5e97d92a344f",
+        "01a2b321-391a-7388-8d72-57609fafe948",
+        "01a2b321-391a-7389-9d39-69417c385d85",
+        "01a2b321-391a-7393-93b7-dd6c190df719",
+        "01a2b321-391a-738f-8a22-5fb9d19bd25d",
+        "01a2b321-391a-738b-a945-47b0def03122",
+        "01a2b321-391a-7382-bca0-34c5fb25ec9c",
+        "01a2b3f5-c2c5-7381-92d6-e24944e0ad83",
+        "01a2b3f5-c2c5-7377-8099-4734859ea053",
+        "01a2b52b-af83-7602-9365-ed20c89bebb3",
+        "01a2b3f5-c2c5-738e-81ba-c63d8a48745c"
+      ],
+      "choices": [
+        {
+          "fresh": true,
+          "noun": "01a2b321-391a-738e-99b5-145908131220"
+        },
+        {
+          "fresh": true,
+          "noun": "01a2b52b-af83-760e-9a79-2cdbe9be7985"
+        }
+      ],
+      "code": "OPENED",
+      "creates": "01a2b321-391a-73a0-804c-d3b6836cfc1a",
+      "id": "01a2b52b-b2ea-754c-8a12-6c7023ee2897",
+      "key": "opened",
+      "kind": "success",
+      "title": "影響確認串已開啟"
+    }
+  ],
+  "params": [
+    "01a2b52b-af83-760d-912a-092c3fa89d57",
+    "01a2b321-391a-738d-82ed-e7ed25d8bb0c",
+    "01a2b52b-af83-7601-bdc2-4cbedb7233b8",
+    "01a2b321-391a-738a-b4bb-3cf467176591"
+  ],
+  "title": "開影響確認串"
+}

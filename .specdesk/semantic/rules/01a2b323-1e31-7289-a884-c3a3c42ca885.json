@@ -29,6 +29,11 @@
       "kind": "effect",
       "operationId": "01a2b321-391a-73a6-8ca4-ea9932b3f335",
       "outcome": "01a2b321-3922-7077-b5e0-9db3019bb2b3"
+    },
+    {
+      "kind": "effect",
+      "operationId": "01a2b52b-af83-7610-8f04-b46547fa11eb",
+      "outcome": "01a2b52b-b2ea-754c-8a12-6c7023ee2897"
     }
   ],
   "expression": {
@@ -469,6 +474,80 @@
                   }
                 }
               ]
+            }
+          }
+        }
+      },
+      {
+        "outcome": "01a2b52b-b2ea-754c-8a12-6c7023ee2897",
+        "set": {
+          "01a2b321-391a-738b-a945-47b0def03122": {
+            "edit": {
+              "add": [
+                {
+                  "record": {
+                    "01a2b321-391f-71cd-a863-a396650a4abf": {
+                      "noun": "01a2b321-391a-738e-99b5-145908131220"
+                    },
+                    "01a2b321-391f-71ce-ab88-fe4479bfbcd5": {
+                      "literal": {
+                        "type": "enum",
+                        "value": "01a2b321-391f-71cf-9a6c-f7f9746c6fd3"
+                      }
+                    },
+                    "01a2b321-391f-71d4-8072-14cb3554ba88": {
+                      "noun": "01a2b1cc-9914-71fa-9704-69e0e22ae658"
+                    },
+                    "01a2b321-391f-71d5-ba8c-1523e78420f1": {
+                      "noun": "01a2b321-391a-7397-bfc3-94a133246749"
+                    },
+                    "01a2b321-391f-71d6-9f88-00d488d7ebcf": {
+                      "follow": [
+                        "01a2b321-3920-7250-a58f-ea8121631163"
+                      ],
+                      "noun": "01a2b321-391a-738d-82ed-e7ed25d8bb0c"
+                    },
+                    "01a2b321-391f-71d8-a021-01c1eec0ca61": {
+                      "noun": "01a2b321-391a-738a-b4bb-3cf467176591"
+                    },
+                    "01a2b3f0-7b70-72dd-9f91-d1cc811f9187": {
+                      "condition": {
+                        "args": [
+                          {
+                            "noun": "01a2b321-391a-7397-bfc3-94a133246749"
+                          },
+                          {
+                            "literal": {
+                              "type": "boolean",
+                              "value": true
+                            }
+                          }
+                        ],
+                        "op": "eq"
+                      },
+                      "else": {
+                        "absent": true
+                      },
+                      "op": "if",
+                      "then": {
+                        "noun": "01a2b3f0-78b6-76fa-9124-de5a37d91c7a"
+                      }
+                    }
+                  }
+                }
+              ],
+              "remove": {
+                "as": "old",
+                "where": {
+                  "args": [
+                    {
+                      "field": "01a2b321-391f-71cd-a863-a396650a4abf",
+                      "of": "old"
+                    }
+                  ],
+                  "op": "isPresent"
+                }
+              }
             }
           }
         }

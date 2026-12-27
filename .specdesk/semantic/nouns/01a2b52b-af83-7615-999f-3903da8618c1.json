@@ -1,0 +1,60 @@
+{
+  "definition": [
+    {
+      "text": "每一串影響確認串確認之後，清單上每一對影響的結果。"
+    }
+  ],
+  "id": "01a2b52b-af83-7615-999f-3903da8618c1",
+  "key": "impactResults",
+  "notes": "出處：27 §3.1〔共識：D151〕。",
+  "title": "影響確認的結果",
+  "type": {
+    "fields": [
+      {
+        "id": "01a2b52b-b2eb-7092-8179-a09344281694",
+        "key": "thread",
+        "title": "影響確認串",
+        "type": {
+          "type": "text"
+        }
+      },
+      {
+        "id": "01a2b52b-b2eb-7093-b843-46b36ba9bbe1",
+        "key": "resource",
+        "title": "受影響的資源",
+        "type": {
+          "type": "text"
+        }
+      },
+      {
+        "id": "01a2b52b-b2eb-7094-8cef-a3752a14e64c",
+        "key": "upstream",
+        "title": "造成影響的上游",
+        "type": {
+          "type": "text"
+        }
+      },
+      {
+        "id": "01a2b52b-b2eb-7095-a5a6-cc1533b3b55f",
+        "key": "result",
+        "title": "結果",
+        "type": {
+          "type": "enum",
+          "values": [
+            {
+              "id": "01a2b52b-b2eb-7096-b6d3-75c90890d9da",
+              "title": "已知道，沒有影響",
+              "value": "noImpact"
+            },
+            {
+              "id": "01a2b52b-b2eb-7097-831e-e7a09c2a5860",
+              "title": "已知道，已調整完畢",
+              "value": "adjusted"
+            }
+          ]
+        }
+      }
+    ],
+    "type": "list"
+  }
+}

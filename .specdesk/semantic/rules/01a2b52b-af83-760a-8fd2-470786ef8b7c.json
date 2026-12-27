@@ -1,0 +1,174 @@
+{
+  "expression": {
+    "formulas": {
+      "01a2b52b-ba02-762e-865b-c13f4cc0bc7e": {
+        "expression": {
+          "args": [
+            {
+              "as": "n",
+              "list": "01a2b52b-af83-7609-8d07-35485e3792e8",
+              "of": {
+                "record": {
+                  "01a2b52b-ba04-74d4-aab1-7a7d7bce0f68": {
+                    "field": "01a2b52b-b2ea-7541-8b03-54d0aa01c39f",
+                    "of": "n"
+                  },
+                  "01a2b52b-ba04-74d5-9e70-650436713f58": {
+                    "field": "01a2b52b-b2ea-7542-b995-f5fbf6f9344c",
+                    "of": "n"
+                  },
+                  "01a2b52b-ba04-74d6-8428-c030f32c9866": {
+                    "condition": {
+                      "args": [
+                        {
+                          "args": [
+                            {
+                              "field": "01a2b52b-b2ea-7542-b995-f5fbf6f9344c",
+                              "of": "n"
+                            },
+                            {
+                              "literal": {
+                                "type": "enum",
+                                "value": "01a2b52b-b2ea-753d-960a-1cd9e5ada419"
+                              }
+                            }
+                          ],
+                          "op": "eq"
+                        },
+                        {
+                          "args": [
+                            {
+                              "field": "01a2b52b-b2ea-7543-975c-255193472b5c",
+                              "of": "n"
+                            }
+                          ],
+                          "op": "isPresent"
+                        }
+                      ],
+                      "op": "all"
+                    },
+                    "else": {
+                      "absent": true
+                    },
+                    "op": "if",
+                    "then": {
+                      "field": "01a2b52b-b2ea-7543-975c-255193472b5c",
+                      "of": "n"
+                    }
+                  }
+                }
+              },
+              "op": "collect",
+              "where": {
+                "as": "i",
+                "holds": {
+                  "args": [
+                    {
+                      "field": "01a2b3f5-f8d4-77f7-b2ce-80524013d569",
+                      "of": "i"
+                    },
+                    {
+                      "field": "01a2b52b-b2ea-7541-8b03-54d0aa01c39f",
+                      "of": "n"
+                    }
+                  ],
+                  "op": "eq"
+                },
+                "list": {
+                  "formula": "01a2b3f6-8ee5-7132-9bbd-46b878270b56"
+                },
+                "op": "exists"
+              }
+            },
+            {
+              "as": "i",
+              "list": {
+                "formula": "01a2b3f6-8ee5-7132-9bbd-46b878270b56"
+              },
+              "of": {
+                "record": {
+                  "01a2b52b-ba04-74d4-aab1-7a7d7bce0f68": {
+                    "field": "01a2b3f5-f8d4-77f7-b2ce-80524013d569",
+                    "of": "i"
+                  },
+                  "01a2b52b-ba04-74d5-9e70-650436713f58": {
+                    "literal": {
+                      "type": "enum",
+                      "value": "01a2b52b-b2ea-7540-a871-ff7cb7e524f5"
+                    }
+                  }
+                }
+              },
+              "op": "collect",
+              "where": {
+                "args": [
+                  {
+                    "as": "n",
+                    "holds": {
+                      "args": [
+                        {
+                          "field": "01a2b52b-b2ea-7541-8b03-54d0aa01c39f",
+                          "of": "n"
+                        },
+                        {
+                          "field": "01a2b3f5-f8d4-77f7-b2ce-80524013d569",
+                          "of": "i"
+                        }
+                      ],
+                      "op": "eq"
+                    },
+                    "list": "01a2b52b-af83-7609-8d07-35485e3792e8",
+                    "op": "exists"
+                  }
+                ],
+                "op": "not"
+              }
+            }
+          ],
+          "op": "concat"
+        },
+        "key": "inboxDisplay",
+        "title": "收件匣上顯示的內容",
+        "type": {
+          "fields": [
+            {
+              "id": "01a2b52b-ba04-74d4-aab1-7a7d7bce0f68",
+              "key": "message",
+              "title": "訊息",
+              "type": {
+                "type": "text"
+              }
+            },
+            {
+              "id": "01a2b52b-ba04-74d5-9e70-650436713f58",
+              "key": "state",
+              "title": "顯示的情況",
+              "type": {
+                "noun": "01a2b52b-af83-7608-9e07-660b4acab559"
+              }
+            },
+            {
+              "id": "01a2b52b-ba04-74d6-8428-c030f32c9866",
+              "key": "text",
+              "title": "內容",
+              "type": {
+                "optional": true,
+                "type": "text"
+              }
+            }
+          ],
+          "type": "list"
+        }
+      }
+    }
+  },
+  "id": "01a2b52b-af83-760a-8fd2-470786ef8b7c",
+  "notes": "撤回的部分 RFC 沒有寫，照owner 2026-12-26 的原則（specdesk#347），由協調者定（留言串 01a2b52b-2ecf-75f4-a214-a86acc177b37）；標記刪除的部分出處：27 §5〔推得：D150、D297〕。通知留著：撤回的操作沒有把收件匣列在會改的資料裡，所以改不到。",
+  "parent": "01a2b3f5-c2c5-738d-a55d-485f77e16b46",
+  "rank": "a4",
+  "statement": [
+    {
+      "text": "撤回訊息之後，已經送出的通知留著，收件匣上顯示這則訊息已經撤回，不顯示內容。已經標記刪除的訊息也一樣，顯示已經刪除。讀不到訊息時，例如讀不到歸檔，通知照樣列出，標明現在讀不到。"
+    }
+  ]
+}

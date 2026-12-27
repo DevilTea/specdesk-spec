@@ -123,11 +123,45 @@
       },
       "01a2b3f6-8ee5-712b-8811-94e712fab194": {
         "expression": {
-          "as": "x",
-          "list": {
-            "formula": "01a2b3f6-8ee5-712a-84bd-3c570e804c53"
-          },
-          "op": "count"
+          "args": [
+            {
+              "as": "x",
+              "list": {
+                "formula": "01a2b3f6-8ee5-712a-84bd-3c570e804c53"
+              },
+              "op": "count"
+            },
+            {
+              "condition": {
+                "args": [
+                  {
+                    "noun": "01a2b52b-af83-75fa-ab7c-6c24219568a0"
+                  },
+                  {
+                    "literal": {
+                      "type": "boolean",
+                      "value": true
+                    }
+                  }
+                ],
+                "op": "eq"
+              },
+              "else": {
+                "literal": {
+                  "type": "integer",
+                  "value": "1"
+                }
+              },
+              "op": "if",
+              "then": {
+                "literal": {
+                  "type": "integer",
+                  "value": "0"
+                }
+              }
+            }
+          ],
+          "op": "max"
         },
         "key": "unconfirmedResourceCount",
         "title": "還要確認的資源數",
@@ -358,12 +392,12 @@
     }
   },
   "id": "01a2b3f5-c2c5-7379-9d93-0ca873163002",
-  "notes": "出處：27 §3.1（D149、D152、D182、D302）、22 §3。讀不到確認時的 commit，或已經 resolve 卻沒有確認內容，都當成沒有確認〔推得：D152、D182〕。確認的人可不可以，寫在 Rule 01a2b439-a203-711b-8a82-552334c280bb（D303）。沒有要確認的資源時，不用開影響確認串（27 §7，D449）。這個清單的筆數就是名詞 unconfirmedImpacts。〔缺口 #347-24｜換了寫法〕補好後：用 definedBy 把 unconfirmedImpacts 連到 unconfirmedResourceCount。",
+  "notes": "出處：27 §3.1（D149、D152、D182、D302）、22 §3。讀不到確認時的 commit，或已經 resolve 卻沒有確認內容，都當成沒有確認〔推得：D152、D182〕。確認的人可不可以，寫在 Rule 01a2b439-a203-711b-8a82-552334c280bb（D303）。沒有要確認的資源時，不用開影響確認串（27 §7，D449）。這個數字就是名詞 unconfirmedImpacts；影響算不出來時至少是 1，不會因為清單是空的就放行。〔缺口 #347-24｜換了寫法〕補好後：用 definedBy 把 unconfirmedImpacts 連到 unconfirmedResourceCount。",
   "parent": "01a2b3f5-c2c5-7374-8a1d-1a85d04634b0",
   "rank": "a0",
   "statement": [
     {
-      "text": "merge 之前，每個受影響的資源要嘛這個變更集也改到它，要嘛造成影響的每個上游都有有效的確認。有效的確認是：列出這一對的最新一串已經 resolve、留下了確認內容、確認之後這個上游沒有再被改、變更集沒有改過目標分支，而且確認的人可以確認它。"
+      "text": "merge 之前，每個受影響的資源要嘛這個變更集也改到它，要嘛造成影響的每個上游都有有效的確認。有效的確認是：列出這一對的最新一串已經 resolve、留下了確認內容、確認之後這個上游沒有再被改、變更集沒有改過目標分支，而且確認的人可以確認它。影響算不出來時，當成還有沒確認的，擋 merge。"
     }
   ]
 }

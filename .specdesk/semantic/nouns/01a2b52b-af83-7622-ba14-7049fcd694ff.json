@@ -1,0 +1,60 @@
+{
+  "definition": [
+    {
+      "text": "寫進 Git 的歸檔檔案裡，每則訊息的內容；標記刪除的沒有內容。"
+    }
+  ],
+  "id": "01a2b52b-af83-7622-ba14-7049fcd694ff",
+  "key": "archivedMessages",
+  "notes": "出處：27 §4 第 3、6 點（D73、D297）。檔案另外有看到的版本、訊息的種類和時間，這裡只列和標記刪除有關的欄位。",
+  "title": "歸檔檔案裡的訊息",
+  "type": {
+    "fields": [
+      {
+        "id": "01a2b52b-b2ec-721e-b610-dd552441173d",
+        "key": "id",
+        "title": "訊息 ID",
+        "type": {
+          "type": "text"
+        }
+      },
+      {
+        "id": "01a2b52b-b2ec-721f-aef9-6820e61cb6f0",
+        "key": "author",
+        "title": "寫的人的帳號",
+        "type": {
+          "optional": true,
+          "type": "text"
+        }
+      },
+      {
+        "id": "01a2b52b-b2ec-7220-8702-78007518774b",
+        "key": "byAgent",
+        "title": "Agent 寫的",
+        "type": {
+          "type": "boolean"
+        }
+      },
+      {
+        "id": "01a2b52b-b2ec-7221-9aa6-29ff661ffb64",
+        "key": "text",
+        "title": "內容",
+        "type": {
+          "optional": true,
+          "type": "text"
+        }
+      },
+      {
+        "id": "01a2b52b-b2ec-7222-b2aa-667b613f1e61",
+        "key": "deletedBy",
+        "title": "誰標記刪除的",
+        "type": {
+          "optional": true,
+          "type": "text"
+        }
+      }
+    ],
+    "identity": "01a2b52b-b2ec-721e-b610-dd552441173d",
+    "type": "list"
+  }
+}

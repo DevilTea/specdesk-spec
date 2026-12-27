@@ -1,0 +1,65 @@
+{
+  "anchors": [
+    {
+      "kind": "condition",
+      "operationId": "01a2b321-391a-73a2-b99c-2d1449f42ec0",
+      "outcome": "01a2b52b-b165-7793-bd5d-d8fd357c7833",
+      "predicate": "01a2b52b-ba02-7639-ba1b-b00ebfb8c7fd"
+    },
+    {
+      "kind": "condition",
+      "operationId": "01a2b321-391a-73a3-8582-989f965964bb",
+      "outcome": "01a2b52b-b165-7796-81a6-21f31c6c3b3a",
+      "predicate": "01a2b52b-ba02-7639-ba1b-b00ebfb8c7fd"
+    },
+    {
+      "kind": "condition",
+      "operationId": "01a2b321-391a-73a4-81a7-46bc5f26e66b",
+      "outcome": "01a2b52b-b165-7799-8e2c-e369a0f1536d",
+      "predicate": "01a2b52b-ba02-7639-ba1b-b00ebfb8c7fd"
+    }
+  ],
+  "expression": {
+    "predicates": {
+      "01a2b52b-ba02-7639-ba1b-b00ebfb8c7fd": {
+        "key": "threadHasRoom",
+        "predicate": {
+          "args": [
+            {
+              "noun": "01a2b52b-af83-761d-990e-d34cf9c9e86d"
+            },
+            {
+              "literal": {
+                "type": "integer",
+                "value": "99999"
+              }
+            }
+          ],
+          "op": "lt"
+        },
+        "title": "還放得下，而且留著最後一個名額"
+      }
+    }
+  },
+  "id": "01a2b52b-af83-761e-9b2a-67332482b955",
+  "notes": "出處：27 §4 第 5 點〔推得：D74、D99、D236〕。resolve 和 dismiss 不用檢查：前面的操作留住了最後一個名額，每一串又只會定案一次。",
+  "parent": "01a2b323-1e31-7280-92b7-62096c79b154",
+  "rank": "aF",
+  "statement": [
+    {
+      "text": "一串留言最多 "
+    },
+    {
+      "number": "100,000"
+    },
+    {
+      "text": " 則訊息，最後一則只留給 resolve 或 dismiss：回覆、標成 ready 和退回之後不能超過 "
+    },
+    {
+      "number": "99,999"
+    },
+    {
+      "text": " 則。"
+    }
+  ]
+}

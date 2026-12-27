@@ -1,14 +1,31 @@
 {
   "definition": [
     {
-      "text": "fetch 之後，歸檔分支上有這串留言的歸檔，內容也相同。"
+      "text": "fetch 之後，歸檔分支上有沒有這串留言的歸檔，內容和資料庫裡的是不是相同。"
     }
   ],
   "id": "01a2b439-a203-711e-a6f9-4ec28709307f",
-  "key": "remoteHoldsArchive",
+  "key": "remoteArchiveState",
   "notes": "〔缺口 #347-40｜由例子直接給〕補好後：改成比對歸檔分支上的檔案和資料庫裡的留言串。",
-  "title": "遠端有這串的歸檔",
+  "title": "遠端上這串的歸檔",
   "type": {
-    "type": "boolean"
+    "type": "enum",
+    "values": [
+      {
+        "id": "01a2b539-b5da-77d3-a342-968d3330de6c",
+        "title": "沒有",
+        "value": "missing"
+      },
+      {
+        "id": "01a2b539-b5da-77d4-a5df-0de946484f00",
+        "title": "有，內容相同",
+        "value": "same"
+      },
+      {
+        "id": "01a2b539-b5da-77d5-9aa1-beb103bafcc0",
+        "title": "有，內容不同：歸檔之後有人改了遠端的檔案",
+        "value": "different"
+      }
+    ]
   }
 }

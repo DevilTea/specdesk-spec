@@ -1,0 +1,129 @@
+{
+  "constrains": [
+    "01a2844e-fdcc-758a-8c07-37b8308254fd"
+  ],
+  "expression": {
+    "formulas": {
+      "01a2b52b-ba02-763e-9e80-2f4c68ea78a9": {
+        "expression": {
+          "condition": {
+            "args": [
+              {
+                "noun": "01a2b321-391a-7384-9abe-b19f6c856ad4"
+              },
+              {
+                "literal": {
+                  "type": "enum",
+                  "value": "01a2b321-391f-71c3-ab2e-a125688e1017"
+                }
+              }
+            ],
+            "op": "eq"
+          },
+          "else": {
+            "condition": {
+              "args": [
+                {
+                  "follow": [
+                    "01a2b321-391e-7170-bbbc-2532990fb144"
+                  ],
+                  "noun": "01a2b321-391a-7382-bca0-34c5fb25ec9c"
+                },
+                {
+                  "literal": {
+                    "type": "enum",
+                    "value": "01a2b321-391e-7175-93dc-dd1a021becdd"
+                  }
+                }
+              ],
+              "op": "eq"
+            },
+            "else": {
+              "condition": {
+                "args": [
+                  {
+                    "follow": [
+                      "01a2b321-391e-7170-bbbc-2532990fb144"
+                    ],
+                    "noun": "01a2b321-391a-7382-bca0-34c5fb25ec9c"
+                  },
+                  [
+                    {
+                      "literal": {
+                        "type": "enum",
+                        "value": "01a2b321-391e-7171-acc2-b8d883f89298"
+                      }
+                    },
+                    {
+                      "literal": {
+                        "type": "enum",
+                        "value": "01a2b321-391e-7172-8f92-e3e2f8418fe7"
+                      }
+                    }
+                  ]
+                ],
+                "op": "in"
+              },
+              "else": {
+                "absent": true
+              },
+              "op": "if",
+              "then": {
+                "literal": {
+                  "type": "enum",
+                  "value": "01a2b52b-ba04-74da-9548-7b465ff2bc02"
+                }
+              }
+            },
+            "op": "if",
+            "then": {
+              "literal": {
+                "type": "enum",
+                "value": "01a2b52b-ba04-74d9-9c8f-f2fba1bf2140"
+              }
+            }
+          },
+          "op": "if",
+          "then": {
+            "literal": {
+              "type": "enum",
+              "value": "01a2b52b-ba04-74d8-a25f-2842a67953d1"
+            }
+          }
+        },
+        "key": "threadPlaceOnPage",
+        "title": "留言串放在變更集頁的哪裡",
+        "type": {
+          "optional": true,
+          "type": "enum",
+          "values": [
+            {
+              "id": "01a2b52b-ba04-74d8-a25f-2842a67953d1",
+              "title": "影響區塊",
+              "value": "impact"
+            },
+            {
+              "id": "01a2b52b-ba04-74d9-9c8f-f2fba1bf2140",
+              "title": "討論",
+              "value": "discussion"
+            },
+            {
+              "id": "01a2b52b-ba04-74da-9548-7b465ff2bc02",
+              "title": "改了什麼",
+              "value": "changes"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "id": "01a2b52b-af83-7628-a7f7-8d2e170b58a5",
+  "notes": "出處：27 §7（D449）。錨在其他目標上的留言串放哪裡，RFC 沒有寫，公式沒有值。例子列也用 pin 是照 Rule 01a2844e-fdcc-758a-8c07-37b8308254fd。",
+  "parent": "01a2b3f5-c2c6-72d8-bbf9-81efbe5c536e",
+  "rank": "a5",
+  "statement": [
+    {
+      "text": "變更集頁上，錨在語意節點和例子列上的留言串用 pin 放在「改了什麼」；錨在變更集上的放在右欄的「討論」；影響確認串留在影響區塊。"
+    }
+  ]
+}
