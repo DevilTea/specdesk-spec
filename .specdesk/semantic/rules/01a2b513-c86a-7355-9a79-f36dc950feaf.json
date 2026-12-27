@@ -3,246 +3,209 @@
     "01a2b240-a083-77d8-9bcd-ae6ad9876c50",
     "01a2b240-a083-77d9-b0dd-8c6ef0b072d6"
   ],
-  "expression": {
-    "formulas": {
-      "01a2b51f-6100-768b-9ecf-176ee916d633": {
-        "expression": {
-          "condition": {
-            "args": [
-              {
-                "noun": "01a2b513-c86a-7351-aa77-db2097932fb3"
-              },
-              {
-                "literal": {
-                  "type": "boolean",
-                  "value": false
-                }
-              }
-            ],
-            "op": "eq"
-          },
-          "else": {
-            "condition": {
-              "predicate": "01a2b51f-6100-768c-a357-6cf17ee52124"
-            },
-            "else": {
-              "literal": {
-                "type": "enum",
-                "value": "01a2b51f-6100-7690-94fe-57ce3d3ada5e"
-              }
-            },
-            "op": "if",
-            "then": {
-              "literal": {
-                "type": "enum",
-                "value": "01a2b51f-6100-768f-b1e9-5293d9ac1a56"
-              }
-            }
-          },
-          "op": "if",
-          "then": {
-            "literal": {
-              "type": "enum",
-              "value": "01a2b51f-6100-7691-bc0c-60f6ea1abce6"
-            }
-          }
-        },
+  "decisionTable": {
+    "hitPolicy": "unique",
+    "id": "01a2b648-2217-7462-8d20-8626617d9f60",
+    "inputs": [
+      {
+        "id": "01a2b648-2217-7463-8723-4b6df11b41f1",
+        "source": {
+          "noun": "01a2b513-c86a-7351-aa77-db2097932fb3"
+        }
+      },
+      {
+        "id": "01a2b648-2217-7464-b3f8-130af3ce272b",
+        "source": {
+          "noun": "01a2b513-c86a-7350-a143-b1829bf6052e"
+        }
+      },
+      {
+        "id": "01a2b648-2217-7465-86f5-49f7f0216df6",
+        "source": {
+          "noun": "01a2b513-c86a-7352-944b-1cbeb8e03458"
+        }
+      },
+      {
+        "id": "01a2b648-2217-7466-b6c1-4f6156007d8a",
+        "source": {
+          "noun": "01a2b513-c86a-7353-ac21-7b24ee6c7f44"
+        }
+      }
+    ],
+    "key": "startSides",
+    "outputs": [
+      {
+        "id": "01a2b648-2217-7467-8ad8-86ca900a0407",
         "key": "contentAtStart",
         "title": "內容從哪裡來",
         "type": {
           "type": "enum",
           "values": [
             {
-              "id": "01a2b51f-6100-768f-b1e9-5293d9ac1a56",
+              "id": "01a2b648-2217-7468-8283-665b295faaf4",
               "title": "本機",
               "value": "local"
             },
             {
-              "id": "01a2b51f-6100-7690-94fe-57ce3d3ada5e",
+              "id": "01a2b648-2217-7469-b267-4bb466044ad9",
               "title": "從遠端重建",
               "value": "remote"
             },
             {
-              "id": "01a2b51f-6100-7691-bc0c-60f6ea1abce6",
+              "id": "01a2b648-2217-746a-9b7e-8a4f44acc396",
               "title": "不使用",
               "value": "none"
             }
           ]
         }
-      }
-    },
-    "predicates": {
-      "01a2b51f-6100-768c-a357-6cf17ee52124": {
-        "key": "localIsUsed",
-        "predicate": {
-          "args": [
-            {
-              "args": [
-                {
-                  "noun": "01a2b513-c86a-7351-aa77-db2097932fb3"
-                },
-                {
-                  "literal": {
-                    "type": "boolean",
-                    "value": true
-                  }
-                }
-              ],
-              "op": "eq"
-            },
-            {
-              "args": [
-                {
-                  "args": [
-                    {
-                      "noun": "01a2b513-c86a-7350-a143-b1829bf6052e"
-                    },
-                    {
-                      "literal": {
-                        "type": "enum",
-                        "value": "01a2b513-ca06-71d5-aca9-bc61c5f813dd"
-                      }
-                    }
-                  ],
-                  "op": "eq"
-                },
-                {
-                  "args": [
-                    {
-                      "noun": "01a2b513-c86a-7350-a143-b1829bf6052e"
-                    },
-                    {
-                      "literal": {
-                        "type": "enum",
-                        "value": "01a2b513-ca06-71d7-b1a7-68e4d3ca3a23"
-                      }
-                    }
-                  ],
-                  "op": "eq"
-                }
-              ],
-              "op": "any"
-            },
-            {
-              "args": [
-                {
-                  "noun": "01a2b513-c86a-7352-944b-1cbeb8e03458"
-                },
-                {
-                  "literal": {
-                    "type": "boolean",
-                    "value": false
-                  }
-                }
-              ],
-              "op": "eq"
-            }
-          ],
-          "op": "all"
-        },
-        "title": "照常使用本機的內容"
       },
-      "01a2b51f-6100-768d-b009-46c2fbb8810e": {
+      {
+        "id": "01a2b648-2217-746b-a757-b37149ceb8fd",
         "key": "localIsSetAside",
-        "predicate": {
-          "args": [
-            {
-              "args": [
-                {
-                  "noun": "01a2b513-c86a-7351-aa77-db2097932fb3"
-                },
-                {
-                  "literal": {
-                    "type": "boolean",
-                    "value": false
-                  }
-                }
-              ],
-              "op": "eq"
-            },
-            {
-              "args": [
-                {
-                  "args": [
-                    {
-                      "noun": "01a2b513-c86a-7353-ac21-7b24ee6c7f44"
-                    },
-                    {
-                      "literal": {
-                        "type": "boolean",
-                        "value": true
-                      }
-                    }
-                  ],
-                  "op": "eq"
-                },
-                {
-                  "args": [
-                    {
-                      "predicate": "01a2b51f-6100-768c-a357-6cf17ee52124"
-                    }
-                  ],
-                  "op": "not"
-                }
-              ],
-              "op": "all"
-            }
-          ],
-          "op": "any"
-        },
-        "title": "本機的內容搬到旁邊保留、標明丟失"
+        "title": "本機的內容搬到旁邊保留、標明丟失",
+        "type": {
+          "type": "boolean"
+        }
       },
-      "01a2b51f-6100-768e-a475-5fa22809207f": {
+      {
+        "id": "01a2b648-2217-746c-b9c2-8c8cccf39993",
         "key": "approvalsVoidAtStart",
-        "predicate": {
-          "args": [
-            {
-              "args": [
-                {
-                  "noun": "01a2b513-c86a-7351-aa77-db2097932fb3"
-                },
-                {
-                  "literal": {
-                    "type": "boolean",
-                    "value": true
-                  }
-                }
-              ],
-              "op": "eq"
-            },
-            {
-              "args": [
-                {
-                  "args": [
-                    {
-                      "predicate": "01a2b51f-6100-768c-a357-6cf17ee52124"
-                    }
-                  ],
-                  "op": "not"
-                },
-                {
-                  "args": [
-                    {
-                      "noun": "01a2b513-c86a-7350-a143-b1829bf6052e"
-                    },
-                    {
-                      "literal": {
-                        "type": "enum",
-                        "value": "01a2b513-ca06-71d7-b1a7-68e4d3ca3a23"
-                      }
-                    }
-                  ],
-                  "op": "eq"
-                }
-              ],
-              "op": "any"
-            }
-          ],
-          "op": "all"
-        },
-        "title": "寫入序號加一，核准作廢"
+        "title": "寫入序號加一，核准作廢",
+        "type": {
+          "type": "boolean"
+        }
       }
-    },
+    ],
+    "rules": [
+      {
+        "id": "01a2b648-2217-746d-ae82-9c9ed5741e4d",
+        "key": "unknownToDatabase",
+        "then": {
+          "01a2b648-2217-7467-8ad8-86ca900a0407": "01a2b648-2217-746a-9b7e-8a4f44acc396",
+          "01a2b648-2217-746b-a757-b37149ceb8fd": true,
+          "01a2b648-2217-746c-b9c2-8c8cccf39993": false
+        },
+        "when": {
+          "01a2b648-2217-7463-8723-4b6df11b41f1": false
+        },
+        "why": [
+          {
+            "text": "資料庫沒有這個變更集，不知道它是誰的。"
+          }
+        ]
+      },
+      {
+        "id": "01a2b648-2217-746e-8e94-265e910c0121",
+        "key": "same",
+        "then": {
+          "01a2b648-2217-7467-8ad8-86ca900a0407": "01a2b648-2217-7468-8283-665b295faaf4",
+          "01a2b648-2217-746b-a757-b37149ceb8fd": false,
+          "01a2b648-2217-746c-b9c2-8c8cccf39993": false
+        },
+        "when": {
+          "01a2b648-2217-7463-8723-4b6df11b41f1": true,
+          "01a2b648-2217-7464-b3f8-130af3ce272b": "01a2b513-ca06-71d5-aca9-bc61c5f813dd",
+          "01a2b648-2217-7465-86f5-49f7f0216df6": false
+        }
+      },
+      {
+        "id": "01a2b648-2217-746f-9edb-da2a00c55955",
+        "key": "localNewer",
+        "then": {
+          "01a2b648-2217-7467-8ad8-86ca900a0407": "01a2b648-2217-7468-8283-665b295faaf4",
+          "01a2b648-2217-746b-a757-b37149ceb8fd": false,
+          "01a2b648-2217-746c-b9c2-8c8cccf39993": true
+        },
+        "when": {
+          "01a2b648-2217-7463-8723-4b6df11b41f1": true,
+          "01a2b648-2217-7464-b3f8-130af3ce272b": "01a2b513-ca06-71d7-b1a7-68e4d3ca3a23",
+          "01a2b648-2217-7465-86f5-49f7f0216df6": false
+        },
+        "why": [
+          {
+            "text": "資料庫裡的核准沒看過後來的寫入。"
+          }
+        ]
+      },
+      {
+        "id": "01a2b648-2217-7470-8a5d-e965a4ff8527",
+        "key": "remoteNewer",
+        "then": {
+          "01a2b648-2217-7467-8ad8-86ca900a0407": "01a2b648-2217-7469-b267-4bb466044ad9",
+          "01a2b648-2217-746b-a757-b37149ceb8fd": false,
+          "01a2b648-2217-746c-b9c2-8c8cccf39993": true
+        },
+        "when": {
+          "01a2b648-2217-7463-8723-4b6df11b41f1": true,
+          "01a2b648-2217-7464-b3f8-130af3ce272b": [
+            "01a2b513-ca06-71d5-aca9-bc61c5f813dd",
+            "01a2b513-ca06-71d7-b1a7-68e4d3ca3a23"
+          ],
+          "01a2b648-2217-7465-86f5-49f7f0216df6": true,
+          "01a2b648-2217-7466-b6c1-4f6156007d8a": false
+        }
+      },
+      {
+        "id": "01a2b648-2217-7471-91eb-54d5b2e7f4f1",
+        "key": "remoteNewerLocalExtra",
+        "then": {
+          "01a2b648-2217-7467-8ad8-86ca900a0407": "01a2b648-2217-7469-b267-4bb466044ad9",
+          "01a2b648-2217-746b-a757-b37149ceb8fd": true,
+          "01a2b648-2217-746c-b9c2-8c8cccf39993": true
+        },
+        "when": {
+          "01a2b648-2217-7463-8723-4b6df11b41f1": true,
+          "01a2b648-2217-7464-b3f8-130af3ce272b": [
+            "01a2b513-ca06-71d5-aca9-bc61c5f813dd",
+            "01a2b513-ca06-71d7-b1a7-68e4d3ca3a23"
+          ],
+          "01a2b648-2217-7465-86f5-49f7f0216df6": true,
+          "01a2b648-2217-7466-b6c1-4f6156007d8a": true
+        }
+      },
+      {
+        "id": "01a2b648-2217-7472-822c-4f22eea6e6bb",
+        "key": "localBehind",
+        "then": {
+          "01a2b648-2217-7467-8ad8-86ca900a0407": "01a2b648-2217-7469-b267-4bb466044ad9",
+          "01a2b648-2217-746b-a757-b37149ceb8fd": false,
+          "01a2b648-2217-746c-b9c2-8c8cccf39993": true
+        },
+        "when": {
+          "01a2b648-2217-7463-8723-4b6df11b41f1": true,
+          "01a2b648-2217-7464-b3f8-130af3ce272b": [
+            "01a2b513-ca06-71d6-8c67-a7e11d567369",
+            "01a2b513-ca06-71d8-9885-79c7600f9bdd"
+          ],
+          "01a2b648-2217-7466-b6c1-4f6156007d8a": false
+        }
+      },
+      {
+        "id": "01a2b648-2217-7473-a474-4c0de4bf9275",
+        "key": "localBehindExtra",
+        "then": {
+          "01a2b648-2217-7467-8ad8-86ca900a0407": "01a2b648-2217-7469-b267-4bb466044ad9",
+          "01a2b648-2217-746b-a757-b37149ceb8fd": true,
+          "01a2b648-2217-746c-b9c2-8c8cccf39993": true
+        },
+        "when": {
+          "01a2b648-2217-7463-8723-4b6df11b41f1": true,
+          "01a2b648-2217-7464-b3f8-130af3ce272b": [
+            "01a2b513-ca06-71d6-8c67-a7e11d567369",
+            "01a2b513-ca06-71d8-9885-79c7600f9bdd"
+          ],
+          "01a2b648-2217-7466-b6c1-4f6156007d8a": true
+        },
+        "why": [
+          {
+            "text": "這些寫入別的地方沒有，不能刪掉。"
+          }
+        ]
+      }
+    ],
+    "title": "啟動時用哪一邊"
+  },
+  "expression": {
     "properties": {
       "01a2b51f-6100-768a-815a-148c65ff7ba5": {
         "assume": {
@@ -262,10 +225,32 @@
         "holds": {
           "args": [
             {
-              "predicate": "01a2b51f-6100-768c-a357-6cf17ee52124"
+              "args": [
+                {
+                  "output": "01a2b648-2217-7467-8ad8-86ca900a0407"
+                },
+                {
+                  "literal": {
+                    "type": "enum",
+                    "value": "01a2b648-2217-7468-8283-665b295faaf4"
+                  }
+                }
+              ],
+              "op": "eq"
             },
             {
-              "predicate": "01a2b51f-6100-768d-b009-46c2fbb8810e"
+              "args": [
+                {
+                  "output": "01a2b648-2217-746b-a757-b37149ceb8fd"
+                },
+                {
+                  "literal": {
+                    "type": "boolean",
+                    "value": true
+                  }
+                }
+              ],
+              "op": "eq"
             }
           ],
           "op": "any"
@@ -276,7 +261,7 @@
     }
   },
   "id": "01a2b513-c86a-7355-9a79-f36dc950feaf",
-  "notes": "出處：23 §6「服務的資料目錄遺失」；D87、D208。本機比資料庫舊、又有遠端沒有的寫入時也搬到旁邊保留，是從同一節推得的〔推得：D87、D208〕。用比較新的本機時序號加一、核准作廢，是從 D182 推得的，和重建的做法相同（Rule 01a2b240-a083-77d9-b0dd-8c6ef0b072d6）。遠端也沒有備份時，照沒有備份的規則標明內容丟失（D208）。遠端有沒有備份、是不是自己的，在 Rule 01a2b240-a083-77d8-9bcd-ae6ad9876c50 和 01a2b240-a083-77d6-9c6b-338176a35055。ref 不見、工作目錄還在時，搬到旁邊之後怎麼套用回來，在下一條 Rule「clone 壞掉、但是變更集的工作目錄還在時」。\n〔缺口 #347-67｜換了寫法〕補好後：改回一張決策表，性質 nothingIsDropped 直接讀表的輸出。",
+  "notes": "出處：23 §6「服務的資料目錄遺失」；D87、D208。本機比資料庫舊、又有遠端沒有的寫入時也搬到旁邊保留，是從同一節推得的〔推得：D87、D208〕。用比較新的本機時序號加一、核准作廢，是從 D182 推得的，和重建的做法相同（Rule 01a2b240-a083-77d9-b0dd-8c6ef0b072d6）。遠端也沒有備份時，照沒有備份的規則標明內容丟失（D208）。遠端有沒有備份、是不是自己的，在 Rule 01a2b240-a083-77d8-9bcd-ae6ad9876c50 和 01a2b240-a083-77d6-9c6b-338176a35055。ref 不見、工作目錄還在時，搬到旁邊之後怎麼套用回來，在下一條 Rule「clone 壞掉、但是變更集的工作目錄還在時」。",
   "parent": "01a2b240-a083-77d1-bf9d-0d790b60d7a3",
   "rank": "aO",
   "statement": [

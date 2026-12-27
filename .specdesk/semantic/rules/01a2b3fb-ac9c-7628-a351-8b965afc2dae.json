@@ -115,8 +115,54 @@
     ],
     "title": "名稱怎麼引用、怎麼改"
   },
+  "expression": {
+    "properties": {
+      "01a2b648-21e1-7504-aaf8-18cc1897d6bd": {
+        "holds": {
+          "args": [
+            {
+              "args": [
+                {
+                  "args": [
+                    {
+                      "output": "01a2b3fc-2c3d-72e7-9637-2808e591910b"
+                    },
+                    {
+                      "literal": {
+                        "type": "enum",
+                        "value": "01a2b3fc-2c3d-72e9-b8c6-c3468fc30b8e"
+                      }
+                    }
+                  ],
+                  "op": "eq"
+                },
+                {
+                  "args": [
+                    {
+                      "output": "01a2b3fc-2c3d-72ea-ae7b-c6a96d95141a"
+                    },
+                    {
+                      "literal": {
+                        "type": "enum",
+                        "value": "01a2b3fc-2c3d-72eb-b4fa-7ac396b57724"
+                      }
+                    }
+                  ],
+                  "op": "eq"
+                }
+              ],
+              "op": "all"
+            }
+          ],
+          "op": "not"
+        },
+        "key": "storedNamesAreNotEditedDirectly",
+        "title": "引用存名稱時，不能直接改名"
+      }
+    }
+  },
   "id": "01a2b3fb-ac9c-7628-a351-8b965afc2dae",
-  "notes": "出處：20 §3〔共識：D57、D79、D108、D323、D324、D445、D475〕；操作的 key〔推得：D324、D463〕。各自的改名在 Rule 01a28686-9afb-768c-bb90-0bc0303e6ae3（i18n key）、01a28686-9afb-768d-a2ea-9f49a93ba7e9（Locale）、01a2b2d9-2632-7324-a7c5-dc1dfc009528（operationId）、01a28416-f7d7-70d4-834c-6aa09d331647（定義的 key）。套件換版本時靠影響分析找出受影響的地方（Rule 01a28650-37f7-70ff-bd10-418e1c778360）。引用 operationId 時另外帶文件的內部 ID（Rule 01a2b2d9-2632-731f-8602-bb5b22515859）。〔缺口 #347-67｜沒有寫〕補好後：加上性質「引用存名稱時，不能直接改名」，讀 nameHandling 的兩個輸出；現在由例子列檢查每一種名稱。",
+  "notes": "出處：20 §3〔共識：D57、D79、D108、D323、D324、D445、D475〕；操作的 key〔推得：D324、D463〕。各自的改名在 Rule 01a28686-9afb-768c-bb90-0bc0303e6ae3（i18n key）、01a28686-9afb-768d-a2ea-9f49a93ba7e9（Locale）、01a2b2d9-2632-7324-a7c5-dc1dfc009528（operationId）、01a28416-f7d7-70d4-834c-6aa09d331647（定義的 key）。套件換版本時靠影響分析找出受影響的地方（Rule 01a28650-37f7-70ff-bd10-418e1c778360）。引用 operationId 時另外帶文件的內部 ID（Rule 01a2b2d9-2632-731f-8602-bb5b22515859）。",
   "parent": "01a2b3fb-ac9c-7621-9c15-723defdbcb3a",
   "rank": "a2",
   "statement": [
