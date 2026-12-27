@@ -1,0 +1,36 @@
+{
+  "definition": [
+    {
+      "text": "改了 Lifecycle 之後，一條由舊版算出的測試路徑是哪一種情形。"
+    }
+  ],
+  "id": "01a2b441-acd3-70d2-830c-5ac0894ecce3",
+  "key": "testPathCase",
+  "notes": "出處：21 §5「有模型時的行為差異」〔共識：D323〕、「實作時的判讀」〔推得：D243、D250、D323〕。",
+  "title": "測試路徑在新版裡怎樣",
+  "type": {
+    "type": "enum",
+    "values": [
+      {
+        "id": "01a2b51d-f43a-7617-978a-2be8d017d052",
+        "title": "經過的狀態，可用的事件都沒有變",
+        "value": "untouched"
+      },
+      {
+        "id": "01a2b51d-f43a-7618-b4da-3426d85b4943",
+        "title": "經過可用事件有變的狀態，但是還走得完",
+        "value": "changedOnTheWay"
+      },
+      {
+        "id": "01a2b51d-f43a-7619-a8a4-5241098032eb",
+        "title": "在新版走不完",
+        "value": "stuck"
+      },
+      {
+        "id": "01a2b51d-f43a-761a-b386-461659dff984",
+        "title": "超過檢查的預算，沒有算完",
+        "value": "overBudget"
+      }
+    ]
+  }
+}

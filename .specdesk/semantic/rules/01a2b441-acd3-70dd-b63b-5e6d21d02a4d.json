@@ -1,0 +1,72 @@
+{
+  "decisionTable": {
+    "hitPolicy": "unique",
+    "id": "01a2b442-ca56-7708-a84d-157824064b57",
+    "inputs": [
+      {
+        "id": "01a2b442-ca56-7709-b08d-9f5df07cfb62",
+        "source": {
+          "noun": "01a2b441-acd3-70dc-9704-f0cb3b6f041c"
+        }
+      }
+    ],
+    "key": "valueEdit",
+    "outputs": [
+      {
+        "id": "01a2b442-ca56-770a-af7d-e6b86118758b",
+        "key": "goesOn",
+        "title": "沿著引用一路傳下去",
+        "type": {
+          "type": "boolean"
+        }
+      }
+    ],
+    "rules": [
+      {
+        "id": "01a2b442-ca56-770b-8e4a-ef7543ba3ade",
+        "key": "value",
+        "then": {
+          "01a2b442-ca56-770a-af7d-e6b86118758b": true
+        },
+        "when": {
+          "01a2b442-ca56-7709-b08d-9f5df07cfb62": [
+            "01a2b442-c1fe-7296-85c5-387d0953c87a",
+            "01a2b442-c1fe-7297-bf55-accb1a4c54a1",
+            "01a2b442-c1fe-7298-9a31-6ca15577d80f",
+            "01a2b442-c1fe-7299-8d44-865035d91c46",
+            "01a2b442-c1fe-729a-b83a-802a64405805",
+            "01a2b51d-f43a-7614-b9f5-42e14f4a1d69"
+          ]
+        }
+      },
+      {
+        "id": "01a2b442-ca56-770c-8892-4c37866da747",
+        "key": "words",
+        "then": {
+          "01a2b442-ca56-770a-af7d-e6b86118758b": false
+        },
+        "when": {
+          "01a2b442-ca56-7709-b08d-9f5df07cfb62": [
+            "01a2b442-c1fe-729b-8abd-fc1abd33bc07",
+            "01a2b442-c1fe-729c-ba62-eb81576ebcef"
+          ]
+        },
+        "why": [
+          {
+            "text": "算出來的值不會變。"
+          }
+        ]
+      }
+    ],
+    "title": "影響傳多遠"
+  },
+  "id": "01a2b441-acd3-70dd-b63b-5e6d21d02a4d",
+  "notes": "出處：21 §5「值的語意改變沿依賴遞移」〔共識：D330、D468〕。兩種都是修改，差在傳多遠。刪除和復原也一路傳：owner 2026-12-26 的原則（specdesk#347），由協調者定，因為讀它的地方會求不出值，或又求得出來。欄位的 key 和 enum 的 value 算型別，在 Rule 01a28415-5c01-7444-bfd9-a5b0b7b6b11f。",
+  "parent": "01a2b441-acd3-70d6-b040-ba56f458aa9c",
+  "rank": "a1",
+  "statement": [
+    {
+      "text": "改到值的算法或型別，或刪除、復原一個定義時，影響沿著引用一路傳下去；只改名稱、title 或說明文字時，只有直接引用的一方受影響。"
+    }
+  ]
+}

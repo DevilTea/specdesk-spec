@@ -1,0 +1,86 @@
+{
+  "definition": [
+    {
+      "text": "改了什麼，才會碰到例子表的一列。"
+    }
+  ],
+  "id": "01a2b441-acd3-70eb-9461-b2187e41458d",
+  "key": "rowDependency",
+  "notes": "出處：21 §5「依賴圖」「受測的操作」「Scenario 共用的部分」〔推得：D323、D327、D330、D339、D354、D355、D357、D368、D380、D383、D464、D490、D493〕。",
+  "title": "和這一列有關的改變",
+  "type": {
+    "type": "enum",
+    "values": [
+      {
+        "id": "01a2b442-c200-7769-9c7b-01bf7eaae335",
+        "title": "欄讀的名詞或定義改了值",
+        "value": "columnSource"
+      },
+      {
+        "id": "01a2b442-c200-776a-b5a5-8277bac154aa",
+        "title": "列引用的範例資料",
+        "value": "fixture"
+      },
+      {
+        "id": "01a2b442-c200-776b-b7c5-e575f4edb4fe",
+        "title": "eventPath 或狀態欄的 Lifecycle 改了行為，或刪除、復原",
+        "value": "lifecycleBehaviour"
+      },
+      {
+        "id": "01a2b442-c200-776c-9340-34374b8e782c",
+        "title": "那份 Lifecycle 只改了 key 或說明",
+        "value": "lifecycleWording"
+      },
+      {
+        "id": "01a2b442-c200-776d-bae9-6d3196bd6c14",
+        "title": "eventPath 經過的 guard 所在的決策表，改之前或改之後的",
+        "value": "guardTable"
+      },
+      {
+        "id": "01a2b442-c200-776e-ada6-15a10e10064c",
+        "title": "這一列給齊全部輸入的決策表，改之前或改之後的",
+        "value": "completeTable"
+      },
+      {
+        "id": "01a2b442-c200-776f-a900-4c92309e179e",
+        "title": "受測的操作，或它觸發、建立的 Lifecycle",
+        "value": "testedOperation"
+      },
+      {
+        "id": "01a2b442-c200-7770-874b-1fa6087cccb5",
+        "title": "錨在受測的操作上的 Rule：錨點、效果、決策表，或刪除、復原",
+        "value": "ruleOnTestedOperation"
+      },
+      {
+        "id": "01a2b51d-f43a-7615-a575-1bb1709e0032",
+        "title": "錨在受測的操作上的 Rule 讀的 Predicate、名詞或定義改了值，例如它的條件連到的 Predicate、effect 用到的公式",
+        "value": "readByTestedRule"
+      },
+      {
+        "id": "01a2b442-c200-7771-bd21-5e35d7e725bb",
+        "title": "eventPath 經過的事件由哪個操作觸發、那個操作上的 Rule，或那些 Rule 讀的東西改了值",
+        "value": "eventCause"
+      },
+      {
+        "id": "01a2b442-c200-7772-b333-0e1f7a4789d8",
+        "title": "Scenario 的 eventPath、demonstrates、例子表的欄，或 when 指到的操作",
+        "value": "scenarioShared"
+      },
+      {
+        "id": "01a2b442-c200-7773-b79d-f9d4662b182f",
+        "title": "Scenario 的標題、步驟文字，或只換欄的順序",
+        "value": "scenarioWording"
+      },
+      {
+        "id": "01a2b442-c200-7774-97e6-e37954d7061d",
+        "title": "同一個 Scenario 的另一列",
+        "value": "siblingRow"
+      },
+      {
+        "id": "01a2b442-c200-7775-9516-d4643e44df21",
+        "title": "只有錨點的 assume 讀它",
+        "value": "onlyAssume"
+      }
+    ]
+  }
+}

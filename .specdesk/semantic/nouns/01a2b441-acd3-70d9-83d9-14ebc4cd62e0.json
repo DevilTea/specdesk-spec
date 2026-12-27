@@ -1,0 +1,40 @@
+{
+  "definition": [
+    {
+      "text": "哪個節點引用哪個節點，照變更集目前的內容；影響沿不沿這個引用走。"
+    }
+  ],
+  "id": "01a2b441-acd3-70d9-83d9-14ebc4cd62e0",
+  "key": "impactLinks",
+  "notes": "出處：21 §2、§5（D95、D147）。哪些引用會走，在Rule 01a2b411-ce6b-71a7-a6b8-d8c19cbe4e02（決策表 linkHandling 的 carriesImpact）。〔缺口 #347-36｜由例子直接給〕補好後：followed 改成照引用的種類讀 linkHandling 的輸出。",
+  "title": "節點之間的引用",
+  "type": {
+    "fields": [
+      {
+        "id": "01a2b442-c1fd-7090-8c2c-4aed71870d09",
+        "key": "from",
+        "title": "引用的一方",
+        "type": {
+          "type": "text"
+        }
+      },
+      {
+        "id": "01a2b442-c1fd-7091-8386-d19bbadb1940",
+        "key": "to",
+        "title": "被引用的一方",
+        "type": {
+          "type": "text"
+        }
+      },
+      {
+        "id": "01a2b442-c1fd-7092-9259-c9a54c9b1fd6",
+        "key": "followed",
+        "title": "影響沿它走",
+        "type": {
+          "type": "boolean"
+        }
+      }
+    ],
+    "type": "list"
+  }
+}

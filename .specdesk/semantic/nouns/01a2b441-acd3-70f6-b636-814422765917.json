@@ -1,0 +1,41 @@
+{
+  "definition": [
+    {
+      "text": "改了 Lifecycle 時，新舊兩版比起來是哪一種情形。"
+    }
+  ],
+  "id": "01a2b441-acd3-70f6-b636-814422765917",
+  "key": "behaviourComparisonCase",
+  "notes": "出處：21 §5「有模型時的行為差異」〔共識：D234、D250、D323〕、「實作時的判讀」〔推得：D243、D250、D323〕。",
+  "title": "兩版模型比起來",
+  "type": {
+    "type": "enum",
+    "values": [
+      {
+        "id": "01a2b442-c202-71e3-b539-8b5fc82a296f",
+        "title": "只改了 key 或說明",
+        "value": "wordsOnly"
+      },
+      {
+        "id": "01a2b442-c202-71e4-ab1f-4f8705fb19b8",
+        "title": "只多了新的 member、狀態或事件，原本走得通的都沒變",
+        "value": "onlyAdded"
+      },
+      {
+        "id": "01a2b442-c202-71e5-8bbf-555fec9802fa",
+        "title": "原本的可用事件或轉換有增減",
+        "value": "changed"
+      },
+      {
+        "id": "01a2b442-c202-71e6-86a4-91b5b2f111b8",
+        "title": "對不起來，例如刪掉一個 member",
+        "value": "cannotAlign"
+      },
+      {
+        "id": "01a2b442-c202-71e7-9480-dafa4290139a",
+        "title": "有一邊不存在、已刪除、讀不懂，或檢查超過預算",
+        "value": "unavailable"
+      }
+    ]
+  }
+}

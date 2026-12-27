@@ -1,0 +1,123 @@
+{
+  "decisionTable": {
+    "hitPolicy": "unique",
+    "id": "01a2b51d-fb5f-727d-afac-5406a7e5fc56",
+    "inputs": [
+      {
+        "id": "01a2b51d-fb5f-727e-a4c5-dba7d55c419c",
+        "source": {
+          "noun": "01a2b441-acd3-70d2-830c-5ac0894ecce3"
+        }
+      }
+    ],
+    "key": "testPathImpact",
+    "outputs": [
+      {
+        "id": "01a2b51d-fb5f-727f-b7e5-98c4943331cc",
+        "key": "changed",
+        "title": "有沒有變",
+        "type": {
+          "type": "enum",
+          "values": [
+            {
+              "id": "01a2b51d-fb60-70b5-901e-0fe31b68ebe0",
+              "title": "有變",
+              "value": "yes"
+            },
+            {
+              "id": "01a2b51d-fb60-70b6-b0cb-14d1fe625470",
+              "title": "沒有變",
+              "value": "no"
+            },
+            {
+              "id": "01a2b51d-fb60-70b7-b6f8-5d71094a6799",
+              "title": "沒有算完",
+              "value": "unknown"
+            }
+          ]
+        }
+      },
+      {
+        "id": "01a2b51d-fb60-70b8-a330-648673bdf853",
+        "key": "completes",
+        "title": "在新版走得完",
+        "type": {
+          "type": "enum",
+          "values": [
+            {
+              "id": "01a2b51d-fb60-70b9-97e4-b4d34cfe1312",
+              "title": "走得完",
+              "value": "yes"
+            },
+            {
+              "id": "01a2b51d-fb60-70ba-846a-9e6c9fd98b57",
+              "title": "走不完",
+              "value": "no"
+            },
+            {
+              "id": "01a2b51d-fb60-70bb-a898-29362f575710",
+              "title": "沒有算完",
+              "value": "unknown"
+            }
+          ]
+        }
+      }
+    ],
+    "rules": [
+      {
+        "id": "01a2b51d-fb60-70bc-9b0d-a7ea85ead0d0",
+        "key": "untouched",
+        "then": {
+          "01a2b51d-fb5f-727f-b7e5-98c4943331cc": "01a2b51d-fb60-70b6-b0cb-14d1fe625470",
+          "01a2b51d-fb60-70b8-a330-648673bdf853": "01a2b51d-fb60-70b9-97e4-b4d34cfe1312"
+        },
+        "when": {
+          "01a2b51d-fb5f-727e-a4c5-dba7d55c419c": "01a2b51d-f43a-7617-978a-2be8d017d052"
+        }
+      },
+      {
+        "id": "01a2b51d-fb60-70bd-a4f4-3b0fd62c25ec",
+        "key": "changedOnTheWay",
+        "then": {
+          "01a2b51d-fb5f-727f-b7e5-98c4943331cc": "01a2b51d-fb60-70b5-901e-0fe31b68ebe0",
+          "01a2b51d-fb60-70b8-a330-648673bdf853": "01a2b51d-fb60-70b9-97e4-b4d34cfe1312"
+        },
+        "when": {
+          "01a2b51d-fb5f-727e-a4c5-dba7d55c419c": "01a2b51d-f43a-7618-b4da-3426d85b4943"
+        }
+      },
+      {
+        "id": "01a2b51d-fb60-70be-a10d-07bff400026d",
+        "key": "stuck",
+        "then": {
+          "01a2b51d-fb5f-727f-b7e5-98c4943331cc": "01a2b51d-fb60-70b5-901e-0fe31b68ebe0",
+          "01a2b51d-fb60-70b8-a330-648673bdf853": "01a2b51d-fb60-70ba-846a-9e6c9fd98b57"
+        },
+        "when": {
+          "01a2b51d-fb5f-727e-a4c5-dba7d55c419c": "01a2b51d-f43a-7619-a8a4-5241098032eb"
+        }
+      },
+      {
+        "id": "01a2b51d-fb60-70bf-934e-daf801ab3a26",
+        "key": "overBudget",
+        "then": {
+          "01a2b51d-fb5f-727f-b7e5-98c4943331cc": "01a2b51d-fb60-70b7-b6f8-5d71094a6799",
+          "01a2b51d-fb60-70b8-a330-648673bdf853": "01a2b51d-fb60-70bb-a898-29362f575710"
+        },
+        "when": {
+          "01a2b51d-fb5f-727e-a4c5-dba7d55c419c": "01a2b51d-f43a-761a-b386-461659dff984"
+        }
+      }
+    ],
+    "title": "測試路徑受不受影響"
+  },
+  "id": "01a2b51d-f413-7256-895c-1cafb4a43da5",
+  "notes": "出處：21 §5〔共識：D323〕〔推得：D243、D250、D323〕。逐步比的是每個狀態看得到的全部可用事件，不只是走到哪裡。和行為差異一樣只是附加資訊。〔缺口 #347-20｜由例子直接給〕補好後：給新舊兩份 Lifecycle 和一條路徑，算出經過的狀態有沒有變、走不走得完，不再由例子說是哪一種情形。",
+  "parent": "01a2b441-acd3-70ea-a644-4718e9baf25a",
+  "rank": "a4",
+  "statement": [
+    {
+      "text": "改了 Lifecycle 時，另外標出每一條測試路徑有沒有變，和在新版還走不走得完。只要經過可用事件有變的狀態，就算有變，即使走的步驟相同。沒有算完時照實寫，不當成沒有變。"
+    }
+  ]
+}

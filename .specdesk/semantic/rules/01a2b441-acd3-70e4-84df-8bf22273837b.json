@@ -1,0 +1,253 @@
+{
+  "expression": {
+    "formulas": {
+      "01a2b442-ca2b-742e-b79e-404b91a50307": {
+        "expression": {
+          "as": "n",
+          "list": "01a2b441-acd3-70d8-bb75-887d30c1f020",
+          "of": {
+            "record": {
+              "01a2b442-ca2b-7435-8cbf-cf6bb7304166": {
+                "field": "01a2b442-c1fd-708d-87bc-2abb76dddb0e",
+                "of": "n"
+              }
+            }
+          },
+          "op": "collect",
+          "where": {
+            "as": "a",
+            "holds": {
+              "args": [
+                {
+                  "args": [
+                    {
+                      "field": "01a2b442-c1ff-76e0-9938-f0f5e4a63b0b",
+                      "of": "a"
+                    },
+                    {
+                      "field": "01a2b442-c1fd-708d-87bc-2abb76dddb0e",
+                      "of": "n"
+                    }
+                  ],
+                  "op": "eq"
+                },
+                {
+                  "args": [
+                    {
+                      "args": [
+                        {
+                          "noun": "01a2b441-acd3-70e3-866a-85aefcbc19b9"
+                        },
+                        {
+                          "field": "01a2b442-c1ff-76e1-8874-43d44ce88194",
+                          "of": "a"
+                        }
+                      ],
+                      "op": "contains"
+                    },
+                    {
+                      "as": "b",
+                      "holds": {
+                        "args": [
+                          {
+                            "args": [
+                              {
+                                "field": "01a2b442-c1ff-76e0-9938-f0f5e4a63b0b",
+                                "of": "b"
+                              },
+                              {
+                                "field": "01a2b442-c1ff-76e1-8874-43d44ce88194",
+                                "of": "a"
+                              }
+                            ],
+                            "op": "eq"
+                          },
+                          {
+                            "args": [
+                              {
+                                "args": [
+                                  {
+                                    "noun": "01a2b441-acd3-70e3-866a-85aefcbc19b9"
+                                  },
+                                  {
+                                    "field": "01a2b442-c1ff-76e1-8874-43d44ce88194",
+                                    "of": "b"
+                                  }
+                                ],
+                                "op": "contains"
+                              },
+                              {
+                                "as": "c",
+                                "holds": {
+                                  "args": [
+                                    {
+                                      "args": [
+                                        {
+                                          "field": "01a2b442-c1ff-76e0-9938-f0f5e4a63b0b",
+                                          "of": "c"
+                                        },
+                                        {
+                                          "field": "01a2b442-c1ff-76e1-8874-43d44ce88194",
+                                          "of": "b"
+                                        }
+                                      ],
+                                      "op": "eq"
+                                    },
+                                    {
+                                      "args": [
+                                        {
+                                          "noun": "01a2b441-acd3-70e3-866a-85aefcbc19b9"
+                                        },
+                                        {
+                                          "field": "01a2b442-c1ff-76e1-8874-43d44ce88194",
+                                          "of": "c"
+                                        }
+                                      ],
+                                      "op": "contains"
+                                    }
+                                  ],
+                                  "op": "all"
+                                },
+                                "list": "01a2b441-acd3-70e2-be58-18826c1f8afe",
+                                "op": "exists"
+                              }
+                            ],
+                            "op": "any"
+                          }
+                        ],
+                        "op": "all"
+                      },
+                      "list": "01a2b441-acd3-70e2-be58-18826c1f8afe",
+                      "op": "exists"
+                    }
+                  ],
+                  "op": "any"
+                }
+              ],
+              "op": "all"
+            },
+            "list": "01a2b441-acd3-70e2-be58-18826c1f8afe",
+            "op": "exists"
+          }
+        },
+        "key": "valueAffected",
+        "title": "三層以內被波及的節點",
+        "type": {
+          "fields": [
+            {
+              "id": "01a2b442-ca2b-7435-8cbf-cf6bb7304166",
+              "key": "id",
+              "title": "內部 ID",
+              "type": {
+                "type": "text"
+              }
+            }
+          ],
+          "identity": "01a2b442-ca2b-7435-8cbf-cf6bb7304166",
+          "type": "list"
+        }
+      }
+    },
+    "predicates": {
+      "01a2b51d-fb30-72a4-809c-48bf8a563c85": {
+        "key": "moreBeyondThreeSteps",
+        "predicate": {
+          "as": "d",
+          "holds": {
+            "args": [
+              {
+                "args": [
+                  {
+                    "noun": "01a2b441-acd3-70e3-866a-85aefcbc19b9"
+                  },
+                  {
+                    "field": "01a2b442-c1ff-76e1-8874-43d44ce88194",
+                    "of": "d"
+                  }
+                ],
+                "op": "contains"
+              },
+              {
+                "as": "c",
+                "holds": {
+                  "args": [
+                    {
+                      "args": [
+                        {
+                          "field": "01a2b442-c1ff-76e1-8874-43d44ce88194",
+                          "of": "c"
+                        },
+                        {
+                          "field": "01a2b442-c1ff-76e0-9938-f0f5e4a63b0b",
+                          "of": "d"
+                        }
+                      ],
+                      "op": "eq"
+                    },
+                    {
+                      "as": "b",
+                      "holds": {
+                        "args": [
+                          {
+                            "args": [
+                              {
+                                "field": "01a2b442-c1ff-76e1-8874-43d44ce88194",
+                                "of": "b"
+                              },
+                              {
+                                "field": "01a2b442-c1ff-76e0-9938-f0f5e4a63b0b",
+                                "of": "c"
+                              }
+                            ],
+                            "op": "eq"
+                          },
+                          {
+                            "as": "a",
+                            "holds": {
+                              "args": [
+                                {
+                                  "field": "01a2b442-c1ff-76e1-8874-43d44ce88194",
+                                  "of": "a"
+                                },
+                                {
+                                  "field": "01a2b442-c1ff-76e0-9938-f0f5e4a63b0b",
+                                  "of": "b"
+                                }
+                              ],
+                              "op": "eq"
+                            },
+                            "list": "01a2b441-acd3-70e2-be58-18826c1f8afe",
+                            "op": "exists"
+                          }
+                        ],
+                        "op": "all"
+                      },
+                      "list": "01a2b441-acd3-70e2-be58-18826c1f8afe",
+                      "op": "exists"
+                    }
+                  ],
+                  "op": "all"
+                },
+                "list": "01a2b441-acd3-70e2-be58-18826c1f8afe",
+                "op": "exists"
+              }
+            ],
+            "op": "all"
+          },
+          "list": "01a2b441-acd3-70e2-be58-18826c1f8afe",
+          "op": "exists"
+        },
+        "title": "三層以外還有被波及的，清單沒有列完"
+      }
+    }
+  },
+  "id": "01a2b441-acd3-70e4-84df-8bf22273837b",
+  "notes": "出處：21 §5「值的語意改變沿依賴遞移」〔共識：D330〕。算式只列三層以內的；Predicate moreBeyondThreeSteps 說還有沒有更遠的沒列出來，成立時清單不完整，不能當成其他節點不受影響。〔缺口 #347-21｜只檢查一部分〕補好後：valueAffected 改成沿引用走到底，拿掉 moreBeyondThreeSteps，把隔四層的那一列改成全部列出。",
+  "parent": "01a2b441-acd3-70d6-b040-ba56f458aa9c",
+  "rank": "a3",
+  "statement": [
+    {
+      "text": "值的改變一路傳到底，不限層數；被波及的每一個節點都算受影響。"
+    }
+  ]
+}

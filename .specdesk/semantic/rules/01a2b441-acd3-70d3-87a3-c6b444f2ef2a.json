@@ -1,0 +1,211 @@
+{
+  "expression": {
+    "formulas": {
+      "01a2b442-ca2b-742c-b25c-41634f5d8dcd": {
+        "expression": {
+          "as": "r",
+          "list": "01a2b441-acd3-70d1-a94b-754822cc7176",
+          "of": {
+            "record": {
+              "01a2b442-ca2b-7432-8ec3-21d0a65ed62f": {
+                "field": "01a2b442-c1fb-7145-b27d-7a0dc5fce071",
+                "of": "r"
+              }
+            }
+          },
+          "op": "collect",
+          "where": {
+            "args": [
+              {
+                "args": [
+                  {
+                    "args": [
+                      {
+                        "args": [
+                          {
+                            "field": "01a2b51d-f439-71b5-a8d4-49ca001e6313",
+                            "of": "r"
+                          },
+                          {
+                            "literal": {
+                              "type": "boolean",
+                              "value": true
+                            }
+                          }
+                        ],
+                        "op": "eq"
+                      },
+                      {
+                        "args": [
+                          {
+                            "field": "01a2b51d-f439-71b6-a516-df79b70c91fc",
+                            "of": "r"
+                          },
+                          {
+                            "literal": {
+                              "type": "boolean",
+                              "value": true
+                            }
+                          }
+                        ],
+                        "op": "eq"
+                      }
+                    ],
+                    "op": "any"
+                  },
+                  {
+                    "args": [
+                      {
+                        "args": [
+                          {
+                            "args": [
+                              {
+                                "field": "01a2b51d-f439-71b7-ae24-0da4f1f2248e",
+                                "of": "r"
+                              },
+                              {
+                                "literal": {
+                                  "type": "boolean",
+                                  "value": true
+                                }
+                              }
+                            ],
+                            "op": "eq"
+                          },
+                          {
+                            "args": [
+                              {
+                                "field": "01a2b51d-f439-71b8-b76e-9eb1f9c4c5c0",
+                                "of": "r"
+                              },
+                              {
+                                "literal": {
+                                  "type": "boolean",
+                                  "value": true
+                                }
+                              }
+                            ],
+                            "op": "eq"
+                          }
+                        ],
+                        "op": "any"
+                      }
+                    ],
+                    "op": "not"
+                  }
+                ],
+                "op": "all"
+              },
+              {
+                "args": [
+                  {
+                    "args": [
+                      {
+                        "args": [
+                          {
+                            "args": [
+                              {
+                                "field": "01a2b51d-f439-71b5-a8d4-49ca001e6313",
+                                "of": "r"
+                              },
+                              {
+                                "literal": {
+                                  "type": "boolean",
+                                  "value": true
+                                }
+                              }
+                            ],
+                            "op": "eq"
+                          },
+                          {
+                            "args": [
+                              {
+                                "field": "01a2b51d-f439-71b6-a516-df79b70c91fc",
+                                "of": "r"
+                              },
+                              {
+                                "literal": {
+                                  "type": "boolean",
+                                  "value": true
+                                }
+                              }
+                            ],
+                            "op": "eq"
+                          }
+                        ],
+                        "op": "any"
+                      }
+                    ],
+                    "op": "not"
+                  },
+                  {
+                    "args": [
+                      {
+                        "args": [
+                          {
+                            "field": "01a2b51d-f439-71b7-ae24-0da4f1f2248e",
+                            "of": "r"
+                          },
+                          {
+                            "literal": {
+                              "type": "boolean",
+                              "value": true
+                            }
+                          }
+                        ],
+                        "op": "eq"
+                      },
+                      {
+                        "args": [
+                          {
+                            "field": "01a2b51d-f439-71b8-b76e-9eb1f9c4c5c0",
+                            "of": "r"
+                          },
+                          {
+                            "literal": {
+                              "type": "boolean",
+                              "value": true
+                            }
+                          }
+                        ],
+                        "op": "eq"
+                      }
+                    ],
+                    "op": "any"
+                  }
+                ],
+                "op": "all"
+              }
+            ],
+            "op": "any"
+          }
+        },
+        "key": "rulesDeletedOrRestored",
+        "title": "算刪除或復原的 Rule",
+        "type": {
+          "fields": [
+            {
+              "id": "01a2b442-ca2b-7432-8ec3-21d0a65ed62f",
+              "key": "id",
+              "title": "內部 ID",
+              "type": {
+                "type": "text"
+              }
+            }
+          ],
+          "identity": "01a2b442-ca2b-7432-8ec3-21d0a65ed62f",
+          "type": "list"
+        }
+      }
+    }
+  },
+  "id": "01a2b441-acd3-70d3-87a3-c6b444f2ef2a",
+  "notes": "出處：21 §5〔推得：D247、D321〕；Rule 算不算已刪除在 Rule 01a28413-c7dd-72bc-83da-5625f6dfe81e，檔案不動在 Rule 01a28428-8e7e-759b-9cb9-791472aa9b7f。搬到已刪除的 Feature、或從那裡搬走，也照前後比。",
+  "parent": "01a2b441-acd3-70cd-9046-f1220112a155",
+  "rank": "a1",
+  "statement": [
+    {
+      "text": "Feature 刪除或復原時，它底下的 Rule 在差異裡也算刪除或復原，引用這些 Rule 的一方因此受影響。看的是改之前和改之後算不算已刪除：前後相同就不算，例如 Feature 早就刪除了，這次只動 Rule 自己的標記。"
+    }
+  ]
+}

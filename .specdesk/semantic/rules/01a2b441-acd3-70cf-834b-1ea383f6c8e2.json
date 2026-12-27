@@ -1,0 +1,128 @@
+{
+  "decisionTable": {
+    "hitPolicy": "unique",
+    "id": "01a2b442-ca54-710c-901f-29c50904dd96",
+    "inputs": [
+      {
+        "id": "01a2b442-ca56-7700-8d6c-fe248d0521ab",
+        "source": {
+          "noun": "01a2b441-acd3-70ce-afce-de1a0656d213"
+        }
+      }
+    ],
+    "key": "nodeEditCounts",
+    "outputs": [
+      {
+        "id": "01a2b442-ca56-7701-a30a-4c35f9af1227",
+        "key": "counts",
+        "title": "算修改，引用的一方受影響",
+        "type": {
+          "type": "boolean"
+        }
+      },
+      {
+        "id": "01a2b442-ca56-7702-bd48-a8ebee2bbac0",
+        "key": "editedHere",
+        "title": "算這個變更集改到了它",
+        "type": {
+          "type": "boolean"
+        }
+      },
+      {
+        "id": "01a2b442-ca56-7703-960f-caa859f9698d",
+        "key": "hintsChanged",
+        "title": "差異裡列在 hintsChanged",
+        "type": {
+          "type": "boolean"
+        }
+      }
+    ],
+    "rules": [
+      {
+        "id": "01a2b442-ca56-7704-83c5-156afc6e6466",
+        "key": "content",
+        "then": {
+          "01a2b442-ca56-7701-a30a-4c35f9af1227": true,
+          "01a2b442-ca56-7702-bd48-a8ebee2bbac0": true,
+          "01a2b442-ca56-7703-960f-caa859f9698d": false
+        },
+        "when": {
+          "01a2b442-ca56-7700-8d6c-fe248d0521ab": [
+            "01a2b441-dad7-7732-84d9-850d2d48f1aa",
+            "01a2b441-dad7-7733-be08-6548ff7db750",
+            "01a2b441-dad7-7734-8dc4-891f0cd7e35f"
+          ]
+        }
+      },
+      {
+        "id": "01a2b442-ca56-7705-a206-bc6be6ef3859",
+        "key": "quiet",
+        "then": {
+          "01a2b442-ca56-7701-a30a-4c35f9af1227": false,
+          "01a2b442-ca56-7702-bd48-a8ebee2bbac0": true,
+          "01a2b442-ca56-7703-960f-caa859f9698d": false
+        },
+        "when": {
+          "01a2b442-ca56-7700-8d6c-fe248d0521ab": [
+            "01a2b441-dad7-772c-952b-c696685dfa12",
+            "01a2b441-dad7-772d-9a25-8bfd0d47e382",
+            "01a2b441-dad7-7730-a930-1872cc2c1c88",
+            "01a2b441-dad7-7731-91d3-858a140c0791"
+          ]
+        },
+        "why": [
+          {
+            "text": "意思沒有變。"
+          }
+        ]
+      },
+      {
+        "id": "01a2b442-ca56-7706-8783-c987d4f1d36d",
+        "key": "hint",
+        "then": {
+          "01a2b442-ca56-7701-a30a-4c35f9af1227": false,
+          "01a2b442-ca56-7702-bd48-a8ebee2bbac0": true,
+          "01a2b442-ca56-7703-960f-caa859f9698d": true
+        },
+        "when": {
+          "01a2b442-ca56-7700-8d6c-fe248d0521ab": "01a2b441-dad7-772e-aaf9-8af90e725813"
+        },
+        "why": [
+          {
+            "text": "審查的人要看得到改了哪個提示。"
+          }
+        ]
+      },
+      {
+        "id": "01a2b51d-fb5f-727c-a211-9ac2fae849d5",
+        "key": "byTheTool",
+        "then": {
+          "01a2b442-ca56-7701-a30a-4c35f9af1227": false,
+          "01a2b442-ca56-7702-bd48-a8ebee2bbac0": false,
+          "01a2b442-ca56-7703-960f-caa859f9698d": false
+        },
+        "when": {
+          "01a2b442-ca56-7700-8d6c-fe248d0521ab": [
+            "01a2b441-dad7-772f-bb07-b984dee8f5ac",
+            "01a2b51d-f439-71b4-837e-0e3f865475e0"
+          ]
+        },
+        "why": [
+          {
+            "text": "順序和格式由工具換，不代表作者看過這個節點。"
+          }
+        ]
+      }
+    ],
+    "title": "這種修改算不算"
+  },
+  "id": "01a2b441-acd3-70cf-834b-1ea383f6c8e2",
+  "notes": "出處：21 §5〔共識：D147、D254、D271、D321、D346、D534〕、細節〔推得：D147、D247、D254、D271、D321〕。「這個變更集改到了它」用來判斷受影響的資源要不要另外確認（27 §3.1，D149）；順序由工具配發，不代表作者看過它（D346）。只換格式不算修改，由 Rule 01a2b414-937a-7224-b857-15f4f58a8945 決定，這裡照它寫：owner 2026-12-26 的原則（specdesk#347），由協調者定；怎麼判斷是升級程式換的還是另外寫的，在 Rule 01a2b3e5-4c8c-719c-ad2b-feea40859297。只換格式不算改到了它，和順序同一個道理：換的是程式，不代表作者看過。在 Feature 裡新增、刪掉或搬走 Rule 不算改到 Feature 自己，在 Rule 01a28428-8e7e-7599-b46d-7482062b47f3。關聯目標只換先後算改到，從「檔案改了」推得。檔案改了都照分類要核准，和這兩個答案無關。搬移 Rule 會改變交接的範圍，由交接另外比對（18 §2.1）。",
+  "parent": "01a2b441-acd3-70cd-9046-f1220112a155",
+  "rank": "a0",
+  "statement": [
+    {
+      "text": "改了內容、文字、刪除或復原，才算修改，引用它的一方才受影響。只改備註、來源、順序、顯示提示，或把 Rule 搬到另一個 Feature，都不算。升級程式只換了格式的也不算，同一個變更集裡另外寫的內容照舊算。除了只換順序、搬章和只換格式以外，都算這個變更集改到了它。"
+    }
+  ]
+}

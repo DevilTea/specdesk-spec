@@ -1,0 +1,236 @@
+{
+  "decisionTable": {
+    "hitPolicy": "unique",
+    "id": "01a2b442-ca57-77f6-b9e7-de85f392138e",
+    "inputs": [
+      {
+        "id": "01a2b442-ca57-77f7-b4f0-f90aca013043",
+        "source": {
+          "noun": "01a2b441-acd3-70ee-8383-260322be11e6"
+        }
+      }
+    ],
+    "key": "claimImpact",
+    "outputs": [
+      {
+        "id": "01a2b442-ca57-77f8-9d6c-6b8da158eec4",
+        "key": "ruleAffected",
+        "title": "持有它的 Rule 受影響",
+        "type": {
+          "type": "boolean"
+        }
+      },
+      {
+        "id": "01a2b442-ca57-77f9-bdaf-db66b95a5c8e",
+        "key": "rows",
+        "title": "受影響的列",
+        "type": {
+          "type": "enum",
+          "values": [
+            {
+              "id": "01a2b442-ca57-77fa-a4a0-faa87de4cbb2",
+              "title": "沒有",
+              "value": "none"
+            },
+            {
+              "id": "01a2b442-ca57-77fb-9e4c-6745ef108b93",
+              "title": "現在在範圍裡的",
+              "value": "nowInScope"
+            },
+            {
+              "id": "01a2b442-ca57-77fc-965c-b2798b28435b",
+              "title": "改之前或改之後在範圍裡的",
+              "value": "beforeOrAfter"
+            }
+          ]
+        }
+      }
+    ],
+    "rules": [
+      {
+        "id": "01a2b442-ca57-77fd-b9bc-1ac0bc51f580",
+        "key": "predicate",
+        "then": {
+          "01a2b442-ca57-77f8-9d6c-6b8da158eec4": true,
+          "01a2b442-ca57-77f9-bdaf-db66b95a5c8e": "01a2b442-ca57-77fb-9e4c-6745ef108b93"
+        },
+        "when": {
+          "01a2b442-ca57-77f7-b4f0-f90aca013043": "01a2b442-c200-7776-bc42-2cebccab0b05"
+        }
+      },
+      {
+        "id": "01a2b442-ca57-77fe-802c-f6d64c601d32",
+        "key": "anchor",
+        "then": {
+          "01a2b442-ca57-77f8-9d6c-6b8da158eec4": true,
+          "01a2b442-ca57-77f9-bdaf-db66b95a5c8e": "01a2b442-ca57-77fc-965c-b2798b28435b"
+        },
+        "when": {
+          "01a2b442-ca57-77f7-b4f0-f90aca013043": "01a2b442-c200-7777-954c-327f79f98f4e"
+        },
+        "why": [
+          {
+            "text": "拿掉錨點時，原本範圍裡的列也少了一個檢查。"
+          }
+        ]
+      },
+      {
+        "id": "01a2b442-ca57-77ff-9891-2d49f6303281",
+        "key": "leaf",
+        "then": {
+          "01a2b442-ca57-77f8-9d6c-6b8da158eec4": true,
+          "01a2b442-ca57-77f9-bdaf-db66b95a5c8e": "01a2b442-ca57-77fa-a4a0-faa87de4cbb2"
+        },
+        "when": {
+          "01a2b442-ca57-77f7-b4f0-f90aca013043": [
+            "01a2b442-c200-7778-8cca-d20053d5122e",
+            "01a2b442-c200-7779-bb01-cc33bf5752f9"
+          ]
+        },
+        "why": [
+          {
+            "text": "例子列的檢查不讀它們。"
+          }
+        ]
+      }
+    ],
+    "title": "持有的 Rule 和範圍裡的列"
+  },
+  "expression": {
+    "formulas": {
+      "01a2b442-ca2b-7430-92c0-02ce40865772": {
+        "expression": {
+          "as": "r",
+          "list": "01a2b441-acd3-70ef-a41d-cc3a4b0780cf",
+          "of": {
+            "record": {
+              "01a2b442-ca2b-7437-8fe3-46eaefc01aec": {
+                "field": "01a2b442-c201-71fb-990c-ee4ddf55fb14",
+                "of": "r"
+              }
+            }
+          },
+          "op": "collect",
+          "where": {
+            "args": [
+              {
+                "args": [
+                  {
+                    "args": [
+                      {
+                        "output": "01a2b442-ca57-77f9-bdaf-db66b95a5c8e"
+                      },
+                      {
+                        "literal": {
+                          "type": "enum",
+                          "value": "01a2b442-ca57-77fb-9e4c-6745ef108b93"
+                        }
+                      }
+                    ],
+                    "op": "eq"
+                  },
+                  {
+                    "args": [
+                      {
+                        "field": "01a2b442-c201-71fd-9d0f-54fb4f9e2458",
+                        "of": "r"
+                      },
+                      {
+                        "literal": {
+                          "type": "boolean",
+                          "value": true
+                        }
+                      }
+                    ],
+                    "op": "eq"
+                  }
+                ],
+                "op": "all"
+              },
+              {
+                "args": [
+                  {
+                    "args": [
+                      {
+                        "output": "01a2b442-ca57-77f9-bdaf-db66b95a5c8e"
+                      },
+                      {
+                        "literal": {
+                          "type": "enum",
+                          "value": "01a2b442-ca57-77fc-965c-b2798b28435b"
+                        }
+                      }
+                    ],
+                    "op": "eq"
+                  },
+                  {
+                    "args": [
+                      {
+                        "args": [
+                          {
+                            "field": "01a2b442-c201-71fc-a0bb-848bcf4dce57",
+                            "of": "r"
+                          },
+                          {
+                            "literal": {
+                              "type": "boolean",
+                              "value": true
+                            }
+                          }
+                        ],
+                        "op": "eq"
+                      },
+                      {
+                        "args": [
+                          {
+                            "field": "01a2b442-c201-71fd-9d0f-54fb4f9e2458",
+                            "of": "r"
+                          },
+                          {
+                            "literal": {
+                              "type": "boolean",
+                              "value": true
+                            }
+                          }
+                        ],
+                        "op": "eq"
+                      }
+                    ],
+                    "op": "any"
+                  }
+                ],
+                "op": "all"
+              }
+            ],
+            "op": "any"
+          }
+        },
+        "key": "rowsAffectedByClaim",
+        "title": "受影響的例子列",
+        "type": {
+          "fields": [
+            {
+              "id": "01a2b442-ca2b-7437-8fe3-46eaefc01aec",
+              "key": "id",
+              "title": "內部 ID",
+              "type": {
+                "type": "text"
+              }
+            }
+          ],
+          "identity": "01a2b442-ca2b-7437-8fe3-46eaefc01aec",
+          "type": "list"
+        }
+      }
+    }
+  },
+  "id": "01a2b441-acd3-70f0-ae8b-131c32b7a0a9",
+  "notes": "出處：21 §5「invariant 錨點的 Predicate 的終點」〔共識：D383〕、「性質和錨點的 assume 的終點」〔推得：D330、D361、D368、D383〕。範圍和一致性檢查用同一份判斷（Feature「連到 Predicate 的 invariant 錨點」）。",
+  "parent": "01a2b441-acd3-70ea-a644-4718e9baf25a",
+  "rank": "a1",
+  "statement": [
+    {
+      "text": "錨點和性質讀的值改了，持有它的 Rule 就受影響。錨點連到的 Predicate 改了值時，範圍裡的例子列也受影響；錨點自己新增、修改或拿掉時，改之前和改之後範圍裡的列都算。性質和 assume 沒有別的東西依賴，到那條 Rule 為止。"
+    }
+  ]
+}

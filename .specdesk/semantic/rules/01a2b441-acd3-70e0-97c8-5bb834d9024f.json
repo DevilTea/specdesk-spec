@@ -1,0 +1,73 @@
+{
+  "decisionTable": {
+    "hitPolicy": "unique",
+    "id": "01a2b442-ca56-770d-b38f-782f34d63d4f",
+    "inputs": [
+      {
+        "id": "01a2b442-ca56-770e-a9b2-96f3d9fb559e",
+        "source": {
+          "noun": "01a2b441-acd3-70df-9849-841fa23f323b"
+        }
+      }
+    ],
+    "key": "valueLinkCarries",
+    "outputs": [
+      {
+        "id": "01a2b442-ca56-770f-8096-d9cbca8bc691",
+        "key": "carries",
+        "title": "繼續往下傳",
+        "type": {
+          "type": "boolean"
+        }
+      }
+    ],
+    "rules": [
+      {
+        "id": "01a2b442-ca57-77ef-b427-80ce4bfceb4a",
+        "key": "uses",
+        "then": {
+          "01a2b442-ca56-770f-8096-d9cbca8bc691": true
+        },
+        "when": {
+          "01a2b442-ca56-770e-a9b2-96f3d9fb559e": [
+            "01a2b442-c1fe-729d-a3b6-2dd9fb585812",
+            "01a2b442-c1fe-729e-9d9d-ff4347e9afc7",
+            "01a2b442-c1fe-729f-9920-71f8493d8a6b",
+            "01a2b442-c1fe-72a0-a746-ad263572d6ef",
+            "01a2b442-c1fe-72a1-ba99-2847d3de39a2",
+            "01a2b442-c1fe-72a2-ba91-c9ec6305cdde",
+            "01a2b442-c1fe-72a3-8499-926c4adf673b"
+          ]
+        }
+      },
+      {
+        "id": "01a2b442-ca57-77f0-a0db-8147f0aefcf8",
+        "key": "stops",
+        "then": {
+          "01a2b442-ca56-770f-8096-d9cbca8bc691": false
+        },
+        "when": {
+          "01a2b442-ca56-770e-a9b2-96f3d9fb559e": [
+            "01a2b442-c1fe-72a4-96d6-5a04a59df204",
+            "01a2b442-c1fe-72a5-a48b-f477a990e99a"
+          ]
+        },
+        "why": [
+          {
+            "text": "這一方照樣直接受影響，但是它的值沒有變，不再往下傳。"
+          }
+        ]
+      }
+    ],
+    "title": "值的改變沿不沿這種引用走"
+  },
+  "id": "01a2b441-acd3-70e0-97c8-5bb834d9024f",
+  "notes": "出處：21 §5〔共識：D330、D468〕〔推得：D330、D359〕。型別的部分在 Rule 01a28415-5c01-7444-bfd9-a5b0b7b6b11f，definedBy 的部分在 Rule 01a2b28b-f166-73fe-aeb8-00e7b1b3d159。性質和錨點的 assume 是終點，在 Rule「錨點和性質讀的值改了」。",
+  "parent": "01a2b441-acd3-70d6-b040-ba56f458aa9c",
+  "rank": "a2",
+  "statement": [
+    {
+      "text": "值的改變只沿著真的用到對方的值或型別的引用往下傳；只在文字裡提到，或只是關聯，到那裡為止。持有定義的 Rule 和持有例子列的 Scenario 跟著受影響。"
+    }
+  ]
+}

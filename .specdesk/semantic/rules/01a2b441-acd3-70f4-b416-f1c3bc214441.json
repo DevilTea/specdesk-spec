@@ -1,0 +1,166 @@
+{
+  "expression": {
+    "formulas": {
+      "01a2b442-ca2b-7431-a3c5-b3148c824d94": {
+        "expression": {
+          "as": "a",
+          "list": "01a2b441-acd3-70f2-b24b-2b94423a6229",
+          "op": "collect",
+          "where": {
+            "args": [
+              {
+                "args": [
+                  {
+                    "field": "01a2b442-c201-71ff-b8d2-b19ba24a974a",
+                    "of": "a"
+                  },
+                  {
+                    "follow": [
+                      "01a2b442-c201-7208-95b8-f363e8b2cbe1"
+                    ],
+                    "noun": "01a2b441-acd3-70f3-998d-d4c827c32a79"
+                  }
+                ],
+                "op": "eq"
+              },
+              {
+                "args": [
+                  {
+                    "field": "01a2b442-c201-71fe-b50b-9f23f0ceefa6",
+                    "of": "a"
+                  },
+                  {
+                    "follow": [
+                      "01a2b442-c201-7207-89ef-c4e35cb94bf2"
+                    ],
+                    "noun": "01a2b441-acd3-70f3-998d-d4c827c32a79"
+                  }
+                ],
+                "op": "neq"
+              },
+              {
+                "args": [
+                  {
+                    "field": "01a2b442-c201-7201-8564-bd69185c6c6d",
+                    "of": "a"
+                  },
+                  [
+                    {
+                      "literal": {
+                        "type": "enum",
+                        "value": "01a2b442-c201-7204-8982-a9a6b00caaf3"
+                      }
+                    },
+                    {
+                      "literal": {
+                        "type": "enum",
+                        "value": "01a2b442-c201-7205-b937-60562154a4ec"
+                      }
+                    }
+                  ]
+                ],
+                "op": "in"
+              },
+              {
+                "args": [
+                  {
+                    "args": [
+                      {
+                        "follow": [
+                          "01a2b442-c201-720a-b24c-fe22abdcc9f7"
+                        ],
+                        "noun": "01a2b441-acd3-70f3-998d-d4c827c32a79"
+                      },
+                      [
+                        {
+                          "literal": {
+                            "type": "enum",
+                            "value": "01a2b442-c201-720b-a7b0-1fa756d7159b"
+                          }
+                        },
+                        {
+                          "literal": {
+                            "type": "enum",
+                            "value": "01a2b442-c201-720c-861e-7608113cdeaf"
+                          }
+                        },
+                        {
+                          "literal": {
+                            "type": "enum",
+                            "value": "01a2b51d-f43a-7616-9791-cc7d0a249660"
+                          }
+                        }
+                      ]
+                    ],
+                    "op": "in"
+                  },
+                  {
+                    "args": [
+                      {
+                        "args": [
+                          {
+                            "follow": [
+                              "01a2b442-c201-720a-b24c-fe22abdcc9f7"
+                            ],
+                            "noun": "01a2b441-acd3-70f3-998d-d4c827c32a79"
+                          },
+                          [
+                            {
+                              "literal": {
+                                "type": "enum",
+                                "value": "01a2b442-c201-720d-a99d-2fbf6a55583a"
+                              }
+                            },
+                            {
+                              "literal": {
+                                "type": "enum",
+                                "value": "01a2b442-c201-720f-9cff-f2aa78e5605b"
+                              }
+                            }
+                          ]
+                        ],
+                        "op": "in"
+                      },
+                      {
+                        "args": [
+                          {
+                            "field": "01a2b442-c201-7200-b60b-6c965c4a6606",
+                            "of": "a"
+                          },
+                          {
+                            "follow": [
+                              "01a2b442-c201-7209-971d-e96cf373ce03"
+                            ],
+                            "noun": "01a2b441-acd3-70f3-998d-d4c827c32a79"
+                          }
+                        ],
+                        "op": "eq"
+                      }
+                    ],
+                    "op": "all"
+                  }
+                ],
+                "op": "any"
+              }
+            ],
+            "op": "all"
+          }
+        },
+        "key": "conclusionsToRecheck",
+        "title": "要重看的 effect 和 invariant",
+        "type": {
+          "noun": "01a2b441-acd3-70f2-b24b-2b94423a6229"
+        }
+      }
+    }
+  },
+  "id": "01a2b441-acd3-70f4-b416-f1c3bc214441",
+  "notes": "出處：21 §5「結論衝突的比對」〔推得：D330、D357、D464、D493、D494、D495〕、choice〔推得：D495、D524〕。因為證明 invariant 時拿條件和 effect 當前提。Lifecycle 改了和條件改了一樣，每個結果都算：事件可不可用會換結果。",
+  "parent": "01a2b441-acd3-70ea-a644-4718e9baf25a",
+  "rank": "a2",
+  "statement": [
+    {
+      "text": "同一個操作上的 Rule 互相依賴。決定結果的條件或權限，或這個操作觸發、建立的 Lifecycle 改了，這個操作上所有的 effect 和 invariant 都要重看；一個結果的 effect 或 choice 改了，同一個結果上其他的 effect 和 invariant 要重看。改了的那條自己不另外列。"
+    }
+  ]
+}

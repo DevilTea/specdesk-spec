@@ -1,0 +1,57 @@
+{
+  "expression": {
+    "formulas": {
+      "01a2b442-ca2b-742f-b69e-bae9568b42d5": {
+        "expression": {
+          "as": "a",
+          "list": "01a2b1e9-0108-726c-8477-8245ec5652f2",
+          "of": {
+            "record": {
+              "01a2b442-ca2b-7436-ba0c-177c7f9bf5f5": {
+                "field": "01a2b1e9-0978-735f-942a-b36bf8f52409",
+                "of": "a"
+              }
+            }
+          },
+          "op": "collect",
+          "where": {
+            "args": [
+              {
+                "field": "01a2b1e9-0978-7362-8369-49d87c465faa",
+                "of": "a"
+              },
+              {
+                "noun": "01a2b441-acd3-70e6-9428-f538384d5861"
+              }
+            ],
+            "op": "contains"
+          }
+        },
+        "key": "appsAffectedByDictionary",
+        "title": "改字典時受影響的應用",
+        "type": {
+          "fields": [
+            {
+              "id": "01a2b442-ca2b-7436-ba0c-177c7f9bf5f5",
+              "key": "app",
+              "title": "應用",
+              "type": {
+                "type": "text"
+              }
+            }
+          ],
+          "type": "list"
+        }
+      }
+    }
+  },
+  "id": "01a2b441-acd3-70e7-b3ea-03167cb9e27a",
+  "notes": "出處：21 §5「納入 Design System 的變更」〔共識：D95、D172〕〔推得：D172、D475〕。引用 key 的 View 另外照一般的引用算受影響。應用本身的寫入屬於哪個分類還沒有定，這裡說的是確認由誰做。",
+  "parent": "01a2b441-acd3-70d6-b040-ba56f458aa9c",
+  "rank": "a4",
+  "statement": [
+    {
+      "text": "改了字典的內容時，使用它的每個應用都算受影響，由 Workspace 配置這個分類的人確認。"
+    }
+  ]
+}

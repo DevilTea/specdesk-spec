@@ -1,0 +1,167 @@
+{
+  "expression": {
+    "formulas": {
+      "01a2b442-ca2b-742d-9ffc-c1d50590667e": {
+        "expression": {
+          "as": "n",
+          "list": "01a2b441-acd3-70d8-bb75-887d30c1f020",
+          "of": {
+            "record": {
+              "01a2b442-ca2b-7433-912c-24c9b9a6ccfe": {
+                "field": "01a2b442-c1fd-708d-87bc-2abb76dddb0e",
+                "of": "n"
+              },
+              "01a2b442-ca2b-7434-bfaf-f5bd3162c3e2": {
+                "field": "01a2b442-c1fd-708f-a8a1-7e4a655bd25c",
+                "of": "n"
+              }
+            }
+          },
+          "op": "collect",
+          "where": {
+            "args": [
+              {
+                "args": [
+                  {
+                    "field": "01a2b442-c1fd-708e-963b-26aeec834f27",
+                    "of": "n"
+                  },
+                  {
+                    "literal": {
+                      "type": "boolean",
+                      "value": true
+                    }
+                  }
+                ],
+                "op": "eq"
+              },
+              {
+                "as": "l",
+                "holds": {
+                  "args": [
+                    {
+                      "args": [
+                        {
+                          "field": "01a2b442-c1fd-7090-8c2c-4aed71870d09",
+                          "of": "l"
+                        },
+                        {
+                          "field": "01a2b442-c1fd-708d-87bc-2abb76dddb0e",
+                          "of": "n"
+                        }
+                      ],
+                      "op": "eq"
+                    },
+                    {
+                      "args": [
+                        {
+                          "field": "01a2b442-c1fd-7091-8386-d19bbadb1940",
+                          "of": "l"
+                        },
+                        {
+                          "field": "01a2b442-c1fd-708d-87bc-2abb76dddb0e",
+                          "of": "n"
+                        }
+                      ],
+                      "op": "neq"
+                    },
+                    {
+                      "args": [
+                        {
+                          "field": "01a2b442-c1fd-7092-9259-c9a54c9b1fd6",
+                          "of": "l"
+                        },
+                        {
+                          "literal": {
+                            "type": "boolean",
+                            "value": true
+                          }
+                        }
+                      ],
+                      "op": "eq"
+                    },
+                    {
+                      "as": "c",
+                      "holds": {
+                        "args": [
+                          {
+                            "args": [
+                              {
+                                "field": "01a2b442-c1fd-708b-a592-5e1e6bcb681e",
+                                "of": "c"
+                              },
+                              {
+                                "field": "01a2b442-c1fd-7091-8386-d19bbadb1940",
+                                "of": "l"
+                              }
+                            ],
+                            "op": "eq"
+                          },
+                          {
+                            "args": [
+                              {
+                                "field": "01a2b442-c1fd-708c-82db-59c4ca3a1845",
+                                "of": "c"
+                              },
+                              {
+                                "literal": {
+                                  "type": "boolean",
+                                  "value": true
+                                }
+                              }
+                            ],
+                            "op": "eq"
+                          }
+                        ],
+                        "op": "all"
+                      },
+                      "list": "01a2b441-acd3-70d7-9cf3-bb1a66d0b1aa",
+                      "op": "exists"
+                    }
+                  ],
+                  "op": "all"
+                },
+                "list": "01a2b441-acd3-70d9-83d9-14ebc4cd62e0",
+                "op": "exists"
+              }
+            ],
+            "op": "all"
+          }
+        },
+        "key": "directlyAffected",
+        "title": "直接受影響的節點",
+        "type": {
+          "fields": [
+            {
+              "id": "01a2b442-ca2b-7433-912c-24c9b9a6ccfe",
+              "key": "id",
+              "title": "內部 ID",
+              "type": {
+                "type": "text"
+              }
+            },
+            {
+              "id": "01a2b442-ca2b-7434-bfaf-f5bd3162c3e2",
+              "key": "deleted",
+              "title": "已軟刪除",
+              "type": {
+                "type": "boolean"
+              }
+            }
+          ],
+          "identity": "01a2b442-ca2b-7433-912c-24c9b9a6ccfe",
+          "type": "list"
+        }
+      }
+    }
+  },
+  "id": "01a2b441-acd3-70da-83d4-d8e8114cc69b",
+  "notes": "出處：21 §5「誰算受影響」〔共識：D95、D147〕、細節〔推得：D147〕。例如刪掉一份範例資料，引用它的 Scenario 和 Variant 都列出來。改過的節點不因為自己改了就列，但是它也引用別的改過的節點時照樣列。",
+  "parent": "01a2b441-acd3-70d6-b040-ba56f458aa9c",
+  "rank": "a0",
+  "statement": [
+    {
+      "text": "引用了改過的節點的一方，都算受影響，不管那是關聯還是結構性引用。已刪除的也列出來並標明；主題和草圖不是權威內容，不算。"
+    }
+  ]
+}

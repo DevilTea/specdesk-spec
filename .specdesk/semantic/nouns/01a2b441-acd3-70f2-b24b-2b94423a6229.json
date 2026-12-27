@@ -1,0 +1,75 @@
+{
+  "definition": [
+    {
+      "text": "每一條錨在操作上的 Rule：錨在哪個操作的哪個結果，是哪一種。"
+    }
+  ],
+  "id": "01a2b441-acd3-70f2-b24b-2b94423a6229",
+  "key": "outcomeAnchors",
+  "notes": "出處：11 §7.3（D463、D524）。condition 和 permission 的結果是不通過時回的失敗。",
+  "title": "錨在操作上的錨點",
+  "type": {
+    "fields": [
+      {
+        "id": "01a2b442-c201-71fe-b50b-9f23f0ceefa6",
+        "key": "rule",
+        "title": "Rule",
+        "type": {
+          "type": "text"
+        }
+      },
+      {
+        "id": "01a2b442-c201-71ff-b8d2-b19ba24a974a",
+        "key": "operation",
+        "title": "操作",
+        "type": {
+          "type": "text"
+        }
+      },
+      {
+        "id": "01a2b442-c201-7200-b60b-6c965c4a6606",
+        "key": "outcome",
+        "title": "結果",
+        "type": {
+          "type": "text"
+        }
+      },
+      {
+        "id": "01a2b442-c201-7201-8564-bd69185c6c6d",
+        "key": "kind",
+        "title": "種類",
+        "type": {
+          "type": "enum",
+          "values": [
+            {
+              "id": "01a2b442-c201-7202-b70d-31eadaa309a2",
+              "title": "condition",
+              "value": "condition"
+            },
+            {
+              "id": "01a2b442-c201-7203-ba1a-d6a6cf9269be",
+              "title": "permission",
+              "value": "permission"
+            },
+            {
+              "id": "01a2b442-c201-7204-8982-a9a6b00caaf3",
+              "title": "effect",
+              "value": "effect"
+            },
+            {
+              "id": "01a2b442-c201-7205-b937-60562154a4ec",
+              "title": "invariant",
+              "value": "invariant"
+            },
+            {
+              "id": "01a2b442-c201-7206-87d0-22e93e02792c",
+              "title": "choice",
+              "value": "choice"
+            }
+          ]
+        }
+      }
+    ],
+    "type": "list"
+  }
+}

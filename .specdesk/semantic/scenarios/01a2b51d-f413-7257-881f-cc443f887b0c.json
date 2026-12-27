@@ -1,0 +1,120 @@
+{
+  "demonstrates": [
+    "01a2b51d-f413-7256-895c-1cafb4a43da5"
+  ],
+  "examples": {
+    "expects": [
+      {
+        "id": "01a2b51d-fe97-7719-b376-b59721752429",
+        "source": {
+          "output": "01a2b51d-fb5f-727f-b7e5-98c4943331cc"
+        }
+      },
+      {
+        "id": "01a2b51d-fe97-771a-bffa-92386f9b7d7b",
+        "source": {
+          "output": "01a2b51d-fb60-70b8-a330-648673bdf853"
+        }
+      }
+    ],
+    "inputs": [
+      {
+        "id": "01a2b51d-fe97-7718-b8ec-65f2d752b721",
+        "source": {
+          "noun": "01a2b441-acd3-70d2-830c-5ac0894ecce3"
+        }
+      }
+    ],
+    "rows": [
+      {
+        "expect": {
+          "01a2b51d-fe97-7719-b376-b59721752429": "01a2b51d-fb60-70b6-b0cb-14d1fe625470",
+          "01a2b51d-fe97-771a-bffa-92386f9b7d7b": "01a2b51d-fb60-70b9-97e4-b4d34cfe1312"
+        },
+        "id": "01a2b51d-fe97-771b-a479-c4e24dbdd6d0",
+        "source": "requirement",
+        "title": "只改了取消之後的狀態",
+        "values": {
+          "01a2b51d-fe97-7718-b8ec-65f2d752b721": "01a2b51d-f43a-7617-978a-2be8d017d052"
+        }
+      },
+      {
+        "expect": {
+          "01a2b51d-fe97-7719-b376-b59721752429": "01a2b51d-fb60-70b5-901e-0fe31b68ebe0",
+          "01a2b51d-fe97-771a-bffa-92386f9b7d7b": "01a2b51d-fb60-70b9-97e4-b4d34cfe1312"
+        },
+        "id": "01a2b51d-fe97-771c-a234-b0c282b10d1f",
+        "source": "requirement",
+        "title": "付款之後多了一個可用的事件",
+        "values": {
+          "01a2b51d-fe97-7718-b8ec-65f2d752b721": "01a2b51d-f43a-7618-b4da-3426d85b4943"
+        }
+      },
+      {
+        "expect": {
+          "01a2b51d-fe97-7719-b376-b59721752429": "01a2b51d-fb60-70b5-901e-0fe31b68ebe0",
+          "01a2b51d-fe97-771a-bffa-92386f9b7d7b": "01a2b51d-fb60-70ba-846a-9e6c9fd98b57"
+        },
+        "id": "01a2b51d-fe97-771d-8f65-e2f8123afcb7",
+        "source": "requirement",
+        "title": "拿掉了出貨",
+        "values": {
+          "01a2b51d-fe97-7718-b8ec-65f2d752b721": "01a2b51d-f43a-7619-a8a4-5241098032eb"
+        }
+      },
+      {
+        "expect": {
+          "01a2b51d-fe97-7719-b376-b59721752429": "01a2b51d-fb60-70b7-b6f8-5d71094a6799",
+          "01a2b51d-fe97-771a-bffa-92386f9b7d7b": "01a2b51d-fb60-70bb-a898-29362f575710"
+        },
+        "id": "01a2b51d-fe97-771e-9294-dda333723734",
+        "source": "requirement",
+        "title": "超過預算",
+        "values": {
+          "01a2b51d-fe97-7718-b8ec-65f2d752b721": "01a2b51d-f43a-761a-b386-461659dff984"
+        }
+      }
+    ]
+  },
+  "given": [
+    {
+      "text": [
+        {
+          "text": "舊版算出一條路徑：建立訂單 → 付款 → 出貨"
+        }
+      ]
+    }
+  ],
+  "id": "01a2b51d-f413-7257-881f-cc443f887b0c",
+  "then": [
+    {
+      "text": [
+        {
+          "text": "有沒有變："
+        },
+        {
+          "value": "01a2b51d-fe97-7719-b376-b59721752429"
+        },
+        {
+          "text": "，走得完："
+        },
+        {
+          "value": "01a2b51d-fe97-771a-bffa-92386f9b7d7b"
+        }
+      ]
+    }
+  ],
+  "title": "改了訂單的狀態，哪些測試路徑要看",
+  "when": [
+    {
+      "text": [
+        {
+          "text": "改了 Lifecycle 之後，這條路徑是 "
+        },
+        {
+          "value": "01a2b51d-fe97-7718-b8ec-65f2d752b721"
+        }
+      ]
+    }
+  ]
+}

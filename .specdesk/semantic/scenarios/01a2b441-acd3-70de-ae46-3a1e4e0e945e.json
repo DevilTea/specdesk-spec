@@ -1,0 +1,148 @@
+{
+  "demonstrates": [
+    "01a2b441-acd3-70dd-b63b-5e6d21d02a4d"
+  ],
+  "examples": {
+    "expects": [
+      {
+        "id": "01a2b442-cd8b-74d2-b40a-7f5068bd4d92",
+        "source": {
+          "output": "01a2b442-ca56-770a-af7d-e6b86118758b"
+        }
+      }
+    ],
+    "inputs": [
+      {
+        "id": "01a2b442-cd8b-74d1-9e59-dc8d1da45874",
+        "source": {
+          "noun": "01a2b441-acd3-70dc-9704-f0cb3b6f041c"
+        }
+      }
+    ],
+    "rows": [
+      {
+        "expect": {
+          "01a2b442-cd8b-74d2-b40a-7f5068bd4d92": true
+        },
+        "id": "01a2b442-cd8b-74d3-9cd4-b1a8ffafef2a",
+        "source": "requirement",
+        "title": "改型別",
+        "values": {
+          "01a2b442-cd8b-74d1-9e59-dc8d1da45874": "01a2b442-c1fe-7296-85c5-387d0953c87a"
+        }
+      },
+      {
+        "expect": {
+          "01a2b442-cd8b-74d2-b40a-7f5068bd4d92": true
+        },
+        "id": "01a2b442-cd8b-74d4-bd52-a80e367a7cd6",
+        "source": "requirement",
+        "title": "改由別的公式算出",
+        "values": {
+          "01a2b442-cd8b-74d1-9e59-dc8d1da45874": "01a2b442-c1fe-7297-bf55-accb1a4c54a1"
+        }
+      },
+      {
+        "expect": {
+          "01a2b442-cd8b-74d2-b40a-7f5068bd4d92": true
+        },
+        "id": "01a2b442-cd8b-74d5-8889-42a29471c510",
+        "source": "requirement",
+        "title": "改運算式",
+        "values": {
+          "01a2b442-cd8b-74d1-9e59-dc8d1da45874": "01a2b442-c1fe-7298-9a31-6ca15577d80f"
+        }
+      },
+      {
+        "expect": {
+          "01a2b442-cd8b-74d2-b40a-7f5068bd4d92": true
+        },
+        "id": "01a2b442-cd8b-74d6-b1cd-706f4069c22e",
+        "source": "requirement",
+        "title": "改決策表的規則",
+        "values": {
+          "01a2b442-cd8b-74d1-9e59-dc8d1da45874": "01a2b442-c1fe-7299-8d44-865035d91c46"
+        }
+      },
+      {
+        "expect": {
+          "01a2b442-cd8b-74d2-b40a-7f5068bd4d92": true
+        },
+        "id": "01a2b442-cd8b-74d7-910d-64896ac13e4e",
+        "source": "requirement",
+        "title": "操作多一個結果",
+        "values": {
+          "01a2b442-cd8b-74d1-9e59-dc8d1da45874": "01a2b442-c1fe-729a-b83a-802a64405805"
+        }
+      },
+      {
+        "expect": {
+          "01a2b442-cd8b-74d2-b40a-7f5068bd4d92": true
+        },
+        "id": "01a2b51d-fe96-72f7-8254-69db666d3ae6",
+        "source": "requirement",
+        "title": "刪掉小計的公式",
+        "values": {
+          "01a2b442-cd8b-74d1-9e59-dc8d1da45874": "01a2b51d-f43a-7614-b9f5-42e14f4a1d69"
+        }
+      },
+      {
+        "expect": {
+          "01a2b442-cd8b-74d2-b40a-7f5068bd4d92": false
+        },
+        "id": "01a2b442-cd8b-74d8-92ae-ea5b7759c7e7",
+        "source": "requirement",
+        "title": "改名",
+        "values": {
+          "01a2b442-cd8b-74d1-9e59-dc8d1da45874": "01a2b442-c1fe-729b-8abd-fc1abd33bc07"
+        }
+      },
+      {
+        "expect": {
+          "01a2b442-cd8b-74d2-b40a-7f5068bd4d92": false
+        },
+        "id": "01a2b442-cd8b-74d9-bf8e-e44b6175b66b",
+        "source": "requirement",
+        "title": "改說明",
+        "values": {
+          "01a2b442-cd8b-74d1-9e59-dc8d1da45874": "01a2b442-c1fe-729c-ba62-eb81576ebcef"
+        }
+      }
+    ]
+  },
+  "given": [
+    {
+      "text": [
+        {
+          "text": "名詞「小計」被公式讀，公式又被決策表讀"
+        }
+      ]
+    }
+  ],
+  "id": "01a2b441-acd3-70de-ae46-3a1e4e0e945e",
+  "then": [
+    {
+      "text": [
+        {
+          "text": "影響一路傳到決策表："
+        },
+        {
+          "value": "01a2b442-cd8b-74d2-b40a-7f5068bd4d92"
+        }
+      ]
+    }
+  ],
+  "title": "改單位和改說明，影響不一樣遠",
+  "when": [
+    {
+      "text": [
+        {
+          "text": "Agent 改了 "
+        },
+        {
+          "value": "01a2b442-cd8b-74d1-9e59-dc8d1da45874"
+        }
+      ]
+    }
+  ]
+}
