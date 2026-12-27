@@ -1,0 +1,116 @@
+{
+  "anchors": [
+    {
+      "kind": "condition",
+      "operationId": "01a2b3fb-ac9c-766e-8178-02d400334a6e",
+      "outcome": "01a2b52c-58b1-751a-b8e3-da0ebd5eae65",
+      "predicate": "01a2b52c-aa3e-70ef-9475-e4fe4fb40b49"
+    }
+  ],
+  "expression": {
+    "formulas": {
+      "01a2b52c-aa3e-70ee-a496-5214edfac93e": {
+        "expression": {
+          "as": "o",
+          "list": "01a2b52c-4363-776d-b6dd-5e03cc588de3",
+          "op": "count",
+          "where": {
+            "args": [
+              {
+                "args": [
+                  {
+                    "field": "01a2b52c-58b0-7350-a3ef-9cedd33710c1",
+                    "of": "o"
+                  },
+                  {
+                    "literal": {
+                      "type": "boolean",
+                      "value": false
+                    }
+                  }
+                ],
+                "op": "eq"
+              },
+              {
+                "args": [
+                  {
+                    "field": "01a2b52c-58b0-7348-9813-5c386c1d054c",
+                    "of": "o"
+                  },
+                  {
+                    "literal": {
+                      "type": "enum",
+                      "value": "01a2b52c-58b0-734f-a0b9-d960d2dcc79e"
+                    }
+                  }
+                ],
+                "op": "neq"
+              }
+            ],
+            "op": "all"
+          }
+        },
+        "key": "wrongOwners",
+        "title": "擁有者不對的位置數",
+        "type": {
+          "min": "0",
+          "type": "integer"
+        }
+      }
+    },
+    "predicates": {
+      "01a2b52c-aa3e-70ef-9475-e4fe4fb40b49": {
+        "key": "dataDirectoryIsOwned",
+        "predicate": {
+          "args": [
+            {
+              "args": [
+                {
+                  "formula": "01a2b52c-aa3e-70ee-a496-5214edfac93e"
+                },
+                {
+                  "literal": {
+                    "type": "integer",
+                    "value": "0"
+                  }
+                }
+              ],
+              "op": "eq"
+            },
+            {
+              "as": "o",
+              "holds": {
+                "args": [
+                  {
+                    "field": "01a2b52c-58b0-7348-9813-5c386c1d054c",
+                    "of": "o"
+                  },
+                  {
+                    "literal": {
+                      "type": "enum",
+                      "value": "01a2b52c-58b0-7349-b7af-f7a354bfb1c2"
+                    }
+                  }
+                ],
+                "op": "eq"
+              },
+              "list": "01a2b52c-4363-776d-b6dd-5e03cc588de3",
+              "op": "exists"
+            }
+          ],
+          "op": "all"
+        },
+        "title": "看到了資料目錄，擁有者都對"
+      }
+    }
+  },
+  "id": "01a2b52c-4363-776e-a74c-ee99b8957920",
+  "notes": "出處：25 §2「擁有者不符時」〔共識：D215〕〔推得：D215〕。沒有看到資料目錄時拒絕也是推得的。放寬檢查等於讓別的使用者放進來的 git 設定在服務裡執行。指引的內容沒有檢查。",
+  "parent": "01a2b52c-4363-7755-81ee-1af53648389e",
+  "rank": "a2",
+  "statement": [
+    {
+      "text": "服務啟動時檢查資料目錄、各專案的目錄、clone、工作目錄和 git 中繼資料檔的擁有者。有一個不是執行服務的使用者，或讀不到，就拒絕啟動，並說明怎麼修正。沒有看到資料目錄本身時也拒絕：什麼都沒有查到，不算擁有者都對。git 的物件檔不逐一檢查。服務不會放寬 git 自己的擁有者檢查。"
+    }
+  ]
+}

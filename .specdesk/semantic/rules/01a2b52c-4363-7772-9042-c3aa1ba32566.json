@@ -1,0 +1,124 @@
+{
+  "decisionTable": {
+    "hitPolicy": "unique",
+    "id": "01a2b52c-aa88-773b-80c4-c290e189566d",
+    "inputs": [
+      {
+        "id": "01a2b52c-aa88-773c-a524-07b8194490f8",
+        "source": {
+          "noun": "01a2b52c-4363-7770-9ccd-bfe9fc342af1"
+        }
+      },
+      {
+        "id": "01a2b52c-aa88-773d-9941-39e544362048",
+        "source": {
+          "noun": "01a2b52c-4363-7771-af99-182d44df90ce"
+        }
+      }
+    ],
+    "key": "backupAdvice",
+    "outputs": [
+      {
+        "id": "01a2b52c-aa88-773e-ac0f-ae25af1cff2c",
+        "key": "advice",
+        "title": "怎麼保管",
+        "type": {
+          "type": "enum",
+          "values": [
+            {
+              "id": "01a2b52c-aa88-773f-afe9-a656c9e1667f",
+              "title": "定期備份",
+              "value": "backUp"
+            },
+            {
+              "id": "01a2b52c-aa88-7740-ac78-4602ebad33a2",
+              "title": "大部分可以重建",
+              "value": "rebuildable"
+            },
+            {
+              "id": "01a2b52c-aa88-7741-ba03-7200c2ee2e6f",
+              "title": "另外保管",
+              "value": "separately"
+            },
+            {
+              "id": "01a2b52c-aa88-7742-9979-46b3f148fe85",
+              "title": "沒有這樣東西",
+              "value": "notUsed"
+            }
+          ]
+        }
+      }
+    ],
+    "rules": [
+      {
+        "id": "01a2b52c-aa88-7743-a8d6-e179010f5b59",
+        "key": "sqliteDir",
+        "then": {
+          "01a2b52c-aa88-773e-ac0f-ae25af1cff2c": "01a2b52c-aa88-773f-afe9-a656c9e1667f"
+        },
+        "when": {
+          "01a2b52c-aa88-773c-a524-07b8194490f8": "01a2b52c-58b1-751b-b0c5-a99ce0fcd468",
+          "01a2b52c-aa88-773d-9941-39e544362048": "01a2b52c-58b2-75af-8a8b-ec8b6c4e615b"
+        }
+      },
+      {
+        "id": "01a2b52c-aa88-7744-b202-7e35e1ea41f1",
+        "key": "sqliteDb",
+        "then": {
+          "01a2b52c-aa88-773e-ac0f-ae25af1cff2c": "01a2b52c-aa88-7742-9979-46b3f148fe85"
+        },
+        "when": {
+          "01a2b52c-aa88-773c-a524-07b8194490f8": "01a2b52c-58b1-751b-b0c5-a99ce0fcd468",
+          "01a2b52c-aa88-773d-9941-39e544362048": "01a2b52c-58b2-75b0-8026-76ed225d9f73"
+        }
+      },
+      {
+        "id": "01a2b52c-aa88-7745-8284-416cd3aab162",
+        "key": "pgDir",
+        "then": {
+          "01a2b52c-aa88-773e-ac0f-ae25af1cff2c": "01a2b52c-aa88-7740-ac78-4602ebad33a2"
+        },
+        "when": {
+          "01a2b52c-aa88-773c-a524-07b8194490f8": "01a2b52c-58b1-751c-ba31-db5bcf82d860",
+          "01a2b52c-aa88-773d-9941-39e544362048": "01a2b52c-58b2-75af-8a8b-ec8b6c4e615b"
+        },
+        "why": [
+          {
+            "text": "clone 可以重新做，開啟中的變更集從遠端的備份重建。專案關掉備份，或寫入之後還沒推備份時，那些寫入只在這裡，遺失就沒有了。"
+          }
+        ]
+      },
+      {
+        "id": "01a2b52c-aa88-7746-b524-5c071406a661",
+        "key": "pgDb",
+        "then": {
+          "01a2b52c-aa88-773e-ac0f-ae25af1cff2c": "01a2b52c-aa88-773f-afe9-a656c9e1667f"
+        },
+        "when": {
+          "01a2b52c-aa88-773c-a524-07b8194490f8": "01a2b52c-58b1-751c-ba31-db5bcf82d860",
+          "01a2b52c-aa88-773d-9941-39e544362048": "01a2b52c-58b2-75b0-8026-76ed225d9f73"
+        }
+      },
+      {
+        "id": "01a2b52c-aa88-7747-88db-cf7f58ba0f29",
+        "key": "key",
+        "then": {
+          "01a2b52c-aa88-773e-ac0f-ae25af1cff2c": "01a2b52c-aa88-7741-ba03-7200c2ee2e6f"
+        },
+        "when": {
+          "01a2b52c-aa88-773d-9941-39e544362048": "01a2b52c-58b2-75b1-9d42-27305179f6cc"
+        }
+      }
+    ],
+    "title": "部署文件怎麼說"
+  },
+  "id": "01a2b52c-4363-7772-9042-c3aa1ba32566",
+  "notes": "出處：25 §2「備份」〔共識：D87、D120、D121、D134〕、「掛載」。備份可以關掉、會稍微延遲，見 Rule 01a2b240-a083-77d3-8ca7-e4bf1eb19c15，所以寫「大部分」〔推得：D87、D182〕。變更集的備份裡沒有什麼見 Rule 01a2b2ac-0655-77b2-af25-4890fb954c10；資料遺失之後怎麼恢復見 Rule 01a2b513-c86a-7354-a71f-b7e5dc01f34e。備份多久一次由部署的人決定。",
+  "parent": "01a2b52c-4363-7755-81ee-1af53648389e",
+  "rank": "a4",
+  "statement": [
+    {
+      "text": "部署文件寫明要定期備份什麼：使用 SQLite 時備份資料目錄，使用 PostgreSQL 時備份資料庫。平台的密鑰另外保管，不和備份放在一起；遺失的話，存著的 Git 認證就解不開。還沒 merge 的變更集雖然會備份到遠端，帳號、職責、token 和進行中的留言不在裡面。文件也要寫明：使用 PostgreSQL 時，資料目錄大部分可以重建，但是關掉備份的專案和還沒推出去的寫入只在資料目錄裡，資料目錄遺失就救不回來。"
+    }
+  ]
+}

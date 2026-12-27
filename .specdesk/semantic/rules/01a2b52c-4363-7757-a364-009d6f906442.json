@@ -1,0 +1,121 @@
+{
+  "decisionTable": {
+    "hitPolicy": "unique",
+    "id": "01a2b52c-aa85-738e-bcc2-515f61d9a601",
+    "inputs": [
+      {
+        "id": "01a2b52c-aa88-7734-a9ae-03f6f3409ddd",
+        "source": {
+          "noun": "01a2b52c-4363-7756-afc7-eb9cd12cc060"
+        }
+      }
+    ],
+    "key": "toolInterface",
+    "outputs": [
+      {
+        "id": "01a2b52c-aa88-7735-9a2a-cd7deb965b77",
+        "key": "interface",
+        "title": "專案的介面",
+        "type": {
+          "noun": "01a2b50f-bf2c-7592-b7dd-0d00643f49da"
+        }
+      }
+    ],
+    "rules": [
+      {
+        "id": "01a2b52c-aa88-7736-be37-01d46f538ca2",
+        "key": "read",
+        "then": {
+          "01a2b52c-aa88-7735-9a2a-cd7deb965b77": "01a2b50f-d563-72c4-b749-f95df54e4574"
+        },
+        "when": {
+          "01a2b52c-aa88-7734-a9ae-03f6f3409ddd": [
+            "01a2b52c-442c-71c2-915b-37598f33be8b",
+            "01a2b52c-442c-71c5-b31d-8d7d4a3448c3"
+          ]
+        }
+      },
+      {
+        "id": "01a2b52c-aa88-7737-9d01-a7b8dad89ed9",
+        "key": "setup",
+        "then": {
+          "01a2b52c-aa88-7735-9a2a-cd7deb965b77": "01a2b50f-d563-72c5-b56c-ecc46dfdfad1"
+        },
+        "when": {
+          "01a2b52c-aa88-7734-a9ae-03f6f3409ddd": "01a2b52c-442c-71c3-b79d-c2df6360938f"
+        },
+        "why": [
+          {
+            "text": "還沒有 Workspace 時，也要看得到初始化變更集（29 §8）。"
+          }
+        ]
+      },
+      {
+        "id": "01a2b52c-aa88-7738-a702-b315b46be14c",
+        "key": "identity",
+        "then": {
+          "01a2b52c-aa88-7735-9a2a-cd7deb965b77": "01a2b50f-d563-72cd-a9cc-3e3a8ad0a8ca"
+        },
+        "when": {
+          "01a2b52c-aa88-7734-a9ae-03f6f3409ddd": "01a2b52c-442c-71c4-bbfd-159362af7579"
+        }
+      },
+      {
+        "id": "01a2b52c-aa88-7739-8d6c-79c86f9e912e",
+        "key": "initialize",
+        "then": {
+          "01a2b52c-aa88-7735-9a2a-cd7deb965b77": "01a2b50f-d563-72c6-a24f-9876d4c8acac"
+        },
+        "when": {
+          "01a2b52c-aa88-7734-a9ae-03f6f3409ddd": [
+            "01a2b52c-442c-71cf-8c43-22d30ec2085a",
+            "01a2b52c-442c-71d1-b462-a2459df6a575",
+            "01a2b5fa-ded6-778b-9176-1030fd13f451"
+          ]
+        },
+        "why": [
+          {
+            "text": "初始化變更集只需要這幾組。"
+          }
+        ]
+      },
+      {
+        "id": "01a2b52c-aa88-773a-af77-87c24c425b63",
+        "key": "write",
+        "then": {
+          "01a2b52c-aa88-7735-9a2a-cd7deb965b77": "01a2b50f-d563-72c7-80df-ae37445f18dd"
+        },
+        "when": {
+          "01a2b52c-aa88-7734-a9ae-03f6f3409ddd": [
+            "01a2b52c-442c-71c6-a8dc-45c9f186d30b",
+            "01a2b52c-442c-71c7-b45e-3cfc5b010bf9",
+            "01a2b52c-442c-71c8-b1bd-f364c7bd4e17",
+            "01a2b52c-442c-71c9-b012-77044a6455ed",
+            "01a2b52c-442c-71ca-acd9-d39b6bfa4d96",
+            "01a2b52c-442c-71cb-bd16-ba330274e92d",
+            "01a2b52c-442c-71cc-9622-b2abd1749267",
+            "01a2b52c-442c-71cd-83e5-97a5fca1fcd7",
+            "01a2b52c-442c-71ce-b6c6-a0faf0394e7c",
+            "01a2b52c-442c-71d0-b284-ef0b5853ad7f",
+            "01a2b52c-442c-71d2-b311-4d7572abc961"
+          ]
+        },
+        "why": [
+          {
+            "text": "留言也算寫入（D197）。"
+          }
+        ]
+      }
+    ],
+    "title": "每一組工具用哪一種介面"
+  },
+  "id": "01a2b52c-4363-7757-a364-009d6f906442",
+  "notes": "出處：24 §1〔共識：D117、D165〕、29 §8〔共識：D181、D197、D236、D294〕〔推得：D181〕。哪一種狀態開放哪些、不開放時回什麼原因，在 Rule 01a2b50f-bf2c-7593-b021-5ddd4ffc143f 的表 interfaceRefusal，這裡不重複。",
+  "parent": "01a2b52c-4363-7752-8ab1-b45dd9c25607",
+  "rank": "a0",
+  "statement": [
+    {
+      "text": "每一組工具用專案的哪一種介面照表，專案的狀態開放那一種時才能用。專案還沒有連上規格 repo 時，每個工具都回應「尚未設定」。"
+    }
+  ]
+}

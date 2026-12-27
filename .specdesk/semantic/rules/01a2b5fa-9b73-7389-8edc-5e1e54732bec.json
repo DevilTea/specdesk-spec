@@ -1,0 +1,84 @@
+{
+  "anchors": [
+    {
+      "kind": "condition",
+      "operationId": "01a2b3fb-ac9c-766e-8178-02d400334a6e",
+      "outcome": "01a2b5fa-ded6-778f-9ddd-419566165944",
+      "predicate": "01a2b5fb-945b-7103-90d5-c27b804489d6"
+    }
+  ],
+  "expression": {
+    "predicates": {
+      "01a2b5fb-945b-7103-90d5-c27b804489d6": {
+        "key": "originsAreKnown",
+        "predicate": {
+          "args": [
+            {
+              "args": [
+                {
+                  "noun": "01a2b5fa-9b73-7387-8ebb-c02a8c14246d"
+                },
+                {
+                  "literal": {
+                    "type": "enum",
+                    "value": "01a2b5fa-ded6-7792-89a4-ac619031d20b"
+                  }
+                }
+              ],
+              "op": "eq"
+            },
+            {
+              "args": [
+                {
+                  "as": "u",
+                  "list": "01a2b500-964b-77c1-8faa-30982ce69f89",
+                  "op": "count",
+                  "where": {
+                    "args": [
+                      {
+                        "field": "01a2b501-10b1-7396-8163-acdea501e50a",
+                        "of": "u"
+                      }
+                    ],
+                    "op": "isPresent"
+                  }
+                },
+                {
+                  "literal": {
+                    "type": "integer",
+                    "value": "0"
+                  }
+                }
+              ],
+              "op": "gt"
+            },
+            {
+              "args": [
+                {
+                  "args": [
+                    {
+                      "noun": "01a2b5fa-9b73-7388-8994-1af8460b8e3e"
+                    }
+                  ],
+                  "op": "isEmpty"
+                }
+              ],
+              "op": "not"
+            }
+          ],
+          "op": "any"
+        },
+        "title": "知道別人用哪個網址連進來"
+      }
+    }
+  },
+  "id": "01a2b5fa-9b73-7389-8edc-5e1e54732bec",
+  "notes": "出處：25 §2「網路」〔共識：D121、D134〕：容器內必須設定對外網址和允許的 origin。設定其中一個就夠，和只監聽本機時不用設定，是 owner 2026-12-26 的原則（specdesk#347），由協調者定。本機網址見 Rule 01a2b500-964b-77c3-ac2f-8a95d92169d0。",
+  "parent": "01a2b52c-4363-7755-81ee-1af53648389e",
+  "rank": "a8",
+  "statement": [
+    {
+      "text": "服務監聽萬用位址時，例如在容器裡，一定要設定公開網址或另外允許的 origin；兩個都沒有設定就拒絕啟動，並說明要設定什麼。只監聽本機位址時可以都不設定，origin 就是伺服器的本機網址。"
+    }
+  ]
+}

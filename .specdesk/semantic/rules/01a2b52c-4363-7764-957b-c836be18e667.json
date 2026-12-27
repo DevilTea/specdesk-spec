@@ -1,0 +1,117 @@
+{
+  "expression": {
+    "formulas": {
+      "01a2b52c-aa3e-70ed-aeb8-498aa85e66f4": {
+        "expression": {
+          "as": "d",
+          "list": "01a2b52c-4363-7761-8b15-6279bd37bafb",
+          "of": {
+            "record": {
+              "01a2b52c-aa3e-70f0-be97-c3dda86f70e5": {
+                "field": "01a2b52c-58ae-709d-ab0f-cdda3b523629",
+                "of": "d"
+              },
+              "01a2b52c-aa3e-70f1-a611-717bf78e780c": {
+                "field": "01a2b52c-58ae-709e-b1f4-32a3ad18bbee",
+                "of": "d"
+              }
+            }
+          },
+          "op": "collect",
+          "where": {
+            "args": [
+              {
+                "args": [
+                  {
+                    "field": "01a2b52c-58ae-70a0-b182-80021522a34a",
+                    "of": "d"
+                  },
+                  {
+                    "literal": {
+                      "type": "boolean",
+                      "value": false
+                    }
+                  }
+                ],
+                "op": "eq"
+              },
+              {
+                "args": [
+                  {
+                    "field": "01a2b52c-58ae-70a1-a7b5-179e12596615",
+                    "of": "d"
+                  },
+                  {
+                    "literal": {
+                      "type": "boolean",
+                      "value": true
+                    }
+                  }
+                ],
+                "op": "eq"
+              },
+              {
+                "args": [
+                  {
+                    "args": [
+                      {
+                        "noun": "01a2b52c-4363-7763-8c1a-bf237401f7af"
+                      }
+                    ],
+                    "op": "isEmpty"
+                  },
+                  {
+                    "args": [
+                      {
+                        "noun": "01a2b52c-4363-7763-8c1a-bf237401f7af"
+                      },
+                      {
+                        "field": "01a2b52c-58ae-709f-88de-66a11091e23e",
+                        "of": "d"
+                      }
+                    ],
+                    "op": "contains"
+                  }
+                ],
+                "op": "any"
+              }
+            ],
+            "op": "all"
+          }
+        },
+        "key": "foundDefinitions",
+        "title": "找到的定義",
+        "type": {
+          "fields": [
+            {
+              "id": "01a2b52c-aa3e-70f0-be97-c3dda86f70e5",
+              "key": "id",
+              "title": "ID",
+              "type": {
+                "type": "text"
+              }
+            },
+            {
+              "id": "01a2b52c-aa3e-70f1-a611-717bf78e780c",
+              "key": "key",
+              "title": "名稱",
+              "type": {
+                "type": "text"
+              }
+            }
+          ],
+          "type": "list"
+        }
+      }
+    }
+  },
+  "id": "01a2b52c-4363-7764-957b-c836be18e667",
+  "notes": "出處：24 §1「結構化內文的工具」〔推得：D165、D341〕。名稱的規則見 Feature「名稱空間、公式和 Predicate」。",
+  "parent": "01a2b52c-4363-7752-8ab1-b45dd9c25607",
+  "rank": "a8",
+  "statement": [
+    {
+      "text": "Agent 可以依名稱的開頭或種類找定義，知道名稱有沒有人用、該引用哪一個。結果附上種類、型別、持有它的節點和被引用幾次，不列已刪除的；沒有列完時寫明還有。"
+    }
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "definition": [
+    {
+      "text": "資料目錄裡的一個位置，和它的擁有者是不是執行服務的使用者。"
+    }
+  ],
+  "id": "01a2b52c-4363-776d-b6dd-5e03cc588de3",
+  "key": "ownershipFacts",
+  "title": "啟動時看到的擁有者",
+  "type": {
+    "fields": [
+      {
+        "id": "01a2b52c-58b0-7348-9813-5c386c1d054c",
+        "key": "place",
+        "title": "哪一種位置",
+        "type": {
+          "type": "enum",
+          "values": [
+            {
+              "id": "01a2b52c-58b0-7349-b7af-f7a354bfb1c2",
+              "title": "資料目錄",
+              "value": "dataDirectory"
+            },
+            {
+              "id": "01a2b52c-58b0-734a-8b81-844b46619d43",
+              "title": "放全部專案的目錄",
+              "value": "projectsDirectory"
+            },
+            {
+              "id": "01a2b52c-58b0-734b-bd9b-dff00cc98ff9",
+              "title": "一個專案的目錄",
+              "value": "projectDirectory"
+            },
+            {
+              "id": "01a2b52c-58b0-734c-bb74-15824220dd7a",
+              "title": "clone 的目錄",
+              "value": "clone"
+            },
+            {
+              "id": "01a2b52c-58b0-734d-9074-3c76fd02b037",
+              "title": "變更集工作目錄",
+              "value": "worktree"
+            },
+            {
+              "id": "01a2b52c-58b0-734e-9e12-1f7335e899c2",
+              "title": "git 的中繼資料檔，例如 HEAD 和 config",
+              "value": "gitMetadata"
+            },
+            {
+              "id": "01a2b52c-58b0-734f-a0b9-d960d2dcc79e",
+              "title": "git 的物件檔",
+              "value": "objectFile"
+            }
+          ]
+        }
+      },
+      {
+        "id": "01a2b52c-58b0-7350-a3ef-9cedd33710c1",
+        "key": "ownedByService",
+        "title": "擁有者就是執行服務的使用者；讀不到擁有者時算不是",
+        "type": {
+          "type": "boolean"
+        }
+      }
+    ],
+    "type": "list"
+  }
+}
