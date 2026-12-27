@@ -1,0 +1,135 @@
+{
+  "expression": {
+    "formulas": {
+      "01a2b50c-3c83-76cb-bec0-fc810a151c9a": {
+        "expression": {
+          "condition": {
+            "args": [
+              {
+                "as": "p",
+                "holds": {
+                  "args": [
+                    {
+                      "args": [
+                        {
+                          "field": "01a2b50c-379f-7016-93aa-37fdecc70214",
+                          "of": "p"
+                        },
+                        {
+                          "literal": {
+                            "type": "boolean",
+                            "value": false
+                          }
+                        }
+                      ],
+                      "op": "eq"
+                    }
+                  ],
+                  "op": "all"
+                },
+                "list": "01a2b50c-35e9-73e1-b42c-8add83b8df87",
+                "op": "exists"
+              }
+            ],
+            "op": "not"
+          },
+          "else": {
+            "condition": {
+              "args": [
+                {
+                  "args": [
+                    {
+                      "noun": "01a2b518-4581-72cb-b9e7-56f1d3fd21cc"
+                    },
+                    {
+                      "literal": {
+                        "type": "enum",
+                        "value": "01a2b518-470f-70cd-ade0-e27cc9dfdfd5"
+                      }
+                    }
+                  ],
+                  "op": "eq"
+                },
+                {
+                  "as": "p",
+                  "holds": {
+                    "args": [
+                      {
+                        "args": [
+                          {
+                            "field": "01a2b50c-379f-7016-93aa-37fdecc70214",
+                            "of": "p"
+                          },
+                          {
+                            "literal": {
+                              "type": "boolean",
+                              "value": false
+                            }
+                          }
+                        ],
+                        "op": "eq"
+                      },
+                      {
+                        "args": [
+                          {
+                            "field": "01a2b50c-379f-7017-9687-8137b7f910b0",
+                            "of": "p"
+                          },
+                          {
+                            "literal": {
+                              "type": "boolean",
+                              "value": false
+                            }
+                          }
+                        ],
+                        "op": "eq"
+                      }
+                    ],
+                    "op": "all"
+                  },
+                  "list": "01a2b50c-35e9-73e1-b42c-8add83b8df87",
+                  "op": "exists"
+                }
+              ],
+              "op": "any"
+            },
+            "else": {
+              "literal": {
+                "type": "enum",
+                "value": "01a2b50c-379f-701a-884f-3d8de4e7a787"
+              }
+            },
+            "op": "if",
+            "then": {
+              "literal": {
+                "type": "enum",
+                "value": "01a2b50c-379f-7019-8eed-79d095f9fd02"
+              }
+            }
+          },
+          "op": "if",
+          "then": {
+            "literal": {
+              "type": "enum",
+              "value": "01a2b50c-379f-7018-ab3d-aa2bca918e93"
+            }
+          }
+        },
+        "key": "thresholdReport",
+        "title": "這個門檻怎麼列",
+        "type": {
+          "noun": "01a2b50c-35e9-73e2-8407-fef8176953e4"
+        }
+      }
+    }
+  },
+  "id": "01a2b50c-35e9-73e3-ada8-acb4fc07cfb0",
+  "notes": "出處：11 §6〔共識：D538〕、證明的範圍〔推得：D523、D538〕：要包含每一列寫得出來的例子，所以下面幾種不扣：門檻所在的定義在有的輸入上求不出值，因為失敗之前算過的比較也算數，訊息寫明只有求得出值的輸入落不上去；宣告不可能的組合裡照樣寫得出例子；決策表的欄要看別的欄才證得出來；操作移除清單的筆之後，不檢查參照的參數指到那份清單。這幾種時 provenImpossible 是否。名詞的端點一定是合法的值，走不到只是讀它的東西求不出值〔推得：D538〕。例子：「和它相同的有 1 個」自己一定算一個，「有 0 個」不可能有例子。 平台還沒有部署這一項。",
+  "parent": "01a28454-36c5-77e9-92d7-8029bc97a229",
+  "rank": "a1V",
+  "statement": [
+    {
+      "text": "一個門檻缺例子的切換點，全部都證明了不可能有例子時，不列成資訊，也從門檻的總數扣掉，並寫出扣掉幾個。只證明了一部分，或還沒查完的照樣列，標出哪幾點不可能。公式宣告的 min、max 和「沒有值」也一樣；名詞的端點照樣列。"
+    }
+  ]
+}

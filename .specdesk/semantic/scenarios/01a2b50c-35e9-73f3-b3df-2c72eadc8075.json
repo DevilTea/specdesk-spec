@@ -1,0 +1,162 @@
+{
+  "demonstrates": [
+    "01a2b50c-35e9-73e7-8560-af3ebd0794c0"
+  ],
+  "examples": {
+    "expects": [
+      {
+        "id": "01a2b50c-4024-70d8-8d52-9bc36dbbb0a3",
+        "source": {
+          "output": "01a2b50c-3cb3-7693-a53f-5d1fd1725fa8"
+        }
+      }
+    ],
+    "inputs": [
+      {
+        "id": "01a2b50c-4024-70d5-8e43-e62da8df08a3",
+        "source": {
+          "noun": "01a2b50c-35e9-73e4-a913-0ebd77ade6bd"
+        }
+      },
+      {
+        "id": "01a2b50c-4024-70d6-b17a-c2b8c993c904",
+        "source": {
+          "noun": "01a2b50c-35e9-73e5-8694-9173ed76cf92"
+        }
+      },
+      {
+        "id": "01a2b50c-4024-70d7-a3d2-73b9c4402ea9",
+        "source": {
+          "noun": "01a2b50c-35e9-73e6-8ff5-0265a48ec445"
+        }
+      }
+    ],
+    "rows": [
+      {
+        "expect": {
+          "01a2b50c-4024-70d8-8d52-9bc36dbbb0a3": true
+        },
+        "id": "01a2b50c-4024-70d9-8c27-2a1285e461da",
+        "source": "requirement",
+        "title": "{讀取} 聯集 {寫入}，都直接寫",
+        "values": {
+          "01a2b50c-4024-70d5-8e43-e62da8df08a3": "01a2b50c-379f-701b-9194-84cc319cc530",
+          "01a2b50c-4024-70d6-b17a-c2b8c993c904": "01a2b50c-379f-7020-a72c-51d7b29d28af",
+          "01a2b50c-4024-70d7-a3d2-73b9c4402ea9": "01a2b50c-379f-7022-abd1-55d247f1ca9c"
+        }
+      },
+      {
+        "expect": {
+          "01a2b50c-4024-70d8-8d52-9bc36dbbb0a3": false
+        },
+        "id": "01a2b50c-4024-70da-99a2-fcb7a6350e27",
+        "source": "requirement",
+        "title": "{讀取} 交集 {寫入}",
+        "values": {
+          "01a2b50c-4024-70d5-8e43-e62da8df08a3": "01a2b50c-379f-701c-8b79-20f7974362a3",
+          "01a2b50c-4024-70d6-b17a-c2b8c993c904": "01a2b50c-379f-7020-a72c-51d7b29d28af",
+          "01a2b50c-4024-70d7-a3d2-73b9c4402ea9": "01a2b50c-379f-7022-abd1-55d247f1ca9c"
+        }
+      },
+      {
+        "expect": {
+          "01a2b50c-4024-70d8-8d52-9bc36dbbb0a3": false
+        },
+        "id": "01a2b50c-4024-70db-bc50-2c7b5e70704b",
+        "source": "requirement",
+        "title": "名詞的權限聯集打錯的值",
+        "values": {
+          "01a2b50c-4024-70d5-8e43-e62da8df08a3": "01a2b50c-379f-701b-9194-84cc319cc530",
+          "01a2b50c-4024-70d6-b17a-c2b8c993c904": "01a2b50c-379f-7020-a72c-51d7b29d28af",
+          "01a2b50c-4024-70d7-a3d2-73b9c4402ea9": "01a2b50c-379f-7023-8899-f2ffee5ecdb1"
+        }
+      },
+      {
+        "expect": {
+          "01a2b50c-4024-70d8-8d52-9bc36dbbb0a3": true
+        },
+        "id": "01a2b50c-4024-70dc-be47-cfd7b80c14e5",
+        "source": "requirement",
+        "title": "本人的權限交集需要的權限",
+        "values": {
+          "01a2b50c-4024-70d5-8e43-e62da8df08a3": "01a2b50c-379f-701c-8b79-20f7974362a3",
+          "01a2b50c-4024-70d6-b17a-c2b8c993c904": "01a2b50c-379f-701f-a4f7-39aa167f2f3d",
+          "01a2b50c-4024-70d7-a3d2-73b9c4402ea9": "01a2b50c-379f-7023-8899-f2ffee5ecdb1"
+        }
+      },
+      {
+        "expect": {
+          "01a2b50c-4024-70d8-8d52-9bc36dbbb0a3": true
+        },
+        "id": "01a2b50c-4024-70dd-a1fd-e060a0949b35",
+        "source": "requirement",
+        "title": "名詞的權限聯集空的集合",
+        "values": {
+          "01a2b50c-4024-70d5-8e43-e62da8df08a3": "01a2b50c-379f-701b-9194-84cc319cc530",
+          "01a2b50c-4024-70d6-b17a-c2b8c993c904": "01a2b50c-379f-7021-aa0b-1aa8d54f93cd",
+          "01a2b50c-4024-70d7-a3d2-73b9c4402ea9": "01a2b50c-379f-7023-8899-f2ffee5ecdb1"
+        }
+      },
+      {
+        "expect": {
+          "01a2b50c-4024-70d8-8d52-9bc36dbbb0a3": false
+        },
+        "id": "01a2b50c-4024-70de-86c5-67be2c3c7c41",
+        "source": "requirement",
+        "title": "{讀取} 都在 {寫入} 裡",
+        "values": {
+          "01a2b50c-4024-70d5-8e43-e62da8df08a3": "01a2b50c-379f-701e-99ce-bb989caf2af5",
+          "01a2b50c-4024-70d6-b17a-c2b8c993c904": "01a2b50c-379f-7020-a72c-51d7b29d28af",
+          "01a2b50c-4024-70d7-a3d2-73b9c4402ea9": "01a2b50c-379f-7022-abd1-55d247f1ca9c"
+        }
+      }
+    ]
+  },
+  "given": [
+    {
+      "text": [
+        {
+          "text": "兩個集合都裝 enum「權限」的值"
+        }
+      ]
+    }
+  ],
+  "id": "01a2b50c-35e9-73f3-b3df-2c72eadc8075",
+  "then": [
+    {
+      "text": [
+        {
+          "text": "可以："
+        },
+        {
+          "value": "01a2b50c-4024-70d8-8d52-9bc36dbbb0a3"
+        }
+      ]
+    }
+  ],
+  "title": "讀取和寫入放在一起",
+  "when": [
+    {
+      "text": [
+        {
+          "text": "運算是 "
+        },
+        {
+          "value": "01a2b50c-4024-70d5-8e43-e62da8df08a3"
+        },
+        {
+          "text": "；兩邊的值："
+        },
+        {
+          "value": "01a2b50c-4024-70d6-b17a-c2b8c993c904"
+        },
+        {
+          "text": "；寫法："
+        },
+        {
+          "value": "01a2b50c-4024-70d7-a3d2-73b9c4402ea9"
+        }
+      ]
+    }
+  ]
+}

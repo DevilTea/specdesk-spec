@@ -1,0 +1,175 @@
+{
+  "expression": {
+    "properties": {
+      "01a2b518-4c4b-766c-97da-87dd087d3544": {
+        "holds": {
+          "args": [
+            {
+              "args": [
+                {
+                  "args": [
+                    {
+                      "args": [
+                        {
+                          "noun": "01a2b50c-35e9-73db-b2fb-1d75c0631a14"
+                        },
+                        {
+                          "literal": {
+                            "type": "enum",
+                            "value": "01a2b50c-379d-7536-9bc3-b44bd481a0dc"
+                          }
+                        }
+                      ],
+                      "op": "eq"
+                    }
+                  ],
+                  "op": "any"
+                }
+              ],
+              "op": "not"
+            },
+            {
+              "args": [
+                {
+                  "args": [
+                    {
+                      "formula": "01a2b518-4c4b-7667-a37f-8e5906b5d3de"
+                    },
+                    {
+                      "literal": {
+                        "type": "enum",
+                        "value": "01a2b518-45ab-74ae-829a-c5afc35a5e96"
+                      }
+                    }
+                  ],
+                  "op": "eq"
+                },
+                {
+                  "args": [
+                    {
+                      "formula": "01a2b518-4c4b-7667-a37f-8e5906b5d3de"
+                    },
+                    {
+                      "literal": {
+                        "type": "enum",
+                        "value": "01a2b518-45ab-74ac-8344-7aec3e8060bc"
+                      }
+                    }
+                  ],
+                  "op": "eq"
+                },
+                {
+                  "args": [
+                    {
+                      "formula": "01a2b518-4c4b-7667-a37f-8e5906b5d3de"
+                    },
+                    {
+                      "literal": {
+                        "type": "enum",
+                        "value": "01a2b518-45ab-74ad-aec1-a446a2a108e4"
+                      }
+                    }
+                  ],
+                  "op": "eq"
+                },
+                {
+                  "args": [
+                    {
+                      "formula": "01a2b518-4c4b-7667-a37f-8e5906b5d3de"
+                    },
+                    {
+                      "literal": {
+                        "type": "enum",
+                        "value": "01a2b52a-8c39-70e3-ac22-1f556d154b30"
+                      }
+                    }
+                  ],
+                  "op": "eq"
+                }
+              ],
+              "op": "any"
+            }
+          ],
+          "op": "any"
+        },
+        "key": "undefinedIsIncomplete",
+        "title": "有輸入求不出值時，不會算通過"
+      },
+      "01a2b518-4c4b-766d-a736-371d7f316a6e": {
+        "holds": {
+          "args": [
+            {
+              "args": [
+                {
+                  "args": [
+                    {
+                      "args": [
+                        {
+                          "noun": "01a2b50c-35e9-73db-b2fb-1d75c0631a14"
+                        },
+                        {
+                          "literal": {
+                            "type": "enum",
+                            "value": "01a2b50c-379d-7537-980d-35aa23a76312"
+                          }
+                        }
+                      ],
+                      "op": "eq"
+                    }
+                  ],
+                  "op": "any"
+                }
+              ],
+              "op": "not"
+            },
+            {
+              "args": [
+                {
+                  "args": [
+                    {
+                      "formula": "01a2b518-4c4b-7667-a37f-8e5906b5d3de"
+                    },
+                    {
+                      "literal": {
+                        "type": "enum",
+                        "value": "01a2b518-45ab-74b1-be56-570e2f06eb76"
+                      }
+                    }
+                  ],
+                  "op": "neq"
+                },
+                {
+                  "args": [
+                    {
+                      "formula": "01a2b518-4c4b-7667-a37f-8e5906b5d3de"
+                    },
+                    {
+                      "literal": {
+                        "type": "enum",
+                        "value": "01a2b518-45ab-74b0-980c-f067b59f417c"
+                      }
+                    }
+                  ],
+                  "op": "neq"
+                }
+              ],
+              "op": "all"
+            }
+          ],
+          "op": "any"
+        },
+        "key": "notShownIsAtMostSampled",
+        "title": "證不出都求得出值時，最多是抽樣通過"
+      }
+    }
+  },
+  "id": "01a2b50c-35e9-73dc-a6f3-084450dd02d2",
+  "notes": "出處：11 §6〔共識：D539〕〔推得：D360、D539〕，限定大小〔推得：D496、D539〕。兩條性質看的是公式 claimLevel。例子：組數是 0 到 2，每組人數是 6 除以組數、宣告 0 到 6，性質「每組人數不超過 6」在組數 0 時沒有答案；assume 寫組數至少 1，或公式寫明沒有組數時是多少，就不會報。性質已經報了讀到沒有的值，或取第一筆時並列時，不重複報。有沒有 followUp 都一樣。any 和 all 照順序求值，見 Rule 01a2b271-7cba-7740-8c16-bdad722d6c5b：「組數是 0，或每組人數不超過 6」求得出，順序反過來就求不出。 平台還沒有部署這一項。",
+  "parent": "01a28454-36c6-7636-9bdb-31eece3b7509",
+  "rank": "aFV",
+  "statement": [
+    {
+      "text": "證明說的是「求得出值時成立」。所以沒有反例時，性質或 invariant 要每一組符合前提的輸入都證明求得出值，才標證明或限定大小；找到求不出的，是檢查沒有完成，寫出那組輸入、是哪一條公式和為什麼；證不出、抽樣也沒有找到的，最多標抽樣通過。"
+    }
+  ]
+}

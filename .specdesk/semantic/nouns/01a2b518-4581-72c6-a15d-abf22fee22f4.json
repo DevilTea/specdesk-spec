@@ -1,0 +1,48 @@
+{
+  "definition": [
+    {
+      "text": "操作上的 invariant 要看的每一列例子（公式 operationAnchorScope），用操作後的值檢查 Predicate 的結果。"
+    }
+  ],
+  "id": "01a2b518-4581-72c6-a15d-abf22fee22f4",
+  "key": "operationAnchorRows",
+  "title": "範圍裡每一列檢查得怎樣",
+  "type": {
+    "fields": [
+      {
+        "id": "01a2b518-470d-7592-962e-7d70aab590e5",
+        "key": "row",
+        "title": "哪一列",
+        "type": {
+          "type": "text"
+        }
+      },
+      {
+        "id": "01a2b518-470d-7593-92fe-4ccdc70decbb",
+        "key": "result",
+        "title": "結果",
+        "type": {
+          "type": "enum",
+          "values": [
+            {
+              "id": "01a2b518-470d-7594-8932-03a82af75a6c",
+              "title": "成立",
+              "value": "holds"
+            },
+            {
+              "id": "01a2b518-470d-7595-839e-db110e3f1df7",
+              "title": "不成立",
+              "value": "fails"
+            },
+            {
+              "id": "01a2b518-470d-7596-9cc6-b08efbcb5b2b",
+              "title": "還沒檢查，例如求值預算用完",
+              "value": "notChecked"
+            }
+          ]
+        }
+      }
+    ],
+    "type": "list"
+  }
+}

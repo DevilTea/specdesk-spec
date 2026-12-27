@@ -1,0 +1,271 @@
+{
+  "decisionTable": {
+    "hitPolicy": "unique",
+    "id": "01a2b50c-3cb2-74ab-a472-7afd866b0062",
+    "infeasible": [
+      {
+        "id": "01a2b51f-4187-73a5-820b-1c6911b4c588",
+        "when": {
+          "01a2b518-4c7d-7766-a9d4-a8e67c42779f": false,
+          "01a2b518-4c7d-7767-903f-135336540d3f": "01a2b518-45ab-74ac-8344-7aec3e8060bc"
+        },
+        "why": [
+          {
+            "text": "模型上的反例就是這個 Predicate 的已知矛盾。"
+          }
+        ]
+      }
+    ],
+    "inputs": [
+      {
+        "id": "01a2b518-4c7a-73bb-bbfb-eb20b605070a",
+        "source": {
+          "formula": "01a2b518-4c4b-7668-9bf2-1b0ad7a2e1bf"
+        }
+      },
+      {
+        "id": "01a2b518-4c7d-7766-a9d4-a8e67c42779f",
+        "source": {
+          "noun": "01a28452-bea0-74e6-b6da-b32b3ae89d7b"
+        }
+      },
+      {
+        "id": "01a2b518-4c7d-7767-903f-135336540d3f",
+        "source": {
+          "formula": "01a2b518-4c4b-7667-a37f-8e5906b5d3de"
+        }
+      }
+    ],
+    "key": "operationInvariantLevel",
+    "outputs": [
+      {
+        "id": "01a2b50c-3cb2-74ae-8573-c1e543612f24",
+        "key": "level",
+        "title": "層級",
+        "type": {
+          "type": "enum",
+          "values": [
+            {
+              "id": "01a2b50c-3cb2-74af-9cf1-da52b04b4946",
+              "title": "不算依據",
+              "value": "none"
+            },
+            {
+              "id": "01a2b50c-3cb2-74b0-a837-3ee47ec746e8",
+              "title": "例子求值一致",
+              "value": "examples"
+            },
+            {
+              "id": "01a2b50c-3cb2-74b1-9c8e-fdd16d992064",
+              "title": "抽樣通過",
+              "value": "sampled"
+            },
+            {
+              "id": "01a2b50c-3cb2-74b2-ae42-de89709fbb5e",
+              "title": "限定大小",
+              "value": "bounded"
+            },
+            {
+              "id": "01a2b50c-3cb2-74b3-b59b-b42065436f88",
+              "title": "證明",
+              "value": "proved"
+            }
+          ]
+        }
+      }
+    ],
+    "rules": [
+      {
+        "id": "01a2b518-4c7d-7768-9100-7f9fad7af8c8",
+        "key": "rows",
+        "then": {
+          "01a2b50c-3cb2-74ae-8573-c1e543612f24": "01a2b50c-3cb2-74af-9cf1-da52b04b4946"
+        },
+        "when": {
+          "01a2b518-4c7a-73bb-bbfb-eb20b605070a": [
+            "01a2b518-470d-7597-b16c-646eeee2cf8c",
+            "01a2b518-470d-7598-b804-55637a841e71",
+            "01a2b518-470d-7599-8fea-a76f811cc4ed"
+          ]
+        },
+        "why": [
+          {
+            "text": "例子列是依據，證明是補上去的。"
+          }
+        ]
+      },
+      {
+        "id": "01a2b50c-3cb2-74b5-86f4-5f9f602a29e1",
+        "key": "contradiction",
+        "then": {
+          "01a2b50c-3cb2-74ae-8573-c1e543612f24": "01a2b50c-3cb2-74af-9cf1-da52b04b4946"
+        },
+        "when": {
+          "01a2b518-4c7a-73bb-bbfb-eb20b605070a": "01a2b518-470d-759a-9601-219748e0f5c3",
+          "01a2b518-4c7d-7766-a9d4-a8e67c42779f": true
+        }
+      },
+      {
+        "id": "01a2b50c-3cb2-74b6-b65d-bcd37a5f6fc7",
+        "key": "rowsOnly",
+        "then": {
+          "01a2b50c-3cb2-74ae-8573-c1e543612f24": "01a2b50c-3cb2-74b0-a837-3ee47ec746e8"
+        },
+        "when": {
+          "01a2b518-4c7a-73bb-bbfb-eb20b605070a": "01a2b518-470d-759a-9601-219748e0f5c3",
+          "01a2b518-4c7d-7766-a9d4-a8e67c42779f": false,
+          "01a2b518-4c7d-7767-903f-135336540d3f": [
+            "01a2b518-45ab-74ad-aec1-a446a2a108e4",
+            "01a2b518-45ab-74ae-829a-c5afc35a5e96",
+            "01a2b52a-8c39-70e3-ac22-1f556d154b30"
+          ]
+        }
+      },
+      {
+        "id": "01a2b50c-3cb2-74b7-bfad-47b4281cadb4",
+        "key": "sampled",
+        "then": {
+          "01a2b50c-3cb2-74ae-8573-c1e543612f24": "01a2b50c-3cb2-74b1-9c8e-fdd16d992064"
+        },
+        "when": {
+          "01a2b518-4c7a-73bb-bbfb-eb20b605070a": "01a2b518-470d-759a-9601-219748e0f5c3",
+          "01a2b518-4c7d-7766-a9d4-a8e67c42779f": false,
+          "01a2b518-4c7d-7767-903f-135336540d3f": "01a2b518-45ab-74af-ab93-59f20fa64179"
+        }
+      },
+      {
+        "id": "01a2b50c-3cb2-74b8-b28a-ea82dca3e7a2",
+        "key": "bounded",
+        "then": {
+          "01a2b50c-3cb2-74ae-8573-c1e543612f24": "01a2b50c-3cb2-74b2-ae42-de89709fbb5e"
+        },
+        "when": {
+          "01a2b518-4c7a-73bb-bbfb-eb20b605070a": "01a2b518-470d-759a-9601-219748e0f5c3",
+          "01a2b518-4c7d-7766-a9d4-a8e67c42779f": false,
+          "01a2b518-4c7d-7767-903f-135336540d3f": "01a2b518-45ab-74b0-980c-f067b59f417c"
+        }
+      },
+      {
+        "id": "01a2b50c-3cb2-74b9-a00e-6ceee0ea6e53",
+        "key": "proved",
+        "then": {
+          "01a2b50c-3cb2-74ae-8573-c1e543612f24": "01a2b50c-3cb2-74b3-b59b-b42065436f88"
+        },
+        "when": {
+          "01a2b518-4c7a-73bb-bbfb-eb20b605070a": "01a2b518-470d-759a-9601-219748e0f5c3",
+          "01a2b518-4c7d-7766-a9d4-a8e67c42779f": false,
+          "01a2b518-4c7d-7767-903f-135336540d3f": "01a2b518-45ab-74b1-be56-570e2f06eb76"
+        }
+      }
+    ],
+    "title": "操作上的 invariant 的層級"
+  },
+  "expression": {
+    "formulas": {
+      "01a2b518-4c4b-7668-9bf2-1b0ad7a2e1bf": {
+        "expression": {
+          "condition": {
+            "args": [
+              {
+                "list": "01a2b518-4581-72c6-a15d-abf22fee22f4",
+                "op": "count"
+              },
+              {
+                "literal": {
+                  "type": "integer",
+                  "value": "0"
+                }
+              }
+            ],
+            "op": "eq"
+          },
+          "else": {
+            "condition": {
+              "as": "r",
+              "holds": {
+                "args": [
+                  {
+                    "field": "01a2b518-470d-7593-92fe-4ccdc70decbb",
+                    "of": "r"
+                  },
+                  {
+                    "literal": {
+                      "type": "enum",
+                      "value": "01a2b518-470d-7595-839e-db110e3f1df7"
+                    }
+                  }
+                ],
+                "op": "eq"
+              },
+              "list": "01a2b518-4581-72c6-a15d-abf22fee22f4",
+              "op": "exists"
+            },
+            "else": {
+              "condition": {
+                "as": "r",
+                "holds": {
+                  "args": [
+                    {
+                      "field": "01a2b518-470d-7593-92fe-4ccdc70decbb",
+                      "of": "r"
+                    },
+                    {
+                      "literal": {
+                        "type": "enum",
+                        "value": "01a2b518-470d-7596-9cc6-b08efbcb5b2b"
+                      }
+                    }
+                  ],
+                  "op": "eq"
+                },
+                "list": "01a2b518-4581-72c6-a15d-abf22fee22f4",
+                "op": "exists"
+              },
+              "else": {
+                "literal": {
+                  "type": "enum",
+                  "value": "01a2b518-470d-759a-9601-219748e0f5c3"
+                }
+              },
+              "op": "if",
+              "then": {
+                "literal": {
+                  "type": "enum",
+                  "value": "01a2b518-470d-7599-8fea-a76f811cc4ed"
+                }
+              }
+            },
+            "op": "if",
+            "then": {
+              "literal": {
+                "type": "enum",
+                "value": "01a2b518-470d-7598-b804-55637a841e71"
+              }
+            }
+          },
+          "op": "if",
+          "then": {
+            "literal": {
+              "type": "enum",
+              "value": "01a2b518-470d-7597-b16c-646eeee2cf8c"
+            }
+          }
+        },
+        "key": "operationAnchorRowsCheck",
+        "title": "例子列合起來怎樣",
+        "type": {
+          "noun": "01a2b518-4581-72c7-8ce0-1294b35fe1e4"
+        }
+      }
+    }
+  },
+  "id": "01a2b50c-35e9-73d4-8b86-d7a7987f0585",
+  "notes": "出處：11 §6「錨在操作上的 invariant」〔共識：D312、D355 (3)、D491 (1)〕〔推得：D276、D361、D368、D464 (2)、D495〕。範圍是哪些例子列、至少一列、每一列都成立，見 Rule 01a2b4f7-65d9-76dd-836c-b37afa8c634b；一列不成立是已知矛盾。例子：有一列操作前就違反 invariant，操作後還是違反；模型的證明前提是操作前成立，照樣證得出來，但是這裡不算依據。求值預算用完見 Rule 01a28452-bea0-74f5-b2b3-4832fa4bac49；讀到兩個 effect 互相矛盾的名詞也是有已知矛盾。主張寫出證明、限定大小或抽樣的結果，假設寫出只看得到這個結果的輸入。",
+  "parent": "01a28451-0f5b-755d-a24a-7f50ee6cce5d",
+  "rank": "a7V",
+  "statement": [
+    {
+      "text": "錨在操作結果上的 invariant，依據來自例子列，模型上的檢查是補上去的。範圍裡至少要有一列、每一列都檢查完而且成立、Predicate 也沒有已知矛盾，才算依據，層級是例子求值一致；模型上抽樣通過、限定大小或證明時，升到那一級。有一列不成立、有列還沒檢查，或模型上有反例時，不算依據，證明了也一樣。"
+    }
+  ]
+}

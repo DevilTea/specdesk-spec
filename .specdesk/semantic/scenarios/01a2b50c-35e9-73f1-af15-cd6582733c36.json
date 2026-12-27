@@ -1,0 +1,120 @@
+{
+  "demonstrates": [
+    "01a2b50c-35e9-73e0-ba22-6a850c3018a2"
+  ],
+  "examples": {
+    "expects": [
+      {
+        "id": "01a2b50c-4024-70cb-9cf2-6bf659396dbd",
+        "source": {
+          "predicate": "01a2b50c-3c83-76ca-8662-bbeaac12033d"
+        }
+      }
+    ],
+    "inputs": [
+      {
+        "id": "01a2b50c-4024-70c9-a87b-b96a5ed15519",
+        "source": {
+          "noun": "01a2b407-90d0-7572-87dc-46c9b629f995"
+        }
+      },
+      {
+        "id": "01a2b50c-4024-70ca-a90a-0a8fc50f4588",
+        "source": {
+          "noun": "01a2b50c-35e9-73df-a440-19ee7b349592"
+        }
+      }
+    ],
+    "rows": [
+      {
+        "expect": {
+          "01a2b50c-4024-70cb-9cf2-6bf659396dbd": true
+        },
+        "id": "01a2b50c-4024-70cc-b824-87d45fb8288b",
+        "source": "requirement",
+        "title": "操作改組數",
+        "values": {
+          "01a2b50c-4024-70c9-a87b-b96a5ed15519": [
+            {
+              "01a2b408-5a6a-7737-9527-285195012fa0": "組數",
+              "01a2b408-5a6a-7738-ae44-149dc592019a": "01a2b408-5a6a-7734-8a29-4f441c1ecbf6"
+            }
+          ],
+          "01a2b50c-4024-70ca-a90a-0a8fc50f4588": true
+        }
+      },
+      {
+        "expect": {
+          "01a2b50c-4024-70cb-9cf2-6bf659396dbd": false
+        },
+        "id": "01a2b50c-4024-70cd-9241-e70d596ac086",
+        "source": "requirement",
+        "title": "操作沒有改到組數",
+        "values": {
+          "01a2b50c-4024-70c9-a87b-b96a5ed15519": [
+            {
+              "01a2b408-5a6a-7737-9527-285195012fa0": "組數",
+              "01a2b408-5a6a-7738-ae44-149dc592019a": "01a2b408-5a6a-7734-8a29-4f441c1ecbf6"
+            }
+          ],
+          "01a2b50c-4024-70ca-a90a-0a8fc50f4588": false
+        }
+      },
+      {
+        "expect": {
+          "01a2b50c-4024-70cb-9cf2-6bf659396dbd": true
+        },
+        "id": "01a2b50c-4024-70ce-a14c-4e8863674881",
+        "source": "requirement",
+        "title": "組數是這次呼叫的參數",
+        "values": {
+          "01a2b50c-4024-70c9-a87b-b96a5ed15519": [
+            {
+              "01a2b408-5a6a-7737-9527-285195012fa0": "組數",
+              "01a2b408-5a6a-7738-ae44-149dc592019a": "01a2b408-5a6a-7731-b0aa-4d7587bbf4d4"
+            }
+          ],
+          "01a2b50c-4024-70ca-a90a-0a8fc50f4588": false
+        }
+      }
+    ]
+  },
+  "given": [
+    {
+      "text": [
+        {
+          "text": "invariant 是「每組人數不超過 6」，讀到 "
+        },
+        {
+          "value": "01a2b50c-4024-70c9-a87b-b96a5ed15519"
+        }
+      ]
+    }
+  ],
+  "id": "01a2b50c-35e9-73f1-af15-cd6582733c36",
+  "then": [
+    {
+      "text": [
+        {
+          "text": "另外問求不求得出值："
+        },
+        {
+          "value": "01a2b50c-4024-70cb-9cf2-6bf659396dbd"
+        }
+      ]
+    }
+  ],
+  "title": "操作把組數改成 0",
+  "when": [
+    {
+      "text": [
+        {
+          "text": "操作改到它讀的值："
+        },
+        {
+          "value": "01a2b50c-4024-70ca-a90a-0a8fc50f4588"
+        }
+      ]
+    }
+  ]
+}

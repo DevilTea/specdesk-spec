@@ -1,0 +1,65 @@
+{
+  "definition": [
+    {
+      "text": "一個主張沒有找到真的反例，也沒有標抽樣通過、限定大小或證明的原因。"
+    }
+  ],
+  "id": "01a2b50c-35e9-73dd-819d-9e7867e01483",
+  "key": "unfinishedCause",
+  "title": "為什麼沒有標通過",
+  "type": {
+    "type": "enum",
+    "values": [
+      {
+        "id": "01a2b50c-379e-7453-9b29-8938fe0c297d",
+        "title": "檢查到至少一個符合前提的輸入，只是不夠多",
+        "value": "tooFewInputs"
+      },
+      {
+        "id": "01a2b50c-379e-7454-bba9-91a1d1e0c375",
+        "title": "求得出值的輸入沒有反例，有的求不出值",
+        "value": "undefinedInputs"
+      },
+      {
+        "id": "01a2b52a-8c39-70e8-b64f-34979fbb1c2f",
+        "title": "找到反例，只是分不出走不走得到",
+        "value": "originUnclear"
+      },
+      {
+        "id": "01a2b52a-8c39-70e9-bf99-bd896591d5ab",
+        "title": "它靠的檢查只是檢查到的輸入不夠多",
+        "value": "supportTooFew"
+      },
+      {
+        "id": "01a2b518-470e-7225-a14d-7cb2ddd0df26",
+        "title": "寫了 assume 的 Lifecycle 錨點，一個樣本都不符合",
+        "value": "assumeNeverMet"
+      },
+      {
+        "id": "01a2b52a-8c39-70ea-a5fb-43efcb26d63b",
+        "title": "有輸入算不出結論，或反例因為別的原因可能不是真的",
+        "value": "partUnknown"
+      },
+      {
+        "id": "01a2b52a-8c39-70eb-8142-b4cff06a3b3e",
+        "title": "它靠的檢查因為別的原因沒有確認",
+        "value": "supportUnfinished"
+      },
+      {
+        "id": "01a2b50c-379e-7455-a46f-6782759c0af6",
+        "title": "其他主張，一個符合前提的輸入都沒有檢查到",
+        "value": "noInput"
+      },
+      {
+        "id": "01a2b50c-379e-7456-90f4-452f59768ea7",
+        "title": "沒有做完，例如工作量用完",
+        "value": "budget"
+      },
+      {
+        "id": "01a2b50c-379e-7457-8a5b-18c95b16228c",
+        "title": "超過主張數量的上限，沒有查",
+        "value": "skipped"
+      }
+    ]
+  }
+}

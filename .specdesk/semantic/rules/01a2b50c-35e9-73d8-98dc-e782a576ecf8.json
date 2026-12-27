@@ -1,0 +1,200 @@
+{
+  "expression": {
+    "predicates": {
+      "01a2b50c-3c83-76c9-8c5e-78a089019b1c": {
+        "key": "enoughSamples",
+        "predicate": {
+          "args": [
+            {
+              "args": [
+                {
+                  "args": [
+                    {
+                      "noun": "01a2b50c-35e9-73d6-be42-955b65a8d524"
+                    },
+                    {
+                      "literal": {
+                        "type": "boolean",
+                        "value": false
+                      }
+                    }
+                  ],
+                  "op": "eq"
+                },
+                {
+                  "args": [
+                    {
+                      "noun": "01a2b518-4581-72c8-9254-eae42c0aa8f8"
+                    },
+                    {
+                      "literal": {
+                        "type": "integer",
+                        "value": "10"
+                      }
+                    }
+                  ],
+                  "op": "gte"
+                }
+              ],
+              "op": "all"
+            },
+            {
+              "args": [
+                {
+                  "noun": "01a2b50c-35e9-73d5-8bce-6ec849670690"
+                },
+                {
+                  "literal": {
+                    "type": "integer",
+                    "value": "10"
+                  }
+                }
+              ],
+              "op": "gte"
+            },
+            {
+              "args": [
+                {
+                  "args": [
+                    {
+                      "noun": "01a2b50c-35e9-73d7-9618-1b3ccd0c67ac"
+                    },
+                    {
+                      "literal": {
+                        "type": "boolean",
+                        "value": true
+                      }
+                    }
+                  ],
+                  "op": "eq"
+                },
+                {
+                  "args": [
+                    {
+                      "noun": "01a2b50c-35e9-73d5-8bce-6ec849670690"
+                    },
+                    {
+                      "literal": {
+                        "type": "integer",
+                        "value": "1"
+                      }
+                    }
+                  ],
+                  "op": "gte"
+                }
+              ],
+              "op": "all"
+            }
+          ],
+          "op": "any"
+        },
+        "title": "檢查到的輸入夠多"
+      }
+    },
+    "properties": {
+      "01a2b518-4c4b-7669-9654-081efc7b2511": {
+        "holds": {
+          "args": [
+            {
+              "args": [
+                {
+                  "formula": "01a2b518-4c4b-7667-a37f-8e5906b5d3de"
+                },
+                {
+                  "literal": {
+                    "type": "enum",
+                    "value": "01a2b518-45ab-74af-ab93-59f20fa64179"
+                  }
+                }
+              ],
+              "op": "neq"
+            },
+            {
+              "predicate": "01a2b50c-3c83-76c9-8c5e-78a089019b1c"
+            },
+            {
+              "args": [
+                {
+                  "noun": "01a2b50c-35e8-700a-b3f9-a5ccfedaf009"
+                },
+                {
+                  "literal": {
+                    "type": "boolean",
+                    "value": true
+                  }
+                }
+              ],
+              "op": "eq"
+            },
+            {
+              "predicate": "01a2b518-4c4b-7664-a3a5-41274edfc9aa"
+            }
+          ],
+          "op": "any"
+        },
+        "key": "sampledNeedsEnough",
+        "title": "只靠抽樣的主張標抽樣通過時，檢查到的輸入一定夠多"
+      },
+      "01a2b518-4c4b-766a-becd-db0ccddf27f4": {
+        "holds": {
+          "args": [
+            {
+              "args": [
+                {
+                  "predicate": "01a2b50c-3c83-76c9-8c5e-78a089019b1c"
+                }
+              ],
+              "op": "not"
+            },
+            {
+              "args": [
+                {
+                  "noun": "01a2b518-4581-72c8-9254-eae42c0aa8f8"
+                },
+                {
+                  "literal": {
+                    "type": "integer",
+                    "value": "1"
+                  }
+                }
+              ],
+              "op": "gte"
+            },
+            {
+              "args": [
+                {
+                  "noun": "01a2b50c-35e9-73d5-8bce-6ec849670690"
+                },
+                {
+                  "literal": {
+                    "type": "integer",
+                    "value": "1"
+                  }
+                }
+              ],
+              "op": "gte"
+            }
+          ],
+          "op": "any"
+        },
+        "key": "nothingCheckedIsNotEnough",
+        "title": "一個都沒有檢查到，不會算夠多"
+      }
+    }
+  },
+  "id": "01a2b50c-35e9-73d8-98dc-e782a576ecf8",
+  "notes": "出處：11 §6〔共識：D526〕〔推得：D360、D496、D523、D526〕。只讀一個是或否時，200 個樣本都檢查到，所以不算太少。證明一種都沒有，是前提永遠不成立，不是抽樣通過。讀到清單、或看不出還有沒有別種時，不算每一種都檢查過，寫明不知道。寫了 assume 的 invariant 錨點也照這條；一個符合的都沒有時照舊是資訊（Rule 01a28452-bea0-74fd-95c0-e286d7ddb3e4）。",
+  "parent": "01a28454-36c6-7636-9bdb-31eece3b7509",
+  "rank": "aG",
+  "statement": [
+    {
+      "text": "只靠抽樣的主張，沒有反例時要檢查到至少 "
+    },
+    {
+      "number": "10"
+    },
+    {
+      "text": " 個符合前提的不同輸入，才算抽樣通過；不到時是檢查沒有完成，寫出找到幾個。沒有樣本被擋掉時照樣本數算，重複的也算，一樣要到這個數。符合前提的輸入本來就只有幾種、每一種都檢查過時，也算抽樣通過，寫明沒有別種；一種都沒有時不算。"
+    }
+  ]
+}

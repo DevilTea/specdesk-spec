@@ -1,0 +1,111 @@
+{
+  "decisionTable": {
+    "hitPolicy": "unique",
+    "id": "01a2b50c-3cb3-768f-b0c1-24807b2ddafe",
+    "inputs": [
+      {
+        "id": "01a2b50c-3cb3-7690-9a72-933bdf242398",
+        "source": {
+          "noun": "01a2b50c-35e9-73e5-8694-9173ed76cf92"
+        }
+      },
+      {
+        "id": "01a2b50c-3cb3-7691-9d41-24c2380e7dfc",
+        "source": {
+          "noun": "01a2b50c-35e9-73e4-a913-0ebd77ade6bd"
+        }
+      },
+      {
+        "id": "01a2b50c-3cb3-7692-b110-dc03804bde49",
+        "source": {
+          "noun": "01a2b50c-35e9-73e6-8ff5-0265a48ec445"
+        }
+      }
+    ],
+    "key": "setSidesCheck",
+    "outputs": [
+      {
+        "id": "01a2b50c-3cb3-7693-a53f-5d1fd1725fa8",
+        "key": "allowed",
+        "title": "可以",
+        "type": {
+          "type": "boolean"
+        }
+      }
+    ],
+    "rules": [
+      {
+        "id": "01a2b50c-3cb3-7694-9f84-20c8b84d1d58",
+        "key": "share",
+        "then": {
+          "01a2b50c-3cb3-7693-a53f-5d1fd1725fa8": true
+        },
+        "when": {
+          "01a2b50c-3cb3-7690-9a72-933bdf242398": [
+            "01a2b50c-379f-701f-a4f7-39aa167f2f3d",
+            "01a2b50c-379f-7021-aa0b-1aa8d54f93cd"
+          ]
+        }
+      },
+      {
+        "id": "01a2b50c-3cb3-7695-a7c6-6abf61d1a4d6",
+        "key": "literalUnion",
+        "then": {
+          "01a2b50c-3cb3-7693-a53f-5d1fd1725fa8": true
+        },
+        "when": {
+          "01a2b50c-3cb3-7690-9a72-933bdf242398": "01a2b50c-379f-7020-a72c-51d7b29d28af",
+          "01a2b50c-3cb3-7691-9d41-24c2380e7dfc": "01a2b50c-379f-701b-9194-84cc319cc530",
+          "01a2b50c-3cb3-7692-b110-dc03804bde49": "01a2b50c-379f-7022-abd1-55d247f1ca9c"
+        },
+        "why": [
+          {
+            "text": "把要的值列出來，沒有共同的值是正常的。"
+          }
+        ]
+      },
+      {
+        "id": "01a2b50c-3cb3-7696-814f-9a90c2f0bbab",
+        "key": "otherUnion",
+        "then": {
+          "01a2b50c-3cb3-7693-a53f-5d1fd1725fa8": false
+        },
+        "when": {
+          "01a2b50c-3cb3-7690-9a72-933bdf242398": "01a2b50c-379f-7020-a72c-51d7b29d28af",
+          "01a2b50c-3cb3-7691-9d41-24c2380e7dfc": "01a2b50c-379f-701b-9194-84cc319cc530",
+          "01a2b50c-3cb3-7692-b110-dc03804bde49": "01a2b50c-379f-7023-8899-f2ffee5ecdb1"
+        }
+      },
+      {
+        "id": "01a2b50c-3cb3-7697-aec6-0be6373171d6",
+        "key": "otherOperation",
+        "then": {
+          "01a2b50c-3cb3-7693-a53f-5d1fd1725fa8": false
+        },
+        "when": {
+          "01a2b50c-3cb3-7690-9a72-933bdf242398": "01a2b50c-379f-7020-a72c-51d7b29d28af",
+          "01a2b50c-3cb3-7691-9d41-24c2380e7dfc": [
+            "01a2b50c-379f-701c-8b79-20f7974362a3",
+            "01a2b50c-379f-701d-865b-bfa5847cb510",
+            "01a2b50c-379f-701e-99ce-bb989caf2af5"
+          ]
+        },
+        "why": [
+          {
+            "text": "結果不用算就知道。"
+          }
+        ]
+      }
+    ],
+    "title": "兩邊沒有共同的值可以嗎"
+  },
+  "id": "01a2b50c-35e9-73e7-8560-af3ebd0794c0",
+  "notes": "出處：11 §2「enum 值的集合」〔推得：D375、D466〕、兩個字面值的聯集〔共識：D537〕。一邊是 if 時照舊是型別錯誤，訊息寫怎麼改。兩邊不是同一種值時本來就是型別錯誤，見 Rule 01a2b271-7cba-772a-a1ad-05aa41504d9b。 平台還沒有部署這一項。",
+  "parent": "01a2b271-7cba-771c-b52a-5df8e9482f64",
+  "rank": "a5V",
+  "statement": [
+    {
+      "text": "聯集、交集、差集和「左邊都在右邊」的兩邊是同一種 enum 的值，但是沒有任何共同的值時，是型別錯誤，因為多半是寫錯。兩邊都直接寫出值的聯集例外，結果的型別包含兩邊的值；直接寫成空的集合也不算錯。"
+    }
+  ]
+}

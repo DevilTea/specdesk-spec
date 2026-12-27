@@ -1,0 +1,41 @@
+{
+  "definition": [
+    {
+      "text": "一個錨在操作結果上的 invariant，用全部的 effect 在模型上檢查的結果。"
+    }
+  ],
+  "deleted": true,
+  "id": "01a2b50c-35e9-73d3-8f5c-1f1ec199be82",
+  "key": "operationInvariantCheck",
+  "title": "操作上的 invariant 在模型上查得怎樣",
+  "type": {
+    "type": "enum",
+    "values": [
+      {
+        "id": "01a2b50c-379c-7394-8332-51a07418bfb0",
+        "title": "有反例，或讀到兩個 effect 互相矛盾的名詞",
+        "value": "counterexample"
+      },
+      {
+        "id": "01a2b50c-379c-7395-92e5-7cd295d986cd",
+        "title": "沒有證，或沒有做完",
+        "value": "notChecked"
+      },
+      {
+        "id": "01a2b50c-379c-7396-8ec6-85bfc9cb0af9",
+        "title": "抽樣通過",
+        "value": "sampled"
+      },
+      {
+        "id": "01a2b50c-379c-7397-ac4e-4179b8b3efd7",
+        "title": "限定大小",
+        "value": "bounded"
+      },
+      {
+        "id": "01a2b50c-379c-7398-ad37-fe633486f251",
+        "title": "證明",
+        "value": "proved"
+      }
+    ]
+  }
+}

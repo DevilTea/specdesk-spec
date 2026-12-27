@@ -1,119 +1,220 @@
 {
-  "decisionTable": {
-    "hitPolicy": "unique",
-    "id": "01a2b408-956a-7432-ba7d-7e8f2e50b61c",
-    "inputs": [
-      {
-        "id": "01a2b408-956a-7433-804c-57a8eac9b0f7",
-        "source": {
-          "noun": "01a2b407-90d0-7553-8d4d-1a4de7469f98"
-        }
+  "expression": {
+    "properties": {
+      "01a2b52a-9104-727e-9e5d-b26c4e6e580c": {
+        "holds": {
+          "args": [
+            {
+              "args": [
+                {
+                  "noun": "01a2b407-90d0-7553-8d4d-1a4de7469f98"
+                },
+                {
+                  "literal": {
+                    "type": "enum",
+                    "value": "01a2b408-5a61-75a5-83d3-b91eb29aefc4"
+                  }
+                }
+              ],
+              "op": "neq"
+            },
+            {
+              "args": [
+                {
+                  "args": [
+                    {
+                      "formula": "01a2b518-4c4b-7667-a37f-8e5906b5d3de"
+                    },
+                    {
+                      "literal": {
+                        "type": "enum",
+                        "value": "01a2b518-45ab-74ac-8344-7aec3e8060bc"
+                      }
+                    }
+                  ],
+                  "op": "eq"
+                },
+                {
+                  "args": [
+                    {
+                      "formula": "01a2b518-4c4b-7667-a37f-8e5906b5d3de"
+                    },
+                    {
+                      "literal": {
+                        "type": "enum",
+                        "value": "01a2b52a-8c39-70e3-ac22-1f556d154b30"
+                      }
+                    }
+                  ],
+                  "op": "eq"
+                }
+              ],
+              "op": "any"
+            }
+          ],
+          "op": "any"
+        },
+        "key": "realCounterexampleWins",
+        "title": "找到真的反例時，別的事不會蓋掉它"
       },
-      {
-        "id": "01a2b408-956a-7434-8089-fbd66fc19a7b",
-        "source": {
-          "noun": "01a2b407-90d0-7556-ab61-6c1face094e2"
-        }
+      "01a2b52a-9104-727f-9217-517d9f3474d3": {
+        "holds": {
+          "args": [
+            {
+              "args": [
+                {
+                  "noun": "01a2b407-90d0-7553-8d4d-1a4de7469f98"
+                },
+                {
+                  "literal": {
+                    "type": "enum",
+                    "value": "01a2b408-5a61-75a6-8ef9-7abb26be7506"
+                  }
+                }
+              ],
+              "op": "neq"
+            },
+            {
+              "args": [
+                {
+                  "args": [
+                    {
+                      "formula": "01a2b518-4c4b-7667-a37f-8e5906b5d3de"
+                    },
+                    {
+                      "literal": {
+                        "type": "enum",
+                        "value": "01a2b518-45ab-74ae-829a-c5afc35a5e96"
+                      }
+                    }
+                  ],
+                  "op": "eq"
+                },
+                {
+                  "args": [
+                    {
+                      "formula": "01a2b518-4c4b-7667-a37f-8e5906b5d3de"
+                    },
+                    {
+                      "literal": {
+                        "type": "enum",
+                        "value": "01a2b518-45ab-74ad-aec1-a446a2a108e4"
+                      }
+                    }
+                  ],
+                  "op": "eq"
+                },
+                {
+                  "args": [
+                    {
+                      "formula": "01a2b518-4c4b-7667-a37f-8e5906b5d3de"
+                    },
+                    {
+                      "literal": {
+                        "type": "enum",
+                        "value": "01a2b52a-8c39-70e3-ac22-1f556d154b30"
+                      }
+                    }
+                  ],
+                  "op": "eq"
+                }
+              ],
+              "op": "any"
+            }
+          ],
+          "op": "any"
+        },
+        "key": "maybeNotRealIsNotPassed",
+        "title": "反例可能不是真的時，不會算通過"
       },
-      {
-        "id": "01a2b408-956a-7435-8df7-7839fc6a634b",
-        "source": {
-          "noun": "01a2b407-90d0-7555-9358-1e06e63a7572"
-        }
+      "01a2b52a-9104-7280-bb22-b2d18fc3e27f": {
+        "holds": {
+          "args": [
+            {
+              "args": [
+                {
+                  "noun": "01a2b407-90d0-7556-ab61-6c1face094e2"
+                },
+                {
+                  "literal": {
+                    "type": "enum",
+                    "value": "01a2b408-5a62-742d-9ba5-6d25780f9ab4"
+                  }
+                }
+              ],
+              "op": "neq"
+            },
+            {
+              "args": [
+                {
+                  "args": [
+                    {
+                      "formula": "01a2b518-4c4b-7667-a37f-8e5906b5d3de"
+                    },
+                    {
+                      "literal": {
+                        "type": "enum",
+                        "value": "01a2b518-45ab-74ae-829a-c5afc35a5e96"
+                      }
+                    }
+                  ],
+                  "op": "eq"
+                },
+                {
+                  "args": [
+                    {
+                      "formula": "01a2b518-4c4b-7667-a37f-8e5906b5d3de"
+                    },
+                    {
+                      "literal": {
+                        "type": "enum",
+                        "value": "01a2b518-45ab-74ac-8344-7aec3e8060bc"
+                      }
+                    }
+                  ],
+                  "op": "eq"
+                },
+                {
+                  "args": [
+                    {
+                      "formula": "01a2b518-4c4b-7667-a37f-8e5906b5d3de"
+                    },
+                    {
+                      "literal": {
+                        "type": "enum",
+                        "value": "01a2b518-45ab-74ad-aec1-a446a2a108e4"
+                      }
+                    }
+                  ],
+                  "op": "eq"
+                },
+                {
+                  "args": [
+                    {
+                      "formula": "01a2b518-4c4b-7667-a37f-8e5906b5d3de"
+                    },
+                    {
+                      "literal": {
+                        "type": "enum",
+                        "value": "01a2b52a-8c39-70e3-ac22-1f556d154b30"
+                      }
+                    }
+                  ],
+                  "op": "eq"
+                }
+              ],
+              "op": "any"
+            }
+          ],
+          "op": "any"
+        },
+        "key": "unknownInputIsNotPassed",
+        "title": "可能有輸入算不出結論時，不會算通過"
       }
-    ],
-    "key": "claimConclusion",
-    "outputs": [
-      {
-        "id": "01a2b408-956a-7436-b112-74aa491d8812",
-        "key": "result",
-        "title": "結論",
-        "type": {
-          "noun": "01a2b407-90d0-7557-9748-87862ccf80dd"
-        }
-      }
-    ],
-    "rules": [
-      {
-        "id": "01a2b408-956a-7437-93a6-95d9355047ce",
-        "key": "contradiction",
-        "then": {
-          "01a2b408-956a-7436-b112-74aa491d8812": "01a2b408-5a62-742e-8d1c-d98dc5fb1806"
-        },
-        "when": {
-          "01a2b408-956a-7433-804c-57a8eac9b0f7": "01a2b408-5a61-75a5-83d3-b91eb29aefc4"
-        },
-        "why": [
-          {
-            "text": "作者之後補好算不出的部分，這個矛盾還是在。"
-          }
-        ]
-      },
-      {
-        "id": "01a2b408-956a-7438-92e7-eba50bd5600b",
-        "key": "maybeFalse",
-        "then": {
-          "01a2b408-956a-7436-b112-74aa491d8812": "01a2b408-5a62-742f-9548-ee6a9d26536b"
-        },
-        "when": {
-          "01a2b408-956a-7433-804c-57a8eac9b0f7": "01a2b408-5a61-75a6-8ef9-7abb26be7506"
-        }
-      },
-      {
-        "id": "01a2b408-956a-7439-a06b-7d631cee8e0c",
-        "key": "partUnknown",
-        "then": {
-          "01a2b408-956a-7436-b112-74aa491d8812": "01a2b408-5a62-742f-9548-ee6a9d26536b"
-        },
-        "when": {
-          "01a2b408-956a-7433-804c-57a8eac9b0f7": "01a2b408-5a61-75a4-950f-798136134683",
-          "01a2b408-956a-7434-8089-fbd66fc19a7b": "01a2b408-5a62-742d-9ba5-6d25780f9ab4"
-        }
-      },
-      {
-        "id": "01a2b408-956a-743a-8bf0-4c35ad3ab2b6",
-        "key": "proved",
-        "then": {
-          "01a2b408-956a-7436-b112-74aa491d8812": "01a2b408-5a62-7430-9355-c5b36c7f4e71"
-        },
-        "when": {
-          "01a2b408-956a-7433-804c-57a8eac9b0f7": "01a2b408-5a61-75a4-950f-798136134683",
-          "01a2b408-956a-7434-8089-fbd66fc19a7b": "01a2b408-5a62-742c-b099-2eed08ab2828",
-          "01a2b408-956a-7435-8df7-7839fc6a634b": "01a2b408-5a62-7428-a4e3-08b39829e74f"
-        }
-      },
-      {
-        "id": "01a2b408-956a-743b-a735-f633cee22ba6",
-        "key": "sampled",
-        "then": {
-          "01a2b408-956a-7436-b112-74aa491d8812": "01a2b408-5a62-7431-a9c3-077ca8272068"
-        },
-        "when": {
-          "01a2b408-956a-7433-804c-57a8eac9b0f7": "01a2b408-5a61-75a4-950f-798136134683",
-          "01a2b408-956a-7434-8089-fbd66fc19a7b": "01a2b408-5a62-742c-b099-2eed08ab2828",
-          "01a2b408-956a-7435-8df7-7839fc6a634b": "01a2b408-5a62-7429-8cde-64e6879abe31"
-        }
-      },
-      {
-        "id": "01a2b408-956a-743c-a111-caa6bad29220",
-        "key": "notDone",
-        "then": {
-          "01a2b408-956a-7436-b112-74aa491d8812": "01a2b408-5a62-742f-9548-ee6a9d26536b"
-        },
-        "when": {
-          "01a2b408-956a-7433-804c-57a8eac9b0f7": "01a2b408-5a61-75a4-950f-798136134683",
-          "01a2b408-956a-7434-8089-fbd66fc19a7b": "01a2b408-5a62-742c-b099-2eed08ab2828",
-          "01a2b408-956a-7435-8df7-7839fc6a634b": [
-            "01a2b408-5a62-742a-aa93-552fb46638f3",
-            "01a2b408-5a62-742b-a916-a32770218e2d"
-          ]
-        }
-      }
-    ],
-    "title": "檢查的結論"
+    }
   },
   "id": "01a2b407-90d0-7558-b898-84ee86a907af",
-  "notes": "出處：11 §7.4「結論衝突的比對」的「一部分求不出」和「表沒有單一答案的輸入」〔推得：D464 (2)、D472、D495 (1)〕、找不到檢查得到的輸入〔推得：D464 (2)、D518、D519〕。抽樣通過不產生診斷（Rule 01a28451-0f5b-7568-beaa-e896a34c224f，D360）。檢查出內部錯誤也是檢查沒有完成，不影響別的檢查。",
+  "notes": "出處：11 §7.4「結論衝突的比對」的「一部分求不出」和「表沒有單一答案的輸入」〔推得：D464 (2)、D472、D495 (1)〕、找不到檢查得到的輸入〔推得：D464 (2)、D518、D519〕。抽樣通過不產生診斷（Rule 01a28451-0f5b-7568-beaa-e896a34c224f，D360）。檢查出內部錯誤也是檢查沒有完成，不影響別的檢查。 結論和層級由同一條公式 claimLevel 算，性質看的就是它。",
   "parent": "01a2b407-90d0-7545-8569-bcafecaa023a",
   "rank": "a5",
   "statement": [

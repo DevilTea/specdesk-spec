@@ -1,0 +1,114 @@
+{
+  "expression": {
+    "predicates": {
+      "01a2b518-4c4b-7663-92d3-da18d571faeb": {
+        "key": "everyThresholdIsReached",
+        "predicate": {
+          "as": "t",
+          "holds": {
+            "args": [
+              {
+                "args": [
+                  {
+                    "field": "01a2b518-45ac-73d1-bc26-c74827547978",
+                    "of": "t"
+                  },
+                  {
+                    "literal": {
+                      "type": "boolean",
+                      "value": true
+                    }
+                  }
+                ],
+                "op": "eq"
+              },
+              {
+                "args": [
+                  {
+                    "args": [
+                      {
+                        "field": "01a2b518-45ac-73d2-a2e9-f99b1a715d9c",
+                        "of": "t"
+                      },
+                      {
+                        "literal": {
+                          "type": "boolean",
+                          "value": true
+                        }
+                      }
+                    ],
+                    "op": "eq"
+                  },
+                  {
+                    "args": [
+                      {
+                        "field": "01a2b518-45ac-73d3-9eca-a8a611b863ce",
+                        "of": "t"
+                      },
+                      {
+                        "literal": {
+                          "type": "boolean",
+                          "value": true
+                        }
+                      }
+                    ],
+                    "op": "eq"
+                  }
+                ],
+                "op": "all"
+              },
+              {
+                "args": [
+                  {
+                    "args": [
+                      {
+                        "field": "01a2b518-45ac-73d0-95c1-de094171d971",
+                        "of": "t"
+                      },
+                      {
+                        "literal": {
+                          "type": "boolean",
+                          "value": true
+                        }
+                      }
+                    ],
+                    "op": "eq"
+                  },
+                  {
+                    "args": [
+                      {
+                        "field": "01a2b518-45ac-73d4-9b3c-67f9d2b742c6",
+                        "of": "t"
+                      },
+                      {
+                        "literal": {
+                          "type": "boolean",
+                          "value": true
+                        }
+                      }
+                    ],
+                    "op": "eq"
+                  }
+                ],
+                "op": "all"
+              }
+            ],
+            "op": "any"
+          },
+          "list": "01a2b518-4581-72c4-af91-0d728987fa44",
+          "op": "forall"
+        },
+        "title": "每個門檻都碰得到"
+      }
+    }
+  },
+  "id": "01a2b50c-35e9-73d2-ba98-16f82ed499bc",
+  "notes": "出處：11 §6「限定大小」〔推得：D306、D360、D496〕。兩邊各有輸入是跨過去，例如一箱 6 瓶、上限 100 瓶，永遠不會剛好相等。逐筆的比較讀到清單的值時，要有一筆碰得到；只讀欄位和單一值的和筆數無關，不列在這裡。RFC 寫明兩種看不出來的限制：合起來才要緊的好幾個門檻，和捨入之後還要很多筆才跨過去的。",
+  "parent": "01a28451-0f5b-755d-a24a-7f50ee6cce5d",
+  "rank": "a0l",
+  "statement": [
+    {
+      "text": "主張裡每個和清單有關的比較，找得到兩邊相等的輸入，或兩邊各有輸入，才算碰到門檻；嚴格的比較和「不等於」，差一格也算。"
+    }
+  ]
+}

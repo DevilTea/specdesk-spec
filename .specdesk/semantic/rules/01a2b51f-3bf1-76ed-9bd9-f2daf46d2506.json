@@ -1,0 +1,175 @@
+{
+  "expression": {
+    "properties": {
+      "01a2b51f-415b-71db-935b-8b159f6dd78f": {
+        "holds": {
+          "args": [
+            {
+              "args": [
+                {
+                  "args": [
+                    {
+                      "args": [
+                        {
+                          "noun": "01a2b51f-3bf1-76ec-8a0f-e3aeed592e2b"
+                        },
+                        {
+                          "literal": {
+                            "type": "enum",
+                            "value": "01a2b51f-3c06-742d-b2dd-29da9a503e82"
+                          }
+                        }
+                      ],
+                      "op": "eq"
+                    }
+                  ],
+                  "op": "any"
+                }
+              ],
+              "op": "not"
+            },
+            {
+              "args": [
+                {
+                  "args": [
+                    {
+                      "formula": "01a2b518-4c4b-7667-a37f-8e5906b5d3de"
+                    },
+                    {
+                      "literal": {
+                        "type": "enum",
+                        "value": "01a2b518-45ab-74b1-be56-570e2f06eb76"
+                      }
+                    }
+                  ],
+                  "op": "neq"
+                },
+                {
+                  "args": [
+                    {
+                      "formula": "01a2b518-4c4b-7667-a37f-8e5906b5d3de"
+                    },
+                    {
+                      "literal": {
+                        "type": "enum",
+                        "value": "01a2b518-45ab-74b0-980c-f067b59f417c"
+                      }
+                    }
+                  ],
+                  "op": "neq"
+                }
+              ],
+              "op": "all"
+            }
+          ],
+          "op": "any"
+        },
+        "key": "notStrongerThanSupport",
+        "title": "靠的檢查只有抽樣通過時，最多是抽樣通過"
+      },
+      "01a2b51f-415b-71dc-b16d-7abe0c107736": {
+        "holds": {
+          "args": [
+            {
+              "args": [
+                {
+                  "args": [
+                    {
+                      "args": [
+                        {
+                          "noun": "01a2b51f-3bf1-76ec-8a0f-e3aeed592e2b"
+                        },
+                        {
+                          "literal": {
+                            "type": "enum",
+                            "value": "01a2b51f-3c06-742e-948d-0ae8ca2fbe77"
+                          }
+                        }
+                      ],
+                      "op": "eq"
+                    }
+                  ],
+                  "op": "any"
+                }
+              ],
+              "op": "not"
+            },
+            {
+              "args": [
+                {
+                  "args": [
+                    {
+                      "formula": "01a2b518-4c4b-7667-a37f-8e5906b5d3de"
+                    },
+                    {
+                      "literal": {
+                        "type": "enum",
+                        "value": "01a2b518-45ab-74ae-829a-c5afc35a5e96"
+                      }
+                    }
+                  ],
+                  "op": "eq"
+                },
+                {
+                  "args": [
+                    {
+                      "formula": "01a2b518-4c4b-7667-a37f-8e5906b5d3de"
+                    },
+                    {
+                      "literal": {
+                        "type": "enum",
+                        "value": "01a2b518-45ab-74ac-8344-7aec3e8060bc"
+                      }
+                    }
+                  ],
+                  "op": "eq"
+                },
+                {
+                  "args": [
+                    {
+                      "formula": "01a2b518-4c4b-7667-a37f-8e5906b5d3de"
+                    },
+                    {
+                      "literal": {
+                        "type": "enum",
+                        "value": "01a2b518-45ab-74ad-aec1-a446a2a108e4"
+                      }
+                    }
+                  ],
+                  "op": "eq"
+                },
+                {
+                  "args": [
+                    {
+                      "formula": "01a2b518-4c4b-7667-a37f-8e5906b5d3de"
+                    },
+                    {
+                      "literal": {
+                        "type": "enum",
+                        "value": "01a2b52a-8c39-70e3-ac22-1f556d154b30"
+                      }
+                    }
+                  ],
+                  "op": "eq"
+                }
+              ],
+              "op": "any"
+            }
+          ],
+          "op": "any"
+        },
+        "key": "supportNotConfirmed",
+        "title": "靠的檢查沒有確認時，不會算通過"
+      }
+    }
+  },
+  "id": "01a2b51f-3bf1-76ed-9bd9-f2daf46d2506",
+  "notes": "出處：11 §6和 §7.4〔owner 2026-12-26 的原則（specdesk#347），由協調者定〕。RFC 寫了的兩種照這個原則：挑不挑得到只有抽樣通過時降成抽樣通過〔推得：D523 (2)、D524 (5)〕，見 Rule 01a2b40f-1274-7654-9b50-95045aa11b45；兩個 effect 沒有比完時是檢查沒有完成〔推得：D495 (1)、D526、D529〕。比對只有抽樣通過，或那個檢查是限定大小時，RFC 沒有寫，照這個原則。讀到的公式在不在宣告的範圍內，由「每組輸入都求得出值」一起問，不另外算。性質看的是公式 claimLevel。",
+  "parent": "01a28451-0f5b-755d-a24a-7f50ee6cce5d",
+  "rank": "a0d",
+  "statement": [
+    {
+      "text": "主張成立要靠別的檢查的結論時，層級不超過那個結論：那個檢查只有抽樣通過，這個主張證明成立也只標抽樣通過，並寫明抽樣的是哪一個檢查；那個檢查沒有查完，或找到反例時，這個主張是檢查沒有完成。"
+    }
+  ]
+}

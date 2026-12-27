@@ -1,0 +1,41 @@
+{
+  "definition": [
+    {
+      "text": "主張成立要靠別的檢查的結論時，那些檢查查得怎樣；靠好幾個時，看最弱的一個。"
+    }
+  ],
+  "id": "01a2b51f-3bf1-76ec-8a0f-e3aeed592e2b",
+  "key": "supportingCheck",
+  "notes": "靠別的檢查的有兩種：讀到的名詞有好幾個 effect 設它，靠「它們一致」；讀到系統挑的名詞、又靠它的限制，靠「每一組都挑得到」。effect 比對找到不一致時，讀它的 invariant 不在這裡查，見決策表 invariantNotChecked。",
+  "title": "它靠的檢查",
+  "type": {
+    "type": "enum",
+    "values": [
+      {
+        "id": "01a2b51f-3c06-742a-af3e-d68f06f74d6a",
+        "title": "不靠別的檢查",
+        "value": "noNeed"
+      },
+      {
+        "id": "01a2b51f-3c06-742b-9e93-3981292dde18",
+        "title": "證明了",
+        "value": "proved"
+      },
+      {
+        "id": "01a2b51f-3c06-742c-9211-cbf1b0c28f6a",
+        "title": "限定大小",
+        "value": "bounded"
+      },
+      {
+        "id": "01a2b51f-3c06-742d-b2dd-29da9a503e82",
+        "title": "只有抽樣通過",
+        "value": "sampled"
+      },
+      {
+        "id": "01a2b51f-3c06-742e-948d-0ae8ca2fbe77",
+        "title": "沒有查完，或找到反例",
+        "value": "notConfirmed"
+      }
+    ]
+  }
+}

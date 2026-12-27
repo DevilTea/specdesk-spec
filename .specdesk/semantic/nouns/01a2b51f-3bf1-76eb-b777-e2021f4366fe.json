@@ -1,0 +1,41 @@
+{
+  "definition": [
+    {
+      "text": "有沒有輸入符合前提，而且檢查得到主張。"
+    }
+  ],
+  "id": "01a2b51f-3bf1-76eb-b777-e2021f4366fe",
+  "key": "premiseReach",
+  "notes": "要另外找的：effect 用 edit 或整份換掉一份清單，或這個結果也改了 ref 相連的另一份清單；操作後的值名詞不收、或 ref 指不到的輸入不算數，所以證明成立時可能一組都沒有檢查到〔推得：D464 (2)、D518〕。作者寫的性質證不出前提不成立時，不必另外找。",
+  "title": "有沒有輸入檢查得到",
+  "type": {
+    "type": "enum",
+    "values": [
+      {
+        "id": "01a2b51f-3c06-7427-8c70-37b38b4339b3",
+        "title": "找得到，或不必另外找",
+        "value": "notRuledOut"
+      },
+      {
+        "id": "01a2b52a-8c39-70e4-aa55-6aa45f077386",
+        "title": "要另外找一組檢查得到的輸入，沒有找到",
+        "value": "notFound"
+      },
+      {
+        "id": "01a2b51f-3c06-7428-a16f-93e1412a20af",
+        "title": "證明了前提永遠不成立",
+        "value": "neverHolds"
+      },
+      {
+        "id": "01a2b51f-3c06-7429-bce6-d0eb721893b2",
+        "title": "前提成立得了，但是證明了沒有輸入檢查得到，例如第二組輸入永遠超出範圍",
+        "value": "neverChecked"
+      },
+      {
+        "id": "01a2b52a-8c39-70e5-acca-a830aa3e59ec",
+        "title": "寫了 assume 的 Lifecycle 錨點，一個樣本都不符合",
+        "value": "assumeNeverMet"
+      }
+    ]
+  }
+}

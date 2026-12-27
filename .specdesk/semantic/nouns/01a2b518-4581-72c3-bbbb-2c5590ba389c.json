@@ -1,0 +1,32 @@
+{
+  "definition": [
+    {
+      "text": "主張讀到的名詞有好幾個 effect 設它時，它們一不一致的檢查結果。"
+    }
+  ],
+  "deleted": true,
+  "id": "01a2b518-4581-72c3-bbbb-2c5590ba389c",
+  "key": "effectComparisonState",
+  "notes": "找到不一致時是已知矛盾，讀它的 invariant 不在這裡查，見決策表 invariantNotChecked。",
+  "title": "兩個 effect 比對得怎樣",
+  "type": {
+    "type": "enum",
+    "values": [
+      {
+        "id": "01a2b518-45ac-73cb-85bf-8fdc5e722456",
+        "title": "不用比：沒有好幾個 effect 設它",
+        "value": "noNeed"
+      },
+      {
+        "id": "01a2b518-45ac-73cc-b1aa-a48a359a9e74",
+        "title": "查過，沒有不一致",
+        "value": "agree"
+      },
+      {
+        "id": "01a2b518-45ac-73cd-b8db-08f5b8721e5b",
+        "title": "沒有找到不一致，但是沒有查完，例如檢查到的輸入太少",
+        "value": "unfinished"
+      }
+    ]
+  }
+}
