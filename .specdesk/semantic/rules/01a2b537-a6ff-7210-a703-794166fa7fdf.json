@@ -1,0 +1,107 @@
+{
+  "decisionTable": {
+    "hitPolicy": "unique",
+    "id": "01a2b5f8-15c8-704b-b9c7-5cdd467d1c2f",
+    "inputs": [
+      {
+        "id": "01a2b5f8-15c8-704c-8354-b646488eeece",
+        "source": {
+          "noun": "01a2b5f7-ce5a-776e-bd14-12e6bf683e06"
+        }
+      },
+      {
+        "id": "01a2b5f8-15c8-704d-87ae-fafba7e6dde7",
+        "source": {
+          "noun": "01a2b5f7-ce5a-776f-b9df-7baa8c63941e"
+        }
+      }
+    ],
+    "key": "extraAnswer",
+    "outputs": [
+      {
+        "id": "01a2b5f8-15c8-704e-857c-9db1bc567e32",
+        "key": "answer",
+        "title": "回應",
+        "type": {
+          "type": "enum",
+          "values": [
+            {
+              "id": "01a2b5f8-15c8-704f-a80e-33dee2cb948d",
+              "title": "附上結果",
+              "value": "result"
+            },
+            {
+              "id": "01a2b5f8-15c8-7050-9ed4-683dcb824f7d",
+              "title": "馬上回，標還在算",
+              "value": "pending"
+            },
+            {
+              "id": "01a2b5f8-15c8-7051-86f5-f3e4f1136b7f",
+              "title": "等到算完才回",
+              "value": "waits"
+            },
+            {
+              "id": "01a2b5f8-15c8-7052-9cff-350c7838f3b2",
+              "title": "標沒有結果",
+              "value": "noResult"
+            }
+          ]
+        }
+      }
+    ],
+    "rules": [
+      {
+        "id": "01a2b5f8-15c8-7053-957c-65c922c2bbf6",
+        "key": "done",
+        "then": {
+          "01a2b5f8-15c8-704e-857c-9db1bc567e32": "01a2b5f8-15c8-704f-a80e-33dee2cb948d"
+        },
+        "when": {
+          "01a2b5f8-15c8-704d-87ae-fafba7e6dde7": "01a2b5f8-0960-7088-8c5e-8fd97bf66172"
+        }
+      },
+      {
+        "id": "01a2b5f8-15c8-7054-8692-e3592ddda2dc",
+        "key": "noResult",
+        "then": {
+          "01a2b5f8-15c8-704e-857c-9db1bc567e32": "01a2b5f8-15c8-7052-9cff-350c7838f3b2"
+        },
+        "when": {
+          "01a2b5f8-15c8-704d-87ae-fafba7e6dde7": "01a2b5f8-0960-708a-92f7-1fbd0b709943"
+        }
+      },
+      {
+        "id": "01a2b5f8-15c8-7055-9547-0b2dfa79009a",
+        "key": "suggestion",
+        "then": {
+          "01a2b5f8-15c8-704e-857c-9db1bc567e32": "01a2b5f8-15c8-7050-9ed4-683dcb824f7d"
+        },
+        "when": {
+          "01a2b5f8-15c8-704c-8354-b646488eeece": "01a2b5f8-0960-7086-92dd-0b6b2def37fc",
+          "01a2b5f8-15c8-704d-87ae-fafba7e6dde7": "01a2b5f8-0960-7089-a7c9-3a55e5947e9b"
+        }
+      },
+      {
+        "id": "01a2b5f8-15c8-7056-9bda-6165836c1954",
+        "key": "mutation",
+        "then": {
+          "01a2b5f8-15c8-704e-857c-9db1bc567e32": "01a2b5f8-15c8-7051-86f5-f3e4f1136b7f"
+        },
+        "when": {
+          "01a2b5f8-15c8-704c-8354-b646488eeece": "01a2b5f8-0960-7087-a826-6f4742d34479",
+          "01a2b5f8-15c8-704d-87ae-fafba7e6dde7": "01a2b5f8-0960-7089-a7c9-3a55e5947e9b"
+        }
+      }
+    ],
+    "title": "附加的檢查怎麼回"
+  },
+  "id": "01a2b537-a6ff-7210-a703-794166fa7fdf",
+  "notes": "出處：11 §7.4「證明和抽樣在哪裡算」的那張表〔推得：D499〕。建議的例子列見 Feature「建議的例子列」。",
+  "parent": "01a2b537-a6ff-71f7-8baf-d80b59de46ed",
+  "rank": "a2V",
+  "statement": [
+    {
+      "text": "沒有例子的邊界還沒算出建議的例子列時，那一筆標還在算；算過沒有結果的標沒有結果，不說成沒有建議。微調規格、看例子擋不擋得住的檢查，要求了才算，等到算完才回；沒有結果時照實說，可以再要一次，不說成例子夠用。"
+    }
+  ]
+}

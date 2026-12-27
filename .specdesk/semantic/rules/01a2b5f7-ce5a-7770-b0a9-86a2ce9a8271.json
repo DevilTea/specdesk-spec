@@ -1,0 +1,119 @@
+{
+  "decisionTable": {
+    "hitPolicy": "unique",
+    "id": "01a2b5f8-15c9-7462-88ed-8a2a4f39704a",
+    "inputs": [
+      {
+        "id": "01a2b5f8-15c9-7463-8c96-3645301979e0",
+        "source": {
+          "output": "01a2b538-995e-767c-b4de-749fb82e28fe"
+        }
+      }
+    ],
+    "key": "originUse",
+    "outputs": [
+      {
+        "id": "01a2b5f8-15c9-7464-8b5d-e94a241503a2",
+        "key": "countsAsNew",
+        "title": "算這個 merge 新造成的",
+        "type": {
+          "type": "enum",
+          "values": [
+            {
+              "id": "01a2b5f8-15c9-7465-93d9-14f6abb062c8",
+              "title": "是",
+              "value": "yes"
+            },
+            {
+              "id": "01a2b5f8-15c9-7466-9fa8-b6ffe69d6cf3",
+              "title": "否",
+              "value": "no"
+            },
+            {
+              "id": "01a2b5f8-15c9-7467-8046-263e6c96a936",
+              "title": "還不知道",
+              "value": "unknown"
+            }
+          ]
+        }
+      },
+      {
+        "id": "01a2b5f8-15c9-7468-8579-65900c9cb71e",
+        "key": "markedPreExisting",
+        "title": "標成本來就有",
+        "type": {
+          "type": "boolean"
+        }
+      }
+    ],
+    "rules": [
+      {
+        "id": "01a2b5f8-15c9-7469-a41f-007fa6ffd57b",
+        "key": "old",
+        "then": {
+          "01a2b5f8-15c9-7464-8b5d-e94a241503a2": "01a2b5f8-15c9-7466-9fa8-b6ffe69d6cf3",
+          "01a2b5f8-15c9-7468-8579-65900c9cb71e": true
+        },
+        "when": {
+          "01a2b5f8-15c9-7463-8c96-3645301979e0": "01a2b537-abeb-70d5-9955-28f08878bcb5"
+        }
+      },
+      {
+        "id": "01a2b5f8-15c9-746a-94ca-0fdccac81b28",
+        "key": "new",
+        "then": {
+          "01a2b5f8-15c9-7464-8b5d-e94a241503a2": "01a2b5f8-15c9-7465-93d9-14f6abb062c8",
+          "01a2b5f8-15c9-7468-8579-65900c9cb71e": false
+        },
+        "when": {
+          "01a2b5f8-15c9-7463-8c96-3645301979e0": "01a2b537-abeb-70d6-b60e-ad0e266a6a0e"
+        }
+      },
+      {
+        "id": "01a2b5f8-15c9-746b-ba48-881f97afd97e",
+        "key": "unclear",
+        "then": {
+          "01a2b5f8-15c9-7464-8b5d-e94a241503a2": "01a2b5f8-15c9-7466-9fa8-b6ffe69d6cf3",
+          "01a2b5f8-15c9-7468-8579-65900c9cb71e": false
+        },
+        "when": {
+          "01a2b5f8-15c9-7463-8c96-3645301979e0": "01a2b537-abeb-70d7-8144-309064519255"
+        },
+        "why": [
+          {
+            "text": "擋正式交付，不擋 merge。"
+          }
+        ]
+      },
+      {
+        "id": "01a2b5f8-15c9-746c-8481-084d1a67bcba",
+        "key": "open",
+        "then": {
+          "01a2b5f8-15c9-7464-8b5d-e94a241503a2": "01a2b5f8-15c9-7467-8046-263e6c96a936",
+          "01a2b5f8-15c9-7468-8579-65900c9cb71e": false
+        },
+        "when": {
+          "01a2b5f8-15c9-7463-8c96-3645301979e0": [
+            "01a2b537-abeb-70d8-b74e-560d31017e36",
+            "01a2b5f8-0960-708d-bbb6-2f210605bc39"
+          ]
+        },
+        "why": [
+          {
+            "text": "那時 mergeBlocked 是 null。"
+          }
+        ]
+      }
+    ],
+    "title": "從哪裡來決定什麼"
+  },
+  "id": "01a2b5f7-ce5a-7770-b0a9-86a2ce9a8271",
+  "notes": "出處：11 §7.4「證明和抽樣在哪裡算」〔推得：D472、D483 (3)、D499、D505〕。名詞 findingNewInMerge 就是 countsAsNew：是和否照填，還不知道時不能填否。merge、驗證和交接的預覽用同一個答案。",
+  "parent": "01a2b537-a6ff-7211-97c7-2ddbc9f1472a",
+  "rank": "a0G",
+  "statement": [
+    {
+      "text": "已知矛盾擋不擋 merge、標不標成本來就有，都看它從哪裡來：新造成的才擋；本來就有的標出來；分不出來的不擋，也不標。還要等或沒有結果時，還不知道會不會被擋，不執行 merge。"
+    }
+  ]
+}

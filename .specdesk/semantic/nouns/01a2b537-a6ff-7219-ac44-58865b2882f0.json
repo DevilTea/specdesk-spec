@@ -1,0 +1,57 @@
+{
+  "definition": [
+    {
+      "text": "一個已知矛盾的診斷碼、在哪個節點，和節點裡的位置。"
+    }
+  ],
+  "id": "01a2b537-a6ff-7219-ac44-58865b2882f0",
+  "key": "contradictionPlace",
+  "notes": "位置用元素的 ID，不用順序：例子列用列 ID，操作的結果用結果 ID，錨點沒有 ID，用它內容的 digest〔推得：D410、D459、D463 (1)、D483 (2)〕。",
+  "title": "矛盾的位置",
+  "type": {
+    "fields": [
+      {
+        "id": "01a2b537-abed-7342-a256-05715731097f",
+        "key": "code",
+        "title": "診斷碼",
+        "type": {
+          "type": "text"
+        }
+      },
+      {
+        "id": "01a2b537-abed-7343-9868-4cc43a4b8c2f",
+        "key": "node",
+        "title": "哪個節點",
+        "type": {
+          "type": "text"
+        }
+      },
+      {
+        "id": "01a2b537-abed-7344-9e1c-50f160dba450",
+        "key": "place",
+        "title": "節點裡的位置",
+        "type": {
+          "type": "text"
+        }
+      },
+      {
+        "id": "01a2b537-abed-7345-9485-82576c5b7a19",
+        "key": "target",
+        "title": "指到什麼，例如哪個名詞；沒有就是空的",
+        "type": {
+          "type": "text"
+        }
+      },
+      {
+        "id": "01a2b537-abed-7346-bf13-ec3878722879",
+        "key": "sameBefore",
+        "title": "前面有幾筆和它完全相同",
+        "type": {
+          "min": "0",
+          "type": "integer"
+        }
+      }
+    ],
+    "type": "record"
+  }
+}

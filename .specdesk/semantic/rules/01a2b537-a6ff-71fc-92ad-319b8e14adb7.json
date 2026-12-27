@@ -1,0 +1,114 @@
+{
+  "decisionTable": {
+    "hitPolicy": "unique",
+    "id": "01a2b538-994a-7580-ba38-97aa16179e52",
+    "inputs": [
+      {
+        "id": "01a2b538-994e-77fb-8e3e-8e4fda5b4b2d",
+        "source": {
+          "noun": "01a2b537-a6ff-71fb-8262-32832fa5c333"
+        }
+      }
+    ],
+    "key": "claimMark",
+    "outputs": [
+      {
+        "id": "01a2b538-994e-77fd-86b7-dced1654868a",
+        "key": "mark",
+        "title": "標成",
+        "type": {
+          "type": "enum",
+          "values": [
+            {
+              "id": "01a2b538-994e-77fe-a719-4f37f894961c",
+              "title": "不另外標",
+              "value": "none"
+            },
+            {
+              "id": "01a2b538-994e-77ff-ab11-9cc2bd56d80d",
+              "title": "還在算",
+              "value": "pending"
+            },
+            {
+              "id": "01a2b538-994e-7800-863e-bbace9a60fd6",
+              "title": "沒有結果",
+              "value": "noResult"
+            },
+            {
+              "id": "01a2b538-994e-7801-8bd9-52896d7a23ed",
+              "title": "沒有檢查",
+              "value": "skipped"
+            }
+          ]
+        }
+      }
+    ],
+    "rules": [
+      {
+        "id": "01a2b5f8-15c8-7041-ba63-cef96d65b392",
+        "key": "done",
+        "then": {
+          "01a2b538-994e-77fd-86b7-dced1654868a": "01a2b538-994e-77fe-a719-4f37f894961c"
+        },
+        "when": {
+          "01a2b538-994e-77fb-8e3e-8e4fda5b4b2d": "01a2b537-abe0-70d2-847e-fe389c09620a"
+        },
+        "why": [
+          {
+            "text": "有結果不等於通過，要看層級和診斷。"
+          }
+        ]
+      },
+      {
+        "id": "01a2b538-994f-71a3-8953-13c2e83ac20b",
+        "key": "running",
+        "then": {
+          "01a2b538-994e-77fd-86b7-dced1654868a": "01a2b538-994e-77ff-ab11-9cc2bd56d80d"
+        },
+        "when": {
+          "01a2b538-994e-77fb-8e3e-8e4fda5b4b2d": "01a2b537-abe0-70d3-b9ac-089323ef415f"
+        }
+      },
+      {
+        "id": "01a2b538-994f-71a4-9f80-16c756924906",
+        "key": "noResult",
+        "then": {
+          "01a2b538-994e-77fd-86b7-dced1654868a": "01a2b538-994e-7800-863e-bbace9a60fd6"
+        },
+        "when": {
+          "01a2b538-994e-77fb-8e3e-8e4fda5b4b2d": "01a2b537-abe0-70d4-bc88-f511a709bfe0"
+        },
+        "why": [
+          {
+            "text": "算不出來不能當成通過。"
+          }
+        ]
+      },
+      {
+        "id": "01a2b538-994f-71a5-a73c-2d0a665a6efb",
+        "key": "skipped",
+        "then": {
+          "01a2b538-994e-77fd-86b7-dced1654868a": "01a2b538-994e-7801-8bd9-52896d7a23ed"
+        },
+        "when": {
+          "01a2b538-994e-77fb-8e3e-8e4fda5b4b2d": "01a2b537-abe0-70d5-b651-cd9c64659605"
+        },
+        "why": [
+          {
+            "text": "這是檢查的結論：不會再算。"
+          }
+        ]
+      }
+    ],
+    "title": "讀取時怎麼標"
+  },
+  "id": "01a2b537-a6ff-71fc-92ad-319b8e14adb7",
+  "notes": "出處：11 §7.4「證明和抽樣在哪裡算」的「讀取不等」和那張表〔推得：D499〕、超過上限〔共識：D507〕〔推得：D421〕。最後的層級是公式 claimLevel。讀了就會在背景算，算過沒有結果的再算一次；Workbench 有東西還在算時自己重讀。語意 diff、Impact、搜尋、大綱和 Gherkin 匯出不用主張的結果，不受影響。",
+  "parent": "01a2b537-a6ff-71f7-8baf-d80b59de46ed",
+  "rank": "a2",
+  "statement": [
+    {
+      "text": "讀節點、覆蓋、追溯矩陣和 Feature 頁時馬上回內容，沒有結果的主張標在它自己上：還在算、算過沒有結果、超過上限不檢查，三種分得開，也和通過分得開。"
+    }
+  ]
+}

@@ -1,0 +1,144 @@
+{
+  "demonstrates": [
+    "01a2b537-a6ff-7201-a11a-870496876a0d"
+  ],
+  "examples": {
+    "expects": [
+      {
+        "id": "01a2b538-a278-7386-ada7-f01fe48d4073",
+        "source": {
+          "predicate": "01a2b538-9912-7624-b3b5-8540abf5ca00"
+        }
+      }
+    ],
+    "inputs": [
+      {
+        "id": "01a2b538-a278-7384-b29a-70d592c964db",
+        "source": {
+          "noun": "01a2b537-a6ff-71ff-8e1a-dd8e652b282e"
+        }
+      },
+      {
+        "id": "01a2b538-a278-7385-a6f5-5e9dd7265d1c",
+        "source": {
+          "noun": "01a2b537-a6ff-7200-a94a-bb7de1f90724"
+        }
+      }
+    ],
+    "rows": [
+      {
+        "expect": {
+          "01a2b538-a278-7386-ada7-f01fe48d4073": true
+        },
+        "id": "01a2b538-a278-7387-b9ab-023cf147c870",
+        "source": "requirement",
+        "title": "只改備註，沒有影響到",
+        "values": {
+          "01a2b538-a278-7384-b29a-70d592c964db": true,
+          "01a2b538-a278-7385-a6f5-5e9dd7265d1c": []
+        }
+      },
+      {
+        "expect": {
+          "01a2b538-a278-7386-ada7-f01fe48d4073": false
+        },
+        "id": "01a2b538-a278-7388-8650-f43938ed5843",
+        "source": "requirement",
+        "title": "改了公式，還在算",
+        "values": {
+          "01a2b538-a278-7384-b29a-70d592c964db": true,
+          "01a2b538-a278-7385-a6f5-5e9dd7265d1c": [
+            {
+              "01a2b537-abe3-7343-bca9-24ffebe3f3d3": "小計",
+              "01a2b537-abe3-7344-9b9e-76bb9979b2d7": "01a2b537-abe0-70d3-b9ac-089323ef415f"
+            }
+          ]
+        }
+      },
+      {
+        "expect": {
+          "01a2b538-a278-7386-ada7-f01fe48d4073": true
+        },
+        "id": "01a2b538-a278-7389-a1bd-e22e8aa5ff95",
+        "source": "requirement",
+        "title": "改了公式，已經有結果",
+        "values": {
+          "01a2b538-a278-7384-b29a-70d592c964db": true,
+          "01a2b538-a278-7385-a6f5-5e9dd7265d1c": [
+            {
+              "01a2b537-abe3-7343-bca9-24ffebe3f3d3": "小計",
+              "01a2b537-abe3-7344-9b9e-76bb9979b2d7": "01a2b537-abe0-70d2-847e-fe389c09620a"
+            }
+          ]
+        }
+      },
+      {
+        "expect": {
+          "01a2b538-a278-7386-ada7-f01fe48d4073": true
+        },
+        "id": "01a2b538-a278-738a-b775-15907dd23a6c",
+        "source": "derived",
+        "title": "改了公式，超過上限不檢查",
+        "values": {
+          "01a2b538-a278-7384-b29a-70d592c964db": true,
+          "01a2b538-a278-7385-a6f5-5e9dd7265d1c": [
+            {
+              "01a2b537-abe3-7343-bca9-24ffebe3f3d3": "小計",
+              "01a2b537-abe3-7344-9b9e-76bb9979b2d7": "01a2b537-abe0-70d5-b651-cd9c64659605"
+            }
+          ]
+        }
+      },
+      {
+        "expect": {
+          "01a2b538-a278-7386-ada7-f01fe48d4073": false
+        },
+        "id": "01a2b538-a278-738b-ada2-eaa579fe5e89",
+        "source": "requirement",
+        "title": "看不出影響到哪些",
+        "values": {
+          "01a2b538-a278-7384-b29a-70d592c964db": false,
+          "01a2b538-a278-7385-a6f5-5e9dd7265d1c": []
+        }
+      }
+    ]
+  },
+  "given": [
+    {
+      "text": [
+        {
+          "text": "看得出影響到哪些主張："
+        },
+        {
+          "value": "01a2b538-a278-7384-b29a-70d592c964db"
+        }
+      ]
+    }
+  ],
+  "id": "01a2b537-a6ff-7223-9535-0f52c9870903",
+  "then": [
+    {
+      "text": [
+        {
+          "text": "這次影響到的都算完了："
+        },
+        {
+          "value": "01a2b538-a278-7386-ada7-f01fe48d4073"
+        }
+      ]
+    }
+  ],
+  "title": "寫入的回應",
+  "when": [
+    {
+      "text": [
+        {
+          "text": "寫入成功，影響到的主張算到 "
+        },
+        {
+          "value": "01a2b538-a278-7385-a6f5-5e9dd7265d1c"
+        }
+      ]
+    }
+  ]
+}

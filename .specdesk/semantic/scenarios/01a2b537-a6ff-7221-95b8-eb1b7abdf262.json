@@ -1,0 +1,143 @@
+{
+  "demonstrates": [
+    "01a2b537-a6ff-71fe-b553-f97c28c434ec"
+  ],
+  "examples": {
+    "expects": [
+      {
+        "id": "01a2b538-a278-737e-8e1d-3c5f43e88704",
+        "source": {
+          "predicate": "01a2b538-9912-7623-a72a-671cf18ee67e"
+        }
+      }
+    ],
+    "inputs": [
+      {
+        "id": "01a2b538-a278-737d-b455-ead50ae7ac0f",
+        "source": {
+          "noun": "01a2b537-a6ff-71fd-8ed5-69fbb3bdb6fe"
+        }
+      }
+    ],
+    "rows": [
+      {
+        "expect": {
+          "01a2b538-a278-737e-8e1d-3c5f43e88704": true
+        },
+        "id": "01a2b538-a278-737f-bac4-91e5dee1501c",
+        "source": "requirement",
+        "title": "都有結果",
+        "values": {
+          "01a2b538-a278-737d-b455-ead50ae7ac0f": [
+            {
+              "01a2b537-abe2-7125-8260-92cefb266eb8": "小計",
+              "01a2b537-abe2-7126-9ef3-a4daae9adc3f": "01a2b537-abe0-70d2-847e-fe389c09620a"
+            },
+            {
+              "01a2b537-abe2-7125-8260-92cefb266eb8": "免運",
+              "01a2b537-abe2-7126-9ef3-a4daae9adc3f": "01a2b537-abe0-70d2-847e-fe389c09620a"
+            }
+          ]
+        }
+      },
+      {
+        "expect": {
+          "01a2b538-a278-737e-8e1d-3c5f43e88704": false
+        },
+        "id": "01a2b538-a278-7380-ab23-7c405b620d73",
+        "source": "requirement",
+        "title": "一個還在算",
+        "values": {
+          "01a2b538-a278-737d-b455-ead50ae7ac0f": [
+            {
+              "01a2b537-abe2-7125-8260-92cefb266eb8": "小計",
+              "01a2b537-abe2-7126-9ef3-a4daae9adc3f": "01a2b537-abe0-70d2-847e-fe389c09620a"
+            },
+            {
+              "01a2b537-abe2-7125-8260-92cefb266eb8": "免運",
+              "01a2b537-abe2-7126-9ef3-a4daae9adc3f": "01a2b537-abe0-70d3-b9ac-089323ef415f"
+            }
+          ]
+        }
+      },
+      {
+        "expect": {
+          "01a2b538-a278-737e-8e1d-3c5f43e88704": false
+        },
+        "id": "01a2b538-a278-7381-9c38-3599de12e7d6",
+        "source": "requirement",
+        "title": "一個算過沒有結果",
+        "values": {
+          "01a2b538-a278-737d-b455-ead50ae7ac0f": [
+            {
+              "01a2b537-abe2-7125-8260-92cefb266eb8": "小計",
+              "01a2b537-abe2-7126-9ef3-a4daae9adc3f": "01a2b537-abe0-70d2-847e-fe389c09620a"
+            },
+            {
+              "01a2b537-abe2-7125-8260-92cefb266eb8": "免運",
+              "01a2b537-abe2-7126-9ef3-a4daae9adc3f": "01a2b537-abe0-70d4-bc88-f511a709bfe0"
+            }
+          ]
+        }
+      },
+      {
+        "expect": {
+          "01a2b538-a278-737e-8e1d-3c5f43e88704": true
+        },
+        "id": "01a2b538-a278-7382-9798-4917ea610c87",
+        "source": "requirement",
+        "title": "一個超過上限",
+        "values": {
+          "01a2b538-a278-737d-b455-ead50ae7ac0f": [
+            {
+              "01a2b537-abe2-7125-8260-92cefb266eb8": "小計",
+              "01a2b537-abe2-7126-9ef3-a4daae9adc3f": "01a2b537-abe0-70d2-847e-fe389c09620a"
+            },
+            {
+              "01a2b537-abe2-7125-8260-92cefb266eb8": "免運",
+              "01a2b537-abe2-7126-9ef3-a4daae9adc3f": "01a2b537-abe0-70d5-b651-cd9c64659605"
+            }
+          ]
+        }
+      },
+      {
+        "expect": {
+          "01a2b538-a278-737e-8e1d-3c5f43e88704": true
+        },
+        "id": "01a2b538-a278-7383-b406-bbd2f93956d0",
+        "source": "derived",
+        "title": "沒有主張",
+        "values": {
+          "01a2b538-a278-737d-b455-ead50ae7ac0f": []
+        }
+      }
+    ]
+  },
+  "given": [],
+  "id": "01a2b537-a6ff-7221-95b8-eb1b7abdf262",
+  "then": [
+    {
+      "text": [
+        {
+          "text": "都算完了："
+        },
+        {
+          "value": "01a2b538-a278-737e-8e1d-3c5f43e88704"
+        }
+      ]
+    }
+  ],
+  "title": "驗證回來時算到哪裡",
+  "when": [
+    {
+      "text": [
+        {
+          "text": "Agent 驗證變更集，每個主張算到 "
+        },
+        {
+          "value": "01a2b538-a278-737d-b455-ead50ae7ac0f"
+        }
+      ]
+    }
+  ]
+}

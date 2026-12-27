@@ -1,0 +1,243 @@
+{
+  "demonstrates": [
+    "01a2b537-a6ff-721b-babb-d3cbd97d6d11"
+  ],
+  "examples": {
+    "expects": [
+      {
+        "id": "01a2b538-a279-7088-98f6-75405a7e83ee",
+        "source": {
+          "predicate": "01a2b538-9912-7627-9353-fe55b54adb7c"
+        }
+      }
+    ],
+    "inputs": [
+      {
+        "id": "01a2b538-a279-7086-8b6a-43d2549e1f0a",
+        "source": {
+          "noun": "01a2b537-a6ff-721a-b3e7-3a8ffe509631"
+        }
+      },
+      {
+        "id": "01a2b538-a279-7087-8e30-5f1cb3f4d005",
+        "source": {
+          "noun": "01a2b537-a6ff-7219-ac44-58865b2882f0"
+        }
+      }
+    ],
+    "rows": [
+      {
+        "expect": {
+          "01a2b538-a279-7088-98f6-75405a7e83ee": true
+        },
+        "id": "01a2b538-a279-7089-a1c2-ed2e3ade9fc7",
+        "source": "requirement",
+        "title": "同一列，前面插入了一列",
+        "values": {
+          "01a2b538-a279-7086-8b6a-43d2549e1f0a": [
+            {
+              "01a2b537-abee-73a3-9843-03a1bdb203cd": "mismatch",
+              "01a2b537-abee-73a4-9efa-cfba6d9fce36": "情境 S",
+              "01a2b537-abee-73a5-a9f8-90342d4b2fa0": "列 A",
+              "01a2b537-abee-73a6-b73b-700b40cd4ef8": ""
+            }
+          ],
+          "01a2b538-a279-7087-8e30-5f1cb3f4d005": {
+            "01a2b537-abed-7342-a256-05715731097f": "mismatch",
+            "01a2b537-abed-7343-9868-4cc43a4b8c2f": "情境 S",
+            "01a2b537-abed-7344-9e1c-50f160dba450": "列 A",
+            "01a2b537-abed-7345-9485-82576c5b7a19": "",
+            "01a2b537-abed-7346-bf13-ec3878722879": "0"
+          }
+        }
+      },
+      {
+        "expect": {
+          "01a2b538-a279-7088-98f6-75405a7e83ee": false
+        },
+        "id": "01a2b538-a279-708a-bbe3-92bb1c928aa7",
+        "source": "requirement",
+        "title": "同一個情境的另一列",
+        "values": {
+          "01a2b538-a279-7086-8b6a-43d2549e1f0a": [
+            {
+              "01a2b537-abee-73a3-9843-03a1bdb203cd": "mismatch",
+              "01a2b537-abee-73a4-9efa-cfba6d9fce36": "情境 S",
+              "01a2b537-abee-73a5-a9f8-90342d4b2fa0": "列 A",
+              "01a2b537-abee-73a6-b73b-700b40cd4ef8": ""
+            }
+          ],
+          "01a2b538-a279-7087-8e30-5f1cb3f4d005": {
+            "01a2b537-abed-7342-a256-05715731097f": "mismatch",
+            "01a2b537-abed-7343-9868-4cc43a4b8c2f": "情境 S",
+            "01a2b537-abed-7344-9e1c-50f160dba450": "列 B",
+            "01a2b537-abed-7345-9485-82576c5b7a19": "",
+            "01a2b537-abed-7346-bf13-ec3878722879": "0"
+          }
+        }
+      },
+      {
+        "expect": {
+          "01a2b538-a279-7088-98f6-75405a7e83ee": false
+        },
+        "id": "01a2b538-a279-708b-b0e7-edd6886701a7",
+        "source": "requirement",
+        "title": "同一列，另一種矛盾",
+        "values": {
+          "01a2b538-a279-7086-8b6a-43d2549e1f0a": [
+            {
+              "01a2b537-abee-73a3-9843-03a1bdb203cd": "mismatch",
+              "01a2b537-abee-73a4-9efa-cfba6d9fce36": "情境 S",
+              "01a2b537-abee-73a5-a9f8-90342d4b2fa0": "列 A",
+              "01a2b537-abee-73a6-b73b-700b40cd4ef8": ""
+            }
+          ],
+          "01a2b538-a279-7087-8e30-5f1cb3f4d005": {
+            "01a2b537-abed-7342-a256-05715731097f": "infeasible",
+            "01a2b537-abed-7343-9868-4cc43a4b8c2f": "情境 S",
+            "01a2b537-abed-7344-9e1c-50f160dba450": "列 A",
+            "01a2b537-abed-7345-9485-82576c5b7a19": "",
+            "01a2b537-abed-7346-bf13-ec3878722879": "0"
+          }
+        }
+      },
+      {
+        "expect": {
+          "01a2b538-a279-7088-98f6-75405a7e83ee": false
+        },
+        "id": "01a2b538-a279-708c-9eaa-fa1d01922604",
+        "source": "requirement",
+        "title": "同一個結果，另一個名詞的 effect 矛盾",
+        "values": {
+          "01a2b538-a279-7086-8b6a-43d2549e1f0a": [
+            {
+              "01a2b537-abee-73a3-9843-03a1bdb203cd": "effects",
+              "01a2b537-abee-73a4-9efa-cfba6d9fce36": "操作 扣款",
+              "01a2b537-abee-73a5-a9f8-90342d4b2fa0": "結果 done",
+              "01a2b537-abee-73a6-b73b-700b40cd4ef8": "餘額"
+            }
+          ],
+          "01a2b538-a279-7087-8e30-5f1cb3f4d005": {
+            "01a2b537-abed-7342-a256-05715731097f": "effects",
+            "01a2b537-abed-7343-9868-4cc43a4b8c2f": "操作 扣款",
+            "01a2b537-abed-7344-9e1c-50f160dba450": "結果 done",
+            "01a2b537-abed-7345-9485-82576c5b7a19": "點數",
+            "01a2b537-abed-7346-bf13-ec3878722879": "0"
+          }
+        }
+      },
+      {
+        "expect": {
+          "01a2b538-a279-7088-98f6-75405a7e83ee": false
+        },
+        "id": "01a2b538-a279-708d-97ba-c61a65ca5603",
+        "source": "requirement",
+        "title": "一樣的有兩筆，目標分支只有一筆，這是第二筆",
+        "values": {
+          "01a2b538-a279-7086-8b6a-43d2549e1f0a": [
+            {
+              "01a2b537-abee-73a3-9843-03a1bdb203cd": "mismatch",
+              "01a2b537-abee-73a4-9efa-cfba6d9fce36": "情境 S",
+              "01a2b537-abee-73a5-a9f8-90342d4b2fa0": "列 A",
+              "01a2b537-abee-73a6-b73b-700b40cd4ef8": ""
+            }
+          ],
+          "01a2b538-a279-7087-8e30-5f1cb3f4d005": {
+            "01a2b537-abed-7342-a256-05715731097f": "mismatch",
+            "01a2b537-abed-7343-9868-4cc43a4b8c2f": "情境 S",
+            "01a2b537-abed-7344-9e1c-50f160dba450": "列 A",
+            "01a2b537-abed-7345-9485-82576c5b7a19": "",
+            "01a2b537-abed-7346-bf13-ec3878722879": "1"
+          }
+        }
+      },
+      {
+        "expect": {
+          "01a2b538-a279-7088-98f6-75405a7e83ee": true
+        },
+        "id": "01a2b538-a279-708e-8518-b0023f77b63b",
+        "source": "derived",
+        "title": "一樣的有兩筆，目標分支也有兩筆，這是第二筆",
+        "values": {
+          "01a2b538-a279-7086-8b6a-43d2549e1f0a": [
+            {
+              "01a2b537-abee-73a3-9843-03a1bdb203cd": "mismatch",
+              "01a2b537-abee-73a4-9efa-cfba6d9fce36": "情境 S",
+              "01a2b537-abee-73a5-a9f8-90342d4b2fa0": "列 A",
+              "01a2b537-abee-73a6-b73b-700b40cd4ef8": ""
+            },
+            {
+              "01a2b537-abee-73a3-9843-03a1bdb203cd": "mismatch",
+              "01a2b537-abee-73a4-9efa-cfba6d9fce36": "情境 S",
+              "01a2b537-abee-73a5-a9f8-90342d4b2fa0": "列 A",
+              "01a2b537-abee-73a6-b73b-700b40cd4ef8": ""
+            }
+          ],
+          "01a2b538-a279-7087-8e30-5f1cb3f4d005": {
+            "01a2b537-abed-7342-a256-05715731097f": "mismatch",
+            "01a2b537-abed-7343-9868-4cc43a4b8c2f": "情境 S",
+            "01a2b537-abed-7344-9e1c-50f160dba450": "列 A",
+            "01a2b537-abed-7345-9485-82576c5b7a19": "",
+            "01a2b537-abed-7346-bf13-ec3878722879": "1"
+          }
+        }
+      },
+      {
+        "expect": {
+          "01a2b538-a279-7088-98f6-75405a7e83ee": false
+        },
+        "id": "01a2b538-a279-708f-bbb6-d21c41e31323",
+        "source": "requirement",
+        "title": "目標分支沒有矛盾",
+        "values": {
+          "01a2b538-a279-7086-8b6a-43d2549e1f0a": [],
+          "01a2b538-a279-7087-8e30-5f1cb3f4d005": {
+            "01a2b537-abed-7342-a256-05715731097f": "mismatch",
+            "01a2b537-abed-7343-9868-4cc43a4b8c2f": "情境 S",
+            "01a2b537-abed-7344-9e1c-50f160dba450": "列 A",
+            "01a2b537-abed-7345-9485-82576c5b7a19": "",
+            "01a2b537-abed-7346-bf13-ec3878722879": "0"
+          }
+        }
+      }
+    ]
+  },
+  "given": [
+    {
+      "text": [
+        {
+          "text": "目標分支上的矛盾是 "
+        },
+        {
+          "value": "01a2b538-a279-7086-8b6a-43d2549e1f0a"
+        }
+      ]
+    }
+  ],
+  "id": "01a2b537-a700-7483-86ad-ebb0630ed243",
+  "then": [
+    {
+      "text": [
+        {
+          "text": "目標分支上有同一個："
+        },
+        {
+          "value": "01a2b538-a279-7088-98f6-75405a7e83ee"
+        }
+      ]
+    }
+  ],
+  "title": "在前面插入一列",
+  "when": [
+    {
+      "text": [
+        {
+          "text": "變更集裡的一個矛盾在 "
+        },
+        {
+          "value": "01a2b538-a279-7087-8e30-5f1cb3f4d005"
+        }
+      ]
+    }
+  ]
+}

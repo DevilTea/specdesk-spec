@@ -1,0 +1,78 @@
+{
+  "expression": {
+    "predicates": {
+      "01a2b538-9912-7624-b3b5-8540abf5ca00": {
+        "key": "writeChecksAreComplete",
+        "predicate": {
+          "args": [
+            {
+              "args": [
+                {
+                  "noun": "01a2b537-a6ff-71ff-8e1a-dd8e652b282e"
+                },
+                {
+                  "literal": {
+                    "type": "boolean",
+                    "value": true
+                  }
+                }
+              ],
+              "op": "eq"
+            },
+            {
+              "as": "c",
+              "holds": {
+                "args": [
+                  {
+                    "args": [
+                      {
+                        "field": "01a2b537-abe3-7344-9b9e-76bb9979b2d7",
+                        "of": "c"
+                      },
+                      {
+                        "literal": {
+                          "type": "enum",
+                          "value": "01a2b537-abe0-70d2-847e-fe389c09620a"
+                        }
+                      }
+                    ],
+                    "op": "eq"
+                  },
+                  {
+                    "args": [
+                      {
+                        "field": "01a2b537-abe3-7344-9b9e-76bb9979b2d7",
+                        "of": "c"
+                      },
+                      {
+                        "literal": {
+                          "type": "enum",
+                          "value": "01a2b537-abe0-70d5-b651-cd9c64659605"
+                        }
+                      }
+                    ],
+                    "op": "eq"
+                  }
+                ],
+                "op": "any"
+              },
+              "list": "01a2b537-a6ff-7200-a94a-bb7de1f90724",
+              "op": "forall"
+            }
+          ],
+          "op": "all"
+        },
+        "title": "這次影響到的都算完了"
+      }
+    }
+  },
+  "id": "01a2b537-a6ff-7201-a11a-870496876a0d",
+  "notes": "出處：11 §7.4「證明和抽樣在哪裡算」的「寫入不等」〔共識：D499〕〔推得：D499〕。回應的診斷只列寫到的資源的；別的 Rule 因此出現的矛盾要用驗證看。例子：改名詞「數量」的範圍，讀它的 5 條 Rule 沒有寫到，它們的反例只有驗證列得出來。",
+  "parent": "01a2b537-a6ff-71f7-8baf-d80b59de46ed",
+  "rank": "a4",
+  "statement": [
+    {
+      "text": "寫入不等檢查算完，回應只說這次影響到的主張算到哪裡；定義沒有變的照用原本的結果。一個都沒有影響到時，表示這次沒有要算的，不是整份都查過；算完了也要看診斷才知道有沒有通過。看不出影響到哪些時，寫入照樣成功，並說沒有算完。"
+    }
+  ]
+}

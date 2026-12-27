@@ -1,0 +1,36 @@
+{
+  "definition": [
+    {
+      "text": "目標分支對同一個主張自己查的結果。"
+    }
+  ],
+  "id": "01a2b537-a6ff-7213-abb8-e23d8cd786c9",
+  "key": "targetClaimState",
+  "notes": "查完了包括證明、抽樣通過，和決策表 unfinishedButSettled 說算查完的那幾種（Feature「公式的 property-based testing」）；只是分不出反例走不走得到的，也算查完了〔共識：D527〕；前提永遠不成立的也是，因為它不是檢查沒有完成〔推得：D472〕。例子列、決策表這種沒有反例輸入的，看兩邊：任一邊求值預算用完、有沒檢查到的，就是沒有查完〔共識：D483 (3)〕。",
+  "title": "目標分支自己查的結果",
+  "type": {
+    "type": "enum",
+    "values": [
+      {
+        "id": "01a2b537-abeb-70d1-b053-7db5223cd76c",
+        "title": "查完了",
+        "value": "settled"
+      },
+      {
+        "id": "01a2b537-abeb-70d2-ae75-0856ed63dcb3",
+        "title": "沒有查完",
+        "value": "unfinished"
+      },
+      {
+        "id": "01a2b537-abeb-70d3-af80-acd5f151f619",
+        "title": "還在算",
+        "value": "running"
+      },
+      {
+        "id": "01a2b537-abeb-70d4-95c2-b30b52a653ef",
+        "title": "算過，沒有結果",
+        "value": "noResult"
+      }
+    ]
+  }
+}

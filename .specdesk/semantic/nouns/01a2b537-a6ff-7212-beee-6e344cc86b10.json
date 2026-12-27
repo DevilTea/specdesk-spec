@@ -1,0 +1,56 @@
+{
+  "definition": [
+    {
+      "text": "把反例的那組輸入拿到目標分支的定義上再算一次的結果。"
+    }
+  ],
+  "id": "01a2b537-a6ff-7212-beee-6e344cc86b10",
+  "key": "replayOnTarget",
+  "notes": "能不能再算，見 Predicate replayIsPossible；不合法、讀到別的名詞、再算時求不出值，都是沒有答案；計算失敗不是。目標分支有這個主張、只是超過上限沒有查，不是「沒有這個主張」。",
+  "title": "同一組輸入在目標分支上",
+  "type": {
+    "type": "enum",
+    "values": [
+      {
+        "id": "01a2b537-abeb-70cb-84a7-044c05df8b99",
+        "title": "那裡也不成立",
+        "value": "failsToo"
+      },
+      {
+        "id": "01a2b537-abeb-70cc-b96e-e3351229b70b",
+        "title": "那裡成立",
+        "value": "holds"
+      },
+      {
+        "id": "01a2b537-abeb-70cd-a529-93125b1b3a25",
+        "title": "那裡算得出，但是分不出這個反例走不走得到",
+        "value": "reachabilityUnclear"
+      },
+      {
+        "id": "01a2b537-abeb-70ce-b52e-122507e461b9",
+        "title": "那裡沒有這個主張：定義不在、Rule 已刪除，或錨點的內容改了",
+        "value": "noSuchClaim"
+      },
+      {
+        "id": "01a2b537-abeb-70cf-9219-6bd668d1c34f",
+        "title": "算完了，那組輸入在那裡沒有答案",
+        "value": "cannotReplay"
+      },
+      {
+        "id": "01a2b537-abeb-70d0-bca3-b12108062c5a",
+        "title": "沒有反例的輸入可以再算，例如例子列不符",
+        "value": "nothingToReplay"
+      },
+      {
+        "id": "01a2b5f8-0960-708b-9c64-687dc5728fad",
+        "title": "還在算，或在排隊",
+        "value": "running"
+      },
+      {
+        "id": "01a2b5f8-0960-708c-b576-17ef35fa5b32",
+        "title": "計算失敗，沒有結果",
+        "value": "noResult"
+      }
+    ]
+  }
+}

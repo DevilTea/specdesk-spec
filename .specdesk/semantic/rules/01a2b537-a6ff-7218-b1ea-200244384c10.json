@@ -1,0 +1,78 @@
+{
+  "expression": {
+    "predicates": {
+      "01a2b538-9912-7626-a510-b2eb29119acb": {
+        "key": "replayIsPossible",
+        "predicate": {
+          "args": [
+            {
+              "as": "r",
+              "holds": {
+                "args": [
+                  {
+                    "args": [
+                      {
+                        "field": "01a2b537-abec-74e6-86df-de9778923ae6",
+                        "of": "r"
+                      },
+                      {
+                        "literal": {
+                          "type": "boolean",
+                          "value": true
+                        }
+                      }
+                    ],
+                    "op": "eq"
+                  },
+                  {
+                    "args": [
+                      {
+                        "field": "01a2b537-abec-74e7-8d94-d7873f3421c1",
+                        "of": "r"
+                      },
+                      {
+                        "literal": {
+                          "type": "boolean",
+                          "value": true
+                        }
+                      }
+                    ],
+                    "op": "eq"
+                  }
+                ],
+                "op": "all"
+              },
+              "list": "01a2b537-a6ff-7216-9cd4-0d8a416cc7f2",
+              "op": "forall"
+            },
+            {
+              "args": [
+                {
+                  "noun": "01a2b537-a6ff-7217-81bd-b2bcb0d24530"
+                },
+                {
+                  "literal": {
+                    "type": "enum",
+                    "value": "01a2b537-abec-74ea-9eb1-2bae8cd645cc"
+                  }
+                }
+              ],
+              "op": "neq"
+            }
+          ],
+          "op": "all"
+        },
+        "title": "能在目標分支上再算一次"
+      }
+    }
+  },
+  "id": "01a2b537-a6ff-7218-b1ea-200244384c10",
+  "notes": "出處：11 §7.4「證明和抽樣在哪裡算」〔推得：D495 (1)、D505〕。再算時求不出值，也是算不出來。操作有一部分求不出時，反例落在那個部分才算算不出來〔推得：D495 (1)〕，沒有寫進 Predicate。",
+  "parent": "01a2b537-a6ff-7211-97c7-2ddbc9f1472a",
+  "rank": "a1",
+  "statement": [
+    {
+      "text": "反例的輸入在目標分支上每個都有值、值合那裡的型別，讀到的 Lifecycle 狀態在那裡也走得到，才能再算一次。決策表的輸出不照抄，用目標分支的表算；名詞改了 key 照樣認得。"
+    }
+  ]
+}

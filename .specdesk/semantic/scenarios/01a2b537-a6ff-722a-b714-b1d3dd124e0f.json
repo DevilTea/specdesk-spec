@@ -1,0 +1,164 @@
+{
+  "demonstrates": [
+    "01a2b537-a6ff-7218-b1ea-200244384c10"
+  ],
+  "examples": {
+    "expects": [
+      {
+        "id": "01a2b538-a279-7080-aa26-1a47c158a90e",
+        "source": {
+          "predicate": "01a2b538-9912-7626-a510-b2eb29119acb"
+        }
+      }
+    ],
+    "inputs": [
+      {
+        "id": "01a2b538-a279-707e-ba4d-c8638d7f4803",
+        "source": {
+          "noun": "01a2b537-a6ff-7216-9cd4-0d8a416cc7f2"
+        }
+      },
+      {
+        "id": "01a2b538-a279-707f-a082-6775da46ccfa",
+        "source": {
+          "noun": "01a2b537-a6ff-7217-81bd-b2bcb0d24530"
+        }
+      }
+    ],
+    "rows": [
+      {
+        "expect": {
+          "01a2b538-a279-7080-aa26-1a47c158a90e": true
+        },
+        "id": "01a2b538-a279-7081-be1c-2c24777a9d3f",
+        "source": "requirement",
+        "title": "數量是 5，兩邊都合法",
+        "values": {
+          "01a2b538-a279-707e-ba4d-c8638d7f4803": [
+            {
+              "01a2b537-abec-74e5-bdb7-a3fa326fe5de": "數量",
+              "01a2b537-abec-74e6-86df-de9778923ae6": true,
+              "01a2b537-abec-74e7-8d94-d7873f3421c1": true
+            }
+          ],
+          "01a2b538-a279-707f-a082-6775da46ccfa": "01a2b537-abec-74e8-930e-4cd3a52da25e"
+        }
+      },
+      {
+        "expect": {
+          "01a2b538-a279-7080-aa26-1a47c158a90e": false
+        },
+        "id": "01a2b538-a279-7082-8f2a-3a58f7e7b987",
+        "source": "requirement",
+        "title": "數量是 10，那裡最多 9",
+        "values": {
+          "01a2b538-a279-707e-ba4d-c8638d7f4803": [
+            {
+              "01a2b537-abec-74e5-bdb7-a3fa326fe5de": "數量",
+              "01a2b537-abec-74e6-86df-de9778923ae6": true,
+              "01a2b537-abec-74e7-8d94-d7873f3421c1": false
+            }
+          ],
+          "01a2b538-a279-707f-a082-6775da46ccfa": "01a2b537-abec-74e8-930e-4cd3a52da25e"
+        }
+      },
+      {
+        "expect": {
+          "01a2b538-a279-7080-aa26-1a47c158a90e": false
+        },
+        "id": "01a2b538-a279-7083-9a1f-f014a046a7ad",
+        "source": "requirement",
+        "title": "那裡多讀一個名詞",
+        "values": {
+          "01a2b538-a279-707e-ba4d-c8638d7f4803": [
+            {
+              "01a2b537-abec-74e5-bdb7-a3fa326fe5de": "數量",
+              "01a2b537-abec-74e6-86df-de9778923ae6": true,
+              "01a2b537-abec-74e7-8d94-d7873f3421c1": true
+            },
+            {
+              "01a2b537-abec-74e5-bdb7-a3fa326fe5de": "折扣",
+              "01a2b537-abec-74e6-86df-de9778923ae6": false,
+              "01a2b537-abec-74e7-8d94-d7873f3421c1": false
+            }
+          ],
+          "01a2b538-a279-707f-a082-6775da46ccfa": "01a2b537-abec-74e8-930e-4cd3a52da25e"
+        }
+      },
+      {
+        "expect": {
+          "01a2b538-a279-7080-aa26-1a47c158a90e": true
+        },
+        "id": "01a2b538-a279-7084-8f0a-416112cdbea1",
+        "source": "requirement",
+        "title": "狀態走得到",
+        "values": {
+          "01a2b538-a279-707e-ba4d-c8638d7f4803": [
+            {
+              "01a2b537-abec-74e5-bdb7-a3fa326fe5de": "數量",
+              "01a2b537-abec-74e6-86df-de9778923ae6": true,
+              "01a2b537-abec-74e7-8d94-d7873f3421c1": true
+            }
+          ],
+          "01a2b538-a279-707f-a082-6775da46ccfa": "01a2b537-abec-74e9-9029-2a53867fae03"
+        }
+      },
+      {
+        "expect": {
+          "01a2b538-a279-7080-aa26-1a47c158a90e": false
+        },
+        "id": "01a2b538-a279-7085-8fbc-318429e994a5",
+        "source": "requirement",
+        "title": "狀態在那裡走不到",
+        "values": {
+          "01a2b538-a279-707e-ba4d-c8638d7f4803": [
+            {
+              "01a2b537-abec-74e5-bdb7-a3fa326fe5de": "數量",
+              "01a2b537-abec-74e6-86df-de9778923ae6": true,
+              "01a2b537-abec-74e7-8d94-d7873f3421c1": true
+            }
+          ],
+          "01a2b538-a279-707f-a082-6775da46ccfa": "01a2b537-abec-74ea-9eb1-2bae8cd645cc"
+        }
+      }
+    ]
+  },
+  "given": [
+    {
+      "text": [
+        {
+          "text": "目標分支的主張讀到 "
+        },
+        {
+          "value": "01a2b538-a279-707e-ba4d-c8638d7f4803"
+        }
+      ]
+    }
+  ],
+  "id": "01a2b537-a6ff-722a-b714-b1d3dd124e0f",
+  "then": [
+    {
+      "text": [
+        {
+          "text": "可以再算："
+        },
+        {
+          "value": "01a2b538-a279-7080-aa26-1a47c158a90e"
+        }
+      ]
+    }
+  ],
+  "title": "能不能在目標分支上再算",
+  "when": [
+    {
+      "text": [
+        {
+          "text": "反例讀到的 Lifecycle 狀態："
+        },
+        {
+          "value": "01a2b538-a279-707f-a082-6775da46ccfa"
+        }
+      ]
+    }
+  ]
+}

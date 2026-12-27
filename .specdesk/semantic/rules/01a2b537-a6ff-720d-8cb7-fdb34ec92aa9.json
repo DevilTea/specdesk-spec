@@ -1,0 +1,124 @@
+{
+  "expression": {
+    "formulas": {
+      "01a2b538-9912-7625-8030-09b865d0d1d0": {
+        "expression": {
+          "as": "c",
+          "limit": {
+            "noun": "01a2b537-a6ff-720a-ab78-32611d6af3f4"
+          },
+          "list": "01a2b537-a6ff-720c-9071-a70071736d7b",
+          "of": {
+            "record": {
+              "01a2b538-9913-77de-b681-4239b9227c1c": {
+                "field": "01a2b537-abe7-74d0-b5a2-159984df4d14",
+                "of": "c"
+              }
+            }
+          },
+          "op": "collect",
+          "orderBy": [
+            {
+              "by": {
+                "condition": {
+                  "args": [
+                    {
+                      "field": "01a2b537-abe7-74d2-94d6-95af2894f549",
+                      "of": "c"
+                    },
+                    {
+                      "literal": {
+                        "type": "enum",
+                        "value": "01a2b537-abe7-74cd-9749-963e68b329f1"
+                      }
+                    }
+                  ],
+                  "op": "eq"
+                },
+                "else": {
+                  "condition": {
+                    "args": [
+                      {
+                        "field": "01a2b537-abe7-74d2-94d6-95af2894f549",
+                        "of": "c"
+                      },
+                      {
+                        "literal": {
+                          "type": "enum",
+                          "value": "01a2b537-abe7-74ce-88f3-69677f9f64b8"
+                        }
+                      }
+                    ],
+                    "op": "eq"
+                  },
+                  "else": {
+                    "literal": {
+                      "type": "integer",
+                      "value": "2"
+                    }
+                  },
+                  "op": "if",
+                  "then": {
+                    "literal": {
+                      "type": "integer",
+                      "value": "1"
+                    }
+                  }
+                },
+                "op": "if",
+                "then": {
+                  "literal": {
+                    "type": "integer",
+                    "value": "0"
+                  }
+                }
+              }
+            },
+            {
+              "by": {
+                "field": "01a2b537-abe7-74d1-82d2-b9216266150b",
+                "of": "c"
+              }
+            },
+            {
+              "by": {
+                "field": "01a2b537-abe7-74d0-b5a2-159984df4d14",
+                "of": "c"
+              }
+            }
+          ]
+        },
+        "key": "claimsWithinLimit",
+        "title": "會查的主張",
+        "type": {
+          "fields": [
+            {
+              "id": "01a2b538-9913-77de-b681-4239b9227c1c",
+              "key": "claim",
+              "title": "哪個主張",
+              "type": {
+                "type": "text"
+              }
+            }
+          ],
+          "type": "list"
+        }
+      }
+    }
+  },
+  "id": "01a2b537-a6ff-720d-8cb7-fdb34ec92aa9",
+  "notes": "出處：11 §7.4「證明和抽樣在哪裡算」的「主張的數量有上限」〔共識：D507〕〔推得：D421、D499〕、先不查哪些〔推得：D499、D531〕。驗證、覆蓋、追溯、交接的證據和讀一條 Rule 用同一個上限，所以驗證查過的，別的地方不會說沒有查。代價是真的超過時，沒有查的是最後建立的 Rule。每個主張另外有自己的證明上限（Rule 01a28476-2deb-77bb-b69f-fd299306fd1d），所以一定會算完。同一個資源的主張誰先，RFC 沒有寫，這裡用主張自己的名稱排。",
+  "parent": "01a28463-11fd-7520-8857-a49dd341118d",
+  "rank": "aF",
+  "statement": [
+    {
+      "text": "一份內容最多檢查 "
+    },
+    {
+      "ref": "01a2b537-a6ff-720a-ab78-32611d6af3f4"
+    },
+    {
+      "text": " 個主張，照持有它的資源的 ID 取前面的；「有沒有輸入得得到結果」最先不查，再來是「操作後的值名詞收不收」。沒有查的各列一筆檢查沒有完成，不擋 merge。只看內容，不看誰改到、誰先算，所以同樣的內容在變更集、目標分支和重新啟動之後，查的是同樣的主張。"
+    }
+  ]
+}

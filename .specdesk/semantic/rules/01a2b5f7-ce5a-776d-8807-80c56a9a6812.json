@@ -1,0 +1,105 @@
+{
+  "decisionTable": {
+    "hitPolicy": "unique",
+    "id": "01a2b5f8-15c8-7042-bcbe-4269282edc3e",
+    "inputs": [
+      {
+        "id": "01a2b5f8-15c8-7043-90df-4ab0d29c1198",
+        "source": {
+          "noun": "01a2b5f7-ce5a-776a-93ab-9c11b3bfea0b"
+        }
+      },
+      {
+        "id": "01a2b5f8-15c8-7044-9a36-e7c65a0c71ca",
+        "source": {
+          "noun": "01a2b5f7-ce5a-776b-985a-dae495972060"
+        }
+      },
+      {
+        "id": "01a2b5f8-15c8-7045-ba10-30185c5d33a8",
+        "source": {
+          "noun": "01a2b537-a6ff-71fb-8262-32832fa5c333"
+        }
+      }
+    ],
+    "key": "basisWhileComputing",
+    "outputs": [
+      {
+        "id": "01a2b5f8-15c8-7046-9cdc-f0f524d7d279",
+        "key": "status",
+        "title": "狀態",
+        "type": {
+          "noun": "01a2b5f7-ce5a-776c-8dae-92059d7ae1af"
+        }
+      }
+    ],
+    "rules": [
+      {
+        "id": "01a2b5f8-15c8-7047-8337-8287a6d829ac",
+        "key": "other",
+        "then": {
+          "01a2b5f8-15c8-7046-9cdc-f0f524d7d279": "01a2b5f8-0617-73ce-9137-cbb2fde7d335"
+        },
+        "when": {
+          "01a2b5f8-15c8-7043-90df-4ab0d29c1198": true
+        }
+      },
+      {
+        "id": "01a2b5f8-15c8-7048-8d0e-b9be923e2809",
+        "key": "none",
+        "then": {
+          "01a2b5f8-15c8-7046-9cdc-f0f524d7d279": "01a2b5f8-0617-73cf-a914-77ba18e7e9c4"
+        },
+        "when": {
+          "01a2b5f8-15c8-7043-90df-4ab0d29c1198": false,
+          "01a2b5f8-15c8-7044-9a36-e7c65a0c71ca": false
+        }
+      },
+      {
+        "id": "01a2b5f8-15c8-7049-ae37-41c61c79f453",
+        "key": "anchor",
+        "then": {
+          "01a2b5f8-15c8-7046-9cdc-f0f524d7d279": "01a2b5f8-0617-73ce-9137-cbb2fde7d335"
+        },
+        "when": {
+          "01a2b5f8-15c8-7043-90df-4ab0d29c1198": false,
+          "01a2b5f8-15c8-7044-9a36-e7c65a0c71ca": true,
+          "01a2b5f8-15c8-7045-ba10-30185c5d33a8": [
+            "01a2b537-abe0-70d2-847e-fe389c09620a",
+            "01a2b537-abe0-70d5-b651-cd9c64659605"
+          ]
+        }
+      },
+      {
+        "id": "01a2b5f8-15c8-704a-8801-a816755d9d3f",
+        "key": "open",
+        "then": {
+          "01a2b5f8-15c8-7046-9cdc-f0f524d7d279": "01a2b5f8-0617-73d0-9590-1f11a2e5cec5"
+        },
+        "when": {
+          "01a2b5f8-15c8-7043-90df-4ab0d29c1198": false,
+          "01a2b5f8-15c8-7044-9a36-e7c65a0c71ca": true,
+          "01a2b5f8-15c8-7045-ba10-30185c5d33a8": [
+            "01a2b537-abe0-70d3-b9ac-089323ef415f",
+            "01a2b537-abe0-70d4-bc88-f511a709bfe0"
+          ]
+        },
+        "why": [
+          {
+            "text": "還可能找到反例，那時就不算依據。"
+          }
+        ]
+      }
+    ],
+    "title": "還沒算完時有沒有依據"
+  },
+  "id": "01a2b5f7-ce5a-776d-8807-80c56a9a6812",
+  "notes": "出處：11 §7.4「證明和抽樣在哪裡算」的那張表〔推得：D499〕；只有 invariant 錨點的主張影響依據〔共識：D312、D355 (3)〕，性質不是依據見 Rule 01a28451-0f5b-7560-b1f5-89d35c53d24f。依據來自例子列，主張只決定層級，或因為反例而不算；超過上限時維持例子求值一致〔推得：D491 (1)、D499〕。這裡的主張是 invariant 錨點的那一個。",
+  "parent": "01a2b537-a6ff-71f7-8baf-d80b59de46ed",
+  "rank": "a2G",
+  "statement": [
+    {
+      "text": "主張的結果只影響 invariant 錨點這一種依據。錨點現在算依據、但是它的主張還在算，或算過沒有結果時，Rule 沒有別的依據就先不下結論：不算有依據，也不算缺口。超過上限不檢查的，照現在有的結果算。性質和公式不是依據，算到哪裡都不影響。"
+    }
+  ]
+}

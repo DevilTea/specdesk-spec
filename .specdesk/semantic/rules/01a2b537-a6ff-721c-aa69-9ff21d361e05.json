@@ -1,0 +1,64 @@
+{
+  "expression": {
+    "predicates": {
+      "01a2b5f8-1555-75eb-acfd-f612d68da7a8": {
+        "key": "preExistingMayBeMissing",
+        "predicate": {
+          "args": [
+            {
+              "as": "c",
+              "holds": {
+                "args": [
+                  {
+                    "args": [
+                      {
+                        "field": "01a2b5f8-0961-769a-ad97-5159bf9780c6",
+                        "of": "c"
+                      },
+                      {
+                        "literal": {
+                          "type": "enum",
+                          "value": "01a2b537-abe0-70d2-847e-fe389c09620a"
+                        }
+                      }
+                    ],
+                    "op": "eq"
+                  },
+                  {
+                    "args": [
+                      {
+                        "field": "01a2b5f8-0961-769a-ad97-5159bf9780c6",
+                        "of": "c"
+                      },
+                      {
+                        "literal": {
+                          "type": "enum",
+                          "value": "01a2b537-abe0-70d5-b651-cd9c64659605"
+                        }
+                      }
+                    ],
+                    "op": "eq"
+                  }
+                ],
+                "op": "any"
+              },
+              "list": "01a2b5f7-ce5a-7771-b05d-7516877b2dcd",
+              "op": "forall"
+            }
+          ],
+          "op": "not"
+        },
+        "title": "本來就有的可能少標"
+      }
+    }
+  },
+  "id": "01a2b537-a6ff-721c-aa69-9ff21d361e05",
+  "notes": "出處：11 §7.4「證明和抽樣在哪裡算」的「validate 不等」〔推得：D499〕。算過沒有結果的也算沒有算完。沒有標的矛盾不表示是這個 merge 新造成的。merge 會不會被擋還不知道時怎麼說，見 Feature「事先看 merge 會不會被內容擋下」。",
+  "parent": "01a2b537-a6ff-7211-97c7-2ddbc9f1472a",
+  "rank": "a0V",
+  "statement": [
+    {
+      "text": "驗證時，目標分支上還有主張沒算完，就說明：哪些矛盾本來就有，這時可能少標。"
+    }
+  ]
+}

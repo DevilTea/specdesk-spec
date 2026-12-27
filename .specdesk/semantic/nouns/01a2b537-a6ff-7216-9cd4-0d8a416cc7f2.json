@@ -1,0 +1,40 @@
+{
+  "definition": [
+    {
+      "text": "目標分支上那個主張讀到的每個名詞，反例有沒有給它值、值合不合那裡的型別。"
+    }
+  ],
+  "id": "01a2b537-a6ff-7216-9cd4-0d8a416cc7f2",
+  "key": "targetClaimReads",
+  "notes": "名詞、欄位和 enum 的值照 ID 對，改 key 不影響。目標分支沒有的名詞和欄位拿掉，不影響重放，所以不在這裡。沒有給值時，合不合型別填否。",
+  "title": "目標分支的主張讀到的",
+  "type": {
+    "fields": [
+      {
+        "id": "01a2b537-abec-74e5-bdb7-a3fa326fe5de",
+        "key": "noun",
+        "title": "哪個名詞",
+        "type": {
+          "type": "text"
+        }
+      },
+      {
+        "id": "01a2b537-abec-74e6-86df-de9778923ae6",
+        "key": "given",
+        "title": "反例有給值",
+        "type": {
+          "type": "boolean"
+        }
+      },
+      {
+        "id": "01a2b537-abec-74e7-8d94-d7873f3421c1",
+        "key": "fits",
+        "title": "值合那裡的型別",
+        "type": {
+          "type": "boolean"
+        }
+      }
+    ],
+    "type": "list"
+  }
+}

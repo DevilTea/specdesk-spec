@@ -1,0 +1,65 @@
+{
+  "decisionTable": {
+    "hitPolicy": "unique",
+    "id": "01a2b538-994f-71a7-acef-538c3e25fc19",
+    "inputs": [
+      {
+        "id": "01a2b538-994f-71a8-a776-c47fdc767a72",
+        "source": {
+          "noun": "01a2b537-a6ff-7202-a97b-b7cb72b529c0"
+        }
+      }
+    ],
+    "key": "findingIsImmediate",
+    "outputs": [
+      {
+        "id": "01a2b538-995d-757e-82f0-663b46ec9a2e",
+        "key": "immediate",
+        "title": "一定在回應裡",
+        "type": {
+          "type": "boolean"
+        }
+      }
+    ],
+    "rules": [
+      {
+        "id": "01a2b538-995d-757f-9a02-c87eef85d608",
+        "key": "claims",
+        "then": {
+          "01a2b538-995d-757e-82f0-663b46ec9a2e": false
+        },
+        "when": {
+          "01a2b538-994f-71a8-a776-c47fdc767a72": [
+            "01a2b537-abe4-7717-b135-8f042c252631",
+            "01a2b537-abe4-7718-be86-6e0bcee9695b",
+            "01a2b537-abe4-7719-b3d6-ba5329446fcd"
+          ]
+        }
+      },
+      {
+        "id": "01a2b538-995d-7580-9295-0cc26b8db73d",
+        "key": "content",
+        "then": {
+          "01a2b538-995d-757e-82f0-663b46ec9a2e": true
+        },
+        "when": {
+          "01a2b538-994f-71a8-a776-c47fdc767a72": [
+            "01a2b537-abe4-771a-95e2-4f74ad90aeb5",
+            "01a2b537-abe4-771b-a6b0-c21a18274359",
+            "01a2b537-abe4-771c-8af6-230d4ea4634e"
+          ]
+        }
+      }
+    ],
+    "title": "哪些診斷不用等"
+  },
+  "id": "01a2b537-a6ff-7203-9064-cc72d50daf7d",
+  "notes": "出處：11 §7.4「證明和抽樣在哪裡算」的「寫入不等」〔推得：D499〕。",
+  "parent": "01a2b537-a6ff-71f7-8baf-d80b59de46ed",
+  "rank": "a5",
+  "statement": [
+    {
+      "text": "還沒算完時，診斷可能少了公式、性質、操作和 assume 的檢查會找到的；例子列、決策表、Lifecycle、引用和型別的問題一定在回應裡。"
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "definition": [
+    {
+      "text": "一個已知矛盾是不是這個 merge 新造成的。"
+    }
+  ],
+  "id": "01a2b537-a6ff-7214-a4a7-7399ae4fa91f",
+  "key": "contradictionOriginKind",
+  "title": "矛盾從哪裡來",
+  "type": {
+    "type": "enum",
+    "values": [
+      {
+        "id": "01a2b537-abeb-70d5-9955-28f08878bcb5",
+        "title": "目標分支上本來就有",
+        "value": "preExisting"
+      },
+      {
+        "id": "01a2b537-abeb-70d6-b60e-ad0e266a6a0e",
+        "title": "這個 merge 新造成的",
+        "value": "newInMerge"
+      },
+      {
+        "id": "01a2b537-abeb-70d7-8144-309064519255",
+        "title": "分不出來：不擋 merge，只擋正式交付，也不標成本來就有",
+        "value": "unclear"
+      },
+      {
+        "id": "01a2b537-abeb-70d8-b74e-560d31017e36",
+        "title": "還要等：重放或目標分支還沒算完",
+        "value": "wait"
+      },
+      {
+        "id": "01a2b5f8-0960-708d-bbb6-2f210605bc39",
+        "title": "重放沒有結果：不執行 merge，再試一次會再算",
+        "value": "noResult"
+      }
+    ]
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "expression": {
+    "predicates": {
+      "01a2b538-9912-7622-851a-cf453a5eb4cf": {
+        "key": "claimIsAffected",
+        "predicate": {
+          "args": [
+            {
+              "args": [
+                {
+                  "follow": [
+                    "01a2b537-abdd-759f-a64f-ecc0c005409b"
+                  ],
+                  "noun": "01a2b537-a6ff-71f9-9db3-6b016d1702cb"
+                },
+                {
+                  "literal": {
+                    "type": "boolean",
+                    "value": false
+                  }
+                }
+              ],
+              "op": "eq"
+            },
+            {
+              "args": [
+                {
+                  "follow": [
+                    "01a2b537-abdd-75a0-814e-d903c4550f8c"
+                  ],
+                  "noun": "01a2b537-a6ff-71f9-9db3-6b016d1702cb"
+                },
+                {
+                  "literal": {
+                    "type": "boolean",
+                    "value": false
+                  }
+                }
+              ],
+              "op": "eq"
+            }
+          ],
+          "op": "any"
+        },
+        "title": "變更集影響到這個主張"
+      }
+    }
+  },
+  "id": "01a2b537-a6ff-71fa-aabd-360f19342db6",
+  "notes": "出處：11 §7.4「證明和抽樣在哪裡算」的「merge 不等」〔推得：D472、D499、D526〕。merge 只等影響到的，見 Rule 01a2b1fd-d11b-7344-b19f-f33bc2ce9f88、01a2b206-c587-7186-800b-e0e13201bacd。",
+  "parent": "01a2b537-a6ff-71f7-8baf-d80b59de46ed",
+  "rank": "a1",
+  "statement": [
+    {
+      "text": "變更集影響到的主張，是目標分支上沒有的，和讀到的內容和目標分支不同的。兩邊都有、讀到的內容也相同時，結果一定相同，不算影響到。只是內容和別的主張相同（例如複製一條 Rule），照樣是新的。"
+    }
+  ]
+}
