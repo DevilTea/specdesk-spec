@@ -1,0 +1,129 @@
+{
+  "decisionTable": {
+    "hitPolicy": "unique",
+    "id": "01a2b414-9838-7145-ba63-44bf85a9045c",
+    "inputs": [
+      {
+        "id": "01a2b414-9839-7407-a03d-95c3605ddc07",
+        "source": {
+          "noun": "01a2b414-937a-71f0-98cf-76ce89078442"
+        }
+      }
+    ],
+    "key": "materialsSourceCheck",
+    "outputs": [
+      {
+        "id": "01a2b414-9839-7408-b509-0bc23985c15c",
+        "key": "found",
+        "title": "來源可以用",
+        "type": {
+          "type": "boolean"
+        }
+      },
+      {
+        "id": "01a2b414-9839-7409-abfd-80d19e3fbe84",
+        "key": "approval",
+        "title": "標成什麼",
+        "type": {
+          "type": "enum",
+          "values": [
+            {
+              "id": "01a2b414-9839-740a-b1a6-fab11a900524",
+              "title": "已經 merge",
+              "value": "merged"
+            },
+            {
+              "id": "01a2b414-9839-740b-9563-975b7b55d009",
+              "title": "未核准",
+              "value": "unapproved"
+            },
+            {
+              "id": "01a2b414-9839-740c-90b4-aee213fb1d94",
+              "title": "沒有材料",
+              "value": "none"
+            }
+          ]
+        }
+      }
+    ],
+    "rules": [
+      {
+        "id": "01a2b414-9839-740d-9e35-f35f5989eab6",
+        "key": "merged",
+        "then": {
+          "01a2b414-9839-7408-b509-0bc23985c15c": true,
+          "01a2b414-9839-7409-abfd-80d19e3fbe84": "01a2b414-9839-740a-b1a6-fab11a900524"
+        },
+        "when": {
+          "01a2b414-9839-7407-a03d-95c3605ddc07": [
+            "01a2b414-93a4-75d9-a4cd-a516f7be0422",
+            "01a2b414-93a4-75da-92ec-b314ac1c3b6f"
+          ]
+        }
+      },
+      {
+        "id": "01a2b414-9839-740e-ac86-4359ca2817bd",
+        "key": "preview",
+        "then": {
+          "01a2b414-9839-7408-b509-0bc23985c15c": true,
+          "01a2b414-9839-7409-abfd-80d19e3fbe84": "01a2b414-9839-740b-9563-975b7b55d009"
+        },
+        "when": {
+          "01a2b414-9839-7407-a03d-95c3605ddc07": "01a2b414-93a4-75db-b080-7f78ef9c869f"
+        },
+        "why": [
+          {
+            "text": "內容還沒有經過核准和 merge（D84）。"
+          }
+        ]
+      },
+      {
+        "id": "01a2b414-9839-740f-84d2-2836e3c4ab4f",
+        "key": "notFound",
+        "then": {
+          "01a2b414-9839-7408-b509-0bc23985c15c": false,
+          "01a2b414-9839-7409-abfd-80d19e3fbe84": "01a2b414-9839-740c-90b4-aee213fb1d94"
+        },
+        "when": {
+          "01a2b414-9839-7407-a03d-95c3605ddc07": [
+            "01a2b414-93a4-75dc-94a8-1425cda198a0",
+            "01a2b414-93a4-75dd-8d6f-7e84224b97b3",
+            "01a2b414-93a4-75de-9de2-d0f83818faf3",
+            "01a2b414-93a4-75df-be30-0d9ed77cc03f"
+          ]
+        },
+        "why": [
+          {
+            "text": "release/1~1 符合長期分支的樣式 release/*，指到的卻是另一個 commit，所以不算分支（D83）。"
+          }
+        ]
+      },
+      {
+        "id": "01a2b414-9839-7410-9c62-0fd0055c4345",
+        "key": "notGiven",
+        "then": {
+          "01a2b414-9839-7408-b509-0bc23985c15c": false,
+          "01a2b414-9839-7409-abfd-80d19e3fbe84": "01a2b414-9839-740c-90b4-aee213fb1d94"
+        },
+        "when": {
+          "01a2b414-9839-7407-a03d-95c3605ddc07": "01a2b414-93a4-75e0-a739-7e89c3e8c47f"
+        },
+        "why": [
+          {
+            "text": "各團隊的分支模型不同，不猜一條（D84）。"
+          }
+        ]
+      }
+    ],
+    "title": "材料的來源"
+  },
+  "id": "01a2b414-937a-71f1-82ce-17dabe248809",
+  "notes": "出處：18 §2「輸入」〔共識：D84〕〔推得：D83、D84、D390〕、01 §3「交接讀哪裡」。release tag 見 Feature「release tag」。長期分支讀最近一次 fetch 到的遠端分支，變更集讀它目前的 head。",
+  "parent": "01a2b414-937a-71ed-800e-42721c64f879",
+  "rank": "a0",
+  "statement": [
+    {
+      "text": "來源由呼叫者指定：一條長期分支、一個 release tag 或一個開啟中的變更集，沒有預設值。其他的都算來源不存在。從變更集拿到的是預覽，標明「未核准」。"
+    }
+  ]
+}

@@ -1,0 +1,97 @@
+{
+  "decisionTable": {
+    "hitPolicy": "unique",
+    "id": "01a2b414-9839-742d-b0ce-8af03d5ca8fa",
+    "inputs": [
+      {
+        "id": "01a2b414-9839-742e-986a-2e4fee35559a",
+        "source": {
+          "noun": "01a2b414-937a-721d-a4bb-7be29babfd75"
+        }
+      },
+      {
+        "id": "01a2b414-9839-742f-ada1-8ef8348c0200",
+        "source": {
+          "noun": "01a2b414-937a-721e-b2c4-45a8d6599e2f"
+        }
+      }
+    ],
+    "key": "staleReport",
+    "outputs": [
+      {
+        "id": "01a2b414-9839-7430-8c86-0a4849a251f7",
+        "key": "markedStale",
+        "title": "標明過期",
+        "type": {
+          "type": "boolean"
+        }
+      },
+      {
+        "id": "01a2b414-9839-7431-9748-edde315d1fae",
+        "key": "listsChanges",
+        "title": "列出差別",
+        "type": {
+          "type": "boolean"
+        }
+      }
+    ],
+    "rules": [
+      {
+        "id": "01a2b414-9839-7432-aeec-846d99ddc4b9",
+        "key": "current",
+        "then": {
+          "01a2b414-9839-7430-8c86-0a4849a251f7": false,
+          "01a2b414-9839-7431-9748-edde315d1fae": false
+        },
+        "when": {
+          "01a2b414-9839-742e-986a-2e4fee35559a": [
+            "01a2b414-94b5-7412-ad07-37cfbb7bf63b",
+            "01a2b414-94b5-7413-be65-e4a46b1a218c"
+          ]
+        }
+      },
+      {
+        "id": "01a2b414-9839-7433-8016-0270bbbf8ed8",
+        "key": "staleWithChanges",
+        "then": {
+          "01a2b414-9839-7430-8c86-0a4849a251f7": true,
+          "01a2b414-9839-7431-9748-edde315d1fae": true
+        },
+        "when": {
+          "01a2b414-9839-742e-986a-2e4fee35559a": "01a2b414-94b5-7414-9072-1eeb397f3d94",
+          "01a2b414-9839-742f-ada1-8ef8348c0200": "01a2b414-94b5-7416-ae39-025619377372"
+        }
+      },
+      {
+        "id": "01a2b414-9839-7434-957c-17b85be751d8",
+        "key": "staleOnly",
+        "then": {
+          "01a2b414-9839-7430-8c86-0a4849a251f7": true,
+          "01a2b414-9839-7431-9748-edde315d1fae": false
+        },
+        "when": {
+          "01a2b414-9839-742e-986a-2e4fee35559a": "01a2b414-94b5-7414-9072-1eeb397f3d94",
+          "01a2b414-9839-742f-ada1-8ef8348c0200": [
+            "01a2b414-94b5-7415-a378-2f48fed283ef",
+            "01a2b414-94b5-7417-b589-8507227a66b7"
+          ]
+        },
+        "why": [
+          {
+            "text": "服務不保存給過的材料，算不出來就不猜（D78）。"
+          }
+        ]
+      }
+    ],
+    "title": "過期怎麼回報"
+  },
+  "id": "01a2b414-937a-721f-aa44-0e7309ee1948",
+  "notes": "出處：18 §2「contextId 和過期的回報」〔推得：D78、D254、D281〕。",
+  "parent": "01a2b414-937a-71ef-8f00-ff3cf0d3b77d",
+  "rank": "a4",
+  "statement": [
+    {
+      "text": "帶著之前的 contextId 來讀、內容已經不同時，照樣給現在的內容，另外標明過期，由呼叫者決定要不要從頭重讀；翻頁翻到一半也一樣。另外帶了之前的 commit，而且用它算得出手上那個 contextId 時，才列出差在哪裡。"
+    }
+  ]
+}

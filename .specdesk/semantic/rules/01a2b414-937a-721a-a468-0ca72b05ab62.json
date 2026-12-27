@@ -1,0 +1,272 @@
+{
+  "expression": {
+    "formulas": {
+      "01a2b414-981c-73b1-8e59-dce06eeb27a8": {
+        "expression": {
+          "as": "n",
+          "list": {
+            "formula": "01a2b414-981c-73b0-8a6b-9ed9d696f61b"
+          },
+          "of": {
+            "record": {
+              "01a2b414-981d-7634-bca0-b63712dc4412": {
+                "field": "01a2b414-981d-7632-af27-ad7cacd6490e",
+                "of": "n"
+              }
+            }
+          },
+          "op": "collect",
+          "where": {
+            "args": [
+              {
+                "as": "b",
+                "holds": {
+                  "args": [
+                    {
+                      "field": "01a2b414-94b4-7609-82ef-90c391e29373",
+                      "of": "b"
+                    },
+                    {
+                      "field": "01a2b414-981d-7632-af27-ad7cacd6490e",
+                      "of": "n"
+                    }
+                  ],
+                  "op": "eq"
+                },
+                "list": "01a2b414-937a-7219-a500-88bf71a0e87d",
+                "op": "exists"
+              }
+            ],
+            "op": "not"
+          }
+        },
+        "key": "pinsAdded",
+        "title": "多了哪些",
+        "type": {
+          "fields": [
+            {
+              "id": "01a2b414-981d-7634-bca0-b63712dc4412",
+              "key": "node",
+              "title": "資源",
+              "type": {
+                "type": "text"
+              }
+            }
+          ],
+          "type": "list"
+        }
+      },
+      "01a2b414-981c-73b2-89e7-89451b7054e0": {
+        "expression": {
+          "as": "b",
+          "list": "01a2b414-937a-7219-a500-88bf71a0e87d",
+          "of": {
+            "record": {
+              "01a2b414-981d-7635-a4fc-a95f016917cf": {
+                "field": "01a2b414-94b4-7609-82ef-90c391e29373",
+                "of": "b"
+              }
+            }
+          },
+          "op": "collect",
+          "where": {
+            "args": [
+              {
+                "as": "n",
+                "holds": {
+                  "args": [
+                    {
+                      "field": "01a2b414-981d-7632-af27-ad7cacd6490e",
+                      "of": "n"
+                    },
+                    {
+                      "field": "01a2b414-94b4-7609-82ef-90c391e29373",
+                      "of": "b"
+                    }
+                  ],
+                  "op": "eq"
+                },
+                "list": {
+                  "formula": "01a2b414-981c-73b0-8a6b-9ed9d696f61b"
+                },
+                "op": "exists"
+              }
+            ],
+            "op": "not"
+          }
+        },
+        "key": "pinsRemoved",
+        "title": "少了哪些",
+        "type": {
+          "fields": [
+            {
+              "id": "01a2b414-981d-7635-a4fc-a95f016917cf",
+              "key": "node",
+              "title": "資源",
+              "type": {
+                "type": "text"
+              }
+            }
+          ],
+          "type": "list"
+        }
+      },
+      "01a2b414-981c-73b3-b070-d7f88b1f119e": {
+        "expression": {
+          "as": "b",
+          "list": "01a2b414-937a-7219-a500-88bf71a0e87d",
+          "of": {
+            "record": {
+              "01a2b414-981d-7636-bfad-c0668902a415": {
+                "field": "01a2b414-94b4-7609-82ef-90c391e29373",
+                "of": "b"
+              }
+            }
+          },
+          "op": "collect",
+          "where": {
+            "as": "n",
+            "holds": {
+              "args": [
+                {
+                  "args": [
+                    {
+                      "field": "01a2b414-981d-7632-af27-ad7cacd6490e",
+                      "of": "n"
+                    },
+                    {
+                      "field": "01a2b414-94b4-7609-82ef-90c391e29373",
+                      "of": "b"
+                    }
+                  ],
+                  "op": "eq"
+                },
+                {
+                  "args": [
+                    {
+                      "field": "01a2b414-981d-7633-a7ce-d13d4cc3384b",
+                      "of": "n"
+                    },
+                    {
+                      "field": "01a2b414-94b4-760a-b389-2c52c315f57a",
+                      "of": "b"
+                    }
+                  ],
+                  "op": "neq"
+                }
+              ],
+              "op": "all"
+            },
+            "list": {
+              "formula": "01a2b414-981c-73b0-8a6b-9ed9d696f61b"
+            },
+            "op": "exists"
+          }
+        },
+        "key": "pinsChanged",
+        "title": "哪些改了",
+        "type": {
+          "fields": [
+            {
+              "id": "01a2b414-981d-7636-bfad-c0668902a415",
+              "key": "node",
+              "title": "資源",
+              "type": {
+                "type": "text"
+              }
+            }
+          ],
+          "type": "list"
+        }
+      }
+    },
+    "predicates": {
+      "01a2b414-981c-73b4-9edd-a4a164602818": {
+        "key": "materialsAreCurrent",
+        "predicate": {
+          "args": [
+            {
+              "as": "b",
+              "holds": {
+                "as": "n",
+                "holds": {
+                  "args": [
+                    {
+                      "args": [
+                        {
+                          "field": "01a2b414-981d-7632-af27-ad7cacd6490e",
+                          "of": "n"
+                        },
+                        {
+                          "field": "01a2b414-94b4-7609-82ef-90c391e29373",
+                          "of": "b"
+                        }
+                      ],
+                      "op": "eq"
+                    },
+                    {
+                      "args": [
+                        {
+                          "field": "01a2b414-981d-7633-a7ce-d13d4cc3384b",
+                          "of": "n"
+                        },
+                        {
+                          "field": "01a2b414-94b4-760a-b389-2c52c315f57a",
+                          "of": "b"
+                        }
+                      ],
+                      "op": "eq"
+                    }
+                  ],
+                  "op": "all"
+                },
+                "list": {
+                  "formula": "01a2b414-981c-73b0-8a6b-9ed9d696f61b"
+                },
+                "op": "exists"
+              },
+              "list": "01a2b414-937a-7219-a500-88bf71a0e87d",
+              "op": "forall"
+            },
+            {
+              "as": "n",
+              "holds": {
+                "as": "b",
+                "holds": {
+                  "args": [
+                    {
+                      "field": "01a2b414-94b4-7609-82ef-90c391e29373",
+                      "of": "b"
+                    },
+                    {
+                      "field": "01a2b414-981d-7632-af27-ad7cacd6490e",
+                      "of": "n"
+                    }
+                  ],
+                  "op": "eq"
+                },
+                "list": "01a2b414-937a-7219-a500-88bf71a0e87d",
+                "op": "exists"
+              },
+              "list": {
+                "formula": "01a2b414-981c-73b0-8a6b-9ed9d696f61b"
+              },
+              "op": "forall"
+            }
+          ],
+          "op": "all"
+        },
+        "title": "沒有過期"
+      }
+    }
+  },
+  "id": "01a2b414-937a-721a-a468-0ca72b05ab62",
+  "notes": "出處：18 §2「contextId 和過期的回報」〔推得：D78、D254、D281、D321、D357〕〔共識：D461〕。contextId 由來源、範圍、種類、節點清單和每一筆 digest 算出來，所以比對 contextId 和比對這些內容結果相同；怎麼算由實作決定。",
+  "parent": "01a2b414-937a-71ef-8f00-ff3cf0d3b77d",
+  "rank": "a2",
+  "statement": [
+    {
+      "text": "同樣的來源、範圍和種類，現在鎖定的資源和之前完全一樣，contextId 就相同，材料沒有過期。內容改了，或資源多了、少了，就過期。"
+    }
+  ]
+}

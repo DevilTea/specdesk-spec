@@ -1,0 +1,59 @@
+{
+  "definition": [
+    {
+      "text": "正式 View 的內容用到的每個 widget 類型、i18n key 和 Asset，和用到它的 View。"
+    }
+  ],
+  "id": "01a2b500-3cdf-70c1-95ca-a268d885d426",
+  "key": "viewContents",
+  "title": "畫面用到的東西",
+  "type": {
+    "fields": [
+      {
+        "id": "01a2b500-6085-7686-982c-30c2eb28c8e4",
+        "key": "id",
+        "title": "類型的名稱、key 或 Asset 的 ID",
+        "type": {
+          "type": "text"
+        }
+      },
+      {
+        "id": "01a2b500-6085-7687-91ae-e387a95a1264",
+        "key": "kind",
+        "title": "哪一種",
+        "type": {
+          "type": "enum",
+          "values": [
+            {
+              "id": "01a2b500-6085-7688-9f71-138a93431c88",
+              "title": "widget 類型",
+              "value": "widgetType"
+            },
+            {
+              "id": "01a2b500-6085-7689-bd2e-711e528f1115",
+              "title": "i18n key",
+              "value": "i18nKey"
+            },
+            {
+              "id": "01a2b500-6085-768a-ace2-5d09b1971cb4",
+              "title": "Asset",
+              "value": "asset"
+            }
+          ]
+        }
+      },
+      {
+        "id": "01a2b500-6085-768b-abcb-963032fe0630",
+        "key": "views",
+        "title": "用到它的 View",
+        "type": {
+          "of": {
+            "type": "text"
+          },
+          "type": "set"
+        }
+      }
+    ],
+    "type": "list"
+  }
+}

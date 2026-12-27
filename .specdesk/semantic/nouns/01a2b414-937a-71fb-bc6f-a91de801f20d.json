@@ -1,0 +1,77 @@
+{
+  "definition": [
+    {
+      "text": "算這份材料要看的每個主張：在不在範圍裡、是來源上的還是 base 上的、算到哪裡。"
+    }
+  ],
+  "id": "01a2b414-937a-71fb-bc6f-a91de801f20d",
+  "key": "materialClaims",
+  "notes": "出處：18 §2「還沒算完時」〔共識：D499〕〔推得：D499、D505、D519〕。屬於範圍的：範圍內 Rule 的全部主張、依賴展開帶進來的公式和 Predicate、展開的操作的 effect，和範圍內的 invariant 錨點連到的 Predicate 依賴的全部定義。範圍外的 Rule 錨在同一個操作上時，它的 effect 算在內，它自己的公式和性質不算。inScope 直接給：〔缺口 #347-21｜由例子直接給〕補好後：沿引用算出哪些主張屬於範圍。",
+  "title": "材料要等的檢查",
+  "type": {
+    "fields": [
+      {
+        "id": "01a2b414-94b1-7352-9764-38501ad4079a",
+        "key": "claim",
+        "title": "主張",
+        "type": {
+          "type": "text"
+        }
+      },
+      {
+        "id": "01a2b414-94b1-7353-90b9-f67c29f34929",
+        "key": "inScope",
+        "title": "屬於這次的範圍",
+        "type": {
+          "type": "boolean"
+        }
+      },
+      {
+        "id": "01a2b414-94b1-7354-9a4e-72e87ecda6d4",
+        "key": "at",
+        "title": "在哪裡算",
+        "type": {
+          "type": "enum",
+          "values": [
+            {
+              "id": "01a2b414-94b1-7355-b763-32bd7d564a4f",
+              "title": "來源",
+              "value": "source"
+            },
+            {
+              "id": "01a2b414-94b1-7356-afd5-84703eca33b6",
+              "title": "變更集的 base",
+              "value": "base"
+            }
+          ]
+        }
+      },
+      {
+        "id": "01a2b414-94b1-7357-ad41-e897a658921a",
+        "key": "state",
+        "title": "算到哪裡",
+        "type": {
+          "type": "enum",
+          "values": [
+            {
+              "id": "01a2b414-94b1-7358-8378-f3e388dc9271",
+              "title": "有結果",
+              "value": "done"
+            },
+            {
+              "id": "01a2b414-94b1-7359-8cab-08754fc40ff4",
+              "title": "還沒算完",
+              "value": "open"
+            },
+            {
+              "id": "01a2b414-94b1-735a-a244-e588537da655",
+              "title": "算過，沒有結果",
+              "value": "noResult"
+            }
+          ]
+        }
+      }
+    ],
+    "type": "list"
+  }
+}

@@ -1,0 +1,98 @@
+{
+  "id": "01a2b414-937a-71fe-92ff-3b773905463e",
+  "key": "getSpecMaterials",
+  "notes": "出處：18 §2〔共識：D461、D478〕、「介面和分頁」。工具名稱是 get_spec_materials（24 §1）。handoff.* 的代碼出自 18 §2；要求寫得不對的代碼 RFC 列了 handoff.invalid_input，delivered 是模型用的名稱。只讀，不改任何東西。〔缺口 #347-8｜換了寫法〕補好後：標明這些失敗的先後不是需求。〔缺口 #347-59｜沒有寫〕補好後：加一列讀不到來源的例子。",
+  "outcomes": [
+    {
+      "changes": [],
+      "code": "auth.scope_denied",
+      "id": "01a2b414-94b1-7361-8b36-d20f5d12c7c8",
+      "key": "forbidden",
+      "kind": "failure",
+      "title": "不能讀這個專案"
+    },
+    {
+      "changes": [],
+      "code": "handoff.invalid_input",
+      "id": "01a2b414-94b1-7362-b2a6-8b94e0d176f0",
+      "key": "invalidRequest",
+      "kind": "failure",
+      "title": "要求寫得不對"
+    },
+    {
+      "changes": [],
+      "code": "handoff.source_not_found",
+      "id": "01a2b414-94b1-7363-9ffa-3423aa52ebab",
+      "key": "sourceNotFound",
+      "kind": "failure",
+      "title": "來源不存在"
+    },
+    {
+      "changes": [],
+      "code": "handoff.scope_not_found",
+      "id": "01a2b414-94b1-7364-8ff8-25a789c36390",
+      "key": "scopeNotFound",
+      "kind": "failure",
+      "title": "範圍的節點不存在"
+    },
+    {
+      "changes": [],
+      "code": "handoff.scope_deleted",
+      "id": "01a2b414-94b1-7365-a208-070dbd764afa",
+      "key": "scopeDeleted",
+      "kind": "failure",
+      "title": "範圍的節點已刪除"
+    },
+    {
+      "changes": [],
+      "code": "handoff.scope_kind",
+      "id": "01a2b414-94b1-7366-be08-40e5d1a0999c",
+      "key": "scopeKindRefused",
+      "kind": "failure",
+      "title": "這種節點不能當範圍"
+    },
+    {
+      "changes": [],
+      "code": "handoff.checks_pending",
+      "id": "01a2b414-94b1-7367-b728-9323f636d702",
+      "key": "checksPending",
+      "kind": "failure",
+      "title": "還沒算完"
+    },
+    {
+      "changes": [],
+      "code": "handoff.checks_unavailable",
+      "id": "01a2b414-94b1-7368-b438-b31ac63deefd",
+      "key": "checksUnavailable",
+      "kind": "failure",
+      "title": "有檢查算不出結果"
+    },
+    {
+      "changes": [],
+      "code": "handoff.source_unavailable",
+      "id": "01a2b414-94b1-7369-837a-ed0078e2dc18",
+      "key": "sourceUnavailable",
+      "kind": "failure",
+      "source": "environment",
+      "title": "現在讀不到來源"
+    },
+    {
+      "changes": [],
+      "code": "delivered",
+      "id": "01a2b414-94b1-736a-b416-2e343b6c2a66",
+      "key": "delivered",
+      "kind": "success",
+      "title": "給了材料"
+    }
+  ],
+  "params": [
+    "01a2b1cc-9914-71f9-92f3-d545942af6e5",
+    "01a2b1cc-9914-71fa-9704-69e0e22ae658",
+    "01a2b414-937a-71f0-98cf-76ce89078442",
+    "01a2b414-937a-71f2-a1f2-7b666ecb497f",
+    "01a2b414-937a-71f6-bdef-e2b0c6520d9d",
+    "01a2b414-937a-71f7-988f-f233a770c2ce",
+    "01a2b414-937a-7203-ae34-680ae3aea8e4"
+  ],
+  "title": "取用規格材料"
+}

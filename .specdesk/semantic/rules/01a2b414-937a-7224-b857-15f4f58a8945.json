@@ -1,0 +1,152 @@
+{
+  "expression": {
+    "formulas": {
+      "01a2b414-981c-73b5-99de-6da762a405f7": {
+        "expression": {
+          "as": "c",
+          "list": "01a2b414-937a-7223-b608-efaaff7a17f2",
+          "op": "count",
+          "where": {
+            "args": [
+              {
+                "field": "01a2b414-94b5-741c-a450-b003acb0c27a",
+                "of": "c"
+              },
+              {
+                "literal": {
+                  "type": "boolean",
+                  "value": false
+                }
+              }
+            ],
+            "op": "eq"
+          }
+        },
+        "key": "upgradeNewContradictions",
+        "title": "升級新造成的已知矛盾數",
+        "type": {
+          "min": "0",
+          "type": "integer"
+        }
+      },
+      "01a2b414-981c-73b6-bd9e-38fa733464af": {
+        "expression": {
+          "as": "r",
+          "list": "01a2b3e5-4c8c-719b-a817-8b16c12889e0",
+          "of": {
+            "record": {
+              "01a2b414-981d-7637-a06c-f446fcb4ef77": {
+                "field": "01a2b3e5-9fc0-77f8-8188-98e865ce440d",
+                "of": "r"
+              }
+            }
+          },
+          "op": "collect",
+          "where": {
+            "args": [
+              {
+                "args": [
+                  {
+                    "args": [
+                      {
+                        "args": [
+                          {
+                            "field": "01a2b3e5-9fc0-77fa-8df0-37cf4f2c02f5",
+                            "of": "r"
+                          }
+                        ],
+                        "op": "isPresent"
+                      },
+                      {
+                        "args": [
+                          {
+                            "field": "01a2b3e5-9fc0-77fb-a066-c70493a53da0",
+                            "of": "r"
+                          }
+                        ],
+                        "op": "isPresent"
+                      },
+                      {
+                        "args": [
+                          {
+                            "field": "01a2b3e5-9fc0-77fa-8df0-37cf4f2c02f5",
+                            "of": "r"
+                          },
+                          {
+                            "field": "01a2b3e5-9fc0-77fb-a066-c70493a53da0",
+                            "of": "r"
+                          }
+                        ],
+                        "op": "eq"
+                      }
+                    ],
+                    "op": "all"
+                  },
+                  {
+                    "args": [
+                      {
+                        "args": [
+                          {
+                            "args": [
+                              {
+                                "field": "01a2b3e5-9fc0-77fa-8df0-37cf4f2c02f5",
+                                "of": "r"
+                              }
+                            ],
+                            "op": "isPresent"
+                          }
+                        ],
+                        "op": "not"
+                      },
+                      {
+                        "args": [
+                          {
+                            "args": [
+                              {
+                                "field": "01a2b3e5-9fc0-77fb-a066-c70493a53da0",
+                                "of": "r"
+                              }
+                            ],
+                            "op": "isPresent"
+                          }
+                        ],
+                        "op": "not"
+                      }
+                    ],
+                    "op": "all"
+                  }
+                ],
+                "op": "any"
+              }
+            ],
+            "op": "not"
+          }
+        },
+        "key": "upgradeUpstreamChanges",
+        "title": "要確認影響的修改",
+        "type": {
+          "fields": [
+            {
+              "id": "01a2b414-981d-7637-a06c-f446fcb4ef77",
+              "key": "resource",
+              "title": "資源",
+              "type": {
+                "type": "text"
+              }
+            }
+          ],
+          "type": "list"
+        }
+      }
+    }
+  },
+  "id": "01a2b414-937a-7224-b857-15f4f58a8945",
+  "notes": "出處：owner 2026-12-26 的原則（specdesk#347），由協調者定：舊格式的內容只有升級程式讀得懂；只換格式時不必每一類的人都參與，和只照設定類核准是同一個理由。補充 22 §3（D149、D472、D505）。和「另外寫的內容照它自己的分類核准」用同一個判斷。",
+  "parent": "01a2b305-db5c-72d6-a194-f8e5a7dab11e",
+  "rank": "a8",
+  "statement": [
+    {
+      "text": "升級的變更集和目標分支比對時，先用升級程式把目標分支的內容換成新的格式。換過之後本來就有的已知矛盾，不算這個 merge 新造成的。只換了格式的資源不算修改，引用它的不用確認影響；在格式以外另外改了的才算。"
+    }
+  ]
+}

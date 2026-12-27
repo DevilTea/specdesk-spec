@@ -1,0 +1,257 @@
+{
+  "anchors": [
+    {
+      "kind": "condition",
+      "operationId": "01a2b414-937a-71fe-92ff-3b773905463e",
+      "outcome": "01a2b414-94b1-7367-b728-9323f636d702",
+      "predicate": "01a2b414-981c-739f-9bc9-fb3e6b0ae818"
+    },
+    {
+      "kind": "condition",
+      "operationId": "01a2b414-937a-71fe-92ff-3b773905463e",
+      "outcome": "01a2b414-94b1-7368-b438-b31ac63deefd",
+      "predicate": "01a2b414-981c-73a0-9d3c-53ab3ccc5e38"
+    }
+  ],
+  "expression": {
+    "formulas": {
+      "01a2b414-981c-739d-8337-dade123f7564": {
+        "expression": {
+          "as": "c",
+          "list": "01a2b414-937a-71fb-bc6f-a91de801f20d",
+          "op": "count",
+          "where": {
+            "args": [
+              {
+                "args": [
+                  {
+                    "field": "01a2b414-94b1-7353-90b9-f67c29f34929",
+                    "of": "c"
+                  },
+                  {
+                    "literal": {
+                      "type": "boolean",
+                      "value": true
+                    }
+                  }
+                ],
+                "op": "eq"
+              },
+              {
+                "args": [
+                  {
+                    "field": "01a2b414-94b1-7357-ad41-e897a658921a",
+                    "of": "c"
+                  },
+                  {
+                    "literal": {
+                      "type": "enum",
+                      "value": "01a2b414-94b1-7359-8cab-08754fc40ff4"
+                    }
+                  }
+                ],
+                "op": "eq"
+              }
+            ],
+            "op": "all"
+          }
+        },
+        "key": "remainingClaims",
+        "title": "還剩幾個",
+        "type": {
+          "min": "0",
+          "type": "integer"
+        }
+      },
+      "01a2b414-981c-739e-baf2-3b6e3be39ccb": {
+        "expression": {
+          "as": "c",
+          "list": "01a2b414-937a-71fb-bc6f-a91de801f20d",
+          "of": {
+            "record": {
+              "01a2b414-981c-73b8-adc0-f64493bfe13b": {
+                "field": "01a2b414-94b1-7352-9764-38501ad4079a",
+                "of": "c"
+              }
+            }
+          },
+          "op": "collect",
+          "where": {
+            "args": [
+              {
+                "args": [
+                  {
+                    "args": [
+                      {
+                        "field": "01a2b414-94b1-7353-90b9-f67c29f34929",
+                        "of": "c"
+                      },
+                      {
+                        "literal": {
+                          "type": "boolean",
+                          "value": true
+                        }
+                      }
+                    ],
+                    "op": "eq"
+                  },
+                  {
+                    "args": [
+                      {
+                        "field": "01a2b414-94b1-7357-ad41-e897a658921a",
+                        "of": "c"
+                      },
+                      {
+                        "literal": {
+                          "type": "enum",
+                          "value": "01a2b414-94b1-735a-a244-e588537da655"
+                        }
+                      }
+                    ],
+                    "op": "eq"
+                  }
+                ],
+                "op": "all"
+              },
+              {
+                "args": [
+                  {
+                    "field": "01a2b414-94b1-7354-9a4e-72e87ecda6d4",
+                    "of": "c"
+                  },
+                  {
+                    "literal": {
+                      "type": "enum",
+                      "value": "01a2b414-94b1-7355-b763-32bd7d564a4f"
+                    }
+                  }
+                ],
+                "op": "eq"
+              }
+            ],
+            "op": "all"
+          }
+        },
+        "key": "claimsWithoutResult",
+        "title": "沒有結果的",
+        "type": {
+          "fields": [
+            {
+              "id": "01a2b414-981c-73b8-adc0-f64493bfe13b",
+              "key": "claim",
+              "title": "主張",
+              "type": {
+                "type": "text"
+              }
+            }
+          ],
+          "type": "list"
+        }
+      }
+    },
+    "predicates": {
+      "01a2b414-981c-739f-9bc9-fb3e6b0ae818": {
+        "key": "scopeChecksAreDone",
+        "predicate": {
+          "args": [
+            {
+              "formula": "01a2b414-981c-739d-8337-dade123f7564"
+            },
+            {
+              "literal": {
+                "type": "integer",
+                "value": "0"
+              }
+            }
+          ],
+          "op": "eq"
+        },
+        "title": "範圍內的都算完了"
+      },
+      "01a2b414-981c-73a0-9d3c-53ab3ccc5e38": {
+        "key": "scopeChecksHaveResults",
+        "predicate": {
+          "args": [
+            {
+              "as": "c",
+              "holds": {
+                "args": [
+                  {
+                    "args": [
+                      {
+                        "args": [
+                          {
+                            "field": "01a2b414-94b1-7353-90b9-f67c29f34929",
+                            "of": "c"
+                          },
+                          {
+                            "literal": {
+                              "type": "boolean",
+                              "value": true
+                            }
+                          }
+                        ],
+                        "op": "eq"
+                      },
+                      {
+                        "args": [
+                          {
+                            "field": "01a2b414-94b1-7357-ad41-e897a658921a",
+                            "of": "c"
+                          },
+                          {
+                            "literal": {
+                              "type": "enum",
+                              "value": "01a2b414-94b1-735a-a244-e588537da655"
+                            }
+                          }
+                        ],
+                        "op": "eq"
+                      }
+                    ],
+                    "op": "all"
+                  },
+                  {
+                    "args": [
+                      {
+                        "field": "01a2b414-94b1-7354-9a4e-72e87ecda6d4",
+                        "of": "c"
+                      },
+                      {
+                        "literal": {
+                          "type": "enum",
+                          "value": "01a2b414-94b1-7355-b763-32bd7d564a4f"
+                        }
+                      }
+                    ],
+                    "op": "eq"
+                  }
+                ],
+                "op": "all"
+              },
+              "list": "01a2b414-937a-71fb-bc6f-a91de801f20d",
+              "op": "exists"
+            }
+          ],
+          "op": "not"
+        },
+        "title": "來源上的都有結果"
+      }
+    }
+  },
+  "id": "01a2b414-937a-71fc-9bf4-fa620559f881",
+  "notes": "出處：18 §2「還沒算完時」〔共識：D499〕〔推得：D499、D505〕：少了結果的 readiness 會少列矛盾，證據的層級也不對。base 上沒有結果的位置當成 base 上沒有。〔缺口 #347-58｜只檢查一部分〕補好後：寫出等待和背景繼續算的步驟；現在只檢查等完之後的回應。",
+  "parent": "01a2b414-937a-71ed-800e-42721c64f879",
+  "rank": "a4",
+  "statement": [
+    {
+      "text": "範圍內的檢查還沒算完時不給材料，也不給半份：最多等 "
+    },
+    {
+      "number": "40"
+    },
+    {
+      "text": " 秒，還沒好就回報還剩幾個，檢查在背景繼續，再要一次接著等。來源上算過、沒有結果的也不給，列出是哪幾個；再要一次會再算一次。一次給整份、分頁或用 uri 讀一個節點都一樣要等，選了哪些種類也一樣。範圍外的檢查不影響；base 上沒有結果的不擋。"
+    }
+  ]
+}

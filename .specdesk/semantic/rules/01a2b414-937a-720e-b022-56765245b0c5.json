@@ -1,0 +1,113 @@
+{
+  "expression": {
+    "formulas": {
+      "01a2b414-981c-73a7-b4c7-19f7db959aba": {
+        "expression": {
+          "as": "t",
+          "list": "01a2b414-937a-720d-9f20-0af19c4f823c",
+          "of": {
+            "record": {
+              "01a2b414-981c-73be-8085-9d87f4157a5f": {
+                "field": "01a2b414-94b3-75d6-a218-7f2e4d4e7084",
+                "of": "t"
+              }
+            }
+          },
+          "op": "collect",
+          "where": {
+            "args": [
+              {
+                "as": "f",
+                "holds": {
+                  "args": [
+                    {
+                      "field": "01a2b414-94b3-75d7-acf0-4f66da885595",
+                      "of": "t"
+                    },
+                    {
+                      "field": "01a2b414-981c-73ba-be4b-0096e488562c",
+                      "of": "f"
+                    }
+                  ],
+                  "op": "contains"
+                },
+                "list": {
+                  "formula": "01a2b414-981c-73a4-a688-b31b1a7006cd"
+                },
+                "op": "exists"
+              },
+              {
+                "as": "r",
+                "holds": {
+                  "args": [
+                    {
+                      "as": "zz",
+                      "holds": {
+                        "args": [
+                          {
+                            "field": "01a2b414-981c-73b9-84f0-7267f345e10f",
+                            "of": "zz"
+                          },
+                          {
+                            "field": "01a2b288-07a1-775b-af87-99a87c14a82b",
+                            "of": "r"
+                          }
+                        ],
+                        "op": "eq"
+                      },
+                      "list": {
+                        "formula": "01a2b414-981c-73a3-99a2-43ed6a63e1c6"
+                      },
+                      "op": "exists"
+                    },
+                    {
+                      "args": [
+                        {
+                          "field": "01a2b414-94b3-75d7-acf0-4f66da885595",
+                          "of": "t"
+                        },
+                        {
+                          "field": "01a2b288-07a1-775c-9f4c-0307f83699ee",
+                          "of": "r"
+                        }
+                      ],
+                      "op": "contains"
+                    }
+                  ],
+                  "op": "all"
+                },
+                "list": "01a2b288-001c-74f6-b476-11504a6aa020",
+                "op": "exists"
+              }
+            ],
+            "op": "any"
+          }
+        },
+        "key": "materialStories",
+        "title": "附上摘要的 Story",
+        "type": {
+          "fields": [
+            {
+              "id": "01a2b414-981c-73be-8085-9d87f4157a5f",
+              "key": "story",
+              "title": "Story",
+              "type": {
+                "type": "text"
+              }
+            }
+          ],
+          "type": "list"
+        }
+      }
+    }
+  },
+  "id": "01a2b414-937a-720e-b022-56765245b0c5",
+  "notes": "出處：18 §2 展開規則第 1 步〔共識：D156、D389〕。範圍是 Scenario 時，D389 只說 Feature 列成參照，沒有提到 Story，所以沒有摘要；附上會不會更有用，見留言串。",
+  "parent": "01a2b414-937a-71ee-847e-1d4371c7daff",
+  "rank": "a3",
+  "statement": [
+    {
+      "text": "附上動機 Story 的摘要：motivates 指到開始的 Feature，或開始的 Rule 所屬的 Feature 的 Story。摘要是角色、目的和價值。"
+    }
+  ]
+}

@@ -1,0 +1,150 @@
+{
+  "expression": {
+    "formulas": {
+      "01a2b414-981c-73a6-bb2e-4a50296255f5": {
+        "expression": {
+          "as": "s",
+          "list": "01a2b288-001c-74f7-9b7e-aeafc490bc28",
+          "of": {
+            "record": {
+              "01a2b414-981c-73bd-9f0c-b41dd83c1f3e": {
+                "field": "01a2b288-07a1-775f-842a-aa41a22eed9b",
+                "of": "s"
+              }
+            }
+          },
+          "op": "collect",
+          "where": {
+            "args": [
+              {
+                "args": [
+                  {
+                    "field": "01a2b288-07a1-775f-842a-aa41a22eed9b",
+                    "of": "s"
+                  },
+                  {
+                    "noun": "01a2b414-937a-7207-8d8a-6d2d731c459e"
+                  }
+                ],
+                "op": "eq"
+              },
+              {
+                "args": [
+                  {
+                    "as": "q",
+                    "holds": {
+                      "args": [
+                        {
+                          "field": "01a2b288-07a1-7760-a06e-0ba36de533e4",
+                          "of": "s"
+                        },
+                        {
+                          "field": "01a2b414-981c-73b9-84f0-7267f345e10f",
+                          "of": "q"
+                        }
+                      ],
+                      "op": "contains"
+                    },
+                    "list": {
+                      "formula": "01a2b414-981c-73a3-99a2-43ed6a63e1c6"
+                    },
+                    "op": "exists"
+                  },
+                  {
+                    "as": "f",
+                    "holds": {
+                      "args": [
+                        {
+                          "field": "01a2b288-07a1-7760-a06e-0ba36de533e4",
+                          "of": "s"
+                        },
+                        {
+                          "field": "01a2b414-981c-73ba-be4b-0096e488562c",
+                          "of": "f"
+                        }
+                      ],
+                      "op": "contains"
+                    },
+                    "list": {
+                      "formula": "01a2b414-981c-73a4-a688-b31b1a7006cd"
+                    },
+                    "op": "exists"
+                  },
+                  {
+                    "as": "o",
+                    "holds": {
+                      "args": [
+                        {
+                          "as": "zz",
+                          "holds": {
+                            "args": [
+                              {
+                                "field": "01a2b414-981c-73ba-be4b-0096e488562c",
+                                "of": "zz"
+                              },
+                              {
+                                "field": "01a2b288-07a1-775c-9f4c-0307f83699ee",
+                                "of": "o"
+                              }
+                            ],
+                            "op": "eq"
+                          },
+                          "list": {
+                            "formula": "01a2b414-981c-73a4-a688-b31b1a7006cd"
+                          },
+                          "op": "exists"
+                        },
+                        {
+                          "args": [
+                            {
+                              "field": "01a2b288-07a1-7760-a06e-0ba36de533e4",
+                              "of": "s"
+                            },
+                            {
+                              "field": "01a2b288-07a1-775b-af87-99a87c14a82b",
+                              "of": "o"
+                            }
+                          ],
+                          "op": "contains"
+                        }
+                      ],
+                      "op": "all"
+                    },
+                    "list": "01a2b288-001c-74f6-b476-11504a6aa020",
+                    "op": "exists"
+                  }
+                ],
+                "op": "any"
+              }
+            ],
+            "op": "any"
+          }
+        },
+        "key": "materialScenarios",
+        "title": "帶進來的 Scenario",
+        "type": {
+          "fields": [
+            {
+              "id": "01a2b414-981c-73bd-9f0c-b41dd83c1f3e",
+              "key": "scenario",
+              "title": "Scenario",
+              "type": {
+                "type": "text"
+              }
+            }
+          ],
+          "type": "list"
+        }
+      }
+    }
+  },
+  "id": "01a2b414-937a-720c-836e-4016642145f3",
+  "notes": "出處：18 §2 展開規則第 1 步〔共識：D156、D389〕〔推得：D336〕。要看另一條 Rule 的 Scenario，把範圍指定成那條 Rule。",
+  "parent": "01a2b414-937a-71ee-847e-1d4371c7daff",
+  "rank": "a2",
+  "statement": [
+    {
+      "text": "帶進來的 Scenario 是：示範開始的 Rule、開始的 Feature，或這個 Feature 底下的 Rule 的。只因為 constrains 帶進來的 Rule，它的 Scenario 不帶。範圍是 Scenario 時，只有它自己。"
+    }
+  ]
+}

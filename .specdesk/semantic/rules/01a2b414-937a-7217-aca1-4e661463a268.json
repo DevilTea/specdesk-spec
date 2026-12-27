@@ -1,0 +1,170 @@
+{
+  "expression": {
+    "formulas": {
+      "01a2b414-981c-73b0-8a6b-9ed9d696f61b": {
+        "expression": {
+          "as": "e",
+          "list": "01a2b414-937a-7216-b90f-273596a6d537",
+          "of": {
+            "record": {
+              "01a2b414-981d-7632-af27-ad7cacd6490e": {
+                "field": "01a2b414-94b4-7606-ab08-d05c986991dd",
+                "of": "e"
+              },
+              "01a2b414-981d-7633-a7ce-d13d4cc3384b": {
+                "field": "01a2b414-94b4-7607-ab02-b37057ee176d",
+                "of": "e"
+              }
+            }
+          },
+          "op": "collect",
+          "where": {
+            "args": [
+              {
+                "args": [
+                  {
+                    "args": [
+                      {
+                        "noun": "01a2b414-937a-71f6-bdef-e2b0c6520d9d"
+                      }
+                    ],
+                    "op": "isPresent"
+                  }
+                ],
+                "op": "not"
+              },
+              {
+                "args": [
+                  {
+                    "noun": "01a2b414-937a-71f6-bdef-e2b0c6520d9d"
+                  },
+                  {
+                    "literal": {
+                      "type": "enum",
+                      "value": "01a2b414-94b0-7426-8cc3-889beebe902d"
+                    }
+                  }
+                ],
+                "op": "contains"
+              },
+              {
+                "args": [
+                  {
+                    "args": [
+                      {
+                        "field": "01a2b414-94b4-7608-abdd-ec2d9172c311",
+                        "of": "e"
+                      }
+                    ],
+                    "op": "isPresent"
+                  }
+                ],
+                "op": "not"
+              },
+              {
+                "args": [
+                  {
+                    "args": [
+                      {
+                        "field": "01a2b414-94b4-7608-abdd-ec2d9172c311",
+                        "of": "e"
+                      }
+                    ],
+                    "op": "isPresent"
+                  },
+                  {
+                    "args": [
+                      {
+                        "noun": "01a2b414-937a-71f6-bdef-e2b0c6520d9d"
+                      },
+                      {
+                        "args": [
+                          {
+                            "field": "01a2b414-94b4-7608-abdd-ec2d9172c311",
+                            "of": "e"
+                          },
+                          {
+                            "literal": {
+                              "type": "enum",
+                              "value": "01a2b414-94b0-7420-a106-0146f0ae0d27"
+                            }
+                          }
+                        ],
+                        "op": "coalesce"
+                      }
+                    ],
+                    "op": "contains"
+                  }
+                ],
+                "op": "all"
+              }
+            ],
+            "op": "any"
+          }
+        },
+        "key": "pinnedResources",
+        "title": "鎖定的資源",
+        "type": {
+          "fields": [
+            {
+              "id": "01a2b414-981d-7632-af27-ad7cacd6490e",
+              "key": "node",
+              "title": "資源",
+              "type": {
+                "type": "text"
+              }
+            },
+            {
+              "id": "01a2b414-981d-7633-a7ce-d13d4cc3384b",
+              "key": "digest",
+              "title": "digest",
+              "type": {
+                "type": "text"
+              }
+            }
+          ],
+          "type": "list"
+        }
+      },
+      "01a2b501-1004-717c-8546-435eb357a354": {
+        "expression": {
+          "as": "e",
+          "list": "01a2b414-937a-7216-b90f-273596a6d537",
+          "of": {
+            "record": {
+              "01a2b501-1004-7182-8016-68b2a9de0aa9": {
+                "field": "01a2b414-94b4-7606-ab08-d05c986991dd",
+                "of": "e"
+              }
+            }
+          },
+          "op": "collect"
+        },
+        "key": "expandedNodeList",
+        "title": "展開的節點清單",
+        "type": {
+          "fields": [
+            {
+              "id": "01a2b501-1004-7182-8016-68b2a9de0aa9",
+              "key": "node",
+              "title": "資源",
+              "type": {
+                "type": "text"
+              }
+            }
+          ],
+          "type": "list"
+        }
+      }
+    }
+  },
+  "id": "01a2b414-937a-7217-aca1-4e661463a268",
+  "notes": "出處：18 §2「pinned」〔共識：D281、D461、D478〕〔推得：D93、D156、D281〕、§2.1「pin 的單位」〔共識：D321、D357、D362、D428〕。準備度看的是範圍內全部的內容，所以全記。節點清單照舊全記〔共識：D461 (3)〕。",
+  "parent": "01a2b414-937a-71ef-8f00-ff3cf0d3b77d",
+  "rank": "a0",
+  "statement": [
+    {
+      "text": "材料鎖定它帶的每個資源當時的內容，各記一筆 digest：每個節點、每一列例子、每個公式、Predicate 和決策表各一筆，帶摘要的 Story 和範例資料也是。只要了某幾類時，只記那幾類和一律都帶的；要了準備度時全部都記。只列參照的不記。另外完整記下這次展開到哪些節點，不管要了哪幾類；它只給人看範圍，不拿來判斷過期。"
+    }
+  ]
+}

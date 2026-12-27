@@ -1,0 +1,89 @@
+{
+  "anchors": [
+    {
+      "kind": "condition",
+      "operationId": "01a2b414-937a-71fe-92ff-3b773905463e",
+      "outcome": "01a2b414-94b1-7364-8ff8-25a789c36390",
+      "predicate": "01a2b414-981c-7398-b636-6673aee135b9"
+    },
+    {
+      "kind": "condition",
+      "operationId": "01a2b414-937a-71fe-92ff-3b773905463e",
+      "outcome": "01a2b414-94b1-7365-a208-070dbd764afa",
+      "predicate": "01a2b414-981c-7399-9195-5923a6ad2aed"
+    },
+    {
+      "kind": "condition",
+      "operationId": "01a2b414-937a-71fe-92ff-3b773905463e",
+      "outcome": "01a2b414-94b1-7366-be08-40e5d1a0999c",
+      "predicate": "01a2b414-981c-739a-802c-b9986a1837cc"
+    }
+  ],
+  "expression": {
+    "predicates": {
+      "01a2b414-981c-7398-b636-6673aee135b9": {
+        "key": "scopeNodeExists",
+        "predicate": {
+          "args": [
+            {
+              "noun": "01a2b414-937a-71f3-8f62-352d5266edb7"
+            },
+            {
+              "literal": {
+                "type": "enum",
+                "value": "01a2b414-94b0-7419-9e55-2db4d5f781bf"
+              }
+            }
+          ],
+          "op": "neq"
+        },
+        "title": "範圍的節點存在"
+      },
+      "01a2b414-981c-7399-9195-5923a6ad2aed": {
+        "key": "scopeNodeIsLive",
+        "predicate": {
+          "args": [
+            {
+              "noun": "01a2b414-937a-71f3-8f62-352d5266edb7"
+            },
+            {
+              "literal": {
+                "type": "enum",
+                "value": "01a2b414-94b0-7418-af03-5bb69914448b"
+              }
+            }
+          ],
+          "op": "neq"
+        },
+        "title": "範圍的節點沒有刪除"
+      },
+      "01a2b414-981c-739a-802c-b9986a1837cc": {
+        "key": "scopeKindIsAllowed",
+        "predicate": {
+          "args": [
+            {
+              "noun": "01a2b414-937a-71f2-a1f2-7b666ecb497f"
+            },
+            {
+              "literal": {
+                "type": "enum",
+                "value": "01a2b414-94b0-7416-b107-9a9ccadebaed"
+              }
+            }
+          ],
+          "op": "neq"
+        },
+        "title": "可以當範圍"
+      }
+    }
+  },
+  "id": "01a2b414-937a-71f4-96aa-08f1c0c04ea1",
+  "notes": "出處：18 §2「輸入」〔共識：D156、D461、D475〕〔推得：D46、D250〕、§2.1（範圍可以是 Lifecycle）。View、Flow 和應用要啟用 UI 模組，API operation 和服務要啟用 API 模組（D46）；沒有啟用時沒有這些節點可以指定。",
+  "parent": "01a2b414-937a-71ed-800e-42721c64f879",
+  "rank": "a1",
+  "statement": [
+    {
+      "text": "範圍是一個 Feature、Rule、Scenario、Lifecycle、View、Flow、應用、API operation 或 API 的服務。節點不存在、已軟刪除，或是別的種類時拒絕，說明是哪一種。"
+    }
+  ]
+}

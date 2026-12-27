@@ -1,0 +1,30 @@
+{
+  "definition": [
+    {
+      "text": "呼叫者另外帶了之前那份材料的 commit 時，用它重算的結果。"
+    }
+  ],
+  "id": "01a2b414-937a-721e-b2c4-45a8d6599e2f",
+  "key": "heldCommit",
+  "title": "之前的 commit 算出什麼",
+  "type": {
+    "type": "enum",
+    "values": [
+      {
+        "id": "01a2b414-94b5-7415-a378-2f48fed283ef",
+        "title": "沒有帶",
+        "value": "notGiven"
+      },
+      {
+        "id": "01a2b414-94b5-7416-ae39-025619377372",
+        "title": "算出來的 contextId 和手上的相同",
+        "value": "reproduces"
+      },
+      {
+        "id": "01a2b414-94b5-7417-b589-8507227a66b7",
+        "title": "算出來的不同，或那個 commit 已經讀不到",
+        "value": "doesNotReproduce"
+      }
+    ]
+  }
+}

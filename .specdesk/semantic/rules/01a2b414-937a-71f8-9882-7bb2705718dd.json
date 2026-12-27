@@ -1,0 +1,91 @@
+{
+  "anchors": [
+    {
+      "kind": "condition",
+      "operationId": "01a2b414-937a-71fe-92ff-3b773905463e",
+      "outcome": "01a2b414-94b1-7362-b2a6-8b94e0d176f0",
+      "predicate": "01a2b414-981c-739b-8d66-e62e03d1b548"
+    }
+  ],
+  "expression": {
+    "predicates": {
+      "01a2b414-981c-739b-8d66-e62e03d1b548": {
+        "key": "materialsRequestIsValid",
+        "predicate": {
+          "args": [
+            {
+              "args": [
+                {
+                  "noun": "01a2b414-937a-71f0-98cf-76ce89078442"
+                },
+                {
+                  "literal": {
+                    "type": "enum",
+                    "value": "01a2b414-93a4-75e0-a739-7e89c3e8c47f"
+                  }
+                }
+              ],
+              "op": "neq"
+            },
+            {
+              "args": [
+                {
+                  "noun": "01a2b414-937a-71f7-988f-f233a770c2ce"
+                }
+              ],
+              "op": "isEmpty"
+            },
+            {
+              "args": [
+                {
+                  "args": [
+                    {
+                      "args": [
+                        {
+                          "noun": "01a2b414-937a-71f6-bdef-e2b0c6520d9d"
+                        }
+                      ],
+                      "op": "isPresent"
+                    }
+                  ],
+                  "op": "not"
+                },
+                {
+                  "args": [
+                    {
+                      "args": [
+                        {
+                          "noun": "01a2b414-937a-71f6-bdef-e2b0c6520d9d"
+                        }
+                      ],
+                      "op": "isEmpty"
+                    }
+                  ],
+                  "op": "not"
+                }
+              ],
+              "op": "any"
+            }
+          ],
+          "op": "all"
+        },
+        "title": "來源和材料種類寫得對"
+      }
+    }
+  },
+  "id": "01a2b414-937a-71f8-9882-7bb2705718dd",
+  "notes": "出處：18 §2「參數」〔共識：D458、D461、D478〕。HTTP 寫成逗號分隔，判斷和 MCP 相同。沒有指定來源也是要求寫得不對，見來源那一條。",
+  "parent": "01a2b414-937a-71ed-800e-42721c64f879",
+  "rank": "a2",
+  "statement": [
+    {
+      "text": "可以指定只要哪幾類"
+    },
+    {
+      "ref": "01a2b414-937a-71f5-8cc7-3a7da74a6f8e"
+    },
+    {
+      "text": "，沒有指定時全部都給。寫了空的清單，或有不認得的種類時拒絕。"
+    }
+  ]
+}

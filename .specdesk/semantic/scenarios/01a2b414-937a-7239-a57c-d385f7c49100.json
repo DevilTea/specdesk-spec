@@ -1,0 +1,108 @@
+{
+  "demonstrates": [
+    "01a2b414-937a-7221-8c72-b7280c939a30"
+  ],
+  "examples": {
+    "expects": [
+      {
+        "id": "01a2b414-9e3f-75a8-97c7-9b0cf5db22e8",
+        "source": {
+          "output": "01a2b414-9839-7437-af04-5828a4c0875b"
+        }
+      },
+      {
+        "id": "01a2b414-9e3f-75a9-93ea-7aa5605cd0f4",
+        "source": {
+          "output": "01a2b414-9839-7438-b6f3-4819bac6736b"
+        }
+      }
+    ],
+    "inputs": [
+      {
+        "id": "01a2b414-9e3f-75a7-b573-20b630300599",
+        "source": {
+          "noun": "01a2b414-937a-7220-9146-4b08c9521a29"
+        }
+      }
+    ],
+    "rows": [
+      {
+        "expect": {
+          "01a2b414-9e3f-75a8-97c7-9b0cf5db22e8": true,
+          "01a2b414-9e3f-75a9-93ea-7aa5605cd0f4": false
+        },
+        "id": "01a2b414-9e3f-75aa-bf18-bac6fb133b73",
+        "source": "requirement",
+        "title": "沒有改",
+        "values": {
+          "01a2b414-9e3f-75a7-b573-20b630300599": "01a2b414-94b5-7418-91b5-9a92bcfd47e6"
+        }
+      },
+      {
+        "expect": {
+          "01a2b414-9e3f-75a8-97c7-9b0cf5db22e8": true,
+          "01a2b414-9e3f-75a9-93ea-7aa5605cd0f4": true
+        },
+        "id": "01a2b414-9e3f-75ab-9303-976d03f03d11",
+        "source": "requirement",
+        "title": "statement 改了",
+        "values": {
+          "01a2b414-9e3f-75a7-b573-20b630300599": "01a2b414-94b5-7419-9103-91cde4889be9"
+        }
+      },
+      {
+        "expect": {
+          "01a2b414-9e3f-75a8-97c7-9b0cf5db22e8": false,
+          "01a2b414-9e3f-75a9-93ea-7aa5605cd0f4": false
+        },
+        "id": "01a2b414-9e3f-75ac-b262-312be00b70ca",
+        "source": "requirement",
+        "title": "搬到別的 Feature，不在材料裡了",
+        "values": {
+          "01a2b414-9e3f-75a7-b573-20b630300599": "01a2b414-94b5-741a-9e65-fcb2f5eba739"
+        }
+      }
+    ]
+  },
+  "given": [
+    {
+      "text": [
+        {
+          "text": "材料裡有 Rule「夜間門禁」的 uri"
+        }
+      ]
+    }
+  ],
+  "id": "01a2b414-937a-7239-a57c-d385f7c49100",
+  "then": [
+    {
+      "text": [
+        {
+          "text": "給了內容："
+        },
+        {
+          "value": "01a2b414-9e3f-75a8-97c7-9b0cf5db22e8"
+        },
+        {
+          "text": "；標明改過："
+        },
+        {
+          "value": "01a2b414-9e3f-75a9-93ea-7aa5605cd0f4"
+        }
+      ]
+    }
+  ],
+  "title": "用材料裡的 uri 讀一個節點",
+  "when": [
+    {
+      "text": [
+        {
+          "text": "Agent 用它讀這條 Rule，它現在："
+        },
+        {
+          "value": "01a2b414-9e3f-75a7-b573-20b630300599"
+        }
+      ]
+    }
+  ]
+}

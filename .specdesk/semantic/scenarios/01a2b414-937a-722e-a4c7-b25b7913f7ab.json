@@ -1,0 +1,187 @@
+{
+  "demonstrates": [
+    "01a2b414-937a-7206-a576-bffab59d884c"
+  ],
+  "examples": {
+    "expects": [
+      {
+        "id": "01a2b414-9e3b-7299-aab3-4da02a8753f5",
+        "source": {
+          "formula": "01a2b414-981c-73a2-8fc6-87ec7e5062f2"
+        }
+      },
+      {
+        "id": "01a2b440-394c-7775-a1ca-369877c3d777",
+        "source": {
+          "predicate": "01a2b440-2d9d-738a-97fc-ec03726a4986"
+        }
+      },
+      {
+        "id": "01a2b414-9e3b-729a-93ca-2b5e2c46583f",
+        "source": {
+          "output": "01a2b414-9839-7414-945d-9606164c84bb"
+        }
+      }
+    ],
+    "inputs": [
+      {
+        "id": "01a2b414-9e3b-7296-9836-0f7b6e0c0586",
+        "source": {
+          "noun": "01a2b414-937a-7203-ae34-680ae3aea8e4"
+        }
+      },
+      {
+        "id": "01a2b414-9e3b-7297-b6ff-6654db02b22c",
+        "source": {
+          "noun": "01a2b414-937a-7204-a5a0-1433bcc8e7ec"
+        }
+      },
+      {
+        "id": "01a2b414-9e3b-7298-bef5-ccf628d1a0e4",
+        "source": {
+          "noun": "01a2b414-937a-7205-8bbc-c9f569e996b2"
+        }
+      }
+    ],
+    "rows": [
+      {
+        "expect": {
+          "01a2b414-9e3b-7299-aab3-4da02a8753f5": "50",
+          "01a2b414-9e3b-729a-93ca-2b5e2c46583f": true,
+          "01a2b440-394c-7775-a1ca-369877c3d777": true
+        },
+        "id": "01a2b414-9e3b-729b-8e45-eb425fe42e2b",
+        "source": "requirement",
+        "title": "沒有指定筆數的第一頁",
+        "values": {
+          "01a2b414-9e3b-7296-9836-0f7b6e0c0586": null,
+          "01a2b414-9e3b-7297-b6ff-6654db02b22c": true,
+          "01a2b414-9e3b-7298-bef5-ccf628d1a0e4": "01a2b414-94b2-7389-b49d-4c85d5122a9a"
+        }
+      },
+      {
+        "expect": {
+          "01a2b414-9e3b-7299-aab3-4da02a8753f5": "200",
+          "01a2b414-9e3b-729a-93ca-2b5e2c46583f": false,
+          "01a2b440-394c-7775-a1ca-369877c3d777": true
+        },
+        "id": "01a2b414-9e3b-729c-8435-f2da06d6681a",
+        "source": "requirement",
+        "title": "第二頁不再帶其他部分",
+        "values": {
+          "01a2b414-9e3b-7296-9836-0f7b6e0c0586": "200",
+          "01a2b414-9e3b-7297-b6ff-6654db02b22c": false,
+          "01a2b414-9e3b-7298-bef5-ccf628d1a0e4": "01a2b414-94b2-7389-b49d-4c85d5122a9a"
+        }
+      },
+      {
+        "expect": {
+          "01a2b414-9e3b-7299-aab3-4da02a8753f5": "50",
+          "01a2b414-9e3b-729a-93ca-2b5e2c46583f": true,
+          "01a2b440-394c-7775-a1ca-369877c3d777": true
+        },
+        "id": "01a2b414-9e3b-729d-af6f-af361aaa8de7",
+        "source": "requirement",
+        "title": "第二頁照樣有 contextId",
+        "values": {
+          "01a2b414-9e3b-7296-9836-0f7b6e0c0586": null,
+          "01a2b414-9e3b-7297-b6ff-6654db02b22c": false,
+          "01a2b414-9e3b-7298-bef5-ccf628d1a0e4": "01a2b414-94b2-7385-8c78-47299015753d"
+        }
+      },
+      {
+        "expect": {
+          "01a2b414-9e3b-7299-aab3-4da02a8753f5": "201",
+          "01a2b414-9e3b-729a-93ca-2b5e2c46583f": true,
+          "01a2b440-394c-7775-a1ca-369877c3d777": false
+        },
+        "id": "01a2b440-394d-73df-8f31-30a5093aee11",
+        "source": "requirement",
+        "title": "一頁要 201 筆",
+        "values": {
+          "01a2b414-9e3b-7296-9836-0f7b6e0c0586": "201",
+          "01a2b414-9e3b-7297-b6ff-6654db02b22c": true,
+          "01a2b414-9e3b-7298-bef5-ccf628d1a0e4": "01a2b414-94b2-7386-8e09-793f3a6b2fce"
+        }
+      },
+      {
+        "expect": {
+          "01a2b414-9e3b-7299-aab3-4da02a8753f5": "1",
+          "01a2b414-9e3b-729a-93ca-2b5e2c46583f": true,
+          "01a2b440-394c-7775-a1ca-369877c3d777": true
+        },
+        "id": "01a2b414-9e3b-729e-a478-9ac16205cfab",
+        "source": "derived",
+        "title": "一頁只要一筆",
+        "values": {
+          "01a2b414-9e3b-7296-9836-0f7b6e0c0586": "1",
+          "01a2b414-9e3b-7297-b6ff-6654db02b22c": true,
+          "01a2b414-9e3b-7298-bef5-ccf628d1a0e4": "01a2b414-94b2-7386-8e09-793f3a6b2fce"
+        }
+      }
+    ]
+  },
+  "given": [
+    {
+      "text": [
+        {
+          "text": "第一頁："
+        },
+        {
+          "value": "01a2b414-9e3b-7297-b6ff-6654db02b22c"
+        }
+      ]
+    }
+  ],
+  "id": "01a2b414-937a-722e-a4c7-b25b7913f7ab",
+  "then": [
+    {
+      "text": [
+        {
+          "text": "一頁最多 "
+        },
+        {
+          "value": "01a2b414-9e3b-7299-aab3-4da02a8753f5"
+        },
+        {
+          "text": " 筆，可以要這麼多："
+        },
+        {
+          "value": "01a2b440-394c-7775-a1ca-369877c3d777"
+        }
+      ]
+    },
+    {
+      "text": [
+        {
+          "text": "有「"
+        },
+        {
+          "value": "01a2b414-9e3b-7298-bef5-ccf628d1a0e4"
+        },
+        {
+          "text": "」："
+        },
+        {
+          "value": "01a2b414-9e3b-729a-93ca-2b5e2c46583f"
+        }
+      ]
+    }
+  ],
+  "title": "MCP 的一頁有什麼",
+  "when": [
+    {
+      "text": [
+        {
+          "text": "Agent 要求每頁 "
+        },
+        {
+          "value": "01a2b414-9e3b-7296-9836-0f7b6e0c0586"
+        },
+        {
+          "text": " 筆"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "definition": [
+    {
+      "text": "來源裡的每個正式 View、Flow 和 API operation，和它屬於哪些應用或服務。"
+    }
+  ],
+  "id": "01a2b414-937a-7208-93f4-34e7afb4d2c1",
+  "key": "interfaceNodes",
+  "notes": "Flow 屬於它走到的每個 View 的應用（14 §2，D475）。API operation 屬於所在文件的服務（16 §1）。",
+  "title": "介面的節點",
+  "type": {
+    "fields": [
+      {
+        "id": "01a2b414-94b2-738a-bd3b-072880cfe14c",
+        "key": "id",
+        "title": "ID",
+        "type": {
+          "type": "text"
+        }
+      },
+      {
+        "id": "01a2b414-94b2-738b-b0e8-5408ef0ebe81",
+        "key": "kind",
+        "title": "哪一種",
+        "type": {
+          "type": "enum",
+          "values": [
+            {
+              "id": "01a2b414-94b2-738c-bb5f-cbc8153d9313",
+              "title": "正式 View",
+              "value": "view"
+            },
+            {
+              "id": "01a2b414-94b2-738d-afcd-b43e0f6f0636",
+              "title": "Flow",
+              "value": "flow"
+            },
+            {
+              "id": "01a2b414-94b2-738e-8462-b35511d4f3d9",
+              "title": "API operation",
+              "value": "apiOperation"
+            }
+          ]
+        }
+      },
+      {
+        "id": "01a2b414-94b2-738f-a6fd-f09f6c670393",
+        "key": "containers",
+        "title": "所屬的應用或服務",
+        "type": {
+          "of": {
+            "type": "text"
+          },
+          "type": "set"
+        }
+      }
+    ],
+    "identity": "01a2b414-94b2-738a-bd3b-072880cfe14c",
+    "type": "list"
+  }
+}

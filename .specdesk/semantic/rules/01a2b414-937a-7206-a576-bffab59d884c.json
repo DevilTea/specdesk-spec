@@ -1,0 +1,152 @@
+{
+  "anchors": [
+    {
+      "kind": "condition",
+      "operationId": "01a2b414-937a-71fe-92ff-3b773905463e",
+      "outcome": "01a2b414-94b1-7362-b2a6-8b94e0d176f0",
+      "predicate": "01a2b440-2d9d-738a-97fc-ec03726a4986"
+    }
+  ],
+  "decisionTable": {
+    "hitPolicy": "unique",
+    "id": "01a2b414-9839-7411-8dd2-6935136cad64",
+    "inputs": [
+      {
+        "id": "01a2b414-9839-7412-a3ce-13a6faa8000b",
+        "source": {
+          "noun": "01a2b414-937a-7205-8bbc-c9f569e996b2"
+        }
+      },
+      {
+        "id": "01a2b414-9839-7413-9943-c0705db532f0",
+        "source": {
+          "noun": "01a2b414-937a-7204-a5a0-1433bcc8e7ec"
+        }
+      }
+    ],
+    "key": "pageFieldShown",
+    "outputs": [
+      {
+        "id": "01a2b414-9839-7414-945d-9606164c84bb",
+        "key": "shown",
+        "title": "有這個欄位",
+        "type": {
+          "type": "boolean"
+        }
+      }
+    ],
+    "rules": [
+      {
+        "id": "01a2b414-9839-7415-8719-b5ee2b5403c8",
+        "key": "everyPage",
+        "then": {
+          "01a2b414-9839-7414-945d-9606164c84bb": true
+        },
+        "when": {
+          "01a2b414-9839-7412-a3ce-13a6faa8000b": [
+            "01a2b414-94b2-7385-8c78-47299015753d",
+            "01a2b414-94b2-7386-8e09-793f3a6b2fce",
+            "01a2b414-94b2-7387-9797-7c2f1f1aa7e8",
+            "01a2b414-94b2-7388-b938-4bfa9bea566a"
+          ]
+        }
+      },
+      {
+        "id": "01a2b414-9839-7416-a6d2-055cfc6286c2",
+        "key": "first",
+        "then": {
+          "01a2b414-9839-7414-945d-9606164c84bb": true
+        },
+        "when": {
+          "01a2b414-9839-7412-a3ce-13a6faa8000b": "01a2b414-94b2-7389-b49d-4c85d5122a9a",
+          "01a2b414-9839-7413-9943-c0705db532f0": true
+        }
+      },
+      {
+        "id": "01a2b414-9839-7417-a565-b0ca18a777cd",
+        "key": "later",
+        "then": {
+          "01a2b414-9839-7414-945d-9606164c84bb": false
+        },
+        "when": {
+          "01a2b414-9839-7412-a3ce-13a6faa8000b": "01a2b414-94b2-7389-b49d-4c85d5122a9a",
+          "01a2b414-9839-7413-9943-c0705db532f0": false
+        }
+      }
+    ],
+    "title": "哪一頁有哪些欄位"
+  },
+  "expression": {
+    "formulas": {
+      "01a2b414-981c-73a2-8fc6-87ec7e5062f2": {
+        "expression": {
+          "args": [
+            {
+              "noun": "01a2b414-937a-7203-ae34-680ae3aea8e4"
+            },
+            {
+              "literal": {
+                "type": "integer",
+                "value": "50"
+              }
+            }
+          ],
+          "op": "coalesce"
+        },
+        "key": "pageSizeInUse",
+        "title": "這一頁最多幾筆",
+        "type": {
+          "min": "1",
+          "type": "integer"
+        }
+      }
+    },
+    "predicates": {
+      "01a2b440-2d9d-738a-97fc-ec03726a4986": {
+        "key": "pageSizeIsAllowed",
+        "predicate": {
+          "args": [
+            {
+              "formula": "01a2b414-981c-73a2-8fc6-87ec7e5062f2"
+            },
+            {
+              "literal": {
+                "type": "integer",
+                "value": "200"
+              }
+            }
+          ],
+          "op": "lte"
+        },
+        "title": "沒有超過一頁的上限"
+      }
+    }
+  },
+  "id": "01a2b414-937a-7206-a576-bffab59d884c",
+  "notes": "出處：18 §2「介面和分頁」〔推得：D78、D84〕。超過時拒絕是 owner 2026-12-26 的原則（specdesk#347），由協調者定。HTTP 不分頁，沒有這個參數。",
+  "parent": "01a2b414-937a-71ed-800e-42721c64f879",
+  "rank": "aA",
+  "statement": [
+    {
+      "text": "MCP 的一頁預設 "
+    },
+    {
+      "number": "50"
+    },
+    {
+      "text": " 筆節點，最多 "
+    },
+    {
+      "number": "200"
+    },
+    {
+      "text": " 筆。第一頁帶材料的其他部分，之後的頁只帶 contextId、這一頁的節點、總數和下一頁的游標。要求超過 "
+    },
+    {
+      "number": "200"
+    },
+    {
+      "text": " 筆時拒絕，不會悄悄少給。"
+    }
+  ]
+}

@@ -1,6 +1,12 @@
 {
   "anchors": [
     {
+      "kind": "permission",
+      "operationId": "01a2b3e5-4c8c-7198-9658-fc2789ae9c81",
+      "outcome": "01a2b414-94b6-70b8-87d4-de48c35eabde",
+      "predicate": "01a2b414-981c-73b7-b586-fbda94e4984b"
+    },
+    {
       "kind": "effect",
       "operationId": "01a2b3e5-4c8c-7198-9658-fc2789ae9c81",
       "outcome": "01a2b3e5-9fbf-7033-874c-7350d0e8cc48"
@@ -211,6 +217,24 @@
           "op": "any"
         },
         "title": "沒有空位還有人在等"
+      },
+      "01a2b414-981c-73b7-b586-fbda94e4984b": {
+        "key": "callerMayChangeSnapshotLimit",
+        "predicate": {
+          "args": [
+            {
+              "noun": "01a2b414-937a-7226-b5a8-a79ed9e67eaa"
+            },
+            {
+              "literal": {
+                "type": "boolean",
+                "value": true
+              }
+            }
+          ],
+          "op": "eq"
+        },
+        "title": "可以改上限"
       }
     }
   },
@@ -220,7 +244,7 @@
   "rank": "aG",
   "statement": [
     {
-      "text": "上限調低時，正在產生的照樣做完，數量低於新的上限之前不開始新的。上限調高時，照要求的先後先讓在等的開始，所以不會有空位還有人在等。"
+      "text": "同時產生快照的上限是服務的設定，由管理服務的人改；專案的成員和任何一種 token 都不能改。上限調低時，正在產生的照樣做完，數量低於新的上限之前不開始新的。上限調高時，照要求的先後先讓在等的開始，所以不會有空位還有人在等。"
     }
   ]
 }

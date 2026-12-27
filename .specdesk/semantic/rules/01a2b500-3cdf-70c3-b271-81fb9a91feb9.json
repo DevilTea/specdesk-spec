@@ -1,0 +1,117 @@
+{
+  "expression": {
+    "formulas": {
+      "01a2b501-1004-717d-8e52-744896f1af8a": {
+        "expression": {
+          "as": "y",
+          "list": "01a2b1e9-0108-726d-835d-b5152082da55",
+          "op": "collect",
+          "where": {
+            "as": "p",
+            "holds": {
+              "args": [
+                {
+                  "args": [
+                    {
+                      "field": "01a2b1e9-0978-7361-b3ea-634df969357c",
+                      "of": "p"
+                    }
+                  ],
+                  "op": "isPresent"
+                },
+                {
+                  "args": [
+                    {
+                      "field": "01a2b1e9-0978-7361-b3ea-634df969357c",
+                      "of": "p"
+                    },
+                    {
+                      "field": "01a2b1e9-0978-7365-afd6-ae5391cbaef2",
+                      "of": "y"
+                    }
+                  ],
+                  "op": "eq"
+                },
+                {
+                  "as": "n",
+                  "holds": {
+                    "args": [
+                      {
+                        "args": [
+                          {
+                            "field": "01a2b414-94b2-738b-b0e8-5408ef0ebe81",
+                            "of": "n"
+                          },
+                          {
+                            "literal": {
+                              "type": "enum",
+                              "value": "01a2b414-94b2-738c-bb5f-cbc8153d9313"
+                            }
+                          }
+                        ],
+                        "op": "eq"
+                      },
+                      {
+                        "args": [
+                          {
+                            "field": "01a2b414-94b2-738f-a6fd-f09f6c670393",
+                            "of": "n"
+                          },
+                          {
+                            "field": "01a2b1e9-0978-735f-942a-b36bf8f52409",
+                            "of": "p"
+                          }
+                        ],
+                        "op": "contains"
+                      },
+                      {
+                        "as": "zz",
+                        "holds": {
+                          "args": [
+                            {
+                              "field": "01a2b414-981d-7630-be9d-67e4da41a872",
+                              "of": "zz"
+                            },
+                            {
+                              "field": "01a2b414-94b2-738a-bd3b-072880cfe14c",
+                              "of": "n"
+                            }
+                          ],
+                          "op": "eq"
+                        },
+                        "list": {
+                          "formula": "01a2b414-981c-73ae-a224-2f2b5305119e"
+                        },
+                        "op": "exists"
+                      }
+                    ],
+                    "op": "all"
+                  },
+                  "list": "01a2b414-937a-7208-93f4-34e7afb4d2c1",
+                  "op": "exists"
+                }
+              ],
+              "op": "all"
+            },
+            "list": "01a2b1e9-0108-726c-8477-8245ec5652f2",
+            "op": "exists"
+          }
+        },
+        "key": "pinnedDesignSystems",
+        "title": "用到的 Design System",
+        "type": {
+          "noun": "01a2b1e9-0108-726d-835d-b5152082da55"
+        }
+      }
+    }
+  },
+  "id": "01a2b500-3cdf-70c3-b271-81fb9a91feb9",
+  "notes": "出處：18 §2 的輸出 pinned.designSystems〔共識：D51、D52、D475〕。沒有指定 Design System 的應用沒有東西可以寫。Design System 換了版本算不算過期，RFC 沒有寫：版本不在展開的資源裡，所以現在不算，見留言串。",
+  "parent": "01a2b414-937a-71ef-8f00-ff3cf0d3b77d",
+  "rank": "a6",
+  "statement": [
+    {
+      "text": "材料帶了畫面時，寫出那些畫面所屬的每個應用用的是哪一套 Design System、哪一個版本。範圍跨幾個應用，就可能有幾套。"
+    }
+  ]
+}

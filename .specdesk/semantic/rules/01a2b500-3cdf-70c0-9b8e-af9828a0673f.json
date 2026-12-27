@@ -1,0 +1,153 @@
+{
+  "expression": {
+    "formulas": {
+      "01a2b501-1004-717a-9565-092b311a1d84": {
+        "expression": {
+          "as": "i",
+          "list": "01a2b500-3cdf-70be-841b-100ea30fbde2",
+          "of": {
+            "record": {
+              "01a2b501-1004-7180-a415-a23757e43980": {
+                "field": "01a2b500-5f49-75e6-8a3e-c503e2b622ae",
+                "of": "i"
+              }
+            }
+          },
+          "op": "collect",
+          "where": {
+            "args": [
+              {
+                "args": [
+                  {
+                    "field": "01a2b500-5f49-75e7-a7b9-c906fd5c95ba",
+                    "of": "i"
+                  },
+                  {
+                    "literal": {
+                      "type": "enum",
+                      "value": "01a2b500-5f49-75e8-8428-b45aed3bbfa0"
+                    }
+                  }
+                ],
+                "op": "eq"
+              },
+              {
+                "as": "l",
+                "holds": {
+                  "args": [
+                    {
+                      "args": [
+                        {
+                          "field": "01a2b500-5f49-75e3-b2c4-5ca21c3b3b8e",
+                          "of": "l"
+                        },
+                        {
+                          "field": "01a2b500-5f49-75e6-8a3e-c503e2b622ae",
+                          "of": "i"
+                        }
+                      ],
+                      "op": "eq"
+                    },
+                    {
+                      "args": [
+                        {
+                          "as": "zz",
+                          "holds": {
+                            "args": [
+                              {
+                                "field": "01a2b414-981c-73bd-9f0c-b41dd83c1f3e",
+                                "of": "zz"
+                              },
+                              {
+                                "field": "01a2b500-5f49-75e2-b22b-0186f08d53a1",
+                                "of": "l"
+                              }
+                            ],
+                            "op": "eq"
+                          },
+                          "list": {
+                            "formula": "01a2b414-981c-73a6-bb2e-4a50296255f5"
+                          },
+                          "op": "exists"
+                        },
+                        {
+                          "as": "zz",
+                          "holds": {
+                            "args": [
+                              {
+                                "field": "01a2b414-981d-7630-be9d-67e4da41a872",
+                                "of": "zz"
+                              },
+                              {
+                                "field": "01a2b500-5f49-75e2-b22b-0186f08d53a1",
+                                "of": "l"
+                              }
+                            ],
+                            "op": "eq"
+                          },
+                          "list": {
+                            "formula": "01a2b414-981c-73ae-a224-2f2b5305119e"
+                          },
+                          "op": "exists"
+                        },
+                        {
+                          "as": "zz",
+                          "holds": {
+                            "args": [
+                              {
+                                "field": "01a2b501-1004-717f-98c0-87d3b807ea0d",
+                                "of": "zz"
+                              },
+                              {
+                                "field": "01a2b500-5f49-75e2-b22b-0186f08d53a1",
+                                "of": "l"
+                              }
+                            ],
+                            "op": "eq"
+                          },
+                          "list": {
+                            "formula": "01a2b501-1004-7179-895c-5f149f96fdc6"
+                          },
+                          "op": "exists"
+                        }
+                      ],
+                      "op": "any"
+                    }
+                  ],
+                  "op": "all"
+                },
+                "list": "01a2b500-3cdf-70bc-a1d9-376290acc7e6",
+                "op": "exists"
+              }
+            ],
+            "op": "all"
+          }
+        },
+        "key": "materialFixtures",
+        "title": "帶進來的範例資料",
+        "type": {
+          "fields": [
+            {
+              "id": "01a2b501-1004-7180-a415-a23757e43980",
+              "key": "id",
+              "title": "範例資料",
+              "type": {
+                "type": "text"
+              }
+            }
+          ],
+          "type": "list"
+        }
+      }
+    }
+  },
+  "id": "01a2b500-3cdf-70c0-9b8e-af9828a0673f",
+  "notes": "出處：18 §2 的輸出 fixtures〔共識：D91、D93〕。",
+  "parent": "01a2b414-937a-71ee-847e-1d4371c7daff",
+  "rank": "aA",
+  "statement": [
+    {
+      "text": "帶進範圍內引用到的範例資料：帶進來的 Scenario、View、API operation 或測試案例引用的。沒有人引用的，和只有範圍外的節點引用的不帶。"
+    }
+  ]
+}

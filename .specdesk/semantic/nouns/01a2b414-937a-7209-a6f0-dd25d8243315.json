@@ -1,0 +1,76 @@
+{
+  "definition": [
+    {
+      "text": "介面的節點實現、說明、呼叫或實作哪個語意節點，和它走到、導覽到哪個 View。"
+    }
+  ],
+  "id": "01a2b414-937a-7209-a6f0-dd25d8243315",
+  "key": "interfaceLinks",
+  "notes": "出處：18 §2 展開規則第 0 步〔共識：D156、D463〕、14 §2、16 §1、21 §2。和 operationReferences、viewOperationCalls 說的是同一件事，這裡依介面的節點列。步驟指到 Variant 時，算那個 Variant 所屬的 View。",
+  "title": "介面連到的節點",
+  "type": {
+    "fields": [
+      {
+        "id": "01a2b414-94b2-7390-80c3-9fe5190b3b98",
+        "key": "from",
+        "title": "介面的節點",
+        "type": {
+          "type": "text"
+        }
+      },
+      {
+        "id": "01a2b414-94b2-7391-bbe5-df8b9a7b05e0",
+        "key": "link",
+        "title": "怎麼連",
+        "type": {
+          "type": "enum",
+          "values": [
+            {
+              "id": "01a2b414-94b2-7392-9d53-921955f5e854",
+              "title": "realizes，指到 Rule 或 Feature",
+              "value": "realizes"
+            },
+            {
+              "id": "01a2b414-94b2-7393-ae53-b1414830956b",
+              "title": "illustrates，指到 Scenario",
+              "value": "illustrates"
+            },
+            {
+              "id": "01a2b414-94b2-7394-8ff6-d2a5788378fd",
+              "title": "呼叫、畫出結果或實作的語意操作",
+              "value": "operation"
+            },
+            {
+              "id": "01a2b500-5f48-7536-b882-9e9336ccf0a7",
+              "title": "Flow 的步驟走到的 View",
+              "value": "passes"
+            },
+            {
+              "id": "01a2b500-5f48-7537-94fd-5454a42c2b84",
+              "title": "View 導覽到的 View",
+              "value": "navigatesTo"
+            }
+          ]
+        }
+      },
+      {
+        "id": "01a2b414-94b2-7395-89d7-7ff740096b29",
+        "key": "to",
+        "title": "連到的節點",
+        "type": {
+          "type": "text"
+        }
+      },
+      {
+        "id": "01a2b500-5f48-7538-81c5-9acc5852c45c",
+        "key": "fromView",
+        "title": "Flow 的轉場從哪個 View 出發；其他的連結沒有",
+        "type": {
+          "optional": true,
+          "type": "text"
+        }
+      }
+    ],
+    "type": "list"
+  }
+}

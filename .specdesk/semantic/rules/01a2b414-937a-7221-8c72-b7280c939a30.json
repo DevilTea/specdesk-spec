@@ -1,0 +1,78 @@
+{
+  "decisionTable": {
+    "hitPolicy": "unique",
+    "id": "01a2b414-9839-7435-acee-b0932e1e92b0",
+    "inputs": [
+      {
+        "id": "01a2b414-9839-7436-be36-8efc35584415",
+        "source": {
+          "noun": "01a2b414-937a-7220-9146-4b08c9521a29"
+        }
+      }
+    ],
+    "key": "uriRead",
+    "outputs": [
+      {
+        "id": "01a2b414-9839-7437-af04-5828a4c0875b",
+        "key": "given",
+        "title": "給了內容",
+        "type": {
+          "type": "boolean"
+        }
+      },
+      {
+        "id": "01a2b414-9839-7438-b6f3-4819bac6736b",
+        "key": "markedChanged",
+        "title": "標明改過",
+        "type": {
+          "type": "boolean"
+        }
+      }
+    ],
+    "rules": [
+      {
+        "id": "01a2b414-9839-7439-828f-11ccd55da62f",
+        "key": "same",
+        "then": {
+          "01a2b414-9839-7437-af04-5828a4c0875b": true,
+          "01a2b414-9839-7438-b6f3-4819bac6736b": false
+        },
+        "when": {
+          "01a2b414-9839-7436-be36-8efc35584415": "01a2b414-94b5-7418-91b5-9a92bcfd47e6"
+        }
+      },
+      {
+        "id": "01a2b414-9839-743a-adb1-8147ef93396b",
+        "key": "changed",
+        "then": {
+          "01a2b414-9839-7437-af04-5828a4c0875b": true,
+          "01a2b414-9839-7438-b6f3-4819bac6736b": true
+        },
+        "when": {
+          "01a2b414-9839-7436-be36-8efc35584415": "01a2b414-94b5-7419-9103-91cde4889be9"
+        }
+      },
+      {
+        "id": "01a2b414-9839-743b-9200-ce8c68266123",
+        "key": "gone",
+        "then": {
+          "01a2b414-9839-7437-af04-5828a4c0875b": false,
+          "01a2b414-9839-7438-b6f3-4819bac6736b": false
+        },
+        "when": {
+          "01a2b414-9839-7436-be36-8efc35584415": "01a2b414-94b5-741a-9e65-fcb2f5eba739"
+        }
+      }
+    ],
+    "title": "用 uri 讀一個節點"
+  },
+  "id": "01a2b414-937a-7221-8c72-b7280c939a30",
+  "notes": "出處：18 §2「uri 和讀取」〔推得：D78、D281〕。uri 記著來源、範圍、contextId、節點和它的 digest，寫法由實作決定。拒絕的代碼是 handoff.ref_not_in_context。",
+  "parent": "01a2b414-937a-71ef-8f00-ff3cf0d3b77d",
+  "rank": "a5",
+  "statement": [
+    {
+      "text": "材料裡的每個節點帶一個 uri，需要時才讀完整的內容。讀到的是現在的內容，並標明和當時是不是相同。那個節點已經不在材料裡時拒絕。"
+    }
+  ]
+}

@@ -1,0 +1,153 @@
+{
+  "expression": {
+    "formulas": {
+      "01a2b501-1004-7179-895c-5f149f96fdc6": {
+        "expression": {
+          "as": "i",
+          "list": "01a2b500-3cdf-70be-841b-100ea30fbde2",
+          "of": {
+            "record": {
+              "01a2b501-1004-717f-98c0-87d3b807ea0d": {
+                "field": "01a2b500-5f49-75e6-8a3e-c503e2b622ae",
+                "of": "i"
+              }
+            }
+          },
+          "op": "collect",
+          "where": {
+            "args": [
+              {
+                "args": [
+                  {
+                    "field": "01a2b500-5f49-75e7-a7b9-c906fd5c95ba",
+                    "of": "i"
+                  },
+                  {
+                    "literal": {
+                      "type": "enum",
+                      "value": "01a2b500-5f49-75e9-96b5-db862e15002d"
+                    }
+                  }
+                ],
+                "op": "eq"
+              },
+              {
+                "as": "l",
+                "holds": {
+                  "args": [
+                    {
+                      "args": [
+                        {
+                          "field": "01a2b500-5f49-75e4-9b3c-d7a0a5c37451",
+                          "of": "l"
+                        },
+                        {
+                          "field": "01a2b500-5f49-75e6-8a3e-c503e2b622ae",
+                          "of": "i"
+                        }
+                      ],
+                      "op": "eq"
+                    },
+                    {
+                      "args": [
+                        {
+                          "as": "zz",
+                          "holds": {
+                            "args": [
+                              {
+                                "field": "01a2b414-981c-73bb-9825-20999c8358fb",
+                                "of": "zz"
+                              },
+                              {
+                                "field": "01a2b500-5f49-75e5-b40d-220841555e42",
+                                "of": "l"
+                              }
+                            ],
+                            "op": "eq"
+                          },
+                          "list": {
+                            "formula": "01a2b414-981c-73a5-9ee1-0c069e28ec4d"
+                          },
+                          "op": "exists"
+                        },
+                        {
+                          "as": "zz",
+                          "holds": {
+                            "args": [
+                              {
+                                "field": "01a2b414-981c-73bd-9f0c-b41dd83c1f3e",
+                                "of": "zz"
+                              },
+                              {
+                                "field": "01a2b500-5f49-75e5-b40d-220841555e42",
+                                "of": "l"
+                              }
+                            ],
+                            "op": "eq"
+                          },
+                          "list": {
+                            "formula": "01a2b414-981c-73a6-bb2e-4a50296255f5"
+                          },
+                          "op": "exists"
+                        },
+                        {
+                          "as": "zz",
+                          "holds": {
+                            "args": [
+                              {
+                                "field": "01a2b414-981d-7630-be9d-67e4da41a872",
+                                "of": "zz"
+                              },
+                              {
+                                "field": "01a2b500-5f49-75e5-b40d-220841555e42",
+                                "of": "l"
+                              }
+                            ],
+                            "op": "eq"
+                          },
+                          "list": {
+                            "formula": "01a2b414-981c-73ae-a224-2f2b5305119e"
+                          },
+                          "op": "exists"
+                        }
+                      ],
+                      "op": "any"
+                    }
+                  ],
+                  "op": "all"
+                },
+                "list": "01a2b500-3cdf-70bd-81a4-9b481876a3f5",
+                "op": "exists"
+              }
+            ],
+            "op": "all"
+          }
+        },
+        "key": "materialTests",
+        "title": "帶進來的測試案例",
+        "type": {
+          "fields": [
+            {
+              "id": "01a2b501-1004-717f-98c0-87d3b807ea0d",
+              "key": "id",
+              "title": "測試案例",
+              "type": {
+                "type": "text"
+              }
+            }
+          ],
+          "type": "list"
+        }
+      }
+    }
+  },
+  "id": "01a2b500-3cdf-70bf-bfbd-1615d44aea64",
+  "notes": "出處：18 §2「測試依據」、19 §5〔共識：D93、D461〕。怎樣算範圍內，RFC 沒有逐條寫，照 verifies 和步驟的引用推得〔推得：D92、D461〕。只列參照的 Rule 和畫面不算。",
+  "parent": "01a2b414-937a-71ee-847e-1d4371c7daff",
+  "rank": "a9",
+  "statement": [
+    {
+      "text": "帶進範圍內的測試案例：驗證帶進來的 Rule 或 Scenario 的，和走過帶進來的 Flow 或 API operation 的。"
+    }
+  ]
+}

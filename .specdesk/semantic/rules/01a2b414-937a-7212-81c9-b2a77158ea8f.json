@@ -1,0 +1,171 @@
+{
+  "expression": {
+    "formulas": {
+      "01a2b414-981c-73aa-9550-c3cc8e0397ec": {
+        "expression": {
+          "as": "l",
+          "list": "01a2b414-937a-7211-9778-c1b8b117ce4e",
+          "of": {
+            "record": {
+              "01a2b414-981d-762a-9522-6d306b309cda": {
+                "field": "01a2b414-94b3-75d8-a1a7-c70fb42e15b9",
+                "of": "l"
+              }
+            }
+          },
+          "op": "collect",
+          "where": {
+            "args": [
+              {
+                "args": [
+                  {
+                    "field": "01a2b414-94b3-75d8-a1a7-c70fb42e15b9",
+                    "of": "l"
+                  },
+                  {
+                    "noun": "01a2b414-937a-7207-8d8a-6d2d731c459e"
+                  }
+                ],
+                "op": "eq"
+              },
+              {
+                "as": "d",
+                "holds": {
+                  "args": [
+                    {
+                      "args": [
+                        {
+                          "field": "01a2b288-07a2-71f6-9382-c300f6bdf1ae",
+                          "of": "d"
+                        },
+                        {
+                          "field": "01a2b414-94b3-75d8-a1a7-c70fb42e15b9",
+                          "of": "l"
+                        }
+                      ],
+                      "op": "eq"
+                    },
+                    {
+                      "args": [
+                        {
+                          "field": "01a2b288-07a2-71f5-8f38-67b1b6928737",
+                          "of": "d"
+                        },
+                        [
+                          {
+                            "literal": {
+                              "type": "enum",
+                              "value": "01a2b288-07a1-7765-8232-36ab3af246d8"
+                            }
+                          },
+                          {
+                            "literal": {
+                              "type": "enum",
+                              "value": "01a2b288-07a1-7766-b3e7-affefa558d97"
+                            }
+                          },
+                          {
+                            "literal": {
+                              "type": "enum",
+                              "value": "01a2b500-6086-71b1-b162-e928064bcc99"
+                            }
+                          },
+                          {
+                            "literal": {
+                              "type": "enum",
+                              "value": "01a2b288-07a1-7769-8e84-1667e179c2ec"
+                            }
+                          },
+                          {
+                            "literal": {
+                              "type": "enum",
+                              "value": "01a2b288-07a1-776a-8425-db58e08d2031"
+                            }
+                          }
+                        ]
+                      ],
+                      "op": "in"
+                    },
+                    {
+                      "args": [
+                        {
+                          "as": "zz",
+                          "holds": {
+                            "args": [
+                              {
+                                "field": "01a2b414-981c-73bb-9825-20999c8358fb",
+                                "of": "zz"
+                              },
+                              {
+                                "field": "01a2b288-07a2-71f4-ba5f-670c47786851",
+                                "of": "d"
+                              }
+                            ],
+                            "op": "eq"
+                          },
+                          "list": {
+                            "formula": "01a2b414-981c-73a5-9ee1-0c069e28ec4d"
+                          },
+                          "op": "exists"
+                        },
+                        {
+                          "as": "zz",
+                          "holds": {
+                            "args": [
+                              {
+                                "field": "01a2b414-981c-73bd-9f0c-b41dd83c1f3e",
+                                "of": "zz"
+                              },
+                              {
+                                "field": "01a2b288-07a2-71f4-ba5f-670c47786851",
+                                "of": "d"
+                              }
+                            ],
+                            "op": "eq"
+                          },
+                          "list": {
+                            "formula": "01a2b414-981c-73a6-bb2e-4a50296255f5"
+                          },
+                          "op": "exists"
+                        }
+                      ],
+                      "op": "any"
+                    }
+                  ],
+                  "op": "all"
+                },
+                "list": "01a2b288-001c-74f9-95eb-7da6175bb399",
+                "op": "exists"
+              }
+            ],
+            "op": "any"
+          }
+        },
+        "key": "materialLifecycles",
+        "title": "帶進來的 Lifecycle",
+        "type": {
+          "fields": [
+            {
+              "id": "01a2b414-981d-762a-9522-6d306b309cda",
+              "key": "lifecycle",
+              "title": "Lifecycle",
+              "type": {
+                "type": "text"
+              }
+            }
+          ],
+          "type": "list"
+        }
+      }
+    }
+  },
+  "id": "01a2b414-937a-7212-81c9-b2a77158ea8f",
+  "notes": "出處：18 §2.1「展開」〔共識：D250〕〔推得：D250、D354、D362〕。〔缺口 #347-36｜換了寫法〕補好後：對每一筆引用查決策表 referenceHandling，不再把五種位置寫在公式裡。",
+  "parent": "01a2b414-937a-71ee-847e-1d4371c7daff",
+  "rank": "a6",
+  "statement": [
+    {
+      "text": "帶進來的 Rule 和 Scenario 用到的 Lifecycle 整份帶進來，範圍本身是 Lifecycle 時也是。從 Lifecycle 不再往下找別的 Lifecycle；範圍外的決策表用到的只列參照。"
+    }
+  ]
+}

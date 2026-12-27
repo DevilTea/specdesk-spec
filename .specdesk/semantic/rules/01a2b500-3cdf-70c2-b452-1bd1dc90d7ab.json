@@ -1,0 +1,65 @@
+{
+  "expression": {
+    "formulas": {
+      "01a2b501-1004-717b-aee0-3dc98c2bb3ce": {
+        "expression": {
+          "as": "c",
+          "list": "01a2b500-3cdf-70c1-95ca-a268d885d426",
+          "of": {
+            "record": {
+              "01a2b501-1004-7181-a684-b409b1376a7d": {
+                "field": "01a2b500-6085-7686-982c-30c2eb28c8e4",
+                "of": "c"
+              }
+            }
+          },
+          "op": "collect",
+          "where": {
+            "as": "m",
+            "holds": {
+              "args": [
+                {
+                  "field": "01a2b500-6085-768b-abcb-963032fe0630",
+                  "of": "c"
+                },
+                {
+                  "field": "01a2b414-981d-7630-be9d-67e4da41a872",
+                  "of": "m"
+                }
+              ],
+              "op": "contains"
+            },
+            "list": {
+              "formula": "01a2b414-981c-73ae-a224-2f2b5305119e"
+            },
+            "op": "exists"
+          }
+        },
+        "key": "materialContents",
+        "title": "帶進來的 widget 類型、key 和 Asset",
+        "type": {
+          "fields": [
+            {
+              "id": "01a2b501-1004-7181-a684-b409b1376a7d",
+              "key": "id",
+              "title": "類型的名稱、key 或 Asset 的 ID",
+              "type": {
+                "type": "text"
+              }
+            }
+          ],
+          "type": "list"
+        }
+      }
+    }
+  },
+  "id": "01a2b500-3cdf-70c2-b452-1bd1dc90d7ab",
+  "notes": "出處：18 §2 展開規則第 3 步〔共識：D156〕。widget 類型帶 Design System 的能力和實作參照（D34），i18n key 帶各 Locale 的原始值（D53、D55）。",
+  "parent": "01a2b414-937a-71ee-847e-1d4371c7daff",
+  "rank": "aB",
+  "statement": [
+    {
+      "text": "從帶進來的 View 的內容，算出用到的 widget 類型、i18n key 和 Asset，一起帶。每一種只列一次，不管幾個 View 用到。"
+    }
+  ]
+}
