@@ -1,6 +1,159 @@
 {
+  "expression": {
+    "predicates": {
+      "01a2bbdf-c209-770c-af1f-12068c406969": {
+        "key": "conditionsNameColumns",
+        "predicate": {
+          "as": "c",
+          "holds": {
+            "as": "k",
+            "holds": {
+              "args": [
+                {
+                  "field": "01a2b3e6-7ea4-751e-9479-ef2e605464f1",
+                  "of": "k"
+                },
+                {
+                  "field": "01a2bbdf-b716-77cc-a131-10199fe5a920",
+                  "of": "c"
+                }
+              ],
+              "op": "eq"
+            },
+            "list": "01a2b3e6-37f0-7020-af41-e5c0483b6800",
+            "op": "exists"
+          },
+          "list": "01a2bbdf-b6f8-75b6-bcf2-423565795c14",
+          "op": "forall"
+        },
+        "title": "when 寫的都是這張表的欄"
+      },
+      "01a2bbdf-c209-770d-a27b-55bc855be27a": {
+        "key": "answersAreComplete",
+        "predicate": {
+          "args": [
+            {
+              "as": "r",
+              "holds": {
+                "as": "o",
+                "holds": {
+                  "args": [
+                    {
+                      "as": "a",
+                      "list": "01a2bbdf-b6f8-75b7-9d2d-f609b158fc1f",
+                      "op": "count",
+                      "where": {
+                        "args": [
+                          {
+                            "args": [
+                              {
+                                "field": "01a2bbdf-b716-77cd-a3db-dfcf55ed6aab",
+                                "of": "a"
+                              },
+                              {
+                                "field": "01a2bbdf-b715-70c3-a967-3f474808f68b",
+                                "of": "r"
+                              }
+                            ],
+                            "op": "eq"
+                          },
+                          {
+                            "args": [
+                              {
+                                "field": "01a2bbdf-b716-77ce-a659-b61d033c4157",
+                                "of": "a"
+                              },
+                              {
+                                "field": "01a2b634-5072-723e-9998-72cdf6fd66fe",
+                                "of": "o"
+                              }
+                            ],
+                            "op": "eq"
+                          }
+                        ],
+                        "op": "all"
+                      }
+                    },
+                    {
+                      "literal": {
+                        "type": "integer",
+                        "value": "1"
+                      }
+                    }
+                  ],
+                  "op": "eq"
+                },
+                "list": "01a2b634-4e5f-74d5-bbaa-fdd8552f588f",
+                "op": "forall"
+              },
+              "list": "01a2bbdf-b6f8-75b5-aa0b-20357478e03c",
+              "op": "forall"
+            },
+            {
+              "as": "a",
+              "holds": {
+                "as": "o",
+                "holds": {
+                  "args": [
+                    {
+                      "field": "01a2b634-5072-723e-9998-72cdf6fd66fe",
+                      "of": "o"
+                    },
+                    {
+                      "field": "01a2bbdf-b716-77ce-a659-b61d033c4157",
+                      "of": "a"
+                    }
+                  ],
+                  "op": "eq"
+                },
+                "list": "01a2b634-4e5f-74d5-bbaa-fdd8552f588f",
+                "op": "exists"
+              },
+              "list": "01a2bbdf-b6f8-75b7-9d2d-f609b158fc1f",
+              "op": "forall"
+            }
+          ],
+          "op": "all"
+        },
+        "title": "每條規則的 then 剛好寫了每個輸出"
+      },
+      "01a2bbdf-c209-770e-a0c1-6e7896d25244": {
+        "key": "reasonsAreGiven",
+        "predicate": {
+          "as": "i",
+          "holds": {
+            "args": [
+              {
+                "args": [
+                  {
+                    "field": "01a2bbdf-b716-77d0-9218-fe97cdcd442b",
+                    "of": "i"
+                  }
+                ],
+                "op": "isPresent"
+              },
+              {
+                "args": [
+                  {
+                    "field": "01a2bbdf-b716-77d0-9218-fe97cdcd442b",
+                    "of": "i"
+                  }
+                ],
+                "op": "matches",
+                "pattern": ".*\\S.*"
+              }
+            ],
+            "op": "all"
+          },
+          "list": "01a2bbdf-b6f8-75b8-b094-73ec88c6c5f8",
+          "op": "forall"
+        },
+        "title": "每筆不可能的組合都有理由"
+      }
+    }
+  },
   "id": "01a28472-f081-7575-9318-8180cf2c1dd5",
-  "notes": "出處：11 §8「寫入時拒絕」〔推得：D250、D326〕。",
+  "notes": "出處：11 §8「寫入時拒絕」〔推得：D250、D326〕。欄用顯示名稱認；用 ID 寫的欄相同。理由只有空白也算空的〔推得：D344〕。",
   "parent": "01a28472-f081-756f-be33-2c48181bbed8",
   "rank": "a5",
   "statement": [

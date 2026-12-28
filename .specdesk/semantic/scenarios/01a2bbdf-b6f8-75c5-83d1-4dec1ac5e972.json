@@ -1,0 +1,144 @@
+{
+  "demonstrates": [
+    "01a28472-f081-757c-8e7a-4476fde4f235",
+    "01a28472-f081-757d-b87c-70f003318f97"
+  ],
+  "examples": {
+    "expects": [
+      {
+        "id": "01a2bbdf-c5e7-71dd-a805-1299c77bcf44",
+        "source": {
+          "output": "01a2bbdf-c249-75d2-9a9e-399bfc37720a"
+        }
+      },
+      {
+        "id": "01a2bbdf-c5e7-71de-97fe-80b1dca08c5f",
+        "source": {
+          "output": "01a2bbdf-c249-75d3-8559-784cf5d8f396"
+        }
+      }
+    ],
+    "inputs": [
+      {
+        "id": "01a2bbdf-c5e7-71da-9082-b9dd51231b20",
+        "source": {
+          "noun": "01a2bbdf-b6f8-75c2-b80d-97e9f5390ba5"
+        }
+      },
+      {
+        "id": "01a2bbdf-c5e7-71db-b0d3-180d1d777c21",
+        "source": {
+          "noun": "01a2bbdf-b6f8-75c3-aafd-de8bb13abcb2"
+        }
+      },
+      {
+        "id": "01a2bbdf-c5e7-71dc-9ff1-8d54efc4109b",
+        "source": {
+          "noun": "01a2bbdf-b6f8-75c4-839f-60ffd11e082d"
+        }
+      }
+    ],
+    "rows": [
+      {
+        "expect": {
+          "01a2bbdf-c5e7-71dd-a805-1299c77bcf44": true,
+          "01a2bbdf-c5e7-71de-97fe-80b1dca08c5f": "01a2bbdf-c249-75d4-bfa7-0edf7f97d924"
+        },
+        "id": "01a2bbdf-c5e7-71df-80d8-da0713cdd9e0",
+        "source": "requirement",
+        "title": "剛好在上限",
+        "values": {
+          "01a2bbdf-c5e7-71da-9082-b9dd51231b20": "1000",
+          "01a2bbdf-c5e7-71db-b0d3-180d1d777c21": "1000",
+          "01a2bbdf-c5e7-71dc-9ff1-8d54efc4109b": false
+        }
+      },
+      {
+        "expect": {
+          "01a2bbdf-c5e7-71dd-a805-1299c77bcf44": false,
+          "01a2bbdf-c5e7-71de-97fe-80b1dca08c5f": "01a2bbdf-c249-75d6-a4f0-f69a4efeeefe"
+        },
+        "id": "01a2bbdf-c5e7-71e0-95b5-1747fc7dcd81",
+        "source": "requirement",
+        "title": "超過上限",
+        "values": {
+          "01a2bbdf-c5e7-71da-9082-b9dd51231b20": "1001",
+          "01a2bbdf-c5e7-71db-b0d3-180d1d777c21": "1000",
+          "01a2bbdf-c5e7-71dc-9ff1-8d54efc4109b": false
+        }
+      },
+      {
+        "expect": {
+          "01a2bbdf-c5e7-71dd-a805-1299c77bcf44": true,
+          "01a2bbdf-c5e7-71de-97fe-80b1dca08c5f": "01a2bbdf-c249-75d5-a244-df1566bbb457"
+        },
+        "id": "01a2bbdf-c5e7-71e1-8c56-37fbd20273e1",
+        "source": "requirement",
+        "title": "沒有超過，但是分析用完工作量",
+        "values": {
+          "01a2bbdf-c5e7-71da-9082-b9dd51231b20": "10",
+          "01a2bbdf-c5e7-71db-b0d3-180d1d777c21": "1000",
+          "01a2bbdf-c5e7-71dc-9ff1-8d54efc4109b": true
+        }
+      }
+    ]
+  },
+  "given": [
+    {
+      "text": [
+        {
+          "text": "表編譯之後的大小是 "
+        },
+        {
+          "value": "01a2bbdf-c5e7-71da-9082-b9dd51231b20"
+        },
+        {
+          "text": "，上限是 "
+        },
+        {
+          "value": "01a2bbdf-c5e7-71db-b0d3-180d1d777c21"
+        },
+        {
+          "text": "；分析用完了工作量："
+        },
+        {
+          "value": "01a2bbdf-c5e7-71dc-9ff1-8d54efc4109b"
+        }
+      ]
+    }
+  ],
+  "id": "01a2bbdf-b6f8-75c5-83d1-4dec1ac5e972",
+  "notes": "上限的數值是例子，由實作決定。",
+  "then": [
+    {
+      "text": [
+        {
+          "text": "寫得進去："
+        },
+        {
+          "value": "01a2bbdf-c5e7-71dd-a805-1299c77bcf44"
+        }
+      ]
+    },
+    {
+      "text": [
+        {
+          "text": "這張表的檢查："
+        },
+        {
+          "value": "01a2bbdf-c5e7-71de-97fe-80b1dca08c5f"
+        }
+      ]
+    }
+  ],
+  "title": "決策表太大，或分析用完工作量",
+  "when": [
+    {
+      "text": [
+        {
+          "text": "Agent 寫入這張表"
+        }
+      ]
+    }
+  ]
+}

@@ -1,4 +1,144 @@
 {
+  "expression": {
+    "predicates": {
+      "01a2bbdf-c209-771c-9ccb-bf2c9dd00fac": {
+        "key": "tableExampleIsARule",
+        "predicate": {
+          "args": [
+            {
+              "args": [
+                {
+                  "args": [
+                    {
+                      "noun": "01a2bbdf-b6f8-75d0-b290-44831e6edda8"
+                    }
+                  ],
+                  "op": "isPresent"
+                }
+              ],
+              "op": "not"
+            },
+            {
+              "as": "e",
+              "holds": {
+                "args": [
+                  {
+                    "args": [
+                      {
+                        "field": "01a2bbdf-c209-7723-9d78-b43ea3ae0a97",
+                        "of": "e"
+                      },
+                      {
+                        "literal": {
+                          "type": "enum",
+                          "value": "01a2bbdf-b715-70be-a209-040f87337c5c"
+                        }
+                      }
+                    ],
+                    "op": "eq"
+                  },
+                  {
+                    "args": [
+                      {
+                        "args": [
+                          {
+                            "args": [
+                              {
+                                "field": "01a2bbdf-c209-7724-82b8-368bdfa7f26e",
+                                "of": "e"
+                              }
+                            ],
+                            "op": "isPresent"
+                          },
+                          {
+                            "args": [
+                              {
+                                "arg": {
+                                  "field": "01a2bbdf-c209-7724-82b8-368bdfa7f26e",
+                                  "of": "e"
+                                },
+                                "letters": "ascii",
+                                "op": "foldCase"
+                              },
+                              {
+                                "arg": {
+                                  "args": [
+                                    {
+                                      "noun": "01a2bbdf-b6f8-75d0-b290-44831e6edda8"
+                                    },
+                                    {
+                                      "literal": {
+                                        "type": "text",
+                                        "value": ""
+                                      }
+                                    }
+                                  ],
+                                  "op": "coalesce"
+                                },
+                                "letters": "ascii",
+                                "op": "foldCase"
+                              }
+                            ],
+                            "op": "eq"
+                          }
+                        ],
+                        "op": "all"
+                      },
+                      {
+                        "args": [
+                          {
+                            "args": [
+                              {
+                                "field": "01a2bbdf-c209-7725-b84a-d7aa872d1977",
+                                "of": "e"
+                              }
+                            ],
+                            "op": "isPresent"
+                          },
+                          {
+                            "args": [
+                              {
+                                "field": "01a2bbdf-c209-7725-b84a-d7aa872d1977",
+                                "of": "e"
+                              },
+                              {
+                                "args": [
+                                  {
+                                    "noun": "01a2bbdf-b6f8-75d0-b290-44831e6edda8"
+                                  },
+                                  {
+                                    "literal": {
+                                      "type": "text",
+                                      "value": ""
+                                    }
+                                  }
+                                ],
+                                "op": "coalesce"
+                              }
+                            ],
+                            "op": "eq"
+                          }
+                        ],
+                        "op": "all"
+                      }
+                    ],
+                    "op": "any"
+                  }
+                ],
+                "op": "all"
+              },
+              "list": {
+                "formula": "01a2bbdf-c209-7717-8ca0-8ee13fb85f4c"
+              },
+              "op": "exists"
+            }
+          ],
+          "op": "any"
+        },
+        "title": "decisionTableExample 指到這張表的規則"
+      }
+    }
+  },
   "id": "01a28472-362b-7479-9cf8-0881bfd61379",
   "notes": "出處：11 §8「決策表的例子」〔推得：D323、D440〕；引用同一個資源裡不存在的元素是 A 級〔共識：D472〕，照 Rule 01a28417-9ea6-7657-bc78-f2b353a46510 寫入拒絕。",
   "parent": "01a28472-362b-746a-b839-00b3a82c1ce7",

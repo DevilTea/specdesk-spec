@@ -1,6 +1,112 @@
 {
+  "expression": {
+    "formulas": {
+      "01a2bbdf-c209-7718-a851-e7cde2286f82": {
+        "expression": {
+          "condition": {
+            "args": [
+              {
+                "noun": "01a2bbdf-b6f8-75ca-a0c6-e7fb1936e892"
+              },
+              {
+                "literal": {
+                  "type": "integer",
+                  "value": "0"
+                }
+              }
+            ],
+            "op": "eq"
+          },
+          "else": {
+            "condition": {
+              "args": [
+                {
+                  "noun": "01a2bbdf-b6f8-75ca-a0c6-e7fb1936e892"
+                },
+                {
+                  "literal": {
+                    "type": "integer",
+                    "value": "1"
+                  }
+                }
+              ],
+              "op": "eq"
+            },
+            "else": {
+              "condition": {
+                "args": [
+                  {
+                    "noun": "01a2bbdf-b6f8-75ca-a0c6-e7fb1936e892"
+                  },
+                  {
+                    "literal": {
+                      "type": "integer",
+                      "value": "2"
+                    }
+                  }
+                ],
+                "op": "eq"
+              },
+              "else": {
+                "literal": {
+                  "type": "decimal",
+                  "value": "0.001"
+                }
+              },
+              "op": "if",
+              "then": {
+                "literal": {
+                  "type": "decimal",
+                  "value": "0.01"
+                }
+              }
+            },
+            "op": "if",
+            "then": {
+              "literal": {
+                "type": "decimal",
+                "value": "0.1"
+              }
+            }
+          },
+          "op": "if",
+          "then": {
+            "literal": {
+              "type": "decimal",
+              "value": "1"
+            }
+          }
+        },
+        "key": "gridStep",
+        "title": "格點的間隔",
+        "type": {
+          "scale": 3,
+          "type": "decimal"
+        }
+      },
+      "01a2bbdf-c209-7719-8ad6-e10172d5a992": {
+        "expression": {
+          "args": [
+            {
+              "noun": "01a2bbdf-b6f8-75cb-9192-78e8e73cf617"
+            },
+            {
+              "formula": "01a2bbdf-c209-7718-a851-e7cde2286f82"
+            }
+          ],
+          "op": "sub"
+        },
+        "key": "largestValueInCell",
+        "title": "這一格成立的最大的值",
+        "type": {
+          "scale": 3,
+          "type": "decimal"
+        }
+      }
+    }
+  },
   "id": "01a28472-362b-7476-9fdd-f17325cac6f7",
-  "notes": "出處：11 §8「儲存格」〔推得：D326、D358、D359〕（來源型別的 10^-scale，integer 是 1）。單位就是來源的單位，決策表不換算（Rule 01a28415-5c01-745a-8426-fb7a327e8396）。",
+  "notes": "出處：11 §8「儲存格」〔推得：D326、D358、D359〕（來源型別的 10^-scale，integer 是 1）。單位就是來源的單位，決策表不換算（Rule 01a28415-5c01-745a-8426-fb7a327e8396）。公式寫到三位小數，更多位時照同樣的算法。",
   "parent": "01a28472-362b-746a-b839-00b3a82c1ce7",
   "rank": "aB",
   "statement": [

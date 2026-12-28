@@ -2,17 +2,58 @@
   "demonstrates": [
     "01a284ff-c531-7489-b6e4-ed18fb35b422"
   ],
+  "examples": {
+    "expects": [
+      {
+        "id": "01a2bbdf-c5e7-71e9-b483-d0b01012f4ab",
+        "source": {
+          "predicate": "01a2b3e7-201f-7509-963e-f75c74b4e8b2"
+        }
+      }
+    ],
+    "inputs": [
+      {
+        "id": "01a2bbdf-c5e7-71e8-9813-66f1fc781942",
+        "source": {
+          "noun": "01a2b3e6-37f0-7020-af41-e5c0483b6800"
+        }
+      }
+    ],
+    "rows": [
+      {
+        "expect": {
+          "01a2bbdf-c5e7-71e9-b483-d0b01012f4ab": true
+        },
+        "id": "01a2bbdf-c5e7-71ea-9e73-d802ae573d1f",
+        "source": "requirement",
+        "title": "名詞改名成 setup，和 Lifecycle 的 member 同名",
+        "values": {
+          "01a2bbdf-c5e7-71e8-9813-66f1fc781942": [
+            {
+              "01a2b3e6-7ea4-751c-a55a-518ee561057c": "01a2b3e6-7ea4-7515-b628-c5bdc6349eff",
+              "01a2b3e6-7ea4-751d-b05c-b3aee3a21517": "n-setup",
+              "01a2b3e6-7ea4-751e-9479-ef2e605464f1": "setup",
+              "01a2b3e6-7ea4-751f-80fb-e3e7606471bf": false
+            },
+            {
+              "01a2b3e6-7ea4-751c-a55a-518ee561057c": "01a2b3e6-7ea4-7518-919f-bc3467f51c61",
+              "01a2b3e6-7ea4-751d-b05c-b3aee3a21517": "l-setup",
+              "01a2b3e6-7ea4-751e-9479-ef2e605464f1": "setup",
+              "01a2b3e6-7ea4-751f-80fb-e3e7606471bf": false
+            }
+          ]
+        }
+      }
+    ]
+  },
   "given": [
     {
       "text": [
         {
-          "text": "Rule R 的 "
+          "text": "存檔的決策表用 ID 寫輸入欄，名詞改名之後，欄的顯示名稱是 "
         },
         {
-          "ref": "01a28471-820a-778d-83f9-96b05d8d5ae9"
-        },
-        {
-          "text": " 用 ID 寫了兩個輸入欄：名詞 setupMode 和「專案」Lifecycle 的 member setup"
+          "value": "01a2bbdf-c5e7-71e8-9813-66f1fc781942"
         }
       ]
     }
@@ -22,33 +63,16 @@
     {
       "text": [
         {
-          "text": "改名寫入成功"
-        }
-      ]
-    },
-    {
-      "text": [
-        {
-          "text": "validate 沒有針對 R 的 "
+          "text": "欄的名稱沒有問題："
         },
         {
-          "ref": "01a28471-820a-778d-83f9-96b05d8d5ae9"
-        },
-        {
-          "text": " 兩個欄顯示名稱相同的診斷"
+          "value": "01a2bbdf-c5e7-71e9-b483-d0b01012f4ab"
         }
       ]
     }
   ],
   "title": "事後才出現的撞名不出診斷",
   "when": [
-    {
-      "text": [
-        {
-          "text": "Agent 把名詞 setupMode 的 key 改成 setup"
-        }
-      ]
-    },
     {
       "text": [
         {

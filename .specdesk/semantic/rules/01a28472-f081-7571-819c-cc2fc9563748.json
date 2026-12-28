@@ -1,6 +1,281 @@
 {
+  "expression": {
+    "predicates": {
+      "01a2bbdf-c209-770a-8959-6cc02847f00b": {
+        "key": "elementIdsAreValid",
+        "predicate": {
+          "args": [
+            {
+              "as": "e",
+              "holds": {
+                "args": [
+                  {
+                    "args": [
+                      {
+                        "args": [
+                          {
+                            "field": "01a2bbdf-b715-70c1-8a2b-c219a8f04728",
+                            "of": "e"
+                          }
+                        ],
+                        "op": "isPresent"
+                      }
+                    ],
+                    "op": "not"
+                  },
+                  {
+                    "args": [
+                      {
+                        "field": "01a2bbdf-b715-70c1-8a2b-c219a8f04728",
+                        "of": "e"
+                      }
+                    ],
+                    "op": "matches",
+                    "pattern": "[0-9a-f]{8}-[0-9a-f]{4}-7[0-9a-f]{3}-[89ab][0-9a-f]{3}-[0-9a-f]{12}"
+                  }
+                ],
+                "op": "any"
+              },
+              "list": "01a2bbdf-b6f8-75b3-bc60-92bdd8718c0a",
+              "op": "forall"
+            },
+            {
+              "as": "e",
+              "holds": {
+                "args": [
+                  {
+                    "args": [
+                      {
+                        "args": [
+                          {
+                            "field": "01a2bbdf-c209-7725-b84a-d7aa872d1977",
+                            "of": "e"
+                          }
+                        ],
+                        "op": "isPresent"
+                      }
+                    ],
+                    "op": "not"
+                  },
+                  {
+                    "args": [
+                      {
+                        "as": "o",
+                        "list": {
+                          "formula": "01a2bbdf-c209-7717-8ca0-8ee13fb85f4c"
+                        },
+                        "op": "count",
+                        "where": {
+                          "args": [
+                            {
+                              "args": [
+                                {
+                                  "field": "01a2bbdf-c209-7725-b84a-d7aa872d1977",
+                                  "of": "o"
+                                }
+                              ],
+                              "op": "isPresent"
+                            },
+                            {
+                              "args": [
+                                {
+                                  "field": "01a2bbdf-c209-7725-b84a-d7aa872d1977",
+                                  "of": "o"
+                                },
+                                {
+                                  "field": "01a2bbdf-c209-7725-b84a-d7aa872d1977",
+                                  "of": "e"
+                                }
+                              ],
+                              "op": "eq"
+                            }
+                          ],
+                          "op": "all"
+                        }
+                      },
+                      {
+                        "literal": {
+                          "type": "integer",
+                          "value": "1"
+                        }
+                      }
+                    ],
+                    "op": "eq"
+                  }
+                ],
+                "op": "any"
+              },
+              "list": {
+                "formula": "01a2bbdf-c209-7717-8ca0-8ee13fb85f4c"
+              },
+              "op": "forall"
+            }
+          ],
+          "op": "all"
+        },
+        "title": "帶的 ID 格式都對，取代之後也沒有兩個元素同一個 ID"
+      },
+      "01a2bbdf-c209-770b-bc9e-44453296eb4c": {
+        "key": "elementKeysAreClear",
+        "predicate": {
+          "as": "e",
+          "holds": {
+            "args": [
+              {
+                "args": [
+                  {
+                    "args": [
+                      {
+                        "args": [
+                          {
+                            "field": "01a2bbdf-b715-70c0-b7ec-41f1d528f357",
+                            "of": "e"
+                          },
+                          {
+                            "literal": {
+                              "type": "enum",
+                              "value": "01a2bbdf-b715-70bb-862a-61275420cb26"
+                            }
+                          }
+                        ],
+                        "op": "eq"
+                      },
+                      {
+                        "args": [
+                          {
+                            "field": "01a2bbdf-b715-70c0-b7ec-41f1d528f357",
+                            "of": "e"
+                          },
+                          {
+                            "literal": {
+                              "type": "enum",
+                              "value": "01a2bbdf-b715-70bd-93d6-4abbc4018d90"
+                            }
+                          }
+                        ],
+                        "op": "eq"
+                      },
+                      {
+                        "args": [
+                          {
+                            "field": "01a2bbdf-b715-70c0-b7ec-41f1d528f357",
+                            "of": "e"
+                          },
+                          {
+                            "literal": {
+                              "type": "enum",
+                              "value": "01a2bbdf-b715-70be-a209-040f87337c5c"
+                            }
+                          }
+                        ],
+                        "op": "eq"
+                      }
+                    ],
+                    "op": "any"
+                  }
+                ],
+                "op": "not"
+              },
+              {
+                "args": [
+                  {
+                    "args": [
+                      {
+                        "field": "01a2bbdf-b715-70c2-9d7c-f41271177d68",
+                        "of": "e"
+                      }
+                    ],
+                    "op": "isPresent"
+                  },
+                  {
+                    "args": [
+                      {
+                        "field": "01a2bbdf-b715-70c2-9d7c-f41271177d68",
+                        "of": "e"
+                      }
+                    ],
+                    "op": "matches",
+                    "pattern": "[a-z][A-Za-z0-9]*"
+                  },
+                  {
+                    "args": [
+                      {
+                        "as": "o",
+                        "list": "01a2bbdf-b6f8-75b3-bc60-92bdd8718c0a",
+                        "op": "count",
+                        "where": {
+                          "args": [
+                            {
+                              "args": [
+                                {
+                                  "field": "01a2bbdf-b715-70c0-b7ec-41f1d528f357",
+                                  "of": "o"
+                                },
+                                {
+                                  "field": "01a2bbdf-b715-70c0-b7ec-41f1d528f357",
+                                  "of": "e"
+                                }
+                              ],
+                              "op": "eq"
+                            },
+                            {
+                              "args": [
+                                {
+                                  "field": "01a2bbdf-b715-70c2-9d7c-f41271177d68",
+                                  "of": "o"
+                                }
+                              ],
+                              "op": "isPresent"
+                            },
+                            {
+                              "args": [
+                                {
+                                  "arg": {
+                                    "field": "01a2bbdf-b715-70c2-9d7c-f41271177d68",
+                                    "of": "o"
+                                  },
+                                  "letters": "ascii",
+                                  "op": "foldCase"
+                                },
+                                {
+                                  "arg": {
+                                    "field": "01a2bbdf-b715-70c2-9d7c-f41271177d68",
+                                    "of": "e"
+                                  },
+                                  "letters": "ascii",
+                                  "op": "foldCase"
+                                }
+                              ],
+                              "op": "eq"
+                            }
+                          ],
+                          "op": "all"
+                        }
+                      },
+                      {
+                        "literal": {
+                          "type": "integer",
+                          "value": "1"
+                        }
+                      }
+                    ],
+                    "op": "eq"
+                  }
+                ],
+                "op": "all"
+              }
+            ],
+            "op": "any"
+          },
+          "list": "01a2bbdf-b6f8-75b3-bc60-92bdd8718c0a",
+          "op": "forall"
+        },
+        "title": "表、輸出和規則的 key 寫法都對，同一種裡沒有只差大小寫的"
+      }
+    }
+  },
   "id": "01a28472-f081-7571-819c-cc2fc9563748",
-  "notes": "出處：11 §8「寫入時拒絕」〔推得：D250、D326〕，key 用 ASCII 小寫比較〔共識：D378〕（allowed 和 aLLOWED 不能同時存在）。",
+  "notes": "出處：11 §8「寫入時拒絕」〔推得：D250、D326〕，key 用 ASCII 小寫比較〔共識：D378〕（allowed 和 aLLOWED 不能同時存在）。重不重複看取代之後的 ID，由 Rule 01a28472-362b-7473-abbd-57bbf04534e5 的公式 elementsAfterReplace 算。輸入欄（來源相同）、不可能的組合（when 相同）和表自己沿用的 ID 不在公式裡，所以和它們重複時不會被抓到。",
   "parent": "01a28472-f081-756f-be33-2c48181bbed8",
   "rank": "a1",
   "statement": [

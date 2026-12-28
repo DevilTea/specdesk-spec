@@ -1,6 +1,223 @@
 {
+  "expression": {
+    "predicates": {
+      "01a2bbdf-c209-771b-b6b8-2fba92dbdcf8": {
+        "key": "inputIsInRange",
+        "predicate": {
+          "args": [
+            {
+              "args": [
+                {
+                  "args": [
+                    {
+                      "noun": "01a2b3e6-37f0-7025-8693-82ae16c68399"
+                    }
+                  ],
+                  "op": "isPresent"
+                }
+              ],
+              "op": "not"
+            },
+            {
+              "args": [
+                {
+                  "args": [
+                    {
+                      "args": [
+                        {
+                          "args": [
+                            {
+                              "noun": "01a2bbdf-b6f8-75cd-a003-6efce0524d25"
+                            }
+                          ],
+                          "op": "isPresent"
+                        }
+                      ],
+                      "op": "not"
+                    },
+                    {
+                      "args": [
+                        {
+                          "noun": "01a2b3e6-37f0-7025-8693-82ae16c68399"
+                        },
+                        {
+                          "noun": "01a2bbdf-b6f8-75cd-a003-6efce0524d25"
+                        }
+                      ],
+                      "op": "gte"
+                    }
+                  ],
+                  "op": "any"
+                },
+                {
+                  "args": [
+                    {
+                      "args": [
+                        {
+                          "args": [
+                            {
+                              "noun": "01a2bbdf-b6f8-75ce-9758-3c9d47d5f29b"
+                            }
+                          ],
+                          "op": "isPresent"
+                        }
+                      ],
+                      "op": "not"
+                    },
+                    {
+                      "args": [
+                        {
+                          "noun": "01a2b3e6-37f0-7025-8693-82ae16c68399"
+                        },
+                        {
+                          "noun": "01a2bbdf-b6f8-75ce-9758-3c9d47d5f29b"
+                        }
+                      ],
+                      "op": "lte"
+                    }
+                  ],
+                  "op": "any"
+                }
+              ],
+              "op": "all"
+            }
+          ],
+          "op": "any"
+        },
+        "title": "輸入沒有值，或在欄的範圍內"
+      }
+    },
+    "properties": {
+      "01a2bbdf-c209-771a-b7cb-aced54128a9e": {
+        "assume": {
+          "args": [
+            {
+              "predicate": "01a2bbdf-c209-771b-b6b8-2fba92dbdcf8"
+            },
+            {
+              "args": [
+                {
+                  "as": "a",
+                  "list": "01a2b3e6-37f0-7026-b6e7-b2e4e9fa9a1a",
+                  "op": "count"
+                },
+                {
+                  "literal": {
+                    "type": "integer",
+                    "value": "1"
+                  }
+                }
+              ],
+              "op": "gte"
+            },
+            {
+              "as": "a",
+              "holds": {
+                "args": [
+                  {
+                    "args": [
+                      {
+                        "args": [
+                          {
+                            "field": "01a2b3e6-7ea5-734d-ac29-491bda4ed90a",
+                            "of": "a"
+                          },
+                          {
+                            "literal": {
+                              "type": "enum",
+                              "value": "01a2b3e6-7ea5-734e-987d-539d9e993aa0"
+                            }
+                          }
+                        ],
+                        "op": "eq"
+                      },
+                      {
+                        "args": [
+                          {
+                            "noun": "01a2bbdf-b6f8-75cd-a003-6efce0524d25"
+                          }
+                        ],
+                        "op": "isPresent"
+                      },
+                      {
+                        "args": [
+                          {
+                            "field": "01a2b3e6-7ea5-7352-920a-ac88fa0067f2",
+                            "of": "a"
+                          },
+                          {
+                            "noun": "01a2bbdf-b6f8-75cd-a003-6efce0524d25"
+                          }
+                        ],
+                        "op": "lt"
+                      }
+                    ],
+                    "op": "all"
+                  },
+                  {
+                    "args": [
+                      {
+                        "args": [
+                          {
+                            "field": "01a2b3e6-7ea5-734d-ac29-491bda4ed90a",
+                            "of": "a"
+                          },
+                          {
+                            "literal": {
+                              "type": "enum",
+                              "value": "01a2b3e6-7ea5-734e-987d-539d9e993aa0"
+                            }
+                          }
+                        ],
+                        "op": "eq"
+                      },
+                      {
+                        "args": [
+                          {
+                            "noun": "01a2bbdf-b6f8-75ce-9758-3c9d47d5f29b"
+                          }
+                        ],
+                        "op": "isPresent"
+                      },
+                      {
+                        "args": [
+                          {
+                            "field": "01a2b3e6-7ea5-7352-920a-ac88fa0067f2",
+                            "of": "a"
+                          },
+                          {
+                            "noun": "01a2bbdf-b6f8-75ce-9758-3c9d47d5f29b"
+                          }
+                        ],
+                        "op": "gt"
+                      }
+                    ],
+                    "op": "all"
+                  }
+                ],
+                "op": "any"
+              },
+              "list": "01a2b3e6-37f0-7026-b6e7-b2e4e9fa9a1a",
+              "op": "forall"
+            }
+          ],
+          "op": "all"
+        },
+        "holds": {
+          "args": [
+            {
+              "predicate": "01a2b3e7-201e-75d4-ae5c-32b07fb28dba"
+            }
+          ],
+          "op": "not"
+        },
+        "key": "valuesOutsideNeverHold",
+        "title": "只寫範圍外的值，範圍內的輸入都不成立"
+      }
+    }
+  },
   "id": "01a28472-362b-7477-9afe-4081a7dc4291",
-  "notes": "出處：11 §8「bedrock/decision 的決策表和 match」〔推得：D241、D250〕（define 照樣通過，validate 的 error 對儲存格不含範圍）。不在格點上照樣是 validate 的 error。",
+  "notes": "出處：11 §8「bedrock/decision 的決策表和 match」〔推得：D241、D250〕（define 照樣通過，validate 的 error 對儲存格不含範圍）。不在格點上照樣是 validate 的 error。成不成立用 Rule 01a2b3e6-37f0-702c-836b-caa18df954c2 的 Predicate cellHolds 檢查；區間的例子在例子列。沒有值不算超出範圍：表有沒有說到沒有值，照缺口看。",
   "parent": "01a28472-362b-746a-b839-00b3a82c1ce7",
   "rank": "aC",
   "statement": [

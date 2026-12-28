@@ -1,0 +1,108 @@
+{
+  "demonstrates": [
+    "01a28472-f081-7581-8d30-53ad310abc56"
+  ],
+  "examples": {
+    "expects": [
+      {
+        "id": "01a2bbdf-c5e7-71e4-93c7-034f3fb96e80",
+        "source": {
+          "formula": "01a2bbdf-c209-7715-8e43-a3b178589e64"
+        }
+      }
+    ],
+    "inputs": [
+      {
+        "id": "01a2bbdf-c5e7-71e2-8af6-03ac276c0854",
+        "source": {
+          "noun": "01a2bbdf-b6f8-75c6-a5a7-3760b211ed14"
+        }
+      },
+      {
+        "id": "01a2bbdf-c5e7-71e3-96a6-ee8fefb412a5",
+        "source": {
+          "noun": "01a2bbdf-b6f8-75c7-8436-4e22ce182b18"
+        }
+      }
+    ],
+    "rows": [
+      {
+        "expect": {
+          "01a2bbdf-c5e7-71e4-93c7-034f3fb96e80": "01a2bbdf-c209-7722-b595-2b4b6a27c233"
+        },
+        "id": "01a2bbdf-c5e7-71e5-b650-d3b58e9a80d5",
+        "source": "requirement",
+        "title": "名詞已刪除",
+        "values": {
+          "01a2bbdf-c5e7-71e2-8af6-03ac276c0854": true,
+          "01a2bbdf-c5e7-71e3-96a6-ee8fefb412a5": false
+        }
+      },
+      {
+        "expect": {
+          "01a2bbdf-c5e7-71e4-93c7-034f3fb96e80": "01a2bbdf-c209-7722-b595-2b4b6a27c233"
+        },
+        "id": "01a2bbdf-c5e7-71e6-9934-e63f8010a9e9",
+        "source": "requirement",
+        "title": "輸出所在的 Rule 已刪除",
+        "values": {
+          "01a2bbdf-c5e7-71e2-8af6-03ac276c0854": false,
+          "01a2bbdf-c5e7-71e3-96a6-ee8fefb412a5": true
+        }
+      },
+      {
+        "expect": {
+          "01a2bbdf-c5e7-71e4-93c7-034f3fb96e80": "01a2bbdf-c209-7721-82da-3f0bdfeb1a02"
+        },
+        "id": "01a2bbdf-c5e7-71e7-94bd-ab7b38e8ffb3",
+        "source": "requirement",
+        "title": "都還在",
+        "values": {
+          "01a2bbdf-c5e7-71e2-8af6-03ac276c0854": false,
+          "01a2bbdf-c5e7-71e3-96a6-ee8fefb412a5": false
+        }
+      }
+    ]
+  },
+  "given": [
+    {
+      "text": [
+        {
+          "text": "來源自己標了已刪除："
+        },
+        {
+          "value": "01a2bbdf-c5e7-71e2-8af6-03ac276c0854"
+        },
+        {
+          "text": "；來源是決策表的輸出，而且那張表所在的 Rule 已刪除："
+        },
+        {
+          "value": "01a2bbdf-c5e7-71e3-96a6-ee8fefb412a5"
+        }
+      ]
+    }
+  ],
+  "id": "01a2bbdf-b6f8-75c8-bf3b-042a39584700",
+  "then": [
+    {
+      "text": [
+        {
+          "text": "報 "
+        },
+        {
+          "value": "01a2bbdf-c5e7-71e4-93c7-034f3fb96e80"
+        }
+      ]
+    }
+  ],
+  "title": "決策表的來源已刪除",
+  "when": [
+    {
+      "text": [
+        {
+          "text": "執行 validate"
+        }
+      ]
+    }
+  ]
+}

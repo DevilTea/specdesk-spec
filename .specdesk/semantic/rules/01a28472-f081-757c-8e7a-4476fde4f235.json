@@ -1,4 +1,120 @@
 {
+  "decisionTable": {
+    "hitPolicy": "unique",
+    "id": "01a2bbdf-c245-738a-b008-10efe85bfa45",
+    "inputs": [
+      {
+        "id": "01a2bbdf-c245-738b-a3b6-04345999f90f",
+        "source": {
+          "predicate": "01a2bbdf-c209-7714-aaf5-8ac35f187c9f"
+        }
+      },
+      {
+        "id": "01a2bbdf-c249-75d1-a469-0fade9ebd95e",
+        "source": {
+          "noun": "01a2bbdf-b6f8-75c4-839f-60ffd11e082d"
+        }
+      }
+    ],
+    "key": "tableSizeCheck",
+    "outputs": [
+      {
+        "id": "01a2bbdf-c249-75d2-9a9e-399bfc37720a",
+        "key": "stored",
+        "title": "寫得進去",
+        "type": {
+          "type": "boolean"
+        }
+      },
+      {
+        "id": "01a2bbdf-c249-75d3-8559-784cf5d8f396",
+        "key": "checked",
+        "title": "這張表的檢查",
+        "type": {
+          "type": "enum",
+          "values": [
+            {
+              "id": "01a2bbdf-c249-75d4-bfa7-0edf7f97d924",
+              "title": "算完了",
+              "value": "done"
+            },
+            {
+              "id": "01a2bbdf-c249-75d5-a244-df1566bbb457",
+              "title": "檢查沒有完成",
+              "value": "incomplete"
+            },
+            {
+              "id": "01a2bbdf-c249-75d6-a4f0-f69a4efeeefe",
+              "title": "沒有檢查",
+              "value": "none"
+            }
+          ]
+        }
+      }
+    ],
+    "rules": [
+      {
+        "id": "01a2bbdf-c249-75d7-a384-91071ec42e7e",
+        "key": "tooLarge",
+        "then": {
+          "01a2bbdf-c249-75d2-9a9e-399bfc37720a": false,
+          "01a2bbdf-c249-75d3-8559-784cf5d8f396": "01a2bbdf-c249-75d6-a4f0-f69a4efeeefe"
+        },
+        "when": {
+          "01a2bbdf-c245-738b-a3b6-04345999f90f": false
+        }
+      },
+      {
+        "id": "01a2bbdf-c249-75d8-8191-4ff3abc67e8c",
+        "key": "fits",
+        "then": {
+          "01a2bbdf-c249-75d2-9a9e-399bfc37720a": true,
+          "01a2bbdf-c249-75d3-8559-784cf5d8f396": "01a2bbdf-c249-75d4-bfa7-0edf7f97d924"
+        },
+        "when": {
+          "01a2bbdf-c245-738b-a3b6-04345999f90f": true,
+          "01a2bbdf-c249-75d1-a469-0fade9ebd95e": false
+        }
+      },
+      {
+        "id": "01a2bbdf-c249-75d9-bfb0-49c1d1cf08cf",
+        "key": "ranOut",
+        "then": {
+          "01a2bbdf-c249-75d2-9a9e-399bfc37720a": true,
+          "01a2bbdf-c249-75d3-8559-784cf5d8f396": "01a2bbdf-c249-75d5-a244-df1566bbb457"
+        },
+        "when": {
+          "01a2bbdf-c245-738b-a3b6-04345999f90f": true,
+          "01a2bbdf-c249-75d1-a469-0fade9ebd95e": true
+        },
+        "why": [
+          {
+            "text": "型別超過預留的最壞情形，寫入時看不出來。"
+          }
+        ]
+      }
+    ],
+    "title": "表太大時"
+  },
+  "expression": {
+    "predicates": {
+      "01a2bbdf-c209-7714-aaf5-8ac35f187c9f": {
+        "key": "compiledTableFits",
+        "predicate": {
+          "args": [
+            {
+              "noun": "01a2bbdf-b6f8-75c2-b80d-97e9f5390ba5"
+            },
+            {
+              "noun": "01a2bbdf-b6f8-75c3-aafd-de8bb13abcb2"
+            }
+          ],
+          "op": "lte"
+        },
+        "title": "沒有超過大小上限"
+      }
+    }
+  },
   "id": "01a28472-f081-757c-8e7a-4476fde4f235",
   "notes": "出處：11 §8「整張表的大小上限」〔推得：D250、D343〕：照 bedrock/decision 的計法算規則、不可能的組合、deny 的工作量和 JSON 值的個數，預留 64 欄加 64 個輸出、每個都是最多值的 enum。上限的數值是實作細節。",
   "parent": "01a28472-f081-756f-be33-2c48181bbed8",

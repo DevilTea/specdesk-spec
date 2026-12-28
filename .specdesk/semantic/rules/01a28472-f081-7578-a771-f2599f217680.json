@@ -1,6 +1,111 @@
 {
+  "expression": {
+    "predicates": {
+      "01a2bbdf-c209-7711-80eb-db8246b2cd8a": {
+        "key": "hitPolicyIsKnown",
+        "predicate": {
+          "args": [
+            {
+              "args": [
+                {
+                  "noun": "01a2bbdf-b6f8-75bd-a21a-480b6ba4b4e6"
+                },
+                {
+                  "literal": {
+                    "type": "text",
+                    "value": "unique"
+                  }
+                }
+              ],
+              "op": "eq"
+            },
+            {
+              "args": [
+                {
+                  "noun": "01a2bbdf-b6f8-75bd-a21a-480b6ba4b4e6"
+                },
+                {
+                  "literal": {
+                    "type": "text",
+                    "value": "first"
+                  }
+                }
+              ],
+              "op": "eq"
+            },
+            {
+              "args": [
+                {
+                  "noun": "01a2bbdf-b6f8-75bd-a21a-480b6ba4b4e6"
+                },
+                {
+                  "literal": {
+                    "type": "text",
+                    "value": "deny-overrides"
+                  }
+                }
+              ],
+              "op": "eq"
+            }
+          ],
+          "op": "any"
+        },
+        "title": "hit policy 是三種之一"
+      },
+      "01a2bbdf-c209-7712-8a57-6510f7eaab70": {
+        "key": "denyNamesAnOutput",
+        "predicate": {
+          "args": [
+            {
+              "args": [
+                {
+                  "args": [
+                    {
+                      "noun": "01a2bbdf-b6f8-75be-813f-79330fb511ea"
+                    }
+                  ],
+                  "op": "isPresent"
+                }
+              ],
+              "op": "not"
+            },
+            {
+              "as": "o",
+              "holds": {
+                "args": [
+                  {
+                    "field": "01a2b634-5072-723e-9998-72cdf6fd66fe",
+                    "of": "o"
+                  },
+                  {
+                    "args": [
+                      {
+                        "noun": "01a2bbdf-b6f8-75be-813f-79330fb511ea"
+                      },
+                      {
+                        "literal": {
+                          "type": "text",
+                          "value": ""
+                        }
+                      }
+                    ],
+                    "op": "coalesce"
+                  }
+                ],
+                "op": "eq"
+              },
+              "list": "01a2b634-4e5f-74d5-bbaa-fdd8552f588f",
+              "op": "exists"
+            }
+          ],
+          "op": "any"
+        },
+        "title": "deny 指定的是這張表的輸出"
+      }
+    }
+  },
   "id": "01a28472-f081-7578-a771-f2599f217680",
-  "notes": "出處：11 §8「寫入時拒絕」〔推得：D250、D326〕。",
+  "notes": "出處：11 §8「寫入時拒絕」〔推得：D250、D326〕。該不該寫 deny 在 Rule 01a28472-f081-7577-a291-6bf3398289c2 的決策表 denyFieldCheck。",
   "parent": "01a28472-f081-756f-be33-2c48181bbed8",
   "rank": "a8",
   "statement": [

@@ -1,0 +1,414 @@
+{
+  "demonstrates": [
+    "01a28472-f081-7571-819c-cc2fc9563748"
+  ],
+  "examples": {
+    "expects": [
+      {
+        "id": "01a2bbdf-c5e5-7493-8c86-e433bdc9fb25",
+        "source": {
+          "predicate": "01a2bbdf-c209-770a-8959-6cc02847f00b"
+        }
+      },
+      {
+        "id": "01a2bbdf-c5e5-7494-b00e-62b278f7f477",
+        "source": {
+          "predicate": "01a2bbdf-c209-770b-bc9e-44453296eb4c"
+        }
+      }
+    ],
+    "inputs": [
+      {
+        "id": "01a2bbdf-c5e5-7491-b245-2098f0da355d",
+        "source": {
+          "noun": "01a2bbdf-b6f8-75c9-b84c-3663f0a98aaa"
+        }
+      },
+      {
+        "id": "01a2bbdf-c5e5-7492-8705-d8d4ebb530f5",
+        "source": {
+          "noun": "01a2bbdf-b6f8-75b3-bc60-92bdd8718c0a"
+        }
+      }
+    ],
+    "rows": [
+      {
+        "expect": {
+          "01a2bbdf-c5e5-7493-8c86-e433bdc9fb25": false,
+          "01a2bbdf-c5e5-7494-b00e-62b278f7f477": true
+        },
+        "id": "01a2bbdf-c5e5-7495-8066-fc847468cd5f",
+        "source": "requirement",
+        "title": "表自己的 ID 格式不對",
+        "values": {
+          "01a2bbdf-c5e5-7491-b245-2098f0da355d": [],
+          "01a2bbdf-c5e5-7492-8705-d8d4ebb530f5": [
+            {
+              "01a2bbdf-b715-70c0-b7ec-41f1d528f357": "01a2bbdf-b715-70bb-862a-61275420cb26",
+              "01a2bbdf-b715-70c1-8a2b-c219a8f04728": "T1",
+              "01a2bbdf-b715-70c2-9d7c-f41271177d68": "payment"
+            },
+            {
+              "01a2bbdf-b715-70c0-b7ec-41f1d528f357": "01a2bbdf-b715-70bd-93d6-4abbc4018d90",
+              "01a2bbdf-b715-70c1-8a2b-c219a8f04728": "01a2b3c4-0000-7000-8000-000000000001",
+              "01a2bbdf-b715-70c2-9d7c-f41271177d68": "allowed"
+            }
+          ]
+        }
+      },
+      {
+        "expect": {
+          "01a2bbdf-c5e5-7493-8c86-e433bdc9fb25": true,
+          "01a2bbdf-c5e5-7494-b00e-62b278f7f477": false
+        },
+        "id": "01a2bbdf-c5e5-7496-a49b-5d69f29a0311",
+        "source": "requirement",
+        "title": "表自己的 key 寫法不對",
+        "values": {
+          "01a2bbdf-c5e5-7491-b245-2098f0da355d": [],
+          "01a2bbdf-c5e5-7492-8705-d8d4ebb530f5": [
+            {
+              "01a2bbdf-b715-70c0-b7ec-41f1d528f357": "01a2bbdf-b715-70bb-862a-61275420cb26",
+              "01a2bbdf-b715-70c1-8a2b-c219a8f04728": "01a2b3c4-0000-7000-8000-000000000004",
+              "01a2bbdf-b715-70c2-9d7c-f41271177d68": "Payment"
+            },
+            {
+              "01a2bbdf-b715-70c0-b7ec-41f1d528f357": "01a2bbdf-b715-70bd-93d6-4abbc4018d90",
+              "01a2bbdf-b715-70c1-8a2b-c219a8f04728": "01a2b3c4-0000-7000-8000-000000000001",
+              "01a2bbdf-b715-70c2-9d7c-f41271177d68": "allowed"
+            }
+          ]
+        }
+      },
+      {
+        "expect": {
+          "01a2bbdf-c5e5-7493-8c86-e433bdc9fb25": false,
+          "01a2bbdf-c5e5-7494-b00e-62b278f7f477": true
+        },
+        "id": "01a2bbdf-c5e5-7497-a85b-049930b93e5d",
+        "source": "requirement",
+        "title": "規則帶了原本輸出的 ID，輸出又沿用它",
+        "values": {
+          "01a2bbdf-c5e5-7491-b245-2098f0da355d": [
+            {
+              "01a2bbdf-b717-77ce-89dc-a7af77592da6": "01a2bbdf-b715-70bd-93d6-4abbc4018d90",
+              "01a2bbdf-b717-77cf-8acb-0bc86f3cf74d": "01a2b3c4-0000-7000-8000-000000000001",
+              "01a2bbdf-b717-77d0-9380-aa53bc49f2d7": "allowed"
+            }
+          ],
+          "01a2bbdf-c5e5-7492-8705-d8d4ebb530f5": [
+            {
+              "01a2bbdf-b715-70c0-b7ec-41f1d528f357": "01a2bbdf-b715-70bd-93d6-4abbc4018d90",
+              "01a2bbdf-b715-70c2-9d7c-f41271177d68": "allowed"
+            },
+            {
+              "01a2bbdf-b715-70c0-b7ec-41f1d528f357": "01a2bbdf-b715-70be-a209-040f87337c5c",
+              "01a2bbdf-b715-70c1-8a2b-c219a8f04728": "01a2b3c4-0000-7000-8000-000000000001",
+              "01a2bbdf-b715-70c2-9d7c-f41271177d68": "codLimit"
+            }
+          ]
+        }
+      },
+      {
+        "expect": {
+          "01a2bbdf-c5e5-7493-8c86-e433bdc9fb25": false,
+          "01a2bbdf-c5e5-7494-b00e-62b278f7f477": true
+        },
+        "id": "01a2bbdf-c5e5-7498-8ba0-d850a1049ca6",
+        "source": "requirement",
+        "title": "兩個輸入欄同一個 ID",
+        "values": {
+          "01a2bbdf-c5e5-7491-b245-2098f0da355d": [],
+          "01a2bbdf-c5e5-7492-8705-d8d4ebb530f5": [
+            {
+              "01a2bbdf-b715-70c0-b7ec-41f1d528f357": "01a2bbdf-b715-70bc-904e-6a5506f8a135",
+              "01a2bbdf-b715-70c1-8a2b-c219a8f04728": "01a2b3c4-0000-7000-8000-000000000003"
+            },
+            {
+              "01a2bbdf-b715-70c0-b7ec-41f1d528f357": "01a2bbdf-b715-70bc-904e-6a5506f8a135",
+              "01a2bbdf-b715-70c1-8a2b-c219a8f04728": "01a2b3c4-0000-7000-8000-000000000003"
+            }
+          ]
+        }
+      },
+      {
+        "expect": {
+          "01a2bbdf-c5e5-7493-8c86-e433bdc9fb25": true,
+          "01a2bbdf-c5e5-7494-b00e-62b278f7f477": true
+        },
+        "id": "01a2bbdf-c5e5-7499-a761-39ac126c5151",
+        "source": "requirement",
+        "title": "都對",
+        "values": {
+          "01a2bbdf-c5e5-7491-b245-2098f0da355d": [],
+          "01a2bbdf-c5e5-7492-8705-d8d4ebb530f5": [
+            {
+              "01a2bbdf-b715-70c0-b7ec-41f1d528f357": "01a2bbdf-b715-70bb-862a-61275420cb26",
+              "01a2bbdf-b715-70c1-8a2b-c219a8f04728": "01a2b3c4-0000-7000-8000-000000000004",
+              "01a2bbdf-b715-70c2-9d7c-f41271177d68": "payment"
+            },
+            {
+              "01a2bbdf-b715-70c0-b7ec-41f1d528f357": "01a2bbdf-b715-70bd-93d6-4abbc4018d90",
+              "01a2bbdf-b715-70c1-8a2b-c219a8f04728": "01a2b3c4-0000-7000-8000-000000000001",
+              "01a2bbdf-b715-70c2-9d7c-f41271177d68": "allowed"
+            },
+            {
+              "01a2bbdf-b715-70c0-b7ec-41f1d528f357": "01a2bbdf-b715-70be-a209-040f87337c5c",
+              "01a2bbdf-b715-70c1-8a2b-c219a8f04728": "01a2b3c4-0000-7000-8000-000000000002",
+              "01a2bbdf-b715-70c2-9d7c-f41271177d68": "codLimit"
+            },
+            {
+              "01a2bbdf-b715-70c0-b7ec-41f1d528f357": "01a2bbdf-b715-70bc-904e-6a5506f8a135",
+              "01a2bbdf-b715-70c1-8a2b-c219a8f04728": "01a2b3c4-0000-7000-8000-000000000003"
+            }
+          ]
+        }
+      },
+      {
+        "expect": {
+          "01a2bbdf-c5e5-7493-8c86-e433bdc9fb25": true,
+          "01a2bbdf-c5e5-7494-b00e-62b278f7f477": true
+        },
+        "id": "01a2bbdf-c5e6-76a9-9e3c-3121dc4c2e8f",
+        "source": "requirement",
+        "title": "沒有帶 ID",
+        "values": {
+          "01a2bbdf-c5e5-7491-b245-2098f0da355d": [],
+          "01a2bbdf-c5e5-7492-8705-d8d4ebb530f5": [
+            {
+              "01a2bbdf-b715-70c0-b7ec-41f1d528f357": "01a2bbdf-b715-70bd-93d6-4abbc4018d90",
+              "01a2bbdf-b715-70c2-9d7c-f41271177d68": "allowed"
+            },
+            {
+              "01a2bbdf-b715-70c0-b7ec-41f1d528f357": "01a2bbdf-b715-70be-a209-040f87337c5c",
+              "01a2bbdf-b715-70c2-9d7c-f41271177d68": "codLimit"
+            }
+          ]
+        }
+      },
+      {
+        "expect": {
+          "01a2bbdf-c5e5-7493-8c86-e433bdc9fb25": false,
+          "01a2bbdf-c5e5-7494-b00e-62b278f7f477": true
+        },
+        "id": "01a2bbdf-c5e6-76aa-9a6d-a1ec546a1102",
+        "source": "requirement",
+        "title": "大寫的 ID",
+        "values": {
+          "01a2bbdf-c5e5-7491-b245-2098f0da355d": [],
+          "01a2bbdf-c5e5-7492-8705-d8d4ebb530f5": [
+            {
+              "01a2bbdf-b715-70c0-b7ec-41f1d528f357": "01a2bbdf-b715-70be-a209-040f87337c5c",
+              "01a2bbdf-b715-70c1-8a2b-c219a8f04728": "01A2B3C4-0000-7000-8000-000000000001",
+              "01a2bbdf-b715-70c2-9d7c-f41271177d68": "codLimit"
+            }
+          ]
+        }
+      },
+      {
+        "expect": {
+          "01a2bbdf-c5e5-7493-8c86-e433bdc9fb25": false,
+          "01a2bbdf-c5e5-7494-b00e-62b278f7f477": true
+        },
+        "id": "01a2bbdf-c5e6-76ab-8fae-e4a5de6c7304",
+        "source": "requirement",
+        "title": "兩個元素同一個 ID",
+        "values": {
+          "01a2bbdf-c5e5-7491-b245-2098f0da355d": [],
+          "01a2bbdf-c5e5-7492-8705-d8d4ebb530f5": [
+            {
+              "01a2bbdf-b715-70c0-b7ec-41f1d528f357": "01a2bbdf-b715-70bc-904e-6a5506f8a135",
+              "01a2bbdf-b715-70c1-8a2b-c219a8f04728": "01a2b3c4-0000-7000-8000-000000000001"
+            },
+            {
+              "01a2bbdf-b715-70c0-b7ec-41f1d528f357": "01a2bbdf-b715-70be-a209-040f87337c5c",
+              "01a2bbdf-b715-70c1-8a2b-c219a8f04728": "01a2b3c4-0000-7000-8000-000000000001",
+              "01a2bbdf-b715-70c2-9d7c-f41271177d68": "codLimit"
+            }
+          ]
+        }
+      },
+      {
+        "expect": {
+          "01a2bbdf-c5e5-7493-8c86-e433bdc9fb25": true,
+          "01a2bbdf-c5e5-7494-b00e-62b278f7f477": false
+        },
+        "id": "01a2bbdf-c5e6-76ac-a9d5-9f7b8a5fa039",
+        "source": "requirement",
+        "title": "兩個輸出只差大小寫",
+        "values": {
+          "01a2bbdf-c5e5-7491-b245-2098f0da355d": [],
+          "01a2bbdf-c5e5-7492-8705-d8d4ebb530f5": [
+            {
+              "01a2bbdf-b715-70c0-b7ec-41f1d528f357": "01a2bbdf-b715-70bd-93d6-4abbc4018d90",
+              "01a2bbdf-b715-70c2-9d7c-f41271177d68": "allowed"
+            },
+            {
+              "01a2bbdf-b715-70c0-b7ec-41f1d528f357": "01a2bbdf-b715-70bd-93d6-4abbc4018d90",
+              "01a2bbdf-b715-70c2-9d7c-f41271177d68": "aLLOWED"
+            }
+          ]
+        }
+      },
+      {
+        "expect": {
+          "01a2bbdf-c5e5-7493-8c86-e433bdc9fb25": true,
+          "01a2bbdf-c5e5-7494-b00e-62b278f7f477": false
+        },
+        "id": "01a2bbdf-c5e6-76ad-89e5-0a70c2e5b67f",
+        "source": "requirement",
+        "title": "兩條規則只差大小寫",
+        "values": {
+          "01a2bbdf-c5e5-7491-b245-2098f0da355d": [],
+          "01a2bbdf-c5e5-7492-8705-d8d4ebb530f5": [
+            {
+              "01a2bbdf-b715-70c0-b7ec-41f1d528f357": "01a2bbdf-b715-70be-a209-040f87337c5c",
+              "01a2bbdf-b715-70c2-9d7c-f41271177d68": "codLimit"
+            },
+            {
+              "01a2bbdf-b715-70c0-b7ec-41f1d528f357": "01a2bbdf-b715-70be-a209-040f87337c5c",
+              "01a2bbdf-b715-70c2-9d7c-f41271177d68": "codlimit"
+            }
+          ]
+        }
+      },
+      {
+        "expect": {
+          "01a2bbdf-c5e5-7493-8c86-e433bdc9fb25": true,
+          "01a2bbdf-c5e5-7494-b00e-62b278f7f477": true
+        },
+        "id": "01a2bbdf-c5e6-76ae-950d-b24ca24a5a88",
+        "source": "requirement",
+        "title": "兩個輸出名稱不同",
+        "values": {
+          "01a2bbdf-c5e5-7491-b245-2098f0da355d": [],
+          "01a2bbdf-c5e5-7492-8705-d8d4ebb530f5": [
+            {
+              "01a2bbdf-b715-70c0-b7ec-41f1d528f357": "01a2bbdf-b715-70bd-93d6-4abbc4018d90",
+              "01a2bbdf-b715-70c2-9d7c-f41271177d68": "allowed"
+            },
+            {
+              "01a2bbdf-b715-70c0-b7ec-41f1d528f357": "01a2bbdf-b715-70bd-93d6-4abbc4018d90",
+              "01a2bbdf-b715-70c2-9d7c-f41271177d68": "reason"
+            }
+          ]
+        }
+      },
+      {
+        "expect": {
+          "01a2bbdf-c5e5-7493-8c86-e433bdc9fb25": true,
+          "01a2bbdf-c5e5-7494-b00e-62b278f7f477": true
+        },
+        "id": "01a2bbdf-c5e6-76af-9da2-d5aeac04e33c",
+        "source": "requirement",
+        "title": "輸出和規則同一個 key",
+        "values": {
+          "01a2bbdf-c5e5-7491-b245-2098f0da355d": [],
+          "01a2bbdf-c5e5-7492-8705-d8d4ebb530f5": [
+            {
+              "01a2bbdf-b715-70c0-b7ec-41f1d528f357": "01a2bbdf-b715-70bd-93d6-4abbc4018d90",
+              "01a2bbdf-b715-70c2-9d7c-f41271177d68": "limit"
+            },
+            {
+              "01a2bbdf-b715-70c0-b7ec-41f1d528f357": "01a2bbdf-b715-70be-a209-040f87337c5c",
+              "01a2bbdf-b715-70c2-9d7c-f41271177d68": "limit"
+            }
+          ]
+        }
+      },
+      {
+        "expect": {
+          "01a2bbdf-c5e5-7493-8c86-e433bdc9fb25": true,
+          "01a2bbdf-c5e5-7494-b00e-62b278f7f477": false
+        },
+        "id": "01a2bbdf-c5e6-76b0-917c-e26c22575a6e",
+        "source": "requirement",
+        "title": "key 的寫法不對",
+        "values": {
+          "01a2bbdf-c5e5-7491-b245-2098f0da355d": [],
+          "01a2bbdf-c5e5-7492-8705-d8d4ebb530f5": [
+            {
+              "01a2bbdf-b715-70c0-b7ec-41f1d528f357": "01a2bbdf-b715-70be-a209-040f87337c5c",
+              "01a2bbdf-b715-70c2-9d7c-f41271177d68": "cod-limit"
+            }
+          ]
+        }
+      },
+      {
+        "expect": {
+          "01a2bbdf-c5e5-7493-8c86-e433bdc9fb25": false,
+          "01a2bbdf-c5e5-7494-b00e-62b278f7f477": false
+        },
+        "id": "01a2bbdf-c5e6-76b1-b595-8ace41bbda2c",
+        "source": "requirement",
+        "title": "只有第二個不對",
+        "values": {
+          "01a2bbdf-c5e5-7491-b245-2098f0da355d": [],
+          "01a2bbdf-c5e5-7492-8705-d8d4ebb530f5": [
+            {
+              "01a2bbdf-b715-70c0-b7ec-41f1d528f357": "01a2bbdf-b715-70bd-93d6-4abbc4018d90",
+              "01a2bbdf-b715-70c1-8a2b-c219a8f04728": "01a2b3c4-0000-7000-8000-000000000001",
+              "01a2bbdf-b715-70c2-9d7c-f41271177d68": "allowed"
+            },
+            {
+              "01a2bbdf-b715-70c0-b7ec-41f1d528f357": "01a2bbdf-b715-70be-a209-040f87337c5c",
+              "01a2bbdf-b715-70c1-8a2b-c219a8f04728": "r-1",
+              "01a2bbdf-b715-70c2-9d7c-f41271177d68": "cod-limit"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "given": [
+    {
+      "text": [
+        {
+          "text": "原本的輸出和規則是 "
+        },
+        {
+          "value": "01a2bbdf-c5e5-7491-b245-2098f0da355d"
+        },
+        {
+          "text": "，寫入的元素是 "
+        },
+        {
+          "value": "01a2bbdf-c5e5-7492-8705-d8d4ebb530f5"
+        }
+      ]
+    }
+  ],
+  "id": "01a2bbdf-b6f8-75b4-aaad-62a395f40b8f",
+  "then": [
+    {
+      "text": [
+        {
+          "text": "ID 可以存："
+        },
+        {
+          "value": "01a2bbdf-c5e5-7493-8c86-e433bdc9fb25"
+        }
+      ]
+    },
+    {
+      "text": [
+        {
+          "text": "key 可以存："
+        },
+        {
+          "value": "01a2bbdf-c5e5-7494-b00e-62b278f7f477"
+        }
+      ]
+    }
+  ],
+  "title": "決策表的元素 ID 和 key",
+  "when": [
+    {
+      "text": [
+        {
+          "text": "Agent 寫入這張表"
+        }
+      ]
+    }
+  ]
+}

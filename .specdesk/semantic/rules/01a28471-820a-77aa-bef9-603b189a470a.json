@@ -1,4 +1,194 @@
 {
+  "decisionTable": {
+    "hitPolicy": "unique",
+    "id": "01a2bbdf-c249-75da-b3f0-772c0c4c53cc",
+    "inputs": [
+      {
+        "id": "01a2bbdf-c249-75db-a667-73207edb636b",
+        "source": {
+          "predicate": "01a2bbdf-c209-7720-9d2f-c37ae27b8715"
+        }
+      },
+      {
+        "id": "01a2bbdf-c24a-706a-88cd-9f7fabb4913f",
+        "source": {
+          "output": "01a28471-83f9-76bd-b586-58754aee9e2b"
+        }
+      }
+    ],
+    "key": "answerForInput",
+    "outputs": [
+      {
+        "id": "01a2bbdf-c24a-706b-9eab-cbe36fc40d87",
+        "key": "answer",
+        "title": "回答",
+        "type": {
+          "type": "enum",
+          "values": [
+            {
+              "id": "01a2bbdf-c24a-706c-b3f2-b20203e1d579",
+              "title": "值域之外",
+              "value": "outsideDomain"
+            },
+            {
+              "id": "01a2bbdf-c24a-706d-bc35-8565931f30e5",
+              "title": "缺口",
+              "value": "gap"
+            },
+            {
+              "id": "01a2bbdf-c24a-706e-b56d-7792669e85f1",
+              "title": "決定",
+              "value": "decided"
+            },
+            {
+              "id": "01a2bbdf-c24a-706f-a650-77dae452407d",
+              "title": "矛盾",
+              "value": "contradiction"
+            }
+          ]
+        }
+      }
+    ],
+    "rules": [
+      {
+        "id": "01a2bbdf-c24a-7070-8181-6c7dfb712ba7",
+        "key": "outside",
+        "then": {
+          "01a2bbdf-c24a-706b-9eab-cbe36fc40d87": "01a2bbdf-c24a-706c-b3f2-b20203e1d579"
+        },
+        "when": {
+          "01a2bbdf-c249-75db-a667-73207edb636b": false
+        },
+        "why": [
+          {
+            "text": "不依規則算結果，也不算缺口（D371）。"
+          }
+        ]
+      },
+      {
+        "id": "01a2bbdf-c24a-7071-a035-14f3c03c89d6",
+        "key": "gapInside",
+        "then": {
+          "01a2bbdf-c24a-706b-9eab-cbe36fc40d87": "01a2bbdf-c24a-706d-bc35-8565931f30e5"
+        },
+        "when": {
+          "01a2bbdf-c249-75db-a667-73207edb636b": true,
+          "01a2bbdf-c24a-706a-88cd-9f7fabb4913f": "01a28471-83f9-76be-87d0-c3c9b7c01c40"
+        }
+      },
+      {
+        "id": "01a2bbdf-c24a-7072-9d66-d564bd3a5c5f",
+        "key": "decidedInside",
+        "then": {
+          "01a2bbdf-c24a-706b-9eab-cbe36fc40d87": "01a2bbdf-c24a-706e-b56d-7792669e85f1"
+        },
+        "when": {
+          "01a2bbdf-c249-75db-a667-73207edb636b": true,
+          "01a2bbdf-c24a-706a-88cd-9f7fabb4913f": "01a28471-83f9-76bf-accb-886f446806d5"
+        }
+      },
+      {
+        "id": "01a2bbdf-c24a-7073-ba9e-e132fca7a72a",
+        "key": "contradictionInside",
+        "then": {
+          "01a2bbdf-c24a-706b-9eab-cbe36fc40d87": "01a2bbdf-c24a-706f-a650-77dae452407d"
+        },
+        "when": {
+          "01a2bbdf-c249-75db-a667-73207edb636b": true,
+          "01a2bbdf-c24a-706a-88cd-9f7fabb4913f": "01a28471-83f9-76c0-b6ab-ea54f7f9fd19"
+        }
+      }
+    ],
+    "title": "求表的回答"
+  },
+  "expression": {
+    "formulas": {
+      "01a2bbdf-c209-771f-a750-1edec47e4b8e": {
+        "expression": {
+          "as": "i",
+          "list": "01a2bbdf-b6f8-75d4-be3b-a2d81067f4d3",
+          "of": {
+            "record": {
+              "01a2bbdf-c20d-76be-bae9-df7ad6dec50c": {
+                "field": "01a2bbdf-b717-77d4-9639-c11cfea49c94",
+                "of": "i"
+              }
+            }
+          },
+          "op": "collect",
+          "where": {
+            "args": [
+              {
+                "field": "01a2bbdf-b717-77d5-bef8-54ca29431e32",
+                "of": "i"
+              },
+              {
+                "literal": {
+                  "type": "boolean",
+                  "value": true
+                }
+              }
+            ],
+            "op": "eq"
+          }
+        },
+        "key": "infeasibleEntriesHit",
+        "title": "落在哪些不可能的組合",
+        "type": {
+          "fields": [
+            {
+              "id": "01a2bbdf-c20d-76be-bae9-df7ad6dec50c",
+              "key": "entry",
+              "title": "哪一筆",
+              "type": {
+                "type": "text"
+              }
+            }
+          ],
+          "type": "list"
+        }
+      }
+    },
+    "predicates": {
+      "01a2bbdf-c209-7720-9d2f-c37ae27b8715": {
+        "key": "inputIsInDomain",
+        "predicate": {
+          "args": [
+            {
+              "predicate": "01a2bbdf-c209-771b-b6b8-2fba92dbdcf8"
+            },
+            {
+              "args": [
+                {
+                  "as": "i",
+                  "holds": {
+                    "args": [
+                      {
+                        "field": "01a2bbdf-b717-77d5-bef8-54ca29431e32",
+                        "of": "i"
+                      },
+                      {
+                        "literal": {
+                          "type": "boolean",
+                          "value": true
+                        }
+                      }
+                    ],
+                    "op": "eq"
+                  },
+                  "list": "01a2bbdf-b6f8-75d4-be3b-a2d81067f4d3",
+                  "op": "exists"
+                }
+              ],
+              "op": "not"
+            }
+          ],
+          "op": "all"
+        },
+        "title": "這組輸入在值域裡"
+      }
+    }
+  },
   "id": "01a28471-820a-77aa-bef9-603b189a470a",
   "notes": "出處：11 §8〔共識：D371〕（不可能的組合是值域之外的輸入，和超出範圍的值一樣），〔推得：D326、D343〕（數值欄的範圍，輸入超出範圍是值域之外）。例子列落在不可能的組合見 Feature「例子表」的 Rule 01a2843a-f368-769a-8cba-5044f806af83。",
   "parent": "01a28471-820a-77a1-bf10-ff551696734b",

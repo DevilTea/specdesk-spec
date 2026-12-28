@@ -1,4 +1,50 @@
 {
+  "expression": {
+    "predicates": {
+      "01a2bbdf-c209-7713-8d98-7437a83f4c86": {
+        "key": "guardsCanBeStored",
+        "predicate": {
+          "as": "g",
+          "holds": {
+            "args": [
+              {
+                "args": [
+                  {
+                    "field": "01a2bbdf-b716-77d5-ae67-e2f83a6ceb10",
+                    "of": "g"
+                  }
+                ],
+                "op": "matches",
+                "pattern": "[0-9a-f]{8}-[0-9a-f]{4}-7[0-9a-f]{3}-[89ab][0-9a-f]{3}-[0-9a-f]{12}"
+              },
+              {
+                "as": "o",
+                "holds": {
+                  "args": [
+                    {
+                      "field": "01a2b634-5072-723e-9998-72cdf6fd66fe",
+                      "of": "o"
+                    },
+                    {
+                      "field": "01a2bbdf-b716-77d6-823e-204b6eea2dbe",
+                      "of": "g"
+                    }
+                  ],
+                  "op": "eq"
+                },
+                "list": "01a2b634-4e5f-74d5-bbaa-fdd8552f588f",
+                "op": "exists"
+              }
+            ],
+            "op": "all"
+          },
+          "list": "01a2bbdf-b6f8-75c0-ba1d-3fdc7a0435e4",
+          "op": "forall"
+        },
+        "title": "guard 的事件 ID 格式都對，輸出都是這張表的"
+      }
+    }
+  },
   "id": "01a28472-f081-7579-8d5b-d4b88ee492e7",
   "notes": "出處：11 §8「寫入時拒絕」〔推得：D250、D326〕。guard 的事件不是同一條 Rule 的 condition 錨點的事件時怎麼處理，寫在 Feature「Lifecycle 錨點」的 Rule 01a28463-11fd-753f-ba2f-4d032a6e28f8（11 §7.3），這裡不重複。",
   "parent": "01a28472-f081-756f-be33-2c48181bbed8",

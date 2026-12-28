@@ -1,0 +1,195 @@
+{
+  "demonstrates": [
+    "01a28472-f081-7578-a771-f2599f217680"
+  ],
+  "examples": {
+    "expects": [
+      {
+        "id": "01a2bbdf-c5e7-71cb-b9f8-37b1483bfe7e",
+        "source": {
+          "predicate": "01a2bbdf-c209-7711-80eb-db8246b2cd8a"
+        }
+      },
+      {
+        "id": "01a2bbdf-c5e7-71cc-84b4-c7a2bc07bba4",
+        "source": {
+          "predicate": "01a2bbdf-c209-7712-8a57-6510f7eaab70"
+        }
+      }
+    ],
+    "inputs": [
+      {
+        "id": "01a2bbdf-c5e6-76de-acc7-a4f549399306",
+        "source": {
+          "noun": "01a2bbdf-b6f8-75bd-a21a-480b6ba4b4e6"
+        }
+      },
+      {
+        "id": "01a2bbdf-c5e6-76df-94bd-9c039122969d",
+        "source": {
+          "noun": "01a2bbdf-b6f8-75be-813f-79330fb511ea"
+        }
+      },
+      {
+        "id": "01a2bbdf-c5e6-76e0-b186-4adcb956b26d",
+        "source": {
+          "noun": "01a2b634-4e5f-74d5-bbaa-fdd8552f588f"
+        }
+      }
+    ],
+    "rows": [
+      {
+        "expect": {
+          "01a2bbdf-c5e7-71cb-b9f8-37b1483bfe7e": true,
+          "01a2bbdf-c5e7-71cc-84b4-c7a2bc07bba4": true
+        },
+        "id": "01a2bbdf-c5e7-71cd-a5a3-d89044054599",
+        "source": "requirement",
+        "title": "unique",
+        "values": {
+          "01a2bbdf-c5e6-76de-acc7-a4f549399306": "unique",
+          "01a2bbdf-c5e6-76df-94bd-9c039122969d": null,
+          "01a2bbdf-c5e6-76e0-b186-4adcb956b26d": [
+            {
+              "01a2b634-5072-723e-9998-72cdf6fd66fe": "decision",
+              "01a2b634-5072-723f-8e60-ffb1651b99d3": false
+            }
+          ]
+        }
+      },
+      {
+        "expect": {
+          "01a2bbdf-c5e7-71cb-b9f8-37b1483bfe7e": true,
+          "01a2bbdf-c5e7-71cc-84b4-c7a2bc07bba4": true
+        },
+        "id": "01a2bbdf-c5e7-71ce-84c5-70c5c5321a06",
+        "source": "requirement",
+        "title": "first",
+        "values": {
+          "01a2bbdf-c5e6-76de-acc7-a4f549399306": "first",
+          "01a2bbdf-c5e6-76df-94bd-9c039122969d": null,
+          "01a2bbdf-c5e6-76e0-b186-4adcb956b26d": [
+            {
+              "01a2b634-5072-723e-9998-72cdf6fd66fe": "decision",
+              "01a2b634-5072-723f-8e60-ffb1651b99d3": false
+            }
+          ]
+        }
+      },
+      {
+        "expect": {
+          "01a2bbdf-c5e7-71cb-b9f8-37b1483bfe7e": true,
+          "01a2bbdf-c5e7-71cc-84b4-c7a2bc07bba4": true
+        },
+        "id": "01a2bbdf-c5e7-71cf-8af0-b0ee03b0c502",
+        "source": "requirement",
+        "title": "deny 指到輸出",
+        "values": {
+          "01a2bbdf-c5e6-76de-acc7-a4f549399306": "deny-overrides",
+          "01a2bbdf-c5e6-76df-94bd-9c039122969d": "decision",
+          "01a2bbdf-c5e6-76e0-b186-4adcb956b26d": [
+            {
+              "01a2b634-5072-723e-9998-72cdf6fd66fe": "decision",
+              "01a2b634-5072-723f-8e60-ffb1651b99d3": false
+            }
+          ]
+        }
+      },
+      {
+        "expect": {
+          "01a2bbdf-c5e7-71cb-b9f8-37b1483bfe7e": false,
+          "01a2bbdf-c5e7-71cc-84b4-c7a2bc07bba4": true
+        },
+        "id": "01a2bbdf-c5e7-71d0-a2b5-dc49da29f958",
+        "source": "requirement",
+        "title": "不認得的",
+        "values": {
+          "01a2bbdf-c5e6-76de-acc7-a4f549399306": "priority",
+          "01a2bbdf-c5e6-76df-94bd-9c039122969d": null,
+          "01a2bbdf-c5e6-76e0-b186-4adcb956b26d": [
+            {
+              "01a2b634-5072-723e-9998-72cdf6fd66fe": "decision",
+              "01a2b634-5072-723f-8e60-ffb1651b99d3": false
+            }
+          ]
+        }
+      },
+      {
+        "expect": {
+          "01a2bbdf-c5e7-71cb-b9f8-37b1483bfe7e": true,
+          "01a2bbdf-c5e7-71cc-84b4-c7a2bc07bba4": false
+        },
+        "id": "01a2bbdf-c5e7-71d1-9729-0246fb60048b",
+        "source": "requirement",
+        "title": "deny 指到不是輸出的",
+        "values": {
+          "01a2bbdf-c5e6-76de-acc7-a4f549399306": "deny-overrides",
+          "01a2bbdf-c5e6-76df-94bd-9c039122969d": "reason",
+          "01a2bbdf-c5e6-76e0-b186-4adcb956b26d": [
+            {
+              "01a2b634-5072-723e-9998-72cdf6fd66fe": "decision",
+              "01a2b634-5072-723f-8e60-ffb1651b99d3": false
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "given": [
+    {
+      "text": [
+        {
+          "text": "表的 hit policy 寫 "
+        },
+        {
+          "value": "01a2bbdf-c5e6-76de-acc7-a4f549399306"
+        },
+        {
+          "text": "，deny 指定輸出 "
+        },
+        {
+          "value": "01a2bbdf-c5e6-76df-94bd-9c039122969d"
+        },
+        {
+          "text": "；表的輸出是 "
+        },
+        {
+          "value": "01a2bbdf-c5e6-76e0-b186-4adcb956b26d"
+        }
+      ]
+    }
+  ],
+  "id": "01a2bbdf-b6f8-75bf-bf08-6a54dc88abac",
+  "then": [
+    {
+      "text": [
+        {
+          "text": "hit policy 可以存："
+        },
+        {
+          "value": "01a2bbdf-c5e7-71cb-b9f8-37b1483bfe7e"
+        }
+      ]
+    },
+    {
+      "text": [
+        {
+          "text": "deny 可以存："
+        },
+        {
+          "value": "01a2bbdf-c5e7-71cc-84b4-c7a2bc07bba4"
+        }
+      ]
+    }
+  ],
+  "title": "hit policy 和 deny 寫得對不對",
+  "when": [
+    {
+      "text": [
+        {
+          "text": "Agent 寫入這張表"
+        }
+      ]
+    }
+  ]
+}

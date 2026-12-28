@@ -1,0 +1,305 @@
+{
+  "demonstrates": [
+    "01a28472-f081-7576-b4c8-ad307a6f49cf"
+  ],
+  "examples": {
+    "expects": [
+      {
+        "id": "01a2bbdf-c5e6-76c7-9a9a-1bb3e721f6e3",
+        "source": {
+          "predicate": "01a2bbdf-c209-770f-b6a3-f273459222ab"
+        }
+      }
+    ],
+    "inputs": [
+      {
+        "id": "01a2bbdf-c5e6-76c6-8c9a-c6fee635bad3",
+        "source": {
+          "noun": "01a2bbdf-b6f8-75ba-b8bc-e984a929b7c3"
+        }
+      }
+    ],
+    "rows": [
+      {
+        "expect": {
+          "01a2bbdf-c5e6-76c7-9a9a-1bb3e721f6e3": true
+        },
+        "id": "01a2bbdf-c5e6-76c8-bcbd-f403e9064a71",
+        "source": "requirement",
+        "title": "兩邊都有",
+        "values": {
+          "01a2bbdf-c5e6-76c6-8c9a-c6fee635bad3": {
+            "01a2bbdf-b716-77d2-aa27-1e9810922258": "100",
+            "01a2bbdf-b716-77d3-ae5c-b8235ea5c31c": "200.5"
+          }
+        }
+      },
+      {
+        "expect": {
+          "01a2bbdf-c5e6-76c7-9a9a-1bb3e721f6e3": true
+        },
+        "id": "01a2bbdf-c5e6-76c9-925b-379eb29028c1",
+        "source": "requirement",
+        "title": "只寫一邊",
+        "values": {
+          "01a2bbdf-c5e6-76c6-8c9a-c6fee635bad3": {
+            "01a2bbdf-b716-77d3-ae5c-b8235ea5c31c": "0"
+          }
+        }
+      },
+      {
+        "expect": {
+          "01a2bbdf-c5e6-76c7-9a9a-1bb3e721f6e3": false
+        },
+        "id": "01a2bbdf-c5e6-76ca-9086-245d7ea1a0e4",
+        "source": "requirement",
+        "title": "下界大於上界",
+        "values": {
+          "01a2bbdf-c5e6-76c6-8c9a-c6fee635bad3": {
+            "01a2bbdf-b716-77d2-aa27-1e9810922258": "300",
+            "01a2bbdf-b716-77d3-ae5c-b8235ea5c31c": "200"
+          }
+        }
+      },
+      {
+        "expect": {
+          "01a2bbdf-c5e6-76c7-9a9a-1bb3e721f6e3": true
+        },
+        "id": "01a2bbdf-c5e6-76cb-b613-102235b9b570",
+        "source": "requirement",
+        "title": "下界等於上界",
+        "values": {
+          "01a2bbdf-c5e6-76c6-8c9a-c6fee635bad3": {
+            "01a2bbdf-b716-77d2-aa27-1e9810922258": "300",
+            "01a2bbdf-b716-77d4-ae21-f04b96fcd3f0": "300"
+          }
+        }
+      },
+      {
+        "expect": {
+          "01a2bbdf-c5e6-76c7-9a9a-1bb3e721f6e3": false
+        },
+        "id": "01a2bbdf-c5e6-76cc-9831-5fae2ad5443c",
+        "source": "requirement",
+        "title": "大於 300、小於 200",
+        "values": {
+          "01a2bbdf-c5e6-76c6-8c9a-c6fee635bad3": {
+            "01a2bbdf-b716-77d1-ab34-329bdb103d8b": "300",
+            "01a2bbdf-b716-77d3-ae5c-b8235ea5c31c": "200"
+          }
+        }
+      },
+      {
+        "expect": {
+          "01a2bbdf-c5e6-76c7-9a9a-1bb3e721f6e3": false
+        },
+        "id": "01a2bbdf-c5e6-76cd-b968-daae26a6fce1",
+        "source": "requirement",
+        "title": "大於 300、小於等於 200",
+        "values": {
+          "01a2bbdf-c5e6-76c6-8c9a-c6fee635bad3": {
+            "01a2bbdf-b716-77d1-ab34-329bdb103d8b": "300",
+            "01a2bbdf-b716-77d4-ae21-f04b96fcd3f0": "200"
+          }
+        }
+      },
+      {
+        "expect": {
+          "01a2bbdf-c5e6-76c7-9a9a-1bb3e721f6e3": false
+        },
+        "id": "01a2bbdf-c5e6-76ce-81e1-5eb766dce3ec",
+        "source": "requirement",
+        "title": "大於等於 300、小於等於 200",
+        "values": {
+          "01a2bbdf-c5e6-76c6-8c9a-c6fee635bad3": {
+            "01a2bbdf-b716-77d2-aa27-1e9810922258": "300",
+            "01a2bbdf-b716-77d4-ae21-f04b96fcd3f0": "200"
+          }
+        }
+      },
+      {
+        "expect": {
+          "01a2bbdf-c5e6-76c7-9a9a-1bb3e721f6e3": true
+        },
+        "id": "01a2bbdf-c5e6-76cf-bac3-49b4119efa26",
+        "source": "requirement",
+        "title": "只寫大於",
+        "values": {
+          "01a2bbdf-c5e6-76c6-8c9a-c6fee635bad3": {
+            "01a2bbdf-b716-77d1-ab34-329bdb103d8b": "0"
+          }
+        }
+      },
+      {
+        "expect": {
+          "01a2bbdf-c5e6-76c7-9a9a-1bb3e721f6e3": true
+        },
+        "id": "01a2bbdf-c5e6-76d0-8bf8-87bd0f17cdee",
+        "source": "requirement",
+        "title": "只寫大於等於",
+        "values": {
+          "01a2bbdf-c5e6-76c6-8c9a-c6fee635bad3": {
+            "01a2bbdf-b716-77d2-aa27-1e9810922258": "0"
+          }
+        }
+      },
+      {
+        "expect": {
+          "01a2bbdf-c5e6-76c7-9a9a-1bb3e721f6e3": true
+        },
+        "id": "01a2bbdf-c5e6-76d1-b4c0-14cc1925baca",
+        "source": "requirement",
+        "title": "只寫小於等於",
+        "values": {
+          "01a2bbdf-c5e6-76c6-8c9a-c6fee635bad3": {
+            "01a2bbdf-b716-77d4-ae21-f04b96fcd3f0": "0"
+          }
+        }
+      },
+      {
+        "expect": {
+          "01a2bbdf-c5e6-76c7-9a9a-1bb3e721f6e3": true
+        },
+        "id": "01a2bbdf-c5e6-76d2-a9a0-f5b68bc2b966",
+        "source": "requirement",
+        "title": "大於 100、小於 200",
+        "values": {
+          "01a2bbdf-c5e6-76c6-8c9a-c6fee635bad3": {
+            "01a2bbdf-b716-77d1-ab34-329bdb103d8b": "100",
+            "01a2bbdf-b716-77d3-ae5c-b8235ea5c31c": "200"
+          }
+        }
+      },
+      {
+        "expect": {
+          "01a2bbdf-c5e6-76c7-9a9a-1bb3e721f6e3": true
+        },
+        "id": "01a2bbdf-c5e6-76d3-9555-8b42f703f518",
+        "source": "requirement",
+        "title": "大於 100、小於等於 200",
+        "values": {
+          "01a2bbdf-c5e6-76c6-8c9a-c6fee635bad3": {
+            "01a2bbdf-b716-77d1-ab34-329bdb103d8b": "100",
+            "01a2bbdf-b716-77d4-ae21-f04b96fcd3f0": "200"
+          }
+        }
+      },
+      {
+        "expect": {
+          "01a2bbdf-c5e6-76c7-9a9a-1bb3e721f6e3": true
+        },
+        "id": "01a2bbdf-c5e6-76d4-a24d-93dc8e3b9353",
+        "source": "requirement",
+        "title": "大於 300、小於 300，下界沒有大於上界",
+        "values": {
+          "01a2bbdf-c5e6-76c6-8c9a-c6fee635bad3": {
+            "01a2bbdf-b716-77d1-ab34-329bdb103d8b": "300",
+            "01a2bbdf-b716-77d3-ae5c-b8235ea5c31c": "300"
+          }
+        }
+      },
+      {
+        "expect": {
+          "01a2bbdf-c5e6-76c7-9a9a-1bb3e721f6e3": true
+        },
+        "id": "01a2bbdf-c5e6-76d5-891c-1fa443a63151",
+        "source": "requirement",
+        "title": "大於 300、小於等於 300",
+        "values": {
+          "01a2bbdf-c5e6-76c6-8c9a-c6fee635bad3": {
+            "01a2bbdf-b716-77d1-ab34-329bdb103d8b": "300",
+            "01a2bbdf-b716-77d4-ae21-f04b96fcd3f0": "300"
+          }
+        }
+      },
+      {
+        "expect": {
+          "01a2bbdf-c5e6-76c7-9a9a-1bb3e721f6e3": true
+        },
+        "id": "01a2bbdf-c5e6-76d6-a1a9-498544ed428c",
+        "source": "requirement",
+        "title": "大於等於 300、小於 300",
+        "values": {
+          "01a2bbdf-c5e6-76c6-8c9a-c6fee635bad3": {
+            "01a2bbdf-b716-77d2-aa27-1e9810922258": "300",
+            "01a2bbdf-b716-77d3-ae5c-b8235ea5c31c": "300"
+          }
+        }
+      },
+      {
+        "expect": {
+          "01a2bbdf-c5e6-76c7-9a9a-1bb3e721f6e3": false
+        },
+        "id": "01a2bbdf-c5e6-76d7-b977-bbc2f3741143",
+        "source": "requirement",
+        "title": "同一邊寫了兩個",
+        "values": {
+          "01a2bbdf-c5e6-76c6-8c9a-c6fee635bad3": {
+            "01a2bbdf-b716-77d1-ab34-329bdb103d8b": "100",
+            "01a2bbdf-b716-77d2-aa27-1e9810922258": "100"
+          }
+        }
+      },
+      {
+        "expect": {
+          "01a2bbdf-c5e6-76c7-9a9a-1bb3e721f6e3": false
+        },
+        "id": "01a2bbdf-c5e6-76d8-8169-ad19868bd407",
+        "source": "requirement",
+        "title": "上界寫了兩個",
+        "values": {
+          "01a2bbdf-c5e6-76c6-8c9a-c6fee635bad3": {
+            "01a2bbdf-b716-77d3-ae5c-b8235ea5c31c": "100",
+            "01a2bbdf-b716-77d4-ae21-f04b96fcd3f0": "200"
+          }
+        }
+      },
+      {
+        "expect": {
+          "01a2bbdf-c5e6-76c7-9a9a-1bb3e721f6e3": false
+        },
+        "id": "01a2bbdf-c5e6-76d9-b310-5622bf550c88",
+        "source": "requirement",
+        "title": "兩邊都沒有寫",
+        "values": {
+          "01a2bbdf-c5e6-76c6-8c9a-c6fee635bad3": {}
+        }
+      }
+    ]
+  },
+  "given": [
+    {
+      "text": [
+        {
+          "text": "數值欄的儲存格寫了區間 "
+        },
+        {
+          "value": "01a2bbdf-c5e6-76c6-8c9a-c6fee635bad3"
+        }
+      ]
+    }
+  ],
+  "id": "01a2bbdf-b6f8-75bb-b6d5-2e26fcea21fe",
+  "then": [
+    {
+      "text": [
+        {
+          "text": "可以存："
+        },
+        {
+          "value": "01a2bbdf-c5e6-76c7-9a9a-1bb3e721f6e3"
+        }
+      ]
+    }
+  ],
+  "title": "區間寫得對不對",
+  "when": [
+    {
+      "text": [
+        {
+          "text": "Agent 寫入這張表"
+        }
+      ]
+    }
+  ]
+}
