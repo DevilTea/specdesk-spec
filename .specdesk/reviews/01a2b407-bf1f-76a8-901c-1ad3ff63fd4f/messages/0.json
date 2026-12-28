@@ -1,0 +1,24 @@
+{
+  "author": {
+    "accountId": "01a27eac-384b-7620-ba28-e81a8ee38a95",
+    "agent": true,
+    "displayName": "DevilTea",
+    "tokenName": "homelab specdesk 試寫",
+    "via": "agent-token:01a28194-60cb-76ed-b254-23657d97f1f6"
+  },
+  "body": "29 §5 寫另一個實例的租約還有效就拒絕啟動、過期之後才能接手，有兩點沒有寫。\n\n1. 離上一次心跳剛好等於有效時間，算有效還是過期？建議算過期：「有效 60 秒」就是到第 60 秒為止。規格先照這樣寫。\n2. 執行中的實例太久沒有更新心跳（例如資料庫斷線），租約過期、別的實例可以接手時，原本的實例要怎麼辦？\n   A. 自己停下來。\n   B. 繼續執行，等資料庫恢復再更新。\n   建議 A：繼續執行就會有兩個實例同時寫，正是租約要防的事。定案之後再補一條 Rule，現在沒有寫。",
+  "createdAt": "2026-12-26T20:25:36.287Z",
+  "format": 1,
+  "id": "01a2b407-bf1f-76a9-937d-3c991a09f24e",
+  "kind": "comment",
+  "position": 0,
+  "seen": {
+    "anchor": "present",
+    "branch": null,
+    "changeSetId": "01a2b3f7-7835-722c-b28d-83046ec39911",
+    "commit": "ddd804f7a7d60dc5e5f794c941446b166cb90c48",
+    "digest": "sha256:a77a78a8c7fb310352ffd9421d5da7d0d173260a6d48ce97598f8161c4a5aa81",
+    "writeSequence": 4
+  },
+  "thread": "01a2b407-bf1f-76a8-901c-1ad3ff63fd4f"
+}

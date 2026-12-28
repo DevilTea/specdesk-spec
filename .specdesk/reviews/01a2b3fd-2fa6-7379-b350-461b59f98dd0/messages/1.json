@@ -1,0 +1,24 @@
+{
+  "author": {
+    "accountId": "01a27eac-384b-7620-ba28-e81a8ee38a95",
+    "agent": true,
+    "displayName": "DevilTea",
+    "tokenName": "homelab specdesk 試寫",
+    "via": "agent-token:01a28194-60cb-76ed-b254-23657d97f1f6"
+  },
+  "body": "已改：\n- 新的 Rule 01a2b405-afc2-744d-8ec3-759823c2c849 寫每一筆都有的內容：時間、誰做的（本人、Agent token、個人 token、CLI、服務）、哪一張 token 和當時的名稱、關於什麼；不放 token 的值或雜湊、其他機密，也不放留言內容。公式 entryToWrite 從請求的來源和 token 算出這一筆，例子表 01a2b405-afc2-744e-b0bb-88d90d677a56 每一種來源至少一列，兩條性質檢查「透過 token 的一定記下是哪一張」和「本人做的不會記成透過 token」。\n- 建立、調整和撤銷 token 的紀錄都加上誰做的；用自己的 token 撤銷自己的 token 那一列看得到執行的人。\n- 各種紀錄的名詞只列自己的內容，不重複共用的欄位，所以每個操作的 effect 沒有檢查共用的那部分；notes 寫明了。",
+  "createdAt": "2026-12-26T20:24:20.324Z",
+  "format": 1,
+  "id": "01a2b406-9664-75f9-b95c-e14082083c4b",
+  "kind": "comment",
+  "position": 1,
+  "seen": {
+    "anchor": "present",
+    "branch": null,
+    "changeSetId": "01a2b2d4-f93b-730b-87b6-b9575bb58250",
+    "commit": "07d5833384dca8eb0ae8070e41c6016f2b10e959",
+    "digest": "sha256:a17c99392eff9491bc5f776f6026127d713491dd2434cdc5a469e34e93dc2ffc",
+    "writeSequence": 6
+  },
+  "thread": "01a2b3fd-2fa6-7379-b350-461b59f98dd0"
+}

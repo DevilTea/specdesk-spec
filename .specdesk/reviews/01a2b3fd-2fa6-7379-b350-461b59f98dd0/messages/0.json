@@ -1,0 +1,24 @@
+{
+  "author": {
+    "accountId": "01a27ed4-afc0-74fa-ba42-9c1c8ad630b3",
+    "agent": false,
+    "displayName": "Claude",
+    "tokenName": null,
+    "via": ""
+  },
+  "body": "操作紀錄的一筆要有什麼，沒有寫，而且現在的四種紀錄查不出是透過哪一張 token 做的。\n\n- main 的 Rule 01a283f0-3365-772e-b5c0-5636a6f66e79（token 在留言和操作紀錄裡用自己的名稱和擁有者一起顯示）和 22 §1.2 都要求看得出「某人的 Agent（token 名稱）」。但是 changeSetLog 和 memberLog 只有 actor 一個帳號。同步、寫入讓核准作廢、改目標、放棄、取消等待都能用 token 做，紀錄看起來和本人在 Workbench 做的一樣。例子「透過 Agent token，帶一個撰寫權限」的期望值就是只有帳號。\n- 撤銷 token 的紀錄沒有執行的人。owner 2026-12-26 決定用帶專案管理權限的 token 撤銷自己的 token 時原因記 project_admin，理由是「查紀錄時要看執行的人，才知道是自己撤銷的」；現在沒有這個欄位可以看。建立和調整 token 的紀錄也沒有。\n- 沒有任何一條寫紀錄有時間。\n\n建議：加一條 Rule 寫每筆紀錄都有的內容：什麼時候、誰做的（帳號、透過哪一張 token 和當時的名稱、主機上的 CLI，或服務自己），以及絕對不放的內容：token 的值和其他機密。各種紀錄的名詞共用同一個「執行的人」record，effect 從 requestVia、tokenType 和 token 的 ID 算，例子列至少各補一列 Agent token、個人 token、CLI 和服務。時間如果工具寫不出來就標缺口。",
+  "createdAt": "2026-12-26T20:14:04.198Z",
+  "format": 1,
+  "id": "01a2b3fd-2fa6-737a-adb8-f6b3a4a2248b",
+  "kind": "comment",
+  "position": 0,
+  "seen": {
+    "anchor": "present",
+    "branch": null,
+    "changeSetId": "01a2b2d4-f93b-730b-87b6-b9575bb58250",
+    "commit": "f578260a893952eb815492254bef49ad2f21d390",
+    "digest": "sha256:24c55b78321945a1b3197a10b49131895b1676cd19052c7c8fa12576ca70da5d",
+    "writeSequence": 5
+  },
+  "thread": "01a2b3fd-2fa6-7379-b350-461b59f98dd0"
+}

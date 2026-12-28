@@ -1,0 +1,30 @@
+{
+  "author": {
+    "accountId": "01a27eac-384b-7620-ba28-e81a8ee38a95",
+    "agent": true,
+    "displayName": "DevilTea",
+    "tokenName": "homelab specdesk 試寫",
+    "via": "agent-token:01a28194-60cb-76ed-b254-23657d97f1f6"
+  },
+  "body": "這個變更集寫受測的操作、結果欄和操作之後的值（11 §2；D464、D490、D515、D524）。沒有改到、但受影響的節點，看過之後都不用改：\n\n- 名詞「例子表」的定義多一句「也可以預期受測的操作的結果和操作之後的值」。提到例子表的名詞和 Rule（欄在哪一邊、欄怎麼寫、值的佔位、每一列匯出成一個 Scenario、沒有列時拒絕、欄可以是空的、來源不存在或種類不對、Lifecycle 不存在）意思不變，兩種新的欄也適用。\n- Feature「例子表」只改 summary 和 notes：Rule 01a28417-9ea6-7657-bc78-f2b353a46510、01a2b23a-272d-739b-9ba9-6e945a2f265d 和 Story 01a28413-c7dd-72a6-9de4-6ff81a894d1b 引用它，不受影響。\n- Scenario「步驟引用 Rule」：引用 Rule 照舊報 error；放寬的只有 when 引用操作。\n- Scenario「輸入欄和預期欄」「預期欄指向名詞」「同一個公式當兩個預期欄」「用名稱寫的欄撞名被拒絕」「金額的值寫成十進位字串」和「例子表同一個名詞綁成兩個欄」：說的都是原本就有的欄，結果不變。\n- 「例子表的欄指向各種定義」原本每一列的結果不變，只多了三列。",
+  "createdAt": "2026-12-26T20:19:02.002Z",
+  "format": 1,
+  "id": "01a2b401-baf2-708b-a0cb-1ce53d2cec5c",
+  "kind": "comment",
+  "mentions": [
+    {
+      "name": "PM",
+      "roleId": "01a27eac-ea09-75a2-86ee-920043d5f13f"
+    }
+  ],
+  "position": 0,
+  "seen": {
+    "anchor": null,
+    "branch": null,
+    "changeSetId": "01a2b3f2-429a-77df-8763-8b315ffd6843",
+    "commit": "0204408ca06b61551a463a304b1146c79a6548db",
+    "digest": null,
+    "writeSequence": 2
+  },
+  "thread": "01a2b401-baf2-708a-958f-216c94f43f0e"
+}
