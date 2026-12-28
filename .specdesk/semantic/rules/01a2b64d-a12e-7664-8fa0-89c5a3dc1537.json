@@ -4,6 +4,16 @@
       "kind": "effect",
       "operationId": "01a2b64d-a12e-7662-9663-e8a5a8d94d9c",
       "outcome": "01a2b64d-a2ce-7449-9cb3-c7eae967aea7"
+    },
+    {
+      "kind": "effect",
+      "operationId": "01a2b240-a083-77d0-9da4-20f1003bf2a1",
+      "outcome": "01a2b240-a2bd-7650-b84b-d22baa9b381b"
+    },
+    {
+      "kind": "effect",
+      "operationId": "01a2b240-a083-77d0-9da4-20f1003bf2a1",
+      "outcome": "01a2b26b-a5b4-72c4-a38c-548a8db6b979"
     }
   ],
   "constrains": [
@@ -46,8 +56,143 @@
             }
           }
         }
+      },
+      {
+        "outcome": "01a2b240-a2bd-7650-b84b-d22baa9b381b",
+        "set": {
+          "01a2b1fd-d11b-7313-b247-99ed041d216f": {
+            "formula": "01a2bb9f-f671-7225-b078-7bd44e2bbb09"
+          }
+        }
+      },
+      {
+        "outcome": "01a2b26b-a5b4-72c4-a38c-548a8db6b979",
+        "set": {
+          "01a2b1fd-d11b-7313-b247-99ed041d216f": {
+            "formula": "01a2bb9f-f671-7225-b078-7bd44e2bbb09"
+          }
+        }
       }
     ],
+    "formulas": {
+      "01a2bb9f-f671-7225-b078-7bd44e2bbb09": {
+        "expression": {
+          "args": [
+            {
+              "as": "l",
+              "list": "01a2b1fd-d11b-7313-b247-99ed041d216f",
+              "op": "collect"
+            },
+            {
+              "as": "b",
+              "list": "01a2b26c-f811-70d3-ac67-eaae751ad292",
+              "of": {
+                "record": {
+                  "01a2b1fd-d681-709b-b8d0-e66fe1889cef": {
+                    "literal": {
+                      "type": "enum",
+                      "value": "01a2b44c-a3ae-7430-955c-7e9b1ae9900c"
+                    }
+                  },
+                  "01a2b64d-a2cf-7732-8fa3-542dba2fdff8": {
+                    "literal": {
+                      "type": "boolean",
+                      "value": true
+                    }
+                  }
+                }
+              },
+              "op": "collect",
+              "where": {
+                "args": [
+                  {
+                    "args": [
+                      {
+                        "as": "a",
+                        "holds": {
+                          "args": [
+                            {
+                              "field": "01a2b728-7554-714d-8bf8-64569a5be23b",
+                              "of": "a"
+                            },
+                            {
+                              "field": "01a2b26c-f81c-7775-9e59-bf980eaa18d6",
+                              "of": "b"
+                            }
+                          ],
+                          "op": "eq"
+                        },
+                        "list": "01a2b728-7530-7618-9312-75ac8f0a1b57",
+                        "op": "exists"
+                      }
+                    ],
+                    "op": "not"
+                  },
+                  {
+                    "args": [
+                      {
+                        "as": "o",
+                        "holds": {
+                          "args": [
+                            {
+                              "args": [
+                                {
+                                  "as": "a",
+                                  "holds": {
+                                    "args": [
+                                      {
+                                        "field": "01a2b728-7554-714d-8bf8-64569a5be23b",
+                                        "of": "a"
+                                      },
+                                      {
+                                        "field": "01a2b26c-f81c-7775-9e59-bf980eaa18d6",
+                                        "of": "o"
+                                      }
+                                    ],
+                                    "op": "eq"
+                                  },
+                                  "list": "01a2b728-7530-7618-9312-75ac8f0a1b57",
+                                  "op": "exists"
+                                }
+                              ],
+                              "op": "not"
+                            },
+                            {
+                              "args": [
+                                {
+                                  "field": "01a2b26c-f81c-7775-9e59-bf980eaa18d6",
+                                  "of": "o"
+                                },
+                                {
+                                  "field": "01a2b26c-f81c-7775-9e59-bf980eaa18d6",
+                                  "of": "b"
+                                }
+                              ],
+                              "op": "lt"
+                            }
+                          ],
+                          "op": "all"
+                        },
+                        "list": "01a2b26c-f811-70d3-ac67-eaae751ad292",
+                        "op": "exists"
+                      }
+                    ],
+                    "op": "not"
+                  }
+                ],
+                "op": "all"
+              }
+            }
+          ],
+          "op": "concat"
+        },
+        "key": "logAfterCompleteRebuild",
+        "title": "內容完整地重建之後的紀錄",
+        "type": {
+          "noun": "01a2b1fd-d11b-7313-b247-99ed041d216f"
+        }
+      }
+    },
     "predicates": {
       "01a2b64e-0741-70df-8a13-55dcbcffc9dc": {
         "key": "someWriterIsNotFound",
@@ -399,16 +544,48 @@
           "op": "any"
         },
         "title": "有寫入查不出是誰寫的"
+      },
+      "01a2bb9f-f672-7696-a036-ccc93dee0f35": {
+        "key": "backupWriterHasNoAccount",
+        "predicate": {
+          "as": "b",
+          "holds": {
+            "args": [
+              {
+                "as": "a",
+                "holds": {
+                  "args": [
+                    {
+                      "field": "01a2b728-7554-714d-8bf8-64569a5be23b",
+                      "of": "a"
+                    },
+                    {
+                      "field": "01a2b26c-f81c-7775-9e59-bf980eaa18d6",
+                      "of": "b"
+                    }
+                  ],
+                  "op": "eq"
+                },
+                "list": "01a2b728-7530-7618-9312-75ac8f0a1b57",
+                "op": "exists"
+              }
+            ],
+            "op": "not"
+          },
+          "list": "01a2b26c-f811-70d3-ac67-eaae751ad292",
+          "op": "exists"
+        },
+        "title": "採用的備份列出的帳號，資料庫裡沒有"
       }
     }
   },
   "id": "01a2b64d-a12e-7664-8fa0-89c5a3dc1537",
-  "notes": "出處：23 §6〔共識：D543〕(2)。補齊每次都記一筆，查不出時多帶一個標記（change_set.recovered 的 unknownWriters）。資料庫裡沒有的帳號：備份之後才建立的帳號，還原之後要重新建立，內部 ID 不同，補上的舊 ID 擋不到他〔推得：D543 (2)〕，owner 2026-12-26 的原則（specdesk#347），由協調者定（留言串 01a2b720-8eb1-704a-a2c8-f40c7b394bb7）。已知的限制：標明之後同步過或備份過、資料庫又再還原一次，重做的 commit 和備份只寫得出資料庫認得的人，那一次不會再標明。只影響升級之前寫的、還開著的變更集。",
+  "notes": "出處：23 §6〔共識：D543〕(2)。補齊每次都記一筆，查不出時多帶一個標記（change_set.recovered 的 unknownWriters）。重建時只看採用的備份列出的帳號：內容完整時，查不出才多記一筆；最後的寫入丟失時，標記帶在內容丟失的那一筆（Rule 01a2b240-a083-77d8-9bcd-ae6ad9876c50）。重建也標明，owner 2026-12-26 的原則（specdesk#347），由協調者定（留言串 01a2bb97-3966-704f-9891-65ee50734327）；5f24450 只在補齊時標明。資料庫裡沒有的帳號：備份之後才建立的帳號，還原之後要重新建立，內部 ID 不同，補上的舊 ID 擋不到他〔推得：D543 (2)〕，owner 2026-12-26 的原則（specdesk#347），由協調者定（留言串 01a2b720-8eb1-704a-a2c8-f40c7b394bb7）。已知的限制：標明之後同步過或備份過、資料庫又再還原一次，重做的 commit 和備份只寫得出資料庫認得的人，那一次不會再標明。只影響升級之前寫的、還開著的變更集。",
   "parent": "01a2b240-a083-77d1-bf9d-0d790b60d7a3",
   "rank": "aR",
   "statement": [
     {
-      "text": "補齊時，有寫入查不出是誰寫的，就在操作紀錄標明，不擋核准：commit 沒有寫是誰，本機最後一個備份裡也沒有資料庫不知道的這次寫入；或者寫的帳號資料庫裡沒有，對不起來。寫的人可能可以核准自己寫的，要由審查的人注意。"
+      "text": "補齊或重建時，有寫入查不出是誰寫的，就在操作紀錄標明，不擋核准：commit 沒有寫是誰，本機最後一個備份裡也沒有資料庫不知道的這次寫入；或者 commit 或採用的備份寫的帳號，資料庫裡沒有，對不起來。寫的人可能可以核准自己寫的，要由審查的人注意。"
     }
   ]
 }
