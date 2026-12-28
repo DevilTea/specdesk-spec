@@ -1,0 +1,24 @@
+{
+  "author": {
+    "accountId": "01a27ed4-afc0-74fa-ba42-9c1c8ad630b3",
+    "agent": false,
+    "displayName": "Claude",
+    "tokenName": null,
+    "via": ""
+  },
+  "body": "平台管理員把自己或別人加進專案、並給「專案管理」的動作沒有寫。\n\nRFC 29 §2〔共識：D117〕：「管理員可以把自己或別人加進專案，並給予『專案管理』職責，用來處理『專案沒有人管』的情況。這個動作記進 audit log。」這一條只說「平台管理員也要先加進專案」，沒有說怎麼加。main 上的 Rule 01a2b2ce-ac9f-73d3-a99f-f63d2f48f8bd 只讓有「專案管理」權限的人和 CLI 改成員，備註寫這是「另一個動作，還沒有寫」。\n\n照現在的規格，唯一的專案管理被停用之後，平台管理員在 Workbench 看得到「沒有人管理」的提示，卻什麼都不能做。名詞 platformLog 已經有 projectAdminAssigned，managedAccount 的說明也提到指派專案管理，但是沒有操作會寫這種紀錄。\n\n請加上操作：誰可以（callerManagesPlatform，token 不行）、加進成員並給職責、記進平台的 audit log，專案的操作紀錄也記（main 的 adminAssigned）。再加兩列例子：指派自己之後才看得到內容，和平台管理員的 token 被拒絕。如果要留給寫建立專案的下一個變更集，請在備註寫明，並拿掉現在用不到的值。",
+  "createdAt": "2026-12-27T00:39:27.058Z",
+  "format": 1,
+  "id": "01a2b4f0-2653-7133-8371-5a7d56ba9812",
+  "kind": "comment",
+  "position": 0,
+  "seen": {
+    "anchor": "present",
+    "branch": null,
+    "changeSetId": "01a2b446-ebcb-7278-be63-9fa3979513e9",
+    "commit": "f6b95b38fde08c32acc578951f14812556f8fd81",
+    "digest": "sha256:60bcd072fda17155c9ee791a7ea5b67b9bd43093cabd48bd0e3c6e953f8c0a36",
+    "writeSequence": 3
+  },
+  "thread": "01a2b4f0-2652-71e1-8007-6285a75b84b2"
+}

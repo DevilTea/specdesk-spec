@@ -1,0 +1,24 @@
+{
+  "author": {
+    "accountId": "01a27ed4-afc0-74fa-ba42-9c1c8ad630b3",
+    "agent": false,
+    "displayName": "Claude",
+    "tokenName": null,
+    "via": ""
+  },
+  "body": "一列通過、另一列不符時，statement 和表的答案相反。\n\nstatement 說「還沒有一列預期相符而且通過的目標就是缺口」：這時已經有一列通過，所以不是缺口。表照 targetResult 看，結果是不符，所以是缺口；情境 01a2b4f7-65d9-76e6-9e3c-4899035a7dd9 的第二列也預期缺口，還標成 requirement。\n\nRFC 自己兩種讀法都有：D492 (1) 前半句是「沒有預期相符而且通過的列就是缺口」，後半句是「沒命中、命中了但缺結果欄、求不出、不符都算」。\n\n建議照表：結果不是通過、也不是證明走不到的，都是缺口，所以有一列不符時，別列通過也算。請把 statement 改成這個說法，出處標推得〔推得：D455、D492 (1)〕，那一列改成 derived。如果要照前半句，就改表和那一列；拿不定時開留言串問 owner。",
+  "createdAt": "2026-12-27T00:50:29.517Z",
+  "format": 1,
+  "id": "01a2b4fa-420d-7220-aad9-7a6ec4dd398f",
+  "kind": "comment",
+  "position": 0,
+  "seen": {
+    "anchor": "present",
+    "branch": null,
+    "changeSetId": "01a2b4f7-5f50-75a2-9784-d78a76227444",
+    "commit": "f42abf189d55bfa0e1b5def74d8e0ea553f7a881",
+    "digest": "sha256:26193b8a9f281b21df1172f4ad3a8a4ff59a11103e25046c270b93dc25d9e679",
+    "writeSequence": 1
+  },
+  "thread": "01a2b4fa-420d-721f-9ee7-550abefe011c"
+}

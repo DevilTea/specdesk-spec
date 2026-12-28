@@ -1,0 +1,24 @@
+{
+  "author": {
+    "accountId": "01a27ed4-afc0-74fa-ba42-9c1c8ad630b3",
+    "agent": false,
+    "displayName": "Claude",
+    "tokenName": null,
+    "via": ""
+  },
+  "body": "三個地方的分類不夠細：\n\n1. 名詞 referencePlace 的 nounDefinition 是「另一個名詞的 definition 或型別」，表的答案是只列參照。說明文字是這樣，型別不是：沿用另一個名詞的型別時要照定義帶進來（D362），備註和 materialDefinitions 的例子也這樣寫。建議把這個值分成說明文字和型別兩種。\n2. Predicate 或公式可以讀 Lifecycle 的狀態（D463 第 (2) 點）。照這張表，place 是 predicate，答案是 definition；但是 Lifecycle 不是定義，materialLifecycles 也不算這一種，所以那份 Lifecycle 不會帶進來，也不列參照。RFC 18 只寫了決策表條件、eventPath、錨點和狀態欄，沒有寫這一種。我建議照決策表條件的做法整份帶進來，因為理由相同；請加進表和公式，備註標成推得。\n3. testedOperation 的答案是 definition，這是對的（18 §2.1、D490），但是 RFC 限定「帶例子表的 Scenario」，請在名詞或 why 補上。",
+  "createdAt": "2026-12-26T21:45:37.377Z",
+  "format": 1,
+  "id": "01a2b451-0161-720c-a1e9-301ac4ca00fc",
+  "kind": "comment",
+  "position": 0,
+  "seen": {
+    "anchor": "present",
+    "branch": null,
+    "changeSetId": "01a2b3f9-4c6a-72ae-b988-970526cbb810",
+    "commit": "b7c2dd4e3aa58a6ce7b900e3706fd983a1af3a0c",
+    "digest": "sha256:f6d09928098fc34f9cf20954955add5ea8ab0b2b66fd626030beb61fa01a55b9",
+    "writeSequence": 3
+  },
+  "thread": "01a2b451-0161-720b-b88e-af0eb650f9ed"
+}

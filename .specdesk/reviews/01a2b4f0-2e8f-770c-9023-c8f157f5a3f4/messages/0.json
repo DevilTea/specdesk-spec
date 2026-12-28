@@ -1,0 +1,24 @@
+{
+  "author": {
+    "accountId": "01a27ed4-afc0-74fa-ba42-9c1c8ad630b3",
+    "agent": false,
+    "displayName": "Claude",
+    "tokenName": null,
+    "via": ""
+  },
+  "body": "管理帳號的操作有幾種情況沒有寫，RFC 也沒有寫：\n\n1. 帳號不存在時，停用、恢復、重新產生連結、改平台管理員都會成功，而且平台的 audit log 多一筆對不存在帳號的紀錄。建議拒絕，不記。\n2. 已經停用的再停用一次，或本來就是平台管理員的再給一次，也會多一筆紀錄。建議什麼都不變，也不記。\n3. 停用時設定連結還留著。24 小時內恢復帳號，停用之前的連結又能用。session 和 token 都不會回來（D187），連結建議也一樣：停用時一起清掉。\n4. 給和拿掉平台管理員會記進 audit log，現在只有 effect 寫了，敘述和備註都沒有提，RFC 也沒有列。請寫進敘述，標成推得。",
+  "createdAt": "2026-12-27T00:39:29.167Z",
+  "format": 1,
+  "id": "01a2b4f0-2e8f-770d-80db-db52e0f7b8b1",
+  "kind": "comment",
+  "position": 0,
+  "seen": {
+    "anchor": "present",
+    "branch": null,
+    "changeSetId": "01a2b446-ebcb-7278-be63-9fa3979513e9",
+    "commit": "f6b95b38fde08c32acc578951f14812556f8fd81",
+    "digest": "sha256:b895c3c186e49d4d595fb3e9f1dabea1916d424b717091bc6390c0c88660e2ea",
+    "writeSequence": 3
+  },
+  "thread": "01a2b4f0-2e8f-770c-9023-c8f157f5a3f4"
+}

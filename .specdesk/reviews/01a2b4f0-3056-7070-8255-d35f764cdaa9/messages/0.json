@@ -1,0 +1,24 @@
+{
+  "author": {
+    "accountId": "01a27ed4-afc0-74fa-ba42-9c1c8ad630b3",
+    "agent": false,
+    "displayName": "Claude",
+    "tokenName": null,
+    "via": ""
+  },
+  "body": "幾個小地方：\n\n1. 憑證表的「沒有帶憑證」在平台層級的 API 一律不收。登入、用設定連結設定密碼和建立第一位平台管理員，這時都還沒有 session。請在備註或 why 寫明這三種例外。\n2. Rule 01a2b448-1ce7-7628-92bb-aa7cded4fd90 的 callerSeesProjectContent 和 main 上的 callerMayReadProject（Rule 01a2b312-1226-74d9-ac7a-03152087748b）是同一個條件。請共用一個，之後改了才不會不一致。\n3. Feature「平台管理員」的備註說 callerIsPlatformAdmin 在第 27 章的變更集；它已經在 main 上了，請更新。\n4. Rule 01a2b448-1ce7-7625-a887-7d6c80aeb1e7 的「用第一個設定的公開網址，沒有設定時用本機網址」是邏輯，可以寫成公式，不受缺口影響。",
+  "createdAt": "2026-12-27T00:39:29.622Z",
+  "format": 1,
+  "id": "01a2b4f0-3056-7071-8e54-cefc2703c666",
+  "kind": "comment",
+  "position": 0,
+  "seen": {
+    "anchor": "present",
+    "branch": null,
+    "changeSetId": "01a2b446-ebcb-7278-be63-9fa3979513e9",
+    "commit": "f6b95b38fde08c32acc578951f14812556f8fd81",
+    "digest": "sha256:de37e2187ef2f23403d9b8a003b7fa6375ee2abf8f7a0ebe73b00c280d889f45",
+    "writeSequence": 3
+  },
+  "thread": "01a2b4f0-3056-7070-8255-d35f764cdaa9"
+}

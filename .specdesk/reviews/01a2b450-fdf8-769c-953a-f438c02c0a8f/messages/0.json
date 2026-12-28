@@ -1,0 +1,24 @@
+{
+  "author": {
+    "accountId": "01a27ed4-afc0-74fa-ba42-9c1c8ad630b3",
+    "agent": false,
+    "displayName": "Claude",
+    "tokenName": null,
+    "via": ""
+  },
+  "body": "RFC 有三種材料要跟著範圍帶進來，這個 Feature 沒有 Rule 寫怎麼找：\n\n1. 範例資料：RFC 18 §2 的輸出寫 fixtures 是「範圍內引用到的範例資料」（D91、D93）。現在只說 fixtures 是一種材料，沒有說哪些會帶。例如 Scenario「晚上被擋下」引用「夜間訪客」，範圍是它示範的 Rule 時要有「夜間訪客」，沒有人引用的資料不要。\n2. 測試案例：tests 是「範圍內的測試案例」（19 §5、D461）。也沒有寫怎樣算範圍內，例如 verifies 指到帶進來的 Rule 或 Scenario。\n3. 展開規則第 3 步：從 View 的內容算出 widget 類型、i18n key 和 Asset。現在只寫在 Rule 01a2b414-937a-7215-844e-0c64212ea5d3 的備註，備註不是需求。Asset 連在名詞 materialsPart 裡都沒有。\n\n寫的人照現在的 Rule 做，可以完全不給這三種，也沒有違反任何一條。請補上 Rule，能算的用公式和例子。「模組啟用時才有」照舊留給之後的變更集，不算在這一串裡。",
+  "createdAt": "2026-12-26T21:45:36.504Z",
+  "format": 1,
+  "id": "01a2b450-fdf8-769d-a43b-78fe397780cd",
+  "kind": "comment",
+  "position": 0,
+  "seen": {
+    "anchor": "present",
+    "branch": null,
+    "changeSetId": "01a2b3f9-4c6a-72ae-b988-970526cbb810",
+    "commit": "b7c2dd4e3aa58a6ce7b900e3706fd983a1af3a0c",
+    "digest": "sha256:29ba40649c5157cd4d65b7d72d32f3bf795059ba34bc5816d0f3b525504e42b1",
+    "writeSequence": 3
+  },
+  "thread": "01a2b450-fdf8-769c-953a-f438c02c0a8f"
+}

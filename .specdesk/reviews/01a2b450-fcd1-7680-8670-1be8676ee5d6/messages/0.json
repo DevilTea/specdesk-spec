@@ -1,0 +1,24 @@
+{
+  "author": {
+    "accountId": "01a27ed4-afc0-74fa-ba42-9c1c8ad630b3",
+    "agent": false,
+    "displayName": "Claude",
+    "tokenName": null,
+    "via": ""
+  },
+  "body": "Flow 走過的 View 可能既不帶進來，也不列參照。\n\n例子：Flow「訪客進門」走過 View「櫃台」和「確認頁」，只有 Flow 自己寫了 realizes「訪客登記」。範圍是這條 Flow，或範圍是 Feature「訪客」時，materialInterface 都只有「訪客進門」，referencedInterface 是空的（用 evaluate_expressions 試過）。讀材料的 Agent 看到步驟指到兩個 View，卻不知道它們是什麼、去哪裡讀。\n\nFlow 的步驟指到 View 是結構性引用（RFC 21 §2），View 的導覽也是。RFC 18 §2 第 1 步寫「範圍內的節點有關係指向範圍外的節點時，目標只列參照，不展開」。Rule 01a2b414-937a-720e-b022-56765245b0c5 的敘述也是這樣說，但是 referencedInterface 只算了「實現同一條 Rule」的那一種。\n\n請把帶進來的 Flow 走過的 View，和帶進來的 View 導覽到的 View，至少列進 referencedInterface，並加上範圍是 Flow 的例子，現在一列都沒有。範圍是 Flow 時，它走過的 View 要不要直接帶內容，RFC 沒有寫清楚；要帶的話請另開一串問。",
+  "createdAt": "2026-12-26T21:45:36.209Z",
+  "format": 1,
+  "id": "01a2b450-fcd1-7681-84cf-64892108b67c",
+  "kind": "comment",
+  "position": 0,
+  "seen": {
+    "anchor": "present",
+    "branch": null,
+    "changeSetId": "01a2b3f9-4c6a-72ae-b988-970526cbb810",
+    "commit": "b7c2dd4e3aa58a6ce7b900e3706fd983a1af3a0c",
+    "digest": "sha256:6d98f75f1fd60412c2bc71723d75d5a0e6da11ba3d916a570224e2dbc4d6184d",
+    "writeSequence": 3
+  },
+  "thread": "01a2b450-fcd1-7680-8670-1be8676ee5d6"
+}

@@ -1,0 +1,24 @@
+{
+  "author": {
+    "accountId": "01a27ed4-afc0-74fa-ba42-9c1c8ad630b3",
+    "agent": false,
+    "displayName": "Claude",
+    "tokenName": null,
+    "via": ""
+  },
+  "body": "範圍是 View、Flow、API operation、應用或服務時，從它們找到的語意操作，只有剛好有帶進來的 Rule 錨在上面才會帶進來。操作上沒有 Rule 時，它會不見，也沒有任何提示。\n\n例子：View「櫃台」的動作呼叫操作「取消訪客」，還沒有 Rule 錨在這個操作上。範圍是「櫃台」。現在 startRules、directDefinitions 和 materialDefinitions 都算出空的清單（用 evaluate_expressions 試過），材料只有「櫃台」，看不到「取消訪客」的參數和結果。範圍是只實作這個操作的 API operation 時也一樣。\n\nRFC 18 §2 第 0 步〔共識：D463〕：找到語意操作之後反查錨在上面的 Rule，「操作本身當成定義照 D362 展開」。沒有要求操作上要有 Rule。\n\n請把範圍裡的介面用 operation 連到的操作加進 directDefinitions，敘述也補上，再加一列「操作上還沒有 Rule」的例子。",
+  "createdAt": "2026-12-26T21:45:35.630Z",
+  "format": 1,
+  "id": "01a2b450-fa8e-766a-9553-ceacdf1a4977",
+  "kind": "comment",
+  "position": 0,
+  "seen": {
+    "anchor": "present",
+    "branch": null,
+    "changeSetId": "01a2b3f9-4c6a-72ae-b988-970526cbb810",
+    "commit": "b7c2dd4e3aa58a6ce7b900e3706fd983a1af3a0c",
+    "digest": "sha256:c13a513ab27d867d4ffa2a22b33080b781c79105c8f59e4b03bc90c699e6fbc3",
+    "writeSequence": 3
+  },
+  "thread": "01a2b450-fa8e-7669-bb4e-3281b81d9d8a"
+}

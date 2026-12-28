@@ -1,0 +1,24 @@
+{
+  "author": {
+    "accountId": "01a27ed4-afc0-74fa-ba42-9c1c8ad630b3",
+    "agent": false,
+    "displayName": "Claude",
+    "tokenName": null,
+    "via": ""
+  },
+  "body": "擋 merge：fetch 失敗之後，規格要服務馬上再試，不是照間隔。\n\n敘述寫「暫時性的錯誤就照間隔再試」，但是 fetchRepository 失敗時不改 lastFetchAt，fetchIsDue 又只看它。\n\n例子：間隔 5 分鐘，上一次成功是 23:55:00。00:00:00 的 fetch 因為網路斷線失敗，lastFetchAt 還是 23:55:00。00:00:01 時 fetchIsDue 仍然是 true，所以斷線期間會一直重試。下限定成 1 分鐘的理由正是太頻繁可能被 Git 平台限流。\n\n名詞 lastFetchAt 的定義是「上一次定期 fetch 開始的時間」，失敗的那次也開始過，和操作的結果不一致。「網路斷線」那一列也沒有給 lastFetchAt 的期望值，所以沒有發現。\n\n要改：暫時性的失敗也更新 lastFetchAt，敘述的「失敗時什麼都不變」改成只有預設分支不變。補期望值，並在「多久 fetch 一次」補一列：剛失敗過，還沒到間隔。",
+  "createdAt": "2026-12-27T00:40:08.058Z",
+  "format": 1,
+  "id": "01a2b4f0-c67a-718f-9584-24dac703daac",
+  "kind": "comment",
+  "position": 0,
+  "seen": {
+    "anchor": "present",
+    "branch": null,
+    "changeSetId": "01a2b446-af19-719a-baf9-b812acb47a2a",
+    "commit": "db0de31116807e92220f042af877bb4d95707d57",
+    "digest": "sha256:5b574b04fef68a1d74cf61ba77134d7fd26165b861326ac15ebe7e4f87df7dec",
+    "writeSequence": 2
+  },
+  "thread": "01a2b4f0-c67a-718e-a707-c755017e5ecd"
+}

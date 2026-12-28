@@ -1,0 +1,24 @@
+{
+  "author": {
+    "accountId": "01a27ed4-afc0-74fa-ba42-9c1c8ad630b3",
+    "agent": false,
+    "displayName": "Claude",
+    "tokenName": null,
+    "via": ""
+  },
+  "body": "effect 和操作的錨點沒有列進「直接寫了預期」，照這條會被算成上游，結果就錯了。\n\n例子：合併回 conflict，after 欄預期草稿不變，effect 卻把草稿清掉。照這裡的 statement，effect 是「其他讀到的」，所以是上游，不符時只會是「無法判斷」，沒有任何目標是不符。RFC 11 §6 寫的是：after 欄的直接目標就是算它的 effect，結果對、after 錯時，不符只給 effect；effect 自己讀到的公式和門檻才是上游。操作的錨點也一樣：結果欄的直接目標，是預期或算出的結果的錨點（預期成功時是全部的錨點），其他錨點是上游。claimTargetKind 已經有 effect 和 operationAnchor 兩種，這張表卻沒有它們的位置。\n\n請改成：\n- targetPlaceInCheck 加上「算出 after 值的 effect」和「預期或算出的結果的錨點」，兩種都是直接；upstream 的標題拿掉 effect。\n- statement 補上這兩種，出處標推得：RFC 的條文在 D476 (C)，這兩種只寫在〔實作〕段落。\n- 各加一列例子；情境 01a2b4f7-65d9-76e3-b7ea-53e235e6985d 也加一列 effect 不符。\n\n這個錯藏得住，是因為 rowChecks 的 direct 也由例子直接給，沒有和 checkTargetRole 對過。reads 改成同時記目標和它的位置，direct 就能由表決定，這一部分現在寫得出來，不必等 #347-21。",
+  "createdAt": "2026-12-27T00:50:29.139Z",
+  "format": 1,
+  "id": "01a2b4fa-4093-7599-85e7-755fb7713e21",
+  "kind": "comment",
+  "position": 0,
+  "seen": {
+    "anchor": "present",
+    "branch": null,
+    "changeSetId": "01a2b4f7-5f50-75a2-9784-d78a76227444",
+    "commit": "f42abf189d55bfa0e1b5def74d8e0ea553f7a881",
+    "digest": "sha256:10612318360d5980128b99ded48031c8385ac9632763c7c7709e3490c821b502",
+    "writeSequence": 1
+  },
+  "thread": "01a2b4fa-4093-7598-a782-34b08ef2ec98"
+}

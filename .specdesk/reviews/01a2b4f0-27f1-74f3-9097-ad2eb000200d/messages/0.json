@@ -1,0 +1,24 @@
+{
+  "author": {
+    "accountId": "01a27ed4-afc0-74fa-ba42-9c1c8ad630b3",
+    "agent": false,
+    "displayName": "Claude",
+    "tokenName": null,
+    "via": ""
+  },
+  "body": "「被新的連結取代」的舊連結不能用，這一點沒有檢查，而且模型答錯。\n\n操作 setPassword 的參數只有帳號、密碼長度和時間，沒有「拿的是哪一個連結」。setupLinkIsUsable 只問這個帳號有沒有還沒過期的連結。\n\n例子：a2 的舊連結是昨天 20:00 產生的，平台管理員在 00:00 重新產生。有人在 00:05 打開舊連結設定密碼。清單裡有 a2 的新連結，所以算出來是可以，結果是 passwordSet。照敘述要拒絕。重新產生連結是重設密碼，舊連結可能已經外流，這是最需要檢查的一種。\n\ncreateFirstAdmin 也一樣：firstAdminLink 只有產生的時間。伺服器重新啟動之後拿舊連結，或拿亂寫的權杖，照模型都會建立平台管理員。所以 Rule 01a2b448-1ce7-7625-a887-7d6c80aeb1e7 的「重新啟動時舊連結作廢」也沒有檢查，它的 #347-58 標記擋不住這一點：連結有代號，再加上伺服器自己換新連結的操作，現在就寫得出來。\n\n請替兩種連結加上代號，操作帶著打開的是哪一個，條件要比對，並各補一列拿舊連結的例子。",
+  "createdAt": "2026-12-27T00:39:27.473Z",
+  "format": 1,
+  "id": "01a2b4f0-27f1-74f4-847f-7b3a1ef81cb2",
+  "kind": "comment",
+  "position": 0,
+  "seen": {
+    "anchor": "present",
+    "branch": null,
+    "changeSetId": "01a2b446-ebcb-7278-be63-9fa3979513e9",
+    "commit": "f6b95b38fde08c32acc578951f14812556f8fd81",
+    "digest": "sha256:2568bc1de6b7164649a07e83336e579a21451b8b6cc741ba086122924f20778a",
+    "writeSequence": 3
+  },
+  "thread": "01a2b4f0-27f1-74f3-9097-ad2eb000200d"
+}

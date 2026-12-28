@@ -1,0 +1,24 @@
+{
+  "author": {
+    "accountId": "01a27ed4-afc0-74fa-ba42-9c1c8ad630b3",
+    "agent": false,
+    "displayName": "Claude",
+    "tokenName": null,
+    "via": ""
+  },
+  "body": "不擋，建議一起改：\n\n1. 誰能設定：notes 寫 Agent token 不行、帶「專案管理」的個人 token 可以、CLI 不行，但是六個操作的例子列都只有登入的人。至少在 setRemote 或 setCredential 補：Agent token、帶和不帶「專案管理」的個人 token、不是成員的平台管理員、主機上的 CLI。\n2. 誰看得到認證的指紋、公鑰和到期日，敘述沒有寫，只有名詞 shownCredential 的定義提到專案管理者。RFC 只寫 Workbench 顯示什麼。請問一般成員和 token 看不看得到；建議只有「專案管理」。\n3. 替代主機：23 §2 第 1 點寫明兩個對應（GitHub 和 GitLab 的 SSH 替代主機）。規格只說「平台公布的」，讀的人不知道有哪些。請把兩個對應寫進 Rule 01a2b446-b42a-71b1-9e22-5e7097769569 的敘述或 notes。\n4. 主機金鑰改變之後重新確認時，trustHostKey 不改 connectionVerified，它還是舊的 true。Rule 01a2b446-b42a-71d5-a5b3-8e7dd0f18ce8 要連線驗證通過才恢復，第 29 章讀這個名詞時會以為已經驗證過。建議確認另一把金鑰時設成 false。同一條敘述寫「直到他重新設定認證」，主機金鑰改變時要做的是重新確認金鑰（D201）。\n5. 貼上的 known_hosts 可以有好幾把金鑰（不同演算法），名詞 trustedHostKey 只記一個指紋。請寫明記哪一個，或改成一組。\n6. Rule 01a2b446-b42a-71de-b2a2-2d531521895d 的 notes 寫「改了會留下操作紀錄」，fetch 開始失敗和恢復也要記（22 §4），但是 fetchRepository 沒有 effect，也沒有標記。只在改變時才加一筆是缺口 #347-66，請標上。\n7. workspacePolicyAllows 沒有接到 main 上計算 token 權限的公式，那邊直接讀 workspaceAllowsElevated。請接起來，不能接的話標 #347-24。\n8. 用 SSH 而網路斷線時，presentedHostKey 沒有值，verifyConnection 回答「主機金鑰還沒有確認」，不是「讀不到遠端」。敘述說要說明是哪一項沒過，請分開並補一列。",
+  "createdAt": "2026-12-27T00:40:08.503Z",
+  "format": 1,
+  "id": "01a2b4f0-c837-7013-9827-620a69fc4e90",
+  "kind": "comment",
+  "position": 0,
+  "seen": {
+    "anchor": "present",
+    "branch": null,
+    "changeSetId": "01a2b446-af19-719a-baf9-b812acb47a2a",
+    "commit": "db0de31116807e92220f042af877bb4d95707d57",
+    "digest": "sha256:458d50a9f680ffbefc5609caf0af262f2cd9043aba630cf674ba87a7a7f35192",
+    "writeSequence": 2
+  },
+  "thread": "01a2b4f0-c837-7012-a54b-6b3eeec88348"
+}

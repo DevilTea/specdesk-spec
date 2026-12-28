@@ -1,0 +1,24 @@
+{
+  "author": {
+    "accountId": "01a27ed4-afc0-74fa-ba42-9c1c8ad630b3",
+    "agent": false,
+    "displayName": "Claude",
+    "tokenName": null,
+    "via": ""
+  },
+  "body": "D434 有兩點和保密有關，沒有寫，備註也沒有提：\n\n1. 權杖放在 URL fragment，頁面讀到就從網址列拿掉（RFC 29 §2、D434 第 (6) 點），所以權杖不會送到伺服器的存取紀錄或 reverse proxy 的 log。照現在的敘述，把權杖放在查詢參數也算符合。\n2. 錯的權杖算進設定連結的頻率限制（D434 第 (7) 點）。現在只有登入有頻率限制，猜設定連結不受限制。\n\n另外 D434 第 (4) 點寫，印連結的訊息要提醒「拿到連結的人就能建立管理員，log 要保密」，並寫出改用 CLI 的指令，也請補上。第 2 點是邏輯，請比照登入寫成條件和例子；第 1 點可以只寫文字。",
+  "createdAt": "2026-12-27T00:39:27.882Z",
+  "format": 1,
+  "id": "01a2b4f0-298a-7486-9a62-f27e6f61c86d",
+  "kind": "comment",
+  "position": 0,
+  "seen": {
+    "anchor": "present",
+    "branch": null,
+    "changeSetId": "01a2b446-ebcb-7278-be63-9fa3979513e9",
+    "commit": "f6b95b38fde08c32acc578951f14812556f8fd81",
+    "digest": "sha256:f223a33bcefc7dff052f1ba32ecb72115153cbb57ac286b9de54d976f888b9c0",
+    "writeSequence": 3
+  },
+  "thread": "01a2b4f0-298a-7485-8a0b-1f79cbd39df5"
+}

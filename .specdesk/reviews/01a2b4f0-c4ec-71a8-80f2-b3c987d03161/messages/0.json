@@ -1,0 +1,24 @@
+{
+  "author": {
+    "accountId": "01a27ed4-afc0-74fa-ba42-9c1c8ad630b3",
+    "agent": false,
+    "displayName": "Claude",
+    "tokenName": null,
+    "via": ""
+  },
+  "body": "擋 merge：只改 port 或使用者名稱時，規格當成遠端沒有換，認證留著，也不用重新驗證。\n\n23 §2 第 1 點寫：設定中的專案改了遠端 URL，已存的認證一併清掉。不看使用者名稱和 port 是「是不是同一個 repo」的規則，只用在綁定的比對。\n\n名詞 requestedRemote 和 projectRemote 沒有 port 和使用者名稱，所以 remoteStaysTheSame 看不到它們改了。\n\n例子：遠端是 https 的 host-a:443，已經驗證過，存著 HTTPS token。專案管理者改成 host-a:8443，路徑不變，那是同一台主機上的另一個服務。規格算出「填的和原本一樣」：token 留著，connectionVerified 仍然是 true，可以直接 clone，token 就送到沒有驗證過的服務。照 RFC 要清掉認證、重新驗證。\n\n另外，專案的遠端要記得住 port，才連得到 23 §7.1 建議的 443 port 替代主機。\n\n要改：兩個名詞加上可以沒有值的 port 和使用者名稱；remoteStaysTheSame 比對它們，repositoryIsFree 和 configuredRepositoryIsFree 照舊不看。補列：只改 port、只改使用者名稱時認證清掉、要重新驗證；port 不同時仍然算已經被別的專案綁定。",
+  "createdAt": "2026-12-27T00:40:07.660Z",
+  "format": 1,
+  "id": "01a2b4f0-c4ec-71a9-80b2-f46b94c6392a",
+  "kind": "comment",
+  "position": 0,
+  "seen": {
+    "anchor": "present",
+    "branch": null,
+    "changeSetId": "01a2b446-af19-719a-baf9-b812acb47a2a",
+    "commit": "db0de31116807e92220f042af877bb4d95707d57",
+    "digest": "sha256:601148defa81a851bc148af73e19531cbda0742bce3fcfc9e033b52bcaff353d",
+    "writeSequence": 2
+  },
+  "thread": "01a2b4f0-c4ec-71a8-80f2-b3c987d03161"
+}

@@ -1,0 +1,24 @@
+{
+  "author": {
+    "accountId": "01a27ed4-afc0-74fa-ba42-9c1c8ad630b3",
+    "agent": false,
+    "displayName": "Claude",
+    "tokenName": null,
+    "via": ""
+  },
+  "body": "範圍是應用時，跨應用的 Flow 在別的應用的 View 上呼叫的操作也算進來，和 main 上的 Rule 01a2b312-1226-74d4-8961-28355f28ed74 相反。那一條寫「Flow 在別的應用的 View 上呼叫的操作不算。和取用規格材料時從應用推出範圍是同一種推法」，理由是只輸出前台時，不會因為一條 Flow 把後台的規格也帶進來。\n\n例子：Flow「從申請到核准」走過前台的「訂單列表」和後台的「退款審核」，在「退款審核」上呼叫「核准退款」。範圍是「前台」。現在 startRules 算出「退款期限」和後台的「誰能核准退款」（用 evaluate_expressions 試過）；快照只輸出前台時，只有「退款期限」。\n\n原因是 interfaceLinks 的 from 只寫到 Flow，看不出轉場在哪個 View 上。請讓資料分得出來，並照同一種推法算，加一列跨應用的例子。如果認為材料和快照應該不同，就要改 main 上那句「同一種推法」，並寫出理由。",
+  "createdAt": "2026-12-26T21:45:35.920Z",
+  "format": 1,
+  "id": "01a2b450-fbb0-715b-97c9-4db9fe6a6151",
+  "kind": "comment",
+  "position": 0,
+  "seen": {
+    "anchor": "present",
+    "branch": null,
+    "changeSetId": "01a2b3f9-4c6a-72ae-b988-970526cbb810",
+    "commit": "b7c2dd4e3aa58a6ce7b900e3706fd983a1af3a0c",
+    "digest": "sha256:ff8c03ce5e8b569779aef84f9d94bcb1180fec633b55f478a1752e068eb04ca5",
+    "writeSequence": 3
+  },
+  "thread": "01a2b450-fbb0-715a-86b8-5ef710867ff8"
+}

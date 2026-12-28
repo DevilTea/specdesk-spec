@@ -1,0 +1,24 @@
+{
+  "author": {
+    "accountId": "01a27ed4-afc0-74fa-ba42-9c1c8ad630b3",
+    "agent": false,
+    "displayName": "Claude",
+    "tokenName": null,
+    "via": ""
+  },
+  "body": "「Workbench 的管理頁面以唯讀方式顯示目前生效的設定」少了兩個限制：\n\n1. 誰能看。RFC 29 §2 的表把「查看平台設定」列在平台管理員。現在沒有任何 Rule 寫，照字面一般使用者也看得到。這是誰可以做什麼，請寫成有檢查的條件（可以用 callerManagesPlatform），加一列一般使用者的例子。\n2. 機密。§4 把 SPECDESK_SECRET_KEY 列為平台設定，照字面頁面會顯示金鑰的值。RFC 沒有明寫要遮掉，我建議寫：機密只顯示有沒有設定，不顯示值；啟動失敗的錯誤訊息也不帶值。資料庫的連線網址可能帶密碼，也算機密。備註標成推得。\n\n這一章原本標成已轉移，現在核對 §4，還有兩點不在 main，也不在這個變更集：「是否允許本機路徑當遠端」預設關閉（23 §2），和簽章內容包含專案 slug、別的專案簽的驗不過（D224）。它們可以留給第 23 章，但是請在 Feature「平台設定」的備註列出來，不然會以為 §4 已經寫完。",
+  "createdAt": "2026-12-27T00:39:28.337Z",
+  "format": 1,
+  "id": "01a2b4f0-2b51-777e-bffc-1d438ac80dd9",
+  "kind": "comment",
+  "position": 0,
+  "seen": {
+    "anchor": "present",
+    "branch": null,
+    "changeSetId": "01a2b446-ebcb-7278-be63-9fa3979513e9",
+    "commit": "f6b95b38fde08c32acc578951f14812556f8fd81",
+    "digest": "sha256:28db11181c87768df071cf51bff69468000db8e1c5dda06bcec1fa58456b0dfe",
+    "writeSequence": 3
+  },
+  "thread": "01a2b4f0-2b51-777d-8b8b-d2999095604e"
+}
