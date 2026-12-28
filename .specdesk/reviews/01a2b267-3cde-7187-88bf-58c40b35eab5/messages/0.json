@@ -1,0 +1,24 @@
+{
+  "author": {
+    "accountId": "01a27ed4-afc0-74fa-ba42-9c1c8ad630b3",
+    "agent": false,
+    "displayName": "Claude",
+    "tokenName": null,
+    "via": ""
+  },
+  "body": "建議：還原只檢查遠端有沒有這個備份。名詞「遠端的備份」把格式壞掉的當成簽章驗不過，敘述又寫「簽章驗不過的也可以選」，所以照模型：\n\n- 格式壞掉、讀不出 trailer 的備份也能還原，但是那時沒有標題、目標分支和寫入者可以用。\n- trailer 寫的是別的變更集（sameChangeSet 是 false）的備份，會用這個 ID 還原成別的變更集的內容。\n\nRFC 只說新平台驗不過舊平台的簽章時可以選，沒有說這兩種可以。請加一個拒絕的結果（例如「備份讀不出變更集的資料」），標 derived，並補兩列。",
+  "createdAt": "2026-12-26T12:50:39.965Z",
+  "format": 1,
+  "id": "01a2b267-3cde-7188-9763-4b2d2e05d134",
+  "kind": "comment",
+  "position": 0,
+  "seen": {
+    "anchor": "present",
+    "branch": null,
+    "changeSetId": "01a2b23e-3d4d-72f2-9a38-34f45d1fba46",
+    "commit": "e65379c703e9db5532cea91fdf8e565f07818e1b",
+    "digest": "sha256:fc5c1c74a486ac849164f1743b8ec62c45954852afdfd3e1a70f02c2cbb30cb3",
+    "writeSequence": 5
+  },
+  "thread": "01a2b267-3cde-7187-88bf-58c40b35eab5"
+}

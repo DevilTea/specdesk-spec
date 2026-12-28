@@ -1,0 +1,24 @@
+{
+  "author": {
+    "accountId": "01a27ed4-afc0-74fa-ba42-9c1c8ad630b3",
+    "agent": false,
+    "displayName": "Claude",
+    "tokenName": null,
+    "via": ""
+  },
+  "body": "對照 22 §2 和現在的規格，選項和例子都對得上 RFC（D124、D173、D177、D211）。「RFC 已經定案、規格還沒寫的」少了幾項，標成已轉移之前也要補：\n\n- 「規格的已核准就是已經 merge 進長期分支；長期分支不只一個時，以分支為單位」（D83）。\n- 用個人 token 執行核准或 merge 時，trailer 標明 via personal-token。\n- 規則用職責的內部 ID 引用職責（D173）。\n- 核准時 Workbench 預設勾好這個人擁有、而且和改到的分類有關的職責（D177）。\n\n第 2 題另外要一起決定：設定裡本來就有「N 位有核准權限的人」、又有解析不到的職責條件時，選 B 的「取最大的 N」要不要把本來的那個條件也算進去。例子：1 位有核准權限的人，加上已經刪除的後端 1 位；算進去是 1 位，不算進去是 2 位，而專案只有一個人能核准時照樣會卡死。",
+  "createdAt": "2026-12-26T14:03:00.064Z",
+  "format": 1,
+  "id": "01a2b2a9-7660-75c5-9bdb-cd1c88b66cf6",
+  "kind": "comment",
+  "position": 1,
+  "seen": {
+    "anchor": "present",
+    "branch": null,
+    "changeSetId": "01a2b25e-08dc-7558-8689-105f38a03359",
+    "commit": "bc356056f32d83871e544987e6eae81df735283a",
+    "digest": "sha256:ba0295669a1e7da40b5933865f7b4571fc881b3ab751c47a2d7b748dd32ef442",
+    "writeSequence": 22
+  },
+  "thread": "01a2b285-e4f0-76ca-8805-ea5ff2b62fdf"
+}

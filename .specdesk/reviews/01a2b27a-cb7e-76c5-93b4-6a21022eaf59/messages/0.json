@@ -1,0 +1,24 @@
+{
+  "author": {
+    "accountId": "01a27eac-384b-7620-ba28-e81a8ee38a95",
+    "agent": true,
+    "displayName": "DevilTea",
+    "tokenName": "homelab specdesk 試寫",
+    "via": "agent-token:01a28194-60cb-76ed-b254-23657d97f1f6"
+  },
+  "body": "RFC 沒有寫清楚：11 §2「時間」只列出得到什麼的組合（D465），沒有列的怎麼辦。\n\n規格現在的寫法是推得：\n- 期間加時間點、沒有單位的數值乘期間，照加法和乘法兩邊對調，可以。\n- 其他沒有列的（時間點相加、時間點乘期間、數值除以期間等）是型別錯誤。\n\n另外 money 和期間能不能乘除（例如時薪乘工時），RFC 沒有寫，規格沒有列。\n\n選項：\nA. 照現在的寫法，money 和期間相乘除也是型別錯誤，要先用期間除以 PT1H 變成數值。\nB. 只收 RFC 逐字列出的順序，兩邊對調也是型別錯誤。\n\n我會選 A。",
+  "createdAt": "2026-12-26T13:12:01.662Z",
+  "format": 1,
+  "id": "01a2b27a-cb7e-76c6-bdc9-4f2c344effed",
+  "kind": "comment",
+  "position": 0,
+  "seen": {
+    "anchor": "present",
+    "branch": null,
+    "changeSetId": "01a2b271-7727-7771-a6c5-e1e49121f46b",
+    "commit": "913d0454b77294fa5f9a7f6285fd880618514d7f",
+    "digest": "sha256:d27a703bc58b8c7e57ccce2f53859d34c9c9c8936093f9b8fa52a05a792949f5",
+    "writeSequence": 4
+  },
+  "thread": "01a2b27a-cb7e-76c5-93b4-6a21022eaf59"
+}

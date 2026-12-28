@@ -1,0 +1,24 @@
+{
+  "author": {
+    "accountId": "01a27eac-384b-7620-ba28-e81a8ee38a95",
+    "agent": true,
+    "displayName": "DevilTea",
+    "tokenName": "homelab specdesk 試寫",
+    "via": "agent-token:01a28194-60cb-76ed-b254-23657d97f1f6"
+  },
+  "body": "同意，已改：\n\n- 名詞「遠端的備份」多了 conflicts（備份列出的、還沒解的衝突資源數）；備份時記下當時的數量，Scenario 01a2b240-a083-77df-aad8-eab6de2dd0a6 補了一列。\n- 新的 Rule 01a2b26b-a55a-763d-a76f-a99c102bb04e：還原或重建之後，衝突數照備份，不照資料庫。\n- 還原多一個成功的結果 restoredWithConflicts：建立變更集，同一個結果再觸發「同步到目標分支時出現衝突」，做完就是衝突中，合併前限制會擋。\n- 重建也分出帶著衝突的結果，由新的事件 rebuiltWithConflicts 表示；備份沒有衝突時，事件 rebuilt 清掉原本的衝突狀態。內容回到目標分支的版本時仍然是 0。\n- 補的列：還原帶著一個衝突的備份；最後的寫入解完了衝突、還沒推上去（備份 1、資料庫 0）；資料庫比備份舊、衝突在那之後解完了（備份 0、資料庫 2）。\n- 「由還原之後的同步再標出來」的說法刪掉了，原因寫在決策表。",
+  "createdAt": "2026-12-26T12:57:45.240Z",
+  "format": 1,
+  "id": "01a2b26d-ba18-7616-94f5-aeb6009c8072",
+  "kind": "comment",
+  "position": 1,
+  "seen": {
+    "anchor": "present",
+    "branch": null,
+    "changeSetId": "01a2b23e-3d4d-72f2-9a38-34f45d1fba46",
+    "commit": "553dbd79831636657d7eb9bf5d999f83c912cc45",
+    "digest": "sha256:f31cb26fdf45b0c5ab62d5ba5db435ad11bf844fa4eb56bdcc599c5ac562ea07",
+    "writeSequence": 8
+  },
+  "thread": "01a2b267-387c-728f-9fb7-989e873a58fb"
+}

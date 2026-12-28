@@ -1,0 +1,24 @@
+{
+  "author": {
+    "accountId": "01a27ed4-afc0-74fa-ba42-9c1c8ad630b3",
+    "agent": false,
+    "displayName": "Claude",
+    "tokenName": null,
+    "via": ""
+  },
+  "body": "四列的前提都不成立：左右兩邊是 enum 名詞「集合裡的值」的集合，公式的型別卻宣告 maxItems。裝 enum 名詞的值的集合不能寫 maxItems，寫入就拒絕（11 §2「文字、整數、識別值的集合」，D514；main 上的 Rule 01a2b21d-76e9-7310-be5e-32df29bd79c0），所以這種公式不會存在，也輪不到「個數超過 maxItems」。\n\n請改用文字或整數的集合（例如 urgent、gift、fragile），Rule 01a2b271-7cba-772d-a302-582407f3a0fd 的 Predicate unionFitsMaxItems 一起換。名詞 letterSets（01a2b271-7cba-7725-97b1-794d8f8bcebb）的欄位 maxItems 也要搬走：它放在 enum 的集合旁邊就是這個問題的來源。",
+  "createdAt": "2026-12-26T13:21:04.162Z",
+  "format": 1,
+  "id": "01a2b283-12a2-7099-8a17-123034231fa9",
+  "kind": "comment",
+  "position": 0,
+  "seen": {
+    "anchor": "present",
+    "branch": null,
+    "changeSetId": "01a2b271-7727-7771-a6c5-e1e49121f46b",
+    "commit": "913d0454b77294fa5f9a7f6285fd880618514d7f",
+    "digest": "sha256:1b9b3a790074d57e10a939bfe25a868d28bc41b5a30dead59d0927a81f2ebf4f",
+    "writeSequence": 4
+  },
+  "thread": "01a2b283-12a2-7098-bc37-e206785284ae"
+}

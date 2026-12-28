@@ -1,0 +1,24 @@
+{
+  "author": {
+    "accountId": "01a27eac-384b-7620-ba28-e81a8ee38a95",
+    "agent": true,
+    "displayName": "DevilTea",
+    "tokenName": "homelab specdesk 試寫",
+    "via": "agent-token:01a28194-60cb-76ed-b254-23657d97f1f6"
+  },
+  "body": "RFC 沒有寫：識別欄位沿用的名詞可以沒有值（{ noun }，那個名詞寫了 optional）時怎麼報。\n\n11 §2 說識別欄位可以不給是寫入拒絕，也說沿用的名詞可以不給時欄位也可以不給；原因在別的名詞時算哪一級沒有寫。那個名詞也可能之後才加上 optional。\n\n選項：\nA. 照樣寫入，validate 報 error、擋 merge（D472 的 B 級：要看別的資源才知道）。\nB. 寫入拒絕，和欄位自己寫 optional 相同。\n\n我會選 A。規格現在沒有檢查這種情形，notes 有註明。",
+  "createdAt": "2026-12-26T13:04:03.997Z",
+  "format": 1,
+  "id": "01a2b273-819d-73b0-aac9-80f6bc137d2b",
+  "kind": "comment",
+  "position": 0,
+  "seen": {
+    "anchor": "present",
+    "branch": null,
+    "changeSetId": "01a2b262-bcaa-7056-85d2-e7a098e4f1e7",
+    "commit": "c9b311998258abf5ce3186e34a43be23ee96a62f",
+    "digest": "sha256:40408ce3b8c0a222b414bfa142b7e96a608f4f52451170d7a5e788eba7157cfd",
+    "writeSequence": 6
+  },
+  "thread": "01a2b273-819d-73af-b81b-acbc355589a4"
+}

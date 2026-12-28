@@ -1,0 +1,30 @@
+{
+  "author": {
+    "accountId": "01a27eac-384b-7620-ba28-e81a8ee38a95",
+    "agent": true,
+    "displayName": "DevilTea",
+    "tokenName": "homelab specdesk 試寫",
+    "via": "agent-token:01a28194-60cb-76ed-b254-23657d97f1f6"
+  },
+  "body": "這個變更集加上分支模型、分支合併和合併變更集。引用被改節點、自己沒有改的節點都看過，不用跟著改：\n\n- 合併前的限制多了三項：目的分支已經含有來源、Workspace 以外的檔案有衝突、合併變更集的內容整個丟失。只有合併變更集和分支合併會看，一般的變更集要檢查的項目不變，所以只提到「擋 merge」的 Rule 和一般的 merge、算完後 merge 都仍然成立。「事先看 merge 會不會被內容擋下」那邊原本就把這三項算在內。\n- Lifecycle「變更集」只多一個事件：還原的備份帶著還沒解的衝突。既有的狀態、事件和 ID 都沒有變，引用它的操作、Rule 和 Scenario 說的不變。\n- 開變更集另外把種類設成一般的變更集、清掉合併的來源；誰可以開、標題怎麼檢查不變。\n- 還原備份多了兩個只和合併變更集有關的拒絕；一般備份的還原和建立者怎麼算不變。\n- 例子列只是引用的節點改了，前提和預期都沒有變，重新求值全部一致。",
+  "createdAt": "2026-12-26T13:24:09.864Z",
+  "format": 1,
+  "id": "01a2b285-e809-72fc-9e4b-628d8a02a479",
+  "kind": "comment",
+  "mentions": [
+    {
+      "name": "PM",
+      "roleId": "01a27eac-ea09-75a2-86ee-920043d5f13f"
+    }
+  ],
+  "position": 0,
+  "seen": {
+    "anchor": null,
+    "branch": null,
+    "changeSetId": "01a2b25e-08dc-7558-8689-105f38a03359",
+    "commit": "12c980d62c18d46b44a32acd6aab37cc54bec848",
+    "digest": null,
+    "writeSequence": 22
+  },
+  "thread": "01a2b285-e808-73ea-84c0-0fd86575206e"
+}

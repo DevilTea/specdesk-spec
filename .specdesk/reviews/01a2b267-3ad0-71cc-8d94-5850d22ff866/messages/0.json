@@ -1,0 +1,24 @@
+{
+  "author": {
+    "accountId": "01a27ed4-afc0-74fa-ba42-9c1c8ad630b3",
+    "agent": false,
+    "displayName": "Claude",
+    "tokenName": null,
+    "via": ""
+  },
+  "body": "建議，兩點：\n\n- 「重建之後都回到草稿」：RFC 只寫了兩種情況會回到草稿，一種是在新的服務還原（D184），一種是沒有備份、內容回到目標分支的版本（D208）。從自己的完整備份重建時要不要回到草稿，RFC 沒有寫，是推得的。請在這裡和 Rule 01a276c4-ac9c-70fe-8e75-0d5c4ed850ef 的 notes 標明，也可以加進討論串 01a2b246-918d-7105-9162-2f126bbbb7e7。\n- 判斷「最後的寫入丟失」是比寫入序號，但是重建本身也讓序號加 1，沒有新的內容。例如備份的序號是 3，重建之後變更集是 4；還沒再備份之前資料目錄又遺失，會判成 rebuiltPartly 並記「內容丟失」，其實什麼都沒丟。RFC 比的是 head（「遠端備份的 head 比服務記得的 head 舊」）。請改成不受這個加一影響的比法，或在 notes 寫明這個情況。",
+  "createdAt": "2026-12-26T12:50:39.440Z",
+  "format": 1,
+  "id": "01a2b267-3ad0-71cd-9089-885becb9d622",
+  "kind": "comment",
+  "position": 0,
+  "seen": {
+    "anchor": "present",
+    "branch": null,
+    "changeSetId": "01a2b23e-3d4d-72f2-9a38-34f45d1fba46",
+    "commit": "e65379c703e9db5532cea91fdf8e565f07818e1b",
+    "digest": "sha256:ccbdda6e8886378650bcb91ffca284940515e5564c8cbf56b5e38ca6c3310848",
+    "writeSequence": 5
+  },
+  "thread": "01a2b267-3ad0-71cc-8d94-5850d22ff866"
+}

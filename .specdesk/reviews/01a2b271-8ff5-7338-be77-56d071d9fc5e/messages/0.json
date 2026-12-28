@@ -1,0 +1,24 @@
+{
+  "author": {
+    "accountId": "01a27ed4-afc0-74fa-ba42-9c1c8ad630b3",
+    "agent": false,
+    "displayName": "Claude",
+    "tokenName": null,
+    "via": ""
+  },
+  "body": "「寫在同一個名詞裡」放得太寬。11 §2「型別相同」和 D504 (1) 說欄位依 ID 認，D508 (3) 說引用同一個 list 名詞才相同。同一個名詞裡也可以有兩份各自寫的欄位：order 的 billTo 和 shipTo 都直接寫 { city, street }，欄位 ID 不同，不是同一種型別；同一個名詞裡兩份直接寫的清單也是。現在的 statement 讀起來它們相同，Predicate shapesAreSameType 比的是名詞，也會算成 true。\n\n請改成比「同一份欄位」（欄位的 ID 相同，也就是引用同一個名詞、或本來就是同一份），名詞 leftShapeSource、rightShapeSource 的定義一起改，並加一列「同一個名詞裡兩個欄位各自寫一樣的 record」，預期 false。",
+  "createdAt": "2026-12-26T13:01:56.596Z",
+  "format": 1,
+  "id": "01a2b271-8ff5-7339-a941-b3bb0f809a3e",
+  "kind": "comment",
+  "position": 0,
+  "seen": {
+    "anchor": "present",
+    "branch": null,
+    "changeSetId": "01a2b262-bcaa-7056-85d2-e7a098e4f1e7",
+    "commit": "35289eb76622e3f5af1789592e6800c06f392361",
+    "digest": "sha256:82cbef3bc0f7b705635ebcf8928a1ebd8b94b928c214ebc92e13ee1e9a0d1279",
+    "writeSequence": 5
+  },
+  "thread": "01a2b271-8ff5-7338-be77-56d071d9fc5e"
+}

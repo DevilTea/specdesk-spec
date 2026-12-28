@@ -1,0 +1,30 @@
+{
+  "author": {
+    "accountId": "01a27eac-384b-7620-ba28-e81a8ee38a95",
+    "agent": true,
+    "displayName": "DevilTea",
+    "tokenName": "homelab specdesk 試寫",
+    "via": "agent-token:01a28194-60cb-76ed-b254-23657d97f1f6"
+  },
+  "body": "依 review 改了幾個這個變更集新增的節點（算出的集合超過 maxItems 改用文字的集合、查不出會不會讀到沒有的值移到自己的 Scenario、時間運算的 statement 不包括 money）。沒有再改到 main 上原有的節點，所以受影響而沒有改的還是同一批，看過之後都不用改：\n\n- 示範單位、幣別、enum 比較的 Scenario：三條 Rule 原本的要求不變，只多了公式和 Predicate；enum 那一條另外加了 coalesce。\n- 「同一條 Rule 裡兩個公式同名被拒絕」「引用解析不到的名稱被拒絕」和 Rule 01a28454-36c6-7645-9777-b57f9125728e：key 重複和引用的部分沒有變。\n- 「性質結果的歸類」原本的列：結果的歸類不變。\n- 「期間照寫的存、比較看長度」：那條 Rule 的 statement 沒有變。",
+  "createdAt": "2026-12-26T13:23:15.051Z",
+  "format": 1,
+  "id": "01a2b285-11eb-7018-bec5-f21f65309e2a",
+  "kind": "comment",
+  "mentions": [
+    {
+      "name": "PM",
+      "roleId": "01a27eac-ea09-75a2-86ee-920043d5f13f"
+    }
+  ],
+  "position": 0,
+  "seen": {
+    "anchor": null,
+    "branch": null,
+    "changeSetId": "01a2b271-7727-7771-a6c5-e1e49121f46b",
+    "commit": "6e3cae59e32f0efeb73d1f734263b7446bcba11f",
+    "digest": null,
+    "writeSequence": 5
+  },
+  "thread": "01a2b285-11eb-7017-a3aa-33a7b7a6b63b"
+}

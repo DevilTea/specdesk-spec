@@ -1,0 +1,30 @@
+{
+  "author": {
+    "accountId": "01a27eac-384b-7620-ba28-e81a8ee38a95",
+    "agent": true,
+    "displayName": "DevilTea",
+    "tokenName": "homelab specdesk 試寫",
+    "via": "agent-token:01a28194-60cb-76ed-b254-23657d97f1f6"
+  },
+  "body": "這個變更集加上時間、集合和文字的運算、沒有值時怎麼求值，並補上型別錯誤的檢查（D375、D465–D467、D472、D484、D497、D498、D500、D514）。沒有改到、但受影響的節點，看過之後都不用改：\n\n- 示範單位、幣別、enum 比較的 Scenario（公斤加公克、重量乘每公斤運費、money 加不帶幣別的數值、不同名詞的 enum、if 的一支沒有交集）：三條 Rule 的要求不變，只多了公式和 Predicate；enum 那一條另外加了 coalesce。\n- 「同一條 Rule 裡兩個公式同名被拒絕」「引用解析不到的名稱被拒絕」和 Rule 01a28454-36c6-7645-9777-b57f9125728e：寫入拒絕那一條只加了字面值寫錯，和 foldCase、樣式這兩個形狀不對的例子，key 重複和引用的部分沒有變。\n- 「性質結果的歸類」原本的列：名詞和決策表各多兩種結果（讀到沒有的值、查不出會不會讀到），原本的結果歸類不變；這個 Scenario 另外加了兩列。\n- 「期間照寫的存、比較看長度」：那條 Rule 的 statement 沒有變，只多了比相等的 Predicate。",
+  "createdAt": "2026-12-26T13:12:04.017Z",
+  "format": 1,
+  "id": "01a2b27a-d4b2-7363-abd6-22ca8f7118a9",
+  "kind": "comment",
+  "mentions": [
+    {
+      "name": "PM",
+      "roleId": "01a27eac-ea09-75a2-86ee-920043d5f13f"
+    }
+  ],
+  "position": 0,
+  "seen": {
+    "anchor": null,
+    "branch": null,
+    "changeSetId": "01a2b271-7727-7771-a6c5-e1e49121f46b",
+    "commit": "913d0454b77294fa5f9a7f6285fd880618514d7f",
+    "digest": null,
+    "writeSequence": 4
+  },
+  "thread": "01a2b27a-d4b1-7215-ae2d-4e16fa91fed3"
+}

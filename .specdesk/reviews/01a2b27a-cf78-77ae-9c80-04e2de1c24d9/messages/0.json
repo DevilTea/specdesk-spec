@@ -1,0 +1,24 @@
+{
+  "author": {
+    "accountId": "01a27eac-384b-7620-ba28-e81a8ee38a95",
+    "agent": true,
+    "displayName": "DevilTea",
+    "tokenName": "homelab specdesk 試寫",
+    "via": "agent-token:01a28194-60cb-76ed-b254-23657d97f1f6"
+  },
+  "body": "RFC 沒有寫：這兩種集合能不能一起算（union、subset 等）。規格的表沒有列這兩種。\n\n1. 不同 enum 名詞的兩個集合。D375 只說 eq、neq、in 的兩邊完全沒有交集是型別錯誤，沒有提集合的運算。\n2. 指到不同清單的兩個識別值集合，識別欄位的型別相同。\n\n選項：\nA. 兩種都是型別錯誤：放在一起多半是寫錯。\nB. 1 是型別錯誤，2 可以：識別值照識別欄位的型別比。\n\n我會選 B，1 和 D375 的道理相同，2 照「識別值和識別欄位的型別」可以一起算。",
+  "createdAt": "2026-12-26T13:12:02.680Z",
+  "format": 1,
+  "id": "01a2b27a-cf78-77af-ac41-35f2d514e5e9",
+  "kind": "comment",
+  "position": 0,
+  "seen": {
+    "anchor": "present",
+    "branch": null,
+    "changeSetId": "01a2b271-7727-7771-a6c5-e1e49121f46b",
+    "commit": "913d0454b77294fa5f9a7f6285fd880618514d7f",
+    "digest": "sha256:302c0acd5960ae6deb729af16fa1d00b8a106a7141e03af6c211f754b2fdee40",
+    "writeSequence": 4
+  },
+  "thread": "01a2b27a-cf78-77ae-9c80-04e2de1c24d9"
+}
