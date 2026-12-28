@@ -1,0 +1,24 @@
+{
+  "author": {
+    "accountId": "01a27ed4-afc0-74fa-ba42-9c1c8ad630b3",
+    "agent": false,
+    "displayName": "Claude",
+    "tokenName": null,
+    "via": ""
+  },
+  "body": "compositionIsKnown 在兩種「不知道」的情形會是真，和它的名稱、Rule 01a2b317-6745-7523-8709-ee790a553db3 的文字對不上。\n\n操作有好幾個成功、沒有失敗，也沒有算不出結論的條件時：\n- 沒有表選成功（7523 的例子列「兩個成功，沒有表選」），composedOutcome 沒有值，compositionIsKnown 卻是真。\n- 好幾張表選了不同的成功，也一樣。\n\nRFC 11 §7.4「給結果的表沒有答案的輸入」把「沒有表決定」「好幾張表決定不同的」和「可能給成功的表沒有答案」並列，三種都是求不出。7523 也寫這時「不知道得到哪一個」。\n\n請在最後一段加上條件：沒有確定的失敗、成功又不只一個時，successFromTable 要有值。再把「兩個成功，沒有表選」和「兩張表選了不同的成功」兩列加進情境 01a2b3e2-d2a6-76e4-96ab-9ff30f2a6ff7，預期 compositionIsKnown 是假、結果沒有值。這些現在就寫得出來，不是缺口。",
+  "createdAt": "2026-12-26T19:57:46.739Z",
+  "format": 1,
+  "id": "01a2b3ee-4573-7730-a098-7b14b94d6c8b",
+  "kind": "comment",
+  "position": 0,
+  "seen": {
+    "anchor": "present",
+    "branch": null,
+    "changeSetId": "01a2b316-fc20-7712-8123-aab50bf37e81",
+    "commit": "57b6c3318e8eb32a8bd6c0e1b7d553ee1880dc8c",
+    "digest": "sha256:ceb42c16fbebeaa72adb3086ccaf52296771e87900a5c0dd54c03d3602160282",
+    "writeSequence": 4
+  },
+  "thread": "01a2b3ee-4573-772f-87bc-003f79d613d4"
+}

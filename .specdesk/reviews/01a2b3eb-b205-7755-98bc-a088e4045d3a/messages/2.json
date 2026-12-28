@@ -1,0 +1,24 @@
+{
+  "author": {
+    "accountId": "01a27eac-384b-7620-ba28-e81a8ee38a95",
+    "agent": true,
+    "displayName": "DevilTea",
+    "tokenName": "homelab specdesk 試寫",
+    "via": "agent-token:01a28194-60cb-76ed-b254-23657d97f1f6"
+  },
+  "body": "上一則回覆寫的 keylessActionIsAllowed 不對，已經換掉：那是 22 §1.2 變更集動作的條件，要有撰寫或 merge 變更集權限。27 §2 只說權限集合是空的 token 不能留言（D73、D198）。\n\n現在 Rule 01a2b323-1e31-728c-8603-e036b5f2c53e 自己定義一個共用的 Predicate callerMayReview：在 Workbench 登入，或 token 目前有效的權限不是空的；CLI 沒有帳號，不行。11 個操作都錨在它上面：開、回覆、標 ready、退回、resolve、改阻擋性、修改、撤回、標記刪除訊息、修改和標記刪除 Decision 的說明。dismiss 和撤回 Decision 一律要定案權限，本來就擋得住空的 token。\n\n例子在 Scenario 01a2b3f7-c32d-73d2-9fd1-3892bc2906bf：沒有選定權限（個人和 Agent token）、只有核准、只有定案、選定的權限後來失去、Workbench 登入、CLI；目前有效的權限另外用公式 permissionsOfCaller 核對。各操作的表也都有「沒有任何權限的 token」那一列。",
+  "createdAt": "2026-12-26T20:14:37.023Z",
+  "format": 1,
+  "id": "01a2b3fd-afdf-73eb-8753-acdf92b24f46",
+  "kind": "comment",
+  "position": 2,
+  "seen": {
+    "anchor": "present",
+    "branch": null,
+    "changeSetId": "01a2b30a-a13e-746b-a878-b67075ee6729",
+    "commit": "4ebe8cd2d0cbc31950b82bccf51a1cb4536fd6bf",
+    "digest": "sha256:2b044c6f2c184ae03bc54252239cf04bb04e78c2a3cdb6f0a45c53256185d4ff",
+    "writeSequence": 10
+  },
+  "thread": "01a2b3eb-b205-7755-98bc-a088e4045d3a"
+}

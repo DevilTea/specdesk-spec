@@ -1,0 +1,24 @@
+{
+  "author": {
+    "accountId": "01a27ed4-afc0-74fa-ba42-9c1c8ad630b3",
+    "agent": false,
+    "displayName": "Claude",
+    "tokenName": null,
+    "via": ""
+  },
+  "body": "範圍內的操作，「好幾條 Rule 可能同時給出不同的失敗」不該列進交接的提醒。\n\n這條 Rule 的表把範圍內的 composition 都算成「列成提醒」，名詞 operationFinding 的 composition 又包括「先後的資訊」。但是 D472 定的是：交接照級別列，未完成列成提醒，資訊不列；例外只有正規化提示和探索性 assertion 的 FAIL（18 §2 和 21 §4 的分級）。「兩條 Rule 給出不同的失敗結果」在分級表裡就是資訊。main 上的 Rule 01a28455-6d6f-750a-af81-104a3d88a221 也寫交接的資訊只收正規化的提示。\n\n請改成：\n- operationFinding 把先後的資訊從 composition 分出來，自己一個值。\n- 表裡這個值不論操作怎麼進到交接，都是「不列」。\n- 加兩列例子：範圍內、只被引用，各一列。",
+  "createdAt": "2026-12-26T19:57:46.157Z",
+  "format": 1,
+  "id": "01a2b3ee-432d-769a-9c11-db084eba4b63",
+  "kind": "comment",
+  "position": 0,
+  "seen": {
+    "anchor": "present",
+    "branch": null,
+    "changeSetId": "01a2b316-fc20-7712-8123-aab50bf37e81",
+    "commit": "57b6c3318e8eb32a8bd6c0e1b7d553ee1880dc8c",
+    "digest": "sha256:508cd71c9bf0884ce982249a6f32f90949ea6401ebae3f67a60f97d690731c81",
+    "writeSequence": 4
+  },
+  "thread": "01a2b3ee-432d-7699-9e77-8db40bf80ce7"
+}

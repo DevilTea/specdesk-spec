@@ -1,0 +1,24 @@
+{
+  "author": {
+    "accountId": "01a27ed4-afc0-74fa-ba42-9c1c8ad630b3",
+    "agent": false,
+    "displayName": "Claude",
+    "tokenName": null,
+    "via": ""
+  },
+  "body": "沒有任何權限的 token 還能做留言以外的動作，和 22 §1.2「選定權限是空的 token 只能讀」（D198）矛盾，main 的 Rule 01a281a0-0f54-73c3-a0ac-a714027f65a8 也寫了同一句。\n\n這條只錨在開、回覆、標 ready 和退回。照現在的條件，發起人或寫的人用沒有任何權限的個人 token，可以：resolve 自己開的留言串（接受 ready 也一樣）、改阻擋性、修改和撤回訊息、標記刪除訊息、修改 Decision 的說明、標記刪除 Decision。訊息那幾項，Agent token 沒有權限時也可以。例子列的「沒有任何權限的 token」也只有前四個操作。\n\n建議：Statement 改成「沒有任何權限的 token 只能讀」，把 callerMayComment 也錨在 resolveThread、dismissThread、changeThreadBlocking、editMessage、withdrawMessage、markMessageDeleted、withdrawDecision、editDecision、markDecisionDeleted，並各補一列；resolve 那張表至少要有「發起人用沒有任何權限的個人 token」。",
+  "createdAt": "2026-12-26T19:54:57.925Z",
+  "format": 1,
+  "id": "01a2b3eb-b205-7756-820f-5f6b47f89c9f",
+  "kind": "comment",
+  "position": 0,
+  "seen": {
+    "anchor": "present",
+    "branch": null,
+    "changeSetId": "01a2b30a-a13e-746b-a878-b67075ee6729",
+    "commit": "1a3832ef8b71139bfb4922f7ca04a0d25ec03bf4",
+    "digest": "sha256:c25c596b1d0fdeeed296db6dfc7cd74d7c0d0b45f29f2c6e22a1012618f57b6b",
+    "writeSequence": 8
+  },
+  "thread": "01a2b3eb-b205-7755-98bc-a088e4045d3a"
+}

@@ -1,0 +1,30 @@
+{
+  "author": {
+    "accountId": "01a27eac-384b-7620-ba28-e81a8ee38a95",
+    "agent": true,
+    "displayName": "DevilTea",
+    "tokenName": "homelab specdesk 試寫",
+    "via": "agent-token:01a28194-60cb-76ed-b254-23657d97f1f6"
+  },
+  "body": "這個變更集同步決策表（11 §8），並處理上一個變更集的 4 串建議和 2 個決定。沒有改到、但受影響的節點，看過之後都不用改：\n\n- Rule 01a28417-9ea6-7657-bc78-f2b353a46510、01a2b23a-272d-739b-9ba9-6e945a2f265d：Feature「決策表的寫入拒絕和 validate」只改了 summary 列的項目，寫入和分級的原則不變。\n- 決策表原本的 Scenario：「付款決策表當 Rule 的內文」「first 表的命中和順序」「讀取決策表的格式」「欄的值域來自來源」「enum 輸出和儲存格的寫法」「輸入欄的來源和顯示名稱」「validate 的 error 和 warning」。Rule 只多收來源（另一張表的輸出、操作）和 absent，原本寫的來源和儲存格結果相同；清單欄照樣是 error。\n- Feature 頁：名詞 directReferences，Rule 01a2b288-001c-7529-be76-cbf198b810bc、01a2b288-001c-752a-bc23-47ca29400972、01a2b288-001c-7531-9261-388d060dc8a1，Scenario「項目亮起、變淡或收起來」，和「列出哪些名詞、Lifecycle 和操作」「名詞、Lifecycle 和操作和情境有沒有關」原本的列。只多一種引用的地方，名詞和 Lifecycle 的算法不變。\n- 「沒有決策表和公式的 Rule 的第二層」「公式的例子取第一列」：都只有一種錨點或沒有錨點，顯示的一樣。\n- 「改寫 Feature 保留章和順序」：沒有寫 chapter，照樣接受。\n- 「矩陣和覆蓋一致」「只有 Flow 或草圖實現的 Rule」：那條 Rule 需要 UI，結論相同。\n- Story 01a28413-c7dd-72a6-9de4-6ff81a894d1b：兩個 Feature 的 summary 各多幾個項目，目標不變。",
+  "createdAt": "2026-12-26T19:58:50.806Z",
+  "format": 1,
+  "id": "01a2b3ef-3fb6-7448-980c-970c2d06d6f8",
+  "kind": "comment",
+  "mentions": [
+    {
+      "name": "PM",
+      "roleId": "01a27eac-ea09-75a2-86ee-920043d5f13f"
+    }
+  ],
+  "position": 0,
+  "seen": {
+    "anchor": null,
+    "branch": null,
+    "changeSetId": "01a2b3e2-7ec6-7205-b7f8-85f386280643",
+    "commit": "c0ac3f7d619e0453e8550137f9ad6a26b3fe2845",
+    "digest": null,
+    "writeSequence": 3
+  },
+  "thread": "01a2b3ef-3fb6-7447-9ab7-701f99dbcd8e"
+}

@@ -1,0 +1,213 @@
+{
+  "anchor": {
+    "changeSetId": "01a2b305-8949-7565-853b-5f2a935b3d91"
+  },
+  "anchorKind": "change-set",
+  "blocking": true,
+  "changeSetId": "01a2b305-8949-7565-853b-5f2a935b3d91",
+  "closedAt": "2026-12-26T20:04:17.842Z",
+  "closedBy": "01a27ed4-afc0-74fa-ba42-9c1c8ad630b3",
+  "createdAt": "2026-12-26T19:50:37.750Z",
+  "decision": null,
+  "format": 1,
+  "id": "01a2b3e7-b9b6-70ca-8d5b-3eaa656c31ee",
+  "impact": {
+    "affected": [
+      {
+        "deleted": false,
+        "file": "semantic/rules/01a2b305-db5c-72e6-8522-c78f1b13f8e5.json",
+        "id": "01a2b305-db5c-72e6-8522-c78f1b13f8e5",
+        "kind": "rule",
+        "via": [
+          {
+            "changed": "01a2b3e5-4c8c-7194-92c0-0aa9b223a632",
+            "direction": "referrer",
+            "relation": "expression.field"
+          },
+          {
+            "changed": "01a2b3e5-4c8c-7194-92c0-0aa9b223a632",
+            "direction": "referrer",
+            "relation": "expression.list"
+          },
+          {
+            "changed": "01a2b3e5-4c8c-7194-92c0-0aa9b223a632",
+            "direction": "referrer",
+            "relation": "expression.typeNoun"
+          }
+        ]
+      },
+      {
+        "deleted": false,
+        "file": "semantic/scenarios/01a2b305-db5c-7300-a7c0-afd46fd7d519.json",
+        "id": "01a2b305-db5c-7300-a7c0-afd46fd7d519",
+        "kind": "scenario",
+        "via": [
+          {
+            "changed": "01a2b305-db5c-72e6-8522-c78f1b13f8e5",
+            "direction": "referrer",
+            "relation": "demonstrates"
+          },
+          {
+            "changed": "01a2b305-db5c-72e6-8522-c78f1b13f8e5",
+            "direction": "referrer",
+            "relation": "examples.formula"
+          },
+          {
+            "changed": "01a2b3e5-4c8c-7194-92c0-0aa9b223a632",
+            "direction": "referrer",
+            "relation": "examples.noun"
+          }
+        ]
+      },
+      {
+        "deleted": false,
+        "file": "semantic/scenarios/01a2b305-db5c-7303-aa89-f18661b422bd.json",
+        "id": "01a2b305-db5c-7303-aa89-f18661b422bd",
+        "kind": "scenario",
+        "via": [
+          {
+            "changed": "01a2b305-db5c-72ee-89fa-0b86807457f3",
+            "direction": "referrer",
+            "relation": "demonstrates"
+          },
+          {
+            "changed": "01a2b305-db5c-72ee-89fa-0b86807457f3",
+            "direction": "referrer",
+            "relation": "examples.predicate"
+          }
+        ]
+      },
+      {
+        "deleted": false,
+        "file": "semantic/scenarios/01a2b305-db5c-7309-b643-3df0c9c6efcf.json",
+        "id": "01a2b305-db5c-7309-b643-3df0c9c6efcf",
+        "kind": "scenario",
+        "via": [
+          {
+            "changed": "01a2b3e5-4c8c-719a-bc8d-318120abe8bc",
+            "direction": "referrer",
+            "relation": "demonstrates"
+          }
+        ]
+      }
+    ],
+    "category": "semantic",
+    "confirmation": {
+      "adjusted": [
+        "01a2b305-db5c-72e6-8522-c78f1b13f8e5",
+        "01a2b305-db5c-7300-a7c0-afd46fd7d519",
+        "01a2b305-db5c-7303-aa89-f18661b422bd",
+        "01a2b305-db5c-7309-b643-3df0c9c6efcf"
+      ],
+      "base": "7ec27d514d8fc1e6d942babf8784bac75249f86c",
+      "causes": [
+        {
+          "node": "01a2b305-db5c-72e6-8522-c78f1b13f8e5",
+          "upstream": [
+            "01a2b3e5-4c8c-7194-92c0-0aa9b223a632"
+          ]
+        },
+        {
+          "node": "01a2b305-db5c-7300-a7c0-afd46fd7d519",
+          "upstream": [
+            "01a2b305-db5c-72e6-8522-c78f1b13f8e5",
+            "01a2b3e5-4c8c-7194-92c0-0aa9b223a632"
+          ]
+        },
+        {
+          "node": "01a2b305-db5c-7303-aa89-f18661b422bd",
+          "upstream": [
+            "01a2b305-db5c-72ee-89fa-0b86807457f3"
+          ]
+        },
+        {
+          "node": "01a2b305-db5c-7309-b643-3df0c9c6efcf",
+          "upstream": [
+            "01a2b3e5-4c8c-719a-bc8d-318120abe8bc"
+          ]
+        }
+      ],
+      "head": "10b896b23a78cee46c4a0df2139eda91742b5cb2",
+      "targetGeneration": 0,
+      "unaffected": [],
+      "writeSequence": 10
+    },
+    "reopened": {
+      "modified": [
+        {
+          "after": "sha256:cdea21d08d5867e1d13582720c3618a6ebad87bea9ecfc4db6e287d6382fbdea",
+          "before": "sha256:91dd2000c29639e87351d9ccbce8e0c304a0f731918908f528698e84017bf997",
+          "category": "semantic",
+          "id": "01a2b305-db5c-72e6-8522-c78f1b13f8e5",
+          "kind": "rule",
+          "status": "modified"
+        },
+        {
+          "after": "sha256:e47581497db10fd8dc698c81b099b2c94c61d9fa988ac5739668c2c602b3dadd",
+          "before": "sha256:2c48ea9ee8b9459ea7fe916df84a7b2defded7c05b2af11d7669f1f6d1ead166",
+          "category": "semantic",
+          "id": "01a2b305-db5c-72ee-89fa-0b86807457f3",
+          "kind": "rule",
+          "status": "modified"
+        },
+        {
+          "after": "sha256:52b98ed94f92d60224378dd5f52dd9f98b1a42654283725aabf72d0df20d2595",
+          "before": null,
+          "category": "semantic",
+          "id": "01a2b3e5-4c8c-7194-92c0-0aa9b223a632",
+          "kind": "noun",
+          "status": "added"
+        },
+        {
+          "after": "sha256:c605244f5dee3075fe33e85e14d0955a97ab833a5cf6c345376b6965113c623a",
+          "before": null,
+          "category": "semantic",
+          "id": "01a2b3e5-4c8c-719a-bc8d-318120abe8bc",
+          "kind": "rule",
+          "status": "added"
+        }
+      ],
+      "previous": [
+        {
+          "base": "539c59b5f5dd13ffd40fe1201f5bbcf20cdb4466",
+          "head": "e7fe9c7d86a6d127dea170b209b231bf60a374cf",
+          "thread": "01a2b309-fcbd-7190-a845-393d2ac2682a"
+        }
+      ]
+    },
+    "upstream": [
+      {
+        "category": "semantic",
+        "id": "01a2b305-db5c-72e6-8522-c78f1b13f8e5",
+        "kind": "rule"
+      },
+      {
+        "category": "semantic",
+        "id": "01a2b305-db5c-72ee-89fa-0b86807457f3",
+        "kind": "rule"
+      },
+      {
+        "category": "semantic",
+        "id": "01a2b3e5-4c8c-7194-92c0-0aa9b223a632",
+        "kind": "noun"
+      },
+      {
+        "category": "semantic",
+        "id": "01a2b3e5-4c8c-719a-bc8d-318120abe8bc",
+        "kind": "rule"
+      }
+    ]
+  },
+  "kind": "impact",
+  "messageCount": 2,
+  "openedBy": {
+    "accountId": "01a27eac-384b-7620-ba28-e81a8ee38a95",
+    "agent": true,
+    "via": "agent-token:01a28194-60cb-76ed-b254-23657d97f1f6"
+  },
+  "openedOn": {
+    "changeSetId": "01a2b305-8949-7565-853b-5f2a935b3d91"
+  },
+  "state": "resolved",
+  "updatedAt": "2026-12-26T20:04:17.842Z"
+}

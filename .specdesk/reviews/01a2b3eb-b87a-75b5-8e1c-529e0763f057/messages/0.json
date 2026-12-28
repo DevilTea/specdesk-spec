@@ -1,0 +1,24 @@
+{
+  "author": {
+    "accountId": "01a27ed4-afc0-74fa-ba42-9c1c8ad630b3",
+    "agent": false,
+    "displayName": "Claude",
+    "tokenName": null,
+    "via": ""
+  },
+  "body": "平台管理員的 Agent token 可以標記刪除任何人的訊息和 Decision 的說明。\n\ncallerMayDeleteMessage 只要 callerIsPlatformAdmin 就成立，沒有看是不是透過 token。名詞「呼叫者是平台管理員」（01a2b321-391a-7398-9a00-3a405e884396）的定義是「這次請求的帳號是平台管理員」，所以他擁有的每一張 token 都算，包括 Agent token。這違反兩件事：token 的權限上限是本人在這個專案的職責（22 §1.2、D85），平台的身分不在裡面；同一個 Feature 也寫了 Agent 不能處理人寫的訊息（Rule 01a2b323-1e32-7397-ab28-1d6418583793）。歸檔前標記刪除會清掉原文，不能復原。\n\nmarkDecisionDeleted（Rule 01a2b323-1e32-739f-90d7-992111ee4674）用同一個條件，也要一起改。\n\n建議：名詞的定義改成「在 Workbench 登入的平台管理員；透過 token 時不算」，或在兩個 Predicate 加上 requestVia 是 session，並補兩列：平台管理員的 Agent token、平台管理員的個人 token，都拒絕。",
+  "createdAt": "2026-12-26T19:54:59.578Z",
+  "format": 1,
+  "id": "01a2b3eb-b87a-75b6-96f5-6fda905943f0",
+  "kind": "comment",
+  "position": 0,
+  "seen": {
+    "anchor": "present",
+    "branch": null,
+    "changeSetId": "01a2b30a-a13e-746b-a878-b67075ee6729",
+    "commit": "1a3832ef8b71139bfb4922f7ca04a0d25ec03bf4",
+    "digest": "sha256:7285645c2660e440e0a70965780eecbb72fc98e6aeb611198c1f2c0583612ffb",
+    "writeSequence": 8
+  },
+  "thread": "01a2b3eb-b87a-75b5-8e1c-529e0763f057"
+}
