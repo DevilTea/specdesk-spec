@@ -1,6 +1,102 @@
 {
+  "expression": {
+    "formulas": {
+      "01a2bba5-6d41-7330-a8a3-e6ddb0ae5ff7": {
+        "expression": {
+          "as": "i",
+          "list": "01a2bba5-6339-7255-8802-d47eb598a10a",
+          "of": {
+            "record": {
+              "01a2bba5-6d45-71d8-b543-24703e3191df": {
+                "field": "01a2bba5-64e6-74d5-9e10-7ed3c0d7cea1",
+                "of": "i"
+              }
+            }
+          },
+          "op": "collect",
+          "where": {
+            "args": [
+              {
+                "args": [
+                  {
+                    "field": "01a2bba5-64e6-74d6-a443-2afd78ff8b92",
+                    "of": "i"
+                  },
+                  {
+                    "follow": [
+                      "01a2bba5-64e5-7136-a76f-2fb1895938ec"
+                    ],
+                    "noun": "01a2bba5-6339-7254-92b6-3ab1c372bfb8"
+                  }
+                ],
+                "op": "eq"
+              },
+              {
+                "args": [
+                  {
+                    "args": [
+                      {
+                        "follow": [
+                          "01a2bba5-64e5-7137-a50d-4b1e96d72492"
+                        ],
+                        "noun": "01a2bba5-6339-7254-92b6-3ab1c372bfb8"
+                      }
+                    ],
+                    "op": "isPresent"
+                  },
+                  {
+                    "args": [
+                      {
+                        "field": "01a2bba5-64e6-74d6-a443-2afd78ff8b92",
+                        "of": "i"
+                      },
+                      {
+                        "args": [
+                          {
+                            "follow": [
+                              "01a2bba5-64e5-7137-a50d-4b1e96d72492"
+                            ],
+                            "noun": "01a2bba5-6339-7254-92b6-3ab1c372bfb8"
+                          },
+                          {
+                            "literal": {
+                              "type": "text",
+                              "value": ""
+                            }
+                          }
+                        ],
+                        "op": "coalesce"
+                      }
+                    ],
+                    "op": "eq"
+                  }
+                ],
+                "op": "all"
+              }
+            ],
+            "op": "any"
+          }
+        },
+        "key": "invariantsCheckedByRow",
+        "title": "操作前後的狀態上要檢查的錨點，各一次",
+        "type": {
+          "fields": [
+            {
+              "id": "01a2bba5-6d45-71d8-b543-24703e3191df",
+              "key": "anchor",
+              "title": "錨點",
+              "type": {
+                "type": "text"
+              }
+            }
+          ],
+          "type": "list"
+        }
+      }
+    }
+  },
   "id": "01a2b441-1d48-7572-9e2c-704b38dcf83f",
-  "notes": "出處：11 §2「受測的操作和結果」〔共識：D493 (1)〕、§6「落在錨定處的列」〔推得：D355、D493〕、只記一次〔推得：D355〕，RFC 只在〔實作〕段落寫明。操作之後的狀態求不出時，不算落在那裡。",
+  "notes": "出處：11 §2「受測的操作和結果」〔共識：D493 (1)〕、§6「落在錨定處的列」〔推得：D355、D493〕、只記一次〔推得：D355〕，RFC 只在〔實作〕段落寫明。操作之後的狀態求不出時，不算落在那裡。 公式只看操作之前和之後的狀態；有 eventPath 時，路上經過的每個狀態也算，見 Rule 01a28452-bea0-74ec-a739-03662159d33f。",
   "parent": "01a2b441-1d48-756b-911e-fb3ea0fd27b4",
   "rank": "a3",
   "statement": [

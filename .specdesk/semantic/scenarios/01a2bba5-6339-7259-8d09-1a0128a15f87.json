@@ -1,0 +1,232 @@
+{
+  "demonstrates": [
+    "01a28465-18fb-7152-96fa-cfb0b34b092f"
+  ],
+  "examples": {
+    "expects": [
+      {
+        "id": "01a2bba5-70eb-712c-9854-9e6cbd9e7b80",
+        "source": {
+          "formula": "01a2bba5-6d41-7327-b661-e94410c2ccc7"
+        }
+      },
+      {
+        "id": "01a2bba5-70eb-712d-a383-4bd7b5952aaa",
+        "source": {
+          "formula": "01a2bba5-6d41-7328-b184-8c243897dd51"
+        }
+      }
+    ],
+    "inputs": [
+      {
+        "id": "01a2bba5-70eb-7129-993e-ea09b61f134a",
+        "source": {
+          "noun": "01a2bba5-6338-75ba-b799-cb1a57b36765"
+        }
+      },
+      {
+        "id": "01a2bba5-70eb-712a-bb79-c07d63f846a5",
+        "source": {
+          "noun": "01a2bba5-6338-75bc-8ff6-b310970e1c0e"
+        }
+      },
+      {
+        "id": "01a2bba5-70eb-712b-9ea7-fe21a071d944",
+        "source": {
+          "noun": "01a2bba5-6338-75bb-aaf1-7aac34c92b72"
+        }
+      }
+    ],
+    "rows": [
+      {
+        "expect": {
+          "01a2bba5-70eb-712c-9854-9e6cbd9e7b80": [
+            {
+              "01a2bba5-6d41-7335-8763-1047f00582d2": "cancel"
+            }
+          ],
+          "01a2bba5-70eb-712d-a383-4bd7b5952aaa": [
+            {
+              "01a2bba5-6d41-7336-aba2-aae330171194": "awaitingPayment"
+            }
+          ]
+        },
+        "id": "01a2bba5-70eb-712e-a2ce-2f8289bc6ad8",
+        "source": "requirement",
+        "title": "awaitingPayment 只有服務和條件事件能離開",
+        "values": {
+          "01a2bba5-70eb-7129-993e-ea09b61f134a": true,
+          "01a2bba5-70eb-712a-bb79-c07d63f846a5": [
+            {
+              "01a2bba5-64e5-7117-b2ab-a282dd3dfc83": "paymentTimedOut",
+              "01a2bba5-64e5-7118-bf9b-80cb049b86c0": "01a2bba5-64e5-711a-aa9e-fda48775b778",
+              "01a2bba5-64e5-711c-8fe5-f37d264969df": false
+            },
+            {
+              "01a2bba5-64e5-7117-b2ab-a282dd3dfc83": "paymentAccepted",
+              "01a2bba5-64e5-7118-bf9b-80cb049b86c0": "01a2bba5-64e5-7119-81b4-37d3e82b7093",
+              "01a2bba5-64e5-711c-8fe5-f37d264969df": true
+            },
+            {
+              "01a2bba5-64e5-7117-b2ab-a282dd3dfc83": "cancel",
+              "01a2bba5-64e5-7118-bf9b-80cb049b86c0": "01a2bba5-64e5-7119-81b4-37d3e82b7093",
+              "01a2bba5-64e5-711c-8fe5-f37d264969df": false
+            }
+          ],
+          "01a2bba5-70eb-712b-9ea7-fe21a071d944": [
+            {
+              "01a2bba5-64e4-734b-99a1-226ad79a6b9e": "awaitingPayment",
+              "01a2bba5-64e4-734c-93be-5a1c95bdfd5b": false,
+              "01a2bba5-64e4-734d-b17e-a7735c7eaa3f": false
+            },
+            {
+              "01a2bba5-64e4-734b-99a1-226ad79a6b9e": "draft",
+              "01a2bba5-64e4-734c-93be-5a1c95bdfd5b": false,
+              "01a2bba5-64e4-734d-b17e-a7735c7eaa3f": true
+            }
+          ]
+        }
+      },
+      {
+        "expect": {
+          "01a2bba5-70eb-712c-9854-9e6cbd9e7b80": [
+            {
+              "01a2bba5-6d41-7335-8763-1047f00582d2": "cancel"
+            }
+          ],
+          "01a2bba5-70eb-712d-a383-4bd7b5952aaa": []
+        },
+        "id": "01a2bba5-70eb-712f-b1e1-ea536e2fbaa6",
+        "source": "requirement",
+        "title": "走不到的是過渡步驟",
+        "values": {
+          "01a2bba5-70eb-7129-993e-ea09b61f134a": true,
+          "01a2bba5-70eb-712a-bb79-c07d63f846a5": [
+            {
+              "01a2bba5-64e5-7117-b2ab-a282dd3dfc83": "cancel",
+              "01a2bba5-64e5-7118-bf9b-80cb049b86c0": "01a2bba5-64e5-7119-81b4-37d3e82b7093",
+              "01a2bba5-64e5-711c-8fe5-f37d264969df": false
+            }
+          ],
+          "01a2bba5-70eb-712b-9ea7-fe21a071d944": [
+            {
+              "01a2bba5-64e4-734b-99a1-226ad79a6b9e": "checking",
+              "01a2bba5-64e4-734c-93be-5a1c95bdfd5b": true,
+              "01a2bba5-64e4-734d-b17e-a7735c7eaa3f": false
+            },
+            {
+              "01a2bba5-64e4-734b-99a1-226ad79a6b9e": "draft",
+              "01a2bba5-64e4-734c-93be-5a1c95bdfd5b": false,
+              "01a2bba5-64e4-734d-b17e-a7735c7eaa3f": true
+            }
+          ]
+        }
+      },
+      {
+        "expect": {
+          "01a2bba5-70eb-712c-9854-9e6cbd9e7b80": [],
+          "01a2bba5-70eb-712d-a383-4bd7b5952aaa": []
+        },
+        "id": "01a2bba5-70eb-7130-92a2-22cdd6dd25ec",
+        "source": "requirement",
+        "title": "「計時器」沒有 final",
+        "values": {
+          "01a2bba5-70eb-7129-993e-ea09b61f134a": false,
+          "01a2bba5-70eb-712a-bb79-c07d63f846a5": [
+            {
+              "01a2bba5-64e5-7117-b2ab-a282dd3dfc83": "tick",
+              "01a2bba5-64e5-7118-bf9b-80cb049b86c0": "01a2bba5-64e5-711b-a67f-216834d75919",
+              "01a2bba5-64e5-711c-8fe5-f37d264969df": false
+            }
+          ],
+          "01a2bba5-70eb-712b-9ea7-fe21a071d944": [
+            {
+              "01a2bba5-64e4-734b-99a1-226ad79a6b9e": "running",
+              "01a2bba5-64e4-734c-93be-5a1c95bdfd5b": false,
+              "01a2bba5-64e4-734d-b17e-a7735c7eaa3f": false
+            }
+          ]
+        }
+      },
+      {
+        "expect": {
+          "01a2bba5-70eb-712c-9854-9e6cbd9e7b80": [],
+          "01a2bba5-70eb-712d-a383-4bd7b5952aaa": [
+            {
+              "01a2bba5-6d41-7336-aba2-aae330171194": "draft"
+            }
+          ]
+        },
+        "id": "01a2bba5-70eb-7131-9220-5eaceb3461ff",
+        "source": "derived",
+        "title": "事件沒有寫發動者",
+        "values": {
+          "01a2bba5-70eb-7129-993e-ea09b61f134a": true,
+          "01a2bba5-70eb-712a-bb79-c07d63f846a5": [
+            {
+              "01a2bba5-64e5-7117-b2ab-a282dd3dfc83": "close",
+              "01a2bba5-64e5-711c-8fe5-f37d264969df": false
+            }
+          ],
+          "01a2bba5-70eb-712b-9ea7-fe21a071d944": [
+            {
+              "01a2bba5-64e4-734b-99a1-226ad79a6b9e": "draft",
+              "01a2bba5-64e4-734c-93be-5a1c95bdfd5b": false,
+              "01a2bba5-64e4-734d-b17e-a7735c7eaa3f": false
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "given": [
+    {
+      "text": [
+        {
+          "text": "「訂單」有 final 狀態："
+        },
+        {
+          "value": "01a2bba5-70eb-7129-993e-ea09b61f134a"
+        },
+        {
+          "text": "，公開事件是 "
+        },
+        {
+          "value": "01a2bba5-70eb-712a-bb79-c07d63f846a5"
+        }
+      ]
+    }
+  ],
+  "id": "01a2bba5-6339-7259-8d09-1a0128a15f87",
+  "then": [
+    {
+      "text": [
+        {
+          "text": "使用者能無條件發動的是 "
+        },
+        {
+          "value": "01a2bba5-70eb-712c-9854-9e6cbd9e7b80"
+        },
+        {
+          "text": "，要回報的狀態是 "
+        },
+        {
+          "value": "01a2bba5-70eb-712d-a383-4bd7b5952aaa"
+        }
+      ]
+    }
+  ],
+  "title": "使用者能不能走到 final",
+  "when": [
+    {
+      "text": [
+        {
+          "text": "執行 validate，每個可達的狀態："
+        },
+        {
+          "value": "01a2bba5-70eb-712b-9ea7-fe21a071d944"
+        }
+      ]
+    }
+  ]
+}

@@ -1,6 +1,75 @@
 {
+  "expression": {
+    "formulas": {
+      "01a2bba5-6d41-732f-abe0-812a40fcb82e": {
+        "expression": {
+          "as": "c",
+          "list": "01a2bba5-6339-7253-8e31-8ffc805fac5c",
+          "of": {
+            "record": {
+              "01a2bba5-6d45-71d7-90ab-64fafc6d9b61": {
+                "field": "01a2bba5-64e5-7130-86e2-310be78a0a8b",
+                "of": "c"
+              }
+            }
+          },
+          "op": "collect",
+          "where": {
+            "args": [
+              {
+                "args": [
+                  {
+                    "field": "01a2bba5-64e5-7131-b16f-cfc36ed50d65",
+                    "of": "c"
+                  },
+                  {
+                    "literal": {
+                      "type": "enum",
+                      "value": "01a2bba5-64e5-7132-8494-4d68da94c3f9"
+                    }
+                  }
+                ],
+                "op": "eq"
+              },
+              {
+                "args": [
+                  {
+                    "field": "01a2bba5-64e5-7135-acdb-47aa325f4811",
+                    "of": "c"
+                  },
+                  {
+                    "literal": {
+                      "type": "boolean",
+                      "value": true
+                    }
+                  }
+                ],
+                "op": "eq"
+              }
+            ],
+            "op": "all"
+          }
+        },
+        "key": "effectReadsReported",
+        "title": "要報的輸入",
+        "type": {
+          "fields": [
+            {
+              "id": "01a2bba5-6d45-71d7-90ab-64fafc6d9b61",
+              "key": "input",
+              "title": "哪一組輸入",
+              "type": {
+                "type": "text"
+              }
+            }
+          ],
+          "type": "list"
+        }
+      }
+    }
+  },
   "id": "01a2b271-7cba-774e-9405-c5494929d386",
-  "notes": "出處：11 §2「沒給的值」的提醒〔推得：D495 (1)、D498 (1)〕。哪些輸入算確定選到，寫在 effect 的檢查；要不要報寫在決策表 absentReadReport（上一條 Rule）。",
+  "notes": "出處：11 §2「沒給的值」的提醒〔推得：D495 (1)、D498 (1)〕。哪些輸入算確定選到，寫在 effect 的檢查；要不要報寫在決策表 absentReadReport（Rule 01a2b271-7cba-774d-89ab-8ddd4d6d5396）。",
   "parent": "01a2b271-7cba-7738-b528-eb62b9e22dd6",
   "rank": "aB",
   "statement": [

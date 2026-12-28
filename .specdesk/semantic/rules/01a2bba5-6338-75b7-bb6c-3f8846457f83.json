@@ -1,0 +1,101 @@
+{
+  "decisionTable": {
+    "hitPolicy": "unique",
+    "id": "01a2bba5-6d73-7559-99ad-d461a395d502",
+    "inputs": [
+      {
+        "id": "01a2bba5-6d73-755a-82da-ccf7c00c4979",
+        "source": {
+          "noun": "01a2bba5-6338-75b6-b936-26bda312f826"
+        }
+      }
+    ],
+    "key": "exampleFindingKind",
+    "outputs": [
+      {
+        "id": "01a2bba5-6d73-755b-b424-9ed2e1466b38",
+        "key": "kind",
+        "title": "哪一種",
+        "type": {
+          "type": "enum",
+          "values": [
+            {
+              "id": "01a2bba5-6d73-755c-9d0b-5e45d9638139",
+              "title": "已知矛盾",
+              "value": "knownContradiction"
+            },
+            {
+              "id": "01a2bba5-6d73-755d-bbc5-bedb271f6e04",
+              "title": "未完成",
+              "value": "incomplete"
+            },
+            {
+              "id": "01a2bba5-6d73-755e-b73b-2e320d82f540",
+              "title": "檢查沒有完成",
+              "value": "checkIncomplete"
+            }
+          ]
+        }
+      }
+    ],
+    "rules": [
+      {
+        "id": "01a2bba5-6d73-755f-bc33-1747c934aab4",
+        "key": "contradiction",
+        "then": {
+          "01a2bba5-6d73-755b-b424-9ed2e1466b38": "01a2bba5-6d73-755c-9d0b-5e45d9638139"
+        },
+        "when": {
+          "01a2bba5-6d73-755a-82da-ccf7c00c4979": [
+            "01a2bba5-635e-753e-8e04-bfaa2f8c1261",
+            "01a2bba5-635e-753f-8ce8-05b558ac0530",
+            "01a2bba5-635e-7540-8189-55f7392a617f"
+          ]
+        }
+      },
+      {
+        "id": "01a2bba5-6d73-7560-ac77-be8df175a9d9",
+        "key": "incomplete",
+        "then": {
+          "01a2bba5-6d73-755b-b424-9ed2e1466b38": "01a2bba5-6d73-755d-bbc5-bedb271f6e04"
+        },
+        "when": {
+          "01a2bba5-6d73-755a-82da-ccf7c00c4979": [
+            "01a2bba5-635e-7541-bbd7-6864574da6b1",
+            "01a2bba5-635e-7542-b37b-9cb23494f178",
+            "01a2bba5-635e-7543-9820-02f1492d2218",
+            "01a2bba5-635e-7544-a348-0ae296e95d25"
+          ]
+        },
+        "why": [
+          {
+            "text": "表本身的矛盾另外在表上報已知矛盾。"
+          }
+        ]
+      },
+      {
+        "id": "01a2bba5-6d73-7561-9712-e9aca9dc260c",
+        "key": "checkIncomplete",
+        "then": {
+          "01a2bba5-6d73-755b-b424-9ed2e1466b38": "01a2bba5-6d73-755e-b73b-2e320d82f540"
+        },
+        "when": {
+          "01a2bba5-6d73-755a-82da-ccf7c00c4979": [
+            "01a2bba5-635e-7545-8859-6b6bc5cfaa46",
+            "01a2bba5-635e-7546-a900-93716bac1e6b"
+          ]
+        }
+      }
+    ],
+    "title": "例子列上的問題歸成哪一種"
+  },
+  "id": "01a2bba5-6338-75b7-bb6c-3f8846457f83",
+  "notes": "出處：11 §7.4〔共識：D312、D314、D327〕〔推得：D276、D312〕。每一種的說明在各自的 Rule。別處歸類的不在這裡：落在不可能的組合照決策表 infeasibleRowCheck，錨定處的 invariant 照 anchorScopeRowFinding，測試操作的列照 operationFindingKind，走不通的 eventPath 照 eventPathFinding（Rule 01a28467-08b4-7649-9c00-d445c9ba36e6），缺 guard 要的輸入見 Rule 01a2843a-f368-769e-847b-e4ee0bdc4c8e。例子的輸入超出名詞的範圍是資料不一致，見 Rule 01a28417-9ea6-765e-8a21-8a71d13d3ffb。",
+  "parent": "01a28465-18fb-715d-91f9-b4ed06a2da5e",
+  "rank": "aBV",
+  "statement": [
+    {
+      "text": "檢查例子列找到的問題照表歸類。已知矛盾：預期和算出的不同、決策和路徑不同，或公式算出超出範圍的結果。未完成：求不出值、沒有規則處理、落在規則互相矛盾的區域，或沒有錨點的 Predicate 不成立。檢查沒有完成：預算用完，或定義太大。"
+    }
+  ]
+}

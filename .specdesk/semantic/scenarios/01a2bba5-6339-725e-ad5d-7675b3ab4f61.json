@@ -1,0 +1,138 @@
+{
+  "demonstrates": [
+    "01a28454-36c6-7644-830c-68c72c071828"
+  ],
+  "examples": {
+    "expects": [
+      {
+        "id": "01a2bba5-70ec-76ae-9c59-e4bdf2dcac66",
+        "source": {
+          "formula": "01a2bba5-6d41-732d-9f5f-8ef48d4e6edd"
+        }
+      },
+      {
+        "id": "01a2bba5-70ec-76af-be77-b003352042fe",
+        "source": {
+          "formula": "01a2bba5-6d41-732e-86da-4a161147a6bc"
+        }
+      }
+    ],
+    "inputs": [
+      {
+        "id": "01a2bba5-70ec-76ad-ab49-ec8604b1b37f",
+        "source": {
+          "noun": "01a2bba5-6339-7252-8132-9f0ddb2863e2"
+        }
+      }
+    ],
+    "rows": [
+      {
+        "expect": {
+          "01a2bba5-70ec-76ae-9c59-e4bdf2dcac66": [
+            {
+              "01a2bba5-6d45-71d6-b460-8d7f78e7c8cf": "數量 3"
+            }
+          ],
+          "01a2bba5-70ec-76af-be77-b003352042fe": "1"
+        },
+        "id": "01a2bba5-70ec-76b0-9072-d378734b558a",
+        "source": "requirement",
+        "title": "數量 10 加一超出",
+        "values": {
+          "01a2bba5-70ec-76ad-ab49-ec8604b1b37f": [
+            {
+              "01a2bba5-64e5-712e-b87a-90a793c9ba12": "數量 3",
+              "01a2bba5-64e5-712f-b0bb-941551deecdf": true
+            },
+            {
+              "01a2bba5-64e5-712e-b87a-90a793c9ba12": "數量 10",
+              "01a2bba5-64e5-712f-b0bb-941551deecdf": false
+            }
+          ]
+        }
+      },
+      {
+        "expect": {
+          "01a2bba5-70ec-76ae-9c59-e4bdf2dcac66": [
+            {
+              "01a2bba5-6d45-71d6-b460-8d7f78e7c8cf": "數量 3"
+            }
+          ],
+          "01a2bba5-70ec-76af-be77-b003352042fe": "0"
+        },
+        "id": "01a2bba5-70ec-76b1-9271-89b3a3bad6f4",
+        "source": "derived",
+        "title": "都在範圍裡",
+        "values": {
+          "01a2bba5-70ec-76ad-ab49-ec8604b1b37f": [
+            {
+              "01a2bba5-64e5-712e-b87a-90a793c9ba12": "數量 3",
+              "01a2bba5-64e5-712f-b0bb-941551deecdf": true
+            }
+          ]
+        }
+      },
+      {
+        "expect": {
+          "01a2bba5-70ec-76ae-9c59-e4bdf2dcac66": [],
+          "01a2bba5-70ec-76af-be77-b003352042fe": "1"
+        },
+        "id": "01a2bba5-70ec-76b2-ac94-258f6b6bef35",
+        "source": "derived",
+        "title": "全部超出",
+        "values": {
+          "01a2bba5-70ec-76ad-ab49-ec8604b1b37f": [
+            {
+              "01a2bba5-64e5-712e-b87a-90a793c9ba12": "數量 10",
+              "01a2bba5-64e5-712f-b0bb-941551deecdf": false
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "given": [
+    {
+      "text": [
+        {
+          "text": "性質的 followUp 把數量加一，數量最多 {{number:10}}"
+        }
+      ]
+    }
+  ],
+  "id": "01a2bba5-6339-725e-ad5d-7675b3ab4f61",
+  "then": [
+    {
+      "text": [
+        {
+          "text": "拿來檢查的是 "
+        },
+        {
+          "value": "01a2bba5-70ec-76ae-9c59-e4bdf2dcac66"
+        },
+        {
+          "text": "，捨棄 "
+        },
+        {
+          "value": "01a2bba5-70ec-76af-be77-b003352042fe"
+        },
+        {
+          "text": " 個"
+        }
+      ]
+    }
+  ],
+  "title": "第二組輸入超出範圍",
+  "when": [
+    {
+      "text": [
+        {
+          "text": "抽樣算出每個樣本的第二組輸入："
+        },
+        {
+          "value": "01a2bba5-70ec-76ad-ab49-ec8604b1b37f"
+        }
+      ]
+    }
+  ]
+}

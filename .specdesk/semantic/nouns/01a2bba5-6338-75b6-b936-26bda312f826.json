@@ -1,0 +1,60 @@
+{
+  "definition": [
+    {
+      "text": "檢查一列例子時找到的一種結果。測試操作的列另外看決策表 operationFindingKind。"
+    }
+  ],
+  "id": "01a2bba5-6338-75b6-b936-26bda312f826",
+  "key": "exampleFindingCause",
+  "title": "例子列上找到什麼",
+  "type": {
+    "type": "enum",
+    "values": [
+      {
+        "id": "01a2bba5-635e-753e-8e04-bfaa2f8c1261",
+        "title": "預期和算出的不同",
+        "value": "differs"
+      },
+      {
+        "id": "01a2bba5-635e-753f-8ce8-05b558ac0530",
+        "title": "決策產生的條件事件和 Scenario 的路徑不同",
+        "value": "eventDiffers"
+      },
+      {
+        "id": "01a2bba5-635e-7540-8189-55f7392a617f",
+        "title": "輸入都在範圍內，公式算出超出範圍的結果",
+        "value": "resultOutOfRange"
+      },
+      {
+        "id": "01a2bba5-635e-7541-bbd7-6864574da6b1",
+        "title": "求不出值，預期的也不是「求不出值」",
+        "value": "noAnswer"
+      },
+      {
+        "id": "01a2bba5-635e-7542-b37b-9cb23494f178",
+        "title": "沒有決策表規則處理這個條件組合",
+        "value": "noRuleHandles"
+      },
+      {
+        "id": "01a2bba5-635e-7543-9820-02f1492d2218",
+        "title": "落在決策表規則互相矛盾的區域",
+        "value": "tableContradicts"
+      },
+      {
+        "id": "01a2bba5-635e-7544-a348-0ae296e95d25",
+        "title": "沒有連到錨點或決策的 Predicate 不成立",
+        "value": "loosePredicateFails"
+      },
+      {
+        "id": "01a2bba5-635e-7545-8859-6b6bc5cfaa46",
+        "title": "求值、抽樣或決策表檢查的預算用完",
+        "value": "budgetUsedUp"
+      },
+      {
+        "id": "01a2bba5-635e-7546-a900-93716bac1e6b",
+        "title": "編譯後的定義超過節點、深度或位數的上限",
+        "value": "definitionTooLarge"
+      }
+    ]
+  }
+}

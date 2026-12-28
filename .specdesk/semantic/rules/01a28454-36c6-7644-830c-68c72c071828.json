@@ -1,4 +1,80 @@
 {
+  "expression": {
+    "formulas": {
+      "01a2bba5-6d41-732d-9f5f-8ef48d4e6edd": {
+        "expression": {
+          "as": "s",
+          "list": "01a2bba5-6339-7252-8132-9f0ddb2863e2",
+          "of": {
+            "record": {
+              "01a2bba5-6d45-71d6-b460-8d7f78e7c8cf": {
+                "field": "01a2bba5-64e5-712e-b87a-90a793c9ba12",
+                "of": "s"
+              }
+            }
+          },
+          "op": "collect",
+          "where": {
+            "args": [
+              {
+                "field": "01a2bba5-64e5-712f-b0bb-941551deecdf",
+                "of": "s"
+              },
+              {
+                "literal": {
+                  "type": "boolean",
+                  "value": true
+                }
+              }
+            ],
+            "op": "eq"
+          }
+        },
+        "key": "samplesChecked",
+        "title": "拿來檢查的樣本",
+        "type": {
+          "fields": [
+            {
+              "id": "01a2bba5-6d45-71d6-b460-8d7f78e7c8cf",
+              "key": "sample",
+              "title": "哪個樣本",
+              "type": {
+                "type": "text"
+              }
+            }
+          ],
+          "type": "list"
+        }
+      },
+      "01a2bba5-6d41-732e-86da-4a161147a6bc": {
+        "expression": {
+          "as": "s",
+          "list": "01a2bba5-6339-7252-8132-9f0ddb2863e2",
+          "op": "count",
+          "where": {
+            "args": [
+              {
+                "field": "01a2bba5-64e5-712f-b0bb-941551deecdf",
+                "of": "s"
+              },
+              {
+                "literal": {
+                  "type": "boolean",
+                  "value": false
+                }
+              }
+            ],
+            "op": "eq"
+          }
+        },
+        "key": "samplesDiscarded",
+        "title": "捨棄的個數",
+        "type": {
+          "type": "integer"
+        }
+      }
+    }
+  },
   "id": "01a28454-36c6-7644-830c-68c72c071828",
   "notes": "出處：11 §6〔共識：D361〕；全部捨棄時是檢查沒有完成（Rule 01a28454-36c6-763c-9fa4-46c5bf77c144 的決策表）。",
   "parent": "01a28454-36c6-7636-9bdb-31eece3b7509",

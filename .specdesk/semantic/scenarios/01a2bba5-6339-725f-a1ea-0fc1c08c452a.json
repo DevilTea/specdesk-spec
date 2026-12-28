@@ -1,0 +1,125 @@
+{
+  "demonstrates": [
+    "01a2b271-7cba-774e-9405-c5494929d386"
+  ],
+  "examples": {
+    "expects": [
+      {
+        "id": "01a2bba5-70ec-76b4-92a0-8475648cc253",
+        "source": {
+          "formula": "01a2bba5-6d41-732f-abe0-812a40fcb82e"
+        }
+      }
+    ],
+    "inputs": [
+      {
+        "id": "01a2bba5-70ec-76b3-a0e4-c87cadc954e8",
+        "source": {
+          "noun": "01a2bba5-6339-7253-8e31-8ffc805fac5c"
+        }
+      }
+    ],
+    "rows": [
+      {
+        "expect": {
+          "01a2bba5-70ec-76b4-92a0-8475648cc253": []
+        },
+        "id": "01a2bba5-70ec-76b5-bc5d-52e01f84a2de",
+        "source": "requirement",
+        "title": "沒有折價券時選不到這個結果",
+        "values": {
+          "01a2bba5-70ec-76b3-a0e4-c87cadc954e8": [
+            {
+              "01a2bba5-64e5-7130-86e2-310be78a0a8b": "有折價券",
+              "01a2bba5-64e5-7131-b16f-cfc36ed50d65": "01a2bba5-64e5-7132-8494-4d68da94c3f9",
+              "01a2bba5-64e5-7135-acdb-47aa325f4811": false
+            },
+            {
+              "01a2bba5-64e5-7130-86e2-310be78a0a8b": "沒有折價券",
+              "01a2bba5-64e5-7131-b16f-cfc36ed50d65": "01a2bba5-64e5-7134-aab3-792bee43869d",
+              "01a2bba5-64e5-7135-acdb-47aa325f4811": true
+            }
+          ]
+        }
+      },
+      {
+        "expect": {
+          "01a2bba5-70ec-76b4-92a0-8475648cc253": [
+            {
+              "01a2bba5-6d45-71d7-90ab-64fafc6d9b61": "沒有折價券"
+            }
+          ]
+        },
+        "id": "01a2bba5-70ec-76b6-81b6-317e2cb1894e",
+        "source": "requirement",
+        "title": "condition 沒有問，沒有折價券也選得到",
+        "values": {
+          "01a2bba5-70ec-76b3-a0e4-c87cadc954e8": [
+            {
+              "01a2bba5-64e5-7130-86e2-310be78a0a8b": "有折價券",
+              "01a2bba5-64e5-7131-b16f-cfc36ed50d65": "01a2bba5-64e5-7132-8494-4d68da94c3f9",
+              "01a2bba5-64e5-7135-acdb-47aa325f4811": false
+            },
+            {
+              "01a2bba5-64e5-7130-86e2-310be78a0a8b": "沒有折價券",
+              "01a2bba5-64e5-7131-b16f-cfc36ed50d65": "01a2bba5-64e5-7132-8494-4d68da94c3f9",
+              "01a2bba5-64e5-7135-acdb-47aa325f4811": true
+            }
+          ]
+        }
+      },
+      {
+        "expect": {
+          "01a2bba5-70ec-76b4-92a0-8475648cc253": []
+        },
+        "id": "01a2bba5-70ec-76b7-8ded-e09e52057100",
+        "source": "derived",
+        "title": "算不出選不選得到",
+        "values": {
+          "01a2bba5-70ec-76b3-a0e4-c87cadc954e8": [
+            {
+              "01a2bba5-64e5-7130-86e2-310be78a0a8b": "沒有折價券",
+              "01a2bba5-64e5-7131-b16f-cfc36ed50d65": "01a2bba5-64e5-7133-8c0a-ada5d7d696cb",
+              "01a2bba5-64e5-7135-acdb-47aa325f4811": true
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "given": [
+    {
+      "text": [
+        {
+          "text": "condition 先問有沒有折價券，effect 用折價券的金額"
+        }
+      ]
+    }
+  ],
+  "id": "01a2bba5-6339-725f-a1ea-0fc1c08c452a",
+  "then": [
+    {
+      "text": [
+        {
+          "text": "要報的是 "
+        },
+        {
+          "value": "01a2bba5-70ec-76b4-92a0-8475648cc253"
+        }
+      ]
+    }
+  ],
+  "title": "effect 只看確定選到的輸入",
+  "when": [
+    {
+      "text": [
+        {
+          "text": "執行 validate，每組輸入是 "
+        },
+        {
+          "value": "01a2bba5-70ec-76b3-a0e4-c87cadc954e8"
+        }
+      ]
+    }
+  ]
+}

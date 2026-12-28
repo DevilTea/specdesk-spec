@@ -1,0 +1,144 @@
+{
+  "demonstrates": [
+    "01a28465-18fb-7150-a023-3f774b94b1e1",
+    "01a28465-18fb-7151-877d-45b39330d577"
+  ],
+  "examples": {
+    "expects": [
+      {
+        "id": "01a2bba5-70eb-7123-b3ef-36eb511ce0cf",
+        "source": {
+          "formula": "01a2bba5-6d41-7326-958e-c6a202f81714"
+        }
+      }
+    ],
+    "inputs": [
+      {
+        "id": "01a2bba5-70eb-7122-b6be-b31904cde8c0",
+        "source": {
+          "noun": "01a2bba5-6338-75b9-9faf-34005424b299"
+        }
+      }
+    ],
+    "rows": [
+      {
+        "expect": {
+          "01a2bba5-70eb-7123-b3ef-36eb511ce0cf": "01a2bba5-6d41-7332-a1b4-b166923ebeab"
+        },
+        "id": "01a2bba5-70eb-7124-ae3b-19fcb2f96a41",
+        "source": "requirement",
+        "title": "只有 passed",
+        "values": {
+          "01a2bba5-70eb-7122-b6be-b31904cde8c0": [
+            {
+              "01a2bba5-64e4-7349-9e8c-27ec2e2336e7": "passed",
+              "01a2bba5-64e4-734a-b0f2-f4198c543743": false
+            }
+          ]
+        }
+      },
+      {
+        "expect": {
+          "01a2bba5-70eb-7123-b3ef-36eb511ce0cf": "01a2bba5-6d41-7332-a1b4-b166923ebeab"
+        },
+        "id": "01a2bba5-70eb-7125-9209-cb2fe2811c0d",
+        "source": "requirement",
+        "title": "passed 和中斷 cancel",
+        "values": {
+          "01a2bba5-70eb-7122-b6be-b31904cde8c0": [
+            {
+              "01a2bba5-64e4-7349-9e8c-27ec2e2336e7": "passed",
+              "01a2bba5-64e4-734a-b0f2-f4198c543743": false
+            },
+            {
+              "01a2bba5-64e4-7349-9e8c-27ec2e2336e7": "cancel",
+              "01a2bba5-64e4-734a-b0f2-f4198c543743": true
+            }
+          ]
+        }
+      },
+      {
+        "expect": {
+          "01a2bba5-70eb-7123-b3ef-36eb511ce0cf": "01a2bba5-6d41-7333-b333-481475001d25"
+        },
+        "id": "01a2bba5-70eb-7126-924f-ce32287e3a26",
+        "source": "requirement",
+        "title": "只有中斷 cancel",
+        "values": {
+          "01a2bba5-70eb-7122-b6be-b31904cde8c0": [
+            {
+              "01a2bba5-64e4-7349-9e8c-27ec2e2336e7": "cancel",
+              "01a2bba5-64e4-734a-b0f2-f4198c543743": true
+            }
+          ]
+        }
+      },
+      {
+        "expect": {
+          "01a2bba5-70eb-7123-b3ef-36eb511ce0cf": "01a2bba5-6d41-7331-9e09-79d052c53a3d"
+        },
+        "id": "01a2bba5-70eb-7127-896a-0d98ebaf9660",
+        "source": "requirement",
+        "title": "passed 和 failed",
+        "values": {
+          "01a2bba5-70eb-7122-b6be-b31904cde8c0": [
+            {
+              "01a2bba5-64e4-7349-9e8c-27ec2e2336e7": "passed",
+              "01a2bba5-64e4-734a-b0f2-f4198c543743": false
+            },
+            {
+              "01a2bba5-64e4-7349-9e8c-27ec2e2336e7": "failed",
+              "01a2bba5-64e4-734a-b0f2-f4198c543743": false
+            }
+          ]
+        }
+      },
+      {
+        "expect": {
+          "01a2bba5-70eb-7123-b3ef-36eb511ce0cf": "01a2bba5-6d41-7334-9699-02b92428d596"
+        },
+        "id": "01a2bba5-70eb-7128-bf12-8a065ed383af",
+        "source": "derived",
+        "title": "沒有出口",
+        "values": {
+          "01a2bba5-70eb-7122-b6be-b31904cde8c0": []
+        }
+      }
+    ]
+  },
+  "given": [
+    {
+      "text": [
+        {
+          "text": "過渡步驟 checking 的出口有 "
+        },
+        {
+          "value": "01a2bba5-70eb-7122-b6be-b31904cde8c0"
+        }
+      ]
+    }
+  ],
+  "id": "01a2bba5-6339-7258-b49a-5f6e70fe3bc1",
+  "then": [
+    {
+      "text": [
+        {
+          "text": "診斷："
+        },
+        {
+          "value": "01a2bba5-70eb-7123-b3ef-36eb511ce0cf"
+        }
+      ]
+    }
+  ],
+  "title": "過渡步驟的出口",
+  "when": [
+    {
+      "text": [
+        {
+          "text": "執行 validate"
+        }
+      ]
+    }
+  ]
+}

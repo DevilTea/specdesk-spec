@@ -1,0 +1,140 @@
+{
+  "demonstrates": [
+    "01a28465-18fb-7155-b1d2-4dbeac832387"
+  ],
+  "examples": {
+    "expects": [
+      {
+        "id": "01a2bba5-70eb-713d-8c39-28db8e87b5ae",
+        "source": {
+          "predicate": "01a2bba5-6d41-732b-bd27-6ebbf7ac360f"
+        }
+      }
+    ],
+    "inputs": [
+      {
+        "id": "01a2bba5-70eb-713c-8a2c-3d0fb79bba00",
+        "source": {
+          "noun": "01a2bba5-6338-75bf-a70c-eca70f8921d6"
+        }
+      }
+    ],
+    "rows": [
+      {
+        "expect": {
+          "01a2bba5-70eb-713d-8c39-28db8e87b5ae": true
+        },
+        "id": "01a2bba5-70eb-713e-98db-f9d4b15a6eaa",
+        "source": "requirement",
+        "title": "都做完",
+        "values": {
+          "01a2bba5-70eb-713c-8a2c-3d0fb79bba00": []
+        }
+      },
+      {
+        "expect": {
+          "01a2bba5-70eb-713d-8c39-28db8e87b5ae": true
+        },
+        "id": "01a2bba5-70eb-713f-9bd4-d8ed7576a27e",
+        "source": "requirement",
+        "title": "整合層列可達轉移時用完上限",
+        "values": {
+          "01a2bba5-70eb-713c-8a2c-3d0fb79bba00": [
+            {
+              "01a2bba5-64e5-7125-98fd-17f5981df82c": "01a2bba5-64e5-7128-b1ec-8c6ba60a91df"
+            }
+          ]
+        }
+      },
+      {
+        "expect": {
+          "01a2bba5-70eb-713d-8c39-28db8e87b5ae": true
+        },
+        "id": "01a2bba5-70eb-7140-882d-787d20d2c18c",
+        "source": "requirement",
+        "title": "檢視的列舉用完上限",
+        "values": {
+          "01a2bba5-70eb-713c-8a2c-3d0fb79bba00": [
+            {
+              "01a2bba5-64e5-7125-98fd-17f5981df82c": "01a2bba5-64e5-7129-bc1f-1c662b75c043"
+            }
+          ]
+        }
+      },
+      {
+        "expect": {
+          "01a2bba5-70eb-713d-8c39-28db8e87b5ae": false
+        },
+        "id": "01a2bba5-70eb-7141-8681-204720b6066f",
+        "source": "requirement",
+        "title": "assertion 沒有查完",
+        "values": {
+          "01a2bba5-70eb-713c-8a2c-3d0fb79bba00": [
+            {
+              "01a2bba5-64e5-7125-98fd-17f5981df82c": "01a2bba5-64e5-7127-b71e-7229d839f4ed"
+            }
+          ]
+        }
+      },
+      {
+        "expect": {
+          "01a2bba5-70eb-713d-8c39-28db8e87b5ae": false
+        },
+        "id": "01a2bba5-70eb-7142-bdf2-46d427cc0ed6",
+        "source": "requirement",
+        "title": "define() 沒有查完，整合層也沒有",
+        "values": {
+          "01a2bba5-70eb-713c-8a2c-3d0fb79bba00": [
+            {
+              "01a2bba5-64e5-7125-98fd-17f5981df82c": "01a2bba5-64e5-7126-a33f-7312db3b0f7c"
+            },
+            {
+              "01a2bba5-64e5-7125-98fd-17f5981df82c": "01a2bba5-64e5-7128-b1ec-8c6ba60a91df"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "given": [
+    {
+      "text": [
+        {
+          "text": "超過上限而沒有做完的有 "
+        },
+        {
+          "value": "01a2bba5-70eb-713c-8a2c-3d0fb79bba00"
+        }
+      ]
+    }
+  ],
+  "id": "01a2bba5-6339-725c-95ca-73edff4b7429",
+  "then": [
+    {
+      "text": [
+        {
+          "text": "檢查有完成："
+        },
+        {
+          "value": "01a2bba5-70eb-713d-8c39-28db8e87b5ae"
+        }
+      ]
+    }
+  ],
+  "title": "哪些檢查沒做完才算沒有完成",
+  "when": [
+    {
+      "text": [
+        {
+          "text": "讀取"
+        },
+        {
+          "ref": "01a28461-30fd-733a-8beb-3c96a044f965"
+        },
+        {
+          "text": "的檢查結果"
+        }
+      ]
+    }
+  ]
+}

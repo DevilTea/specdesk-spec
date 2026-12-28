@@ -1,0 +1,140 @@
+{
+  "demonstrates": [
+    "01a28454-36c6-763b-b170-13a3855be444"
+  ],
+  "examples": {
+    "expects": [
+      {
+        "id": "01a2bba5-70eb-7145-8557-e65ff66a3e3f",
+        "source": {
+          "formula": "01a2bba5-6d41-732c-b7fb-f36e6e9f9542"
+        }
+      }
+    ],
+    "inputs": [
+      {
+        "id": "01a2bba5-70eb-7143-93be-4376c45ddeac",
+        "source": {
+          "noun": "01a2bba5-6339-7250-af41-25010820e8ed"
+        }
+      },
+      {
+        "id": "01a2bba5-70eb-7144-bdee-6bf1a681ecae",
+        "source": {
+          "noun": "01a2bba5-6339-7251-af67-91f2dc5bab1e"
+        }
+      }
+    ],
+    "rows": [
+      {
+        "expect": {
+          "01a2bba5-70eb-7145-8557-e65ff66a3e3f": [
+            "01a2bba5-64e5-712a-98d5-c7012dda3b75",
+            "01a2bba5-64e5-712b-903b-9cc14a1de4ae"
+          ]
+        },
+        "id": "01a2bba5-70eb-7146-a255-081cf4a5befa",
+        "source": "requirement",
+        "title": "沒有宣告範圍，推不出單調性",
+        "values": {
+          "01a2bba5-70eb-7143-93be-4376c45ddeac": false,
+          "01a2bba5-70eb-7144-bdee-6bf1a681ecae": false
+        }
+      },
+      {
+        "expect": {
+          "01a2bba5-70eb-7145-8557-e65ff66a3e3f": [
+            "01a2bba5-64e5-712a-98d5-c7012dda3b75",
+            "01a2bba5-64e5-712b-903b-9cc14a1de4ae",
+            "01a2bba5-64e5-712c-9b17-c6341be22577"
+          ]
+        },
+        "id": "01a2bba5-70eb-7147-b052-0d73e8797a6e",
+        "source": "requirement",
+        "title": "宣告最少是 0",
+        "values": {
+          "01a2bba5-70eb-7143-93be-4376c45ddeac": true,
+          "01a2bba5-70eb-7144-bdee-6bf1a681ecae": false
+        }
+      },
+      {
+        "expect": {
+          "01a2bba5-70eb-7145-8557-e65ff66a3e3f": [
+            "01a2bba5-64e5-712a-98d5-c7012dda3b75",
+            "01a2bba5-64e5-712b-903b-9cc14a1de4ae",
+            "01a2bba5-64e5-712d-9296-9bdce49c6101"
+          ]
+        },
+        "id": "01a2bba5-70eb-7148-8e21-fd4a5366afa8",
+        "source": "requirement",
+        "title": "推得出單調性",
+        "values": {
+          "01a2bba5-70eb-7143-93be-4376c45ddeac": false,
+          "01a2bba5-70eb-7144-bdee-6bf1a681ecae": true
+        }
+      },
+      {
+        "expect": {
+          "01a2bba5-70eb-7145-8557-e65ff66a3e3f": [
+            "01a2bba5-64e5-712a-98d5-c7012dda3b75",
+            "01a2bba5-64e5-712b-903b-9cc14a1de4ae",
+            "01a2bba5-64e5-712c-9b17-c6341be22577",
+            "01a2bba5-64e5-712d-9296-9bdce49c6101"
+          ]
+        },
+        "id": "01a2bba5-70ec-76ac-8ff8-44ae487336f8",
+        "source": "derived",
+        "title": "兩種都有",
+        "values": {
+          "01a2bba5-70eb-7143-93be-4376c45ddeac": true,
+          "01a2bba5-70eb-7144-bdee-6bf1a681ecae": true
+        }
+      }
+    ]
+  },
+  "given": [
+    {
+      "text": [
+        {
+          "text": "公式的型別宣告了範圍："
+        },
+        {
+          "value": "01a2bba5-70eb-7143-93be-4376c45ddeac"
+        }
+      ]
+    },
+    {
+      "text": [
+        {
+          "text": "結構上推得出單調性："
+        },
+        {
+          "value": "01a2bba5-70eb-7144-bdee-6bf1a681ecae"
+        }
+      ]
+    }
+  ],
+  "id": "01a2bba5-6339-725d-8c26-199a81c4a61b",
+  "then": [
+    {
+      "text": [
+        {
+          "text": "做的檢查是 "
+        },
+        {
+          "value": "01a2bba5-70eb-7145-8557-e65ff66a3e3f"
+        }
+      ]
+    }
+  ],
+  "title": "自動推出哪些檢查",
+  "when": [
+    {
+      "text": [
+        {
+          "text": "執行 validate"
+        }
+      ]
+    }
+  ]
+}

@@ -1,6 +1,73 @@
 {
+  "expression": {
+    "predicates": {
+      "01a2bba5-6d41-7329-a952-5e7f93f382da": {
+        "key": "foldIsDeterministic",
+        "predicate": {
+          "args": [
+            {
+              "as": "a",
+              "holds": {
+                "as": "b",
+                "holds": {
+                  "args": [
+                    {
+                      "args": [
+                        {
+                          "field": "01a2bba5-64e5-711d-839d-fccb6168b462",
+                          "of": "a"
+                        },
+                        {
+                          "field": "01a2bba5-64e5-711d-839d-fccb6168b462",
+                          "of": "b"
+                        }
+                      ],
+                      "op": "eq"
+                    },
+                    {
+                      "args": [
+                        {
+                          "field": "01a2bba5-64e5-711e-8053-662a0011e43c",
+                          "of": "a"
+                        },
+                        {
+                          "field": "01a2bba5-64e5-711e-8053-662a0011e43c",
+                          "of": "b"
+                        }
+                      ],
+                      "op": "eq"
+                    },
+                    {
+                      "args": [
+                        {
+                          "field": "01a2bba5-64e5-711f-b5ad-ddc61725db40",
+                          "of": "a"
+                        },
+                        {
+                          "field": "01a2bba5-64e5-711f-b5ad-ddc61725db40",
+                          "of": "b"
+                        }
+                      ],
+                      "op": "neq"
+                    }
+                  ],
+                  "op": "all"
+                },
+                "list": "01a2bba5-6338-75bd-9ba4-a8d1e7079094",
+                "op": "exists"
+              },
+              "list": "01a2bba5-6338-75bd-9ba4-a8d1e7079094",
+              "op": "exists"
+            }
+          ],
+          "op": "not"
+        },
+        "title": "同一個狀態、同一個事件只到一個狀態"
+      }
+    }
+  },
   "id": "01a28465-18fb-7153-a14e-1c8a12ada5ec",
-  "notes": "出處：11 §7.4 的表〔共識：D250〕。",
+  "notes": "出處：11 §7.4 的表〔共識：D250〕。 不成立時產生診斷。",
   "parent": "01a28465-18fb-714d-9bbd-c12af5e2c597",
   "rank": "a5",
   "statement": [

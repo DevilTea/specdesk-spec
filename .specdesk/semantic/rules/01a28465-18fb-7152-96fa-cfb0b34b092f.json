@@ -1,6 +1,174 @@
 {
+  "expression": {
+    "formulas": {
+      "01a2bba5-6d41-7327-b661-e94410c2ccc7": {
+        "expression": {
+          "as": "e",
+          "list": "01a2bba5-6338-75bc-8ff6-b310970e1c0e",
+          "of": {
+            "record": {
+              "01a2bba5-6d41-7335-8763-1047f00582d2": {
+                "field": "01a2bba5-64e5-7117-b2ab-a282dd3dfc83",
+                "of": "e"
+              }
+            }
+          },
+          "op": "collect",
+          "where": {
+            "args": [
+              {
+                "args": [
+                  {
+                    "field": "01a2bba5-64e5-7118-bf9b-80cb049b86c0",
+                    "of": "e"
+                  }
+                ],
+                "op": "isPresent"
+              },
+              {
+                "args": [
+                  {
+                    "args": [
+                      {
+                        "field": "01a2bba5-64e5-7118-bf9b-80cb049b86c0",
+                        "of": "e"
+                      },
+                      {
+                        "literal": {
+                          "type": "enum",
+                          "value": "01a2bba5-64e5-711a-aa9e-fda48775b778"
+                        }
+                      }
+                    ],
+                    "op": "coalesce"
+                  },
+                  {
+                    "literal": {
+                      "type": "enum",
+                      "value": "01a2bba5-64e5-7119-81b4-37d3e82b7093"
+                    }
+                  }
+                ],
+                "op": "eq"
+              },
+              {
+                "args": [
+                  {
+                    "field": "01a2bba5-64e5-711c-8fe5-f37d264969df",
+                    "of": "e"
+                  },
+                  {
+                    "literal": {
+                      "type": "boolean",
+                      "value": false
+                    }
+                  }
+                ],
+                "op": "eq"
+              }
+            ],
+            "op": "all"
+          }
+        },
+        "key": "freeEvents",
+        "title": "使用者能無條件發動的事件",
+        "type": {
+          "fields": [
+            {
+              "id": "01a2bba5-6d41-7335-8763-1047f00582d2",
+              "key": "event",
+              "title": "事件",
+              "type": {
+                "type": "text"
+              }
+            }
+          ],
+          "type": "list"
+        }
+      },
+      "01a2bba5-6d41-7328-b184-8c243897dd51": {
+        "expression": {
+          "as": "s",
+          "list": "01a2bba5-6338-75bb-aaf1-7aac34c92b72",
+          "of": {
+            "record": {
+              "01a2bba5-6d41-7336-aba2-aae330171194": {
+                "field": "01a2bba5-64e4-734b-99a1-226ad79a6b9e",
+                "of": "s"
+              }
+            }
+          },
+          "op": "collect",
+          "where": {
+            "args": [
+              {
+                "args": [
+                  {
+                    "noun": "01a2bba5-6338-75ba-b799-cb1a57b36765"
+                  },
+                  {
+                    "literal": {
+                      "type": "boolean",
+                      "value": true
+                    }
+                  }
+                ],
+                "op": "eq"
+              },
+              {
+                "args": [
+                  {
+                    "field": "01a2bba5-64e4-734d-b17e-a7735c7eaa3f",
+                    "of": "s"
+                  },
+                  {
+                    "literal": {
+                      "type": "boolean",
+                      "value": false
+                    }
+                  }
+                ],
+                "op": "eq"
+              },
+              {
+                "args": [
+                  {
+                    "field": "01a2bba5-64e4-734c-93be-5a1c95bdfd5b",
+                    "of": "s"
+                  },
+                  {
+                    "literal": {
+                      "type": "boolean",
+                      "value": false
+                    }
+                  }
+                ],
+                "op": "eq"
+              }
+            ],
+            "op": "all"
+          }
+        },
+        "key": "statesUserCannotFinish",
+        "title": "走不到 final 的狀態",
+        "type": {
+          "fields": [
+            {
+              "id": "01a2bba5-6d41-7336-aba2-aae330171194",
+              "key": "state",
+              "title": "狀態",
+              "type": {
+                "type": "text"
+              }
+            }
+          ],
+          "type": "list"
+        }
+      }
+    }
+  },
   "id": "01a28465-18fb-7152-96fa-cfb0b34b092f",
-  "notes": "出處：11 §7.4 的表〔共識：D250〕，只列成資訊〔共識：D296〕。哪些事件算「使用者能無條件發動」由 specdesk 選（§7.4「留在 specdesk」〔推得：D325〕），選法和過渡步驟：〔owner 2026-12-26 的原則（specdesk#347），由協調者定〕。由操作觸發、操作又有條件的事件也算在內，因為這一項只是資訊。",
+  "notes": "出處：11 §7.4 的表〔共識：D250〕，只列成資訊〔共識：D296〕。哪些事件算「使用者能無條件發動」由 specdesk 選（§7.4「留在 specdesk」〔推得：D325〕），選法和過渡步驟：〔owner 2026-12-26 的原則（specdesk#347），由協調者定〕。由操作觸發、操作又有條件的事件也算在內，因為這一項只是資訊。 走不走得到 final 由例子列直接給：只走公式 freeEvents 列的事件。",
   "parent": "01a28465-18fb-714d-9bbd-c12af5e2c597",
   "rank": "a4",
   "statement": [

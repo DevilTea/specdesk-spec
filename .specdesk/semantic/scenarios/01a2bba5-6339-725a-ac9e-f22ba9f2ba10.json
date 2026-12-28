@@ -1,0 +1,129 @@
+{
+  "demonstrates": [
+    "01a28465-18fb-7153-a14e-1c8a12ada5ec"
+  ],
+  "examples": {
+    "expects": [
+      {
+        "id": "01a2bba5-70eb-7133-ab14-b6090c384074",
+        "source": {
+          "predicate": "01a2bba5-6d41-7329-a952-5e7f93f382da"
+        }
+      }
+    ],
+    "inputs": [
+      {
+        "id": "01a2bba5-70eb-7132-a7f5-7753bc0ab642",
+        "source": {
+          "noun": "01a2bba5-6338-75bd-9ba4-a8d1e7079094"
+        }
+      }
+    ],
+    "rows": [
+      {
+        "expect": {
+          "01a2bba5-70eb-7133-ab14-b6090c384074": false
+        },
+        "id": "01a2bba5-70eb-7134-9e3f-912930a46e24",
+        "source": "requirement",
+        "title": "open 的 approve 到 open，也到 closed",
+        "values": {
+          "01a2bba5-70eb-7132-a7f5-7753bc0ab642": [
+            {
+              "01a2bba5-64e5-711d-839d-fccb6168b462": "open",
+              "01a2bba5-64e5-711e-8053-662a0011e43c": "approve",
+              "01a2bba5-64e5-711f-b5ad-ddc61725db40": "open"
+            },
+            {
+              "01a2bba5-64e5-711d-839d-fccb6168b462": "open",
+              "01a2bba5-64e5-711e-8053-662a0011e43c": "approve",
+              "01a2bba5-64e5-711f-b5ad-ddc61725db40": "closed"
+            }
+          ]
+        }
+      },
+      {
+        "expect": {
+          "01a2bba5-70eb-7133-ab14-b6090c384074": true
+        },
+        "id": "01a2bba5-70eb-7135-a287-48a8b578277c",
+        "source": "requirement",
+        "title": "不同的事件到不同的狀態",
+        "values": {
+          "01a2bba5-70eb-7132-a7f5-7753bc0ab642": [
+            {
+              "01a2bba5-64e5-711d-839d-fccb6168b462": "open",
+              "01a2bba5-64e5-711e-8053-662a0011e43c": "approve",
+              "01a2bba5-64e5-711f-b5ad-ddc61725db40": "closed"
+            },
+            {
+              "01a2bba5-64e5-711d-839d-fccb6168b462": "open",
+              "01a2bba5-64e5-711e-8053-662a0011e43c": "edit",
+              "01a2bba5-64e5-711f-b5ad-ddc61725db40": "open"
+            }
+          ]
+        }
+      },
+      {
+        "expect": {
+          "01a2bba5-70eb-7133-ab14-b6090c384074": true
+        },
+        "id": "01a2bba5-70eb-7136-9589-422b3e80720e",
+        "source": "derived",
+        "title": "不同的狀態，同一個事件",
+        "values": {
+          "01a2bba5-70eb-7132-a7f5-7753bc0ab642": [
+            {
+              "01a2bba5-64e5-711d-839d-fccb6168b462": "open",
+              "01a2bba5-64e5-711e-8053-662a0011e43c": "close",
+              "01a2bba5-64e5-711f-b5ad-ddc61725db40": "closed"
+            },
+            {
+              "01a2bba5-64e5-711d-839d-fccb6168b462": "paused",
+              "01a2bba5-64e5-711e-8053-662a0011e43c": "close",
+              "01a2bba5-64e5-711f-b5ad-ddc61725db40": "open"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "given": [
+    {
+      "text": [
+        {
+          "text": "折疊後的轉換有 "
+        },
+        {
+          "value": "01a2bba5-70eb-7132-a7f5-7753bc0ab642"
+        }
+      ]
+    }
+  ],
+  "id": "01a2bba5-6339-725a-ac9e-f22ba9f2ba10",
+  "then": [
+    {
+      "text": [
+        {
+          "text": "一個事件只到一個狀態："
+        },
+        {
+          "value": "01a2bba5-70eb-7133-ab14-b6090c384074"
+        },
+        {
+          "text": "；不是時產生非決定性的診斷"
+        }
+      ]
+    }
+  ],
+  "title": "折疊後同一個事件到兩個狀態",
+  "when": [
+    {
+      "text": [
+        {
+          "text": "執行 validate"
+        }
+      ]
+    }
+  ]
+}

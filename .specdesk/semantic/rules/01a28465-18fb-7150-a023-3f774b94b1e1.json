@@ -1,6 +1,149 @@
 {
+  "expression": {
+    "formulas": {
+      "01a2bba5-6d41-7326-958e-c6a202f81714": {
+        "expression": {
+          "condition": {
+            "args": [
+              {
+                "list": "01a2bba5-6338-75b9-9faf-34005424b299",
+                "op": "count"
+              },
+              {
+                "literal": {
+                  "type": "integer",
+                  "value": "0"
+                }
+              }
+            ],
+            "op": "eq"
+          },
+          "else": {
+            "condition": {
+              "args": [
+                {
+                  "as": "e",
+                  "list": "01a2bba5-6338-75b9-9faf-34005424b299",
+                  "op": "count",
+                  "where": {
+                    "args": [
+                      {
+                        "field": "01a2bba5-64e4-734a-b0f2-f4198c543743",
+                        "of": "e"
+                      },
+                      {
+                        "literal": {
+                          "type": "boolean",
+                          "value": false
+                        }
+                      }
+                    ],
+                    "op": "eq"
+                  }
+                },
+                {
+                  "literal": {
+                    "type": "integer",
+                    "value": "0"
+                  }
+                }
+              ],
+              "op": "eq"
+            },
+            "else": {
+              "condition": {
+                "args": [
+                  {
+                    "as": "e",
+                    "list": "01a2bba5-6338-75b9-9faf-34005424b299",
+                    "op": "count",
+                    "where": {
+                      "args": [
+                        {
+                          "field": "01a2bba5-64e4-734a-b0f2-f4198c543743",
+                          "of": "e"
+                        },
+                        {
+                          "literal": {
+                            "type": "boolean",
+                            "value": false
+                          }
+                        }
+                      ],
+                      "op": "eq"
+                    }
+                  },
+                  {
+                    "literal": {
+                      "type": "integer",
+                      "value": "1"
+                    }
+                  }
+                ],
+                "op": "eq"
+              },
+              "else": {
+                "literal": {
+                  "type": "enum",
+                  "value": "01a2bba5-6d41-7331-9e09-79d052c53a3d"
+                }
+              },
+              "op": "if",
+              "then": {
+                "literal": {
+                  "type": "enum",
+                  "value": "01a2bba5-6d41-7332-a1b4-b166923ebeab"
+                }
+              }
+            },
+            "op": "if",
+            "then": {
+              "literal": {
+                "type": "enum",
+                "value": "01a2bba5-6d41-7333-b333-481475001d25"
+              }
+            }
+          },
+          "op": "if",
+          "then": {
+            "literal": {
+              "type": "enum",
+              "value": "01a2bba5-6d41-7334-9699-02b92428d596"
+            }
+          }
+        },
+        "key": "transientFinding",
+        "title": "過渡步驟的診斷",
+        "type": {
+          "type": "enum",
+          "values": [
+            {
+              "id": "01a2bba5-6d41-7331-9e09-79d052c53a3d",
+              "title": "沒有",
+              "value": "none"
+            },
+            {
+              "id": "01a2bba5-6d41-7332-a1b4-b166923ebeab",
+              "title": "只有一種結果",
+              "value": "singleOutcome"
+            },
+            {
+              "id": "01a2bba5-6d41-7333-b333-481475001d25",
+              "title": "只有中斷，沒有正常的結果",
+              "value": "interruptOnly"
+            },
+            {
+              "id": "01a2bba5-6d41-7334-9699-02b92428d596",
+              "title": "沒有出口，由 dead end 報",
+              "value": "noExit"
+            }
+          ]
+        }
+      }
+    }
+  },
   "id": "01a28465-18fb-7150-a023-3f774b94b1e1",
-  "notes": "出處：11 §7.4 的表〔共識：D250、D300〕。",
+  "notes": "出處：11 §7.4 的表〔共識：D250、D300〕。 一個事件算一種結果；出口全部是中斷時見 Rule 01a28465-18fb-7151-877d-45b39330d577。",
   "parent": "01a28465-18fb-714d-9bbd-c12af5e2c597",
   "rank": "a2",
   "statement": [

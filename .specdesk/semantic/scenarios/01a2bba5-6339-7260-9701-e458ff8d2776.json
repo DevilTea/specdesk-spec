@@ -1,0 +1,151 @@
+{
+  "demonstrates": [
+    "01a2b441-1d48-7572-9e2c-704b38dcf83f"
+  ],
+  "examples": {
+    "expects": [
+      {
+        "id": "01a2bba5-70ec-76ba-b92c-1de02d948489",
+        "source": {
+          "formula": "01a2bba5-6d41-7330-a8a3-e6ddb0ae5ff7"
+        }
+      }
+    ],
+    "inputs": [
+      {
+        "id": "01a2bba5-70ec-76b8-8187-5594ea013248",
+        "source": {
+          "noun": "01a2bba5-6339-7255-8802-d47eb598a10a"
+        }
+      },
+      {
+        "id": "01a2bba5-70ec-76b9-94b0-af13da2901fb",
+        "source": {
+          "noun": "01a2bba5-6339-7254-92b6-3ab1c372bfb8"
+        }
+      }
+    ],
+    "rows": [
+      {
+        "expect": {
+          "01a2bba5-70ec-76ba-b92c-1de02d948489": [
+            {
+              "01a2bba5-6d45-71d8-b543-24703e3191df": "草稿是空的"
+            },
+            {
+              "01a2bba5-6d45-71d8-b543-24703e3191df": "核准人數夠"
+            }
+          ]
+        },
+        "id": "01a2bba5-70ec-76bb-874b-073bd8f66072",
+        "source": "requirement",
+        "title": "從 ready 開始，merge 之後在 merged",
+        "values": {
+          "01a2bba5-70ec-76b8-8187-5594ea013248": [
+            {
+              "01a2bba5-64e6-74d5-9e10-7ed3c0d7cea1": "草稿是空的",
+              "01a2bba5-64e6-74d6-a443-2afd78ff8b92": "merged"
+            },
+            {
+              "01a2bba5-64e6-74d5-9e10-7ed3c0d7cea1": "核准人數夠",
+              "01a2bba5-64e6-74d6-a443-2afd78ff8b92": "ready"
+            }
+          ],
+          "01a2bba5-70ec-76b9-94b0-af13da2901fb": {
+            "01a2bba5-64e5-7136-a76f-2fb1895938ec": "ready",
+            "01a2bba5-64e5-7137-a50d-4b1e96d72492": "merged"
+          }
+        }
+      },
+      {
+        "expect": {
+          "01a2bba5-70ec-76ba-b92c-1de02d948489": [
+            {
+              "01a2bba5-6d45-71d8-b543-24703e3191df": "核准人數夠"
+            }
+          ]
+        },
+        "id": "01a2bba5-70ec-76bc-a2d9-4821a044d4f8",
+        "source": "requirement",
+        "title": "前後都在 ready，只記一次",
+        "values": {
+          "01a2bba5-70ec-76b8-8187-5594ea013248": [
+            {
+              "01a2bba5-64e6-74d5-9e10-7ed3c0d7cea1": "核准人數夠",
+              "01a2bba5-64e6-74d6-a443-2afd78ff8b92": "ready"
+            }
+          ],
+          "01a2bba5-70ec-76b9-94b0-af13da2901fb": {
+            "01a2bba5-64e5-7136-a76f-2fb1895938ec": "ready",
+            "01a2bba5-64e5-7137-a50d-4b1e96d72492": "ready"
+          }
+        }
+      },
+      {
+        "expect": {
+          "01a2bba5-70ec-76ba-b92c-1de02d948489": [
+            {
+              "01a2bba5-6d45-71d8-b543-24703e3191df": "核准人數夠"
+            }
+          ]
+        },
+        "id": "01a2bba5-70ec-76bd-9f2c-e47db9b05d93",
+        "source": "requirement",
+        "title": "操作之後的狀態求不出",
+        "values": {
+          "01a2bba5-70ec-76b8-8187-5594ea013248": [
+            {
+              "01a2bba5-64e6-74d5-9e10-7ed3c0d7cea1": "草稿是空的",
+              "01a2bba5-64e6-74d6-a443-2afd78ff8b92": "merged"
+            },
+            {
+              "01a2bba5-64e6-74d5-9e10-7ed3c0d7cea1": "核准人數夠",
+              "01a2bba5-64e6-74d6-a443-2afd78ff8b92": "ready"
+            }
+          ],
+          "01a2bba5-70ec-76b9-94b0-af13da2901fb": {
+            "01a2bba5-64e5-7136-a76f-2fb1895938ec": "ready"
+          }
+        }
+      }
+    ]
+  },
+  "given": [
+    {
+      "text": [
+        {
+          "text": "錨在狀態上的 invariant 有 "
+        },
+        {
+          "value": "01a2bba5-70ec-76b8-8187-5594ea013248"
+        }
+      ]
+    }
+  ],
+  "id": "01a2bba5-6339-7260-9701-e458ff8d2776",
+  "then": [
+    {
+      "text": [
+        {
+          "text": "檢查的錨點是 "
+        },
+        {
+          "value": "01a2bba5-70ec-76ba-b92c-1de02d948489"
+        }
+      ]
+    }
+  ],
+  "title": "這一列檢查哪些錨點",
+  "when": [
+    {
+      "text": [
+        {
+          "text": "一列例子經過的狀態是 "
+        },
+        {
+          "value": "01a2bba5-70ec-76b9-94b0-af13da2901fb"
+        }
+      ]
+    }
+  ]
+}

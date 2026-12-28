@@ -1,0 +1,113 @@
+{
+  "demonstrates": [
+    "01a28465-18fb-714f-8ab1-e6b888f9c42e"
+  ],
+  "examples": {
+    "expects": [
+      {
+        "id": "01a2bba5-70eb-711e-9c4a-7bb3232bb18d",
+        "source": {
+          "predicate": "01a2bba5-6d41-7325-a23e-e2f45b4d02ee"
+        }
+      }
+    ],
+    "inputs": [
+      {
+        "id": "01a2bba5-70eb-711d-8324-8352b3b81d05",
+        "source": {
+          "noun": "01a2bba5-6338-75b8-ae7d-19eded9413b3"
+        }
+      }
+    ],
+    "rows": [
+      {
+        "expect": {
+          "01a2bba5-70eb-711e-9c4a-7bb3232bb18d": false
+        },
+        "id": "01a2bba5-70eb-711f-8ab1-ee428f0a5f24",
+        "source": "requirement",
+        "title": "只有回到自己的",
+        "values": {
+          "01a2bba5-70eb-711d-8324-8352b3b81d05": [
+            {
+              "01a2bba5-64e4-7346-ba86-af42e01f1208": "draft",
+              "01a2bba5-64e4-7347-87f9-7b9fb406c7ce": "edit",
+              "01a2bba5-64e4-7348-bfbd-b786ede3717d": "draft"
+            }
+          ]
+        }
+      },
+      {
+        "expect": {
+          "01a2bba5-70eb-711e-9c4a-7bb3232bb18d": false
+        },
+        "id": "01a2bba5-70eb-7120-bee2-635136065192",
+        "source": "requirement",
+        "title": "一條都沒有",
+        "values": {
+          "01a2bba5-70eb-711d-8324-8352b3b81d05": []
+        }
+      },
+      {
+        "expect": {
+          "01a2bba5-70eb-711e-9c4a-7bb3232bb18d": true
+        },
+        "id": "01a2bba5-70eb-7121-887a-62049d9be45e",
+        "source": "requirement",
+        "title": "有一條到別的狀態",
+        "values": {
+          "01a2bba5-70eb-711d-8324-8352b3b81d05": [
+            {
+              "01a2bba5-64e4-7346-ba86-af42e01f1208": "draft",
+              "01a2bba5-64e4-7347-87f9-7b9fb406c7ce": "edit",
+              "01a2bba5-64e4-7348-bfbd-b786ede3717d": "draft"
+            },
+            {
+              "01a2bba5-64e4-7346-ba86-af42e01f1208": "draft",
+              "01a2bba5-64e4-7347-87f9-7b9fb406c7ce": "submit",
+              "01a2bba5-64e4-7348-bfbd-b786ede3717d": "ready"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "given": [
+    {
+      "text": [
+        {
+          "text": "可達的轉換有 "
+        },
+        {
+          "value": "01a2bba5-70eb-711d-8324-8352b3b81d05"
+        }
+      ]
+    }
+  ],
+  "id": "01a2bba5-6339-7257-86fa-2a1f1d1ca202",
+  "then": [
+    {
+      "text": [
+        {
+          "text": "有會改變狀態的轉換："
+        },
+        {
+          "value": "01a2bba5-70eb-711e-9c4a-7bb3232bb18d"
+        },
+        {
+          "text": "；沒有時報空的狀態機"
+        }
+      ]
+    }
+  ],
+  "title": "沒有會改變狀態的轉換",
+  "when": [
+    {
+      "text": [
+        {
+          "text": "執行 validate"
+        }
+      ]
+    }
+  ]
+}
