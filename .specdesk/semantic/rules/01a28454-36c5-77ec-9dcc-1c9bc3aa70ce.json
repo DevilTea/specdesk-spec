@@ -1,4 +1,63 @@
 {
+  "decisionTable": {
+    "hitPolicy": "unique",
+    "id": "01a2bba0-f1a7-73d6-aeed-055ccab79a49",
+    "inputs": [
+      {
+        "id": "01a2bba0-f1a7-73d7-a6ea-edebf23e4443",
+        "source": {
+          "noun": "01a2bba0-d936-7057-bef6-66d06eae51a3"
+        }
+      }
+    ],
+    "key": "boundaryDefined",
+    "outputs": [
+      {
+        "id": "01a2bba0-f1a7-73d8-adaf-223350216de6",
+        "key": "hasBoundary",
+        "title": "有邊界",
+        "type": {
+          "type": "boolean"
+        }
+      }
+    ],
+    "rules": [
+      {
+        "id": "01a2bba0-f1a7-73d9-892a-0af7c4a6606d",
+        "key": "yes",
+        "then": {
+          "01a2bba0-f1a7-73d8-adaf-223350216de6": true
+        },
+        "when": {
+          "01a2bba0-f1a7-73d7-a6ea-edebf23e4443": [
+            "01a2bba0-d960-7219-be59-8c3f9ae34a29",
+            "01a2bba0-d960-721a-9c3d-3b47aa328531",
+            "01a2bba0-d960-721b-a111-14a1b47cd6d9",
+            "01a2bba0-d960-721c-872d-8428f4f291fb",
+            "01a2bba0-d960-721d-bbfd-50389ed37b91",
+            "01a2bba0-d960-721e-867d-1bba08124eed",
+            "01a2bba0-d960-7220-8134-fe063f11608c"
+          ]
+        }
+      },
+      {
+        "id": "01a2bba0-f1a7-73da-9bfd-859d55767f8a",
+        "key": "no",
+        "then": {
+          "01a2bba0-f1a7-73d8-adaf-223350216de6": false
+        },
+        "when": {
+          "01a2bba0-f1a7-73d7-a6ea-edebf23e4443": "01a2bba0-d960-721f-9213-23fbdb7387c5"
+        },
+        "why": [
+          {
+            "text": "等於幾個值之一，沒有順序上的邊界。"
+          }
+        ]
+      }
+    ],
+    "title": "有沒有邊界"
+  },
   "id": "01a28454-36c5-77ec-9dcc-1c9bc3aa70ce",
   "notes": "出處：11 §6〔推得：D328〕：in 是等於幾個值之一，沒有順序上的邊界。",
   "parent": "01a28454-36c5-77e9-92d7-8029bc97a229",

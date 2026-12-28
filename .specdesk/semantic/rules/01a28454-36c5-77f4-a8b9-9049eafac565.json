@@ -1,6 +1,64 @@
 {
+  "decisionTable": {
+    "hitPolicy": "unique",
+    "id": "01a2bba0-f1a7-73db-aae7-34212a854d29",
+    "inputs": [
+      {
+        "id": "01a2bba0-f1a7-73dc-9aca-73fc6a1319f6",
+        "source": {
+          "noun": "01a2bba0-d936-7059-a70e-df07c734949d"
+        }
+      }
+    ],
+    "key": "mismatchHint",
+    "outputs": [
+      {
+        "id": "01a2bba0-f1a8-745f-b5d1-87db54607551",
+        "key": "checkFirst",
+        "title": "先檢查什麼",
+        "type": {
+          "type": "enum",
+          "values": [
+            {
+              "id": "01a2bba0-f1a8-7460-b6f2-2aa60f9ae802",
+              "title": "公式或需求本身",
+              "value": "requirement"
+            },
+            {
+              "id": "01a2bba0-f1a8-7461-bd95-b244e710f32b",
+              "title": "例子",
+              "value": "example"
+            }
+          ]
+        }
+      }
+    ],
+    "rules": [
+      {
+        "id": "01a2bba0-f1a8-7462-bdc5-40f74e1dca85",
+        "key": "requirement",
+        "then": {
+          "01a2bba0-f1a8-745f-b5d1-87db54607551": "01a2bba0-f1a8-7460-b6f2-2aa60f9ae802"
+        },
+        "when": {
+          "01a2bba0-f1a7-73dc-9aca-73fc6a1319f6": "01a2bba0-d960-7224-97f8-3b5e8f4e31f6"
+        }
+      },
+      {
+        "id": "01a2bba0-f1a8-7463-8a24-5f93ca03c4bd",
+        "key": "derived",
+        "then": {
+          "01a2bba0-f1a8-745f-b5d1-87db54607551": "01a2bba0-f1a8-7461-bd95-b244e710f32b"
+        },
+        "when": {
+          "01a2bba0-f1a7-73dc-9aca-73fc6a1319f6": "01a2bba0-d960-7225-ba4b-29e740faa101"
+        }
+      }
+    ],
+    "title": "不一致時的提示"
+  },
   "id": "01a28454-36c5-77f4-a8b9-9049eafac565",
-  "notes": "出處：11 §6「例子列的來源標示」〔共識：D345、D356〕，提示的文字〔推得：D345、D356〕。",
+  "notes": "出處：11 §6「例子列的來源標示」〔共識：D345、D356〕，提示的文字〔推得：D345、D356〕。 提示的文字沒有檢查。",
   "parent": "01a28454-36c5-77e9-92d7-8029bc97a229",
   "rank": "aA",
   "statement": [

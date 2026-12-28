@@ -1,0 +1,128 @@
+{
+  "demonstrates": [
+    "01a2b4f7-65d9-76de-a3ff-a6d1ca99c742"
+  ],
+  "examples": {
+    "expects": [
+      {
+        "id": "01a2bba0-fa73-734e-b406-33154d1254ba",
+        "source": {
+          "predicate": "01a2bba0-f134-706d-bcba-31f50021a9de"
+        }
+      }
+    ],
+    "inputs": [
+      {
+        "id": "01a2bba0-fa73-734c-a963-8a86d0157d30",
+        "source": {
+          "noun": "01a2bba0-d936-705a-b60f-bc2ecfeaf0e5"
+        }
+      },
+      {
+        "id": "01a2bba0-fa73-734d-a7f5-c0a653174a3a",
+        "source": {
+          "noun": "01a2bba0-d936-705b-b3d1-037f4528ca10"
+        }
+      }
+    ],
+    "rows": [
+      {
+        "expect": {
+          "01a2bba0-fa73-734e-b406-33154d1254ba": true
+        },
+        "id": "01a2bba0-fa73-734f-8b4d-db1e66c0459d",
+        "source": "requirement",
+        "title": "每一列都給了折價券",
+        "values": {
+          "01a2bba0-fa73-734c-a963-8a86d0157d30": true,
+          "01a2bba0-fa73-734d-a7f5-c0a653174a3a": [
+            {
+              "01a2bba0-d960-7226-b460-6249f47fb4e1": "滿千折百",
+              "01a2bba0-d960-7227-a168-26ce804cc3c8": false
+            },
+            {
+              "01a2bba0-d960-7226-b460-6249f47fb4e1": "新會員",
+              "01a2bba0-d960-7227-a168-26ce804cc3c8": false
+            }
+          ]
+        }
+      },
+      {
+        "expect": {
+          "01a2bba0-fa73-734e-b406-33154d1254ba": false
+        },
+        "id": "01a2bba0-fa73-7350-8b0c-e9d72bfc95ef",
+        "source": "requirement",
+        "title": "有一列沒有折價券",
+        "values": {
+          "01a2bba0-fa73-734c-a963-8a86d0157d30": true,
+          "01a2bba0-fa73-734d-a7f5-c0a653174a3a": [
+            {
+              "01a2bba0-d960-7226-b460-6249f47fb4e1": "滿千折百",
+              "01a2bba0-d960-7227-a168-26ce804cc3c8": false
+            },
+            {
+              "01a2bba0-d960-7226-b460-6249f47fb4e1": "沒有券",
+              "01a2bba0-d960-7227-a168-26ce804cc3c8": true
+            }
+          ]
+        }
+      },
+      {
+        "expect": {
+          "01a2bba0-fa73-734e-b406-33154d1254ba": false
+        },
+        "id": "01a2bba0-fa73-7351-aa56-e935732264b2",
+        "source": "requirement",
+        "title": "折價券一定有值",
+        "values": {
+          "01a2bba0-fa73-734c-a963-8a86d0157d30": false,
+          "01a2bba0-fa73-734d-a7f5-c0a653174a3a": [
+            {
+              "01a2bba0-d960-7226-b460-6249f47fb4e1": "滿千折百",
+              "01a2bba0-d960-7227-a168-26ce804cc3c8": false
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "given": [
+    {
+      "text": [
+        {
+          "text": "名詞「折價券」可以沒有值："
+        },
+        {
+          "value": "01a2bba0-fa73-734c-a963-8a86d0157d30"
+        }
+      ]
+    }
+  ],
+  "id": "01a2bba0-d936-7068-8537-528bd43c4bc5",
+  "then": [
+    {
+      "text": [
+        {
+          "text": "少了「沒有值」的例子："
+        },
+        {
+          "value": "01a2bba0-fa73-734e-b406-33154d1254ba"
+        }
+      ]
+    }
+  ],
+  "title": "折價券可以沒有值，每一列都給了",
+  "when": [
+    {
+      "text": [
+        {
+          "text": "看例子表的每一列："
+        },
+        {
+          "value": "01a2bba0-fa73-734d-a7f5-c0a653174a3a"
+        }
+      ]
+    }
+  ]
+}

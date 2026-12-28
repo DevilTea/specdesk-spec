@@ -1,0 +1,149 @@
+{
+  "demonstrates": [
+    "01a28467-08b4-7640-88fe-abbb52f6f2c7"
+  ],
+  "examples": {
+    "expects": [
+      {
+        "id": "01a2bba0-fa72-74a5-bf2e-ae54e0d5e3be",
+        "source": {
+          "formula": "01a2bba0-f134-7069-a8f5-3320ad447710"
+        }
+      }
+    ],
+    "inputs": [
+      {
+        "id": "01a2bba0-fa72-74a4-b53e-fe9a629dc403",
+        "source": {
+          "noun": "01a2bba0-d936-7052-900f-c06fd54c70ea"
+        }
+      }
+    ],
+    "rows": [
+      {
+        "expect": {
+          "01a2bba0-fa72-74a5-bf2e-ae54e0d5e3be": [
+            {
+              "01a2bba0-f134-7070-a743-b75638a316d4": "等待付款"
+            }
+          ]
+        },
+        "id": "01a2bba0-fa72-74a6-8d42-3c52290d5f9b",
+        "source": "requirement",
+        "title": "remind 沒有改變狀態",
+        "values": {
+          "01a2bba0-fa72-74a4-b53e-fe9a629dc403": [
+            {
+              "01a2bba0-d95f-726d-9a03-582acbef4e91": "order",
+              "01a2bba0-d95f-726e-91c0-f193185765df": false,
+              "01a2bba0-d95f-726f-af57-fb8e6495d6ae": "等待付款"
+            }
+          ]
+        }
+      },
+      {
+        "expect": {
+          "01a2bba0-fa72-74a5-bf2e-ae54e0d5e3be": [
+            {
+              "01a2bba0-f134-7070-a743-b75638a316d4": "已付款"
+            }
+          ]
+        },
+        "id": "01a2bba0-fa72-74a7-b09a-5ca67b44d92f",
+        "source": "requirement",
+        "title": "pay 改變狀態",
+        "values": {
+          "01a2bba0-fa72-74a4-b53e-fe9a629dc403": [
+            {
+              "01a2bba0-d95f-726d-9a03-582acbef4e91": "order",
+              "01a2bba0-d95f-726e-91c0-f193185765df": true,
+              "01a2bba0-d95f-726f-af57-fb8e6495d6ae": "已付款"
+            }
+          ]
+        }
+      },
+      {
+        "expect": {
+          "01a2bba0-fa72-74a5-bf2e-ae54e0d5e3be": [
+            {
+              "01a2bba0-f134-7070-a743-b75638a316d4": "已付款"
+            }
+          ]
+        },
+        "id": "01a2bba0-fa72-74a8-8bd5-3c045bad6c81",
+        "source": "requirement",
+        "title": "送給兩個 member，只有一個改變",
+        "values": {
+          "01a2bba0-fa72-74a4-b53e-fe9a629dc403": [
+            {
+              "01a2bba0-d95f-726d-9a03-582acbef4e91": "order",
+              "01a2bba0-d95f-726e-91c0-f193185765df": true,
+              "01a2bba0-d95f-726f-af57-fb8e6495d6ae": "已付款"
+            },
+            {
+              "01a2bba0-d95f-726d-9a03-582acbef4e91": "notice",
+              "01a2bba0-d95f-726e-91c0-f193185765df": false,
+              "01a2bba0-d95f-726f-af57-fb8e6495d6ae": "還沒通知"
+            }
+          ]
+        }
+      },
+      {
+        "expect": {
+          "01a2bba0-fa72-74a5-bf2e-ae54e0d5e3be": [
+            {
+              "01a2bba0-f134-7070-a743-b75638a316d4": "等待付款"
+            },
+            {
+              "01a2bba0-f134-7070-a743-b75638a316d4": "還沒通知"
+            }
+          ]
+        },
+        "id": "01a2bba0-fa72-74a9-857c-d0c4b6cad08d",
+        "source": "derived",
+        "title": "送給兩個 member，都沒有改變",
+        "values": {
+          "01a2bba0-fa72-74a4-b53e-fe9a629dc403": [
+            {
+              "01a2bba0-d95f-726d-9a03-582acbef4e91": "order",
+              "01a2bba0-d95f-726e-91c0-f193185765df": false,
+              "01a2bba0-d95f-726f-af57-fb8e6495d6ae": "等待付款"
+            },
+            {
+              "01a2bba0-d95f-726d-9a03-582acbef4e91": "notice",
+              "01a2bba0-d95f-726e-91c0-f193185765df": false,
+              "01a2bba0-d95f-726f-af57-fb8e6495d6ae": "還沒通知"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "given": [],
+  "id": "01a2bba0-d936-7061-a86c-489e0637f47a",
+  "then": [
+    {
+      "text": [
+        {
+          "text": "Then 是 "
+        },
+        {
+          "value": "01a2bba0-fa72-74a5-bf2e-ae54e0d5e3be"
+        }
+      ]
+    }
+  ],
+  "title": "Then 列哪些敘述",
+  "when": [
+    {
+      "text": [
+        {
+          "text": "產生案例，最後一個事件之後，收到的 member 是 "
+        },
+        {
+          "value": "01a2bba0-fa72-74a4-b53e-fe9a629dc403"
+        }
+      ]
+    }
+  ]
+}

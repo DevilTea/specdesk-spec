@@ -1,0 +1,185 @@
+{
+  "demonstrates": [
+    "01a28476-2deb-77bd-ac0f-b0080e4e560b"
+  ],
+  "examples": {
+    "expects": [
+      {
+        "id": "01a2bba0-fa72-748b-a9ba-189c10738a24",
+        "source": {
+          "predicate": "01a2bba0-f134-7068-9614-e7f7cb59afdb"
+        }
+      }
+    ],
+    "inputs": [
+      {
+        "id": "01a2bba0-fa72-7488-b66c-6218461da685",
+        "source": {
+          "noun": "01a28476-2deb-77ba-b3a3-036b7858e9a2"
+        }
+      },
+      {
+        "id": "01a2bba0-fa72-7489-b00a-87619b19e17e",
+        "source": {
+          "noun": "01a2bba0-d936-704e-a8ff-59acfda87e9d"
+        }
+      },
+      {
+        "id": "01a2bba0-fa72-748a-90bc-aa51dd800bda",
+        "source": {
+          "noun": "01a2bba0-d936-704f-be95-21098aa40962"
+        }
+      }
+    ],
+    "rows": [
+      {
+        "expect": {
+          "01a2bba0-fa72-748b-a9ba-189c10738a24": true
+        },
+        "id": "01a2bba0-fa72-748c-aed8-45be858c7da8",
+        "source": "requirement",
+        "title": "bedrock 的預設",
+        "values": {
+          "01a2bba0-fa72-7488-b66c-6218461da685": "1024",
+          "01a2bba0-fa72-7489-b00a-87619b19e17e": "2000000",
+          "01a2bba0-fa72-748a-90bc-aa51dd800bda": "10000"
+        }
+      },
+      {
+        "expect": {
+          "01a2bba0-fa72-748b-a9ba-189c10738a24": true
+        },
+        "id": "01a2bba0-fa72-748d-afa6-5ad9fc77697f",
+        "source": "requirement",
+        "title": "放大四倍",
+        "values": {
+          "01a2bba0-fa72-7488-b66c-6218461da685": "4096",
+          "01a2bba0-fa72-7489-b00a-87619b19e17e": "8000000",
+          "01a2bba0-fa72-748a-90bc-aa51dd800bda": "40000"
+        }
+      },
+      {
+        "expect": {
+          "01a2bba0-fa72-748b-a9ba-189c10738a24": false
+        },
+        "id": "01a2bba0-fa72-748e-833f-7506714571a4",
+        "source": "requirement",
+        "title": "只放大情況數",
+        "values": {
+          "01a2bba0-fa72-7488-b66c-6218461da685": "4096",
+          "01a2bba0-fa72-7489-b00a-87619b19e17e": "2000000",
+          "01a2bba0-fa72-748a-90bc-aa51dd800bda": "10000"
+        }
+      },
+      {
+        "expect": {
+          "01a2bba0-fa72-748b-a9ba-189c10738a24": false
+        },
+        "id": "01a2bba0-fa72-748f-ba1e-36a9ab7e2025",
+        "source": "requirement",
+        "title": "只放大情況數和工作量",
+        "values": {
+          "01a2bba0-fa72-7488-b66c-6218461da685": "4096",
+          "01a2bba0-fa72-7489-b00a-87619b19e17e": "8000000",
+          "01a2bba0-fa72-748a-90bc-aa51dd800bda": "10000"
+        }
+      },
+      {
+        "expect": {
+          "01a2bba0-fa72-748b-a9ba-189c10738a24": false
+        },
+        "id": "01a2bba0-fa72-7490-898a-a15f28218e06",
+        "source": "requirement",
+        "title": "只放大情況數和節點數",
+        "values": {
+          "01a2bba0-fa72-7488-b66c-6218461da685": "4096",
+          "01a2bba0-fa72-7489-b00a-87619b19e17e": "2000000",
+          "01a2bba0-fa72-748a-90bc-aa51dd800bda": "40000"
+        }
+      },
+      {
+        "expect": {
+          "01a2bba0-fa72-748b-a9ba-189c10738a24": false
+        },
+        "id": "01a2bba0-fa72-7491-9d89-b5afc6d49405",
+        "source": "requirement",
+        "title": "工作量放大太多",
+        "values": {
+          "01a2bba0-fa72-7488-b66c-6218461da685": "4096",
+          "01a2bba0-fa72-7489-b00a-87619b19e17e": "16000000",
+          "01a2bba0-fa72-748a-90bc-aa51dd800bda": "40000"
+        }
+      },
+      {
+        "expect": {
+          "01a2bba0-fa72-748b-a9ba-189c10738a24": false
+        },
+        "id": "01a2bba0-fa72-7492-ba96-c833cd9971e1",
+        "source": "requirement",
+        "title": "節點數放大太多",
+        "values": {
+          "01a2bba0-fa72-7488-b66c-6218461da685": "4096",
+          "01a2bba0-fa72-7489-b00a-87619b19e17e": "8000000",
+          "01a2bba0-fa72-748a-90bc-aa51dd800bda": "80000"
+        }
+      },
+      {
+        "expect": {
+          "01a2bba0-fa72-748b-a9ba-189c10738a24": true
+        },
+        "id": "01a2bba0-fa72-7493-ba60-30bf894ff438",
+        "source": "derived",
+        "title": "除不盡，取整數",
+        "values": {
+          "01a2bba0-fa72-7488-b66c-6218461da685": "1000",
+          "01a2bba0-fa72-7489-b00a-87619b19e17e": "1953125",
+          "01a2bba0-fa72-748a-90bc-aa51dd800bda": "9766"
+        }
+      }
+    ]
+  },
+  "given": [
+    {
+      "text": [
+        {
+          "text": "平台把 SPECDESK_PROOF_CASE_LIMIT 設成 "
+        },
+        {
+          "value": "01a2bba0-fa72-7488-b66c-6218461da685"
+        }
+      ]
+    }
+  ],
+  "id": "01a2bba0-d936-705e-b02e-abec24b599c3",
+  "then": [
+    {
+      "text": [
+        {
+          "text": "照同一個比例："
+        },
+        {
+          "value": "01a2bba0-fa72-748b-a9ba-189c10738a24"
+        }
+      ]
+    }
+  ],
+  "title": "調高證明的情況數",
+  "when": [
+    {
+      "text": [
+        {
+          "text": "證明一個主張時，工作量上限是 "
+        },
+        {
+          "value": "01a2bba0-fa72-7489-b00a-87619b19e17e"
+        },
+        {
+          "text": "，節點數上限是 "
+        },
+        {
+          "value": "01a2bba0-fa72-748a-90bc-aa51dd800bda"
+        }
+      ]
+    }
+  ]
+}

@@ -1,6 +1,205 @@
 {
+  "expression": {
+    "predicates": {
+      "01a2bba0-f134-7068-9614-e7f7cb59afdb": {
+        "key": "proofLimitsScale",
+        "predicate": {
+          "args": [
+            {
+              "args": [
+                {
+                  "args": [
+                    {
+                      "args": [
+                        {
+                          "args": [
+                            {
+                              "noun": "01a2bba0-d936-704e-a8ff-59acfda87e9d"
+                            },
+                            {
+                              "literal": {
+                                "type": "integer",
+                                "value": "1024"
+                              }
+                            }
+                          ],
+                          "op": "mul"
+                        },
+                        {
+                          "args": [
+                            {
+                              "noun": "01a28476-2deb-77ba-b3a3-036b7858e9a2"
+                            },
+                            {
+                              "literal": {
+                                "type": "integer",
+                                "value": "2000000"
+                              }
+                            }
+                          ],
+                          "op": "mul"
+                        }
+                      ],
+                      "op": "sub"
+                    },
+                    {
+                      "literal": {
+                        "type": "integer",
+                        "value": "1024"
+                      }
+                    }
+                  ],
+                  "op": "lt"
+                },
+                {
+                  "args": [
+                    {
+                      "args": [
+                        {
+                          "args": [
+                            {
+                              "noun": "01a28476-2deb-77ba-b3a3-036b7858e9a2"
+                            },
+                            {
+                              "literal": {
+                                "type": "integer",
+                                "value": "2000000"
+                              }
+                            }
+                          ],
+                          "op": "mul"
+                        },
+                        {
+                          "args": [
+                            {
+                              "noun": "01a2bba0-d936-704e-a8ff-59acfda87e9d"
+                            },
+                            {
+                              "literal": {
+                                "type": "integer",
+                                "value": "1024"
+                              }
+                            }
+                          ],
+                          "op": "mul"
+                        }
+                      ],
+                      "op": "sub"
+                    },
+                    {
+                      "literal": {
+                        "type": "integer",
+                        "value": "1024"
+                      }
+                    }
+                  ],
+                  "op": "lt"
+                }
+              ],
+              "op": "all"
+            },
+            {
+              "args": [
+                {
+                  "args": [
+                    {
+                      "args": [
+                        {
+                          "args": [
+                            {
+                              "noun": "01a2bba0-d936-704f-be95-21098aa40962"
+                            },
+                            {
+                              "literal": {
+                                "type": "integer",
+                                "value": "1024"
+                              }
+                            }
+                          ],
+                          "op": "mul"
+                        },
+                        {
+                          "args": [
+                            {
+                              "noun": "01a28476-2deb-77ba-b3a3-036b7858e9a2"
+                            },
+                            {
+                              "literal": {
+                                "type": "integer",
+                                "value": "10000"
+                              }
+                            }
+                          ],
+                          "op": "mul"
+                        }
+                      ],
+                      "op": "sub"
+                    },
+                    {
+                      "literal": {
+                        "type": "integer",
+                        "value": "1024"
+                      }
+                    }
+                  ],
+                  "op": "lt"
+                },
+                {
+                  "args": [
+                    {
+                      "args": [
+                        {
+                          "args": [
+                            {
+                              "noun": "01a28476-2deb-77ba-b3a3-036b7858e9a2"
+                            },
+                            {
+                              "literal": {
+                                "type": "integer",
+                                "value": "10000"
+                              }
+                            }
+                          ],
+                          "op": "mul"
+                        },
+                        {
+                          "args": [
+                            {
+                              "noun": "01a2bba0-d936-704f-be95-21098aa40962"
+                            },
+                            {
+                              "literal": {
+                                "type": "integer",
+                                "value": "1024"
+                              }
+                            }
+                          ],
+                          "op": "mul"
+                        }
+                      ],
+                      "op": "sub"
+                    },
+                    {
+                      "literal": {
+                        "type": "integer",
+                        "value": "1024"
+                      }
+                    }
+                  ],
+                  "op": "lt"
+                }
+              ],
+              "op": "all"
+            }
+          ],
+          "op": "all"
+        },
+        "title": "工作量和節點數照同一個比例"
+      }
+    }
+  },
   "id": "01a28476-2deb-77bd-ac0f-b0080e4e560b",
-  "notes": "出處：11 §7.4〔推得：D421〕（bedrock 預設是 1,024 種情況、2,000,000 工作量、10,000 個節點）：量測裡只放大其中一個沒有用。取整數的方式 RFC 沒寫。",
+  "notes": "出處：11 §7.4〔推得：D421〕（bedrock 預設是 1,024 種情況、2,000,000 工作量、10,000 個節點）：量測裡只放大其中一個沒有用。取整數的方式 RFC 沒寫。 Predicate 容許取整數差不到 1。沒有另外的設定，這一點沒有檢查。",
   "parent": "01a28463-11fd-7520-8857-a49dd341118d",
   "rank": "aB",
   "statement": [

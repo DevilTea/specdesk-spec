@@ -1,0 +1,86 @@
+{
+  "demonstrates": [
+    "01a28467-08b4-7649-9c00-d445c9ba36e6",
+    "01a28476-2dec-710e-9bec-1256f5d73945"
+  ],
+  "examples": {
+    "expects": [
+      {
+        "id": "01a2bba0-fa73-7330-9d56-ddc762666d7b",
+        "source": {
+          "output": "01a2bba0-f1a7-73cf-bf2b-d20f93e4601e"
+        }
+      }
+    ],
+    "inputs": [
+      {
+        "id": "01a2bba0-fa73-732f-8f04-4bcb2a3ef220",
+        "source": {
+          "noun": "01a2bba0-d936-7055-8870-8cedd5cb8b99"
+        }
+      }
+    ],
+    "rows": [
+      {
+        "expect": {
+          "01a2bba0-fa73-7330-9d56-ddc762666d7b": "01a2bba0-f1a7-73d1-b57e-a415ece756a1"
+        },
+        "id": "01a2bba0-fa73-7331-a08a-8ef03e3ff4f1",
+        "source": "requirement",
+        "title": "draft 直接 pay",
+        "values": {
+          "01a2bba0-fa73-732f-8f04-4bcb2a3ef220": "01a2bba0-d960-7216-8fe4-7519e98e848e"
+        }
+      },
+      {
+        "expect": {
+          "01a2bba0-fa73-7330-9d56-ddc762666d7b": "01a2bba0-f1a7-73d0-98ff-d648e56ab3fd"
+        },
+        "id": "01a2bba0-fa73-7332-86a5-c5dec4e3e4ea",
+        "source": "requirement",
+        "title": "submit 再 pay",
+        "values": {
+          "01a2bba0-fa73-732f-8f04-4bcb2a3ef220": "01a2bba0-d960-7215-8b1b-e0065ed46c5c"
+        }
+      },
+      {
+        "expect": {
+          "01a2bba0-fa73-7330-9d56-ddc762666d7b": "01a2bba0-f1a7-73d2-ad2b-64e0cdd5bbd6"
+        },
+        "id": "01a2bba0-fa73-7333-976f-886800617502",
+        "source": "requirement",
+        "title": "事件太多，重放超過預算",
+        "values": {
+          "01a2bba0-fa73-732f-8f04-4bcb2a3ef220": "01a2bba0-d960-7217-ac5a-e598284a7667"
+        }
+      }
+    ]
+  },
+  "given": [],
+  "id": "01a2bba0-d936-7063-aabf-09a928ce5dfd",
+  "then": [
+    {
+      "text": [
+        {
+          "text": "診斷是"
+        },
+        {
+          "value": "01a2bba0-fa73-7330-9d56-ddc762666d7b"
+        }
+      ]
+    }
+  ],
+  "title": "重放 eventPath 之後報什麼",
+  "when": [
+    {
+      "text": [
+        {
+          "text": "執行 validate，重放情境的 eventPath："
+        },
+        {
+          "value": "01a2bba0-fa73-732f-8f04-4bcb2a3ef220"
+        }
+      ]
+    }
+  ]
+}

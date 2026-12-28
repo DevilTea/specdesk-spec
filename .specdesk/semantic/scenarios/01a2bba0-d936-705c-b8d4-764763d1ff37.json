@@ -1,0 +1,134 @@
+{
+  "demonstrates": [
+    "01a28465-18fc-7070-b96b-425d90cd5daa"
+  ],
+  "examples": {
+    "expects": [
+      {
+        "id": "01a2bba0-fa70-7514-b54d-d87af2eacda9",
+        "source": {
+          "formula": "01a2bba0-f134-7066-9286-329be69378ff"
+        }
+      }
+    ],
+    "inputs": [
+      {
+        "id": "01a2bba0-fa70-7512-86ea-fc97351d3117",
+        "source": {
+          "noun": "01a2bba0-d936-704a-862e-23bd70039231"
+        }
+      },
+      {
+        "id": "01a2bba0-fa70-7513-b33f-a85369771158",
+        "source": {
+          "noun": "01a2bba0-d936-704b-871f-01dd75b845e9"
+        }
+      }
+    ],
+    "rows": [
+      {
+        "expect": {
+          "01a2bba0-fa70-7514-b54d-d87af2eacda9": [
+            {
+              "01a2bba0-f134-706e-bf71-7fcabb706bcd": "決策表矛盾"
+            },
+            {
+              "01a2bba0-f134-706e-bf71-7fcabb706bcd": "公式超出範圍"
+            }
+          ]
+        },
+        "id": "01a2bba0-fa70-7515-b795-45f034c7ba19",
+        "source": "requirement",
+        "title": "沒有寫 finding",
+        "values": {
+          "01a2bba0-fa70-7512-86ea-fc97351d3117": [
+            {
+              "01a2bba0-d95e-71ed-b48a-b599c54afc9f": "決策表矛盾"
+            },
+            {
+              "01a2bba0-d95e-71ed-b48a-b599c54afc9f": "公式超出範圍"
+            }
+          ],
+          "01a2bba0-fa70-7513-b33f-a85369771158": null
+        }
+      },
+      {
+        "expect": {
+          "01a2bba0-fa70-7514-b54d-d87af2eacda9": [
+            {
+              "01a2bba0-f134-706e-bf71-7fcabb706bcd": "公式超出範圍"
+            }
+          ]
+        },
+        "id": "01a2bba0-fa70-7516-af8b-0f3a0b513f5c",
+        "source": "requirement",
+        "title": "寫了其中一個",
+        "values": {
+          "01a2bba0-fa70-7512-86ea-fc97351d3117": [
+            {
+              "01a2bba0-d95e-71ed-b48a-b599c54afc9f": "決策表矛盾"
+            },
+            {
+              "01a2bba0-d95e-71ed-b48a-b599c54afc9f": "公式超出範圍"
+            }
+          ],
+          "01a2bba0-fa70-7513-b33f-a85369771158": "公式超出範圍"
+        }
+      },
+      {
+        "expect": {
+          "01a2bba0-fa70-7514-b54d-d87af2eacda9": []
+        },
+        "id": "01a2bba0-fa70-7517-83b6-e94598ea54cf",
+        "source": "derived",
+        "title": "寫的那個已經不在",
+        "values": {
+          "01a2bba0-fa70-7512-86ea-fc97351d3117": [
+            {
+              "01a2bba0-d95e-71ed-b48a-b599c54afc9f": "決策表矛盾"
+            }
+          ],
+          "01a2bba0-fa70-7513-b33f-a85369771158": "公式超出範圍"
+        }
+      }
+    ]
+  },
+  "given": [
+    {
+      "text": [
+        {
+          "text": "Rule R 上只牽涉它自己的已知矛盾有 "
+        },
+        {
+          "value": "01a2bba0-fa70-7512-86ea-fc97351d3117"
+        }
+      ]
+    }
+  ],
+  "id": "01a2bba0-d936-705c-b8d4-764763d1ff37",
+  "then": [
+    {
+      "text": [
+        {
+          "text": "涵蓋的是 "
+        },
+        {
+          "value": "01a2bba0-fa70-7514-b54d-d87af2eacda9"
+        }
+      ]
+    }
+  ],
+  "title": "豁免涵蓋哪幾個矛盾",
+  "when": [
+    {
+      "text": [
+        {
+          "text": "有人豁免 R，finding 寫 "
+        },
+        {
+          "value": "01a2bba0-fa70-7513-b33f-a85369771158"
+        }
+      ]
+    }
+  ]
+}

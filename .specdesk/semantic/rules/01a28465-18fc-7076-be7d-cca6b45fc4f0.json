@@ -1,6 +1,94 @@
 {
+  "expression": {
+    "formulas": {
+      "01a2bba0-f134-7067-82ff-437e5e8bb982": {
+        "expression": {
+          "as": "n",
+          "list": "01a2bba0-d936-704d-841e-8a195018fe5e",
+          "of": {
+            "record": {
+              "01a2bba0-f134-706f-8cdd-eea9510d7ac7": {
+                "field": "01a2bba0-d95f-725c-a5ec-6826c4c2c03e",
+                "of": "n"
+              }
+            }
+          },
+          "op": "collect",
+          "where": {
+            "args": [
+              {
+                "args": [
+                  {
+                    "field": "01a2bba0-d95f-725d-83df-cd31f3a459d6",
+                    "of": "n"
+                  },
+                  {
+                    "literal": {
+                      "type": "enum",
+                      "value": "01a2bba0-d95f-725e-b37d-aae009640150"
+                    }
+                  }
+                ],
+                "op": "eq"
+              },
+              {
+                "args": [
+                  {
+                    "args": [
+                      {
+                        "field": "01a2bba0-d95f-725d-83df-cd31f3a459d6",
+                        "of": "n"
+                      },
+                      {
+                        "literal": {
+                          "type": "enum",
+                          "value": "01a2bba0-d95f-725f-862f-e873e7c665c4"
+                        }
+                      }
+                    ],
+                    "op": "eq"
+                  },
+                  {
+                    "args": [
+                      {
+                        "noun": "01a2bba0-d936-704c-8836-05f66a116819"
+                      },
+                      {
+                        "literal": {
+                          "type": "enum",
+                          "value": "01a2bba0-d95e-71f2-97c5-bc217e792de2"
+                        }
+                      }
+                    ],
+                    "op": "neq"
+                  }
+                ],
+                "op": "all"
+              }
+            ],
+            "op": "any"
+          }
+        },
+        "key": "nodesInvolved",
+        "title": "從有關的節點裡選出牽涉的",
+        "type": {
+          "fields": [
+            {
+              "id": "01a2bba0-f134-706f-8cdd-eea9510d7ac7",
+              "key": "node",
+              "title": "節點",
+              "type": {
+                "type": "text"
+              }
+            }
+          ],
+          "type": "list"
+        }
+      }
+    }
+  },
   "id": "01a28465-18fc-7076-be7d-cca6b45fc4f0",
-  "notes": "出處：11 §7.4〔推得：D329、D410〕。",
+  "notes": "出處：11 §7.4〔推得：D329、D410〕。 例子列、eventPath 和操作上的矛盾另外看，不在這個公式裡。哪些節點是依賴由例子列直接給；一路依賴到哪裡，見 Rule 01a28465-18fc-7072-9e77-0092f69d9e25。",
   "parent": "01a28465-18fc-7067-89d2-0a9d6bfc28a3",
   "rank": "aE",
   "statement": [

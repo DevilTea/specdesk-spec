@@ -1,0 +1,48 @@
+{
+  "definition": [
+    {
+      "text": "回報矛盾的節點，和那項檢查可能依賴的每個節點。"
+    }
+  ],
+  "id": "01a2bba0-d936-704d-841e-8a195018fe5e",
+  "key": "nodesNearContradiction",
+  "title": "和矛盾有關的節點",
+  "type": {
+    "fields": [
+      {
+        "id": "01a2bba0-d95f-725c-a5ec-6826c4c2c03e",
+        "key": "node",
+        "title": "節點",
+        "type": {
+          "type": "text"
+        }
+      },
+      {
+        "id": "01a2bba0-d95f-725d-83df-cd31f3a459d6",
+        "key": "relation",
+        "title": "是什麼",
+        "type": {
+          "type": "enum",
+          "values": [
+            {
+              "id": "01a2bba0-d95f-725e-b37d-aae009640150",
+              "title": "回報矛盾的那條 Rule 或那份 Lifecycle",
+              "value": "reporter"
+            },
+            {
+              "id": "01a2bba0-d95f-725f-862f-e873e7c665c4",
+              "title": "那項檢查沿公式、Predicate、決策表、性質和錨點依賴的節點",
+              "value": "dependency"
+            },
+            {
+              "id": "01a2bba0-d95f-7260-8eae-f28c0b5a3597",
+              "title": "其他節點",
+              "value": "unrelated"
+            }
+          ]
+        }
+      }
+    ],
+    "type": "list"
+  }
+}

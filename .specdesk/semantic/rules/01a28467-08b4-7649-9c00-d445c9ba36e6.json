@@ -1,6 +1,84 @@
 {
+  "decisionTable": {
+    "hitPolicy": "unique",
+    "id": "01a2bba0-f1a7-73cd-a99a-fe5f6902dd96",
+    "inputs": [
+      {
+        "id": "01a2bba0-f1a7-73ce-b618-d3c03f7e16e3",
+        "source": {
+          "noun": "01a2bba0-d936-7055-8870-8cedd5cb8b99"
+        }
+      }
+    ],
+    "key": "eventPathFinding",
+    "outputs": [
+      {
+        "id": "01a2bba0-f1a7-73cf-bf2b-d20f93e4601e",
+        "key": "kind",
+        "title": "哪一種診斷",
+        "type": {
+          "type": "enum",
+          "values": [
+            {
+              "id": "01a2bba0-f1a7-73d0-98ff-d648e56ab3fd",
+              "title": "沒有診斷",
+              "value": "none"
+            },
+            {
+              "id": "01a2bba0-f1a7-73d1-b57e-a415ece756a1",
+              "title": "已知矛盾",
+              "value": "knownContradiction"
+            },
+            {
+              "id": "01a2bba0-f1a7-73d2-ad2b-64e0cdd5bbd6",
+              "title": "檢查沒有完成",
+              "value": "checkIncomplete"
+            }
+          ]
+        }
+      }
+    ],
+    "rules": [
+      {
+        "id": "01a2bba0-f1a7-73d3-bcc4-9a74222ff4c8",
+        "key": "walks",
+        "then": {
+          "01a2bba0-f1a7-73cf-bf2b-d20f93e4601e": "01a2bba0-f1a7-73d0-98ff-d648e56ab3fd"
+        },
+        "when": {
+          "01a2bba0-f1a7-73ce-b618-d3c03f7e16e3": "01a2bba0-d960-7215-8b1b-e0065ed46c5c"
+        }
+      },
+      {
+        "id": "01a2bba0-f1a7-73d4-a9bb-16c23d1316fb",
+        "key": "blocked",
+        "then": {
+          "01a2bba0-f1a7-73cf-bf2b-d20f93e4601e": "01a2bba0-f1a7-73d1-b57e-a415ece756a1"
+        },
+        "when": {
+          "01a2bba0-f1a7-73ce-b618-d3c03f7e16e3": "01a2bba0-d960-7216-8fe4-7519e98e848e"
+        },
+        "why": [
+          {
+            "text": "手寫的情境和模型兩份權威不一致。"
+          }
+        ]
+      },
+      {
+        "id": "01a2bba0-f1a7-73d5-bb9d-156d09cabb0e",
+        "key": "overBudget",
+        "then": {
+          "01a2bba0-f1a7-73cf-bf2b-d20f93e4601e": "01a2bba0-f1a7-73d2-ad2b-64e0cdd5bbd6"
+        },
+        "when": {
+          "01a2bba0-f1a7-73ce-b618-d3c03f7e16e3": "01a2bba0-d960-7217-ac5a-e598284a7667"
+        }
+      }
+    ],
+    "title": "eventPath 的診斷"
+  },
   "id": "01a28467-08b4-7649-9c00-d445c9ba36e6",
-  "notes": "出處：11 §7.5〔共識：D276〕：手寫 Scenario 和模型兩份權威不一致（D261）；2026-12-18 由 D472 修訂：擋這個 merge 新造成的，照 Feature「四種診斷」的 Rule 01a28465-18fb-715f-a06d-e7a0c194c2a7。",
+  "notes": "出處：11 §7.5〔共識：D276〕：手寫 Scenario 和模型兩份權威不一致（D261）；2026-12-18 由 D472 修訂：擋這個 merge 新造成的，照 Feature「四種診斷」的 Rule 01a28465-18fb-715f-a06d-e7a0c194c2a7。 走到由操作觸發的事件時，擋不擋另外看決策表 operationFindingKind。",
   "parent": "01a28467-08b4-7638-ab14-2db17099353a",
   "rank": "aG",
   "statement": [

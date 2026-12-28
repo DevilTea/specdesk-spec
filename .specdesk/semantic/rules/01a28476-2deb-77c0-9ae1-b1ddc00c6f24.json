@@ -1,6 +1,82 @@
 {
+  "decisionTable": {
+    "hitPolicy": "unique",
+    "id": "01a2bba0-f1a7-73c4-bee6-082388aaf882",
+    "inputs": [
+      {
+        "id": "01a2bba0-f1a7-73c5-8e53-233015b3ccf2",
+        "source": {
+          "noun": "01a2bba0-d936-7051-86db-9a01099caad6"
+        }
+      }
+    ],
+    "key": "afterProof",
+    "outputs": [
+      {
+        "id": "01a2bba0-f1a7-73c6-a985-d8aa13a56416",
+        "key": "next",
+        "title": "接著",
+        "type": {
+          "type": "enum",
+          "values": [
+            {
+              "id": "01a2bba0-f1a7-73c7-b1af-32cf13797643",
+              "title": "標證明",
+              "value": "showProved"
+            },
+            {
+              "id": "01a2bba0-f1a7-73c8-a738-29a4793ec1b8",
+              "title": "報反例",
+              "value": "report"
+            },
+            {
+              "id": "01a2bba0-f1a7-73c9-8633-b2b6bc7f46ce",
+              "title": "改用抽樣，不算證明",
+              "value": "sample"
+            }
+          ]
+        }
+      }
+    ],
+    "rules": [
+      {
+        "id": "01a2bba0-f1a7-73ca-a902-c9400610c4a1",
+        "key": "proved",
+        "then": {
+          "01a2bba0-f1a7-73c6-a985-d8aa13a56416": "01a2bba0-f1a7-73c7-b1af-32cf13797643"
+        },
+        "when": {
+          "01a2bba0-f1a7-73c5-8e53-233015b3ccf2": "01a2bba0-d95f-7269-a858-e0fd58fd3cca"
+        }
+      },
+      {
+        "id": "01a2bba0-f1a7-73cb-951f-ada56277b675",
+        "key": "refuted",
+        "then": {
+          "01a2bba0-f1a7-73c6-a985-d8aa13a56416": "01a2bba0-f1a7-73c8-a738-29a4793ec1b8"
+        },
+        "when": {
+          "01a2bba0-f1a7-73c5-8e53-233015b3ccf2": "01a2bba0-d95f-726a-b513-54fb28ab56a3"
+        }
+      },
+      {
+        "id": "01a2bba0-f1a7-73cc-b80f-51650deebfb7",
+        "key": "sample",
+        "then": {
+          "01a2bba0-f1a7-73c6-a985-d8aa13a56416": "01a2bba0-f1a7-73c9-8633-b2b6bc7f46ce"
+        },
+        "when": {
+          "01a2bba0-f1a7-73c5-8e53-233015b3ccf2": [
+            "01a2bba0-d95f-726b-8049-9d33207aab35",
+            "01a2bba0-d95f-726c-8b5d-d99e096a2a38"
+          ]
+        }
+      }
+    ],
+    "title": "證明之後接著做什麼"
+  },
   "id": "01a28476-2deb-77c0-9ae1-b1ddc00c6f24",
-  "notes": "出處：11 §7.4〔推得：D421〕、D421 第 (3) 點。抽樣之後的證據層級和診斷見 §6 的 Feature「公式的 property-based testing」。",
+  "notes": "出處：11 §7.4〔推得：D421〕、D421 第 (3) 點。抽樣之後的證據層級和診斷見 §6 的 Feature「公式的 property-based testing」。 標證明還要每組輸入都求得出值，見公式 claimLevel（Rule 01a2b50c-35e9-73d0-a0df-25a3d63c477a）。",
   "parent": "01a28463-11fd-7520-8857-a49dd341118d",
   "rank": "aE",
   "statement": [

@@ -1,4 +1,79 @@
 {
+  "expression": {
+    "formulas": {
+      "01a2bba0-f134-7066-9286-329be69378ff": {
+        "expression": {
+          "as": "c",
+          "list": "01a2bba0-d936-704a-862e-23bd70039231",
+          "of": {
+            "record": {
+              "01a2bba0-f134-706e-bf71-7fcabb706bcd": {
+                "field": "01a2bba0-d95e-71ed-b48a-b599c54afc9f",
+                "of": "c"
+              }
+            }
+          },
+          "op": "collect",
+          "where": {
+            "args": [
+              {
+                "args": [
+                  {
+                    "args": [
+                      {
+                        "noun": "01a2bba0-d936-704b-871f-01dd75b845e9"
+                      }
+                    ],
+                    "op": "isPresent"
+                  }
+                ],
+                "op": "not"
+              },
+              {
+                "args": [
+                  {
+                    "field": "01a2bba0-d95e-71ed-b48a-b599c54afc9f",
+                    "of": "c"
+                  },
+                  {
+                    "args": [
+                      {
+                        "noun": "01a2bba0-d936-704b-871f-01dd75b845e9"
+                      },
+                      {
+                        "literal": {
+                          "type": "text",
+                          "value": ""
+                        }
+                      }
+                    ],
+                    "op": "coalesce"
+                  }
+                ],
+                "op": "eq"
+              }
+            ],
+            "op": "any"
+          }
+        },
+        "key": "contradictionsWaived",
+        "title": "只牽涉那個節點的矛盾裡，這份豁免涵蓋的",
+        "type": {
+          "fields": [
+            {
+              "id": "01a2bba0-f134-706e-bf71-7fcabb706bcd",
+              "key": "finding",
+              "title": "哪一個矛盾",
+              "type": {
+                "type": "text"
+              }
+            }
+          ],
+          "type": "list"
+        }
+      }
+    }
+  },
   "id": "01a28465-18fc-7070-b96b-425d90cd5daa",
   "notes": "出處：11 §7.4〔推得：D265、D329〕，照 §6 的現行規則。",
   "parent": "01a28465-18fc-7067-89d2-0a9d6bfc28a3",

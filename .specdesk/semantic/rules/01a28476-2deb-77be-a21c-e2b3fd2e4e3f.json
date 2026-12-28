@@ -1,4 +1,82 @@
 {
+  "decisionTable": {
+    "hitPolicy": "unique",
+    "id": "01a2bba0-f1a3-7624-9291-9a7e1bd7961b",
+    "inputs": [
+      {
+        "id": "01a2bba0-f1a7-73be-a30e-e025fafec246",
+        "source": {
+          "noun": "01a2bba0-d936-7050-abe6-09ae72cee1ac"
+        }
+      }
+    ],
+    "key": "proofLimitUsed",
+    "outputs": [
+      {
+        "id": "01a2bba0-f1a7-73bf-a483-e6f9a3a709c0",
+        "key": "limit",
+        "title": "上限",
+        "type": {
+          "type": "enum",
+          "values": [
+            {
+              "id": "01a2bba0-f1a7-73c0-9c71-96e290b3200b",
+              "title": "平台設定的上限",
+              "value": "configured"
+            },
+            {
+              "id": "01a2bba0-f1a7-73c1-b332-70b57496bbbb",
+              "title": "bedrock 的預設上限",
+              "value": "bedrockDefault"
+            }
+          ]
+        }
+      }
+    ],
+    "rules": [
+      {
+        "id": "01a2bba0-f1a7-73c2-a7ab-32477177d8b1",
+        "key": "claims",
+        "then": {
+          "01a2bba0-f1a7-73bf-a483-e6f9a3a709c0": "01a2bba0-f1a7-73c0-9c71-96e290b3200b"
+        },
+        "when": {
+          "01a2bba0-f1a7-73be-a30e-e025fafec246": [
+            "01a2bba0-d95f-7261-8185-087b3c6cb82a",
+            "01a2bba0-d95f-7262-8e28-75736749477a",
+            "01a2bba0-d95f-7263-8125-2c3d7b99aead",
+            "01a2bba0-d95f-7264-98fd-e0f073625da0",
+            "01a2bba0-d95f-7265-9aa3-efa94eda394c",
+            "01a2bba0-d95f-7266-bb77-af817281d056"
+          ]
+        },
+        "why": [
+          {
+            "text": "這些是需要證明的主張。"
+          }
+        ]
+      },
+      {
+        "id": "01a2bba0-f1a7-73c3-924c-b7ef74b84d9d",
+        "key": "suggestions",
+        "then": {
+          "01a2bba0-f1a7-73bf-a483-e6f9a3a709c0": "01a2bba0-f1a7-73c1-b332-70b57496bbbb"
+        },
+        "when": {
+          "01a2bba0-f1a7-73be-a30e-e025fafec246": [
+            "01a2bba0-d95f-7267-b0c2-592b3f0e09de",
+            "01a2bba0-d95f-7268-b104-2504123057c4"
+          ]
+        },
+        "why": [
+          {
+            "text": "只是資訊，一次要算很多個。"
+          }
+        ]
+      }
+    ],
+    "title": "證明用哪一個上限"
+  },
   "id": "01a28476-2deb-77be-a21c-e2b3fd2e4e3f",
   "notes": "出處：11 §7.4〔推得：D421〕：這些是需要證明的主張。 操作的檢查也是主張〔推得：D464 (2)、D499〕。一份內容最多幾個主張見「主張數量的上限」那一條。",
   "parent": "01a28463-11fd-7520-8857-a49dd341118d",

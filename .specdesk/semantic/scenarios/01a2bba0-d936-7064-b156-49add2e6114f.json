@@ -1,0 +1,81 @@
+{
+  "demonstrates": [
+    "01a28467-08b4-764b-b42f-4b2df8d2eaa6"
+  ],
+  "examples": {
+    "expects": [
+      {
+        "id": "01a2bba0-fa73-7335-ab18-3fa7623865a2",
+        "source": {
+          "predicate": "01a2bba0-f134-706b-aa60-8928e537ac03"
+        }
+      }
+    ],
+    "inputs": [
+      {
+        "id": "01a2bba0-fa73-7334-94ef-f758f6c1d84e",
+        "source": {
+          "noun": "01a2bba0-d936-7056-93da-1a36a2c80278"
+        }
+      }
+    ],
+    "rows": [
+      {
+        "expect": {
+          "01a2bba0-fa73-7335-ab18-3fa7623865a2": false
+        },
+        "id": "01a2bba0-fa73-7336-9460-8609919ec379",
+        "source": "requirement",
+        "title": "空的",
+        "values": {
+          "01a2bba0-fa73-7334-94ef-f758f6c1d84e": []
+        }
+      },
+      {
+        "expect": {
+          "01a2bba0-fa73-7335-ab18-3fa7623865a2": true
+        },
+        "id": "01a2bba0-fa73-7337-8d35-7608f33945d2",
+        "source": "requirement",
+        "title": "有一個事件",
+        "values": {
+          "01a2bba0-fa73-7334-94ef-f758f6c1d84e": [
+            {
+              "01a2bba0-d960-7218-8862-548b852ee299": "submit"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "given": [],
+  "id": "01a2bba0-d936-7064-b156-49add2e6114f",
+  "then": [
+    {
+      "text": [
+        {
+          "text": "至少有一個事件："
+        },
+        {
+          "value": "01a2bba0-fa73-7335-ab18-3fa7623865a2"
+        },
+        {
+          "text": "；沒有時整批寫入拒絕"
+        }
+      ]
+    }
+  ],
+  "title": "eventPath 沒有事件",
+  "when": [
+    {
+      "text": [
+        {
+          "text": "Agent 寫入一個 Scenario，eventPath 的事件是 "
+        },
+        {
+          "value": "01a2bba0-fa73-7334-94ef-f758f6c1d84e"
+        }
+      ]
+    }
+  ]
+}

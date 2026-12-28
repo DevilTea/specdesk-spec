@@ -1,6 +1,85 @@
 {
+  "expression": {
+    "formulas": {
+      "01a2bba0-f134-706c-83b2-1e6ea83a581a": {
+        "expression": {
+          "as": "c",
+          "list": "01a2bba0-d936-7058-bce3-f369f3a483af",
+          "of": {
+            "record": {
+              "01a2bba0-f134-7072-83d8-b75486ba38d1": {
+                "field": "01a2bba0-d960-7221-9b7a-405856346265",
+                "of": "c"
+              },
+              "01a2bba0-f134-7073-9e0b-9b53ae953684": {
+                "field": "01a2bba0-d960-7222-b5d2-7b4814f01c7b",
+                "of": "c"
+              }
+            }
+          },
+          "op": "collect",
+          "where": {
+            "args": [
+              {
+                "args": [
+                  {
+                    "field": "01a2bba0-d960-7223-a6e3-4e6808a8f9e5",
+                    "of": "c"
+                  },
+                  {
+                    "literal": {
+                      "type": "boolean",
+                      "value": false
+                    }
+                  }
+                ],
+                "op": "eq"
+              },
+              {
+                "args": [
+                  {
+                    "field": "01a2bba0-d960-7221-9b7a-405856346265",
+                    "of": "c"
+                  },
+                  {
+                    "field": "01a2bba0-d960-7222-b5d2-7b4814f01c7b",
+                    "of": "c"
+                  }
+                ],
+                "op": "lte"
+              }
+            ],
+            "op": "all"
+          }
+        },
+        "key": "cellMutants",
+        "title": "產生的 mutant",
+        "type": {
+          "fields": [
+            {
+              "id": "01a2bba0-f134-7072-83d8-b75486ba38d1",
+              "key": "low",
+              "title": "下端",
+              "type": {
+                "type": "integer"
+              }
+            },
+            {
+              "id": "01a2bba0-f134-7073-9e0b-9b53ae953684",
+              "key": "high",
+              "title": "上端",
+              "type": {
+                "type": "integer"
+              }
+            }
+          ],
+          "type": "list"
+        }
+      }
+    }
+  },
   "id": "01a28454-36c5-77f3-8f58-2d70b908bc82",
-  "notes": "出處：11 §6〔共識：D373〕，例如「件數 = 3 → 免運」產生「件數 2～3」「件數 3～4」，不產生「件數 = 2」「件數 = 4」。",
+  "notes": "出處：11 §6〔共識：D373〕，例如「件數 = 3 → 免運」產生「件數 2～3」「件數 3～4」，不產生「件數 = 2」「件數 = 4」。 公式也略過不可能的組合，見 Rule 01a28454-36c5-77f2-b144-5e7940b88cd7。例子用整數，一個格點是 1；其他型別照各自的格點。",
   "parent": "01a28454-36c5-77e9-92d7-8029bc97a229",
   "rank": "a9",
   "statement": [

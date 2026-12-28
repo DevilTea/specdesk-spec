@@ -1,6 +1,75 @@
 {
+  "expression": {
+    "formulas": {
+      "01a2bba0-f134-706a-b8ad-386461b37e5b": {
+        "expression": {
+          "as": "p",
+          "list": "01a2bba0-d936-7054-97f3-8c9f76477188",
+          "of": {
+            "record": {
+              "01a2bba0-f134-7071-993f-fb1e24d31dd9": {
+                "field": "01a2bba0-d95f-7273-920c-a06efd142b2f",
+                "of": "p"
+              }
+            }
+          },
+          "op": "collect",
+          "where": {
+            "args": [
+              {
+                "args": [
+                  {
+                    "field": "01a2bba0-d95f-7270-90af-fada4d96fa1b",
+                    "of": "p"
+                  },
+                  {
+                    "literal": {
+                      "type": "enum",
+                      "value": "01a2bba0-d95f-7271-88b3-4b9c579bd0e4"
+                    }
+                  }
+                ],
+                "op": "eq"
+              },
+              {
+                "args": [
+                  {
+                    "noun": "01a2bba0-d936-7053-b655-ba0827379bff"
+                  },
+                  {
+                    "literal": {
+                      "type": "integer",
+                      "value": "1"
+                    }
+                  }
+                ],
+                "op": "neq"
+              }
+            ],
+            "op": "any"
+          }
+        },
+        "key": "titleParts",
+        "title": "標題依序由哪些字接成",
+        "type": {
+          "fields": [
+            {
+              "id": "01a2bba0-f134-7071-993f-fb1e24d31dd9",
+              "key": "text",
+              "title": "文字",
+              "type": {
+                "type": "text"
+              }
+            }
+          ],
+          "ordered": true,
+          "type": "list"
+        }
+      }
+    }
+  },
   "id": "01a28467-08b4-7641-b6f8-9972d660661b",
-  "notes": "出處：11 §7.5〔共識：D284〕：識別靠 @spec:path:，標題只求好讀。",
+  "notes": "出處：11 §7.5〔共識：D284〕：識別靠 @spec:path:，標題只求好讀。 一段一段的字接起來就是標題。",
   "parent": "01a28467-08b4-7638-ab14-2db17099353a",
   "rank": "a8",
   "statement": [

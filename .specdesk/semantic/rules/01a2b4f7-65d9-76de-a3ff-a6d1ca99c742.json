@@ -1,6 +1,58 @@
 {
+  "expression": {
+    "predicates": {
+      "01a2bba0-f134-706d-bcba-31f50021a9de": {
+        "key": "absentBoundaryIsMissing",
+        "predicate": {
+          "args": [
+            {
+              "args": [
+                {
+                  "noun": "01a2bba0-d936-705a-b60f-bc2ecfeaf0e5"
+                },
+                {
+                  "literal": {
+                    "type": "boolean",
+                    "value": true
+                  }
+                }
+              ],
+              "op": "eq"
+            },
+            {
+              "args": [
+                {
+                  "as": "r",
+                  "holds": {
+                    "args": [
+                      {
+                        "field": "01a2bba0-d960-7227-a168-26ce804cc3c8",
+                        "of": "r"
+                      },
+                      {
+                        "literal": {
+                          "type": "boolean",
+                          "value": true
+                        }
+                      }
+                    ],
+                    "op": "eq"
+                  },
+                  "list": "01a2bba0-d936-705b-b3d1-037f4528ca10",
+                  "op": "exists"
+                }
+              ],
+              "op": "not"
+            }
+          ],
+          "op": "all"
+        },
+        "title": "「沒有值」這個邊界沒有例子"
+      }
+    }
+  },
   "id": "01a2b4f7-65d9-76de-a3ff-a6d1ca99c742",
-  "notes": "出處：11 §6〔推得：D328、D498 (1)〕。",
+  "notes": "出處：11 §6〔推得：D328、D498 (1)〕。 公式證明了不可能沒有值時不列，見 Rule 01a2b50c-35e9-73e3-ada8-acb4fc07cfb0；這個 Predicate 不看證明的結果。建議的例子列沒有檢查。",
   "parent": "01a28454-36c5-77e9-92d7-8029bc97a229",
   "rank": "a2V",
   "statement": [
