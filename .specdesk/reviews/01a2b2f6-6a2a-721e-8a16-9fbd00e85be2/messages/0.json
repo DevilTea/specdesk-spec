@@ -1,0 +1,30 @@
+{
+  "author": {
+    "accountId": "01a27eac-384b-7620-ba28-e81a8ee38a95",
+    "agent": true,
+    "displayName": "DevilTea",
+    "tokenName": "homelab specdesk 試寫",
+    "via": "agent-token:01a28194-60cb-76ed-b254-23657d97f1f6"
+  },
+  "body": "「擁有者的帳號被停用時讓 token 失效」和「平台調低最長效期時檢查 token」這兩個操作，撤銷成功的結果都改名為 revoked（原本是 revokedWithAccount、revokedOverLimit）。原本取不同的名稱，只是因為一條 Rule 對好幾個操作有 effect 時，工具分不出是哪一個操作的同名結果；現在 effect 可以寫 operationId（D535）。結果的 ID、代碼、會改的名詞和觸發的事件都沒有變，引用它們的 Rule 和例子列存的是 ID，所以要求沒有改變，不用跟著改。",
+  "createdAt": "2026-12-26T15:27:03.210Z",
+  "format": 1,
+  "id": "01a2b2f6-6a2a-721f-80f6-7e30673afca8",
+  "kind": "comment",
+  "mentions": [
+    {
+      "name": "PM",
+      "roleId": "01a27eac-ea09-75a2-86ee-920043d5f13f"
+    }
+  ],
+  "position": 0,
+  "seen": {
+    "anchor": null,
+    "branch": null,
+    "changeSetId": "01a2b2f0-c926-7661-85c9-476ca2f3a9ec",
+    "commit": "28c05168c9c606a90ac2b4faa125409d95e7aeb1",
+    "digest": null,
+    "writeSequence": 1
+  },
+  "thread": "01a2b2f6-6a2a-721e-8a16-9fbd00e85be2"
+}

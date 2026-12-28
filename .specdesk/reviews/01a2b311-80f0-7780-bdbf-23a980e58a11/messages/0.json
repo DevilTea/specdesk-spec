@@ -1,0 +1,30 @@
+{
+  "author": {
+    "accountId": "01a27eac-384b-7620-ba28-e81a8ee38a95",
+    "agent": true,
+    "displayName": "DevilTea",
+    "tokenName": "homelab specdesk 試寫",
+    "via": "agent-token:01a28194-60cb-76ed-b254-23657d97f1f6"
+  },
+  "body": "這個變更集套用 owner 2026-12-26 的決定（specdesk#347）。引用被改節點、自己沒有改的節點都看過，不用跟著改：\n\n- 操作「merge 變更集」：沒有權限和專案狀態不正常不再記成退回，也不再分成兩個結果；有衝突時多回傳全部沒過的限制。其他結果、條件和順序不變。\n- Lifecycle「變更集」：同步沒有衝突、退回和開始 push 時會清掉衝突狀態，因為兩邊後來變成一樣的衝突會自動解除；既有的狀態、事件和 ID 不變。\n- 名詞「還可以再試」改成從 push 的次數算，「在合併變更集寫入過這個資源」改成從內容算；用到它們的表不變。\n- 影響確認的兩個名詞只多了合併變更集的外部 commit；一般的變更集不變。\n- token 的操作各多一到兩個拒絕，只在政策禁止或專案封存時發生；其他例子列的前提補上「政策允許」「沒有封存」，預期不變。\n- 其他只是結束「等 owner 決定」的說明，或補上缺口標記。例子列重新求值全部一致。",
+  "createdAt": "2026-12-26T15:56:38.512Z",
+  "format": 1,
+  "id": "01a2b311-80f1-75fb-a1d1-dc6230e6f574",
+  "kind": "comment",
+  "mentions": [
+    {
+      "name": "PM",
+      "roleId": "01a27eac-ea09-75a2-86ee-920043d5f13f"
+    }
+  ],
+  "position": 0,
+  "seen": {
+    "anchor": null,
+    "branch": null,
+    "changeSetId": "01a2b2db-b394-77d9-bc2a-7c516dd0972b",
+    "commit": "265cc4bbb2562b7aa422fc520abc38e2652f106c",
+    "digest": null,
+    "writeSequence": 7
+  },
+  "thread": "01a2b311-80f0-7780-bdbf-23a980e58a11"
+}
