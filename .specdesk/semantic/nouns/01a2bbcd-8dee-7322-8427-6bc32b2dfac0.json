@@ -1,0 +1,62 @@
+{
+  "definition": [
+    {
+      "text": "規格裡每個操作在 params 和各個結果的 changes、returns、choices 列出的名詞，每列一次算一筆，包括已軟刪除的操作。"
+    }
+  ],
+  "id": "01a2bbcd-8dee-7322-8427-6bc32b2dfac0",
+  "key": "usesInAllOperations",
+  "title": "每個操作列出的名詞",
+  "type": {
+    "fields": [
+      {
+        "id": "01a2bbcd-8e1f-732e-8e0e-a1e2601a3f41",
+        "key": "operation",
+        "title": "操作",
+        "type": {
+          "type": "text"
+        }
+      },
+      {
+        "id": "01a2bbcd-8e1f-732f-93ff-ea27729db290",
+        "key": "operationDeleted",
+        "title": "操作已軟刪除",
+        "type": {
+          "type": "boolean"
+        }
+      },
+      {
+        "id": "01a2bbcd-8e1f-7330-97d1-632f84f03bf5",
+        "key": "noun",
+        "title": "名詞",
+        "type": {
+          "type": "text"
+        }
+      },
+      {
+        "id": "01a2bbcd-8e1f-7331-873f-de6f9e4226c1",
+        "key": "place",
+        "title": "列在哪裡",
+        "type": {
+          "noun": "01a2b253-86ba-7338-a0f1-68e740ba1538"
+        }
+      },
+      {
+        "id": "01a2bbcd-8e1f-7332-a594-f8cd9fa0c0a9",
+        "key": "outcomeKey",
+        "title": "哪個結果的 key；params 不屬於任何結果",
+        "type": {
+          "onlyIf": {
+            "01a2bbcd-8e1f-7331-873f-de6f9e4226c1": [
+              "01a2b253-8daa-7535-bd58-6c0867dff747",
+              "01a2b253-8daa-7536-85ce-2d5ad4f8b260",
+              "01a2b253-8daa-7537-9c14-e3c1da2713f9"
+            ]
+          },
+          "type": "text"
+        }
+      }
+    ],
+    "type": "list"
+  }
+}

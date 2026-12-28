@@ -1,6 +1,45 @@
 {
+  "expression": {
+    "predicates": {
+      "01a2bbcd-9b25-7754-a0c0-c387e45e0fea": {
+        "key": "lookedUpNounIsComputed",
+        "predicate": {
+          "as": "n",
+          "holds": {
+            "args": [
+              {
+                "args": [
+                  {
+                    "field": "01a2bbcd-8e1a-719b-a91a-8f3b46257d7f",
+                    "of": "n"
+                  },
+                  {
+                    "noun": "01a2bbcd-8dee-731f-a361-dfff39759e71"
+                  }
+                ],
+                "op": "eq"
+              },
+              {
+                "args": [
+                  {
+                    "field": "01a2bbcd-8e1a-719e-a503-d57a6e43596c",
+                    "of": "n"
+                  }
+                ],
+                "op": "isPresent"
+              }
+            ],
+            "op": "all"
+          },
+          "list": "01a2bbcd-8dee-731e-8dc6-137a6452452e",
+          "op": "exists"
+        },
+        "title": "這個名詞由定義算出"
+      }
+    }
+  },
   "id": "01a28415-5c01-743c-be27-07b950732316",
-  "notes": "出處：11 §2「名詞」〔共識：D321〕和「欄位」（D340）。名詞也可以帶 notes 和 derivedFrom。Rule 不再有 definition 欄位（D321），領域定義寫成只有文字定義的名詞（D267 經 D321 修訂）。 definedBy 選填〔共識：D468〕，怎麼寫見 Feature「由定義算出的名詞」。",
+  "notes": "出處：11 §2「名詞」〔共識：D321〕和「欄位」（D340）。名詞也可以帶 notes 和 derivedFrom。Rule 不再有 definition 欄位（D321），領域定義寫成只有文字定義的名詞（D267 經 D321 修訂）。 definedBy 選填〔共識：D468〕，怎麼寫見 Feature「由定義算出的名詞」。帶著 definedBy 的名詞由定義算出，由 Predicate lookedUpNounIsComputed 檢查，名詞 nounHasDefinedBy 的值就是它。",
   "parent": "01a28415-5c01-7437-8d95-1099be1442da",
   "rank": "a0",
   "statement": [

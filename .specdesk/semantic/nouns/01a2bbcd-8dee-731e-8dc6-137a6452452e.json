@@ -1,0 +1,50 @@
+{
+  "definition": [
+    {
+      "text": "規格裡的每個名詞：型別的種類、可不可以沒有值，和它的 definedBy 指到哪個定義。"
+    }
+  ],
+  "id": "01a2bbcd-8dee-731e-8dc6-137a6452452e",
+  "key": "nounEntries",
+  "title": "規格裡的名詞",
+  "type": {
+    "fields": [
+      {
+        "id": "01a2bbcd-8e1a-719b-a91a-8f3b46257d7f",
+        "key": "noun",
+        "title": "名詞",
+        "type": {
+          "type": "text"
+        }
+      },
+      {
+        "id": "01a2bbcd-8e1a-719c-b807-37425cc99fab",
+        "key": "typeKind",
+        "title": "型別的種類；沒有型別時沒有值",
+        "type": {
+          "noun": "01a2b21d-76e9-72f0-8d16-8518210ebd02",
+          "optional": true
+        }
+      },
+      {
+        "id": "01a2bbcd-8e1a-719d-9b64-5a4a65281f7d",
+        "key": "mayBeAbsent",
+        "title": "可以沒有值",
+        "type": {
+          "type": "boolean"
+        }
+      },
+      {
+        "id": "01a2bbcd-8e1a-719e-a503-d57a6e43596c",
+        "key": "definedBy",
+        "title": "definedBy 指到的定義；沒有寫時沒有值",
+        "type": {
+          "optional": true,
+          "type": "text"
+        }
+      }
+    ],
+    "identity": "01a2bbcd-8e1a-719b-a91a-8f3b46257d7f",
+    "type": "list"
+  }
+}

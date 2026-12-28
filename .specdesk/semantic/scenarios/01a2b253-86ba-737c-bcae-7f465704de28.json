@@ -9,32 +9,44 @@
         "source": {
           "formula": "01a2b253-c43b-7021-b20b-551c213ec9eb"
         }
-      }
-    ],
-    "inputs": [
+      },
       {
         "id": "01a2b253-feea-704f-ac62-c06fd2d3c046",
         "source": {
           "noun": "01a2b253-86ba-7356-989b-0c70d8bf4def"
         }
-      },
+      }
+    ],
+    "inputs": [
       {
         "id": "01a2b253-feea-7050-b5ca-b6d1526c9dff",
         "source": {
           "noun": "01a2b253-86ba-7355-a6f5-bc8f17973167"
+        }
+      },
+      {
+        "id": "01a2bbcd-a148-7566-8ca6-e43bbc89e911",
+        "source": {
+          "noun": "01a2bbcd-8dee-731f-a361-dfff39759e71"
+        }
+      },
+      {
+        "id": "01a2bbcd-a148-7567-a7b7-3fb4ec6b193c",
+        "source": {
+          "noun": "01a2bbcd-8dee-731e-8dc6-137a6452452e"
         }
       }
     ],
     "rows": [
       {
         "expect": {
+          "01a2b253-feea-704f-ac62-c06fd2d3c046": false,
           "01a2b253-feea-7051-bfa4-0ca700f0c509": []
         },
         "id": "01a2b253-feea-7052-b633-e9b97760adbd",
         "source": "requirement",
         "title": "下載代碼由 effect 給值，當參數沒有問題",
         "values": {
-          "01a2b253-feea-704f-ac62-c06fd2d3c046": false,
           "01a2b253-feea-7050-b5ca-b6d1526c9dff": [
             {
               "01a2b253-a9a0-772d-a7c7-a8939ca0e37a": "建立匯出",
@@ -45,11 +57,26 @@
               "01a2b253-a9a0-772d-a7c7-a8939ca0e37a": "下載",
               "01a2b253-a9a0-772e-8fd2-f7d42663df15": "01a2b253-8daa-7534-8c5a-0cbecb586fc0"
             }
+          ],
+          "01a2bbcd-a148-7566-8ca6-e43bbc89e911": "下載代碼",
+          "01a2bbcd-a148-7567-a7b7-3fb4ec6b193c": [
+            {
+              "01a2bbcd-8e1a-719b-a91a-8f3b46257d7f": "下載代碼",
+              "01a2bbcd-8e1a-719c-b807-37425cc99fab": "01a2b21d-7709-72c9-bb18-3beba6f937d8",
+              "01a2bbcd-8e1a-719d-9b64-5a4a65281f7d": false
+            },
+            {
+              "01a2bbcd-8e1a-719b-a91a-8f3b46257d7f": "剩餘額度",
+              "01a2bbcd-8e1a-719c-b807-37425cc99fab": "01a2b21d-7709-72c9-bb18-3beba6f937d8",
+              "01a2bbcd-8e1a-719d-9b64-5a4a65281f7d": false,
+              "01a2bbcd-8e1a-719e-a503-d57a6e43596c": "公式 剩餘額度"
+            }
           ]
         }
       },
       {
         "expect": {
+          "01a2b253-feea-704f-ac62-c06fd2d3c046": true,
           "01a2b253-feea-7051-bfa4-0ca700f0c509": [
             {
               "01a2b253-a9a0-772d-a7c7-a8939ca0e37a": "退款",
@@ -66,7 +93,6 @@
         "source": "requirement",
         "title": "剩餘額度由定義算出，兩邊都報",
         "values": {
-          "01a2b253-feea-704f-ac62-c06fd2d3c046": true,
           "01a2b253-feea-7050-b5ca-b6d1526c9dff": [
             {
               "01a2b253-a9a0-772d-a7c7-a8939ca0e37a": "退款",
@@ -77,35 +103,63 @@
               "01a2b253-a9a0-772d-a7c7-a8939ca0e37a": "通知",
               "01a2b253-a9a0-772e-8fd2-f7d42663df15": "01a2b253-8daa-7534-8c5a-0cbecb586fc0"
             }
-          ]
-        }
-      },
-      {
-        "expect": {
-          "01a2b253-feea-7051-bfa4-0ca700f0c509": []
-        },
-        "id": "01a2b253-feea-7054-b220-f9aa428d21b2",
-        "source": "derived",
-        "title": "由定義算出，沒有操作回傳它",
-        "values": {
-          "01a2b253-feea-704f-ac62-c06fd2d3c046": true,
-          "01a2b253-feea-7050-b5ca-b6d1526c9dff": [
+          ],
+          "01a2bbcd-a148-7566-8ca6-e43bbc89e911": "剩餘額度",
+          "01a2bbcd-a148-7567-a7b7-3fb4ec6b193c": [
             {
-              "01a2b253-a9a0-772d-a7c7-a8939ca0e37a": "通知",
-              "01a2b253-a9a0-772e-8fd2-f7d42663df15": "01a2b253-8daa-7534-8c5a-0cbecb586fc0"
+              "01a2bbcd-8e1a-719b-a91a-8f3b46257d7f": "剩餘額度",
+              "01a2bbcd-8e1a-719c-b807-37425cc99fab": "01a2b21d-7709-72c9-bb18-3beba6f937d8",
+              "01a2bbcd-8e1a-719d-9b64-5a4a65281f7d": false,
+              "01a2bbcd-8e1a-719e-a503-d57a6e43596c": "公式 剩餘額度"
+            },
+            {
+              "01a2bbcd-8e1a-719b-a91a-8f3b46257d7f": "訂單金額",
+              "01a2bbcd-8e1a-719c-b807-37425cc99fab": "01a2b21d-7709-72c9-bb18-3beba6f937d8",
+              "01a2bbcd-8e1a-719d-9b64-5a4a65281f7d": false
             }
           ]
         }
       },
       {
         "expect": {
+          "01a2b253-feea-704f-ac62-c06fd2d3c046": true,
+          "01a2b253-feea-7051-bfa4-0ca700f0c509": []
+        },
+        "id": "01a2b253-feea-7054-b220-f9aa428d21b2",
+        "source": "derived",
+        "title": "由定義算出，沒有操作回傳它",
+        "values": {
+          "01a2b253-feea-7050-b5ca-b6d1526c9dff": [
+            {
+              "01a2b253-a9a0-772d-a7c7-a8939ca0e37a": "通知",
+              "01a2b253-a9a0-772e-8fd2-f7d42663df15": "01a2b253-8daa-7534-8c5a-0cbecb586fc0"
+            }
+          ],
+          "01a2bbcd-a148-7566-8ca6-e43bbc89e911": "匯率",
+          "01a2bbcd-a148-7567-a7b7-3fb4ec6b193c": [
+            {
+              "01a2bbcd-8e1a-719b-a91a-8f3b46257d7f": "匯率",
+              "01a2bbcd-8e1a-719c-b807-37425cc99fab": "01a2b21d-7709-72c9-bb18-3beba6f937d8",
+              "01a2bbcd-8e1a-719d-9b64-5a4a65281f7d": false,
+              "01a2bbcd-8e1a-719e-a503-d57a6e43596c": "公式 匯率"
+            },
+            {
+              "01a2bbcd-8e1a-719b-a91a-8f3b46257d7f": "訂單金額",
+              "01a2bbcd-8e1a-719c-b807-37425cc99fab": "01a2b21d-7709-72c9-bb18-3beba6f937d8",
+              "01a2bbcd-8e1a-719d-9b64-5a4a65281f7d": false
+            }
+          ]
+        }
+      },
+      {
+        "expect": {
+          "01a2b253-feea-704f-ac62-c06fd2d3c046": true,
           "01a2b253-feea-7051-bfa4-0ca700f0c509": []
         },
         "id": "01a2b253-feea-7055-a610-f9fa397d4a21",
         "source": "requirement",
         "title": "由定義算出，兩個操作都回傳它",
         "values": {
-          "01a2b253-feea-704f-ac62-c06fd2d3c046": true,
           "01a2b253-feea-7050-b5ca-b6d1526c9dff": [
             {
               "01a2b253-a9a0-772d-a7c7-a8939ca0e37a": "退款",
@@ -116,6 +170,20 @@
               "01a2b253-a9a0-772d-a7c7-a8939ca0e37a": "查額度",
               "01a2b253-a9a0-772e-8fd2-f7d42663df15": "01a2b253-8daa-7536-85ce-2d5ad4f8b260",
               "01a2b253-a9a0-772f-9173-4c842acaa008": "found"
+            }
+          ],
+          "01a2bbcd-a148-7566-8ca6-e43bbc89e911": "匯率",
+          "01a2bbcd-a148-7567-a7b7-3fb4ec6b193c": [
+            {
+              "01a2bbcd-8e1a-719b-a91a-8f3b46257d7f": "匯率",
+              "01a2bbcd-8e1a-719c-b807-37425cc99fab": "01a2b21d-7709-72c9-bb18-3beba6f937d8",
+              "01a2bbcd-8e1a-719d-9b64-5a4a65281f7d": false,
+              "01a2bbcd-8e1a-719e-a503-d57a6e43596c": "公式 匯率"
+            },
+            {
+              "01a2bbcd-8e1a-719b-a91a-8f3b46257d7f": "訂單金額",
+              "01a2bbcd-8e1a-719c-b807-37425cc99fab": "01a2b21d-7709-72c9-bb18-3beba6f937d8",
+              "01a2bbcd-8e1a-719d-9b64-5a4a65281f7d": false
             }
           ]
         }
@@ -140,6 +208,22 @@
         },
         {
           "value": "01a2b253-feea-7050-b5ca-b6d1526c9dff"
+        }
+      ]
+    },
+    {
+      "text": [
+        {
+          "text": "要看的名詞是 "
+        },
+        {
+          "value": "01a2bbcd-a148-7566-8ca6-e43bbc89e911"
+        },
+        {
+          "text": "；它是不是由定義算出，看規格裡的名詞有沒有寫 definedBy："
+        },
+        {
+          "value": "01a2bbcd-a148-7567-a7b7-3fb4ec6b193c"
         }
       ]
     }

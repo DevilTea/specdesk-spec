@@ -1,5 +1,73 @@
 {
   "expression": {
+    "formulas": {
+      "01a2bbcd-9b25-7755-a8b1-a85744f7dc4a": {
+        "expression": {
+          "condition": {
+            "args": [
+              {
+                "follow": [
+                  "01a2bbcd-8e1b-713a-9bf9-41b60348167c"
+                ],
+                "noun": "01a2bbcd-8dee-7320-a733-c21e188ef308"
+              }
+            ],
+            "op": "isPresent"
+          },
+          "else": {
+            "follow": [
+              "01a2bbcd-8e1b-7139-b525-fa92dc97782b"
+            ],
+            "noun": "01a2bbcd-8dee-7320-a733-c21e188ef308"
+          },
+          "op": "if",
+          "then": {
+            "follow": [
+              "01a2bbcd-8e1b-713a-9bf9-41b60348167c"
+            ],
+            "noun": "01a2bbcd-8dee-7320-a733-c21e188ef308"
+          }
+        },
+        "key": "leftShapeUsed",
+        "title": "左邊用的那一份欄位",
+        "type": {
+          "type": "text"
+        }
+      },
+      "01a2bbcd-9b25-7756-b91c-ef9a61ee8611": {
+        "expression": {
+          "condition": {
+            "args": [
+              {
+                "follow": [
+                  "01a2bbcd-8e1b-713c-8001-27d37e97bab3"
+                ],
+                "noun": "01a2bbcd-8dee-7321-a94b-172c198b2c16"
+              }
+            ],
+            "op": "isPresent"
+          },
+          "else": {
+            "follow": [
+              "01a2bbcd-8e1b-713b-94e7-47a0202a619e"
+            ],
+            "noun": "01a2bbcd-8dee-7321-a94b-172c198b2c16"
+          },
+          "op": "if",
+          "then": {
+            "follow": [
+              "01a2bbcd-8e1b-713c-8001-27d37e97bab3"
+            ],
+            "noun": "01a2bbcd-8dee-7321-a94b-172c198b2c16"
+          }
+        },
+        "key": "rightShapeUsed",
+        "title": "右邊用的那一份欄位",
+        "type": {
+          "type": "text"
+        }
+      }
+    },
     "predicates": {
       "01a2b263-315e-750f-b224-732bea0f718e": {
         "key": "shapesAreSameType",
@@ -18,7 +86,7 @@
     }
   },
   "id": "01a2b262-d3c1-7215-9bb5-da1d88ed84a5",
-  "notes": "出處：11 §2「型別相同」：record〔共識：D504 (1)〕、清單〔共識：D508 (3)〕；分級〔推得：D472〕。欄位依 ID 認，和 enum 的值相同（D358），所以同一個名詞裡各自寫的兩份 { city, street } 也是不同的型別。放寬過的和嚴格的能不能互相代入，見 Feature「收進來的資料」。",
+  "notes": "出處：11 §2「型別相同」：record〔共識：D504 (1)〕、清單〔共識：D508 (3)〕；分級〔推得：D472〕。欄位依 ID 認，和 enum 的值相同（D358），所以同一個名詞裡各自寫的兩份 { city, street } 也是不同的型別。放寬過的和嚴格的能不能互相代入，見 Feature「收進來的資料」。用的是哪一份由公式 leftShapeUsed 和 rightShapeUsed 算出：沿用名詞時是那個名詞的，沒有沿用時是自己寫的。",
   "parent": "01a2b262-d3c1-71fb-8554-3bc8c2656ad3",
   "rank": "a8",
   "statement": [

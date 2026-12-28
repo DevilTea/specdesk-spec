@@ -133,6 +133,81 @@
         "type": {
           "noun": "01a2b253-86ba-7355-a6f5-bc8f17973167"
         }
+      },
+      "01a2bbcd-9b25-7758-b3c8-298e2940a432": {
+        "expression": {
+          "as": "u",
+          "list": "01a2bbcd-8dee-7322-8427-6bc32b2dfac0",
+          "of": {
+            "record": {
+              "01a2b253-a9a0-772d-a7c7-a8939ca0e37a": {
+                "field": "01a2bbcd-8e1f-732e-8e0e-a1e2601a3f41",
+                "of": "u"
+              },
+              "01a2b253-a9a0-772e-8fd2-f7d42663df15": {
+                "field": "01a2bbcd-8e1f-7331-873f-de6f9e4226c1",
+                "of": "u"
+              },
+              "01a2b253-a9a0-772f-9173-4c842acaa008": {
+                "condition": {
+                  "args": [
+                    {
+                      "field": "01a2bbcd-8e1f-7332-a594-f8cd9fa0c0a9",
+                      "of": "u"
+                    }
+                  ],
+                  "op": "isPresent"
+                },
+                "else": {
+                  "absent": true
+                },
+                "op": "if",
+                "then": {
+                  "field": "01a2bbcd-8e1f-7332-a594-f8cd9fa0c0a9",
+                  "of": "u"
+                }
+              }
+            }
+          },
+          "op": "collect",
+          "where": {
+            "args": [
+              {
+                "args": [
+                  {
+                    "field": "01a2bbcd-8e1f-7330-97d1-632f84f03bf5",
+                    "of": "u"
+                  },
+                  {
+                    "noun": "01a2bbcd-8dee-731f-a361-dfff39759e71"
+                  }
+                ],
+                "op": "eq"
+              },
+              {
+                "args": [
+                  {
+                    "field": "01a2bbcd-8e1f-732f-93ff-ea27729db290",
+                    "of": "u"
+                  },
+                  {
+                    "literal": {
+                      "type": "boolean",
+                      "value": false
+                    }
+                  }
+                ],
+                "op": "eq"
+              }
+            ],
+            "op": "all"
+          }
+        },
+        "key": "usesOfLookedUpNoun",
+        "title": "要看的名詞在各個操作裡的用法",
+        "type": {
+          "noun": "01a2b253-86ba-7355-a6f5-bc8f17973167"
+        }
       }
     },
     "properties": {
@@ -197,7 +272,7 @@
     }
   },
   "id": "01a2b253-86ba-7363-99a1-c2f0cf502cb6",
-  "notes": "出處：11 §2「操作」〔共識：D515 (2)〕，是資料不一致；兩邊都報〔推得：D515、D472〕，所以改哪一邊、交接帶到哪一邊都看得到。同一個操作又回傳又改是欄位的組合不允許，寫入拒絕，見 Rule「回傳的名詞只屬於這一次呼叫」。好幾個操作可以回傳同一個名詞。例子：「建立匯出」回傳「下載代碼」，要記下最後用過的代碼，另外寫一個名詞。",
+  "notes": "出處：11 §2「操作」〔共識：D515 (2)〕，是資料不一致；兩邊都報〔推得：D515、D472〕，所以改哪一邊、交接帶到哪一邊都看得到。同一個操作又回傳又改是欄位的組合不允許，寫入拒絕，見 Rule「回傳的名詞只屬於這一次呼叫」。好幾個操作可以回傳同一個名詞。例子：「建立匯出」回傳「下載代碼」，要記下最後用過的代碼，另外寫一個名詞。名詞 nounUsesInOperations 怎麼從每個操作列出的名詞得到，由公式 usesOfLookedUpNoun 檢查。",
   "parent": "01a2b253-86ba-735f-a040-0af80cd40394",
   "rank": "a3",
   "statement": [

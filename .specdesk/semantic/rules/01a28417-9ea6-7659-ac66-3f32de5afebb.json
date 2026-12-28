@@ -1,66 +1,187 @@
 {
   "expression": {
     "predicates": {
-      "01a2b660-2991-714f-880f-3b4dc3c99898": {
-        "key": "addedRelationsAreDistinct",
+      "01a2bbcd-9b25-7757-9be3-0ae324ce7e70": {
+        "key": "noRelationIsAddedTwice",
         "predicate": {
-          "as": "a",
+          "as": "n",
           "holds": {
             "args": [
               {
-                "as": "b",
-                "list": "01a2b65f-e7d8-72ad-94a4-787db857e7c3",
-                "op": "count",
-                "where": {
-                  "args": [
-                    {
+                "args": [
+                  {
+                    "as": "a",
+                    "list": "01a2bbc0-715d-70e0-84d0-5e4fde808149",
+                    "op": "count",
+                    "where": {
                       "args": [
                         {
-                          "field": "01a2b660-0cc0-7791-85fb-bd0ade526be8",
-                          "of": "b"
+                          "args": [
+                            {
+                              "field": "01a2bbc0-71be-7492-9846-b6e42ae3ebc5",
+                              "of": "a"
+                            },
+                            {
+                              "field": "01a2bbc0-71be-7492-9846-b6e42ae3ebc5",
+                              "of": "n"
+                            }
+                          ],
+                          "op": "eq"
                         },
                         {
-                          "field": "01a2b660-0cc0-7791-85fb-bd0ade526be8",
-                          "of": "a"
-                        }
-                      ],
-                      "op": "eq"
-                    },
-                    {
-                      "args": [
-                        {
-                          "field": "01a2b660-0cc0-7792-8a2b-1f90e04d28c1",
-                          "of": "b"
+                          "args": [
+                            {
+                              "field": "01a2bbc0-71be-7493-9884-549308e93b39",
+                              "of": "a"
+                            },
+                            {
+                              "field": "01a2bbc0-71be-7493-9884-549308e93b39",
+                              "of": "n"
+                            }
+                          ],
+                          "op": "eq"
                         },
                         {
-                          "field": "01a2b660-0cc0-7792-8a2b-1f90e04d28c1",
-                          "of": "a"
+                          "args": [
+                            {
+                              "field": "01a2bbc0-71be-7494-a1e0-431116370328",
+                              "of": "a"
+                            },
+                            {
+                              "field": "01a2bbc0-71be-7494-a1e0-431116370328",
+                              "of": "n"
+                            }
+                          ],
+                          "op": "eq"
                         }
                       ],
-                      "op": "eq"
+                      "op": "all"
                     }
-                  ],
-                  "op": "all"
-                }
+                  },
+                  {
+                    "literal": {
+                      "type": "integer",
+                      "value": "1"
+                    }
+                  }
+                ],
+                "op": "eq"
               },
               {
-                "literal": {
-                  "type": "integer",
-                  "value": "1"
-                }
+                "args": [
+                  {
+                    "as": "a",
+                    "list": "01a2bbc0-715d-70e0-84d0-5e4fde808149",
+                    "op": "count",
+                    "where": {
+                      "args": [
+                        {
+                          "args": [
+                            {
+                              "field": "01a2bbc0-71be-7492-9846-b6e42ae3ebc5",
+                              "of": "a"
+                            },
+                            {
+                              "field": "01a2bbc0-71be-7492-9846-b6e42ae3ebc5",
+                              "of": "n"
+                            }
+                          ],
+                          "op": "eq"
+                        },
+                        {
+                          "args": [
+                            {
+                              "field": "01a2bbc0-71be-7493-9884-549308e93b39",
+                              "of": "a"
+                            },
+                            {
+                              "field": "01a2bbc0-71be-7493-9884-549308e93b39",
+                              "of": "n"
+                            }
+                          ],
+                          "op": "eq"
+                        },
+                        {
+                          "args": [
+                            {
+                              "field": "01a2bbc0-71be-7494-a1e0-431116370328",
+                              "of": "a"
+                            },
+                            {
+                              "field": "01a2bbc0-71be-7494-a1e0-431116370328",
+                              "of": "n"
+                            }
+                          ],
+                          "op": "eq"
+                        }
+                      ],
+                      "op": "all"
+                    }
+                  },
+                  {
+                    "as": "b",
+                    "list": "01a2b411-ce6b-71a0-95bb-46205e358258",
+                    "op": "count",
+                    "where": {
+                      "args": [
+                        {
+                          "args": [
+                            {
+                              "field": "01a2b412-79e5-779f-9f68-16a23262e9f0",
+                              "of": "b"
+                            },
+                            {
+                              "field": "01a2bbc0-71be-7492-9846-b6e42ae3ebc5",
+                              "of": "n"
+                            }
+                          ],
+                          "op": "eq"
+                        },
+                        {
+                          "args": [
+                            {
+                              "field": "01a2b412-79e6-724f-aaeb-f1c04c07d029",
+                              "of": "b"
+                            },
+                            {
+                              "field": "01a2bbc0-71be-7493-9884-549308e93b39",
+                              "of": "n"
+                            }
+                          ],
+                          "op": "eq"
+                        },
+                        {
+                          "args": [
+                            {
+                              "field": "01a2b412-79e6-7250-83a3-9a2144d42997",
+                              "of": "b"
+                            },
+                            {
+                              "field": "01a2bbc0-71be-7494-a1e0-431116370328",
+                              "of": "n"
+                            }
+                          ],
+                          "op": "eq"
+                        }
+                      ],
+                      "op": "all"
+                    }
+                  }
+                ],
+                "op": "lte"
               }
             ],
-            "op": "eq"
+            "op": "any"
           },
-          "list": "01a2b65f-e7d8-72ad-94a4-787db857e7c3",
+          "list": "01a2bbc0-715d-70e0-84d0-5e4fde808149",
           "op": "forall"
         },
-        "title": "新加的關係沒有重複"
+        "title": "沒有新加的關係重複"
       }
     }
   },
   "id": "01a28417-9ea6-7659-ac66-3f32de5afebb",
-  "notes": "出處：11 §2「寫入時就拒絕的錯誤」〔推得：D110、D250〕：同一個關係重複，只檢查這次寫入新加的關係。 D472 之後照舊：同一個資源裡的重複是 A 級。",
+  "notes": "出處：11 §2「寫入時就拒絕的錯誤」〔推得：D110、D250〕：同一個關係重複，只檢查這次寫入新加的關係。 D472 之後照舊：同一個資源裡的重複是 A 級。由 Predicate noRelationIsAddedTwice 檢查：寫入之後有重複，而且比原本多，才是這次新加的；同步帶進來、這次沒有多寫的不擋。",
   "parent": "01a28417-9ea6-7654-beab-931ef4bfb31a",
   "rank": "a2",
   "statement": [

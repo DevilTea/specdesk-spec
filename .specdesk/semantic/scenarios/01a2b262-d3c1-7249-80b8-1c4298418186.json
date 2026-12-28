@@ -9,9 +9,7 @@
         "source": {
           "predicate": "01a2b263-315e-750f-b224-732bea0f718e"
         }
-      }
-    ],
-    "inputs": [
+      },
       {
         "id": "01a2b263-404d-7604-b4b2-34a2fce98b67",
         "source": {
@@ -25,89 +23,148 @@
         }
       }
     ],
+    "inputs": [
+      {
+        "id": "01a2bbcd-a14c-72fa-9012-d75a33adeec0",
+        "source": {
+          "noun": "01a2bbcd-8dee-7320-a733-c21e188ef308"
+        }
+      },
+      {
+        "id": "01a2bbcd-a14c-72fb-b530-c51d2c891e88",
+        "source": {
+          "noun": "01a2bbcd-8dee-7321-a94b-172c198b2c16"
+        }
+      }
+    ],
     "rows": [
       {
         "expect": {
+          "01a2b263-404d-7604-b4b2-34a2fce98b67": "寄件地址",
+          "01a2b263-404d-7605-a196-39213af14e63": "收件地址",
           "01a2b263-404d-7606-b551-c29feb8b67ad": false
         },
         "id": "01a2b263-404d-7607-8775-550f1532a060",
         "source": "requirement",
         "title": "寄件地址和收件地址各自寫 city、street",
         "values": {
-          "01a2b263-404d-7604-b4b2-34a2fce98b67": "寄件地址",
-          "01a2b263-404d-7605-a196-39213af14e63": "收件地址"
+          "01a2bbcd-a14c-72fa-9012-d75a33adeec0": {
+            "01a2bbcd-8e1b-7139-b525-fa92dc97782b": "寄件地址"
+          },
+          "01a2bbcd-a14c-72fb-b530-c51d2c891e88": {
+            "01a2bbcd-8e1b-713b-94e7-47a0202a619e": "收件地址"
+          }
         }
       },
       {
         "expect": {
+          "01a2b263-404d-7604-b4b2-34a2fce98b67": "地址",
+          "01a2b263-404d-7605-a196-39213af14e63": "地址",
           "01a2b263-404d-7606-b551-c29feb8b67ad": true
         },
         "id": "01a2b263-404d-7608-9875-8a022f76c9d1",
         "source": "requirement",
         "title": "寄件地址和收件地址都用 { noun } 沿用「地址」",
         "values": {
-          "01a2b263-404d-7604-b4b2-34a2fce98b67": "地址",
-          "01a2b263-404d-7605-a196-39213af14e63": "地址"
+          "01a2bbcd-a14c-72fa-9012-d75a33adeec0": {
+            "01a2bbcd-8e1b-7139-b525-fa92dc97782b": "寄件地址",
+            "01a2bbcd-8e1b-713a-9bf9-41b60348167c": "地址"
+          },
+          "01a2bbcd-a14c-72fb-b530-c51d2c891e88": {
+            "01a2bbcd-8e1b-713b-94e7-47a0202a619e": "收件地址",
+            "01a2bbcd-8e1b-713c-8001-27d37e97bab3": "地址"
+          }
         }
       },
       {
         "expect": {
+          "01a2b263-404d-7604-b4b2-34a2fce98b67": "購物車",
+          "01a2b263-404d-7605-a196-39213af14e63": "訂單明細",
           "01a2b263-404d-7606-b551-c29feb8b67ad": false
         },
         "id": "01a2b263-404d-7609-a896-548515876356",
         "source": "requirement",
         "title": "購物車和訂單明細各自寫 sku、qty 的清單",
         "values": {
-          "01a2b263-404d-7604-b4b2-34a2fce98b67": "購物車",
-          "01a2b263-404d-7605-a196-39213af14e63": "訂單明細"
+          "01a2bbcd-a14c-72fa-9012-d75a33adeec0": {
+            "01a2bbcd-8e1b-7139-b525-fa92dc97782b": "購物車"
+          },
+          "01a2bbcd-a14c-72fb-b530-c51d2c891e88": {
+            "01a2bbcd-8e1b-713b-94e7-47a0202a619e": "訂單明細"
+          }
         }
       },
       {
         "expect": {
+          "01a2b263-404d-7604-b4b2-34a2fce98b67": "購物車",
+          "01a2b263-404d-7605-a196-39213af14e63": "購物車",
           "01a2b263-404d-7606-b551-c29feb8b67ad": true
         },
         "id": "01a2b263-404d-760a-9314-9600d2574070",
         "source": "requirement",
         "title": "訂單明細沿用清單名詞「購物車」",
         "values": {
-          "01a2b263-404d-7604-b4b2-34a2fce98b67": "購物車",
-          "01a2b263-404d-7605-a196-39213af14e63": "購物車"
+          "01a2bbcd-a14c-72fa-9012-d75a33adeec0": {
+            "01a2bbcd-8e1b-7139-b525-fa92dc97782b": "購物車"
+          },
+          "01a2bbcd-a14c-72fb-b530-c51d2c891e88": {
+            "01a2bbcd-8e1b-713b-94e7-47a0202a619e": "訂單明細",
+            "01a2bbcd-8e1b-713c-8001-27d37e97bab3": "購物車"
+          }
         }
       },
       {
         "expect": {
+          "01a2b263-404d-7604-b4b2-34a2fce98b67": "order 的 billTo",
+          "01a2b263-404d-7605-a196-39213af14e63": "order 的 shipTo",
           "01a2b263-404d-7606-b551-c29feb8b67ad": false
         },
         "id": "01a2b272-ead2-71aa-82bf-63b3850a7f62",
         "source": "requirement",
         "title": "order 的 billTo 和 shipTo 各自直接寫 city、street",
         "values": {
-          "01a2b263-404d-7604-b4b2-34a2fce98b67": "order 的 billTo",
-          "01a2b263-404d-7605-a196-39213af14e63": "order 的 shipTo"
+          "01a2bbcd-a14c-72fa-9012-d75a33adeec0": {
+            "01a2bbcd-8e1b-7139-b525-fa92dc97782b": "order 的 billTo"
+          },
+          "01a2bbcd-a14c-72fb-b530-c51d2c891e88": {
+            "01a2bbcd-8e1b-713b-94e7-47a0202a619e": "order 的 shipTo"
+          }
         }
       },
       {
         "expect": {
+          "01a2b263-404d-7604-b4b2-34a2fce98b67": "order 的 lines",
+          "01a2b263-404d-7605-a196-39213af14e63": "order 的 gifts",
           "01a2b263-404d-7606-b551-c29feb8b67ad": false
         },
         "id": "01a2b272-ead2-71ab-907e-0ecaa397dd5b",
         "source": "requirement",
         "title": "order 的 lines 和 gifts 各自直接寫 sku、qty 的清單",
         "values": {
-          "01a2b263-404d-7604-b4b2-34a2fce98b67": "order 的 lines",
-          "01a2b263-404d-7605-a196-39213af14e63": "order 的 gifts"
+          "01a2bbcd-a14c-72fa-9012-d75a33adeec0": {
+            "01a2bbcd-8e1b-7139-b525-fa92dc97782b": "order 的 lines"
+          },
+          "01a2bbcd-a14c-72fb-b530-c51d2c891e88": {
+            "01a2bbcd-8e1b-713b-94e7-47a0202a619e": "order 的 gifts"
+          }
         }
       },
       {
         "expect": {
+          "01a2b263-404d-7604-b4b2-34a2fce98b67": "order 的 billTo",
+          "01a2b263-404d-7605-a196-39213af14e63": "order 的 billTo",
           "01a2b263-404d-7606-b551-c29feb8b67ad": true
         },
         "id": "01a2b272-ead2-71ac-b3ba-5babc9504e64",
         "source": "derived",
         "title": "order 的 billTo 和它自己比",
         "values": {
-          "01a2b263-404d-7604-b4b2-34a2fce98b67": "order 的 billTo",
-          "01a2b263-404d-7605-a196-39213af14e63": "order 的 billTo"
+          "01a2bbcd-a14c-72fa-9012-d75a33adeec0": {
+            "01a2bbcd-8e1b-7139-b525-fa92dc97782b": "order 的 billTo"
+          },
+          "01a2bbcd-a14c-72fb-b530-c51d2c891e88": {
+            "01a2bbcd-8e1b-713b-94e7-47a0202a619e": "order 的 billTo"
+          }
         }
       }
     ]
@@ -129,6 +186,25 @@
         },
         {
           "text": "」那一份，兩份看起來一樣"
+        }
+      ]
+    },
+    {
+      "text": [
+        {
+          "text": "左邊寫在哪裡、沿用哪個名詞："
+        },
+        {
+          "value": "01a2bbcd-a14c-72fa-9012-d75a33adeec0"
+        },
+        {
+          "text": "；右邊："
+        },
+        {
+          "value": "01a2bbcd-a14c-72fb-b530-c51d2c891e88"
+        },
+        {
+          "text": "。有沿用時，用的是那個名詞的欄位"
         }
       ]
     }
