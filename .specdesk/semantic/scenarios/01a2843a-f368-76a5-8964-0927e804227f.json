@@ -2,11 +2,139 @@
   "demonstrates": [
     "01a2843a-f368-7686-89d9-fe859bfa9689"
   ],
+  "examples": {
+    "expects": [
+      {
+        "id": "01a2bbe9-45bb-741a-ae14-e6099264bb59",
+        "source": {
+          "predicate": "01a2bbe9-3ece-73dd-abe0-02b8d7cbaeeb"
+        }
+      }
+    ],
+    "inputs": [
+      {
+        "id": "01a2bbe9-45bb-7418-b98d-fb54b13f1354",
+        "source": {
+          "noun": "01a2b3f4-4c96-710c-bc7d-9877a8a2a52e"
+        }
+      },
+      {
+        "id": "01a2bbe9-45bb-7419-a404-da0cc22bacd1",
+        "source": {
+          "noun": "01a2bbe9-32ef-77a2-a69d-21b6ce91db81"
+        }
+      }
+    ],
+    "rows": [
+      {
+        "expect": {
+          "01a2bbe9-45bb-741a-ae14-e6099264bb59": true
+        },
+        "id": "01a2bbe9-45bb-741b-ac25-01f1c1794eb9",
+        "source": "requirement",
+        "title": "都是欄",
+        "values": {
+          "01a2bbe9-45bb-7418-b98d-fb54b13f1354": [
+            {
+              "01a2b3f4-4ef0-71f1-ae47-4b840b48c84e": "subtotal",
+              "01a2b3f4-4ef0-71f2-94ac-dcad1f3294cc": "n-1",
+              "01a2b3f4-4ef0-71f3-b5f3-8f129c314393": "01a2b3f4-4ef1-7208-acef-00434703e6d0",
+              "01a2b3f4-4ef0-71f4-a5d7-7aa8ba9b4001": "01a2b2bc-9224-7268-bac4-2bc84e6ec375"
+            },
+            {
+              "01a2b3f4-4ef0-71f1-ae47-4b840b48c84e": "shipping",
+              "01a2b3f4-4ef0-71f2-94ac-dcad1f3294cc": "n-2",
+              "01a2b3f4-4ef0-71f3-b5f3-8f129c314393": "01a2b3f4-4ef1-7208-acef-00434703e6d0",
+              "01a2b3f4-4ef0-71f4-a5d7-7aa8ba9b4001": "01a2b2bc-9224-7268-bac4-2bc84e6ec375"
+            }
+          ],
+          "01a2bbe9-45bb-7419-a404-da0cc22bacd1": [
+            {
+              "01a2bbe9-333b-70e2-bf14-b31ede25f7b6": "1",
+              "01a2bbe9-333b-70e3-9a03-cf02e72b182c": "subtotal"
+            },
+            {
+              "01a2bbe9-333b-70e2-bf14-b31ede25f7b6": "1",
+              "01a2bbe9-333b-70e3-9a03-cf02e72b182c": "shipping"
+            }
+          ]
+        }
+      },
+      {
+        "expect": {
+          "01a2bbe9-45bb-741a-ae14-e6099264bb59": false
+        },
+        "id": "01a2bbe9-45bb-741c-8f9a-4083e60301e7",
+        "source": "requirement",
+        "title": "第二列寫了不是欄的 key",
+        "values": {
+          "01a2bbe9-45bb-7418-b98d-fb54b13f1354": [
+            {
+              "01a2b3f4-4ef0-71f1-ae47-4b840b48c84e": "subtotal",
+              "01a2b3f4-4ef0-71f2-94ac-dcad1f3294cc": "n-1",
+              "01a2b3f4-4ef0-71f3-b5f3-8f129c314393": "01a2b3f4-4ef1-7208-acef-00434703e6d0",
+              "01a2b3f4-4ef0-71f4-a5d7-7aa8ba9b4001": "01a2b2bc-9224-7268-bac4-2bc84e6ec375"
+            },
+            {
+              "01a2b3f4-4ef0-71f1-ae47-4b840b48c84e": "shipping",
+              "01a2b3f4-4ef0-71f2-94ac-dcad1f3294cc": "n-2",
+              "01a2b3f4-4ef0-71f3-b5f3-8f129c314393": "01a2b3f4-4ef1-7208-acef-00434703e6d0",
+              "01a2b3f4-4ef0-71f4-a5d7-7aa8ba9b4001": "01a2b2bc-9224-7268-bac4-2bc84e6ec375"
+            }
+          ],
+          "01a2bbe9-45bb-7419-a404-da0cc22bacd1": [
+            {
+              "01a2bbe9-333b-70e2-bf14-b31ede25f7b6": "1",
+              "01a2bbe9-333b-70e3-9a03-cf02e72b182c": "subtotal"
+            },
+            {
+              "01a2bbe9-333b-70e2-bf14-b31ede25f7b6": "2",
+              "01a2bbe9-333b-70e3-9a03-cf02e72b182c": "coupon"
+            }
+          ]
+        }
+      },
+      {
+        "expect": {
+          "01a2bbe9-45bb-741a-ae14-e6099264bb59": true
+        },
+        "id": "01a2bbe9-45bb-741d-8e79-e4b791611915",
+        "source": "requirement",
+        "title": "一格都沒有寫",
+        "values": {
+          "01a2bbe9-45bb-7418-b98d-fb54b13f1354": [
+            {
+              "01a2b3f4-4ef0-71f1-ae47-4b840b48c84e": "subtotal",
+              "01a2b3f4-4ef0-71f2-94ac-dcad1f3294cc": "n-1",
+              "01a2b3f4-4ef0-71f3-b5f3-8f129c314393": "01a2b3f4-4ef1-7208-acef-00434703e6d0",
+              "01a2b3f4-4ef0-71f4-a5d7-7aa8ba9b4001": "01a2b2bc-9224-7268-bac4-2bc84e6ec375"
+            },
+            {
+              "01a2b3f4-4ef0-71f1-ae47-4b840b48c84e": "shipping",
+              "01a2b3f4-4ef0-71f2-94ac-dcad1f3294cc": "n-2",
+              "01a2b3f4-4ef0-71f3-b5f3-8f129c314393": "01a2b3f4-4ef1-7208-acef-00434703e6d0",
+              "01a2b3f4-4ef0-71f4-a5d7-7aa8ba9b4001": "01a2b2bc-9224-7268-bac4-2bc84e6ec375"
+            }
+          ],
+          "01a2bbe9-45bb-7419-a404-da0cc22bacd1": []
+        }
+      }
+    ]
+  },
   "given": [
     {
       "text": [
         {
-          "text": "名詞 quantity 和 coupon"
+          "text": "例子表的欄是 "
+        },
+        {
+          "value": "01a2bbe9-45bb-7418-b98d-fb54b13f1354"
+        },
+        {
+          "text": "，列寫的格子是 "
+        },
+        {
+          "value": "01a2bbe9-45bb-7419-a404-da0cc22bacd1"
         }
       ]
     }
@@ -16,7 +144,10 @@
     {
       "text": [
         {
-          "text": "整批寫入拒絕"
+          "text": "可以存："
+        },
+        {
+          "value": "01a2bbe9-45bb-741a-ae14-e6099264bb59"
         }
       ]
     }
@@ -26,7 +157,7 @@
     {
       "text": [
         {
-          "text": "Agent 寫入一個 Scenario，例子表的輸入欄只有 quantity，一列的 values 寫了 quantity 和 coupon"
+          "text": "Agent 寫入這個 Scenario"
         }
       ]
     }

@@ -1,6 +1,63 @@
 {
+  "expression": {
+    "formulas": {
+      "01a2bbe9-3ece-73d1-bd77-31a23f0d3675": {
+        "expression": {
+          "literal": {
+            "of": "integer",
+            "type": "set",
+            "values": [
+              "10",
+              "11",
+              "12",
+              "13",
+              "133",
+              "8232",
+              "8233"
+            ]
+          }
+        },
+        "key": "lineBreakCodePoints",
+        "title": "換行字元的碼位",
+        "type": {
+          "of": {
+            "type": "integer"
+          },
+          "type": "set"
+        }
+      }
+    },
+    "predicates": {
+      "01a2bbe9-3ece-73d2-a2a7-6e2f5a188cdb": {
+        "key": "staysOnOneLine",
+        "predicate": {
+          "as": "c",
+          "holds": {
+            "args": [
+              {
+                "args": [
+                  {
+                    "formula": "01a2bbe9-3ece-73d1-bd77-31a23f0d3675"
+                  },
+                  {
+                    "field": "01a2bbe9-3339-714c-93a6-69d9ec2f2611",
+                    "of": "c"
+                  }
+                ],
+                "op": "contains"
+              }
+            ],
+            "op": "not"
+          },
+          "list": "01a2bbe9-32ef-7799-9c09-e1892c597426",
+          "op": "forall"
+        },
+        "title": "只有一行"
+      }
+    }
+  },
   "id": "01a28439-d0c1-731b-983e-b2075e8e79b2",
-  "notes": "出處：11 §2「沿用 spec-tool 的結構驗證」〔推得：D165〕。「一行」不含任何 Unicode 強制斷行字元；spec-tool 只拒絕其中的 CR、LF、U+2028、U+2029，specdesk 範圍較大。",
+  "notes": "出處：11 §2「沿用 spec-tool 的結構驗證」〔推得：D165〕。「一行」不含任何 Unicode 強制斷行字元；spec-tool 只拒絕其中的 CR、LF、U+2028、U+2029，specdesk 範圍較大。步驟的文字片段和例子列的 title 用同一組換行字元。",
   "parent": "01a28439-d0c0-71f9-ac3c-b9f14048a576",
   "rank": "a0",
   "statement": [

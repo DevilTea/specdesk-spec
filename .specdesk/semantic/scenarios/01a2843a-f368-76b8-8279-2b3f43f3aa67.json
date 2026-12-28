@@ -2,11 +2,202 @@
   "demonstrates": [
     "01a2843a-f368-7699-9425-9538636945fa"
   ],
+  "examples": {
+    "expects": [
+      {
+        "id": "01a2bbe9-45bc-721c-b944-5f3570ab0d58",
+        "source": {
+          "predicate": "01a2bbe9-3ece-73e2-bd32-00493a95b74c"
+        }
+      }
+    ],
+    "inputs": [
+      {
+        "id": "01a2bbe9-45bc-721a-8446-fed359862b95",
+        "source": {
+          "noun": "01a2bbe9-32ef-77ab-bb75-89b7eed81ea8"
+        }
+      },
+      {
+        "id": "01a2bbe9-45bc-721b-904c-26d9c4b666d3",
+        "source": {
+          "noun": "01a2bbe9-32ef-77ac-bf99-3db9f9548c69"
+        }
+      }
+    ],
+    "rows": [
+      {
+        "expect": {
+          "01a2bbe9-45bc-721c-b944-5f3570ab0d58": true
+        },
+        "id": "01a2bbe9-45bc-721d-b7a5-70b5e47d50a6",
+        "source": "requirement",
+        "title": "都在",
+        "values": {
+          "01a2bbe9-45bc-721a-8446-fed359862b95": [
+            {
+              "01a2bbe9-333c-7215-8cbd-49f9391cc516": "訂單",
+              "01a2bbe9-333c-7216-ba07-af2cab5af95d": "",
+              "01a2bbe9-333c-7217-b27a-a6f0064ba039": "paid"
+            },
+            {
+              "01a2bbe9-333c-7215-8cbd-49f9391cc516": "出貨",
+              "01a2bbe9-333c-7216-ba07-af2cab5af95d": "倉庫",
+              "01a2bbe9-333c-7217-b27a-a6f0064ba039": "shipped"
+            }
+          ],
+          "01a2bbe9-45bc-721b-904c-26d9c4b666d3": [
+            {
+              "01a2bbe9-333c-7218-b427-075566482088": "1",
+              "01a2bbe9-333c-7219-a687-ac8474e717b9": "訂單",
+              "01a2bbe9-333c-721a-8a79-1f6ffe937d42": "",
+              "01a2bbe9-333c-721b-9aab-e318a241762e": "paid"
+            }
+          ]
+        }
+      },
+      {
+        "expect": {
+          "01a2bbe9-45bc-721c-b944-5f3570ab0d58": false
+        },
+        "id": "01a2bbe9-45bc-721e-9daf-5480dccb33e1",
+        "source": "requirement",
+        "title": "狀態被拿掉",
+        "values": {
+          "01a2bbe9-45bc-721a-8446-fed359862b95": [
+            {
+              "01a2bbe9-333c-7215-8cbd-49f9391cc516": "訂單",
+              "01a2bbe9-333c-7216-ba07-af2cab5af95d": "",
+              "01a2bbe9-333c-7217-b27a-a6f0064ba039": "paid"
+            },
+            {
+              "01a2bbe9-333c-7215-8cbd-49f9391cc516": "出貨",
+              "01a2bbe9-333c-7216-ba07-af2cab5af95d": "倉庫",
+              "01a2bbe9-333c-7217-b27a-a6f0064ba039": "shipped"
+            }
+          ],
+          "01a2bbe9-45bc-721b-904c-26d9c4b666d3": [
+            {
+              "01a2bbe9-333c-7218-b427-075566482088": "1",
+              "01a2bbe9-333c-7219-a687-ac8474e717b9": "訂單",
+              "01a2bbe9-333c-721a-8a79-1f6ffe937d42": "",
+              "01a2bbe9-333c-721b-9aab-e318a241762e": "shipped"
+            }
+          ]
+        }
+      },
+      {
+        "expect": {
+          "01a2bbe9-45bc-721c-b944-5f3570ab0d58": false
+        },
+        "id": "01a2bbe9-45bc-721f-a9c1-c9b0cd1d0556",
+        "source": "requirement",
+        "title": "第二列的狀態被拿掉",
+        "values": {
+          "01a2bbe9-45bc-721a-8446-fed359862b95": [
+            {
+              "01a2bbe9-333c-7215-8cbd-49f9391cc516": "訂單",
+              "01a2bbe9-333c-7216-ba07-af2cab5af95d": "",
+              "01a2bbe9-333c-7217-b27a-a6f0064ba039": "paid"
+            },
+            {
+              "01a2bbe9-333c-7215-8cbd-49f9391cc516": "出貨",
+              "01a2bbe9-333c-7216-ba07-af2cab5af95d": "倉庫",
+              "01a2bbe9-333c-7217-b27a-a6f0064ba039": "shipped"
+            }
+          ],
+          "01a2bbe9-45bc-721b-904c-26d9c4b666d3": [
+            {
+              "01a2bbe9-333c-7218-b427-075566482088": "1",
+              "01a2bbe9-333c-7219-a687-ac8474e717b9": "訂單",
+              "01a2bbe9-333c-721a-8a79-1f6ffe937d42": "",
+              "01a2bbe9-333c-721b-9aab-e318a241762e": "paid"
+            },
+            {
+              "01a2bbe9-333c-7218-b427-075566482088": "2",
+              "01a2bbe9-333c-7219-a687-ac8474e717b9": "訂單",
+              "01a2bbe9-333c-721a-8a79-1f6ffe937d42": "",
+              "01a2bbe9-333c-721b-9aab-e318a241762e": "shipped"
+            }
+          ]
+        }
+      },
+      {
+        "expect": {
+          "01a2bbe9-45bc-721c-b944-5f3570ab0d58": false
+        },
+        "id": "01a2bbe9-45bc-7220-8360-9147b9ba4a09",
+        "source": "requirement",
+        "title": "Lifecycle 不存在",
+        "values": {
+          "01a2bbe9-45bc-721a-8446-fed359862b95": [
+            {
+              "01a2bbe9-333c-7215-8cbd-49f9391cc516": "訂單",
+              "01a2bbe9-333c-7216-ba07-af2cab5af95d": "",
+              "01a2bbe9-333c-7217-b27a-a6f0064ba039": "paid"
+            },
+            {
+              "01a2bbe9-333c-7215-8cbd-49f9391cc516": "出貨",
+              "01a2bbe9-333c-7216-ba07-af2cab5af95d": "倉庫",
+              "01a2bbe9-333c-7217-b27a-a6f0064ba039": "shipped"
+            }
+          ],
+          "01a2bbe9-45bc-721b-904c-26d9c4b666d3": [
+            {
+              "01a2bbe9-333c-7218-b427-075566482088": "1",
+              "01a2bbe9-333c-7219-a687-ac8474e717b9": "退貨",
+              "01a2bbe9-333c-721a-8a79-1f6ffe937d42": "",
+              "01a2bbe9-333c-721b-9aab-e318a241762e": "paid"
+            }
+          ]
+        }
+      },
+      {
+        "expect": {
+          "01a2bbe9-45bc-721c-b944-5f3570ab0d58": false
+        },
+        "id": "01a2bbe9-45bc-7221-844b-b129f94f3fa6",
+        "source": "requirement",
+        "title": "member 不對",
+        "values": {
+          "01a2bbe9-45bc-721a-8446-fed359862b95": [
+            {
+              "01a2bbe9-333c-7215-8cbd-49f9391cc516": "訂單",
+              "01a2bbe9-333c-7216-ba07-af2cab5af95d": "",
+              "01a2bbe9-333c-7217-b27a-a6f0064ba039": "paid"
+            },
+            {
+              "01a2bbe9-333c-7215-8cbd-49f9391cc516": "出貨",
+              "01a2bbe9-333c-7216-ba07-af2cab5af95d": "倉庫",
+              "01a2bbe9-333c-7217-b27a-a6f0064ba039": "shipped"
+            }
+          ],
+          "01a2bbe9-45bc-721b-904c-26d9c4b666d3": [
+            {
+              "01a2bbe9-333c-7218-b427-075566482088": "1",
+              "01a2bbe9-333c-7219-a687-ac8474e717b9": "出貨",
+              "01a2bbe9-333c-721a-8a79-1f6ffe937d42": "門市",
+              "01a2bbe9-333c-721b-9aab-e318a241762e": "shipped"
+            }
+          ]
+        }
+      }
+    ]
+  },
   "given": [
     {
       "text": [
         {
-          "text": "Scenario S 的例子表有 Lifecycle「訂單」的狀態欄，一列寫狀態 shipped"
+          "text": "Lifecycle 現在有的狀態是 "
+        },
+        {
+          "value": "01a2bbe9-45bc-721a-8446-fed359862b95"
+        },
+        {
+          "text": "，列寫的是 "
+        },
+        {
+          "value": "01a2bbe9-45bc-721b-904c-26d9c4b666d3"
         }
       ]
     }
@@ -16,27 +207,16 @@
     {
       "text": [
         {
-          "text": "寫入成功"
-        }
-      ]
-    },
-    {
-      "text": [
+          "text": "沒有這種 error："
+        },
         {
-          "text": "validate 報 S 的狀態不存在的 error，擋 merge"
+          "value": "01a2bbe9-45bc-721c-b944-5f3570ab0d58"
         }
       ]
     }
   ],
   "title": "狀態欄的狀態不存在",
   "when": [
-    {
-      "text": [
-        {
-          "text": "Agent 從 Lifecycle「訂單」拿掉狀態 shipped"
-        }
-      ]
-    },
     {
       "text": [
         {

@@ -2,11 +2,257 @@
   "demonstrates": [
     "01a2843a-f368-7697-aa80-6186d48cf01b"
   ],
+  "examples": {
+    "expects": [
+      {
+        "id": "01a2bbe9-45bb-7430-b801-58596ddf6f96",
+        "source": {
+          "predicate": "01a2bbe9-3ece-73e0-b131-97a5ee7339ba"
+        }
+      }
+    ],
+    "inputs": [
+      {
+        "id": "01a2bbe9-45bb-742d-94fa-f5901330d7a6",
+        "source": {
+          "noun": "01a2bbe9-32ef-77a6-be69-bd3d07812348"
+        }
+      },
+      {
+        "id": "01a2bbe9-45bb-742e-8fbd-0cbdf6470ed6",
+        "source": {
+          "noun": "01a2bbe9-32ef-77a8-91aa-08271754cfc4"
+        }
+      },
+      {
+        "id": "01a2bbe9-45bb-742f-822d-1b6f128e6de3",
+        "source": {
+          "noun": "01a2bbe9-32ef-77a7-9747-7bf0e0c11928"
+        }
+      }
+    ],
+    "rows": [
+      {
+        "expect": {
+          "01a2bbe9-45bb-7430-b801-58596ddf6f96": false
+        },
+        "id": "01a2bbe9-45bb-7431-879b-c5d30d3a11a3",
+        "source": "requirement",
+        "title": "不是那個名詞的值",
+        "values": {
+          "01a2bbe9-45bb-742d-94fa-f5901330d7a6": {
+            "01a2bbe9-333b-70e7-b038-e2b5eca55e82": "01a2bbe9-333b-70ea-b9ec-22d62375978c"
+          },
+          "01a2bbe9-45bb-742e-8fbd-0cbdf6470ed6": [
+            {
+              "01a2bbe9-333b-70f2-b2e1-9772099c5401": "CARD"
+            },
+            {
+              "01a2bbe9-333b-70f2-b2e1-9772099c5401": "COD"
+            }
+          ],
+          "01a2bbe9-45bb-742f-822d-1b6f128e6de3": {
+            "01a2bbe9-333b-70ec-bb3d-65de7ea4a9ef": "01a2bbe9-333b-70ef-8788-3d424595d02c",
+            "01a2bbe9-333b-70f1-9632-64d6c610af63": "CHEQUE"
+          }
+        }
+      },
+      {
+        "expect": {
+          "01a2bbe9-45bb-7430-b801-58596ddf6f96": true
+        },
+        "id": "01a2bbe9-45bb-7432-96c2-925d555b9dba",
+        "source": "requirement",
+        "title": "是那個名詞的值",
+        "values": {
+          "01a2bbe9-45bb-742d-94fa-f5901330d7a6": {
+            "01a2bbe9-333b-70e7-b038-e2b5eca55e82": "01a2bbe9-333b-70ea-b9ec-22d62375978c"
+          },
+          "01a2bbe9-45bb-742e-8fbd-0cbdf6470ed6": [
+            {
+              "01a2bbe9-333b-70f2-b2e1-9772099c5401": "CARD"
+            },
+            {
+              "01a2bbe9-333b-70f2-b2e1-9772099c5401": "COD"
+            }
+          ],
+          "01a2bbe9-45bb-742f-822d-1b6f128e6de3": {
+            "01a2bbe9-333b-70ec-bb3d-65de7ea4a9ef": "01a2bbe9-333b-70ef-8788-3d424595d02c",
+            "01a2bbe9-333b-70f1-9632-64d6c610af63": "COD"
+          }
+        }
+      },
+      {
+        "expect": {
+          "01a2bbe9-45bb-7430-b801-58596ddf6f96": true
+        },
+        "id": "01a2bbe9-45bb-7433-a88f-c9e149b47c29",
+        "source": "requirement",
+        "title": "小數位數剛好",
+        "values": {
+          "01a2bbe9-45bb-742d-94fa-f5901330d7a6": {
+            "01a2bbe9-333b-70e7-b038-e2b5eca55e82": "01a2bbe9-333b-70e9-9be4-1b44cf89b252",
+            "01a2bbe9-333b-70eb-9350-5ebcf901ee1a": "2"
+          },
+          "01a2bbe9-45bb-742e-8fbd-0cbdf6470ed6": [],
+          "01a2bbe9-45bb-742f-822d-1b6f128e6de3": {
+            "01a2bbe9-333b-70ec-bb3d-65de7ea4a9ef": "01a2bbe9-333b-70ee-9463-c2068089701f",
+            "01a2bbe9-333b-70f0-85c9-f7723c792c68": "2"
+          }
+        }
+      },
+      {
+        "expect": {
+          "01a2bbe9-45bb-7430-b801-58596ddf6f96": true
+        },
+        "id": "01a2bbe9-45bb-7434-9a54-66e7fd8ced1b",
+        "source": "requirement",
+        "title": "整數，沒有小數",
+        "values": {
+          "01a2bbe9-45bb-742d-94fa-f5901330d7a6": {
+            "01a2bbe9-333b-70e7-b038-e2b5eca55e82": "01a2bbe9-333b-70e9-9be4-1b44cf89b252",
+            "01a2bbe9-333b-70eb-9350-5ebcf901ee1a": "0"
+          },
+          "01a2bbe9-45bb-742e-8fbd-0cbdf6470ed6": [],
+          "01a2bbe9-45bb-742f-822d-1b6f128e6de3": {
+            "01a2bbe9-333b-70ec-bb3d-65de7ea4a9ef": "01a2bbe9-333b-70ee-9463-c2068089701f"
+          }
+        }
+      },
+      {
+        "expect": {
+          "01a2bbe9-45bb-7430-b801-58596ddf6f96": false
+        },
+        "id": "01a2bbe9-45bb-7435-b596-bdeff20cb38c",
+        "source": "requirement",
+        "title": "型別沒有寫小數位數，值有一位",
+        "values": {
+          "01a2bbe9-45bb-742d-94fa-f5901330d7a6": {
+            "01a2bbe9-333b-70e7-b038-e2b5eca55e82": "01a2bbe9-333b-70e9-9be4-1b44cf89b252"
+          },
+          "01a2bbe9-45bb-742e-8fbd-0cbdf6470ed6": [],
+          "01a2bbe9-45bb-742f-822d-1b6f128e6de3": {
+            "01a2bbe9-333b-70ec-bb3d-65de7ea4a9ef": "01a2bbe9-333b-70ee-9463-c2068089701f",
+            "01a2bbe9-333b-70f0-85c9-f7723c792c68": "1"
+          }
+        }
+      },
+      {
+        "expect": {
+          "01a2bbe9-45bb-7430-b801-58596ddf6f96": false
+        },
+        "id": "01a2bbe9-45bb-7436-b30c-af0c3de85a66",
+        "source": "requirement",
+        "title": "enum 欄寫了數值",
+        "values": {
+          "01a2bbe9-45bb-742d-94fa-f5901330d7a6": {
+            "01a2bbe9-333b-70e7-b038-e2b5eca55e82": "01a2bbe9-333b-70ea-b9ec-22d62375978c"
+          },
+          "01a2bbe9-45bb-742e-8fbd-0cbdf6470ed6": [
+            {
+              "01a2bbe9-333b-70f2-b2e1-9772099c5401": "CARD"
+            }
+          ],
+          "01a2bbe9-45bb-742f-822d-1b6f128e6de3": {
+            "01a2bbe9-333b-70ec-bb3d-65de7ea4a9ef": "01a2bbe9-333b-70ee-9463-c2068089701f",
+            "01a2bbe9-333b-70f0-85c9-f7723c792c68": "0"
+          }
+        }
+      },
+      {
+        "expect": {
+          "01a2bbe9-45bb-7430-b801-58596ddf6f96": false
+        },
+        "id": "01a2bbe9-45bb-7437-8c31-c1cf67a01975",
+        "source": "requirement",
+        "title": "小數位數太多",
+        "values": {
+          "01a2bbe9-45bb-742d-94fa-f5901330d7a6": {
+            "01a2bbe9-333b-70e7-b038-e2b5eca55e82": "01a2bbe9-333b-70e9-9be4-1b44cf89b252",
+            "01a2bbe9-333b-70eb-9350-5ebcf901ee1a": "2"
+          },
+          "01a2bbe9-45bb-742e-8fbd-0cbdf6470ed6": [],
+          "01a2bbe9-45bb-742f-822d-1b6f128e6de3": {
+            "01a2bbe9-333b-70ec-bb3d-65de7ea4a9ef": "01a2bbe9-333b-70ee-9463-c2068089701f",
+            "01a2bbe9-333b-70f0-85c9-f7723c792c68": "3"
+          }
+        }
+      },
+      {
+        "expect": {
+          "01a2bbe9-45bb-7430-b801-58596ddf6f96": false
+        },
+        "id": "01a2bbe9-45bb-7438-9450-06544e03ba83",
+        "source": "requirement",
+        "title": "數值欄寫了真假",
+        "values": {
+          "01a2bbe9-45bb-742d-94fa-f5901330d7a6": {
+            "01a2bbe9-333b-70e7-b038-e2b5eca55e82": "01a2bbe9-333b-70e9-9be4-1b44cf89b252",
+            "01a2bbe9-333b-70eb-9350-5ebcf901ee1a": "0"
+          },
+          "01a2bbe9-45bb-742e-8fbd-0cbdf6470ed6": [],
+          "01a2bbe9-45bb-742f-822d-1b6f128e6de3": {
+            "01a2bbe9-333b-70ec-bb3d-65de7ea4a9ef": "01a2bbe9-333b-70ed-8eb3-33d2b6640013"
+          }
+        }
+      },
+      {
+        "expect": {
+          "01a2bbe9-45bb-7430-b801-58596ddf6f96": false
+        },
+        "id": "01a2bbe9-45bb-7439-815a-9af2997c4381",
+        "source": "requirement",
+        "title": "真假欄寫了數值",
+        "values": {
+          "01a2bbe9-45bb-742d-94fa-f5901330d7a6": {
+            "01a2bbe9-333b-70e7-b038-e2b5eca55e82": "01a2bbe9-333b-70e8-9ae3-efa19c5bcc7e"
+          },
+          "01a2bbe9-45bb-742e-8fbd-0cbdf6470ed6": [],
+          "01a2bbe9-45bb-742f-822d-1b6f128e6de3": {
+            "01a2bbe9-333b-70ec-bb3d-65de7ea4a9ef": "01a2bbe9-333b-70ee-9463-c2068089701f",
+            "01a2bbe9-333b-70f0-85c9-f7723c792c68": "0"
+          }
+        }
+      },
+      {
+        "expect": {
+          "01a2bbe9-45bb-7430-b801-58596ddf6f96": true
+        },
+        "id": "01a2bbe9-45bc-7213-a19e-233681245c52",
+        "source": "requirement",
+        "title": "真假欄寫了真假",
+        "values": {
+          "01a2bbe9-45bb-742d-94fa-f5901330d7a6": {
+            "01a2bbe9-333b-70e7-b038-e2b5eca55e82": "01a2bbe9-333b-70e8-9ae3-efa19c5bcc7e"
+          },
+          "01a2bbe9-45bb-742e-8fbd-0cbdf6470ed6": [],
+          "01a2bbe9-45bb-742f-822d-1b6f128e6de3": {
+            "01a2bbe9-333b-70ec-bb3d-65de7ea4a9ef": "01a2bbe9-333b-70ed-8eb3-33d2b6640013"
+          }
+        }
+      }
+    ]
+  },
   "given": [
     {
       "text": [
         {
-          "text": "enum 名詞 paymentMethod 有 CARD 和 COD"
+          "text": "欄要 "
+        },
+        {
+          "value": "01a2bbe9-45bb-742d-94fa-f5901330d7a6"
+        },
+        {
+          "text": "，enum 有的值是 "
+        },
+        {
+          "value": "01a2bbe9-45bb-742e-8fbd-0cbdf6470ed6"
+        },
+        {
+          "text": "；列寫了 "
+        },
+        {
+          "value": "01a2bbe9-45bb-742f-822d-1b6f128e6de3"
         }
       ]
     }
@@ -16,27 +262,16 @@
     {
       "text": [
         {
-          "text": "寫入成功"
-        }
-      ]
-    },
-    {
-      "text": [
+          "text": "沒有這種 error："
+        },
         {
-          "text": "validate 報值不屬於這個名詞的 error，擋 merge"
+          "value": "01a2bbe9-45bb-7430-b801-58596ddf6f96"
         }
       ]
     }
   ],
   "title": "值不是那個名詞的 enum 值",
   "when": [
-    {
-      "text": [
-        {
-          "text": "Agent 寫入一個 Scenario，例子表一列的 paymentMethod 寫 CASH"
-        }
-      ]
-    },
     {
       "text": [
         {

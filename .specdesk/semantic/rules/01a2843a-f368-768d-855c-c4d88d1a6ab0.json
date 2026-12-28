@@ -1,6 +1,113 @@
 {
+  "expression": {
+    "predicates": {
+      "01a2bbe9-3ece-73d9-9918-79f08015c390": {
+        "key": "rowIdsAreFree",
+        "predicate": {
+          "as": "r",
+          "holds": {
+            "args": [
+              {
+                "args": [
+                  {
+                    "args": [
+                      {
+                        "field": "01a2bbe9-3ece-73eb-be8c-ed5f592c0a5d",
+                        "of": "r"
+                      }
+                    ],
+                    "op": "isPresent"
+                  }
+                ],
+                "op": "not"
+              },
+              {
+                "args": [
+                  {
+                    "args": [
+                      {
+                        "as": "e",
+                        "holds": {
+                          "args": [
+                            {
+                              "field": "01a2bbe9-333a-7385-a7cc-a78ec2cad541",
+                              "of": "e"
+                            },
+                            {
+                              "field": "01a2bbe9-3ece-73eb-be8c-ed5f592c0a5d",
+                              "of": "r"
+                            }
+                          ],
+                          "op": "eq"
+                        },
+                        "list": "01a2bbe9-32ef-77a0-ad99-0bee0d2d2623",
+                        "op": "exists"
+                      }
+                    ],
+                    "op": "not"
+                  },
+                  {
+                    "args": [
+                      {
+                        "as": "o",
+                        "list": {
+                          "formula": "01a2bbe9-3ece-73da-9edf-9f70a5ca2ffc"
+                        },
+                        "op": "count",
+                        "where": {
+                          "args": [
+                            {
+                              "args": [
+                                {
+                                  "field": "01a2bbe9-3ece-73eb-be8c-ed5f592c0a5d",
+                                  "of": "o"
+                                }
+                              ],
+                              "op": "isPresent"
+                            },
+                            {
+                              "args": [
+                                {
+                                  "field": "01a2bbe9-3ece-73eb-be8c-ed5f592c0a5d",
+                                  "of": "o"
+                                },
+                                {
+                                  "field": "01a2bbe9-3ece-73eb-be8c-ed5f592c0a5d",
+                                  "of": "r"
+                                }
+                              ],
+                              "op": "eq"
+                            }
+                          ],
+                          "op": "all"
+                        }
+                      },
+                      {
+                        "literal": {
+                          "type": "integer",
+                          "value": "1"
+                        }
+                      }
+                    ],
+                    "op": "eq"
+                  }
+                ],
+                "op": "all"
+              }
+            ],
+            "op": "any"
+          },
+          "list": {
+            "formula": "01a2bbe9-3ece-73da-9edf-9f70a5ca2ffc"
+          },
+          "op": "forall"
+        },
+        "title": "取代之後的 ID 沒有別的元素在用，也不重複"
+      }
+    }
+  },
   "id": "01a2843a-f368-768d-855c-c4d88d1a6ab0",
-  "notes": "出處：11 §2「列的身分」〔共識：D356〕；D453（不能借用持有者範圍元素的 ID）。列 ID 的格式和其他元素相同（Rule 70d8）。",
+  "notes": "出處：11 §2「列的身分」〔共識：D356〕；D453（不能借用持有者範圍元素的 ID）。列 ID 的格式和其他元素相同（Rule 70d8）。重不重複看取代之後的 ID，由 Rule 01a2843a-f368-768e-9b29-efea40c61b41 的公式 rowsAfterReplace 算：帶的 ID 和沿用的 ID 相同也算重複〔推得：D250、D356〕。",
   "parent": "01a2843a-f368-767e-832d-93636801bf59",
   "rank": "aC",
   "statement": [

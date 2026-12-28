@@ -2,11 +2,106 @@
   "demonstrates": [
     "01a2843a-f368-768f-b267-68217521d84c"
   ],
+  "examples": {
+    "expects": [
+      {
+        "id": "01a2bbe9-45bb-740f-b6d8-e200d58560fc",
+        "source": {
+          "predicate": "01a2bbe9-3ece-73db-95c4-fb3b2279d67b"
+        }
+      }
+    ],
+    "inputs": [
+      {
+        "id": "01a2bbe9-45bb-740c-8562-5e46fd68ca59",
+        "source": {
+          "noun": "01a2bbe9-32ef-779e-8670-05aded138685"
+        }
+      },
+      {
+        "id": "01a2bbe9-45bb-740d-8322-41d448f0c001",
+        "source": {
+          "noun": "01a2bbe9-32ef-779d-8de1-03c587afe0a6"
+        }
+      },
+      {
+        "id": "01a2bbe9-45bb-740e-bfd8-b4797996baf0",
+        "source": {
+          "noun": "01a2bbe9-32ef-77a1-830c-384c15a8d62d"
+        }
+      }
+    ],
+    "rows": [
+      {
+        "expect": {
+          "01a2bbe9-45bb-740f-b6d8-e200d58560fc": false
+        },
+        "id": "01a2bbe9-45bb-7410-b545-c5e0bfb6ebfa",
+        "source": "requirement",
+        "title": "拿掉了那一列",
+        "values": {
+          "01a2bbe9-45bb-740c-8562-5e46fd68ca59": [
+            {
+              "01a2bbe9-333a-7381-9377-a0b904c20d2e": "X",
+              "01a2bbe9-333a-7382-998e-766e90b27a2e": "免運"
+            },
+            {
+              "01a2bbe9-333a-7381-9377-a0b904c20d2e": "Z",
+              "01a2bbe9-333a-7382-998e-766e90b27a2e": "不免運"
+            }
+          ],
+          "01a2bbe9-45bb-740d-8322-41d448f0c001": [
+            {
+              "01a2bbe9-333a-737f-a52a-7a8d8a31de20": "不免運",
+              "01a2bbe9-333a-7380-8f51-184d1c6eb982": "requirement"
+            }
+          ],
+          "01a2bbe9-45bb-740e-bfd8-b4797996baf0": "X"
+        }
+      },
+      {
+        "expect": {
+          "01a2bbe9-45bb-740f-b6d8-e200d58560fc": true
+        },
+        "id": "01a2bbe9-45bb-7411-88b1-e00eb7340e1a",
+        "source": "requirement",
+        "title": "用 title 留著",
+        "values": {
+          "01a2bbe9-45bb-740c-8562-5e46fd68ca59": [
+            {
+              "01a2bbe9-333a-7381-9377-a0b904c20d2e": "X",
+              "01a2bbe9-333a-7382-998e-766e90b27a2e": "免運"
+            },
+            {
+              "01a2bbe9-333a-7381-9377-a0b904c20d2e": "Z",
+              "01a2bbe9-333a-7382-998e-766e90b27a2e": "不免運"
+            }
+          ],
+          "01a2bbe9-45bb-740d-8322-41d448f0c001": [
+            {
+              "01a2bbe9-333a-737f-a52a-7a8d8a31de20": "免運",
+              "01a2bbe9-333a-7380-8f51-184d1c6eb982": "requirement"
+            }
+          ],
+          "01a2bbe9-45bb-740e-bfd8-b4797996baf0": "X"
+        }
+      }
+    ]
+  },
   "given": [
     {
       "text": [
         {
-          "text": "Scenario S 的例子表有 ID 是 X 的列，產品的測試用 @spec:id: 寫著 X"
+          "text": "原本的列是 "
+        },
+        {
+          "value": "01a2bbe9-45bb-740c-8562-5e46fd68ca59"
+        },
+        {
+          "text": "，產品的測試引用列 "
+        },
+        {
+          "value": "01a2bbe9-45bb-740e-bfd8-b4797996baf0"
         }
       ]
     }
@@ -16,21 +111,10 @@
     {
       "text": [
         {
-          "text": "寫入成功"
-        }
-      ]
-    },
-    {
-      "text": [
+          "text": "指到的列還在："
+        },
         {
-          "text": "列 X 沒有留下刪除標記"
-        }
-      ]
-    },
-    {
-      "text": [
-        {
-          "text": "用 X 找不到任何東西，產品的測試因此對不到規格"
+          "value": "01a2bbe9-45bb-740f-b6d8-e200d58560fc"
         }
       ]
     }
@@ -40,7 +124,10 @@
     {
       "text": [
         {
-          "text": "Agent 整份取代 S 的例子表，拿掉列 X"
+          "text": "Agent 整份取代例子表，寫入 "
+        },
+        {
+          "value": "01a2bbe9-45bb-740d-8322-41d448f0c001"
         }
       ]
     }

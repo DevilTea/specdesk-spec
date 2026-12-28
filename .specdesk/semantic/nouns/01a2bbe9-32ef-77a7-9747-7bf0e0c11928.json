@@ -1,0 +1,59 @@
+{
+  "definition": [
+    {
+      "text": "例子列一格寫的值：看起來是哪一種、數值寫了幾位小數（結尾的零不算）、enum 寫了哪個值（11 §2「validate 的 error」；D314、D369）。"
+    }
+  ],
+  "id": "01a2bbe9-32ef-77a7-9747-7bf0e0c11928",
+  "key": "rowValueWritten",
+  "title": "列寫的值",
+  "type": {
+    "fields": [
+      {
+        "id": "01a2bbe9-333b-70ec-bb3d-65de7ea4a9ef",
+        "key": "kind",
+        "title": "哪一種",
+        "type": {
+          "type": "enum",
+          "values": [
+            {
+              "id": "01a2bbe9-333b-70ed-8eb3-33d2b6640013",
+              "title": "真或假",
+              "value": "boolean"
+            },
+            {
+              "id": "01a2bbe9-333b-70ee-9463-c2068089701f",
+              "title": "數值",
+              "value": "number"
+            },
+            {
+              "id": "01a2bbe9-333b-70ef-8788-3d424595d02c",
+              "title": "enum 的值",
+              "value": "choice"
+            }
+          ]
+        }
+      },
+      {
+        "id": "01a2bbe9-333b-70f0-85c9-f7723c792c68",
+        "key": "decimals",
+        "title": "幾位小數",
+        "type": {
+          "min": "0",
+          "optional": true,
+          "type": "integer"
+        }
+      },
+      {
+        "id": "01a2bbe9-333b-70f1-9632-64d6c610af63",
+        "key": "choice",
+        "title": "哪個值",
+        "type": {
+          "optional": true,
+          "type": "text"
+        }
+      }
+    ],
+    "type": "record"
+  }
+}

@@ -2,11 +2,107 @@
   "demonstrates": [
     "01a2843a-f368-7693-b621-2064001abc54"
   ],
+  "examples": {
+    "expects": [
+      {
+        "id": "01a2bbe9-45bb-7420-8b43-3ccd8456511b",
+        "source": {
+          "predicate": "01a2bbe9-3ece-73de-ac1b-a7dca4de13d7"
+        }
+      }
+    ],
+    "inputs": [
+      {
+        "id": "01a2bbe9-45bb-741e-b8a1-f8069df5be5f",
+        "source": {
+          "noun": "01a2bbe9-32ef-77a3-9648-b2d3d6788e2b"
+        }
+      },
+      {
+        "id": "01a2bbe9-45bb-741f-bcf4-551cd162ddd8",
+        "source": {
+          "noun": "01a2bbe9-32ef-77a4-81cd-d2e60ee2302e"
+        }
+      }
+    ],
+    "rows": [
+      {
+        "expect": {
+          "01a2bbe9-45bb-7420-8b43-3ccd8456511b": false
+        },
+        "id": "01a2bbe9-45bb-7421-84db-bf81556a8001",
+        "source": "requirement",
+        "title": "同一份用了兩種",
+        "values": {
+          "01a2bbe9-45bb-741e-b8a1-f8069df5be5f": "訂單",
+          "01a2bbe9-45bb-741f-bcf4-551cd162ddd8": [
+            {
+              "01a2bbe9-333b-70e4-8854-1b983d0b837e": "訂單",
+              "01a2bbe9-333b-70e5-8b2d-10a04be45452": "付款"
+            }
+          ]
+        }
+      },
+      {
+        "expect": {
+          "01a2bbe9-45bb-7420-8b43-3ccd8456511b": true
+        },
+        "id": "01a2bbe9-45bb-7422-98d2-514d5fc8cc0e",
+        "source": "requirement",
+        "title": "狀態欄是另一份",
+        "values": {
+          "01a2bbe9-45bb-741e-b8a1-f8069df5be5f": "訂單",
+          "01a2bbe9-45bb-741f-bcf4-551cd162ddd8": [
+            {
+              "01a2bbe9-333b-70e4-8854-1b983d0b837e": "出貨"
+            }
+          ]
+        }
+      },
+      {
+        "expect": {
+          "01a2bbe9-45bb-7420-8b43-3ccd8456511b": true
+        },
+        "id": "01a2bbe9-45bb-7423-b50d-85fc0c23792f",
+        "source": "requirement",
+        "title": "只有狀態欄",
+        "values": {
+          "01a2bbe9-45bb-741e-b8a1-f8069df5be5f": null,
+          "01a2bbe9-45bb-741f-bcf4-551cd162ddd8": [
+            {
+              "01a2bbe9-333b-70e4-8854-1b983d0b837e": "訂單"
+            }
+          ]
+        }
+      },
+      {
+        "expect": {
+          "01a2bbe9-45bb-7420-8b43-3ccd8456511b": true
+        },
+        "id": "01a2bbe9-45bb-7424-ae29-b1f37a0e8bc2",
+        "source": "requirement",
+        "title": "只有 eventPath",
+        "values": {
+          "01a2bbe9-45bb-741e-b8a1-f8069df5be5f": "訂單",
+          "01a2bbe9-45bb-741f-bcf4-551cd162ddd8": []
+        }
+      }
+    ]
+  },
   "given": [
     {
       "text": [
         {
-          "text": "Lifecycle「訂單」"
+          "text": "eventPath 用的 Lifecycle 是 "
+        },
+        {
+          "value": "01a2bbe9-45bb-741e-b8a1-f8069df5be5f"
+        },
+        {
+          "text": "，狀態欄是 "
+        },
+        {
+          "value": "01a2bbe9-45bb-741f-bcf4-551cd162ddd8"
         }
       ]
     }
@@ -16,7 +112,10 @@
     {
       "text": [
         {
-          "text": "整批寫入拒絕"
+          "text": "可以存："
+        },
+        {
+          "value": "01a2bbe9-45bb-7420-8b43-3ccd8456511b"
         }
       ]
     }
@@ -26,7 +125,7 @@
     {
       "text": [
         {
-          "text": "Agent 寫入一個 Scenario，eventPath 用了訂單的事件，例子表也有訂單的狀態欄"
+          "text": "Agent 寫入這個 Scenario"
         }
       ]
     }

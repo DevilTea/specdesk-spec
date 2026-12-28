@@ -1,0 +1,53 @@
+{
+  "definition": [
+    {
+      "text": "寫的運算式裡的每個引用：引用哪一種東西，和在不在逐筆運算的每一筆裡（11 §2「代號和巢狀」；D487）。"
+    }
+  ],
+  "id": "01a2bbe9-32ef-77b3-8078-62d5f0be7cb8",
+  "key": "expressionReferences",
+  "title": "運算式裡的引用",
+  "type": {
+    "fields": [
+      {
+        "id": "01a2bbe9-333c-7225-bc8f-dd5d8510f310",
+        "key": "target",
+        "title": "引用什麼",
+        "type": {
+          "type": "enum",
+          "values": [
+            {
+              "id": "01a2bbe9-333c-7226-b1a2-05476270a6e9",
+              "title": "名詞",
+              "value": "noun"
+            },
+            {
+              "id": "01a2bbe9-333c-7227-9806-2f2bd944cc4d",
+              "title": "這一筆的欄位",
+              "value": "field"
+            },
+            {
+              "id": "01a2bbe9-333c-7228-ab60-03336ca8dda8",
+              "title": "公式",
+              "value": "formula"
+            },
+            {
+              "id": "01a2bbe9-333c-7229-970d-a51c5f6b5637",
+              "title": "具名的 Predicate",
+              "value": "predicate"
+            }
+          ]
+        }
+      },
+      {
+        "id": "01a2bbe9-333c-722a-a223-adea3230c055",
+        "key": "insideItem",
+        "title": "在每一筆裡",
+        "type": {
+          "type": "boolean"
+        }
+      }
+    ],
+    "type": "list"
+  }
+}

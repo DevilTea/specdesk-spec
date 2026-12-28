@@ -1,4 +1,167 @@
 {
+  "expression": {
+    "formulas": {
+      "01a2bbe9-3ece-73e4-9525-25c20666deac": {
+        "expression": {
+          "as": "h",
+          "list": "01a2bbe9-32ef-77ad-b22e-4a4d4c5e118c",
+          "of": {
+            "record": {
+              "01a2bbe9-3ecf-71c1-ad64-2416df0413ec": {
+                "field": "01a2bbe9-333c-721c-b5c7-60090872f19a",
+                "of": "h"
+              },
+              "01a2bbe9-3ecf-71c2-ab4f-53a5a2503d99": {
+                "field": "01a2bbe9-333c-721d-b8a9-a3f365b98363",
+                "of": "h"
+              }
+            }
+          },
+          "op": "collect",
+          "where": {
+            "args": [
+              {
+                "as": "e",
+                "holds": {
+                  "args": [
+                    {
+                      "args": [
+                        {
+                          "args": [
+                            {
+                              "field": "01a2bbe9-333c-721c-b5c7-60090872f19a",
+                              "of": "e"
+                            },
+                            {
+                              "field": "01a2bbe9-333c-721c-b5c7-60090872f19a",
+                              "of": "h"
+                            }
+                          ],
+                          "op": "eq"
+                        },
+                        {
+                          "args": [
+                            {
+                              "field": "01a2bbe9-333c-721d-b8a9-a3f365b98363",
+                              "of": "e"
+                            },
+                            {
+                              "field": "01a2bbe9-333c-721d-b8a9-a3f365b98363",
+                              "of": "h"
+                            }
+                          ],
+                          "op": "eq"
+                        }
+                      ],
+                      "op": "all"
+                    },
+                    {
+                      "args": [
+                        {
+                          "position": "e"
+                        },
+                        {
+                          "position": "h"
+                        }
+                      ],
+                      "op": "lt"
+                    }
+                  ],
+                  "op": "all"
+                },
+                "list": "01a2bbe9-32ef-77ad-b22e-4a4d4c5e118c",
+                "op": "exists"
+              }
+            ],
+            "op": "not"
+          }
+        },
+        "key": "infeasibleFindings",
+        "title": "報出來的已知矛盾",
+        "type": {
+          "fields": [
+            {
+              "id": "01a2bbe9-3ecf-71c1-ad64-2416df0413ec",
+              "key": "row",
+              "title": "第幾列",
+              "type": {
+                "type": "integer"
+              }
+            },
+            {
+              "id": "01a2bbe9-3ecf-71c2-ab4f-53a5a2503d99",
+              "key": "table",
+              "title": "決策表",
+              "type": {
+                "type": "text"
+              }
+            }
+          ],
+          "type": "list"
+        }
+      }
+    },
+    "properties": {
+      "01a2bbe9-3ece-73e3-976b-a082ca90e0c0": {
+        "holds": {
+          "as": "h",
+          "holds": {
+            "args": [
+              {
+                "as": "f",
+                "list": {
+                  "formula": "01a2bbe9-3ece-73e4-9525-25c20666deac"
+                },
+                "op": "count",
+                "where": {
+                  "args": [
+                    {
+                      "args": [
+                        {
+                          "field": "01a2bbe9-3ecf-71c1-ad64-2416df0413ec",
+                          "of": "f"
+                        },
+                        {
+                          "field": "01a2bbe9-333c-721c-b5c7-60090872f19a",
+                          "of": "h"
+                        }
+                      ],
+                      "op": "eq"
+                    },
+                    {
+                      "args": [
+                        {
+                          "field": "01a2bbe9-3ecf-71c2-ab4f-53a5a2503d99",
+                          "of": "f"
+                        },
+                        {
+                          "field": "01a2bbe9-333c-721d-b8a9-a3f365b98363",
+                          "of": "h"
+                        }
+                      ],
+                      "op": "eq"
+                    }
+                  ],
+                  "op": "all"
+                }
+              },
+              {
+                "literal": {
+                  "type": "integer",
+                  "value": "1"
+                }
+              }
+            ],
+            "op": "eq"
+          },
+          "list": "01a2bbe9-32ef-77ad-b22e-4a4d4c5e118c",
+          "op": "forall"
+        },
+        "key": "eachPairIsReportedOnce",
+        "title": "同一列、同一張表剛好報一次"
+      }
+    }
+  },
   "id": "01a2843a-f368-769c-b7c9-15107ed44571",
   "notes": "出處：11 §2〔共識：D380〕。",
   "parent": "01a2843a-f368-767e-832d-93636801bf59",

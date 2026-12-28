@@ -1,12 +1,80 @@
 {
   "demonstrates": [
+    "01a28439-d0c1-731e-a14a-3f7c64cb3de2",
     "01a28439-d0c1-731f-b8b1-ebfb853c4ee2"
   ],
+  "examples": {
+    "expects": [
+      {
+        "id": "01a2bbe9-45ba-7471-aa5d-637f29be5bd8",
+        "source": {
+          "output": "01a2bbe9-3f0e-724e-b7c4-9c258cac7d30"
+        }
+      },
+      {
+        "id": "01a2bbe9-45ba-7472-b6ad-1f79a1aec5bf",
+        "source": {
+          "output": "01a2bbe9-3f0e-7252-ae64-bd24779eb24d"
+        }
+      }
+    ],
+    "inputs": [
+      {
+        "id": "01a2bbe9-45ba-746f-991e-6ab50e463127",
+        "source": {
+          "noun": "01a2bbe9-32ef-779b-a5cf-19bb81c270d9"
+        }
+      },
+      {
+        "id": "01a2bbe9-45ba-7470-a624-02ba868e7491",
+        "source": {
+          "noun": "01a2bbe9-32ef-779c-9a4e-a46bc650fc9b"
+        }
+      }
+    ],
+    "rows": [
+      {
+        "expect": {
+          "01a2bbe9-45ba-7471-aa5d-637f29be5bd8": "01a2bbe9-3f0e-7251-a16a-71cd5a5f4d5c",
+          "01a2bbe9-45ba-7472-b6ad-1f79a1aec5bf": true
+        },
+        "id": "01a2bbe9-45ba-7473-bebb-2cd68ed7bde2",
+        "source": "requirement",
+        "title": "同步帶進來的檔案沒有 given",
+        "values": {
+          "01a2bbe9-45ba-746f-991e-6ab50e463127": "01a2bbe9-333a-737a-9c3f-6e208dd1730c",
+          "01a2bbe9-45ba-7470-a624-02ba868e7491": "01a2bbe9-333a-737b-845a-a04f07978ef4"
+        }
+      },
+      {
+        "expect": {
+          "01a2bbe9-45ba-7471-aa5d-637f29be5bd8": "01a2bbe9-3f0e-724f-8d7f-d48d42f5150a",
+          "01a2bbe9-45ba-7472-b6ad-1f79a1aec5bf": false
+        },
+        "id": "01a2bbe9-45ba-7474-8ccb-db64b3bf5aec",
+        "source": "requirement",
+        "title": "檔案裡的 given 是空的",
+        "values": {
+          "01a2bbe9-45ba-746f-991e-6ab50e463127": "01a2bbe9-333a-737a-9c3f-6e208dd1730c",
+          "01a2bbe9-45ba-7470-a624-02ba868e7491": "01a2bbe9-333a-737c-99b7-2da9c807e8a1"
+        }
+      }
+    ]
+  },
   "given": [
     {
       "text": [
         {
-          "text": "同步帶進來的 Scenario 檔案只有 when 和 then"
+          "text": "Scenario 來自"
+        },
+        {
+          "value": "01a2bbe9-45ba-746f-991e-6ab50e463127"
+        },
+        {
+          "text": "，given "
+        },
+        {
+          "value": "01a2bbe9-45ba-7470-a624-02ba868e7491"
         }
       ]
     }
@@ -16,7 +84,16 @@
     {
       "text": [
         {
-          "text": "validate 報這個 Scenario 的 error，擋 merge"
+          "text": "檔案裡的 given 是"
+        },
+        {
+          "value": "01a2bbe9-45ba-7471-aa5d-637f29be5bd8"
+        },
+        {
+          "text": "，validate 報 error 是 "
+        },
+        {
+          "value": "01a2bbe9-45ba-7472-b6ad-1f79a1aec5bf"
         }
       ]
     }

@@ -1,4 +1,109 @@
 {
+  "decisionTable": {
+    "hitPolicy": "unique",
+    "id": "01a2bbe9-3f0a-757f-a5be-dbaf163b7c58",
+    "inputs": [
+      {
+        "id": "01a2bbe9-3f0e-724c-90ab-6366c3dc3a89",
+        "source": {
+          "noun": "01a2bbe9-32ef-779b-a5cf-19bb81c270d9"
+        }
+      },
+      {
+        "id": "01a2bbe9-3f0e-724d-9e97-1a2d17c73ba7",
+        "source": {
+          "noun": "01a2bbe9-32ef-779c-9a4e-a46bc650fc9b"
+        }
+      }
+    ],
+    "key": "givenCheck",
+    "outputs": [
+      {
+        "id": "01a2bbe9-3f0e-724e-b7c4-9c258cac7d30",
+        "key": "storedGiven",
+        "title": "檔案裡的 given",
+        "type": {
+          "type": "enum",
+          "values": [
+            {
+              "id": "01a2bbe9-3f0e-724f-8d7f-d48d42f5150a",
+              "title": "照寫的",
+              "value": "asWritten"
+            },
+            {
+              "id": "01a2bbe9-3f0e-7250-ae22-0007ce7445a4",
+              "title": "空的",
+              "value": "empty"
+            },
+            {
+              "id": "01a2bbe9-3f0e-7251-a16a-71cd5a5f4d5c",
+              "title": "還是沒有",
+              "value": "missing"
+            }
+          ]
+        }
+      },
+      {
+        "id": "01a2bbe9-3f0e-7252-ae64-bd24779eb24d",
+        "key": "validateError",
+        "title": "validate 報 error、擋 merge",
+        "type": {
+          "type": "boolean"
+        }
+      }
+    ],
+    "rules": [
+      {
+        "id": "01a2bbe9-3f0e-7253-baf0-ce81d0fdb21f",
+        "key": "filledIn",
+        "then": {
+          "01a2bbe9-3f0e-724e-b7c4-9c258cac7d30": "01a2bbe9-3f0e-7250-ae22-0007ce7445a4",
+          "01a2bbe9-3f0e-7252-ae64-bd24779eb24d": false
+        },
+        "when": {
+          "01a2bbe9-3f0e-724c-90ab-6366c3dc3a89": "01a2bbe9-333a-7379-aae6-5b9da3670c64",
+          "01a2bbe9-3f0e-724d-9e97-1a2d17c73ba7": "01a2bbe9-333a-737b-845a-a04f07978ef4"
+        },
+        "why": [
+          {
+            "text": "存放格式只有一種寫法（D331）。"
+          }
+        ]
+      },
+      {
+        "id": "01a2bbe9-3f0e-7254-ad52-86356b1e5df8",
+        "key": "written",
+        "then": {
+          "01a2bbe9-3f0e-724e-b7c4-9c258cac7d30": "01a2bbe9-3f0e-724f-8d7f-d48d42f5150a",
+          "01a2bbe9-3f0e-7252-ae64-bd24779eb24d": false
+        },
+        "when": {
+          "01a2bbe9-3f0e-724d-9e97-1a2d17c73ba7": [
+            "01a2bbe9-333a-737c-99b7-2da9c807e8a1",
+            "01a2bbe9-333a-737d-b4bc-4cbcf6672279"
+          ]
+        }
+      },
+      {
+        "id": "01a2bbe9-3f0e-7255-952c-183e0c028187",
+        "key": "bypassed",
+        "then": {
+          "01a2bbe9-3f0e-724e-b7c4-9c258cac7d30": "01a2bbe9-3f0e-7251-a16a-71cd5a5f4d5c",
+          "01a2bbe9-3f0e-7252-ae64-bd24779eb24d": true
+        },
+        "when": {
+          "01a2bbe9-3f0e-724c-90ab-6366c3dc3a89": "01a2bbe9-333a-737a-9c3f-6e208dd1730c",
+          "01a2bbe9-3f0e-724d-9e97-1a2d17c73ba7": "01a2bbe9-333a-737b-845a-a04f07978ef4"
+        },
+        "why": [
+          {
+            "text": "只有繞過服務才會這樣。"
+          }
+        ]
+      }
+    ],
+    "title": "沒有寫 given 時"
+  },
   "id": "01a28439-d0c1-731e-a14a-3f7c64cb3de2",
   "notes": "出處：11 §2「三段步驟」〔推得：D331〕：存檔一定有 given、when、then 三段，存放格式只有一種寫法。",
   "parent": "01a28439-d0c0-71f9-ac3c-b9f14048a576",

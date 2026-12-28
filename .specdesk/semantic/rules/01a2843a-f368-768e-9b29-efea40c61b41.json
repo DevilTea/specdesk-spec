@@ -1,4 +1,118 @@
 {
+  "expression": {
+    "formulas": {
+      "01a2bbe9-3ece-73da-9edf-9f70a5ca2ffc": {
+        "expression": {
+          "as": "r",
+          "list": "01a2bbe9-32ef-779d-8de1-03c587afe0a6",
+          "of": {
+            "record": {
+              "01a2bbe9-3ece-73ea-906a-9be9000e53e8": {
+                "field": "01a2bbe9-333a-737f-a52a-7a8d8a31de20",
+                "of": "r"
+              },
+              "01a2bbe9-3ece-73eb-be8c-ed5f592c0a5d": {
+                "condition": {
+                  "args": [
+                    {
+                      "field": "01a2bbe9-333a-737e-a490-668b47025a4d",
+                      "of": "r"
+                    }
+                  ],
+                  "op": "isPresent"
+                },
+                "else": {
+                  "as": "p",
+                  "first": true,
+                  "list": "01a2bbe9-32ef-779e-8670-05aded138685",
+                  "of": {
+                    "field": "01a2bbe9-333a-7381-9377-a0b904c20d2e",
+                    "of": "p"
+                  },
+                  "op": "collect",
+                  "orderBy": [
+                    {
+                      "by": {
+                        "field": "01a2bbe9-333a-7381-9377-a0b904c20d2e",
+                        "of": "p"
+                      }
+                    }
+                  ],
+                  "where": {
+                    "args": [
+                      {
+                        "args": [
+                          {
+                            "field": "01a2bbe9-333a-7382-998e-766e90b27a2e",
+                            "of": "p"
+                          }
+                        ],
+                        "op": "isPresent"
+                      },
+                      {
+                        "args": [
+                          {
+                            "field": "01a2bbe9-333a-737f-a52a-7a8d8a31de20",
+                            "of": "r"
+                          }
+                        ],
+                        "op": "isPresent"
+                      },
+                      {
+                        "args": [
+                          {
+                            "field": "01a2bbe9-333a-7382-998e-766e90b27a2e",
+                            "of": "p"
+                          },
+                          {
+                            "field": "01a2bbe9-333a-737f-a52a-7a8d8a31de20",
+                            "of": "r"
+                          }
+                        ],
+                        "op": "eq"
+                      }
+                    ],
+                    "op": "all"
+                  }
+                },
+                "op": "if",
+                "then": {
+                  "field": "01a2bbe9-333a-737e-a490-668b47025a4d",
+                  "of": "r"
+                }
+              }
+            }
+          },
+          "op": "collect"
+        },
+        "key": "rowsAfterReplace",
+        "title": "取代之後的列；ID 沒有值就是新的列",
+        "type": {
+          "fields": [
+            {
+              "id": "01a2bbe9-3ece-73ea-906a-9be9000e53e8",
+              "key": "title",
+              "title": "title",
+              "type": {
+                "optional": true,
+                "type": "text"
+              }
+            },
+            {
+              "id": "01a2bbe9-3ece-73eb-be8c-ed5f592c0a5d",
+              "key": "id",
+              "title": "ID",
+              "type": {
+                "optional": true,
+                "type": "text"
+              }
+            }
+          ],
+          "type": "list"
+        }
+      }
+    }
+  },
   "id": "01a2843a-f368-768e-9b29-efea40c61b41",
   "notes": "出處：11 §2「列的身分」〔共識：D356〕。",
   "parent": "01a2843a-f368-767e-832d-93636801bf59",

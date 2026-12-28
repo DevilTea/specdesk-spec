@@ -2,11 +2,132 @@
   "demonstrates": [
     "01a2843a-f368-7698-ab7d-a63dbb186e6c"
   ],
+  "examples": {
+    "expects": [
+      {
+        "id": "01a2bbe9-45bc-7216-a8ad-e85fce88852a",
+        "source": {
+          "predicate": "01a2bbe9-3ece-73e1-8e1b-13083b02f402"
+        }
+      }
+    ],
+    "inputs": [
+      {
+        "id": "01a2bbe9-45bc-7214-b38d-9029c24ac303",
+        "source": {
+          "noun": "01a2bbe9-32ef-77a9-9c63-fbab28ed5fa3"
+        }
+      },
+      {
+        "id": "01a2bbe9-45bc-7215-910c-7596328ddc91",
+        "source": {
+          "noun": "01a2bbe9-32ef-77aa-8127-a515a8174785"
+        }
+      }
+    ],
+    "rows": [
+      {
+        "expect": {
+          "01a2bbe9-45bc-7216-a8ad-e85fce88852a": true
+        },
+        "id": "01a2bbe9-45bc-7217-bff7-24e45ca69dc2",
+        "source": "requirement",
+        "title": "名詞對",
+        "values": {
+          "01a2bbe9-45bc-7214-b38d-9029c24ac303": [
+            {
+              "01a2bbe9-333b-70f3-8c57-5cd9ff0d50bc": "一般訂單",
+              "01a2bbe9-333b-70f4-9d17-a920f7187a65": "order"
+            },
+            {
+              "01a2bbe9-333b-70f3-8c57-5cd9ff0d50bc": "常客",
+              "01a2bbe9-333b-70f4-9d17-a920f7187a65": "customer"
+            }
+          ],
+          "01a2bbe9-45bc-7215-910c-7596328ddc91": [
+            {
+              "01a2bbe9-333c-7212-a99d-71ea160922db": "1",
+              "01a2bbe9-333c-7213-ab17-64e8ce214c1c": "一般訂單",
+              "01a2bbe9-333c-7214-8b28-5dddddf13580": "order"
+            }
+          ]
+        }
+      },
+      {
+        "expect": {
+          "01a2bbe9-45bc-7216-a8ad-e85fce88852a": false
+        },
+        "id": "01a2bbe9-45bc-7218-8d70-2523b7e89194",
+        "source": "requirement",
+        "title": "名詞不符",
+        "values": {
+          "01a2bbe9-45bc-7214-b38d-9029c24ac303": [
+            {
+              "01a2bbe9-333b-70f3-8c57-5cd9ff0d50bc": "一般訂單",
+              "01a2bbe9-333b-70f4-9d17-a920f7187a65": "order"
+            },
+            {
+              "01a2bbe9-333b-70f3-8c57-5cd9ff0d50bc": "常客",
+              "01a2bbe9-333b-70f4-9d17-a920f7187a65": "customer"
+            }
+          ],
+          "01a2bbe9-45bc-7215-910c-7596328ddc91": [
+            {
+              "01a2bbe9-333c-7212-a99d-71ea160922db": "1",
+              "01a2bbe9-333c-7213-ab17-64e8ce214c1c": "一般訂單",
+              "01a2bbe9-333c-7214-8b28-5dddddf13580": "order"
+            },
+            {
+              "01a2bbe9-333c-7212-a99d-71ea160922db": "2",
+              "01a2bbe9-333c-7213-ab17-64e8ce214c1c": "常客",
+              "01a2bbe9-333c-7214-8b28-5dddddf13580": "order"
+            }
+          ]
+        }
+      },
+      {
+        "expect": {
+          "01a2bbe9-45bc-7216-a8ad-e85fce88852a": false
+        },
+        "id": "01a2bbe9-45bc-7219-88a8-dcfc7a76531e",
+        "source": "requirement",
+        "title": "不存在",
+        "values": {
+          "01a2bbe9-45bc-7214-b38d-9029c24ac303": [
+            {
+              "01a2bbe9-333b-70f3-8c57-5cd9ff0d50bc": "一般訂單",
+              "01a2bbe9-333b-70f4-9d17-a920f7187a65": "order"
+            },
+            {
+              "01a2bbe9-333b-70f3-8c57-5cd9ff0d50bc": "常客",
+              "01a2bbe9-333b-70f4-9d17-a920f7187a65": "customer"
+            }
+          ],
+          "01a2bbe9-45bc-7215-910c-7596328ddc91": [
+            {
+              "01a2bbe9-333c-7212-a99d-71ea160922db": "1",
+              "01a2bbe9-333c-7213-ab17-64e8ce214c1c": "大訂單",
+              "01a2bbe9-333c-7214-8b28-5dddddf13580": "order"
+            }
+          ]
+        }
+      }
+    ]
+  },
   "given": [
     {
       "text": [
         {
-          "text": "以名詞 cart 當型別的範例資料 D，名詞 order"
+          "text": "範例資料有 "
+        },
+        {
+          "value": "01a2bbe9-45bc-7214-b38d-9029c24ac303"
+        },
+        {
+          "text": "，列引用了 "
+        },
+        {
+          "value": "01a2bbe9-45bc-7215-910c-7596328ddc91"
         }
       ]
     }
@@ -16,27 +137,16 @@
     {
       "text": [
         {
-          "text": "寫入成功"
-        }
-      ]
-    },
-    {
-      "text": [
+          "text": "沒有這種 error："
+        },
         {
-          "text": "validate 報範例資料的名詞不是這個欄的名詞的 error，擋 merge"
+          "value": "01a2bbe9-45bc-7216-a8ad-e85fce88852a"
         }
       ]
     }
   ],
   "title": "範例資料的名詞不符",
   "when": [
-    {
-      "text": [
-        {
-          "text": "Agent 寫入一個 Scenario，例子表的輸入欄是 order，一列的值寫成範例資料 D"
-        }
-      ]
-    },
     {
       "text": [
         {

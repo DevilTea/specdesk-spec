@@ -1,6 +1,172 @@
 {
+  "expression": {
+    "predicates": {
+      "01a2bbe9-3ece-73e0-b131-97a5ee7339ba": {
+        "key": "rowValueFits",
+        "predicate": {
+          "args": [
+            {
+              "args": [
+                {
+                  "args": [
+                    {
+                      "follow": [
+                        "01a2bbe9-333b-70e7-b038-e2b5eca55e82"
+                      ],
+                      "noun": "01a2bbe9-32ef-77a6-be69-bd3d07812348"
+                    },
+                    {
+                      "literal": {
+                        "type": "enum",
+                        "value": "01a2bbe9-333b-70e8-9ae3-efa19c5bcc7e"
+                      }
+                    }
+                  ],
+                  "op": "eq"
+                },
+                {
+                  "args": [
+                    {
+                      "follow": [
+                        "01a2bbe9-333b-70ec-bb3d-65de7ea4a9ef"
+                      ],
+                      "noun": "01a2bbe9-32ef-77a7-9747-7bf0e0c11928"
+                    },
+                    {
+                      "literal": {
+                        "type": "enum",
+                        "value": "01a2bbe9-333b-70ed-8eb3-33d2b6640013"
+                      }
+                    }
+                  ],
+                  "op": "eq"
+                }
+              ],
+              "op": "all"
+            },
+            {
+              "args": [
+                {
+                  "args": [
+                    {
+                      "args": [
+                        {
+                          "follow": [
+                            "01a2bbe9-333b-70e7-b038-e2b5eca55e82"
+                          ],
+                          "noun": "01a2bbe9-32ef-77a6-be69-bd3d07812348"
+                        },
+                        {
+                          "literal": {
+                            "type": "enum",
+                            "value": "01a2bbe9-333b-70e9-9be4-1b44cf89b252"
+                          }
+                        }
+                      ],
+                      "op": "eq"
+                    },
+                    {
+                      "args": [
+                        {
+                          "follow": [
+                            "01a2bbe9-333b-70ec-bb3d-65de7ea4a9ef"
+                          ],
+                          "noun": "01a2bbe9-32ef-77a7-9747-7bf0e0c11928"
+                        },
+                        {
+                          "literal": {
+                            "type": "enum",
+                            "value": "01a2bbe9-333b-70ee-9463-c2068089701f"
+                          }
+                        }
+                      ],
+                      "op": "eq"
+                    }
+                  ],
+                  "op": "all"
+                },
+                {
+                  "args": [
+                    {
+                      "args": [
+                        {
+                          "follow": [
+                            "01a2bbe9-333b-70f0-85c9-f7723c792c68"
+                          ],
+                          "noun": "01a2bbe9-32ef-77a7-9747-7bf0e0c11928"
+                        },
+                        {
+                          "literal": {
+                            "type": "integer",
+                            "value": "0"
+                          }
+                        }
+                      ],
+                      "op": "coalesce"
+                    },
+                    {
+                      "args": [
+                        {
+                          "follow": [
+                            "01a2bbe9-333b-70eb-9350-5ebcf901ee1a"
+                          ],
+                          "noun": "01a2bbe9-32ef-77a6-be69-bd3d07812348"
+                        },
+                        {
+                          "literal": {
+                            "type": "integer",
+                            "value": "0"
+                          }
+                        }
+                      ],
+                      "op": "coalesce"
+                    }
+                  ],
+                  "op": "lte"
+                }
+              ],
+              "op": "all"
+            },
+            {
+              "as": "v",
+              "holds": {
+                "args": [
+                  {
+                    "field": "01a2bbe9-333b-70f2-b2e1-9772099c5401",
+                    "of": "v"
+                  },
+                  {
+                    "args": [
+                      {
+                        "follow": [
+                          "01a2bbe9-333b-70f1-9632-64d6c610af63"
+                        ],
+                        "noun": "01a2bbe9-32ef-77a7-9747-7bf0e0c11928"
+                      },
+                      {
+                        "literal": {
+                          "type": "text",
+                          "value": ""
+                        }
+                      }
+                    ],
+                    "op": "coalesce"
+                  }
+                ],
+                "op": "eq"
+              },
+              "list": "01a2bbe9-32ef-77a8-91aa-08271754cfc4",
+              "op": "exists"
+            }
+          ],
+          "op": "any"
+        },
+        "title": "值合這一欄的型別"
+      }
+    }
+  },
   "id": "01a2843a-f368-7697-aa80-6186d48cf01b",
-  "notes": "出處：11 §2「validate 的 error」〔推得：D110、D314、D318、D333〕。",
+  "notes": "出處：11 §2「validate 的 error」〔推得：D110、D314、D318、D333〕。只檢查這條敘述說的三件事：型別的種類、小數位數、enum 的值。幣別和單位列裡不寫，照欄的型別（D359），所以沒有東西可以比。時間、文字、集合和 record 的值合不合型別還沒有檢查，等之後寫。",
   "parent": "01a2843a-f368-767e-832d-93636801bf59",
   "rank": "aM",
   "statement": [

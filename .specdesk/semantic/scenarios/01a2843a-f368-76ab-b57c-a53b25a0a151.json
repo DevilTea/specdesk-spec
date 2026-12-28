@@ -2,11 +2,140 @@
   "demonstrates": [
     "01a2843a-f368-768c-9c49-dc7bcab79d57"
   ],
+  "examples": {
+    "expects": [
+      {
+        "id": "01a2bbe9-45ba-7486-90be-d99a232b2672",
+        "source": {
+          "predicate": "01a2bbe9-3ece-73d8-bc7f-9bdfe229dc82"
+        }
+      }
+    ],
+    "inputs": [
+      {
+        "id": "01a2bbe9-45ba-7485-a882-d2914c473f37",
+        "source": {
+          "noun": "01a2bbe9-32ef-779d-8de1-03c587afe0a6"
+        }
+      }
+    ],
+    "rows": [
+      {
+        "expect": {
+          "01a2bbe9-45ba-7486-90be-d99a232b2672": false
+        },
+        "id": "01a2bbe9-45ba-7487-be33-4a97f807bb19",
+        "source": "requirement",
+        "title": "兩列同名",
+        "values": {
+          "01a2bbe9-45ba-7485-a882-d2914c473f37": [
+            {
+              "01a2bbe9-333a-737f-a52a-7a8d8a31de20": "免運",
+              "01a2bbe9-333a-7380-8f51-184d1c6eb982": "requirement"
+            },
+            {
+              "01a2bbe9-333a-737f-a52a-7a8d8a31de20": "免運",
+              "01a2bbe9-333a-7380-8f51-184d1c6eb982": "requirement"
+            }
+          ]
+        }
+      },
+      {
+        "expect": {
+          "01a2bbe9-45ba-7486-90be-d99a232b2672": true
+        },
+        "id": "01a2bbe9-45bb-73f4-ad98-6b06ec0456de",
+        "source": "requirement",
+        "title": "名稱不同",
+        "values": {
+          "01a2bbe9-45ba-7485-a882-d2914c473f37": [
+            {
+              "01a2bbe9-333a-737f-a52a-7a8d8a31de20": "免運",
+              "01a2bbe9-333a-7380-8f51-184d1c6eb982": "requirement"
+            },
+            {
+              "01a2bbe9-333a-737f-a52a-7a8d8a31de20": "不免運",
+              "01a2bbe9-333a-7380-8f51-184d1c6eb982": "requirement"
+            }
+          ]
+        }
+      },
+      {
+        "expect": {
+          "01a2bbe9-45ba-7486-90be-d99a232b2672": true
+        },
+        "id": "01a2bbe9-45bb-73f5-8607-c7b34a557047",
+        "source": "requirement",
+        "title": "兩列都沒有 title",
+        "values": {
+          "01a2bbe9-45ba-7485-a882-d2914c473f37": [
+            {
+              "01a2bbe9-333a-7380-8f51-184d1c6eb982": "requirement"
+            },
+            {
+              "01a2bbe9-333a-7380-8f51-184d1c6eb982": "requirement"
+            }
+          ]
+        }
+      },
+      {
+        "expect": {
+          "01a2bbe9-45ba-7486-90be-d99a232b2672": true
+        },
+        "id": "01a2bbe9-45bb-73f6-b3a4-2d8c52608995",
+        "source": "requirement",
+        "title": "三列都不同名",
+        "values": {
+          "01a2bbe9-45ba-7485-a882-d2914c473f37": [
+            {
+              "01a2bbe9-333a-737f-a52a-7a8d8a31de20": "免運",
+              "01a2bbe9-333a-7380-8f51-184d1c6eb982": "requirement"
+            },
+            {
+              "01a2bbe9-333a-737f-a52a-7a8d8a31de20": "不免運",
+              "01a2bbe9-333a-7380-8f51-184d1c6eb982": "requirement"
+            },
+            {
+              "01a2bbe9-333a-737f-a52a-7a8d8a31de20": "滿額免運",
+              "01a2bbe9-333a-7380-8f51-184d1c6eb982": "requirement"
+            }
+          ]
+        }
+      },
+      {
+        "expect": {
+          "01a2bbe9-45ba-7486-90be-d99a232b2672": false
+        },
+        "id": "01a2bbe9-45bb-73f7-a18b-e1732527cc77",
+        "source": "requirement",
+        "title": "三列裡有兩列同名",
+        "values": {
+          "01a2bbe9-45ba-7485-a882-d2914c473f37": [
+            {
+              "01a2bbe9-333a-737f-a52a-7a8d8a31de20": "免運",
+              "01a2bbe9-333a-7380-8f51-184d1c6eb982": "requirement"
+            },
+            {
+              "01a2bbe9-333a-737f-a52a-7a8d8a31de20": "不免運",
+              "01a2bbe9-333a-7380-8f51-184d1c6eb982": "requirement"
+            },
+            {
+              "01a2bbe9-333a-737f-a52a-7a8d8a31de20": "免運",
+              "01a2bbe9-333a-7380-8f51-184d1c6eb982": "requirement"
+            }
+          ]
+        }
+      }
+    ]
+  },
   "given": [
     {
       "text": [
         {
-          "text": "名詞 quantity"
+          "text": "寫入的列是 "
+        },
+        {
+          "value": "01a2bbe9-45ba-7485-a882-d2914c473f37"
         }
       ]
     }
@@ -16,7 +145,10 @@
     {
       "text": [
         {
-          "text": "整批寫入拒絕"
+          "text": "可以存："
+        },
+        {
+          "value": "01a2bbe9-45ba-7486-90be-d99a232b2672"
         }
       ]
     }
@@ -26,7 +158,7 @@
     {
       "text": [
         {
-          "text": "Agent 寫入一個 Scenario，例子表有兩列的 title 都是「一件」"
+          "text": "Agent 寫入這個 Scenario"
         }
       ]
     }

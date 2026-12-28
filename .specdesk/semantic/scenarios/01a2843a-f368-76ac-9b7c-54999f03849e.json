@@ -2,11 +2,304 @@
   "demonstrates": [
     "01a2843a-f368-768d-855c-c4d88d1a6ab0"
   ],
+  "examples": {
+    "expects": [
+      {
+        "id": "01a2bbe9-45bb-73fb-92ae-21fc89634074",
+        "source": {
+          "predicate": "01a2bbe9-3ece-73d9-9918-79f08015c390"
+        }
+      }
+    ],
+    "inputs": [
+      {
+        "id": "01a2bbe9-45bb-73f8-a396-ca1e0649479d",
+        "source": {
+          "noun": "01a2bbe9-32ef-779e-8670-05aded138685"
+        }
+      },
+      {
+        "id": "01a2bbe9-45bb-73f9-878f-f4e10b24b737",
+        "source": {
+          "noun": "01a2bbe9-32ef-779d-8de1-03c587afe0a6"
+        }
+      },
+      {
+        "id": "01a2bbe9-45bb-73fa-8092-fc2c4e14d14f",
+        "source": {
+          "noun": "01a2bbe9-32ef-77a0-ad99-0bee0d2d2623"
+        }
+      }
+    ],
+    "rows": [
+      {
+        "expect": {
+          "01a2bbe9-45bb-73fb-92ae-21fc89634074": false
+        },
+        "id": "01a2bbe9-45bb-73fc-b8ec-a2201f400bcc",
+        "source": "requirement",
+        "title": "借用名詞欄位的 ID",
+        "values": {
+          "01a2bbe9-45bb-73f8-a396-ca1e0649479d": [],
+          "01a2bbe9-45bb-73f9-878f-f4e10b24b737": [
+            {
+              "01a2bbe9-333a-737e-a490-668b47025a4d": "X",
+              "01a2bbe9-333a-7380-8f51-184d1c6eb982": "requirement"
+            }
+          ],
+          "01a2bbe9-45bb-73fa-8092-fc2c4e14d14f": [
+            {
+              "01a2bbe9-333a-7385-a7cc-a78ec2cad541": "X",
+              "01a2bbe9-333a-7386-b8f2-88939ac9d641": "名詞 lineItem 的欄位 quantity"
+            }
+          ]
+        }
+      },
+      {
+        "expect": {
+          "01a2bbe9-45bb-73fb-92ae-21fc89634074": true
+        },
+        "id": "01a2bbe9-45bb-73fd-8146-1150b45a9a2a",
+        "source": "requirement",
+        "title": "沒有人用的 ID",
+        "values": {
+          "01a2bbe9-45bb-73f8-a396-ca1e0649479d": [],
+          "01a2bbe9-45bb-73f9-878f-f4e10b24b737": [
+            {
+              "01a2bbe9-333a-737e-a490-668b47025a4d": "Y",
+              "01a2bbe9-333a-7380-8f51-184d1c6eb982": "requirement"
+            }
+          ],
+          "01a2bbe9-45bb-73fa-8092-fc2c4e14d14f": [
+            {
+              "01a2bbe9-333a-7385-a7cc-a78ec2cad541": "X",
+              "01a2bbe9-333a-7386-b8f2-88939ac9d641": "名詞 lineItem 的欄位 quantity"
+            }
+          ]
+        }
+      },
+      {
+        "expect": {
+          "01a2bbe9-45bb-73fb-92ae-21fc89634074": true
+        },
+        "id": "01a2bbe9-45bb-73fe-9c7b-dcca5970740b",
+        "source": "requirement",
+        "title": "沒有帶 ID",
+        "values": {
+          "01a2bbe9-45bb-73f8-a396-ca1e0649479d": [],
+          "01a2bbe9-45bb-73f9-878f-f4e10b24b737": [
+            {
+              "01a2bbe9-333a-7380-8f51-184d1c6eb982": "requirement"
+            }
+          ],
+          "01a2bbe9-45bb-73fa-8092-fc2c4e14d14f": [
+            {
+              "01a2bbe9-333a-7385-a7cc-a78ec2cad541": "X",
+              "01a2bbe9-333a-7386-b8f2-88939ac9d641": "名詞 lineItem 的欄位 quantity"
+            }
+          ]
+        }
+      },
+      {
+        "expect": {
+          "01a2bbe9-45bb-73fb-92ae-21fc89634074": false
+        },
+        "id": "01a2bbe9-45bb-73ff-bb13-e5a8da6a1ac6",
+        "source": "requirement",
+        "title": "借用了別處好幾個 ID 裡的一個",
+        "values": {
+          "01a2bbe9-45bb-73f8-a396-ca1e0649479d": [],
+          "01a2bbe9-45bb-73f9-878f-f4e10b24b737": [
+            {
+              "01a2bbe9-333a-737e-a490-668b47025a4d": "X",
+              "01a2bbe9-333a-7380-8f51-184d1c6eb982": "requirement"
+            }
+          ],
+          "01a2bbe9-45bb-73fa-8092-fc2c4e14d14f": [
+            {
+              "01a2bbe9-333a-7385-a7cc-a78ec2cad541": "X",
+              "01a2bbe9-333a-7386-b8f2-88939ac9d641": "名詞 lineItem 的欄位 quantity"
+            },
+            {
+              "01a2bbe9-333a-7385-a7cc-a78ec2cad541": "Z",
+              "01a2bbe9-333a-7386-b8f2-88939ac9d641": "Rule 的公式 subtotal"
+            }
+          ]
+        }
+      },
+      {
+        "expect": {
+          "01a2bbe9-45bb-73fb-92ae-21fc89634074": false
+        },
+        "id": "01a2bbe9-45bb-7400-a797-2fcb570c81da",
+        "source": "requirement",
+        "title": "只有第二列借用",
+        "values": {
+          "01a2bbe9-45bb-73f8-a396-ca1e0649479d": [],
+          "01a2bbe9-45bb-73f9-878f-f4e10b24b737": [
+            {
+              "01a2bbe9-333a-737e-a490-668b47025a4d": "Y",
+              "01a2bbe9-333a-7380-8f51-184d1c6eb982": "requirement"
+            },
+            {
+              "01a2bbe9-333a-737e-a490-668b47025a4d": "X",
+              "01a2bbe9-333a-7380-8f51-184d1c6eb982": "requirement"
+            }
+          ],
+          "01a2bbe9-45bb-73fa-8092-fc2c4e14d14f": [
+            {
+              "01a2bbe9-333a-7385-a7cc-a78ec2cad541": "X",
+              "01a2bbe9-333a-7386-b8f2-88939ac9d641": "名詞 lineItem 的欄位 quantity"
+            }
+          ]
+        }
+      },
+      {
+        "expect": {
+          "01a2bbe9-45bb-73fb-92ae-21fc89634074": true
+        },
+        "id": "01a2bbe9-45bb-7401-819a-de60817c7d7d",
+        "source": "requirement",
+        "title": "兩列帶不同的 ID",
+        "values": {
+          "01a2bbe9-45bb-73f8-a396-ca1e0649479d": [],
+          "01a2bbe9-45bb-73f9-878f-f4e10b24b737": [
+            {
+              "01a2bbe9-333a-737e-a490-668b47025a4d": "Y",
+              "01a2bbe9-333a-7380-8f51-184d1c6eb982": "requirement"
+            },
+            {
+              "01a2bbe9-333a-737e-a490-668b47025a4d": "Z",
+              "01a2bbe9-333a-7380-8f51-184d1c6eb982": "requirement"
+            }
+          ],
+          "01a2bbe9-45bb-73fa-8092-fc2c4e14d14f": [
+            {
+              "01a2bbe9-333a-7385-a7cc-a78ec2cad541": "X",
+              "01a2bbe9-333a-7386-b8f2-88939ac9d641": "名詞 lineItem 的欄位 quantity"
+            }
+          ]
+        }
+      },
+      {
+        "expect": {
+          "01a2bbe9-45bb-73fb-92ae-21fc89634074": false
+        },
+        "id": "01a2bbe9-45bb-7402-b9ea-decfd2ad9c1f",
+        "source": "requirement",
+        "title": "一列帶 ID、換了 title，另一列用原本的 title 沿用同一個 ID",
+        "values": {
+          "01a2bbe9-45bb-73f8-a396-ca1e0649479d": [
+            {
+              "01a2bbe9-333a-7381-9377-a0b904c20d2e": "Y",
+              "01a2bbe9-333a-7382-998e-766e90b27a2e": "免運"
+            }
+          ],
+          "01a2bbe9-45bb-73f9-878f-f4e10b24b737": [
+            {
+              "01a2bbe9-333a-737e-a490-668b47025a4d": "Y",
+              "01a2bbe9-333a-737f-a52a-7a8d8a31de20": "滿額免運",
+              "01a2bbe9-333a-7380-8f51-184d1c6eb982": "requirement"
+            },
+            {
+              "01a2bbe9-333a-737f-a52a-7a8d8a31de20": "免運",
+              "01a2bbe9-333a-7380-8f51-184d1c6eb982": "requirement"
+            }
+          ],
+          "01a2bbe9-45bb-73fa-8092-fc2c4e14d14f": [
+            {
+              "01a2bbe9-333a-7385-a7cc-a78ec2cad541": "X",
+              "01a2bbe9-333a-7386-b8f2-88939ac9d641": "名詞 lineItem 的欄位 quantity"
+            }
+          ]
+        }
+      },
+      {
+        "expect": {
+          "01a2bbe9-45bb-73fb-92ae-21fc89634074": true
+        },
+        "id": "01a2bbe9-45bb-7403-b9f6-1d6479bf27ba",
+        "source": "requirement",
+        "title": "一列帶 ID，另一列沿用別的 ID",
+        "values": {
+          "01a2bbe9-45bb-73f8-a396-ca1e0649479d": [
+            {
+              "01a2bbe9-333a-7381-9377-a0b904c20d2e": "Y",
+              "01a2bbe9-333a-7382-998e-766e90b27a2e": "免運"
+            },
+            {
+              "01a2bbe9-333a-7381-9377-a0b904c20d2e": "V",
+              "01a2bbe9-333a-7382-998e-766e90b27a2e": "不免運"
+            }
+          ],
+          "01a2bbe9-45bb-73f9-878f-f4e10b24b737": [
+            {
+              "01a2bbe9-333a-737e-a490-668b47025a4d": "Y",
+              "01a2bbe9-333a-737f-a52a-7a8d8a31de20": "滿額免運",
+              "01a2bbe9-333a-7380-8f51-184d1c6eb982": "requirement"
+            },
+            {
+              "01a2bbe9-333a-737f-a52a-7a8d8a31de20": "不免運",
+              "01a2bbe9-333a-7380-8f51-184d1c6eb982": "requirement"
+            }
+          ],
+          "01a2bbe9-45bb-73fa-8092-fc2c4e14d14f": [
+            {
+              "01a2bbe9-333a-7385-a7cc-a78ec2cad541": "X",
+              "01a2bbe9-333a-7386-b8f2-88939ac9d641": "名詞 lineItem 的欄位 quantity"
+            }
+          ]
+        }
+      },
+      {
+        "expect": {
+          "01a2bbe9-45bb-73fb-92ae-21fc89634074": false
+        },
+        "id": "01a2bbe9-45bb-7404-9419-beab435a8349",
+        "source": "requirement",
+        "title": "兩列帶同一個 ID",
+        "values": {
+          "01a2bbe9-45bb-73f8-a396-ca1e0649479d": [],
+          "01a2bbe9-45bb-73f9-878f-f4e10b24b737": [
+            {
+              "01a2bbe9-333a-737e-a490-668b47025a4d": "Y",
+              "01a2bbe9-333a-7380-8f51-184d1c6eb982": "requirement"
+            },
+            {
+              "01a2bbe9-333a-737e-a490-668b47025a4d": "Y",
+              "01a2bbe9-333a-7380-8f51-184d1c6eb982": "requirement"
+            }
+          ],
+          "01a2bbe9-45bb-73fa-8092-fc2c4e14d14f": [
+            {
+              "01a2bbe9-333a-7385-a7cc-a78ec2cad541": "X",
+              "01a2bbe9-333a-7386-b8f2-88939ac9d641": "名詞 lineItem 的欄位 quantity"
+            }
+          ]
+        }
+      }
+    ]
+  },
   "given": [
     {
       "text": [
         {
-          "text": "名詞 lineItem 的欄位 quantity 的 ID 是 X"
+          "text": "原本的列是 "
+        },
+        {
+          "value": "01a2bbe9-45bb-73f8-a396-ca1e0649479d"
+        },
+        {
+          "text": "，寫入的列是 "
+        },
+        {
+          "value": "01a2bbe9-45bb-73f9-878f-f4e10b24b737"
+        },
+        {
+          "text": "，別的地方用掉的 ID 是 "
+        },
+        {
+          "value": "01a2bbe9-45bb-73fa-8092-fc2c4e14d14f"
         }
       ]
     }
@@ -16,7 +309,10 @@
     {
       "text": [
         {
-          "text": "整批寫入拒絕"
+          "text": "可以存："
+        },
+        {
+          "value": "01a2bbe9-45bb-73fb-92ae-21fc89634074"
         }
       ]
     }
@@ -26,7 +322,7 @@
     {
       "text": [
         {
-          "text": "Agent 寫入一個 Scenario，例子表一列帶 id X"
+          "text": "Agent 寫入這個 Scenario"
         }
       ]
     }

@@ -2,11 +2,61 @@
   "demonstrates": [
     "01a2843a-f368-7684-88fc-04935d47cc3c"
   ],
+  "examples": {
+    "expects": [
+      {
+        "id": "01a2bbe9-45ba-7476-8264-c8cefe30e775",
+        "source": {
+          "predicate": "01a2bbe9-3ece-73d5-a5ad-57e90a8eb501"
+        }
+      }
+    ],
+    "inputs": [
+      {
+        "id": "01a2bbe9-45ba-7475-a881-939a6e225a64",
+        "source": {
+          "noun": "01a2bbe9-32ef-779d-8de1-03c587afe0a6"
+        }
+      }
+    ],
+    "rows": [
+      {
+        "expect": {
+          "01a2bbe9-45ba-7476-8264-c8cefe30e775": false
+        },
+        "id": "01a2bbe9-45ba-7477-93e0-94be6663380a",
+        "source": "requirement",
+        "title": "沒有列",
+        "values": {
+          "01a2bbe9-45ba-7475-a881-939a6e225a64": []
+        }
+      },
+      {
+        "expect": {
+          "01a2bbe9-45ba-7476-8264-c8cefe30e775": true
+        },
+        "id": "01a2bbe9-45ba-7478-a146-91841cd26ed9",
+        "source": "requirement",
+        "title": "一列",
+        "values": {
+          "01a2bbe9-45ba-7475-a881-939a6e225a64": [
+            {
+              "01a2bbe9-333a-737f-a52a-7a8d8a31de20": "剛好免運",
+              "01a2bbe9-333a-7380-8f51-184d1c6eb982": "requirement"
+            }
+          ]
+        }
+      }
+    ]
+  },
   "given": [
     {
       "text": [
         {
-          "text": "名詞 quantity"
+          "text": "寫入的列是 "
+        },
+        {
+          "value": "01a2bbe9-45ba-7475-a881-939a6e225a64"
         }
       ]
     }
@@ -16,7 +66,10 @@
     {
       "text": [
         {
-          "text": "整批寫入拒絕"
+          "text": "可以存："
+        },
+        {
+          "value": "01a2bbe9-45ba-7476-8264-c8cefe30e775"
         }
       ]
     }
@@ -26,7 +79,7 @@
     {
       "text": [
         {
-          "text": "Agent 寫入一個 Scenario，例子表的輸入欄是 quantity，rows 是空的"
+          "text": "Agent 寫入這個 Scenario"
         }
       ]
     }

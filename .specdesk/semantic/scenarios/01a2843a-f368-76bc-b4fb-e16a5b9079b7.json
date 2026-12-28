@@ -1,19 +1,69 @@
 {
   "demonstrates": [
+    "01a2843a-f368-769c-b7c9-15107ed44571",
     "01a2843a-f368-769d-b3aa-c75d21b69a58"
   ],
+  "examples": {
+    "expects": [
+      {
+        "id": "01a2bbe9-45bc-7228-aa1f-5c3ba3a33876",
+        "source": {
+          "formula": "01a2bbe9-3ece-73e4-9525-25c20666deac"
+        }
+      }
+    ],
+    "inputs": [
+      {
+        "id": "01a2bbe9-45bc-7227-b3bc-361a5743b53d",
+        "source": {
+          "noun": "01a2bbe9-32ef-77ad-b22e-4a4d4c5e118c"
+        }
+      }
+    ],
+    "rows": [
+      {
+        "expect": {
+          "01a2bbe9-45bc-7228-aa1f-5c3ba3a33876": [
+            {
+              "01a2bbe9-3ecf-71c1-ad64-2416df0413ec": "1",
+              "01a2bbe9-3ecf-71c2-ab4f-53a5a2503d99": "付款"
+            }
+          ]
+        },
+        "id": "01a2bbe9-45bc-7229-99c0-d90f36f16467",
+        "source": "requirement",
+        "title": "只有第一個快照落在裡面，走完之後不在",
+        "values": {
+          "01a2bbe9-45bc-7227-b3bc-361a5743b53d": [
+            {
+              "01a2bbe9-333c-721c-b5c7-60090872f19a": "1",
+              "01a2bbe9-333c-721d-b8a9-a3f365b98363": "付款",
+              "01a2bbe9-333c-721e-a6b5-e286652b6ea5": "1"
+            }
+          ]
+        }
+      },
+      {
+        "expect": {
+          "01a2bbe9-45bc-7228-aa1f-5c3ba3a33876": []
+        },
+        "id": "01a2bbe9-45bc-722a-9bd1-6caad0b5799f",
+        "source": "requirement",
+        "title": "每個快照都不在裡面",
+        "values": {
+          "01a2bbe9-45bc-7227-b3bc-361a5743b53d": []
+        }
+      }
+    ]
+  },
   "given": [
     {
       "text": [
         {
-          "text": "決策表宣告「draft × 貨到付款」不可能"
-        }
-      ]
-    },
-    {
-      "text": [
+          "text": "路徑經過的快照裡，落在不可能的組合的是 "
+        },
         {
-          "text": "Scenario S 的 eventPath 從 draft 走 submit，例子列寫貨到付款"
+          "value": "01a2bbe9-45bc-7227-b3bc-361a5743b53d"
         }
       ]
     }
@@ -23,7 +73,10 @@
     {
       "text": [
         {
-          "text": "validate 報這一列的已知矛盾，即使走完後的狀態不是 draft"
+          "text": "報出來的已知矛盾是 "
+        },
+        {
+          "value": "01a2bbe9-45bc-7228-aa1f-5c3ba3a33876"
         }
       ]
     }

@@ -2,11 +2,98 @@
   "demonstrates": [
     "01a2843a-f368-7687-a8d7-6beea72eaf7a"
   ],
+  "examples": {
+    "expects": [
+      {
+        "id": "01a2bbe9-45ba-747a-99c8-e85d50e9a36e",
+        "source": {
+          "predicate": "01a2bbe9-3ece-73d6-bdb0-3c767f6ce0c9"
+        }
+      }
+    ],
+    "inputs": [
+      {
+        "id": "01a2bbe9-45ba-7479-9a7e-93305a64f65d",
+        "source": {
+          "noun": "01a2bbe9-32ef-779d-8de1-03c587afe0a6"
+        }
+      }
+    ],
+    "rows": [
+      {
+        "expect": {
+          "01a2bbe9-45ba-747a-99c8-e85d50e9a36e": true
+        },
+        "id": "01a2bbe9-45ba-747b-94b4-8a5e9010427d",
+        "source": "requirement",
+        "title": "兩種都有",
+        "values": {
+          "01a2bbe9-45ba-7479-9a7e-93305a64f65d": [
+            {
+              "01a2bbe9-333a-7380-8f51-184d1c6eb982": "requirement"
+            },
+            {
+              "01a2bbe9-333a-7380-8f51-184d1c6eb982": "derived"
+            }
+          ]
+        }
+      },
+      {
+        "expect": {
+          "01a2bbe9-45ba-747a-99c8-e85d50e9a36e": false
+        },
+        "id": "01a2bbe9-45ba-747c-895d-e50eb6c64467",
+        "source": "requirement",
+        "title": "第二列沒有寫",
+        "values": {
+          "01a2bbe9-45ba-7479-9a7e-93305a64f65d": [
+            {
+              "01a2bbe9-333a-7380-8f51-184d1c6eb982": "requirement"
+            },
+            {}
+          ]
+        }
+      },
+      {
+        "expect": {
+          "01a2bbe9-45ba-747a-99c8-e85d50e9a36e": false
+        },
+        "id": "01a2bbe9-45ba-747d-a453-286985201151",
+        "source": "requirement",
+        "title": "寫成別的",
+        "values": {
+          "01a2bbe9-45ba-7479-9a7e-93305a64f65d": [
+            {
+              "01a2bbe9-333a-7380-8f51-184d1c6eb982": "manual"
+            }
+          ]
+        }
+      },
+      {
+        "expect": {
+          "01a2bbe9-45ba-747a-99c8-e85d50e9a36e": false
+        },
+        "id": "01a2bbe9-45ba-747e-90d1-b646c5a8239f",
+        "source": "requirement",
+        "title": "大小寫不對",
+        "values": {
+          "01a2bbe9-45ba-7479-9a7e-93305a64f65d": [
+            {
+              "01a2bbe9-333a-7380-8f51-184d1c6eb982": "Derived"
+            }
+          ]
+        }
+      }
+    ]
+  },
   "given": [
     {
       "text": [
         {
-          "text": "名詞 quantity"
+          "text": "寫入的列是 "
+        },
+        {
+          "value": "01a2bbe9-45ba-7479-9a7e-93305a64f65d"
         }
       ]
     }
@@ -16,7 +103,10 @@
     {
       "text": [
         {
-          "text": "整批寫入拒絕"
+          "text": "可以存："
+        },
+        {
+          "value": "01a2bbe9-45ba-747a-99c8-e85d50e9a36e"
         }
       ]
     }
@@ -26,7 +116,7 @@
     {
       "text": [
         {
-          "text": "Agent 寫入一個 Scenario，例子表的一列沒有寫 source"
+          "text": "Agent 寫入這個 Scenario"
         }
       ]
     }

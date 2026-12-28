@@ -1,6 +1,37 @@
 {
+  "expression": {
+    "predicates": {
+      "01a2bbe9-3ece-73df-84bd-0c05d27fd755": {
+        "key": "columnSourcesExist",
+        "predicate": {
+          "as": "k",
+          "holds": {
+            "as": "d",
+            "holds": {
+              "args": [
+                {
+                  "field": "01a2bbe9-333b-70e6-9e7b-e852b8fcd8f8",
+                  "of": "d"
+                },
+                {
+                  "field": "01a2b3f4-4ef0-71f2-94ac-dcad1f3294cc",
+                  "of": "k"
+                }
+              ],
+              "op": "eq"
+            },
+            "list": "01a2bbe9-32ef-77a5-876a-a3e962e828c8",
+            "op": "exists"
+          },
+          "list": "01a2b3f4-4c96-710c-bc7d-9877a8a2a52e",
+          "op": "forall"
+        },
+        "title": "每一欄的來源都還在"
+      }
+    }
+  },
   "id": "01a2843a-f368-7696-96b0-61e34b209883",
-  "notes": "出處：11 §2「validate 的 error」〔推得：D110、D318〕：來源在別的資源，例如寫入之後來源被改成別的種類或繞過服務帶進來。 寫入時就指錯種類的也一樣，見 Rule 01a2843a-f368-7682-88af-00ae5eb82346（D472）。",
+  "notes": "出處：11 §2「validate 的 error」〔推得：D110、D318〕：來源在別的資源，例如寫入之後來源被改成別的種類或繞過服務帶進來。 寫入時就指錯種類的也一樣，見 Rule 01a2843a-f368-7682-88af-00ae5eb82346（D472）。這裡只看來源還在不在；狀態欄的 member 和狀態由 Rule 01a2843a-f368-7699-9425-9538636945fa 檢查；種類對不對由那條 Rule 的決策表 exampleColumnKindCheck 檢查。",
   "parent": "01a2843a-f368-767e-832d-93636801bf59",
   "rank": "aL",
   "statement": [

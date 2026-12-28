@@ -1,6 +1,196 @@
 {
+  "expression": {
+    "formulas": {
+      "01a2bbe9-3ece-73e6-8b17-47356357fa87": {
+        "expression": {
+          "as": "g",
+          "list": "01a2bbe9-32ef-77ae-bf47-f3dfebca2483",
+          "of": {
+            "record": {
+              "01a2bbe9-3ecf-71c4-b26e-540cae690ae9": {
+                "field": "01a2bbe9-333c-7220-af31-a46a0255c7a3",
+                "of": "g"
+              }
+            }
+          },
+          "op": "collect",
+          "where": {
+            "args": [
+              {
+                "args": [
+                  {
+                    "field": "01a2bbe9-333c-721f-8931-5df0e7c2cde7",
+                    "of": "g"
+                  },
+                  {
+                    "noun": "01a2bbe9-32ef-77b2-802f-64e888b35dc9"
+                  }
+                ],
+                "op": "eq"
+              },
+              {
+                "as": "r",
+                "holds": {
+                  "args": [
+                    {
+                      "as": "v",
+                      "holds": {
+                        "args": [
+                          {
+                            "args": [
+                              {
+                                "field": "01a2bbe9-333c-7221-8925-fa6e61ac12cf",
+                                "of": "v"
+                              },
+                              {
+                                "field": "01a2bbe9-333c-7223-8137-20153c40e5fc",
+                                "of": "r"
+                              }
+                            ],
+                            "op": "eq"
+                          },
+                          {
+                            "args": [
+                              {
+                                "field": "01a2bbe9-333c-7222-ad83-e2f5286fd962",
+                                "of": "v"
+                              },
+                              {
+                                "field": "01a2bbe9-333c-7220-af31-a46a0255c7a3",
+                                "of": "g"
+                              }
+                            ],
+                            "op": "eq"
+                          }
+                        ],
+                        "op": "all"
+                      },
+                      "list": "01a2bbe9-32ef-77af-b4c0-6d4a19740a0d",
+                      "op": "exists"
+                    }
+                  ],
+                  "op": "not"
+                },
+                "list": "01a2bbe9-32ef-77b0-8bb9-004dc5dab301",
+                "op": "exists"
+              }
+            ],
+            "op": "all"
+          }
+        },
+        "key": "missingGuardInputs",
+        "title": "這一筆列出的缺的輸入",
+        "type": {
+          "fields": [
+            {
+              "id": "01a2bbe9-3ecf-71c4-b26e-540cae690ae9",
+              "key": "input",
+              "title": "輸入",
+              "type": {
+                "type": "text"
+              }
+            }
+          ],
+          "type": "list"
+        }
+      },
+      "01a2bbe9-3ece-73e7-bf0f-05b22f624621": {
+        "expression": {
+          "as": "r",
+          "list": "01a2bbe9-32ef-77b0-8bb9-004dc5dab301",
+          "of": {
+            "record": {
+              "01a2bbe9-3ecf-71c5-af02-d73f0cff85f2": {
+                "field": "01a2bbe9-333c-7223-8137-20153c40e5fc",
+                "of": "r"
+              }
+            }
+          },
+          "op": "collect",
+          "where": {
+            "as": "g",
+            "holds": {
+              "args": [
+                {
+                  "args": [
+                    {
+                      "field": "01a2bbe9-333c-721f-8931-5df0e7c2cde7",
+                      "of": "g"
+                    },
+                    {
+                      "noun": "01a2bbe9-32ef-77b2-802f-64e888b35dc9"
+                    }
+                  ],
+                  "op": "eq"
+                },
+                {
+                  "args": [
+                    {
+                      "as": "v",
+                      "holds": {
+                        "args": [
+                          {
+                            "args": [
+                              {
+                                "field": "01a2bbe9-333c-7221-8925-fa6e61ac12cf",
+                                "of": "v"
+                              },
+                              {
+                                "field": "01a2bbe9-333c-7223-8137-20153c40e5fc",
+                                "of": "r"
+                              }
+                            ],
+                            "op": "eq"
+                          },
+                          {
+                            "args": [
+                              {
+                                "field": "01a2bbe9-333c-7222-ad83-e2f5286fd962",
+                                "of": "v"
+                              },
+                              {
+                                "field": "01a2bbe9-333c-7220-af31-a46a0255c7a3",
+                                "of": "g"
+                              }
+                            ],
+                            "op": "eq"
+                          }
+                        ],
+                        "op": "all"
+                      },
+                      "list": "01a2bbe9-32ef-77af-b4c0-6d4a19740a0d",
+                      "op": "exists"
+                    }
+                  ],
+                  "op": "not"
+                }
+              ],
+              "op": "all"
+            },
+            "list": "01a2bbe9-32ef-77ae-bf47-f3dfebca2483",
+            "op": "exists"
+          }
+        },
+        "key": "rowsLackingInputs",
+        "title": "這一筆列出的列",
+        "type": {
+          "fields": [
+            {
+              "id": "01a2bbe9-3ecf-71c5-af02-d73f0cff85f2",
+              "key": "row",
+              "title": "第幾列",
+              "type": {
+                "type": "integer"
+              }
+            }
+          ],
+          "type": "list"
+        }
+      }
+    }
+  },
   "id": "01a2843a-f368-769f-a855-c5d22d84aba0",
-  "notes": "出處：11 §2〔共識：D381〕：同一個 Scenario 的列共用 eventPath（D354），每列各報一筆只會重複同一件事。",
+  "notes": "出處：11 §2〔共識：D381〕：同一個 Scenario 的列共用 eventPath（D354），每列各報一筆只會重複同一件事。有哪幾筆由 Rule 01a2843a-f368-769e-847b-e4ee0bdc4c8e 的公式 unfinishedGuards 算。",
   "parent": "01a2843a-f368-767e-832d-93636801bf59",
   "rank": "aU",
   "statement": [

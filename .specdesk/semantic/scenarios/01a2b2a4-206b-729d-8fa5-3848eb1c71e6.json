@@ -2,18 +2,106 @@
   "demonstrates": [
     "01a2b2a4-206a-71b5-909e-33f5fbfe93cd"
   ],
+  "examples": {
+    "expects": [
+      {
+        "id": "01a2bbe9-45bc-7239-9d69-05c746fc93dc",
+        "source": {
+          "predicate": "01a2bbe9-3ece-73e8-b960-a7b9a8ddf4bb"
+        }
+      }
+    ],
+    "inputs": [
+      {
+        "id": "01a2bbe9-45bc-7238-afbb-ab7512afd10d",
+        "source": {
+          "noun": "01a2bbe9-32ef-77b3-8078-62d5f0be7cb8"
+        }
+      }
+    ],
+    "rows": [
+      {
+        "expect": {
+          "01a2bbe9-45bc-7239-9d69-05c746fc93dc": false
+        },
+        "id": "01a2bbe9-45bc-723a-8b2e-b7a436fb8bce",
+        "source": "requirement",
+        "title": "每一筆裡引用 isLarge",
+        "values": {
+          "01a2bbe9-45bc-7238-afbb-ab7512afd10d": [
+            {
+              "01a2bbe9-333c-7225-bc8f-dd5d8510f310": "01a2bbe9-333c-7229-970d-a51c5f6b5637",
+              "01a2bbe9-333c-722a-a223-adea3230c055": true
+            }
+          ]
+        }
+      },
+      {
+        "expect": {
+          "01a2bbe9-45bc-7239-9d69-05c746fc93dc": true
+        },
+        "id": "01a2bbe9-45bc-723b-a40a-560d0910ee43",
+        "source": "requirement",
+        "title": "判斷直接寫在每一筆裡",
+        "values": {
+          "01a2bbe9-45bc-7238-afbb-ab7512afd10d": [
+            {
+              "01a2bbe9-333c-7225-bc8f-dd5d8510f310": "01a2bbe9-333c-7227-9806-2f2bd944cc4d",
+              "01a2bbe9-333c-722a-a223-adea3230c055": true
+            }
+          ]
+        }
+      },
+      {
+        "expect": {
+          "01a2bbe9-45bc-7239-9d69-05c746fc93dc": false
+        },
+        "id": "01a2bbe9-45bc-723c-9581-792e01e65100",
+        "source": "requirement",
+        "title": "每一筆裡有欄位，也有 isLarge",
+        "values": {
+          "01a2bbe9-45bc-7238-afbb-ab7512afd10d": [
+            {
+              "01a2bbe9-333c-7225-bc8f-dd5d8510f310": "01a2bbe9-333c-7227-9806-2f2bd944cc4d",
+              "01a2bbe9-333c-722a-a223-adea3230c055": true
+            },
+            {
+              "01a2bbe9-333c-7225-bc8f-dd5d8510f310": "01a2bbe9-333c-7229-970d-a51c5f6b5637",
+              "01a2bbe9-333c-722a-a223-adea3230c055": true
+            }
+          ]
+        }
+      },
+      {
+        "expect": {
+          "01a2bbe9-45bc-7239-9d69-05c746fc93dc": true
+        },
+        "id": "01a2bbe9-45bc-723d-93ff-7640980633b3",
+        "source": "requirement",
+        "title": "在逐筆運算外面引用",
+        "values": {
+          "01a2bbe9-45bc-7238-afbb-ab7512afd10d": [
+            {
+              "01a2bbe9-333c-7225-bc8f-dd5d8510f310": "01a2bbe9-333c-7229-970d-a51c5f6b5637",
+              "01a2bbe9-333c-722a-a223-adea3230c055": false
+            },
+            {
+              "01a2bbe9-333c-7225-bc8f-dd5d8510f310": "01a2bbe9-333c-7227-9806-2f2bd944cc4d",
+              "01a2bbe9-333c-722a-a223-adea3230c055": true
+            }
+          ]
+        }
+      }
+    ]
+  },
   "given": [
     {
       "text": [
         {
-          "text": "Rule 有 Predicate isLarge，讀名詞 quantity"
-        }
-      ]
-    },
-    {
-      "text": [
+          "text": "運算式裡的引用是 "
+        },
         {
-          "text": "list 名詞 lineItems 的每一筆有欄位 quantity"
+          "value": "01a2bbe9-45bc-7238-afbb-ab7512afd10d"
         }
       ]
     }
@@ -23,14 +111,10 @@
     {
       "text": [
         {
-          "text": "整批寫入拒絕"
-        }
-      ]
-    },
-    {
-      "text": [
+          "text": "可以存："
+        },
         {
-          "text": "Agent 把「quantity 大於 100」直接寫在每一筆裡，就可以"
+          "value": "01a2bbe9-45bc-7239-9d69-05c746fc93dc"
         }
       ]
     }
@@ -40,7 +124,7 @@
     {
       "text": [
         {
-          "text": "Agent 寫 forall，每一筆裡直接引用 isLarge"
+          "text": "Agent 寫入這個 Scenario"
         }
       ]
     }

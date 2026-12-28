@@ -1,0 +1,50 @@
+{
+  "definition": [
+    {
+      "text": "例子列一格的值要合的型別：哪一種、數值最多幾位小數（11 §2「validate 的 error」；D314）。"
+    }
+  ],
+  "id": "01a2bbe9-32ef-77a6-be69-bd3d07812348",
+  "key": "rowValueType",
+  "title": "欄要的值",
+  "type": {
+    "fields": [
+      {
+        "id": "01a2bbe9-333b-70e7-b038-e2b5eca55e82",
+        "key": "kind",
+        "title": "哪一種",
+        "type": {
+          "type": "enum",
+          "values": [
+            {
+              "id": "01a2bbe9-333b-70e8-9ae3-efa19c5bcc7e",
+              "title": "真或假",
+              "value": "boolean"
+            },
+            {
+              "id": "01a2bbe9-333b-70e9-9be4-1b44cf89b252",
+              "title": "數值",
+              "value": "number"
+            },
+            {
+              "id": "01a2bbe9-333b-70ea-b9ec-22d62375978c",
+              "title": "enum 的值",
+              "value": "choice"
+            }
+          ]
+        }
+      },
+      {
+        "id": "01a2bbe9-333b-70eb-9350-5ebcf901ee1a",
+        "key": "scale",
+        "title": "最多幾位小數；整數是 0",
+        "type": {
+          "min": "0",
+          "optional": true,
+          "type": "integer"
+        }
+      }
+    ],
+    "type": "record"
+  }
+}

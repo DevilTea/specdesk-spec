@@ -1,4 +1,107 @@
 {
+  "expression": {
+    "formulas": {
+      "01a2bbe9-3ece-73e5-aa13-bc789053b9a6": {
+        "expression": {
+          "as": "e",
+          "list": "01a2bbe9-32ef-77b1-91d2-a6389d55144e",
+          "of": {
+            "record": {
+              "01a2bbe9-3ecf-71c3-ae3e-28a01871e180": {
+                "field": "01a2bbe9-333c-7224-af51-3f793bc6cdc4",
+                "of": "e"
+              }
+            }
+          },
+          "op": "collect",
+          "where": {
+            "as": "g",
+            "holds": {
+              "args": [
+                {
+                  "args": [
+                    {
+                      "field": "01a2bbe9-333c-721f-8931-5df0e7c2cde7",
+                      "of": "g"
+                    },
+                    {
+                      "field": "01a2bbe9-333c-7224-af51-3f793bc6cdc4",
+                      "of": "e"
+                    }
+                  ],
+                  "op": "eq"
+                },
+                {
+                  "as": "r",
+                  "holds": {
+                    "args": [
+                      {
+                        "as": "v",
+                        "holds": {
+                          "args": [
+                            {
+                              "args": [
+                                {
+                                  "field": "01a2bbe9-333c-7221-8925-fa6e61ac12cf",
+                                  "of": "v"
+                                },
+                                {
+                                  "field": "01a2bbe9-333c-7223-8137-20153c40e5fc",
+                                  "of": "r"
+                                }
+                              ],
+                              "op": "eq"
+                            },
+                            {
+                              "args": [
+                                {
+                                  "field": "01a2bbe9-333c-7222-ad83-e2f5286fd962",
+                                  "of": "v"
+                                },
+                                {
+                                  "field": "01a2bbe9-333c-7220-af31-a46a0255c7a3",
+                                  "of": "g"
+                                }
+                              ],
+                              "op": "eq"
+                            }
+                          ],
+                          "op": "all"
+                        },
+                        "list": "01a2bbe9-32ef-77af-b4c0-6d4a19740a0d",
+                        "op": "exists"
+                      }
+                    ],
+                    "op": "not"
+                  },
+                  "list": "01a2bbe9-32ef-77b0-8bb9-004dc5dab301",
+                  "op": "exists"
+                }
+              ],
+              "op": "all"
+            },
+            "list": "01a2bbe9-32ef-77ae-bf47-f3dfebca2483",
+            "op": "exists"
+          }
+        },
+        "key": "unfinishedGuards",
+        "title": "缺輸入的 guard 事件，每個一筆未完成",
+        "type": {
+          "fields": [
+            {
+              "id": "01a2bbe9-3ecf-71c3-ae3e-28a01871e180",
+              "key": "event",
+              "title": "事件",
+              "type": {
+                "type": "text"
+              }
+            }
+          ],
+          "type": "list"
+        }
+      }
+    }
+  },
   "id": "01a2843a-f368-769e-847b-e4ee0bdc4c8e",
   "notes": "出處：11 §2〔共識：D381〕：缺的是作者還沒寫的輸入（D276）。給齊輸入的列照常做 guard 的檢查。",
   "parent": "01a2843a-f368-767e-832d-93636801bf59",

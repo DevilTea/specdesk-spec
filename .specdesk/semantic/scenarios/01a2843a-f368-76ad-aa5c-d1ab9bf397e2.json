@@ -2,11 +2,147 @@
   "demonstrates": [
     "01a2843a-f368-768e-9b29-efea40c61b41"
   ],
+  "examples": {
+    "expects": [
+      {
+        "id": "01a2bbe9-45bb-7407-bedd-888d95d63ceb",
+        "source": {
+          "formula": "01a2bbe9-3ece-73da-9edf-9f70a5ca2ffc"
+        }
+      }
+    ],
+    "inputs": [
+      {
+        "id": "01a2bbe9-45bb-7405-abda-cf86857ff54d",
+        "source": {
+          "noun": "01a2bbe9-32ef-779e-8670-05aded138685"
+        }
+      },
+      {
+        "id": "01a2bbe9-45bb-7406-b91f-cecbb1a5178e",
+        "source": {
+          "noun": "01a2bbe9-32ef-779d-8de1-03c587afe0a6"
+        }
+      }
+    ],
+    "rows": [
+      {
+        "expect": {
+          "01a2bbe9-45bb-7407-bedd-888d95d63ceb": [
+            {
+              "01a2bbe9-3ece-73ea-906a-9be9000e53e8": "免運",
+              "01a2bbe9-3ece-73eb-be8c-ed5f592c0a5d": "X"
+            }
+          ]
+        },
+        "id": "01a2bbe9-45bb-7408-a61e-e3de9c5bf5ba",
+        "source": "requirement",
+        "title": "title 相同就沿用",
+        "values": {
+          "01a2bbe9-45bb-7405-abda-cf86857ff54d": [
+            {
+              "01a2bbe9-333a-7381-9377-a0b904c20d2e": "X",
+              "01a2bbe9-333a-7382-998e-766e90b27a2e": "免運"
+            }
+          ],
+          "01a2bbe9-45bb-7406-b91f-cecbb1a5178e": [
+            {
+              "01a2bbe9-333a-737f-a52a-7a8d8a31de20": "免運",
+              "01a2bbe9-333a-7380-8f51-184d1c6eb982": "requirement"
+            }
+          ]
+        }
+      },
+      {
+        "expect": {
+          "01a2bbe9-45bb-7407-bedd-888d95d63ceb": [
+            {
+              "01a2bbe9-3ece-73ea-906a-9be9000e53e8": "滿額免運"
+            }
+          ]
+        },
+        "id": "01a2bbe9-45bb-7409-8202-a7bea6fcae5f",
+        "source": "requirement",
+        "title": "title 不同是新的列",
+        "values": {
+          "01a2bbe9-45bb-7405-abda-cf86857ff54d": [
+            {
+              "01a2bbe9-333a-7381-9377-a0b904c20d2e": "X",
+              "01a2bbe9-333a-7382-998e-766e90b27a2e": "免運"
+            }
+          ],
+          "01a2bbe9-45bb-7406-b91f-cecbb1a5178e": [
+            {
+              "01a2bbe9-333a-737f-a52a-7a8d8a31de20": "滿額免運",
+              "01a2bbe9-333a-7380-8f51-184d1c6eb982": "requirement"
+            }
+          ]
+        }
+      },
+      {
+        "expect": {
+          "01a2bbe9-45bb-7407-bedd-888d95d63ceb": [
+            {}
+          ]
+        },
+        "id": "01a2bbe9-45bb-740a-a514-b8d12d1a7d9f",
+        "source": "requirement",
+        "title": "沒有 title 也沒有 ID 是新的列",
+        "values": {
+          "01a2bbe9-45bb-7405-abda-cf86857ff54d": [
+            {
+              "01a2bbe9-333a-7381-9377-a0b904c20d2e": "X"
+            }
+          ],
+          "01a2bbe9-45bb-7406-b91f-cecbb1a5178e": [
+            {
+              "01a2bbe9-333a-7380-8f51-184d1c6eb982": "requirement"
+            }
+          ]
+        }
+      },
+      {
+        "expect": {
+          "01a2bbe9-45bb-7407-bedd-888d95d63ceb": [
+            {
+              "01a2bbe9-3ece-73ea-906a-9be9000e53e8": "不免運",
+              "01a2bbe9-3ece-73eb-be8c-ed5f592c0a5d": "X"
+            }
+          ]
+        },
+        "id": "01a2bbe9-45bb-740b-947a-39fd0c9a3513",
+        "source": "requirement",
+        "title": "帶了 ID 就照 ID",
+        "values": {
+          "01a2bbe9-45bb-7405-abda-cf86857ff54d": [
+            {
+              "01a2bbe9-333a-7381-9377-a0b904c20d2e": "X",
+              "01a2bbe9-333a-7382-998e-766e90b27a2e": "免運"
+            },
+            {
+              "01a2bbe9-333a-7381-9377-a0b904c20d2e": "Z",
+              "01a2bbe9-333a-7382-998e-766e90b27a2e": "不免運"
+            }
+          ],
+          "01a2bbe9-45bb-7406-b91f-cecbb1a5178e": [
+            {
+              "01a2bbe9-333a-737e-a490-668b47025a4d": "X",
+              "01a2bbe9-333a-737f-a52a-7a8d8a31de20": "不免運",
+              "01a2bbe9-333a-7380-8f51-184d1c6eb982": "requirement"
+            }
+          ]
+        }
+      }
+    ]
+  },
   "given": [
     {
       "text": [
         {
-          "text": "Scenario S 的例子表有 title「一件」的列，ID 是 X"
+          "text": "原本的列是 "
+        },
+        {
+          "value": "01a2bbe9-45bb-7405-abda-cf86857ff54d"
         }
       ]
     }
@@ -16,14 +152,10 @@
     {
       "text": [
         {
-          "text": "title「一件」的列 ID 還是 X"
-        }
-      ]
-    },
-    {
-      "text": [
+          "text": "取代之後的列是 "
+        },
         {
-          "text": "另一列有新的 ID"
+          "value": "01a2bbe9-45bb-7407-bedd-888d95d63ceb"
         }
       ]
     }
@@ -33,7 +165,10 @@
     {
       "text": [
         {
-          "text": "Agent 整份取代 S 的例子表，有一列 title 是「一件」、沒帶 id，另一列沒有 title 也沒有 id"
+          "text": "Agent 整份取代例子表，寫入 "
+        },
+        {
+          "value": "01a2bbe9-45bb-7406-b91f-cecbb1a5178e"
         }
       ]
     }

@@ -120,6 +120,104 @@
         "type": {
           "noun": "01a2b21d-76e9-72f6-ab46-0fb341c7e016"
         }
+      },
+      "01a2bbe9-3ece-73e9-af4e-aeb5907d3ca4": {
+        "expression": {
+          "condition": {
+            "args": [
+              {
+                "args": [
+                  {
+                    "noun": "01a2b262-d3c1-7236-b8da-bedceb9fabb1"
+                  }
+                ],
+                "op": "isPresent"
+              }
+            ],
+            "op": "not"
+          },
+          "else": {
+            "condition": {
+              "args": [
+                {
+                  "noun": "01a2bbe9-32ef-77b4-b103-816f8137b5a7"
+                },
+                {
+                  "literal": {
+                    "type": "enum",
+                    "value": "01a2bbe9-333c-722b-9b25-9fd769b67483"
+                  }
+                }
+              ],
+              "op": "eq"
+            },
+            "else": {
+              "condition": {
+                "args": [
+                  {
+                    "noun": "01a2bbe9-32ef-77b5-88dd-53ed0184f948"
+                  },
+                  {
+                    "noun": "01a2bbe9-32ef-77b6-b199-86dd02ffc5fa"
+                  }
+                ],
+                "op": "contains"
+              },
+              "else": {
+                "literal": {
+                  "type": "enum",
+                  "value": "01a2b263-0801-76b3-ad62-df664d82494b"
+                }
+              },
+              "op": "if",
+              "then": {
+                "literal": {
+                  "type": "enum",
+                  "value": "01a2b263-0801-76b2-9dca-6e978c2d6feb"
+                }
+              }
+            },
+            "op": "if",
+            "then": {
+              "condition": {
+                "args": [
+                  {
+                    "noun": "01a2bbe9-32ef-77b5-88dd-53ed0184f948"
+                  },
+                  {
+                    "noun": "01a2bbe9-32ef-77b6-b199-86dd02ffc5fa"
+                  }
+                ],
+                "op": "contains"
+              },
+              "else": {
+                "literal": {
+                  "type": "enum",
+                  "value": "01a2b263-0801-76b1-950c-0043c166242e"
+                }
+              },
+              "op": "if",
+              "then": {
+                "literal": {
+                  "type": "enum",
+                  "value": "01a2b263-0801-76b0-8922-bc7f425271bd"
+                }
+              }
+            }
+          },
+          "op": "if",
+          "then": {
+            "literal": {
+              "type": "enum",
+              "value": "01a2b263-0801-76b4-a055-9563ed59bc67"
+            }
+          }
+        },
+        "key": "refSituationFromData",
+        "title": "這個 ref 是哪一種情形",
+        "type": {
+          "noun": "01a2b262-d3c1-7235-bc7e-f6322a0ffb34"
+        }
       }
     },
     "predicates": {
@@ -143,7 +241,7 @@
     }
   },
   "id": "01a2b262-d3c1-723d-a9c7-07303921d77a",
-  "notes": "出處：11 §2「識別欄位和 ref」〔共識：D467 (2)、(3)〕、「例子列和範例資料的 ref 檢查」〔共識：D487 (1)〕；沒有值的 ref 不查參照完整性〔推得：D498 (1)〕。ref 的情形由例子直接給，規格沒有計算；檢查的是給了情形之後怎麼判斷。不加持久欄位：範例資料不會因為少了目標清單而多記什麼（D487）。",
+  "notes": "出處：11 §2「識別欄位和 ref」〔共識：D467 (2)、(3)〕、「例子列和範例資料的 ref 檢查」〔共識：D487 (1)〕；沒有值的 ref 不查參照完整性〔推得：D498 (1)〕。ref 的情形由公式 refSituationFromData 從寫在哪裡、那裡給了哪些清單算出。不加持久欄位：範例資料不會因為少了目標清單而多記什麼（D487）。",
   "parent": "01a2b262-d3c1-71fe-8bd6-8123b6ddf3d2",
   "rank": "a4",
   "statement": [

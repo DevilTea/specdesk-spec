@@ -2,20 +2,97 @@
   "demonstrates": [
     "01a28439-d0c1-731e-a14a-3f7c64cb3de2"
   ],
-  "given": [],
+  "examples": {
+    "expects": [
+      {
+        "id": "01a2bbe9-45ba-746b-8809-aaeb054bd3c7",
+        "source": {
+          "output": "01a2bbe9-3f0e-724e-b7c4-9c258cac7d30"
+        }
+      },
+      {
+        "id": "01a2bbe9-45ba-746c-a5ab-03fa793ba1a9",
+        "source": {
+          "output": "01a2bbe9-3f0e-7252-ae64-bd24779eb24d"
+        }
+      }
+    ],
+    "inputs": [
+      {
+        "id": "01a2bbe9-45ba-7469-b30e-2c382264f91b",
+        "source": {
+          "noun": "01a2bbe9-32ef-779b-a5cf-19bb81c270d9"
+        }
+      },
+      {
+        "id": "01a2bbe9-45ba-746a-81f7-c9b9dec581aa",
+        "source": {
+          "noun": "01a2bbe9-32ef-779c-9a4e-a46bc650fc9b"
+        }
+      }
+    ],
+    "rows": [
+      {
+        "expect": {
+          "01a2bbe9-45ba-746b-8809-aaeb054bd3c7": "01a2bbe9-3f0e-7250-ae22-0007ce7445a4",
+          "01a2bbe9-45ba-746c-a5ab-03fa793ba1a9": false
+        },
+        "id": "01a2bbe9-45ba-746d-b01b-ae19413ddd59",
+        "source": "requirement",
+        "title": "建立時只寫 when 和 then",
+        "values": {
+          "01a2bbe9-45ba-7469-b30e-2c382264f91b": "01a2bbe9-333a-7379-aae6-5b9da3670c64",
+          "01a2bbe9-45ba-746a-81f7-c9b9dec581aa": "01a2bbe9-333a-737b-845a-a04f07978ef4"
+        }
+      },
+      {
+        "expect": {
+          "01a2bbe9-45ba-746b-8809-aaeb054bd3c7": "01a2bbe9-3f0e-724f-8d7f-d48d42f5150a",
+          "01a2bbe9-45ba-746c-a5ab-03fa793ba1a9": false
+        },
+        "id": "01a2bbe9-45ba-746e-bbf1-5921af3f085c",
+        "source": "requirement",
+        "title": "寫了步驟",
+        "values": {
+          "01a2bbe9-45ba-7469-b30e-2c382264f91b": "01a2bbe9-333a-7379-aae6-5b9da3670c64",
+          "01a2bbe9-45ba-746a-81f7-c9b9dec581aa": "01a2bbe9-333a-737d-b4bc-4cbcf6672279"
+        }
+      }
+    ]
+  },
+  "given": [
+    {
+      "text": [
+        {
+          "text": "Scenario 來自"
+        },
+        {
+          "value": "01a2bbe9-45ba-7469-b30e-2c382264f91b"
+        },
+        {
+          "text": "，given "
+        },
+        {
+          "value": "01a2bbe9-45ba-746a-81f7-c9b9dec581aa"
+        }
+      ]
+    }
+  ],
   "id": "01a28439-d0c1-7327-a502-b31d60ea4047",
   "then": [
     {
       "text": [
         {
-          "text": "寫入成功"
-        }
-      ]
-    },
-    {
-      "text": [
+          "text": "檔案裡的 given 是"
+        },
         {
-          "text": "讀出的 Scenario 有空的 given"
+          "value": "01a2bbe9-45ba-746b-8809-aaeb054bd3c7"
+        },
+        {
+          "text": "，validate 報 error 是 "
+        },
+        {
+          "value": "01a2bbe9-45ba-746c-a5ab-03fa793ba1a9"
         }
       ]
     }
@@ -25,7 +102,7 @@
     {
       "text": [
         {
-          "text": "Agent 建立一個 Scenario，只寫了 when 和 then"
+          "text": "服務存這份 Scenario"
         }
       ]
     }
