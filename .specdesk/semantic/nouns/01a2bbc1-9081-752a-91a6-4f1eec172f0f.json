@@ -1,0 +1,42 @@
+{
+  "definition": [
+    {
+      "text": "只看條件事件可以發生的可達快照時，一個"
+    },
+    {
+      "ref": "01a28471-820a-779a-a120-a89cd7841017"
+    },
+    {
+      "text": "產生不產生條件事件。"
+    }
+  ],
+  "id": "01a2bbc1-9081-752a-91a6-4f1eec172f0f",
+  "key": "guardOnReachable",
+  "notes": "看哪些快照，照 Rule 01a2b5fd-ebb2-70bf-9e14-d4b5603f59fb；表沒有讀到那份 Lifecycle 時，看表讀到的可達組合。",
+  "title": "guard 在可達快照上的結果",
+  "type": {
+    "type": "enum",
+    "values": [
+      {
+        "id": "01a2bbc1-90ba-73ed-a363-b94019fccf38",
+        "title": "有的產生，有的不產生",
+        "value": "both"
+      },
+      {
+        "id": "01a2bbc1-90ba-73ee-8164-80d9995545b9",
+        "title": "永遠不產生",
+        "value": "never"
+      },
+      {
+        "id": "01a2bbc1-90ba-73ef-ac1e-99cf4bb19a3f",
+        "title": "永遠產生",
+        "value": "always"
+      },
+      {
+        "id": "01a2bbc1-90ba-73f0-91f8-e86355c1eeea",
+        "title": "條件事件在任何可達的快照都不能發生",
+        "value": "eventCannotHappen"
+      }
+    ]
+  }
+}

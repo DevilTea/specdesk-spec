@@ -1,4 +1,116 @@
 {
+  "expression": {
+    "formulas": {
+      "01a2bbc1-de49-7052-b172-2b2d4aefb9be": {
+        "expression": {
+          "as": "r",
+          "list": "01a2bbc1-9081-754b-a1f6-3d6495efc55a",
+          "of": {
+            "record": {
+              "01a2bbc1-de4d-7652-a02d-83b8850a08ad": {
+                "field": "01a2bbc1-92c0-70d4-bc84-f0d9eb1b356b",
+                "of": "r"
+              },
+              "01a2bbc1-de4d-7653-bead-03004f80759b": {
+                "condition": {
+                  "args": [
+                    {
+                      "args": [
+                        {
+                          "field": "01a2bbc1-92c0-70d5-909a-d1c3917aee1d",
+                          "of": "r"
+                        },
+                        {
+                          "noun": "01a2bbc1-9081-754a-9650-2d3261a88255"
+                        }
+                      ],
+                      "op": "intersect"
+                    }
+                  ],
+                  "op": "isEmpty"
+                },
+                "else": {
+                  "condition": {
+                    "args": [
+                      {
+                        "field": "01a2bbc1-92c0-70d5-909a-d1c3917aee1d",
+                        "of": "r"
+                      },
+                      {
+                        "noun": "01a2bbc1-9081-754a-9650-2d3261a88255"
+                      }
+                    ],
+                    "op": "subset"
+                  },
+                  "else": {
+                    "literal": {
+                      "type": "enum",
+                      "value": "01a2bbc1-de4d-7656-a884-b15153473721"
+                    }
+                  },
+                  "op": "if",
+                  "then": {
+                    "literal": {
+                      "type": "enum",
+                      "value": "01a2bbc1-de4d-7654-9adc-3114beea3c7c"
+                    }
+                  }
+                },
+                "op": "if",
+                "then": {
+                  "literal": {
+                    "type": "enum",
+                    "value": "01a2bbc1-de4d-7655-b3c9-b02e0e38560e"
+                  }
+                }
+              }
+            }
+          },
+          "op": "collect"
+        },
+        "key": "regionSides",
+        "title": "每個區域算哪一邊",
+        "type": {
+          "fields": [
+            {
+              "id": "01a2bbc1-de4d-7652-a02d-83b8850a08ad",
+              "key": "region",
+              "title": "區域",
+              "type": {
+                "type": "text"
+              }
+            },
+            {
+              "id": "01a2bbc1-de4d-7653-bead-03004f80759b",
+              "key": "side",
+              "title": "算哪一邊",
+              "type": {
+                "type": "enum",
+                "values": [
+                  {
+                    "id": "01a2bbc1-de4d-7654-9adc-3114beea3c7c",
+                    "title": "產生",
+                    "value": "occurs"
+                  },
+                  {
+                    "id": "01a2bbc1-de4d-7655-b3c9-b02e0e38560e",
+                    "title": "不產生",
+                    "value": "doesNotOccur"
+                  },
+                  {
+                    "id": "01a2bbc1-de4d-7656-a884-b15153473721",
+                    "title": "兩邊都不算",
+                    "value": "neither"
+                  }
+                ]
+              }
+            }
+          ],
+          "type": "list"
+        }
+      }
+    }
+  },
   "id": "01a28473-e032-7112-8296-f827c1f9cef1",
   "notes": "出處：11 §8〔推得：D250、D263、D365〕：和 P1-20 的檢查器在任意 values 下相同，所以第 1 階段結束條件 3 的表改寫前後 guard 的結果一致。缺口不屬於任何一組，兩邊都不算。",
   "parent": "01a28473-e032-710e-985c-1f22ec35b261",

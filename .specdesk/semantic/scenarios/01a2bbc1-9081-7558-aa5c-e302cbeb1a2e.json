@@ -1,0 +1,163 @@
+{
+  "demonstrates": [
+    "01a28473-e032-710c-8b67-ca99b57f3a78"
+  ],
+  "examples": {
+    "expects": [
+      {
+        "id": "01a2bbc1-e621-7559-a512-a20d77f0e217",
+        "source": {
+          "predicate": "01a2bbc1-de49-7051-b3db-c0a0fa5ebd07"
+        }
+      }
+    ],
+    "inputs": [
+      {
+        "id": "01a2bbc1-e621-7555-bb01-48c4bcc67e95",
+        "source": {
+          "noun": "01a2bbc1-9081-7548-9cf4-5fb416a7a20e"
+        }
+      },
+      {
+        "id": "01a2bbc1-e621-7556-856d-b4e254d65de3",
+        "source": {
+          "noun": "01a2b62b-8bf6-71ae-be81-cdc869b2ac89"
+        }
+      },
+      {
+        "id": "01a2bbc1-e621-7557-9ee8-d6e8978b5bf2",
+        "source": {
+          "noun": "01a2b62b-8bf6-71ac-af09-c21f773f2090"
+        }
+      },
+      {
+        "id": "01a2bbc1-e621-7558-b79a-60d5447c5b74",
+        "source": {
+          "noun": "01a2b5fd-ebb2-70bd-be2a-313cd186a866"
+        }
+      }
+    ],
+    "rows": [
+      {
+        "expect": {
+          "01a2bbc1-e621-7559-a512-a20d77f0e217": true
+        },
+        "id": "01a2bbc1-e621-755a-a8c0-41910e5b9740",
+        "source": "requirement",
+        "title": "T1：solver 證明沒有缺口和矛盾",
+        "values": {
+          "01a2bbc1-e621-7555-bb01-48c4bcc67e95": "01a2bbc1-92c0-70cc-9bfb-0cb93570f8c0",
+          "01a2bbc1-e621-7556-856d-b4e254d65de3": false,
+          "01a2bbc1-e621-7557-9ee8-d6e8978b5bf2": "01a2b62b-8dd8-7417-834b-6194529017db",
+          "01a2bbc1-e621-7558-b79a-60d5447c5b74": "01a2b600-9980-7377-a412-e8a7101f06cb"
+        }
+      },
+      {
+        "expect": {
+          "01a2bbc1-e621-7559-a512-a20d77f0e217": false
+        },
+        "id": "01a2bbc1-e621-755b-9599-39923b44d9cf",
+        "source": "requirement",
+        "title": "T2：solver 也超過預算",
+        "values": {
+          "01a2bbc1-e621-7555-bb01-48c4bcc67e95": "01a2bbc1-92c0-70cd-be50-692e00e3c3ba",
+          "01a2bbc1-e621-7556-856d-b4e254d65de3": false,
+          "01a2bbc1-e621-7557-9ee8-d6e8978b5bf2": "01a2b62b-8dd8-7417-834b-6194529017db",
+          "01a2bbc1-e621-7558-b79a-60d5447c5b74": "01a2b600-9980-7377-a412-e8a7101f06cb"
+        }
+      },
+      {
+        "expect": {
+          "01a2bbc1-e621-7559-a512-a20d77f0e217": false
+        },
+        "id": "01a2bbc1-e621-755c-85b6-121c1b711c0a",
+        "source": "requirement",
+        "title": "solver 找到矛盾",
+        "values": {
+          "01a2bbc1-e621-7555-bb01-48c4bcc67e95": "01a2bbc1-92c0-70cc-9bfb-0cb93570f8c0",
+          "01a2bbc1-e621-7556-856d-b4e254d65de3": true,
+          "01a2bbc1-e621-7557-9ee8-d6e8978b5bf2": "01a2b62b-8dd8-7417-834b-6194529017db",
+          "01a2bbc1-e621-7558-b79a-60d5447c5b74": "01a2b600-9980-7377-a412-e8a7101f06cb"
+        }
+      },
+      {
+        "expect": {
+          "01a2bbc1-e621-7559-a512-a20d77f0e217": false
+        },
+        "id": "01a2bbc1-e621-755d-81f9-b72e9362ffff",
+        "source": "requirement",
+        "title": "solver 找到缺口",
+        "values": {
+          "01a2bbc1-e621-7555-bb01-48c4bcc67e95": "01a2bbc1-92c0-70cc-9bfb-0cb93570f8c0",
+          "01a2bbc1-e621-7556-856d-b4e254d65de3": false,
+          "01a2bbc1-e621-7557-9ee8-d6e8978b5bf2": "01a2b62b-8dd8-7419-9dd2-2769bfb46c68",
+          "01a2bbc1-e621-7558-b79a-60d5447c5b74": "01a2b600-9980-7377-a412-e8a7101f06cb"
+        }
+      },
+      {
+        "expect": {
+          "01a2bbc1-e621-7559-a512-a20d77f0e217": true
+        },
+        "id": "01a2bbc1-e621-755e-a1c9-cd977641937e",
+        "source": "derived",
+        "title": "預算內查完，都沒有",
+        "values": {
+          "01a2bbc1-e621-7555-bb01-48c4bcc67e95": "01a2bbc1-92c0-70cb-8966-528dbb35f1eb",
+          "01a2bbc1-e621-7556-856d-b4e254d65de3": false,
+          "01a2bbc1-e621-7557-9ee8-d6e8978b5bf2": "01a2b62b-8dd8-7417-834b-6194529017db",
+          "01a2bbc1-e621-7558-b79a-60d5447c5b74": "01a2b600-9980-7377-a412-e8a7101f06cb"
+        }
+      }
+    ]
+  },
+  "given": [
+    {
+      "text": [
+        {
+          "text": "檢查器查一張表："
+        },
+        {
+          "value": "01a2bbc1-e621-7555-bb01-48c4bcc67e95"
+        }
+      ]
+    }
+  ],
+  "id": "01a2bbc1-9081-7558-aa5c-e302cbeb1a2e",
+  "then": [
+    {
+      "text": [
+        {
+          "text": "通過檢查器："
+        },
+        {
+          "value": "01a2bbc1-e621-7559-a512-a20d77f0e217"
+        }
+      ]
+    }
+  ],
+  "title": "算不算通過檢查器",
+  "when": [
+    {
+      "text": [
+        {
+          "text": "讀取覆蓋；表有矛盾："
+        },
+        {
+          "value": "01a2bbc1-e621-7556-856d-b4e254d65de3"
+        },
+        {
+          "text": "，沒有規則的組合："
+        },
+        {
+          "value": "01a2bbc1-e621-7557-9ee8-d6e8978b5bf2"
+        },
+        {
+          "text": "，可達的狀態："
+        },
+        {
+          "value": "01a2bbc1-e621-7558-b79a-60d5447c5b74"
+        }
+      ]
+    }
+  ]
+}

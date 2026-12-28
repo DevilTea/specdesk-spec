@@ -1,0 +1,78 @@
+{
+  "definition": [
+    {
+      "text": "effect、assume、公式和 Predicate 裡的每一個除法。"
+    }
+  ],
+  "id": "01a2bbc1-9082-777c-9547-f25efe90724a",
+  "key": "writtenDivisions",
+  "title": "寫了的除法",
+  "type": {
+    "fields": [
+      {
+        "id": "01a2bbc1-92c0-70d6-b1ec-f7bb7e30c89f",
+        "key": "division",
+        "title": "哪一個除法",
+        "type": {
+          "type": "text"
+        }
+      },
+      {
+        "id": "01a2bbc1-92c0-70d7-ba3d-03eb8b3b7cee",
+        "key": "place",
+        "title": "寫在哪裡",
+        "type": {
+          "type": "enum",
+          "values": [
+            {
+              "id": "01a2bbc1-92c0-70d8-bfb6-98bea8b9052c",
+              "title": "操作的 effect",
+              "value": "effect"
+            },
+            {
+              "id": "01a2bbc1-92c1-743c-a2dd-c2dcf1e639ed",
+              "title": "性質的 assume",
+              "value": "propertyAssume"
+            },
+            {
+              "id": "01a2bbc1-92c1-743d-89e6-011ad41defe1",
+              "title": "錨點的 assume",
+              "value": "anchorAssume"
+            },
+            {
+              "id": "01a2bbc1-92c1-743e-987f-5898276738eb",
+              "title": "公式或 Predicate",
+              "value": "definition"
+            }
+          ]
+        }
+      },
+      {
+        "id": "01a2bbc1-92c1-743f-ac2e-bb658c99a3c2",
+        "key": "divisor",
+        "title": "除數",
+        "type": {
+          "type": "enum",
+          "values": [
+            {
+              "id": "01a2bbc1-92c1-7440-beaa-486e3a34b233",
+              "title": "要算才知道",
+              "value": "computed"
+            },
+            {
+              "id": "01a2bbc1-92c1-7441-8d47-b705787d2a0c",
+              "title": "直接寫 0",
+              "value": "zero"
+            },
+            {
+              "id": "01a2bbc1-92c1-7442-82c3-4f71cd84d957",
+              "title": "固定的數字，不是 0",
+              "value": "fixed"
+            }
+          ]
+        }
+      }
+    ],
+    "type": "list"
+  }
+}

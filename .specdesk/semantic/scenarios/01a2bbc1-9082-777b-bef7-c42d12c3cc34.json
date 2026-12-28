@@ -1,0 +1,237 @@
+{
+  "demonstrates": [
+    "01a28473-e032-7112-8296-f827c1f9cef1",
+    "01a28473-e032-7113-bec5-51611686ce8e"
+  ],
+  "examples": {
+    "expects": [
+      {
+        "id": "01a2bbc1-e621-7561-9ddb-750bfcca31e6",
+        "source": {
+          "formula": "01a2bbc1-de49-7052-b172-2b2d4aefb9be"
+        }
+      },
+      {
+        "id": "01a2bbc1-e621-7562-8658-150f0d5c8f27",
+        "source": {
+          "predicate": "01a2bbc1-de49-7053-aa34-06382f1e1a0b"
+        }
+      }
+    ],
+    "inputs": [
+      {
+        "id": "01a2bbc1-e621-755f-9cdd-8d82da9038b7",
+        "source": {
+          "noun": "01a2bbc1-9081-754a-9650-2d3261a88255"
+        }
+      },
+      {
+        "id": "01a2bbc1-e621-7560-b0d9-b111e802465b",
+        "source": {
+          "noun": "01a2bbc1-9081-754b-a1f6-3d6495efc55a"
+        }
+      }
+    ],
+    "rows": [
+      {
+        "expect": {
+          "01a2bbc1-e621-7561-9ddb-750bfcca31e6": [
+            {
+              "01a2bbc1-de4d-7652-a02d-83b8850a08ad": "已付款",
+              "01a2bbc1-de4d-7653-bead-03004f80759b": "01a2bbc1-de4d-7654-9adc-3114beea3c7c"
+            },
+            {
+              "01a2bbc1-de4d-7652-a02d-83b8850a08ad": "已取消",
+              "01a2bbc1-de4d-7653-bead-03004f80759b": "01a2bbc1-de4d-7655-b3c9-b02e0e38560e"
+            }
+          ],
+          "01a2bbc1-e621-7562-8658-150f0d5c8f27": true
+        },
+        "id": "01a2bbc1-e621-7563-aef5-27cb8f2cf4fb",
+        "source": "requirement",
+        "title": "退款和不退款各一區",
+        "values": {
+          "01a2bbc1-e621-755f-9cdd-8d82da9038b7": [
+            "refund"
+          ],
+          "01a2bbc1-e621-7560-b0d9-b111e802465b": [
+            {
+              "01a2bbc1-92c0-70d4-bc84-f0d9eb1b356b": "已付款",
+              "01a2bbc1-92c0-70d5-909a-d1c3917aee1d": [
+                "refund"
+              ]
+            },
+            {
+              "01a2bbc1-92c0-70d4-bc84-f0d9eb1b356b": "已取消",
+              "01a2bbc1-92c0-70d5-909a-d1c3917aee1d": [
+                "noRefund"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "expect": {
+          "01a2bbc1-e621-7561-9ddb-750bfcca31e6": [
+            {
+              "01a2bbc1-de4d-7652-a02d-83b8850a08ad": "已付款",
+              "01a2bbc1-de4d-7653-bead-03004f80759b": "01a2bbc1-de4d-7656-a884-b15153473721"
+            },
+            {
+              "01a2bbc1-de4d-7652-a02d-83b8850a08ad": "已取消",
+              "01a2bbc1-de4d-7653-bead-03004f80759b": "01a2bbc1-de4d-7655-b3c9-b02e0e38560e"
+            }
+          ],
+          "01a2bbc1-e621-7562-8658-150f0d5c8f27": false
+        },
+        "id": "01a2bbc1-e621-7564-acc8-13a1b4a050b9",
+        "source": "requirement",
+        "title": "有一區兩種值都可能",
+        "values": {
+          "01a2bbc1-e621-755f-9cdd-8d82da9038b7": [
+            "refund"
+          ],
+          "01a2bbc1-e621-7560-b0d9-b111e802465b": [
+            {
+              "01a2bbc1-92c0-70d4-bc84-f0d9eb1b356b": "已付款",
+              "01a2bbc1-92c0-70d5-909a-d1c3917aee1d": [
+                "refund",
+                "noRefund"
+              ]
+            },
+            {
+              "01a2bbc1-92c0-70d4-bc84-f0d9eb1b356b": "已取消",
+              "01a2bbc1-92c0-70d5-909a-d1c3917aee1d": [
+                "noRefund"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "expect": {
+          "01a2bbc1-e621-7561-9ddb-750bfcca31e6": [
+            {
+              "01a2bbc1-de4d-7652-a02d-83b8850a08ad": "已付款",
+              "01a2bbc1-de4d-7653-bead-03004f80759b": "01a2bbc1-de4d-7654-9adc-3114beea3c7c"
+            },
+            {
+              "01a2bbc1-de4d-7652-a02d-83b8850a08ad": "已取消",
+              "01a2bbc1-de4d-7653-bead-03004f80759b": "01a2bbc1-de4d-7655-b3c9-b02e0e38560e"
+            }
+          ],
+          "01a2bbc1-e621-7562-8658-150f0d5c8f27": true
+        },
+        "id": "01a2bbc1-e621-7565-9105-f213d2a62228",
+        "source": "requirement",
+        "title": "guard 寫兩個值，區域裡都是",
+        "values": {
+          "01a2bbc1-e621-755f-9cdd-8d82da9038b7": [
+            "refund",
+            "partial"
+          ],
+          "01a2bbc1-e621-7560-b0d9-b111e802465b": [
+            {
+              "01a2bbc1-92c0-70d4-bc84-f0d9eb1b356b": "已付款",
+              "01a2bbc1-92c0-70d5-909a-d1c3917aee1d": [
+                "refund",
+                "partial"
+              ]
+            },
+            {
+              "01a2bbc1-92c0-70d4-bc84-f0d9eb1b356b": "已取消",
+              "01a2bbc1-92c0-70d5-909a-d1c3917aee1d": [
+                "noRefund"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "expect": {
+          "01a2bbc1-e621-7561-9ddb-750bfcca31e6": [
+            {
+              "01a2bbc1-de4d-7652-a02d-83b8850a08ad": "已付款",
+              "01a2bbc1-de4d-7653-bead-03004f80759b": "01a2bbc1-de4d-7654-9adc-3114beea3c7c"
+            },
+            {
+              "01a2bbc1-de4d-7652-a02d-83b8850a08ad": "已取消",
+              "01a2bbc1-de4d-7653-bead-03004f80759b": "01a2bbc1-de4d-7654-9adc-3114beea3c7c"
+            }
+          ],
+          "01a2bbc1-e621-7562-8658-150f0d5c8f27": false
+        },
+        "id": "01a2bbc1-e621-7566-a755-0fde220a77db",
+        "source": "requirement",
+        "title": "每一區都退款",
+        "values": {
+          "01a2bbc1-e621-755f-9cdd-8d82da9038b7": [
+            "refund"
+          ],
+          "01a2bbc1-e621-7560-b0d9-b111e802465b": [
+            {
+              "01a2bbc1-92c0-70d4-bc84-f0d9eb1b356b": "已付款",
+              "01a2bbc1-92c0-70d5-909a-d1c3917aee1d": [
+                "refund"
+              ]
+            },
+            {
+              "01a2bbc1-92c0-70d4-bc84-f0d9eb1b356b": "已取消",
+              "01a2bbc1-92c0-70d5-909a-d1c3917aee1d": [
+                "refund"
+              ]
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "given": [
+    {
+      "text": [
+        {
+          "text": "guard 的值是 "
+        },
+        {
+          "value": "01a2bbc1-e621-755f-9cdd-8d82da9038b7"
+        }
+      ]
+    }
+  ],
+  "id": "01a2bbc1-9082-777b-bef7-c42d12c3cc34",
+  "then": [
+    {
+      "text": [
+        {
+          "text": "每個區域算 "
+        },
+        {
+          "value": "01a2bbc1-e621-7561-9ddb-750bfcca31e6"
+        }
+      ]
+    },
+    {
+      "text": [
+        {
+          "text": "兩邊都有："
+        },
+        {
+          "value": "01a2bbc1-e621-7562-8658-150f0d5c8f27"
+        }
+      ]
+    }
+  ],
+  "title": "每個區域算哪一邊",
+  "when": [
+    {
+      "text": [
+        {
+          "text": "執行檢查，區域和會給的值是 "
+        },
+        {
+          "value": "01a2bbc1-e621-7560-b0d9-b111e802465b"
+        }
+      ]
+    }
+  ]
+}

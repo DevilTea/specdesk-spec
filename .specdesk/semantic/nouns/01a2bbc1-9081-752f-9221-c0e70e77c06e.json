@@ -1,0 +1,41 @@
+{
+  "definition": [
+    {
+      "text": "用"
+    },
+    {
+      "ref": "01a28467-08b4-760a-9c0b-87f96775a8ed"
+    },
+    {
+      "text": "再查一次，這條 assertion 成不成立。"
+    }
+  ],
+  "id": "01a2bbc1-9081-752f-9221-c0e70e77c06e",
+  "key": "refutedWithGuards",
+  "title": "加上 guard 之後推不推翻",
+  "type": {
+    "type": "enum",
+    "values": [
+      {
+        "id": "01a2bbc1-90ba-73f1-82ee-8e78798a9754",
+        "title": "成立，或反例走不到",
+        "value": "no"
+      },
+      {
+        "id": "01a2bbc1-90ba-73f2-b45f-d409745e4c7c",
+        "title": "不成立",
+        "value": "yes"
+      },
+      {
+        "id": "01a2bbc1-90ba-73f3-9648-3345391453f3",
+        "title": "整個 guard 抽象沒有查完：超過上限、表不能分析，或每一組值都不可能",
+        "value": "abstractionUnfinished"
+      },
+      {
+        "id": "01a2bbc1-90ba-73f4-bf46-5f2b91960b6a",
+        "title": "要看不確定的邊在不在，沒有查完",
+        "value": "dependsOnUncertain"
+      }
+    ]
+  }
+}

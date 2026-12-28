@@ -1,11 +1,177 @@
 {
+  "decisionTable": {
+    "hitPolicy": "unique",
+    "id": "01a2bbc1-de7e-705b-a4d1-e33e5bd81204",
+    "inputs": [
+      {
+        "id": "01a2bbc1-de7e-705c-8f3c-c76275bc5644",
+        "source": {
+          "noun": "01a2bbc1-9081-752e-a20d-c0b89d1eaf5b"
+        }
+      },
+      {
+        "id": "01a2bbc1-de7e-705d-8a24-d4efc6d780c5",
+        "source": {
+          "noun": "01a2bbc1-9081-752f-9221-c0e70e77c06e"
+        }
+      },
+      {
+        "id": "01a2bbc1-de7e-705e-9c4d-96461589b3e4",
+        "source": {
+          "noun": "01a2bbc1-9081-7530-835b-7dc5dd286159"
+        }
+      }
+    ],
+    "key": "guardedAssertionFinding",
+    "outputs": [
+      {
+        "id": "01a2bbc1-de7e-705f-ad16-243fe90b1947",
+        "key": "finding",
+        "title": "結論",
+        "type": {
+          "type": "enum",
+          "values": [
+            {
+              "id": "01a2bbc1-de7e-7060-b6d9-983b485935b6",
+              "title": "沒有診斷",
+              "value": "none"
+            },
+            {
+              "id": "01a2bbc1-de7e-7061-b470-615da0eedc0f",
+              "title": "已知矛盾",
+              "value": "knownContradiction"
+            },
+            {
+              "id": "01a2bbc1-de7e-7062-8415-86d02189aa15",
+              "title": "資訊",
+              "value": "information"
+            },
+            {
+              "id": "01a2bbc1-de7e-7063-826d-b45040b50041",
+              "title": "資訊，寫明假設",
+              "value": "informationWithAssumption"
+            },
+            {
+              "id": "01a2bbc1-de7e-7064-a79d-1ba3e61e5fee",
+              "title": "檢查沒有完成",
+              "value": "checkIncomplete"
+            }
+          ]
+        }
+      }
+    ],
+    "rules": [
+      {
+        "id": "01a2bbc1-de7e-7065-82e3-caa4741198e5",
+        "key": "refutedNecessary",
+        "then": {
+          "01a2bbc1-de7e-705f-ad16-243fe90b1947": "01a2bbc1-de7e-7061-b470-615da0eedc0f"
+        },
+        "when": {
+          "01a2bbc1-de7e-705d-8a24-d4efc6d780c5": "01a2bbc1-90ba-73f2-b45f-d409745e4c7c",
+          "01a2bbc1-de7e-705e-9c4d-96461589b3e4": true
+        }
+      },
+      {
+        "id": "01a2bbc1-de7e-7066-9f61-c6a19d713b08",
+        "key": "refutedExploratory",
+        "then": {
+          "01a2bbc1-de7e-705f-ad16-243fe90b1947": "01a2bbc1-de7e-7062-8415-86d02189aa15"
+        },
+        "when": {
+          "01a2bbc1-de7e-705d-8a24-d4efc6d780c5": "01a2bbc1-90ba-73f2-b45f-d409745e4c7c",
+          "01a2bbc1-de7e-705e-9c4d-96461589b3e4": false
+        }
+      },
+      {
+        "id": "01a2bbc1-de7e-7067-b3ee-4fa081483349",
+        "key": "uncertain",
+        "then": {
+          "01a2bbc1-de7e-705f-ad16-243fe90b1947": "01a2bbc1-de7e-7064-a79d-1ba3e61e5fee"
+        },
+        "when": {
+          "01a2bbc1-de7e-705d-8a24-d4efc6d780c5": "01a2bbc1-90ba-73f4-bf46-5f2b91960b6a"
+        },
+        "why": [
+          {
+            "text": "不知道那個事件會不會發生，沒有證據說成立或不成立。"
+          }
+        ]
+      },
+      {
+        "id": "01a2bbc1-de7e-7068-8ec0-d83899280985",
+        "key": "notReachable",
+        "then": {
+          "01a2bbc1-de7e-705f-ad16-243fe90b1947": "01a2bbc1-de7e-7063-826d-b45040b50041"
+        },
+        "when": {
+          "01a2bbc1-de7e-705c-8f3c-c76275bc5644": true,
+          "01a2bbc1-de7e-705d-8a24-d4efc6d780c5": "01a2bbc1-90ba-73f1-82ee-8e78798a9754"
+        },
+        "why": [
+          {
+            "text": "反例要 guard 讀的值中途改變才走得到。"
+          }
+        ]
+      },
+      {
+        "id": "01a2bbc1-de7e-7069-9fb5-4db146936c69",
+        "key": "holds",
+        "then": {
+          "01a2bbc1-de7e-705f-ad16-243fe90b1947": "01a2bbc1-de7e-7060-b6d9-983b485935b6"
+        },
+        "when": {
+          "01a2bbc1-de7e-705c-8f3c-c76275bc5644": false,
+          "01a2bbc1-de7e-705d-8a24-d4efc6d780c5": [
+            "01a2bbc1-90ba-73f1-82ee-8e78798a9754",
+            "01a2bbc1-90ba-73f3-9648-3345391453f3"
+          ]
+        },
+        "why": [
+          {
+            "text": "guard 抽象沒有查完時，另外報一筆檢查沒有完成。"
+          }
+        ]
+      },
+      {
+        "id": "01a2bbc1-de7e-706a-8d15-c30f409d7de2",
+        "key": "originalNecessary",
+        "then": {
+          "01a2bbc1-de7e-705f-ad16-243fe90b1947": "01a2bbc1-de7e-7061-b470-615da0eedc0f"
+        },
+        "when": {
+          "01a2bbc1-de7e-705c-8f3c-c76275bc5644": true,
+          "01a2bbc1-de7e-705d-8a24-d4efc6d780c5": "01a2bbc1-90ba-73f3-9648-3345391453f3",
+          "01a2bbc1-de7e-705e-9c4d-96461589b3e4": true
+        },
+        "why": [
+          {
+            "text": "整個 guard 抽象沒有查完時，原本的結果照舊。"
+          }
+        ]
+      },
+      {
+        "id": "01a2bbc1-de7e-706b-a426-9671533c2c2a",
+        "key": "originalExploratory",
+        "then": {
+          "01a2bbc1-de7e-705f-ad16-243fe90b1947": "01a2bbc1-de7e-7062-8415-86d02189aa15"
+        },
+        "when": {
+          "01a2bbc1-de7e-705c-8f3c-c76275bc5644": true,
+          "01a2bbc1-de7e-705d-8a24-d4efc6d780c5": "01a2bbc1-90ba-73f3-9648-3345391453f3",
+          "01a2bbc1-de7e-705e-9c4d-96461589b3e4": false
+        }
+      }
+    ],
+    "title": "兩次分析合起來的結論"
+  },
   "id": "01a28467-08b4-7615-9ce8-789110e5ed18",
-  "notes": "出處：11 §7.4〔共識：D405〕第 (2) 點，代表值〔推得：D405〕。D405 只寫「assertion 被推翻」；這裡照 D265 分開：只有必要的算已知矛盾，探索性的列成資訊：owner 2026-12-26 的原則（specdesk#347），由協調者定。",
+  "notes": "出處：11 §7.4〔共識：D405〕第 (2) 點，代表值〔推得：D405〕。D405 只寫「assertion 被推翻」；這裡照 D265 分開：只有必要的算已知矛盾，探索性的列成資訊：owner 2026-12-26 的原則（specdesk#347），由協調者定。 要看不確定的邊〔共識：D568〕；整個 guard 抽象什麼時候沒有查完，見公式 guardAbstractionResult（Rule 01a28467-08b4-761b-a9fe-ca65b7523005）。加上 guard 之後報哪一種，由這張表決定；決策表 lifecycleFindingHandling 列的是只看一次分析的結果。附上的代表值和走法沒有檢查。",
   "parent": "01a28467-08b4-760c-bcb1-29aa55dced4f",
   "rank": "a8",
   "statement": [
     {
-      "text": "加上 guard 之後才被推翻的必要 assertion 算已知矛盾，附上反例那一組的代表值；探索性的只列成資訊。"
+      "text": "加上 guard 之後才被推翻的必要 assertion 算已知矛盾，附上反例那一組的代表值；探索性的只列成資訊。結論要看不確定的邊在不在時，不論原本有沒有推翻，都是檢查沒有完成，位置是那個 assertion，附走法，寫出是哪個操作或決策表的哪一個條件求不出值，不擋 merge。"
     }
   ]
 }

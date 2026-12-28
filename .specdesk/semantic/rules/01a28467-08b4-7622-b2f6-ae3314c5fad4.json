@@ -1,6 +1,192 @@
 {
+  "expression": {
+    "formulas": {
+      "01a2bbc1-de49-704d-be51-927892f65c74": {
+        "expression": {
+          "as": "e",
+          "list": "01a2bbc1-9081-7544-b925-0e501acdd511",
+          "of": {
+            "record": {
+              "01a2bbc1-de4d-764f-b573-f2b1efb060cb": {
+                "field": "01a2bbc1-92bf-7418-b9fa-043ffbb5f9e3",
+                "of": "e"
+              },
+              "01a2bbc1-de4d-7650-9c22-fcdbc19ec673": {
+                "condition": {
+                  "args": [
+                    {
+                      "field": "01a2bbc1-92bf-7419-95e7-9116f6dadf17",
+                      "of": "e"
+                    },
+                    {
+                      "literal": {
+                        "type": "enum",
+                        "value": "01a2bbc1-90bb-7573-9663-a5492848fd85"
+                      }
+                    }
+                  ],
+                  "op": "eq"
+                },
+                "else": {
+                  "condition": {
+                    "args": [
+                      {
+                        "field": "01a2bbc1-92bf-7419-95e7-9116f6dadf17",
+                        "of": "e"
+                      },
+                      {
+                        "literal": {
+                          "type": "enum",
+                          "value": "01a2bbc1-90bb-7575-8558-6dc1ce7b4787"
+                        }
+                      }
+                    ],
+                    "op": "eq"
+                  },
+                  "else": {
+                    "literal": {
+                      "type": "enum",
+                      "value": "01a2bbc1-90bc-74ba-bcdc-e0a745e6c59e"
+                    }
+                  },
+                  "op": "if",
+                  "then": {
+                    "literal": {
+                      "type": "enum",
+                      "value": "01a2bbc1-90bc-74b9-8fb8-074757b1a133"
+                    }
+                  }
+                },
+                "op": "if",
+                "then": {
+                  "literal": {
+                    "type": "enum",
+                    "value": "01a2bbc1-90bc-74b8-9c5b-dececbdd28f8"
+                  }
+                }
+              }
+            }
+          },
+          "op": "collect"
+        },
+        "key": "enabledVerdicts",
+        "title": "每個事件可不可用",
+        "type": {
+          "fields": [
+            {
+              "id": "01a2bbc1-de4d-764f-b573-f2b1efb060cb",
+              "key": "event",
+              "title": "事件",
+              "type": {
+                "type": "text"
+              }
+            },
+            {
+              "id": "01a2bbc1-de4d-7650-9c22-fcdbc19ec673",
+              "key": "enabled",
+              "title": "可用",
+              "type": {
+                "noun": "01a2bbc1-9081-753d-986e-f8191fbbd8f8"
+              }
+            }
+          ],
+          "type": "list"
+        }
+      },
+      "01a2bbc1-de49-704e-93e0-79e042840b08": {
+        "expression": {
+          "condition": {
+            "args": [
+              {
+                "args": [
+                  {
+                    "noun": "01a2bbc1-9081-7545-87c4-681c1efd50bc"
+                  },
+                  {
+                    "literal": {
+                      "type": "boolean",
+                      "value": true
+                    }
+                  }
+                ],
+                "op": "eq"
+              },
+              {
+                "as": "e",
+                "holds": {
+                  "args": [
+                    {
+                      "field": "01a2bbc1-92bf-7419-95e7-9116f6dadf17",
+                      "of": "e"
+                    },
+                    {
+                      "literal": {
+                        "type": "enum",
+                        "value": "01a2bbc1-90bb-7573-9663-a5492848fd85"
+                      }
+                    }
+                  ],
+                  "op": "eq"
+                },
+                "list": "01a2bbc1-9081-7544-b925-0e501acdd511",
+                "op": "exists"
+              }
+            ],
+            "op": "any"
+          },
+          "else": {
+            "condition": {
+              "as": "e",
+              "holds": {
+                "args": [
+                  {
+                    "field": "01a2bbc1-92bf-7419-95e7-9116f6dadf17",
+                    "of": "e"
+                  },
+                  {
+                    "literal": {
+                      "type": "enum",
+                      "value": "01a2bbc1-90bb-7575-8558-6dc1ce7b4787"
+                    }
+                  }
+                ],
+                "op": "eq"
+              },
+              "list": "01a2bbc1-9081-7544-b925-0e501acdd511",
+              "op": "forall"
+            },
+            "else": {
+              "literal": {
+                "type": "enum",
+                "value": "01a2bbc1-90bc-74ba-bcdc-e0a745e6c59e"
+              }
+            },
+            "op": "if",
+            "then": {
+              "literal": {
+                "type": "enum",
+                "value": "01a2bbc1-90bc-74b8-9c5b-dececbdd28f8"
+              }
+            }
+          },
+          "op": "if",
+          "then": {
+            "literal": {
+              "type": "enum",
+              "value": "01a2bbc1-90bc-74b9-8fb8-074757b1a133"
+            }
+          }
+        },
+        "key": "deadEndVerdict",
+        "title": "是 deadEnd",
+        "type": {
+          "noun": "01a2bbc1-9081-753d-986e-f8191fbbd8f8"
+        }
+      }
+    }
+  },
   "id": "01a28467-08b4-7622-b2f6-ae3314c5fad4",
-  "notes": "出處：11 §7.4〔共識：D429〕（修訂 D405 的判讀），只影響根上的謂詞〔推得：D429〕。",
+  "notes": "出處：11 §7.4〔共識：D429〕（修訂 D405 的判讀），只影響根上的謂詞〔推得：D429〕。 不確定的邊〔共識：D568〕。",
   "parent": "01a28467-08b4-760c-bcb1-29aa55dced4f",
   "rank": "aL",
   "statement": [
@@ -11,7 +197,7 @@
       "ref": "01a28467-08b4-760a-9c0b-87f96775a8ed"
     },
     {
-      "text": " 之下，根上的狀態謂詞 enabled 和 deadEnd 照那一組的 guard 判斷：被拿掉的邊上的事件在那個快照不算可用，所有出口都被拿掉的非終點狀態是 deadEnd。"
+      "text": " 之下，根上的狀態謂詞 enabled 和 deadEnd 照那一組的 guard 判斷：被拿掉的邊上的事件在那個快照不算可用，所有出口都被拿掉的非終點狀態是 deadEnd。不確定的邊在不在都符合，才是符合；要看它在不在時，是沒有查完。"
     }
   ]
 }

@@ -1,0 +1,141 @@
+{
+  "demonstrates": [
+    "01a28467-08b4-7624-8fee-8d2e1883326e"
+  ],
+  "examples": {
+    "expects": [
+      {
+        "id": "01a2bbc1-e622-77c5-a78d-4e66a792d623",
+        "source": {
+          "output": "01a2bbc1-de7f-7130-b52a-364a070b3f10"
+        }
+      }
+    ],
+    "inputs": [
+      {
+        "id": "01a2bbc1-e622-77c3-9015-a9fd278a6368",
+        "source": {
+          "noun": "01a2bbc1-9081-752e-a20d-c0b89d1eaf5b"
+        }
+      },
+      {
+        "id": "01a2bbc1-e622-77c4-bf19-617efa6d86e6",
+        "source": {
+          "noun": "01a2bbc1-9081-752f-9221-c0e70e77c06e"
+        }
+      }
+    ],
+    "rows": [
+      {
+        "expect": {
+          "01a2bbc1-e622-77c5-a78d-4e66a792d623": "01a2bbc1-de7f-7133-af37-3ff6ca4fe600"
+        },
+        "id": "01a2bbc1-e622-77c6-994e-35b3488fa204",
+        "source": "requirement",
+        "title": "反例要經過不確定的邊",
+        "values": {
+          "01a2bbc1-e622-77c3-9015-a9fd278a6368": true,
+          "01a2bbc1-e622-77c4-bf19-617efa6d86e6": "01a2bbc1-90ba-73f4-bf46-5f2b91960b6a"
+        }
+      },
+      {
+        "expect": {
+          "01a2bbc1-e622-77c5-a78d-4e66a792d623": "01a2bbc1-de7f-7132-96ff-33dbfb57c87a"
+        },
+        "id": "01a2bbc1-e622-77c7-a97d-a1923041b01a",
+        "source": "requirement",
+        "title": "門檻 5,000，推翻",
+        "values": {
+          "01a2bbc1-e622-77c3-9015-a9fd278a6368": true,
+          "01a2bbc1-e622-77c4-bf19-617efa6d86e6": "01a2bbc1-90ba-73f2-b45f-d409745e4c7c"
+        }
+      },
+      {
+        "expect": {
+          "01a2bbc1-e622-77c5-a78d-4e66a792d623": "01a2bbc1-de7f-7131-a980-2309d359e056"
+        },
+        "id": "01a2bbc1-e622-77c8-ae33-7cc381cb92e0",
+        "source": "requirement",
+        "title": "門檻 30,000，反例走不到",
+        "values": {
+          "01a2bbc1-e622-77c3-9015-a9fd278a6368": true,
+          "01a2bbc1-e622-77c4-bf19-617efa6d86e6": "01a2bbc1-90ba-73f1-82ee-8e78798a9754"
+        }
+      },
+      {
+        "expect": {
+          "01a2bbc1-e622-77c5-a78d-4e66a792d623": "01a2bbc1-de7f-7132-96ff-33dbfb57c87a"
+        },
+        "id": "01a2bbc1-e622-77c9-85ff-6dad042be0ee",
+        "source": "requirement",
+        "title": "原本成立，加上 guard 之後才推翻",
+        "values": {
+          "01a2bbc1-e622-77c3-9015-a9fd278a6368": false,
+          "01a2bbc1-e622-77c4-bf19-617efa6d86e6": "01a2bbc1-90ba-73f2-b45f-d409745e4c7c"
+        }
+      },
+      {
+        "expect": {
+          "01a2bbc1-e622-77c5-a78d-4e66a792d623": "01a2bbc1-de7f-7132-96ff-33dbfb57c87a"
+        },
+        "id": "01a2bbc1-e622-77ca-9d09-5f0fcb0728a6",
+        "source": "requirement",
+        "title": "組合太多，原本就推翻",
+        "values": {
+          "01a2bbc1-e622-77c3-9015-a9fd278a6368": true,
+          "01a2bbc1-e622-77c4-bf19-617efa6d86e6": "01a2bbc1-90ba-73f3-9648-3345391453f3"
+        }
+      },
+      {
+        "expect": {
+          "01a2bbc1-e622-77c5-a78d-4e66a792d623": "01a2bbc1-de7f-7131-a980-2309d359e056"
+        },
+        "id": "01a2bbc1-e622-77cb-98d6-d7d0a5cbc532",
+        "source": "requirement",
+        "title": "組合太多，原本成立",
+        "values": {
+          "01a2bbc1-e622-77c3-9015-a9fd278a6368": false,
+          "01a2bbc1-e622-77c4-bf19-617efa6d86e6": "01a2bbc1-90ba-73f3-9648-3345391453f3"
+        }
+      }
+    ]
+  },
+  "given": [
+    {
+      "text": [
+        {
+          "text": "assertion「到分期中的訂單一定經過審核中」是必要的，原本的分析推翻它："
+        },
+        {
+          "value": "01a2bbc1-e622-77c3-9015-a9fd278a6368"
+        }
+      ]
+    }
+  ],
+  "id": "01a2bbc1-9082-7785-b56a-f5a8ed944da8",
+  "then": [
+    {
+      "text": [
+        {
+          "text": "覆蓋算"
+        },
+        {
+          "value": "01a2bbc1-e622-77c5-a78d-4e66a792d623"
+        }
+      ]
+    }
+  ],
+  "title": "必要 assertion 沒有查完，覆蓋怎麼算",
+  "when": [
+    {
+      "text": [
+        {
+          "text": "讀取覆蓋，加上 guard 之後："
+        },
+        {
+          "value": "01a2bbc1-e622-77c4-bf19-617efa6d86e6"
+        }
+      ]
+    }
+  ]
+}

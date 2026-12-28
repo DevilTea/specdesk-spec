@@ -1,6 +1,106 @@
 {
+  "expression": {
+    "formulas": {
+      "01a2bbc1-de49-704f-9b63-0d37e6eca149": {
+        "expression": {
+          "as": "r",
+          "list": "01a2bbc1-9081-7547-a146-27d9407547b8",
+          "of": {
+            "record": {
+              "01a2bbc1-de4d-7651-a1d8-2b967c0d466f": {
+                "field": "01a2bbc1-92c0-70ca-bc80-1c8223252d86",
+                "of": "r"
+              }
+            }
+          },
+          "op": "collect",
+          "where": {
+            "args": [
+              {
+                "as": "h",
+                "holds": {
+                  "args": [
+                    {
+                      "field": "01a2bbc1-92c0-70c8-8b20-186d3ba9627a",
+                      "of": "h"
+                    },
+                    {
+                      "field": "01a2bbc1-92c0-70ca-bc80-1c8223252d86",
+                      "of": "r"
+                    }
+                  ],
+                  "op": "eq"
+                },
+                "list": "01a2bbc1-9081-7546-88a1-bf4c3c731aae",
+                "op": "exists"
+              },
+              {
+                "args": [
+                  {
+                    "as": "h",
+                    "holds": {
+                      "args": [
+                        {
+                          "args": [
+                            {
+                              "field": "01a2bbc1-92c0-70c8-8b20-186d3ba9627a",
+                              "of": "h"
+                            },
+                            {
+                              "field": "01a2bbc1-92c0-70ca-bc80-1c8223252d86",
+                              "of": "r"
+                            }
+                          ],
+                          "op": "eq"
+                        },
+                        {
+                          "args": [
+                            {
+                              "field": "01a2bbc1-92c0-70c9-ab01-83884dae5186",
+                              "of": "h"
+                            },
+                            {
+                              "literal": {
+                                "type": "boolean",
+                                "value": true
+                              }
+                            }
+                          ],
+                          "op": "eq"
+                        }
+                      ],
+                      "op": "all"
+                    },
+                    "list": "01a2bbc1-9081-7546-88a1-bf4c3c731aae",
+                    "op": "exists"
+                  }
+                ],
+                "op": "not"
+              }
+            ],
+            "op": "all"
+          }
+        },
+        "key": "ineffectiveRules",
+        "title": "first 的表裡不會生效的規則",
+        "type": {
+          "fields": [
+            {
+              "id": "01a2bbc1-de4d-7651-a1d8-2b967c0d466f",
+              "key": "rule",
+              "title": "規則",
+              "type": {
+                "type": "text"
+              }
+            }
+          ],
+          "type": "list"
+        }
+      }
+    }
+  },
   "id": "01a28473-e032-7105-afff-d3c6abb2d72b",
-  "notes": "出處：11 §8「重疊和矛盾照 hit policy 的意思判斷」〔推得：D235〕；first 不會有矛盾（D392 的理由）。",
+  "notes": "出處：11 §8「重疊和矛盾照 hit policy 的意思判斷」〔推得：D235〕；first 不會有矛盾（D392 的理由）。 從來沒有命中過的規則是到不了的規則，不在這裡。",
   "parent": "01a28473-e032-7100-a77b-04ffe0ad92b2",
   "rank": "a4",
   "statement": [

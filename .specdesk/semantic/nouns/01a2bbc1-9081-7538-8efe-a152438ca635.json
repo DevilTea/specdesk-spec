@@ -1,0 +1,56 @@
+{
+  "definition": [
+    {
+      "text": "在一組固定的值之下，一張 guard 的表或一個操作，讓不讓觸發那條邊的事件發生。"
+    }
+  ],
+  "id": "01a2bbc1-9081-7538-8efe-a152438ca635",
+  "key": "guardOnEdge",
+  "notes": "同一個操作的好幾個結果都觸發這個事件時，合起來看。一欄求不出值，整張表就沒有答案，可能是它給得出的任何一個結果〔共識：D565〕。超過 1,024 種時不試〔推得：D568、D565 (5)〕。",
+  "title": "一張表或一個操作對一條邊的意思",
+  "type": {
+    "type": "enum",
+    "values": [
+      {
+        "id": "01a2bbc1-90bb-7576-9ff0-2a8164a3460d",
+        "title": "guard 落在產生的區域，或操作一定得到觸發它的結果",
+        "value": "occurs"
+      },
+      {
+        "id": "01a2bbc1-90bb-7577-9ef6-afa5e5f636f6",
+        "title": "guard 落在不產生的區域",
+        "value": "doesNotOccur"
+      },
+      {
+        "id": "01a2bbc1-90bb-7578-81e1-da7ec3b92b39",
+        "title": "操作一定得不到觸發它的結果，包括另一條條件證得出不成立，或排在前面的失敗已經確定",
+        "value": "operationBlocks"
+      },
+      {
+        "id": "01a2bbc1-90bb-7579-9dc1-e2793ed535ab",
+        "title": "沒有答案，照舊算會發生：環境事件的表落在缺口、矛盾或不可能，成功的結果碰到表的缺口，或決定結果的表互相矛盾",
+        "value": "undecided"
+      },
+      {
+        "id": "01a2bbc1-90bb-757a-b79b-4177b5fe52a4",
+        "title": "環境事件的表有一欄、操作的條件，或決定結果的表可能求不出值",
+        "value": "mayLackValue"
+      },
+      {
+        "id": "01a2bbc1-90bb-757b-b452-0a510b8d550e",
+        "title": "由失敗的結果觸發，決定結果的表有缺口，而且有規則給得出那個失敗",
+        "value": "gapMayGiveFailure"
+      },
+      {
+        "id": "01a2bbc1-90bb-757c-acc1-e0122e848d6e",
+        "title": "求不出值，但是不管是什麼，操作都會得到一個觸發它的結果",
+        "value": "everyAnswerTriggers"
+      },
+      {
+        "id": "01a2bbc1-90bb-757d-8a3b-5a5de2bef5ee",
+        "title": "求不出值，要試的組合超過 1,024 種，沒有試",
+        "value": "tooManyAnswers"
+      }
+    ]
+  }
+}

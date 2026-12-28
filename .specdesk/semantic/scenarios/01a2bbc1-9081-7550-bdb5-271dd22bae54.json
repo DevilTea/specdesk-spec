@@ -1,0 +1,159 @@
+{
+  "demonstrates": [
+    "01a28467-08b4-761e-a8b5-058d65191aeb"
+  ],
+  "examples": {
+    "expects": [
+      {
+        "id": "01a2bbc1-e620-7734-a05a-f7cec1c739d9",
+        "source": {
+          "output": "01a2bbc1-de7e-706e-8d18-d738cc62fb6a"
+        }
+      }
+    ],
+    "inputs": [
+      {
+        "id": "01a2bbc1-e620-7733-b0bb-d1b048d98061",
+        "source": {
+          "noun": "01a2bbc1-9081-7538-8efe-a152438ca635"
+        }
+      }
+    ],
+    "rows": [
+      {
+        "expect": {
+          "01a2bbc1-e620-7734-a05a-f7cec1c739d9": "01a2bbc1-90bb-7573-9663-a5492848fd85"
+        },
+        "id": "01a2bbc1-e620-7735-9636-d3de6b096528",
+        "source": "requirement",
+        "title": "總額 9,000，自動核准",
+        "values": {
+          "01a2bbc1-e620-7733-b0bb-d1b048d98061": "01a2bbc1-90bb-7576-9ff0-2a8164a3460d"
+        }
+      },
+      {
+        "expect": {
+          "01a2bbc1-e620-7734-a05a-f7cec1c739d9": "01a2bbc1-90bb-7575-8558-6dc1ce7b4787"
+        },
+        "id": "01a2bbc1-e620-7736-ad20-5e14594e2e0b",
+        "source": "requirement",
+        "title": "總額 30,000，不自動核准",
+        "values": {
+          "01a2bbc1-e620-7733-b0bb-d1b048d98061": "01a2bbc1-90bb-7577-9ef6-afa5e5f636f6"
+        }
+      },
+      {
+        "expect": {
+          "01a2bbc1-e620-7734-a05a-f7cec1c739d9": "01a2bbc1-90bb-7575-8558-6dc1ce7b4787"
+        },
+        "id": "01a2bbc1-e620-7737-ae4d-1925133214f5",
+        "source": "requirement",
+        "title": "操作「核准」的條件不成立",
+        "values": {
+          "01a2bbc1-e620-7733-b0bb-d1b048d98061": "01a2bbc1-90bb-7578-81e1-da7ec3b92b39"
+        }
+      },
+      {
+        "expect": {
+          "01a2bbc1-e620-7734-a05a-f7cec1c739d9": "01a2bbc1-90bb-7573-9663-a5492848fd85"
+        },
+        "id": "01a2bbc1-e620-7738-bcc4-5bf933af012d",
+        "source": "requirement",
+        "title": "總額沒有規則處理",
+        "values": {
+          "01a2bbc1-e620-7733-b0bb-d1b048d98061": "01a2bbc1-90bb-7579-9dc1-e2793ed535ab"
+        }
+      },
+      {
+        "expect": {
+          "01a2bbc1-e620-7734-a05a-f7cec1c739d9": "01a2bbc1-90bb-7574-a32e-ffe827d571c4"
+        },
+        "id": "01a2bbc1-e620-7739-9df1-3f13135b5c05",
+        "source": "requirement",
+        "title": "寄出要「備註的數字至少 1」，備註沒有給",
+        "values": {
+          "01a2bbc1-e620-7733-b0bb-d1b048d98061": "01a2bbc1-90bb-757a-b79b-4177b5fe52a4"
+        }
+      },
+      {
+        "expect": {
+          "01a2bbc1-e620-7734-a05a-f7cec1c739d9": "01a2bbc1-90bb-7574-a32e-ffe827d571c4"
+        },
+        "id": "01a2bbc1-e620-773a-9783-48e789cf3b59",
+        "source": "requirement",
+        "title": "失敗的結果觸發「退回」，表在這裡有缺口",
+        "values": {
+          "01a2bbc1-e620-7733-b0bb-d1b048d98061": "01a2bbc1-90bb-757b-b452-0a510b8d550e"
+        }
+      },
+      {
+        "expect": {
+          "01a2bbc1-e620-7734-a05a-f7cec1c739d9": "01a2bbc1-90bb-7573-9663-a5492848fd85"
+        },
+        "id": "01a2bbc1-e620-773b-9478-2893e98fe49c",
+        "source": "requirement",
+        "title": "成功和失敗都觸發「已處理」，備註沒有給",
+        "values": {
+          "01a2bbc1-e620-7733-b0bb-d1b048d98061": "01a2bbc1-90bb-757c-acc1-e0122e848d6e"
+        }
+      },
+      {
+        "expect": {
+          "01a2bbc1-e620-7734-a05a-f7cec1c739d9": "01a2bbc1-90bb-7573-9663-a5492848fd85"
+        },
+        "id": "01a2bbc1-e620-773c-9d93-d531cd70a30f",
+        "source": "requirement",
+        "title": "成功的結果觸發「寄出」，表在這裡有缺口",
+        "values": {
+          "01a2bbc1-e620-7733-b0bb-d1b048d98061": "01a2bbc1-90bb-7579-9dc1-e2793ed535ab"
+        }
+      },
+      {
+        "expect": {
+          "01a2bbc1-e620-7734-a05a-f7cec1c739d9": "01a2bbc1-90bb-7574-a32e-ffe827d571c4"
+        },
+        "id": "01a2bbc1-e620-773d-857e-bdc3ef1adb86",
+        "source": "derived",
+        "title": "要試的超過 1,024 種",
+        "values": {
+          "01a2bbc1-e620-7733-b0bb-d1b048d98061": "01a2bbc1-90bb-757d-8a3b-5a5de2bef5ee"
+        }
+      }
+    ]
+  },
+  "given": [
+    {
+      "text": [
+        {
+          "text": "一條邊由「寄出」或「自動核准」這樣的事件觸發"
+        }
+      ]
+    }
+  ],
+  "id": "01a2bbc1-9081-7550-bdb5-271dd22bae54",
+  "then": [
+    {
+      "text": [
+        {
+          "text": "那條邊："
+        },
+        {
+          "value": "01a2bbc1-e620-7734-a05a-f7cec1c739d9"
+        }
+      ]
+    }
+  ],
+  "title": "固定一組值時，邊還在不在",
+  "when": [
+    {
+      "text": [
+        {
+          "text": "在一組固定的值之下，"
+        },
+        {
+          "value": "01a2bbc1-e620-7733-b0bb-d1b048d98061"
+        }
+      ]
+    }
+  ]
+}

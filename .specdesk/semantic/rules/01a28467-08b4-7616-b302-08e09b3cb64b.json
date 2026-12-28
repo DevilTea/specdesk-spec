@@ -1,4 +1,184 @@
 {
+  "expression": {
+    "formulas": {
+      "01a2bbc1-de49-7046-97e4-4c44e3eede98": {
+        "expression": {
+          "as": "s",
+          "list": "01a2bbc1-9081-7531-8ec4-9a1e860654fd",
+          "of": {
+            "record": {
+              "01a2bbc1-de49-7055-9cb9-ada7b84c567d": {
+                "field": "01a2bbc1-90ba-73f5-b711-a70b23f06073",
+                "of": "s"
+              }
+            }
+          },
+          "op": "collect",
+          "where": {
+            "args": [
+              {
+                "args": [
+                  {
+                    "field": "01a2bbc1-90ba-73f6-9e18-befee3991b55",
+                    "of": "s"
+                  },
+                  {
+                    "literal": {
+                      "type": "boolean",
+                      "value": true
+                    }
+                  }
+                ],
+                "op": "eq"
+              },
+              {
+                "args": [
+                  {
+                    "field": "01a2bbc1-90ba-73f7-9cfa-9754e8c08144",
+                    "of": "s"
+                  },
+                  {
+                    "literal": {
+                      "type": "boolean",
+                      "value": false
+                    }
+                  }
+                ],
+                "op": "eq"
+              }
+            ],
+            "op": "all"
+          }
+        },
+        "key": "statesLostToGuards",
+        "title": "加上 guard 之後走不到的狀態，算未完成",
+        "type": {
+          "fields": [
+            {
+              "id": "01a2bbc1-de49-7055-9cb9-ada7b84c567d",
+              "key": "state",
+              "title": "狀態",
+              "type": {
+                "type": "text"
+              }
+            }
+          ],
+          "type": "list"
+        }
+      },
+      "01a2bbc1-de49-7047-b9a6-0b8ae0397007": {
+        "expression": {
+          "as": "p",
+          "list": "01a2bbc1-9081-7532-a21f-0f8ee6e83472",
+          "of": {
+            "record": {
+              "01a2bbc1-de4a-764b-89b7-b5f254e5da09": {
+                "field": "01a2bbc1-90bb-756e-8c2c-8af8d910f73a",
+                "of": "p"
+              },
+              "01a2bbc1-de4a-764c-bc84-e5fcc2ef2793": {
+                "condition": {
+                  "as": "s",
+                  "holds": {
+                    "args": [
+                      {
+                        "args": [
+                          {
+                            "args": [
+                              {
+                                "field": "01a2bbc1-90ba-73f6-9e18-befee3991b55",
+                                "of": "s"
+                              },
+                              {
+                                "literal": {
+                                  "type": "boolean",
+                                  "value": true
+                                }
+                              }
+                            ],
+                            "op": "eq"
+                          },
+                          {
+                            "args": [
+                              {
+                                "field": "01a2bbc1-90ba-73f7-9cfa-9754e8c08144",
+                                "of": "s"
+                              },
+                              {
+                                "literal": {
+                                  "type": "boolean",
+                                  "value": false
+                                }
+                              }
+                            ],
+                            "op": "eq"
+                          }
+                        ],
+                        "op": "all"
+                      },
+                      {
+                        "args": [
+                          {
+                            "field": "01a2bbc1-90bb-756f-a6fd-7b9842e2d8e9",
+                            "of": "p"
+                          },
+                          {
+                            "field": "01a2bbc1-90ba-73f5-b711-a70b23f06073",
+                            "of": "s"
+                          }
+                        ],
+                        "op": "contains"
+                      }
+                    ],
+                    "op": "all"
+                  },
+                  "list": "01a2bbc1-9081-7531-8ec4-9a1e860654fd",
+                  "op": "exists"
+                },
+                "else": {
+                  "literal": {
+                    "type": "boolean",
+                    "value": false
+                  }
+                },
+                "op": "if",
+                "then": {
+                  "literal": {
+                    "type": "boolean",
+                    "value": true
+                  }
+                }
+              }
+            }
+          },
+          "op": "collect"
+        },
+        "key": "pathsWithMarks",
+        "title": "衍生路徑和走不到的標示",
+        "type": {
+          "fields": [
+            {
+              "id": "01a2bbc1-de4a-764b-89b7-b5f254e5da09",
+              "key": "path",
+              "title": "路徑",
+              "type": {
+                "type": "text"
+              }
+            },
+            {
+              "id": "01a2bbc1-de4a-764c-bc84-e5fcc2ef2793",
+              "key": "marked",
+              "title": "標成走不到",
+              "type": {
+                "type": "boolean"
+              }
+            }
+          ],
+          "type": "list"
+        }
+      }
+    }
+  },
   "id": "01a28467-08b4-7616-b302-08e09b3cb64b",
   "notes": "出處：11 §7.4〔共識：D405〕第 (2) 點。",
   "parent": "01a28467-08b4-760c-bcb1-29aa55dced4f",

@@ -1,0 +1,77 @@
+{
+  "decisionTable": {
+    "hitPolicy": "unique",
+    "id": "01a2bbc1-de7e-709b-a52b-83b85a17fc27",
+    "inputs": [
+      {
+        "id": "01a2bbc1-de7e-709c-b48b-76f0b6f7c560",
+        "source": {
+          "noun": "01a2bbc1-9082-7780-a4e4-9b2022a826e4"
+        }
+      }
+    ],
+    "key": "valueUsedForDivision",
+    "outputs": [
+      {
+        "id": "01a2bbc1-de7e-709d-8de6-e451739bdace",
+        "key": "used",
+        "title": "當成",
+        "type": {
+          "type": "enum",
+          "values": [
+            {
+              "id": "01a2bbc1-de7e-709e-ba5c-3515d70b2a8c",
+              "title": "照算出的值",
+              "value": "itself"
+            },
+            {
+              "id": "01a2bbc1-de7e-709f-b12a-ae892b8f0bc5",
+              "title": "某個合法的值",
+              "value": "anyLegal"
+            }
+          ]
+        }
+      }
+    ],
+    "rules": [
+      {
+        "id": "01a2bbc1-de7e-70a0-a0e2-57ab2eae9800",
+        "key": "given",
+        "then": {
+          "01a2bbc1-de7e-709d-8de6-e451739bdace": "01a2bbc1-de7e-709e-ba5c-3515d70b2a8c"
+        },
+        "when": {
+          "01a2bbc1-de7e-709c-b48b-76f0b6f7c560": "01a2bbc1-92c2-74e9-89f5-b9d9348fc337"
+        }
+      },
+      {
+        "id": "01a2bbc1-de7e-70a1-898b-98139f8f3059",
+        "key": "missing",
+        "then": {
+          "01a2bbc1-de7e-709d-8de6-e451739bdace": "01a2bbc1-de7e-709f-b12a-ae892b8f0bc5"
+        },
+        "when": {
+          "01a2bbc1-de7e-709c-b48b-76f0b6f7c560": [
+            "01a2bbc1-92c2-74ea-be21-b25e0f2f4b19",
+            "01a2bbc1-92c2-74eb-96ae-d8ff3f165a7d"
+          ]
+        },
+        "why": [
+          {
+            "text": "那一邊自己會報；先停在那裡，就看不到後面的除法。"
+          }
+        ]
+      }
+    ],
+    "title": "那個值當成什麼"
+  },
+  "id": "01a2bbc1-9082-7781-977b-36f9c239b204",
+  "notes": "出處：11 §6、§7.4〔共識：D540〕。沒有的值和並列照各自的提醒，見 Rule 01a2b271-7cba-774a-a5a1-b97a9b8aa5fb。附的輸入照原本的寫法求值會先停在別的地方時，訊息寫出停在哪裡，不說它除以 0，沒有檢查。",
+  "parent": "01a2b271-7cba-7738-b528-eb62b9e22dd6",
+  "rank": "a8t",
+  "statement": [
+    {
+      "text": "看自己寫的除法時，引用的公式或 Predicate 求不出值，或自己讀到沒有的值，都當成有某個合法的值，再看那個除法。所以結果不受寫的順序影響，同一組輸入上兩邊都會報。"
+    }
+  ]
+}

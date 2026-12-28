@@ -1,0 +1,210 @@
+{
+  "demonstrates": [
+    "01a28467-08b4-7616-b302-08e09b3cb64b"
+  ],
+  "examples": {
+    "expects": [
+      {
+        "id": "01a2bbc1-e620-7723-bc93-29ea1bb7dd49",
+        "source": {
+          "formula": "01a2bbc1-de49-7046-97e4-4c44e3eede98"
+        }
+      },
+      {
+        "id": "01a2bbc1-e620-7724-a770-6c61b54b9d28",
+        "source": {
+          "formula": "01a2bbc1-de49-7047-b9a6-0b8ae0397007"
+        }
+      }
+    ],
+    "inputs": [
+      {
+        "id": "01a2bbc1-e61f-70f5-8cd7-1544d5573b1a",
+        "source": {
+          "noun": "01a2bbc1-9081-7531-8ec4-9a1e860654fd"
+        }
+      },
+      {
+        "id": "01a2bbc1-e61f-70f6-bfe8-dd4edc85cec2",
+        "source": {
+          "noun": "01a2bbc1-9081-7532-a21f-0f8ee6e83472"
+        }
+      }
+    ],
+    "rows": [
+      {
+        "expect": {
+          "01a2bbc1-e620-7723-bc93-29ea1bb7dd49": [
+            {
+              "01a2bbc1-de49-7055-9cb9-ada7b84c567d": "installmentReview"
+            }
+          ],
+          "01a2bbc1-e620-7724-a770-6c61b54b9d28": [
+            {
+              "01a2bbc1-de4a-764b-89b7-b5f254e5da09": "一般付款",
+              "01a2bbc1-de4a-764c-bc84-e5fcc2ef2793": false
+            },
+            {
+              "01a2bbc1-de4a-764b-89b7-b5f254e5da09": "分期審核",
+              "01a2bbc1-de4a-764c-bc84-e5fcc2ef2793": true
+            }
+          ]
+        },
+        "id": "01a2bbc1-e620-7725-9444-bec5baabbe3f",
+        "source": "requirement",
+        "title": "installmentReview 只有自動核准之後才走得到",
+        "values": {
+          "01a2bbc1-e61f-70f5-8cd7-1544d5573b1a": [
+            {
+              "01a2bbc1-90ba-73f5-b711-a70b23f06073": "paid",
+              "01a2bbc1-90ba-73f6-9e18-befee3991b55": true,
+              "01a2bbc1-90ba-73f7-9cfa-9754e8c08144": true
+            },
+            {
+              "01a2bbc1-90ba-73f5-b711-a70b23f06073": "installmentReview",
+              "01a2bbc1-90ba-73f6-9e18-befee3991b55": true,
+              "01a2bbc1-90ba-73f7-9cfa-9754e8c08144": false
+            }
+          ],
+          "01a2bbc1-e61f-70f6-bfe8-dd4edc85cec2": [
+            {
+              "01a2bbc1-90bb-756e-8c2c-8af8d910f73a": "一般付款",
+              "01a2bbc1-90bb-756f-a6fd-7b9842e2d8e9": [
+                "paid"
+              ]
+            },
+            {
+              "01a2bbc1-90bb-756e-8c2c-8af8d910f73a": "分期審核",
+              "01a2bbc1-90bb-756f-a6fd-7b9842e2d8e9": [
+                "paid",
+                "installmentReview"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "expect": {
+          "01a2bbc1-e620-7723-bc93-29ea1bb7dd49": [],
+          "01a2bbc1-e620-7724-a770-6c61b54b9d28": [
+            {
+              "01a2bbc1-de4a-764b-89b7-b5f254e5da09": "一般付款",
+              "01a2bbc1-de4a-764c-bc84-e5fcc2ef2793": false
+            }
+          ]
+        },
+        "id": "01a2bbc1-e620-7726-9945-85b96ea14e7e",
+        "source": "requirement",
+        "title": "都還走得到",
+        "values": {
+          "01a2bbc1-e61f-70f5-8cd7-1544d5573b1a": [
+            {
+              "01a2bbc1-90ba-73f5-b711-a70b23f06073": "paid",
+              "01a2bbc1-90ba-73f6-9e18-befee3991b55": true,
+              "01a2bbc1-90ba-73f7-9cfa-9754e8c08144": true
+            }
+          ],
+          "01a2bbc1-e61f-70f6-bfe8-dd4edc85cec2": [
+            {
+              "01a2bbc1-90bb-756e-8c2c-8af8d910f73a": "一般付款",
+              "01a2bbc1-90bb-756f-a6fd-7b9842e2d8e9": [
+                "paid"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "expect": {
+          "01a2bbc1-e620-7723-bc93-29ea1bb7dd49": [],
+          "01a2bbc1-e620-7724-a770-6c61b54b9d28": [
+            {
+              "01a2bbc1-de4a-764b-89b7-b5f254e5da09": "一般付款",
+              "01a2bbc1-de4a-764c-bc84-e5fcc2ef2793": false
+            }
+          ]
+        },
+        "id": "01a2bbc1-e620-7727-89b8-95a706c36cf9",
+        "source": "derived",
+        "title": "本來就走不到的狀態",
+        "values": {
+          "01a2bbc1-e61f-70f5-8cd7-1544d5573b1a": [
+            {
+              "01a2bbc1-90ba-73f5-b711-a70b23f06073": "paid",
+              "01a2bbc1-90ba-73f6-9e18-befee3991b55": true,
+              "01a2bbc1-90ba-73f7-9cfa-9754e8c08144": true
+            },
+            {
+              "01a2bbc1-90ba-73f5-b711-a70b23f06073": "archived",
+              "01a2bbc1-90ba-73f6-9e18-befee3991b55": false,
+              "01a2bbc1-90ba-73f7-9cfa-9754e8c08144": false
+            }
+          ],
+          "01a2bbc1-e61f-70f6-bfe8-dd4edc85cec2": [
+            {
+              "01a2bbc1-90bb-756e-8c2c-8af8d910f73a": "一般付款",
+              "01a2bbc1-90bb-756f-a6fd-7b9842e2d8e9": [
+                "paid"
+              ]
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "given": [
+    {
+      "text": [
+        {
+          "text": "「訂單」的狀態在兩次分析裡是 "
+        },
+        {
+          "value": "01a2bbc1-e61f-70f5-8cd7-1544d5573b1a"
+        }
+      ]
+    },
+    {
+      "text": [
+        {
+          "text": "衍生的路徑是 "
+        },
+        {
+          "value": "01a2bbc1-e61f-70f6-bfe8-dd4edc85cec2"
+        }
+      ]
+    }
+  ],
+  "id": "01a2bbc1-9081-754e-8626-8e79677b3826",
+  "then": [
+    {
+      "text": [
+        {
+          "text": "算未完成的狀態是 "
+        },
+        {
+          "value": "01a2bbc1-e620-7723-bc93-29ea1bb7dd49"
+        }
+      ]
+    },
+    {
+      "text": [
+        {
+          "text": "路徑還在，標示是 "
+        },
+        {
+          "value": "01a2bbc1-e620-7724-a770-6c61b54b9d28"
+        }
+      ]
+    }
+  ],
+  "title": "加上 guard 之後走不到的狀態和路徑",
+  "when": [
+    {
+      "text": [
+        {
+          "text": "執行 validate，讀取衍生的路徑"
+        }
+      ]
+    }
+  ]
+}

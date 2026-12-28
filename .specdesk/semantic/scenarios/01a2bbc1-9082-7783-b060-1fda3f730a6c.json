@@ -1,0 +1,115 @@
+{
+  "demonstrates": [
+    "01a2bbc1-9082-777f-a291-c15b159eae5d"
+  ],
+  "examples": {
+    "expects": [
+      {
+        "id": "01a2bbc1-e622-77b2-b76c-dfbf3abca1fd",
+        "source": {
+          "output": "01a2bbc1-de7e-7094-b7ee-a0bd8d4e5e9f"
+        }
+      }
+    ],
+    "inputs": [
+      {
+        "id": "01a2bbc1-e622-77b1-bcc5-30856b2d1832",
+        "source": {
+          "noun": "01a2bbc1-9082-777e-996b-676e7ef98f7c"
+        }
+      }
+    ],
+    "rows": [
+      {
+        "expect": {
+          "01a2bbc1-e622-77b2-b76c-dfbf3abca1fd": "01a2bbc1-de7e-7095-830c-771c355489bc"
+        },
+        "id": "01a2bbc1-e622-77b3-95b4-a8160a29d5e6",
+        "source": "requirement",
+        "title": "沒有條件，組數 0 選得到",
+        "values": {
+          "01a2bbc1-e622-77b1-bcc5-30856b2d1832": "01a2bbc1-92c1-7443-bc2e-440c7c3fd1ee"
+        }
+      },
+      {
+        "expect": {
+          "01a2bbc1-e622-77b2-b76c-dfbf3abca1fd": "01a2bbc1-de7e-7097-a10d-df6709852dd3"
+        },
+        "id": "01a2bbc1-e622-77b4-bc9b-f3b5f92338d8",
+        "source": "requirement",
+        "title": "條件「組數至少 1」",
+        "values": {
+          "01a2bbc1-e622-77b1-bcc5-30856b2d1832": "01a2bbc1-92c1-7447-b9e1-31b3d00695dc"
+        }
+      },
+      {
+        "expect": {
+          "01a2bbc1-e622-77b2-b76c-dfbf3abca1fd": "01a2bbc1-de7e-7096-bdc6-62537b11ebc9"
+        },
+        "id": "01a2bbc1-e622-77b5-a669-55298581aef1",
+        "source": "requirement",
+        "title": "條件算不出來，不知道組數 0 選不選得到",
+        "values": {
+          "01a2bbc1-e622-77b1-bcc5-30856b2d1832": "01a2bbc1-92c1-7444-b0b1-cda1f38bfa3d"
+        }
+      },
+      {
+        "expect": {
+          "01a2bbc1-e622-77b2-b76c-dfbf3abca1fd": "01a2bbc1-de7e-7096-bdc6-62537b11ebc9"
+        },
+        "id": "01a2bbc1-e622-77b6-9a02-876e97ee696b",
+        "source": "requirement",
+        "title": "工作量用完",
+        "values": {
+          "01a2bbc1-e622-77b1-bcc5-30856b2d1832": "01a2bbc1-92c1-7445-b257-679d4c48d2b3"
+        }
+      },
+      {
+        "expect": {
+          "01a2bbc1-e622-77b2-b76c-dfbf3abca1fd": "01a2bbc1-de7e-7097-a10d-df6709852dd3"
+        },
+        "id": "01a2bbc1-e622-77b7-8f48-d79d57aa466e",
+        "source": "requirement",
+        "title": "證不出，抽樣也沒有找到",
+        "values": {
+          "01a2bbc1-e622-77b1-bcc5-30856b2d1832": "01a2bbc1-92c1-7446-a840-4f3054cc6a38"
+        }
+      }
+    ]
+  },
+  "given": [
+    {
+      "text": [
+        {
+          "text": "操作「分組」的 effect 把每組人數設成 6 ÷ 組數"
+        }
+      ]
+    }
+  ],
+  "id": "01a2bbc1-9082-7783-b060-1fda3f730a6c",
+  "then": [
+    {
+      "text": [
+        {
+          "text": "報"
+        },
+        {
+          "value": "01a2bbc1-e622-77b2-b76c-dfbf3abca1fd"
+        }
+      ]
+    }
+  ],
+  "title": "組數可以是 0 時報什麼",
+  "when": [
+    {
+      "text": [
+        {
+          "text": "執行 validate："
+        },
+        {
+          "value": "01a2bbc1-e622-77b1-bcc5-30856b2d1832"
+        }
+      ]
+    }
+  ]
+}

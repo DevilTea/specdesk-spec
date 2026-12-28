@@ -1,0 +1,243 @@
+{
+  "demonstrates": [
+    "01a28467-08b4-7614-a3ef-8bd319f42d4c",
+    "01a28467-08b4-7615-9ce8-789110e5ed18",
+    "01a28467-08b4-761a-9706-3782d3bf4d81"
+  ],
+  "examples": {
+    "expects": [
+      {
+        "id": "01a2bbc1-e61f-70e8-b80b-7a492a59df82",
+        "source": {
+          "output": "01a2bbc1-de7e-705f-ad16-243fe90b1947"
+        }
+      }
+    ],
+    "inputs": [
+      {
+        "id": "01a2bbc1-e61f-70e5-affa-b9c8cb55c5ff",
+        "source": {
+          "noun": "01a2bbc1-9081-7530-835b-7dc5dd286159"
+        }
+      },
+      {
+        "id": "01a2bbc1-e61f-70e6-80b8-ef4abecac015",
+        "source": {
+          "noun": "01a2bbc1-9081-752e-a20d-c0b89d1eaf5b"
+        }
+      },
+      {
+        "id": "01a2bbc1-e61f-70e7-bcdc-06e70e99fc06",
+        "source": {
+          "noun": "01a2bbc1-9081-752f-9221-c0e70e77c06e"
+        }
+      }
+    ],
+    "rows": [
+      {
+        "expect": {
+          "01a2bbc1-e61f-70e8-b80b-7a492a59df82": "01a2bbc1-de7e-7063-826d-b45040b50041"
+        },
+        "id": "01a2bbc1-e61f-70e9-8638-70728c5afbe7",
+        "source": "requirement",
+        "title": "門檻 30,000，反例走不到",
+        "values": {
+          "01a2bbc1-e61f-70e5-affa-b9c8cb55c5ff": true,
+          "01a2bbc1-e61f-70e6-80b8-ef4abecac015": true,
+          "01a2bbc1-e61f-70e7-bcdc-06e70e99fc06": "01a2bbc1-90ba-73f1-82ee-8e78798a9754"
+        }
+      },
+      {
+        "expect": {
+          "01a2bbc1-e61f-70e8-b80b-7a492a59df82": "01a2bbc1-de7e-7061-b470-615da0eedc0f"
+        },
+        "id": "01a2bbc1-e61f-70ea-805e-3a644eab4aef",
+        "source": "requirement",
+        "title": "門檻 5,000，照樣推翻",
+        "values": {
+          "01a2bbc1-e61f-70e5-affa-b9c8cb55c5ff": true,
+          "01a2bbc1-e61f-70e6-80b8-ef4abecac015": true,
+          "01a2bbc1-e61f-70e7-bcdc-06e70e99fc06": "01a2bbc1-90ba-73f2-b45f-d409745e4c7c"
+        }
+      },
+      {
+        "expect": {
+          "01a2bbc1-e61f-70e8-b80b-7a492a59df82": "01a2bbc1-de7e-7061-b470-615da0eedc0f"
+        },
+        "id": "01a2bbc1-e61f-70eb-b89a-697582529c6b",
+        "source": "requirement",
+        "title": "加上 guard 之後才被推翻",
+        "values": {
+          "01a2bbc1-e61f-70e5-affa-b9c8cb55c5ff": true,
+          "01a2bbc1-e61f-70e6-80b8-ef4abecac015": false,
+          "01a2bbc1-e61f-70e7-bcdc-06e70e99fc06": "01a2bbc1-90ba-73f2-b45f-d409745e4c7c"
+        }
+      },
+      {
+        "expect": {
+          "01a2bbc1-e61f-70e8-b80b-7a492a59df82": "01a2bbc1-de7e-7062-8415-86d02189aa15"
+        },
+        "id": "01a2bbc1-e61f-70ec-87a7-bf37f88e1fb1",
+        "source": "requirement",
+        "title": "探索性的，加上 guard 之後才被推翻",
+        "values": {
+          "01a2bbc1-e61f-70e5-affa-b9c8cb55c5ff": false,
+          "01a2bbc1-e61f-70e6-80b8-ef4abecac015": false,
+          "01a2bbc1-e61f-70e7-bcdc-06e70e99fc06": "01a2bbc1-90ba-73f2-b45f-d409745e4c7c"
+        }
+      },
+      {
+        "expect": {
+          "01a2bbc1-e61f-70e8-b80b-7a492a59df82": "01a2bbc1-de7e-7061-b470-615da0eedc0f"
+        },
+        "id": "01a2bbc1-e61f-70ed-abe2-82982da2c6bf",
+        "source": "requirement",
+        "title": "guard 的組合太多，原本就推翻",
+        "values": {
+          "01a2bbc1-e61f-70e5-affa-b9c8cb55c5ff": true,
+          "01a2bbc1-e61f-70e6-80b8-ef4abecac015": true,
+          "01a2bbc1-e61f-70e7-bcdc-06e70e99fc06": "01a2bbc1-90ba-73f3-9648-3345391453f3"
+        }
+      },
+      {
+        "expect": {
+          "01a2bbc1-e61f-70e8-b80b-7a492a59df82": "01a2bbc1-de7e-7062-8415-86d02189aa15"
+        },
+        "id": "01a2bbc1-e61f-70ee-9c2d-2df704c25068",
+        "source": "derived",
+        "title": "guard 的組合太多，探索性的",
+        "values": {
+          "01a2bbc1-e61f-70e5-affa-b9c8cb55c5ff": false,
+          "01a2bbc1-e61f-70e6-80b8-ef4abecac015": true,
+          "01a2bbc1-e61f-70e7-bcdc-06e70e99fc06": "01a2bbc1-90ba-73f3-9648-3345391453f3"
+        }
+      },
+      {
+        "expect": {
+          "01a2bbc1-e61f-70e8-b80b-7a492a59df82": "01a2bbc1-de7e-7060-b6d9-983b485935b6"
+        },
+        "id": "01a2bbc1-e61f-70ef-8f79-fcaa8ea02df0",
+        "source": "requirement",
+        "title": "guard 的組合太多，原本成立",
+        "values": {
+          "01a2bbc1-e61f-70e5-affa-b9c8cb55c5ff": true,
+          "01a2bbc1-e61f-70e6-80b8-ef4abecac015": false,
+          "01a2bbc1-e61f-70e7-bcdc-06e70e99fc06": "01a2bbc1-90ba-73f3-9648-3345391453f3"
+        }
+      },
+      {
+        "expect": {
+          "01a2bbc1-e61f-70e8-b80b-7a492a59df82": "01a2bbc1-de7e-7064-a79d-1ba3e61e5fee"
+        },
+        "id": "01a2bbc1-e61f-70f0-b3e7-9836b9c395a6",
+        "source": "requirement",
+        "title": "總額可以沒有值，反例要經過那條邊",
+        "values": {
+          "01a2bbc1-e61f-70e5-affa-b9c8cb55c5ff": true,
+          "01a2bbc1-e61f-70e6-80b8-ef4abecac015": true,
+          "01a2bbc1-e61f-70e7-bcdc-06e70e99fc06": "01a2bbc1-90ba-73f4-bf46-5f2b91960b6a"
+        }
+      },
+      {
+        "expect": {
+          "01a2bbc1-e61f-70e8-b80b-7a492a59df82": "01a2bbc1-de7e-7064-a79d-1ba3e61e5fee"
+        },
+        "id": "01a2bbc1-e61f-70f1-af44-ee768f111e68",
+        "source": "requirement",
+        "title": "總額可以沒有值，原本成立",
+        "values": {
+          "01a2bbc1-e61f-70e5-affa-b9c8cb55c5ff": true,
+          "01a2bbc1-e61f-70e6-80b8-ef4abecac015": false,
+          "01a2bbc1-e61f-70e7-bcdc-06e70e99fc06": "01a2bbc1-90ba-73f4-bf46-5f2b91960b6a"
+        }
+      },
+      {
+        "expect": {
+          "01a2bbc1-e61f-70e8-b80b-7a492a59df82": "01a2bbc1-de7e-7064-a79d-1ba3e61e5fee"
+        },
+        "id": "01a2bbc1-e61f-70f2-a522-b20e7515c1c9",
+        "source": "derived",
+        "title": "總額可以沒有值，探索性的",
+        "values": {
+          "01a2bbc1-e61f-70e5-affa-b9c8cb55c5ff": false,
+          "01a2bbc1-e61f-70e6-80b8-ef4abecac015": true,
+          "01a2bbc1-e61f-70e7-bcdc-06e70e99fc06": "01a2bbc1-90ba-73f4-bf46-5f2b91960b6a"
+        }
+      },
+      {
+        "expect": {
+          "01a2bbc1-e61f-70e8-b80b-7a492a59df82": "01a2bbc1-de7e-7061-b470-615da0eedc0f"
+        },
+        "id": "01a2bbc1-e61f-70f3-8fb3-cbe5551f0fb8",
+        "source": "requirement",
+        "title": "guard 的表不能分析，原本就推翻",
+        "values": {
+          "01a2bbc1-e61f-70e5-affa-b9c8cb55c5ff": true,
+          "01a2bbc1-e61f-70e6-80b8-ef4abecac015": true,
+          "01a2bbc1-e61f-70e7-bcdc-06e70e99fc06": "01a2bbc1-90ba-73f3-9648-3345391453f3"
+        }
+      },
+      {
+        "expect": {
+          "01a2bbc1-e61f-70e8-b80b-7a492a59df82": "01a2bbc1-de7e-7060-b6d9-983b485935b6"
+        },
+        "id": "01a2bbc1-e61f-70f4-9555-e50cc8351885",
+        "source": "derived",
+        "title": "兩次都成立",
+        "values": {
+          "01a2bbc1-e61f-70e5-affa-b9c8cb55c5ff": true,
+          "01a2bbc1-e61f-70e6-80b8-ef4abecac015": false,
+          "01a2bbc1-e61f-70e7-bcdc-06e70e99fc06": "01a2bbc1-90ba-73f1-82ee-8e78798a9754"
+        }
+      }
+    ]
+  },
+  "given": [
+    {
+      "text": [
+        {
+          "text": "assertion「到分期中的訂單一定經過審核中」是必要的："
+        },
+        {
+          "value": "01a2bbc1-e61f-70e5-affa-b9c8cb55c5ff"
+        }
+      ]
+    },
+    {
+      "text": [
+        {
+          "text": "原本的分析推翻它："
+        },
+        {
+          "value": "01a2bbc1-e61f-70e6-80b8-ef4abecac015"
+        }
+      ]
+    }
+  ],
+  "id": "01a2bbc1-9081-754d-bfba-bca518017def",
+  "then": [
+    {
+      "text": [
+        {
+          "text": "結論："
+        },
+        {
+          "value": "01a2bbc1-e61f-70e8-b80b-7a492a59df82"
+        }
+      ]
+    }
+  ],
+  "title": "加上 guard 之後 assertion 怎麼報",
+  "when": [
+    {
+      "text": [
+        {
+          "text": "執行 validate，加上 guard 之後："
+        },
+        {
+          "value": "01a2bbc1-e61f-70e7-bcdc-06e70e99fc06"
+        }
+      ]
+    }
+  ]
+}

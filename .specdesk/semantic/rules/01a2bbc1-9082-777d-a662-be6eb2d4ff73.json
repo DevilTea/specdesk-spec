@@ -1,0 +1,86 @@
+{
+  "expression": {
+    "formulas": {
+      "01a2bbc1-de49-7054-90d6-51c6e5d5ce1e": {
+        "expression": {
+          "as": "d",
+          "list": "01a2bbc1-9082-777c-9547-f25efe90724a",
+          "of": {
+            "record": {
+              "01a2bbc1-de4d-7657-8278-2316d18397b3": {
+                "field": "01a2bbc1-92c0-70d6-b1ec-f7bb7e30c89f",
+                "of": "d"
+              }
+            }
+          },
+          "op": "collect",
+          "where": {
+            "args": [
+              {
+                "args": [
+                  {
+                    "field": "01a2bbc1-92c0-70d7-ba3d-03eb8b3b7cee",
+                    "of": "d"
+                  },
+                  {
+                    "literal": {
+                      "type": "enum",
+                      "value": "01a2bbc1-92c1-743e-987f-5898276738eb"
+                    }
+                  }
+                ],
+                "op": "neq"
+              },
+              {
+                "args": [
+                  {
+                    "field": "01a2bbc1-92c1-743f-ac2e-bb658c99a3c2",
+                    "of": "d"
+                  },
+                  {
+                    "literal": {
+                      "type": "enum",
+                      "value": "01a2bbc1-92c1-7442-82c3-4f71cd84d957"
+                    }
+                  }
+                ],
+                "op": "neq"
+              }
+            ],
+            "op": "all"
+          }
+        },
+        "key": "divisionsAsked",
+        "title": "要問的除法",
+        "type": {
+          "fields": [
+            {
+              "id": "01a2bbc1-de4d-7657-8278-2316d18397b3",
+              "key": "division",
+              "title": "哪一個除法",
+              "type": {
+                "type": "text"
+              }
+            }
+          ],
+          "type": "list"
+        }
+      }
+    }
+  },
+  "id": "01a2bbc1-9082-777d-a662-be6eb2d4ff73",
+  "notes": "出處：11 §6、§7.4〔共識：D540〕。例子：每組人數是 6 除以組數，組數是 0 到 2；沒有條件時報組數 0，加上「組數至少 1」的條件就不報。公式和 Predicate 除以 0 見決策表 propertyFindingKind（Rule 01a28454-36c6-763c-9fa4-46c5bf77c144）；性質的 holds 和 followUp 求不出值，見 Rule 01a2b50c-35e9-73dc-a6f3-084450dd02d2。assume 讀到決策表的輸出時，照表決定的值看，見決策表 outputReading。附的輸入和訊息沒有檢查。平台 0.2.2 還沒有做 D540；講自己寫的除法的三條 Rule 都一樣，只寫在這裡。",
+  "parent": "01a2b271-7cba-7738-b528-eb62b9e22dd6",
+  "rank": "a8V",
+  "statement": [
+    {
+      "text": "操作的 effect、性質的 assume 和錨點的 assume，自己寫的除法有一組合法的輸入讓它除以零時，validate 報未完成，附那組輸入。effect 只看選得到那個結果的輸入。assume 求不出值的輸入不算在前提裡，會默默不檢查，所以也要提醒。除數是固定的數字時不問，直接寫 "
+    },
+    {
+      "plain": "0"
+    },
+    {
+      "text": " 的照問。引用的公式和 Predicate 由它們自己報。"
+    }
+  ]
+}

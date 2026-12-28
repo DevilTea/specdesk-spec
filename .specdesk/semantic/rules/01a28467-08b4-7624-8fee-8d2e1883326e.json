@@ -1,6 +1,117 @@
 {
+  "decisionTable": {
+    "hitPolicy": "unique",
+    "id": "01a2bbc1-de7f-712d-8d21-aad8afcf23e8",
+    "inputs": [
+      {
+        "id": "01a2bbc1-de7f-712e-8cac-7dd84289295b",
+        "source": {
+          "noun": "01a2bbc1-9081-752f-9221-c0e70e77c06e"
+        }
+      },
+      {
+        "id": "01a2bbc1-de7f-712f-a1b9-885526b8324a",
+        "source": {
+          "noun": "01a2bbc1-9081-752e-a20d-c0b89d1eaf5b"
+        }
+      }
+    ],
+    "key": "necessaryInCoverage",
+    "outputs": [
+      {
+        "id": "01a2bbc1-de7f-7130-b52a-364a070b3f10",
+        "key": "counts",
+        "title": "算什麼",
+        "type": {
+          "type": "enum",
+          "values": [
+            {
+              "id": "01a2bbc1-de7f-7131-a980-2309d359e056",
+              "title": "不算失敗",
+              "value": "notFailed"
+            },
+            {
+              "id": "01a2bbc1-de7f-7132-96ff-33dbfb57c87a",
+              "title": "必要 assertion 失敗",
+              "value": "failed"
+            },
+            {
+              "id": "01a2bbc1-de7f-7133-af37-3ff6ca4fe600",
+              "title": "檢查沒有完成",
+              "value": "checkIncomplete"
+            }
+          ]
+        }
+      }
+    ],
+    "rules": [
+      {
+        "id": "01a2bbc1-de7f-7134-a088-b556b6329946",
+        "key": "holds",
+        "then": {
+          "01a2bbc1-de7f-7130-b52a-364a070b3f10": "01a2bbc1-de7f-7131-a980-2309d359e056"
+        },
+        "when": {
+          "01a2bbc1-de7f-712e-8cac-7dd84289295b": "01a2bbc1-90ba-73f1-82ee-8e78798a9754"
+        }
+      },
+      {
+        "id": "01a2bbc1-de7f-7135-a383-eb4ebf2eff9f",
+        "key": "fails",
+        "then": {
+          "01a2bbc1-de7f-7130-b52a-364a070b3f10": "01a2bbc1-de7f-7132-96ff-33dbfb57c87a"
+        },
+        "when": {
+          "01a2bbc1-de7f-712e-8cac-7dd84289295b": "01a2bbc1-90ba-73f2-b45f-d409745e4c7c"
+        }
+      },
+      {
+        "id": "01a2bbc1-de7f-7136-9c2f-d5aa590c58d0",
+        "key": "uncertain",
+        "then": {
+          "01a2bbc1-de7f-7130-b52a-364a070b3f10": "01a2bbc1-de7f-7133-af37-3ff6ca4fe600"
+        },
+        "when": {
+          "01a2bbc1-de7f-712e-8cac-7dd84289295b": "01a2bbc1-90ba-73f4-bf46-5f2b91960b6a"
+        },
+        "why": [
+          {
+            "text": "沒有證據說它失敗。"
+          }
+        ]
+      },
+      {
+        "id": "01a2bbc1-de7f-7137-9532-8372d8268286",
+        "key": "originalFails",
+        "then": {
+          "01a2bbc1-de7f-7130-b52a-364a070b3f10": "01a2bbc1-de7f-7132-96ff-33dbfb57c87a"
+        },
+        "when": {
+          "01a2bbc1-de7f-712e-8cac-7dd84289295b": "01a2bbc1-90ba-73f3-9648-3345391453f3",
+          "01a2bbc1-de7f-712f-a1b9-885526b8324a": true
+        },
+        "why": [
+          {
+            "text": "原本的結果照舊（D405）。"
+          }
+        ]
+      },
+      {
+        "id": "01a2bbc1-de7f-7138-b36b-09c5fdc367e8",
+        "key": "originalHolds",
+        "then": {
+          "01a2bbc1-de7f-7130-b52a-364a070b3f10": "01a2bbc1-de7f-7131-a980-2309d359e056"
+        },
+        "when": {
+          "01a2bbc1-de7f-712e-8cac-7dd84289295b": "01a2bbc1-90ba-73f3-9648-3345391453f3",
+          "01a2bbc1-de7f-712f-a1b9-885526b8324a": false
+        }
+      }
+    ],
+    "title": "必要 assertion 在覆蓋裡算什麼"
+  },
   "id": "01a28467-08b4-7624-8fee-8d2e1883326e",
-  "notes": "出處：11 §7.4「其他地方」〔推得：D405〕。覆蓋本身見 §6 的 Feature「測試依據覆蓋」。",
+  "notes": "出處：11 §7.4「其他地方」〔推得：D405〕。覆蓋本身見 §6 的 Feature「測試依據覆蓋」。 要看不確定的邊〔共識：D568〕，有豁免也一樣〔推得：D278、D568〕，整個沒有查完〔共識：D405 (4)〕。和決策表 guardedAssertionFinding（Rule 01a28467-08b4-7615-9ce8-789110e5ed18）看的是同一件事。失敗的有豁免時，見 Rule 01a28451-0f5b-7547-bf31-c73b22165ad6。",
   "parent": "01a28467-08b4-760c-bcb1-29aa55dced4f",
   "rank": "aN",
   "statement": [
@@ -11,7 +122,7 @@
       "ref": "01a28467-08b4-760a-9c0b-87f96775a8ed"
     },
     {
-      "text": " 之下的結論。"
+      "text": " 之下的結論。要看不確定的邊在不在而沒有查完的，不算失敗，算檢查沒有完成，有豁免也一樣。整個 guard 抽象沒有查完時，照原本的分析。"
     }
   ]
 }

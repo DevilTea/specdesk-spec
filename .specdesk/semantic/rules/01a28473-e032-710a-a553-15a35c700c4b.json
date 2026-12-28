@@ -1,4 +1,133 @@
 {
+  "decisionTable": {
+    "hitPolicy": "unique",
+    "id": "01a2bbc1-de7e-7085-863f-6415a32b299f",
+    "inputs": [
+      {
+        "id": "01a2bbc1-de7e-7086-868c-fdafadce11f4",
+        "source": {
+          "noun": "01a2bbc1-9081-7548-9cf4-5fb416a7a20e"
+        }
+      },
+      {
+        "id": "01a2bbc1-de7e-7087-94ed-c411a2f749f1",
+        "source": {
+          "noun": "01a2bbc1-9081-7549-b5c1-0ca647f0a521"
+        }
+      }
+    ],
+    "key": "itemsAfterFallback",
+    "outputs": [
+      {
+        "id": "01a2bbc1-de7e-7088-91ef-a7a946ed12b0",
+        "key": "listed",
+        "title": "列出來的",
+        "type": {
+          "type": "enum",
+          "values": [
+            {
+              "id": "01a2bbc1-de7e-7089-913e-f651c229417c",
+              "title": "完整的結果",
+              "value": "complete"
+            },
+            {
+              "id": "01a2bbc1-de7e-708a-abb1-73e07d5525b4",
+              "title": "知道有沒有；有的話附一個見證",
+              "value": "oneWitness"
+            },
+            {
+              "id": "01a2bbc1-de7e-708b-8895-2f9498324b1e",
+              "title": "已經得到的，標明不完整",
+              "value": "foundSoFar"
+            },
+            {
+              "id": "01a2bbc1-de7e-708c-938b-fbc529e1268b",
+              "title": "沒有檢查，寫明是這一項",
+              "value": "notChecked"
+            }
+          ]
+        }
+      }
+    ],
+    "rules": [
+      {
+        "id": "01a2bbc1-de7e-708d-a8bd-bc08a26facc4",
+        "key": "exact",
+        "then": {
+          "01a2bbc1-de7e-7088-91ef-a7a946ed12b0": "01a2bbc1-de7e-7089-913e-f651c229417c"
+        },
+        "when": {
+          "01a2bbc1-de7e-7086-868c-fdafadce11f4": "01a2bbc1-92c0-70cb-8966-528dbb35f1eb"
+        }
+      },
+      {
+        "id": "01a2bbc1-de7e-708e-9fa3-52024d9c53e6",
+        "key": "solverGaps",
+        "then": {
+          "01a2bbc1-de7e-7088-91ef-a7a946ed12b0": "01a2bbc1-de7e-708a-abb1-73e07d5525b4"
+        },
+        "when": {
+          "01a2bbc1-de7e-7086-868c-fdafadce11f4": "01a2bbc1-92c0-70cc-9bfb-0cb93570f8c0",
+          "01a2bbc1-de7e-7087-94ed-c411a2f749f1": "01a2bbc1-92c0-70ce-9141-c1cd23e7a439"
+        },
+        "why": [
+          {
+            "text": "solver 只判斷有沒有，不列出全部；在格點上精確。"
+          }
+        ]
+      },
+      {
+        "id": "01a2bbc1-de7e-708f-8196-e10b086aebac",
+        "key": "solverRules",
+        "then": {
+          "01a2bbc1-de7e-7088-91ef-a7a946ed12b0": "01a2bbc1-de7e-708b-8895-2f9498324b1e"
+        },
+        "when": {
+          "01a2bbc1-de7e-7086-868c-fdafadce11f4": "01a2bbc1-92c0-70cc-9bfb-0cb93570f8c0",
+          "01a2bbc1-de7e-7087-94ed-c411a2f749f1": "01a2bbc1-92c0-70cf-aa8c-e8b2aac6b020"
+        },
+        "why": [
+          {
+            "text": "只列已經算完的。"
+          }
+        ]
+      },
+      {
+        "id": "01a2bbc1-de7e-7090-9db6-4dad19bcf5f3",
+        "key": "overBudget",
+        "then": {
+          "01a2bbc1-de7e-7088-91ef-a7a946ed12b0": "01a2bbc1-de7e-708b-8895-2f9498324b1e"
+        },
+        "when": {
+          "01a2bbc1-de7e-7086-868c-fdafadce11f4": "01a2bbc1-92c0-70cd-be50-692e00e3c3ba",
+          "01a2bbc1-de7e-7087-94ed-c411a2f749f1": [
+            "01a2bbc1-92c0-70ce-9141-c1cd23e7a439",
+            "01a2bbc1-92c0-70cf-aa8c-e8b2aac6b020"
+          ]
+        }
+      },
+      {
+        "id": "01a2bbc1-de7e-7091-9bc4-44aabf9308c3",
+        "key": "others",
+        "then": {
+          "01a2bbc1-de7e-7088-91ef-a7a946ed12b0": "01a2bbc1-de7e-708c-938b-fbc529e1268b"
+        },
+        "when": {
+          "01a2bbc1-de7e-7086-868c-fdafadce11f4": [
+            "01a2bbc1-92c0-70cc-9bfb-0cb93570f8c0",
+            "01a2bbc1-92c0-70cd-be50-692e00e3c3ba"
+          ],
+          "01a2bbc1-de7e-7087-94ed-c411a2f749f1": [
+            "01a2bbc1-92c0-70d0-b199-1baaf3e9f9f4",
+            "01a2bbc1-92c0-70d1-bb23-ef3dff2bc139",
+            "01a2bbc1-92c0-70d2-888e-1f5595a49d23",
+            "01a2bbc1-92c0-70d3-92fe-c6ffea759124"
+          ]
+        }
+      }
+    ],
+    "title": "每一項查到哪裡"
+  },
   "id": "01a28473-e032-710a-a553-15a35c700c4b",
   "notes": "出處：11 §8（fallback）〔推得：D264、D312、D326〕；診斷代碼 decision_table.check_incomplete。",
   "parent": "01a28473-e032-7100-a77b-04ffe0ad92b2",

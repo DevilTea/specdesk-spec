@@ -1,0 +1,104 @@
+{
+  "demonstrates": [
+    "01a28467-08b4-761f-a5df-4f09cefb1179"
+  ],
+  "examples": {
+    "expects": [
+      {
+        "id": "01a2bbc1-e620-774b-8c95-8b3e40a2d348",
+        "source": {
+          "formula": "01a2bbc1-de49-704a-8b29-5dc33f1da552"
+        }
+      }
+    ],
+    "inputs": [
+      {
+        "id": "01a2bbc1-e620-774a-adc5-9aced6ed3072",
+        "source": {
+          "noun": "01a2bbc1-9081-753b-9f9f-e2c2c3f4dd10"
+        }
+      }
+    ],
+    "rows": [
+      {
+        "expect": {
+          "01a2bbc1-e620-774b-8c95-8b3e40a2d348": [
+            {
+              "01a2bbc1-de4c-742a-a9d6-878e32b959ef": "一般會員、總額 9,000"
+            }
+          ]
+        },
+        "id": "01a2bbc1-e620-774c-aa9b-4cabf840dcb7",
+        "source": "requirement",
+        "title": "一組在會員表裡不可能",
+        "values": {
+          "01a2bbc1-e620-774a-adc5-9aced6ed3072": [
+            {
+              "01a2bbc1-90bb-7582-946b-befca6bcbd6c": "一般會員、總額 9,000",
+              "01a2bbc1-90bb-7583-842b-ac02297e666a": false
+            },
+            {
+              "01a2bbc1-90bb-7582-946b-befca6bcbd6c": "一般會員、專屬折扣",
+              "01a2bbc1-90bb-7583-842b-ac02297e666a": true
+            }
+          ]
+        }
+      },
+      {
+        "expect": {
+          "01a2bbc1-e620-774b-8c95-8b3e40a2d348": [
+            {
+              "01a2bbc1-de4c-742a-a9d6-878e32b959ef": "一般會員、總額 9,000"
+            }
+          ]
+        },
+        "id": "01a2bbc1-e620-774d-b520-763fb66d9942",
+        "source": "derived",
+        "title": "都可能",
+        "values": {
+          "01a2bbc1-e620-774a-adc5-9aced6ed3072": [
+            {
+              "01a2bbc1-90bb-7582-946b-befca6bcbd6c": "一般會員、總額 9,000",
+              "01a2bbc1-90bb-7583-842b-ac02297e666a": false
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "given": [
+    {
+      "text": [
+        {
+          "text": "guard 的每一組值是 "
+        },
+        {
+          "value": "01a2bbc1-e620-774a-adc5-9aced6ed3072"
+        }
+      ]
+    }
+  ],
+  "id": "01a2bbc1-9081-7552-bd02-5dc5a9636f16",
+  "then": [
+    {
+      "text": [
+        {
+          "text": "要算的是 "
+        },
+        {
+          "value": "01a2bbc1-e620-774b-8c95-8b3e40a2d348"
+        }
+      ]
+    }
+  ],
+  "title": "別的表的不可能組合不算",
+  "when": [
+    {
+      "text": [
+        {
+          "text": "執行 guard 抽象"
+        }
+      ]
+    }
+  ]
+}

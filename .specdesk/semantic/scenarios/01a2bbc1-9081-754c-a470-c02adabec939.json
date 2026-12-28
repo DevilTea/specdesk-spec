@@ -1,0 +1,229 @@
+{
+  "demonstrates": [
+    "01a28467-08b4-760e-9b73-85571918607c",
+    "01a28467-08b4-760f-b404-369d75a8b6d1",
+    "01a28467-08b4-7610-bacd-5adafa69640c"
+  ],
+  "examples": {
+    "expects": [
+      {
+        "id": "01a2bbc1-e61f-70db-acab-2a53ae12d7c7",
+        "source": {
+          "output": "01a2bbc1-de7e-7050-b198-9d87bdc25881"
+        }
+      }
+    ],
+    "inputs": [
+      {
+        "id": "01a2bbc1-e61f-70d7-9300-59dd74aeecd9",
+        "source": {
+          "noun": "01a2bbc1-9081-752b-baa3-7b7c932d0abf"
+        }
+      },
+      {
+        "id": "01a2bbc1-e61f-70d8-b66c-df0000db8efc",
+        "source": {
+          "noun": "01a2bbc1-9081-752d-bb3f-334d68ee412f"
+        }
+      },
+      {
+        "id": "01a2bbc1-e61f-70d9-8c03-8e7a8cfdcb87",
+        "source": {
+          "noun": "01a2bbc1-9081-752c-ae75-c02bbd3911c6"
+        }
+      },
+      {
+        "id": "01a2bbc1-e61f-70da-bc83-f71d6157192a",
+        "source": {
+          "noun": "01a2bbc1-9081-752a-91a6-4f1eec172f0f"
+        }
+      }
+    ],
+    "rows": [
+      {
+        "expect": {
+          "01a2bbc1-e61f-70db-acab-2a53ae12d7c7": "01a2bbc1-de7e-7052-8153-eb6d98e8ebe2"
+        },
+        "id": "01a2bbc1-e61f-70dc-b70f-a52697253a7c",
+        "source": "requirement",
+        "title": "只在「已付款」可以發生，那一列都不退款",
+        "values": {
+          "01a2bbc1-e61f-70d7-9300-59dd74aeecd9": true,
+          "01a2bbc1-e61f-70d8-b66c-df0000db8efc": false,
+          "01a2bbc1-e61f-70d9-8c03-8e7a8cfdcb87": false,
+          "01a2bbc1-e61f-70da-bc83-f71d6157192a": "01a2bbc1-90ba-73ee-8164-80d9995545b9"
+        }
+      },
+      {
+        "expect": {
+          "01a2bbc1-e61f-70db-acab-2a53ae12d7c7": "01a2bbc1-de7e-7052-8153-eb6d98e8ebe2"
+        },
+        "id": "01a2bbc1-e61f-70dd-8d33-a7eb55493a8b",
+        "source": "requirement",
+        "title": "每個可達的狀態都退款",
+        "values": {
+          "01a2bbc1-e61f-70d7-9300-59dd74aeecd9": true,
+          "01a2bbc1-e61f-70d8-b66c-df0000db8efc": false,
+          "01a2bbc1-e61f-70d9-8c03-8e7a8cfdcb87": false,
+          "01a2bbc1-e61f-70da-bc83-f71d6157192a": "01a2bbc1-90ba-73ef-ac1e-99cf4bb19a3f"
+        }
+      },
+      {
+        "expect": {
+          "01a2bbc1-e61f-70db-acab-2a53ae12d7c7": "01a2bbc1-de7e-7053-84a9-6c036de9ff34"
+        },
+        "id": "01a2bbc1-e61f-70de-833c-fc2e98373663",
+        "source": "requirement",
+        "title": "「已付款」還有組合沒有規則",
+        "values": {
+          "01a2bbc1-e61f-70d7-9300-59dd74aeecd9": true,
+          "01a2bbc1-e61f-70d8-b66c-df0000db8efc": false,
+          "01a2bbc1-e61f-70d9-8c03-8e7a8cfdcb87": true,
+          "01a2bbc1-e61f-70da-bc83-f71d6157192a": "01a2bbc1-90ba-73ee-8164-80d9995545b9"
+        }
+      },
+      {
+        "expect": {
+          "01a2bbc1-e61f-70db-acab-2a53ae12d7c7": "01a2bbc1-de7e-7051-aa8b-382ed5e56117"
+        },
+        "id": "01a2bbc1-e61f-70df-bdf8-2ae541ff27f6",
+        "source": "requirement",
+        "title": "有的退款，有的不退款",
+        "values": {
+          "01a2bbc1-e61f-70d7-9300-59dd74aeecd9": true,
+          "01a2bbc1-e61f-70d8-b66c-df0000db8efc": false,
+          "01a2bbc1-e61f-70d9-8c03-8e7a8cfdcb87": false,
+          "01a2bbc1-e61f-70da-bc83-f71d6157192a": "01a2bbc1-90ba-73ed-a363-b94019fccf38"
+        }
+      },
+      {
+        "expect": {
+          "01a2bbc1-e61f-70db-acab-2a53ae12d7c7": "01a2bbc1-de7e-7051-aa8b-382ed5e56117"
+        },
+        "id": "01a2bbc1-e61f-70e0-8144-7e215ba7f2b8",
+        "source": "derived",
+        "title": "有的退款，有的不退款，還有缺口",
+        "values": {
+          "01a2bbc1-e61f-70d7-9300-59dd74aeecd9": true,
+          "01a2bbc1-e61f-70d8-b66c-df0000db8efc": false,
+          "01a2bbc1-e61f-70d9-8c03-8e7a8cfdcb87": true,
+          "01a2bbc1-e61f-70da-bc83-f71d6157192a": "01a2bbc1-90ba-73ed-a363-b94019fccf38"
+        }
+      },
+      {
+        "expect": {
+          "01a2bbc1-e61f-70db-acab-2a53ae12d7c7": "01a2bbc1-de7e-7051-aa8b-382ed5e56117"
+        },
+        "id": "01a2bbc1-e61f-70e1-aa97-1d86ad8ca5cd",
+        "source": "requirement",
+        "title": "條件事件在哪個快照都不能發生",
+        "values": {
+          "01a2bbc1-e61f-70d7-9300-59dd74aeecd9": true,
+          "01a2bbc1-e61f-70d8-b66c-df0000db8efc": false,
+          "01a2bbc1-e61f-70d9-8c03-8e7a8cfdcb87": false,
+          "01a2bbc1-e61f-70da-bc83-f71d6157192a": "01a2bbc1-90ba-73f0-91f8-e86355c1eeea"
+        }
+      },
+      {
+        "expect": {
+          "01a2bbc1-e61f-70db-acab-2a53ae12d7c7": "01a2bbc1-de7e-7051-aa8b-382ed5e56117"
+        },
+        "id": "01a2bbc1-e61f-70e2-9334-59cd9e9e10a6",
+        "source": "requirement",
+        "title": "表本身就永遠不產生",
+        "values": {
+          "01a2bbc1-e61f-70d7-9300-59dd74aeecd9": true,
+          "01a2bbc1-e61f-70d8-b66c-df0000db8efc": true,
+          "01a2bbc1-e61f-70d9-8c03-8e7a8cfdcb87": false,
+          "01a2bbc1-e61f-70da-bc83-f71d6157192a": "01a2bbc1-90ba-73ee-8164-80d9995545b9"
+        }
+      },
+      {
+        "expect": {
+          "01a2bbc1-e61f-70db-acab-2a53ae12d7c7": "01a2bbc1-de7e-7054-910d-76f9ce8a17f0"
+        },
+        "id": "01a2bbc1-e61f-70e3-9621-dc876c06a739",
+        "source": "requirement",
+        "title": "可達的組合太多",
+        "values": {
+          "01a2bbc1-e61f-70d7-9300-59dd74aeecd9": false,
+          "01a2bbc1-e61f-70d8-b66c-df0000db8efc": false,
+          "01a2bbc1-e61f-70d9-8c03-8e7a8cfdcb87": false,
+          "01a2bbc1-e61f-70da-bc83-f71d6157192a": "01a2bbc1-90ba-73ee-8164-80d9995545b9"
+        }
+      },
+      {
+        "expect": {
+          "01a2bbc1-e61f-70db-acab-2a53ae12d7c7": "01a2bbc1-de7e-7054-910d-76f9ce8a17f0"
+        },
+        "id": "01a2bbc1-e61f-70e4-a851-9f8e5b3e6db9",
+        "source": "derived",
+        "title": "可達的組合太多，表本身已經報了",
+        "values": {
+          "01a2bbc1-e61f-70d7-9300-59dd74aeecd9": false,
+          "01a2bbc1-e61f-70d8-b66c-df0000db8efc": true,
+          "01a2bbc1-e61f-70d9-8c03-8e7a8cfdcb87": false,
+          "01a2bbc1-e61f-70da-bc83-f71d6157192a": "01a2bbc1-90ba-73ee-8164-80d9995545b9"
+        }
+      }
+    ]
+  },
+  "given": [
+    {
+      "text": [
+        {
+          "text": "退款的決策表用 guard 決定條件事件 refundApproved；列得出可達的組合："
+        },
+        {
+          "value": "01a2bbc1-e61f-70d7-9300-59dd74aeecd9"
+        }
+      ]
+    },
+    {
+      "text": [
+        {
+          "text": "表本身的 guard 診斷已經成立："
+        },
+        {
+          "value": "01a2bbc1-e61f-70d8-b66c-df0000db8efc"
+        }
+      ]
+    },
+    {
+      "text": [
+        {
+          "text": "可達的範圍裡還有缺口或矛盾："
+        },
+        {
+          "value": "01a2bbc1-e61f-70d9-8c03-8e7a8cfdcb87"
+        }
+      ]
+    }
+  ],
+  "id": "01a2bbc1-9081-754c-a470-c02adabec939",
+  "then": [
+    {
+      "text": [
+        {
+          "text": "可達快照上的結論："
+        },
+        {
+          "value": "01a2bbc1-e61f-70db-acab-2a53ae12d7c7"
+        }
+      ]
+    }
+  ],
+  "title": "可達快照上永遠不產生的幾種情形",
+  "when": [
+    {
+      "text": [
+        {
+          "text": "執行 validate，可達的快照上 "
+        },
+        {
+          "value": "01a2bbc1-e61f-70da-bc83-f71d6157192a"
+        }
+      ]
+    }
+  ]
+}

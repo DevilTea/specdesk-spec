@@ -1,0 +1,95 @@
+{
+  "decisionTable": {
+    "hitPolicy": "unique",
+    "id": "01a2bbc1-de7e-7092-b07c-bbf520e4295c",
+    "inputs": [
+      {
+        "id": "01a2bbc1-de7e-7093-879e-8e4a7bb2b23f",
+        "source": {
+          "noun": "01a2bbc1-9082-777e-996b-676e7ef98f7c"
+        }
+      }
+    ],
+    "key": "divisionFinding",
+    "outputs": [
+      {
+        "id": "01a2bbc1-de7e-7094-b7ee-a0bd8d4e5e9f",
+        "key": "kind",
+        "title": "報什麼",
+        "type": {
+          "type": "enum",
+          "values": [
+            {
+              "id": "01a2bbc1-de7e-7095-830c-771c355489bc",
+              "title": "未完成",
+              "value": "incomplete"
+            },
+            {
+              "id": "01a2bbc1-de7e-7096-bdc6-62537b11ebc9",
+              "title": "檢查沒有完成",
+              "value": "checkIncomplete"
+            },
+            {
+              "id": "01a2bbc1-de7e-7097-a10d-df6709852dd3",
+              "title": "不報",
+              "value": "none"
+            }
+          ]
+        }
+      }
+    ],
+    "rules": [
+      {
+        "id": "01a2bbc1-de7e-7098-82a9-56982b82e47a",
+        "key": "counted",
+        "then": {
+          "01a2bbc1-de7e-7094-b7ee-a0bd8d4e5e9f": "01a2bbc1-de7e-7095-830c-771c355489bc"
+        },
+        "when": {
+          "01a2bbc1-de7e-7093-879e-8e4a7bb2b23f": "01a2bbc1-92c1-7443-bc2e-440c7c3fd1ee"
+        },
+        "why": [
+          {
+            "text": "作者還沒有說那時怎麼辦。"
+          }
+        ]
+      },
+      {
+        "id": "01a2bbc1-de7e-7099-8227-6821149493e5",
+        "key": "unsure",
+        "then": {
+          "01a2bbc1-de7e-7094-b7ee-a0bd8d4e5e9f": "01a2bbc1-de7e-7096-bdc6-62537b11ebc9"
+        },
+        "when": {
+          "01a2bbc1-de7e-7093-879e-8e4a7bb2b23f": [
+            "01a2bbc1-92c1-7444-b0b1-cda1f38bfa3d",
+            "01a2bbc1-92c1-7445-b257-679d4c48d2b3"
+          ]
+        }
+      },
+      {
+        "id": "01a2bbc1-de7e-709a-9321-ecccc05589cd",
+        "key": "none",
+        "then": {
+          "01a2bbc1-de7e-7094-b7ee-a0bd8d4e5e9f": "01a2bbc1-de7e-7097-a10d-df6709852dd3"
+        },
+        "when": {
+          "01a2bbc1-de7e-7093-879e-8e4a7bb2b23f": [
+            "01a2bbc1-92c1-7446-a840-4f3054cc6a38",
+            "01a2bbc1-92c1-7447-b9e1-31b3d00695dc"
+          ]
+        }
+      }
+    ],
+    "title": "除以 0 怎麼報"
+  },
+  "id": "01a2bbc1-9082-777f-a291-c15b159eae5d",
+  "notes": "出處：11 §6、§7.4〔共識：D540〕〔推得：D360、D495 (1)〕。assume 的除法沒有查完，說的是「有沒有值」這個主張，不是性質或錨點自己的主張沒有查完：不然 merge 會放過新造成的矛盾，見 Rule 01a2b50c-35e9-73de-b4a3-3f3dd595e7fe。這一點沒有檢查。",
+  "parent": "01a2b271-7cba-7738-b528-eb62b9e22dd6",
+  "rank": "a8l",
+  "statement": [
+    {
+      "text": "找自己寫的除法會不會除以零時：找到一組算進來的輸入，是未完成。只找到不知道選不選得到那個結果的輸入時，不說一定會，是檢查沒有完成，附那組輸入；沒有查完也是。證不出、抽樣也沒有找到時不報。"
+    }
+  ]
+}

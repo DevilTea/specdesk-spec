@@ -1,0 +1,396 @@
+{
+  "decisionTable": {
+    "hitPolicy": "unique",
+    "id": "01a2bbc1-de7e-7072-8f1f-24e1aa2f0fea",
+    "inputs": [
+      {
+        "id": "01a2bbc1-de7e-7073-9353-ab20841198ad",
+        "source": {
+          "noun": "01a2bbc1-9081-753c-8f25-8fd588ea62b4"
+        }
+      }
+    ],
+    "key": "assertionBounds",
+    "outputs": [
+      {
+        "id": "01a2bbc1-de7e-7074-80ff-90f2ea744082",
+        "key": "holdsWhen",
+        "title": "什麼時候確定成立",
+        "type": {
+          "type": "enum",
+          "values": [
+            {
+              "id": "01a2bbc1-de7e-7075-9962-decb4321d2d9",
+              "title": "不確定的邊都算進去，走得到的都符合",
+              "value": "allEdgesConform"
+            },
+            {
+              "id": "01a2bbc1-de7e-7076-8fff-2a2add1099be",
+              "title": "只走確定的邊就走得到",
+              "value": "certainEdgesReach"
+            },
+            {
+              "id": "01a2bbc1-de7e-7077-9e0b-e7339098dc16",
+              "title": "可能走得到的每一個快照，都有只走確定的邊的路回去",
+              "value": "certainWayBack"
+            },
+            {
+              "id": "01a2bbc1-de7e-7078-8d1b-62739a414f14",
+              "title": "可能走得到的每一個起點，每一種走法都在步數內到；沒有確定出口的快照算可能停在那裡",
+              "value": "everyWayArrives"
+            },
+            {
+              "id": "01a2bbc1-de7e-7079-b61d-6e3f6d37ef80",
+              "title": "照原本的結果",
+              "value": "asOriginal"
+            }
+          ]
+        }
+      },
+      {
+        "id": "01a2bbc1-de7e-707a-bf99-21e500c29198",
+        "key": "failsWhen",
+        "title": "什麼時候確定不成立",
+        "type": {
+          "type": "enum",
+          "values": [
+            {
+              "id": "01a2bbc1-de7e-707b-befe-7c4768ea00da",
+              "title": "只走確定的邊就走到反例",
+              "value": "certainEdgesBreak"
+            },
+            {
+              "id": "01a2bbc1-de7e-707c-8eea-8e513039063b",
+              "title": "不確定的邊都算進去也走不到",
+              "value": "allEdgesMiss"
+            },
+            {
+              "id": "01a2bbc1-de7e-707d-8d9e-3b47b89e155c",
+              "title": "只走確定的邊就走到一個快照，不確定的邊都算進去也回不去",
+              "value": "noWayBack"
+            },
+            {
+              "id": "01a2bbc1-de7e-707e-9b66-704a477baf49",
+              "title": "只走確定的邊就走到一個起點，不管不確定的邊在不在，都有一種走法不會到",
+              "value": "someWayMisses"
+            },
+            {
+              "id": "01a2bbc1-de7e-707f-bfa3-37fe405344e4",
+              "title": "照原本的結果",
+              "value": "asOriginal"
+            }
+          ]
+        }
+      }
+    ],
+    "rules": [
+      {
+        "id": "01a2bbc1-de7e-7080-9309-5397f98b132b",
+        "key": "every",
+        "then": {
+          "01a2bbc1-de7e-7074-80ff-90f2ea744082": "01a2bbc1-de7e-7075-9962-decb4321d2d9",
+          "01a2bbc1-de7e-707a-bf99-21e500c29198": "01a2bbc1-de7e-707b-befe-7c4768ea00da"
+        },
+        "when": {
+          "01a2bbc1-de7e-7073-9353-ab20841198ad": [
+            "01a2bbc1-90bb-7584-9ff6-1478340ca0f9",
+            "01a2bbc1-90bc-74b3-afa9-e8a4168ad0af"
+          ]
+        }
+      },
+      {
+        "id": "01a2bbc1-de7e-7081-99c0-255c88abf3ec",
+        "key": "reachable",
+        "then": {
+          "01a2bbc1-de7e-7074-80ff-90f2ea744082": "01a2bbc1-de7e-7076-8fff-2a2add1099be",
+          "01a2bbc1-de7e-707a-bf99-21e500c29198": "01a2bbc1-de7e-707c-8eea-8e513039063b"
+        },
+        "when": {
+          "01a2bbc1-de7e-7073-9353-ab20841198ad": "01a2bbc1-90bc-74b6-8a2e-067594c92c75"
+        }
+      },
+      {
+        "id": "01a2bbc1-de7e-7082-bf66-357b3386868e",
+        "key": "recoverable",
+        "then": {
+          "01a2bbc1-de7e-7074-80ff-90f2ea744082": "01a2bbc1-de7e-7077-9e0b-e7339098dc16",
+          "01a2bbc1-de7e-707a-bf99-21e500c29198": "01a2bbc1-de7e-707d-8d9e-3b47b89e155c"
+        },
+        "when": {
+          "01a2bbc1-de7e-7073-9353-ab20841198ad": "01a2bbc1-90bc-74b4-aeb5-373e45ee03b3"
+        }
+      },
+      {
+        "id": "01a2bbc1-de7e-7083-a366-5e273f026269",
+        "key": "response",
+        "then": {
+          "01a2bbc1-de7e-7074-80ff-90f2ea744082": "01a2bbc1-de7e-7078-8d1b-62739a414f14",
+          "01a2bbc1-de7e-707a-bf99-21e500c29198": "01a2bbc1-de7e-707e-9b66-704a477baf49"
+        },
+        "when": {
+          "01a2bbc1-de7e-7073-9353-ab20841198ad": "01a2bbc1-90bc-74b5-bc97-cc5729502f76"
+        }
+      },
+      {
+        "id": "01a2bbc1-de7e-7084-a639-f5e3070728f8",
+        "key": "nested",
+        "then": {
+          "01a2bbc1-de7e-7074-80ff-90f2ea744082": "01a2bbc1-de7e-7079-b61d-6e3f6d37ef80",
+          "01a2bbc1-de7e-707a-bf99-21e500c29198": "01a2bbc1-de7e-707f-bfa3-37fe405344e4"
+        },
+        "when": {
+          "01a2bbc1-de7e-7073-9353-ab20841198ad": "01a2bbc1-90bc-74b7-b122-83e89a3898c8"
+        },
+        "why": [
+          {
+            "text": "巢狀的不看 guard。"
+          }
+        ]
+      }
+    ],
+    "title": "每一種 assertion 怎麼查"
+  },
+  "expression": {
+    "formulas": {
+      "01a2bbc1-de49-704b-a85c-2816fc48c48d": {
+        "expression": {
+          "condition": {
+            "args": [
+              {
+                "noun": "01a2bbc1-9081-753c-8f25-8fd588ea62b4"
+              },
+              {
+                "literal": {
+                  "type": "enum",
+                  "value": "01a2bbc1-90bc-74b6-8a2e-067594c92c75"
+                }
+              }
+            ],
+            "op": "eq"
+          },
+          "else": {
+            "condition": {
+              "args": [
+                {
+                  "args": [
+                    {
+                      "noun": "01a2bbc1-9081-753c-8f25-8fd588ea62b4"
+                    },
+                    {
+                      "literal": {
+                        "type": "enum",
+                        "value": "01a2bbc1-90bb-7584-9ff6-1478340ca0f9"
+                      }
+                    }
+                  ],
+                  "op": "eq"
+                },
+                {
+                  "args": [
+                    {
+                      "noun": "01a2bbc1-9081-753c-8f25-8fd588ea62b4"
+                    },
+                    {
+                      "literal": {
+                        "type": "enum",
+                        "value": "01a2bbc1-90bc-74b3-afa9-e8a4168ad0af"
+                      }
+                    }
+                  ],
+                  "op": "eq"
+                }
+              ],
+              "op": "any"
+            },
+            "else": {
+              "condition": {
+                "args": [
+                  {
+                    "noun": "01a2bbc1-9081-7540-8894-ed3450a41131"
+                  },
+                  {
+                    "literal": {
+                      "type": "boolean",
+                      "value": true
+                    }
+                  }
+                ],
+                "op": "eq"
+              },
+              "else": {
+                "condition": {
+                  "args": [
+                    {
+                      "noun": "01a2bbc1-9081-7541-a5e5-3e936fdffa08"
+                    },
+                    {
+                      "literal": {
+                        "type": "boolean",
+                        "value": true
+                      }
+                    }
+                  ],
+                  "op": "eq"
+                },
+                "else": {
+                  "literal": {
+                    "type": "enum",
+                    "value": "01a2bbc1-90bc-74ba-bcdc-e0a745e6c59e"
+                  }
+                },
+                "op": "if",
+                "then": {
+                  "literal": {
+                    "type": "enum",
+                    "value": "01a2bbc1-90bc-74b9-8fb8-074757b1a133"
+                  }
+                }
+              },
+              "op": "if",
+              "then": {
+                "literal": {
+                  "type": "enum",
+                  "value": "01a2bbc1-90bc-74b8-9c5b-dececbdd28f8"
+                }
+              }
+            },
+            "op": "if",
+            "then": {
+              "condition": {
+                "as": "w",
+                "holds": {
+                  "args": [
+                    {
+                      "field": "01a2bbc1-90bc-74be-822f-9f459af89595",
+                      "of": "w"
+                    },
+                    {
+                      "literal": {
+                        "type": "boolean",
+                        "value": false
+                      }
+                    }
+                  ],
+                  "op": "eq"
+                },
+                "list": "01a2bbc1-9081-753f-ae93-5d3f05535dd2",
+                "op": "exists"
+              },
+              "else": {
+                "condition": {
+                  "args": [
+                    {
+                      "list": "01a2bbc1-9081-753f-ae93-5d3f05535dd2",
+                      "op": "count"
+                    },
+                    {
+                      "literal": {
+                        "type": "integer",
+                        "value": "0"
+                      }
+                    }
+                  ],
+                  "op": "eq"
+                },
+                "else": {
+                  "literal": {
+                    "type": "enum",
+                    "value": "01a2bbc1-90bc-74ba-bcdc-e0a745e6c59e"
+                  }
+                },
+                "op": "if",
+                "then": {
+                  "literal": {
+                    "type": "enum",
+                    "value": "01a2bbc1-90bc-74b8-9c5b-dececbdd28f8"
+                  }
+                }
+              },
+              "op": "if",
+              "then": {
+                "literal": {
+                  "type": "enum",
+                  "value": "01a2bbc1-90bc-74b9-8fb8-074757b1a133"
+                }
+              }
+            }
+          },
+          "op": "if",
+          "then": {
+            "condition": {
+              "as": "w",
+              "holds": {
+                "args": [
+                  {
+                    "field": "01a2bbc1-90bc-74be-822f-9f459af89595",
+                    "of": "w"
+                  },
+                  {
+                    "literal": {
+                      "type": "boolean",
+                      "value": false
+                    }
+                  }
+                ],
+                "op": "eq"
+              },
+              "list": "01a2bbc1-9081-753f-ae93-5d3f05535dd2",
+              "op": "exists"
+            },
+            "else": {
+              "condition": {
+                "args": [
+                  {
+                    "list": "01a2bbc1-9081-753f-ae93-5d3f05535dd2",
+                    "op": "count"
+                  },
+                  {
+                    "literal": {
+                      "type": "integer",
+                      "value": "0"
+                    }
+                  }
+                ],
+                "op": "eq"
+              },
+              "else": {
+                "literal": {
+                  "type": "enum",
+                  "value": "01a2bbc1-90bc-74ba-bcdc-e0a745e6c59e"
+                }
+              },
+              "op": "if",
+              "then": {
+                "literal": {
+                  "type": "enum",
+                  "value": "01a2bbc1-90bc-74b9-8fb8-074757b1a133"
+                }
+              }
+            },
+            "op": "if",
+            "then": {
+              "literal": {
+                "type": "enum",
+                "value": "01a2bbc1-90bc-74b8-9c5b-dececbdd28f8"
+              }
+            }
+          }
+        },
+        "key": "combinationVerdict",
+        "title": "這一組的結論",
+        "type": {
+          "noun": "01a2bbc1-9081-753d-986e-f8191fbbd8f8"
+        }
+      }
+    }
+  },
+  "id": "01a2bbc1-9081-7542-8bfc-610a1fe47b9a",
+  "notes": "出處：11 §7.4「不確定的邊」〔共識：D568〕，每一種怎麼查〔推得：D568〕。例子：寄出要「備註的數字至少 1」，檢查要它不成立，備註可以不給；「走得到已檢查」和「不會走到已檢查」都要看備註沒有給時會怎樣，兩個都是沒有查完。在圖上找走法沒有檢查，檢查的是找到的結果怎麼變成一個結論；可恢復和回應連「怎樣都成立」都由例子列直接給。只比較不確定的邊全部都在和全部都不在還不夠：A 走到 B、B 走回 A 兩條都不確定時，兩種情況都回得去 A，只有去的那一條發生時就回不去。巢狀的不看這裡，見公式 assertionUnderGuards。平台 0.2.2 還沒有做 D565 和 D568；Feature「guard 的跨模型檢查和 guard 抽象」和 Feature「操作前後的 Lifecycle 狀態」裡照這兩條寫的 Rule 都一樣，只寫在這裡。",
+  "parent": "01a28467-08b4-760c-bcb1-29aa55dced4f",
+  "rank": "aHG",
+  "statement": [
+    {
+      "text": "不確定的邊不管在不在，結論都一樣，才說一條 assertion 在這一組值之下成立或不成立；其他的是沒有查完。每一種 assertion 各有兩個檢查，一個確定成立，一個確定不成立。"
+    }
+  ]
+}

@@ -1,6 +1,88 @@
 {
+  "expression": {
+    "formulas": {
+      "01a2bbc1-de49-7048-8e12-3573c32a507d": {
+        "expression": {
+          "condition": {
+            "args": [
+              {
+                "args": [
+                  {
+                    "noun": "01a2bbc1-9081-7536-9826-407d1b9a355c"
+                  },
+                  {
+                    "literal": {
+                      "type": "enum",
+                      "value": "01a2bbc1-90bb-7570-a333-247961e18eaa"
+                    }
+                  }
+                ],
+                "op": "neq"
+              },
+              {
+                "args": [
+                  {
+                    "noun": "01a2bbc1-9081-7533-8c25-d35375701875"
+                  },
+                  {
+                    "noun": "01a2bbc1-9081-7534-8200-09e46c3033b1"
+                  }
+                ],
+                "op": "gt"
+              },
+              {
+                "args": [
+                  {
+                    "noun": "01a2bbc1-9081-7535-94b5-f568bee54aba"
+                  },
+                  {
+                    "literal": {
+                      "type": "boolean",
+                      "value": true
+                    }
+                  }
+                ],
+                "op": "eq"
+              }
+            ],
+            "op": "any"
+          },
+          "else": {
+            "literal": {
+              "type": "enum",
+              "value": "01a2bbc1-de4a-764d-b325-827eb9c1e5ba"
+            }
+          },
+          "op": "if",
+          "then": {
+            "literal": {
+              "type": "enum",
+              "value": "01a2bbc1-de4a-764e-955c-10b5354bedfa"
+            }
+          }
+        },
+        "key": "guardAbstractionResult",
+        "title": "guard 抽象查完了嗎",
+        "type": {
+          "type": "enum",
+          "values": [
+            {
+              "id": "01a2bbc1-de4a-764d-b325-827eb9c1e5ba",
+              "title": "查完了",
+              "value": "finished"
+            },
+            {
+              "id": "01a2bbc1-de4a-764e-955c-10b5354bedfa",
+              "title": "檢查沒有完成",
+              "value": "checkIncomplete"
+            }
+          ]
+        }
+      }
+    }
+  },
   "id": "01a28467-08b4-761b-a9fe-ca65b7523005",
-  "notes": "出處：11 §7.4「上限」〔推得：D405、D415〕。",
+  "notes": "出處：11 §7.4「上限」〔推得：D405、D415〕。 公式也看組合數和工作量的上限，見 Rule 01a28467-08b4-761a-9706-3782d3bf4d81。",
   "parent": "01a28467-08b4-760c-bcb1-29aa55dced4f",
   "rank": "aE",
   "statement": [

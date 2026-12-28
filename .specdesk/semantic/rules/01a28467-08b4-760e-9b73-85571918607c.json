@@ -1,11 +1,179 @@
 {
+  "decisionTable": {
+    "hitPolicy": "unique",
+    "id": "01a2bbc1-de7b-7033-a213-d733c81c3b28",
+    "inputs": [
+      {
+        "id": "01a2bbc1-de7d-709f-8686-5afd9a89b961",
+        "source": {
+          "noun": "01a2bbc1-9081-752b-baa3-7b7c932d0abf"
+        }
+      },
+      {
+        "id": "01a2bbc1-de7e-704d-8ab7-37656743f508",
+        "source": {
+          "noun": "01a2bbc1-9081-752d-bb3f-334d68ee412f"
+        }
+      },
+      {
+        "id": "01a2bbc1-de7e-704e-8d11-dc21ede5f28e",
+        "source": {
+          "noun": "01a2bbc1-9081-752a-91a6-4f1eec172f0f"
+        }
+      },
+      {
+        "id": "01a2bbc1-de7e-704f-bce0-d897821b7ad3",
+        "source": {
+          "noun": "01a2bbc1-9081-752c-ae75-c02bbd3911c6"
+        }
+      }
+    ],
+    "key": "reachableGuardFinding",
+    "outputs": [
+      {
+        "id": "01a2bbc1-de7e-7050-b198-9d87bdc25881",
+        "key": "finding",
+        "title": "結論",
+        "type": {
+          "type": "enum",
+          "values": [
+            {
+              "id": "01a2bbc1-de7e-7051-aa8b-382ed5e56117",
+              "title": "不報",
+              "value": "none"
+            },
+            {
+              "id": "01a2bbc1-de7e-7052-8153-eb6d98e8ebe2",
+              "title": "已知矛盾",
+              "value": "knownContradiction"
+            },
+            {
+              "id": "01a2bbc1-de7e-7053-84a9-6c036de9ff34",
+              "title": "未完成",
+              "value": "incomplete"
+            },
+            {
+              "id": "01a2bbc1-de7e-7054-910d-76f9ce8a17f0",
+              "title": "檢查沒有完成",
+              "value": "checkIncomplete"
+            }
+          ]
+        }
+      }
+    ],
+    "rules": [
+      {
+        "id": "01a2bbc1-de7e-7055-95ad-f8f93cae4595",
+        "key": "notListed",
+        "then": {
+          "01a2bbc1-de7e-7050-b198-9d87bdc25881": "01a2bbc1-de7e-7054-910d-76f9ce8a17f0"
+        },
+        "when": {
+          "01a2bbc1-de7d-709f-8686-5afd9a89b961": false
+        },
+        "why": [
+          {
+            "text": "不知道哪些快照走得到。"
+          }
+        ]
+      },
+      {
+        "id": "01a2bbc1-de7e-7056-aea7-fb932a468949",
+        "key": "alreadyReported",
+        "then": {
+          "01a2bbc1-de7e-7050-b198-9d87bdc25881": "01a2bbc1-de7e-7051-aa8b-382ed5e56117"
+        },
+        "when": {
+          "01a2bbc1-de7d-709f-8686-5afd9a89b961": true,
+          "01a2bbc1-de7e-704d-8ab7-37656743f508": true
+        },
+        "why": [
+          {
+            "text": "同一件事不報兩次。"
+          }
+        ]
+      },
+      {
+        "id": "01a2bbc1-de7e-7057-9151-e8a0b0d29b19",
+        "key": "both",
+        "then": {
+          "01a2bbc1-de7e-7050-b198-9d87bdc25881": "01a2bbc1-de7e-7051-aa8b-382ed5e56117"
+        },
+        "when": {
+          "01a2bbc1-de7d-709f-8686-5afd9a89b961": true,
+          "01a2bbc1-de7e-704d-8ab7-37656743f508": false,
+          "01a2bbc1-de7e-704e-8d11-dc21ede5f28e": "01a2bbc1-90ba-73ed-a363-b94019fccf38"
+        }
+      },
+      {
+        "id": "01a2bbc1-de7e-7058-b60c-e43d301559ef",
+        "key": "cannotHappen",
+        "then": {
+          "01a2bbc1-de7e-7050-b198-9d87bdc25881": "01a2bbc1-de7e-7051-aa8b-382ed5e56117"
+        },
+        "when": {
+          "01a2bbc1-de7d-709f-8686-5afd9a89b961": true,
+          "01a2bbc1-de7e-704d-8ab7-37656743f508": false,
+          "01a2bbc1-de7e-704e-8d11-dc21ede5f28e": "01a2bbc1-90ba-73f0-91f8-e86355c1eeea"
+        },
+        "why": [
+          {
+            "text": "沒有要 guard 決定的時候。"
+          }
+        ]
+      },
+      {
+        "id": "01a2bbc1-de7e-7059-accd-79933272490b",
+        "key": "open",
+        "then": {
+          "01a2bbc1-de7e-7050-b198-9d87bdc25881": "01a2bbc1-de7e-7053-84a9-6c036de9ff34"
+        },
+        "when": {
+          "01a2bbc1-de7d-709f-8686-5afd9a89b961": true,
+          "01a2bbc1-de7e-704d-8ab7-37656743f508": false,
+          "01a2bbc1-de7e-704e-8d11-dc21ede5f28e": [
+            "01a2bbc1-90ba-73ee-8164-80d9995545b9",
+            "01a2bbc1-90ba-73ef-ac1e-99cf4bb19a3f"
+          ],
+          "01a2bbc1-de7e-704f-bce0-d897821b7ad3": true
+        },
+        "why": [
+          {
+            "text": "那些輸入兩邊都不算，補完之後結果會變。"
+          }
+        ]
+      },
+      {
+        "id": "01a2bbc1-de7e-705a-86b1-a01ebc7fe628",
+        "key": "closed",
+        "then": {
+          "01a2bbc1-de7e-7050-b198-9d87bdc25881": "01a2bbc1-de7e-7052-8153-eb6d98e8ebe2"
+        },
+        "when": {
+          "01a2bbc1-de7d-709f-8686-5afd9a89b961": true,
+          "01a2bbc1-de7e-704d-8ab7-37656743f508": false,
+          "01a2bbc1-de7e-704e-8d11-dc21ede5f28e": [
+            "01a2bbc1-90ba-73ee-8164-80d9995545b9",
+            "01a2bbc1-90ba-73ef-ac1e-99cf4bb19a3f"
+          ],
+          "01a2bbc1-de7e-704f-bce0-d897821b7ad3": false
+        },
+        "why": [
+          {
+            "text": "條件事件和 guard 互相打架。"
+          }
+        ]
+      }
+    ],
+    "title": "可達快照上的 guard 診斷"
+  },
   "id": "01a28467-08b4-760e-9b73-85571918607c",
-  "notes": "出處：11 §7.4「跨模型的 guard 診斷」〔共識：D263、D276〕，有缺口或矛盾時〔推得：D276、D388〕：那些輸入兩邊都不算，作者補完之後結果會變。",
+  "notes": "出處：11 §7.4「跨模型的 guard 診斷」〔共識：D263、D276〕，有缺口或矛盾時〔推得：D276、D388〕：那些輸入兩邊都不算，作者補完之後結果會變。 不重複報和列不出可達組合的情形，也在決策表 reachableGuardFinding 裡。看哪些快照，見 Rule 01a2b5fd-ebb2-70bf-9e14-d4b5603f59fb〔推得：D263、D282〕，owner 2026-12-27 決定。報哪一種由這張表決定；決策表 lifecycleFindingHandling 列的是同樣的結果，兩邊相同。",
   "parent": "01a28467-08b4-760c-bcb1-29aa55dced4f",
   "rank": "a1",
   "statement": [
     {
-      "text": "在可達快照上永遠產生或永遠不產生條件事件的 guard 算已知矛盾；那個範圍裡決策表還有缺口或矛盾時，算未完成。"
+      "text": "在可達快照上永遠產生或永遠不產生條件事件的 guard 算已知矛盾；那個範圍裡決策表還有缺口或矛盾時，算未完成。條件事件在任何可達快照都不能發生時不檢查。"
     }
   ]
 }

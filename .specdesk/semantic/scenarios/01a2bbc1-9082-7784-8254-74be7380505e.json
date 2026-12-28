@@ -1,0 +1,93 @@
+{
+  "demonstrates": [
+    "01a2bbc1-9082-7781-977b-36f9c239b204"
+  ],
+  "examples": {
+    "expects": [
+      {
+        "id": "01a2bbc1-e622-77b9-8681-0e2887d29e49",
+        "source": {
+          "output": "01a2bbc1-de7e-709d-8de6-e451739bdace"
+        }
+      }
+    ],
+    "inputs": [
+      {
+        "id": "01a2bbc1-e622-77b8-99c3-eb919bf57a6c",
+        "source": {
+          "noun": "01a2bbc1-9082-7780-a4e4-9b2022a826e4"
+        }
+      }
+    ],
+    "rows": [
+      {
+        "expect": {
+          "01a2bbc1-e622-77b9-8681-0e2887d29e49": "01a2bbc1-de7e-709e-ba5c-3515d70b2a8c"
+        },
+        "id": "01a2bbc1-e622-77ba-98fe-df9e57b8dbbb",
+        "source": "requirement",
+        "title": "折扣算得出",
+        "values": {
+          "01a2bbc1-e622-77b8-99c3-eb919bf57a6c": "01a2bbc1-92c2-74e9-89f5-b9d9348fc337"
+        }
+      },
+      {
+        "expect": {
+          "01a2bbc1-e622-77b9-8681-0e2887d29e49": "01a2bbc1-de7e-709f-b12a-ae892b8f0bc5"
+        },
+        "id": "01a2bbc1-e622-77bb-92d1-87658cb75c15",
+        "source": "requirement",
+        "title": "折扣自己也除以 0",
+        "values": {
+          "01a2bbc1-e622-77b8-99c3-eb919bf57a6c": "01a2bbc1-92c2-74ea-be21-b25e0f2f4b19"
+        }
+      },
+      {
+        "expect": {
+          "01a2bbc1-e622-77b9-8681-0e2887d29e49": "01a2bbc1-de7e-709f-b12a-ae892b8f0bc5"
+        },
+        "id": "01a2bbc1-e622-77bc-ac6b-da15573a7cdb",
+        "source": "requirement",
+        "title": "折扣沒有給",
+        "values": {
+          "01a2bbc1-e622-77b8-99c3-eb919bf57a6c": "01a2bbc1-92c2-74eb-96ae-d8ff3f165a7d"
+        }
+      }
+    ]
+  },
+  "given": [
+    {
+      "text": [
+        {
+          "text": "effect 寫「折扣 ÷ 組數」，折扣是一個公式，或一個可以不給的名詞"
+        }
+      ]
+    }
+  ],
+  "id": "01a2bbc1-9082-7784-8254-74be7380505e",
+  "then": [
+    {
+      "text": [
+        {
+          "text": "看除法時，折扣當成"
+        },
+        {
+          "value": "01a2bbc1-e622-77b9-8681-0e2887d29e49"
+        }
+      ]
+    }
+  ],
+  "title": "前面先有一個求不出的值",
+  "when": [
+    {
+      "text": [
+        {
+          "text": "組數是 0 的那一組，折扣"
+        },
+        {
+          "value": "01a2bbc1-e622-77b8-99c3-eb919bf57a6c"
+        }
+      ]
+    }
+  ]
+}
