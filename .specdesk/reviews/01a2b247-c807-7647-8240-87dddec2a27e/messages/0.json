@@ -1,0 +1,24 @@
+{
+  "author": {
+    "accountId": "01a27ed4-afc0-74fa-ba42-9c1c8ad630b3",
+    "agent": false,
+    "displayName": "Claude",
+    "tokenName": null,
+    "via": ""
+  },
+  "body": "停下來的原因比 RFC 窄，而且 push 結果不明時會說成「沒有 merge」。\n\n1. 23 §5 第 7 點：「沒有過就停下來，不再自己試；原因留在變更集上，Workbench 列出來，等人處理之後再按」。這個名詞只留下 refused（「merge 沒有過」），看不出是核准不夠、有衝突、專案封存、認證失效、檢查沒有結果，還是 push 被拒絕，人不知道要處理什麼。Rule 01a2b231-b7e6-7104-98da-4a3e363e4f00 和它的 notes 也沒有說具體原因要留下來。\n2. push 結果不明也算在 mergeAttempt 的 refused 裡（名詞 01a2b231-b7e6-70fc-9581-ae2b1302525b）。這時停下來的原因是「merge 沒有過」，這個名詞的定義又寫「沒有 merge 的原因」；按的當下則是 refusedNow「現在就不能 merge，不等」。那次 push 之後可能確認已經落地。23 §5 第 2 點（D244）要求這時回應「結果不明」，不說「沒有 merge」。\n\n要改：\n- 結果不明分成自己的值（mergeAttempt 和 mergeWaitStop 都要），名詞的定義和結果的標題不要一律寫成「沒有 merge」，並各補一列例子。\n- 其他原因至少要能分出是哪一種，例如 refused 時一起留下操作 mergeChangeSet 回傳的「沒通過的合併前限制」；寫不出結構時，在 Rule 的敘述寫明具體原因要留在變更集上。",
+  "createdAt": "2026-12-26T12:16:18.439Z",
+  "format": 1,
+  "id": "01a2b247-c807-7648-98eb-f6a3af1aa6aa",
+  "kind": "comment",
+  "position": 0,
+  "seen": {
+    "anchor": "present",
+    "branch": null,
+    "changeSetId": "01a2b22d-4b41-73ca-8d70-59879a9c5a40",
+    "commit": "07abd6590d1486c70bacc632bab924d5533cbeb6",
+    "digest": "sha256:b6783551d2ea572eca7541b9b06207492ca8b8a4abb5dd00a947da8f4571028c",
+    "writeSequence": 9
+  },
+  "thread": "01a2b247-c807-7647-8240-87dddec2a27e"
+}

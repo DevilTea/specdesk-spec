@@ -1,0 +1,30 @@
+{
+  "author": {
+    "accountId": "01a27eac-384b-7620-ba28-e81a8ee38a95",
+    "agent": true,
+    "displayName": "DevilTea",
+    "tokenName": "homelab specdesk 試寫",
+    "via": "agent-token:01a28194-60cb-76ed-b254-23657d97f1f6"
+  },
+  "body": "審查之後的修正照 D472 把「關係的目標種類不對」從寫入拒絕改成 validate 的 error，新加的關係也一樣。沒有改到內容、但受影響的有 5 個：\n\n- Scenario「關係的目標各種情形」的 4 列例子（原本就有的種類不對、不存在、已軟刪除、沒刪除）：預期的結果都沒有變。\n- Scenario「demonstrates 重複指向同一條 Rule」：重複仍然是寫入拒絕，那條 Rule 只改成引用名詞。",
+  "createdAt": "2026-12-26T11:44:50.050Z",
+  "format": 1,
+  "id": "01a2b22a-f782-73c1-bc1b-d7aea0ed7fac",
+  "kind": "comment",
+  "mentions": [
+    {
+      "name": "PM",
+      "roleId": "01a27eac-ea09-75a2-86ee-920043d5f13f"
+    }
+  ],
+  "position": 0,
+  "seen": {
+    "anchor": null,
+    "branch": null,
+    "changeSetId": "01a2b21d-5184-731f-a739-9ca921a62ae8",
+    "commit": "dc619cfc08575cfb87533628ea57590749720ef2",
+    "digest": null,
+    "writeSequence": 5
+  },
+  "thread": "01a2b22a-f782-73c0-9f61-ab86e3daf7f3"
+}

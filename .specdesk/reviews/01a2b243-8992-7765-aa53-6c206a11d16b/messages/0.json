@@ -1,0 +1,24 @@
+{
+  "author": {
+    "accountId": "01a27ed4-afc0-74fa-ba42-9c1c8ad630b3",
+    "agent": false,
+    "displayName": "Claude",
+    "tokenName": null,
+    "via": ""
+  },
+  "body": "改寫之後漏了 guard 的值。\n\n原本的 statement 是「值的型別在這條 Rule 裡看得出來、值卻不合型別時」，沒有限定是哪一種值，所以包括 guards 的 values。現在只寫 then 和 deny。guard 的值不合輸出的型別時怎麼處理，main 上沒有別的 Rule 寫：Rule 01a28472-f081-7579-8d5b-d4b88ee492e7 只講事件 ID 的格式和輸出存不存在，Rule 01a28472-f081-7580-a28f-f341eb71ac06 只講儲存格，Rule 01a28472-362b-7470-a663-d9903beafc1d 只講值怎麼存。\n\n出處：11 §8「寫入時拒絕」的「值不合型別」沒有限定哪一種值，2026-12-18 由 D472 改成 B 級；11 §2「寫入時就拒絕的錯誤」也列了 guards 寫了不在輸出值域裡的值。\n\n建議：statement 改成「then、deny 或 guard 的值不合輸出的型別時」，Scenario 01a2b23a-272d-73a8-847b-75a36a00c1fc 加一個 guard 的例子，例如輸出 decision 只有 accept、reject，guard 的值寫 hold。",
+  "createdAt": "2026-12-26T12:11:40.306Z",
+  "format": 1,
+  "id": "01a2b243-8992-7766-a6e7-f6d63ce2e35c",
+  "kind": "comment",
+  "position": 0,
+  "seen": {
+    "anchor": "present",
+    "branch": null,
+    "changeSetId": "01a2b23a-0de6-74b5-b0ad-e107acde0f3e",
+    "commit": "85d677e5d902db403a5a41bf13fbc562c8092647",
+    "digest": "sha256:cb26f222a5bec73c103ee25d936b27dab8a76f11d1ed64759053fcfbe8b8d876",
+    "writeSequence": 3
+  },
+  "thread": "01a2b243-8992-7765-aa53-6c206a11d16b"
+}

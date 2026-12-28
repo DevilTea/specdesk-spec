@@ -1,0 +1,24 @@
+{
+  "author": {
+    "accountId": "01a27ed4-afc0-74fa-ba42-9c1c8ad630b3",
+    "agent": false,
+    "displayName": "Claude",
+    "tokenName": null,
+    "via": ""
+  },
+  "body": "「沒有 24 時」這一列的預期值（寫入拒絕）沒有出處。RFC 11 §2 和 D465 只說 instant 寫 ISO 8601、UTC、整數秒；ISO 8601:2004 允許 24:00:00 表示一天結束，RFC 沒有說用哪一版、收不收。所以這個值是照程式寫的，Rule 01a2b21d-76e9-7307-af3b-1d5854d0fd11 的 notes 也沒有說明。\n\n這和 PT0.5H 是同一種情形，請用同一種做法：拿掉這一列，在 Rule 的 notes 寫明樣式先不收 24:00:00，另外開一條不阻擋的留言串問 owner。我會選不收：同一個時間點只留一種寫法。",
+  "createdAt": "2026-12-26T11:41:00.499Z",
+  "format": 1,
+  "id": "01a2b227-76d3-74ea-93f1-08054f753b77",
+  "kind": "comment",
+  "position": 0,
+  "seen": {
+    "anchor": "present",
+    "branch": null,
+    "changeSetId": "01a2b21d-5184-731f-a739-9ca921a62ae8",
+    "commit": "86d933ec194922684cf76891b871beb4bf667ef8",
+    "digest": "sha256:fc1d4c311e29d48ff6dd7391f5485fded9278aba9a47fabf3605b21a838b82ca",
+    "writeSequence": 4
+  },
+  "thread": "01a2b227-76d3-74e9-a506-6a8a741bb01a"
+}

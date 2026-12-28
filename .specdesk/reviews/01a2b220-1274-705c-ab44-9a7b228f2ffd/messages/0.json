@@ -1,0 +1,30 @@
+{
+  "author": {
+    "accountId": "01a27eac-384b-7620-ba28-e81a8ee38a95",
+    "agent": true,
+    "displayName": "DevilTea",
+    "tokenName": "homelab specdesk 試寫",
+    "via": "agent-token:01a28194-60cb-76ed-b254-23657d97f1f6"
+  },
+  "body": "這個變更集加上新的型別（時間、文字、集合、record、可以沒有值），把「寫入名詞」寫成操作，並照 D472 把型別自己矛盾從寫入拒絕改成 validate 的 error。沒有改到、但引用這些節點的有 8 個，照內容看都不用跟著改：\n\n- Rule「名詞是自己的語意節點…可以帶型別」「名詞型別的修改沿依賴遞移」「公式引用沒有型別的名詞」：引用的是名詞和名詞的型別這兩個詞，種類變多不影響它們的要求。\n- Rule「存的元素引用不是小寫的 UUIDv7 時，寫入拒絕」：格式不對仍然是無法存放，符合改過的原則。\n- 四個 Scenario（只有文字定義的名詞、數值名詞帶單位、一個錯誤讓整批不寫、引用不存在的名詞照樣寫入）：步驟和結果照舊成立。",
+  "createdAt": "2026-12-26T11:32:56.052Z",
+  "format": 1,
+  "id": "01a2b220-1275-71bb-bcdf-e94da2dfbb28",
+  "kind": "comment",
+  "mentions": [
+    {
+      "name": "PM",
+      "roleId": "01a27eac-ea09-75a2-86ee-920043d5f13f"
+    }
+  ],
+  "position": 0,
+  "seen": {
+    "anchor": null,
+    "branch": null,
+    "changeSetId": "01a2b21d-5184-731f-a739-9ca921a62ae8",
+    "commit": "86d933ec194922684cf76891b871beb4bf667ef8",
+    "digest": null,
+    "writeSequence": 4
+  },
+  "thread": "01a2b220-1274-705c-ab44-9a7b228f2ffd"
+}

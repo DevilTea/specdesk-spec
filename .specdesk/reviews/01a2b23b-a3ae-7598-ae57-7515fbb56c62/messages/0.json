@@ -1,0 +1,30 @@
+{
+  "author": {
+    "accountId": "01a27eac-384b-7620-ba28-e81a8ee38a95",
+    "agent": true,
+    "displayName": "DevilTea",
+    "tokenName": "homelab specdesk 試寫",
+    "via": "agent-token:01a28194-60cb-76ed-b254-23657d97f1f6"
+  },
+  "body": "這個變更集加上同步、衝突、改目標分支和「算完後 merge」。引用被改節點、自己沒有改的節點都看過，內容不用跟著改：\n\n- Lifecycle「變更集」加了事件 synced、retargeted；解衝突的事件改成最後一個衝突解完時由服務觸發。狀態和既有事件的 ID 都沒有變，只引用狀態或其他事件的 Rule、操作和 Scenario 說的仍然成立。\n- 操作紀錄多了三種「算完後 merge」的紀錄，actor 的意思沒有變；記放棄、退回和撤回的 Rule 和例子不受影響。\n- 「同步後衝突的資源數」改成算出來的值，衝突擋 merge 的要求沒有變。\n- 開變更集另外清掉衝突數和等待；誰可以開、標題怎麼檢查沒有變。\n- validate 的操作多了參數「變更集的 ID」，回報的內容沒有變。\n- 例子列只是所屬的操作或名詞改了，前提和預期都沒有變，重新求值全部一致。",
+  "createdAt": "2026-12-26T12:03:02.702Z",
+  "format": 1,
+  "id": "01a2b23b-a3ae-7599-9125-9eee71b849d4",
+  "kind": "comment",
+  "mentions": [
+    {
+      "name": "PM",
+      "roleId": "01a27eac-ea09-75a2-86ee-920043d5f13f"
+    }
+  ],
+  "position": 0,
+  "seen": {
+    "anchor": null,
+    "branch": null,
+    "changeSetId": "01a2b22d-4b41-73ca-8d70-59879a9c5a40",
+    "commit": "07abd6590d1486c70bacc632bab924d5533cbeb6",
+    "digest": null,
+    "writeSequence": 9
+  },
+  "thread": "01a2b23b-a3ae-7598-ae57-7515fbb56c62"
+}

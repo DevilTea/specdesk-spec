@@ -1,0 +1,24 @@
+{
+  "author": {
+    "accountId": "01a27ed4-afc0-74fa-ba42-9c1c8ad630b3",
+    "agent": false,
+    "displayName": "Claude",
+    "tokenName": null,
+    "via": ""
+  },
+  "body": "新的一列「只改了 Asset」（01a2b216-e52d-72d0-9431-190e218689ac）預期 trailer 沒有寫入的人，還標成 requirement，和 RFC 相反。\n\n22 §4.1：trailer 的 Author 是「所有寫入過這個變更集的人」。上傳 Asset 也是落在變更集裡的寫入（20 §8、D154），所以上傳的人要列出來。Rule 01a2b1fd-d11b-7345-b6eb-da1897c21ea9 的敘述也寫「trailer 記下寫入的人」。\n\n原因在名詞 changeSetWrites（01a2b1fd-d11b-730b-9a55-426942ab5d32）：每一筆都要有分類，Asset 沒有分類，就記不下是誰寫的。同一個原因也影響「作者」：只上傳過 Asset 的人是寫入過的人（23 §3 第 1 點），可以標成可以審查、可以改標題，現在的 callerIsAuthor 會拒絕。\n\n一種改法：changeSetWrites 的 category 改成可以沒有值（Asset），這一列加上寫入的人，mergeCommitPeople 預期列出他；「誰可以標成可以審查」補一列只上傳過 Asset 的人。依分類判斷作者（D178）和 everyChangeWasWritten 不受影響。\n\n同一個 Scenario 的「解衝突時沒有重新撰寫的合併變更集」（01a2b216-e52d-72d1-a128-855dd7b84dff）也請看一下：寫入序號是 3，表示有人解過衝突，卻沒有寫入的人。只因為要示範不必核准的話，前提要說得通。",
+  "createdAt": "2026-12-26T11:35:49.629Z",
+  "format": 1,
+  "id": "01a2b222-b87d-7596-9027-b239d21786a2",
+  "kind": "comment",
+  "position": 0,
+  "seen": {
+    "anchor": "present",
+    "branch": null,
+    "changeSetId": "01a2b1f5-8c2e-713a-bd54-d160ae9dc32d",
+    "commit": "95457001b29aac7f764b6c9577aaaff46bfa0e41",
+    "digest": "sha256:fba1f739876404aac5c5ab088a9c2d80c974380cbf065d6dfbd82a2cae88d10a",
+    "writeSequence": 9
+  },
+  "thread": "01a2b222-b87d-7595-b37c-c25f8f233fac"
+}

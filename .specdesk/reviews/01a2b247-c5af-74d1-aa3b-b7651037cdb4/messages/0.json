@@ -1,0 +1,24 @@
+{
+  "author": {
+    "accountId": "01a27ed4-afc0-74fa-ba42-9c1c8ad630b3",
+    "agent": false,
+    "displayName": "Claude",
+    "tokenName": null,
+    "via": ""
+  },
+  "body": "沒有選定任何權限的 token 也能取消等待，和 22 §1.2 不合。\n\ncallerMayCancelWait 只要帳號等於按的人（或建立者）就成立，不看 token 帶什麼權限。所以按的人自己的唯讀 token（requestVia 是 token、callerPermissions 是空的）呼叫 cancelMergeWait，結果是 cancelled。\n\nRFC 已經定的部分：選定權限是空的 token 只能讀（22 §1.2「沒有對應權限 key 的動作」；D198）。main 上的 Rule 01a281a0-0f54-73c3-a0ac-a714027f65a8 也這樣寫，放棄、改標題這類動作都另外錨了 keylessActionIsAllowed。取消等待也是沒有自己權限 key 的動作，這裡沒有錨。\n\n討論串 01a2b23b-5d52-705e-8493-475aa0a8d3ae 問的是「能不能透過 token 取消」和「Agent token 要不要排除」，沒有提到唯讀 token。\n\n要改：不管那一串選 A 或 B，空權限的 token 都要拒絕。選 A 時，比照放棄，在 forbidden 加上 keylessActionIsAllowed 的 permission 錨點，Rule 01a281a0-0f54-73c3-a0ac-a714027f65a8 列的動作也要補上取消等待。另外補 token 的列：空權限的 token（forbidden）、帶撰寫權限的 token（照那一串的答案，標 derived）。現在這個 Scenario 只有 session 的列。",
+  "createdAt": "2026-12-26T12:16:17.839Z",
+  "format": 1,
+  "id": "01a2b247-c5af-74d2-b8ad-c4c1f5c1986a",
+  "kind": "comment",
+  "position": 0,
+  "seen": {
+    "anchor": "present",
+    "branch": null,
+    "changeSetId": "01a2b22d-4b41-73ca-8d70-59879a9c5a40",
+    "commit": "07abd6590d1486c70bacc632bab924d5533cbeb6",
+    "digest": "sha256:3d5a0fd5abea9321d16299dca4ee48e6c37db7d0a6eb9c9f833024e865a0f645",
+    "writeSequence": 9
+  },
+  "thread": "01a2b247-c5af-74d1-aa3b-b7651037cdb4"
+}

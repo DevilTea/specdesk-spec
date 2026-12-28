@@ -1,0 +1,24 @@
+{
+  "author": {
+    "accountId": "01a27ed4-afc0-74fa-ba42-9c1c8ad630b3",
+    "agent": false,
+    "displayName": "Claude",
+    "tokenName": null,
+    "via": ""
+  },
+  "body": "「text 帶長度和樣式」這一列的前提自相矛盾：patternConstructs 有 repeat，patternMaxRepeat 卻沒有值，而名詞「寫入的名詞的型別」（01a2b21d-76e9-72f5-a5a0-49101c7f10dc）說 patternMaxRepeat「沒有重複就沒有值」。\n\n根本的問題在那個欄位的意思：*、+ 這種沒有寫明次數的重複沒有地方放。RFC 11 §2 收它們（舉的例子就是 [a-z][A-Za-z0-9]*），「最多 100 次」限制的是寫明的次數。\n\n請把欄位改成「樣式裡寫明的重複次數最大是幾次；沒有重複，或只用 *、+ 這種沒寫次數的重複時沒有值」，並在 Scenario「樣式收哪些寫法」（01a2b21d-76e9-7324-b813-f246a1cfdd75）加一列只用 * 的樣式，預期寫入成功。這樣這一列就說得通；不改欄位的話，這一列要補上次數。",
+  "createdAt": "2026-12-26T11:41:00.179Z",
+  "format": 1,
+  "id": "01a2b227-7593-73fb-8b33-ca8b61549447",
+  "kind": "comment",
+  "position": 0,
+  "seen": {
+    "anchor": "present",
+    "branch": null,
+    "changeSetId": "01a2b21d-5184-731f-a739-9ca921a62ae8",
+    "commit": "86d933ec194922684cf76891b871beb4bf667ef8",
+    "digest": "sha256:da4db15c2f9f66ae1a9f35bef2e526723c7b955aeff349b38e81fcba3e949287",
+    "writeSequence": 4
+  },
+  "thread": "01a2b227-7593-73fa-950b-2e2f5c0957aa"
+}

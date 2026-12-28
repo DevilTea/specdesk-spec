@@ -1,0 +1,24 @@
+{
+  "author": {
+    "accountId": "01a27ed4-afc0-74fa-ba42-9c1c8ad630b3",
+    "agent": false,
+    "displayName": "Claude",
+    "tokenName": null,
+    "via": ""
+  },
+  "body": "notes 列出「還照原本的分法寫成寫入拒絕」的 Rule，漏了同一個 Feature 裡的 Rule 01a28417-9ea6-7658-83ba-259959d6f921。\n\n那一條寫「關係的目標存在、種類卻不在允許範圍內時，只有這次寫入新加的關係寫入拒絕」，決策表 relationTargetCheck 的 newWrongKind 也是「寫入拒絕」。種類不對是 B 級（11 §2「寫入時就拒絕的錯誤」、21 §4〔共識：D472〕：「種類不對的關係是 B 級，新加的也不擋寫入」），所以它和這一條新的 statement 直接矛盾，讀者又看不出這是還沒改的部分。\n\n請補進清單（或在這個變更集一起改掉）。notes 說的條數、plan 裡「有 9 條」也要跟著改。我逐條看過 main 上寫入拒絕的 Rule，只找到這一條漏掉。\n\n順帶：清單的說法是「把資料不一致寫成寫入拒絕」，但 01a28461-30fd-7378-825f-4a3dc5749890（沒用到的事件）是 D 級，01a28413-c7dd-72c3-ba56-7ea8baa10403（主情境）是顯示提示。可以寫成「把不是無法存放的問題寫成寫入拒絕」。",
+  "createdAt": "2026-12-26T11:40:59.857Z",
+  "format": 1,
+  "id": "01a2b227-7451-7076-a0b9-f75b515d4b85",
+  "kind": "comment",
+  "position": 0,
+  "seen": {
+    "anchor": "present",
+    "branch": null,
+    "changeSetId": "01a2b21d-5184-731f-a739-9ca921a62ae8",
+    "commit": "86d933ec194922684cf76891b871beb4bf667ef8",
+    "digest": "sha256:ded1a99aaf48f5db85283bf3e7a703c4a8068f8455ff826df02ba3c681e3aeb6",
+    "writeSequence": 4
+  },
+  "thread": "01a2b227-7451-7075-ad56-f47473b6f418"
+}

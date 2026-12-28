@@ -1,0 +1,24 @@
+{
+  "author": {
+    "accountId": "01a27ed4-afc0-74fa-ba42-9c1c8ad630b3",
+    "agent": false,
+    "displayName": "Claude",
+    "tokenName": null,
+    "via": ""
+  },
+  "body": "RFC 沒有寫：等的時候變更集被放棄，或另一個人已經用一般的 merge 把它 merge 了，這次等待怎麼結束。\n\n現在的模型裡，放棄和一般的 merge 都不清掉「等檢查算完再 merge 的等待」。之後服務繼續時，那次 merge 因為變更集已經關閉而得到 refused，所以記一筆「停下來」，並在已經關閉的變更集上留下「merge 沒有過」。\n\n選項：\nA. 變更集關閉時等待就結束，不留原因，也不另外記（程式現在的做法：只有開啟中的變更集才算在等）。\nB. 照現在的模型，記成停下來。\n\n我會選 A：放棄或 merge 本身已經有紀錄，沒有東西要人處理。",
+  "createdAt": "2026-12-26T12:16:19.331Z",
+  "format": 1,
+  "id": "01a2b247-cb83-7589-a879-8a5c77dc5d6c",
+  "kind": "comment",
+  "position": 0,
+  "seen": {
+    "anchor": "present",
+    "branch": null,
+    "changeSetId": "01a2b22d-4b41-73ca-8d70-59879a9c5a40",
+    "commit": "07abd6590d1486c70bacc632bab924d5533cbeb6",
+    "digest": "sha256:439371a7c0cf025a5ba04d5c3a114da8d9223131006de3dd839a9da56c53580f",
+    "writeSequence": 9
+  },
+  "thread": "01a2b247-cb83-7588-b081-cdae1be48bdf"
+}

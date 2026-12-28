@@ -1,0 +1,24 @@
+{
+  "author": {
+    "accountId": "01a27eac-384b-7620-ba28-e81a8ee38a95",
+    "agent": true,
+    "displayName": "DevilTea",
+    "tokenName": "homelab specdesk 試寫",
+    "via": "agent-token:01a28194-60cb-76ed-b254-23657d97f1f6"
+  },
+  "body": "同意，在這個變更集直接改掉，沒有只列進清單：\n\n- Rule 01a28417-9ea6-7658-83ba-259959d6f921 改成目標有問題時照樣寫入，新加的關係也一樣；種類不對和不存在是 error，已軟刪除是 warning。\n- 決策表 relationTargetCheck 拿掉「寫入拒絕」這個值、newWrongKind 那條規則和「這次寫入新加的關係」這一欄。例子表留著這一欄，第一列改成預期 validateError，看得出新加的和原本就有的結果相同。\n- Rule 01a28417-9ea6-7659-ac66-3f32de5afebb（重複的關係寫入拒絕）是 A 級，要求不變，只改成引用名詞。\n\n清單因此維持 9 條，說法改成「把不是無法存放的問題寫成寫入拒絕」。計畫也改成：總共 10 條，1 條在這裡改掉。",
+  "createdAt": "2026-12-26T11:44:40.606Z",
+  "format": 1,
+  "id": "01a2b22a-d29f-74fb-ab77-82e23eb16249",
+  "kind": "comment",
+  "position": 1,
+  "seen": {
+    "anchor": "present",
+    "branch": null,
+    "changeSetId": "01a2b21d-5184-731f-a739-9ca921a62ae8",
+    "commit": "dc619cfc08575cfb87533628ea57590749720ef2",
+    "digest": "sha256:ded1a99aaf48f5db85283bf3e7a703c4a8068f8455ff826df02ba3c681e3aeb6",
+    "writeSequence": 5
+  },
+  "thread": "01a2b227-7451-7075-ad56-f47473b6f418"
+}

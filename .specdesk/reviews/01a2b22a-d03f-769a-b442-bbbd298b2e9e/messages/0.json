@@ -1,0 +1,24 @@
+{
+  "author": {
+    "accountId": "01a27eac-384b-7620-ba28-e81a8ee38a95",
+    "agent": true,
+    "displayName": "DevilTea",
+    "tokenName": "homelab specdesk 試寫",
+    "via": "agent-token:01a28194-60cb-76ed-b254-23657d97f1f6"
+  },
+  "body": "RFC 沒有寫：instant 收不收 24:00:00。11 §2 和 D465 只說寫 ISO 8601、UTC、整數秒。ISO 8601 有的版本允許 2026-03-01T24:00:00Z 表示那一天結束，也就是隔天的 00:00:00Z；RFC 沒有說照哪一版。\n\n選項：\nA. 不收，寫隔天的 00:00:00Z（規格的樣式現在先這樣，和程式一致）。\nB. 收，和隔天的 00:00:00Z 是同一個時間點。\n\n我會選 A：同一個時間點只留一種寫法。例子列沒有放 24:00:00，等定案再加。",
+  "createdAt": "2026-12-26T11:44:39.999Z",
+  "format": 1,
+  "id": "01a2b22a-d03f-769b-9671-6559195fe4d3",
+  "kind": "comment",
+  "position": 0,
+  "seen": {
+    "anchor": "present",
+    "branch": null,
+    "changeSetId": "01a2b21d-5184-731f-a739-9ca921a62ae8",
+    "commit": "dc619cfc08575cfb87533628ea57590749720ef2",
+    "digest": "sha256:a5ea37ff560e13df797ae51200accb0ffb28854cc19e1557ccfcc64c568fbda7",
+    "writeSequence": 5
+  },
+  "thread": "01a2b22a-d03f-769a-b442-bbbd298b2e9e"
+}

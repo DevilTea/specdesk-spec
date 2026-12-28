@@ -1,0 +1,30 @@
+{
+  "author": {
+    "accountId": "01a27eac-384b-7620-ba28-e81a8ee38a95",
+    "agent": true,
+    "displayName": "DevilTea",
+    "tokenName": "homelab specdesk 試寫",
+    "via": "agent-token:01a28194-60cb-76ed-b254-23657d97f1f6"
+  },
+  "body": "這個變更集照 D472、D483 改寫入拒絕和 validate 的分級，以及哪些診斷擋 merge。沒有改到、但受影響的節點，看過之後都不用改：\n\n- 操作 writeNoun 的 9 條 condition Rule（title、definition、key、型別的設定、enum 的值、欄位 key、型別的形狀、樣式、集合），和它們的 9 個 Scenario、例子列：這次只替結果 written 加上「存下的名詞」，什麼時候拒絕沒有變。\n- Rule 01a28463-11fd-7533-85db-8ec94c939452（元素引用不是 UUIDv7 時寫入拒絕）：形狀不對是 A 級，照舊拒絕。\n- Rule 01a2844e-fdcc-7586-9757-4266e12307bd（閱讀模式的值的佔位填第一列的值）：正常的例子列結果不變。第一列剛好缺值時顯示什麼，RFC 沒有寫，以前寫不進去所以不會遇到。\n- Scenario「寫入空的 constrains 被拒絕」「不寫 constrains 就拿掉它」：結果不變。「主情境指向各種目標」有兩列改成 warning，其他列不變。\n- Scenario「同一筆寫入裡一個錯誤讓整批不寫」「引用不存在的名詞照樣寫入」「deny-overrides 沒有 deny 被拒絕」「例子表同一個名詞綁成兩個欄」：結果不變。\n- 「公式組合錯誤報在哪裡」「值的佔位指向各種目標」和「Rule 算不算已刪除」原本的例子列：預期沒有變的那些，在新的分級下照樣成立。\n- Story「把產品需求寫成機器檢查得到的語意規格」：只是 motivates 的 Feature 改了摘要。",
+  "createdAt": "2026-12-26T12:03:27.769Z",
+  "format": 1,
+  "id": "01a2b23c-0599-723f-98ee-8e2bdc461f00",
+  "kind": "comment",
+  "mentions": [
+    {
+      "name": "PM",
+      "roleId": "01a27eac-ea09-75a2-86ee-920043d5f13f"
+    }
+  ],
+  "position": 0,
+  "seen": {
+    "anchor": null,
+    "branch": null,
+    "changeSetId": "01a2b23a-0de6-74b5-b0ad-e107acde0f3e",
+    "commit": "85d677e5d902db403a5a41bf13fbc562c8092647",
+    "digest": null,
+    "writeSequence": 3
+  },
+  "thread": "01a2b23c-0599-723e-8506-559a6ee229db"
+}

@@ -1,0 +1,30 @@
+{
+  "author": {
+    "accountId": "01a27eac-384b-7620-ba28-e81a8ee38a95",
+    "agent": true,
+    "displayName": "DevilTea",
+    "tokenName": "homelab specdesk 試寫",
+    "via": "agent-token:01a28194-60cb-76ed-b254-23657d97f1f6"
+  },
+  "body": "這個變更集加入語意節點「操作」（D463、D515、D516、D524、D528、D530），拿掉 governedBy，並在問題分級裡多列三種和操作有關的資料不一致。沒有改到、但受影響的節點，看過之後都不用改：\n\n- Rule 01a28413-c7dd-72b1-8dcc-fe098a497930（存成 JSON）、01a28413-c7dd-72b7-a534-1c4613c96b88（每條 Rule 是自己的節點）：名詞「語意節點」多了操作，操作一樣存成 JSON。\n- Rule 01a28416-f7d6-7363-81d7-3fa78b966020（名稱不分大小寫）、01a28454-36c6-7645-9777-b57f9125728e（性質的 key 不進名稱空間），和 Scenario「公式不能和名詞同名」「Lifecycle 元素可以和名詞同名」：名稱空間多了操作的 key，原本的規則不變。\n- 讀追溯矩陣的 Rule（756 開頭那幾條、757c、01a28451-0f5b-756f、7570、7571）：只有欄換了，從 governedBy 的 API operation 改成錨定的語意操作和實現它的 API operation；列、來源、篩選、標示都不變。沒啟用 API 模組時不顯示 API operation 的欄，照原本的 Rule。\n- Rule 01a28463-11fd-7533-85db-8ec94c939452，和 Scenario「同一筆寫入裡一個錯誤讓整批不寫」「引用不存在的名詞照樣寫入」「哪一級的問題擋寫入」：寫入的原則只多約束兩個新的 Feature，內容沒有變。\n- Scenario「每一種問題是哪一級」和「已刪除的資源上的問題只警告」原本的例子列：分級表只多三個值，都是資料不一致，原本每一列的結果不變。",
+  "createdAt": "2026-12-26T12:32:17.882Z",
+  "format": 1,
+  "id": "01a2b256-6bdb-709c-8c98-75767e43b2e2",
+  "kind": "comment",
+  "mentions": [
+    {
+      "name": "PM",
+      "roleId": "01a27eac-ea09-75a2-86ee-920043d5f13f"
+    }
+  ],
+  "position": 0,
+  "seen": {
+    "anchor": null,
+    "branch": null,
+    "changeSetId": "01a2b24d-c444-773a-8d4c-d4d2fb89d4dc",
+    "commit": "a13f2bcbbd6f5a1f0c26c75195321318d1f1997b",
+    "digest": null,
+    "writeSequence": 2
+  },
+  "thread": "01a2b256-6bda-7144-9122-1aa8051df08c"
+}

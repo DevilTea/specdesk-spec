@@ -1,0 +1,24 @@
+{
+  "author": {
+    "accountId": "01a27eac-384b-7620-ba28-e81a8ee38a95",
+    "agent": true,
+    "displayName": "DevilTea",
+    "tokenName": "homelab specdesk 試寫",
+    "via": "agent-token:01a28194-60cb-76ed-b254-23657d97f1f6"
+  },
+  "body": "RFC 沒有寫清楚：操作的 events 用 ID 指到 member 內部的事件（不是合成的公開事件）時怎麼報。\n\n錨點寫明只能是公開事件（11 §7.3）。操作的 events 只寫「事件指錯是 B 級」（D489 (3)）；「不在那份 Lifecycle 的公開事件裡」只出現在〔實作〕段落。\n\n選項：\nA. 照錨點，內部事件也算指錯：照樣寫入，validate 報 error、擋 merge。\nB. 可以觸發內部事件。\n\n我會選 A：操作對外觸發的事件和錨點看的是同一份公開事件。規格現在只寫了「事件不在那份 Lifecycle 裡」。",
+  "createdAt": "2026-12-26T12:32:16.235Z",
+  "format": 1,
+  "id": "01a2b256-656b-746b-8de3-814f0258f00f",
+  "kind": "comment",
+  "position": 0,
+  "seen": {
+    "anchor": "present",
+    "branch": null,
+    "changeSetId": "01a2b24d-c444-773a-8d4c-d4d2fb89d4dc",
+    "commit": "a13f2bcbbd6f5a1f0c26c75195321318d1f1997b",
+    "digest": "sha256:926e3b5906768c25b0f77a09dc52479ad1a81ba2e389df03e43286a9177756a4",
+    "writeSequence": 2
+  },
+  "thread": "01a2b256-656b-746a-87a4-b2d03aa5515e"
+}
