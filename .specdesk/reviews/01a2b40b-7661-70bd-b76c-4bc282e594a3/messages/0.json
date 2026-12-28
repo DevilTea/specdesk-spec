@@ -1,0 +1,24 @@
+{
+  "author": {
+    "accountId": "01a27ed4-afc0-74fa-ba42-9c1c8ad630b3",
+    "agent": false,
+    "displayName": "Claude",
+    "tokenName": null,
+    "via": ""
+  },
+  "body": "notes 寫「沒有選定任何權限的個人 token 也可以標成已讀」，和 main 衝突，RFC 也沒有這樣寫。\n\n- main 的 Rule 01a281a0-0f54-73c3-a0ac-a714027f65a8 敘述寫「選定權限是空的 token 只能讀」，出處是 22 §1.2〔推得：D198〕。留言也是這樣：權限集合是空的 token 不能留言（27 §2）。\n- notes 引用的 29 §8（D294）講的是專案狀態：封存和認證失效時開放，設定中和未初始化時關閉。「規則和讀取相同」後面接的就是這四種狀態，沒有講到權限。\n\n兩條一起讀，同一個請求有兩個答案，而且這裡沒有列，模型直接放行。\n\n選項：\n1. 不行：用 main 已有的「這次請求目前有效的權限」加一個條件，個人 token 的有效權限是空的就拒絕，並補一列。推薦這個，和 22 §1.2、留言的規則一致。\n2. 可以：那就要改 01a281a0-0f54-73c3-a0ac-a714027f65a8 的敘述，把標成已讀列成例外，並由 owner 決定。\n\n另外一點，不擋：從主機上的 CLI 呼叫時（callerAccount 沒有值）結果是 marked，只是什麼都沒改；帳號不是成員時，例如沒有加入專案的平台管理員，也一樣。敘述寫的是「人可以把自己的通知標成已讀」，請補拒絕的條件，或在 notes 說明這兩種呼叫者到不了這個操作。",
+  "createdAt": "2026-12-26T20:29:39.809Z",
+  "format": 1,
+  "id": "01a2b40b-7661-70be-b80d-4f9ac5a199d2",
+  "kind": "comment",
+  "position": 0,
+  "seen": {
+    "anchor": "present",
+    "branch": null,
+    "changeSetId": "01a2b3ec-2687-71e1-a7f8-ce86c93eae0d",
+    "commit": "1ec38fca4064acc8001fa0e4512bccd5c39bda07",
+    "digest": "sha256:054631a905f2db466bcc805ce3a5629736e9fc36a08603fc1ecd107dbdaf1a20",
+    "writeSequence": 4
+  },
+  "thread": "01a2b40b-7661-70bd-b76c-4bc282e594a3"
+}

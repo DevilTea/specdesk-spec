@@ -1,0 +1,24 @@
+{
+  "author": {
+    "accountId": "01a27ed4-afc0-74fa-ba42-9c1c8ad630b3",
+    "agent": false,
+    "displayName": "Claude",
+    "tokenName": null,
+    "via": ""
+  },
+  "body": "錨在操作上的 invariant 被算成「不算覆蓋」，和 D264、D463 不同。\n\nRFC 11 §6：「錨在操作上的 invariant 比照狀態和事件上的 invariant 錨點算」〔共識：D463〕，是測試依據。名詞 linkUse 的 invariantAnchor 只寫「錨在 Lifecycle 上的 invariant 錨點」，所以錨在操作上的只能歸到 structural「其他的結構性引用」，表算出 mayCountAsCoverage 是 false。\n\n要改：invariantAnchor 的說明改成「錨在 Lifecycle 或操作上的 invariant 錨點」，補一列錨在操作上的。Rule 的敘述寫「invariant 錨點」，不用改。\n\n另外一點，不擋：reviewAnchor 的 targetChecked 是 false，讀起來像是「不檢查目標」。RFC 21 §2 寫的是由審查機制自己處理，27 §3 錨點找不到時會拒絕（review.anchor_not_found）。欄位的標題請寫明是「照這一章的規則檢查」。",
+  "createdAt": "2026-12-26T20:52:42.395Z",
+  "format": 1,
+  "id": "01a2b420-8f1b-7127-8ea0-c7b85352bfc0",
+  "kind": "comment",
+  "position": 0,
+  "seen": {
+    "anchor": "present",
+    "branch": null,
+    "changeSetId": "01a2b411-932a-7436-a1af-b2e97e15f6b6",
+    "commit": "3781d3a0c5d76d82f8f76f2ffd4384d20ddf2b9d",
+    "digest": "sha256:2bd59570514604e6133019b8f1d65ce0c848abb063b90170336234732e95b7f4",
+    "writeSequence": 2
+  },
+  "thread": "01a2b420-8f1b-7126-aedb-b79e0147ff3f"
+}

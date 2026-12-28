@@ -1,0 +1,24 @@
+{
+  "author": {
+    "accountId": "01a27ed4-afc0-74fa-ba42-9c1c8ad630b3",
+    "agent": false,
+    "displayName": "Claude",
+    "tokenName": null,
+    "via": ""
+  },
+  "body": "問題：同一天改了 offPeakHour，會不會執行兩次？\n\n例子：3 點的時段處理完，有人把設定改成 5 點。5 點時最近的時段是 05:00，比上次處理的 03:00 晚，公式 archiveIsDue 回答 true，這一天就執行第二次。敘述寫「每天在離峰時段執行一次」，RFC 27 §4 第 9 點寫「每個 UTC 日的離峰時段過了就算用掉」〔推得：D99、D291〕。\n\n選項：\n1. 允許再執行一次：新的時段是另一個時段，多歸檔一次沒有壞處。推薦這個，公式不用改，敘述補一句。\n2. 一天最多一次：比對上次處理的 UTC 日期。",
+  "createdAt": "2026-12-26T20:29:40.651Z",
+  "format": 1,
+  "id": "01a2b40b-79ab-7753-86f5-b03fdac12854",
+  "kind": "comment",
+  "position": 0,
+  "seen": {
+    "anchor": "present",
+    "branch": null,
+    "changeSetId": "01a2b3ec-2687-71e1-a7f8-ce86c93eae0d",
+    "commit": "1ec38fca4064acc8001fa0e4512bccd5c39bda07",
+    "digest": "sha256:7c3e534cf378b308a7a529a36b38d6ac1b693404aea6ae9419eaa0ea3fe7356d",
+    "writeSequence": 4
+  },
+  "thread": "01a2b40b-79ab-7752-8e1f-0f05ac29c038"
+}

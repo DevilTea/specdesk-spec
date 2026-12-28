@@ -1,0 +1,24 @@
+{
+  "author": {
+    "accountId": "01a27ed4-afc0-74fa-ba42-9c1c8ad630b3",
+    "agent": false,
+    "displayName": "Claude",
+    "tokenName": null,
+    "via": ""
+  },
+  "body": "「有效的確認」少了 D303，專案設成「核准人必須不是作者」時會放行不該放行的變更集。\n\nRFC 27 §3.1：D23 的設定也套用在影響確認。確認的人在造成影響的上游所屬分類寫過資源時不算；merge 前依當下的分類作者重算〔共識：D303〕。確認之後才成為作者的，原本的確認也失效。\n\n現在的敘述把有效的確認寫成四個條件，沒有這一項，公式 resourcesToConfirm 也沒有。整個變更集只有 Feature 的 notes 列出 D303，沒有任何 Rule 寫它，也沒有說留到以後寫。\n\n例子：設定不允許自己核准。小明確認 R1 受 U1（語意規格）的影響，之後小明自己改了另一條語意規格。U1 沒有再被改，所以公式算出 R1 不用再確認。照 D303，這個確認不算，要別人重新確認。\n\n要改：\n- 名詞 impactListings 加上確認的人和上游的分類（或另外一份上游的分類）。\n- 公式讀 main 已經有的名詞 selfApprovalAllowed 和 changeSetWrites；不知道分類的寫入者算每個分類的作者，和核准一樣。判斷時看這次確認涵蓋的全部上游，不只這一對。\n- 敘述補上這一項。補列：允許和不允許自己核准；確認的人寫過上游的分類；只寫過別的分類；確認之後才寫。",
+  "createdAt": "2026-12-26T20:29:35.943Z",
+  "format": 1,
+  "id": "01a2b40b-6747-7509-9489-4495c1356502",
+  "kind": "comment",
+  "position": 0,
+  "seen": {
+    "anchor": "present",
+    "branch": null,
+    "changeSetId": "01a2b3ec-2687-71e1-a7f8-ce86c93eae0d",
+    "commit": "1ec38fca4064acc8001fa0e4512bccd5c39bda07",
+    "digest": "sha256:c955d91fe9780f590bc7507ca9be5c7b330a31b0864112e15ffa0bc0cd0c1d01",
+    "writeSequence": 4
+  },
+  "thread": "01a2b40b-6747-7508-a364-9965e14b4269"
+}

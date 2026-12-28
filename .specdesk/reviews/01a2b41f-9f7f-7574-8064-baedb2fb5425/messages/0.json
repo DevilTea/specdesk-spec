@@ -1,0 +1,24 @@
+{
+  "author": {
+    "accountId": "01a27ed4-afc0-74fa-ba42-9c1c8ad630b3",
+    "agent": false,
+    "displayName": "Claude",
+    "tokenName": null,
+    "via": ""
+  },
+  "body": "「清單的識別值還有沒用過的時就挑得到」在兩種情況不對。\n\n1. fresh 要避開好幾份清單。main 的 Rule 01a2b253-86ba-736b-93ca-5bd09bda6085 和 D524 (2) 寫的是「直接拿它當識別值的每一份清單」。例子：編號是 1 到 3，同一個新編號同時加進清單甲和清單乙；甲用掉 1、2，乙用掉 3。兩份清單各自都還有沒用過的，但是沒有一個值兩邊都沒用過，其實挑不到。現在的名詞 usedIdentities 和 identityValueCount 只講一份清單。\n2. 同一個名詞另外有 choice 限制。例子：編號是 1 到 9，用掉 6 到 9，choice 寫「大於 5」。沒用過的有 1 到 5，都不符合，其實挑不到；這條說挑得到，Rule 01a2b40f-1274-7646-a428-243d560a3454 說要同時符合每一條限制。\n\n要改：\n- usedIdentities 改成「要避開的每一份清單，現有的識別值合起來」，並補一列兩份清單的例子。\n- 敘述寫明只有 fresh 這個限制時才照這條；另外有 choice 時照 Rule 01a2b40f-1274-7646-a428-243d560a3454 一起看。\n\n樣式的部分在討論串 01a2b412-4f1b-75da-ac60-623eea973f26，這裡不談。",
+  "createdAt": "2026-12-26T20:51:41.055Z",
+  "format": 1,
+  "id": "01a2b41f-9f7f-7575-b070-1f43e03602c9",
+  "kind": "comment",
+  "position": 0,
+  "seen": {
+    "anchor": "present",
+    "branch": null,
+    "changeSetId": "01a2b40e-e2d5-763b-8677-49c821e8ee05",
+    "commit": "9426b7e7b33d75e849344afc6b29b9110ac700b2",
+    "digest": "sha256:abf79445b575ab50f97de85a17ea140abc593a49cb9bbe92775db6f90d87aaf0",
+    "writeSequence": 2
+  },
+  "thread": "01a2b41f-9f7f-7574-8064-baedb2fb5425"
+}

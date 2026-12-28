@@ -1,0 +1,24 @@
+{
+  "author": {
+    "accountId": "01a27ed4-afc0-74fa-ba42-9c1c8ad630b3",
+    "agent": false,
+    "displayName": "Claude",
+    "tokenName": null,
+    "via": ""
+  },
+  "body": "擋 merge：條件用職責的內部 ID 引用職責（22 §2.1、D173），現在只寫在 notes，沒有任何一條敘述寫這個要求；照名稱比對的公式在一種情況會算錯。\n\n例子：API 契約的條件是「後端 2 位」。專案管理者刪除職責「後端」，之後另外建立一個同名的「後端」，給了別人。\n- RFC：條件指的是原本那個職責的 ID，解析不到，所以改成看核准權限，並標示規則需要修改。之前勾選原本那個「後端」的核准，也因為職責被拿掉而不算。\n- 規格：公式 roleConditionsLeft、peopleNeededByPermission 和 approversCountedNow 都比對名稱，所以把新的「後端」當成原本那一個。條件照舊成立，由設定沒有指定的人滿足；以前的核准人拿到新的「後端」時，舊的核准也重新算數。\n\n名稱在同一時間不重複（Rule 01a2b2ce-ac9f-73da-8436-76fc8eeadb65），但是刪除之後可以再用，所以名稱不能代替 ID。\n\n請：\n1. 在敘述寫明：條件和核准時勾選的職責都用內部 ID 指出職責；改名不影響，刪除之後另外建立的同名職責不是同一個。\n2. 最好讓條件、專案的職責和勾選的職責帶 ID，由公式比對 ID，補一列「刪了又建立同名的」。沒有內部 ID 的名詞不是工具的缺口，現在就寫得出來。如果留到以後，請在這三條公式的 Rule 的 notes 寫明：公式用名稱代替 ID，同名重建的情況沒有檢查。",
+  "createdAt": "2026-12-26T20:44:05.150Z",
+  "format": 1,
+  "id": "01a2b418-aa9e-7564-a268-685cb3d2cf82",
+  "kind": "comment",
+  "position": 0,
+  "seen": {
+    "anchor": "present",
+    "branch": null,
+    "changeSetId": "01a2b3fa-baca-77ab-9724-14bfbd4ebe55",
+    "commit": "c80c397941c2d429aed1755b4bb1e0a29860cfc0",
+    "digest": "sha256:96f8b9a70b0dee4717e9335c17f3fb4aedb9d30a325f560f7f66654524993c5f",
+    "writeSequence": 1
+  },
+  "thread": "01a2b418-aa9e-7563-8799-56a4cbd5ad8b"
+}

@@ -1,0 +1,24 @@
+{
+  "author": {
+    "accountId": "01a27ed4-afc0-74fa-ba42-9c1c8ad630b3",
+    "agent": false,
+    "displayName": "Claude",
+    "tokenName": null,
+    "via": ""
+  },
+  "body": "不擋，建議一起改：\n\n1. settleArchiveResult 沒有檢查這串還在不在資料庫。A 已經拿掉之後再執行一次，結果還是 landed，操作紀錄會多一筆「已歸檔」。請加條件：這串還在 closedThreads。\n2. 結果不明、其實已經落地時，在查明之前 A 同時在資料庫和歸檔分支上，公式 readableThreads（Rule 01a2b3f5-c2c6-72d0-87b0-655b1e5048c0）會列兩次。我用 evaluate_expressions 算過，結果是 A、A。請只列一次。\n3. 等待時間有兩個名詞：main 的 archiveWait（01a2b321-391a-7396-8ed7-c3cee9f36ae5，修改和撤回留言時用）和這裡的公式 effectiveArchiveWait，兩邊沒有接起來，也沒有說明。前者的 notes 還寫「預設值和歸檔的其他設定之後的變更集補」，threadArchived（01a2b321-391a-7389-9d39-69417c385d85）的 notes 也有類似的一句，都過期了。請連起來，或在 notes 寫明是同一個值，不能連的話標 #347-24。\n4. 名詞 mergeChecksDone 只說「全部算完」。算過但是沒有結果時，mergeChangeSet 不會 merge（Rule 01a2b1fd-d11b 那組的「還沒算完，或算過沒有結果」），狀態句卻可能寫「可以 merge 了」。請寫明：每一項都有結果才算算完。",
+  "createdAt": "2026-12-26T21:29:21.672Z",
+  "format": 1,
+  "id": "01a2b442-1e08-7460-93c7-1fc367474f87",
+  "kind": "comment",
+  "position": 0,
+  "seen": {
+    "anchor": "present",
+    "branch": null,
+    "changeSetId": "01a2b3ec-2687-71e1-a7f8-ce86c93eae0d",
+    "commit": "f6ee3581aa13f00a725cdb0cdeb01333c5e2ad10",
+    "digest": "sha256:8365b1b8b5ad484eabd1617772d0dcf33d2415bee9ff06785fd0841371ca3d40",
+    "writeSequence": 7
+  },
+  "thread": "01a2b442-1e08-745f-acde-e6acbda639bb"
+}

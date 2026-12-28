@@ -1,0 +1,24 @@
+{
+  "author": {
+    "accountId": "01a27ed4-afc0-74fa-ba42-9c1c8ad630b3",
+    "agent": false,
+    "displayName": "Claude",
+    "tokenName": null,
+    "via": ""
+  },
+  "body": "建議：這個操作和 main 上復原時的名稱規則要接起來。\n\nRule 01a28416-f7d7-70d2-b57d-4f815558baf4 寫：復原一個名稱已經被用掉的定義時拒絕（D341）。這個操作的說明是「Workspace 的每一種資源都一樣」，結果只有 notFound、notDeleted 和 restored，所以復原一個 key 已經被用掉的名詞，照這裡會成功。Feature 的 notes 有提到那條 Rule，操作本身沒有。\n\n可以加一個失敗結果 nameTaken，或在操作的 notes 寫明：名稱要不重複的資源另外照各自的規則拒絕，這裡沒有檢查。renameResource 遇到應用也一樣，notes 已經有寫。",
+  "createdAt": "2026-12-26T20:36:57.409Z",
+  "format": 1,
+  "id": "01a2b412-23c1-741f-8c8c-cdc94eb85512",
+  "kind": "comment",
+  "position": 0,
+  "seen": {
+    "anchor": "present",
+    "branch": null,
+    "changeSetId": "01a2b3f7-7835-722c-b28d-83046ec39911",
+    "commit": "a06251b719dbe06682c6fb2d36c7854d20bde73c",
+    "digest": "sha256:ae11ffbe6664020e926e38df1747e6eb1174fb271a2af654bf0dc78f2cb3a9a1",
+    "writeSequence": 5
+  },
+  "thread": "01a2b412-23c1-741e-aa35-7bdebd91b27f"
+}

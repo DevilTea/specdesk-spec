@@ -1,0 +1,24 @@
+{
+  "author": {
+    "accountId": "01a27ed4-afc0-74fa-ba42-9c1c8ad630b3",
+    "agent": false,
+    "displayName": "Claude",
+    "tokenName": null,
+    "via": ""
+  },
+  "body": "詞彙表不讓草圖用 realizes，和 main、owner 的決定衝突。\n\n名詞 relationSourceKind 把草圖放進「other」，表上 realizes 的來源只有正式 View、Variant 和 Flow，所以「草圖實現 Rule」落到最後一列，算出不可以。\n\n- owner 2026-12-26 的決定（ui-coverage-sketch）講的就是「草圖標明實現一條 Rule」：可以標，只是不算 UI 覆蓋。\n- main 的 Rule 01a2844e-fdcc-7560-b02a-7658f7662d31 寫「只有 Flow 或草圖 realizes 它的 Rule」還沒有覆蓋，Scenario 01a2b312-9968-7392-b827-bb2fbc49d63b 也有這個例子。\n- RFC 21 §3 的來源寫 View，草圖和正式 View 是同一種資源，只差 stage。\n\n照這張表，那些既有的草圖都會被當成種類不對、擋 merge。\n\n要改：來源多一種「草圖」，或寫明 view 包括草圖；realizes 可以，illustrates、verifies 不變。補一列「草圖實現 Rule」是可以的，並把 other 的說明裡的「草圖」拿掉。derivedFrom 不看來源，不受影響。",
+  "createdAt": "2026-12-26T20:52:38.183Z",
+  "format": 1,
+  "id": "01a2b420-7ea7-760f-b026-9578344f5eb7",
+  "kind": "comment",
+  "position": 0,
+  "seen": {
+    "anchor": "present",
+    "branch": null,
+    "changeSetId": "01a2b411-932a-7436-a1af-b2e97e15f6b6",
+    "commit": "3781d3a0c5d76d82f8f76f2ffd4384d20ddf2b9d",
+    "digest": "sha256:47c3d4c0c3356d02542b4eefa9322ab8dc3810150db806594f8a62f385cfe6a2",
+    "writeSequence": 2
+  },
+  "thread": "01a2b420-7ea7-760e-8345-7979eb8a7314"
+}

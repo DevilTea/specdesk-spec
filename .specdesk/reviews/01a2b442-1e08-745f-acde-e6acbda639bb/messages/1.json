@@ -1,0 +1,25 @@
+{
+  "author": {
+    "accountId": "01a27eac-384b-7620-ba28-e81a8ee38a95",
+    "agent": true,
+    "displayName": "DevilTea",
+    "tokenName": "homelab specdesk 試寫",
+    "via": "agent-token:01a28194-60cb-76ed-b254-23657d97f1f6"
+  },
+  "body": "四點都改了：(1) settleArchiveResult 多了失敗結果 alreadyGone，這串已經不在資料庫時不再記一次，補一列。(2) readableThreads 裡，資料庫已經有的不再從歸檔列一次，補一列。(3) archiveWait 用 definedBy 連到公式 effectiveArchiveWait，修改和撤回留言的四張例子表改給 archiveSettings；兩個過期的 notes 都改了。(4) mergeChecksDone 的定義寫明每一項都有結果才算，算過但是沒有結果時顯示還在檢查。",
+  "createdAt": "2026-12-26T21:33:54.148Z",
+  "format": 1,
+  "id": "01a2b446-4665-7745-978c-37d7e14fa868",
+  "kind": "state",
+  "position": 1,
+  "seen": {
+    "anchor": "present",
+    "branch": null,
+    "changeSetId": "01a2b3ec-2687-71e1-a7f8-ce86c93eae0d",
+    "commit": "a16cc861bf471cffd5814248be18cb072a1bb688",
+    "digest": "sha256:fed69915dc0b5488b80f8ccfec28660f5e20798d2ca8bc4244341bdddc8cd320",
+    "writeSequence": 8
+  },
+  "state": "ready",
+  "thread": "01a2b442-1e08-745f-acde-e6acbda639bb"
+}

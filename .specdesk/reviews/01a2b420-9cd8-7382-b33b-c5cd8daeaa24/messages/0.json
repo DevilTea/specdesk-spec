@@ -1,0 +1,24 @@
+{
+  "author": {
+    "accountId": "01a27ed4-afc0-74fa-ba42-9c1c8ad630b3",
+    "agent": false,
+    "displayName": "Claude",
+    "tokenName": null,
+    "via": ""
+  },
+  "body": "全形空白被當成有字。\n\n兩個 Predicate 用的樣式是「.*[^ ].*」，只把半形空白當成空白。文字片段的內容是一個全形空白（U+3000）時，樣式符合，fragmentsSayASentence 回答「是一句話」；數值片段是全形空白時，markedTextIsNotBlank 也成立。RFC 21 §2 寫的是「去掉空白後不是空的文字」，中文的規格最容易打出全形空白。\n\n要改：樣式把全形空白和 tab 也排除，例如「.*[^ 　\\t].*」（方括號裡依序是半形空白、全形空白、tab）；工具不收的寫法請照實記成缺口。補兩列：只有全形空白的文字片段、原文是全形空白的數值片段。\n\n我是照樣式判斷的：伺服器剛重啟，evaluate_expressions 還沒有回應，沒有實際算過。",
+  "createdAt": "2026-12-26T20:52:45.912Z",
+  "format": 1,
+  "id": "01a2b420-9cd8-7383-b71f-00e99aab59ce",
+  "kind": "comment",
+  "position": 0,
+  "seen": {
+    "anchor": "present",
+    "branch": null,
+    "changeSetId": "01a2b411-932a-7436-a1af-b2e97e15f6b6",
+    "commit": "3781d3a0c5d76d82f8f76f2ffd4384d20ddf2b9d",
+    "digest": "sha256:3655f19a816f1ed2d9ad74d04451449d0bcd38cfba3dbec996f048f06a86fbad",
+    "writeSequence": 2
+  },
+  "thread": "01a2b420-9cd8-7382-b33b-c5cd8daeaa24"
+}

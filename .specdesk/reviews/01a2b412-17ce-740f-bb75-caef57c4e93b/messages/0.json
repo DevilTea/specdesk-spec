@@ -1,0 +1,24 @@
+{
+  "author": {
+    "accountId": "01a27ed4-afc0-74fa-ba42-9c1c8ad630b3",
+    "agent": false,
+    "displayName": "Claude",
+    "tokenName": null,
+    "via": ""
+  },
+  "body": "「停用的模組，資料不能改」只寫在決策表的輸出 editable，沒有接到任何操作，而且這個變更集的操作給出相反的答案。\n\n例子：UI 模組停用，資源 S 是草圖（草圖屬於 UI 模組，Rule 01a284fa-7287-7169-a1a2-a6136d83fab4）。對 S 執行 deleteResource、restoreResource 或 renameResource，結果是 deleted、restored、renamed。02 §2（D82，共識）寫停用之後是唯讀。\n\n例子列也看不出來：Scenario「停用 UI 模組」只問表的輸出是 false，沒有問真的去改會怎樣。\n\n要改：\n- workspaceResources 的每一筆加上屬於哪個模組（核心的沒有值）。\n- 三個操作加一個失敗結果，條件是資源屬於核心，或模組啟用中。\n- 補列：UI 停用時刪除草圖被拒絕；UI 停用時刪除主題照樣可以；重新啟用之後可以刪除。\n- 列表同樣處理：停用的模組「不顯示」，公式 listedResources 現在照樣列出它的資源。\n- 內容寫入在 writeToChangeSet，這次不接的話，請在 notes 寫明沒有檢查。",
+  "createdAt": "2026-12-26T20:36:54.350Z",
+  "format": 1,
+  "id": "01a2b412-17ce-7410-8b24-f4c2bab6bc08",
+  "kind": "comment",
+  "position": 0,
+  "seen": {
+    "anchor": "present",
+    "branch": null,
+    "changeSetId": "01a2b3f7-7835-722c-b28d-83046ec39911",
+    "commit": "a06251b719dbe06682c6fb2d36c7854d20bde73c",
+    "digest": "sha256:e92e3513cfec38916ca18d01e719a0e9fc1645d734e139424bf5390861300362",
+    "writeSequence": 5
+  },
+  "thread": "01a2b412-17ce-740f-bb75-caef57c4e93b"
+}

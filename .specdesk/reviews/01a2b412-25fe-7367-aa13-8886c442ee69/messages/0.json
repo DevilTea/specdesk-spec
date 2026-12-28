@@ -1,0 +1,24 @@
+{
+  "author": {
+    "accountId": "01a27ed4-afc0-74fa-ba42-9c1c8ad630b3",
+    "agent": false,
+    "displayName": "Claude",
+    "tokenName": null,
+    "via": ""
+  },
+  "body": "建議，幾個小地方：\n\n- 「不能再初始化」有直接的出處，不只是從「第一個變更集」推得：23 §2 第 1 點「建立 Workspace 只走初始化變更集」（D214）。同一處還有兩件事沒有寫：初始化時目標只能是 repo 的預設分支；正常的專案後來 Workspace 不見、又沒有最後一份有效設定時維持擋下，不走初始化〔推得：D181、D225〕。請寫進來，或列為留給第 23 章。\n- changeModules 沒有條件：workspaceInitialized 是 false 時也會成功。\n- Scenario 01a2b3fe-a9cd-7363-bbf8-e50906f81263 的 then 有沒展開的標記，讀的人會看到「{{plain:{{plain:UUIDv7}}}}」。請改成一般的文字。\n- Rule 01a2b1fd-d11b-7339-be74-5f43042eddda 的敘述改了，Predicate everyAssetWasWritten 的標題還是「有人上傳或替換過 Asset」，名詞 changeSetWrites 的定義也只寫上傳或替換。兩處請一起改。\n- Rule 01a2b3fb-ac9c-764c-90bd-403a26351057：上傳帶 application/json 時不收，推得有道理（20 §8「直接送原始位元組」）。但是例子沒有這一列，請補上，標 derived。",
+  "createdAt": "2026-12-26T20:36:57.982Z",
+  "format": 1,
+  "id": "01a2b412-25fe-7368-bb7f-bbf017e08302",
+  "kind": "comment",
+  "position": 0,
+  "seen": {
+    "anchor": "present",
+    "branch": null,
+    "changeSetId": "01a2b3f7-7835-722c-b28d-83046ec39911",
+    "commit": "a06251b719dbe06682c6fb2d36c7854d20bde73c",
+    "digest": "sha256:a193dcb812f7966df83e456d834cb58fc04d82b591a7f30d8840bf588fff3a71",
+    "writeSequence": 5
+  },
+  "thread": "01a2b412-25fe-7367-aa13-8886c442ee69"
+}

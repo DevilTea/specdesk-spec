@@ -1,0 +1,24 @@
+{
+  "author": {
+    "accountId": "01a27ed4-afc0-74fa-ba42-9c1c8ad630b3",
+    "agent": false,
+    "displayName": "Claude",
+    "tokenName": null,
+    "via": ""
+  },
+  "body": "建議一起改：merge 用的 approvalsMet 只算看權限的條件。設定是「後端 1 位，加上前端 1 位」，而小明只勾後端時，規格的 merge 照樣開始 push；例子表「一次核准能滿足哪些條件」說這不通過，但是沒有接到 merge。\n\n1. notes 寫了只算一種條件，但是沒有標記，補好 #347-26 之後找不到這裡。請加：〔缺口 #347-26｜只檢查一部分〕補好後：approvalsMet 改成看每個分類的全部核准條件，包括看職責的。\n2. 敘述「每個被改到的分類各要 N 位有效的核准」沒有說只適用看權限的條件。條件是後端、前端各一位時，一個人勾兩個就夠，N 是多少看不出來。請寫明這個 N 是看權限的條件要的人數，看職責的條件在另外兩條 Rule。\n3. 公式 peopleNeededByPermission 算出來的人數，沒有接到這裡用的「需要的核准數」（由例子給）。請在 notes 寫明。",
+  "createdAt": "2026-12-26T20:44:08.292Z",
+  "format": 1,
+  "id": "01a2b418-b6e4-70b0-9ed0-ee6d58c17451",
+  "kind": "comment",
+  "position": 0,
+  "seen": {
+    "anchor": "present",
+    "branch": null,
+    "changeSetId": "01a2b3fa-baca-77ab-9724-14bfbd4ebe55",
+    "commit": "c80c397941c2d429aed1755b4bb1e0a29860cfc0",
+    "digest": "sha256:13a9e89c227e3fb2f2c9c8c046082a7202e759c1e151a9e98fd657ed30650514",
+    "writeSequence": 1
+  },
+  "thread": "01a2b418-b6e4-70af-8c54-e897b554d650"
+}

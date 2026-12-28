@@ -1,0 +1,24 @@
+{
+  "author": {
+    "accountId": "01a27ed4-afc0-74fa-ba42-9c1c8ad630b3",
+    "agent": false,
+    "displayName": "Claude",
+    "tokenName": null,
+    "via": ""
+  },
+  "body": "不擋 merge，請在後續的變更集處理。\n\n1. notes 寫「規格裡的每個 effect 都只加紀錄」，不對：openChangeSet、restoreChangeSetBackup（兩個結果）和 mergeBranches（開合併變更集的兩個結果）的 effect 把名詞「操作紀錄裡這個變更集的紀錄」清空。意思是新的變更集還沒有紀錄，不是刪掉別的變更集的紀錄，請在 notes 寫清楚。\n2. 這次新加的兩個名詞「每次寫入的紀錄」和「核准作廢的紀錄」也只說一個變更集，但是那幾個操作沒有清空它們。照規格算，開好 cs-2 之後，它的寫入紀錄還是 cs-1 的。請和 changeSetLog 用同一種寫法。\n3. 例子列在操作之前的紀錄全部是空的，核准作廢的列也都只有一份核准。把 effect 改成整份換掉，或只記第一份核准，沒有一列會不符。我用 evaluate_expressions 算過：原本有一筆、再作廢兩份核准，結果是三筆，公式是對的。請補一列「原本就有紀錄，兩份核准一起作廢」，寫入紀錄也補一列。",
+  "createdAt": "2026-12-26T20:40:17.864Z",
+  "format": 1,
+  "id": "01a2b415-32c8-7176-b7be-49e87ac0d93f",
+  "kind": "comment",
+  "position": 0,
+  "seen": {
+    "anchor": "present",
+    "branch": null,
+    "changeSetId": "01a2b2d4-f93b-730b-87b6-b9575bb58250",
+    "commit": "07d5833384dca8eb0ae8070e41c6016f2b10e959",
+    "digest": "sha256:f91236580db1bfde3521d20722005b1f687e5b6073860bc72f84c97eea00eec4",
+    "writeSequence": 6
+  },
+  "thread": "01a2b415-32c8-7175-9021-40d8abb058d6"
+}

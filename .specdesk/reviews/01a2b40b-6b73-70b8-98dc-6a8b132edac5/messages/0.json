@@ -1,0 +1,24 @@
+{
+  "author": {
+    "accountId": "01a27ed4-afc0-74fa-ba42-9c1c8ad630b3",
+    "agent": false,
+    "displayName": "Claude",
+    "tokenName": null,
+    "via": ""
+  },
+  "body": "Predicate splitListsEverything 對正確的行為回答「不成立」。\n\n它要求 impactCauses 的每一對都剛好在這次開的串裡。impactCauses 是整個變更集目前全部的影響，但是一次開串只列其中一部分：\n- 自動開的只列新的影響（Rule 01a2b3f5-c2c5-737a-947e-3fa008fd07dc）。我用 evaluate_expressions 試過：影響是 R1←U1（已確認）和 R1←U2，這次開的串只列 R1←U2，結果是 false。\n- 每個受影響的分類各一串（D148）。只替正式 UI 開串時，語意規格的影響不在裡面，也會不成立。\n\n反過來也沒有擋：這次的串多列了不存在的 R9←U9，結果是 true。\n\n要改：另外用一個名詞表示「這次要列的影響」，Predicate 拿它和 plannedListings 比，兩個方向都要對。補兩列：只列新的影響時成立；多列一對時不成立。",
+  "createdAt": "2026-12-26T20:29:37.011Z",
+  "format": 1,
+  "id": "01a2b40b-6b73-70b9-996f-2d64c5dba1f9",
+  "kind": "comment",
+  "position": 0,
+  "seen": {
+    "anchor": "present",
+    "branch": null,
+    "changeSetId": "01a2b3ec-2687-71e1-a7f8-ce86c93eae0d",
+    "commit": "1ec38fca4064acc8001fa0e4512bccd5c39bda07",
+    "digest": "sha256:b10aaeb0a42601c76e7148f2ad3a8bbbcc6d46be338db36a0b4e947c8e736667",
+    "writeSequence": 4
+  },
+  "thread": "01a2b40b-6b73-70b8-98dc-6a8b132edac5"
+}

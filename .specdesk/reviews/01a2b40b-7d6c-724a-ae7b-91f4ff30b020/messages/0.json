@@ -1,0 +1,24 @@
+{
+  "author": {
+    "accountId": "01a27ed4-afc0-74fa-ba42-9c1c8ad630b3",
+    "agent": false,
+    "displayName": "Claude",
+    "tokenName": null,
+    "via": ""
+  },
+  "body": "建議：五項檢查都是例子直接給的布林值，Rule 只檢查「全部成立才 merge」和標出哪個原因。\n\n- 「只新增檔案」可以真的算：給這次改到的檔案清單，每筆寫是新增、修改還是刪除，公式問是不是全部都是新增。\n- 「內容通過格式驗證」要讀檔案內容，現在做不到，請在名詞 archiveChecks 標 #347-40。\n- 操作沒有檢查 archiveCandidate 在不在「這次要歸檔的留言串」裡。給一串剛定案、還沒滿 24 小時的留言串，結果也是 archived。可以在操作上加條件，或在 notes 寫明只由 Rule 01a2b3f5-c2c5-73a3-908d-6adc46af600b 選出來的才會進到這個操作。",
+  "createdAt": "2026-12-26T20:29:41.612Z",
+  "format": 1,
+  "id": "01a2b40b-7d6c-724b-abe0-c293a0370071",
+  "kind": "comment",
+  "position": 0,
+  "seen": {
+    "anchor": "present",
+    "branch": null,
+    "changeSetId": "01a2b3ec-2687-71e1-a7f8-ce86c93eae0d",
+    "commit": "1ec38fca4064acc8001fa0e4512bccd5c39bda07",
+    "digest": "sha256:99f04a0d2014c034ebcf3e83a1d6f163ca4216a09507059307eb3d28d11ab3b4",
+    "writeSequence": 4
+  },
+  "thread": "01a2b40b-7d6c-724a-ae7b-91f4ff30b020"
+}

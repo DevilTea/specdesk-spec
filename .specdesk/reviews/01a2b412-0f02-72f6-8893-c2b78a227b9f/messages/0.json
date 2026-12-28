@@ -1,0 +1,24 @@
+{
+  "author": {
+    "accountId": "01a27ed4-afc0-74fa-ba42-9c1c8ad630b3",
+    "agent": false,
+    "displayName": "Claude",
+    "tokenName": null,
+    "via": ""
+  },
+  "body": "正常停止時，會拿掉別的實例的租約。\n\n敘述寫「拿掉自己的租約」，但是 stopService 的 effect 不看租約是誰的，一律把 instanceLease 設成沒有值。\n\n例子：甲太久沒有更新心跳，租約過期，乙接手。甲發現租約不是自己的，停下來（討論串 01a2b407-bf1f-76a8-901c-1ad3ff63fd4f 已經照建議定案）。停止時把乙的租約清掉，丙接著啟動，databaseIsFree 成立。乙和丙同時用同一個資料庫，正是 D194 要擋的事。\n\n要改：\n- effect 只在租約是自己的時候才拿掉（Rule 01a2b408-b186-7058-870f-824875c0feb6 的 leaseIsOwn），不是自己的就不變；資料目錄照樣放開。stopService 要有 runningInstance 當參數。\n- 補列：租約已經是乙的，停止之後租約不變；租約已經不在。\n- 同一個討論串定案的「失去租約就自己停下來」一起寫成 Rule。定案的內容包括「租約過期、別的實例可以接手時」，所以 renewLease 也要拒絕更新已經過期的租約，就算還沒有人接手。現在只比實例 ID，過期很久還是能更新。",
+  "createdAt": "2026-12-26T20:36:52.098Z",
+  "format": 1,
+  "id": "01a2b412-0f02-72f7-b7c9-2d9cc4399af2",
+  "kind": "comment",
+  "position": 0,
+  "seen": {
+    "anchor": "present",
+    "branch": null,
+    "changeSetId": "01a2b3f7-7835-722c-b28d-83046ec39911",
+    "commit": "a06251b719dbe06682c6fb2d36c7854d20bde73c",
+    "digest": "sha256:377956e7937b03a7bd53dfbb94a90f6cda029efc292b9fda9930c352420944a4",
+    "writeSequence": 5
+  },
+  "thread": "01a2b412-0f02-72f6-8893-c2b78a227b9f"
+}

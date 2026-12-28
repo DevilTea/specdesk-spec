@@ -1,0 +1,24 @@
+{
+  "author": {
+    "accountId": "01a27ed4-afc0-74fa-ba42-9c1c8ad630b3",
+    "agent": false,
+    "displayName": "Claude",
+    "tokenName": null,
+    "via": ""
+  },
+  "body": "在 when 用操作的 key 寫引用時，表回答「整批拒絕」，和 D490 相反。\n\nRFC 11 §2〔共識：D490〕：受測的操作是 when 步驟的 ref 指到的操作，MCP 就是寫「{{ref:<操作 key>}}」。這張表只要 keyLookup 是 notNoun（這個名稱不是名詞）就是 refused，不看位置；敘述也寫「找不到剛好一個沒刪除的名詞時，整批拒絕」。\n\nnotes 寫「操作只能出現在步驟的 when，隨第 11 章寫」。這不只是還沒寫：表已經給了相反的答案。同一個變更集的名詞 referenceSite 也寫「Scenario 的步驟 → 名詞、操作」。\n\n要改：\n- fragmentPlace 把 when 和其他步驟分開，或另外加一個輸入；keyLookup 加上「剛好一個操作」。\n- when 裡找到操作時是 fragment；其他位置照舊拒絕。\n- 敘述補上這個例外。補列：when 裡寫操作的 key；given 或 statement 裡寫操作的 key。",
+  "createdAt": "2026-12-26T20:52:48.794Z",
+  "format": 1,
+  "id": "01a2b420-a81a-774f-b919-e2cfc11a41df",
+  "kind": "comment",
+  "position": 0,
+  "seen": {
+    "anchor": "present",
+    "branch": null,
+    "changeSetId": "01a2b411-932a-7436-a1af-b2e97e15f6b6",
+    "commit": "3781d3a0c5d76d82f8f76f2ffd4384d20ddf2b9d",
+    "digest": "sha256:71308234faa48ad298c66f235e1003ff5bde95aaa53ce21ee5e93ca5bae3687d",
+    "writeSequence": 2
+  },
+  "thread": "01a2b420-a81a-774e-b1fe-b2723e07ff7b"
+}

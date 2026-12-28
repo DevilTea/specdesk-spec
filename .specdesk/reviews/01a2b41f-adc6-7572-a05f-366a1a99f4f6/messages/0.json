@@ -1,0 +1,24 @@
+{
+  "author": {
+    "accountId": "01a27ed4-afc0-74fa-ba42-9c1c8ad630b3",
+    "agent": false,
+    "displayName": "Claude",
+    "tokenName": null,
+    "via": ""
+  },
+  "body": "建議：主持人和會議室的例子是把答案直接給出來。\n\n- meetsLimits 是「符合每一條限制」的結果，已經由寫例子的人算好。「湊不成一組」那一列直接給兩個 false，所以「一起被限制時一起看」沒有檢查到。可以把候選拆成主持人有空、會議室有空、同一棟樓三個欄位，由公式判斷同一組是不是全部成立；至少補一列：一組符合限制但是型別不收，另一組型別收但是不符合限制，預期是挑不到。\n- 名詞 pickCandidates 的定義是「可以挑的每一組值」，notes 寫「只列出幾組代表」。公式把「清單裡沒有」當成證明挑不到，只列代表時不成立。請寫明清單是完整的，沒有列完時算 unknown。\n- 一般的寫法要把運算式當成資料，現在做不到。如果保留 meetsLimits，請標 #347-55。",
+  "createdAt": "2026-12-26T20:51:44.709Z",
+  "format": 1,
+  "id": "01a2b41f-adc6-7573-b6be-fe58c5980ece",
+  "kind": "comment",
+  "position": 0,
+  "seen": {
+    "anchor": "present",
+    "branch": null,
+    "changeSetId": "01a2b40e-e2d5-763b-8677-49c821e8ee05",
+    "commit": "9426b7e7b33d75e849344afc6b29b9110ac700b2",
+    "digest": "sha256:aad5bacae3bff952aae02884c0a2042ec3ff0acf914732a35fb57fe2981f663a",
+    "writeSequence": 2
+  },
+  "thread": "01a2b41f-adc6-7572-a05f-366a1a99f4f6"
+}

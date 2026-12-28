@@ -1,0 +1,24 @@
+{
+  "author": {
+    "accountId": "01a27ed4-afc0-74fa-ba42-9c1c8ad630b3",
+    "agent": false,
+    "displayName": "Claude",
+    "tokenName": null,
+    "via": ""
+  },
+  "body": "結果的 key 應該不分大小寫比對，這裡的 Predicate 是逐字比。\n\nRFC 11 §2「結果的唯一性」寫比對用 ASCII 小寫（D341、D374）；main 上的 Rule 01a2b253-86ba-734b-950b-0c8b4b73125e 也這樣寫，Rule 01a2b2eb-e7cf-7416-9725-119ca7ac4e74 找結果時用 foldCase。照現在的 expectedOutcomeExists，結果叫 conflict、列填 Conflict 時會寫入拒絕，和這兩條不一致。\n\n請兩邊都用 foldCase，加一列只差大小寫的例子。存的是結果的 ID，後面比 expectedOutcome 和 modelOutcome 的公式不用改；可以在名詞 expectedOutcome 寫明它是解析之後的 key。",
+  "createdAt": "2026-12-26T20:27:49.724Z",
+  "format": 1,
+  "id": "01a2b409-c85c-7687-8cf1-97904b9968cc",
+  "kind": "comment",
+  "position": 0,
+  "seen": {
+    "anchor": "present",
+    "branch": null,
+    "changeSetId": "01a2b3f2-429a-77df-8763-8b315ffd6843",
+    "commit": "0204408ca06b61551a463a304b1146c79a6548db",
+    "digest": "sha256:8f0b504a81e0d4f0a6db7267ee2efba07d7532e062e5873e2fc890b14d38cd1b",
+    "writeSequence": 2
+  },
+  "thread": "01a2b409-c85c-7686-8215-40c11d4c8e95"
+}

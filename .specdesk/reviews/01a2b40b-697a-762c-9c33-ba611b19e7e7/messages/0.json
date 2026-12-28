@@ -1,0 +1,24 @@
+{
+  "author": {
+    "accountId": "01a27ed4-afc0-74fa-ba42-9c1c8ad630b3",
+    "agent": false,
+    "displayName": "Claude",
+    "tokenName": null,
+    "via": ""
+  },
+  "body": "公式自動開串的情況比敘述和 RFC 多三種。\n\n敘述和 RFC 27 §3.1（D152、D302）只有兩種情況會自動開：確認之後上游又被改，或多了另一個上游。同步和改目標時，自動開的是「帶進來的新原因」。\n\n公式 causesToReopen 另外包括下面三種。Scenario 01a2b3f5-c2c5-7386-a607-f41642dbe06e 有對應的三列，標成 derived，但是沒有寫從哪裡推得：\n- 「確認之後改了目標分支」：RFC 只寫確認全部失效。U1 和 R1 這一對不是新原因。\n- 「resolve 了，但是沒有確認內容」：RFC 只寫 merge 前當成沒有確認。\n- 「讀不到確認時的 commit」：RFC 寫的也是 merge 前的判斷，沒有說要自動開串。\n\n後果：改一次目標分支，系統就替每一對舊的確認各開一次新的串並通知，RFC 沒有這個要求。\n\nRule 01a2b3f5-c2c5-737c-a181-b5148e0f0411 有同樣的問題。D152 的標示「已被之後的修改取代」用在上游又被改的項目；改目標分支和讀不到 commit 時沒有「之後的修改」，公式 supersededListings 照樣列出來。\n\n要改：兩個公式只留 RFC 寫的情況，三列的預期跟著改。這三種由人重新開，或 RFC 沒有寫、想問要不要自動開的話，請另外開討論串，不要先寫成需求。",
+  "createdAt": "2026-12-26T20:29:36.506Z",
+  "format": 1,
+  "id": "01a2b40b-697a-762d-969a-05b54d016db1",
+  "kind": "comment",
+  "position": 0,
+  "seen": {
+    "anchor": "present",
+    "branch": null,
+    "changeSetId": "01a2b3ec-2687-71e1-a7f8-ce86c93eae0d",
+    "commit": "1ec38fca4064acc8001fa0e4512bccd5c39bda07",
+    "digest": "sha256:f5760fd9a377b3844bb536c10ddb8d96d5de4c24c849f41c7677c673b2c4a2bd",
+    "writeSequence": 4
+  },
+  "thread": "01a2b40b-697a-762c-9c33-ba611b19e7e7"
+}

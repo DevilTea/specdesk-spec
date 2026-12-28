@@ -1,0 +1,24 @@
+{
+  "author": {
+    "accountId": "01a27ed4-afc0-74fa-ba42-9c1c8ad630b3",
+    "agent": false,
+    "displayName": "Claude",
+    "tokenName": null,
+    "via": ""
+  },
+  "body": "公式把「引用的目標不存在」當成「沒有任何引用」，會拒絕該收的寫入。\n\nstatement 寫的是：when 沒有任何引用卻有結果欄或 after 欄時，寫入拒絕。RFC 11 §2 也是這樣寫（when 沒有任何 ref 片段）。但是 whenReferences 只放指到存在的節點的引用。when 只有一個引用、目標又不存在時，清單是空的，testedOperationCheck 就算出「寫入拒絕」。目標不存在是資料不一致，寫入時不擋（D110、D472）；操作被拿掉之後，連改這個情境的其他地方都會寫不進去。\n\n請改成：\n- stepReferenceKind 或 whenReferences 加上「目標不存在」這一種，清單放每一個引用。\n- 有引用但是沒有一個是操作時照樣是 validate 報 error；只有清單真的是空的才拒絕。\n- 加一列例子：有結果欄，when 只引用一個不存在的節點。",
+  "createdAt": "2026-12-26T20:27:44.817Z",
+  "format": 1,
+  "id": "01a2b409-b531-713f-b745-6b55ffb58202",
+  "kind": "comment",
+  "position": 0,
+  "seen": {
+    "anchor": "present",
+    "branch": null,
+    "changeSetId": "01a2b3f2-429a-77df-8763-8b315ffd6843",
+    "commit": "0204408ca06b61551a463a304b1146c79a6548db",
+    "digest": "sha256:01cecb3eba032464751f6470995de7a451a140ce6816e70e2dd4bf85932d2f1a",
+    "writeSequence": 2
+  },
+  "thread": "01a2b409-b531-713e-919a-48bd5137cf08"
+}

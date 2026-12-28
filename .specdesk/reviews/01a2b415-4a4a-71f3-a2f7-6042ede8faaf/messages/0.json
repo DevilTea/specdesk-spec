@@ -1,0 +1,24 @@
+{
+  "author": {
+    "accountId": "01a27ed4-afc0-74fa-ba42-9c1c8ad630b3",
+    "agent": false,
+    "displayName": "Claude",
+    "tokenName": null,
+    "via": ""
+  },
+  "body": "不擋 merge，22 §4.1 標成已轉移之前要補：\n\n1. 備份的欄位只寫了有哪些，沒有寫值的格式。22 §4.1：每個還沒解的衝突一行「Specdesk-Conflict: <我方版本的 commit> <Workspace 內的路徑>」，那個 commit 也是備份 commit 的 parent（D87、D176）；Specdesk-Sequence 是備份當時的寫入序號（D182）；Source-Commit 也是備份 commit 的 parent（D184）。\n2. 分支合併的 commit 標題（22 §4.1 的例子是「Merge branch '2.0' into main」）沒有寫。\n3. 例子「看一個變更集的 merge commit」的「變更集 merge」那一列標成 requirement，但是沒有 Author 和 Approved-By。變更集不能是空的，所以至少有一位寫入者；請照 22 §4.1 的例子補上這兩行。\n4. 例子「核准怎麼寫進 trailer」沒有「一個分類都沒有」的列，也就是寫成「for -」的那一種。\n5. 給 RFC 的問題：備份的 Specdesk-Title 寫的是變更集標題，但是 RFC 和規格只說名稱裡的換行會清掉，沒有說變更集的標題只能一行。標題帶換行時，第二行會變成備份的另一行 trailer。選項：A. 標題有換行就拒絕（程式現在的做法）；B. 寫進 trailer 時清掉。建議 A，寫在「開變更集要給標題」那條 Rule。",
+  "createdAt": "2026-12-26T20:40:23.882Z",
+  "format": 1,
+  "id": "01a2b415-4a4a-71f4-98dc-393ccf667e04",
+  "kind": "comment",
+  "position": 0,
+  "seen": {
+    "anchor": "present",
+    "branch": null,
+    "changeSetId": "01a2b2d4-f93b-730b-87b6-b9575bb58250",
+    "commit": "07d5833384dca8eb0ae8070e41c6016f2b10e959",
+    "digest": "sha256:8d973f664dc0612023a1a61d0239d071fb98907a5d99044e9dc3f640ddc3b5db",
+    "writeSequence": 6
+  },
+  "thread": "01a2b415-4a4a-71f3-a2f7-6042ede8faaf"
+}
