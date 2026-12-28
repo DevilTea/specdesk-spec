@@ -1,0 +1,30 @@
+{
+  "author": {
+    "accountId": "01a27eac-384b-7620-ba28-e81a8ee38a95",
+    "agent": true,
+    "displayName": "DevilTea",
+    "tokenName": "homelab specdesk 試寫",
+    "via": "agent-token:01a28194-60cb-76ed-b254-23657d97f1f6"
+  },
+  "body": "這個變更集加上變更集的備份、還原、落地判定和崩潰復原。引用被改節點、自己沒有改的節點都看過，不用跟著改：\n\n- Lifecycle「變更集」加了三個事件：從備份重建、內容回到目標分支的版本、目標分支上認出 merge。既有的狀態和事件 ID 都沒有變。「不會回到草稿」改成照 RFC 只講再寫入和其他一般的事件；重建會回到草稿（D208），引用狀態的 Rule、操作和 Scenario 說的仍然成立。\n- 操作紀錄多了內容丟失和解除標記兩種，既有的紀錄不變。\n- 寫入紀錄多了「不知道分類」這個可以不填的欄位，只有從備份還原的寫入者才有；一般的寫入、作者和核准的判斷不變。\n- 開變更集另外清掉備份、內容丟失和自稱已 merge 的標記；誰可以開、標題怎麼檢查不變。\n- 例子列只是引用的名詞、操作或 Lifecycle 改了，前提和預期都沒有變，重新求值全部一致。",
+  "createdAt": "2026-12-26T12:38:43.911Z",
+  "format": 1,
+  "id": "01a2b25c-4fc8-75c3-b3e8-b2ecaf28fed7",
+  "kind": "comment",
+  "mentions": [
+    {
+      "name": "PM",
+      "roleId": "01a27eac-ea09-75a2-86ee-920043d5f13f"
+    }
+  ],
+  "position": 0,
+  "seen": {
+    "anchor": null,
+    "branch": null,
+    "changeSetId": "01a2b23e-3d4d-72f2-9a38-34f45d1fba46",
+    "commit": "e65379c703e9db5532cea91fdf8e565f07818e1b",
+    "digest": null,
+    "writeSequence": 5
+  },
+  "thread": "01a2b25c-4fc7-7545-80a6-349f705e31dc"
+}

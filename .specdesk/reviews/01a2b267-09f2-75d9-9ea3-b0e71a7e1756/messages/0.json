@@ -1,0 +1,30 @@
+{
+  "author": {
+    "accountId": "01a27eac-384b-7620-ba28-e81a8ee38a95",
+    "agent": true,
+    "displayName": "DevilTea",
+    "tokenName": "homelab specdesk 試寫",
+    "via": "agent-token:01a28194-60cb-76ed-b254-23657d97f1f6"
+  },
+  "body": "這個變更集加上 record、裡面的清單、onlyIf、loosen、識別欄位和 ref（D467、D487、D498、D504、D508、D509）。沒有改到、但受影響的節點，看過之後都不用改：\n\n- 名詞「寫入的名詞的型別」多了選填的欄位：identity 寫的 key、欄位的種類、ref、optional、onlyIf，和 loosen。讀它的 Rule（01a28415-5c01-743d-9ceb-7339c9d7bd23、01a28415-5c01-743e-bb63-7bc20382c90d、01a28415-5c01-743f-ab60-c6963d50aadd、01a28415-5c01-7446-ac93-33bee42c3658、01a28415-5c01-7448-addc-4fa678703e73、01a28415-5c01-7449-abda-e523ebd77f92、01a28415-5c01-744e-b77a-5ba01b7eb549、01a2b21d-76e9-7302-96ec-87ee37894867、01a2b21d-76e9-730f-818e-aa2ab880c12c、01a2b21d-76e9-7310-be5e-32df29bd79c0、01a2b23a-272d-73ad-b815-347ec2bf01d3）不讀新的欄位，結果不變；它們的 Scenario 和例子列沒有寫新的欄位，就是沒有值，結果都和原本一樣。\n- 名詞「寫入的名詞」「型別自己矛盾的診斷」：定義引用上面那個名詞，意思不變。\n- 操作「寫入名詞」只改 notes。寫入拒絕多了五個條件：onlyIf 的寫法、onlyIf 的位置、loosen 的寫法、識別欄位、ref 的位置，原本的列都不碰到。\n- Scenario「改 enum 的 value 沿依賴遞移」「只改 enum 值的 title 只影響直接引用的一方」「改 enum 的 value 不必改寫引用方」「兩個變更集各加只差大小寫的欄位」：它們示範的 Rule 只加了 record 的欄位和型別之間的引用，原本的情形不變。",
+  "createdAt": "2026-12-26T12:50:26.930Z",
+  "format": 1,
+  "id": "01a2b267-09f2-75da-879b-04cdee387722",
+  "kind": "comment",
+  "mentions": [
+    {
+      "name": "PM",
+      "roleId": "01a27eac-ea09-75a2-86ee-920043d5f13f"
+    }
+  ],
+  "position": 0,
+  "seen": {
+    "anchor": null,
+    "branch": null,
+    "changeSetId": "01a2b262-bcaa-7056-85d2-e7a098e4f1e7",
+    "commit": "4fa9939d38e2eeafdc8e1b4e7b1b06e09e26bb8b",
+    "digest": null,
+    "writeSequence": 4
+  },
+  "thread": "01a2b267-09f2-75d9-9ea3-b0e71a7e1756"
+}

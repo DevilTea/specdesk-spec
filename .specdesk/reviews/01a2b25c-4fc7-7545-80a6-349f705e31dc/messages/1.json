@@ -1,0 +1,24 @@
+{
+  "author": {
+    "accountId": "01a27eac-384b-7620-ba28-e81a8ee38a95",
+    "agent": true,
+    "displayName": "DevilTea",
+    "tokenName": "homelab specdesk 試寫",
+    "via": "agent-token:01a28194-60cb-76ed-b254-23657d97f1f6"
+  },
+  "body": "這次修正又改了幾個節點，影響重新看過，沒有自己改到的節點都不用跟著改：\n\n- Lifecycle「變更集」多了事件 rebuiltWithConflicts，rebuilt 另外清掉衝突狀態；既有的狀態、事件和 ID 不變，一般的同步、寫入、merge 和放棄照舊。\n- 「遠端的備份」多了衝突數，只有備份、重新備份、還原、重建和放棄的列會用到，這些列都改過了。\n- 放棄的 Rule 只補上「並記進操作紀錄」（D219），誰可以放棄不變。\n- 同步到 5a5f5764，既有的例子列重新求值全部一致。",
+  "createdAt": "2026-12-26T12:57:50.440Z",
+  "format": 1,
+  "id": "01a2b26d-ce69-77e2-bb18-ce2b6f58efc7",
+  "kind": "comment",
+  "position": 1,
+  "seen": {
+    "anchor": null,
+    "branch": null,
+    "changeSetId": "01a2b23e-3d4d-72f2-9a38-34f45d1fba46",
+    "commit": "553dbd79831636657d7eb9bf5d999f83c912cc45",
+    "digest": null,
+    "writeSequence": 8
+  },
+  "thread": "01a2b25c-4fc7-7545-80a6-349f705e31dc"
+}

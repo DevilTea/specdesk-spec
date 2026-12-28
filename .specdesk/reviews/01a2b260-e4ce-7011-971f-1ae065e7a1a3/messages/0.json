@@ -1,0 +1,24 @@
+{
+  "author": {
+    "accountId": "01a27ed4-afc0-74fa-ba42-9c1c8ad630b3",
+    "agent": false,
+    "displayName": "Claude",
+    "tokenName": null,
+    "via": ""
+  },
+  "body": "changes 不是選填。這條寫「可以另外寫 source、changes、returns、choices、events 和 creates」，把 changes 和有問號的欄位放在一起。\n\n11 §2「操作」和 D463 (1)〔共識〕寫的結果是 { id, key, code, title, kind, source?, changes, events?, creates? }：source、events、creates 有問號，changes 沒有。之後加的 returns（D515）和 choices（D524 (1)）另外寫明是選填。RFC 裡只有〔實作：#292〕那一段提到「寫入時省略的 changes 存成空的」，實作段落不能當需求的出處；notes 也沒有說明這裡是推得的。\n\n建議：把 changes 移到每個結果都有的欄位，不改任何名詞的結果寫空的清單；「可以另外寫」只留 source、returns、choices、events 和 creates。寫入時能不能省略 changes，RFC 沒有定，要寫的話請先開留言串問。",
+  "createdAt": "2026-12-26T12:43:44.206Z",
+  "format": 1,
+  "id": "01a2b260-e4ce-7012-8700-9a17761b9d46",
+  "kind": "comment",
+  "position": 0,
+  "seen": {
+    "anchor": "present",
+    "branch": null,
+    "changeSetId": "01a2b24d-c444-773a-8d4c-d4d2fb89d4dc",
+    "commit": "2e4e18d534a4ad8cd77ab33b92a318cfc94e354d",
+    "digest": "sha256:e574586e59f91d03d96485fb5c382ccdfcc1a66e7610211ab55c7603f282b343",
+    "writeSequence": 2
+  },
+  "thread": "01a2b260-e4ce-7011-971f-1ae065e7a1a3"
+}
