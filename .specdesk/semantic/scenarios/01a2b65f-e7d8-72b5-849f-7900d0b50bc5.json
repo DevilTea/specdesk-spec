@@ -1,0 +1,141 @@
+{
+  "demonstrates": [
+    "01a28461-30fd-7359-8339-95ec5d4e360e"
+  ],
+  "examples": {
+    "expects": [
+      {
+        "id": "01a2b660-3130-7587-b725-c0c1670a940e",
+        "source": {
+          "predicate": "01a2b660-2991-7149-8334-44ba4b828ed3"
+        }
+      }
+    ],
+    "inputs": [
+      {
+        "id": "01a2b660-3130-7586-8bd9-6da4676bd5fb",
+        "source": {
+          "noun": "01a2b65f-e7d8-72a1-9dd1-85b88d1c0605"
+        }
+      }
+    ],
+    "rows": [
+      {
+        "expect": {
+          "01a2b660-3130-7587-b725-c0c1670a940e": true
+        },
+        "id": "01a2b660-3130-7588-9f71-bc9abf0bc8e6",
+        "source": "requirement",
+        "title": "重試過兩次",
+        "values": {
+          "01a2b660-3130-7586-8bd9-6da4676bd5fb": [
+            {
+              "01a2b65f-e8d1-7234-bc6e-dcf002975b04": "push",
+              "01a2b65f-e8d1-7235-a1e4-23be397f324a": false,
+              "01a2b65f-e8d1-7236-a92e-5f0196f7f3ae": true,
+              "01a2b65f-e8d1-7237-8f70-0260e3bd1db8": "0",
+              "01a2b65f-e8d1-7238-8459-f211ddd44eeb": "0"
+            },
+            {
+              "01a2b65f-e8d1-7234-bc6e-dcf002975b04": "retries",
+              "01a2b65f-e8d1-7235-a1e4-23be397f324a": true,
+              "01a2b65f-e8d1-7236-a92e-5f0196f7f3ae": true,
+              "01a2b65f-e8d1-7237-8f70-0260e3bd1db8": "2",
+              "01a2b65f-e8d1-7238-8459-f211ddd44eeb": "3"
+            }
+          ]
+        }
+      },
+      {
+        "expect": {
+          "01a2b660-3130-7587-b725-c0c1670a940e": false
+        },
+        "id": "01a2b660-3130-7589-a348-0c15d3b0bcfc",
+        "source": "requirement",
+        "title": "重試過三次",
+        "values": {
+          "01a2b660-3130-7586-8bd9-6da4676bd5fb": [
+            {
+              "01a2b65f-e8d1-7234-bc6e-dcf002975b04": "push",
+              "01a2b65f-e8d1-7235-a1e4-23be397f324a": false,
+              "01a2b65f-e8d1-7236-a92e-5f0196f7f3ae": true,
+              "01a2b65f-e8d1-7237-8f70-0260e3bd1db8": "0",
+              "01a2b65f-e8d1-7238-8459-f211ddd44eeb": "0"
+            },
+            {
+              "01a2b65f-e8d1-7234-bc6e-dcf002975b04": "retries",
+              "01a2b65f-e8d1-7235-a1e4-23be397f324a": true,
+              "01a2b65f-e8d1-7236-a92e-5f0196f7f3ae": true,
+              "01a2b65f-e8d1-7237-8f70-0260e3bd1db8": "3",
+              "01a2b65f-e8d1-7238-8459-f211ddd44eeb": "3"
+            }
+          ]
+        }
+      },
+      {
+        "expect": {
+          "01a2b660-3130-7587-b725-c0c1670a940e": false
+        },
+        "id": "01a2b660-3130-758a-becc-cb7a1bf42169",
+        "source": "requirement",
+        "title": "推送的 member 不收",
+        "values": {
+          "01a2b660-3130-7586-8bd9-6da4676bd5fb": [
+            {
+              "01a2b65f-e8d1-7234-bc6e-dcf002975b04": "push",
+              "01a2b65f-e8d1-7235-a1e4-23be397f324a": false,
+              "01a2b65f-e8d1-7236-a92e-5f0196f7f3ae": false,
+              "01a2b65f-e8d1-7237-8f70-0260e3bd1db8": "0",
+              "01a2b65f-e8d1-7238-8459-f211ddd44eeb": "0"
+            },
+            {
+              "01a2b65f-e8d1-7234-bc6e-dcf002975b04": "retries",
+              "01a2b65f-e8d1-7235-a1e4-23be397f324a": true,
+              "01a2b65f-e8d1-7236-a92e-5f0196f7f3ae": true,
+              "01a2b65f-e8d1-7237-8f70-0260e3bd1db8": "0",
+              "01a2b65f-e8d1-7238-8459-f211ddd44eeb": "3"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "given": [
+    {
+      "text": [
+        {
+          "ref": "01a28461-30fd-733a-8beb-3c96a044f965"
+        },
+        {
+          "text": "「推送」的公開事件「重試」同時送給推送的 member 和計數器 retries"
+        }
+      ]
+    }
+  ],
+  "id": "01a2b65f-e7d8-72b5-849f-7900d0b50bc5",
+  "then": [
+    {
+      "text": [
+        {
+          "text": "「重試」可用："
+        },
+        {
+          "value": "01a2b660-3130-7587-b725-c0c1670a940e"
+        }
+      ]
+    }
+  ],
+  "title": "「重試」什麼時候可用",
+  "when": [
+    {
+      "text": [
+        {
+          "text": "目的地現在是 "
+        },
+        {
+          "value": "01a2b660-3130-7586-8bd9-6da4676bd5fb"
+        }
+      ]
+    }
+  ]
+}

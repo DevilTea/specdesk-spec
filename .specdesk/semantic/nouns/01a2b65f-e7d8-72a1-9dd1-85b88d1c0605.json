@@ -1,0 +1,64 @@
+{
+  "definition": [
+    {
+      "text": "一個"
+    },
+    {
+      "ref": "01a28461-30fd-733c-803e-ec2dcbad7113"
+    },
+    {
+      "text": "同時送給的每個 member，和它現在的情形。"
+    }
+  ],
+  "id": "01a2b65f-e7d8-72a1-9dd1-85b88d1c0605",
+  "key": "eventDestinations",
+  "notes": "這裡的計數器，收到這個事件就加一。會歸零的計數器收到歸零的事件時，當成一般的 member。 現在的狀態收不收由例子列直接給，沒有從 Lifecycle 的轉換算。根是 FSM 時沒有 member，放的是根自己那一筆，所以不會是空的。",
+  "title": "公開事件的目的地",
+  "type": {
+    "fields": [
+      {
+        "id": "01a2b65f-e8d1-7234-bc6e-dcf002975b04",
+        "key": "member",
+        "title": "member",
+        "type": {
+          "type": "text"
+        }
+      },
+      {
+        "id": "01a2b65f-e8d1-7235-a1e4-23be397f324a",
+        "key": "isCounter",
+        "title": "是計數器",
+        "type": {
+          "type": "boolean"
+        }
+      },
+      {
+        "id": "01a2b65f-e8d1-7236-a92e-5f0196f7f3ae",
+        "key": "accepts",
+        "title": "現在的狀態收這個事件",
+        "type": {
+          "type": "boolean"
+        }
+      },
+      {
+        "id": "01a2b65f-e8d1-7237-8f70-0260e3bd1db8",
+        "key": "counted",
+        "title": "計數器現在的次數；不是計數器時是 0",
+        "type": {
+          "min": "0",
+          "type": "integer"
+        }
+      },
+      {
+        "id": "01a2b65f-e8d1-7238-8459-f211ddd44eeb",
+        "key": "limit",
+        "title": "計數器的上限；不是計數器時是 0",
+        "type": {
+          "min": "0",
+          "type": "integer"
+        }
+      }
+    ],
+    "type": "list"
+  }
+}

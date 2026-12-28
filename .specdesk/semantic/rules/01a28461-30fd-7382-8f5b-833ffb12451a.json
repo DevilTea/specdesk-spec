@@ -1,6 +1,144 @@
 {
+  "expression": {
+    "formulas": {
+      "01a2b660-2991-7147-a4da-bc67eca7af4c": {
+        "expression": {
+          "as": "c",
+          "list": "01a2b65f-e7d7-74ad-8c35-b7fdc1003610",
+          "of": {
+            "record": {
+              "01a2b660-2994-77c9-bef5-e6f285305826": {
+                "field": "01a2b65f-e8d0-780d-95bf-ba59db8b155e",
+                "of": "c"
+              },
+              "01a2b660-2994-77ca-bcbf-c7ce7ebb3436": {
+                "args": [
+                  {
+                    "as": "p",
+                    "first": true,
+                    "list": {
+                      "field": "01a2b65f-e8d0-780e-a7f4-f2b2eb7a5cbb",
+                      "of": "c"
+                    },
+                    "of": {
+                      "field": "01a2b65f-e8d0-780f-abd6-95cd628b248c",
+                      "of": "p"
+                    },
+                    "op": "collect",
+                    "where": {
+                      "args": [
+                        {
+                          "as": "q",
+                          "holds": {
+                            "args": [
+                              {
+                                "position": "p"
+                              },
+                              {
+                                "position": "q"
+                              }
+                            ],
+                            "op": "lt"
+                          },
+                          "list": {
+                            "field": "01a2b65f-e8d0-780e-a7f4-f2b2eb7a5cbb",
+                            "of": "c"
+                          },
+                          "op": "exists"
+                        }
+                      ],
+                      "op": "not"
+                    }
+                  },
+                  {
+                    "field": "01a2b65f-e8d0-780d-95bf-ba59db8b155e",
+                    "of": "c"
+                  }
+                ],
+                "op": "coalesce"
+              }
+            }
+          },
+          "op": "collect",
+          "where": {
+            "args": [
+              {
+                "as": "x",
+                "holds": {
+                  "as": "y",
+                  "holds": {
+                    "args": [
+                      {
+                        "as": "z",
+                        "list": {
+                          "field": "01a2b65f-e8d0-780e-a7f4-f2b2eb7a5cbb",
+                          "of": "x"
+                        },
+                        "op": "count",
+                        "where": {
+                          "args": [
+                            {
+                              "field": "01a2b65f-e8d0-780f-abd6-95cd628b248c",
+                              "of": "z"
+                            },
+                            {
+                              "field": "01a2b65f-e8d0-780f-abd6-95cd628b248c",
+                              "of": "y"
+                            }
+                          ],
+                          "op": "eq"
+                        }
+                      },
+                      {
+                        "literal": {
+                          "type": "integer",
+                          "value": "2"
+                        }
+                      }
+                    ],
+                    "op": "gte"
+                  },
+                  "list": {
+                    "field": "01a2b65f-e8d0-780e-a7f4-f2b2eb7a5cbb",
+                    "of": "x"
+                  },
+                  "op": "exists"
+                },
+                "list": "01a2b65f-e7d7-74ad-8c35-b7fdc1003610",
+                "op": "exists"
+              }
+            ],
+            "op": "not"
+          }
+        },
+        "key": "foldedInto",
+        "title": "折疊檢視裡，每個狀態落在哪裡；沒有折疊檢視時是空的",
+        "type": {
+          "fields": [
+            {
+              "id": "01a2b660-2994-77c9-bef5-e6f285305826",
+              "key": "state",
+              "title": "狀態",
+              "type": {
+                "type": "text"
+              }
+            },
+            {
+              "id": "01a2b660-2994-77ca-bcbf-c7ce7ebb3436",
+              "key": "into",
+              "title": "落在哪個狀態",
+              "type": {
+                "type": "text"
+              }
+            }
+          ],
+          "type": "list"
+        }
+      }
+    }
+  },
   "id": "01a28461-30fd-7382-8f5b-833ffb12451a",
-  "notes": "出處：11 §7.2〔推得：D300、D301、D323〕（照原本的語意搬進新格式），D301。",
+  "notes": "出處：11 §7.2〔推得：D300、D301、D323〕（照原本的語意搬進新格式），D301。 有沒有鏈見 Rule 01a28461-30fd-7383-8ab5-eafcf3badd8a 的公式 foldFinding。",
   "parent": "01a28461-30fd-736b-b165-c39e16e78367",
   "rank": "aM",
   "statement": [

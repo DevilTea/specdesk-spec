@@ -1,4 +1,73 @@
 {
+  "expression": {
+    "formulas": {
+      "01a2b660-2991-714d-af2e-b2eaa0c56aff": {
+        "expression": {
+          "as": "e",
+          "list": "01a2b65f-e7d8-72a8-9683-363190ae338c",
+          "of": {
+            "record": {
+              "01a2b660-2994-77cb-bcee-2fdc7997492a": {
+                "field": "01a2b660-0cc0-7780-9655-adee2155ba25",
+                "of": "e"
+              }
+            }
+          },
+          "op": "collect",
+          "where": {
+            "args": [
+              {
+                "args": [
+                  {
+                    "field": "01a2b660-0cc0-7781-8e4e-01de5e93aecc",
+                    "of": "e"
+                  },
+                  {
+                    "literal": {
+                      "type": "boolean",
+                      "value": false
+                    }
+                  }
+                ],
+                "op": "eq"
+              },
+              {
+                "args": [
+                  {
+                    "field": "01a2b660-0cc0-7782-9bca-adb676710c55",
+                    "of": "e"
+                  },
+                  {
+                    "literal": {
+                      "type": "boolean",
+                      "value": false
+                    }
+                  }
+                ],
+                "op": "eq"
+              }
+            ],
+            "op": "all"
+          }
+        },
+        "key": "eventsWithoutRule",
+        "title": "要回報的條件事件",
+        "type": {
+          "fields": [
+            {
+              "id": "01a2b660-2994-77cb-bcee-2fdc7997492a",
+              "key": "event",
+              "title": "事件",
+              "type": {
+                "type": "text"
+              }
+            }
+          ],
+          "type": "list"
+        }
+      }
+    }
+  },
   "id": "01a28463-11fd-7545-9752-ee10200568a1",
   "notes": "出處：11 §7.3「細節」〔推得：D110、D250〕。",
   "parent": "01a28463-11fd-752f-9883-4bc4cfd35ab4",

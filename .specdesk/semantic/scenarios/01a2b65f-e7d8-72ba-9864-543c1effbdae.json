@@ -1,0 +1,108 @@
+{
+  "demonstrates": [
+    "01a28463-11fd-7545-9752-ee10200568a1"
+  ],
+  "examples": {
+    "expects": [
+      {
+        "id": "01a2b660-3131-73e6-8733-5f06bcf7ffaf",
+        "source": {
+          "formula": "01a2b660-2991-714d-af2e-b2eaa0c56aff"
+        }
+      }
+    ],
+    "inputs": [
+      {
+        "id": "01a2b660-3131-73e5-acf4-37fd9b195c1c",
+        "source": {
+          "noun": "01a2b65f-e7d8-72a8-9683-363190ae338c"
+        }
+      }
+    ],
+    "rows": [
+      {
+        "expect": {
+          "01a2b660-3131-73e6-8733-5f06bcf7ffaf": [
+            {
+              "01a2b660-2994-77cb-bcee-2fdc7997492a": "refundApproved"
+            }
+          ]
+        },
+        "id": "01a2b660-3131-73e7-bb62-5924975aee19",
+        "source": "requirement",
+        "title": "「舊訂單」已軟刪除",
+        "values": {
+          "01a2b660-3131-73e5-acf4-37fd9b195c1c": [
+            {
+              "01a2b660-0cc0-7780-9655-adee2155ba25": "paymentAccepted",
+              "01a2b660-0cc0-7781-8e4e-01de5e93aecc": false,
+              "01a2b660-0cc0-7782-9bca-adb676710c55": true
+            },
+            {
+              "01a2b660-0cc0-7780-9655-adee2155ba25": "refundApproved",
+              "01a2b660-0cc0-7781-8e4e-01de5e93aecc": false,
+              "01a2b660-0cc0-7782-9bca-adb676710c55": false
+            },
+            {
+              "01a2b660-0cc0-7780-9655-adee2155ba25": "ship",
+              "01a2b660-0cc0-7781-8e4e-01de5e93aecc": true,
+              "01a2b660-0cc0-7782-9bca-adb676710c55": false
+            }
+          ]
+        }
+      },
+      {
+        "expect": {
+          "01a2b660-3131-73e6-8733-5f06bcf7ffaf": []
+        },
+        "id": "01a2b660-3131-73e8-b253-392aca4d4a56",
+        "source": "derived",
+        "title": "都有 Rule",
+        "values": {
+          "01a2b660-3131-73e5-acf4-37fd9b195c1c": [
+            {
+              "01a2b660-0cc0-7780-9655-adee2155ba25": "paymentAccepted",
+              "01a2b660-0cc0-7781-8e4e-01de5e93aecc": false,
+              "01a2b660-0cc0-7782-9bca-adb676710c55": true
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "given": [
+    {
+      "text": [
+        {
+          "text": "條件事件有 "
+        },
+        {
+          "value": "01a2b660-3131-73e5-acf4-37fd9b195c1c"
+        }
+      ]
+    }
+  ],
+  "id": "01a2b65f-e7d8-72ba-9864-543c1effbdae",
+  "then": [
+    {
+      "text": [
+        {
+          "text": "沒有 condition Rule 而要回報的是 "
+        },
+        {
+          "value": "01a2b660-3131-73e6-8733-5f06bcf7ffaf"
+        }
+      ]
+    }
+  ],
+  "title": "已軟刪除的 Lifecycle 的條件事件",
+  "when": [
+    {
+      "text": [
+        {
+          "text": "執行 validate"
+        }
+      ]
+    }
+  ]
+}

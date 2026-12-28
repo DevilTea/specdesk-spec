@@ -1,6 +1,59 @@
 {
+  "anchors": [
+    {
+      "kind": "effect",
+      "operationId": "01a2b65f-e7d7-74a9-9688-c70f2ea9b9fa",
+      "outcome": "01a2b65f-e8d0-77ec-a7a7-4472ba2358fc"
+    }
+  ],
+  "expression": {
+    "effects": [
+      {
+        "outcome": "01a2b65f-e8d0-77ec-a7a7-4472ba2358fc",
+        "set": {
+          "01a2b65f-e7d7-74a2-8d78-8595647dd3bb": {
+            "formula": "01a2b660-2991-7143-a0fc-3e4f24de6d2c"
+          }
+        }
+      }
+    ],
+    "formulas": {
+      "01a2b660-2991-7143-a0fc-3e4f24de6d2c": {
+        "expression": {
+          "as": "e",
+          "list": "01a2b65f-e7d7-74a1-a93f-78be855ff1a2",
+          "of": {
+            "record": {
+              "01a2b65f-e8cf-702f-a919-1c086979d347": {
+                "field": "01a2b65f-e8cf-702b-8030-db98fa158ff8",
+                "of": "e"
+              },
+              "01a2b65f-e8cf-7030-9879-40db5b20a07e": {
+                "field": "01a2b65f-e8cf-702c-ab6c-29905a11286c",
+                "of": "e"
+              },
+              "01a2b65f-e8cf-7031-9a74-b9d4ccb3725c": {
+                "field": "01a2b65f-e8cf-702d-a7d0-97b03627e858",
+                "of": "e"
+              },
+              "01a2b65f-e8cf-7032-8574-0f548d536654": {
+                "field": "01a2b65f-e8cf-702e-b2b3-c8ec94054d7b",
+                "of": "e"
+              }
+            }
+          },
+          "op": "collect"
+        },
+        "key": "elementsAfterWrite",
+        "title": "寫入之後存下的元素",
+        "type": {
+          "noun": "01a2b65f-e7d7-74a2-8d78-8595647dd3bb"
+        }
+      }
+    }
+  },
   "id": "01a28463-11fc-7068-a301-e8f56687a701",
-  "notes": "出處：11 §7.2〔共識：D342〕。被移除的元素還被引用時照 Feature「Lifecycle 錨點」的「元素被刪掉時」處理。",
+  "notes": "出處：11 §7.2〔共識：D342〕。被移除的元素還被引用時照 Feature「Lifecycle 錨點」的「元素被刪掉時」處理。 寫入拒絕時，存下的不變：一批是一個交易（24 §1，D67）。每個元素用哪個 ID，見下一條。",
   "parent": "01a28463-11fc-7065-a65e-352b67694e85",
   "rank": "a2",
   "statement": [

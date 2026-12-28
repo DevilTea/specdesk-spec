@@ -1,0 +1,109 @@
+{
+  "demonstrates": [
+    "01a28461-30fd-7379-83e0-3c4b901f18a8"
+  ],
+  "examples": {
+    "expects": [
+      {
+        "id": "01a2b660-312f-713a-9730-0f4f2de45e3c",
+        "source": {
+          "predicate": "01a2b660-2991-7144-8e34-4a89f6eb396d"
+        }
+      }
+    ],
+    "inputs": [
+      {
+        "id": "01a2b660-312f-7138-b3d0-800c52d0e261",
+        "source": {
+          "noun": "01a2b65f-e7d7-74aa-8978-b44bdf40068d"
+        }
+      },
+      {
+        "id": "01a2b660-312f-7139-a712-5f4ec00a58da",
+        "source": {
+          "noun": "01a2b65f-e7d7-74ab-b8c9-00d51beb5f69"
+        }
+      }
+    ],
+    "rows": [
+      {
+        "expect": {
+          "01a2b660-312f-713a-9730-0f4f2de45e3c": true
+        },
+        "id": "01a2b660-312f-713b-893e-1ba2777aa31f",
+        "source": "requirement",
+        "title": "根是合成，寫了 inner",
+        "values": {
+          "01a2b660-312f-7138-b3d0-800c52d0e261": true,
+          "01a2b660-312f-7139-a712-5f4ec00a58da": [
+            {
+              "01a2b65f-e8d0-77fe-b118-a5265c6a3f19": "inner"
+            }
+          ]
+        }
+      },
+      {
+        "expect": {
+          "01a2b660-312f-713a-9730-0f4f2de45e3c": false
+        },
+        "id": "01a2b660-312f-713c-a7e8-d37fd0083044",
+        "source": "requirement",
+        "title": "根是合成，FSM 只被 inner 用，還是要寫",
+        "values": {
+          "01a2b660-312f-7138-b3d0-800c52d0e261": true,
+          "01a2b660-312f-7139-a712-5f4ec00a58da": []
+        }
+      },
+      {
+        "expect": {
+          "01a2b660-312f-713a-9730-0f4f2de45e3c": true
+        },
+        "id": "01a2b660-312f-713d-b3df-78a79bec845c",
+        "source": "requirement",
+        "title": "根是 FSM，不用寫",
+        "values": {
+          "01a2b660-312f-7138-b3d0-800c52d0e261": false,
+          "01a2b660-312f-7139-a712-5f4ec00a58da": []
+        }
+      }
+    ]
+  },
+  "given": [
+    {
+      "text": [
+        {
+          "text": "根是合成："
+        },
+        {
+          "value": "01a2b660-312f-7138-b3d0-800c52d0e261"
+        }
+      ]
+    }
+  ],
+  "id": "01a2b65f-e7d8-72b0-8dc8-f7dee588399d",
+  "then": [
+    {
+      "text": [
+        {
+          "text": "寫了 member 路徑，或不用寫："
+        },
+        {
+          "value": "01a2b660-312f-713a-9730-0f4f2de45e3c"
+        }
+      ]
+    }
+  ],
+  "title": "狀態引用有沒有寫 member 路徑",
+  "when": [
+    {
+      "text": [
+        {
+          "text": "Rule 錨定狀態 done，member 路徑是 "
+        },
+        {
+          "value": "01a2b660-312f-7139-a712-5f4ec00a58da"
+        }
+      ]
+    }
+  ]
+}

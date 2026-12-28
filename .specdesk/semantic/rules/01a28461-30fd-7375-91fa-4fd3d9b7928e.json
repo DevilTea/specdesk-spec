@@ -1,6 +1,87 @@
 {
+  "anchors": [
+    {
+      "kind": "condition",
+      "operationId": "01a2b65f-e7d7-74a9-9688-c70f2ea9b9fa",
+      "outcome": "01a2b65f-e8d0-77eb-8194-964aa0034216",
+      "predicate": "01a2b660-2991-713e-a054-6e961f433452"
+    }
+  ],
+  "expression": {
+    "predicates": {
+      "01a2b660-2991-713e-a054-6e961f433452": {
+        "key": "elementKeysAreDistinct",
+        "predicate": {
+          "as": "a",
+          "holds": {
+            "args": [
+              {
+                "as": "b",
+                "list": "01a2b65f-e7d7-74a1-a93f-78be855ff1a2",
+                "op": "count",
+                "where": {
+                  "args": [
+                    {
+                      "args": [
+                        {
+                          "field": "01a2b65f-e8cf-702c-ab6c-29905a11286c",
+                          "of": "b"
+                        },
+                        {
+                          "field": "01a2b65f-e8cf-702c-ab6c-29905a11286c",
+                          "of": "a"
+                        }
+                      ],
+                      "op": "eq"
+                    },
+                    {
+                      "args": [
+                        {
+                          "field": "01a2b65f-e8cf-702d-a7d0-97b03627e858",
+                          "of": "b"
+                        },
+                        {
+                          "field": "01a2b65f-e8cf-702d-a7d0-97b03627e858",
+                          "of": "a"
+                        }
+                      ],
+                      "op": "eq"
+                    },
+                    {
+                      "args": [
+                        {
+                          "field": "01a2b65f-e8cf-702e-b2b3-c8ec94054d7b",
+                          "of": "b"
+                        },
+                        {
+                          "field": "01a2b65f-e8cf-702e-b2b3-c8ec94054d7b",
+                          "of": "a"
+                        }
+                      ],
+                      "op": "eq"
+                    }
+                  ],
+                  "op": "all"
+                }
+              },
+              {
+                "literal": {
+                  "type": "integer",
+                  "value": "1"
+                }
+              }
+            ],
+            "op": "eq"
+          },
+          "list": "01a2b65f-e7d7-74a1-a93f-78be855ff1a2",
+          "op": "forall"
+        },
+        "title": "同一個範圍、同一種元素的 key 不重複"
+      }
+    }
+  },
   "id": "01a28461-30fd-7375-91fa-4fd3d9b7928e",
-  "notes": "出處：11 §7.2「key 的範圍」〔推得：D250、D323〕。試作的變更集模型就有同名的 member 和事件。key 不在名詞、公式的名稱空間裡（Rule 01a28416-f7d6-7362-a0a6-2dc6a3fdfc2d）。",
+  "notes": "出處：11 §7.2「key 的範圍」〔推得：D250、D323〕。試作的變更集模型就有同名的 member 和事件。key 不在名詞、公式的名稱空間裡（Rule 01a28416-f7d6-7362-a0a6-2dc6a3fdfc2d）。 重複時寫入拒絕：同一個資源裡的重複（D472）。",
   "parent": "01a28461-30fd-736b-b165-c39e16e78367",
   "rank": "a9",
   "statement": [
@@ -14,7 +95,7 @@
       "ref": "01a28461-30fd-733a-8beb-3c96a044f965"
     },
     {
-      "text": " 內，member 在同一個合成內，狀態在同一台 FSM 內，事件、signal、observable 和 assertion 各自在同一台機器內；不同種類的元素可以同 key。"
+      "text": " 內，member 在同一個合成內，狀態在同一台 FSM 內，事件、signal、observable 和 assertion 各自在同一台機器內；不同種類的元素可以同 key。重複時，寫入拒絕。"
     }
   ]
 }

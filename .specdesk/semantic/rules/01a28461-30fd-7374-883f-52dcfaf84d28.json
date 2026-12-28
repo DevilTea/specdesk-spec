@@ -1,4 +1,35 @@
 {
+  "anchors": [
+    {
+      "kind": "condition",
+      "operationId": "01a2b65f-e7d7-74a9-9688-c70f2ea9b9fa",
+      "outcome": "01a2b65f-e8d0-77eb-8194-964aa0034216",
+      "predicate": "01a2b660-2991-713d-a2ec-9cc84bd5f536"
+    }
+  ],
+  "expression": {
+    "predicates": {
+      "01a2b660-2991-713d-a2ec-9cc84bd5f536": {
+        "key": "elementKeysAreWellFormed",
+        "predicate": {
+          "as": "e",
+          "holds": {
+            "args": [
+              {
+                "field": "01a2b65f-e8cf-702e-b2b3-c8ec94054d7b",
+                "of": "e"
+              }
+            ],
+            "op": "matches",
+            "pattern": "[a-z][A-Za-z0-9]*"
+          },
+          "list": "01a2b65f-e7d7-74a1-a93f-78be855ff1a2",
+          "op": "forall"
+        },
+        "title": "key 是小寫字母開頭的 camelCase"
+      }
+    }
+  },
   "id": "01a28461-30fd-7374-883f-52dcfaf84d28",
   "notes": "出處：11 §7.2「名稱」〔共識：D250〕，套用到所有元素〔推得：D250、D323〕；形狀不對是 A 級（D472），照 Rule 01a28417-9ea6-7657-bc78-f2b353a46510 寫入拒絕。中文放在 title 和敘述。",
   "parent": "01a28461-30fd-736b-b165-c39e16e78367",

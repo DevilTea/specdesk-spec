@@ -1,4 +1,55 @@
 {
+  "decisionTable": {
+    "hitPolicy": "unique",
+    "id": "01a2b660-29d6-7484-86c2-c9774564842c",
+    "inputs": [
+      {
+        "id": "01a2b660-29d6-7485-992c-5462f1437e7d",
+        "source": {
+          "noun": "01a2b65f-e7d8-729f-ab84-68ef3e87e84c"
+        }
+      }
+    ],
+    "key": "importedNecessary",
+    "outputs": [
+      {
+        "id": "01a2b660-29d6-7486-aaac-00b9dcae3f35",
+        "key": "necessary",
+        "title": "necessary",
+        "type": {
+          "type": "boolean"
+        }
+      }
+    ],
+    "rules": [
+      {
+        "id": "01a2b660-29d6-7487-88c7-7347b5d1e235",
+        "key": "marked",
+        "then": {
+          "01a2b660-29d6-7486-aaac-00b9dcae3f35": true
+        },
+        "when": {
+          "01a2b660-29d6-7485-992c-5462f1437e7d": "01a2b65f-e8d1-722f-9b1e-22ce24edeb65"
+        }
+      },
+      {
+        "id": "01a2b660-29d6-7488-aa62-82ba5fa6bcb8",
+        "key": "notMarked",
+        "then": {
+          "01a2b660-29d6-7486-aaac-00b9dcae3f35": false
+        },
+        "when": {
+          "01a2b660-29d6-7485-992c-5462f1437e7d": "01a2b65f-e8d1-7230-9972-f47f4e284eff"
+        },
+        "why": [
+          {
+            "text": "舊格式只有明確標成必要的才算必要。"
+          }
+        ]
+      }
+    ],
+    "title": "匯入之後的 necessary"
+  },
   "id": "01a28461-30fd-7384-bc1a-6d6f6d10bde4",
   "notes": "出處：11 §7.2「舊格式的匯入」〔推得：D277、D323〕：舊格式只有明確標成必要的才算必要。",
   "parent": "01a28461-30fd-736b-b165-c39e16e78367",

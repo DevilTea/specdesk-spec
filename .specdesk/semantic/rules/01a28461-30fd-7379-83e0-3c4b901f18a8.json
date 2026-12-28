@@ -1,6 +1,48 @@
 {
+  "expression": {
+    "predicates": {
+      "01a2b660-2991-7144-8e34-4a89f6eb396d": {
+        "key": "statePathIsWritten",
+        "predicate": {
+          "args": [
+            {
+              "args": [
+                {
+                  "noun": "01a2b65f-e7d7-74aa-8978-b44bdf40068d"
+                },
+                {
+                  "literal": {
+                    "type": "boolean",
+                    "value": false
+                  }
+                }
+              ],
+              "op": "eq"
+            },
+            {
+              "args": [
+                {
+                  "list": "01a2b65f-e7d7-74ab-b8c9-00d51beb5f69",
+                  "op": "count"
+                },
+                {
+                  "literal": {
+                    "type": "integer",
+                    "value": "1"
+                  }
+                }
+              ],
+              "op": "gte"
+            }
+          ],
+          "op": "any"
+        },
+        "title": "根是合成時寫了 member 路徑"
+      }
+    }
+  },
   "id": "01a28461-30fd-7379-83e0-3c4b901f18a8",
-  "notes": "出處：11 §7.2「合成重用 def 時的引用路徑」〔推得：D323〕。",
+  "notes": "出處：11 §7.2「合成重用 def 時的引用路徑」〔推得：D323〕。 沒有寫時，目標解析不到，照 Rule 01a28417-9ea6-765d-ae6b-4e967cb58cbf 是資料不一致。Predicate 只看有沒有寫，不看走不走得到那台 FSM。",
   "parent": "01a28461-30fd-736b-b165-c39e16e78367",
   "rank": "aD",
   "statement": [

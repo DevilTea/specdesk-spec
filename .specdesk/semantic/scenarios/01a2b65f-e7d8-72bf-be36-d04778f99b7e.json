@@ -1,0 +1,97 @@
+{
+  "demonstrates": [
+    "01a28417-9ea6-765e-8a21-8a71d13d3ffb",
+    "01a28417-9ea6-765f-ae5e-8c515717c83c"
+  ],
+  "examples": {
+    "expects": [
+      {
+        "id": "01a2b660-3132-758b-868b-600eebab3697",
+        "source": {
+          "output": "01a2b23a-2ca7-7349-972f-42a38c032276"
+        }
+      }
+    ],
+    "inputs": [
+      {
+        "id": "01a2b660-3132-758a-b147-55ef782dbd91",
+        "source": {
+          "noun": "01a2b23a-272d-7392-80e5-7302cdee7623"
+        }
+      }
+    ],
+    "rows": [
+      {
+        "expect": {
+          "01a2b660-3132-758b-868b-600eebab3697": "01a2b206-c588-7588-9db8-014a853c727b"
+        },
+        "id": "01a2b660-3132-758c-8214-34dfb15a3dc9",
+        "source": "requirement",
+        "title": "一列的 quantity 是 0",
+        "values": {
+          "01a2b660-3132-758a-b147-55ef782dbd91": "01a2b23a-2790-73d7-965c-cc8fd4bb75f4"
+        }
+      },
+      {
+        "expect": {
+          "01a2b660-3132-758b-868b-600eebab3697": "01a2b206-c588-7587-8e8c-bcb367e00cb5"
+        },
+        "id": "01a2b660-3132-758d-8bb2-619d7e2a2556",
+        "source": "requirement",
+        "title": "quantity 綁成兩個輸入欄",
+        "values": {
+          "01a2b660-3132-758a-b147-55ef782dbd91": "01a2b23a-2790-73cd-8bf0-f741bddeabac"
+        }
+      },
+      {
+        "expect": {
+          "01a2b660-3132-758b-868b-600eebab3697": "01a2b206-c588-7588-9db8-014a853c727b"
+        },
+        "id": "01a2b660-3132-758e-b3af-812d7becee1e",
+        "source": "requirement",
+        "title": "一列沒有寫 unitPrice",
+        "values": {
+          "01a2b660-3132-758a-b147-55ef782dbd91": "01a2b23a-2791-77b4-92b1-2343ab9f2aac"
+        }
+      }
+    ]
+  },
+  "given": [
+    {
+      "text": [
+        {
+          "text": "名詞 quantity 最少是 {{number:1}}"
+        }
+      ]
+    }
+  ],
+  "id": "01a2b65f-e7d8-72bf-be36-d04778f99b7e",
+  "then": [
+    {
+      "text": [
+        {
+          "text": "級別是"
+        },
+        {
+          "value": "01a2b660-3132-758b-868b-600eebab3697"
+        },
+        {
+          "text": "：無法存放是寫入拒絕，資料不一致是照樣寫入、validate 報 error"
+        }
+      ]
+    }
+  ],
+  "title": "例子表寫錯時是哪一級",
+  "when": [
+    {
+      "text": [
+        {
+          "text": "Agent 寫入一個 Scenario，例子表的問題是"
+        },
+        {
+          "value": "01a2b660-3132-758a-b147-55ef782dbd91"
+        }
+      ]
+    }
+  ]
+}

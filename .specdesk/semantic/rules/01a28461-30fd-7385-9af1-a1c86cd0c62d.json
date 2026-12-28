@@ -1,6 +1,82 @@
 {
+  "expression": {
+    "predicates": {
+      "01a2b660-2991-7148-bb3a-0234d945f584": {
+        "key": "importHasNoConflict",
+        "predicate": {
+          "args": [
+            {
+              "as": "a",
+              "holds": {
+                "as": "b",
+                "holds": {
+                  "args": [
+                    {
+                      "args": [
+                        {
+                          "field": "01a2b65f-e8d1-7232-98ca-4705d3bbfddd",
+                          "of": "a"
+                        },
+                        {
+                          "field": "01a2b65f-e8d1-7232-98ca-4705d3bbfddd",
+                          "of": "b"
+                        }
+                      ],
+                      "op": "eq"
+                    },
+                    {
+                      "args": [
+                        {
+                          "args": [
+                            {
+                              "field": "01a2b65f-e8d1-7233-8eb5-4485e24fc09c",
+                              "of": "a"
+                            },
+                            {
+                              "literal": {
+                                "type": "text",
+                                "value": "{}"
+                              }
+                            }
+                          ],
+                          "op": "coalesce"
+                        },
+                        {
+                          "args": [
+                            {
+                              "field": "01a2b65f-e8d1-7233-8eb5-4485e24fc09c",
+                              "of": "b"
+                            },
+                            {
+                              "literal": {
+                                "type": "text",
+                                "value": "{}"
+                              }
+                            }
+                          ],
+                          "op": "coalesce"
+                        }
+                      ],
+                      "op": "neq"
+                    }
+                  ],
+                  "op": "all"
+                },
+                "list": "01a2b65f-e7d8-72a0-89b5-c87fef9d54ab",
+                "op": "exists"
+              },
+              "list": "01a2b65f-e7d8-72a0-89b5-c87fef9d54ab",
+              "op": "exists"
+            }
+          ],
+          "op": "not"
+        },
+        "title": "共用的 FSM，各路徑的外殼都相同"
+      }
+    }
+  },
   "id": "01a28461-30fd-7385-9af1-a1c86cd0c62d",
-  "notes": "出處：11 §7.2〔共識：D350〕：沒寫的路徑當成 {}，逐一比較。",
+  "notes": "出處：11 §7.2〔共識：D350〕：沒寫的路徑當成 {}，逐一比較。 不成立時就是 lifecycle.import_conflict。",
   "parent": "01a28461-30fd-736b-b165-c39e16e78367",
   "rank": "aP",
   "statement": [

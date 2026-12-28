@@ -1,6 +1,78 @@
 {
+  "decisionTable": {
+    "hitPolicy": "unique",
+    "id": "01a2b660-29d3-7714-82fd-17fce2339ea6",
+    "inputs": [
+      {
+        "id": "01a2b660-29d6-7480-9e4f-883bd3e98069",
+        "source": {
+          "noun": "01a2b65f-e7d7-74ac-9840-46790a9431b3"
+        }
+      }
+    ],
+    "key": "lifecycleEditCounts",
+    "outputs": [
+      {
+        "id": "01a2b660-29d6-7481-a28d-6286c903bac8",
+        "key": "changesDigest",
+        "title": "行為 digest 改變，交接過期",
+        "type": {
+          "type": "boolean"
+        }
+      }
+    ],
+    "rules": [
+      {
+        "id": "01a2b660-29d6-7482-b5aa-2d6b998dfdf3",
+        "key": "behaviour",
+        "then": {
+          "01a2b660-29d6-7481-a28d-6286c903bac8": true
+        },
+        "when": {
+          "01a2b660-29d6-7480-9e4f-883bd3e98069": [
+            "01a2b65f-e8d0-77ff-837e-64c695b598be",
+            "01a2b65f-e8d0-7800-bc4d-3aed6d410608",
+            "01a2b65f-e8d0-7801-b2ac-4cc4bd4b9014",
+            "01a2b65f-e8d0-7802-ab26-868586402222",
+            "01a2b65f-e8d0-7803-8faf-28b6ad00b1da",
+            "01a2b65f-e8d0-7804-9ea3-7e68eba03943",
+            "01a2b65f-e8d0-7805-ad76-9f67df237bdb",
+            "01a2b65f-e8d0-7806-9a5d-1de14fb852c4"
+          ]
+        },
+        "why": [
+          {
+            "text": "會改變檢查結果的都算行為（D323、D339）。"
+          }
+        ]
+      },
+      {
+        "id": "01a2b660-29d6-7483-aeaf-3a9b2b3454ef",
+        "key": "description",
+        "then": {
+          "01a2b660-29d6-7481-a28d-6286c903bac8": false
+        },
+        "when": {
+          "01a2b660-29d6-7480-9e4f-883bd3e98069": [
+            "01a2b65f-e8d0-7807-bbd0-0e94b17cd903",
+            "01a2b65f-e8d0-7808-9636-6deb7f541ab9",
+            "01a2b65f-e8d0-7809-bc16-4a3871d855bf",
+            "01a2b65f-e8d0-780a-99c7-57c816610d5b",
+            "01a2b65f-e8d0-780b-8d96-6e83eced4b4a",
+            "01a2b65f-e8d0-780c-b431-7dd714e9d822"
+          ]
+        },
+        "why": [
+          {
+            "text": "只給人看，或只是名稱。"
+          }
+        ]
+      }
+    ],
+    "title": "改了 Lifecycle 的什麼才算"
+  },
   "id": "01a28461-30fd-737f-9ad9-97ba3b930682",
-  "notes": "出處：11 §7.2〔共識：D323、D339〕：凡是會改變檢查結果的旗標都算行為。",
+  "notes": "出處：11 §7.2〔共識：D323、D339〕：凡是會改變檢查結果的旗標都算行為。 交接照這個 digest 判斷過期，見 Rule 01a28461-30fd-7380-9488-e32815a3630a 和 01a28461-30fd-7381-8c5c-e4b5a9ad44ce。",
   "parent": "01a28461-30fd-736b-b165-c39e16e78367",
   "rank": "aJ",
   "statement": [

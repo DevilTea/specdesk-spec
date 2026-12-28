@@ -1,4 +1,100 @@
 {
+  "anchors": [
+    {
+      "kind": "condition",
+      "operationId": "01a2b65f-e7d7-74a9-9688-c70f2ea9b9fa",
+      "outcome": "01a2b65f-e8d0-77eb-8194-964aa0034216",
+      "predicate": "01a2b660-2991-7142-82c9-d43140091ace"
+    }
+  ],
+  "expression": {
+    "predicates": {
+      "01a2b660-2991-7142-82c9-d43140091ace": {
+        "key": "stepTextsAreOneLine",
+        "predicate": {
+          "as": "t",
+          "holds": {
+            "args": [
+              {
+                "args": [
+                  {
+                    "args": [
+                      {
+                        "args": [
+                          {
+                            "field": "01a2b65f-e8d0-77e4-9e5b-c60d7ca8e006",
+                            "of": "t"
+                          },
+                          {
+                            "literal": {
+                              "type": "enum",
+                              "value": "01a2b65f-e8d0-77e6-8279-12bdd5d527d0"
+                            }
+                          }
+                        ],
+                        "op": "eq"
+                      },
+                      {
+                        "args": [
+                          {
+                            "field": "01a2b65f-e8d0-77e4-9e5b-c60d7ca8e006",
+                            "of": "t"
+                          },
+                          {
+                            "literal": {
+                              "type": "enum",
+                              "value": "01a2b65f-e8d0-77e7-91e3-f2ad27e821ae"
+                            }
+                          }
+                        ],
+                        "op": "eq"
+                      },
+                      {
+                        "args": [
+                          {
+                            "field": "01a2b65f-e8d0-77e4-9e5b-c60d7ca8e006",
+                            "of": "t"
+                          },
+                          {
+                            "literal": {
+                              "type": "enum",
+                              "value": "01a2b65f-e8d0-77e8-911f-895c78556004"
+                            }
+                          }
+                        ],
+                        "op": "eq"
+                      }
+                    ],
+                    "op": "any"
+                  }
+                ],
+                "op": "not"
+              },
+              {
+                "args": [
+                  {
+                    "field": "01a2b65f-e8d0-77ea-bfd5-c77ae3de59d1",
+                    "of": "t"
+                  },
+                  {
+                    "literal": {
+                      "type": "boolean",
+                      "value": false
+                    }
+                  }
+                ],
+                "op": "eq"
+              }
+            ],
+            "op": "any"
+          },
+          "list": "01a2b65f-e7d7-74a8-840f-1307a5d5f8be",
+          "op": "forall"
+        },
+        "title": "事件和狀態的說明是一行"
+      }
+    }
+  },
   "id": "01a28461-30fd-7355-92a8-ebfbfdf21635",
   "notes": "出處：11 §7.2〔推得：D250〕（事件 title 和狀態敘述只能一行：衍生 Gherkin 的步驟用它們）、〔共識：D437〕（狀態的 title 是一行的短名稱）；形狀不對是 A 級（D472），照 Rule 01a28417-9ea6-7657-bc78-f2b353a46510 寫入拒絕。",
   "parent": "01a28461-30fd-7349-8836-2035a0208085",

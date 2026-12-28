@@ -1,7 +1,63 @@
 {
+  "anchors": [
+    {
+      "kind": "condition",
+      "operationId": "01a2b65f-e7d7-74a9-9688-c70f2ea9b9fa",
+      "outcome": "01a2b65f-e8d0-77eb-8194-964aa0034216",
+      "predicate": "01a2b660-2991-7141-a9c7-d10b4ba47189"
+    }
+  ],
   "constrains": [
     "01a28438-6612-7099-978b-16029ff97c03"
   ],
+  "expression": {
+    "predicates": {
+      "01a2b660-2991-7141-a9c7-d10b4ba47189": {
+        "key": "subjectTitleIsOneLine",
+        "predicate": {
+          "as": "t",
+          "holds": {
+            "args": [
+              {
+                "args": [
+                  {
+                    "field": "01a2b65f-e8d0-77e4-9e5b-c60d7ca8e006",
+                    "of": "t"
+                  },
+                  {
+                    "literal": {
+                      "type": "enum",
+                      "value": "01a2b65f-e8d0-77e5-a816-82ef8f45b46a"
+                    }
+                  }
+                ],
+                "op": "neq"
+              },
+              {
+                "args": [
+                  {
+                    "field": "01a2b65f-e8d0-77ea-bfd5-c77ae3de59d1",
+                    "of": "t"
+                  },
+                  {
+                    "literal": {
+                      "type": "boolean",
+                      "value": false
+                    }
+                  }
+                ],
+                "op": "eq"
+              }
+            ],
+            "op": "any"
+          },
+          "list": "01a2b65f-e7d7-74a8-840f-1307a5d5f8be",
+          "op": "forall"
+        },
+        "title": "主體的 title 是一行"
+      }
+    }
+  },
   "id": "01a28461-30fd-7354-a8e9-d67aa4241c5a",
   "notes": "出處：11 §7.2「名稱」〔共識：D253〕：主體的 title 和 Feature 一樣只能一行（Rule 01a28438-6612-7099-978b-16029ff97c03）；形狀不對是 A 級（D472），照 Rule 01a28417-9ea6-7657-bc78-f2b353a46510 寫入拒絕。",
   "parent": "01a28461-30fd-7349-8836-2035a0208085",

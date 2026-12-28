@@ -1,6 +1,107 @@
 {
+  "decisionTable": {
+    "hitPolicy": "unique",
+    "id": "01a2b660-29d6-749b-9473-bec983f3b96e",
+    "inputs": [
+      {
+        "id": "01a2b660-29d6-749c-bacd-8c79091c0ee7",
+        "source": {
+          "noun": "01a2b65f-e7d8-72a7-94f3-5d1a1bce7ee1"
+        }
+      }
+    ],
+    "key": "anchorPredicateCheck",
+    "outputs": [
+      {
+        "id": "01a2b660-29d6-749d-a234-c07059d05629",
+        "key": "result",
+        "title": "結果",
+        "type": {
+          "type": "enum",
+          "values": [
+            {
+              "id": "01a2b660-29d6-749e-865c-b49de11ac8f9",
+              "title": "沒有問題",
+              "value": "accepted"
+            },
+            {
+              "id": "01a2b660-29d6-749f-ac41-4fddc93a33fb",
+              "title": "寫入拒絕",
+              "value": "refused"
+            },
+            {
+              "id": "01a2b660-29d6-74a0-b815-4e974ce0064f",
+              "title": "照樣寫入，validate 報 error、擋 merge",
+              "value": "error"
+            },
+            {
+              "id": "01a2b660-29d6-74a1-a0c6-de48d76679d6",
+              "title": "照樣寫入，validate 只警告",
+              "value": "warning"
+            }
+          ]
+        }
+      }
+    ],
+    "rules": [
+      {
+        "id": "01a2b660-29d6-74a2-9909-4ed168dcd3a0",
+        "key": "ok",
+        "then": {
+          "01a2b660-29d6-749d-a234-c07059d05629": "01a2b660-29d6-749e-865c-b49de11ac8f9"
+        },
+        "when": {
+          "01a2b660-29d6-749c-bacd-8c79091c0ee7": "01a2b660-0cc0-777b-afa8-30f9e44f1ce5"
+        }
+      },
+      {
+        "id": "01a2b660-29d6-74a3-85f2-b1b65dfd15c5",
+        "key": "malformed",
+        "then": {
+          "01a2b660-29d6-749d-a234-c07059d05629": "01a2b660-29d6-749f-ac41-4fddc93a33fb"
+        },
+        "when": {
+          "01a2b660-29d6-749c-bacd-8c79091c0ee7": "01a2b660-0cc0-777f-b089-1fc9f8750793"
+        },
+        "why": [
+          {
+            "text": "形狀不對，存不成 ID。"
+          }
+        ]
+      },
+      {
+        "id": "01a2b660-29d7-77da-b024-19181f9668a5",
+        "key": "wrong",
+        "then": {
+          "01a2b660-29d6-749d-a234-c07059d05629": "01a2b660-29d6-74a0-b815-4e974ce0064f"
+        },
+        "when": {
+          "01a2b660-29d6-749c-bacd-8c79091c0ee7": [
+            "01a2b660-0cc0-777d-913a-0aea7f3f1640",
+            "01a2b660-0cc0-777c-a09b-1622d3cf5214"
+          ]
+        }
+      },
+      {
+        "id": "01a2b660-29d7-77db-b979-875933218db5",
+        "key": "deleted",
+        "then": {
+          "01a2b660-29d6-749d-a234-c07059d05629": "01a2b660-29d6-74a1-a0c6-de48d76679d6"
+        },
+        "when": {
+          "01a2b660-29d6-749c-bacd-8c79091c0ee7": "01a2b660-0cc0-777e-9c4d-53ff5055683e"
+        },
+        "why": [
+          {
+            "text": "目標已軟刪除只警告（D110）。"
+          }
+        ]
+      }
+    ],
+    "title": "錨點的 predicate 指到這種東西時"
+  },
   "id": "01a28463-11fd-7542-b3b9-fc556734fc73",
-  "notes": "出處：11 §7.3〔推得：D110、D250、D312、D324〕。",
+  "notes": "出處：11 §7.3〔推得：D110、D250、D312、D324〕。 用名稱寫而找不到時，是名稱解析不到，寫入拒絕（D472），不在表裡。",
   "parent": "01a28463-11fd-752f-9883-4bc4cfd35ab4",
   "rank": "aI",
   "statement": [

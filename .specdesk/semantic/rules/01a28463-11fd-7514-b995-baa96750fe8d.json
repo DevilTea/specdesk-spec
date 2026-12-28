@@ -1,6 +1,126 @@
 {
+  "decisionTable": {
+    "hitPolicy": "unique",
+    "id": "01a2b660-29d7-77dc-bdde-976c9802d167",
+    "inputs": [
+      {
+        "id": "01a2b660-29d7-77dd-9305-1244c7195689",
+        "source": {
+          "noun": "01a2b65f-e7d8-72ab-a6f4-8308e37b7cfb"
+        }
+      },
+      {
+        "id": "01a2b660-29d7-77de-b03a-fcd4bafc4f8d",
+        "source": {
+          "noun": "01a2b65f-e7d8-72ac-9ab3-516070384668"
+        }
+      }
+    ],
+    "key": "diagnosticPosition",
+    "outputs": [
+      {
+        "id": "01a2b660-29d7-77df-ab37-63d9058381ff",
+        "key": "position",
+        "title": "位置",
+        "type": {
+          "type": "enum",
+          "values": [
+            {
+              "id": "01a2b660-29d7-77e0-89dd-b21049af3d66",
+              "title": "key 檢視的名稱位置",
+              "value": "keyName"
+            },
+            {
+              "id": "01a2b660-29d7-77e1-bbb5-ca10763a48dd",
+              "title": "檔案裡的位置：元素 ID",
+              "value": "elementId"
+            }
+          ]
+        }
+      }
+    ],
+    "rules": [
+      {
+        "id": "01a2b660-29d7-77e2-be56-4c96d00df756",
+        "key": "response",
+        "then": {
+          "01a2b660-29d7-77df-ab37-63d9058381ff": "01a2b660-29d7-77e0-89dd-b21049af3d66"
+        },
+        "when": {
+          "01a2b660-29d7-77dd-9305-1244c7195689": [
+            "01a2b660-0cc0-778a-b572-50b0ebdd73cb",
+            "01a2b660-0cc0-778c-94a9-7e85bde40942",
+            "01a2b660-0cc0-778d-83d8-22344768bc47",
+            "01a2b660-0cc0-778b-b64d-4dc03c9ff06d"
+          ],
+          "01a2b660-29d7-77de-b03a-fcd4bafc4f8d": true
+        },
+        "why": [
+          {
+            "text": "和 Agent 寫入的格式一致。"
+          }
+        ]
+      },
+      {
+        "id": "01a2b660-29d7-77e3-b05d-e352adea7fca",
+        "key": "refusal",
+        "then": {
+          "01a2b660-29d7-77df-ab37-63d9058381ff": "01a2b660-29d7-77e0-89dd-b21049af3d66"
+        },
+        "when": {
+          "01a2b660-29d7-77dd-9305-1244c7195689": "01a2b660-0cc0-7789-ab9c-81944fa7b3b4"
+        },
+        "why": [
+          {
+            "text": "指向請求裡的位置，請求寫的就是 key 檢視。"
+          }
+        ]
+      },
+      {
+        "id": "01a2b660-29d7-77e4-8eda-342ae0ba512d",
+        "key": "notReadable",
+        "then": {
+          "01a2b660-29d7-77df-ab37-63d9058381ff": "01a2b660-29d7-77e1-bbb5-ca10763a48dd"
+        },
+        "when": {
+          "01a2b660-29d7-77dd-9305-1244c7195689": [
+            "01a2b660-0cc0-778a-b572-50b0ebdd73cb",
+            "01a2b660-0cc0-778c-94a9-7e85bde40942",
+            "01a2b660-0cc0-778d-83d8-22344768bc47",
+            "01a2b660-0cc0-778b-b64d-4dc03c9ff06d"
+          ],
+          "01a2b660-29d7-77de-b03a-fcd4bafc4f8d": false
+        },
+        "why": [
+          {
+            "text": "沒有名稱位置可以寫。"
+          }
+        ]
+      },
+      {
+        "id": "01a2b660-29d7-77e5-8582-932fb9220f65",
+        "key": "file",
+        "then": {
+          "01a2b660-29d7-77df-ab37-63d9058381ff": "01a2b660-29d7-77e1-bbb5-ca10763a48dd"
+        },
+        "when": {
+          "01a2b660-29d7-77dd-9305-1244c7195689": [
+            "01a2b660-0cc0-778e-b365-d4be2227825b",
+            "01a2b660-0cc0-778f-8323-2d0c4a2b6cd9",
+            "01a2b660-0cc0-7790-ae53-c0dad3313050"
+          ]
+        },
+        "why": [
+          {
+            "text": "看的是檔案。"
+          }
+        ]
+      }
+    ],
+    "title": "Lifecycle 診斷的位置怎麼寫"
+  },
   "id": "01a28463-11fd-7514-b995-baa96750fe8d",
-  "notes": "出處：11 §7.2「診斷的位置」〔共識：D353〕，寫入回應的 validation〔推得：D353〕。和 Agent 寫入的格式一致。",
+  "notes": "出處：11 §7.2「診斷的位置」〔共識：D353〕，寫入回應的 validation〔推得：D353〕。和 Agent 寫入的格式一致。 轉不出 key 檢視時，RFC 只寫了寫入回應的 validation；其他三種回應照同一個理由推得。",
   "parent": "01a28463-11fc-7065-a65e-352b67694e85",
   "rank": "a7",
   "statement": [

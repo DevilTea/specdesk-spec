@@ -1,0 +1,34 @@
+{
+  "id": "01a2b65f-e7d7-74a9-9688-c70f2ea9b9fa",
+  "key": "writeLifecycle",
+  "notes": "出處：11 §7.2「元素」〔共識：D323、D342〕、§2「寫入時就拒絕的錯誤」〔共識：D472〕。一次批次寫入裡，建立或整份取代一份 Lifecycle 時檢查它的那一步；整批全部寫或全部不寫，在操作 writeSemanticNodes。代碼照程式，RFC 沒有定。另外幾種寫入拒絕沒有寫成這裡的條件：模型無效（決策表 lifecycleFindingHandling，Rule 01a28465-18fb-714e-922d-5e48bc68f787）、編譯完成之前就用完上限（Rule 01a28463-11fd-7522-87aa-4ea7bc6dc350）、元素帶的 ID 正被別種元素使用（決策表 keyViewElementId，Rule 01a28463-11fc-7069-a64c-c742ecd6a150），和欄位不對、內部引用解析不到。",
+  "outcomes": [
+    {
+      "changes": [],
+      "code": "semantic.invalid_node",
+      "id": "01a2b65f-e8d0-77eb-8194-964aa0034216",
+      "key": "refused",
+      "kind": "failure",
+      "title": "寫入拒絕，什麼都沒有寫"
+    },
+    {
+      "changes": [
+        "01a2b65f-e7d7-74a2-8d78-8595647dd3bb"
+      ],
+      "code": "written",
+      "id": "01a2b65f-e8d0-77ec-a7a7-4472ba2358fc",
+      "key": "written",
+      "kind": "success",
+      "title": "寫入成功"
+    }
+  ],
+  "params": [
+    "01a2b65f-e7d7-74a1-a93f-78be855ff1a2",
+    "01a2b65f-e7d7-74a3-879d-bff9475bfdbb",
+    "01a2b65f-e7d7-74a4-86cd-abc796dcd7e3",
+    "01a2b65f-e7d7-74a6-8867-315844d3ae25",
+    "01a2b65f-e7d7-74a7-807e-1d06ac87a4a0",
+    "01a2b65f-e7d7-74a8-840f-1307a5d5f8be"
+  ],
+  "title": "寫入 Lifecycle"
+}

@@ -1,0 +1,43 @@
+{
+  "definition": [
+    {
+      "text": "fold 裡寫的每一個細狀態，照 fold 一路併過去經過的狀態。"
+    }
+  ],
+  "id": "01a2b65f-e7d7-74ad-8c35-b7fdc1003610",
+  "key": "foldPaths",
+  "notes": "第一筆是開始的狀態。走到沒有再併進別人的狀態就停；碰到走過的狀態時，再寫一次就停。 〔缺口 #347-21｜由例子直接給〕補好後：從寫的 fold 一路算到底，例子列改成只寫每一筆併到哪裡。",
+  "title": "fold 一路併過去的路",
+  "type": {
+    "fields": [
+      {
+        "id": "01a2b65f-e8d0-780d-95bf-ba59db8b155e",
+        "key": "state",
+        "title": "開始的狀態",
+        "type": {
+          "type": "text"
+        }
+      },
+      {
+        "id": "01a2b65f-e8d0-780e-a7f4-f2b2eb7a5cbb",
+        "key": "path",
+        "title": "依序經過的狀態",
+        "type": {
+          "fields": [
+            {
+              "id": "01a2b65f-e8d0-780f-abd6-95cd628b248c",
+              "key": "state",
+              "title": "狀態",
+              "type": {
+                "type": "text"
+              }
+            }
+          ],
+          "ordered": true,
+          "type": "list"
+        }
+      }
+    ],
+    "type": "list"
+  }
+}

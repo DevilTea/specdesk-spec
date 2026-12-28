@@ -1,4 +1,57 @@
 {
+  "expression": {
+    "predicates": {
+      "01a2b660-2991-7150-aea8-eea791cfb957": {
+        "key": "scenarioHasWhenAndThen",
+        "predicate": {
+          "args": [
+            {
+              "as": "s",
+              "holds": {
+                "args": [
+                  {
+                    "field": "01a2b660-0cc0-7793-87b6-48015f2cd355",
+                    "of": "s"
+                  },
+                  {
+                    "literal": {
+                      "type": "enum",
+                      "value": "01a2b660-0cc0-7795-89d0-1f6186f90245"
+                    }
+                  }
+                ],
+                "op": "eq"
+              },
+              "list": "01a2b65f-e7d8-72ae-b241-0adefe85fde8",
+              "op": "exists"
+            },
+            {
+              "as": "s",
+              "holds": {
+                "args": [
+                  {
+                    "field": "01a2b660-0cc0-7793-87b6-48015f2cd355",
+                    "of": "s"
+                  },
+                  {
+                    "literal": {
+                      "type": "enum",
+                      "value": "01a2b660-0cc0-7796-b670-671955437b57"
+                    }
+                  }
+                ],
+                "op": "eq"
+              },
+              "list": "01a2b65f-e7d8-72ae-b241-0adefe85fde8",
+              "op": "exists"
+            }
+          ],
+          "op": "all"
+        },
+        "title": "when 和 then 都有步驟"
+      }
+    }
+  },
   "id": "01a28417-9ea6-765a-94b1-4c0b0c041596",
   "notes": "出處：11 §2「寫入時就拒絕的錯誤」〔推得：D331〕。D331 之後步驟分成 given、when、then 三段，結構上就是合法的順序，不再檢查 Given* → When+ → Then+ 的順序。 必填的部分是空的是 A 級，D472 之後照舊寫入拒絕。",
   "parent": "01a28417-9ea6-7654-beab-931ef4bfb31a",

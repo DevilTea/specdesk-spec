@@ -1,6 +1,57 @@
 {
+  "expression": {
+    "formulas": {
+      "01a2b660-2991-714a-bcf5-b262f7b4099b": {
+        "expression": {
+          "condition": {
+            "args": [
+              {
+                "list": "01a2b65f-e7d8-72a6-94ae-092b1bc71be1",
+                "op": "count"
+              },
+              {
+                "literal": {
+                  "type": "integer",
+                  "value": "1"
+                }
+              }
+            ],
+            "op": "eq"
+          },
+          "else": {
+            "absent": true
+          },
+          "op": "if",
+          "then": {
+            "as": "m",
+            "first": true,
+            "list": "01a2b65f-e7d8-72a6-94ae-092b1bc71be1",
+            "of": {
+              "field": "01a2b660-0cbf-77bf-88f9-4a1fea5c4adc",
+              "of": "m"
+            },
+            "op": "collect",
+            "orderBy": [
+              {
+                "by": {
+                  "field": "01a2b660-0cbf-77bf-88f9-4a1fea5c4adc",
+                  "of": "m"
+                }
+              }
+            ]
+          }
+        },
+        "key": "guardEventId",
+        "title": "guard 指到的事件；寫入拒絕時沒有值",
+        "type": {
+          "optional": true,
+          "type": "text"
+        }
+      }
+    }
+  },
   "id": "01a28463-11fd-7537-9de8-d3b4b61e3350",
-  "notes": "出處：11 §7.3〔推得：D323〕：這只是輸入寫法的限制，存的 ID 沒有 D274 的歧義（D274 的限制已由 D323 拿掉）。決策表本身寫在 Feature「決策表的格式」。",
+  "notes": "出處：11 §7.3〔推得：D323〕：這只是輸入寫法的限制，存的 ID 沒有 D274 的歧義（D274 的限制已由 D323 拿掉）。決策表本身寫在 Feature「決策表的格式」。 一個都找不到時也寫入拒絕，見 Rule 01a28463-11fd-753f-ba2f-4d032a6e28f8。",
   "parent": "01a28463-11fd-752f-9883-4bc4cfd35ab4",
   "rank": "a7",
   "statement": [

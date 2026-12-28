@@ -1,6 +1,56 @@
 {
+  "anchors": [
+    {
+      "kind": "condition",
+      "operationId": "01a2b65f-e7d7-74a9-9688-c70f2ea9b9fa",
+      "outcome": "01a2b65f-e8d0-77eb-8194-964aa0034216",
+      "predicate": "01a2b660-2991-713b-a6b6-d5280f97604b"
+    }
+  ],
+  "expression": {
+    "predicates": {
+      "01a2b660-2991-713b-a6b6-d5280f97604b": {
+        "key": "eventFlagsAreOnPublicEvents",
+        "predicate": {
+          "as": "e",
+          "holds": {
+            "args": [
+              {
+                "args": [
+                  {
+                    "field": "01a2b65f-e8cf-703a-8541-c8557aeac9f5",
+                    "of": "e"
+                  },
+                  {
+                    "literal": {
+                      "type": "boolean",
+                      "value": true
+                    }
+                  }
+                ],
+                "op": "eq"
+              },
+              {
+                "args": [
+                  {
+                    "field": "01a2b65f-e8cf-703b-83c7-bb2573333be3",
+                    "of": "e"
+                  }
+                ],
+                "op": "isEmpty"
+              }
+            ],
+            "op": "any"
+          },
+          "list": "01a2b65f-e7d7-74a6-8867-315844d3ae25",
+          "op": "forall"
+        },
+        "title": "說明和標示只寫在公開事件上"
+      }
+    }
+  },
   "id": "01a28461-30fd-7370-ac8a-8db0b857597e",
-  "notes": "出處：11 §7.2「元素」〔推得：D323〕：錨點只能指向公開事件，衍生 Gherkin 只用公開事件的 title。",
+  "notes": "出處：11 §7.2「元素」〔推得：D323〕：錨點只能指向公開事件，衍生 Gherkin 只用公開事件的 title。 根是 FSM 時，它的事件就是公開事件。",
   "parent": "01a28461-30fd-736b-b165-c39e16e78367",
   "rank": "a4",
   "statement": [

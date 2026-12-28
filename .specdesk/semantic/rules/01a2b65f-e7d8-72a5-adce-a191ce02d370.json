@@ -1,0 +1,221 @@
+{
+  "decisionTable": {
+    "hitPolicy": "unique",
+    "id": "01a2b660-29d6-7489-8eaf-09a9c6d3c32b",
+    "inputs": [
+      {
+        "id": "01a2b660-29d6-748a-9ff5-b44391e31668",
+        "source": {
+          "noun": "01a2b65f-e7d8-72a2-93b7-79adddd85eb0"
+        }
+      },
+      {
+        "id": "01a2b660-29d6-748b-bd4e-985c4fa27be9",
+        "source": {
+          "noun": "01a2b65f-e7d8-72a3-b809-0cfeba2c3769"
+        }
+      },
+      {
+        "id": "01a2b660-29d6-748c-bce8-926fe87b8c2d",
+        "source": {
+          "noun": "01a2b65f-e7d8-72a4-a479-d82cf8ee71b0"
+        }
+      }
+    ],
+    "key": "elementRefCheck",
+    "outputs": [
+      {
+        "id": "01a2b660-29d6-748d-bec4-7473b25a7df8",
+        "key": "result",
+        "title": "結果",
+        "type": {
+          "type": "enum",
+          "values": [
+            {
+              "id": "01a2b660-29d6-748e-9189-447cbc4a5d61",
+              "title": "沒有問題",
+              "value": "accepted"
+            },
+            {
+              "id": "01a2b660-29d6-748f-855f-cd5a9a841e28",
+              "title": "寫入拒絕",
+              "value": "refused"
+            },
+            {
+              "id": "01a2b660-29d6-7490-9cc7-ae525ac106c0",
+              "title": "照樣寫入，validate 報 error、擋 merge",
+              "value": "error"
+            },
+            {
+              "id": "01a2b660-29d6-7491-8225-ab6d815aca04",
+              "title": "照樣寫入，validate 只警告",
+              "value": "warning"
+            }
+          ]
+        }
+      }
+    ],
+    "rules": [
+      {
+        "id": "01a2b660-29d6-7492-bc9e-037b03d855ec",
+        "key": "malformed",
+        "then": {
+          "01a2b660-29d6-748d-bec4-7473b25a7df8": "01a2b660-29d6-748f-855f-cd5a9a841e28"
+        },
+        "when": {
+          "01a2b660-29d6-748a-9ff5-b44391e31668": "01a2b65f-e8d1-723b-8e39-3e5ef8519592"
+        },
+        "why": [
+          {
+            "text": "這種值在任何 Lifecycle 裡都不可能存在。"
+          }
+        ]
+      },
+      {
+        "id": "01a2b660-29d6-7493-8e6f-0007a09810ad",
+        "key": "keyNoLifecycle",
+        "then": {
+          "01a2b660-29d6-748d-bec4-7473b25a7df8": "01a2b660-29d6-748f-855f-cd5a9a841e28"
+        },
+        "when": {
+          "01a2b660-29d6-748a-9ff5-b44391e31668": "01a2b65f-e8d1-7239-a8ff-a86b67dd9367",
+          "01a2b660-29d6-748b-bd4e-985c4fa27be9": [
+            "01a2b65f-e8d1-723e-8cc7-b0d47e21ae83",
+            "01a2b65f-e8d1-723f-bd53-f74ffae61ccc"
+          ]
+        },
+        "why": [
+          {
+            "text": "沒有地方可以把 key 換成 ID。"
+          }
+        ]
+      },
+      {
+        "id": "01a2b660-29d6-7494-806f-d9eb92fac258",
+        "key": "keyNotFound",
+        "then": {
+          "01a2b660-29d6-748d-bec4-7473b25a7df8": "01a2b660-29d6-748f-855f-cd5a9a841e28"
+        },
+        "when": {
+          "01a2b660-29d6-748a-9ff5-b44391e31668": "01a2b65f-e8d1-7239-a8ff-a86b67dd9367",
+          "01a2b660-29d6-748b-bd4e-985c4fa27be9": [
+            "01a2b65f-e8d1-723c-b674-7ce4da48b589",
+            "01a2b65f-e8d1-723d-be8f-041297b57558"
+          ],
+          "01a2b660-29d6-748c-bce8-926fe87b8c2d": [
+            "01a2b65f-e8d1-7242-9ff7-416bd87aab1c",
+            "01a2b65f-e8d1-7243-9df4-a01522e9d96b"
+          ]
+        },
+        "why": [
+          {
+            "text": "內部的事件不在公開事件裡，用 key 找不到。"
+          }
+        ]
+      },
+      {
+        "id": "01a2b660-29d6-7495-9d6c-7cc06ba3e7c5",
+        "key": "keyWrongKind",
+        "then": {
+          "01a2b660-29d6-748d-bec4-7473b25a7df8": "01a2b660-29d6-7490-9cc7-ae525ac106c0"
+        },
+        "when": {
+          "01a2b660-29d6-748a-9ff5-b44391e31668": "01a2b65f-e8d1-7239-a8ff-a86b67dd9367",
+          "01a2b660-29d6-748b-bd4e-985c4fa27be9": "01a2b65f-e8d1-723c-b674-7ce4da48b589",
+          "01a2b660-29d6-748c-bce8-926fe87b8c2d": "01a2b65f-e8d1-7241-9712-ae48ae63a74f"
+        },
+        "why": [
+          {
+            "text": "換得成 ID，只是種類不對。"
+          }
+        ]
+      },
+      {
+        "id": "01a2b660-29d6-7496-a7f1-15f4cbd74fb4",
+        "key": "idNotUsable",
+        "then": {
+          "01a2b660-29d6-748d-bec4-7473b25a7df8": "01a2b660-29d6-7490-9cc7-ae525ac106c0"
+        },
+        "when": {
+          "01a2b660-29d6-748a-9ff5-b44391e31668": "01a2b65f-e8d1-723a-98d6-c6240a2c45ec",
+          "01a2b660-29d6-748b-bd4e-985c4fa27be9": "01a2b65f-e8d1-723c-b674-7ce4da48b589",
+          "01a2b660-29d6-748c-bce8-926fe87b8c2d": [
+            "01a2b65f-e8d1-7241-9712-ae48ae63a74f",
+            "01a2b65f-e8d1-7242-9ff7-416bd87aab1c",
+            "01a2b65f-e8d1-7243-9df4-a01522e9d96b"
+          ]
+        }
+      },
+      {
+        "id": "01a2b660-29d6-7497-9d06-3394e13930a0",
+        "key": "idNoLifecycle",
+        "then": {
+          "01a2b660-29d6-748d-bec4-7473b25a7df8": "01a2b660-29d6-7490-9cc7-ae525ac106c0"
+        },
+        "when": {
+          "01a2b660-29d6-748a-9ff5-b44391e31668": "01a2b65f-e8d1-723a-98d6-c6240a2c45ec",
+          "01a2b660-29d6-748b-bd4e-985c4fa27be9": [
+            "01a2b65f-e8d1-723e-8cc7-b0d47e21ae83",
+            "01a2b65f-e8d1-723f-bd53-f74ffae61ccc"
+          ]
+        }
+      },
+      {
+        "id": "01a2b660-29d6-7498-8c6e-95cc10166d37",
+        "key": "found",
+        "then": {
+          "01a2b660-29d6-748d-bec4-7473b25a7df8": "01a2b660-29d6-748e-9189-447cbc4a5d61"
+        },
+        "when": {
+          "01a2b660-29d6-748a-9ff5-b44391e31668": [
+            "01a2b65f-e8d1-7239-a8ff-a86b67dd9367",
+            "01a2b65f-e8d1-723a-98d6-c6240a2c45ec"
+          ],
+          "01a2b660-29d6-748b-bd4e-985c4fa27be9": "01a2b65f-e8d1-723c-b674-7ce4da48b589",
+          "01a2b660-29d6-748c-bce8-926fe87b8c2d": "01a2b65f-e8d1-7240-9dcc-49a01bbc7daa"
+        }
+      },
+      {
+        "id": "01a2b660-29d6-7499-8d75-a7f9269c22f9",
+        "key": "keyInDeleted",
+        "then": {
+          "01a2b660-29d6-748d-bec4-7473b25a7df8": "01a2b660-29d6-7491-8225-ab6d815aca04"
+        },
+        "when": {
+          "01a2b660-29d6-748a-9ff5-b44391e31668": "01a2b65f-e8d1-7239-a8ff-a86b67dd9367",
+          "01a2b660-29d6-748b-bd4e-985c4fa27be9": "01a2b65f-e8d1-723d-be8f-041297b57558",
+          "01a2b660-29d6-748c-bce8-926fe87b8c2d": [
+            "01a2b65f-e8d1-7240-9dcc-49a01bbc7daa",
+            "01a2b65f-e8d1-7241-9712-ae48ae63a74f"
+          ]
+        }
+      },
+      {
+        "id": "01a2b660-29d6-749a-94a7-6219c6217bd6",
+        "key": "idInDeleted",
+        "then": {
+          "01a2b660-29d6-748d-bec4-7473b25a7df8": "01a2b660-29d6-7491-8225-ab6d815aca04"
+        },
+        "when": {
+          "01a2b660-29d6-748a-9ff5-b44391e31668": "01a2b65f-e8d1-723a-98d6-c6240a2c45ec",
+          "01a2b660-29d6-748b-bd4e-985c4fa27be9": "01a2b65f-e8d1-723d-be8f-041297b57558"
+        },
+        "why": [
+          {
+            "text": "裡面的元素不存在、種類不對，也只算已軟刪除。"
+          }
+        ]
+      }
+    ],
+    "title": "引用 Lifecycle 的元素時怎麼辦"
+  },
+  "id": "01a2b65f-e7d8-72a5-adce-a191ce02d370",
+  "notes": "出處：11 §7.3〔共識：D250、D453〕〔推得：D110、D323、D342、D472〕、§2「寫成 key 和寫成 ID 的分別」〔共識：D453〕、§7.4 的表〔推得：D110〕。這張表把這個 Feature 和 Feature「寫入時拒絕和 validate 的分工」裡講引用的幾條合在一起看；每一種問題是哪一級，照決策表 gradeOfProblem。用 key 寫、指到已軟刪除的 Lifecycle，RFC 沒有分開寫，照「目標已軟刪除只警告」推得。持有引用的 Rule 自己已軟刪除時，error 降成警告，見 Rule 01a2b23a-272d-739b-9ba9-6e945a2f265d。決策表的 guard 在 condition 錨點的事件裡找，另外見決策表 guardEventCheck。",
+  "parent": "01a28463-11fd-752f-9883-4bc4cfd35ab4",
+  "rank": "a5V",
+  "statement": [
+    {
+      "text": "引用 Lifecycle 的元素時，寫成 key 而找不到可以用的元素，或值的寫法不對，存不成 ID，寫入拒絕。寫成 ID 時照樣寫入：指到的東西不存在或不能用在這裡時，validate 報 error、擋 merge；那份 Lifecycle 已軟刪除時只警告。"
+    }
+  ]
+}

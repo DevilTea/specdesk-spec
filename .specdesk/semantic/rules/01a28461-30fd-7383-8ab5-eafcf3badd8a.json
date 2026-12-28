@@ -1,4 +1,133 @@
 {
+  "expression": {
+    "formulas": {
+      "01a2b660-2991-7145-86db-e723050176e4": {
+        "expression": {
+          "condition": {
+            "predicate": "01a2b660-2991-7146-b180-a236505723bf"
+          },
+          "else": {
+            "condition": {
+              "as": "c",
+              "holds": {
+                "args": [
+                  {
+                    "list": {
+                      "field": "01a2b65f-e8d0-780e-a7f4-f2b2eb7a5cbb",
+                      "of": "c"
+                    },
+                    "op": "count"
+                  },
+                  {
+                    "literal": {
+                      "type": "integer",
+                      "value": "3"
+                    }
+                  }
+                ],
+                "op": "gte"
+              },
+              "list": "01a2b65f-e7d7-74ad-8c35-b7fdc1003610",
+              "op": "exists"
+            },
+            "else": {
+              "literal": {
+                "type": "enum",
+                "value": "01a2b660-2994-77c6-9fae-1ab2baf020ff"
+              }
+            },
+            "op": "if",
+            "then": {
+              "literal": {
+                "type": "enum",
+                "value": "01a2b660-2994-77c7-8058-f9214bd77bfa"
+              }
+            }
+          },
+          "op": "if",
+          "then": {
+            "literal": {
+              "type": "enum",
+              "value": "01a2b660-2994-77c8-b96d-e60879167454"
+            }
+          }
+        },
+        "key": "foldFinding",
+        "title": "fold 的結論",
+        "type": {
+          "type": "enum",
+          "values": [
+            {
+              "id": "01a2b660-2994-77c6-9fae-1ab2baf020ff",
+              "title": "沒有問題",
+              "value": "none"
+            },
+            {
+              "id": "01a2b660-2994-77c7-8058-f9214bd77bfa",
+              "title": "寫成鏈：有折疊檢視，另外列一筆未完成",
+              "value": "chain"
+            },
+            {
+              "id": "01a2b660-2994-77c8-b96d-e60879167454",
+              "title": "循環：沒有折疊檢視，列一筆未完成",
+              "value": "circle"
+            }
+          ]
+        }
+      }
+    },
+    "predicates": {
+      "01a2b660-2991-7146-b180-a236505723bf": {
+        "key": "foldIsCircular",
+        "predicate": {
+          "as": "c",
+          "holds": {
+            "as": "p",
+            "holds": {
+              "args": [
+                {
+                  "as": "q",
+                  "list": {
+                    "field": "01a2b65f-e8d0-780e-a7f4-f2b2eb7a5cbb",
+                    "of": "c"
+                  },
+                  "op": "count",
+                  "where": {
+                    "args": [
+                      {
+                        "field": "01a2b65f-e8d0-780f-abd6-95cd628b248c",
+                        "of": "q"
+                      },
+                      {
+                        "field": "01a2b65f-e8d0-780f-abd6-95cd628b248c",
+                        "of": "p"
+                      }
+                    ],
+                    "op": "eq"
+                  }
+                },
+                {
+                  "literal": {
+                    "type": "integer",
+                    "value": "2"
+                  }
+                }
+              ],
+              "op": "gte"
+            },
+            "list": {
+              "field": "01a2b65f-e8d0-780e-a7f4-f2b2eb7a5cbb",
+              "of": "c"
+            },
+            "op": "exists"
+          },
+          "list": "01a2b65f-e7d7-74ad-8c35-b7fdc1003610",
+          "op": "exists"
+        },
+        "title": "fold 形成循環"
+      }
+    }
+  },
   "id": "01a28461-30fd-7383-8ab5-eafcf3badd8a",
   "notes": "出處：11 §7.2〔推得：D301、D343、D344〕，D301。D301 只說「只留診斷」。 算未完成：owner 2026-12-26 的原則（specdesk#347），由協調者定。Lifecycle 本身是對的，只是抽象圖畫不出來。",
   "parent": "01a28461-30fd-736b-b165-c39e16e78367",

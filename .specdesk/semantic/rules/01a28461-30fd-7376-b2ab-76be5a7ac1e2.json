@@ -1,6 +1,81 @@
 {
+  "anchors": [
+    {
+      "kind": "condition",
+      "operationId": "01a2b65f-e7d7-74a9-9688-c70f2ea9b9fa",
+      "outcome": "01a2b65f-e8d0-77eb-8194-964aa0034216",
+      "predicate": "01a2b660-2991-713f-bd19-e84520a718c0"
+    }
+  ],
+  "expression": {
+    "predicates": {
+      "01a2b660-2991-713f-bd19-e84520a718c0": {
+        "key": "elementIdsAreDistinct",
+        "predicate": {
+          "args": [
+            {
+              "as": "e",
+              "holds": {
+                "args": [
+                  {
+                    "field": "01a2b65f-e8cf-702b-8030-db98fa158ff8",
+                    "of": "e"
+                  }
+                ],
+                "op": "matches",
+                "pattern": "[0-9a-f]{8}-[0-9a-f]{4}-7[0-9a-f]{3}-[89ab][0-9a-f]{3}-[0-9a-f]{12}"
+              },
+              "list": "01a2b65f-e7d7-74a1-a93f-78be855ff1a2",
+              "op": "forall"
+            },
+            {
+              "as": "a",
+              "holds": {
+                "args": [
+                  {
+                    "as": "b",
+                    "list": "01a2b65f-e7d7-74a1-a93f-78be855ff1a2",
+                    "op": "count",
+                    "where": {
+                      "args": [
+                        {
+                          "args": [
+                            {
+                              "field": "01a2b65f-e8cf-702b-8030-db98fa158ff8",
+                              "of": "b"
+                            },
+                            {
+                              "field": "01a2b65f-e8cf-702b-8030-db98fa158ff8",
+                              "of": "a"
+                            }
+                          ],
+                          "op": "eq"
+                        }
+                      ],
+                      "op": "all"
+                    }
+                  },
+                  {
+                    "literal": {
+                      "type": "integer",
+                      "value": "1"
+                    }
+                  }
+                ],
+                "op": "eq"
+              },
+              "list": "01a2b65f-e7d7-74a1-a93f-78be855ff1a2",
+              "op": "forall"
+            }
+          ],
+          "op": "all"
+        },
+        "title": "ID 是小寫的 UUIDv7，整份不重複"
+      }
+    }
+  },
   "id": "01a28461-30fd-7376-b2ab-76be5a7ac1e2",
-  "notes": "出處：11 §7.2「元素 ID 的範圍」〔推得：D57、D323〕：ID 衍生的編譯名稱和對回元素都靠 ID 唯一。",
+  "notes": "出處：11 §7.2「元素 ID 的範圍」〔推得：D57、D323〕：ID 衍生的編譯名稱和對回元素都靠 ID 唯一。 不合時寫入拒絕：形狀不對，或同一個資源裡的重複（D472）。",
   "parent": "01a28461-30fd-736b-b165-c39e16e78367",
   "rank": "aA",
   "statement": [
@@ -17,7 +92,7 @@
       "ref": "01a28461-30fd-733a-8beb-3c96a044f965"
     },
     {
-      "text": " 裡不重複，不同種類的元素也不共用。"
+      "text": " 裡不重複，不同種類的元素也不共用。不合時，寫入拒絕。"
     }
   ]
 }

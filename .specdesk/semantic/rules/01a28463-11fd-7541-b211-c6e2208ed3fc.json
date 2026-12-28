@@ -1,6 +1,101 @@
 {
+  "anchors": [
+    {
+      "kind": "condition",
+      "operationId": "01a2b2eb-e7cf-73f0-8f11-d7003f430811",
+      "outcome": "01a2b2ec-4c31-778c-b42a-12d439a286ac",
+      "predicate": "01a2b660-2991-714c-b8b4-253a4f8328df"
+    }
+  ],
+  "expression": {
+    "predicates": {
+      "01a2b660-2991-714c-b8b4-253a4f8328df": {
+        "key": "onlyInvariantLinksPredicate",
+        "predicate": {
+          "as": "a",
+          "holds": {
+            "args": [
+              {
+                "args": [
+                  {
+                    "args": [
+                      {
+                        "args": [
+                          {
+                            "field": "01a2b2ec-4c30-70a7-813c-456a63e767ee",
+                            "of": "a"
+                          },
+                          {
+                            "literal": {
+                              "type": "enum",
+                              "value": "01a28463-11ff-7494-8874-bcfbe0f80963"
+                            }
+                          }
+                        ],
+                        "op": "eq"
+                      },
+                      {
+                        "args": [
+                          {
+                            "field": "01a2b2ec-4c30-70a7-813c-456a63e767ee",
+                            "of": "a"
+                          },
+                          {
+                            "literal": {
+                              "type": "enum",
+                              "value": "01a28463-11ff-7495-9007-e5565f97d0d8"
+                            }
+                          }
+                        ],
+                        "op": "eq"
+                      }
+                    ],
+                    "op": "any"
+                  }
+                ],
+                "op": "not"
+              },
+              {
+                "args": [
+                  {
+                    "field": "01a2b2ec-4c30-70a9-9a6e-0c5ce71ece44",
+                    "of": "a"
+                  },
+                  {
+                    "literal": {
+                      "type": "enum",
+                      "value": "01a28463-11ff-7493-9787-626677ca8376"
+                    }
+                  }
+                ],
+                "op": "eq"
+              },
+              {
+                "args": [
+                  {
+                    "args": [
+                      {
+                        "field": "01a2b2ec-4c30-70ab-8070-879e62ddec42",
+                        "of": "a"
+                      }
+                    ],
+                    "op": "isPresent"
+                  }
+                ],
+                "op": "not"
+              }
+            ],
+            "op": "any"
+          },
+          "list": "01a2b2eb-e7cf-73eb-a1eb-424986e79db4",
+          "op": "forall"
+        },
+        "title": "錨在 Lifecycle 上，只有 invariant 寫了 predicate"
+      }
+    }
+  },
   "id": "01a28463-11fd-7541-b211-c6e2208ed3fc",
-  "notes": "出處：11 §7.3〔推得：D110、D250、D312、D324〕。 錨在操作上的哪些種類能寫 predicate，見 Feature「錨在操作上的 Rule」（D489 (1)、D524 (3)）；ID 格式不對，錨在哪裡都一樣。",
+  "notes": "出處：11 §7.3〔推得：D110、D250、D312、D324〕。 錨在操作上的哪些種類能寫 predicate，見 Feature「錨在操作上的 Rule」（D489 (1)、D524 (3)）；ID 格式不對，錨在哪裡都一樣。 ID 的格式見決策表 anchorPredicateCheck。",
   "parent": "01a28463-11fd-752f-9883-4bc4cfd35ab4",
   "rank": "aH",
   "statement": [

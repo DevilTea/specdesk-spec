@@ -1,4 +1,64 @@
 {
+  "expression": {
+    "predicates": {
+      "01a2b660-2991-714f-880f-3b4dc3c99898": {
+        "key": "addedRelationsAreDistinct",
+        "predicate": {
+          "as": "a",
+          "holds": {
+            "args": [
+              {
+                "as": "b",
+                "list": "01a2b65f-e7d8-72ad-94a4-787db857e7c3",
+                "op": "count",
+                "where": {
+                  "args": [
+                    {
+                      "args": [
+                        {
+                          "field": "01a2b660-0cc0-7791-85fb-bd0ade526be8",
+                          "of": "b"
+                        },
+                        {
+                          "field": "01a2b660-0cc0-7791-85fb-bd0ade526be8",
+                          "of": "a"
+                        }
+                      ],
+                      "op": "eq"
+                    },
+                    {
+                      "args": [
+                        {
+                          "field": "01a2b660-0cc0-7792-8a2b-1f90e04d28c1",
+                          "of": "b"
+                        },
+                        {
+                          "field": "01a2b660-0cc0-7792-8a2b-1f90e04d28c1",
+                          "of": "a"
+                        }
+                      ],
+                      "op": "eq"
+                    }
+                  ],
+                  "op": "all"
+                }
+              },
+              {
+                "literal": {
+                  "type": "integer",
+                  "value": "1"
+                }
+              }
+            ],
+            "op": "eq"
+          },
+          "list": "01a2b65f-e7d8-72ad-94a4-787db857e7c3",
+          "op": "forall"
+        },
+        "title": "新加的關係沒有重複"
+      }
+    }
+  },
   "id": "01a28417-9ea6-7659-ac66-3f32de5afebb",
   "notes": "出處：11 §2「寫入時就拒絕的錯誤」〔推得：D110、D250〕：同一個關係重複，只檢查這次寫入新加的關係。 D472 之後照舊：同一個資源裡的重複是 A 級。",
   "parent": "01a28417-9ea6-7654-beab-931ef4bfb31a",

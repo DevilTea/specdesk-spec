@@ -1,0 +1,110 @@
+{
+  "demonstrates": [
+    "01a28463-11fd-7537-9de8-d3b4b61e3350"
+  ],
+  "examples": {
+    "expects": [
+      {
+        "id": "01a2b660-3130-75a1-9056-f9c268d45822",
+        "source": {
+          "formula": "01a2b660-2991-714a-bcf5-b262f7b4099b"
+        }
+      }
+    ],
+    "inputs": [
+      {
+        "id": "01a2b660-3130-75a0-9984-c11cef3076d2",
+        "source": {
+          "noun": "01a2b65f-e7d8-72a6-94ae-092b1bc71be1"
+        }
+      }
+    ],
+    "rows": [
+      {
+        "expect": {
+          "01a2b660-3130-75a1-9056-f9c268d45822": "訂單的 approve"
+        },
+        "id": "01a2b660-3130-75a2-b8ab-bddb9bca9e12",
+        "source": "requirement",
+        "title": "只有「訂單」有",
+        "values": {
+          "01a2b660-3130-75a0-9984-c11cef3076d2": [
+            {
+              "01a2b660-0cbf-77be-bd3c-5e79f651369e": "訂單",
+              "01a2b660-0cbf-77bf-88f9-4a1fea5c4adc": "訂單的 approve"
+            }
+          ]
+        }
+      },
+      {
+        "expect": {
+          "01a2b660-3130-75a1-9056-f9c268d45822": null
+        },
+        "id": "01a2b660-3130-75a3-8006-8071b17608fa",
+        "source": "requirement",
+        "title": "「訂單」和「退款」都有",
+        "values": {
+          "01a2b660-3130-75a0-9984-c11cef3076d2": [
+            {
+              "01a2b660-0cbf-77be-bd3c-5e79f651369e": "訂單",
+              "01a2b660-0cbf-77bf-88f9-4a1fea5c4adc": "訂單的 approve"
+            },
+            {
+              "01a2b660-0cbf-77be-bd3c-5e79f651369e": "退款",
+              "01a2b660-0cbf-77bf-88f9-4a1fea5c4adc": "退款的 approve"
+            }
+          ]
+        }
+      },
+      {
+        "expect": {
+          "01a2b660-3130-75a1-9056-f9c268d45822": null
+        },
+        "id": "01a2b660-3130-75a4-a016-0cbc86002034",
+        "source": "requirement",
+        "title": "都沒有",
+        "values": {
+          "01a2b660-3130-75a0-9984-c11cef3076d2": []
+        }
+      }
+    ]
+  },
+  "given": [
+    {
+      "text": [
+        {
+          "text": "Rule R 的 condition 錨點裡，key 是 approve 的事件有 "
+        },
+        {
+          "value": "01a2b660-3130-75a0-9984-c11cef3076d2"
+        }
+      ]
+    }
+  ],
+  "id": "01a2b65f-e7d8-72b7-997d-6c3e104babcf",
+  "then": [
+    {
+      "text": [
+        {
+          "text": "指到 "
+        },
+        {
+          "value": "01a2b660-3130-75a1-9056-f9c268d45822"
+        },
+        {
+          "text": "；沒有值就是寫入拒絕"
+        }
+      ]
+    }
+  ],
+  "title": "guard 的事件用 key 寫",
+  "when": [
+    {
+      "text": [
+        {
+          "text": "Agent 寫入 R 的決策表，guard 的事件寫 key approve"
+        }
+      ]
+    }
+  ]
+}

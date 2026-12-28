@@ -1,0 +1,115 @@
+{
+  "demonstrates": [
+    "01a28417-9ea6-7659-ac66-3f32de5afebb"
+  ],
+  "examples": {
+    "expects": [
+      {
+        "id": "01a2b660-3131-73fe-87b3-daf5c9649c29",
+        "source": {
+          "predicate": "01a2b660-2991-714f-880f-3b4dc3c99898"
+        }
+      }
+    ],
+    "inputs": [
+      {
+        "id": "01a2b660-3131-73fd-9d81-e0d0f6baa3d8",
+        "source": {
+          "noun": "01a2b65f-e7d8-72ad-94a4-787db857e7c3"
+        }
+      }
+    ],
+    "rows": [
+      {
+        "expect": {
+          "01a2b660-3131-73fe-87b3-daf5c9649c29": false
+        },
+        "id": "01a2b660-3131-73ff-adad-103e56e2e120",
+        "source": "requirement",
+        "title": "demonstrates 寫了兩次 R",
+        "values": {
+          "01a2b660-3131-73fd-9d81-e0d0f6baa3d8": [
+            {
+              "01a2b660-0cc0-7791-85fb-bd0ade526be8": "demonstrates",
+              "01a2b660-0cc0-7792-8a2b-1f90e04d28c1": "R"
+            },
+            {
+              "01a2b660-0cc0-7791-85fb-bd0ade526be8": "demonstrates",
+              "01a2b660-0cc0-7792-8a2b-1f90e04d28c1": "R"
+            }
+          ]
+        }
+      },
+      {
+        "expect": {
+          "01a2b660-3131-73fe-87b3-daf5c9649c29": true
+        },
+        "id": "01a2b660-3131-7400-97f7-7a0ccf2235fe",
+        "source": "requirement",
+        "title": "指向 R 和 Q",
+        "values": {
+          "01a2b660-3131-73fd-9d81-e0d0f6baa3d8": [
+            {
+              "01a2b660-0cc0-7791-85fb-bd0ade526be8": "demonstrates",
+              "01a2b660-0cc0-7792-8a2b-1f90e04d28c1": "R"
+            },
+            {
+              "01a2b660-0cc0-7791-85fb-bd0ade526be8": "demonstrates",
+              "01a2b660-0cc0-7792-8a2b-1f90e04d28c1": "Q"
+            }
+          ]
+        }
+      },
+      {
+        "expect": {
+          "01a2b660-3131-73fe-87b3-daf5c9649c29": true
+        },
+        "id": "01a2b660-3131-7401-943d-91518cea37e9",
+        "source": "derived",
+        "title": "兩種關係都指向 F",
+        "values": {
+          "01a2b660-3131-73fd-9d81-e0d0f6baa3d8": [
+            {
+              "01a2b660-0cc0-7791-85fb-bd0ade526be8": "parent",
+              "01a2b660-0cc0-7792-8a2b-1f90e04d28c1": "F"
+            },
+            {
+              "01a2b660-0cc0-7791-85fb-bd0ade526be8": "constrains",
+              "01a2b660-0cc0-7792-8a2b-1f90e04d28c1": "F"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "given": [],
+  "id": "01a2b65f-e7d8-72bd-b180-c9c630d7cb57",
+  "then": [
+    {
+      "text": [
+        {
+          "text": "沒有重複："
+        },
+        {
+          "value": "01a2b660-3131-73fe-87b3-daf5c9649c29"
+        },
+        {
+          "text": "；有重複時整批寫入拒絕"
+        }
+      ]
+    }
+  ],
+  "title": "關係重複指向同一個目標",
+  "when": [
+    {
+      "text": [
+        {
+          "text": "Agent 建立一個 Scenario，新加的關係是 "
+        },
+        {
+          "value": "01a2b660-3131-73fd-9d81-e0d0f6baa3d8"
+        }
+      ]
+    }
+  ]
+}

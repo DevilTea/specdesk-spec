@@ -1,0 +1,170 @@
+{
+  "demonstrates": [
+    "01a28461-30fd-7385-9af1-a1c86cd0c62d"
+  ],
+  "examples": {
+    "expects": [
+      {
+        "id": "01a2b660-3130-7580-be11-6e2bbec729a5",
+        "source": {
+          "predicate": "01a2b660-2991-7148-bb3a-0234d945f584"
+        }
+      }
+    ],
+    "inputs": [
+      {
+        "id": "01a2b660-3130-757f-9290-b5dfdf9cc8f4",
+        "source": {
+          "noun": "01a2b65f-e7d8-72a0-89b5-c87fef9d54ab"
+        }
+      }
+    ],
+    "rows": [
+      {
+        "expect": {
+          "01a2b660-3130-7580-be11-6e2bbec729a5": false
+        },
+        "id": "01a2b660-3130-7581-9489-8ef98ddd63b7",
+        "source": "requirement",
+        "title": "只有 first 寫了外殼",
+        "values": {
+          "01a2b660-3130-757f-9290-b5dfdf9cc8f4": [
+            {
+              "01a2b65f-e8d1-7231-9d0f-5935753da5ab": "first",
+              "01a2b65f-e8d1-7232-98ca-4705d3bbfddd": "review",
+              "01a2b65f-e8d1-7233-8eb5-4485e24fc09c": "{\"done\":\"審完\"}"
+            },
+            {
+              "01a2b65f-e8d1-7231-9d0f-5935753da5ab": "second",
+              "01a2b65f-e8d1-7232-98ca-4705d3bbfddd": "review"
+            }
+          ]
+        }
+      },
+      {
+        "expect": {
+          "01a2b660-3130-7580-be11-6e2bbec729a5": false
+        },
+        "id": "01a2b660-3130-7582-be69-6f08ab082720",
+        "source": "requirement",
+        "title": "兩條寫的不同",
+        "values": {
+          "01a2b660-3130-757f-9290-b5dfdf9cc8f4": [
+            {
+              "01a2b65f-e8d1-7231-9d0f-5935753da5ab": "first",
+              "01a2b65f-e8d1-7232-98ca-4705d3bbfddd": "review",
+              "01a2b65f-e8d1-7233-8eb5-4485e24fc09c": "{\"done\":\"審完\"}"
+            },
+            {
+              "01a2b65f-e8d1-7231-9d0f-5935753da5ab": "second",
+              "01a2b65f-e8d1-7232-98ca-4705d3bbfddd": "review",
+              "01a2b65f-e8d1-7233-8eb5-4485e24fc09c": "{\"done\":\"通過\"}"
+            }
+          ]
+        }
+      },
+      {
+        "expect": {
+          "01a2b660-3130-7580-be11-6e2bbec729a5": true
+        },
+        "id": "01a2b660-3130-7583-a7ea-cd261a755123",
+        "source": "requirement",
+        "title": "兩條寫的相同",
+        "values": {
+          "01a2b660-3130-757f-9290-b5dfdf9cc8f4": [
+            {
+              "01a2b65f-e8d1-7231-9d0f-5935753da5ab": "first",
+              "01a2b65f-e8d1-7232-98ca-4705d3bbfddd": "review",
+              "01a2b65f-e8d1-7233-8eb5-4485e24fc09c": "{\"done\":\"審完\"}"
+            },
+            {
+              "01a2b65f-e8d1-7231-9d0f-5935753da5ab": "second",
+              "01a2b65f-e8d1-7232-98ca-4705d3bbfddd": "review",
+              "01a2b65f-e8d1-7233-8eb5-4485e24fc09c": "{\"done\":\"審完\"}"
+            }
+          ]
+        }
+      },
+      {
+        "expect": {
+          "01a2b660-3130-7580-be11-6e2bbec729a5": true
+        },
+        "id": "01a2b660-3130-7584-9994-e0be9ed37708",
+        "source": "requirement",
+        "title": "一條寫 {}，一條沒有寫",
+        "values": {
+          "01a2b660-3130-757f-9290-b5dfdf9cc8f4": [
+            {
+              "01a2b65f-e8d1-7231-9d0f-5935753da5ab": "first",
+              "01a2b65f-e8d1-7232-98ca-4705d3bbfddd": "review",
+              "01a2b65f-e8d1-7233-8eb5-4485e24fc09c": "{}"
+            },
+            {
+              "01a2b65f-e8d1-7231-9d0f-5935753da5ab": "second",
+              "01a2b65f-e8d1-7232-98ca-4705d3bbfddd": "review"
+            }
+          ]
+        }
+      },
+      {
+        "expect": {
+          "01a2b660-3130-7580-be11-6e2bbec729a5": true
+        },
+        "id": "01a2b660-3130-7585-925f-d807a1b0e4ce",
+        "source": "derived",
+        "title": "不同的 FSM",
+        "values": {
+          "01a2b660-3130-757f-9290-b5dfdf9cc8f4": [
+            {
+              "01a2b65f-e8d1-7231-9d0f-5935753da5ab": "first",
+              "01a2b65f-e8d1-7232-98ca-4705d3bbfddd": "review",
+              "01a2b65f-e8d1-7233-8eb5-4485e24fc09c": "{\"done\":\"審完\"}"
+            },
+            {
+              "01a2b65f-e8d1-7231-9d0f-5935753da5ab": "second",
+              "01a2b65f-e8d1-7232-98ca-4705d3bbfddd": "payment"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "given": [
+    {
+      "text": [
+        {
+          "text": "舊格式各路徑用的 FSM 和外殼是 "
+        },
+        {
+          "value": "01a2b660-3130-757f-9290-b5dfdf9cc8f4"
+        }
+      ]
+    }
+  ],
+  "id": "01a2b65f-e7d8-72b4-b9af-85cbe2d01cb5",
+  "then": [
+    {
+      "text": [
+        {
+          "text": "沒有衝突："
+        },
+        {
+          "value": "01a2b660-3130-7580-be11-6e2bbec729a5"
+        },
+        {
+          "text": "；有的話回報 lifecycle.import_conflict，不拆開 FSM"
+        }
+      ]
+    }
+  ],
+  "title": "匯入時共用的 FSM",
+  "when": [
+    {
+      "text": [
+        {
+          "text": "匯入成元素格式"
+        }
+      ]
+    }
+  ]
+}
