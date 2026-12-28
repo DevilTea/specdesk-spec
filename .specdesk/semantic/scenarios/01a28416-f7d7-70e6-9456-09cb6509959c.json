@@ -2,11 +2,151 @@
   "demonstrates": [
     "01a28416-f7d6-7363-81d7-3fa78b966020"
   ],
+  "examples": {
+    "expects": [
+      {
+        "id": "01a2bbc0-7e89-7484-8419-02cb7ec3b943",
+        "source": {
+          "predicate": "01a2bbc0-7b5e-713a-a6b1-c37b2b505ab8"
+        }
+      }
+    ],
+    "inputs": [
+      {
+        "id": "01a2bbc0-7e89-7481-b72b-16b7bf7ab8f7",
+        "source": {
+          "noun": "01a2bbc0-715d-70d1-9a9e-b005671462b5"
+        }
+      },
+      {
+        "id": "01a2bbc0-7e89-7482-b228-e23d5f2f1ccf",
+        "source": {
+          "noun": "01a2bbc0-715d-70d2-9f73-1923758addb8"
+        }
+      },
+      {
+        "id": "01a2bbc0-7e89-7483-a0cd-7de555e4eaf8",
+        "source": {
+          "noun": "01a2bbc0-715d-70d3-a388-14c8c29ca343"
+        }
+      }
+    ],
+    "rows": [
+      {
+        "expect": {
+          "01a2bbc0-7e89-7484-8419-02cb7ec3b943": true
+        },
+        "id": "01a2bbc0-7e89-7485-b75e-05bdc4296a40",
+        "source": "requirement",
+        "title": "已經有 orderId，再建立 orderID",
+        "values": {
+          "01a2bbc0-7e89-7481-b72b-16b7bf7ab8f7": [
+            {
+              "01a2bbc0-71bb-744d-8852-622fd2a87225": "n1",
+              "01a2bbc0-71bb-744e-b235-ecce96d731a1": "orderId",
+              "01a2bbc0-71bb-744f-890c-cedb9187a8be": false
+            }
+          ],
+          "01a2bbc0-7e89-7482-b228-e23d5f2f1ccf": [
+            {
+              "01a2bbc0-71bb-7450-acbf-e5545babb7f9": "n2",
+              "01a2bbc0-71bb-7451-a7ea-35d94bbfd08f": "orderID",
+              "01a2bbc0-71bb-7452-9ec6-4d2bf6821a28": false
+            }
+          ],
+          "01a2bbc0-7e89-7483-a0cd-7de555e4eaf8": "n2"
+        }
+      },
+      {
+        "expect": {
+          "01a2bbc0-7e89-7484-8419-02cb7ec3b943": false
+        },
+        "id": "01a2bbc0-7e89-7486-8f81-f8deaf03a0e4",
+        "source": "requirement",
+        "title": "建立別的名稱",
+        "values": {
+          "01a2bbc0-7e89-7481-b72b-16b7bf7ab8f7": [
+            {
+              "01a2bbc0-71bb-744d-8852-622fd2a87225": "n1",
+              "01a2bbc0-71bb-744e-b235-ecce96d731a1": "orderId",
+              "01a2bbc0-71bb-744f-890c-cedb9187a8be": false
+            }
+          ],
+          "01a2bbc0-7e89-7482-b228-e23d5f2f1ccf": [
+            {
+              "01a2bbc0-71bb-7450-acbf-e5545babb7f9": "n2",
+              "01a2bbc0-71bb-7451-a7ea-35d94bbfd08f": "orderTotal",
+              "01a2bbc0-71bb-7452-9ec6-4d2bf6821a28": false
+            }
+          ],
+          "01a2bbc0-7e89-7483-a0cd-7de555e4eaf8": "n2"
+        }
+      },
+      {
+        "expect": {
+          "01a2bbc0-7e89-7484-8419-02cb7ec3b943": false
+        },
+        "id": "01a2bbc0-7e89-7487-a8b4-77fbf506eee9",
+        "source": "derived",
+        "title": "把 orderId 自己改成 orderID",
+        "values": {
+          "01a2bbc0-7e89-7481-b72b-16b7bf7ab8f7": [
+            {
+              "01a2bbc0-71bb-744d-8852-622fd2a87225": "n1",
+              "01a2bbc0-71bb-744e-b235-ecce96d731a1": "orderId",
+              "01a2bbc0-71bb-744f-890c-cedb9187a8be": false
+            }
+          ],
+          "01a2bbc0-7e89-7482-b228-e23d5f2f1ccf": [
+            {
+              "01a2bbc0-71bb-7450-acbf-e5545babb7f9": "n1",
+              "01a2bbc0-71bb-7451-a7ea-35d94bbfd08f": "orderID",
+              "01a2bbc0-71bb-7452-9ec6-4d2bf6821a28": false
+            }
+          ],
+          "01a2bbc0-7e89-7483-a0cd-7de555e4eaf8": "n1"
+        }
+      },
+      {
+        "expect": {
+          "01a2bbc0-7e89-7484-8419-02cb7ec3b943": false
+        },
+        "id": "01a2bbc0-7e89-7488-92c1-bc05775b89f8",
+        "source": "derived",
+        "title": "重複的是別的兩個定義",
+        "values": {
+          "01a2bbc0-7e89-7481-b72b-16b7bf7ab8f7": [
+            {
+              "01a2bbc0-71bb-744d-8852-622fd2a87225": "n1",
+              "01a2bbc0-71bb-744e-b235-ecce96d731a1": "total",
+              "01a2bbc0-71bb-744f-890c-cedb9187a8be": false
+            },
+            {
+              "01a2bbc0-71bb-744d-8852-622fd2a87225": "n2",
+              "01a2bbc0-71bb-744e-b235-ecce96d731a1": "Total",
+              "01a2bbc0-71bb-744f-890c-cedb9187a8be": false
+            }
+          ],
+          "01a2bbc0-7e89-7482-b228-e23d5f2f1ccf": [
+            {
+              "01a2bbc0-71bb-7450-acbf-e5545babb7f9": "n3",
+              "01a2bbc0-71bb-7451-a7ea-35d94bbfd08f": "orderTotal",
+              "01a2bbc0-71bb-7452-9ec6-4d2bf6821a28": false
+            }
+          ],
+          "01a2bbc0-7e89-7483-a0cd-7de555e4eaf8": "n3"
+        }
+      }
+    ]
+  },
   "given": [
     {
       "text": [
         {
-          "text": "名詞 orderId"
+          "text": "名稱空間裡有 "
+        },
+        {
+          "value": "01a2bbc0-7e89-7481-b72b-16b7bf7ab8f7"
         }
       ]
     }
@@ -16,7 +156,16 @@
     {
       "text": [
         {
-          "text": "整批寫入拒絕"
+          "value": "01a2bbc0-7e89-7483-a0cd-7de555e4eaf8"
+        },
+        {
+          "text": " 和別的定義同名是 "
+        },
+        {
+          "value": "01a2bbc0-7e89-7484-8419-02cb7ec3b943"
+        },
+        {
+          "text": "；同名時整批寫入拒絕"
         }
       ]
     }
@@ -26,7 +175,10 @@
     {
       "text": [
         {
-          "text": "Agent 建立名詞 orderID"
+          "text": "Agent 一批寫入 "
+        },
+        {
+          "value": "01a2bbc0-7e89-7482-b228-e23d5f2f1ccf"
         }
       ]
     }

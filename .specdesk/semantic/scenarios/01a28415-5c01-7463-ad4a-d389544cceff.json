@@ -2,6 +2,77 @@
   "demonstrates": [
     "01a28415-5c01-7443-b965-849dfe5f6d53"
   ],
+  "examples": {
+    "expects": [
+      {
+        "id": "01a2bbc0-7e85-762b-bc85-0e560f414bc2",
+        "source": {
+          "predicate": "01a2bbc0-7b5e-712c-97b5-0d1cdb09fddc"
+        }
+      }
+    ],
+    "inputs": [
+      {
+        "id": "01a2bbc0-7e85-762a-a4ad-795308db5659",
+        "source": {
+          "noun": "01a2bbc0-715d-70c5-97cc-8e856468ded3"
+        }
+      }
+    ],
+    "rows": [
+      {
+        "expect": {
+          "01a2bbc0-7e85-762b-bc85-0e560f414bc2": false
+        },
+        "id": "01a2bbc0-7e85-762c-adb3-8d71e8c6f856",
+        "source": "requirement",
+        "title": "只改 notes",
+        "values": {
+          "01a2bbc0-7e85-762a-a4ad-795308db5659": [
+            "01a2bbc0-71b9-702f-871a-687901b381b1"
+          ]
+        }
+      },
+      {
+        "expect": {
+          "01a2bbc0-7e85-762b-bc85-0e560f414bc2": false
+        },
+        "id": "01a2bbc0-7e85-762d-b313-207719ec2e88",
+        "source": "requirement",
+        "title": "只改 derivedFrom",
+        "values": {
+          "01a2bbc0-7e85-762a-a4ad-795308db5659": [
+            "01a2bbc0-71b9-7030-bf19-c9ca60e67c9c"
+          ]
+        }
+      },
+      {
+        "expect": {
+          "01a2bbc0-7e85-762b-bc85-0e560f414bc2": false
+        },
+        "id": "01a2bbc0-7e85-762e-bced-c756416d5f90",
+        "source": "derived",
+        "title": "兩個都改",
+        "values": {
+          "01a2bbc0-7e85-762a-a4ad-795308db5659": [
+            "01a2bbc0-71b9-702f-871a-687901b381b1",
+            "01a2bbc0-71b9-7030-bf19-c9ca60e67c9c"
+          ]
+        }
+      },
+      {
+        "expect": {
+          "01a2bbc0-7e85-762b-bc85-0e560f414bc2": false
+        },
+        "id": "01a2bbc0-7e85-762f-91d0-11361035f51b",
+        "source": "derived",
+        "title": "都沒有改",
+        "values": {
+          "01a2bbc0-7e85-762a-a4ad-795308db5659": []
+        }
+      }
+    ]
+  },
   "given": [
     {
       "text": [
@@ -16,7 +87,13 @@
     {
       "text": [
         {
-          "text": "沒有受影響的節點"
+          "text": "digest 改變是 "
+        },
+        {
+          "value": "01a2bbc0-7e85-762b-bc85-0e560f414bc2"
+        },
+        {
+          "text": "，沒有改變時沒有受影響的節點"
         }
       ]
     }
@@ -26,7 +103,10 @@
     {
       "text": [
         {
-          "text": "變更集只改 orderTotal 的 notes"
+          "text": "變更集改了 orderTotal 的 "
+        },
+        {
+          "value": "01a2bbc0-7e85-762a-a4ad-795308db5659"
         }
       ]
     },

@@ -2,11 +2,131 @@
   "demonstrates": [
     "01a28416-f7d7-70d1-9643-4cf5441e20d6"
   ],
+  "examples": {
+    "expects": [
+      {
+        "id": "01a2bbc0-7e89-748c-82bb-799c3e577468",
+        "source": {
+          "predicate": "01a2bbc0-7b5e-713a-a6b1-c37b2b505ab8"
+        }
+      }
+    ],
+    "inputs": [
+      {
+        "id": "01a2bbc0-7e89-7489-9aa6-8cb3dcaae8ea",
+        "source": {
+          "noun": "01a2bbc0-715d-70d1-9a9e-b005671462b5"
+        }
+      },
+      {
+        "id": "01a2bbc0-7e89-748a-b0b5-169e0e191b05",
+        "source": {
+          "noun": "01a2bbc0-715d-70d2-9f73-1923758addb8"
+        }
+      },
+      {
+        "id": "01a2bbc0-7e89-748b-b7a3-f39c2059095b",
+        "source": {
+          "noun": "01a2bbc0-715d-70d3-a388-14c8c29ca343"
+        }
+      }
+    ],
+    "rows": [
+      {
+        "expect": {
+          "01a2bbc0-7e89-748c-82bb-799c3e577468": false
+        },
+        "id": "01a2bbc0-7e89-748d-b974-c0011de207a5",
+        "source": "requirement",
+        "title": "把 total 改名成 grandTotal，再建立 total",
+        "values": {
+          "01a2bbc0-7e89-7489-9aa6-8cb3dcaae8ea": [
+            {
+              "01a2bbc0-71bb-744d-8852-622fd2a87225": "n1",
+              "01a2bbc0-71bb-744e-b235-ecce96d731a1": "total",
+              "01a2bbc0-71bb-744f-890c-cedb9187a8be": false
+            }
+          ],
+          "01a2bbc0-7e89-748a-b0b5-169e0e191b05": [
+            {
+              "01a2bbc0-71bb-7450-acbf-e5545babb7f9": "n1",
+              "01a2bbc0-71bb-7451-a7ea-35d94bbfd08f": "grandTotal",
+              "01a2bbc0-71bb-7452-9ec6-4d2bf6821a28": false
+            },
+            {
+              "01a2bbc0-71bb-7450-acbf-e5545babb7f9": "n2",
+              "01a2bbc0-71bb-7451-a7ea-35d94bbfd08f": "total",
+              "01a2bbc0-71bb-7452-9ec6-4d2bf6821a28": false
+            }
+          ],
+          "01a2bbc0-7e89-748b-b7a3-f39c2059095b": "n2"
+        }
+      },
+      {
+        "expect": {
+          "01a2bbc0-7e89-748c-82bb-799c3e577468": false
+        },
+        "id": "01a2bbc0-7e89-748e-b197-0e51a7159e2f",
+        "source": "requirement",
+        "title": "刪掉 total，再建立 total",
+        "values": {
+          "01a2bbc0-7e89-7489-9aa6-8cb3dcaae8ea": [
+            {
+              "01a2bbc0-71bb-744d-8852-622fd2a87225": "n1",
+              "01a2bbc0-71bb-744e-b235-ecce96d731a1": "total",
+              "01a2bbc0-71bb-744f-890c-cedb9187a8be": false
+            }
+          ],
+          "01a2bbc0-7e89-748a-b0b5-169e0e191b05": [
+            {
+              "01a2bbc0-71bb-7450-acbf-e5545babb7f9": "n1",
+              "01a2bbc0-71bb-7451-a7ea-35d94bbfd08f": "total",
+              "01a2bbc0-71bb-7452-9ec6-4d2bf6821a28": true
+            },
+            {
+              "01a2bbc0-71bb-7450-acbf-e5545babb7f9": "n2",
+              "01a2bbc0-71bb-7451-a7ea-35d94bbfd08f": "total",
+              "01a2bbc0-71bb-7452-9ec6-4d2bf6821a28": false
+            }
+          ],
+          "01a2bbc0-7e89-748b-b7a3-f39c2059095b": "n2"
+        }
+      },
+      {
+        "expect": {
+          "01a2bbc0-7e89-748c-82bb-799c3e577468": true
+        },
+        "id": "01a2bbc0-7e89-748f-b349-474e1dc8f921",
+        "source": "derived",
+        "title": "total 沒有動，直接建立 total",
+        "values": {
+          "01a2bbc0-7e89-7489-9aa6-8cb3dcaae8ea": [
+            {
+              "01a2bbc0-71bb-744d-8852-622fd2a87225": "n1",
+              "01a2bbc0-71bb-744e-b235-ecce96d731a1": "total",
+              "01a2bbc0-71bb-744f-890c-cedb9187a8be": false
+            }
+          ],
+          "01a2bbc0-7e89-748a-b0b5-169e0e191b05": [
+            {
+              "01a2bbc0-71bb-7450-acbf-e5545babb7f9": "n2",
+              "01a2bbc0-71bb-7451-a7ea-35d94bbfd08f": "total",
+              "01a2bbc0-71bb-7452-9ec6-4d2bf6821a28": false
+            }
+          ],
+          "01a2bbc0-7e89-748b-b7a3-f39c2059095b": "n2"
+        }
+      }
+    ]
+  },
   "given": [
     {
       "text": [
         {
-          "text": "名詞 total"
+          "text": "名稱空間裡有 "
+        },
+        {
+          "value": "01a2bbc0-7e89-7489-9aa6-8cb3dcaae8ea"
         }
       ]
     }
@@ -16,17 +136,29 @@
     {
       "text": [
         {
-          "text": "整批寫入成功"
+          "value": "01a2bbc0-7e89-748b-b7a3-f39c2059095b"
+        },
+        {
+          "text": " 和別的定義同名是 "
+        },
+        {
+          "value": "01a2bbc0-7e89-748c-82bb-799c3e577468"
+        },
+        {
+          "text": "；同名時整批寫入拒絕"
         }
       ]
     }
   ],
-  "title": "同一批先改名再用舊名稱",
+  "title": "同一批先改名或刪除，再用舊名稱",
   "when": [
     {
       "text": [
         {
-          "text": "Agent 在同一批裡把 total 改名成 grandTotal，再建立名詞 total"
+          "text": "Agent 一批寫入 "
+        },
+        {
+          "value": "01a2bbc0-7e89-748a-b0b5-169e0e191b05"
         }
       ]
     }

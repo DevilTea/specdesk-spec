@@ -2,18 +2,160 @@
   "demonstrates": [
     "01a28416-f7d7-70d2-b57d-4f815558baf4"
   ],
+  "examples": {
+    "expects": [
+      {
+        "id": "01a2bbc0-7e89-7499-98a4-63d74aa86cd9",
+        "source": {
+          "predicate": "01a2bbc0-7b5e-713a-a6b1-c37b2b505ab8"
+        }
+      }
+    ],
+    "inputs": [
+      {
+        "id": "01a2bbc0-7e89-7496-86a1-a244e0cf76fb",
+        "source": {
+          "noun": "01a2bbc0-715d-70d1-9a9e-b005671462b5"
+        }
+      },
+      {
+        "id": "01a2bbc0-7e89-7497-868e-0b47cc96af21",
+        "source": {
+          "noun": "01a2bbc0-715d-70d2-9f73-1923758addb8"
+        }
+      },
+      {
+        "id": "01a2bbc0-7e89-7498-a79c-6510fe92e5bd",
+        "source": {
+          "noun": "01a2bbc0-715d-70d3-a388-14c8c29ca343"
+        }
+      }
+    ],
+    "rows": [
+      {
+        "expect": {
+          "01a2bbc0-7e89-7499-98a4-63d74aa86cd9": true
+        },
+        "id": "01a2bbc0-7e89-749a-929e-1136a73f609f",
+        "source": "requirement",
+        "title": "直接復原 discount",
+        "values": {
+          "01a2bbc0-7e89-7496-86a1-a244e0cf76fb": [
+            {
+              "01a2bbc0-71bb-744d-8852-622fd2a87225": "n1",
+              "01a2bbc0-71bb-744e-b235-ecce96d731a1": "discount",
+              "01a2bbc0-71bb-744f-890c-cedb9187a8be": true
+            },
+            {
+              "01a2bbc0-71bb-744d-8852-622fd2a87225": "n2",
+              "01a2bbc0-71bb-744e-b235-ecce96d731a1": "discount",
+              "01a2bbc0-71bb-744f-890c-cedb9187a8be": false
+            }
+          ],
+          "01a2bbc0-7e89-7497-868e-0b47cc96af21": [
+            {
+              "01a2bbc0-71bb-7450-acbf-e5545babb7f9": "n1",
+              "01a2bbc0-71bb-7451-a7ea-35d94bbfd08f": "discount",
+              "01a2bbc0-71bb-7452-9ec6-4d2bf6821a28": false
+            }
+          ],
+          "01a2bbc0-7e89-7498-a79c-6510fe92e5bd": "n1"
+        }
+      },
+      {
+        "expect": {
+          "01a2bbc0-7e89-7499-98a4-63d74aa86cd9": false
+        },
+        "id": "01a2bbc0-7e89-749b-942d-1d9785f4617c",
+        "source": "requirement",
+        "title": "先把沒刪除的改名成 couponDiscount，再復原",
+        "values": {
+          "01a2bbc0-7e89-7496-86a1-a244e0cf76fb": [
+            {
+              "01a2bbc0-71bb-744d-8852-622fd2a87225": "n1",
+              "01a2bbc0-71bb-744e-b235-ecce96d731a1": "discount",
+              "01a2bbc0-71bb-744f-890c-cedb9187a8be": true
+            },
+            {
+              "01a2bbc0-71bb-744d-8852-622fd2a87225": "n2",
+              "01a2bbc0-71bb-744e-b235-ecce96d731a1": "discount",
+              "01a2bbc0-71bb-744f-890c-cedb9187a8be": false
+            }
+          ],
+          "01a2bbc0-7e89-7497-868e-0b47cc96af21": [
+            {
+              "01a2bbc0-71bb-7450-acbf-e5545babb7f9": "n2",
+              "01a2bbc0-71bb-7451-a7ea-35d94bbfd08f": "couponDiscount",
+              "01a2bbc0-71bb-7452-9ec6-4d2bf6821a28": false
+            },
+            {
+              "01a2bbc0-71bb-7450-acbf-e5545babb7f9": "n1",
+              "01a2bbc0-71bb-7451-a7ea-35d94bbfd08f": "discount",
+              "01a2bbc0-71bb-7452-9ec6-4d2bf6821a28": false
+            }
+          ],
+          "01a2bbc0-7e89-7498-a79c-6510fe92e5bd": "n1"
+        }
+      },
+      {
+        "expect": {
+          "01a2bbc0-7e89-7499-98a4-63d74aa86cd9": false
+        },
+        "id": "01a2bbc0-7e89-749c-a0c1-86e28615a3a2",
+        "source": "requirement",
+        "title": "名稱只被已軟刪除的定義用過，可以新建",
+        "values": {
+          "01a2bbc0-7e89-7496-86a1-a244e0cf76fb": [
+            {
+              "01a2bbc0-71bb-744d-8852-622fd2a87225": "n1",
+              "01a2bbc0-71bb-744e-b235-ecce96d731a1": "discount",
+              "01a2bbc0-71bb-744f-890c-cedb9187a8be": true
+            }
+          ],
+          "01a2bbc0-7e89-7497-868e-0b47cc96af21": [
+            {
+              "01a2bbc0-71bb-7450-acbf-e5545babb7f9": "n2",
+              "01a2bbc0-71bb-7451-a7ea-35d94bbfd08f": "discount",
+              "01a2bbc0-71bb-7452-9ec6-4d2bf6821a28": false
+            }
+          ],
+          "01a2bbc0-7e89-7498-a79c-6510fe92e5bd": "n2"
+        }
+      },
+      {
+        "expect": {
+          "01a2bbc0-7e89-7499-98a4-63d74aa86cd9": false
+        },
+        "id": "01a2bbc0-7e89-749d-b1ed-bc33c6a10709",
+        "source": "derived",
+        "title": "已軟刪除的定義自己不算重複",
+        "values": {
+          "01a2bbc0-7e89-7496-86a1-a244e0cf76fb": [
+            {
+              "01a2bbc0-71bb-744d-8852-622fd2a87225": "n1",
+              "01a2bbc0-71bb-744e-b235-ecce96d731a1": "discount",
+              "01a2bbc0-71bb-744f-890c-cedb9187a8be": true
+            },
+            {
+              "01a2bbc0-71bb-744d-8852-622fd2a87225": "n2",
+              "01a2bbc0-71bb-744e-b235-ecce96d731a1": "discount",
+              "01a2bbc0-71bb-744f-890c-cedb9187a8be": false
+            }
+          ],
+          "01a2bbc0-7e89-7497-868e-0b47cc96af21": [],
+          "01a2bbc0-7e89-7498-a79c-6510fe92e5bd": "n1"
+        }
+      }
+    ]
+  },
   "given": [
     {
       "text": [
         {
-          "text": "已軟刪除的名詞 discount"
-        }
-      ]
-    },
-    {
-      "text": [
+          "text": "名稱空間裡有 "
+        },
         {
-          "text": "沒刪除的名詞 discount（後來新建的）"
+          "value": "01a2bbc0-7e89-7496-86a1-a244e0cf76fb"
         }
       ]
     }
@@ -23,14 +165,16 @@
     {
       "text": [
         {
-          "text": "第一次寫入拒絕"
-        }
-      ]
-    },
-    {
-      "text": [
+          "value": "01a2bbc0-7e89-7498-a79c-6510fe92e5bd"
+        },
         {
-          "text": "第二次寫入成功"
+          "text": " 和別的定義同名是 "
+        },
+        {
+          "value": "01a2bbc0-7e89-7499-98a4-63d74aa86cd9"
+        },
+        {
+          "text": "；同名時整批寫入拒絕"
         }
       ]
     }
@@ -40,14 +184,10 @@
     {
       "text": [
         {
-          "text": "Agent 復原已軟刪除的 discount"
-        }
-      ]
-    },
-    {
-      "text": [
+          "text": "Agent 一批寫入 "
+        },
         {
-          "text": "Agent 在同一批裡把沒刪除的 discount 改名成 couponDiscount，再復原已軟刪除的 discount"
+          "value": "01a2bbc0-7e89-7497-868e-0b47cc96af21"
         }
       ]
     }

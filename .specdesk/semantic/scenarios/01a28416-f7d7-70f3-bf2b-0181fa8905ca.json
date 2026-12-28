@@ -2,13 +2,109 @@
   "demonstrates": [
     "01a28416-f7d7-70d8-8011-827dc786bfb2"
   ],
+  "examples": {
+    "expects": [
+      {
+        "id": "01a2bbc0-7e8a-704c-9f21-8f3624c2d4f3",
+        "source": {
+          "predicate": "01a2bbc0-7b5e-713c-baf6-85bdc34390ae"
+        }
+      }
+    ],
+    "inputs": [
+      {
+        "id": "01a2bbc0-7e8a-704a-b960-3f60600400f6",
+        "source": {
+          "noun": "01a2bbc0-715d-70d6-9b0c-e3fd22342a75"
+        }
+      },
+      {
+        "id": "01a2bbc0-7e8a-704b-80a2-f2c1fa4a24ec",
+        "source": {
+          "noun": "01a2bbc0-715d-70d7-906c-4330b71340b6"
+        }
+      }
+    ],
+    "rows": [
+      {
+        "expect": {
+          "01a2bbc0-7e8a-704c-9f21-8f3624c2d4f3": false
+        },
+        "id": "01a2bbc0-7e8a-704d-827c-d68e945ffd3b",
+        "source": "requirement",
+        "title": "大寫的 UUID",
+        "values": {
+          "01a2bbc0-7e8a-704a-b960-3f60600400f6": [
+            {
+              "01a2bbc0-71bc-7172-9a33-79abbba71303": "01A2B200-0000-7000-8000-000000000001"
+            }
+          ],
+          "01a2bbc0-7e8a-704b-80a2-f2c1fa4a24ec": []
+        }
+      },
+      {
+        "expect": {
+          "01a2bbc0-7e8a-704c-9f21-8f3624c2d4f3": true
+        },
+        "id": "01a2bbc0-7e8a-704e-ac0a-9e8d57b010fa",
+        "source": "requirement",
+        "title": "小寫的 UUIDv7",
+        "values": {
+          "01a2bbc0-7e8a-704a-b960-3f60600400f6": [
+            {
+              "01a2bbc0-71bc-7172-9a33-79abbba71303": "01a2b200-0000-7000-8000-000000000001"
+            }
+          ],
+          "01a2bbc0-7e8a-704b-80a2-f2c1fa4a24ec": []
+        }
+      },
+      {
+        "expect": {
+          "01a2bbc0-7e8a-704c-9f21-8f3624c2d4f3": false
+        },
+        "id": "01a2bbc0-7e8a-704f-89bc-3b6522f6fe6e",
+        "source": "requirement",
+        "title": "UUIDv4",
+        "values": {
+          "01a2bbc0-7e8a-704a-b960-3f60600400f6": [
+            {
+              "01a2bbc0-71bc-7172-9a33-79abbba71303": "01a2b200-0000-4000-8000-000000000001"
+            }
+          ],
+          "01a2bbc0-7e8a-704b-80a2-f2c1fa4a24ec": []
+        }
+      },
+      {
+        "expect": {
+          "01a2bbc0-7e8a-704c-9f21-8f3624c2d4f3": false
+        },
+        "id": "01a2bbc0-7e8a-7050-b9af-3d4ba6c11049",
+        "source": "requirement",
+        "title": "不是 UUID",
+        "values": {
+          "01a2bbc0-7e8a-704a-b960-3f60600400f6": [
+            {
+              "01a2bbc0-71bc-7172-9a33-79abbba71303": "subtotal"
+            }
+          ],
+          "01a2bbc0-7e8a-704b-80a2-f2c1fa4a24ec": []
+        }
+      }
+    ]
+  },
   "given": [],
   "id": "01a28416-f7d7-70f3-bf2b-0181fa8905ca",
   "then": [
     {
       "text": [
         {
-          "text": "整批寫入拒絕"
+          "text": "ID 可以用是 "
+        },
+        {
+          "value": "01a2bbc0-7e8a-704c-9f21-8f3624c2d4f3"
+        },
+        {
+          "text": "；不可以用時整批寫入拒絕"
         }
       ]
     }
@@ -18,7 +114,10 @@
     {
       "text": [
         {
-          "text": "Agent 寫入一個公式，id 寫成大寫的 UUID"
+          "text": "Agent 寫入一個公式，帶的 id 是 "
+        },
+        {
+          "value": "01a2bbc0-7e8a-704a-b960-3f60600400f6"
         }
       ]
     }

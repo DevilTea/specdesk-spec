@@ -2,11 +2,357 @@
   "demonstrates": [
     "01a28415-5c01-744a-8bea-b9b0200482d7"
   ],
+  "examples": {
+    "expects": [
+      {
+        "id": "01a2bbc0-7e85-7637-a289-05db88a97964",
+        "source": {
+          "formula": "01a2bbc0-7b5e-712f-a825-0e89bb2218da"
+        }
+      },
+      {
+        "id": "01a2bbc0-7e86-736c-b844-1fc4d127264c",
+        "source": {
+          "predicate": "01a2bbc0-7b5e-7130-8d8a-ea24c4fe6ba9"
+        }
+      }
+    ],
+    "inputs": [
+      {
+        "id": "01a2bbc0-7e85-7635-9280-d747a23d7514",
+        "source": {
+          "noun": "01a2bbc0-715d-70c9-88e9-7de9c97526b6"
+        }
+      },
+      {
+        "id": "01a2bbc0-7e85-7636-a5ca-9b4eff68f44d",
+        "source": {
+          "noun": "01a2bbc0-715d-70ca-bf55-8a5fd72cd592"
+        }
+      }
+    ],
+    "rows": [
+      {
+        "expect": {
+          "01a2bbc0-7e85-7637-a289-05db88a97964": [
+            {
+              "01a2bbc0-7b63-7743-b30b-c9150c6dc458": "orderID",
+              "01a2bbc0-7b63-7744-a9d8-830d1e603781": "f1"
+            }
+          ],
+          "01a2bbc0-7e86-736c-b844-1fc4d127264c": true
+        },
+        "id": "01a2bbc0-7e86-736d-acec-af1ad1f04d89",
+        "source": "requirement",
+        "title": "orderId 改成 orderID，沒有帶 id",
+        "values": {
+          "01a2bbc0-7e85-7635-9280-d747a23d7514": [
+            {
+              "01a2bbc0-71ba-7330-b2b6-03f163317d2e": "f1",
+              "01a2bbc0-71ba-7332-b6ad-5eccab13fad6": "01a2bbc0-71ba-732e-a677-cbb548b188bb",
+              "01a2bbc0-71ba-7333-a3db-7704de3ca628": "orderId"
+            }
+          ],
+          "01a2bbc0-7e85-7636-a5ca-9b4eff68f44d": [
+            {
+              "01a2bbc0-71ba-7336-8185-89689c857f95": "01a2bbc0-71ba-732e-a677-cbb548b188bb",
+              "01a2bbc0-71ba-7337-815c-61bf70a13758": "orderID"
+            }
+          ]
+        }
+      },
+      {
+        "expect": {
+          "01a2bbc0-7e85-7637-a289-05db88a97964": [
+            {
+              "01a2bbc0-7b63-7743-b30b-c9150c6dc458": "purchaseId",
+              "01a2bbc0-7b63-7744-a9d8-830d1e603781": "f1"
+            }
+          ],
+          "01a2bbc0-7e86-736c-b844-1fc4d127264c": true
+        },
+        "id": "01a2bbc0-7e86-736e-bcd2-f4e6da136624",
+        "source": "requirement",
+        "title": "帶 id，key 改成別的",
+        "values": {
+          "01a2bbc0-7e85-7635-9280-d747a23d7514": [
+            {
+              "01a2bbc0-71ba-7330-b2b6-03f163317d2e": "f1",
+              "01a2bbc0-71ba-7332-b6ad-5eccab13fad6": "01a2bbc0-71ba-732e-a677-cbb548b188bb",
+              "01a2bbc0-71ba-7333-a3db-7704de3ca628": "orderId"
+            }
+          ],
+          "01a2bbc0-7e85-7636-a5ca-9b4eff68f44d": [
+            {
+              "01a2bbc0-71ba-7334-8dbc-1584e00eb816": "f1",
+              "01a2bbc0-71ba-7336-8185-89689c857f95": "01a2bbc0-71ba-732e-a677-cbb548b188bb",
+              "01a2bbc0-71ba-7337-815c-61bf70a13758": "purchaseId"
+            }
+          ]
+        }
+      },
+      {
+        "expect": {
+          "01a2bbc0-7e85-7637-a289-05db88a97964": [
+            {
+              "01a2bbc0-7b63-7743-b30b-c9150c6dc458": "purchaseId"
+            }
+          ],
+          "01a2bbc0-7e86-736c-b844-1fc4d127264c": true
+        },
+        "id": "01a2bbc0-7e86-736f-a73b-b04c66037da3",
+        "source": "derived",
+        "title": "沒有帶 id，key 改成別的，是新的欄位",
+        "values": {
+          "01a2bbc0-7e85-7635-9280-d747a23d7514": [
+            {
+              "01a2bbc0-71ba-7330-b2b6-03f163317d2e": "f1",
+              "01a2bbc0-71ba-7332-b6ad-5eccab13fad6": "01a2bbc0-71ba-732e-a677-cbb548b188bb",
+              "01a2bbc0-71ba-7333-a3db-7704de3ca628": "orderId"
+            }
+          ],
+          "01a2bbc0-7e85-7636-a5ca-9b4eff68f44d": [
+            {
+              "01a2bbc0-71ba-7336-8185-89689c857f95": "01a2bbc0-71ba-732e-a677-cbb548b188bb",
+              "01a2bbc0-71ba-7337-815c-61bf70a13758": "purchaseId"
+            }
+          ]
+        }
+      },
+      {
+        "expect": {
+          "01a2bbc0-7e85-7637-a289-05db88a97964": [
+            {
+              "01a2bbc0-7b63-7743-b30b-c9150c6dc458": "open"
+            },
+            {
+              "01a2bbc0-7b63-7743-b30b-c9150c6dc458": "OPEN",
+              "01a2bbc0-7b63-7744-a9d8-830d1e603781": "v1"
+            }
+          ],
+          "01a2bbc0-7e86-736c-b844-1fc4d127264c": true
+        },
+        "id": "01a2bbc0-7e86-7370-9d23-4da2a79517db",
+        "source": "requirement",
+        "title": "enum 值分大小寫，open 是新的值",
+        "values": {
+          "01a2bbc0-7e85-7635-9280-d747a23d7514": [
+            {
+              "01a2bbc0-71ba-7330-b2b6-03f163317d2e": "v1",
+              "01a2bbc0-71ba-7332-b6ad-5eccab13fad6": "01a2bbc0-71ba-732f-a1ff-5e82de9a3110",
+              "01a2bbc0-71ba-7333-a3db-7704de3ca628": "OPEN"
+            }
+          ],
+          "01a2bbc0-7e85-7636-a5ca-9b4eff68f44d": [
+            {
+              "01a2bbc0-71ba-7336-8185-89689c857f95": "01a2bbc0-71ba-732f-a1ff-5e82de9a3110",
+              "01a2bbc0-71ba-7337-815c-61bf70a13758": "open"
+            },
+            {
+              "01a2bbc0-71ba-7336-8185-89689c857f95": "01a2bbc0-71ba-732f-a1ff-5e82de9a3110",
+              "01a2bbc0-71ba-7337-815c-61bf70a13758": "OPEN"
+            }
+          ]
+        }
+      },
+      {
+        "expect": {
+          "01a2bbc0-7e85-7637-a289-05db88a97964": [
+            {
+              "01a2bbc0-7b63-7743-b30b-c9150c6dc458": "quantity",
+              "01a2bbc0-7b63-7744-a9d8-830d1e603781": "f2"
+            }
+          ],
+          "01a2bbc0-7e86-736c-b844-1fc4d127264c": true
+        },
+        "id": "01a2bbc0-7e86-7371-a62f-236c239fa674",
+        "source": "derived",
+        "title": "帶 id 的先照 id，不看 key",
+        "values": {
+          "01a2bbc0-7e85-7635-9280-d747a23d7514": [
+            {
+              "01a2bbc0-71ba-7330-b2b6-03f163317d2e": "f1",
+              "01a2bbc0-71ba-7332-b6ad-5eccab13fad6": "01a2bbc0-71ba-732e-a677-cbb548b188bb",
+              "01a2bbc0-71ba-7333-a3db-7704de3ca628": "quantity"
+            },
+            {
+              "01a2bbc0-71ba-7330-b2b6-03f163317d2e": "f2",
+              "01a2bbc0-71ba-7332-b6ad-5eccab13fad6": "01a2bbc0-71ba-732e-a677-cbb548b188bb",
+              "01a2bbc0-71ba-7333-a3db-7704de3ca628": "price"
+            }
+          ],
+          "01a2bbc0-7e85-7636-a5ca-9b4eff68f44d": [
+            {
+              "01a2bbc0-71ba-7334-8dbc-1584e00eb816": "f2",
+              "01a2bbc0-71ba-7336-8185-89689c857f95": "01a2bbc0-71ba-732e-a677-cbb548b188bb",
+              "01a2bbc0-71ba-7337-815c-61bf70a13758": "quantity"
+            }
+          ]
+        }
+      },
+      {
+        "expect": {
+          "01a2bbc0-7e85-7637-a289-05db88a97964": [
+            {
+              "01a2bbc0-7b63-7743-b30b-c9150c6dc458": "status"
+            }
+          ],
+          "01a2bbc0-7e86-736c-b844-1fc4d127264c": true
+        },
+        "id": "01a2bbc0-7e86-7372-a81e-b70a2278feb2",
+        "source": "derived",
+        "title": "欄位和 enum 值同名，不互相沿用",
+        "values": {
+          "01a2bbc0-7e85-7635-9280-d747a23d7514": [
+            {
+              "01a2bbc0-71ba-7330-b2b6-03f163317d2e": "v1",
+              "01a2bbc0-71ba-7332-b6ad-5eccab13fad6": "01a2bbc0-71ba-732f-a1ff-5e82de9a3110",
+              "01a2bbc0-71ba-7333-a3db-7704de3ca628": "status"
+            }
+          ],
+          "01a2bbc0-7e85-7636-a5ca-9b4eff68f44d": [
+            {
+              "01a2bbc0-71ba-7336-8185-89689c857f95": "01a2bbc0-71ba-732e-a677-cbb548b188bb",
+              "01a2bbc0-71ba-7337-815c-61bf70a13758": "status"
+            }
+          ]
+        }
+      },
+      {
+        "expect": {
+          "01a2bbc0-7e85-7637-a289-05db88a97964": [
+            {
+              "01a2bbc0-7b63-7743-b30b-c9150c6dc458": "amount",
+              "01a2bbc0-7b63-7744-a9d8-830d1e603781": "f1"
+            },
+            {
+              "01a2bbc0-7b63-7743-b30b-c9150c6dc458": "quantity",
+              "01a2bbc0-7b63-7744-a9d8-830d1e603781": "f1"
+            }
+          ],
+          "01a2bbc0-7e86-736c-b844-1fc4d127264c": false
+        },
+        "id": "01a2bbc0-7e86-7373-a004-79c1eecb27a8",
+        "source": "derived",
+        "title": "quantity 帶著 id 改成 amount，又寫一個沒有帶 id 的 quantity",
+        "values": {
+          "01a2bbc0-7e85-7635-9280-d747a23d7514": [
+            {
+              "01a2bbc0-71ba-7330-b2b6-03f163317d2e": "f1",
+              "01a2bbc0-71ba-7332-b6ad-5eccab13fad6": "01a2bbc0-71ba-732e-a677-cbb548b188bb",
+              "01a2bbc0-71ba-7333-a3db-7704de3ca628": "quantity"
+            }
+          ],
+          "01a2bbc0-7e85-7636-a5ca-9b4eff68f44d": [
+            {
+              "01a2bbc0-71ba-7334-8dbc-1584e00eb816": "f1",
+              "01a2bbc0-71ba-7336-8185-89689c857f95": "01a2bbc0-71ba-732e-a677-cbb548b188bb",
+              "01a2bbc0-71ba-7337-815c-61bf70a13758": "amount"
+            },
+            {
+              "01a2bbc0-71ba-7336-8185-89689c857f95": "01a2bbc0-71ba-732e-a677-cbb548b188bb",
+              "01a2bbc0-71ba-7337-815c-61bf70a13758": "quantity"
+            }
+          ]
+        }
+      },
+      {
+        "expect": {
+          "01a2bbc0-7e85-7637-a289-05db88a97964": [
+            {
+              "01a2bbc0-7b63-7743-b30b-c9150c6dc458": "amount",
+              "01a2bbc0-7b63-7744-a9d8-830d1e603781": "f1"
+            },
+            {
+              "01a2bbc0-7b63-7743-b30b-c9150c6dc458": "quantity",
+              "01a2bbc0-7b63-7744-a9d8-830d1e603781": "f1"
+            },
+            {
+              "01a2bbc0-7b63-7743-b30b-c9150c6dc458": "price",
+              "01a2bbc0-7b63-7744-a9d8-830d1e603781": "f2"
+            }
+          ],
+          "01a2bbc0-7e86-736c-b844-1fc4d127264c": false
+        },
+        "id": "01a2bbc0-7e86-7374-9d22-64ee4df8c64c",
+        "source": "derived",
+        "title": "另外還有一個不重複的欄位",
+        "values": {
+          "01a2bbc0-7e85-7635-9280-d747a23d7514": [
+            {
+              "01a2bbc0-71ba-7330-b2b6-03f163317d2e": "f1",
+              "01a2bbc0-71ba-7332-b6ad-5eccab13fad6": "01a2bbc0-71ba-732e-a677-cbb548b188bb",
+              "01a2bbc0-71ba-7333-a3db-7704de3ca628": "quantity"
+            },
+            {
+              "01a2bbc0-71ba-7330-b2b6-03f163317d2e": "f2",
+              "01a2bbc0-71ba-7332-b6ad-5eccab13fad6": "01a2bbc0-71ba-732e-a677-cbb548b188bb",
+              "01a2bbc0-71ba-7333-a3db-7704de3ca628": "price"
+            }
+          ],
+          "01a2bbc0-7e85-7636-a5ca-9b4eff68f44d": [
+            {
+              "01a2bbc0-71ba-7334-8dbc-1584e00eb816": "f1",
+              "01a2bbc0-71ba-7336-8185-89689c857f95": "01a2bbc0-71ba-732e-a677-cbb548b188bb",
+              "01a2bbc0-71ba-7337-815c-61bf70a13758": "amount"
+            },
+            {
+              "01a2bbc0-71ba-7336-8185-89689c857f95": "01a2bbc0-71ba-732e-a677-cbb548b188bb",
+              "01a2bbc0-71ba-7337-815c-61bf70a13758": "quantity"
+            },
+            {
+              "01a2bbc0-71ba-7336-8185-89689c857f95": "01a2bbc0-71ba-732e-a677-cbb548b188bb",
+              "01a2bbc0-71ba-7337-815c-61bf70a13758": "price"
+            }
+          ]
+        }
+      },
+      {
+        "expect": {
+          "01a2bbc0-7e85-7637-a289-05db88a97964": [
+            {
+              "01a2bbc0-7b63-7743-b30b-c9150c6dc458": "a"
+            },
+            {
+              "01a2bbc0-7b63-7743-b30b-c9150c6dc458": "b"
+            }
+          ],
+          "01a2bbc0-7e86-736c-b844-1fc4d127264c": true
+        },
+        "id": "01a2bbc0-7e86-7375-b9fa-8af633387911",
+        "source": "derived",
+        "title": "兩個新的欄位",
+        "values": {
+          "01a2bbc0-7e85-7635-9280-d747a23d7514": [],
+          "01a2bbc0-7e85-7636-a5ca-9b4eff68f44d": [
+            {
+              "01a2bbc0-71ba-7336-8185-89689c857f95": "01a2bbc0-71ba-732e-a677-cbb548b188bb",
+              "01a2bbc0-71ba-7337-815c-61bf70a13758": "a"
+            },
+            {
+              "01a2bbc0-71ba-7336-8185-89689c857f95": "01a2bbc0-71ba-732e-a677-cbb548b188bb",
+              "01a2bbc0-71ba-7337-815c-61bf70a13758": "b"
+            }
+          ]
+        }
+      }
+    ]
+  },
   "given": [
     {
       "text": [
         {
-          "text": "list 名詞 lineItems 有欄位 orderId，一個公式引用它"
+          "text": "名詞原本有的元素是 "
+        },
+        {
+          "value": "01a2bbc0-7e85-7635-9280-d747a23d7514"
+        }
+      ]
+    },
+    {
+      "text": [
+        {
+          "text": "一個公式引用了欄位 orderId"
         }
       ]
     }
@@ -16,24 +362,43 @@
     {
       "text": [
         {
-          "text": "欄位沿用原本的 ID，是改名"
+          "text": "取代之後的元素是 "
+        },
+        {
+          "value": "01a2bbc0-7e85-7637-a289-05db88a97964"
         }
       ]
     },
     {
       "text": [
         {
-          "text": "公式照樣引用這個欄位"
+          "text": "沿用 ID 的是改名，公式照樣引用這個欄位"
+        }
+      ]
+    },
+    {
+      "text": [
+        {
+          "text": "沒有兩個元素用同一個 ID 是 "
+        },
+        {
+          "value": "01a2bbc0-7e86-736c-b844-1fc4d127264c"
+        },
+        {
+          "text": "；不是時寫入拒絕"
         }
       ]
     }
   ],
-  "title": "改欄位 key 的大小寫是改名",
+  "title": "整份取代時沿用元素的 ID",
   "when": [
     {
       "text": [
         {
-          "text": "Agent 整份取代 lineItems，欄位寫成 orderID、沒有帶 id"
+          "text": "Agent 整份取代這個名詞，寫的元素是 "
+        },
+        {
+          "value": "01a2bbc0-7e85-7636-a5ca-9b4eff68f44d"
         }
       ]
     }

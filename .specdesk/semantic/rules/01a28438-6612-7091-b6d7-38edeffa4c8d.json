@@ -1,6 +1,73 @@
 {
+  "expression": {
+    "properties": {
+      "01a2bbc0-7b5e-7144-90a8-163869675cf9": {
+        "assume": {
+          "args": [
+            {
+              "args": [
+                {
+                  "follow": [
+                    "01a2bbc0-71bd-7292-a885-3472031a52ee"
+                  ],
+                  "noun": "01a2bbc0-715d-70db-9b8c-694ab073305a"
+                }
+              ],
+              "op": "isPresent"
+            }
+          ],
+          "op": "not"
+        },
+        "holds": {
+          "as": "r",
+          "holds": {
+            "as": "a",
+            "holds": {
+              "args": [
+                {
+                  "args": [
+                    {
+                      "field": "01a2bbc0-7b63-7748-9d24-ca97dbc02534",
+                      "of": "a"
+                    },
+                    {
+                      "field": "01a2b288-07a1-775b-af87-99a87c14a82b",
+                      "of": "r"
+                    }
+                  ],
+                  "op": "eq"
+                },
+                {
+                  "args": [
+                    {
+                      "field": "01a2bbc0-7b63-7749-8f71-e5ea4058464e",
+                      "of": "a"
+                    },
+                    {
+                      "field": "01a2b288-07a1-775c-9f4c-0307f83699ee",
+                      "of": "r"
+                    }
+                  ],
+                  "op": "eq"
+                }
+              ],
+              "op": "all"
+            },
+            "list": {
+              "formula": "01a2bbc0-7b5e-7143-bbe4-d4c695d753da"
+            },
+            "op": "exists"
+          },
+          "list": "01a2b288-001c-74f6-b476-11504a6aa020",
+          "op": "forall"
+        },
+        "key": "reorderKeepsIdAndFeature",
+        "title": "重排時 ID 和所屬的 Feature 不變"
+      }
+    }
+  },
   "id": "01a28438-6612-7091-b6d7-38edeffa4c8d",
-  "notes": "出處：11 §2「搬移和重排」〔推得：D321、D67〕。",
+  "notes": "出處：11 §2「搬移和重排」〔推得：D321、D67〕。由性質 reorderKeepsIdAndFeature 檢查，讀 Rule 01a28438-6612-7090-b531-e62ec9d1fc7a 的公式 rulesAfterMove。",
   "parent": "01a28438-6612-708e-b575-e0ebe33bf647",
   "rank": "a2",
   "statement": [

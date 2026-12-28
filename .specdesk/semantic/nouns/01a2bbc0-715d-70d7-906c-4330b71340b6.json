@@ -1,0 +1,56 @@
+{
+  "definition": [
+    {
+      "text": "這次寫入的元素以外，Workspace 裡正在用的 ID：誰在用，和是不是在同一個唯一範圍。"
+    }
+  ],
+  "id": "01a2bbc0-715d-70d7-906c-4330b71340b6",
+  "key": "idsElsewhere",
+  "title": "別處在用的 ID",
+  "type": {
+    "fields": [
+      {
+        "id": "01a2bbc0-71bc-7173-bf5b-08a755ea8ba2",
+        "key": "id",
+        "title": "ID",
+        "type": {
+          "type": "text"
+        }
+      },
+      {
+        "id": "01a2bbc0-71bc-7174-bfa4-6447173a7566",
+        "key": "usedBy",
+        "title": "誰在用",
+        "type": {
+          "type": "enum",
+          "values": [
+            {
+              "id": "01a2bbc0-71bc-7175-baf8-fcff5014893a",
+              "title": "名詞的欄位",
+              "value": "nounField"
+            },
+            {
+              "id": "01a2bbc0-71bc-7176-bf7e-7a93bd6e363b",
+              "title": "名詞的 enum 值",
+              "value": "enumValue"
+            },
+            {
+              "id": "01a2bbc0-71bc-7177-a910-ad5b044cd948",
+              "title": "其他元素",
+              "value": "other"
+            }
+          ]
+        }
+      },
+      {
+        "id": "01a2bbc0-71bc-7178-ab38-9bd35a94002e",
+        "key": "sameScope",
+        "title": "在同一個唯一範圍",
+        "type": {
+          "type": "boolean"
+        }
+      }
+    ],
+    "type": "list"
+  }
+}

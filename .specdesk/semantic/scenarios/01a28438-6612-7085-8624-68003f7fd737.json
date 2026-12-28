@@ -2,23 +2,91 @@
   "demonstrates": [
     "01a28438-6612-707a-b4ba-12f7cf8be54c"
   ],
+  "examples": {
+    "expects": [
+      {
+        "id": "01a2bbc0-7e8b-7261-8a3e-856b7fc9494f",
+        "source": {
+          "predicate": "01a2bbc0-7b5e-7145-a215-2cf1cdae6637"
+        }
+      }
+    ],
+    "inputs": [
+      {
+        "id": "01a2bbc0-7e8b-7260-9a79-f5307f987c4a",
+        "source": {
+          "noun": "01a2bbc0-715d-70dc-85a7-e9b006eab17d"
+        }
+      }
+    ],
+    "rows": [
+      {
+        "expect": {
+          "01a2bbc0-7e8b-7261-8a3e-856b7fc9494f": false
+        },
+        "id": "01a2bbc0-7e8b-7262-8570-9822318a836e",
+        "source": "requirement",
+        "title": "沒有寫",
+        "values": {
+          "01a2bbc0-7e8b-7260-9a79-f5307f987c4a": {}
+        }
+      },
+      {
+        "expect": {
+          "01a2bbc0-7e8b-7261-8a3e-856b7fc9494f": false
+        },
+        "id": "01a2bbc0-7e8b-7263-bda0-d537c49d8c56",
+        "source": "requirement",
+        "title": "寫成空的",
+        "values": {
+          "01a2bbc0-7e8b-7260-9a79-f5307f987c4a": {
+            "01a2bbc0-71bd-7294-9e51-db6221b37601": []
+          }
+        }
+      },
+      {
+        "expect": {
+          "01a2bbc0-7e8b-7261-8a3e-856b7fc9494f": true
+        },
+        "id": "01a2bbc0-7e8b-7264-a2dd-c58cdc645698",
+        "source": "requirement",
+        "title": "有一個目標",
+        "values": {
+          "01a2bbc0-7e8b-7260-9a79-f5307f987c4a": {
+            "01a2bbc0-71bd-7294-9e51-db6221b37601": [
+              "F"
+            ]
+          }
+        }
+      }
+    ]
+  },
   "given": [],
   "id": "01a28438-6612-7085-8624-68003f7fd737",
   "then": [
     {
       "text": [
         {
-          "text": "整批寫入拒絕"
+          "text": "有目標是 "
+        },
+        {
+          "value": "01a2bbc0-7e8b-7261-8a3e-856b7fc9494f"
+        },
+        {
+          "text": "；沒有時整批寫入拒絕"
         }
       ]
     }
   ],
-  "title": "沒有 motivates 的 Story 被拒絕",
+  "title": "Story 的 motivates 至少要有一個目標",
   "when": [
     {
       "text": [
         {
-          "text": "Agent 建立一個 Story，有 title、actor、goal 和 value，沒有寫 motivates"
+          "text": "Agent 建立一個 Story，有 title、actor、goal 和 value，寫的目標是 "
+        },
+        {
+          "value": "01a2bbc0-7e8b-7260-9a79-f5307f987c4a"
         }
       ]
     }

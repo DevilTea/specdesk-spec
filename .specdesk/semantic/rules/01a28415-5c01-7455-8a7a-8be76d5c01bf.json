@@ -1,6 +1,172 @@
 {
+  "expression": {
+    "formulas": {
+      "01a2bbc0-7b5e-7135-9c33-f9d0e27131fa": {
+        "expression": {
+          "as": "f",
+          "list": "01a2bbc0-715d-70cf-9d64-87cca551e702",
+          "of": {
+            "record": {
+              "01a2bbc0-7b63-7745-8172-8aa7d9c232e3": {
+                "field": "01a2bbc0-71bb-7441-acfe-a8c1d1746d79",
+                "of": "f"
+              },
+              "01a2bbc0-7b63-7746-829b-8676974a8122": {
+                "as": "g",
+                "list": "01a2bbc0-715d-70cf-9d64-87cca551e702",
+                "of": {
+                  "field": "01a2bbc0-71bb-7442-a713-323ada64356b",
+                  "of": "g"
+                },
+                "op": "sum",
+                "where": {
+                  "args": [
+                    {
+                      "field": "01a2bbc0-71bb-7441-acfe-a8c1d1746d79",
+                      "of": "g"
+                    },
+                    {
+                      "field": "01a2bbc0-71bb-7441-acfe-a8c1d1746d79",
+                      "of": "f"
+                    }
+                  ],
+                  "op": "eq"
+                }
+              }
+            }
+          },
+          "op": "collect",
+          "where": {
+            "args": [
+              {
+                "args": [
+                  {
+                    "as": "g",
+                    "holds": {
+                      "args": [
+                        {
+                          "args": [
+                            {
+                              "field": "01a2bbc0-71bb-7441-acfe-a8c1d1746d79",
+                              "of": "g"
+                            },
+                            {
+                              "field": "01a2bbc0-71bb-7441-acfe-a8c1d1746d79",
+                              "of": "f"
+                            }
+                          ],
+                          "op": "eq"
+                        },
+                        {
+                          "args": [
+                            {
+                              "position": "g"
+                            },
+                            {
+                              "position": "f"
+                            }
+                          ],
+                          "op": "lt"
+                        }
+                      ],
+                      "op": "all"
+                    },
+                    "list": "01a2bbc0-715d-70cf-9d64-87cca551e702",
+                    "op": "exists"
+                  }
+                ],
+                "op": "not"
+              },
+              {
+                "args": [
+                  {
+                    "as": "g",
+                    "list": "01a2bbc0-715d-70cf-9d64-87cca551e702",
+                    "of": {
+                      "field": "01a2bbc0-71bb-7442-a713-323ada64356b",
+                      "of": "g"
+                    },
+                    "op": "sum",
+                    "where": {
+                      "args": [
+                        {
+                          "field": "01a2bbc0-71bb-7441-acfe-a8c1d1746d79",
+                          "of": "g"
+                        },
+                        {
+                          "field": "01a2bbc0-71bb-7441-acfe-a8c1d1746d79",
+                          "of": "f"
+                        }
+                      ],
+                      "op": "eq"
+                    }
+                  },
+                  {
+                    "literal": {
+                      "type": "integer",
+                      "value": "0"
+                    }
+                  }
+                ],
+                "op": "neq"
+              }
+            ],
+            "op": "all"
+          }
+        },
+        "key": "storedUnitFactors",
+        "title": "存下的單位",
+        "type": {
+          "fields": [
+            {
+              "id": "01a2bbc0-7b63-7745-8172-8aa7d9c232e3",
+              "key": "name",
+              "title": "單位名稱",
+              "type": {
+                "type": "text"
+              }
+            },
+            {
+              "id": "01a2bbc0-7b63-7746-829b-8676974a8122",
+              "key": "exponent",
+              "title": "指數",
+              "type": {
+                "type": "integer"
+              }
+            }
+          ],
+          "identity": "01a2bbc0-7b63-7745-8172-8aa7d9c232e3",
+          "type": "list"
+        }
+      }
+    },
+    "predicates": {
+      "01a2bbc0-7b5e-7136-acd7-7687bc9f5159": {
+        "key": "unitIsDimensionless",
+        "predicate": {
+          "args": [
+            {
+              "as": "u",
+              "list": {
+                "formula": "01a2bbc0-7b5e-7135-9c33-f9d0e27131fa"
+              },
+              "op": "count"
+            },
+            {
+              "literal": {
+                "type": "integer",
+                "value": "0"
+              }
+            }
+          ],
+          "op": "eq"
+        },
+        "title": "沒有單位"
+      }
+    }
+  },
   "id": "01a28415-5c01-7455-8a7a-8be76d5c01bf",
-  "notes": "出處：11 §2「無量綱」〔推得：D359、D367〕。",
+  "notes": "出處：11 §2「無量綱」〔推得：D359、D367〕。由公式 storedUnitFactors 和 Predicate unitIsDimensionless 檢查；字串怎麼拆成每一項由例子直接給。",
   "parent": "01a28415-5c01-7437-8d95-1099be1442da",
   "rank": "aP",
   "statement": [

@@ -2,13 +2,131 @@
   "demonstrates": [
     "01a28438-6612-7082-944d-2ab722cafdc5"
   ],
+  "examples": {
+    "expects": [
+      {
+        "id": "01a2bbc0-7e8b-7273-a611-38c9094a8476",
+        "source": {
+          "predicate": "01a2bbc0-7b5e-7148-91c3-4b884cae2b47"
+        }
+      }
+    ],
+    "inputs": [
+      {
+        "id": "01a2bbc0-7e8b-7271-846d-cfec8bf524f6",
+        "source": {
+          "noun": "01a2bbc0-715d-70dd-8f1e-bc17d0528453"
+        }
+      },
+      {
+        "id": "01a2bbc0-7e8b-7272-85da-2fbd3e60996c",
+        "source": {
+          "noun": "01a2bbc0-715d-70de-97a4-89f4a06821ef"
+        }
+      }
+    ],
+    "rows": [
+      {
+        "expect": {
+          "01a2bbc0-7e8b-7273-a611-38c9094a8476": false
+        },
+        "id": "01a2bbc0-7e8b-7274-946a-2bf770917f57",
+        "source": "requirement",
+        "title": "兩個 Feature 都帶 tmp:f",
+        "values": {
+          "01a2bbc0-7e8b-7271-846d-cfec8bf524f6": [
+            {
+              "01a2bbc0-71bd-7296-b5a4-4cc3f700157d": "n1",
+              "01a2bbc0-71bd-7297-b5f7-50277096a54f": "tmp:f"
+            },
+            {
+              "01a2bbc0-71bd-7296-b5a4-4cc3f700157d": "n2",
+              "01a2bbc0-71bd-7297-b5f7-50277096a54f": "tmp:f"
+            }
+          ],
+          "01a2bbc0-7e8b-7272-85da-2fbd3e60996c": []
+        }
+      },
+      {
+        "expect": {
+          "01a2bbc0-7e8b-7273-a611-38c9094a8476": false
+        },
+        "id": "01a2bbc0-7e8b-7275-bc50-713dba947ecf",
+        "source": "derived",
+        "title": "三個節點裡有兩個帶 tmp:f",
+        "values": {
+          "01a2bbc0-7e8b-7271-846d-cfec8bf524f6": [
+            {
+              "01a2bbc0-71bd-7296-b5a4-4cc3f700157d": "n1",
+              "01a2bbc0-71bd-7297-b5f7-50277096a54f": "tmp:g"
+            },
+            {
+              "01a2bbc0-71bd-7296-b5a4-4cc3f700157d": "n2",
+              "01a2bbc0-71bd-7297-b5f7-50277096a54f": "tmp:f"
+            },
+            {
+              "01a2bbc0-71bd-7296-b5a4-4cc3f700157d": "n3",
+              "01a2bbc0-71bd-7297-b5f7-50277096a54f": "tmp:f"
+            }
+          ],
+          "01a2bbc0-7e8b-7272-85da-2fbd3e60996c": []
+        }
+      },
+      {
+        "expect": {
+          "01a2bbc0-7e8b-7273-a611-38c9094a8476": true
+        },
+        "id": "01a2bbc0-7e8b-7276-832c-91fa07ed602c",
+        "source": "derived",
+        "title": "兩個代號不同",
+        "values": {
+          "01a2bbc0-7e8b-7271-846d-cfec8bf524f6": [
+            {
+              "01a2bbc0-71bd-7296-b5a4-4cc3f700157d": "n1",
+              "01a2bbc0-71bd-7297-b5f7-50277096a54f": "tmp:f"
+            },
+            {
+              "01a2bbc0-71bd-7296-b5a4-4cc3f700157d": "n2",
+              "01a2bbc0-71bd-7297-b5f7-50277096a54f": "tmp:g"
+            }
+          ],
+          "01a2bbc0-7e8b-7272-85da-2fbd3e60996c": []
+        }
+      },
+      {
+        "expect": {
+          "01a2bbc0-7e8b-7273-a611-38c9094a8476": true
+        },
+        "id": "01a2bbc0-7e8b-7277-8dba-725569a9d639",
+        "source": "derived",
+        "title": "兩個都沒有帶代號",
+        "values": {
+          "01a2bbc0-7e8b-7271-846d-cfec8bf524f6": [
+            {
+              "01a2bbc0-71bd-7296-b5a4-4cc3f700157d": "n1"
+            },
+            {
+              "01a2bbc0-71bd-7296-b5a4-4cc3f700157d": "n2"
+            }
+          ],
+          "01a2bbc0-7e8b-7272-85da-2fbd3e60996c": []
+        }
+      }
+    ]
+  },
   "given": [],
   "id": "01a28438-6612-708d-b66b-559b4d158ba1",
   "then": [
     {
       "text": [
         {
-          "text": "整批寫入拒絕"
+          "text": "代號都對是 "
+        },
+        {
+          "value": "01a2bbc0-7e8b-7273-a611-38c9094a8476"
+        },
+        {
+          "text": "；不對時整批寫入拒絕"
         }
       ]
     }
@@ -18,7 +136,16 @@
     {
       "text": [
         {
-          "text": "Agent 一批建立兩個 Feature，都帶代號 tmp:f"
+          "text": "Agent 一批建立 "
+        },
+        {
+          "value": "01a2bbc0-7e8b-7271-846d-cfec8bf524f6"
+        },
+        {
+          "text": "，用到的代號是 "
+        },
+        {
+          "value": "01a2bbc0-7e8b-7272-85da-2fbd3e60996c"
         }
       ]
     }

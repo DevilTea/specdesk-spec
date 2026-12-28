@@ -1,6 +1,74 @@
 {
+  "expression": {
+    "predicates": {
+      "01a2bbc0-7b5e-7131-950b-2b80dd40ba7f": {
+        "key": "syncedFieldKeysAreDistinct",
+        "predicate": {
+          "as": "f",
+          "holds": {
+            "args": [
+              {
+                "as": "o",
+                "list": "01a2bbc0-715d-70cb-89c2-eddab077060f",
+                "op": "count",
+                "where": {
+                  "args": [
+                    {
+                      "args": [
+                        {
+                          "field": "01a2bbc0-71ba-7338-908a-2f329bf1a863",
+                          "of": "o"
+                        },
+                        {
+                          "field": "01a2bbc0-71ba-7338-908a-2f329bf1a863",
+                          "of": "f"
+                        }
+                      ],
+                      "op": "eq"
+                    },
+                    {
+                      "args": [
+                        {
+                          "arg": {
+                            "field": "01a2bbc0-71ba-7339-9fd6-42381e68dbb3",
+                            "of": "o"
+                          },
+                          "letters": "ascii",
+                          "op": "foldCase"
+                        },
+                        {
+                          "arg": {
+                            "field": "01a2bbc0-71ba-7339-9fd6-42381e68dbb3",
+                            "of": "f"
+                          },
+                          "letters": "ascii",
+                          "op": "foldCase"
+                        }
+                      ],
+                      "op": "eq"
+                    }
+                  ],
+                  "op": "all"
+                }
+              },
+              {
+                "literal": {
+                  "type": "integer",
+                  "value": "1"
+                }
+              }
+            ],
+            "op": "eq"
+          },
+          "list": "01a2bbc0-715d-70cb-89c2-eddab077060f",
+          "op": "forall"
+        },
+        "title": "每一份欄位裡沒有只差大小寫的 key"
+      }
+    }
+  },
   "id": "01a28415-5c01-744b-92a6-1282379a3f4a",
-  "notes": "出處：11 §2「寫入時拒絕」的補充〔共識：D374〕。裡面的 record 和清單各有自己的欄位，每一份各自看，和 Rule 01a28415-5c01-7449-abda-e523ebd77f92 相同〔推得：D498 (3)〕。",
+  "notes": "出處：11 §2「寫入時拒絕」的補充〔共識：D374〕。裡面的 record 和清單各有自己的欄位，每一份各自看，和 Rule 01a28415-5c01-7449-abda-e523ebd77f92 相同〔推得：D498 (3)〕。由 Predicate syncedFieldKeysAreDistinct 檢查，看的是解完衝突之後存下的欄位：兩邊改到同一個名詞就是衝突（Rule 01a2b231-b7e6-70e7-90fa-7785bca67090），不會自動合在一起。",
   "parent": "01a28415-5c01-7437-8d95-1099be1442da",
   "rank": "aF",
   "statement": [

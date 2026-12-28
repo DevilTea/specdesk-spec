@@ -2,11 +2,83 @@
   "demonstrates": [
     "01a28415-5c01-7445-83b9-e3b07488ab22"
   ],
+  "examples": {
+    "expects": [
+      {
+        "id": "01a2bbc0-7e85-7631-9afd-e79eba5604a0",
+        "source": {
+          "predicate": "01a2bbc0-7b5e-712d-bfce-974449a44126"
+        }
+      }
+    ],
+    "inputs": [
+      {
+        "id": "01a2bbc0-7e85-7630-a5a1-4608062565c7",
+        "source": {
+          "noun": "01a2bbc0-715d-70c7-a085-5aefa98c48f0"
+        }
+      }
+    ],
+    "rows": [
+      {
+        "expect": {
+          "01a2bbc0-7e85-7631-9afd-e79eba5604a0": false
+        },
+        "id": "01a2bbc0-7e85-7632-b9f9-e0e693c8688a",
+        "source": "requirement",
+        "title": "引用沒有型別的名詞",
+        "values": {
+          "01a2bbc0-7e85-7630-a5a1-4608062565c7": [
+            {
+              "01a2bbc0-71ba-732c-8690-e097c0a0afbf": "discountNote",
+              "01a2bbc0-71ba-732d-be30-b631ad553cc2": false
+            }
+          ]
+        }
+      },
+      {
+        "expect": {
+          "01a2bbc0-7e85-7631-9afd-e79eba5604a0": true
+        },
+        "id": "01a2bbc0-7e85-7633-b095-bb9a8b671759",
+        "source": "requirement",
+        "title": "引用有型別的名詞",
+        "values": {
+          "01a2bbc0-7e85-7630-a5a1-4608062565c7": [
+            {
+              "01a2bbc0-71ba-732c-8690-e097c0a0afbf": "subtotal",
+              "01a2bbc0-71ba-732d-be30-b631ad553cc2": true
+            }
+          ]
+        }
+      },
+      {
+        "expect": {
+          "01a2bbc0-7e85-7631-9afd-e79eba5604a0": false
+        },
+        "id": "01a2bbc0-7e85-7634-afc4-72f0ca4c9872",
+        "source": "derived",
+        "title": "兩個裡有一個沒有型別",
+        "values": {
+          "01a2bbc0-7e85-7630-a5a1-4608062565c7": [
+            {
+              "01a2bbc0-71ba-732c-8690-e097c0a0afbf": "subtotal",
+              "01a2bbc0-71ba-732d-be30-b631ad553cc2": true
+            },
+            {
+              "01a2bbc0-71ba-732c-8690-e097c0a0afbf": "discountNote",
+              "01a2bbc0-71ba-732d-be30-b631ad553cc2": false
+            }
+          ]
+        }
+      }
+    ]
+  },
   "given": [
     {
       "text": [
         {
-          "text": "名詞 discountNote 沒有型別"
+          "text": "名詞 discountNote 沒有型別，subtotal 有"
         }
       ]
     }
@@ -23,7 +95,13 @@
     {
       "text": [
         {
-          "text": "validate 報目標種類不對的 error，擋 merge"
+          "text": "引用的名詞都有型別是 "
+        },
+        {
+          "value": "01a2bbc0-7e85-7631-9afd-e79eba5604a0"
+        },
+        {
+          "text": "；不是時 validate 報目標種類不對的 error，擋 merge"
         }
       ]
     }
@@ -33,7 +111,10 @@
     {
       "text": [
         {
-          "text": "Agent 寫入一條 Rule，它的公式引用 discountNote"
+          "text": "Agent 寫入一條 Rule，它的公式引用 "
+        },
+        {
+          "value": "01a2bbc0-7e85-7630-a5a1-4608062565c7"
         }
       ]
     },

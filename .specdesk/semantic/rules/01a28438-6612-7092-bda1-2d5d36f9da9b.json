@@ -1,6 +1,76 @@
 {
+  "expression": {
+    "formulas": {
+      "01a2bbc0-7b5e-7149-a728-21c78e23151a": {
+        "expression": {
+          "as": "n",
+          "list": "01a2bbc0-715d-70e0-84d0-5e4fde808149",
+          "op": "collect",
+          "where": {
+            "args": [
+              {
+                "as": "o",
+                "holds": {
+                  "args": [
+                    {
+                      "args": [
+                        {
+                          "field": "01a2b412-79e5-779f-9f68-16a23262e9f0",
+                          "of": "o"
+                        },
+                        {
+                          "field": "01a2bbc0-71be-7492-9846-b6e42ae3ebc5",
+                          "of": "n"
+                        }
+                      ],
+                      "op": "eq"
+                    },
+                    {
+                      "args": [
+                        {
+                          "field": "01a2b412-79e6-724f-aaeb-f1c04c07d029",
+                          "of": "o"
+                        },
+                        {
+                          "field": "01a2bbc0-71be-7493-9884-549308e93b39",
+                          "of": "n"
+                        }
+                      ],
+                      "op": "eq"
+                    },
+                    {
+                      "args": [
+                        {
+                          "field": "01a2b412-79e6-7250-83a3-9a2144d42997",
+                          "of": "o"
+                        },
+                        {
+                          "field": "01a2bbc0-71be-7494-a1e0-431116370328",
+                          "of": "n"
+                        }
+                      ],
+                      "op": "eq"
+                    }
+                  ],
+                  "op": "all"
+                },
+                "list": "01a2b411-ce6b-71a0-95bb-46205e358258",
+                "op": "exists"
+              }
+            ],
+            "op": "not"
+          }
+        },
+        "key": "relationsAddedByWrite",
+        "title": "這次寫入新加的關係",
+        "type": {
+          "noun": "01a2bbc0-715d-70e0-84d0-5e4fde808149"
+        }
+      }
+    }
+  },
   "id": "01a28438-6612-7092-bda1-2d5d36f9da9b",
-  "notes": "出處：11 §2「Rule、Clause 的 ID 和刪除」〔推得：D110、D250、D321〕。只有重複的關係看是不是這次新加的（Rule 01a28417-9ea6-7659-ac66-3f32de5afebb）；種類不對的關係不論新舊都不擋寫入，由 validate 報 error（D472；Rule 01a28417-9ea6-7658-83ba-259959d6f921）。",
+  "notes": "出處：11 §2「Rule、Clause 的 ID 和刪除」〔推得：D110、D250、D321〕。只有重複的關係看是不是這次新加的（Rule 01a28417-9ea6-7659-ac66-3f32de5afebb）；種類不對的關係不論新舊都不擋寫入，由 validate 報 error（D472；Rule 01a28417-9ea6-7658-83ba-259959d6f921）。由公式 relationsAddedByWrite 檢查：寫在哪個資源、哪一種、指到誰都和原本相同的，不算新加。Rule 屬於哪個 Feature 不是關係，所以搬移不影響。名詞 addedRelations 說的是同一件事，由例子直接給，值要和這個公式相同。",
   "parent": "01a28438-6612-708e-b575-e0ebe33bf647",
   "rank": "a3",
   "statement": [

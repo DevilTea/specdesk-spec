@@ -2,13 +2,130 @@
   "demonstrates": [
     "01a28438-6612-7082-944d-2ab722cafdc5"
   ],
+  "examples": {
+    "expects": [
+      {
+        "id": "01a2bbc0-7e8b-726c-b695-05cc731a8422",
+        "source": {
+          "predicate": "01a2bbc0-7b5e-7148-91c3-4b884cae2b47"
+        }
+      }
+    ],
+    "inputs": [
+      {
+        "id": "01a2bbc0-7e8b-726a-a175-2f879e4e5aa3",
+        "source": {
+          "noun": "01a2bbc0-715d-70dd-8f1e-bc17d0528453"
+        }
+      },
+      {
+        "id": "01a2bbc0-7e8b-726b-a927-f013310492c4",
+        "source": {
+          "noun": "01a2bbc0-715d-70de-97a4-89f4a06821ef"
+        }
+      }
+    ],
+    "rows": [
+      {
+        "expect": {
+          "01a2bbc0-7e8b-726c-b695-05cc731a8422": false
+        },
+        "id": "01a2bbc0-7e8b-726d-9bae-d9ec956a6ae1",
+        "source": "requirement",
+        "title": "Rule 的 parent 寫 tmp:missing，沒有定義",
+        "values": {
+          "01a2bbc0-7e8b-726a-a175-2f879e4e5aa3": [
+            {
+              "01a2bbc0-71bd-7296-b5a4-4cc3f700157d": "n1",
+              "01a2bbc0-71bd-7297-b5f7-50277096a54f": "tmp:r"
+            }
+          ],
+          "01a2bbc0-7e8b-726b-a927-f013310492c4": [
+            {
+              "01a2bbc0-71bd-7298-a5e9-fbed6fd50827": "tmp:missing"
+            }
+          ]
+        }
+      },
+      {
+        "expect": {
+          "01a2bbc0-7e8b-726c-b695-05cc731a8422": true
+        },
+        "id": "01a2bbc0-7e8b-726e-9f30-546507c207c1",
+        "source": "requirement",
+        "title": "parent 寫 tmp:f，這一批建立了它",
+        "values": {
+          "01a2bbc0-7e8b-726a-a175-2f879e4e5aa3": [
+            {
+              "01a2bbc0-71bd-7296-b5a4-4cc3f700157d": "n1",
+              "01a2bbc0-71bd-7297-b5f7-50277096a54f": "tmp:f"
+            },
+            {
+              "01a2bbc0-71bd-7296-b5a4-4cc3f700157d": "n2"
+            }
+          ],
+          "01a2bbc0-7e8b-726b-a927-f013310492c4": [
+            {
+              "01a2bbc0-71bd-7298-a5e9-fbed6fd50827": "tmp:f"
+            }
+          ]
+        }
+      },
+      {
+        "expect": {
+          "01a2bbc0-7e8b-726c-b695-05cc731a8422": false
+        },
+        "id": "01a2bbc0-7e8b-726f-90d3-9a2bda91f191",
+        "source": "derived",
+        "title": "用到兩個，其中一個沒有定義",
+        "values": {
+          "01a2bbc0-7e8b-726a-a175-2f879e4e5aa3": [
+            {
+              "01a2bbc0-71bd-7296-b5a4-4cc3f700157d": "n1",
+              "01a2bbc0-71bd-7297-b5f7-50277096a54f": "tmp:f"
+            }
+          ],
+          "01a2bbc0-7e8b-726b-a927-f013310492c4": [
+            {
+              "01a2bbc0-71bd-7298-a5e9-fbed6fd50827": "tmp:f"
+            },
+            {
+              "01a2bbc0-71bd-7298-a5e9-fbed6fd50827": "tmp:missing"
+            }
+          ]
+        }
+      },
+      {
+        "expect": {
+          "01a2bbc0-7e8b-726c-b695-05cc731a8422": true
+        },
+        "id": "01a2bbc0-7e8b-7270-addd-c45f6911dc49",
+        "source": "derived",
+        "title": "沒有用到代號",
+        "values": {
+          "01a2bbc0-7e8b-726a-a175-2f879e4e5aa3": [
+            {
+              "01a2bbc0-71bd-7296-b5a4-4cc3f700157d": "n1"
+            }
+          ],
+          "01a2bbc0-7e8b-726b-a927-f013310492c4": []
+        }
+      }
+    ]
+  },
   "given": [],
   "id": "01a28438-6612-708c-b1ad-86f3c1fbaa34",
   "then": [
     {
       "text": [
         {
-          "text": "整批寫入拒絕"
+          "text": "代號都對是 "
+        },
+        {
+          "value": "01a2bbc0-7e8b-726c-b695-05cc731a8422"
+        },
+        {
+          "text": "；不對時整批寫入拒絕"
         }
       ]
     }
@@ -18,7 +135,16 @@
     {
       "text": [
         {
-          "text": "Agent 一批建立一條 Rule，parent 寫 tmp:missing，這一批沒有建立帶這個代號的節點"
+          "text": "Agent 一批建立 "
+        },
+        {
+          "value": "01a2bbc0-7e8b-726a-a175-2f879e4e5aa3"
+        },
+        {
+          "text": "，用到的代號是 "
+        },
+        {
+          "value": "01a2bbc0-7e8b-726b-a927-f013310492c4"
         }
       ]
     }

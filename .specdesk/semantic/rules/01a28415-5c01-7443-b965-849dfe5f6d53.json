@@ -1,6 +1,41 @@
 {
+  "expression": {
+    "predicates": {
+      "01a2bbc0-7b5e-712c-97b5-0d1cdb09fddc": {
+        "key": "nounDigestChanges",
+        "predicate": {
+          "args": [
+            {
+              "args": [
+                {
+                  "args": [
+                    {
+                      "noun": "01a2bbc0-715d-70c5-97cc-8e856468ded3"
+                    },
+                    {
+                      "literal": {
+                        "type": "set",
+                        "values": [
+                          "01a2bbc0-71b9-702f-871a-687901b381b1",
+                          "01a2bbc0-71b9-7030-bf19-c9ca60e67c9c"
+                        ]
+                      }
+                    }
+                  ],
+                  "op": "difference"
+                }
+              ],
+              "op": "isEmpty"
+            }
+          ],
+          "op": "not"
+        },
+        "title": "名詞的 digest 改變"
+      }
+    }
+  },
   "id": "01a28415-5c01-7443-b965-849dfe5f6d53",
-  "notes": "出處：11 §2「名詞」〔共識：D340〕；D147。理由：名詞的 key 會變成由名詞產生的 JSON Schema 和 OpenAPI 的欄位名稱（D333），改它等於改資料契約。",
+  "notes": "出處：11 §2「名詞」〔共識：D340〕；D147。理由：名詞的 key 會變成由名詞產生的 JSON Schema 和 OpenAPI 的欄位名稱（D333），改它等於改資料契約。由 Predicate nounDigestChanges 檢查：改了 notes 和 derivedFrom 以外的任何一個欄位，包括 key，digest 就改變。digest 改變就是算修改，引用的一方受影響，在 Rule 01a2b441-acd3-70cf-834b-1ea383f6c8e2 的決策表 nodeEditCounts。",
   "parent": "01a28415-5c01-7437-8d95-1099be1442da",
   "rank": "a7",
   "statement": [

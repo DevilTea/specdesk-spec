@@ -2,6 +2,569 @@
   "demonstrates": [
     "01a28416-f7d7-70d5-92c9-ee3db21ce6a2"
   ],
+  "examples": {
+    "expects": [
+      {
+        "id": "01a2bbc0-7e89-74a0-8ed0-4c7306ec665a",
+        "source": {
+          "predicate": "01a2bbc0-7b5e-713b-b836-8728b87f2ba1"
+        }
+      }
+    ],
+    "inputs": [
+      {
+        "id": "01a2bbc0-7e89-749e-a10b-dbdbff3bbf91",
+        "source": {
+          "noun": "01a2bbc0-715d-70d4-ac76-236d2d90384e"
+        }
+      },
+      {
+        "id": "01a2bbc0-7e89-749f-a02e-0fb61bdda7ef",
+        "source": {
+          "noun": "01a2bbc0-715d-70d5-a6bf-ae0725807e1a"
+        }
+      }
+    ],
+    "rows": [
+      {
+        "expect": {
+          "01a2bbc0-7e89-74a0-8ed0-4c7306ec665a": false
+        },
+        "id": "01a2bbc0-7e89-74a1-bb02-75e7d813a538",
+        "source": "requirement",
+        "title": "Rule A 自己也有一個 isPaid",
+        "values": {
+          "01a2bbc0-7e89-749e-a10b-dbdbff3bbf91": [
+            {
+              "01a2bbc0-71bc-716b-8f64-bf46f05f07a0": "p1",
+              "01a2bbc0-71bc-716c-830c-a6a11e4469d8": "isPaid",
+              "01a2bbc0-71bc-716d-9f5b-0703e92dbf63": "01a2b52c-58ae-70a4-b7de-575f0bcd0935",
+              "01a2bbc0-71bc-716e-a7db-f7faa255f667": false,
+              "01a2bbc0-71bc-716f-b75a-aa15aa8eb8d0": false
+            },
+            {
+              "01a2bbc0-71bc-716b-8f64-bf46f05f07a0": "p2",
+              "01a2bbc0-71bc-716c-830c-a6a11e4469d8": "isPaid",
+              "01a2bbc0-71bc-716d-9f5b-0703e92dbf63": "01a2b52c-58ae-70a4-b7de-575f0bcd0935",
+              "01a2bbc0-71bc-716e-a7db-f7faa255f667": false,
+              "01a2bbc0-71bc-716f-b75a-aa15aa8eb8d0": true
+            }
+          ],
+          "01a2bbc0-7e89-749f-a02e-0fb61bdda7ef": {
+            "01a2bbc0-71bc-7170-afed-97e4ddf58430": "p1",
+            "01a2bbc0-71bc-7171-9f02-847f25db3908": [
+              "01a2b52c-58ae-70a4-b7de-575f0bcd0935"
+            ]
+          }
+        }
+      },
+      {
+        "expect": {
+          "01a2bbc0-7e89-74a0-8ed0-4c7306ec665a": true
+        },
+        "id": "01a2bbc0-7e89-74a2-8b47-8040c5281ec5",
+        "source": "requirement",
+        "title": "只有一個 isPaid",
+        "values": {
+          "01a2bbc0-7e89-749e-a10b-dbdbff3bbf91": [
+            {
+              "01a2bbc0-71bc-716b-8f64-bf46f05f07a0": "p1",
+              "01a2bbc0-71bc-716c-830c-a6a11e4469d8": "isPaid",
+              "01a2bbc0-71bc-716d-9f5b-0703e92dbf63": "01a2b52c-58ae-70a4-b7de-575f0bcd0935",
+              "01a2bbc0-71bc-716e-a7db-f7faa255f667": false,
+              "01a2bbc0-71bc-716f-b75a-aa15aa8eb8d0": false
+            }
+          ],
+          "01a2bbc0-7e89-749f-a02e-0fb61bdda7ef": {
+            "01a2bbc0-71bc-7170-afed-97e4ddf58430": "p1",
+            "01a2bbc0-71bc-7171-9f02-847f25db3908": [
+              "01a2b52c-58ae-70a4-b7de-575f0bcd0935"
+            ]
+          }
+        }
+      },
+      {
+        "expect": {
+          "01a2bbc0-7e89-74a0-8ed0-4c7306ec665a": false
+        },
+        "id": "01a2bbc0-7e89-74a3-9607-c00b33230e70",
+        "source": "requirement",
+        "title": "目標已刪除",
+        "values": {
+          "01a2bbc0-7e89-749e-a10b-dbdbff3bbf91": [
+            {
+              "01a2bbc0-71bc-716b-8f64-bf46f05f07a0": "p1",
+              "01a2bbc0-71bc-716c-830c-a6a11e4469d8": "isPaid",
+              "01a2bbc0-71bc-716d-9f5b-0703e92dbf63": "01a2b52c-58ae-70a4-b7de-575f0bcd0935",
+              "01a2bbc0-71bc-716e-a7db-f7faa255f667": true,
+              "01a2bbc0-71bc-716f-b75a-aa15aa8eb8d0": false
+            }
+          ],
+          "01a2bbc0-7e89-749f-a02e-0fb61bdda7ef": {
+            "01a2bbc0-71bc-7170-afed-97e4ddf58430": "p1",
+            "01a2bbc0-71bc-7171-9f02-847f25db3908": [
+              "01a2b52c-58ae-70a4-b7de-575f0bcd0935"
+            ]
+          }
+        }
+      },
+      {
+        "expect": {
+          "01a2bbc0-7e89-74a0-8ed0-4c7306ec665a": false
+        },
+        "id": "01a2bbc0-7e89-74a4-8320-c3117d2577c2",
+        "source": "requirement",
+        "title": "目標不存在",
+        "values": {
+          "01a2bbc0-7e89-749e-a10b-dbdbff3bbf91": [
+            {
+              "01a2bbc0-71bc-716b-8f64-bf46f05f07a0": "p2",
+              "01a2bbc0-71bc-716c-830c-a6a11e4469d8": "isPaid",
+              "01a2bbc0-71bc-716d-9f5b-0703e92dbf63": "01a2b52c-58ae-70a4-b7de-575f0bcd0935",
+              "01a2bbc0-71bc-716e-a7db-f7faa255f667": false,
+              "01a2bbc0-71bc-716f-b75a-aa15aa8eb8d0": false
+            }
+          ],
+          "01a2bbc0-7e89-749f-a02e-0fb61bdda7ef": {
+            "01a2bbc0-71bc-7170-afed-97e4ddf58430": "p1",
+            "01a2bbc0-71bc-7171-9f02-847f25db3908": [
+              "01a2b52c-58ae-70a4-b7de-575f0bcd0935"
+            ]
+          }
+        }
+      },
+      {
+        "expect": {
+          "01a2bbc0-7e89-74a0-8ed0-4c7306ec665a": false
+        },
+        "id": "01a2bbc0-7e89-74a5-b9e9-e39d05a28636",
+        "source": "requirement",
+        "title": "別的 Rule 也有一個只差大小寫的",
+        "values": {
+          "01a2bbc0-7e89-749e-a10b-dbdbff3bbf91": [
+            {
+              "01a2bbc0-71bc-716b-8f64-bf46f05f07a0": "p1",
+              "01a2bbc0-71bc-716c-830c-a6a11e4469d8": "isPaid",
+              "01a2bbc0-71bc-716d-9f5b-0703e92dbf63": "01a2b52c-58ae-70a4-b7de-575f0bcd0935",
+              "01a2bbc0-71bc-716e-a7db-f7faa255f667": false,
+              "01a2bbc0-71bc-716f-b75a-aa15aa8eb8d0": false
+            },
+            {
+              "01a2bbc0-71bc-716b-8f64-bf46f05f07a0": "p2",
+              "01a2bbc0-71bc-716c-830c-a6a11e4469d8": "ispaid",
+              "01a2bbc0-71bc-716d-9f5b-0703e92dbf63": "01a2b52c-58ae-70a4-b7de-575f0bcd0935",
+              "01a2bbc0-71bc-716e-a7db-f7faa255f667": false,
+              "01a2bbc0-71bc-716f-b75a-aa15aa8eb8d0": false
+            }
+          ],
+          "01a2bbc0-7e89-749f-a02e-0fb61bdda7ef": {
+            "01a2bbc0-71bc-7170-afed-97e4ddf58430": "p1",
+            "01a2bbc0-71bc-7171-9f02-847f25db3908": [
+              "01a2b52c-58ae-70a4-b7de-575f0bcd0935"
+            ]
+          }
+        }
+      },
+      {
+        "expect": {
+          "01a2bbc0-7e89-74a0-8ed0-4c7306ec665a": true
+        },
+        "id": "01a2bbc0-7e89-74a6-b158-707426b22fc5",
+        "source": "derived",
+        "title": "同名的那一個已刪除",
+        "values": {
+          "01a2bbc0-7e89-749e-a10b-dbdbff3bbf91": [
+            {
+              "01a2bbc0-71bc-716b-8f64-bf46f05f07a0": "p1",
+              "01a2bbc0-71bc-716c-830c-a6a11e4469d8": "isPaid",
+              "01a2bbc0-71bc-716d-9f5b-0703e92dbf63": "01a2b52c-58ae-70a4-b7de-575f0bcd0935",
+              "01a2bbc0-71bc-716e-a7db-f7faa255f667": false,
+              "01a2bbc0-71bc-716f-b75a-aa15aa8eb8d0": false
+            },
+            {
+              "01a2bbc0-71bc-716b-8f64-bf46f05f07a0": "p2",
+              "01a2bbc0-71bc-716c-830c-a6a11e4469d8": "isPaid",
+              "01a2bbc0-71bc-716d-9f5b-0703e92dbf63": "01a2b52c-58ae-70a4-b7de-575f0bcd0935",
+              "01a2bbc0-71bc-716e-a7db-f7faa255f667": true,
+              "01a2bbc0-71bc-716f-b75a-aa15aa8eb8d0": false
+            }
+          ],
+          "01a2bbc0-7e89-749f-a02e-0fb61bdda7ef": {
+            "01a2bbc0-71bc-7170-afed-97e4ddf58430": "p1",
+            "01a2bbc0-71bc-7171-9f02-847f25db3908": [
+              "01a2b52c-58ae-70a4-b7de-575f0bcd0935"
+            ]
+          }
+        }
+      },
+      {
+        "expect": {
+          "01a2bbc0-7e89-74a0-8ed0-4c7306ec665a": false
+        },
+        "id": "01a2bbc0-7e89-74a7-8cad-6ebbe4a704da",
+        "source": "requirement",
+        "title": "種類對不上",
+        "values": {
+          "01a2bbc0-7e89-749e-a10b-dbdbff3bbf91": [
+            {
+              "01a2bbc0-71bc-716b-8f64-bf46f05f07a0": "p1",
+              "01a2bbc0-71bc-716c-830c-a6a11e4469d8": "isPaid",
+              "01a2bbc0-71bc-716d-9f5b-0703e92dbf63": "01a2b52c-58ae-70a3-8523-ef5017f3ae1c",
+              "01a2bbc0-71bc-716e-a7db-f7faa255f667": false,
+              "01a2bbc0-71bc-716f-b75a-aa15aa8eb8d0": false
+            }
+          ],
+          "01a2bbc0-7e89-749f-a02e-0fb61bdda7ef": {
+            "01a2bbc0-71bc-7170-afed-97e4ddf58430": "p1",
+            "01a2bbc0-71bc-7171-9f02-847f25db3908": [
+              "01a2b52c-58ae-70a4-b7de-575f0bcd0935"
+            ]
+          }
+        }
+      },
+      {
+        "expect": {
+          "01a2bbc0-7e89-74a0-8ed0-4c7306ec665a": true
+        },
+        "id": "01a2bbc0-7e89-74a8-af04-34ad8b16d460",
+        "source": "requirement",
+        "title": "引用的就是自己的那一個，別處也有同名的",
+        "values": {
+          "01a2bbc0-7e89-749e-a10b-dbdbff3bbf91": [
+            {
+              "01a2bbc0-71bc-716b-8f64-bf46f05f07a0": "p1",
+              "01a2bbc0-71bc-716c-830c-a6a11e4469d8": "isPaid",
+              "01a2bbc0-71bc-716d-9f5b-0703e92dbf63": "01a2b52c-58ae-70a4-b7de-575f0bcd0935",
+              "01a2bbc0-71bc-716e-a7db-f7faa255f667": false,
+              "01a2bbc0-71bc-716f-b75a-aa15aa8eb8d0": true
+            },
+            {
+              "01a2bbc0-71bc-716b-8f64-bf46f05f07a0": "p2",
+              "01a2bbc0-71bc-716c-830c-a6a11e4469d8": "isPaid",
+              "01a2bbc0-71bc-716d-9f5b-0703e92dbf63": "01a2b52c-58ae-70a4-b7de-575f0bcd0935",
+              "01a2bbc0-71bc-716e-a7db-f7faa255f667": false,
+              "01a2bbc0-71bc-716f-b75a-aa15aa8eb8d0": false
+            }
+          ],
+          "01a2bbc0-7e89-749f-a02e-0fb61bdda7ef": {
+            "01a2bbc0-71bc-7170-afed-97e4ddf58430": "p1",
+            "01a2bbc0-71bc-7171-9f02-847f25db3908": [
+              "01a2b52c-58ae-70a4-b7de-575f0bcd0935"
+            ]
+          }
+        }
+      },
+      {
+        "expect": {
+          "01a2bbc0-7e89-74a0-8ed0-4c7306ec665a": false
+        },
+        "id": "01a2bbc0-7e89-74a9-9104-c0a63ce310aa",
+        "source": "derived",
+        "title": "自己的 Rule 有同名的公式，種類不收",
+        "values": {
+          "01a2bbc0-7e89-749e-a10b-dbdbff3bbf91": [
+            {
+              "01a2bbc0-71bc-716b-8f64-bf46f05f07a0": "p1",
+              "01a2bbc0-71bc-716c-830c-a6a11e4469d8": "isPaid",
+              "01a2bbc0-71bc-716d-9f5b-0703e92dbf63": "01a2b52c-58ae-70a4-b7de-575f0bcd0935",
+              "01a2bbc0-71bc-716e-a7db-f7faa255f667": false,
+              "01a2bbc0-71bc-716f-b75a-aa15aa8eb8d0": false
+            },
+            {
+              "01a2bbc0-71bc-716b-8f64-bf46f05f07a0": "p2",
+              "01a2bbc0-71bc-716c-830c-a6a11e4469d8": "isPaid",
+              "01a2bbc0-71bc-716d-9f5b-0703e92dbf63": "01a2b52c-58ae-70a3-8523-ef5017f3ae1c",
+              "01a2bbc0-71bc-716e-a7db-f7faa255f667": false,
+              "01a2bbc0-71bc-716f-b75a-aa15aa8eb8d0": true
+            }
+          ],
+          "01a2bbc0-7e89-749f-a02e-0fb61bdda7ef": {
+            "01a2bbc0-71bc-7170-afed-97e4ddf58430": "p1",
+            "01a2bbc0-71bc-7171-9f02-847f25db3908": [
+              "01a2b52c-58ae-70a4-b7de-575f0bcd0935"
+            ]
+          }
+        }
+      },
+      {
+        "expect": {
+          "01a2bbc0-7e89-74a0-8ed0-4c7306ec665a": false
+        },
+        "id": "01a2bbc0-7e89-74aa-996a-23f435cd3f20",
+        "source": "requirement",
+        "title": "別的 Rule 有同名的公式",
+        "values": {
+          "01a2bbc0-7e89-749e-a10b-dbdbff3bbf91": [
+            {
+              "01a2bbc0-71bc-716b-8f64-bf46f05f07a0": "p1",
+              "01a2bbc0-71bc-716c-830c-a6a11e4469d8": "isPaid",
+              "01a2bbc0-71bc-716d-9f5b-0703e92dbf63": "01a2b52c-58ae-70a4-b7de-575f0bcd0935",
+              "01a2bbc0-71bc-716e-a7db-f7faa255f667": false,
+              "01a2bbc0-71bc-716f-b75a-aa15aa8eb8d0": false
+            },
+            {
+              "01a2bbc0-71bc-716b-8f64-bf46f05f07a0": "p2",
+              "01a2bbc0-71bc-716c-830c-a6a11e4469d8": "isPaid",
+              "01a2bbc0-71bc-716d-9f5b-0703e92dbf63": "01a2b52c-58ae-70a3-8523-ef5017f3ae1c",
+              "01a2bbc0-71bc-716e-a7db-f7faa255f667": false,
+              "01a2bbc0-71bc-716f-b75a-aa15aa8eb8d0": false
+            }
+          ],
+          "01a2bbc0-7e89-749f-a02e-0fb61bdda7ef": {
+            "01a2bbc0-71bc-7170-afed-97e4ddf58430": "p1",
+            "01a2bbc0-71bc-7171-9f02-847f25db3908": [
+              "01a2b52c-58ae-70a4-b7de-575f0bcd0935"
+            ]
+          }
+        }
+      },
+      {
+        "expect": {
+          "01a2bbc0-7e89-74a0-8ed0-4c7306ec665a": false
+        },
+        "id": "01a2bbc0-7e89-74ab-93f9-0102a7ed5076",
+        "source": "derived",
+        "title": "有同名的名詞",
+        "values": {
+          "01a2bbc0-7e89-749e-a10b-dbdbff3bbf91": [
+            {
+              "01a2bbc0-71bc-716b-8f64-bf46f05f07a0": "p1",
+              "01a2bbc0-71bc-716c-830c-a6a11e4469d8": "isPaid",
+              "01a2bbc0-71bc-716d-9f5b-0703e92dbf63": "01a2b52c-58ae-70a4-b7de-575f0bcd0935",
+              "01a2bbc0-71bc-716e-a7db-f7faa255f667": false,
+              "01a2bbc0-71bc-716f-b75a-aa15aa8eb8d0": false
+            },
+            {
+              "01a2bbc0-71bc-716b-8f64-bf46f05f07a0": "p2",
+              "01a2bbc0-71bc-716c-830c-a6a11e4469d8": "isPaid",
+              "01a2bbc0-71bc-716d-9f5b-0703e92dbf63": "01a2b52c-58ae-70a2-8e04-34bb9ddfd99c",
+              "01a2bbc0-71bc-716e-a7db-f7faa255f667": false,
+              "01a2bbc0-71bc-716f-b75a-aa15aa8eb8d0": false
+            }
+          ],
+          "01a2bbc0-7e89-749f-a02e-0fb61bdda7ef": {
+            "01a2bbc0-71bc-7170-afed-97e4ddf58430": "p1",
+            "01a2bbc0-71bc-7171-9f02-847f25db3908": [
+              "01a2b52c-58ae-70a4-b7de-575f0bcd0935"
+            ]
+          }
+        }
+      },
+      {
+        "expect": {
+          "01a2bbc0-7e89-74a0-8ed0-4c7306ec665a": false
+        },
+        "id": "01a2bbc0-7e89-74ac-b941-dcac654fd66f",
+        "source": "derived",
+        "title": "目標已刪除，另外有別的名稱",
+        "values": {
+          "01a2bbc0-7e89-749e-a10b-dbdbff3bbf91": [
+            {
+              "01a2bbc0-71bc-716b-8f64-bf46f05f07a0": "p1",
+              "01a2bbc0-71bc-716c-830c-a6a11e4469d8": "isPaid",
+              "01a2bbc0-71bc-716d-9f5b-0703e92dbf63": "01a2b52c-58ae-70a4-b7de-575f0bcd0935",
+              "01a2bbc0-71bc-716e-a7db-f7faa255f667": true,
+              "01a2bbc0-71bc-716f-b75a-aa15aa8eb8d0": false
+            },
+            {
+              "01a2bbc0-71bc-716b-8f64-bf46f05f07a0": "p3",
+              "01a2bbc0-71bc-716c-830c-a6a11e4469d8": "isOpen",
+              "01a2bbc0-71bc-716d-9f5b-0703e92dbf63": "01a2b52c-58ae-70a4-b7de-575f0bcd0935",
+              "01a2bbc0-71bc-716e-a7db-f7faa255f667": false,
+              "01a2bbc0-71bc-716f-b75a-aa15aa8eb8d0": false
+            }
+          ],
+          "01a2bbc0-7e89-749f-a02e-0fb61bdda7ef": {
+            "01a2bbc0-71bc-7170-afed-97e4ddf58430": "p1",
+            "01a2bbc0-71bc-7171-9f02-847f25db3908": [
+              "01a2b52c-58ae-70a4-b7de-575f0bcd0935"
+            ]
+          }
+        }
+      },
+      {
+        "expect": {
+          "01a2bbc0-7e89-74a0-8ed0-4c7306ec665a": true
+        },
+        "id": "01a2bbc0-7e89-74ad-887d-ec56b0e6d3a6",
+        "source": "derived",
+        "title": "別的 Rule 有別的名稱",
+        "values": {
+          "01a2bbc0-7e89-749e-a10b-dbdbff3bbf91": [
+            {
+              "01a2bbc0-71bc-716b-8f64-bf46f05f07a0": "p1",
+              "01a2bbc0-71bc-716c-830c-a6a11e4469d8": "isPaid",
+              "01a2bbc0-71bc-716d-9f5b-0703e92dbf63": "01a2b52c-58ae-70a4-b7de-575f0bcd0935",
+              "01a2bbc0-71bc-716e-a7db-f7faa255f667": false,
+              "01a2bbc0-71bc-716f-b75a-aa15aa8eb8d0": false
+            },
+            {
+              "01a2bbc0-71bc-716b-8f64-bf46f05f07a0": "p3",
+              "01a2bbc0-71bc-716c-830c-a6a11e4469d8": "isOpen",
+              "01a2bbc0-71bc-716d-9f5b-0703e92dbf63": "01a2b52c-58ae-70a4-b7de-575f0bcd0935",
+              "01a2bbc0-71bc-716e-a7db-f7faa255f667": false,
+              "01a2bbc0-71bc-716f-b75a-aa15aa8eb8d0": false
+            }
+          ],
+          "01a2bbc0-7e89-749f-a02e-0fb61bdda7ef": {
+            "01a2bbc0-71bc-7170-afed-97e4ddf58430": "p1",
+            "01a2bbc0-71bc-7171-9f02-847f25db3908": [
+              "01a2b52c-58ae-70a4-b7de-575f0bcd0935"
+            ]
+          }
+        }
+      },
+      {
+        "expect": {
+          "01a2bbc0-7e89-74a0-8ed0-4c7306ec665a": true
+        },
+        "id": "01a2bbc0-7e8a-703c-8297-9c4a6878b957",
+        "source": "derived",
+        "title": "自己的 Rule 裡同名的那一個已刪除，別處也有同名的",
+        "values": {
+          "01a2bbc0-7e89-749e-a10b-dbdbff3bbf91": [
+            {
+              "01a2bbc0-71bc-716b-8f64-bf46f05f07a0": "p1",
+              "01a2bbc0-71bc-716c-830c-a6a11e4469d8": "isPaid",
+              "01a2bbc0-71bc-716d-9f5b-0703e92dbf63": "01a2b52c-58ae-70a4-b7de-575f0bcd0935",
+              "01a2bbc0-71bc-716e-a7db-f7faa255f667": false,
+              "01a2bbc0-71bc-716f-b75a-aa15aa8eb8d0": true
+            },
+            {
+              "01a2bbc0-71bc-716b-8f64-bf46f05f07a0": "p2",
+              "01a2bbc0-71bc-716c-830c-a6a11e4469d8": "isPaid",
+              "01a2bbc0-71bc-716d-9f5b-0703e92dbf63": "01a2b52c-58ae-70a4-b7de-575f0bcd0935",
+              "01a2bbc0-71bc-716e-a7db-f7faa255f667": true,
+              "01a2bbc0-71bc-716f-b75a-aa15aa8eb8d0": true
+            },
+            {
+              "01a2bbc0-71bc-716b-8f64-bf46f05f07a0": "p4",
+              "01a2bbc0-71bc-716c-830c-a6a11e4469d8": "isPaid",
+              "01a2bbc0-71bc-716d-9f5b-0703e92dbf63": "01a2b52c-58ae-70a4-b7de-575f0bcd0935",
+              "01a2bbc0-71bc-716e-a7db-f7faa255f667": false,
+              "01a2bbc0-71bc-716f-b75a-aa15aa8eb8d0": false
+            }
+          ],
+          "01a2bbc0-7e89-749f-a02e-0fb61bdda7ef": {
+            "01a2bbc0-71bc-7170-afed-97e4ddf58430": "p1",
+            "01a2bbc0-71bc-7171-9f02-847f25db3908": [
+              "01a2b52c-58ae-70a4-b7de-575f0bcd0935"
+            ]
+          }
+        }
+      },
+      {
+        "expect": {
+          "01a2bbc0-7e89-74a0-8ed0-4c7306ec665a": true
+        },
+        "id": "01a2bbc0-7e8a-703d-b98c-687a50acf626",
+        "source": "derived",
+        "title": "自己的 Rule 裡另一個是別的名稱，別處有同名的",
+        "values": {
+          "01a2bbc0-7e89-749e-a10b-dbdbff3bbf91": [
+            {
+              "01a2bbc0-71bc-716b-8f64-bf46f05f07a0": "p1",
+              "01a2bbc0-71bc-716c-830c-a6a11e4469d8": "isPaid",
+              "01a2bbc0-71bc-716d-9f5b-0703e92dbf63": "01a2b52c-58ae-70a4-b7de-575f0bcd0935",
+              "01a2bbc0-71bc-716e-a7db-f7faa255f667": false,
+              "01a2bbc0-71bc-716f-b75a-aa15aa8eb8d0": true
+            },
+            {
+              "01a2bbc0-71bc-716b-8f64-bf46f05f07a0": "p3",
+              "01a2bbc0-71bc-716c-830c-a6a11e4469d8": "isOpen",
+              "01a2bbc0-71bc-716d-9f5b-0703e92dbf63": "01a2b52c-58ae-70a4-b7de-575f0bcd0935",
+              "01a2bbc0-71bc-716e-a7db-f7faa255f667": false,
+              "01a2bbc0-71bc-716f-b75a-aa15aa8eb8d0": true
+            },
+            {
+              "01a2bbc0-71bc-716b-8f64-bf46f05f07a0": "p4",
+              "01a2bbc0-71bc-716c-830c-a6a11e4469d8": "isPaid",
+              "01a2bbc0-71bc-716d-9f5b-0703e92dbf63": "01a2b52c-58ae-70a4-b7de-575f0bcd0935",
+              "01a2bbc0-71bc-716e-a7db-f7faa255f667": false,
+              "01a2bbc0-71bc-716f-b75a-aa15aa8eb8d0": false
+            }
+          ],
+          "01a2bbc0-7e89-749f-a02e-0fb61bdda7ef": {
+            "01a2bbc0-71bc-7170-afed-97e4ddf58430": "p1",
+            "01a2bbc0-71bc-7171-9f02-847f25db3908": [
+              "01a2b52c-58ae-70a4-b7de-575f0bcd0935"
+            ]
+          }
+        }
+      },
+      {
+        "expect": {
+          "01a2bbc0-7e89-74a0-8ed0-4c7306ec665a": true
+        },
+        "id": "01a2bbc0-7e8a-703e-be5a-c4989256af1f",
+        "source": "derived",
+        "title": "自己的 Rule 裡同名的種類不收，別處有同名的",
+        "values": {
+          "01a2bbc0-7e89-749e-a10b-dbdbff3bbf91": [
+            {
+              "01a2bbc0-71bc-716b-8f64-bf46f05f07a0": "p1",
+              "01a2bbc0-71bc-716c-830c-a6a11e4469d8": "isPaid",
+              "01a2bbc0-71bc-716d-9f5b-0703e92dbf63": "01a2b52c-58ae-70a4-b7de-575f0bcd0935",
+              "01a2bbc0-71bc-716e-a7db-f7faa255f667": false,
+              "01a2bbc0-71bc-716f-b75a-aa15aa8eb8d0": true
+            },
+            {
+              "01a2bbc0-71bc-716b-8f64-bf46f05f07a0": "p2",
+              "01a2bbc0-71bc-716c-830c-a6a11e4469d8": "isPaid",
+              "01a2bbc0-71bc-716d-9f5b-0703e92dbf63": "01a2b52c-58ae-70a3-8523-ef5017f3ae1c",
+              "01a2bbc0-71bc-716e-a7db-f7faa255f667": false,
+              "01a2bbc0-71bc-716f-b75a-aa15aa8eb8d0": true
+            },
+            {
+              "01a2bbc0-71bc-716b-8f64-bf46f05f07a0": "p4",
+              "01a2bbc0-71bc-716c-830c-a6a11e4469d8": "isPaid",
+              "01a2bbc0-71bc-716d-9f5b-0703e92dbf63": "01a2b52c-58ae-70a4-b7de-575f0bcd0935",
+              "01a2bbc0-71bc-716e-a7db-f7faa255f667": false,
+              "01a2bbc0-71bc-716f-b75a-aa15aa8eb8d0": false
+            }
+          ],
+          "01a2bbc0-7e89-749f-a02e-0fb61bdda7ef": {
+            "01a2bbc0-71bc-7170-afed-97e4ddf58430": "p1",
+            "01a2bbc0-71bc-7171-9f02-847f25db3908": [
+              "01a2b52c-58ae-70a4-b7de-575f0bcd0935"
+            ]
+          }
+        }
+      },
+      {
+        "expect": {
+          "01a2bbc0-7e89-74a0-8ed0-4c7306ec665a": false
+        },
+        "id": "01a2bbc0-7e8a-703f-bc63-640e2a11af2b",
+        "source": "derived",
+        "title": "自己的 Rule 裡有兩個同名的",
+        "values": {
+          "01a2bbc0-7e89-749e-a10b-dbdbff3bbf91": [
+            {
+              "01a2bbc0-71bc-716b-8f64-bf46f05f07a0": "p1",
+              "01a2bbc0-71bc-716c-830c-a6a11e4469d8": "isPaid",
+              "01a2bbc0-71bc-716d-9f5b-0703e92dbf63": "01a2b52c-58ae-70a4-b7de-575f0bcd0935",
+              "01a2bbc0-71bc-716e-a7db-f7faa255f667": false,
+              "01a2bbc0-71bc-716f-b75a-aa15aa8eb8d0": true
+            },
+            {
+              "01a2bbc0-71bc-716b-8f64-bf46f05f07a0": "p2",
+              "01a2bbc0-71bc-716c-830c-a6a11e4469d8": "isPaid",
+              "01a2bbc0-71bc-716d-9f5b-0703e92dbf63": "01a2b52c-58ae-70a4-b7de-575f0bcd0935",
+              "01a2bbc0-71bc-716e-a7db-f7faa255f667": false,
+              "01a2bbc0-71bc-716f-b75a-aa15aa8eb8d0": true
+            }
+          ],
+          "01a2bbc0-7e89-749f-a02e-0fb61bdda7ef": {
+            "01a2bbc0-71bc-7170-afed-97e4ddf58430": "p1",
+            "01a2bbc0-71bc-7171-9f02-847f25db3908": [
+              "01a2b52c-58ae-70a4-b7de-575f0bcd0935"
+            ]
+          }
+        }
+      }
+    ]
+  },
   "given": [
     {
       "text": [
@@ -13,7 +576,10 @@
     {
       "text": [
         {
-          "text": "Rule A 自己也有一個叫 isPaid 的 Predicate（同步帶進來的重複）"
+          "text": "從 Rule A 看，找得到的定義是 "
+        },
+        {
+          "value": "01a2bbc0-7e89-749e-a10b-dbdbff3bbf91"
         }
       ]
     }
@@ -23,17 +589,26 @@
     {
       "text": [
         {
-          "text": "引用 Rule B 的 isPaid 那個位置寫 ID，不寫名稱"
+          "text": "寫名稱是 "
+        },
+        {
+          "value": "01a2bbc0-7e89-74a0-8ed0-4c7306ec665a"
+        },
+        {
+          "text": "；不是時那個位置寫 ID"
         }
       ]
     }
   ],
-  "title": "讀出的引用被同名定義遮住時寫 ID",
+  "title": "讀出的引用寫名稱還是寫 ID",
   "when": [
     {
       "text": [
         {
-          "text": "Agent 讀取 Rule A 的 key 檢視"
+          "text": "Agent 讀取 Rule A 的 key 檢視，引用是 "
+        },
+        {
+          "value": "01a2bbc0-7e89-749f-a02e-0fb61bdda7ef"
         }
       ]
     }

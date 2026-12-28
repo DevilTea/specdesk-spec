@@ -1,6 +1,84 @@
 {
+  "expression": {
+    "predicates": {
+      "01a2bbc0-7b5e-713a-a6b1-c37b2b505ab8": {
+        "key": "nameIsTaken",
+        "predicate": {
+          "as": "c",
+          "holds": {
+            "args": [
+              {
+                "args": [
+                  {
+                    "field": "01a2bbc0-71bb-744d-8852-622fd2a87225",
+                    "of": "c"
+                  },
+                  {
+                    "noun": "01a2bbc0-715d-70d3-a388-14c8c29ca343"
+                  }
+                ],
+                "op": "eq"
+              },
+              {
+                "as": "o",
+                "holds": {
+                  "args": [
+                    {
+                      "args": [
+                        {
+                          "field": "01a2bbc0-71bb-744d-8852-622fd2a87225",
+                          "of": "o"
+                        },
+                        {
+                          "field": "01a2bbc0-71bb-744d-8852-622fd2a87225",
+                          "of": "c"
+                        }
+                      ],
+                      "op": "neq"
+                    },
+                    {
+                      "args": [
+                        {
+                          "arg": {
+                            "field": "01a2bbc0-71bb-744e-b235-ecce96d731a1",
+                            "of": "o"
+                          },
+                          "letters": "ascii",
+                          "op": "foldCase"
+                        },
+                        {
+                          "arg": {
+                            "field": "01a2bbc0-71bb-744e-b235-ecce96d731a1",
+                            "of": "c"
+                          },
+                          "letters": "ascii",
+                          "op": "foldCase"
+                        }
+                      ],
+                      "op": "eq"
+                    }
+                  ],
+                  "op": "all"
+                },
+                "list": {
+                  "formula": "01a2bbc0-7b5e-7139-b8e4-0d7f4eb7277f"
+                },
+                "op": "exists"
+              }
+            ],
+            "op": "all"
+          },
+          "list": {
+            "formula": "01a2bbc0-7b5e-7139-b8e4-0d7f4eb7277f"
+          },
+          "op": "exists"
+        },
+        "title": "和另一個佔用名稱的定義同名"
+      }
+    }
+  },
   "id": "01a28416-f7d6-7363-81d7-3fa78b966020",
-  "notes": "出處：11 §2〔共識：D341〕：ASCII 小寫比較，orderId 和 orderID 不能同時存在，避免讀起來一樣的兩個名稱。",
+  "notes": "出處：11 §2〔共識：D341〕：ASCII 小寫比較，orderId 和 orderID 不能同時存在，避免讀起來一樣的兩個名稱。由 Predicate nameIsTaken 檢查。名詞 liveNameClash 說的是同一件事，它的值要和這個 Predicate 相同；現在例子表直接給 liveNameClash。",
   "parent": "01a28416-f7d6-7359-8f52-696598ae82f9",
   "rank": "a1",
   "statement": [

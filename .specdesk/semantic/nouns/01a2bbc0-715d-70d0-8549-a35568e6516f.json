@@ -1,0 +1,76 @@
+{
+  "definition": [
+    {
+      "text": "寫入的單位字串，照順序拆成的每一段。"
+    }
+  ],
+  "id": "01a2bbc0-715d-70d0-8549-a35568e6516f",
+  "key": "unitTextTokens",
+  "notes": "單位名稱合不合法在 Rule 01a28415-5c01-7452-a7c7-61100438e430。",
+  "title": "單位字串拆成的每一段",
+  "type": {
+    "fields": [
+      {
+        "id": "01a2bbc0-71bb-7443-a9d2-b2a8b9ce4ec5",
+        "key": "kind",
+        "title": "是哪一種",
+        "type": {
+          "type": "enum",
+          "values": [
+            {
+              "id": "01a2bbc0-71bb-7444-b6d1-d995a30d9a56",
+              "title": "合法的單位名稱",
+              "value": "name"
+            },
+            {
+              "id": "01a2bbc0-71bb-7445-be0b-cc17743163df",
+              "title": "不合法的單位名稱",
+              "value": "badName"
+            },
+            {
+              "id": "01a2bbc0-71bb-7446-9f90-4852ea8ed821",
+              "title": "1",
+              "value": "one"
+            },
+            {
+              "id": "01a2bbc0-71bb-7447-8bf4-897b622268cf",
+              "title": "*",
+              "value": "times"
+            },
+            {
+              "id": "01a2bbc0-71bb-7448-b97a-cb1971f6c2c0",
+              "title": "/",
+              "value": "slash"
+            },
+            {
+              "id": "01a2bbc0-71bb-7449-b1e2-b7f338130af9",
+              "title": "^",
+              "value": "caret"
+            },
+            {
+              "id": "01a2bbc0-71bb-744a-aafb-e32b4b7a76dd",
+              "title": "整數，可以是負的",
+              "value": "integer"
+            },
+            {
+              "id": "01a2bbc0-71bb-744b-b649-5590d67b5804",
+              "title": "其他，例如帶小數的指數",
+              "value": "other"
+            }
+          ]
+        }
+      },
+      {
+        "id": "01a2bbc0-71bb-744c-aae4-44c9fb32292e",
+        "key": "number",
+        "title": "整數的值；其他的沒有值",
+        "type": {
+          "optional": true,
+          "type": "integer"
+        }
+      }
+    ],
+    "ordered": true,
+    "type": "list"
+  }
+}

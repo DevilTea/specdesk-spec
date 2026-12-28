@@ -2,11 +2,118 @@
   "demonstrates": [
     "01a28438-6612-7091-b6d7-38edeffa4c8d"
   ],
+  "examples": {
+    "expects": [
+      {
+        "id": "01a2bbc0-7e8b-725d-a897-4814190ba013",
+        "source": {
+          "formula": "01a2bbc0-7b5e-7143-bbe4-d4c695d753da"
+        }
+      }
+    ],
+    "inputs": [
+      {
+        "id": "01a2bbc0-7e8b-725b-bd52-8ce7745851e6",
+        "source": {
+          "noun": "01a2b288-001c-74f6-b476-11504a6aa020"
+        }
+      },
+      {
+        "id": "01a2bbc0-7e8b-725c-b258-db8cf645f953",
+        "source": {
+          "noun": "01a2bbc0-715d-70db-9b8c-694ab073305a"
+        }
+      }
+    ],
+    "rows": [
+      {
+        "expect": {
+          "01a2bbc0-7e8b-725d-a897-4814190ba013": [
+            {
+              "01a2bbc0-7b63-7748-9d24-ca97dbc02534": "A",
+              "01a2bbc0-7b63-7749-8f71-e5ea4058464e": "F",
+              "01a2bbc0-7b63-774a-b56c-a9f1236e5d3e": "a1"
+            },
+            {
+              "01a2bbc0-7b63-7748-9d24-ca97dbc02534": "B",
+              "01a2bbc0-7b63-7749-8f71-e5ea4058464e": "F",
+              "01a2bbc0-7b63-774a-b56c-a9f1236e5d3e": "a0"
+            }
+          ]
+        },
+        "id": "01a2bbc0-7e8b-725e-9a71-4db7a639e1b6",
+        "source": "requirement",
+        "title": "把 B 移到最前面",
+        "values": {
+          "01a2bbc0-7e8b-725b-bd52-8ce7745851e6": [
+            {
+              "01a2b288-07a1-775b-af87-99a87c14a82b": "A",
+              "01a2b288-07a1-775c-9f4c-0307f83699ee": "F",
+              "01a2b288-07a1-775d-b775-a9a065af287c": "a1",
+              "01a2b288-07a1-775e-b714-ac9cea357500": []
+            },
+            {
+              "01a2b288-07a1-775b-af87-99a87c14a82b": "B",
+              "01a2b288-07a1-775c-9f4c-0307f83699ee": "F",
+              "01a2b288-07a1-775d-b775-a9a065af287c": "a2",
+              "01a2b288-07a1-775e-b714-ac9cea357500": []
+            }
+          ],
+          "01a2bbc0-7e8b-725c-b258-db8cf645f953": {
+            "01a2bbc0-71bd-7291-b339-e43e0617af3d": "B",
+            "01a2bbc0-71bd-7293-9b02-c124fd880e1a": "a0"
+          }
+        }
+      },
+      {
+        "expect": {
+          "01a2bbc0-7e8b-725d-a897-4814190ba013": [
+            {
+              "01a2bbc0-7b63-7748-9d24-ca97dbc02534": "A",
+              "01a2bbc0-7b63-7749-8f71-e5ea4058464e": "F",
+              "01a2bbc0-7b63-774a-b56c-a9f1236e5d3e": "a3"
+            },
+            {
+              "01a2bbc0-7b63-7748-9d24-ca97dbc02534": "B",
+              "01a2bbc0-7b63-7749-8f71-e5ea4058464e": "F",
+              "01a2bbc0-7b63-774a-b56c-a9f1236e5d3e": "a2"
+            }
+          ]
+        },
+        "id": "01a2bbc0-7e8b-725f-affe-322ed5d1be94",
+        "source": "derived",
+        "title": "把 A 移到最後",
+        "values": {
+          "01a2bbc0-7e8b-725b-bd52-8ce7745851e6": [
+            {
+              "01a2b288-07a1-775b-af87-99a87c14a82b": "A",
+              "01a2b288-07a1-775c-9f4c-0307f83699ee": "F",
+              "01a2b288-07a1-775d-b775-a9a065af287c": "a1",
+              "01a2b288-07a1-775e-b714-ac9cea357500": []
+            },
+            {
+              "01a2b288-07a1-775b-af87-99a87c14a82b": "B",
+              "01a2b288-07a1-775c-9f4c-0307f83699ee": "F",
+              "01a2b288-07a1-775d-b775-a9a065af287c": "a2",
+              "01a2b288-07a1-775e-b714-ac9cea357500": []
+            }
+          ],
+          "01a2bbc0-7e8b-725c-b258-db8cf645f953": {
+            "01a2bbc0-71bd-7291-b339-e43e0617af3d": "A",
+            "01a2bbc0-71bd-7293-9b02-c124fd880e1a": "a3"
+          }
+        }
+      }
+    ]
+  },
   "given": [
     {
       "text": [
         {
-          "text": "Feature F 底下依序有 Rule A、B"
+          "text": "Feature F 底下依序有 Rule A、B："
+        },
+        {
+          "value": "01a2bbc0-7e8b-725b-bd52-8ce7745851e6"
         }
       ]
     }
@@ -16,14 +123,17 @@
     {
       "text": [
         {
-          "text": "F 的 Rule 依序是 B、A"
+          "text": "換位置之後的 Rule 是 "
+        },
+        {
+          "value": "01a2bbc0-7e8b-725d-a897-4814190ba013"
         }
       ]
     },
     {
       "text": [
         {
-          "text": "B 的 ID 和 parent 不變"
+          "text": "ID 和 parent 不變"
         }
       ]
     }
@@ -33,7 +143,10 @@
     {
       "text": [
         {
-          "text": "Agent 把 Rule B 搬到 Feature F 的最前面"
+          "text": "Agent 把一條 Rule 換位置："
+        },
+        {
+          "value": "01a2bbc0-7e8b-725c-b258-db8cf645f953"
         }
       ]
     }

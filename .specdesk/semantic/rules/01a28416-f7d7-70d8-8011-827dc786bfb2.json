@@ -1,6 +1,106 @@
 {
+  "expression": {
+    "predicates": {
+      "01a2bbc0-7b5e-713c-baf6-85bdc34390ae": {
+        "key": "broughtIdsAreUsable",
+        "predicate": {
+          "as": "e",
+          "holds": {
+            "args": [
+              {
+                "args": [
+                  {
+                    "field": "01a2bbc0-71bc-7172-9a33-79abbba71303",
+                    "of": "e"
+                  }
+                ],
+                "op": "matches",
+                "pattern": "[0-9a-f]{8}-[0-9a-f]{4}-7[0-9a-f]{3}-[89ab][0-9a-f]{3}-[0-9a-f]{12}"
+              },
+              {
+                "args": [
+                  {
+                    "as": "o",
+                    "list": "01a2bbc0-715d-70d6-9b0c-e3fd22342a75",
+                    "op": "count",
+                    "where": {
+                      "args": [
+                        {
+                          "field": "01a2bbc0-71bc-7172-9a33-79abbba71303",
+                          "of": "o"
+                        },
+                        {
+                          "field": "01a2bbc0-71bc-7172-9a33-79abbba71303",
+                          "of": "e"
+                        }
+                      ],
+                      "op": "eq"
+                    }
+                  },
+                  {
+                    "literal": {
+                      "type": "integer",
+                      "value": "1"
+                    }
+                  }
+                ],
+                "op": "eq"
+              },
+              {
+                "args": [
+                  {
+                    "as": "x",
+                    "holds": {
+                      "args": [
+                        {
+                          "args": [
+                            {
+                              "field": "01a2bbc0-71bc-7173-bf5b-08a755ea8ba2",
+                              "of": "x"
+                            },
+                            {
+                              "field": "01a2bbc0-71bc-7172-9a33-79abbba71303",
+                              "of": "e"
+                            }
+                          ],
+                          "op": "eq"
+                        },
+                        {
+                          "args": [
+                            {
+                              "field": "01a2bbc0-71bc-7178-ab38-9bd35a94002e",
+                              "of": "x"
+                            },
+                            {
+                              "literal": {
+                                "type": "boolean",
+                                "value": true
+                              }
+                            }
+                          ],
+                          "op": "eq"
+                        }
+                      ],
+                      "op": "all"
+                    },
+                    "list": "01a2bbc0-715d-70d7-906c-4330b71340b6",
+                    "op": "exists"
+                  }
+                ],
+                "op": "not"
+              }
+            ],
+            "op": "all"
+          },
+          "list": "01a2bbc0-715d-70d6-9b0c-e3fd22342a75",
+          "op": "forall"
+        },
+        "title": "帶的 ID 都可以用"
+      }
+    }
+  },
   "id": "01a28416-f7d7-70d8-8011-827dc786bfb2",
-  "notes": "出處：11 §2〔推得：D57、D352、D356〕。理由：衝突時把自己的版本寫回、或刪掉之後帶原本的 ID 加回，引用不會斷。唯一範圍見下一條。",
+  "notes": "出處：11 §2〔推得：D57、D352、D356〕。理由：衝突時把自己的版本寫回、或刪掉之後帶原本的 ID 加回，引用不會斷。唯一範圍見下一條。由 Predicate broughtIdsAreUsable 檢查；唯一範圍有多大由例子直接給，在 Rule 01a28416-f7d7-70d9-8e6f-2dbb7a7d3adb。",
   "parent": "01a28416-f7d6-7359-8f52-696598ae82f9",
   "rank": "aA",
   "statement": [

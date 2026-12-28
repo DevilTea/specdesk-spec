@@ -3,6 +3,134 @@
     "01a28413-c7dd-72bd-b1c2-235407a0c2e4",
     "01a28428-8e7e-759c-8472-75153211e9c3"
   ],
+  "examples": {
+    "expects": [
+      {
+        "id": "01a2bbc0-7e8a-706c-9765-7038fd57b18e",
+        "source": {
+          "formula": "01a2bbc0-7b5e-7140-b324-0ce53b296a56"
+        }
+      },
+      {
+        "id": "01a2bbc0-7e8a-706d-a181-dc1508801fab",
+        "source": {
+          "formula": "01a2bbc0-7b5e-7141-aee6-05d858335a1d"
+        }
+      }
+    ],
+    "inputs": [
+      {
+        "id": "01a2bbc0-7e8a-7069-b10e-470476408dbe",
+        "source": {
+          "noun": "01a28413-c7dd-72ae-a3e8-9e1b596df859"
+        }
+      },
+      {
+        "id": "01a2bbc0-7e8a-706a-bb3d-9de0d44187bd",
+        "source": {
+          "noun": "01a28413-c7dd-72af-98cd-b02f46e07175"
+        }
+      },
+      {
+        "id": "01a2bbc0-7e8a-706b-83da-97fc15d73fc5",
+        "source": {
+          "noun": "01a2bbc0-715d-70da-8dcf-83a69348e422"
+        }
+      }
+    ],
+    "rows": [
+      {
+        "expect": {
+          "01a2bbc0-7e8a-706c-9765-7038fd57b18e": "01a28417-9ea8-70f3-b8a3-6eefc4aec737",
+          "01a2bbc0-7e8a-706d-a181-dc1508801fab": [
+            {
+              "01a2bbc0-7b63-7747-ac2e-e20903938872": "Rule B"
+            }
+          ]
+        },
+        "id": "01a2bbc0-7e8a-706e-b28f-4523195e43cd",
+        "source": "requirement",
+        "title": "Feature 已軟刪除",
+        "values": {
+          "01a2bbc0-7e8a-7069-b10e-470476408dbe": false,
+          "01a2bbc0-7e8a-706a-bb3d-9de0d44187bd": true,
+          "01a2bbc0-7e8a-706b-83da-97fc15d73fc5": [
+            {
+              "01a2bbc0-71bd-728e-8e30-f7dd146cdc8b": "Rule A",
+              "01a2bbc0-71bd-728f-9f80-45cfff285924": false,
+              "01a2bbc0-71bd-7290-bff3-97528e59a342": true
+            },
+            {
+              "01a2bbc0-71bd-728e-8e30-f7dd146cdc8b": "Rule B",
+              "01a2bbc0-71bd-728f-9f80-45cfff285924": false,
+              "01a2bbc0-71bd-7290-bff3-97528e59a342": false
+            }
+          ]
+        }
+      },
+      {
+        "expect": {
+          "01a2bbc0-7e8a-706c-9765-7038fd57b18e": "01a28417-9ea8-70f3-b8a3-6eefc4aec737",
+          "01a2bbc0-7e8a-706d-a181-dc1508801fab": [
+            {
+              "01a2bbc0-7b63-7747-ac2e-e20903938872": "Rule B"
+            }
+          ]
+        },
+        "id": "01a2bbc0-7e8a-706f-b585-1058127cee2b",
+        "source": "requirement",
+        "title": "Rule 自己已刪除",
+        "values": {
+          "01a2bbc0-7e8a-7069-b10e-470476408dbe": true,
+          "01a2bbc0-7e8a-706a-bb3d-9de0d44187bd": false,
+          "01a2bbc0-7e8a-706b-83da-97fc15d73fc5": [
+            {
+              "01a2bbc0-71bd-728e-8e30-f7dd146cdc8b": "Rule A",
+              "01a2bbc0-71bd-728f-9f80-45cfff285924": true,
+              "01a2bbc0-71bd-7290-bff3-97528e59a342": false
+            },
+            {
+              "01a2bbc0-71bd-728e-8e30-f7dd146cdc8b": "Rule B",
+              "01a2bbc0-71bd-728f-9f80-45cfff285924": false,
+              "01a2bbc0-71bd-7290-bff3-97528e59a342": false
+            }
+          ]
+        }
+      },
+      {
+        "expect": {
+          "01a2bbc0-7e8a-706c-9765-7038fd57b18e": "01a28417-9ea8-70f0-8664-354c61042e24",
+          "01a2bbc0-7e8a-706d-a181-dc1508801fab": [
+            {
+              "01a2bbc0-7b63-7747-ac2e-e20903938872": "Rule A"
+            },
+            {
+              "01a2bbc0-7b63-7747-ac2e-e20903938872": "Rule B"
+            }
+          ]
+        },
+        "id": "01a2bbc0-7e8b-7256-9203-cd564ce37a46",
+        "source": "derived",
+        "title": "都沒有刪除",
+        "values": {
+          "01a2bbc0-7e8a-7069-b10e-470476408dbe": false,
+          "01a2bbc0-7e8a-706a-bb3d-9de0d44187bd": false,
+          "01a2bbc0-7e8a-706b-83da-97fc15d73fc5": [
+            {
+              "01a2bbc0-71bd-728e-8e30-f7dd146cdc8b": "Rule A",
+              "01a2bbc0-71bd-728f-9f80-45cfff285924": false,
+              "01a2bbc0-71bd-7290-bff3-97528e59a342": false
+            },
+            {
+              "01a2bbc0-71bd-728e-8e30-f7dd146cdc8b": "Rule B",
+              "01a2bbc0-71bd-728f-9f80-45cfff285924": false,
+              "01a2bbc0-71bd-7290-bff3-97528e59a342": false
+            }
+          ]
+        }
+      }
+    ]
+  },
   "given": [
     {
       "text": [
@@ -14,7 +142,16 @@
     {
       "text": [
         {
-          "text": "Rule A 所屬的 Feature 已軟刪除"
+          "text": "Rule A 自己的刪除標記是 "
+        },
+        {
+          "value": "01a2bbc0-7e8a-7069-b10e-470476408dbe"
+        },
+        {
+          "text": "，所屬的 Feature 軟刪除是 "
+        },
+        {
+          "value": "01a2bbc0-7e8a-706a-bb3d-9de0d44187bd"
         }
       ]
     }
@@ -24,14 +161,23 @@
     {
       "text": [
         {
-          "text": "validate 對這個 demonstrates 給 warning，不擋 merge"
+          "text": "這個 demonstrates 的目標算 "
+        },
+        {
+          "value": "01a2bbc0-7e8a-706c-9765-7038fd57b18e"
+        },
+        {
+          "text": "；算已軟刪除時 validate 給 warning，不擋 merge"
         }
       ]
     },
     {
       "text": [
         {
-          "text": "大綱預設不列 Rule A"
+          "text": "大綱預設列出的 Rule 是 "
+        },
+        {
+          "value": "01a2bbc0-7e8a-706d-a181-dc1508801fab"
         }
       ]
     }

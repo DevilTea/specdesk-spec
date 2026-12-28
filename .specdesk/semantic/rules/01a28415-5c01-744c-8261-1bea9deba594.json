@@ -1,6 +1,58 @@
 {
+  "expression": {
+    "predicates": {
+      "01a2bbc0-7b5e-7132-acfa-1b4beda0a430": {
+        "key": "numberIsOnGrid",
+        "predicate": {
+          "as": "d",
+          "holds": {
+            "args": [
+              {
+                "args": [
+                  {
+                    "position": "d"
+                  },
+                  {
+                    "follow": [
+                      "01a2bbc0-71ba-733c-9677-24b972325849"
+                    ],
+                    "noun": "01a2bbc0-715d-70cc-87b5-764dd15e301d"
+                  }
+                ],
+                "op": "lte"
+              },
+              {
+                "args": [
+                  {
+                    "field": "01a2bbc0-71ba-733b-8f04-19b521221985",
+                    "of": "d"
+                  },
+                  {
+                    "literal": {
+                      "type": "integer",
+                      "value": "0"
+                    }
+                  }
+                ],
+                "op": "eq"
+              }
+            ],
+            "op": "any"
+          },
+          "list": {
+            "follow": [
+              "01a2bbc0-71ba-733a-a4e4-46429dc6245b"
+            ],
+            "noun": "01a2bbc0-715d-70cc-87b5-764dd15e301d"
+          },
+          "op": "forall"
+        },
+        "title": "數值在格點上"
+      }
+    }
+  },
   "id": "01a28415-5c01-744c-8261-1bea9deba594",
-  "notes": "出處：11 §2「數值的值和正規形式」〔共識：D369〕；integer 也照這一條〔推得：D326、D369〕。不在格點上是型別自己矛盾，或值不合型別，都是 validate 的 error，不擋寫入（D472）：名詞自己的範圍端點見「型別自己矛盾」那一條，例子列的值見 Rule 01a28433-d60f-767a-b7a4-e4e51dbd18ef。決策表的儲存格寫在 Rule 01a28472-362b-7476-9fdd-f17325cac6f7，字面值的 scale 在 Rule 01a28428-8e7f-768d-9fe0-185fb0a502b1；範例資料隨 19 §4 寫。bedrock/expression 的輸入和由型別產生的 JSON Schema 照同樣的規則。",
+  "notes": "出處：11 §2「數值的值和正規形式」〔共識：D369〕；integer 也照這一條〔推得：D326、D369〕。不在格點上是型別自己矛盾，或值不合型別，都是 validate 的 error，不擋寫入（D472）：名詞自己的範圍端點見「型別自己矛盾」那一條，例子列的值見 Rule 01a28433-d60f-767a-b7a4-e4e51dbd18ef。決策表的儲存格寫在 Rule 01a28472-362b-7476-9fdd-f17325cac6f7，字面值的 scale 在 Rule 01a28428-8e7f-768d-9fe0-185fb0a502b1；範例資料隨 19 §4 寫。bedrock/expression 的輸入和由型別產生的 JSON Schema 照同樣的規則。由 Predicate numberIsOnGrid 檢查：超出 scale 的每一位都要是零。min、max 的限制另外看。",
   "parent": "01a28415-5c01-7437-8d95-1099be1442da",
   "rank": "aG",
   "statement": [

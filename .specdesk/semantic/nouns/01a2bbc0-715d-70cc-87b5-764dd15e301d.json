@@ -1,0 +1,45 @@
+{
+  "definition": [
+    {
+      "text": "寫的一個數值小數點後面的每一位，和型別允許幾位小數；integer 允許 0 位。"
+    }
+  ],
+  "id": "01a2bbc0-715d-70cc-87b5-764dd15e301d",
+  "key": "writtenNumber",
+  "title": "寫的數值",
+  "type": {
+    "fields": [
+      {
+        "id": "01a2bbc0-71ba-733a-a4e4-46429dc6245b",
+        "key": "fractionDigits",
+        "title": "小數點後面的每一位，照順序",
+        "type": {
+          "fields": [
+            {
+              "id": "01a2bbc0-71ba-733b-8f04-19b521221985",
+              "key": "digit",
+              "title": "數字",
+              "type": {
+                "max": "9",
+                "min": "0",
+                "type": "integer"
+              }
+            }
+          ],
+          "ordered": true,
+          "type": "list"
+        }
+      },
+      {
+        "id": "01a2bbc0-71ba-733c-9677-24b972325849",
+        "key": "scale",
+        "title": "允許幾位小數",
+        "type": {
+          "min": "0",
+          "type": "integer"
+        }
+      }
+    ],
+    "type": "record"
+  }
+}

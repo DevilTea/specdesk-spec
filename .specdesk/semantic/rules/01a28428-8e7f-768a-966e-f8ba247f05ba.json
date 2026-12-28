@@ -1,6 +1,60 @@
 {
+  "expression": {
+    "predicates": {
+      "01a2bbc0-7b5e-713e-809a-19a8024b043d": {
+        "key": "eachIdHasOneHolder",
+        "predicate": {
+          "as": "a",
+          "holds": {
+            "args": [
+              {
+                "as": "b",
+                "holds": {
+                  "args": [
+                    {
+                      "args": [
+                        {
+                          "field": "01a2bbc0-71bc-7179-a834-05ba4097e4ca",
+                          "of": "b"
+                        },
+                        {
+                          "field": "01a2bbc0-71bc-7179-a834-05ba4097e4ca",
+                          "of": "a"
+                        }
+                      ],
+                      "op": "eq"
+                    },
+                    {
+                      "args": [
+                        {
+                          "field": "01a2bbc0-71bc-717a-b638-9d8309c0456d",
+                          "of": "b"
+                        },
+                        {
+                          "field": "01a2bbc0-71bc-717a-b638-9d8309c0456d",
+                          "of": "a"
+                        }
+                      ],
+                      "op": "neq"
+                    }
+                  ],
+                  "op": "all"
+                },
+                "list": "01a2bbc0-715d-70d8-8aa7-7382aa72075d",
+                "op": "exists"
+              }
+            ],
+            "op": "not"
+          },
+          "list": "01a2bbc0-715d-70d8-8aa7-7382aa72075d",
+          "op": "forall"
+        },
+        "title": "每個 ID 只在一個資源裡"
+      }
+    }
+  },
   "id": "01a28428-8e7f-768a-966e-f8ba247f05ba",
-  "notes": "出處：11 §2〔推得：D57、D321〕；20 §7 的 ID 唯一；例子列〔共識：D356〕。從上一條拆出（review 01a28424-6b10）。 操作的結果：owner 2026-12-26 決定（specdesk#347）。",
+  "notes": "出處：11 §2〔推得：D57、D321〕；20 §7 的 ID 唯一；例子列〔共識：D356〕。從上一條拆出（review 01a28424-6b10）。 操作的結果：owner 2026-12-26 決定（specdesk#347）。由 Predicate eachIdHasOneHolder 檢查，看的是同步之後合在一起的內容。同一個資源裡重複在寫入時就拒絕（Rule 01a28416-f7d7-70d8-8011-827dc786bfb2）。",
   "parent": "01a28416-f7d6-7359-8f52-696598ae82f9",
   "rank": "a9V",
   "statement": [

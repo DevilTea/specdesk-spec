@@ -2,6 +2,105 @@
   "demonstrates": [
     "01a28415-5c01-7443-b965-849dfe5f6d53"
   ],
+  "examples": {
+    "expects": [
+      {
+        "id": "01a2bbc0-7e85-7623-b5d3-2bfbd74b3245",
+        "source": {
+          "predicate": "01a2bbc0-7b5e-712c-97b5-0d1cdb09fddc"
+        }
+      }
+    ],
+    "inputs": [
+      {
+        "id": "01a2bbc0-7e85-7622-8135-e44975f2fb52",
+        "source": {
+          "noun": "01a2bbc0-715d-70c5-97cc-8e856468ded3"
+        }
+      }
+    ],
+    "rows": [
+      {
+        "expect": {
+          "01a2bbc0-7e85-7623-b5d3-2bfbd74b3245": true
+        },
+        "id": "01a2bbc0-7e85-7624-8897-6be0c25944cf",
+        "source": "requirement",
+        "title": "把 key 改成 totalAmount",
+        "values": {
+          "01a2bbc0-7e85-7622-8135-e44975f2fb52": [
+            "01a2bbc0-71b9-702a-b239-e0a07673bfa7"
+          ]
+        }
+      },
+      {
+        "expect": {
+          "01a2bbc0-7e85-7623-b5d3-2bfbd74b3245": true
+        },
+        "id": "01a2bbc0-7e85-7625-a893-d8944e0a8e22",
+        "source": "requirement",
+        "title": "改 title",
+        "values": {
+          "01a2bbc0-7e85-7622-8135-e44975f2fb52": [
+            "01a2bbc0-71b9-702b-a908-5b3b2af60e3b"
+          ]
+        }
+      },
+      {
+        "expect": {
+          "01a2bbc0-7e85-7623-b5d3-2bfbd74b3245": true
+        },
+        "id": "01a2bbc0-7e85-7626-a6e0-d4cfa258e7e9",
+        "source": "requirement",
+        "title": "改 definition",
+        "values": {
+          "01a2bbc0-7e85-7622-8135-e44975f2fb52": [
+            "01a2bbc0-71b9-702c-9b28-62799389b23b"
+          ]
+        }
+      },
+      {
+        "expect": {
+          "01a2bbc0-7e85-7623-b5d3-2bfbd74b3245": true
+        },
+        "id": "01a2bbc0-7e85-7627-beba-9b696d49b852",
+        "source": "requirement",
+        "title": "改型別",
+        "values": {
+          "01a2bbc0-7e85-7622-8135-e44975f2fb52": [
+            "01a2bbc0-71b9-702d-bcd2-509f804e0021"
+          ]
+        }
+      },
+      {
+        "expect": {
+          "01a2bbc0-7e85-7623-b5d3-2bfbd74b3245": true
+        },
+        "id": "01a2bbc0-7e85-7628-86ad-e9ec1c1addd0",
+        "source": "requirement",
+        "title": "改 definedBy",
+        "values": {
+          "01a2bbc0-7e85-7622-8135-e44975f2fb52": [
+            "01a2bbc0-71b9-702e-8a8d-eb9dcae9fb48"
+          ]
+        }
+      },
+      {
+        "expect": {
+          "01a2bbc0-7e85-7623-b5d3-2bfbd74b3245": true
+        },
+        "id": "01a2bbc0-7e85-7629-a7fb-1e31fcf6d215",
+        "source": "derived",
+        "title": "改 key 和 notes",
+        "values": {
+          "01a2bbc0-7e85-7622-8135-e44975f2fb52": [
+            "01a2bbc0-71b9-702a-b239-e0a07673bfa7",
+            "01a2bbc0-71b9-702f-871a-687901b381b1"
+          ]
+        }
+      }
+    ]
+  },
   "given": [
     {
       "text": [
@@ -16,7 +115,13 @@
     {
       "text": [
         {
-          "text": "Rule R 受影響"
+          "text": "digest 改變是 "
+        },
+        {
+          "value": "01a2bbc0-7e85-7623-b5d3-2bfbd74b3245"
+        },
+        {
+          "text": "，改變時 Rule R 受影響"
         }
       ]
     },
@@ -28,12 +133,15 @@
       ]
     }
   ],
-  "title": "改名詞的 key 讓引用它的 Rule 受影響",
+  "title": "改名詞的 key 或其他內容，讓引用它的 Rule 受影響",
   "when": [
     {
       "text": [
         {
-          "text": "變更集把 orderTotal 的 key 改成 totalAmount"
+          "text": "變更集改了 orderTotal 的 "
+        },
+        {
+          "value": "01a2bbc0-7e85-7622-8135-e44975f2fb52"
         }
       ]
     },

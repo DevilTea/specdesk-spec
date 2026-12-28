@@ -2,13 +2,218 @@
   "demonstrates": [
     "01a28415-5c01-7455-8a7a-8be76d5c01bf"
   ],
+  "examples": {
+    "expects": [
+      {
+        "id": "01a2bbc0-7e88-7254-9de8-1732f87c11f3",
+        "source": {
+          "formula": "01a2bbc0-7b5e-7135-9c33-f9d0e27131fa"
+        }
+      },
+      {
+        "id": "01a2bbc0-7e88-7255-905a-520bb9eaf351",
+        "source": {
+          "predicate": "01a2bbc0-7b5e-7136-acd7-7687bc9f5159"
+        }
+      }
+    ],
+    "inputs": [
+      {
+        "id": "01a2bbc0-7e88-7253-abb2-eb7af1e0b6f0",
+        "source": {
+          "noun": "01a2bbc0-715d-70cf-9d64-87cca551e702"
+        }
+      }
+    ],
+    "rows": [
+      {
+        "expect": {
+          "01a2bbc0-7e88-7254-9de8-1732f87c11f3": [],
+          "01a2bbc0-7e88-7255-905a-520bb9eaf351": true
+        },
+        "id": "01a2bbc0-7e88-7256-a8eb-519908415813",
+        "source": "requirement",
+        "title": "kg/kg",
+        "values": {
+          "01a2bbc0-7e88-7253-abb2-eb7af1e0b6f0": [
+            {
+              "01a2bbc0-71bb-7441-acfe-a8c1d1746d79": "kg",
+              "01a2bbc0-71bb-7442-a713-323ada64356b": "1"
+            },
+            {
+              "01a2bbc0-71bb-7441-acfe-a8c1d1746d79": "kg",
+              "01a2bbc0-71bb-7442-a713-323ada64356b": "-1"
+            }
+          ]
+        }
+      },
+      {
+        "expect": {
+          "01a2bbc0-7e88-7254-9de8-1732f87c11f3": [],
+          "01a2bbc0-7e88-7255-905a-520bb9eaf351": true
+        },
+        "id": "01a2bbc0-7e88-7257-a1e4-812ce3fdbf18",
+        "source": "requirement",
+        "title": "空物件，或字串「1」",
+        "values": {
+          "01a2bbc0-7e88-7253-abb2-eb7af1e0b6f0": []
+        }
+      },
+      {
+        "expect": {
+          "01a2bbc0-7e88-7254-9de8-1732f87c11f3": [],
+          "01a2bbc0-7e88-7255-905a-520bb9eaf351": true
+        },
+        "id": "01a2bbc0-7e88-7258-bfde-0a89e9d816a6",
+        "source": "requirement",
+        "title": "物件裡的指數是零",
+        "values": {
+          "01a2bbc0-7e88-7253-abb2-eb7af1e0b6f0": [
+            {
+              "01a2bbc0-71bb-7441-acfe-a8c1d1746d79": "kg",
+              "01a2bbc0-71bb-7442-a713-323ada64356b": "0"
+            }
+          ]
+        }
+      },
+      {
+        "expect": {
+          "01a2bbc0-7e88-7254-9de8-1732f87c11f3": [
+            {
+              "01a2bbc0-7b63-7745-8172-8aa7d9c232e3": "kg",
+              "01a2bbc0-7b63-7746-829b-8676974a8122": "1"
+            }
+          ],
+          "01a2bbc0-7e88-7255-905a-520bb9eaf351": false
+        },
+        "id": "01a2bbc0-7e88-7259-801a-f3bb1f268758",
+        "source": "requirement",
+        "title": "物件裡有一項是零",
+        "values": {
+          "01a2bbc0-7e88-7253-abb2-eb7af1e0b6f0": [
+            {
+              "01a2bbc0-71bb-7441-acfe-a8c1d1746d79": "kg",
+              "01a2bbc0-71bb-7442-a713-323ada64356b": "1"
+            },
+            {
+              "01a2bbc0-71bb-7441-acfe-a8c1d1746d79": "m",
+              "01a2bbc0-71bb-7442-a713-323ada64356b": "0"
+            }
+          ]
+        }
+      },
+      {
+        "expect": {
+          "01a2bbc0-7e88-7254-9de8-1732f87c11f3": [
+            {
+              "01a2bbc0-7b63-7745-8172-8aa7d9c232e3": "m",
+              "01a2bbc0-7b63-7746-829b-8676974a8122": "1"
+            }
+          ],
+          "01a2bbc0-7e88-7255-905a-520bb9eaf351": false
+        },
+        "id": "01a2bbc0-7e88-725a-8bb8-da52a7bfd5e0",
+        "source": "derived",
+        "title": "kg*m/kg，只剩 m",
+        "values": {
+          "01a2bbc0-7e88-7253-abb2-eb7af1e0b6f0": [
+            {
+              "01a2bbc0-71bb-7441-acfe-a8c1d1746d79": "kg",
+              "01a2bbc0-71bb-7442-a713-323ada64356b": "1"
+            },
+            {
+              "01a2bbc0-71bb-7441-acfe-a8c1d1746d79": "m",
+              "01a2bbc0-71bb-7442-a713-323ada64356b": "1"
+            },
+            {
+              "01a2bbc0-71bb-7441-acfe-a8c1d1746d79": "kg",
+              "01a2bbc0-71bb-7442-a713-323ada64356b": "-1"
+            }
+          ]
+        }
+      },
+      {
+        "expect": {
+          "01a2bbc0-7e88-7254-9de8-1732f87c11f3": [
+            {
+              "01a2bbc0-7b63-7745-8172-8aa7d9c232e3": "kg",
+              "01a2bbc0-7b63-7746-829b-8676974a8122": "1"
+            }
+          ],
+          "01a2bbc0-7e88-7255-905a-520bb9eaf351": false
+        },
+        "id": "01a2bbc0-7e88-725b-8c95-bd045cc1e208",
+        "source": "derived",
+        "title": "kg*kg/kg",
+        "values": {
+          "01a2bbc0-7e88-7253-abb2-eb7af1e0b6f0": [
+            {
+              "01a2bbc0-71bb-7441-acfe-a8c1d1746d79": "kg",
+              "01a2bbc0-71bb-7442-a713-323ada64356b": "1"
+            },
+            {
+              "01a2bbc0-71bb-7441-acfe-a8c1d1746d79": "kg",
+              "01a2bbc0-71bb-7442-a713-323ada64356b": "1"
+            },
+            {
+              "01a2bbc0-71bb-7441-acfe-a8c1d1746d79": "kg",
+              "01a2bbc0-71bb-7442-a713-323ada64356b": "-1"
+            }
+          ]
+        }
+      },
+      {
+        "expect": {
+          "01a2bbc0-7e88-7254-9de8-1732f87c11f3": [
+            {
+              "01a2bbc0-7b63-7745-8172-8aa7d9c232e3": "Kg",
+              "01a2bbc0-7b63-7746-829b-8676974a8122": "1"
+            },
+            {
+              "01a2bbc0-7b63-7745-8172-8aa7d9c232e3": "kg",
+              "01a2bbc0-7b63-7746-829b-8676974a8122": "-1"
+            }
+          ],
+          "01a2bbc0-7e88-7255-905a-520bb9eaf351": false
+        },
+        "id": "01a2bbc0-7e88-725c-9549-92951570b6ff",
+        "source": "derived",
+        "title": "Kg/kg，大小寫不同是兩個單位",
+        "values": {
+          "01a2bbc0-7e88-7253-abb2-eb7af1e0b6f0": [
+            {
+              "01a2bbc0-71bb-7441-acfe-a8c1d1746d79": "Kg",
+              "01a2bbc0-71bb-7442-a713-323ada64356b": "1"
+            },
+            {
+              "01a2bbc0-71bb-7441-acfe-a8c1d1746d79": "kg",
+              "01a2bbc0-71bb-7442-a713-323ada64356b": "-1"
+            }
+          ]
+        }
+      }
+    ]
+  },
   "given": [],
   "id": "01a28415-5c01-7477-b0f1-83da5b1073c7",
   "then": [
     {
       "text": [
         {
-          "text": "讀回的 ratio 沒有 unit"
+          "text": "存下的單位是 "
+        },
+        {
+          "value": "01a2bbc0-7e88-7254-9de8-1732f87c11f3"
+        }
+      ]
+    },
+    {
+      "text": [
+        {
+          "text": "讀回的 ratio 沒有 unit 是 "
+        },
+        {
+          "value": "01a2bbc0-7e88-7255-905a-520bb9eaf351"
         }
       ]
     }
@@ -18,7 +223,10 @@
     {
       "text": [
         {
-          "text": "Agent 建立 decimal 名詞 ratio，unit 寫成 kg/kg"
+          "text": "Agent 建立 decimal 名詞 ratio，unit 拆成的每一項是 "
+        },
+        {
+          "value": "01a2bbc0-7e88-7253-abb2-eb7af1e0b6f0"
         }
       ]
     },

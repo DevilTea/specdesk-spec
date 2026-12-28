@@ -1,6 +1,71 @@
 {
+  "expression": {
+    "formulas": {
+      "01a2bbc0-7b5e-7138-8a3f-9fe2d359484f": {
+        "expression": {
+          "args": [
+            {
+              "as": "b",
+              "list": "01a2bbc0-715d-70d1-9a9e-b005671462b5",
+              "op": "collect",
+              "where": {
+                "args": [
+                  {
+                    "as": "w",
+                    "holds": {
+                      "args": [
+                        {
+                          "field": "01a2bbc0-71bb-7450-acbf-e5545babb7f9",
+                          "of": "w"
+                        },
+                        {
+                          "field": "01a2bbc0-71bb-744d-8852-622fd2a87225",
+                          "of": "b"
+                        }
+                      ],
+                      "op": "eq"
+                    },
+                    "list": "01a2bbc0-715d-70d2-9f73-1923758addb8",
+                    "op": "exists"
+                  }
+                ],
+                "op": "not"
+              }
+            },
+            {
+              "as": "w",
+              "list": "01a2bbc0-715d-70d2-9f73-1923758addb8",
+              "of": {
+                "record": {
+                  "01a2bbc0-71bb-744d-8852-622fd2a87225": {
+                    "field": "01a2bbc0-71bb-7450-acbf-e5545babb7f9",
+                    "of": "w"
+                  },
+                  "01a2bbc0-71bb-744e-b235-ecce96d731a1": {
+                    "field": "01a2bbc0-71bb-7451-a7ea-35d94bbfd08f",
+                    "of": "w"
+                  },
+                  "01a2bbc0-71bb-744f-890c-cedb9187a8be": {
+                    "field": "01a2bbc0-71bb-7452-9ec6-4d2bf6821a28",
+                    "of": "w"
+                  }
+                }
+              },
+              "op": "collect"
+            }
+          ],
+          "op": "concat"
+        },
+        "key": "definitionsAfterBatch",
+        "title": "整批寫入之後的定義",
+        "type": {
+          "noun": "01a2bbc0-715d-70d1-9a9e-b005671462b5"
+        }
+      }
+    }
+  },
   "id": "01a28416-f7d7-70d1-9643-4cf5441e20d6",
-  "notes": "出處：11 §2〔推得：D67、D324〕。",
+  "notes": "出處：11 §2〔推得：D67、D324〕。整批寫完之後的狀態由公式 definitionsAfterBatch 算出，重複由 Rule 01a28416-f7d6-7363-81d7-3fa78b966020 的 Predicate nameIsTaken 判斷；重複時拒絕還是只報 error，在 Rule 01a28416-f7d7-70d0-a9f8-077a721dc94f。",
   "parent": "01a28416-f7d6-7359-8f52-696598ae82f9",
   "rank": "a3",
   "statement": [

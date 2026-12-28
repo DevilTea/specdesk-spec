@@ -1,6 +1,222 @@
 {
+  "expression": {
+    "formulas": {
+      "01a2bbc0-7b5e-7133-9bfa-3f056881b63b": {
+        "expression": {
+          "literal": {
+            "of": "integer",
+            "type": "set",
+            "values": [
+              "8725",
+              "8260",
+              "215",
+              "247",
+              "183",
+              "8901"
+            ]
+          }
+        },
+        "key": "operatorLookalikes",
+        "title": "運算子相似字的碼位",
+        "type": {
+          "of": {
+            "type": "integer"
+          },
+          "type": "set"
+        }
+      }
+    },
+    "predicates": {
+      "01a2bbc0-7b5e-7134-8af5-20c94fb623d9": {
+        "key": "unitNameIsValid",
+        "predicate": {
+          "args": [
+            {
+              "args": [
+                {
+                  "args": [
+                    {
+                      "as": "c",
+                      "list": "01a2bbc0-715d-70ce-80b8-ff5bda87f008",
+                      "op": "count"
+                    },
+                    {
+                      "literal": {
+                        "type": "integer",
+                        "value": "0"
+                      }
+                    }
+                  ],
+                  "op": "eq"
+                }
+              ],
+              "op": "not"
+            },
+            {
+              "as": "c",
+              "holds": {
+                "args": [
+                  {
+                    "args": [
+                      {
+                        "field": "01a2bbc0-71bb-743b-81e8-cccea03e9b99",
+                        "of": "c"
+                      },
+                      {
+                        "literal": {
+                          "type": "enum",
+                          "value": "01a2bbc0-71bb-743c-a7ec-f7dca56429dd"
+                        }
+                      }
+                    ],
+                    "op": "neq"
+                  },
+                  {
+                    "args": [
+                      {
+                        "field": "01a2bbc0-71bb-743b-81e8-cccea03e9b99",
+                        "of": "c"
+                      },
+                      {
+                        "literal": {
+                          "type": "enum",
+                          "value": "01a2bbc0-71bb-743d-894b-092f61ded43b"
+                        }
+                      }
+                    ],
+                    "op": "neq"
+                  },
+                  {
+                    "args": [
+                      {
+                        "field": "01a2bbc0-71bb-7440-ac0d-da35e6203659",
+                        "of": "c"
+                      },
+                      {
+                        "literal": {
+                          "type": "boolean",
+                          "value": false
+                        }
+                      }
+                    ],
+                    "op": "eq"
+                  },
+                  {
+                    "args": [
+                      {
+                        "args": [
+                          {
+                            "formula": "01a2bbc0-7b5e-7133-9bfa-3f056881b63b"
+                          },
+                          {
+                            "field": "01a2bbc0-71bb-743a-9011-1fea483d5e97",
+                            "of": "c"
+                          }
+                        ],
+                        "op": "contains"
+                      }
+                    ],
+                    "op": "not"
+                  },
+                  {
+                    "args": [
+                      {
+                        "args": [
+                          {
+                            "position": "c"
+                          },
+                          {
+                            "literal": {
+                              "type": "integer",
+                              "value": "1"
+                            }
+                          }
+                        ],
+                        "op": "neq"
+                      },
+                      {
+                        "args": [
+                          {
+                            "args": [
+                              {
+                                "field": "01a2bbc0-71bb-743b-81e8-cccea03e9b99",
+                                "of": "c"
+                              },
+                              {
+                                "literal": {
+                                  "type": "enum",
+                                  "value": "01a2bbc0-71bb-743e-abd2-051490f27ec3"
+                                }
+                              }
+                            ],
+                            "op": "neq"
+                          },
+                          {
+                            "args": [
+                              {
+                                "field": "01a2bbc0-71bb-743a-9011-1fea483d5e97",
+                                "of": "c"
+                              },
+                              {
+                                "literal": {
+                                  "type": "integer",
+                                  "value": "43"
+                                }
+                              }
+                            ],
+                            "op": "neq"
+                          },
+                          {
+                            "args": [
+                              {
+                                "field": "01a2bbc0-71bb-743a-9011-1fea483d5e97",
+                                "of": "c"
+                              },
+                              {
+                                "literal": {
+                                  "type": "integer",
+                                  "value": "45"
+                                }
+                              }
+                            ],
+                            "op": "neq"
+                          },
+                          {
+                            "args": [
+                              {
+                                "field": "01a2bbc0-71bb-743a-9011-1fea483d5e97",
+                                "of": "c"
+                              },
+                              {
+                                "literal": {
+                                  "type": "integer",
+                                  "value": "46"
+                                }
+                              }
+                            ],
+                            "op": "neq"
+                          }
+                        ],
+                        "op": "all"
+                      }
+                    ],
+                    "op": "any"
+                  }
+                ],
+                "op": "all"
+              },
+              "list": "01a2bbc0-715d-70ce-80b8-ff5bda87f008",
+              "op": "forall"
+            }
+          ],
+          "op": "all"
+        },
+        "title": "單位名稱合法"
+      }
+    }
+  },
   "id": "01a28415-5c01-7452-a7c7-61100438e430",
-  "notes": "出處：11 §2「單位名稱」〔推得：D359、D367〕、〔共識：D370〕、〔推得：D367、D370〕、D367（不能是 1）；「寫入拒絕」〔推得：D250、D367〕。看不見的字元指 Unicode 類別 Cf；括號指 ()、[]、{} 三種，連同 NFKC 之後變成它們的字元（例如全形括號）；運算子相似字是 ∕ U+2215、⁄ U+2044、× U+00D7、÷ U+00F7、· U+00B7、⋅ U+22C5；數字指任何 Unicode Nd。理由：名稱不能讀成文法、數字或別的名稱；1/kg 的 1 是空的分子，名稱是 1 就分不出來。",
+  "notes": "出處：11 §2「單位名稱」〔推得：D359、D367〕、〔共識：D370〕、〔推得：D367、D370〕、D367（不能是 1）；「寫入拒絕」〔推得：D250、D367〕。看不見的字元指 Unicode 類別 Cf；括號指 ()、[]、{} 三種，連同 NFKC 之後變成它們的字元（例如全形括號）；運算子相似字是 ∕ U+2215、⁄ U+2044、× U+00D7、÷ U+00F7、· U+00B7、⋅ U+22C5；數字指任何 Unicode Nd。理由：名稱不能讀成文法、數字或別的名稱；1/kg 的 1 是空的分子，名稱是 1 就分不出來。由 Predicate unitNameIsValid 檢查。名稱是 1 的情形包含在「開頭不能是數字」裡。",
   "parent": "01a28415-5c01-7437-8d95-1099be1442da",
   "rank": "aM",
   "statement": [

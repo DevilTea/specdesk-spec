@@ -2,6 +2,110 @@
   "demonstrates": [
     "01a28428-8e7f-768a-966e-f8ba247f05ba"
   ],
+  "examples": {
+    "expects": [
+      {
+        "id": "01a2bbc0-7e8a-705b-9fb2-e2bc7c55e199",
+        "source": {
+          "predicate": "01a2bbc0-7b5e-713e-809a-19a8024b043d"
+        }
+      }
+    ],
+    "inputs": [
+      {
+        "id": "01a2bbc0-7e8a-705a-97a0-475e0c1df8db",
+        "source": {
+          "noun": "01a2bbc0-715d-70d8-8aa7-7382aa72075d"
+        }
+      }
+    ],
+    "rows": [
+      {
+        "expect": {
+          "01a2bbc0-7e8a-705b-9fb2-e2bc7c55e199": false
+        },
+        "id": "01a2bbc0-7e8a-705c-8af8-af2c3c288bcb",
+        "source": "requirement",
+        "title": "同一個 ID 寫進 Scenario B",
+        "values": {
+          "01a2bbc0-7e8a-705a-97a0-475e0c1df8db": [
+            {
+              "01a2bbc0-71bc-7179-a834-05ba4097e4ca": "r1",
+              "01a2bbc0-71bc-717a-b638-9d8309c0456d": "Scenario A"
+            },
+            {
+              "01a2bbc0-71bc-7179-a834-05ba4097e4ca": "r1",
+              "01a2bbc0-71bc-717a-b638-9d8309c0456d": "Scenario B"
+            }
+          ]
+        }
+      },
+      {
+        "expect": {
+          "01a2bbc0-7e8a-705b-9fb2-e2bc7c55e199": true
+        },
+        "id": "01a2bbc0-7e8a-705d-a297-333db3d6bfbe",
+        "source": "requirement",
+        "title": "Scenario B 的列有自己的 ID",
+        "values": {
+          "01a2bbc0-7e8a-705a-97a0-475e0c1df8db": [
+            {
+              "01a2bbc0-71bc-7179-a834-05ba4097e4ca": "r1",
+              "01a2bbc0-71bc-717a-b638-9d8309c0456d": "Scenario A"
+            },
+            {
+              "01a2bbc0-71bc-7179-a834-05ba4097e4ca": "r2",
+              "01a2bbc0-71bc-717a-b638-9d8309c0456d": "Scenario B"
+            }
+          ]
+        }
+      },
+      {
+        "expect": {
+          "01a2bbc0-7e8a-705b-9fb2-e2bc7c55e199": false
+        },
+        "id": "01a2bbc0-7e8a-705e-a31a-9cb413cfe94f",
+        "source": "derived",
+        "title": "三列裡有兩列同一個 ID",
+        "values": {
+          "01a2bbc0-7e8a-705a-97a0-475e0c1df8db": [
+            {
+              "01a2bbc0-71bc-7179-a834-05ba4097e4ca": "r2",
+              "01a2bbc0-71bc-717a-b638-9d8309c0456d": "Scenario A"
+            },
+            {
+              "01a2bbc0-71bc-7179-a834-05ba4097e4ca": "r1",
+              "01a2bbc0-71bc-717a-b638-9d8309c0456d": "Scenario A"
+            },
+            {
+              "01a2bbc0-71bc-7179-a834-05ba4097e4ca": "r1",
+              "01a2bbc0-71bc-717a-b638-9d8309c0456d": "Scenario B"
+            }
+          ]
+        }
+      },
+      {
+        "expect": {
+          "01a2bbc0-7e8a-705b-9fb2-e2bc7c55e199": true
+        },
+        "id": "01a2bbc0-7e8a-705f-8daf-7ba8905000ce",
+        "source": "derived",
+        "title": "同一個 Scenario 的兩列",
+        "values": {
+          "01a2bbc0-7e8a-705a-97a0-475e0c1df8db": [
+            {
+              "01a2bbc0-71bc-7179-a834-05ba4097e4ca": "r1",
+              "01a2bbc0-71bc-717a-b638-9d8309c0456d": "Scenario A"
+            },
+            {
+              "01a2bbc0-71bc-7179-a834-05ba4097e4ca": "r2",
+              "01a2bbc0-71bc-717a-b638-9d8309c0456d": "Scenario A"
+            }
+          ]
+        }
+      }
+    ]
+  },
   "given": [
     {
       "text": [
@@ -16,7 +120,13 @@
     {
       "text": [
         {
-          "text": "validate 報 ID 重複的 error，擋 merge"
+          "text": "每個 ID 只在一個資源裡是 "
+        },
+        {
+          "value": "01a2bbc0-7e8a-705b-9fb2-e2bc7c55e199"
+        },
+        {
+          "text": "；不是時 validate 報 ID 重複的 error，擋 merge"
         }
       ]
     }
@@ -33,7 +143,10 @@
     {
       "text": [
         {
-          "text": "變更集二把同一個 ID 的列寫進 Scenario B，再同步並執行 validate"
+          "text": "變更集二寫一列，再同步並執行 validate；合在一起的元素是 "
+        },
+        {
+          "value": "01a2bbc0-7e8a-705a-97a0-475e0c1df8db"
         }
       ]
     }

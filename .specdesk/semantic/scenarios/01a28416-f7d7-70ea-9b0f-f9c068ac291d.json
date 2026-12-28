@@ -2,13 +2,113 @@
   "demonstrates": [
     "01a28416-f7d7-70d1-9643-4cf5441e20d6"
   ],
-  "given": [],
+  "examples": {
+    "expects": [
+      {
+        "id": "01a2bbc0-7e89-7493-a608-d14ec60a01e7",
+        "source": {
+          "predicate": "01a2bbc0-7b5e-713a-a6b1-c37b2b505ab8"
+        }
+      }
+    ],
+    "inputs": [
+      {
+        "id": "01a2bbc0-7e89-7490-96f5-6e93a9c710f0",
+        "source": {
+          "noun": "01a2bbc0-715d-70d1-9a9e-b005671462b5"
+        }
+      },
+      {
+        "id": "01a2bbc0-7e89-7491-a37b-cdf19902c420",
+        "source": {
+          "noun": "01a2bbc0-715d-70d2-9f73-1923758addb8"
+        }
+      },
+      {
+        "id": "01a2bbc0-7e89-7492-8c30-49e114606c83",
+        "source": {
+          "noun": "01a2bbc0-715d-70d3-a388-14c8c29ca343"
+        }
+      }
+    ],
+    "rows": [
+      {
+        "expect": {
+          "01a2bbc0-7e89-7493-a608-d14ec60a01e7": true
+        },
+        "id": "01a2bbc0-7e89-7494-a30b-fc61508f54ad",
+        "source": "requirement",
+        "title": "建立 itemCount 和 itemcount",
+        "values": {
+          "01a2bbc0-7e89-7490-96f5-6e93a9c710f0": [],
+          "01a2bbc0-7e89-7491-a37b-cdf19902c420": [
+            {
+              "01a2bbc0-71bb-7450-acbf-e5545babb7f9": "n1",
+              "01a2bbc0-71bb-7451-a7ea-35d94bbfd08f": "itemCount",
+              "01a2bbc0-71bb-7452-9ec6-4d2bf6821a28": false
+            },
+            {
+              "01a2bbc0-71bb-7450-acbf-e5545babb7f9": "n2",
+              "01a2bbc0-71bb-7451-a7ea-35d94bbfd08f": "itemcount",
+              "01a2bbc0-71bb-7452-9ec6-4d2bf6821a28": false
+            }
+          ],
+          "01a2bbc0-7e89-7492-8c30-49e114606c83": "n1"
+        }
+      },
+      {
+        "expect": {
+          "01a2bbc0-7e89-7493-a608-d14ec60a01e7": false
+        },
+        "id": "01a2bbc0-7e89-7495-8e77-7d0f3ac6d20c",
+        "source": "derived",
+        "title": "建立 itemCount 和 itemTotal",
+        "values": {
+          "01a2bbc0-7e89-7490-96f5-6e93a9c710f0": [],
+          "01a2bbc0-7e89-7491-a37b-cdf19902c420": [
+            {
+              "01a2bbc0-71bb-7450-acbf-e5545babb7f9": "n1",
+              "01a2bbc0-71bb-7451-a7ea-35d94bbfd08f": "itemCount",
+              "01a2bbc0-71bb-7452-9ec6-4d2bf6821a28": false
+            },
+            {
+              "01a2bbc0-71bb-7450-acbf-e5545babb7f9": "n2",
+              "01a2bbc0-71bb-7451-a7ea-35d94bbfd08f": "itemTotal",
+              "01a2bbc0-71bb-7452-9ec6-4d2bf6821a28": false
+            }
+          ],
+          "01a2bbc0-7e89-7492-8c30-49e114606c83": "n1"
+        }
+      }
+    ]
+  },
+  "given": [
+    {
+      "text": [
+        {
+          "text": "名稱空間裡有 "
+        },
+        {
+          "value": "01a2bbc0-7e89-7490-96f5-6e93a9c710f0"
+        }
+      ]
+    }
+  ],
   "id": "01a28416-f7d7-70ea-9b0f-f9c068ac291d",
   "then": [
     {
       "text": [
         {
-          "text": "整批寫入拒絕"
+          "value": "01a2bbc0-7e89-7492-8c30-49e114606c83"
+        },
+        {
+          "text": " 和別的定義同名是 "
+        },
+        {
+          "value": "01a2bbc0-7e89-7493-a608-d14ec60a01e7"
+        },
+        {
+          "text": "；同名時整批寫入拒絕"
         }
       ]
     }
@@ -18,7 +118,10 @@
     {
       "text": [
         {
-          "text": "Agent 在同一批裡建立名詞 itemCount 和 itemcount"
+          "text": "Agent 一批寫入 "
+        },
+        {
+          "value": "01a2bbc0-7e89-7491-a37b-cdf19902c420"
         }
       ]
     }

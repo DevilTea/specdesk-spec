@@ -2,23 +2,91 @@
   "demonstrates": [
     "01a28438-6612-707b-9259-ed40f5050bc0"
   ],
+  "examples": {
+    "expects": [
+      {
+        "id": "01a2bbc0-7e8b-7266-8eec-4d11be8668ef",
+        "source": {
+          "predicate": "01a2bbc0-7b5e-7146-81ee-dd7552186c3a"
+        }
+      }
+    ],
+    "inputs": [
+      {
+        "id": "01a2bbc0-7e8b-7265-9b63-b5f0f603d7bc",
+        "source": {
+          "noun": "01a2bbc0-715d-70dc-85a7-e9b006eab17d"
+        }
+      }
+    ],
+    "rows": [
+      {
+        "expect": {
+          "01a2bbc0-7e8b-7266-8eec-4d11be8668ef": false
+        },
+        "id": "01a2bbc0-7e8b-7267-b161-266e828c7a7d",
+        "source": "requirement",
+        "title": "沒有寫",
+        "values": {
+          "01a2bbc0-7e8b-7265-9b63-b5f0f603d7bc": {}
+        }
+      },
+      {
+        "expect": {
+          "01a2bbc0-7e8b-7266-8eec-4d11be8668ef": false
+        },
+        "id": "01a2bbc0-7e8b-7268-91a7-1ffba08dc691",
+        "source": "requirement",
+        "title": "寫成空的",
+        "values": {
+          "01a2bbc0-7e8b-7265-9b63-b5f0f603d7bc": {
+            "01a2bbc0-71bd-7295-abcd-e72a7aac5ba1": []
+          }
+        }
+      },
+      {
+        "expect": {
+          "01a2bbc0-7e8b-7266-8eec-4d11be8668ef": true
+        },
+        "id": "01a2bbc0-7e8b-7269-83d9-042e1df0ffd3",
+        "source": "requirement",
+        "title": "有一個目標",
+        "values": {
+          "01a2bbc0-7e8b-7265-9b63-b5f0f603d7bc": {
+            "01a2bbc0-71bd-7295-abcd-e72a7aac5ba1": [
+              "F"
+            ]
+          }
+        }
+      }
+    ]
+  },
   "given": [],
   "id": "01a28438-6612-7086-9356-11cc9c9d6128",
   "then": [
     {
       "text": [
         {
-          "text": "整批寫入拒絕"
+          "text": "有目標是 "
+        },
+        {
+          "value": "01a2bbc0-7e8b-7266-8eec-4d11be8668ef"
+        },
+        {
+          "text": "；沒有時整批寫入拒絕"
         }
       ]
     }
   ],
-  "title": "demonstrates 寫成空的 Scenario 被拒絕",
+  "title": "Scenario 的 demonstrates 至少要有一個目標",
   "when": [
     {
       "text": [
         {
-          "text": "Agent 建立一個 Scenario，when、then 各有一步，demonstrates 寫成空陣列"
+          "text": "Agent 建立一個 Scenario，when、then 各有一步，寫的目標是 "
+        },
+        {
+          "value": "01a2bbc0-7e8b-7265-9b63-b5f0f603d7bc"
         }
       ]
     }

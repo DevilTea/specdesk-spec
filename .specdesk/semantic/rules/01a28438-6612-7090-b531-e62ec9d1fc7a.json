@@ -1,6 +1,211 @@
 {
+  "expression": {
+    "formulas": {
+      "01a2bbc0-7b5e-7143-bbe4-d4c695d753da": {
+        "expression": {
+          "as": "r",
+          "list": "01a2b288-001c-74f6-b476-11504a6aa020",
+          "of": {
+            "record": {
+              "01a2bbc0-7b63-7748-9d24-ca97dbc02534": {
+                "field": "01a2b288-07a1-775b-af87-99a87c14a82b",
+                "of": "r"
+              },
+              "01a2bbc0-7b63-7749-8f71-e5ea4058464e": {
+                "condition": {
+                  "args": [
+                    {
+                      "args": [
+                        {
+                          "field": "01a2b288-07a1-775b-af87-99a87c14a82b",
+                          "of": "r"
+                        },
+                        {
+                          "follow": [
+                            "01a2bbc0-71bd-7291-b339-e43e0617af3d"
+                          ],
+                          "noun": "01a2bbc0-715d-70db-9b8c-694ab073305a"
+                        }
+                      ],
+                      "op": "eq"
+                    },
+                    {
+                      "args": [
+                        {
+                          "follow": [
+                            "01a2bbc0-71bd-7292-a885-3472031a52ee"
+                          ],
+                          "noun": "01a2bbc0-715d-70db-9b8c-694ab073305a"
+                        }
+                      ],
+                      "op": "isPresent"
+                    }
+                  ],
+                  "op": "all"
+                },
+                "else": {
+                  "field": "01a2b288-07a1-775c-9f4c-0307f83699ee",
+                  "of": "r"
+                },
+                "op": "if",
+                "then": {
+                  "follow": [
+                    "01a2bbc0-71bd-7292-a885-3472031a52ee"
+                  ],
+                  "noun": "01a2bbc0-715d-70db-9b8c-694ab073305a"
+                }
+              },
+              "01a2bbc0-7b63-774a-b56c-a9f1236e5d3e": {
+                "condition": {
+                  "args": [
+                    {
+                      "field": "01a2b288-07a1-775b-af87-99a87c14a82b",
+                      "of": "r"
+                    },
+                    {
+                      "follow": [
+                        "01a2bbc0-71bd-7291-b339-e43e0617af3d"
+                      ],
+                      "noun": "01a2bbc0-715d-70db-9b8c-694ab073305a"
+                    }
+                  ],
+                  "op": "eq"
+                },
+                "else": {
+                  "field": "01a2b288-07a1-775d-b775-a9a065af287c",
+                  "of": "r"
+                },
+                "op": "if",
+                "then": {
+                  "follow": [
+                    "01a2bbc0-71bd-7293-9b02-c124fd880e1a"
+                  ],
+                  "noun": "01a2bbc0-715d-70db-9b8c-694ab073305a"
+                }
+              }
+            }
+          },
+          "op": "collect"
+        },
+        "key": "rulesAfterMove",
+        "title": "搬移之後的 Rule",
+        "type": {
+          "fields": [
+            {
+              "id": "01a2bbc0-7b63-7748-9d24-ca97dbc02534",
+              "key": "rule",
+              "title": "Rule",
+              "type": {
+                "type": "text"
+              }
+            },
+            {
+              "id": "01a2bbc0-7b63-7749-8f71-e5ea4058464e",
+              "key": "feature",
+              "title": "所屬的 Feature",
+              "type": {
+                "type": "text"
+              }
+            },
+            {
+              "id": "01a2bbc0-7b63-774a-b56c-a9f1236e5d3e",
+              "key": "rank",
+              "title": "排序鍵",
+              "type": {
+                "type": "text"
+              }
+            }
+          ],
+          "identity": "01a2bbc0-7b63-7748-9d24-ca97dbc02534",
+          "type": "list"
+        }
+      }
+    },
+    "properties": {
+      "01a2bbc0-7b5e-7142-a1ef-9f5b8edaa597": {
+        "holds": {
+          "as": "r",
+          "holds": {
+            "args": [
+              {
+                "args": [
+                  {
+                    "field": "01a2b288-07a1-775b-af87-99a87c14a82b",
+                    "of": "r"
+                  },
+                  {
+                    "follow": [
+                      "01a2bbc0-71bd-7291-b339-e43e0617af3d"
+                    ],
+                    "noun": "01a2bbc0-715d-70db-9b8c-694ab073305a"
+                  }
+                ],
+                "op": "eq"
+              },
+              {
+                "as": "a",
+                "holds": {
+                  "args": [
+                    {
+                      "args": [
+                        {
+                          "field": "01a2bbc0-7b63-7748-9d24-ca97dbc02534",
+                          "of": "a"
+                        },
+                        {
+                          "field": "01a2b288-07a1-775b-af87-99a87c14a82b",
+                          "of": "r"
+                        }
+                      ],
+                      "op": "eq"
+                    },
+                    {
+                      "args": [
+                        {
+                          "field": "01a2bbc0-7b63-7749-8f71-e5ea4058464e",
+                          "of": "a"
+                        },
+                        {
+                          "field": "01a2b288-07a1-775c-9f4c-0307f83699ee",
+                          "of": "r"
+                        }
+                      ],
+                      "op": "eq"
+                    },
+                    {
+                      "args": [
+                        {
+                          "field": "01a2bbc0-7b63-774a-b56c-a9f1236e5d3e",
+                          "of": "a"
+                        },
+                        {
+                          "field": "01a2b288-07a1-775d-b775-a9a065af287c",
+                          "of": "r"
+                        }
+                      ],
+                      "op": "eq"
+                    }
+                  ],
+                  "op": "all"
+                },
+                "list": {
+                  "formula": "01a2bbc0-7b5e-7143-bbe4-d4c695d753da"
+                },
+                "op": "exists"
+              }
+            ],
+            "op": "any"
+          },
+          "list": "01a2b288-001c-74f6-b476-11504a6aa020",
+          "op": "forall"
+        },
+        "key": "onlyTheMovedRuleChanges",
+        "title": "其他 Rule 都不變"
+      }
+    }
+  },
   "id": "01a28438-6612-7090-b531-e62ec9d1fc7a",
-  "notes": "出處：11 §2「Rule、Clause 的 ID 和刪除」「搬移和重排」〔推得：D165、D321、D67〕。只寫這條 Rule 的檔案（Rule 7599）。",
+  "notes": "出處：11 §2「Rule、Clause 的 ID 和刪除」「搬移和重排」〔推得：D165、D321、D67〕。只寫這條 Rule 的檔案（Rule 7599）。由公式 rulesAfterMove 檢查：ID 不變，parent 換成新的 Feature；排序鍵由工具照新的位置配發（Rule 01a28413-c7dd-72b9-95d8-ec1c8cea0df3）。Feature 裡沒有 Rule 的清單，所以兩個 Feature 都沒有改動。公式沒有帶 constrains，它不變只寫文字。",
   "parent": "01a28438-6612-708e-b575-e0ebe33bf647",
   "rank": "a1",
   "statement": [

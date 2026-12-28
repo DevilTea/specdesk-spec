@@ -1,6 +1,35 @@
 {
+  "expression": {
+    "formulas": {
+      "01a2bbc0-7b5e-7140-b324-0ce53b296a56": {
+        "expression": {
+          "condition": {
+            "predicate": "01a28413-c812-70a0-be22-94b0403093be"
+          },
+          "else": {
+            "literal": {
+              "type": "enum",
+              "value": "01a28417-9ea8-70f0-8664-354c61042e24"
+            }
+          },
+          "op": "if",
+          "then": {
+            "literal": {
+              "type": "enum",
+              "value": "01a28417-9ea8-70f3-b8a3-6eefc4aec737"
+            }
+          }
+        },
+        "key": "ruleAsReferenceTarget",
+        "title": "指向這條 Rule 的引用，目標算哪一種",
+        "type": {
+          "noun": "01a28417-9ea6-7656-bf4b-1cc0fd3178fb"
+        }
+      }
+    }
+  },
   "id": "01a28413-c7dd-72bd-b1c2-235407a0c2e4",
-  "notes": "出處：11 §2「實際上已刪除」〔推得：D58、D321〕；D110；引用已軟刪除的目標是 F 級的交付條件，merge 只警告（D472）。交接範圍內指向已刪除資源的引用讓 G2 不通過（D58）是 18 的規則，隨 18 寫。",
+  "notes": "出處：11 §2「實際上已刪除」〔推得：D58、D321〕；D110；引用已軟刪除的目標是 F 級的交付條件，merge 只警告（D472）。交接範圍內指向已刪除資源的引用讓 G2 不通過（D58）是 18 的規則，隨 18 寫。由公式 ruleAsReferenceTarget 檢查：算已刪除的 Rule 就是「已軟刪除」的目標。那種目標只報 warning，在 Rule 01a28417-9ea6-7658-83ba-259959d6f921 的決策表 relationTargetCheck。",
   "parent": "01a28413-c7dd-72a7-87d3-9c16e5e30d62",
   "rank": "aD",
   "statement": [

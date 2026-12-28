@@ -2,6 +2,182 @@
   "demonstrates": [
     "01a28416-f7d7-70df-bc05-9cf7be6d62d4"
   ],
+  "examples": {
+    "expects": [
+      {
+        "id": "01a2bbc0-7e8a-7061-9342-f347079b11cf",
+        "source": {
+          "predicate": "01a2bbc0-7b5e-713f-9769-67f7f2266403"
+        }
+      }
+    ],
+    "inputs": [
+      {
+        "id": "01a2bbc0-7e8a-7060-9392-ac682d507295",
+        "source": {
+          "noun": "01a2bbc0-715d-70d9-b2de-f3d0c4732cc4"
+        }
+      }
+    ],
+    "rows": [
+      {
+        "expect": {
+          "01a2bbc0-7e8a-7061-9342-f347079b11cf": false
+        },
+        "id": "01a2bbc0-7e8a-7062-be09-6d5115141661",
+        "source": "requirement",
+        "title": "parcelWeight × 2，宣告沒有單位",
+        "values": {
+          "01a2bbc0-7e8a-7060-9392-ac682d507295": {
+            "01a2bbc0-71bc-717b-b5ac-3cbc5e3930ee": [],
+            "01a2bbc0-71bc-717e-970f-cbe89e30cf9c": [
+              {
+                "01a2bbc0-71bc-717f-83ed-be8732d12dd9": "kg",
+                "01a2bbc0-71bc-7180-b4d2-f069f8f1c856": "1"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "expect": {
+          "01a2bbc0-7e8a-7061-9342-f347079b11cf": true
+        },
+        "id": "01a2bbc0-7e8a-7063-985b-43c8804bc070",
+        "source": "requirement",
+        "title": "parcelWeight × 2，宣告 kg",
+        "values": {
+          "01a2bbc0-7e8a-7060-9392-ac682d507295": {
+            "01a2bbc0-71bc-717b-b5ac-3cbc5e3930ee": [
+              {
+                "01a2bbc0-71bc-717c-a8af-f6aab8eaa27f": "kg",
+                "01a2bbc0-71bc-717d-b175-778162cb4dfd": "1"
+              }
+            ],
+            "01a2bbc0-71bc-717e-970f-cbe89e30cf9c": [
+              {
+                "01a2bbc0-71bc-717f-83ed-be8732d12dd9": "kg",
+                "01a2bbc0-71bc-7180-b4d2-f069f8f1c856": "1"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "expect": {
+          "01a2bbc0-7e8a-7061-9342-f347079b11cf": false
+        },
+        "id": "01a2bbc0-7e8a-7064-9d0f-8ed2cd24ff53",
+        "source": "derived",
+        "title": "宣告了 kg，推出沒有單位",
+        "values": {
+          "01a2bbc0-7e8a-7060-9392-ac682d507295": {
+            "01a2bbc0-71bc-717b-b5ac-3cbc5e3930ee": [
+              {
+                "01a2bbc0-71bc-717c-a8af-f6aab8eaa27f": "kg",
+                "01a2bbc0-71bc-717d-b175-778162cb4dfd": "1"
+              }
+            ],
+            "01a2bbc0-71bc-717e-970f-cbe89e30cf9c": []
+          }
+        }
+      },
+      {
+        "expect": {
+          "01a2bbc0-7e8a-7061-9342-f347079b11cf": false
+        },
+        "id": "01a2bbc0-7e8a-7065-af39-e108d994e205",
+        "source": "derived",
+        "title": "單位名稱不同",
+        "values": {
+          "01a2bbc0-7e8a-7060-9392-ac682d507295": {
+            "01a2bbc0-71bc-717b-b5ac-3cbc5e3930ee": [
+              {
+                "01a2bbc0-71bc-717c-a8af-f6aab8eaa27f": "kg",
+                "01a2bbc0-71bc-717d-b175-778162cb4dfd": "1"
+              }
+            ],
+            "01a2bbc0-71bc-717e-970f-cbe89e30cf9c": [
+              {
+                "01a2bbc0-71bc-717f-83ed-be8732d12dd9": "g",
+                "01a2bbc0-71bc-7180-b4d2-f069f8f1c856": "1"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "expect": {
+          "01a2bbc0-7e8a-7061-9342-f347079b11cf": false
+        },
+        "id": "01a2bbc0-7e8a-7066-b0cf-76560a6611df",
+        "source": "derived",
+        "title": "指數不同",
+        "values": {
+          "01a2bbc0-7e8a-7060-9392-ac682d507295": {
+            "01a2bbc0-71bc-717b-b5ac-3cbc5e3930ee": [
+              {
+                "01a2bbc0-71bc-717c-a8af-f6aab8eaa27f": "m",
+                "01a2bbc0-71bc-717d-b175-778162cb4dfd": "1"
+              }
+            ],
+            "01a2bbc0-71bc-717e-970f-cbe89e30cf9c": [
+              {
+                "01a2bbc0-71bc-717f-83ed-be8732d12dd9": "m",
+                "01a2bbc0-71bc-7180-b4d2-f069f8f1c856": "2"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "expect": {
+          "01a2bbc0-7e8a-7061-9342-f347079b11cf": true
+        },
+        "id": "01a2bbc0-7e8a-7067-a0fe-ecb96bf70ead",
+        "source": "derived",
+        "title": "兩個單位，寫的順序不同",
+        "values": {
+          "01a2bbc0-7e8a-7060-9392-ac682d507295": {
+            "01a2bbc0-71bc-717b-b5ac-3cbc5e3930ee": [
+              {
+                "01a2bbc0-71bc-717c-a8af-f6aab8eaa27f": "kg",
+                "01a2bbc0-71bc-717d-b175-778162cb4dfd": "1"
+              },
+              {
+                "01a2bbc0-71bc-717c-a8af-f6aab8eaa27f": "m",
+                "01a2bbc0-71bc-717d-b175-778162cb4dfd": "-1"
+              }
+            ],
+            "01a2bbc0-71bc-717e-970f-cbe89e30cf9c": [
+              {
+                "01a2bbc0-71bc-717f-83ed-be8732d12dd9": "m",
+                "01a2bbc0-71bc-7180-b4d2-f069f8f1c856": "-1"
+              },
+              {
+                "01a2bbc0-71bc-717f-83ed-be8732d12dd9": "kg",
+                "01a2bbc0-71bc-7180-b4d2-f069f8f1c856": "1"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "expect": {
+          "01a2bbc0-7e8a-7061-9342-f347079b11cf": true
+        },
+        "id": "01a2bbc0-7e8a-7068-b410-a7c570512542",
+        "source": "derived",
+        "title": "都沒有單位",
+        "values": {
+          "01a2bbc0-7e8a-7060-9392-ac682d507295": {
+            "01a2bbc0-71bc-717b-b5ac-3cbc5e3930ee": [],
+            "01a2bbc0-71bc-717e-970f-cbe89e30cf9c": []
+          }
+        }
+      }
+    ]
+  },
   "given": [
     {
       "text": [
@@ -23,17 +199,26 @@
     {
       "text": [
         {
-          "text": "validate 報 error：宣告的單位和運算式推出的單位不同，擋 merge"
+          "text": "兩邊相同是 "
+        },
+        {
+          "value": "01a2bbc0-7e8a-7061-9342-f347079b11cf"
+        },
+        {
+          "text": "；不同時 validate 報 error，擋 merge"
         }
       ]
     }
   ],
-  "title": "公式宣告的單位不對",
+  "title": "公式宣告的單位對不對",
   "when": [
     {
       "text": [
         {
-          "text": "Agent 寫公式 doubleWeight = parcelWeight × 2，宣告型別是沒有單位的 decimal"
+          "text": "Agent 寫一個公式，宣告的和運算式推出的單位是 "
+        },
+        {
+          "value": "01a2bbc0-7e8a-7060-9392-ac682d507295"
         }
       ]
     },

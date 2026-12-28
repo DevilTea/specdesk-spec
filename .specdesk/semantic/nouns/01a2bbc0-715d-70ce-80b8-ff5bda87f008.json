@@ -1,0 +1,65 @@
+{
+  "definition": [
+    {
+      "text": "寫的單位名稱的每個字元，照順序。"
+    }
+  ],
+  "id": "01a2bbc0-715d-70ce-80b8-ff5bda87f008",
+  "key": "unitNameCharacters",
+  "notes": "類別和 NFKC 的結果是 Unicode 的資料，由例子直接給。",
+  "title": "單位名稱的字元",
+  "type": {
+    "fields": [
+      {
+        "id": "01a2bbc0-71bb-743a-9011-1fea483d5e97",
+        "key": "codePoint",
+        "title": "Unicode 碼位",
+        "type": {
+          "max": "1114111",
+          "min": "0",
+          "type": "integer"
+        }
+      },
+      {
+        "id": "01a2bbc0-71bb-743b-81e8-cccea03e9b99",
+        "key": "category",
+        "title": "Unicode 的類別",
+        "type": {
+          "type": "enum",
+          "values": [
+            {
+              "id": "01a2bbc0-71bb-743c-a7ec-f7dca56429dd",
+              "title": "空白或換行",
+              "value": "space"
+            },
+            {
+              "id": "01a2bbc0-71bb-743d-894b-092f61ded43b",
+              "title": "看不見的字元（Cf）",
+              "value": "invisible"
+            },
+            {
+              "id": "01a2bbc0-71bb-743e-abd2-051490f27ec3",
+              "title": "數字（Nd）",
+              "value": "digit"
+            },
+            {
+              "id": "01a2bbc0-71bb-743f-8c6a-88183af57819",
+              "title": "其他",
+              "value": "other"
+            }
+          ]
+        }
+      },
+      {
+        "id": "01a2bbc0-71bb-7440-ac0d-da35e6203659",
+        "key": "hidesSyntax",
+        "title": "NFKC 之後含有 *、/、^ 或括號",
+        "type": {
+          "type": "boolean"
+        }
+      }
+    ],
+    "ordered": true,
+    "type": "list"
+  }
+}

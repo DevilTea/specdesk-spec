@@ -2,6 +2,110 @@
   "demonstrates": [
     "01a28415-5c01-744b-92a6-1282379a3f4a"
   ],
+  "examples": {
+    "expects": [
+      {
+        "id": "01a2bbc0-7e87-717d-9fbb-eb698ee641af",
+        "source": {
+          "predicate": "01a2bbc0-7b5e-7131-950b-2b80dd40ba7f"
+        }
+      }
+    ],
+    "inputs": [
+      {
+        "id": "01a2bbc0-7e87-717c-8857-67fd99d9ed42",
+        "source": {
+          "noun": "01a2bbc0-715d-70cb-89c2-eddab077060f"
+        }
+      }
+    ],
+    "rows": [
+      {
+        "expect": {
+          "01a2bbc0-7e87-717d-9fbb-eb698ee641af": false
+        },
+        "id": "01a2bbc0-7e87-717e-a7af-be0a68854d48",
+        "source": "requirement",
+        "title": "orderId 和 orderID",
+        "values": {
+          "01a2bbc0-7e87-717c-8857-67fd99d9ed42": [
+            {
+              "01a2bbc0-71ba-7338-908a-2f329bf1a863": "",
+              "01a2bbc0-71ba-7339-9fd6-42381e68dbb3": "orderId"
+            },
+            {
+              "01a2bbc0-71ba-7338-908a-2f329bf1a863": "",
+              "01a2bbc0-71ba-7339-9fd6-42381e68dbb3": "orderID"
+            }
+          ]
+        }
+      },
+      {
+        "expect": {
+          "01a2bbc0-7e87-717d-9fbb-eb698ee641af": true
+        },
+        "id": "01a2bbc0-7e87-717f-b38d-ab8083d7efc6",
+        "source": "requirement",
+        "title": "兩個不同的 key",
+        "values": {
+          "01a2bbc0-7e87-717c-8857-67fd99d9ed42": [
+            {
+              "01a2bbc0-71ba-7338-908a-2f329bf1a863": "",
+              "01a2bbc0-71ba-7339-9fd6-42381e68dbb3": "orderId"
+            },
+            {
+              "01a2bbc0-71ba-7338-908a-2f329bf1a863": "",
+              "01a2bbc0-71ba-7339-9fd6-42381e68dbb3": "quantity"
+            }
+          ]
+        }
+      },
+      {
+        "expect": {
+          "01a2bbc0-7e87-717d-9fbb-eb698ee641af": true
+        },
+        "id": "01a2bbc0-7e87-7180-a8f0-6a260ca619f9",
+        "source": "requirement",
+        "title": "在兩個不同的 record 裡",
+        "values": {
+          "01a2bbc0-7e87-717c-8857-67fd99d9ed42": [
+            {
+              "01a2bbc0-71ba-7338-908a-2f329bf1a863": "shipTo",
+              "01a2bbc0-71ba-7339-9fd6-42381e68dbb3": "city"
+            },
+            {
+              "01a2bbc0-71ba-7338-908a-2f329bf1a863": "billTo",
+              "01a2bbc0-71ba-7339-9fd6-42381e68dbb3": "City"
+            }
+          ]
+        }
+      },
+      {
+        "expect": {
+          "01a2bbc0-7e87-717d-9fbb-eb698ee641af": false
+        },
+        "id": "01a2bbc0-7e87-7181-86dc-64b7e01424c0",
+        "source": "derived",
+        "title": "同一個裡面的 record",
+        "values": {
+          "01a2bbc0-7e87-717c-8857-67fd99d9ed42": [
+            {
+              "01a2bbc0-71ba-7338-908a-2f329bf1a863": "",
+              "01a2bbc0-71ba-7339-9fd6-42381e68dbb3": "shipTo"
+            },
+            {
+              "01a2bbc0-71ba-7338-908a-2f329bf1a863": "shipTo",
+              "01a2bbc0-71ba-7339-9fd6-42381e68dbb3": "city"
+            },
+            {
+              "01a2bbc0-71ba-7338-908a-2f329bf1a863": "shipTo",
+              "01a2bbc0-71ba-7339-9fd6-42381e68dbb3": "City"
+            }
+          ]
+        }
+      }
+    ]
+  },
   "given": [
     {
       "text": [
@@ -16,7 +120,13 @@
     {
       "text": [
         {
-          "text": "變更集二的 validate 報 error，擋 merge"
+          "text": "沒有重複是 "
+        },
+        {
+          "value": "01a2bbc0-7e87-717d-9fbb-eb698ee641af"
+        },
+        {
+          "text": "；有重複時變更集二的 validate 報 error，擋 merge"
         }
       ]
     }
@@ -26,14 +136,20 @@
     {
       "text": [
         {
-          "text": "變更集一加欄位 orderId 並先 merge"
+          "text": "變更集一加一個欄位並先 merge"
         }
       ]
     },
     {
       "text": [
         {
-          "text": "變更集二加欄位 orderID，再同步並執行 validate"
+          "text": "變更集二加另一個欄位，同步時有衝突，解完之後存下的欄位是 "
+        },
+        {
+          "value": "01a2bbc0-7e87-717c-8857-67fd99d9ed42"
+        },
+        {
+          "text": "，再執行 validate"
         }
       ]
     }

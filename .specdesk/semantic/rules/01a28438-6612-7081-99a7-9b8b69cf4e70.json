@@ -1,6 +1,61 @@
 {
+  "expression": {
+    "formulas": {
+      "01a2bbc0-7b5e-7147-bc82-555d55c6b1bc": {
+        "expression": {
+          "as": "c",
+          "list": "01a2bbc0-715d-70dd-8f1e-bc17d0528453",
+          "of": {
+            "record": {
+              "01a2bbc0-7b63-774b-9ab6-8d373a0a0d12": {
+                "field": "01a2bbc0-71bd-7297-b5f7-50277096a54f",
+                "of": "c"
+              },
+              "01a2bbc0-7b63-774c-a5ea-0fd9910cbfc6": {
+                "field": "01a2bbc0-71bd-7296-b5a4-4cc3f700157d",
+                "of": "c"
+              }
+            }
+          },
+          "op": "collect",
+          "where": {
+            "args": [
+              {
+                "field": "01a2bbc0-71bd-7297-b5f7-50277096a54f",
+                "of": "c"
+              }
+            ],
+            "op": "isPresent"
+          }
+        },
+        "key": "aliasesInResponse",
+        "title": "回應列出的代號",
+        "type": {
+          "fields": [
+            {
+              "id": "01a2bbc0-7b63-774b-9ab6-8d373a0a0d12",
+              "key": "alias",
+              "title": "暫時代號",
+              "type": {
+                "type": "text"
+              }
+            },
+            {
+              "id": "01a2bbc0-7b63-774c-a5ea-0fd9910cbfc6",
+              "key": "id",
+              "title": "內部 ID",
+              "type": {
+                "type": "text"
+              }
+            }
+          ],
+          "type": "list"
+        }
+      }
+    }
+  },
   "id": "01a28438-6612-7081-99a7-9b8b69cf4e70",
-  "notes": "出處：24 §1「批次裡的暫時代號」〔共識：D250〕。",
+  "notes": "出處：24 §1「批次裡的暫時代號」〔共識：D250〕。由公式 aliasesInResponse 檢查。",
   "parent": "01a28438-6612-7076-a8ab-1fb6121a0462",
   "rank": "a9",
   "statement": [
