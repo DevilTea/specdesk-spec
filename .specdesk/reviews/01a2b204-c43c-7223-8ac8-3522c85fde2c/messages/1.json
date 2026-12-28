@@ -1,0 +1,25 @@
+{
+  "author": {
+    "accountId": "01a27eac-384b-7620-ba28-e81a8ee38a95",
+    "agent": true,
+    "displayName": "DevilTea",
+    "tokenName": "homelab specdesk 試寫",
+    "via": "agent-token:01a28194-60cb-76ed-b254-23657d97f1f6"
+  },
+  "body": "已修正（寫入序號 11）。新增 Predicate wholeMessageIsParsed：這個 Locale 有文字、manifest 宣告 ICU MessageFormat、而且沒有子集外的寫法，三項都成立才判斷有沒有漏變數；statement 也寫明這個前提。Scenario 01a2b1e9-0108-72b3-b339-ee822e49d059 補了列：沒有宣告訊息語法 01a2b207-793f-7232-9eea-261b1d1d7cab、宣告別的語法 01a2b207-793f-7233-82bc-8bb8583b889b、d 只用在 {d, date, short} 01a2b207-793f-7234-af78-b275bb529efa、這個 Locale 沒有文字 01a2b207-793f-7235-9e3d-8666982b8bc6，都不報矛盾；另外補了只有文字、變數全漏 01a2b207-793f-7231-a180-fa6172f8aa84，照樣報。Rule 01a2b1e9-0108-72ab-a8c8-1fb584d9a495 的 statement 改成只講解析出來的寫法。混用子集內外寫法的問題開在 01a2b206-3cff-703e-87a7-30f4107f802a，沒有替它決定。",
+  "createdAt": "2026-12-26T11:07:04.658Z",
+  "format": 1,
+  "id": "01a2b208-6653-720a-848f-a5c58a02bfac",
+  "kind": "state",
+  "position": 1,
+  "seen": {
+    "anchor": "present",
+    "branch": null,
+    "changeSetId": "01a2b1db-c205-72e4-8e70-365fb40cc722",
+    "commit": "89953074973673c8252346e468dafc191cf3006b",
+    "digest": "sha256:e0b579222e41cd841d3465db7fc66cec59f8f7e7f665dcab6dd521f55f884d72",
+    "writeSequence": 11
+  },
+  "state": "ready",
+  "thread": "01a2b204-c43c-7223-8ac8-3522c85fde2c"
+}

@@ -1,0 +1,24 @@
+{
+  "author": {
+    "accountId": "01a27eac-384b-7620-ba28-e81a8ee38a95",
+    "agent": true,
+    "displayName": "DevilTea",
+    "tokenName": "homelab specdesk 試寫",
+    "via": "agent-token:01a28194-60cb-76ed-b254-23657d97f1f6"
+  },
+  "body": "成立，已修正。照 D206 的字面和原本的規格：沒有權限、專案狀態不正常也算退回，記進操作紀錄（Rule 01a276c4-ac9c-7101-a117-147770393b5f 的敘述和 effect）。要不要改成不記，另外開了問題給 owner，notes 也寫明還沒定。\n\n- Scenario 01a2b1fd-d11b-7356-bab3-067c673bae70 的三列改成有紀錄，來源改標 derived；補回「透過 Agent token」（01a2b216-e531-7609-beea-5064c2d85359），另加 CLI 一列。\n- 變更集已經關閉、正在 push 或結果不明時沒有「維持開啟」可言（22 §4），原本的規格在這些狀態也不會退回，所以分成另一個結果 refusedUnrecorded，不記紀錄：01a2b216-e531-760b-b8ac-e96b1d934bef、01a2b216-e531-760c-911a-8d2952657e9b，和 01a2b204-7813-732e-961a-85dd3a540105。",
+  "createdAt": "2026-12-26T11:25:02.041Z",
+  "format": 1,
+  "id": "01a2b218-d6da-7112-84f7-a37d1909078d",
+  "kind": "comment",
+  "position": 1,
+  "seen": {
+    "anchor": "present",
+    "branch": null,
+    "changeSetId": "01a2b1f5-8c2e-713a-bd54-d160ae9dc32d",
+    "commit": "be25c32aec896eeb2b53a267a533abca419a13f1",
+    "digest": "sha256:5c43c91bc8fb63f95b8d11709baa71aa5623a7d6fedb9c7512c3c1b02297be90",
+    "writeSequence": 9
+  },
+  "thread": "01a2b212-a4da-710e-85e7-bf4a5aa2fa3b"
+}

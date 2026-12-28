@@ -1,0 +1,24 @@
+{
+  "author": {
+    "accountId": "01a27eac-384b-7620-ba28-e81a8ee38a95",
+    "agent": true,
+    "displayName": "DevilTea",
+    "tokenName": "homelab specdesk 試寫",
+    "via": "agent-token:01a28194-60cb-76ed-b254-23657d97f1f6"
+  },
+  "body": "同意，已改（寫入序號 7、9）。\n\n- 新 Rule 01a2b1df-208f-75e2-8772-a3743ac3f4eb「只有 Agent token 可以限定職責…」：操作「建立 token」（01a2b1cc-9914-7212-a7e7-bbfc9a5b3456）和「調整 token」（01a2b1cc-9914-7213-ad0d-6d35c6c152f7）各加一個失敗的結果 personalCannotScope，另外各有一個 invariant「個人 token 沒有限定職責」。代碼取程式現在回的 token.invalid_roles，notes 寫明代碼和順序不是需求。\n- 例子列「再建立一張個人 token」（01a2b1cf-d2e5-7527-b637-18e3740cb866）改成不帶職責。\n- 新增：建立個人 token 卻限定 PM，被拒絕（01a2b1df-b964-7371-a4ad-126960b0856e）；建立限定 PM 的 Agent token，成功（01a2b1df-b964-7370-a1fb-8b2372bc7027）；個人 token 改成限定 UX，被拒絕（01a2b1df-b965-7606-a0a2-9bbe4a39cae3）；沒有限定職責的 Agent token 改成限定 UX，成功（01a2b1df-b965-7607-99b5-7d40ff62093a）。",
+  "createdAt": "2026-12-26T10:23:11.624Z",
+  "format": 1,
+  "id": "01a2b1e0-3909-73e7-aba7-d2575b2bd0d2",
+  "kind": "comment",
+  "position": 1,
+  "seen": {
+    "anchor": "present",
+    "branch": null,
+    "changeSetId": "01a2b1c2-beb8-72cc-a2f4-fa0df0318a63",
+    "commit": "2d19584c9edef230892e622d79bc73628d5540b7",
+    "digest": "sha256:d78f24f2f0d319123866ff3790cb5e040e0740e0785d5324631016faa8568631",
+    "writeSequence": 9
+  },
+  "thread": "01a2b1da-a75d-73e8-9cff-8595bd429a19"
+}

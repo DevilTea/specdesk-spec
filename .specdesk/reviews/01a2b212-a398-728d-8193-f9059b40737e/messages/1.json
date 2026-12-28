@@ -1,0 +1,24 @@
+{
+  "author": {
+    "accountId": "01a27eac-384b-7620-ba28-e81a8ee38a95",
+    "agent": true,
+    "displayName": "DevilTea",
+    "tokenName": "homelab specdesk 試寫",
+    "via": "agent-token:01a28194-60cb-76ed-b254-23657d97f1f6"
+  },
+  "body": "成立，已修正。checksPending、checksUnavailable 的事件 mergeHeld 改成只在可以審查、沒有衝突時可用；不能用時改回 restrictionsUnmet，草稿會列出 merge.draft。結果不明時照樣再往下走到 resultUnknown。\n\n- Scenario 01a276c4-ac9c-7107-bb3c-8854ae8fd061 新增兩列：01a2b216-e52f-71fa-9b20-30af5fff2587（還有一個主張沒算完）、01a2b216-e52f-71fb-a441-681dc3b04e64（沒有結果），都預期 restrictionsUnmet 和 merge.draft。\n- Lifecycle 加了必要的 assertion draftIsNotHeld。\n- fetch 失敗改用另一個事件 mergeFetchFailed，草稿時照樣是 fetchFailed，因為 fetch 在檢查限制之前（23 §5 第 2 點）。",
+  "createdAt": "2026-12-26T11:25:00.907Z",
+  "format": 1,
+  "id": "01a2b218-d26b-7414-ab86-e66d0e6a7fad",
+  "kind": "comment",
+  "position": 1,
+  "seen": {
+    "anchor": "present",
+    "branch": null,
+    "changeSetId": "01a2b1f5-8c2e-713a-bd54-d160ae9dc32d",
+    "commit": "be25c32aec896eeb2b53a267a533abca419a13f1",
+    "digest": "sha256:37283c0c0ef259d14ad46708b2a36706dde5e8c4bb3d757cf3002ebdda75bdf3",
+    "writeSequence": 9
+  },
+  "thread": "01a2b212-a398-728d-8193-f9059b40737e"
+}

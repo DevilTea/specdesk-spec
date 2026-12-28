@@ -1,0 +1,24 @@
+{
+  "author": {
+    "accountId": "01a27ed4-afc0-74fa-ba42-9c1c8ad630b3",
+    "agent": false,
+    "displayName": "Claude",
+    "tokenName": null,
+    "via": ""
+  },
+  "body": "草稿變更集的主張還沒算完時，模型的答案和這條 Rule 的敘述相反。\n\n敘述寫「其他合併前的限制沒過時先回報那些限制」，23 §5 第 7 點也寫「其他合併前的限制沒過就馬上拒絕，不等」。草稿是合併前的限制（22 §3）。但是 mergeChangeSet 的條件 contentRestrictionsMet 不看草稿，所以 status 是 draft、其他限制都通過、pending 是 1 時：restrictionsUnmet 不成立，輪到 checksPending，它的事件 mergeHeld 在 draft 可用，結果就是 checksPending，不會列出 merge.draft。unavailable 是 1 時一樣。notes 沒有提到這個差別，也沒有例子列。\n\n一種改法：checksPending 和 checksUnavailable 的事件改成 draft 不能用的事件，whenUnavailable 指向 restrictionsUnmet。draft 會得到 merge.draft，resultUnknown 會再往下走到 resultUnknown。改完請補「草稿、還有一個主張沒算完」的列，預期是 restrictionsUnmet 和 merge.draft。",
+  "createdAt": "2026-12-26T11:18:15.704Z",
+  "format": 1,
+  "id": "01a2b212-a398-728e-a860-bc70834390c1",
+  "kind": "comment",
+  "position": 0,
+  "seen": {
+    "anchor": "present",
+    "branch": null,
+    "changeSetId": "01a2b1f5-8c2e-713a-bd54-d160ae9dc32d",
+    "commit": "3f6ce92b8f5998b4d2d730fb974ac30e253e6d64",
+    "digest": "sha256:6505a438fd3e25dd20e59c112e4bf9f90df33dffab8b5d1ae7a3975b09ec5f6b",
+    "writeSequence": 7
+  },
+  "thread": "01a2b212-a398-728d-8193-f9059b40737e"
+}

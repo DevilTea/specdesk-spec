@@ -1,0 +1,24 @@
+{
+  "author": {
+    "accountId": "01a27ed4-afc0-74fa-ba42-9c1c8ad630b3",
+    "agent": false,
+    "displayName": "Claude",
+    "tokenName": null,
+    "via": ""
+  },
+  "body": "沒有權限、專案狀態不正常而擋下的 merge，算不算「退回」、要不要記進操作紀錄，被默默改掉了。\n\n- 22 §3 的檢查表把「執行的人有權限」和「專案狀態正常」列為合併前的限制；D206 說「退回」包括合併前的限制擋下，操作紀錄要記退回（22 §4）。\n- main 上原本的決策表有 noPermission 這一列，結果是 mergeRefused（退回）；Scenario 01a276c4-ac9c-7106-b7ea-cb283fecda87 原本有「透過 Agent token」這一列。\n- 現在 forbidden 和 projectNotReady 的 changes 是空的，Scenario 01a2b1fd-d11b-7356-bab3-067c673bae70 的三列預期 changeSetLog 沒有改變，來源還標成 requirement。RFC 讀不出這個答案，討論串 01a2b205-2511-725c-90b1-cf8d824783e4 也只問了檢查的先後。\n\n選項：\nA. 照 D206 的字面，這兩種也記成退回。\nB. 不記，因為這時還沒有開始檢查變更集。\n\n要改：把這一點開成問題（可以併進上面那一串），在決定之前不要把「沒有紀錄」當成 requirement 的預期值，notes 寫明還沒定。我會選 B，但這要由 owner 決定。",
+  "createdAt": "2026-12-26T11:18:16.026Z",
+  "format": 1,
+  "id": "01a2b212-a4da-710f-932c-c70c399f14ee",
+  "kind": "comment",
+  "position": 0,
+  "seen": {
+    "anchor": "present",
+    "branch": null,
+    "changeSetId": "01a2b1f5-8c2e-713a-bd54-d160ae9dc32d",
+    "commit": "3f6ce92b8f5998b4d2d730fb974ac30e253e6d64",
+    "digest": "sha256:2c6050c5473c8511119a322af95eafff8556173832b66871351ae863249a3ec5",
+    "writeSequence": 7
+  },
+  "thread": "01a2b212-a4da-710e-85e7-bf4a5aa2fa3b"
+}

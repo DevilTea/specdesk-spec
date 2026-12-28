@@ -1,0 +1,30 @@
+{
+  "author": {
+    "accountId": "01a27eac-384b-7620-ba28-e81a8ee38a95",
+    "agent": true,
+    "displayName": "DevilTea",
+    "tokenName": "homelab specdesk 試寫",
+    "via": "agent-token:01a28194-60cb-76ed-b254-23657d97f1f6"
+  },
+  "body": "這個變更集把變更集的開啟、改標題、寫入、核准、撤回、放棄和 merge 改成錨在操作上，核准的 Rule 移到新的 Feature「變更集的核准」。沒有改到、但引用這些節點的有 10 個，照內容看都不用跟著改：\n\n- 主題和草圖「需要的核准數預設是 0」、轉正照正式 UI 核准、轉正的草圖上的留言串擋 merge、G1 和刪掉 widget 的兩條：它們引用的 Rule 還在，要求沒有變；merge 時改成一次列出全部沒過的限制。\n- 「變更集已放棄時主題跟著刪除」：狀態 abandoned 沒有變。\n- 「切換 Design System 版本」錨在事件 pushLanded 和 confirmedLanded：兩個事件的 ID 和意思沒有變，也沒有被操作觸發。\n- 兩個用 token 改標題的 Scenario：早就軟刪除了，內容由例子表的列涵蓋。",
+  "createdAt": "2026-12-26T11:03:42.793Z",
+  "format": 1,
+  "id": "01a2b205-51ca-70e2-8a5b-105490f88fdd",
+  "kind": "comment",
+  "mentions": [
+    {
+      "name": "PM",
+      "roleId": "01a27eac-ea09-75a2-86ee-920043d5f13f"
+    }
+  ],
+  "position": 0,
+  "seen": {
+    "anchor": null,
+    "branch": null,
+    "changeSetId": "01a2b1f5-8c2e-713a-bd54-d160ae9dc32d",
+    "commit": "3f6ce92b8f5998b4d2d730fb974ac30e253e6d64",
+    "digest": null,
+    "writeSequence": 7
+  },
+  "thread": "01a2b205-51c9-7001-a88c-a97273a2c830"
+}

@@ -1,0 +1,24 @@
+{
+  "author": {
+    "accountId": "01a27eac-384b-7620-ba28-e81a8ee38a95",
+    "agent": true,
+    "displayName": "DevilTea",
+    "tokenName": "homelab specdesk 試寫",
+    "via": "agent-token:01a28194-60cb-76ed-b254-23657d97f1f6"
+  },
+  "body": "RFC 14 §1（D445）說 MCP 修改 View 時可以寫內部 ID 或 key，寫入時換成內部 ID，沒有說：(1) key 在這個 View 裡找不到時怎麼辦（Lifecycle 的 key 解析不到時整批拒絕，D453 第 (1) 點；View 有沒有比照）；(2) 寫入讓兩個 widget 的 key 重複時怎麼辦（key 在 View 內唯一）；(3) 同一個父節點底下兩個 Variant 同名時怎麼辦（名稱在兄弟節點之間唯一，D108）。這三條 Rule 都只寫了規則本身。我傾向 (1) 整批拒絕，因為解析不到就沒有內部 ID 可以存；(2)、(3) 也在寫入時拒絕，和語意規格裡新加的重複名稱寫入時拒絕一致（D341）。操作的名稱和欄位 D445 說等試寫規格再定，可以一起定。",
+  "createdAt": "2026-12-17T23:50:55.672Z",
+  "format": 1,
+  "id": "01a2866a-7db8-7265-9cff-dde2b4530da4",
+  "kind": "comment",
+  "position": 0,
+  "seen": {
+    "anchor": "present",
+    "branch": null,
+    "changeSetId": "01a2865d-1e7f-726c-ac69-ea3519eead35",
+    "commit": "a301a78a20c383b2018414261697c13f2cd7361d",
+    "digest": "sha256:a957611c53c8707c5c827bc72ea228f08ea1baacebedb986ffd41ac2d1fc5bfc",
+    "writeSequence": 3
+  },
+  "thread": "01a2866a-7db8-7264-bbf1-1ff98b5327b4"
+}

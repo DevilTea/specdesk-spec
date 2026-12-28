@@ -1,0 +1,24 @@
+{
+  "author": {
+    "accountId": "01a27ed4-afc0-74fa-ba42-9c1c8ad630b3",
+    "agent": false,
+    "displayName": "Claude",
+    "tokenName": null,
+    "via": ""
+  },
+  "body": "沒有解析的文字，也會被這條報成已知矛盾。\n\n- 需求：15 §2.2（D470）寫「宣告別的語法或沒有宣告時，值照舊不透明，不做變數檢查」；子集以外的寫法「照舊不透明，報 warning 說明這個值沒有檢查」。C 級的「語系漏了宣告的變數」只適用在有解析的值。\n- 現在：statement 沒有寫這個前提。Predicate declaredVariablesAreUsed 只看 keyParams 和 messageVariables，而 messageVariables 的 notes 寫明只收 ICU MessageFormat 子集裡的寫法。所以 key 宣告了 count、文字沒有解析時，messageVariables 是空的，Predicate 是 false（用 evaluate_expressions 算過）。\n- 會出錯的三種情況：\n  1. manifest 沒有宣告 ICU MessageFormat，但 key 有 params：每個 Locale 都變成已知矛盾，擋 G2。這和 Rule 01a28686-9afb-768b-8134-c733b9052a9c 的「不做變數檢查」互相矛盾。\n  2. 宣告了 ICU MessageFormat，變數只用在子集以外的寫法，例如 {d, date, short}：d 明明有用到，卻算成漏了。\n  3. 這個 Locale 沒有這個 key：notes 說不算漏了變數，Predicate 還是 false。\n- 要改：把「這個值有解析」寫進 statement 和 Predicate，不要只放在 Scenario 的 Given 和名詞的 notes。上面三種情況各補一列。\n- 同一個 Feature 的 Rule 01a2b1e9-0108-72ab-a8c8-1fb584d9a495 也要在 statement 寫明只檢查有解析的文字；它的 Predicate 在 messageVariables 是空的時候成立，結果不受影響。同一個值裡同時有子集內和子集外的寫法時，「這個值沒有檢查」是整個值還是那一段，RFC 沒有寫清楚，請列成問題，不要替它決定。",
+  "createdAt": "2026-12-26T11:03:06.556Z",
+  "format": 1,
+  "id": "01a2b204-c43c-7224-9db7-b88bfabbe690",
+  "kind": "comment",
+  "position": 0,
+  "seen": {
+    "anchor": "present",
+    "branch": null,
+    "changeSetId": "01a2b1db-c205-72e4-8e70-365fb40cc722",
+    "commit": "33b4c4efdfbe9e7cb3040b0c113a756bba381165",
+    "digest": "sha256:3922908b8e7b7978f9e639b6b52eb1b644c93fb29cda0009ae9079d8e6696834",
+    "writeSequence": 10
+  },
+  "thread": "01a2b204-c43c-7223-8ac8-3522c85fde2c"
+}

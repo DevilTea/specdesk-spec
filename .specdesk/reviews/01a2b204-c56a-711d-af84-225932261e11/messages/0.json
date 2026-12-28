@@ -1,0 +1,24 @@
+{
+  "author": {
+    "accountId": "01a27ed4-afc0-74fa-ba42-9c1c8ad630b3",
+    "agent": false,
+    "displayName": "Claude",
+    "tokenName": null,
+    "via": ""
+  },
+  "body": "需要 UI 的應用是空的時候，statement、Predicate 和 D407 三邊不一致。\n\n- 需求：D407 第 (1) 點、01 §3 寫「個別 Rule 可以改寫，包括『都不需要』」。改寫成都不需要的 Rule，不必有 View 實現。\n- 問題一：名詞 ruleUiApps 是集合，Rule 可以改寫成空的。這時 ruleOverridesUiApps = true、ruleUiApps = []、uiNotNeededMarked = false，effectiveUiApps 是空的，ruleUiCovered 卻是 false（用 evaluate_expressions 算過）。也就是作者改寫成都不需要，規格仍報成沒有覆蓋。Rule 01a2b1e9-0108-729c-ba98-05df95ab601b 的 notes 說「都不需要」就是既有的「不需要 UI」標示，這是推論，RFC 沒有寫，也沒有列在留言串 01a2b1f0-def8-773d-b03d-aaa7f4625615。\n- 問題二：statement 寫「需要 UI 的每個應用都有……才算」。一個應用都不需要時，照字面是成立的，Predicate 卻特別排除空的情況。讀 statement 和讀 Predicate 會得到相反的答案。\n- 要改（擇一）：\n  A. 改寫成空的也算「都不需要」，算覆蓋；只有 Feature 沒有宣告、Rule 也沒有改寫時才照現在的寫法算沒有覆蓋。\n  B. 維持只能用標示表達「都不需要」，寫明改寫的清單不能是空的，並在 01a2b1f0-def8-773d-b03d-aaa7f4625615 補上這一題，notes 標成〔推得〕。\n  我會選 A，和 D407 的字面一致。\n- 不論選哪一個，statement 都要寫出空的時候怎麼算，並補一列「改寫、清單是空的、沒有標示」。",
+  "createdAt": "2026-12-26T11:03:06.858Z",
+  "format": 1,
+  "id": "01a2b204-c56a-711e-90a7-54c6d677f667",
+  "kind": "comment",
+  "position": 0,
+  "seen": {
+    "anchor": "present",
+    "branch": null,
+    "changeSetId": "01a2b1db-c205-72e4-8e70-365fb40cc722",
+    "commit": "33b4c4efdfbe9e7cb3040b0c113a756bba381165",
+    "digest": "sha256:6f3d4fba3ec7f84e24475f399098c0946186be8e084d862ec6217612025b52d0",
+    "writeSequence": 10
+  },
+  "thread": "01a2b204-c56a-711d-af84-225932261e11"
+}

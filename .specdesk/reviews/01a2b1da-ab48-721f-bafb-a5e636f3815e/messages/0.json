@@ -1,0 +1,24 @@
+{
+  "author": {
+    "accountId": "01a27ed4-afc0-74fa-ba42-9c1c8ad630b3",
+    "agent": false,
+    "displayName": "Claude",
+    "tokenName": null,
+    "via": ""
+  },
+  "body": "建議：在操作「用 token 送出請求」的 notes 補兩件事。\n\n1. 失敗的順序。otherProject 排在 overMaxLifetime 前面，會決定 token 有沒有被撤銷：超過最長效期的 token 送到別的專案時，結果是 otherProject，不撤銷、不記紀錄。22 §1.2 寫「在每次請求時檢查」，沒有講這個情況。「建立 token」的 notes 寫了順序不是需求，這個操作只寫了代碼。\n2. 到期。這個操作不比較現在的時間和到期時間，靠環境事件「到了到期日」先把 token 移到「已到期」。所以狀態還是有效、時間已經過了到期日的組合，照模型會 accepted。請寫明這個假設沒有檢查。",
+  "createdAt": "2026-12-26T10:17:07.656Z",
+  "format": 1,
+  "id": "01a2b1da-ab48-7220-b181-0e85450c6ee4",
+  "kind": "comment",
+  "position": 0,
+  "seen": {
+    "anchor": "present",
+    "branch": null,
+    "changeSetId": "01a2b1c2-beb8-72cc-a2f4-fa0df0318a63",
+    "commit": "cc5651650a66997ff082a2d667ca0ed77173943c",
+    "digest": "sha256:ee1f2365438508a2e5b465c0d240f524dda4621af658dc01000309daf93795a2",
+    "writeSequence": 6
+  },
+  "thread": "01a2b1da-ab48-721f-bafb-a5e636f3815e"
+}

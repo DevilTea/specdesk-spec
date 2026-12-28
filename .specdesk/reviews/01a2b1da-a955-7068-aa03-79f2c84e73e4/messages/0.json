@@ -1,0 +1,24 @@
+{
+  "author": {
+    "accountId": "01a27ed4-afc0-74fa-ba42-9c1c8ad630b3",
+    "agent": false,
+    "displayName": "Claude",
+    "tokenName": null,
+    "via": ""
+  },
+  "body": "四個例子列的前提自相矛盾，照 RFC 算會得到相反的結果。\n\n這四列的 mayActOnChangeSet = false、預期 forbidden，標成 requirement；但同一列的 ownerRoles 是 [\"PM\",\"Release 負責人\"]，而 projectRoles 裡「Release 負責人」給了 changeset.merge：\n\n- 改標題「有撰寫權限，但本人不能改這個變更集的標題」01a2b1cf-d2eb-77e2-b7a4-a99710ed7fb6\n- 放棄「有撰寫權限，但本人只寫入過，不是建立者」01a2b1cf-d2eb-77ff-bdf0-846a6825da30\n- 重新備份，同名的列 01a2b1cf-d2ec-77d5-9abf-ef78cb0aac92\n- 解除標記，同名的列 01a2b1cf-d2ec-77e3-af73-385323523c00\n\n23 §3 和 D132、D209、D218、D454 第 (2) 點寫有 merge 變更集權限的人都可以做這四個動作，名詞「本人可以對這個變更集做這個動作」的定義也是這樣寫。所以這四列的本人其實可以做，mayActOnChangeSet 應該是 true。檢查抓不到，因為它是獨立的布林值。\n\n要改的：這四列的 ownerRoles 拿掉「Release 負責人」。\n\n另外，刪掉的 Scenario 01a283f0-4263-74c3-a6ad-8a60496ed6db 有一個前提：擁有者不是建立者、也沒有寫入過，是靠 merge 變更集權限改標題。併進例子列「只選定 merge 變更集」（01a2b1cf-d2eb-77de-a855-ca05c257f8a4）之後看不到了，請寫回那一列的標題。",
+  "createdAt": "2026-12-26T10:17:07.157Z",
+  "format": 1,
+  "id": "01a2b1da-a955-7069-a3cb-137821a87fdd",
+  "kind": "comment",
+  "position": 0,
+  "seen": {
+    "anchor": "present",
+    "branch": null,
+    "changeSetId": "01a2b1c2-beb8-72cc-a2f4-fa0df0318a63",
+    "commit": "cc5651650a66997ff082a2d667ca0ed77173943c",
+    "digest": "sha256:04674a3332c472c88ac08aad4ddce0b68858e2b0671c8cc4d35582542578464c",
+    "writeSequence": 6
+  },
+  "thread": "01a2b1da-a955-7068-aa03-79f2c84e73e4"
+}

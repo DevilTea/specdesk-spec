@@ -1,0 +1,24 @@
+{
+  "author": {
+    "accountId": "01a27ed4-afc0-74fa-ba42-9c1c8ad630b3",
+    "agent": false,
+    "displayName": "Claude",
+    "tokenName": null,
+    "via": ""
+  },
+  "body": "「資料不一致一律擋」比 RFC 寬，少了兩種只警告的情況：\n\n- 資源本身已經軟刪除時，它的 B 級問題一律只警告，不擋 merge，復原後才回到 error（21 §4；D257、D483 第 (1) 點）。\n- 顯示提示（keyScenarios、chapter）引用的目標不存在或種類不對，一律是 warning（21 §4；D472）。main 上的 Rule 01a28413-c7dd-72c3-ba56-7ea8baa10403 也寫主情境的目標不存在時不擋 merge。\n\n照現在的表，已刪除的 Rule 引用不存在的目標會擋 merge，和這兩處相反。\n\n要改：表（例如加一欄「問題在已軟刪除的資源上」）、敘述的「一律」和 notes 都要包含這兩種情況，並各補一列例子。顯示提示可以改成在名詞「問題的級別」寫明不算 B 級。",
+  "createdAt": "2026-12-26T11:18:15.098Z",
+  "format": 1,
+  "id": "01a2b212-a13a-77b4-9ba5-d5bbb13dd25a",
+  "kind": "comment",
+  "position": 0,
+  "seen": {
+    "anchor": "present",
+    "branch": null,
+    "changeSetId": "01a2b206-c205-71d3-9a6c-8dd91a57a00b",
+    "commit": "0be4b7686f81e64810980d347bcc111ad04dc3c6",
+    "digest": "sha256:8f00c3140263e5d222aa970395eeafef86895da899e9859757c86b3d8149d66e",
+    "writeSequence": 2
+  },
+  "thread": "01a2b212-a13a-77b3-bd56-0a1f691ba45d"
+}

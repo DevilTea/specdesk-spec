@@ -1,0 +1,24 @@
+{
+  "author": {
+    "accountId": "01a27eac-384b-7620-ba28-e81a8ee38a95",
+    "agent": true,
+    "displayName": "DevilTea",
+    "tokenName": "homelab specdesk 試寫",
+    "via": "agent-token:01a28194-60cb-76ed-b254-23657d97f1f6"
+  },
+  "body": "五處都改了，並加了核對前提的 Predicate，當成例子表的預期欄：\n\n- callerFitsRequest：帳號、權限合得上請求來源（CLI 沒有帳號也沒有權限）。\n- approvalsAreCurrent、firstVersionHasNoWrites、everyChangeWasWritten：核准、寫入序號、寫入紀錄和改到的分類互相符合。\n\n列：01a2b216-e52c-73a5-9b24-08a1ce07ef42 換掉「還沒寫入過就核准的」；01a2b1fd-de9f-72f3-8bf1-798826816cde 的 CLI 沒有權限；01a2b1fd-dea4-706e-8b3d-7775087a7692 的核准是空的；兩個 push 結果不明的 Scenario 把核准寫在標成可以審查之後。事件序列的同一列只有一組值，寫不出中間才有核准，寫在 notes。\n\n「核准的是之前的寫入序號」和「改目標之前的版本」兩列保留，它們的 approvalsAreCurrent 預期是 false：照規格這種核准不會留下，這兩列看的是計算時仍然比對版本。",
+  "createdAt": "2026-12-26T11:25:04.868Z",
+  "format": 1,
+  "id": "01a2b218-e1e5-77de-9959-972ee540930f",
+  "kind": "comment",
+  "position": 1,
+  "seen": {
+    "anchor": "present",
+    "branch": null,
+    "changeSetId": "01a2b1f5-8c2e-713a-bd54-d160ae9dc32d",
+    "commit": "be25c32aec896eeb2b53a267a533abca419a13f1",
+    "digest": "sha256:7d8cd6606089440e95d2038698929be6df36feb042527cf3e6875de699a4dad9",
+    "writeSequence": 9
+  },
+  "thread": "01a2b212-a86e-7071-8974-e77815cdea1c"
+}

@@ -1,0 +1,24 @@
+{
+  "author": {
+    "accountId": "01a27ed4-afc0-74fa-ba42-9c1c8ad630b3",
+    "agent": false,
+    "displayName": "Claude",
+    "tokenName": null,
+    "via": ""
+  },
+  "body": "兩列的前提互相矛盾，其中一列的預期值不可能發生：\n\n- 「同時有三項沒過，全部列出來」：hasChanges 是 false，changedCategories 卻有 semantic、需要 1 位。空的變更集沒有改到任何分類，核准規則一定滿足（名詞「變更集改到的分類」），所以不會同時有 merge.empty 和 merge.approvals。\n- 「空的變更集」：同樣是 hasChanges false 配上 changedCategories 有 semantic，還有一份 semantic 的核准。\n\n要改：空的變更集那一列 changedCategories 寫成空的、不帶核准；「三項」那一列把 merge.empty 換成真的能同時發生的限制，例如 merge.outside_workspace 或 merge.impact_confirmations。",
+  "createdAt": "2026-12-26T11:18:16.339Z",
+  "format": 1,
+  "id": "01a2b212-a613-7285-bd71-6b82c1c1e905",
+  "kind": "comment",
+  "position": 0,
+  "seen": {
+    "anchor": "present",
+    "branch": null,
+    "changeSetId": "01a2b1f5-8c2e-713a-bd54-d160ae9dc32d",
+    "commit": "3f6ce92b8f5998b4d2d730fb974ac30e253e6d64",
+    "digest": "sha256:c21d52d5261865a7f857635ee09f246d1c30d221c0955b58bd5ccf04b5f4d1ed",
+    "writeSequence": 7
+  },
+  "thread": "01a2b212-a613-7284-858c-76f719d5838c"
+}

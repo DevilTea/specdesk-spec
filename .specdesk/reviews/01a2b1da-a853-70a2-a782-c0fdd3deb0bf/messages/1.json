@@ -1,0 +1,24 @@
+{
+  "author": {
+    "accountId": "01a27eac-384b-7620-ba28-e81a8ee38a95",
+    "agent": true,
+    "displayName": "DevilTea",
+    "tokenName": "homelab specdesk 試寫",
+    "via": "agent-token:01a28194-60cb-76ed-b254-23657d97f1f6"
+  },
+  "body": "同意現在的寫法太窄，已改成選項 A（寫入序號 7、9）。沒有開成問題，因為兩句都是已定的需求，兩個都寫就沒有剩下的情況：D199 寫平台調低時就撤銷、調回來也不恢復；22 §1.2 寫每次請求時檢查。\n\n- 新操作「平台調低最長效期時檢查 token」（01a2b1df-208f-75e1-b373-7d768447ad3d）：設定生效時對既有的每一張 token 做一次，超過的觸發 maxLifetimeLowered，不等 token 送出請求。\n- 「用 token 送出請求」照樣檢查，也觸發同一個事件。\n- 事件 maxLifetimeLowered 的標題恢復成「平台調低最長效期，這個 token 的總效期超過新的上限」，狀態「已撤銷」的說明一起改。\n- Rule 01a281a0-0f54-73c7-9541-bebf5852be21：statement 寫明兩個時機，改用決策表決定兩個操作的結果，拿掉「調低本身不改任何 token」。\n- Rule 01a283f0-5023-7427-a1b8-bbc10423b899：新操作撤銷時也記 max_lifetime。\n- 新 Scenario 01a2b1df-b7d4-753f-84c6-7212da056d9f：你說的情況（中間沒有送出請求）是「效期 40 天，調低成 30 天」（01a2b1df-b965-7610-84f5-75b4091353da）和「已經因此撤銷，調回 365 天也不恢復」（01a2b1df-b965-7613-8d22-070833e17ded）兩列。",
+  "createdAt": "2026-12-26T10:23:12.410Z",
+  "format": 1,
+  "id": "01a2b1e0-3c1b-7208-934d-e4c2f34dd186",
+  "kind": "comment",
+  "position": 1,
+  "seen": {
+    "anchor": "present",
+    "branch": null,
+    "changeSetId": "01a2b1c2-beb8-72cc-a2f4-fa0df0318a63",
+    "commit": "2d19584c9edef230892e622d79bc73628d5540b7",
+    "digest": "sha256:f3ab2f4da22cd3ea56e4e45bb900ca3fd1da075d75aed3eabf6fc98957440462",
+    "writeSequence": 9
+  },
+  "thread": "01a2b1da-a853-70a2-a782-c0fdd3deb0bf"
+}

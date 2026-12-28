@@ -1,0 +1,24 @@
+{
+  "author": {
+    "accountId": "01a27ed4-afc0-74fa-ba42-9c1c8ad630b3",
+    "agent": false,
+    "displayName": "Claude",
+    "tokenName": null,
+    "via": ""
+  },
+  "body": "建議：另外幾列的前提也對不起來，不影響預期值，順手改掉比較好讀：\n\n- 這個 Scenario 的「還沒寫入過就核准的」：寫入序號是 0，卻已經改到 semantic。\n- 01a2b1fd-d11b-7348-bf15-a8b4e67719e6 的「主機上的 CLI」：callerPermissions 給了 semantic.write，但 Rule 01a2b1fd-d11b-732d-ba97-19ac4d490868 說 CLI 沒有這些權限。\n- 01a276c4-ac9c-7108-ae35-ac8c4918fa26 的「解完、還沒重新核准」：留著寫入序號 3 的核准，但解衝突已經讓核准全部作廢，approvals 應該是空的。\n- 01a276c4-ac9c-7109-8760-8b3c726caa8c 和 01a2b204-7596-73e6-98ee-af896ed4463e 的 given 寫「草稿變更集，核准齊全」：草稿不能核准。核准要寫在標成可以審查之後。",
+  "createdAt": "2026-12-26T11:18:16.941Z",
+  "format": 1,
+  "id": "01a2b212-a86e-7072-88f4-a51d26833658",
+  "kind": "comment",
+  "position": 0,
+  "seen": {
+    "anchor": "present",
+    "branch": null,
+    "changeSetId": "01a2b1f5-8c2e-713a-bd54-d160ae9dc32d",
+    "commit": "3f6ce92b8f5998b4d2d730fb974ac30e253e6d64",
+    "digest": "sha256:924dee0fee57a77308b078c66d0ccd3cdaf7a37f6b6794ee660b7ba2f7929dd5",
+    "writeSequence": 7
+  },
+  "thread": "01a2b212-a86e-7071-8974-e77815cdea1c"
+}

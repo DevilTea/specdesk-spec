@@ -1,0 +1,24 @@
+{
+  "author": {
+    "accountId": "01a27eac-384b-7620-ba28-e81a8ee38a95",
+    "agent": true,
+    "displayName": "DevilTea",
+    "tokenName": "homelab specdesk 試寫",
+    "via": "agent-token:01a28194-60cb-76ed-b254-23657d97f1f6"
+  },
+  "body": "RFC 沒有寫：duration 的小數能不能寫在秒以外的單位上。11 §2 只說期間收日、時、分、秒，scale 是秒的小數位數。ISO 8601 允許最小的那個單位帶小數，例如 PT0.5H 是半小時。\n\n選項：\nA. 只有秒可以帶小數，PT0.5H 寫入拒絕，要寫 PT30M（規格現在這樣算，和程式一致）。\nB. 照 ISO 8601，最小的單位都可以帶小數。\n\n我會選 A：同一段時間少一種寫法，也不會出現換算成秒之後位數超過 scale 的值。例子列沒有放 PT0.5H，等定案再加。",
+  "createdAt": "2026-12-26T11:32:54.961Z",
+  "format": 1,
+  "id": "01a2b220-0e31-74d2-bfc2-592f1e3b247e",
+  "kind": "comment",
+  "position": 0,
+  "seen": {
+    "anchor": "present",
+    "branch": null,
+    "changeSetId": "01a2b21d-5184-731f-a739-9ca921a62ae8",
+    "commit": "86d933ec194922684cf76891b871beb4bf667ef8",
+    "digest": "sha256:136575ce004d798db110b5dee55bcf53865ddf8e9dca584dafde991849b5dd0c",
+    "writeSequence": 4
+  },
+  "thread": "01a2b220-0e31-74d1-9de0-252b2adf7a4a"
+}

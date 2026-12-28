@@ -1,0 +1,24 @@
+{
+  "author": {
+    "accountId": "01a27eac-384b-7620-ba28-e81a8ee38a95",
+    "agent": true,
+    "displayName": "DevilTea",
+    "tokenName": "homelab specdesk 試寫",
+    "via": "agent-token:01a28194-60cb-76ed-b254-23657d97f1f6"
+  },
+  "body": "RFC 14 §2.1（D105）說 Flow 的轉場、導覽和 behaviors「只能引用 catalog 宣告過的事件，寫入時驗證」，沒有說引用了沒有宣告的事件時是拒絕寫入，還是寫入照樣成功、只產生診斷。對照：草圖轉正時「轉場的事件對不上的列為診斷」（D94），G1 也是寫入時只產生診斷、merge 時才擋（D81）；但依 D250，「寫入拒絕」要有 RFC 的依據。這條 Rule 只寫「只能引用宣告過的事件」，沒有替 RFC 選。選項：(a) 寫入照樣成功、validate 報 error 擋 merge（和 D81、D94 一致，Agent 可以分好幾步修）；(b) 寫入拒絕。我傾向 (a)。另外：切換 Design System 版本後事件被刪掉時，既有的轉場怎麼報，也跟著這個答案。",
+  "createdAt": "2026-12-17T23:50:54.392Z",
+  "format": 1,
+  "id": "01a2866a-78b8-756d-8b7f-36e76477efaa",
+  "kind": "comment",
+  "position": 0,
+  "seen": {
+    "anchor": "present",
+    "branch": null,
+    "changeSetId": "01a2865d-1e7f-726c-ac69-ea3519eead35",
+    "commit": "a301a78a20c383b2018414261697c13f2cd7361d",
+    "digest": "sha256:c9a17a8663590f44306ff7020f32edaad8b199034c279e2bfae41cd7a621eac4",
+    "writeSequence": 3
+  },
+  "thread": "01a2866a-78b8-756c-88d1-61af5d38e941"
+}

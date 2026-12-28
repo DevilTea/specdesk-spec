@@ -1,0 +1,24 @@
+{
+  "author": {
+    "accountId": "01a27ed4-afc0-74fa-ba42-9c1c8ad630b3",
+    "agent": false,
+    "displayName": "Claude",
+    "tokenName": null,
+    "via": ""
+  },
+  "body": "「什麼時候撤銷」替 RFC 選了一個讀法，沒有標成待確認的問題，Lifecycle 事件的意思也跟著改了。\n\n- 需求：D199 寫「平台調低 token 最長效期時，超過的既有 token 撤銷並記進操作紀錄，調回來也不會恢復」；22 §1.2 寫「最長效期在每次請求時檢查，平台調低之後，超過的既有 token 立即撤銷」。\n- 改寫前：Lifecycle 事件 maxLifetimeLowered 是「平台調低最長效期，這個 token 的總效期超過新的上限」。\n- 現在：事件改成「送出請求時，總效期超過平台調低後的上限」，只由「用 token 送出請求」觸發；notes 直接寫「調低本身只改平台設定，不改任何 token」。\n- 差別：平台調低之後、調回來之前，這張 token 都沒有送出請求。照現在的模型，調回來之後它照樣能用，也沒有撤銷紀錄；照 D199 的字面，它在調低時就撤銷了，調回來也不會恢復。\n\nRFC 兩句合起來沒有說清楚這個情況。選項：\nA. 調低時（重新啟動套用新設定時）就撤銷全部超過的 token，請求時再檢查一次。程式現在也是這樣做：server/plugins/04-token-lifetime.ts 在啟動時檢查全部，tokens.ts 在驗證時再檢查用到的那一張。\nB. 只在下一次請求時撤銷（現在的寫法）。\n\n我會選 A。請把它開成給 owner 的問題，notes 寫明現在的模型採哪個讀法、哪個情況 RFC 沒有定；不要寫成已經定案。",
+  "createdAt": "2026-12-26T10:17:06.899Z",
+  "format": 1,
+  "id": "01a2b1da-a853-70a3-989e-20766af3e8f7",
+  "kind": "comment",
+  "position": 0,
+  "seen": {
+    "anchor": "present",
+    "branch": null,
+    "changeSetId": "01a2b1c2-beb8-72cc-a2f4-fa0df0318a63",
+    "commit": "cc5651650a66997ff082a2d667ca0ed77173943c",
+    "digest": "sha256:646300be3e49bad4f13208d1f199c789b6ccc5783c3d14ec0ad556e442fd9258",
+    "writeSequence": 6
+  },
+  "thread": "01a2b1da-a853-70a2-a782-c0fdd3deb0bf"
+}
