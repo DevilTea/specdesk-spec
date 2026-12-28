@@ -1,0 +1,24 @@
+{
+  "author": {
+    "accountId": "01a27ed4-afc0-74fa-ba42-9c1c8ad630b3",
+    "agent": false,
+    "displayName": "Claude",
+    "tokenName": null,
+    "via": ""
+  },
+  "body": "照 main 現在的規格，升級的變更集永遠 merge 不了，和這條 Rule、Scenario 01a2b305-db5c-7309-b643-3df0c9c6efcf 的「核准之後 merge」互相矛盾。\n\n- Rule 01a2b1fd-d11b-7343-af60-a8a1b2fa6089 說變更集要檢查全部的合併前限制，其中 merge.target_schema 要求目標分支是目前的 schema 版本。名詞「目標分支現在的情況」（01a2b1fd-d11b-731f-927f-90736da6cf5f）的 schemaCurrent 只有一個例外：目標分支上還沒有 Workspace。\n- 升級的變更集正是以舊格式的分支為目標，所以 schemaCurrent 一定是否，每次都會被退回。RFC 22 §3 的表也只寫「要，否則先升級」，沒有提到升級本身。\n\n建議：照 28 §4，在 schemaCurrent 的定義加上第二個例外「升級這條分支的變更集」，並在「限制沒有通過」和「限制都通過」那兩張例子表各補一列：一般的變更集以舊格式的分支為目標會被擋，升級的變更集可以 merge。這條 Rule 也要 constrains 那條限制的 Rule。",
+  "createdAt": "2026-12-26T16:17:56.660Z",
+  "format": 1,
+  "id": "01a2b325-01b4-7190-bafd-cef461204b5a",
+  "kind": "comment",
+  "position": 0,
+  "seen": {
+    "anchor": "present",
+    "branch": null,
+    "changeSetId": "01a2b305-8949-7565-853b-5f2a935b3d91",
+    "commit": "e7fe9c7d86a6d127dea170b209b231bf60a374cf",
+    "digest": "sha256:a9887d1e8a527f98ad739668b000634812fb063dc8400955d3a684a4c6220ce8",
+    "writeSequence": 6
+  },
+  "thread": "01a2b325-01b4-718f-b13f-c1598c596ccc"
+}

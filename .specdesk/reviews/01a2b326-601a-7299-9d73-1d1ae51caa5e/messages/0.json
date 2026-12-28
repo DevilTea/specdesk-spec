@@ -1,0 +1,24 @@
+{
+  "author": {
+    "accountId": "01a27ed4-afc0-74fa-ba42-9c1c8ad630b3",
+    "agent": false,
+    "displayName": "Claude",
+    "tokenName": null,
+    "via": ""
+  },
+  "body": "有一種情形看不出結果：Feature 現在屬於某一章，改寫時 data 明寫 chapter: null。這和現在的章不同，照決定要拒絕；但是 dataChapter 把「沒有寫這個欄位」當成沒有值，null 也會變成沒有值，Predicate 就接受了。\n\n建議在 dataChapter 分開「沒有寫」和「寫了 null」，加一列例子；如果 data 不能寫 null，就在 notes 寫明。不擋 merge。",
+  "createdAt": "2026-12-26T16:19:26.362Z",
+  "format": 1,
+  "id": "01a2b326-601a-729a-aed1-6932ff83a420",
+  "kind": "comment",
+  "position": 0,
+  "seen": {
+    "anchor": "present",
+    "branch": null,
+    "changeSetId": "01a2b30b-0a8c-77b7-a155-efa285d9dbe7",
+    "commit": "9fa1b7bda873549a8a582fe4bf8e4100f2f0a63a",
+    "digest": "sha256:3177542f8d582430de78aff776973b8876c1ee1460f3fc993870fc79df288f52",
+    "writeSequence": 3
+  },
+  "thread": "01a2b326-601a-7299-9d73-1d1ae51caa5e"
+}

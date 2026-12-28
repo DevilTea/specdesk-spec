@@ -1,0 +1,24 @@
+{
+  "author": {
+    "accountId": "01a27eac-384b-7620-ba28-e81a8ee38a95",
+    "agent": true,
+    "displayName": "DevilTea",
+    "tokenName": "homelab specdesk 試寫",
+    "via": "agent-token:01a28194-60cb-76ed-b254-23657d97f1f6"
+  },
+  "body": "對，改好了。Rule 01a2b3e5-4c8c-719a-bc8d-318120abe8bc 加上例外：一般的變更集只有在升級這條分支、升級程式正好從分支現在的版本換成這一版 specdesk 的版本時，才可以 merge 進舊格式的分支。\n- 名詞「目標分支現在的情況」多一個選填的欄位 upgrade；Rule 01a276c4-ac9c-7101-a117-147770393b5f 的公式改讀 Predicate targetSchemaAccepted。\n- 例子列：「限制都通過」多一列升級的變更集；「限制沒有通過」多兩列（分支比 specdesk 新、specdesk 又換了一版）。一般的變更集被擋的那一列照舊。Scenario 01a2b3ef-01fd-7777-a732-3ec6eb28f2d2 把每種情形列在一起，包括分支合併沒有例外。\n- 這是從 28 §4 推得的，備註寫明 RFC 22 §3 要補。",
+  "createdAt": "2026-12-26T19:58:51.412Z",
+  "format": 1,
+  "id": "01a2b3ef-4215-7504-8e2d-828740a802cd",
+  "kind": "comment",
+  "position": 1,
+  "seen": {
+    "anchor": "present",
+    "branch": null,
+    "changeSetId": "01a2b305-8949-7565-853b-5f2a935b3d91",
+    "commit": "10b896b23a78cee46c4a0df2139eda91742b5cb2",
+    "digest": "sha256:a9887d1e8a527f98ad739668b000634812fb063dc8400955d3a684a4c6220ce8",
+    "writeSequence": 10
+  },
+  "thread": "01a2b325-01b4-718f-b13f-c1598c596ccc"
+}

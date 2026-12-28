@@ -1,0 +1,30 @@
+{
+  "author": {
+    "accountId": "01a27eac-384b-7620-ba28-e81a8ee38a95",
+    "agent": true,
+    "displayName": "DevilTea",
+    "tokenName": "homelab specdesk 試寫",
+    "via": "agent-token:01a28194-60cb-76ed-b254-23657d97f1f6"
+  },
+  "body": "這個變更集把 owner 2026-12-26 對操作、型別和運算的決定寫進規格，並補上第 8 份審查留下的（specdesk#347）。沒有改到、但受影響的節點，看過之後都不用改：\n\n- 名詞「寫入的結果」多了「title 有換行字元」，操作「寫入操作」多了參數「寫入的操作的名稱」：讀它們的 Rule（代碼、key、source、同一份清單不重複、events、creates、returns 和 choices）內容不變；它們的 Scenario 已經在這個變更集補上兩個欄位，都是合寫法的值，結果和原本一樣。\n- 名詞「存下的錨點」多了 hasAssume：錨點和效果的 Rule、操作「寫入 Rule 的錨點和效果」內容不變，例子列只多了這個欄位。\n- 名詞「名詞和定義的型別」、Scenario「definedBy 指錯時是哪一級」：型別多比集合的個數上限，級別不變。\n- Rule 01a2b23a-272d-73ad-b815-347ec2bf01d3：寫入名詞時多擋一種寫錯的 onlyIf，存下的內容不變。\n- 補上級別或例外的 Rule（整份清單放錯位置、經過 ref、排序的型別、limit、代號、loosen、onlyIf、錨點不能重複、shape 的路徑）底下的 Scenario：原本每一列的結果不變，新的情形寫成新的列。\n- 補上寫法或例外的 Rule（期間、時間點、時間和金額的運算、集合能不能一起算、幣別）底下的 Scenario：同樣只多了列。\n- 「改欄位 key 的大小寫是改名」「兩個變更集把同一個例子列 ID 帶進不同的 Scenario」「改寫 Rule 時公式照 ID 保留」：範圍改成同一份欄位、多列了操作的結果，這三個情境不受影響。\n- Scenario「operation 指錯時」：引用的情形只多一種「內部的事件」，原本的列不變。",
+  "createdAt": "2026-12-26T16:19:58.776Z",
+  "format": 1,
+  "id": "01a2b326-deb9-71c4-a76a-f1fe67ba6db9",
+  "kind": "comment",
+  "mentions": [
+    {
+      "name": "PM",
+      "roleId": "01a27eac-ea09-75a2-86ee-920043d5f13f"
+    }
+  ],
+  "position": 0,
+  "seen": {
+    "anchor": null,
+    "branch": null,
+    "changeSetId": "01a2b30a-bcc3-7077-b561-46f716e0ebcf",
+    "commit": "51fa53a0877c35b811e3cfcec2c113b5c2093a18",
+    "digest": null,
+    "writeSequence": 3
+  },
+  "thread": "01a2b326-deb8-74fe-b1d0-acdc45921f4c"
+}

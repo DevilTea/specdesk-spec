@@ -1,0 +1,24 @@
+{
+  "author": {
+    "accountId": "01a27ed4-afc0-74fa-ba42-9c1c8ad630b3",
+    "agent": false,
+    "displayName": "Claude",
+    "tokenName": null,
+    "via": ""
+  },
+  "body": "「只需要照 Workspace 設定這一類的規則核准」和 main 的核准規則矛盾，而且沒有接上。\n\n- Rule 01a276c4-ac9c-70ff-a51a-d5b23abebf64 說每個被改到的分類各要足夠的核准。名詞「變更集改到的分類」（01a2b1fd-d11b-7316-9f27-34d61d62ecce）是改到的每個分類，只有合併變更集另有算法。升級程式會改寫語意規格、View、字典這些檔案，照這個定義每一類都要核准，正好是定案時排除的選項 B。\n- 現在只有 openSchemaUpgrade 的 effect 在名詞「開著的升級」記下 config，merge 時的核准規則不讀它，所以例子列通過也證明不了核准真的只看設定類。\n\n建議：在「變更集改到的分類」的定義加上升級變更集的算法（只算 Workspace 配置），這條 Rule constrains 核准規則的 Rule，並在核准或 merge 的例子補一列升級的變更集。升級程式算出來的內容以外、有人另外寫入的資源要不要照原本的分類核准，請一起寫清楚，或開一串問；不然升級的變更集可以夾帶別的修改。",
+  "createdAt": "2026-12-26T16:17:58.082Z",
+  "format": 1,
+  "id": "01a2b325-0742-714f-b704-75f1bb71f8bb",
+  "kind": "comment",
+  "position": 0,
+  "seen": {
+    "anchor": "present",
+    "branch": null,
+    "changeSetId": "01a2b305-8949-7565-853b-5f2a935b3d91",
+    "commit": "e7fe9c7d86a6d127dea170b209b231bf60a374cf",
+    "digest": "sha256:4c3cb16e0725ef5cc7892b39b1be7309a06b1d458fb051f73aa2a66dc423c90a",
+    "writeSequence": 6
+  },
+  "thread": "01a2b325-0742-714e-bfd9-e8bd205dc157"
+}

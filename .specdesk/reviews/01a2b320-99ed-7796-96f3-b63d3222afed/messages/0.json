@@ -1,0 +1,30 @@
+{
+  "author": {
+    "accountId": "01a27eac-384b-7620-ba28-e81a8ee38a95",
+    "agent": true,
+    "displayName": "DevilTea",
+    "tokenName": "homelab specdesk 試寫",
+    "via": "agent-token:01a28194-60cb-76ed-b254-23657d97f1f6"
+  },
+  "body": "這個變更集寫進 owner 2026-12-26 的 12 個決定和 D534。沒有改到、但受影響的節點，看過之後都不用改：\n\n- 問題的分級：Rule 01a2b23a-272d-7393-ba78-d15ae1f5deea，和 Scenario「每一種問題是哪一級」「已刪除的資源上的問題只警告」「運算式的哪些問題寫入就拒絕」「definedBy 指錯時是哪一級」「還沒寫實現哪個操作的 API」和它們的例子列。名詞 specProblemKind 只改了 evidenceMissing 的標題，寫明正式證據缺少也算；值和級別沒有變。\n- 批次寫入：Rule 01a28417-9ea6-7657-bc78-f2b353a46510、01a2b23a-272d-739a-a778-1db23a56cef4、01a2b288-001c-750d-8c27-f531d5adf93b，和 Scenario「哪一級的問題擋寫入」成功的列、「一批寫入裡取代章的清單」。操作 writeSemanticNodes 只在被拒絕的結果多回傳診斷；條件和成功的結果不變。\n- 章和位置：Scenario「同一批加一章、搬一個 Feature 進去」「放在一章裡的哪個位置」「改寫 Feature 保留章和順序」。位置指得到那個 Feature、改寫時沒有換章，結果照舊。\n- Feature 頁：Rule 01a2b288-001c-752a-bc23-47ca29400972、01a2b288-001c-7530-98e9-9d89188bf1d5，和 Scenario「沒有 Scenario 的 Feature」「Feature 頁的內容和分頁」「名詞和 Lifecycle 和情境有沒有關」「作者模式的頁首摘要」。只多了一組操作和三種引用的地方，Lifecycle 和情境的算法不變。\n- 追溯矩陣：Scenario「追溯矩陣的列和欄」「矩陣和覆蓋一致」。欄沒有變，只寫明 Flow 不算 UI 需求覆蓋。\n- Scenario「公式的例子取第一列」：只有一個 Scenario，照 ID 取還是它。\n- Scenario「指定決策表的例子」和 Scenario「改 Feature 的哪個部分讓引用方受影響」原本的列：算不算修改沒有變，只多說差異怎麼列。\n- Gherkin 匯出：Scenario「引用多行的 Story 讓匯出拒絕」「不支援的語言代碼」。兩條 Rule 只多了錨點和 Predicate。\n- Story 01a28413-c7dd-72a6-9de4-6ff81a894d1b：兩個 Feature 的 summary 各多一句。",
+  "createdAt": "2026-12-26T16:13:07.949Z",
+  "format": 1,
+  "id": "01a2b320-99ee-724d-b4dd-fc124e33dd9a",
+  "kind": "comment",
+  "mentions": [
+    {
+      "name": "PM",
+      "roleId": "01a27eac-ea09-75a2-86ee-920043d5f13f"
+    }
+  ],
+  "position": 0,
+  "seen": {
+    "anchor": null,
+    "branch": null,
+    "changeSetId": "01a2b30b-0a8c-77b7-a155-efa285d9dbe7",
+    "commit": "54a9b87cf725451c53e6de3c8be2c97798d66c6e",
+    "digest": null,
+    "writeSequence": 3
+  },
+  "thread": "01a2b320-99ed-7796-96f3-b63d3222afed"
+}
