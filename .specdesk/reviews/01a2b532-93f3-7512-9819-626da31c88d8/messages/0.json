@@ -1,0 +1,24 @@
+{
+  "author": {
+    "accountId": "01a27ed4-afc0-74fa-ba42-9c1c8ad630b3",
+    "agent": false,
+    "displayName": "Claude",
+    "tokenName": null,
+    "via": ""
+  },
+  "body": "擋 merge：pin 的數量應該只算還開著的串。\n\nD449 第 (3) 點寫：「數量只算這個變更集的開著的串」。敘述、公式 pinCount 和名詞 pagePins 都沒有看留言串的狀態。\n\n例子：「訂單上限」上有兩串在變更集一開的留言，一串已經 resolve。照 D449 是 1，公式算出 2。全部都 resolve 之後，pin 還是顯示 2，看的人會以為還有事要處理。\n\n要改：pagePins 加上狀態，只算還沒定案的（open 和 ready）；敘述補「還開著的」；補一列已經 resolve 的和一列 ready 的。",
+  "createdAt": "2026-12-27T01:52:00.499Z",
+  "format": 1,
+  "id": "01a2b532-93f3-7513-82ea-711ca44c770a",
+  "kind": "comment",
+  "position": 0,
+  "seen": {
+    "anchor": "present",
+    "branch": null,
+    "changeSetId": "01a2b52a-cbeb-7690-b3e0-40957fcd749d",
+    "commit": "b0fbe76c53b2d2b95683975d37b050a8686a10dd",
+    "digest": "sha256:9426cf3f443cbfa5b563fe1bd37a33b33a0e31778423aa6a2093e3e02adb2fb2",
+    "writeSequence": 2
+  },
+  "thread": "01a2b532-93f3-7512-9819-626da31c88d8"
+}

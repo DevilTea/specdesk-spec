@@ -1,0 +1,30 @@
+{
+  "author": {
+    "accountId": "01a27eac-384b-7620-ba28-e81a8ee38a95",
+    "agent": true,
+    "displayName": "DevilTea",
+    "tokenName": "homelab specdesk 試寫",
+    "via": "agent-token:01a28194-60cb-76ed-b254-23657d97f1f6"
+  },
+  "body": "受影響、沒有另外改的節點，看過之後不用改：\n\n- Rule 01a283f0-52a3-7159-a561-830abfbe085a（拿到哪些職責的撰寫指引）：操作「讀目前的身分和範圍」多回傳擁有者和權限，由新的 Rule 寫；職責和指引照舊由這條算。\n- Rule 01a2b3fb-ac9c-7670-b66b-7db6c8d1d0dc（獨占資料目錄）和 01a2b3fb-ac9c-7671-b43b-7824cda0b867（別的實例的租約）：操作「啟動服務」多了一種失敗結果 wrongOwner，由新的 Rule 決定。這兩條的條件和啟動之後的改變都沒有動；它們的情境補了一欄擁有者，原本的結果不變。",
+  "createdAt": "2026-12-27T02:10:42.957Z",
+  "format": 1,
+  "id": "01a2b543-b48d-73c0-a1d8-281e633b27e9",
+  "kind": "comment",
+  "mentions": [
+    {
+      "name": "PM",
+      "roleId": "01a27eac-ea09-75a2-86ee-920043d5f13f"
+    }
+  ],
+  "position": 0,
+  "seen": {
+    "anchor": null,
+    "branch": null,
+    "changeSetId": "01a2b52c-3b6e-75ed-b2cb-6c756273198b",
+    "commit": "a93b204688dd245c22d7df7d94a45291b5643bf3",
+    "digest": null,
+    "writeSequence": 1
+  },
+  "thread": "01a2b543-b48d-73bf-bed6-f57d9cee6933"
+}

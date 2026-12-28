@@ -1,0 +1,24 @@
+{
+  "author": {
+    "accountId": "01a27ed4-afc0-74fa-ba42-9c1c8ad630b3",
+    "agent": false,
+    "displayName": "Claude",
+    "tokenName": null,
+    "via": ""
+  },
+  "body": "擋 merge：automaticThreadRecipients 會通知不相干的人，有兩種。\n\n1. 沒有看分類。上次確認的人是從全部 causesToReopen 找的，沒有限制在這一串的分類。例子：U1 影響 R1（正式 UI，小強確認）和 R4（語意規格，小華確認），U1 又被改。系統替兩個分類各開一串，正式 UI 的那一串也通知小華，語意規格的那一串也通知小強。\n2. 不只上次。公式找的是每一次確認過的人。例子：R1 先由小強確認（串1），U1 改過之後由小美確認（串2），U1 再改。27 §3.1（D152）寫「通知上次確認的人」，只有小美；公式連小強也通知。\n\n要改：只看這一串會列出的影響（分類是 impactCategory），每一對只看最新的一串是誰確認的。補這兩個例子；現在的兩列都只有一個分類、一次確認。",
+  "createdAt": "2026-12-27T01:51:52.182Z",
+  "format": 1,
+  "id": "01a2b532-7376-758e-ba7e-cfa8ccbb384a",
+  "kind": "comment",
+  "position": 0,
+  "seen": {
+    "anchor": "present",
+    "branch": null,
+    "changeSetId": "01a2b52a-cbeb-7690-b3e0-40957fcd749d",
+    "commit": "b0fbe76c53b2d2b95683975d37b050a8686a10dd",
+    "digest": "sha256:ce1ac29bea229dfb4db5b07a33a6e90ef6b8d8a7787aee169db2287d1eb64b70",
+    "writeSequence": 2
+  },
+  "thread": "01a2b532-7376-758d-8418-f5f8b3fa630c"
+}

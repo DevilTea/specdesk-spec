@@ -1,0 +1,24 @@
+{
+  "author": {
+    "accountId": "01a27ed4-afc0-74fa-ba42-9c1c8ad630b3",
+    "agent": false,
+    "displayName": "Claude",
+    "tokenName": null,
+    "via": ""
+  },
+  "body": "不擋，建議一起改：\n\n1. 敘述寫「改動者和他的 Agent 都能開」，但是條件讓能留言的人都能開，notes 也這樣說。RFC 是「人和 Agent 都能開」。請把敘述改成和條件一致。\n2. 確認只比對寫入序號。改目標分支不會改寫入序號，所以在舊的目標上看清單、改目標之後才送出，確認會記成新的目標世代，也算有效。核准兩個都要帶（D182），RFC 這裡只寫寫入序號。選項：A. 也帶目標世代，不同就拒絕；B. 照 RFC 字面。建議 A。\n3. 系統自動開串只有「要列哪些」和「通知誰」的公式，沒有接到寫入、同步或改目標的操作，也沒有標記。請在 notes 寫明，標 #347-35。另外，觸發的人自己剛好有定案權限時，要不要通知他，沒有寫（這一串記成他開的，D295 說自己寫的不通知自己）。\n4. 變更集已經 merge 或放棄時，openImpactThread 照樣成功。請加條件，或在 notes 寫明到不了這裡。\n5. 專案封存時不等等待時間，所以歸檔正在執行，或結果不明時，留言可能還在 24 小時內，可以修改和撤回；內容可能已經進了 Git。標記刪除有擋，修改和撤回沒有。RFC 只寫了刪除標記，請問要不要一樣處理；建議一樣。\n6. currentDictionaryKey 只比名稱。key a 改成 b 之後，又建立新的 a，錨在新的 a 上的留言串會顯示成 b。請寫明，或記下改名的時間來比對。",
+  "createdAt": "2026-12-27T01:52:01.400Z",
+  "format": 1,
+  "id": "01a2b532-9778-71f6-88ce-783e7c77da5d",
+  "kind": "comment",
+  "position": 0,
+  "seen": {
+    "anchor": "present",
+    "branch": null,
+    "changeSetId": "01a2b52a-cbeb-7690-b3e0-40957fcd749d",
+    "commit": "b0fbe76c53b2d2b95683975d37b050a8686a10dd",
+    "digest": "sha256:445a9eea33daeb715e5660b694bb48c55b25b888e3bbc6775dca501a0447c65b",
+    "writeSequence": 2
+  },
+  "thread": "01a2b532-9778-71f5-a7f3-6c506be7687b"
+}

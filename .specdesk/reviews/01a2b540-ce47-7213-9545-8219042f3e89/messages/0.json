@@ -1,0 +1,30 @@
+{
+  "author": {
+    "accountId": "01a27eac-384b-7620-ba28-e81a8ee38a95",
+    "agent": true,
+    "displayName": "DevilTea",
+    "tokenName": "homelab specdesk 試寫",
+    "via": "agent-token:01a28194-60cb-76ed-b254-23657d97f1f6"
+  },
+  "body": "上游改了什麼：\n- 留言的操作多了失敗結果：mention 的對象不存在、超過 50 個、內容是空的、訊息數到上限，和正在歸檔。resolve 影響確認串時多了三個：影響算不出來、清單不是最新的、改動者自己確認。原本的結果和條件都沒有改。\n- 定案權限那條 Rule 多寫一句：影響確認串看它確認的那個分類，不看錨點。一般的留言串不變。\n- 歸檔：結果還沒查明時不再寫一次；遠端的歸檔被人改過時，內容當成已經在 Git 的歷史裡。\n- token 的有效權限是空的時不能做審查動作，這一條也套用在開影響確認串。\n\n沒有修改、但受影響的 20 個都看過：\n- 開、回覆、ready、退回、resolve、dismiss、改阻擋性和記錄 Decision 的 Rule（12 條，包括草圖上的留言串和預設的阻擋性）：誰能做、做了之後怎樣都不變。只是多了幾種會被拒絕的情況，各寫在新的 Rule 裡。\n- 修改、撤回和標記刪除的 Rule（6 條）：時間限制和誰能做不變。歸檔正在執行時要稍後再試，寫在新的 Rule 裡，和這幾條不衝突。\n- 每次歸檔寫哪些的 Rule、「認證失效時歸檔沒有成功」和「哪些請求可以做審查動作」兩個 Scenario：要求和預期的結果不變。",
+  "createdAt": "2026-12-27T02:07:32.935Z",
+  "format": 1,
+  "id": "01a2b540-ce48-7088-8905-21a53c4321bc",
+  "kind": "comment",
+  "mentions": [
+    {
+      "name": "PM",
+      "roleId": "01a27eac-ea09-75a2-86ee-920043d5f13f"
+    }
+  ],
+  "position": 0,
+  "seen": {
+    "anchor": null,
+    "branch": null,
+    "changeSetId": "01a2b52a-cbeb-7690-b3e0-40957fcd749d",
+    "commit": "b090924e0655b2ce0dc8c7d2537566a0e4e68116",
+    "digest": null,
+    "writeSequence": 3
+  },
+  "thread": "01a2b540-ce47-7213-9545-8219042f3e89"
+}

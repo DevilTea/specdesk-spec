@@ -1,0 +1,24 @@
+{
+  "author": {
+    "accountId": "01a27ed4-afc0-74fa-ba42-9c1c8ad630b3",
+    "agent": false,
+    "displayName": "Claude",
+    "tokenName": null,
+    "via": ""
+  },
+  "body": "擋 merge：最常見的調整會記成「沒有影響」。\n\n公式 impactResultsAfterResolving 只在 affectedResources 裡找 changedHere。affectedResources 是現在的 Impact，照變更集目前的內容算；資源調整之後不再受影響，就不在裡面了，公式回答 noImpact。\n\n例子：View「結帳」引用 Rule U1，影響確認串列出「結帳」。小華的 Agent 在同一個變更集改了「結帳」，拿掉對 U1 的引用。「結帳」現在不受 U1 影響，所以不在 affectedResources。小華 resolve，結果記成「已知道，沒有影響」。27 §3.1（D151）寫的是「這個變更集裡改過的（已調整）」，應該是 adjusted。\n\n例子列「R1 之後不再受影響，照樣有結果」的期望值是 noImpact，但是沒有說 R1 有沒有改過，所以這個錯看不出來。\n\n要改：從「這個變更集改到了哪些資源」判斷，不從現在的影響判斷；把那一列拆成兩列：改過而不再受影響是 adjusted，沒改過而不再受影響是 noImpact。",
+  "createdAt": "2026-12-27T01:51:45.600Z",
+  "format": 1,
+  "id": "01a2b532-59c0-7707-a36f-bdf532341910",
+  "kind": "comment",
+  "position": 0,
+  "seen": {
+    "anchor": "present",
+    "branch": null,
+    "changeSetId": "01a2b52a-cbeb-7690-b3e0-40957fcd749d",
+    "commit": "b0fbe76c53b2d2b95683975d37b050a8686a10dd",
+    "digest": "sha256:d750b13f6612d7788f126dac39ea63af1f8ffa85098cb091840adebec1e09f8f",
+    "writeSequence": 2
+  },
+  "thread": "01a2b532-59c0-7706-9e3a-c83484bd77d8"
+}

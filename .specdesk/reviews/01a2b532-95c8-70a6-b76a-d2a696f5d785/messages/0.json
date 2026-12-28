@@ -1,0 +1,24 @@
+{
+  "author": {
+    "accountId": "01a27ed4-afc0-74fa-ba42-9c1c8ad630b3",
+    "agent": false,
+    "displayName": "Claude",
+    "tokenName": null,
+    "via": ""
+  },
+  "body": "擋 merge：已經落地、之後遠端檔案又被改掉的情況，規格會說「沒有歸檔成功」並清掉內容。\n\n27 §4 第 6 點〔推得：D75、D292、D297〕寫：這種留言串照 D290 退回（existing_differs）留在資料庫，之後的刪除標記只隱藏；已經出現在遠端歷史裡的內容算已歸檔，不清內容，回應提醒輪換機密。這一條原本列在 Feature 01a2b323-1e31-7282-9c47-5875533aa3b0 的「沒有寫的」，這次從 notes 拿掉了，但是沒有寫。\n\n例子：歸檔的 push 其實成功了，但是連線斷了；有人接著直接改了那個歸檔檔案；這段時間裡管理者標記刪除了 m1（誤貼的 token）。名詞 remoteHoldsArchive 要「內容也相同」，所以是 false，結果是 notLanded：m1 的內容清掉，敘述還說「之後不會寫進 Git」。實際上 token 已經在 Git 的歷史裡，沒有人被提醒要輪換。\n\n同樣，closedThreads 的 problem 是 existingDiffers 時，標記刪除照 Rule 01a2b323-1e32-739b-8333-590378531341 也會清掉內容，照 RFC 只能隱藏。\n\n要改：把「遠端有這串的歸檔，但是內容不同」和「遠端沒有」分開；前者只隱藏，並提醒輪換機密。「提醒輪換機密」整份規格都還沒有寫，請一起補。",
+  "createdAt": "2026-12-27T01:52:00.968Z",
+  "format": 1,
+  "id": "01a2b532-95c8-70a7-b7b1-ced943dd76e3",
+  "kind": "comment",
+  "position": 0,
+  "seen": {
+    "anchor": "present",
+    "branch": null,
+    "changeSetId": "01a2b52a-cbeb-7690-b3e0-40957fcd749d",
+    "commit": "b0fbe76c53b2d2b95683975d37b050a8686a10dd",
+    "digest": "sha256:be3115eb902b41f5f586c847b844ee388c942b48bebf0e2fb18072e98811be0a",
+    "writeSequence": 2
+  },
+  "thread": "01a2b532-95c8-70a6-b76a-d2a696f5d785"
+}
