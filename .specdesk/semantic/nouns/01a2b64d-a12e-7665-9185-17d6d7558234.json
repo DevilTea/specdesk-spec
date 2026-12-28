@@ -1,0 +1,39 @@
+{
+  "definition": [
+    {
+      "text": "實際上是誰在哪個內部 commit 寫了哪個分類。服務看不到這份資料，只用來檢查補齊的結果。"
+    }
+  ],
+  "id": "01a2b64d-a12e-7665-9185-17d6d7558234",
+  "key": "writtenWithoutDatabase",
+  "title": "資料庫不知道的每一次寫入",
+  "type": {
+    "fields": [
+      {
+        "id": "01a2b64d-a2d0-7313-883b-4a245e43b44b",
+        "key": "commit",
+        "title": "commit",
+        "type": {
+          "type": "text"
+        }
+      },
+      {
+        "id": "01a2b64d-a2d0-7314-9bb5-f34c9c710505",
+        "key": "account",
+        "title": "寫的人",
+        "type": {
+          "type": "text"
+        }
+      },
+      {
+        "id": "01a2b64d-a2d0-7315-9af6-3701930ff5b1",
+        "key": "category",
+        "title": "寫到的分類",
+        "type": {
+          "noun": "01a2b1fd-d11b-730a-8fbf-ae36529d674f"
+        }
+      }
+    ],
+    "type": "list"
+  }
+}

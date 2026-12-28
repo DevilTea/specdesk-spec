@@ -1,0 +1,111 @@
+{
+  "demonstrates": [
+    "01a2b64d-a12e-7682-a991-6cf67c922c82"
+  ],
+  "examples": {
+    "expects": [
+      {
+        "id": "01a2b64e-56eb-7523-8004-4999cb8fc775",
+        "source": {
+          "predicate": "01a2b64e-0741-70ed-9be0-279029525c7a"
+        }
+      },
+      {
+        "id": "01a2b64e-56eb-7524-ace3-3852d854c97e",
+        "source": {
+          "formula": "01a2b64e-0741-70ec-83e7-f39e6e25b70a"
+        }
+      }
+    ],
+    "inputs": [
+      {
+        "id": "01a2b64e-56eb-7522-8721-dad5ff688b27",
+        "source": {
+          "noun": "01a2b64d-a12e-7681-8ae9-7df0e81937db"
+        }
+      }
+    ],
+    "rows": [
+      {
+        "expect": {
+          "01a2b64e-56eb-7523-8004-4999cb8fc775": true,
+          "01a2b64e-56eb-7524-ace3-3852d854c97e": "24"
+        },
+        "id": "01a2b64e-56eb-7525-be3f-0eae9c30490e",
+        "source": "requirement",
+        "title": "照範例",
+        "values": {
+          "01a2b64e-56eb-7522-8721-dad5ff688b27": "30"
+        }
+      },
+      {
+        "expect": {
+          "01a2b64e-56eb-7523-8004-4999cb8fc775": false,
+          "01a2b64e-56eb-7524-ace3-3852d854c97e": "24"
+        },
+        "id": "01a2b64e-56eb-7526-9d40-08ebd1b90cb3",
+        "source": "derived",
+        "title": "少一秒",
+        "values": {
+          "01a2b64e-56eb-7522-8721-dad5ff688b27": "29"
+        }
+      },
+      {
+        "expect": {
+          "01a2b64e-56eb-7523-8004-4999cb8fc775": false,
+          "01a2b64e-56eb-7524-ace3-3852d854c97e": "24"
+        },
+        "id": "01a2b64e-56eb-7527-9b07-21a858a7ee15",
+        "source": "derived",
+        "title": "Docker 預設的 10 秒",
+        "values": {
+          "01a2b64e-56eb-7522-8721-dad5ff688b27": "10"
+        }
+      }
+    ]
+  },
+  "given": [
+    {
+      "text": [
+        {
+          "text": "部署的設定寫了停止的寬限時間 "
+        },
+        {
+          "value": "01a2b64e-56eb-7522-8721-dad5ff688b27"
+        },
+        {
+          "text": " 秒"
+        }
+      ]
+    }
+  ],
+  "id": "01a2b64d-a12e-7683-804f-d6c4fc1255b6",
+  "then": [
+    {
+      "text": [
+        {
+          "text": "時間夠是 "
+        },
+        {
+          "value": "01a2b64e-56eb-7523-8004-4999cb8fc775"
+        }
+      ]
+    }
+  ],
+  "title": "寬限時間夠不夠",
+  "when": [
+    {
+      "text": [
+        {
+          "text": "看服務最多要 "
+        },
+        {
+          "value": "01a2b64e-56eb-7524-ace3-3852d854c97e"
+        },
+        {
+          "text": " 秒"
+        }
+      ]
+    }
+  ]
+}

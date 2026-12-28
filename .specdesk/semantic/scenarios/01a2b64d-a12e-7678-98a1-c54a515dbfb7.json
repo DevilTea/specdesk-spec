@@ -1,0 +1,147 @@
+{
+  "demonstrates": [
+    "01a2b64d-a12e-7677-85e1-a62e42d9596b"
+  ],
+  "examples": {
+    "expects": [
+      {
+        "id": "01a2b64e-56ea-77bd-84cf-85ce4ba10c65",
+        "source": {
+          "output": "01a2b64e-0773-7720-b76d-ced6d4df5ee1"
+        }
+      },
+      {
+        "id": "01a2b64e-56ea-77be-bcdc-e00d0950dada",
+        "source": {
+          "output": "01a2b64e-0773-7721-9edd-f5981a636f47"
+        }
+      }
+    ],
+    "inputs": [
+      {
+        "id": "01a2b64e-56ea-77bc-a7fb-0529c9d180fa",
+        "source": {
+          "noun": "01a2b64d-a12e-7676-b64a-c7dbe8c36216"
+        }
+      }
+    ],
+    "rows": [
+      {
+        "expect": {
+          "01a2b64e-56ea-77bd-84cf-85ce4ba10c65": true,
+          "01a2b64e-56ea-77be-bcdc-e00d0950dada": "5"
+        },
+        "id": "01a2b64e-56ea-77bf-b937-67f0c76b9af9",
+        "source": "requirement",
+        "title": "merge 佇列一直沒有輪到",
+        "values": {
+          "01a2b64e-56ea-77bc-a7fb-0529c9d180fa": "01a2b64d-a2ed-723b-9f25-e02898a1cc4b"
+        }
+      },
+      {
+        "expect": {
+          "01a2b64e-56ea-77bd-84cf-85ce4ba10c65": true,
+          "01a2b64e-56ea-77be-bcdc-e00d0950dada": "5"
+        },
+        "id": "01a2b64e-56ea-77c0-aceb-9f75c5e9120e",
+        "source": "requirement",
+        "title": "Git 主機很慢，merge 等 fetch",
+        "values": {
+          "01a2b64e-56ea-77bc-a7fb-0529c9d180fa": "01a2b64d-a2ed-723c-b6c1-43cd9c3a9fa3"
+        }
+      },
+      {
+        "expect": {
+          "01a2b64e-56ea-77bd-84cf-85ce4ba10c65": true,
+          "01a2b64e-56ea-77be-bcdc-e00d0950dada": "2"
+        },
+        "id": "01a2b64e-56ea-77c1-b7fb-ca31a8d0954e",
+        "source": "requirement",
+        "title": "認出已經 merge 的變更集卡住",
+        "values": {
+          "01a2b64e-56ea-77bc-a7fb-0529c9d180fa": "01a2b64d-a2ed-723d-81e4-cf82cccc3a81"
+        }
+      },
+      {
+        "expect": {
+          "01a2b64e-56ea-77bd-84cf-85ce4ba10c65": true,
+          "01a2b64e-56ea-77be-bcdc-e00d0950dada": "10"
+        },
+        "id": "01a2b64e-56ea-77c2-bde4-79edf24be4e2",
+        "source": "requirement",
+        "title": "一次 fetch 沒有結束",
+        "values": {
+          "01a2b64e-56ea-77bc-a7fb-0529c9d180fa": "01a2b64d-a2ed-723e-a2a2-3fe7c543d615"
+        }
+      },
+      {
+        "expect": {
+          "01a2b64e-56ea-77bd-84cf-85ce4ba10c65": true,
+          "01a2b64e-56ea-77be-bcdc-e00d0950dada": "10"
+        },
+        "id": "01a2b64e-56ea-77c3-9930-8866ddd6de44",
+        "source": "requirement",
+        "title": "同步很多變更集",
+        "values": {
+          "01a2b64e-56ea-77bc-a7fb-0529c9d180fa": "01a2b64d-a2ed-723f-8a8e-e9dcd0c6dfb7"
+        }
+      },
+      {
+        "expect": {
+          "01a2b64e-56ea-77bd-84cf-85ce4ba10c65": false,
+          "01a2b64e-56ea-77be-bcdc-e00d0950dada": "0"
+        },
+        "id": "01a2b64e-56ea-77c4-91a8-fa7efbd5955a",
+        "source": "requirement",
+        "title": "封存時 fetch 還在做",
+        "values": {
+          "01a2b64e-56ea-77bc-a7fb-0529c9d180fa": "01a2b64d-a2ed-7240-9c56-3a41c20b9dcb"
+        }
+      }
+    ]
+  },
+  "given": [
+    {
+      "text": [
+        {
+          "text": "一個專案正在用"
+        }
+      ]
+    }
+  ],
+  "id": "01a2b64d-a12e-7678-98a1-c54a515dbfb7",
+  "then": [
+    {
+      "text": [
+        {
+          "text": "有上限是 "
+        },
+        {
+          "value": "01a2b64e-56ea-77bd-84cf-85ce4ba10c65"
+        },
+        {
+          "text": "，最多等 "
+        },
+        {
+          "value": "01a2b64e-56ea-77be-bcdc-e00d0950dada"
+        },
+        {
+          "text": " 分鐘"
+        }
+      ]
+    }
+  ],
+  "title": "最多等多久",
+  "when": [
+    {
+      "text": [
+        {
+          "text": "要等的是 "
+        },
+        {
+          "value": "01a2b64e-56ea-77bc-a7fb-0529c9d180fa"
+        }
+      ]
+    }
+  ]
+}

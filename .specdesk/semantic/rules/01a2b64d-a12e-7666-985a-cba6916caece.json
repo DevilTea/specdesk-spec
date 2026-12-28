@@ -1,0 +1,722 @@
+{
+  "constrains": [
+    "01a2b1fd-d11b-733a-9f9b-e083d3871823",
+    "01a2b2e0-6cc6-7157-9d89-12b853f8594d",
+    "01a2b64d-a12e-7663-a7fd-9aaf74d93f3f"
+  ],
+  "expression": {
+    "formulas": {
+      "01a2b64e-0741-70e1-8e0a-38b222f9eae0": {
+        "expression": {
+          "as": "c",
+          "list": "01a2b1fd-d11b-7316-9f27-34d61d62ecce",
+          "of": {
+            "record": {
+              "01a2b64e-0744-75c6-9bfe-60f2f32c9eb4": {
+                "field": "01a2b1fd-d682-75c7-a58a-931229a53a14",
+                "of": "c"
+              }
+            }
+          },
+          "op": "collect",
+          "where": {
+            "args": [
+              {
+                "args": [
+                  {
+                    "noun": "01a2b1fd-d11b-7318-8881-d2b808ac022c"
+                  },
+                  {
+                    "literal": {
+                      "type": "boolean",
+                      "value": false
+                    }
+                  }
+                ],
+                "op": "eq"
+              },
+              {
+                "args": [
+                  {
+                    "noun": "01a2b1cc-9914-71fa-9704-69e0e22ae658"
+                  }
+                ],
+                "op": "isPresent"
+              },
+              {
+                "as": "w",
+                "holds": {
+                  "args": [
+                    {
+                      "args": [
+                        {
+                          "field": "01a2b1fd-d681-7098-ba4a-c1a394c5d2b7",
+                          "of": "w"
+                        },
+                        {
+                          "args": [
+                            {
+                              "noun": "01a2b1cc-9914-71fa-9704-69e0e22ae658"
+                            },
+                            {
+                              "literal": {
+                                "type": "text",
+                                "value": ""
+                              }
+                            }
+                          ],
+                          "op": "coalesce"
+                        }
+                      ],
+                      "op": "eq"
+                    },
+                    {
+                      "args": [
+                        {
+                          "args": [
+                            {
+                              "args": [
+                                {
+                                  "field": "01a2b240-a2b7-737b-9d85-180bdddf4666",
+                                  "of": "w"
+                                }
+                              ],
+                              "op": "isPresent"
+                            },
+                            {
+                              "args": [
+                                {
+                                  "args": [
+                                    {
+                                      "field": "01a2b240-a2b7-737b-9d85-180bdddf4666",
+                                      "of": "w"
+                                    },
+                                    {
+                                      "literal": {
+                                        "type": "boolean",
+                                        "value": false
+                                      }
+                                    }
+                                  ],
+                                  "op": "coalesce"
+                                },
+                                {
+                                  "literal": {
+                                    "type": "boolean",
+                                    "value": true
+                                  }
+                                }
+                              ],
+                              "op": "eq"
+                            }
+                          ],
+                          "op": "all"
+                        },
+                        {
+                          "args": [
+                            {
+                              "args": [
+                                {
+                                  "field": "01a2b1fd-d681-7099-9a95-a20b8a9f38da",
+                                  "of": "w"
+                                }
+                              ],
+                              "op": "isPresent"
+                            },
+                            {
+                              "args": [
+                                {
+                                  "field": "01a2b1fd-d681-7099-9a95-a20b8a9f38da",
+                                  "of": "w"
+                                },
+                                {
+                                  "field": "01a2b1fd-d682-75c7-a58a-931229a53a14",
+                                  "of": "c"
+                                }
+                              ],
+                              "op": "eq"
+                            }
+                          ],
+                          "op": "all"
+                        }
+                      ],
+                      "op": "any"
+                    }
+                  ],
+                  "op": "all"
+                },
+                "list": {
+                  "formula": "01a2b64e-0741-70db-93c8-98c71f235b50"
+                },
+                "op": "exists"
+              }
+            ],
+            "op": "all"
+          }
+        },
+        "key": "ownCategoriesAfterCatchUp",
+        "title": "補齊之後，這個人不能核准的分類",
+        "type": {
+          "fields": [
+            {
+              "id": "01a2b64e-0744-75c6-9bfe-60f2f32c9eb4",
+              "key": "category",
+              "title": "分類",
+              "type": {
+                "noun": "01a2b1fd-d11b-730a-8fbf-ae36529d674f"
+              }
+            }
+          ],
+          "type": "list"
+        }
+      },
+      "01a2b64e-0741-70e2-aa78-4c9a82748b5c": {
+        "expression": {
+          "as": "c",
+          "list": "01a2b1fd-d11b-7316-9f27-34d61d62ecce",
+          "of": {
+            "record": {
+              "01a2b64e-0744-75c7-a8b4-83862be7467b": {
+                "field": "01a2b1fd-d682-75c7-a58a-931229a53a14",
+                "of": "c"
+              }
+            }
+          },
+          "op": "collect",
+          "where": {
+            "args": [
+              {
+                "args": [
+                  {
+                    "noun": "01a2b1fd-d11b-7318-8881-d2b808ac022c"
+                  },
+                  {
+                    "literal": {
+                      "type": "boolean",
+                      "value": false
+                    }
+                  }
+                ],
+                "op": "eq"
+              },
+              {
+                "args": [
+                  {
+                    "noun": "01a2b1cc-9914-71fa-9704-69e0e22ae658"
+                  }
+                ],
+                "op": "isPresent"
+              },
+              {
+                "as": "w",
+                "holds": {
+                  "args": [
+                    {
+                      "args": [
+                        {
+                          "field": "01a2b1fd-d681-7098-ba4a-c1a394c5d2b7",
+                          "of": "w"
+                        },
+                        {
+                          "args": [
+                            {
+                              "noun": "01a2b1cc-9914-71fa-9704-69e0e22ae658"
+                            },
+                            {
+                              "literal": {
+                                "type": "text",
+                                "value": ""
+                              }
+                            }
+                          ],
+                          "op": "coalesce"
+                        }
+                      ],
+                      "op": "eq"
+                    },
+                    {
+                      "args": [
+                        {
+                          "args": [
+                            {
+                              "args": [
+                                {
+                                  "field": "01a2b240-a2b7-737b-9d85-180bdddf4666",
+                                  "of": "w"
+                                }
+                              ],
+                              "op": "isPresent"
+                            },
+                            {
+                              "args": [
+                                {
+                                  "args": [
+                                    {
+                                      "field": "01a2b240-a2b7-737b-9d85-180bdddf4666",
+                                      "of": "w"
+                                    },
+                                    {
+                                      "literal": {
+                                        "type": "boolean",
+                                        "value": false
+                                      }
+                                    }
+                                  ],
+                                  "op": "coalesce"
+                                },
+                                {
+                                  "literal": {
+                                    "type": "boolean",
+                                    "value": true
+                                  }
+                                }
+                              ],
+                              "op": "eq"
+                            }
+                          ],
+                          "op": "all"
+                        },
+                        {
+                          "args": [
+                            {
+                              "args": [
+                                {
+                                  "field": "01a2b1fd-d681-7099-9a95-a20b8a9f38da",
+                                  "of": "w"
+                                }
+                              ],
+                              "op": "isPresent"
+                            },
+                            {
+                              "args": [
+                                {
+                                  "field": "01a2b1fd-d681-7099-9a95-a20b8a9f38da",
+                                  "of": "w"
+                                },
+                                {
+                                  "field": "01a2b1fd-d682-75c7-a58a-931229a53a14",
+                                  "of": "c"
+                                }
+                              ],
+                              "op": "eq"
+                            }
+                          ],
+                          "op": "all"
+                        }
+                      ],
+                      "op": "any"
+                    }
+                  ],
+                  "op": "all"
+                },
+                "list": {
+                  "formula": "01a2b2e4-1099-77f8-beb6-ae43dda9bb71"
+                },
+                "op": "exists"
+              }
+            ],
+            "op": "all"
+          }
+        },
+        "key": "ownCategoriesAfterRebuild",
+        "title": "重建之後，這個人不能核准的分類",
+        "type": {
+          "fields": [
+            {
+              "id": "01a2b64e-0744-75c7-a8b4-83862be7467b",
+              "key": "category",
+              "title": "分類",
+              "type": {
+                "noun": "01a2b1fd-d11b-730a-8fbf-ae36529d674f"
+              }
+            }
+          ],
+          "type": "list"
+        }
+      }
+    },
+    "predicates": {
+      "01a2b64e-0741-70e3-9560-523dc6b138f9": {
+        "key": "gitTellsTheTruth",
+        "predicate": {
+          "as": "r",
+          "holds": {
+            "as": "c",
+            "holds": {
+              "args": [
+                {
+                  "args": [
+                    {
+                      "field": "01a2b64d-a2cd-763d-be69-4f01641985d3",
+                      "of": "c"
+                    },
+                    {
+                      "field": "01a2b64d-a2d0-7313-883b-4a245e43b44b",
+                      "of": "r"
+                    }
+                  ],
+                  "op": "eq"
+                },
+                {
+                  "args": [
+                    {
+                      "field": "01a2b64d-a2cd-763f-81c5-5f2ee670a865",
+                      "of": "c"
+                    },
+                    {
+                      "literal": {
+                        "type": "boolean",
+                        "value": false
+                      }
+                    }
+                  ],
+                  "op": "eq"
+                },
+                {
+                  "args": [
+                    {
+                      "args": [
+                        {
+                          "args": [
+                            {
+                              "args": [
+                                {
+                                  "field": "01a2b64d-a2cd-763e-a534-ff740983942a",
+                                  "of": "c"
+                                },
+                                {
+                                  "literal": {
+                                    "type": "integer",
+                                    "value": "5000"
+                                  }
+                                }
+                              ],
+                              "op": "lte"
+                            },
+                            {
+                              "as": "l",
+                              "holds": {
+                                "args": [
+                                  {
+                                    "field": "01a2b64d-a2cd-7641-a093-6a55c8da4069",
+                                    "of": "l"
+                                  },
+                                  {
+                                    "field": "01a2b64d-a2cd-763d-be69-4f01641985d3",
+                                    "of": "c"
+                                  }
+                                ],
+                                "op": "eq"
+                              },
+                              "list": "01a2b64d-a12e-7660-9126-c1516323fca3",
+                              "op": "exists"
+                            }
+                          ],
+                          "op": "all"
+                        }
+                      ],
+                      "op": "not"
+                    },
+                    {
+                      "as": "l",
+                      "holds": {
+                        "args": [
+                          {
+                            "args": [
+                              {
+                                "field": "01a2b64d-a2cd-7641-a093-6a55c8da4069",
+                                "of": "l"
+                              },
+                              {
+                                "field": "01a2b64d-a2d0-7313-883b-4a245e43b44b",
+                                "of": "r"
+                              }
+                            ],
+                            "op": "eq"
+                          },
+                          {
+                            "args": [
+                              {
+                                "field": "01a2b64d-a2cd-7642-b320-6427be526e17",
+                                "of": "l"
+                              },
+                              {
+                                "field": "01a2b64d-a2d0-7314-9bb5-f34c9c710505",
+                                "of": "r"
+                              }
+                            ],
+                            "op": "eq"
+                          },
+                          {
+                            "args": [
+                              {
+                                "args": [
+                                  {
+                                    "args": [
+                                      {
+                                        "field": "01a2b64d-a2cd-7644-80fb-c7493b955fd5",
+                                        "of": "l"
+                                      }
+                                    ],
+                                    "op": "isPresent"
+                                  },
+                                  {
+                                    "args": [
+                                      {
+                                        "args": [
+                                          {
+                                            "field": "01a2b64d-a2cd-7644-80fb-c7493b955fd5",
+                                            "of": "l"
+                                          },
+                                          {
+                                            "literal": {
+                                              "type": "boolean",
+                                              "value": false
+                                            }
+                                          }
+                                        ],
+                                        "op": "coalesce"
+                                      },
+                                      {
+                                        "literal": {
+                                          "type": "boolean",
+                                          "value": true
+                                        }
+                                      }
+                                    ],
+                                    "op": "eq"
+                                  }
+                                ],
+                                "op": "all"
+                              },
+                              {
+                                "args": [
+                                  {
+                                    "args": [
+                                      {
+                                        "field": "01a2b64d-a2cd-7643-a39e-cf797feab00d",
+                                        "of": "l"
+                                      }
+                                    ],
+                                    "op": "isPresent"
+                                  },
+                                  {
+                                    "args": [
+                                      {
+                                        "field": "01a2b64d-a2cd-7643-a39e-cf797feab00d",
+                                        "of": "l"
+                                      },
+                                      {
+                                        "field": "01a2b64d-a2d0-7315-9af6-3701930ff5b1",
+                                        "of": "r"
+                                      }
+                                    ],
+                                    "op": "eq"
+                                  }
+                                ],
+                                "op": "all"
+                              }
+                            ],
+                            "op": "any"
+                          }
+                        ],
+                        "op": "all"
+                      },
+                      "list": "01a2b64d-a12e-7660-9126-c1516323fca3",
+                      "op": "exists"
+                    }
+                  ],
+                  "op": "any"
+                },
+                {
+                  "args": [
+                    {
+                      "args": [
+                        {
+                          "field": "01a2b64d-a2cd-7640-bf1b-a8a5fce506be",
+                          "of": "c"
+                        },
+                        {
+                          "literal": {
+                            "type": "boolean",
+                            "value": false
+                          }
+                        }
+                      ],
+                      "op": "eq"
+                    },
+                    {
+                      "as": "b",
+                      "holds": {
+                        "args": [
+                          {
+                            "field": "01a2b26c-f81c-7775-9e59-bf980eaa18d6",
+                            "of": "b"
+                          },
+                          {
+                            "field": "01a2b64d-a2d0-7314-9bb5-f34c9c710505",
+                            "of": "r"
+                          }
+                        ],
+                        "op": "eq"
+                      },
+                      "list": "01a2b26c-f811-70d3-ac67-eaae751ad292",
+                      "op": "exists"
+                    }
+                  ],
+                  "op": "any"
+                }
+              ],
+              "op": "all"
+            },
+            "list": "01a2b64d-a12e-765f-8a0d-bbc5475566a9",
+            "op": "exists"
+          },
+          "list": "01a2b64d-a12e-7665-9185-17d6d7558234",
+          "op": "forall"
+        },
+        "title": "commit 和備份寫的寫入者是真的"
+      },
+      "01a2b64e-0741-70e4-bd96-4219c13b8bcb": {
+        "key": "everyWriterCounts",
+        "predicate": {
+          "as": "r",
+          "holds": {
+            "as": "w",
+            "holds": {
+              "args": [
+                {
+                  "args": [
+                    {
+                      "field": "01a2b1fd-d681-7098-ba4a-c1a394c5d2b7",
+                      "of": "w"
+                    },
+                    {
+                      "field": "01a2b64d-a2d0-7314-9bb5-f34c9c710505",
+                      "of": "r"
+                    }
+                  ],
+                  "op": "eq"
+                },
+                {
+                  "args": [
+                    {
+                      "args": [
+                        {
+                          "args": [
+                            {
+                              "field": "01a2b240-a2b7-737b-9d85-180bdddf4666",
+                              "of": "w"
+                            }
+                          ],
+                          "op": "isPresent"
+                        },
+                        {
+                          "args": [
+                            {
+                              "args": [
+                                {
+                                  "field": "01a2b240-a2b7-737b-9d85-180bdddf4666",
+                                  "of": "w"
+                                },
+                                {
+                                  "literal": {
+                                    "type": "boolean",
+                                    "value": false
+                                  }
+                                }
+                              ],
+                              "op": "coalesce"
+                            },
+                            {
+                              "literal": {
+                                "type": "boolean",
+                                "value": true
+                              }
+                            }
+                          ],
+                          "op": "eq"
+                        }
+                      ],
+                      "op": "all"
+                    },
+                    {
+                      "args": [
+                        {
+                          "args": [
+                            {
+                              "field": "01a2b1fd-d681-7099-9a95-a20b8a9f38da",
+                              "of": "w"
+                            }
+                          ],
+                          "op": "isPresent"
+                        },
+                        {
+                          "args": [
+                            {
+                              "field": "01a2b1fd-d681-7099-9a95-a20b8a9f38da",
+                              "of": "w"
+                            },
+                            {
+                              "field": "01a2b64d-a2d0-7315-9af6-3701930ff5b1",
+                              "of": "r"
+                            }
+                          ],
+                          "op": "eq"
+                        }
+                      ],
+                      "op": "all"
+                    }
+                  ],
+                  "op": "any"
+                }
+              ],
+              "op": "all"
+            },
+            "list": {
+              "formula": "01a2b64e-0741-70db-93c8-98c71f235b50"
+            },
+            "op": "exists"
+          },
+          "list": "01a2b64d-a12e-7665-9185-17d6d7558234",
+          "op": "forall"
+        },
+        "title": "每一個寫的人都算那個分類的作者"
+      }
+    },
+    "properties": {
+      "01a2b64e-0741-70e0-a225-eb3416ca6dca": {
+        "assume": {
+          "args": [
+            {
+              "predicate": "01a2b64e-0741-70e3-9560-523dc6b138f9"
+            },
+            {
+              "args": [
+                {
+                  "predicate": "01a2b64e-0741-70df-8a13-55dcbcffc9dc"
+                }
+              ],
+              "op": "not"
+            }
+          ],
+          "op": "all"
+        },
+        "holds": {
+          "predicate": "01a2b64e-0741-70e4-bd96-4219c13b8bcb"
+        },
+        "key": "unmarkedMeansEveryWriterCounts",
+        "title": "沒有標明查不出時，沒有人能核准自己寫的"
+      }
+    }
+  },
+  "id": "01a2b64d-a12e-7666-985a-cba6916caece",
+  "notes": "出處：22 §1〔共識：D541、D543〕；D23、D178、D184。例外出處：D543 (3) 和代價 (3)，clone 壞掉的在 Rule 01a2b64d-a12e-766c-bab4-b23ea95f19e3。第二個例外裡，備份的寫入者照當時的資料庫寫，沒有查不出的那個人，所以「備份寫的是真的」這個前提不成立。性質 unmarkedMeansEveryWriterCounts 只抽樣，沒有證明：清單沒有長度上限。",
+  "parent": "01a2b240-a083-77d1-bf9d-0d790b60d7a3",
+  "rank": "aS",
+  "statement": [
+    {
+      "text": "設定成「核准人必須不是作者」時，資料庫還原或資料目錄遺失之後，補上的寫入者照樣不能核准自己寫過的分類；補的時候不知道分類的人，改到的分類都不能核准。本機的 clone 還在、commit 和備份寫的寫入者是真的，而且沒有標明「有寫入查不出是誰寫的」時，每一個寫的人都補得到。有兩個例外，寫的人可能可以核准自己寫的，也沒有標明：clone 也壞掉、內容從保留的工作目錄救回來；標明過一次之後同步或備份過，資料庫又還原一次。"
+    }
+  ]
+}

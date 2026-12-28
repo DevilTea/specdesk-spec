@@ -1,0 +1,677 @@
+{
+  "anchors": [
+    {
+      "kind": "condition",
+      "operationId": "01a2b64d-a12e-7662-9663-e8a5a8d94d9c",
+      "outcome": "01a2b64d-a2ce-7447-b219-2b06bb1bcd35",
+      "predicate": "01a2b64e-0741-70dc-afcb-4692e1859cdd"
+    },
+    {
+      "kind": "condition",
+      "operationId": "01a2b64d-a12e-7662-9663-e8a5a8d94d9c",
+      "outcome": "01a2b64d-a2ce-7448-86a3-700140ebee84",
+      "predicate": "01a2b1fd-db96-764e-9345-6a726ebafd8a"
+    },
+    {
+      "kind": "effect",
+      "operationId": "01a2b64d-a12e-7662-9663-e8a5a8d94d9c",
+      "outcome": "01a2b64d-a2ce-7449-9cb3-c7eae967aea7"
+    },
+    {
+      "kind": "invariant",
+      "operationId": "01a2b64d-a12e-7662-9663-e8a5a8d94d9c",
+      "outcome": "01a2b64d-a2ce-7449-9cb3-c7eae967aea7",
+      "predicate": "01a2b1fd-db96-7655-afea-2574c14063a6"
+    }
+  ],
+  "constrains": [
+    "01a2b1fd-d11b-733a-9f9b-e083d3871823",
+    "01a2b513-c86a-7355-9a79-f36dc950feaf"
+  ],
+  "expression": {
+    "effects": [
+      {
+        "outcome": "01a2b64d-a2ce-7449-9cb3-c7eae967aea7",
+        "set": {
+          "01a2b1fd-d11b-730b-9a55-426942ab5d32": {
+            "formula": "01a2b64e-0741-70db-93c8-98c71f235b50"
+          },
+          "01a2b1fd-d11b-7311-bb12-7645a01d71fb": {
+            "args": [
+              {
+                "args": [
+                  {
+                    "noun": "01a2b1fd-d11b-7311-bb12-7645a01d71fb"
+                  },
+                  {
+                    "condition": {
+                      "args": [
+                        {
+                          "noun": "01a2b64d-a12e-7661-8f13-b5af94d2e7a7"
+                        }
+                      ],
+                      "op": "isPresent"
+                    },
+                    "else": {
+                      "literal": {
+                        "type": "integer",
+                        "value": "0"
+                      }
+                    },
+                    "op": "if",
+                    "then": {
+                      "follow": [
+                        "01a2b64d-a2ce-7445-af62-65243957828b"
+                      ],
+                      "noun": "01a2b64d-a12e-7661-8f13-b5af94d2e7a7"
+                    }
+                  }
+                ],
+                "op": "max"
+              },
+              {
+                "literal": {
+                  "type": "integer",
+                  "value": "1"
+                }
+              }
+            ],
+            "op": "add"
+          },
+          "01a2b1fd-d11b-7314-9705-77fcfd5ae17d": {
+            "edit": {
+              "remove": {
+                "as": "a",
+                "where": {
+                  "args": [
+                    {
+                      "field": "01a2b1fd-d681-70a0-b74c-39e9e22373de",
+                      "of": "a"
+                    }
+                  ],
+                  "op": "isPresent"
+                }
+              }
+            }
+          },
+          "01a2b405-afc2-7450-9363-5abdbf8497e4": {
+            "formula": "01a2b3f0-f0a0-76b7-87d1-37a24049660a"
+          }
+        }
+      }
+    ],
+    "formulas": {
+      "01a2b64e-0741-70db-93c8-98c71f235b50": {
+        "expression": {
+          "args": [
+            {
+              "as": "w",
+              "list": "01a2b1fd-d11b-730b-9a55-426942ab5d32",
+              "op": "collect"
+            },
+            {
+              "as": "l",
+              "list": "01a2b64d-a12e-7660-9126-c1516323fca3",
+              "of": {
+                "record": {
+                  "01a2b1fd-d681-7098-ba4a-c1a394c5d2b7": {
+                    "field": "01a2b64d-a2cd-7642-b320-6427be526e17",
+                    "of": "l"
+                  },
+                  "01a2b1fd-d681-7099-9a95-a20b8a9f38da": {
+                    "condition": {
+                      "args": [
+                        {
+                          "field": "01a2b64d-a2cd-7643-a39e-cf797feab00d",
+                          "of": "l"
+                        }
+                      ],
+                      "op": "isPresent"
+                    },
+                    "else": {
+                      "absent": true
+                    },
+                    "op": "if",
+                    "then": {
+                      "field": "01a2b64d-a2cd-7643-a39e-cf797feab00d",
+                      "of": "l"
+                    }
+                  },
+                  "01a2b240-a2b7-737b-9d85-180bdddf4666": {
+                    "condition": {
+                      "args": [
+                        {
+                          "field": "01a2b64d-a2cd-7644-80fb-c7493b955fd5",
+                          "of": "l"
+                        }
+                      ],
+                      "op": "isPresent"
+                    },
+                    "else": {
+                      "absent": true
+                    },
+                    "op": "if",
+                    "then": {
+                      "field": "01a2b64d-a2cd-7644-80fb-c7493b955fd5",
+                      "of": "l"
+                    }
+                  }
+                }
+              },
+              "op": "collect",
+              "where": {
+                "as": "c",
+                "holds": {
+                  "args": [
+                    {
+                      "args": [
+                        {
+                          "field": "01a2b64d-a2cd-763d-be69-4f01641985d3",
+                          "of": "c"
+                        },
+                        {
+                          "field": "01a2b64d-a2cd-7641-a093-6a55c8da4069",
+                          "of": "l"
+                        }
+                      ],
+                      "op": "eq"
+                    },
+                    {
+                      "args": [
+                        {
+                          "field": "01a2b64d-a2cd-763f-81c5-5f2ee670a865",
+                          "of": "c"
+                        },
+                        {
+                          "literal": {
+                            "type": "boolean",
+                            "value": false
+                          }
+                        }
+                      ],
+                      "op": "eq"
+                    },
+                    {
+                      "args": [
+                        {
+                          "field": "01a2b64d-a2cd-763e-a534-ff740983942a",
+                          "of": "c"
+                        },
+                        {
+                          "literal": {
+                            "type": "integer",
+                            "value": "5000"
+                          }
+                        }
+                      ],
+                      "op": "lte"
+                    }
+                  ],
+                  "op": "all"
+                },
+                "list": "01a2b64d-a12e-765f-8a0d-bbc5475566a9",
+                "op": "exists"
+              }
+            },
+            {
+              "as": "b",
+              "list": "01a2b26c-f811-70d3-ac67-eaae751ad292",
+              "of": {
+                "record": {
+                  "01a2b1fd-d681-7098-ba4a-c1a394c5d2b7": {
+                    "field": "01a2b26c-f81c-7775-9e59-bf980eaa18d6",
+                    "of": "b"
+                  },
+                  "01a2b240-a2b7-737b-9d85-180bdddf4666": {
+                    "literal": {
+                      "type": "boolean",
+                      "value": true
+                    }
+                  }
+                }
+              },
+              "op": "collect",
+              "where": {
+                "args": [
+                  {
+                    "args": [
+                      {
+                        "args": [
+                          {
+                            "noun": "01a2b64d-a12e-7661-8f13-b5af94d2e7a7"
+                          }
+                        ],
+                        "op": "isPresent"
+                      },
+                      {
+                        "args": [
+                          {
+                            "follow": [
+                              "01a2b64d-a2ce-7446-8e72-4df5c162d65b"
+                            ],
+                            "noun": "01a2b64d-a12e-7661-8f13-b5af94d2e7a7"
+                          },
+                          {
+                            "literal": {
+                              "type": "boolean",
+                              "value": false
+                            }
+                          }
+                        ],
+                        "op": "eq"
+                      },
+                      {
+                        "args": [
+                          {
+                            "args": [
+                              {
+                                "args": [
+                                  {
+                                    "noun": "01a2b240-a082-7518-9372-938b04c4c081"
+                                  }
+                                ],
+                                "op": "isPresent"
+                              }
+                            ],
+                            "op": "not"
+                          },
+                          {
+                            "args": [
+                              {
+                                "follow": [
+                                  "01a2b64d-a2ce-7444-b7b0-5d570d822393"
+                                ],
+                                "noun": "01a2b64d-a12e-7661-8f13-b5af94d2e7a7"
+                              },
+                              {
+                                "follow": [
+                                  "01a2b240-a2bb-72d5-9037-759714604019"
+                                ],
+                                "noun": "01a2b240-a082-7518-9372-938b04c4c081"
+                              }
+                            ],
+                            "op": "neq"
+                          }
+                        ],
+                        "op": "any"
+                      }
+                    ],
+                    "op": "all"
+                  },
+                  {
+                    "args": [
+                      {
+                        "as": "w",
+                        "holds": {
+                          "args": [
+                            {
+                              "args": [
+                                {
+                                  "field": "01a2b1fd-d681-7098-ba4a-c1a394c5d2b7",
+                                  "of": "w"
+                                },
+                                {
+                                  "field": "01a2b26c-f81c-7775-9e59-bf980eaa18d6",
+                                  "of": "b"
+                                }
+                              ],
+                              "op": "eq"
+                            },
+                            {
+                              "args": [
+                                {
+                                  "args": [
+                                    {
+                                      "field": "01a2b240-a2b7-737b-9d85-180bdddf4666",
+                                      "of": "w"
+                                    }
+                                  ],
+                                  "op": "isPresent"
+                                },
+                                {
+                                  "args": [
+                                    {
+                                      "field": "01a2b240-a2b7-737b-9d85-180bdddf4666",
+                                      "of": "w"
+                                    },
+                                    {
+                                      "literal": {
+                                        "type": "boolean",
+                                        "value": true
+                                      }
+                                    }
+                                  ],
+                                  "op": "eq"
+                                }
+                              ],
+                              "op": "all"
+                            }
+                          ],
+                          "op": "all"
+                        },
+                        "list": "01a2b1fd-d11b-730b-9a55-426942ab5d32",
+                        "op": "exists"
+                      }
+                    ],
+                    "op": "not"
+                  },
+                  {
+                    "args": [
+                      {
+                        "args": [
+                          {
+                            "as": "c",
+                            "holds": {
+                              "args": [
+                                {
+                                  "args": [
+                                    {
+                                      "field": "01a2b64d-a2cd-763f-81c5-5f2ee670a865",
+                                      "of": "c"
+                                    },
+                                    {
+                                      "literal": {
+                                        "type": "boolean",
+                                        "value": true
+                                      }
+                                    }
+                                  ],
+                                  "op": "eq"
+                                },
+                                {
+                                  "args": [
+                                    {
+                                      "args": [
+                                        {
+                                          "field": "01a2b64d-a2cd-763e-a534-ff740983942a",
+                                          "of": "c"
+                                        },
+                                        {
+                                          "literal": {
+                                            "type": "integer",
+                                            "value": "5000"
+                                          }
+                                        }
+                                      ],
+                                      "op": "lte"
+                                    },
+                                    {
+                                      "as": "l",
+                                      "holds": {
+                                        "args": [
+                                          {
+                                            "field": "01a2b64d-a2cd-7641-a093-6a55c8da4069",
+                                            "of": "l"
+                                          },
+                                          {
+                                            "field": "01a2b64d-a2cd-763d-be69-4f01641985d3",
+                                            "of": "c"
+                                          }
+                                        ],
+                                        "op": "eq"
+                                      },
+                                      "list": "01a2b64d-a12e-7660-9126-c1516323fca3",
+                                      "op": "exists"
+                                    }
+                                  ],
+                                  "op": "all"
+                                }
+                              ],
+                              "op": "any"
+                            },
+                            "list": "01a2b64d-a12e-765f-8a0d-bbc5475566a9",
+                            "op": "forall"
+                          },
+                          {
+                            "args": [
+                              {
+                                "as": "w",
+                                "holds": {
+                                  "args": [
+                                    {
+                                      "field": "01a2b1fd-d681-7098-ba4a-c1a394c5d2b7",
+                                      "of": "w"
+                                    },
+                                    {
+                                      "field": "01a2b26c-f81c-7775-9e59-bf980eaa18d6",
+                                      "of": "b"
+                                    }
+                                  ],
+                                  "op": "eq"
+                                },
+                                "list": "01a2b1fd-d11b-730b-9a55-426942ab5d32",
+                                "op": "exists"
+                              },
+                              {
+                                "as": "l",
+                                "holds": {
+                                  "args": [
+                                    {
+                                      "field": "01a2b64d-a2cd-7642-b320-6427be526e17",
+                                      "of": "l"
+                                    },
+                                    {
+                                      "field": "01a2b26c-f81c-7775-9e59-bf980eaa18d6",
+                                      "of": "b"
+                                    }
+                                  ],
+                                  "op": "eq"
+                                },
+                                "list": "01a2b64d-a12e-7660-9126-c1516323fca3",
+                                "op": "exists"
+                              }
+                            ],
+                            "op": "any"
+                          }
+                        ],
+                        "op": "all"
+                      }
+                    ],
+                    "op": "not"
+                  }
+                ],
+                "op": "all"
+              }
+            }
+          ],
+          "op": "concat"
+        },
+        "key": "writesAfterCatchUp",
+        "title": "補齊之後的寫入紀錄",
+        "type": {
+          "noun": "01a2b1fd-d11b-730b-9a55-426942ab5d32"
+        }
+      }
+    },
+    "predicates": {
+      "01a2b64e-0741-70dc-afcb-4692e1859cdd": {
+        "key": "localIsNewerAndUsed",
+        "predicate": {
+          "args": [
+            {
+              "args": [
+                {
+                  "noun": "01a2b513-c86a-7350-a143-b1829bf6052e"
+                },
+                {
+                  "literal": {
+                    "type": "enum",
+                    "value": "01a2b513-ca06-71d7-b1a7-68e4d3ca3a23"
+                  }
+                }
+              ],
+              "op": "eq"
+            },
+            {
+              "args": [
+                {
+                  "output": "01a2b648-2217-7467-8ad8-86ca900a0407"
+                },
+                {
+                  "literal": {
+                    "type": "enum",
+                    "value": "01a2b648-2217-7468-8283-665b295faaf4"
+                  }
+                }
+              ],
+              "op": "eq"
+            }
+          ],
+          "op": "all"
+        },
+        "title": "本機比資料庫新，而且照常使用本機的"
+      },
+      "01a2b64e-0741-70dd-a2ef-274a222bff29": {
+        "key": "everyCommitNamesItsWriters",
+        "predicate": {
+          "as": "c",
+          "holds": {
+            "args": [
+              {
+                "args": [
+                  {
+                    "field": "01a2b64d-a2cd-763f-81c5-5f2ee670a865",
+                    "of": "c"
+                  },
+                  {
+                    "literal": {
+                      "type": "boolean",
+                      "value": true
+                    }
+                  }
+                ],
+                "op": "eq"
+              },
+              {
+                "args": [
+                  {
+                    "args": [
+                      {
+                        "field": "01a2b64d-a2cd-763e-a534-ff740983942a",
+                        "of": "c"
+                      },
+                      {
+                        "literal": {
+                          "type": "integer",
+                          "value": "5000"
+                        }
+                      }
+                    ],
+                    "op": "lte"
+                  },
+                  {
+                    "as": "l",
+                    "holds": {
+                      "args": [
+                        {
+                          "field": "01a2b64d-a2cd-7641-a093-6a55c8da4069",
+                          "of": "l"
+                        },
+                        {
+                          "field": "01a2b64d-a2cd-763d-be69-4f01641985d3",
+                          "of": "c"
+                        }
+                      ],
+                      "op": "eq"
+                    },
+                    "list": "01a2b64d-a12e-7660-9126-c1516323fca3",
+                    "op": "exists"
+                  }
+                ],
+                "op": "all"
+              }
+            ],
+            "op": "any"
+          },
+          "list": "01a2b64d-a12e-765f-8a0d-bbc5475566a9",
+          "op": "forall"
+        },
+        "title": "資料庫不知道的 commit 都寫明了寫入者"
+      },
+      "01a2b64e-0741-70de-97fe-6ab265cec779": {
+        "key": "backupHasUnknownWrites",
+        "predicate": {
+          "args": [
+            {
+              "args": [
+                {
+                  "noun": "01a2b64d-a12e-7661-8f13-b5af94d2e7a7"
+                }
+              ],
+              "op": "isPresent"
+            },
+            {
+              "args": [
+                {
+                  "follow": [
+                    "01a2b64d-a2ce-7446-8e72-4df5c162d65b"
+                  ],
+                  "noun": "01a2b64d-a12e-7661-8f13-b5af94d2e7a7"
+                },
+                {
+                  "literal": {
+                    "type": "boolean",
+                    "value": false
+                  }
+                }
+              ],
+              "op": "eq"
+            },
+            {
+              "args": [
+                {
+                  "args": [
+                    {
+                      "args": [
+                        {
+                          "noun": "01a2b240-a082-7518-9372-938b04c4c081"
+                        }
+                      ],
+                      "op": "isPresent"
+                    }
+                  ],
+                  "op": "not"
+                },
+                {
+                  "args": [
+                    {
+                      "follow": [
+                        "01a2b64d-a2ce-7444-b7b0-5d570d822393"
+                      ],
+                      "noun": "01a2b64d-a12e-7661-8f13-b5af94d2e7a7"
+                    },
+                    {
+                      "follow": [
+                        "01a2b240-a2bb-72d5-9037-759714604019"
+                      ],
+                      "noun": "01a2b240-a082-7518-9372-938b04c4c081"
+                    }
+                  ],
+                  "op": "neq"
+                }
+              ],
+              "op": "any"
+            }
+          ],
+          "op": "all"
+        },
+        "title": "本機最後一個備份裡有資料庫不知道的寫入"
+      }
+    }
+  },
+  "id": "01a2b64d-a12e-7663-a7fd-9aaf74d93f3f",
+  "notes": "出處：23 §6「服務的資料目錄遺失」〔共識：D541、D543〕；序號〔推得：D541、D210〕；核准作廢〔推得：D182〕。一次最多往回讀 5000 個 commit，超過的當成沒有寫。資料庫不知道哪些寫入，看 commit 是不是資料庫記得的 head 的祖先，不比寫入序號：資料庫還原過，序號可能重複。每個 commit 都寫明了時，備份只用來加整個不認得的人〔推得：D541〕。merge 結果不明時不補，和重建一樣〔推得：D541〕：那次 merge 可能已經進目標分支。那時不能核准由操作 approveChangeSet 的條件檢查；有結論之後做什麼在 Rule 01a2b240-a083-77f0-ae9a-b73cb56be36b 的表，補完才能核准在 Rule 01a2b1fd-d11b-733c-a7c4-b0642b00ef21。「核准都是目前版本的」這條 invariant 只抽樣，沒有證明。中斷的寫入由資料庫記著的人在 Rule 01a2b240-a083-77f8-8126-22596b8349de。",
+  "parent": "01a2b240-a083-77d1-bf9d-0d790b60d7a3",
+  "rank": "aQ",
+  "statement": [
+    {
+      "text": "資料庫從比較舊的備份還原、資料目錄還在時，用本機的內容改正資料庫。資料庫不知道的寫入，寫入者和分類照內部 commit 寫的補進寫入紀錄，沒有備份過的也補得到；只看服務自己的 ref，不看遠端的。以前的版本留下的 commit 沒有寫是誰：本機最後一個備份裡有資料庫不知道的寫入時，備份列出的寫入者都加進去，標成不知道寫過哪些分類。寫入序號從資料庫記的和本機最後一個備份的較大的那個再加 "
+    },
+    {
+      "number": "1"
+    },
+    {
+      "text": "，核准全部作廢。merge 結果不明時先不補，等有結論；這段時間變更集不能用，所以也沒有人能核准。確定沒有落地之後照同樣的方式補，補完之前不能核准，也不能 merge。"
+    }
+  ]
+}

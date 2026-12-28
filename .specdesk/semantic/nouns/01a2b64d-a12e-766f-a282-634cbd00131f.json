@@ -1,0 +1,50 @@
+{
+  "definition": [
+    {
+      "text": "一個專案裡，工作要先取得才能做的鎖和佇列（20 §7；D544）。"
+    }
+  ],
+  "id": "01a2b64d-a12e-766f-a282-634cbd00131f",
+  "key": "coordinationLock",
+  "title": "鎖或佇列",
+  "type": {
+    "type": "enum",
+    "values": [
+      {
+        "id": "01a2b64d-a2ec-719b-b114-7c897a74f254",
+        "title": "變更集的鎖",
+        "value": "changeSetLock"
+      },
+      {
+        "id": "01a2b64d-a2ec-719c-9aa0-6e3661f04830",
+        "title": "目標分支的 merge 佇列",
+        "value": "mergeQueue"
+      },
+      {
+        "id": "01a2b64d-a2ec-719d-88d1-87a62837adc3",
+        "title": "歸檔的物件",
+        "value": "archiveObjects"
+      },
+      {
+        "id": "01a2b64d-a2ec-719e-8fd4-6e3af05ab483",
+        "title": "fetch 佇列",
+        "value": "fetchQueue"
+      },
+      {
+        "id": "01a2b64d-a2ec-719f-acb4-b7ea41859799",
+        "title": "寫入閘門",
+        "value": "writeGate"
+      },
+      {
+        "id": "01a2b64d-a2ec-71a0-8983-4abe01b3e6df",
+        "title": "git 鎖",
+        "value": "gitLock"
+      },
+      {
+        "id": "01a2b64d-a2ec-71a1-8809-a1b4179feac6",
+        "title": "儲存引擎的鎖",
+        "value": "engineLock"
+      }
+    ]
+  }
+}

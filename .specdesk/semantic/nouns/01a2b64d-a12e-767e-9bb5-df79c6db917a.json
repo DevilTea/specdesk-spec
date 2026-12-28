@@ -1,0 +1,45 @@
+{
+  "definition": [
+    {
+      "text": "服務收到停止訊號時，還沒做完的一件事。"
+    }
+  ],
+  "id": "01a2b64d-a12e-767e-9bb5-df79c6db917a",
+  "key": "workAtStop",
+  "title": "停止時正在做的事",
+  "type": {
+    "type": "enum",
+    "values": [
+      {
+        "id": "01a2b64d-a2ef-74ec-911a-318000e329d8",
+        "title": "讀取",
+        "value": "read"
+      },
+      {
+        "id": "01a2b64d-a2ef-74ed-a623-52e30b633ad1",
+        "title": "寫入",
+        "value": "write"
+      },
+      {
+        "id": "01a2b64d-a2ef-74ee-a498-a2dd708f6b88",
+        "title": "檢查、建索引或驗證",
+        "value": "checks"
+      },
+      {
+        "id": "01a2b64d-a2ef-74ef-a6ae-cae0cabded75",
+        "title": "還沒記下 commit 的 merge",
+        "value": "mergeBeforeCommit"
+      },
+      {
+        "id": "01a2b64d-a2ef-74f0-9c05-5114b4e35daf",
+        "title": "push 到一半的 merge",
+        "value": "pushing"
+      },
+      {
+        "id": "01a2b64d-a2ef-74f1-8b76-bbd57ab4753d",
+        "title": "等檢查算完的 merge",
+        "value": "waitingMerge"
+      }
+    ]
+  }
+}

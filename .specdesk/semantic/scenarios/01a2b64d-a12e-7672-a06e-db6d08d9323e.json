@@ -1,0 +1,231 @@
+{
+  "demonstrates": [
+    "01a2b64d-a12e-7671-99c1-a39a4418e3d2"
+  ],
+  "examples": {
+    "expects": [
+      {
+        "id": "01a2b64e-56ea-77af-9ff3-fa366a023013",
+        "source": {
+          "predicate": "01a2b64e-0741-70e8-8793-b3da986ae62e"
+        }
+      },
+      {
+        "id": "01a2b64e-56ea-77b0-914c-39734e5f9074",
+        "source": {
+          "predicate": "01a2b64e-0741-70e9-87b6-c27059d35537"
+        }
+      }
+    ],
+    "inputs": [
+      {
+        "id": "01a2b64e-56ea-77ae-bf1a-7f10e353ba83",
+        "source": {
+          "noun": "01a2b64d-a12e-7670-a337-9e8aa7f2e465"
+        }
+      }
+    ],
+    "rows": [
+      {
+        "expect": {
+          "01a2b64e-56ea-77af-9ff3-fa366a023013": true,
+          "01a2b64e-56ea-77b0-914c-39734e5f9074": false
+        },
+        "id": "01a2b64e-56ea-77b1-910e-57794080ef1d",
+        "source": "requirement",
+        "title": "merge 拿著變更集的鎖，等 fetch",
+        "values": {
+          "01a2b64e-56ea-77ae-bf1a-7f10e353ba83": {
+            "01a2b64d-a2ec-71a2-a7a8-4f29e02e98e2": "01a2b64d-a2ec-719b-b114-7c897a74f254",
+            "01a2b64d-a2ec-71a3-8e99-6a7fd6b81a23": "01a2b64d-a2ec-719e-8fd4-6e3af05ab483"
+          }
+        }
+      },
+      {
+        "expect": {
+          "01a2b64e-56ea-77af-9ff3-fa366a023013": false,
+          "01a2b64e-56ea-77b0-914c-39734e5f9074": true
+        },
+        "id": "01a2b64e-56ea-77b2-b09d-29d10bbc9c4b",
+        "source": "requirement",
+        "title": "fetch 之後的步驟，等變更集的鎖",
+        "values": {
+          "01a2b64e-56ea-77ae-bf1a-7f10e353ba83": {
+            "01a2b64d-a2ec-71a2-a7a8-4f29e02e98e2": "01a2b64d-a2ec-719e-8fd4-6e3af05ab483",
+            "01a2b64d-a2ec-71a3-8e99-6a7fd6b81a23": "01a2b64d-a2ec-719b-b114-7c897a74f254"
+          }
+        }
+      },
+      {
+        "expect": {
+          "01a2b64e-56ea-77af-9ff3-fa366a023013": true,
+          "01a2b64e-56ea-77b0-914c-39734e5f9074": false
+        },
+        "id": "01a2b64e-56ea-77b3-bd79-594331a9fb3a",
+        "source": "requirement",
+        "title": "merge 排到了，要寫入",
+        "values": {
+          "01a2b64e-56ea-77ae-bf1a-7f10e353ba83": {
+            "01a2b64d-a2ec-71a2-a7a8-4f29e02e98e2": "01a2b64d-a2ec-719c-9aa0-6e3661f04830",
+            "01a2b64d-a2ec-71a3-8e99-6a7fd6b81a23": "01a2b64d-a2ec-719f-acb4-b7ea41859799"
+          }
+        }
+      },
+      {
+        "expect": {
+          "01a2b64e-56ea-77af-9ff3-fa366a023013": false,
+          "01a2b64e-56ea-77b0-914c-39734e5f9074": true
+        },
+        "id": "01a2b64e-56ea-77b4-b547-132727f09ebd",
+        "source": "requirement",
+        "title": "拿著 git 鎖，回頭等 merge 佇列",
+        "values": {
+          "01a2b64e-56ea-77ae-bf1a-7f10e353ba83": {
+            "01a2b64d-a2ec-71a2-a7a8-4f29e02e98e2": "01a2b64d-a2ec-71a0-8983-4abe01b3e6df",
+            "01a2b64d-a2ec-71a3-8e99-6a7fd6b81a23": "01a2b64d-a2ec-719c-9aa0-6e3661f04830"
+          }
+        }
+      },
+      {
+        "expect": {
+          "01a2b64e-56ea-77af-9ff3-fa366a023013": false,
+          "01a2b64e-56ea-77b0-914c-39734e5f9074": false
+        },
+        "id": "01a2b64e-56ea-77b5-a5a7-8a91c1303a44",
+        "source": "derived",
+        "title": "已經拿著同一個",
+        "values": {
+          "01a2b64e-56ea-77ae-bf1a-7f10e353ba83": {
+            "01a2b64d-a2ec-71a2-a7a8-4f29e02e98e2": "01a2b64d-a2ec-71a0-8983-4abe01b3e6df",
+            "01a2b64d-a2ec-71a3-8e99-6a7fd6b81a23": "01a2b64d-a2ec-71a0-8983-4abe01b3e6df"
+          }
+        }
+      },
+      {
+        "expect": {
+          "01a2b64e-56ea-77af-9ff3-fa366a023013": true,
+          "01a2b64e-56ea-77b0-914c-39734e5f9074": false
+        },
+        "id": "01a2b728-8265-7071-8ba2-4271cd7dc1ad",
+        "source": "requirement",
+        "title": "相鄰：變更集的鎖、目標分支的 merge 佇列",
+        "values": {
+          "01a2b64e-56ea-77ae-bf1a-7f10e353ba83": {
+            "01a2b64d-a2ec-71a2-a7a8-4f29e02e98e2": "01a2b64d-a2ec-719b-b114-7c897a74f254",
+            "01a2b64d-a2ec-71a3-8e99-6a7fd6b81a23": "01a2b64d-a2ec-719c-9aa0-6e3661f04830"
+          }
+        }
+      },
+      {
+        "expect": {
+          "01a2b64e-56ea-77af-9ff3-fa366a023013": true,
+          "01a2b64e-56ea-77b0-914c-39734e5f9074": false
+        },
+        "id": "01a2b728-8265-7072-8485-afcf255bf19b",
+        "source": "requirement",
+        "title": "相鄰：目標分支的 merge 佇列、歸檔的物件",
+        "values": {
+          "01a2b64e-56ea-77ae-bf1a-7f10e353ba83": {
+            "01a2b64d-a2ec-71a2-a7a8-4f29e02e98e2": "01a2b64d-a2ec-719c-9aa0-6e3661f04830",
+            "01a2b64d-a2ec-71a3-8e99-6a7fd6b81a23": "01a2b64d-a2ec-719d-88d1-87a62837adc3"
+          }
+        }
+      },
+      {
+        "expect": {
+          "01a2b64e-56ea-77af-9ff3-fa366a023013": true,
+          "01a2b64e-56ea-77b0-914c-39734e5f9074": false
+        },
+        "id": "01a2b728-8265-7073-81f7-38e19fc3b00b",
+        "source": "requirement",
+        "title": "相鄰：歸檔的物件、fetch 佇列",
+        "values": {
+          "01a2b64e-56ea-77ae-bf1a-7f10e353ba83": {
+            "01a2b64d-a2ec-71a2-a7a8-4f29e02e98e2": "01a2b64d-a2ec-719d-88d1-87a62837adc3",
+            "01a2b64d-a2ec-71a3-8e99-6a7fd6b81a23": "01a2b64d-a2ec-719e-8fd4-6e3af05ab483"
+          }
+        }
+      },
+      {
+        "expect": {
+          "01a2b64e-56ea-77af-9ff3-fa366a023013": true,
+          "01a2b64e-56ea-77b0-914c-39734e5f9074": false
+        },
+        "id": "01a2b728-8265-7074-9627-1901f14685ea",
+        "source": "requirement",
+        "title": "相鄰：fetch 佇列、寫入閘門",
+        "values": {
+          "01a2b64e-56ea-77ae-bf1a-7f10e353ba83": {
+            "01a2b64d-a2ec-71a2-a7a8-4f29e02e98e2": "01a2b64d-a2ec-719e-8fd4-6e3af05ab483",
+            "01a2b64d-a2ec-71a3-8e99-6a7fd6b81a23": "01a2b64d-a2ec-719f-acb4-b7ea41859799"
+          }
+        }
+      },
+      {
+        "expect": {
+          "01a2b64e-56ea-77af-9ff3-fa366a023013": true,
+          "01a2b64e-56ea-77b0-914c-39734e5f9074": false
+        },
+        "id": "01a2b728-8265-7075-9ad5-629aec043c1d",
+        "source": "requirement",
+        "title": "相鄰：寫入閘門、git 鎖",
+        "values": {
+          "01a2b64e-56ea-77ae-bf1a-7f10e353ba83": {
+            "01a2b64d-a2ec-71a2-a7a8-4f29e02e98e2": "01a2b64d-a2ec-719f-acb4-b7ea41859799",
+            "01a2b64d-a2ec-71a3-8e99-6a7fd6b81a23": "01a2b64d-a2ec-71a0-8983-4abe01b3e6df"
+          }
+        }
+      },
+      {
+        "expect": {
+          "01a2b64e-56ea-77af-9ff3-fa366a023013": true,
+          "01a2b64e-56ea-77b0-914c-39734e5f9074": false
+        },
+        "id": "01a2b728-8265-7076-85c0-af91d0435e98",
+        "source": "requirement",
+        "title": "相鄰：git 鎖、儲存引擎的鎖",
+        "values": {
+          "01a2b64e-56ea-77ae-bf1a-7f10e353ba83": {
+            "01a2b64d-a2ec-71a2-a7a8-4f29e02e98e2": "01a2b64d-a2ec-71a0-8983-4abe01b3e6df",
+            "01a2b64d-a2ec-71a3-8e99-6a7fd6b81a23": "01a2b64d-a2ec-71a1-8809-a1b4179feac6"
+          }
+        }
+      }
+    ]
+  },
+  "given": [
+    {
+      "text": [
+        {
+          "text": "一個工作拿著一個鎖或佇列"
+        }
+      ]
+    }
+  ],
+  "id": "01a2b64d-a12e-7672-a06e-db6d08d9323e",
+  "then": [
+    {
+      "text": [
+        {
+          "text": "可以等是 "
+        },
+        {
+          "value": "01a2b64e-56ea-77af-9ff3-fa366a023013"
+        }
+      ]
+    }
+  ],
+  "title": "拿著一個鎖，還能等哪一個",
+  "when": [
+    {
+      "text": [
+        {
+          "text": "它還要等另一個："
+        },
+        {
+          "value": "01a2b64e-56ea-77ae-bf1a-7f10e353ba83"
+        }
+      ]
+    }
+  ]
+}

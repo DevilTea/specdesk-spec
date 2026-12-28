@@ -1,0 +1,202 @@
+{
+  "constrains": [
+    "01a2b231-b7e6-7109-a6b5-b36cfe21a34d",
+    "01a2b240-a083-77f6-a548-5ec4a2102c55"
+  ],
+  "decisionTable": {
+    "hitPolicy": "unique",
+    "id": "01a2b64e-0774-73b0-97b3-8f54a0e05f26",
+    "inputs": [
+      {
+        "id": "01a2b64e-0774-73b1-9899-e652c313e9f9",
+        "source": {
+          "noun": "01a2b64d-a12e-767e-9bb5-df79c6db917a"
+        }
+      }
+    ],
+    "key": "stopHandling",
+    "outputs": [
+      {
+        "id": "01a2b64e-0774-73b2-8451-fb11185ca522",
+        "key": "mayBeStored",
+        "title": "中斷時可能已經存好或推出去",
+        "type": {
+          "type": "boolean"
+        }
+      },
+      {
+        "id": "01a2b64e-0774-73b3-a0c7-53c7e6bed02d",
+        "key": "nextStart",
+        "title": "下次啟動時",
+        "type": {
+          "type": "enum",
+          "values": [
+            {
+              "id": "01a2b64e-0774-73b4-9ec5-fb648bac3687",
+              "title": "不用做什麼",
+              "value": "nothing"
+            },
+            {
+              "id": "01a2b64e-0774-73b5-a4d1-db2ff1f07876",
+              "title": "照遠端確定有沒有落地",
+              "value": "askRemote"
+            },
+            {
+              "id": "01a2b64e-0774-73b6-9e64-442a41a10fba",
+              "title": "接著等",
+              "value": "keepsWaiting"
+            }
+          ]
+        }
+      },
+      {
+        "id": "01a2b64e-0774-73b7-8c0c-49330c7cff19",
+        "key": "mayRepeat",
+        "title": "可以告訴呼叫的人照樣再送一次",
+        "type": {
+          "type": "boolean"
+        }
+      }
+    ],
+    "rules": [
+      {
+        "id": "01a2b64e-0774-73b8-a16c-5b521ecc8fdd",
+        "key": "read",
+        "then": {
+          "01a2b64e-0774-73b2-8451-fb11185ca522": false,
+          "01a2b64e-0774-73b3-a0c7-53c7e6bed02d": "01a2b64e-0774-73b4-9ec5-fb648bac3687",
+          "01a2b64e-0774-73b7-8c0c-49330c7cff19": true
+        },
+        "when": {
+          "01a2b64e-0774-73b1-9899-e652c313e9f9": "01a2b64d-a2ef-74ec-911a-318000e329d8"
+        }
+      },
+      {
+        "id": "01a2b64e-0774-73b9-ae8d-9f568f9c05a9",
+        "key": "write",
+        "then": {
+          "01a2b64e-0774-73b2-8451-fb11185ca522": true,
+          "01a2b64e-0774-73b3-a0c7-53c7e6bed02d": "01a2b64e-0774-73b4-9ec5-fb648bac3687",
+          "01a2b64e-0774-73b7-8c0c-49330c7cff19": false
+        },
+        "when": {
+          "01a2b64e-0774-73b1-9899-e652c313e9f9": "01a2b64d-a2ef-74ed-a623-52e30b633ad1"
+        },
+        "why": [
+          {
+            "text": "寫入可能已經存好，再送一次會寫兩次。"
+          }
+        ]
+      },
+      {
+        "id": "01a2b64e-0774-73ba-9eb8-9ca9111c5eca",
+        "key": "checks",
+        "then": {
+          "01a2b64e-0774-73b2-8451-fb11185ca522": false,
+          "01a2b64e-0774-73b3-a0c7-53c7e6bed02d": "01a2b64e-0774-73b4-9ec5-fb648bac3687",
+          "01a2b64e-0774-73b7-8c0c-49330c7cff19": true
+        },
+        "when": {
+          "01a2b64e-0774-73b1-9899-e652c313e9f9": "01a2b64d-a2ef-74ee-a498-a2dd708f6b88"
+        }
+      },
+      {
+        "id": "01a2b64e-0774-73bb-84b6-125703665630",
+        "key": "merge",
+        "then": {
+          "01a2b64e-0774-73b2-8451-fb11185ca522": false,
+          "01a2b64e-0774-73b3-a0c7-53c7e6bed02d": "01a2b64e-0774-73b4-9ec5-fb648bac3687",
+          "01a2b64e-0774-73b7-8c0c-49330c7cff19": true
+        },
+        "when": {
+          "01a2b64e-0774-73b1-9899-e652c313e9f9": "01a2b64d-a2ef-74ef-a6ae-cae0cabded75"
+        },
+        "why": [
+          {
+            "text": "什麼都還沒有推出去。"
+          }
+        ]
+      },
+      {
+        "id": "01a2b64e-0774-73bc-84cc-41aa6a8ff501",
+        "key": "pushing",
+        "then": {
+          "01a2b64e-0774-73b2-8451-fb11185ca522": true,
+          "01a2b64e-0774-73b3-a0c7-53c7e6bed02d": "01a2b64e-0774-73b5-a4d1-db2ff1f07876",
+          "01a2b64e-0774-73b7-8c0c-49330c7cff19": false
+        },
+        "when": {
+          "01a2b64e-0774-73b1-9899-e652c313e9f9": "01a2b64d-a2ef-74f0-9c05-5114b4e35daf"
+        },
+        "why": [
+          {
+            "text": "可能已經進目標分支（D183）。"
+          }
+        ]
+      },
+      {
+        "id": "01a2b64e-0774-73bd-bf85-45c66f80bfc2",
+        "key": "waiting",
+        "then": {
+          "01a2b64e-0774-73b2-8451-fb11185ca522": false,
+          "01a2b64e-0774-73b3-a0c7-53c7e6bed02d": "01a2b64e-0774-73b6-9e64-442a41a10fba",
+          "01a2b64e-0774-73b7-8c0c-49330c7cff19": false
+        },
+        "when": {
+          "01a2b64e-0774-73b1-9899-e652c313e9f9": "01a2b64d-a2ef-74f1-8b76-bbd57ab4753d"
+        },
+        "why": [
+          {
+            "text": "等待記在資料庫，不用再按一次。"
+          }
+        ]
+      }
+    ],
+    "title": "停止時正在做的事怎麼辦"
+  },
+  "expression": {
+    "properties": {
+      "01a2b64e-0741-70eb-a1f0-02b69241f396": {
+        "assume": {
+          "args": [
+            {
+              "output": "01a2b64e-0774-73b2-8451-fb11185ca522"
+            },
+            {
+              "literal": {
+                "type": "boolean",
+                "value": true
+              }
+            }
+          ],
+          "op": "eq"
+        },
+        "holds": {
+          "args": [
+            {
+              "output": "01a2b64e-0774-73b7-8c0c-49330c7cff19"
+            },
+            {
+              "literal": {
+                "type": "boolean",
+                "value": false
+              }
+            }
+          ],
+          "op": "eq"
+        },
+        "key": "repeatOnlyWhenNothingIsStored",
+        "title": "可能已經存好時，不說可以再送一次"
+      }
+    }
+  },
+  "id": "01a2b64d-a12e-767f-bb2d-41b4c28adab0",
+  "notes": "出處：25 §2〔共識：D544〕(4)；D183、D506。讀取回 503，代碼是 project.runtime_closed。鎖檔只寫文字：〔缺口 #347-58｜只寫文字〕補好後：寫出「強制結束 git、重新啟動、刪掉鎖檔」的步驟。",
+  "parent": "01a2b64d-a12e-766e-b421-9e68a8607251",
+  "rank": "a4",
+  "statement": [
+    {
+      "text": "服務收到停止訊號時，中斷正在算的檢查、建索引和驗證，還沒記下 commit 的 merge 停下來。被中斷的讀取回可以重試的錯誤；寫入可能已經存好，所以不說可以照樣再送一次。push 到一半的 merge 在下次啟動時照遠端確定，等檢查算完的 merge 留到下次啟動接著等。被強制結束的 git 留下的鎖檔，下次啟動時刪掉。"
+    }
+  ]
+}

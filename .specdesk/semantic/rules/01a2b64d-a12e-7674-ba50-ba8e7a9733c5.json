@@ -1,0 +1,125 @@
+{
+  "constrains": [
+    "01a2b234-704c-7572-821a-fe04517ee67c",
+    "01a2b64d-a12e-7671-99c1-a39a4418e3d2"
+  ],
+  "decisionTable": {
+    "hitPolicy": "unique",
+    "id": "01a2b64e-0773-7718-933a-23fb2e382fb5",
+    "inputs": [
+      {
+        "id": "01a2b64e-0773-7719-8804-f3d1fa01693c",
+        "source": {
+          "noun": "01a2b64d-a12e-7673-997f-b92c9283ff7e"
+        }
+      }
+    ],
+    "key": "followUpPlace",
+    "outputs": [
+      {
+        "id": "01a2b64e-0773-771a-9387-c7d5dc71852f",
+        "key": "needsChangeSetLock",
+        "title": "要等變更集的鎖",
+        "type": {
+          "type": "boolean"
+        }
+      },
+      {
+        "id": "01a2b64e-0773-771b-8fd2-8fedbd355da1",
+        "key": "inFetchQueue",
+        "title": "在 fetch 佇列裡做，merge 會等它",
+        "type": {
+          "type": "boolean"
+        }
+      }
+    ],
+    "rules": [
+      {
+        "id": "01a2b64e-0773-771c-844e-9f472272afb3",
+        "key": "short",
+        "then": {
+          "01a2b64e-0773-771a-9387-c7d5dc71852f": false,
+          "01a2b64e-0773-771b-8fd2-8fedbd355da1": true
+        },
+        "when": {
+          "01a2b64e-0773-7719-8804-f3d1fa01693c": "01a2b64d-a2ed-7238-9a5c-ee276a01ec7e"
+        }
+      },
+      {
+        "id": "01a2b64e-0773-771d-8b22-bf24d0c936f2",
+        "key": "long",
+        "then": {
+          "01a2b64e-0773-771a-9387-c7d5dc71852f": true,
+          "01a2b64e-0773-771b-8fd2-8fedbd355da1": false
+        },
+        "when": {
+          "01a2b64e-0773-7719-8804-f3d1fa01693c": [
+            "01a2b64d-a2ed-7239-b25d-7675bebfc236",
+            "01a2b64d-a2ed-723a-aeca-3f0b471ef476"
+          ]
+        },
+        "why": [
+          {
+            "text": "merge 拿著變更集的鎖等 fetch，在佇列裡等這個鎖就會互等。"
+          }
+        ]
+      }
+    ],
+    "title": "fetch 之後的步驟在哪裡做"
+  },
+  "expression": {
+    "properties": {
+      "01a2b728-7b39-7713-96d2-4bed284efbd4": {
+        "holds": {
+          "args": [
+            {
+              "args": [
+                {
+                  "args": [
+                    {
+                      "output": "01a2b64e-0773-771a-9387-c7d5dc71852f"
+                    },
+                    {
+                      "literal": {
+                        "type": "boolean",
+                        "value": true
+                      }
+                    }
+                  ],
+                  "op": "eq"
+                },
+                {
+                  "args": [
+                    {
+                      "output": "01a2b64e-0773-771b-8fd2-8fedbd355da1"
+                    },
+                    {
+                      "literal": {
+                        "type": "boolean",
+                        "value": true
+                      }
+                    }
+                  ],
+                  "op": "eq"
+                }
+              ],
+              "op": "all"
+            }
+          ],
+          "op": "not"
+        },
+        "key": "neverWaitsForTheLockInTheQueue",
+        "title": "要等變更集的鎖的，不在 fetch 佇列裡做"
+      }
+    }
+  },
+  "id": "01a2b64d-a12e-7674-ba50-ba8e7a9733c5",
+  "notes": "出處：23 §2〔共識：D544〕(2)。拿著 fetch 佇列不能等變更集的鎖，是 Rule 01a2b64d-a12e-7671-99c1-a39a4418e3d2。一次一輪只寫文字，標記在 Feature。",
+  "parent": "01a2b64d-a12e-766e-b421-9e68a8607251",
+  "rank": "a1",
+  "statement": [
+    {
+      "text": "fetch 之後的步驟分兩段：認出已經 merge 的變更集不用等變更集的鎖，在 fetch 佇列裡做；同步變更集和整理影響確認串要等，在佇列外面做，一個專案一次一輪。merge 和同步之前的 fetch 只等前一段，所以剛 fetch 完時，別的變更集可能還沒同步好。"
+    }
+  ]
+}

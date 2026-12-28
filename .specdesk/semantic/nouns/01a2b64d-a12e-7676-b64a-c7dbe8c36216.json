@@ -1,0 +1,45 @@
+{
+  "definition": [
+    {
+      "text": "一個專案裡會等的事。"
+    }
+  ],
+  "id": "01a2b64d-a12e-7676-b64a-c7dbe8c36216",
+  "key": "waitKind",
+  "title": "等什麼",
+  "type": {
+    "type": "enum",
+    "values": [
+      {
+        "id": "01a2b64d-a2ed-723b-9f25-e02898a1cc4b",
+        "title": "等一個鎖或佇列",
+        "value": "lock"
+      },
+      {
+        "id": "01a2b64d-a2ed-723c-b6c1-43cd9c3a9fa3",
+        "title": "merge、同步或改目標之前的 fetch",
+        "value": "fetchBefore"
+      },
+      {
+        "id": "01a2b64d-a2ed-723d-81e4-cf82cccc3a81",
+        "title": "fetch 佇列裡的一個後續步驟",
+        "value": "followUpStep"
+      },
+      {
+        "id": "01a2b64d-a2ed-723e-a2a2-3fe7c543d615",
+        "title": "一次 fetch",
+        "value": "oneFetch"
+      },
+      {
+        "id": "01a2b64d-a2ed-723f-8a8e-e9dcd0c6dfb7",
+        "title": "佇列外的一輪同步",
+        "value": "syncRound"
+      },
+      {
+        "id": "01a2b64d-a2ed-7240-9c56-3a41c20b9dcb",
+        "title": "封存或刪除專案前，等進行中的 fetch 和同步",
+        "value": "closing"
+      }
+    ]
+  }
+}

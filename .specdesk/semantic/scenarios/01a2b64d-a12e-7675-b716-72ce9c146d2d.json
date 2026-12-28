@@ -1,0 +1,102 @@
+{
+  "demonstrates": [
+    "01a2b64d-a12e-7674-ba50-ba8e7a9733c5"
+  ],
+  "examples": {
+    "expects": [
+      {
+        "id": "01a2b64e-56ea-77b7-a6c9-330d0a2882a5",
+        "source": {
+          "output": "01a2b64e-0773-771a-9387-c7d5dc71852f"
+        }
+      },
+      {
+        "id": "01a2b64e-56ea-77b8-95d3-b810b6feb9a6",
+        "source": {
+          "output": "01a2b64e-0773-771b-8fd2-8fedbd355da1"
+        }
+      }
+    ],
+    "inputs": [
+      {
+        "id": "01a2b64e-56ea-77b6-b94b-6af360390362",
+        "source": {
+          "noun": "01a2b64d-a12e-7673-997f-b92c9283ff7e"
+        }
+      }
+    ],
+    "rows": [
+      {
+        "expect": {
+          "01a2b64e-56ea-77b7-a6c9-330d0a2882a5": false,
+          "01a2b64e-56ea-77b8-95d3-b810b6feb9a6": true
+        },
+        "id": "01a2b64e-56ea-77b9-9493-46a75de1bd3d",
+        "source": "requirement",
+        "title": "認出已經 merge 的",
+        "values": {
+          "01a2b64e-56ea-77b6-b94b-6af360390362": "01a2b64d-a2ed-7238-9a5c-ee276a01ec7e"
+        }
+      },
+      {
+        "expect": {
+          "01a2b64e-56ea-77b7-a6c9-330d0a2882a5": true,
+          "01a2b64e-56ea-77b8-95d3-b810b6feb9a6": false
+        },
+        "id": "01a2b64e-56ea-77ba-a4c5-b65d3caa3d73",
+        "source": "requirement",
+        "title": "同步其他變更集",
+        "values": {
+          "01a2b64e-56ea-77b6-b94b-6af360390362": "01a2b64d-a2ed-7239-b25d-7675bebfc236"
+        }
+      },
+      {
+        "expect": {
+          "01a2b64e-56ea-77b7-a6c9-330d0a2882a5": true,
+          "01a2b64e-56ea-77b8-95d3-b810b6feb9a6": false
+        },
+        "id": "01a2b64e-56ea-77bb-bc0d-c14d28f30df0",
+        "source": "requirement",
+        "title": "整理影響確認串",
+        "values": {
+          "01a2b64e-56ea-77b6-b94b-6af360390362": "01a2b64d-a2ed-723a-aeca-3f0b471ef476"
+        }
+      }
+    ]
+  },
+  "given": [
+    {
+      "text": [
+        {
+          "text": "fetch 剛完成"
+        }
+      ]
+    }
+  ],
+  "id": "01a2b64d-a12e-7675-b716-72ce9c146d2d",
+  "then": [
+    {
+      "text": [
+        {
+          "text": "在 fetch 佇列裡做是 "
+        },
+        {
+          "value": "01a2b64e-56ea-77b8-95d3-b810b6feb9a6"
+        }
+      ]
+    }
+  ],
+  "title": "merge 等的是 fetch 的哪一段",
+  "when": [
+    {
+      "text": [
+        {
+          "text": "服務接著做 "
+        },
+        {
+          "value": "01a2b64e-56ea-77b6-b94b-6af360390362"
+        }
+      ]
+    }
+  ]
+}

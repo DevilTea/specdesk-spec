@@ -1,0 +1,50 @@
+{
+  "definition": [
+    {
+      "text": "本機的變更集 ref 沿第一個 parent 往回數到 base 的每個內部 commit。"
+    }
+  ],
+  "id": "01a2b64d-a12e-765f-8a0d-bbc5475566a9",
+  "key": "localCommits",
+  "notes": "出處：23 §6〔共識：D543〕。只看服務自己的變更集 ref，不看遠端的：有 push 權限的人改得到遠端的。",
+  "title": "本機變更集的內部 commit",
+  "type": {
+    "fields": [
+      {
+        "id": "01a2b64d-a2cd-763d-be69-4f01641985d3",
+        "key": "commit",
+        "title": "commit",
+        "type": {
+          "type": "text"
+        }
+      },
+      {
+        "id": "01a2b64d-a2cd-763e-a534-ff740983942a",
+        "key": "position",
+        "title": "從最新的往回數，是第幾個",
+        "type": {
+          "min": "1",
+          "type": "integer"
+        }
+      },
+      {
+        "id": "01a2b64d-a2cd-763f-81c5-5f2ee670a865",
+        "key": "knownToDatabase",
+        "title": "是資料庫記得的 head，或它的祖先",
+        "type": {
+          "type": "boolean"
+        }
+      },
+      {
+        "id": "01a2b64d-a2cd-7640-bf1b-a8a5fce506be",
+        "key": "inLocalBackup",
+        "title": "在本機最後一個備份裡",
+        "type": {
+          "type": "boolean"
+        }
+      }
+    ],
+    "identity": "01a2b64d-a2cd-763d-be69-4f01641985d3",
+    "type": "list"
+  }
+}

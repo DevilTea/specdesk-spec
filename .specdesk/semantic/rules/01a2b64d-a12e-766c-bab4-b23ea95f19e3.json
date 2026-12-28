@@ -1,0 +1,154 @@
+{
+  "constrains": [
+    "01a2b513-c86a-7356-9107-6ac97a9537c6"
+  ],
+  "decisionTable": {
+    "hitPolicy": "unique",
+    "id": "01a2b64e-0773-770a-81ac-2c05c901983a",
+    "inputs": [
+      {
+        "id": "01a2b64e-0773-770b-9ba5-4fc41c463ea7",
+        "source": {
+          "noun": "01a2b64d-a12e-7669-b9dc-a5aec0276673"
+        }
+      },
+      {
+        "id": "01a2b64e-0773-770c-a5a1-a346aa253ebc",
+        "source": {
+          "noun": "01a2b64d-a12e-766a-a46a-ed7cd82738c6"
+        }
+      },
+      {
+        "id": "01a2b64e-0773-770d-ab43-3573a112d1c8",
+        "source": {
+          "noun": "01a2b64d-a12e-766b-b267-cfb70ff05e79"
+        }
+      }
+    ],
+    "key": "writerSource",
+    "outputs": [
+      {
+        "id": "01a2b64e-0773-770e-ba0b-f871e3c804b4",
+        "key": "writer",
+        "title": "算誰寫的",
+        "type": {
+          "type": "enum",
+          "values": [
+            {
+              "id": "01a2b64e-0773-770f-84eb-90fdd1db8951",
+              "title": "commit 寫的人，只算寫過的分類",
+              "value": "exact"
+            },
+            {
+              "id": "01a2b64e-0773-7710-887e-aa82c7128e22",
+              "title": "備份列出的每個人，算每個改到的分類",
+              "value": "everyCategory"
+            },
+            {
+              "id": "01a2b64e-0773-7711-b87b-b774485f9943",
+              "title": "查不出，沒有人",
+              "value": "nobody"
+            }
+          ]
+        }
+      },
+      {
+        "id": "01a2b64e-0773-7712-a00d-64e767da7c4c",
+        "key": "marked",
+        "title": "操作紀錄標明查不出",
+        "type": {
+          "type": "boolean"
+        }
+      }
+    ],
+    "rules": [
+      {
+        "id": "01a2b64e-0773-7713-96dc-8343e7d46448",
+        "key": "fromCommit",
+        "then": {
+          "01a2b64e-0773-770e-ba0b-f871e3c804b4": "01a2b64e-0773-770f-84eb-90fdd1db8951",
+          "01a2b64e-0773-7712-a00d-64e767da7c4c": false
+        },
+        "when": {
+          "01a2b64e-0773-770b-9ba5-4fc41c463ea7": true,
+          "01a2b64e-0773-770c-a5a1-a346aa253ebc": true
+        }
+      },
+      {
+        "id": "01a2b64e-0773-7714-9df6-d269c0358af0",
+        "key": "fromBackup",
+        "then": {
+          "01a2b64e-0773-770e-ba0b-f871e3c804b4": "01a2b64e-0773-7710-887e-aa82c7128e22",
+          "01a2b64e-0773-7712-a00d-64e767da7c4c": false
+        },
+        "when": {
+          "01a2b64e-0773-770b-9ba5-4fc41c463ea7": true,
+          "01a2b64e-0773-770c-a5a1-a346aa253ebc": false,
+          "01a2b64e-0773-770d-ab43-3573a112d1c8": true
+        },
+        "why": [
+          {
+            "text": "以前的版本留下的 commit 沒有寫（D541）。"
+          }
+        ]
+      },
+      {
+        "id": "01a2b64e-0773-7715-8fba-fa6cead5154b",
+        "key": "notFound",
+        "then": {
+          "01a2b64e-0773-770e-ba0b-f871e3c804b4": "01a2b64e-0773-7711-b87b-b774485f9943",
+          "01a2b64e-0773-7712-a00d-64e767da7c4c": true
+        },
+        "when": {
+          "01a2b64e-0773-770b-9ba5-4fc41c463ea7": true,
+          "01a2b64e-0773-770c-a5a1-a346aa253ebc": false,
+          "01a2b64e-0773-770d-ab43-3573a112d1c8": false
+        }
+      },
+      {
+        "id": "01a2b64e-0773-7716-a2e3-398c19299649",
+        "key": "rebuilt",
+        "then": {
+          "01a2b64e-0773-770e-ba0b-f871e3c804b4": "01a2b64e-0773-7710-887e-aa82c7128e22",
+          "01a2b64e-0773-7712-a00d-64e767da7c4c": false
+        },
+        "when": {
+          "01a2b64e-0773-770b-9ba5-4fc41c463ea7": false,
+          "01a2b64e-0773-770d-ab43-3573a112d1c8": true
+        },
+        "why": [
+          {
+            "text": "內部 commit 跟著 clone 一起遺失，從備份重建。"
+          }
+        ]
+      },
+      {
+        "id": "01a2b64e-0773-7717-8d4a-40a37e732f7a",
+        "key": "salvaged",
+        "then": {
+          "01a2b64e-0773-770e-ba0b-f871e3c804b4": "01a2b64e-0773-7711-b87b-b774485f9943",
+          "01a2b64e-0773-7712-a00d-64e767da7c4c": false
+        },
+        "when": {
+          "01a2b64e-0773-770b-9ba5-4fc41c463ea7": false,
+          "01a2b64e-0773-770d-ab43-3573a112d1c8": false
+        },
+        "why": [
+          {
+            "text": "工作目錄只有檔案，看不出是誰寫的，也看不出資料庫漏了寫入。"
+          }
+        ]
+      }
+    ],
+    "title": "從哪裡查出是誰寫的"
+  },
+  "id": "01a2b64d-a12e-766c-bab4-b23ea95f19e3",
+  "notes": "出處：23 §6〔共識：D541、D543〕(2)、(3)。最後一種要資料庫比較舊、clone 壞掉、寫入也還沒備份三件事同時發生；照舊採用那份內容，不為它擋住所有只是 clone 壞掉的情況。",
+  "parent": "01a2b240-a083-77d1-bf9d-0d790b60d7a3",
+  "rank": "aT",
+  "statement": [
+    {
+      "text": "資料庫不知道的每一次寫入，寫入者先照內部 commit 查，查不到才照備份。兩邊都查不出時，寫的人可能可以核准自己寫的：clone 還在時在操作紀錄標明；clone 也壞掉、內容從保留的工作目錄救回來時，看不出資料庫漏了寫入，所以也沒有標明。"
+    }
+  ]
+}

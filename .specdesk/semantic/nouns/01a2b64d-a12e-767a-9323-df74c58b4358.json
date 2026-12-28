@@ -1,0 +1,35 @@
+{
+  "definition": [
+    {
+      "text": "工作沒有做完的原因。"
+    }
+  ],
+  "id": "01a2b64d-a12e-767a-9323-df74c58b4358",
+  "key": "stopCause",
+  "title": "為什麼沒有做完",
+  "type": {
+    "type": "enum",
+    "values": [
+      {
+        "id": "01a2b64d-a2ee-72c2-a421-a04a7e708cb5",
+        "title": "等鎖或佇列太久",
+        "value": "lockTimeout"
+      },
+      {
+        "id": "01a2b64d-a2ee-72c3-9957-dbfcd8f2ba01",
+        "title": "等前面的 fetch 太久",
+        "value": "fetchTimeout"
+      },
+      {
+        "id": "01a2b64d-a2ee-72c4-85dd-0ae7ce70741b",
+        "title": "本機的 git 失敗或逾時",
+        "value": "gitFailed"
+      },
+      {
+        "id": "01a2b64d-a2ee-72c5-8232-dd4f75e9fff0",
+        "title": "服務正在停止",
+        "value": "serviceStopping"
+      }
+    ]
+  }
+}

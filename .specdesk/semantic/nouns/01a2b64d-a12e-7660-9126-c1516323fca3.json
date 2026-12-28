@@ -1,0 +1,50 @@
+{
+  "definition": [
+    {
+      "text": "每個內部 commit 的 trailer 寫的寫入者和分類，一行一筆。以前的版本留下的 commit 沒有寫，就沒有任何一筆。"
+    }
+  ],
+  "id": "01a2b64d-a12e-7660-9126-c1516323fca3",
+  "key": "commitAuthorLines",
+  "notes": "出處：22 §4.1（D543）。",
+  "title": "內部 commit 寫的寫入者",
+  "type": {
+    "fields": [
+      {
+        "id": "01a2b64d-a2cd-7641-a093-6a55c8da4069",
+        "key": "commit",
+        "title": "commit",
+        "type": {
+          "type": "text"
+        }
+      },
+      {
+        "id": "01a2b64d-a2cd-7642-b320-6427be526e17",
+        "key": "account",
+        "title": "帳號",
+        "type": {
+          "type": "text"
+        }
+      },
+      {
+        "id": "01a2b64d-a2cd-7643-a39e-cf797feab00d",
+        "key": "category",
+        "title": "寫到的分類；Asset 沒有值",
+        "type": {
+          "noun": "01a2b1fd-d11b-730a-8fbf-ae36529d674f",
+          "optional": true
+        }
+      },
+      {
+        "id": "01a2b64d-a2cd-7644-80fb-c7493b955fd5",
+        "key": "unknownCategory",
+        "title": "寫成「*」：不知道寫過哪些分類",
+        "type": {
+          "optional": true,
+          "type": "boolean"
+        }
+      }
+    ],
+    "type": "list"
+  }
+}

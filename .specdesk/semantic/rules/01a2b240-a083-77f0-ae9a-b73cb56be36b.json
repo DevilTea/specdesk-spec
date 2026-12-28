@@ -38,6 +38,18 @@
             "text": "分支不在了，就沒有歷史可以含有它。"
           }
         ]
+      },
+      {
+        "id": "01a2b64e-0773-7709-b71c-ea1ee2441268",
+        "when": {
+          "01a2b240-cfdd-7385-90c2-22e0021fd429": true,
+          "01a2b240-cfdd-7386-9284-cb62737f8d6b": "01a2b64d-a168-7741-a24a-099b4f4ca9c1"
+        },
+        "why": [
+          {
+            "text": "git 沒有回答，就不知道有沒有含。"
+          }
+        ]
       }
     ],
     "inputs": [
@@ -80,6 +92,56 @@
             }
           ]
         }
+      },
+      {
+        "id": "01a2b64e-0772-760d-9a2f-961b4ff43743",
+        "key": "rebuild",
+        "title": "資料目錄也遺失時，接著做什麼",
+        "type": {
+          "type": "enum",
+          "values": [
+            {
+              "id": "01a2b64e-0772-760e-836f-0230f0056a54",
+              "title": "標成已 merge，不重建",
+              "value": "markMerged"
+            },
+            {
+              "id": "01a2b64e-0772-760f-84c8-e23b03b1748c",
+              "title": "從備份重建",
+              "value": "rebuild"
+            },
+            {
+              "id": "01a2b64e-0772-7610-b4e4-644660f5421b",
+              "title": "先不重建，變更集不能用，可以放棄",
+              "value": "wait"
+            }
+          ]
+        }
+      },
+      {
+        "id": "01a2b728-7b6d-7662-b6f0-e1f7a49afc0b",
+        "key": "catchUp",
+        "title": "資料目錄還在、資料庫比 Git 舊時，接著做什麼",
+        "type": {
+          "type": "enum",
+          "values": [
+            {
+              "id": "01a2b728-7b6d-7663-9de2-8a93fd791f10",
+              "title": "標成已 merge，不補",
+              "value": "markMerged"
+            },
+            {
+              "id": "01a2b728-7b6d-7664-87a7-9f2379a84ec0",
+              "title": "照 Git 補齊，之後才能核准和 merge",
+              "value": "catchUp"
+            },
+            {
+              "id": "01a2b728-7b6d-7665-ae99-269da72083f5",
+              "title": "先不補，變更集不能用",
+              "value": "wait"
+            }
+          ]
+        }
       }
     ],
     "rules": [
@@ -87,7 +149,9 @@
         "id": "01a2b240-cfdd-738b-99fa-2b478b49953d",
         "key": "landed",
         "then": {
-          "01a2b240-cfdd-7387-b5d4-6fb8aa4accd1": "01a2b240-cfdd-7388-af85-175fcb124760"
+          "01a2b240-cfdd-7387-b5d4-6fb8aa4accd1": "01a2b240-cfdd-7388-af85-175fcb124760",
+          "01a2b64e-0772-760d-9a2f-961b4ff43743": "01a2b64e-0772-760e-836f-0230f0056a54",
+          "01a2b728-7b6d-7662-b6f0-e1f7a49afc0b": "01a2b728-7b6d-7663-9de2-8a93fd791f10"
         },
         "when": {
           "01a2b240-cfdd-7385-90c2-22e0021fd429": true,
@@ -98,7 +162,9 @@
         "id": "01a2b240-cfdd-738c-934c-506d1ddc7692",
         "key": "movedOn",
         "then": {
-          "01a2b240-cfdd-7387-b5d4-6fb8aa4accd1": "01a2b240-cfdd-7389-9eb0-ddfd3219976f"
+          "01a2b240-cfdd-7387-b5d4-6fb8aa4accd1": "01a2b240-cfdd-7389-9eb0-ddfd3219976f",
+          "01a2b64e-0772-760d-9a2f-961b4ff43743": "01a2b64e-0772-760f-84c8-e23b03b1748c",
+          "01a2b728-7b6d-7662-b6f0-e1f7a49afc0b": "01a2b728-7b6d-7664-87a7-9f2379a84ec0"
         },
         "when": {
           "01a2b240-cfdd-7385-90c2-22e0021fd429": false,
@@ -117,7 +183,9 @@
         "id": "01a2b240-cfde-720d-b775-9ba7a3a2a95d",
         "key": "stillAtBase",
         "then": {
-          "01a2b240-cfdd-7387-b5d4-6fb8aa4accd1": "01a2b240-cfdd-738a-8fa6-631bb9da3668"
+          "01a2b240-cfdd-7387-b5d4-6fb8aa4accd1": "01a2b240-cfdd-738a-8fa6-631bb9da3668",
+          "01a2b64e-0772-760d-9a2f-961b4ff43743": "01a2b64e-0772-7610-b4e4-644660f5421b",
+          "01a2b728-7b6d-7662-b6f0-e1f7a49afc0b": "01a2b728-7b6d-7665-ae99-269da72083f5"
         },
         "when": {
           "01a2b240-cfdd-7385-90c2-22e0021fd429": false,
@@ -128,17 +196,35 @@
             "text": "前一次 push 可能還在進行（D183）。"
           }
         ]
+      },
+      {
+        "id": "01a2b64e-0772-7611-80ae-0dd9de0def2e",
+        "key": "noAnswer",
+        "then": {
+          "01a2b240-cfdd-7387-b5d4-6fb8aa4accd1": "01a2b240-cfdd-738a-8fa6-631bb9da3668",
+          "01a2b64e-0772-760d-9a2f-961b4ff43743": "01a2b64e-0772-7610-b4e4-644660f5421b",
+          "01a2b728-7b6d-7662-b6f0-e1f7a49afc0b": "01a2b728-7b6d-7665-ae99-269da72083f5"
+        },
+        "when": {
+          "01a2b240-cfdd-7385-90c2-22e0021fd429": false,
+          "01a2b240-cfdd-7386-9284-cb62737f8d6b": "01a2b64d-a168-7741-a24a-099b4f4ca9c1"
+        },
+        "why": [
+          {
+            "text": "當成「不在」會清掉紀錄，已經落地的 merge 就認不出來（D544）。"
+          }
+        ]
       }
     ],
     "title": "結果不明的 merge 有沒有落地"
   },
   "id": "01a2b240-a083-77f0-ae9a-b73cb56be36b",
-  "notes": "出處：23 §5 第 5 點；D183、D219。landed 對應事件 confirmedLanded，notLanded 對應 confirmedNotLanded；unknown 沒有事件。已放棄的變更集照同一張表，改成已 merge 或維持已放棄由 Lifecycle 的 assertion landedIsMerged、notLandedStaysAbandoned 檢查。第一次 push 被明確拒絕時也算確定沒有落地，在 push 的那張表。\n〔缺口 #347-5｜只檢查一部分〕補好後：把已放棄的那一半連到 assertion landedIsMerged、notLandedStaysAbandoned。",
+  "notes": "資料目錄也遺失的那一半：23 §5 第 5 點〔共識：D541〕；那次 merge 可能已經進目標分支，所以內容和核准都不動，服務重新啟動之後也一樣。沒有回答的那一半：〔推得：D183、D244，D544〕。targetHasRecordedCommit 是 false 時，也可能是不知道。\n出處：23 §5 第 5 點；D183、D219。landed 對應事件 confirmedLanded，notLanded 對應 confirmedNotLanded；unknown 沒有事件。已放棄的變更集照同一張表，改成已 merge 或維持已放棄由 Lifecycle 的 assertion landedIsMerged、notLandedStaysAbandoned 檢查。第一次 push 被明確拒絕時也算確定沒有落地，在 push 的那張表。\n〔缺口 #347-5｜只檢查一部分〕補好後：把已放棄的那一半連到 assertion landedIsMerged、notLandedStaysAbandoned。",
   "parent": "01a2b240-a083-77ef-b1b5-7d9d20b47d36",
   "rank": "a0",
   "statement": [
     {
-      "text": "結果不明的 merge 有沒有落地，以遠端是否含有服務記下的那個 commit 為準，不論簽章驗不驗得過。不含時，目標分支已經離開那次 merge 的 base 或被刪除，才算確定沒有落地；還是 base 時結果仍然不明，紀錄保留。"
+      "text": "結果不明的 merge 有沒有落地，以遠端是否含有服務記下的那個 commit 為準，不論簽章驗不驗得過。不含時，目標分支已經離開那次 merge 的 base 或被刪除，才算確定沒有落地；還是 base 時結果仍然不明，紀錄保留。git 逾時或被停掉是沒有回答，也是結果不明，不能當成不含。這時資料目錄也遺失的話，結果確定之前不重建變更集：已經落地就標成已 merge，不重建；確定沒有落地才從備份重建。資料庫比 Git 舊時也一樣，確定沒有落地才照 Git 補齊。"
     }
   ]
 }

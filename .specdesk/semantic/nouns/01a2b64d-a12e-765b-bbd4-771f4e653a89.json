@@ -1,0 +1,45 @@
+{
+  "definition": [
+    {
+      "text": "服務在自己的 clone 裡，替變更集產生的 commit 是哪一種（22 §4.1；D543）。"
+    }
+  ],
+  "id": "01a2b64d-a12e-765b-bbd4-771f4e653a89",
+  "key": "internalCommitKind",
+  "title": "內部 commit 是怎麼來的",
+  "type": {
+    "type": "enum",
+    "values": [
+      {
+        "id": "01a2b64d-a169-777a-8d92-bcaef43bae27",
+        "title": "一次寫入",
+        "value": "write"
+      },
+      {
+        "id": "01a2b64d-a169-777b-b2fa-2992105fbfcc",
+        "title": "解衝突",
+        "value": "resolve"
+      },
+      {
+        "id": "01a2b64d-a169-777c-8448-5ca597478b43",
+        "title": "同步",
+        "value": "sync"
+      },
+      {
+        "id": "01a2b64d-a169-777d-9c85-909b71c3fffa",
+        "title": "改目標分支",
+        "value": "retarget"
+      },
+      {
+        "id": "01a2b64d-a169-777e-93c4-1e674ab4548f",
+        "title": "從備份還原",
+        "value": "restore"
+      },
+      {
+        "id": "01a2b64d-a169-777f-a576-9a0b77c4ab0d",
+        "title": "重建",
+        "value": "rebuild"
+      }
+    ]
+  }
+}

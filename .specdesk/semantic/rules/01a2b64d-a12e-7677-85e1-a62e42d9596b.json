@@ -1,0 +1,124 @@
+{
+  "constrains": [
+    "01a2b50f-bf2c-75a3-8d07-55d5f6333f0d",
+    "01a2b50f-bf2c-75a6-9896-64e85369d5c8"
+  ],
+  "decisionTable": {
+    "hitPolicy": "unique",
+    "id": "01a2b64e-0773-771e-92af-6625cacf45fe",
+    "inputs": [
+      {
+        "id": "01a2b64e-0773-771f-a964-3b93d428316b",
+        "source": {
+          "noun": "01a2b64d-a12e-7676-b64a-c7dbe8c36216"
+        }
+      }
+    ],
+    "key": "waitLimit",
+    "outputs": [
+      {
+        "id": "01a2b64e-0773-7720-b76d-ced6d4df5ee1",
+        "key": "hasLimit",
+        "title": "有上限",
+        "type": {
+          "type": "boolean"
+        }
+      },
+      {
+        "id": "01a2b64e-0773-7721-9edd-f5981a636f47",
+        "key": "minutes",
+        "title": "幾分鐘；沒有上限時是 0",
+        "type": {
+          "min": "0",
+          "type": "integer"
+        }
+      }
+    ],
+    "rules": [
+      {
+        "id": "01a2b64e-0773-7722-bd2e-6c849ee0d5f5",
+        "key": "five",
+        "then": {
+          "01a2b64e-0773-7720-b76d-ced6d4df5ee1": true,
+          "01a2b64e-0773-7721-9edd-f5981a636f47": "5"
+        },
+        "when": {
+          "01a2b64e-0773-771f-a964-3b93d428316b": [
+            "01a2b64d-a2ed-723b-9f25-e02898a1cc4b",
+            "01a2b64d-a2ed-723c-b6c1-43cd9c3a9fa3"
+          ]
+        }
+      },
+      {
+        "id": "01a2b64e-0773-7723-a215-df153446aedf",
+        "key": "two",
+        "then": {
+          "01a2b64e-0773-7720-b76d-ced6d4df5ee1": true,
+          "01a2b64e-0773-7721-9edd-f5981a636f47": "2"
+        },
+        "when": {
+          "01a2b64e-0773-771f-a964-3b93d428316b": "01a2b64d-a2ed-723d-81e4-cf82cccc3a81"
+        }
+      },
+      {
+        "id": "01a2b64e-0773-7724-b628-07e55ab9c763",
+        "key": "ten",
+        "then": {
+          "01a2b64e-0773-7720-b76d-ced6d4df5ee1": true,
+          "01a2b64e-0773-7721-9edd-f5981a636f47": "10"
+        },
+        "when": {
+          "01a2b64e-0773-771f-a964-3b93d428316b": [
+            "01a2b64d-a2ed-723e-a2a2-3fe7c543d615",
+            "01a2b64d-a2ed-723f-8a8e-e9dcd0c6dfb7"
+          ]
+        }
+      },
+      {
+        "id": "01a2b64e-0773-7725-b90a-67c8149f688e",
+        "key": "none",
+        "then": {
+          "01a2b64e-0773-7720-b76d-ced6d4df5ee1": false,
+          "01a2b64e-0773-7721-9edd-f5981a636f47": "0"
+        },
+        "when": {
+          "01a2b64e-0773-771f-a964-3b93d428316b": "01a2b64d-a2ed-7240-9c56-3a41c20b9dcb"
+        }
+      }
+    ],
+    "title": "最多等多久"
+  },
+  "id": "01a2b64d-a12e-7677-85e1-a62e42d9596b",
+  "notes": "出處：20 §7、23 §2、§5〔共識：D544〕(3)。儲存引擎的鎖更短，RFC 沒有寫多短。封存和刪除不設上限，因為工作還在做就刪會弄壞資料。上限是值和例子，不是證明；放棄之後不再執行只寫文字，標記在 Feature。等太久的 fetch 失敗，分類照舊是「其他」，訊息寫明是等太久。",
+  "parent": "01a2b64d-a12e-766e-b421-9e68a8607251",
+  "rank": "a2",
+  "statement": [
+    {
+      "text": "等待都有上限：一個鎖或佇列 "
+    },
+    {
+      "number": "5"
+    },
+    {
+      "text": " 分鐘，merge、同步和改目標之前的 fetch "
+    },
+    {
+      "number": "5"
+    },
+    {
+      "text": " 分鐘，fetch 佇列裡的一個後續步驟 "
+    },
+    {
+      "number": "2"
+    },
+    {
+      "text": " 分鐘，一次 fetch 和佇列外的一輪同步各 "
+    },
+    {
+      "number": "10"
+    },
+    {
+      "text": " 分鐘。超過就寫進日誌、放棄，後面的不再等它；放棄的工作之後不會再執行。封存和刪除專案前，等進行中的 fetch 和同步不設上限。"
+    }
+  ]
+}

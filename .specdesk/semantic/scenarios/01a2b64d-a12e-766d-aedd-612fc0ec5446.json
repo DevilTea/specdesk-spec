@@ -1,0 +1,180 @@
+{
+  "demonstrates": [
+    "01a2b64d-a12e-766c-bab4-b23ea95f19e3"
+  ],
+  "examples": {
+    "expects": [
+      {
+        "id": "01a2b64e-56ea-77a6-8838-d112bb6f2dbc",
+        "source": {
+          "output": "01a2b64e-0773-770e-ba0b-f871e3c804b4"
+        }
+      },
+      {
+        "id": "01a2b64e-56ea-77a7-acfe-d7ab6012bb79",
+        "source": {
+          "output": "01a2b64e-0773-7712-a00d-64e767da7c4c"
+        }
+      }
+    ],
+    "inputs": [
+      {
+        "id": "01a2b64e-56ea-77a3-b466-5dfea424386b",
+        "source": {
+          "noun": "01a2b64d-a12e-7669-b9dc-a5aec0276673"
+        }
+      },
+      {
+        "id": "01a2b64e-56ea-77a4-9239-5cc22fab6aae",
+        "source": {
+          "noun": "01a2b64d-a12e-766a-a46a-ed7cd82738c6"
+        }
+      },
+      {
+        "id": "01a2b64e-56ea-77a5-a2f8-133419a46edf",
+        "source": {
+          "noun": "01a2b64d-a12e-766b-b267-cfb70ff05e79"
+        }
+      }
+    ],
+    "rows": [
+      {
+        "expect": {
+          "01a2b64e-56ea-77a6-8838-d112bb6f2dbc": "01a2b64e-0773-770f-84eb-90fdd1db8951",
+          "01a2b64e-56ea-77a7-acfe-d7ab6012bb79": false
+        },
+        "id": "01a2b64e-56ea-77a8-896a-1cbc7e17d4ec",
+        "source": "requirement",
+        "title": "commit 有寫，沒有備份過",
+        "values": {
+          "01a2b64e-56ea-77a3-b466-5dfea424386b": true,
+          "01a2b64e-56ea-77a4-9239-5cc22fab6aae": true,
+          "01a2b64e-56ea-77a5-a2f8-133419a46edf": false
+        }
+      },
+      {
+        "expect": {
+          "01a2b64e-56ea-77a6-8838-d112bb6f2dbc": "01a2b64e-0773-770f-84eb-90fdd1db8951",
+          "01a2b64e-56ea-77a7-acfe-d7ab6012bb79": false
+        },
+        "id": "01a2b64e-56ea-77a9-b3da-d9550b81b4ed",
+        "source": "requirement",
+        "title": "commit 和備份都有",
+        "values": {
+          "01a2b64e-56ea-77a3-b466-5dfea424386b": true,
+          "01a2b64e-56ea-77a4-9239-5cc22fab6aae": true,
+          "01a2b64e-56ea-77a5-a2f8-133419a46edf": true
+        }
+      },
+      {
+        "expect": {
+          "01a2b64e-56ea-77a6-8838-d112bb6f2dbc": "01a2b64e-0773-7710-887e-aa82c7128e22",
+          "01a2b64e-56ea-77a7-acfe-d7ab6012bb79": false
+        },
+        "id": "01a2b64e-56ea-77aa-8812-f087a593359b",
+        "source": "requirement",
+        "title": "以前的 commit，備份過",
+        "values": {
+          "01a2b64e-56ea-77a3-b466-5dfea424386b": true,
+          "01a2b64e-56ea-77a4-9239-5cc22fab6aae": false,
+          "01a2b64e-56ea-77a5-a2f8-133419a46edf": true
+        }
+      },
+      {
+        "expect": {
+          "01a2b64e-56ea-77a6-8838-d112bb6f2dbc": "01a2b64e-0773-7711-b87b-b774485f9943",
+          "01a2b64e-56ea-77a7-acfe-d7ab6012bb79": true
+        },
+        "id": "01a2b64e-56ea-77ab-a1de-c6737638e860",
+        "source": "requirement",
+        "title": "以前的 commit，沒有備份過",
+        "values": {
+          "01a2b64e-56ea-77a3-b466-5dfea424386b": true,
+          "01a2b64e-56ea-77a4-9239-5cc22fab6aae": false,
+          "01a2b64e-56ea-77a5-a2f8-133419a46edf": false
+        }
+      },
+      {
+        "expect": {
+          "01a2b64e-56ea-77a6-8838-d112bb6f2dbc": "01a2b64e-0773-7710-887e-aa82c7128e22",
+          "01a2b64e-56ea-77a7-acfe-d7ab6012bb79": false
+        },
+        "id": "01a2b64e-56ea-77ac-96f4-0af594a42670",
+        "source": "requirement",
+        "title": "clone 壞掉，備份過",
+        "values": {
+          "01a2b64e-56ea-77a3-b466-5dfea424386b": false,
+          "01a2b64e-56ea-77a4-9239-5cc22fab6aae": false,
+          "01a2b64e-56ea-77a5-a2f8-133419a46edf": true
+        }
+      },
+      {
+        "expect": {
+          "01a2b64e-56ea-77a6-8838-d112bb6f2dbc": "01a2b64e-0773-7711-b87b-b774485f9943",
+          "01a2b64e-56ea-77a7-acfe-d7ab6012bb79": false
+        },
+        "id": "01a2b64e-56ea-77ad-8980-ae472e31235b",
+        "source": "requirement",
+        "title": "clone 壞掉，沒有備份過",
+        "values": {
+          "01a2b64e-56ea-77a3-b466-5dfea424386b": false,
+          "01a2b64e-56ea-77a4-9239-5cc22fab6aae": true,
+          "01a2b64e-56ea-77a5-a2f8-133419a46edf": false
+        }
+      }
+    ]
+  },
+  "given": [
+    {
+      "text": [
+        {
+          "text": "資料庫從比較舊的備份還原，漏了小華的一次寫入"
+        }
+      ]
+    }
+  ],
+  "id": "01a2b64d-a12e-766d-aedd-612fc0ec5446",
+  "then": [
+    {
+      "text": [
+        {
+          "text": "算作 "
+        },
+        {
+          "value": "01a2b64e-56ea-77a6-8838-d112bb6f2dbc"
+        },
+        {
+          "text": "，標明查不出是 "
+        },
+        {
+          "value": "01a2b64e-56ea-77a7-acfe-d7ab6012bb79"
+        }
+      ]
+    }
+  ],
+  "title": "資料庫漏記的寫入，查不查得出是誰寫的",
+  "when": [
+    {
+      "text": [
+        {
+          "text": "本機的 clone 還在是 "
+        },
+        {
+          "value": "01a2b64e-56ea-77a3-b466-5dfea424386b"
+        },
+        {
+          "text": "，commit 寫明了是 "
+        },
+        {
+          "value": "01a2b64e-56ea-77a4-9239-5cc22fab6aae"
+        },
+        {
+          "text": "，備份過是 "
+        },
+        {
+          "value": "01a2b64e-56ea-77a5-a2f8-133419a46edf"
+        }
+      ]
+    }
+  ]
+}

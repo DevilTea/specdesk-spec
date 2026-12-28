@@ -1,0 +1,81 @@
+{
+  "constrains": [
+    "01a2b3fb-ac9c-7672-ba2c-eff247266a1c"
+  ],
+  "expression": {
+    "formulas": {
+      "01a2b64e-0741-70ec-83e7-f39e6e25b70a": {
+        "expression": {
+          "args": [
+            {
+              "literal": {
+                "type": "integer",
+                "value": "12"
+              }
+            },
+            {
+              "literal": {
+                "type": "integer",
+                "value": "12"
+              }
+            }
+          ],
+          "op": "add"
+        },
+        "key": "longestStopSeconds",
+        "title": "服務停止最多要幾秒",
+        "type": {
+          "min": "0",
+          "type": "integer"
+        }
+      }
+    },
+    "predicates": {
+      "01a2b64e-0741-70ed-9be0-279029525c7a": {
+        "key": "graceIsLongEnough",
+        "predicate": {
+          "args": [
+            {
+              "noun": "01a2b64d-a12e-7681-8ae9-7df0e81937db"
+            },
+            {
+              "literal": {
+                "type": "integer",
+                "value": "30"
+              }
+            }
+          ],
+          "op": "gte"
+        },
+        "title": "寬限時間夠"
+      }
+    }
+  },
+  "id": "01a2b64d-a12e-7682-a991-6cf67c922c82",
+  "notes": "出處：25 §2〔共識：D544〕(4)；D191、D194。專案的 4 秒包含在收尾的 12 秒裡。給的時間不夠時會被強制結束，租約要等到期。時間是值和例子，不是證明。停止時做什麼在 Rule 01a2b64d-a12e-767f-bb2d-41b4c28adab0。",
+  "parent": "01a2b52c-4363-7755-81ee-1af53648389e",
+  "rank": "aA",
+  "statement": [
+    {
+      "text": "部署時，停止的寬限時間至少要 "
+    },
+    {
+      "number": "30"
+    },
+    {
+      "text": " 秒，compose 範例也這樣寫。服務等連線和收尾各最多 "
+    },
+    {
+      "number": "12"
+    },
+    {
+      "text": " 秒；專案的工作等 "
+    },
+    {
+      "number": "4"
+    },
+    {
+      "text": " 秒還沒結束，就停掉它的 git；最後釋放資料庫租約和資料目錄，所以新的容器可以馬上啟動。"
+    }
+  ]
+}

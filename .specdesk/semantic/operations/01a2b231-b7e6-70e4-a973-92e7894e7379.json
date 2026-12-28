@@ -1,7 +1,7 @@
 {
   "id": "01a2b231-b7e6-70e4-a973-92e7894e7379",
   "key": "retargetChangeSet",
-  "notes": "出處：23 §3 第 6、8 點、§4、§5.1 第 3 點；D83、D176、D182。改完之後服務接著同步到新的目標（操作「服務自動同步」）。失敗的先後順序，和 RFC 沒有給的代碼、名稱，都不是需求（owner 2026-12-26 決定的原則，specdesk#347）。\n〔缺口 #347-8｜換了寫法〕補好後：把這個操作的失敗標成「先後沒有規定」，拿掉說明裡講順序的那一句。",
+  "notes": "等太久的兩種結果出自 23 §5 第 2 點（D544）。等不到 fetch 時內容不變；等不到鎖時可能已經改了一部分，這裡沒有列會改的資料（Rule 01a2b64d-a12e-767c-964a-abb976a80de7）。\n出處：23 §3 第 6、8 點、§4、§5.1 第 3 點；D83、D176、D182。改完之後服務接著同步到新的目標（操作「服務自動同步」）。失敗的先後順序，和 RFC 沒有給的代碼、名稱，都不是需求（owner 2026-12-26 決定的原則，specdesk#347）。\n〔缺口 #347-8｜換了寫法〕補好後：把這個操作的失敗標成「先後沒有規定」，拿掉說明裡講順序的那一句。",
   "outcomes": [
     {
       "changes": [],
@@ -42,6 +42,24 @@
       "key": "notOpen",
       "kind": "failure",
       "title": "變更集已經關閉，或 merge 還沒有結果"
+    },
+    {
+      "changes": [],
+      "code": "change_set.git_failed",
+      "id": "01a2b64d-a2ef-74e7-bca9-746e97598771",
+      "key": "fetchTimedOut",
+      "kind": "failure",
+      "source": "environment",
+      "title": "等前面的 fetch 太久，沒有改"
+    },
+    {
+      "changes": [],
+      "code": "persistence.busy",
+      "id": "01a2b64d-a2ef-74e8-977c-419228b0362b",
+      "key": "waitedTooLong",
+      "kind": "failure",
+      "source": "environment",
+      "title": "等鎖或佇列太久"
     },
     {
       "changes": [

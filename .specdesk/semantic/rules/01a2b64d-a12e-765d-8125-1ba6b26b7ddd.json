@@ -1,0 +1,308 @@
+{
+  "constrains": [
+    "01a2b2d8-0cc6-74cc-9d1c-033e76853167"
+  ],
+  "expression": {
+    "formulas": {
+      "01a2b64e-0741-70d9-8a93-bf35d845baaa": {
+        "expression": {
+          "args": [
+            {
+              "as": "w",
+              "list": "01a2b1fd-d11b-730b-9a55-426942ab5d32",
+              "op": "collect",
+              "where": {
+                "args": [
+                  {
+                    "args": [
+                      {
+                        "noun": "01a2b64d-a12e-765b-bbd4-771f4e653a89"
+                      },
+                      [
+                        {
+                          "literal": {
+                            "type": "enum",
+                            "value": "01a2b64d-a169-777a-8d92-bcaef43bae27"
+                          }
+                        },
+                        {
+                          "literal": {
+                            "type": "enum",
+                            "value": "01a2b64d-a169-777b-b2fa-2992105fbfcc"
+                          }
+                        }
+                      ]
+                    ],
+                    "op": "in"
+                  }
+                ],
+                "op": "not"
+              }
+            },
+            {
+              "as": "n",
+              "list": "01a2b64d-a12e-765c-9d51-cdade46b8d13",
+              "of": {
+                "record": {
+                  "01a2b1fd-d681-7098-ba4a-c1a394c5d2b7": {
+                    "field": "01a2b64d-a169-7780-b312-a5a9083cb0c5",
+                    "of": "n"
+                  },
+                  "01a2b1fd-d681-7099-9a95-a20b8a9f38da": {
+                    "condition": {
+                      "args": [
+                        {
+                          "field": "01a2b64d-a169-7781-aa07-a804da553ef6",
+                          "of": "n"
+                        }
+                      ],
+                      "op": "isPresent"
+                    },
+                    "else": {
+                      "absent": true
+                    },
+                    "op": "if",
+                    "then": {
+                      "field": "01a2b64d-a169-7781-aa07-a804da553ef6",
+                      "of": "n"
+                    }
+                  }
+                }
+              },
+              "op": "collect",
+              "where": {
+                "args": [
+                  {
+                    "args": [
+                      {
+                        "args": [
+                          {
+                            "noun": "01a2b64d-a12e-765b-bbd4-771f4e653a89"
+                          },
+                          [
+                            {
+                              "literal": {
+                                "type": "enum",
+                                "value": "01a2b64d-a169-777a-8d92-bcaef43bae27"
+                              }
+                            },
+                            {
+                              "literal": {
+                                "type": "enum",
+                                "value": "01a2b64d-a169-777b-b2fa-2992105fbfcc"
+                              }
+                            }
+                          ]
+                        ],
+                        "op": "in"
+                      }
+                    ],
+                    "op": "not"
+                  }
+                ],
+                "op": "not"
+              }
+            }
+          ],
+          "op": "concat"
+        },
+        "key": "internalCommitAuthors",
+        "title": "內部 commit 寫的寫入者",
+        "type": {
+          "noun": "01a2b1fd-d11b-730b-9a55-426942ab5d32"
+        }
+      }
+    },
+    "predicates": {
+      "01a2b64e-0741-70da-9120-2625a0ee44ec": {
+        "key": "commitRedoesEverything",
+        "predicate": {
+          "args": [
+            {
+              "args": [
+                {
+                  "noun": "01a2b64d-a12e-765b-bbd4-771f4e653a89"
+                },
+                [
+                  {
+                    "literal": {
+                      "type": "enum",
+                      "value": "01a2b64d-a169-777a-8d92-bcaef43bae27"
+                    }
+                  },
+                  {
+                    "literal": {
+                      "type": "enum",
+                      "value": "01a2b64d-a169-777b-b2fa-2992105fbfcc"
+                    }
+                  }
+                ]
+              ],
+              "op": "in"
+            }
+          ],
+          "op": "not"
+        },
+        "title": "把內容重做成一個 commit"
+      }
+    },
+    "properties": {
+      "01a2b64e-0741-70d8-b353-f351de869114": {
+        "assume": {
+          "predicate": "01a2b64e-0741-70da-9120-2625a0ee44ec"
+        },
+        "holds": {
+          "as": "w",
+          "holds": {
+            "as": "a",
+            "holds": {
+              "args": [
+                {
+                  "args": [
+                    {
+                      "field": "01a2b1fd-d681-7098-ba4a-c1a394c5d2b7",
+                      "of": "a"
+                    },
+                    {
+                      "field": "01a2b1fd-d681-7098-ba4a-c1a394c5d2b7",
+                      "of": "w"
+                    }
+                  ],
+                  "op": "eq"
+                },
+                {
+                  "args": [
+                    {
+                      "args": [
+                        {
+                          "args": [
+                            {
+                              "field": "01a2b1fd-d681-7099-9a95-a20b8a9f38da",
+                              "of": "w"
+                            }
+                          ],
+                          "op": "isPresent"
+                        }
+                      ],
+                      "op": "not"
+                    },
+                    {
+                      "args": [
+                        {
+                          "args": [
+                            {
+                              "field": "01a2b1fd-d681-7099-9a95-a20b8a9f38da",
+                              "of": "w"
+                            }
+                          ],
+                          "op": "isPresent"
+                        },
+                        {
+                          "args": [
+                            {
+                              "field": "01a2b1fd-d681-7099-9a95-a20b8a9f38da",
+                              "of": "a"
+                            }
+                          ],
+                          "op": "isPresent"
+                        },
+                        {
+                          "args": [
+                            {
+                              "field": "01a2b1fd-d681-7099-9a95-a20b8a9f38da",
+                              "of": "a"
+                            },
+                            {
+                              "field": "01a2b1fd-d681-7099-9a95-a20b8a9f38da",
+                              "of": "w"
+                            }
+                          ],
+                          "op": "eq"
+                        }
+                      ],
+                      "op": "all"
+                    }
+                  ],
+                  "op": "any"
+                },
+                {
+                  "args": [
+                    {
+                      "args": [
+                        {
+                          "args": [
+                            {
+                              "field": "01a2b240-a2b7-737b-9d85-180bdddf4666",
+                              "of": "w"
+                            }
+                          ],
+                          "op": "isPresent"
+                        }
+                      ],
+                      "op": "not"
+                    },
+                    {
+                      "args": [
+                        {
+                          "args": [
+                            {
+                              "field": "01a2b240-a2b7-737b-9d85-180bdddf4666",
+                              "of": "w"
+                            }
+                          ],
+                          "op": "isPresent"
+                        },
+                        {
+                          "args": [
+                            {
+                              "field": "01a2b240-a2b7-737b-9d85-180bdddf4666",
+                              "of": "a"
+                            }
+                          ],
+                          "op": "isPresent"
+                        },
+                        {
+                          "args": [
+                            {
+                              "field": "01a2b240-a2b7-737b-9d85-180bdddf4666",
+                              "of": "a"
+                            },
+                            {
+                              "field": "01a2b240-a2b7-737b-9d85-180bdddf4666",
+                              "of": "w"
+                            }
+                          ],
+                          "op": "eq"
+                        }
+                      ],
+                      "op": "all"
+                    }
+                  ],
+                  "op": "any"
+                }
+              ],
+              "op": "all"
+            },
+            "list": {
+              "formula": "01a2b64e-0741-70d9-8a93-bf35d845baaa"
+            },
+            "op": "exists"
+          },
+          "list": "01a2b1fd-d11b-730b-9a55-426942ab5d32",
+          "op": "forall"
+        },
+        "key": "redoneCommitKeepsEveryWriter",
+        "title": "重做的 commit 不會少寫一個人，也不會少寫分類"
+      }
+    }
+  },
+  "id": "01a2b64d-a12e-765d-8125-1ba6b26b7ddd",
+  "notes": "出處：22 §4.1〔共識：D543〕；D86、D184。寫法是「Specdesk-Author: <account:ID> via agent-token:ID for 分類」，透過哪一張 token 不在模型的欄位裡。Asset 不屬於任何分類，RFC 沒有寫 for 後面放什麼。性質 redoneCommitKeepsEveryWriter 只抽樣，沒有證明。〔缺口 #347-10｜只檢查一部分〕補好後：用公式接出整行 Specdesk-Author，例子列核對文字。",
+  "parent": "01a2b2d8-0cc6-74ca-be62-89cf20170b80",
+  "rank": "aC",
+  "statement": [
+    {
+      "text": "變更集在服務的 clone 裡的每個內部 commit 都寫明寫入者和分類。寫入和解衝突的 commit 寫這一次的人；同步、改目標、還原和重建把內容重做成一個 commit 時，寫到那時為止的每一位寫入者。不知道寫過哪些分類的寫成「*」。這些 commit 不進目標分支，會跟著備份推到遠端。"
+    }
+  ]
+}

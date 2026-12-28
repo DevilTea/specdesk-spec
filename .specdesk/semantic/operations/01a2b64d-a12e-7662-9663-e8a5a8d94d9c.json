@@ -1,0 +1,41 @@
+{
+  "id": "01a2b64d-a12e-7662-9663-e8a5a8d94d9c",
+  "key": "catchUpWithGit",
+  "notes": "出處：23 §6（D87、D541、D543）；服務自己做，沒有呼叫者：啟動時、每次 fetch 之後，和每次核准之前。代碼和失敗的先後不是需求，RFC 沒有寫。〔缺口 #347-8｜換了寫法〕補好後：標明失敗之間沒有規定先後。",
+  "outcomes": [
+    {
+      "changes": [],
+      "code": "NOTHING_TO_CATCH_UP",
+      "id": "01a2b64d-a2ce-7447-b219-2b06bb1bcd35",
+      "key": "nothingToCatchUp",
+      "kind": "failure",
+      "title": "本機沒有比資料庫新，或要用遠端的備份"
+    },
+    {
+      "changes": [],
+      "code": "change_set.closed",
+      "id": "01a2b64d-a2ce-7448-86a3-700140ebee84",
+      "key": "notOpen",
+      "kind": "failure",
+      "title": "變更集已經關閉，或 merge 還沒有結果"
+    },
+    {
+      "changes": [
+        "01a2b1fd-d11b-7311-bb12-7645a01d71fb",
+        "01a2b1fd-d11b-7314-9705-77fcfd5ae17d",
+        "01a2b405-afc2-7450-9363-5abdbf8497e4",
+        "01a2b1fd-d11b-730b-9a55-426942ab5d32",
+        "01a2b1fd-d11b-7313-b247-99ed041d216f"
+      ],
+      "code": "CAUGHT_UP",
+      "id": "01a2b64d-a2ce-7449-9cb3-c7eae967aea7",
+      "key": "caughtUp",
+      "kind": "success",
+      "title": "照 Git 補齊了"
+    }
+  ],
+  "params": [
+    "01a2b1fd-d11b-7306-aae3-ef145675f757"
+  ],
+  "title": "資料庫比 Git 舊時照 Git 補齊"
+}

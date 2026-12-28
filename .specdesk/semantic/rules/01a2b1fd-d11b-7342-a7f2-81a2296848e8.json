@@ -4,15 +4,25 @@
       "kind": "effect",
       "operationId": "01a2b1fd-d11b-732b-a668-5a62cc3911b8",
       "outcome": "01a2b1fd-d74e-7024-bb74-cf60362fecbc"
+    },
+    {
+      "kind": "effect",
+      "operationId": "01a2b1fd-d11b-732b-a668-5a62cc3911b8",
+      "outcome": "01a2b64d-a2ee-72c6-ae1e-b77ffbfbeebc"
+    },
+    {
+      "kind": "effect",
+      "operationId": "01a2b1fd-d11b-732b-a668-5a62cc3911b8",
+      "outcome": "01a2b64d-a2ee-72c7-8bff-9d0281ddd8b7"
     }
   ],
   "id": "01a2b1fd-d11b-7342-a7f2-81a2296848e8",
-  "notes": "出處：23 §5 第 2 點；D205、D206、D244。失敗由環境決定，這條只有宣告；沒有列出改變的名詞就是維持不變。已經有結果不明的 merge 時改回「結果不明」，由結果 fetchFailed 的 whenUnavailable 檢查。認證失敗讓專案進入認證失效，哪些失敗算是在 Feature「repo 的認證」。分支合併的 fetch 失敗照同樣的規則，在 Feature「分支合併與合併變更集」。\n〔缺口 #347-59｜只寫文字〕補好後：加例子列：環境回「fetch 失敗」，核准、寫入序號和狀態都不變，操作紀錄沒有多一筆。",
+  "notes": "等太久、等不到鎖和服務停止也一樣停止：〔共識：D544〕，回什麼在 Rule 01a2b64d-a12e-767c-964a-abb976a80de7。\n出處：23 §5 第 2 點；D205、D206、D244。失敗由環境決定，這條只有宣告；沒有列出改變的名詞就是維持不變。已經有結果不明的 merge 時改回「結果不明」，由結果 fetchFailed 的 whenUnavailable 檢查。認證失敗讓專案進入認證失效，哪些失敗算是在 Feature「repo 的認證」。分支合併的 fetch 失敗照同樣的規則，在 Feature「分支合併與合併變更集」。\n〔缺口 #347-59｜只寫文字〕補好後：加例子列：環境回「fetch 失敗」，核准、寫入序號和狀態都不變，操作紀錄沒有多一筆。",
   "parent": "01a276c4-ac9c-70f4-8ab7-ddb8ba18e2e7",
   "rank": "a2x",
   "statement": [
     {
-      "text": "fetch 目標分支因為認證以外的原因失敗時，這次 merge 停止：沒有 push，變更集不變、核准保留，不算退回；回應只帶失敗的分類，由人重試。已經有結果不明的 merge 時，回應「結果不明」。"
+      "text": "fetch 目標分支因為認證以外的原因失敗，或等它太久時，這次 merge 停止：沒有 push，變更集不變、核准保留，不算退回；回應只帶失敗的分類，由人重試。已經有結果不明的 merge 時，回應「結果不明」。"
     }
   ]
 }

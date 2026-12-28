@@ -1,7 +1,7 @@
 {
   "definition": [
     {
-      "text": "專案的操作紀錄裡，和這個變更集有關的紀錄：做了什麼、誰做的（22 §4；D72、D128）。每次寫入的紀錄在"
+      "text": "專案的操作紀錄裡，和這個變更集有關的紀錄：做了什麼、誰做的（22 §4；D72、D128、D543）。每次寫入的紀錄在"
     },
     {
       "ref": "01a2b405-afc2-744f-8463-788a8b55aad2"
@@ -138,6 +138,11 @@
               "id": "01a2b44c-a3ae-7434-a976-6f56488684bf",
               "title": "結果不明的 merge 有了結論",
               "value": "mergeSettled"
+            },
+            {
+              "id": "01a2b64d-a2cf-7731-951b-e614ed5fe931",
+              "title": "資料庫比 Git 舊，照 Git 補齊",
+              "value": "recovered"
             }
           ]
         }
@@ -158,6 +163,15 @@
         "type": {
           "optional": true,
           "type": "text"
+        }
+      },
+      {
+        "id": "01a2b64d-a2cf-7732-8fa3-542dba2fdff8",
+        "key": "unknownWriters",
+        "title": "補齊時有寫入查不出是誰寫的；其他的紀錄沒有值",
+        "type": {
+          "optional": true,
+          "type": "boolean"
         }
       }
     ],

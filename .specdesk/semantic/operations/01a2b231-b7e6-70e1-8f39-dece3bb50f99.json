@@ -1,7 +1,7 @@
 {
   "id": "01a2b231-b7e6-70e1-8f39-dece3bb50f99",
   "key": "syncChangeSet",
-  "notes": "出處：23 §3 第 7 點「手動同步」、§4；D83、D133、D176、D221。成功的代碼是這裡取的名稱，產品兩種都回變更集和衝突的清單。",
+  "notes": "等太久的兩種結果出自 23 §5 第 2 點（D544）。等不到 fetch 時內容不變；等不到鎖時可能已經改了一部分，這裡沒有列會改的資料（Rule 01a2b64d-a12e-767c-964a-abb976a80de7）。\n出處：23 §3 第 7 點「手動同步」、§4；D83、D133、D176、D221。成功的代碼是這裡取的名稱，產品兩種都回變更集和衝突的清單。",
   "outcomes": [
     {
       "changes": [],
@@ -18,6 +18,24 @@
       "key": "notOpen",
       "kind": "failure",
       "title": "變更集已經關閉，或 merge 還沒有結果"
+    },
+    {
+      "changes": [],
+      "code": "change_set.git_failed",
+      "id": "01a2b64d-a2ef-74e5-815b-da98479358ba",
+      "key": "fetchTimedOut",
+      "kind": "failure",
+      "source": "environment",
+      "title": "等前面的 fetch 太久，沒有同步"
+    },
+    {
+      "changes": [],
+      "code": "persistence.busy",
+      "id": "01a2b64d-a2ef-74e6-b4d4-ba54a2ca7534",
+      "key": "waitedTooLong",
+      "kind": "failure",
+      "source": "environment",
+      "title": "等鎖或佇列太久"
     },
     {
       "changes": [

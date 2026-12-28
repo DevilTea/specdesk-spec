@@ -1,0 +1,293 @@
+{
+  "demonstrates": [
+    "01a2b64d-a12e-767c-964a-abb976a80de7"
+  ],
+  "examples": {
+    "expects": [
+      {
+        "id": "01a2b64e-56ea-77c8-bac2-6a46211aba68",
+        "source": {
+          "output": "01a2b64e-0773-772a-88c0-cb8245ddc9c2"
+        }
+      },
+      {
+        "id": "01a2b64e-56ea-77c9-8146-10c4a1cb1d66",
+        "source": {
+          "output": "01a2b64e-0774-73a5-9fcd-de60f31bdfff"
+        }
+      }
+    ],
+    "inputs": [
+      {
+        "id": "01a2b64e-56ea-77c5-8c66-12b3a3811958",
+        "source": {
+          "noun": "01a2b64d-a12e-7679-b90b-e3ea5544b514"
+        }
+      },
+      {
+        "id": "01a2b64e-56ea-77c6-a8fa-e5d357a2badd",
+        "source": {
+          "noun": "01a2b64d-a12e-767a-9323-df74c58b4358"
+        }
+      },
+      {
+        "id": "01a2b64e-56ea-77c7-b411-7bc699a1f771",
+        "source": {
+          "noun": "01a2b64d-a12e-767b-a4fc-615226473809"
+        }
+      }
+    ],
+    "rows": [
+      {
+        "expect": {
+          "01a2b64e-56ea-77c8-bac2-6a46211aba68": "01a2b64e-0773-772c-a2ce-6b84270f7a0f",
+          "01a2b64e-56ea-77c9-8146-10c4a1cb1d66": true
+        },
+        "id": "01a2b64e-56ea-77ca-8274-92a069765911",
+        "source": "requirement",
+        "title": "fetch 卡住，merge 等了 5 分鐘",
+        "values": {
+          "01a2b64e-56ea-77c5-8c66-12b3a3811958": "01a2b64d-a2ee-72bf-9e48-73bad35fd3b0",
+          "01a2b64e-56ea-77c6-a8fa-e5d357a2badd": "01a2b64d-a2ee-72c3-9957-dbfcd8f2ba01",
+          "01a2b64e-56ea-77c7-b411-7bc699a1f771": false
+        }
+      },
+      {
+        "expect": {
+          "01a2b64e-56ea-77c8-bac2-6a46211aba68": "01a2b64e-0773-7731-88bc-93d93a3c301f",
+          "01a2b64e-56ea-77c9-8146-10c4a1cb1d66": false
+        },
+        "id": "01a2b64e-56eb-750c-a581-e99c0ebfba00",
+        "source": "requirement",
+        "title": "fetch 卡住，但是前一次 push 的結果還不明",
+        "values": {
+          "01a2b64e-56ea-77c5-8c66-12b3a3811958": "01a2b64d-a2ee-72bf-9e48-73bad35fd3b0",
+          "01a2b64e-56ea-77c6-a8fa-e5d357a2badd": "01a2b64d-a2ee-72c3-9957-dbfcd8f2ba01",
+          "01a2b64e-56ea-77c7-b411-7bc699a1f771": true
+        }
+      },
+      {
+        "expect": {
+          "01a2b64e-56ea-77c8-bac2-6a46211aba68": "01a2b64e-0773-772b-af61-18dea5706726",
+          "01a2b64e-56ea-77c9-8146-10c4a1cb1d66": true
+        },
+        "id": "01a2b64e-56eb-750d-9395-b3e73566df88",
+        "source": "requirement",
+        "title": "變更集的鎖一直等不到",
+        "values": {
+          "01a2b64e-56ea-77c5-8c66-12b3a3811958": "01a2b64d-a2ee-72bf-9e48-73bad35fd3b0",
+          "01a2b64e-56ea-77c6-a8fa-e5d357a2badd": "01a2b64d-a2ee-72c2-a421-a04a7e708cb5",
+          "01a2b64e-56ea-77c7-b411-7bc699a1f771": false
+        }
+      },
+      {
+        "expect": {
+          "01a2b64e-56ea-77c8-bac2-6a46211aba68": "01a2b64e-0773-7731-88bc-93d93a3c301f",
+          "01a2b64e-56ea-77c9-8146-10c4a1cb1d66": false
+        },
+        "id": "01a2b64e-56eb-750e-99cc-3490b4822d17",
+        "source": "requirement",
+        "title": "等不到鎖，前一次 push 的結果還不明",
+        "values": {
+          "01a2b64e-56ea-77c5-8c66-12b3a3811958": "01a2b64d-a2ee-72bf-9e48-73bad35fd3b0",
+          "01a2b64e-56ea-77c6-a8fa-e5d357a2badd": "01a2b64d-a2ee-72c2-a421-a04a7e708cb5",
+          "01a2b64e-56ea-77c7-b411-7bc699a1f771": true
+        }
+      },
+      {
+        "expect": {
+          "01a2b64e-56ea-77c8-bac2-6a46211aba68": "01a2b64e-0773-7731-88bc-93d93a3c301f",
+          "01a2b64e-56ea-77c9-8146-10c4a1cb1d66": false
+        },
+        "id": "01a2b64e-56eb-750f-9a65-04d898d6df93",
+        "source": "requirement",
+        "title": "push 之後，本機的 git 逾時",
+        "values": {
+          "01a2b64e-56ea-77c5-8c66-12b3a3811958": "01a2b64d-a2ee-72bf-9e48-73bad35fd3b0",
+          "01a2b64e-56ea-77c6-a8fa-e5d357a2badd": "01a2b64d-a2ee-72c4-85dd-0ae7ce70741b",
+          "01a2b64e-56ea-77c7-b411-7bc699a1f771": true
+        }
+      },
+      {
+        "expect": {
+          "01a2b64e-56ea-77c8-bac2-6a46211aba68": "01a2b64e-0773-7730-a2b5-03be3d567cde",
+          "01a2b64e-56ea-77c9-8146-10c4a1cb1d66": true
+        },
+        "id": "01a2b713-830b-76a5-86a4-39c4601ef2be",
+        "source": "requirement",
+        "title": "還沒推出去，本機的 git 就失敗",
+        "values": {
+          "01a2b64e-56ea-77c5-8c66-12b3a3811958": "01a2b64d-a2ee-72bf-9e48-73bad35fd3b0",
+          "01a2b64e-56ea-77c6-a8fa-e5d357a2badd": "01a2b64d-a2ee-72c4-85dd-0ae7ce70741b",
+          "01a2b64e-56ea-77c7-b411-7bc699a1f771": false
+        }
+      },
+      {
+        "expect": {
+          "01a2b64e-56ea-77c8-bac2-6a46211aba68": "01a2b64e-0773-772f-b2d5-53c866a85380",
+          "01a2b64e-56ea-77c9-8146-10c4a1cb1d66": true
+        },
+        "id": "01a2b64e-56eb-7510-adb3-d2b1768fa1fd",
+        "source": "requirement",
+        "title": "檢查還沒算完就停止服務",
+        "values": {
+          "01a2b64e-56ea-77c5-8c66-12b3a3811958": "01a2b64d-a2ee-72bf-9e48-73bad35fd3b0",
+          "01a2b64e-56ea-77c6-a8fa-e5d357a2badd": "01a2b64d-a2ee-72c5-8232-dd4f75e9fff0",
+          "01a2b64e-56ea-77c7-b411-7bc699a1f771": false
+        }
+      },
+      {
+        "expect": {
+          "01a2b64e-56ea-77c8-bac2-6a46211aba68": "01a2b64e-0773-7731-88bc-93d93a3c301f",
+          "01a2b64e-56ea-77c9-8146-10c4a1cb1d66": false
+        },
+        "id": "01a2b64e-56eb-7511-b799-f2a821209421",
+        "source": "requirement",
+        "title": "push 到一半停止服務",
+        "values": {
+          "01a2b64e-56ea-77c5-8c66-12b3a3811958": "01a2b64d-a2ee-72bf-9e48-73bad35fd3b0",
+          "01a2b64e-56ea-77c6-a8fa-e5d357a2badd": "01a2b64d-a2ee-72c5-8232-dd4f75e9fff0",
+          "01a2b64e-56ea-77c7-b411-7bc699a1f771": true
+        }
+      },
+      {
+        "expect": {
+          "01a2b64e-56ea-77c8-bac2-6a46211aba68": "01a2b64e-0773-772d-bd8d-30f9fd7f27b5",
+          "01a2b64e-56ea-77c9-8146-10c4a1cb1d66": true
+        },
+        "id": "01a2b64e-56eb-7512-9c81-28870590d13d",
+        "source": "requirement",
+        "title": "分支合併等不到 fetch",
+        "values": {
+          "01a2b64e-56ea-77c5-8c66-12b3a3811958": "01a2b64d-a2ee-72c0-ab06-d2a98d597186",
+          "01a2b64e-56ea-77c6-a8fa-e5d357a2badd": "01a2b64d-a2ee-72c3-9957-dbfcd8f2ba01",
+          "01a2b64e-56ea-77c7-b411-7bc699a1f771": false
+        }
+      },
+      {
+        "expect": {
+          "01a2b64e-56ea-77c8-bac2-6a46211aba68": "01a2b64e-0773-7731-88bc-93d93a3c301f",
+          "01a2b64e-56ea-77c9-8146-10c4a1cb1d66": false
+        },
+        "id": "01a2b64e-56eb-7513-a4fa-664ef3bd4c74",
+        "source": "derived",
+        "title": "同一組的前一次結果不明，又等不到鎖",
+        "values": {
+          "01a2b64e-56ea-77c5-8c66-12b3a3811958": "01a2b64d-a2ee-72c0-ab06-d2a98d597186",
+          "01a2b64e-56ea-77c6-a8fa-e5d357a2badd": "01a2b64d-a2ee-72c2-a421-a04a7e708cb5",
+          "01a2b64e-56ea-77c7-b411-7bc699a1f771": true
+        }
+      },
+      {
+        "expect": {
+          "01a2b64e-56ea-77c8-bac2-6a46211aba68": "01a2b64e-0773-772e-8d4a-8d1f95c08d1a",
+          "01a2b64e-56ea-77c9-8146-10c4a1cb1d66": true
+        },
+        "id": "01a2b64e-56eb-7514-925b-880c991d7a2d",
+        "source": "requirement",
+        "title": "手動同步等不到 fetch",
+        "values": {
+          "01a2b64e-56ea-77c5-8c66-12b3a3811958": "01a2b64d-a2ee-72c1-be49-0bebbc7e6b28",
+          "01a2b64e-56ea-77c6-a8fa-e5d357a2badd": "01a2b64d-a2ee-72c3-9957-dbfcd8f2ba01",
+          "01a2b64e-56ea-77c7-b411-7bc699a1f771": false
+        }
+      },
+      {
+        "expect": {
+          "01a2b64e-56ea-77c8-bac2-6a46211aba68": "01a2b64e-0773-772b-af61-18dea5706726",
+          "01a2b64e-56ea-77c9-8146-10c4a1cb1d66": false
+        },
+        "id": "01a2b64e-56eb-7515-9c3e-3346fc0047f2",
+        "source": "derived",
+        "title": "改目標分支等不到鎖",
+        "values": {
+          "01a2b64e-56ea-77c5-8c66-12b3a3811958": "01a2b64d-a2ee-72c1-be49-0bebbc7e6b28",
+          "01a2b64e-56ea-77c6-a8fa-e5d357a2badd": "01a2b64d-a2ee-72c2-a421-a04a7e708cb5",
+          "01a2b64e-56ea-77c7-b411-7bc699a1f771": false
+        }
+      },
+      {
+        "expect": {
+          "01a2b64e-56ea-77c8-bac2-6a46211aba68": "01a2b64e-0773-7730-a2b5-03be3d567cde",
+          "01a2b64e-56ea-77c9-8146-10c4a1cb1d66": false
+        },
+        "id": "01a2b64e-56eb-7516-8722-02907d0ccba4",
+        "source": "derived",
+        "title": "同步到一半停止服務",
+        "values": {
+          "01a2b64e-56ea-77c5-8c66-12b3a3811958": "01a2b64d-a2ee-72c1-be49-0bebbc7e6b28",
+          "01a2b64e-56ea-77c6-a8fa-e5d357a2badd": "01a2b64d-a2ee-72c5-8232-dd4f75e9fff0",
+          "01a2b64e-56ea-77c7-b411-7bc699a1f771": false
+        }
+      },
+      {
+        "expect": {
+          "01a2b64e-56ea-77c8-bac2-6a46211aba68": "01a2b64e-0773-7730-a2b5-03be3d567cde",
+          "01a2b64e-56ea-77c9-8146-10c4a1cb1d66": true
+        },
+        "id": "01a2b64e-56eb-7517-9b9c-a6b6577a0b41",
+        "source": "derived",
+        "title": "分支合併還沒推出去就停止服務",
+        "values": {
+          "01a2b64e-56ea-77c5-8c66-12b3a3811958": "01a2b64d-a2ee-72c0-ab06-d2a98d597186",
+          "01a2b64e-56ea-77c6-a8fa-e5d357a2badd": "01a2b64d-a2ee-72c5-8232-dd4f75e9fff0",
+          "01a2b64e-56ea-77c7-b411-7bc699a1f771": false
+        }
+      }
+    ]
+  },
+  "given": [
+    {
+      "text": [
+        {
+          "text": "Git 主機很慢，專案裡有別的工作也在等"
+        }
+      ]
+    }
+  ],
+  "id": "01a2b64d-a12e-767d-9d58-c2a63938c4ad",
+  "then": [
+    {
+      "text": [
+        {
+          "text": "回答是 "
+        },
+        {
+          "value": "01a2b64e-56ea-77c8-bac2-6a46211aba68"
+        }
+      ]
+    },
+    {
+      "text": [
+        {
+          "text": "可以說這次沒有做是 "
+        },
+        {
+          "value": "01a2b64e-56ea-77c9-8146-10c4a1cb1d66"
+        }
+      ]
+    }
+  ],
+  "title": "等到上限之後，按 merge 的人看到什麼",
+  "when": [
+    {
+      "text": [
+        {
+          "value": "01a2b64e-56ea-77c5-8c66-12b3a3811958"
+        },
+        {
+          "text": " 因為 "
+        },
+        {
+          "value": "01a2b64e-56ea-77c6-a8fa-e5d357a2badd"
+        },
+        {
+          "text": " 沒有做完；可能已經推出去是 "
+        },
+        {
+          "value": "01a2b64e-56ea-77c7-b411-7bc699a1f771"
+        }
+      ]
+    }
+  ]
+}

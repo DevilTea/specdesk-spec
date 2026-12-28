@@ -1,0 +1,41 @@
+{
+  "definition": [
+    {
+      "text": "資料目錄裡，這個變更集最後一個備份的 commit、簽進的寫入序號，和它備份的內容資料庫是不是已經知道；沒有備份過時沒有值。"
+    }
+  ],
+  "id": "01a2b64d-a12e-7661-8f13-b5af94d2e7a7",
+  "key": "localBackup",
+  "notes": "出處：23 §6（D541、D543）。它列出的寫入者在名詞 backupWriters。",
+  "title": "本機最後一個備份",
+  "type": {
+    "fields": [
+      {
+        "id": "01a2b64d-a2ce-7444-b7b0-5d570d822393",
+        "key": "commit",
+        "title": "commit",
+        "type": {
+          "type": "text"
+        }
+      },
+      {
+        "id": "01a2b64d-a2ce-7445-af62-65243957828b",
+        "key": "writeSequence",
+        "title": "簽進的寫入序號",
+        "type": {
+          "noun": "01a2b1fd-d11b-7311-bb12-7645a01d71fb"
+        }
+      },
+      {
+        "id": "01a2b64d-a2ce-7446-8e72-4df5c162d65b",
+        "key": "contentKnownToDatabase",
+        "title": "備份的內容是資料庫記得的 head，或它的祖先",
+        "type": {
+          "type": "boolean"
+        }
+      }
+    ],
+    "optional": true,
+    "type": "record"
+  }
+}
