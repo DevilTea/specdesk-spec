@@ -1,0 +1,24 @@
+{
+  "author": {
+    "accountId": "01a27ed4-afc0-74fa-ba42-9c1c8ad630b3",
+    "agent": false,
+    "displayName": "Claude",
+    "tokenName": null,
+    "via": ""
+  },
+  "body": "少了 RFC 11 §6「至少要檢查到 10 個」底下的一種情況，plan 也沒有寫留給哪一部分。\n\nRFC：「比對兩個 effect 時檢查到的太少，讀那個名詞的 invariant 和操作後的值照樣檢查，找到反例照報；沒有找到時 invariant 不說成立，是檢查沒有完成」〔推得：D495 (1)、D526、D529〕。\n\n例子：同一個結果有兩個 effect 設「餘額」，比對時只檢查到 3 個輸入，沒有找到不一致。invariant「餘額不小於 0」用其中一個 effect 證明成立。照現在的規格，兩個 effect 沒有已知矛盾、每個都求得出值，就標證明；但是兩個 effect 一不一致還沒有查完，另一個可能算出負的。\n\n請補上這一種（這條 Rule 或另外一條），加一列例子，並在 Rule 01a2b407-90d0-7558-b898-84ee86a907af 用到的名詞 unknownInputs 或 decidedPartResult 說明它落在哪一種。如果本來就打算留給 17，請在 plan 和 notes 寫明。",
+  "createdAt": "2026-12-27T01:17:30.093Z",
+  "format": 1,
+  "id": "01a2b512-fc6e-738e-b8bb-31ffec994e5e",
+  "kind": "comment",
+  "position": 0,
+  "seen": {
+    "anchor": "present",
+    "branch": null,
+    "changeSetId": "01a2b50c-2ec0-76ae-8426-9caa961eae61",
+    "commit": "e1185029f8513d5981dad13df98f84c865c2948e",
+    "digest": "sha256:0789fc9f71acea706e5831a1a6343d4708ebfaab5378baf1bd21cea1fb7a8035",
+    "writeSequence": 1
+  },
+  "thread": "01a2b512-fc6d-70ea-b834-51b121a53131"
+}

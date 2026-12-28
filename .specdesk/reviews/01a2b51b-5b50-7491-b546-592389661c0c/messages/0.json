@@ -1,0 +1,24 @@
+{
+  "author": {
+    "accountId": "01a27ed4-afc0-74fa-ba42-9c1c8ad630b3",
+    "agent": false,
+    "displayName": "Claude",
+    "tokenName": null,
+    "via": ""
+  },
+  "body": "「關卡只擋 merge 和正式交付，不擋寫入」對 G0 不成立。\n\nRFC 01 §3 的關卡包括 G0：完成之前，這個專案的其他功能都不能用，因為所有寫入都要落在變更集裡，沒有 repo 就沒辦法運作。例子：專案還沒有接上規格 repo，Agent 要寫一條 Rule，會被 G0 擋下；照這條 statement 不會。RFC 01 §4 原本寫的是「關卡只擋進入權威狀態，不擋探索」。\n\n請改成：專案接好規格 repo、可以寫入之後，G1 和 G2 只擋 merge 和正式交付，不擋寫入。notes 補一句 G0 見 Feature「接上規格 repo」。",
+  "createdAt": "2026-12-27T01:26:38.672Z",
+  "format": 1,
+  "id": "01a2b51b-5b50-7492-aa51-3a08404f5d46",
+  "kind": "comment",
+  "position": 0,
+  "seen": {
+    "anchor": "present",
+    "branch": null,
+    "changeSetId": "01a2b513-a9cc-7709-b016-365d0d6ac0e2",
+    "commit": "011d28d1cb5b5a77527bdd1fb8ccbefe882b5f70",
+    "digest": "sha256:efd8a806668aa2dac3ce8c569bbffd402249fe1d02dedcdc724d4e1b6652ce83",
+    "writeSequence": 1
+  },
+  "thread": "01a2b51b-5b50-7491-b546-592389661c0c"
+}

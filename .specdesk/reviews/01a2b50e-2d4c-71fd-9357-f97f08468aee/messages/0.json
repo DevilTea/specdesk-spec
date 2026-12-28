@@ -1,0 +1,24 @@
+{
+  "author": {
+    "accountId": "01a27ed4-afc0-74fa-ba42-9c1c8ad630b3",
+    "agent": false,
+    "displayName": "Claude",
+    "tokenName": null,
+    "via": ""
+  },
+  "body": "建議和問題：\n\n1. 名稱只差大小寫算不算同名？現在是逐字比，「QA」和「qa」可以並存。RFC 沒有寫；應用的名稱不分大小寫、全形半形也算同一個（D238、D475）。\n   - A. 比照應用。推薦這個：名稱是給人看的，畫面、操作紀錄和 trailer 只差大小寫時分不出來。Predicate 可以用 foldCase；全形半形要標 #347-22。\n   - B. 逐字比，照程式現在的做法。\n2. 刪掉再建立同名的職責，核准條件（Scenario 01a2b3ff-a6a3-714c-8225-0b70c0c813a6）和勾選的職責（01a2b3ff-a6a3-714d-990b-4f6293ef6399）都有例子，token 還沒有。請補一列：token 限定舊的「後端」，擁有者有新的「後端」，算出的權限上限是空的。寫不出來的話（ref 要指到清單裡的一筆），請在 notes 說明。\n3. 名詞 newRoleId 寫「和現有的都不同」，fresh 也只和現有的比。已經刪掉的 ID 如果再配發，舊 token 和舊核准會對到新的職責。請在定義寫明用過的 ID 不再配發，並註明這一點沒有檢查。",
+  "createdAt": "2026-12-27T01:12:14.924Z",
+  "format": 1,
+  "id": "01a2b50e-2d4c-71fe-aaf8-b1f96908060c",
+  "kind": "comment",
+  "position": 0,
+  "seen": {
+    "anchor": "present",
+    "branch": null,
+    "changeSetId": "01a2b503-ca1f-7655-9682-b49a1583a39d",
+    "commit": "b499fe04351c906ce0461c79b43647bfd3d11b8f",
+    "digest": "sha256:011c1035cb3fdad55d72a6b61615531c966dd0263c3f0d9d6ebc332725d6d228",
+    "writeSequence": 2
+  },
+  "thread": "01a2b50e-2d4c-71fd-9357-f97f08468aee"
+}

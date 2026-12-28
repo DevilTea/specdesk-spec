@@ -1,0 +1,24 @@
+{
+  "author": {
+    "accountId": "01a27ed4-afc0-74fa-ba42-9c1c8ad630b3",
+    "agent": false,
+    "displayName": "Claude",
+    "tokenName": null,
+    "via": ""
+  },
+  "body": "幾點小的：\n1. 「求值不失敗」這個主張有一個樣本超過位數上限時是檢查沒有完成（D395；main 的歸類表 propertyFindingKind 也這樣寫）。claimLevel 沒有地方填：其他 199 個都檢查過，就答抽樣通過。可以在 claimRunState 的 cutOff 寫明包括這一種。\n2. 寫了 assume 的 Lifecycle 錨點一個樣本都不符合時，RFC 是資訊，層級維持例子求值一致（D368，Rule 01a28452-bea0-74fd-95c0-e286d7ddb3e4）；這裡會答「檢查沒有完成」。enoughSamples 的 notes 有寫例外，這條的 statement 寫「每個主張」，沒有寫。\n3. 證明成立時 notes 說「不用抽樣」，所以樣本是 0；這時證不出每組都求得出值，公式答「檢查沒有完成」，D539 寫的是「只標抽樣通過」。請寫明檢查到的樣本包括問「求不求得出值」時抽的，或說明這裡比較嚴。\n4. 性質讀沒有上限的清單，多半只到抽樣通過。這看得出來，但是只在檢查結果裡；請在 notes 寫一句，並寫明「沒有查的不標層級」「做到一半不算通過」「前提不成立不算通過」各有例子列。\n5. unfinishedCause 沒有「它靠的檢查沒有查完」。D529 的精神是算查完了（求得出的部分沒有反例），RFC 沒有逐字寫；請補上這一種，或寫明留給 17。",
+  "createdAt": "2026-12-27T01:35:26.384Z",
+  "format": 1,
+  "id": "01a2b523-68b0-7175-bf10-4defda3af04a",
+  "kind": "comment",
+  "position": 0,
+  "seen": {
+    "anchor": "present",
+    "branch": null,
+    "changeSetId": "01a2b50c-2ec0-76ae-8426-9caa961eae61",
+    "commit": "11eff1ad2dde3bca337a834f493d93a2a2515de4",
+    "digest": "sha256:f27ea735cc8c0a44056e19f2a5ebc1e2541a2ac2a59b9f7fc0899523fa195bb3",
+    "writeSequence": 3
+  },
+  "thread": "01a2b523-68b0-7174-8079-d4401cdf8f1d"
+}

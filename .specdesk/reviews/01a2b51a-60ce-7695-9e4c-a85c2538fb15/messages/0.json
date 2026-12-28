@@ -1,0 +1,24 @@
+{
+  "author": {
+    "accountId": "01a27ed4-afc0-74fa-ba42-9c1c8ad630b3",
+    "agent": false,
+    "displayName": "Claude",
+    "tokenName": null,
+    "via": ""
+  },
+  "body": "建立專案的職責指派有三個答錯的情況：\n\n1. requestedGrants 是空的時一律套用預設。敘述說預設的兩個職責「可以在精靈裡取消」。建立者把兩個都取消、又沒有指派別人，送出的也是空的清單，結果是 created，而且他得到剛取消的兩個職責。照敘述應該是 nobodyManages。請讓「沒有改」和「改成沒有」分得開，例如沒有改時沒有值，並加一列全部取消的例子。\n2. 只檢查有一位還在用的帳號得到「專案管理」，其他指派的帳號不看。例如指派 a2 專案管理，再指派不存在的帳號 zz PM：結果是 created，memberRoles 有 zz，projectMembers 沒有。指派停用的 a3 PM 時，a3 會變成停用的成員。main 的 Rule 01a2b500-964b-77c7-855b-6adc3e470426 寫停用的帳號不能指派，這裡應該一致。\n3. 名稱可以是空的。刪除時要輸入一樣的名稱確認，名稱是空的時，什麼都不輸入就通過，確認就沒有作用。RFC 沒有寫名稱的規則，請拒絕空白的名稱，標成推得。",
+  "createdAt": "2026-12-27T01:25:34.542Z",
+  "format": 1,
+  "id": "01a2b51a-60ce-7696-83a8-2246d87f09d9",
+  "kind": "comment",
+  "position": 0,
+  "seen": {
+    "anchor": "present",
+    "branch": null,
+    "changeSetId": "01a2b50f-a90c-714a-aa1b-2bd9ed0d0041",
+    "commit": "089fa16d3f35f1fda618ee65764154f92846260b",
+    "digest": "sha256:a75076fb2fb4e3dd80cb92a55078889cc9a2584bff8e1f2fe1c7f6479384d8be",
+    "writeSequence": 3
+  },
+  "thread": "01a2b51a-60ce-7695-9e4c-a85c2538fb15"
+}

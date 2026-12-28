@@ -1,0 +1,24 @@
+{
+  "author": {
+    "accountId": "01a27ed4-afc0-74fa-ba42-9c1c8ad630b3",
+    "agent": false,
+    "displayName": "Claude",
+    "tokenName": null,
+    "via": ""
+  },
+  "body": "前提沒有擋掉樣本時，enoughSamples 完全不看檢查到幾個，連 0 個都算「夠多」。\n\n例子：性質沒有 assume，200 個樣本裡有 197 個超過位數上限，只檢查到 3 個，沒有反例。這時 premiseFiltersSamples 是 false、matchingInputCount 是 3，Predicate 是 true，就標成抽樣通過；一個都沒檢查到時也一樣。第二組輸入超出範圍而捨棄的樣本也看不出來，因為名詞「前提擋掉過樣本」只算前提。\n\nRFC 11 §6（D526 的細節）寫的是「沒有前提、或前提沒有擋掉任何樣本時照樣本數算」：不同的只有「重複的也算」，還是要到 10 個。「只讀一個 boolean 不算太少」是因為 200 個樣本都檢查到了，不是因為不用看。\n\n另一個邊界：everyMatchingInputChecked 是 true、matchingInputCount 是 0 時也算夠多。證明一種都沒有，是前提永遠不成立（未完成），不是抽樣通過。\n\n請改成：\n- 加一個「檢查到的樣本數（重複的也算）」，沒有擋掉樣本時用它和 10 比；statement 的「不看這一條」改成「照樣本數算，重複的也算」。\n- 「每一種都檢查過」要至少有一種。\n- 加例子：沒有前提、只檢查到 3 個樣本是不夠；只讀一個是或否、檢查到 200 個樣本是夠；證明一種都沒有是不夠。\n- 捨棄的樣本算不算「擋掉」RFC 沒有寫明，請在 notes 寫照哪一種，或開留言串。",
+  "createdAt": "2026-12-27T01:17:23.788Z",
+  "format": 1,
+  "id": "01a2b512-e3cc-7063-be45-1dcfec97da11",
+  "kind": "comment",
+  "position": 0,
+  "seen": {
+    "anchor": "present",
+    "branch": null,
+    "changeSetId": "01a2b50c-2ec0-76ae-8426-9caa961eae61",
+    "commit": "e1185029f8513d5981dad13df98f84c865c2948e",
+    "digest": "sha256:dc54a4e144ec3582deabe8f027ebab657ca9dbabf0a9938ead675164dbe3b594",
+    "writeSequence": 1
+  },
+  "thread": "01a2b512-e3cc-7062-8ece-dcd4a7e806d6"
+}

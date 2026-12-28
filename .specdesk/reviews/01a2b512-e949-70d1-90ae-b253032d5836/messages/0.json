@@ -1,0 +1,24 @@
+{
+  "author": {
+    "accountId": "01a27ed4-afc0-74fa-ba42-9c1c8ad630b3",
+    "agent": false,
+    "displayName": "Claude",
+    "tokenName": null,
+    "via": ""
+  },
+  "body": "例子列自己就是反例時，這張表還是會答「例子求值一致」或「證明」。\n\n例子：錨點在 merged 上，範圍裡有一列，操作前的值已經違反 invariant，操作後還是違反。模型上的證明前提是「操作前成立」，所以照樣證明成立。scopeHasRows 是 true、operationInvariantCheck 是 proved，表答「證明」，可是那一列是已知矛盾。沒有證的時候也一樣，會答「例子求值一致」。\n\nRFC 11 §6 的條件是範圍裡的列 Predicate 都成立、沒有已知矛盾，而且不論矛盾從哪裡來都不算依據（D312、D355 (3)）。main 的 Rule 01a2b4f7-65d9-76dd-836c-b37afa8c634b 也寫「在每一列都成立」才算。這裡只在 notes 提到，statement 和表都沒有。求值預算用完、有列沒檢查完時也不算依據（Rule 01a28452-bea0-74f5-b2b3-4832fa4bac49）。\n\n請加一個輸入：範圍裡的列檢查得怎樣（沒有列、有一列不成立、有列沒檢查完、每一列都成立），只有每一列都成立才看模型上的結果；statement 也補上，並加「有一列不成立，模型上證明了」和「有列沒檢查完」的例子。\n\nscopeHasRows 的定義是照錨在 Lifecycle 上的範圍寫的（依位置、依 demonstrates 進來的列）；錨在操作上的是 main 的 operationAnchorHasRows，請用同一個說法。",
+  "createdAt": "2026-12-27T01:17:25.192Z",
+  "format": 1,
+  "id": "01a2b512-e949-70d2-b036-14e662c5a5b9",
+  "kind": "comment",
+  "position": 0,
+  "seen": {
+    "anchor": "present",
+    "branch": null,
+    "changeSetId": "01a2b50c-2ec0-76ae-8426-9caa961eae61",
+    "commit": "e1185029f8513d5981dad13df98f84c865c2948e",
+    "digest": "sha256:a27d4943166cbe23eb59dd041e0f330857e574ff9a3cd6d6aa6cb115570796d9",
+    "writeSequence": 1
+  },
+  "thread": "01a2b512-e949-70d1-90ae-b253032d5836"
+}

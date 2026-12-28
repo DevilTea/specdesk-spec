@@ -1,0 +1,24 @@
+{
+  "author": {
+    "accountId": "01a27ed4-afc0-74fa-ba42-9c1c8ad630b3",
+    "agent": false,
+    "displayName": "Claude",
+    "tokenName": null,
+    "via": ""
+  },
+  "body": "main 剛進了第 29 章（d4e2da0a），那裡也用了專案的職責。這個變更集加了必填的欄位 name，兩邊合起來會壞掉。\n\n下面四個 Scenario 的 projectRoles 每一筆都只有 role 和 permissions，沒有 name，而且 role 寫的還是名稱「管理」「PM」：\n- 01a2b448-1ce7-763f-8be6-db607635d284（停用一個人的帳號，他是唯一的專案管理）\n- 01a2b448-1ce7-7640-8a81-21f5cca0ea97（哪些專案標成沒有人管理）\n- 01a2b448-1ce7-7641-94d4-6f61f3858b02（恢復帳號，成員關係回來）\n- 01a2b500-964b-77ca-b9ad-20e1e07c0a3a（專案沒有人管，平台管理員指派一位）\n\n後果：例子列缺少欄位要的值，是資料不一致，同步之後 validate 會報 error、擋 merge。這是從 Git 比對出來的，我沒有在伺服器上驗證。\n\n要改：先同步，再照這次的做法改這四個 Scenario：補 name，role、memberRoles、memberLog 和 adminRole 的值改成內部 ID。名詞 adminRole 的定義也要寫明是內部 ID，和 targetRole 一樣。Rule 01a2b448-1ce7-763b-a393-a6bd390a3db3 和 01a2b500-964b-77c7-855b-6adc3e470426 的算式都是用 role 比 role，不用改。",
+  "createdAt": "2026-12-27T01:12:14.388Z",
+  "format": 1,
+  "id": "01a2b50e-2b35-704c-aab1-2535fa6e6948",
+  "kind": "comment",
+  "position": 0,
+  "seen": {
+    "anchor": "present",
+    "branch": null,
+    "changeSetId": "01a2b503-ca1f-7655-9682-b49a1583a39d",
+    "commit": "b499fe04351c906ce0461c79b43647bfd3d11b8f",
+    "digest": "sha256:d7ca9849d931cb6425a995ec7127cad712721f824e00f5094c820df1ffbfd145",
+    "writeSequence": 2
+  },
+  "thread": "01a2b50e-2b35-704b-95d5-87a789895089"
+}

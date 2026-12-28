@@ -1,0 +1,24 @@
+{
+  "author": {
+    "accountId": "01a27ed4-afc0-74fa-ba42-9c1c8ad630b3",
+    "agent": false,
+    "displayName": "Claude",
+    "tokenName": null,
+    "via": ""
+  },
+  "body": "同一個主張拿這張表、levelWithDefinedness（Rule 01a2b50c-35e9-73dc-a6f3-084450dd02d2）和 enoughSamples（Rule 01a2b50c-35e9-73d8-98dc-e782a576ecf8）去問，會得到不同的層級，而且沒有一處把三個合起來，工具也查不到。\n\n1. 組數 0 到 2、每組人數是 6 除以組數、性質「每組人數不超過 6」：照 D539，證明說的是「求得出值時成立」，所以 provedForAll 是 true，provenLevel 答「證明」。levelWithDefinedness 對同一個主張答「檢查沒有完成」，這才是 D539 要的。\n2. 把兩個名詞相乘的性質，證不出、抽樣沒有反例，而且證明了每組輸入都求得出值：evaluableInputs 是 allProved，levelWithDefinedness 答「證明」。但是主張本身沒有證出來，應該是抽樣通過。「證明成立時」只寫在標題和情境的 given，表自己擋不住。\n3. 200 個樣本只有 4 個符合前提：provenLevel 答「抽樣通過」，enoughSamples 說不夠，應該是檢查沒有完成。沒有做的主張（超過數量上限）在這張表也落到「抽樣通過」。\n4. 限定大小或只有抽樣通過，但是找到求不出值的輸入：RFC 是「沒有反例、但有一組求不出時是檢查沒有完成」，不限證明；provenLevel 照樣答「限定大小」。\n\n請合成一張決定結果的表：輸入是整個範圍證明了嗎、evaluableInputs、縮小範圍證到哪裡、前提、門檻、樣本夠不夠（直接讀 enoughSamples）和有沒有做完；輸出加上「檢查沒有完成」。上面四種各加一列例子。限定大小、又證不出每組都求得出值時標哪一級，RFC 沒有直接寫，請標成推得或開留言串。\n\n順便（不擋）：sizeThresholdState 現在由例子直接給。thresholdIsReached 已經寫好，把門檻寫成清單、用 forall 算「每一個都碰得到」，這一欄就由規格決定。",
+  "createdAt": "2026-12-27T01:17:24.554Z",
+  "format": 1,
+  "id": "01a2b512-e6ca-77e1-b20b-b6978819eb01",
+  "kind": "comment",
+  "position": 0,
+  "seen": {
+    "anchor": "present",
+    "branch": null,
+    "changeSetId": "01a2b50c-2ec0-76ae-8426-9caa961eae61",
+    "commit": "e1185029f8513d5981dad13df98f84c865c2948e",
+    "digest": "sha256:f8a52066ad321e8d0fb3584a4696dbfb307cb0037423d371013bf956725f0d14",
+    "writeSequence": 1
+  },
+  "thread": "01a2b512-e6ca-77e0-a1f0-99af46537a6d"
+}

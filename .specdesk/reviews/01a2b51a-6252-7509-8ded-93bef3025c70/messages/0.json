@@ -1,0 +1,24 @@
+{
+  "author": {
+    "accountId": "01a27ed4-afc0-74fa-ba42-9c1c8ad630b3",
+    "agent": false,
+    "displayName": "Claude",
+    "tokenName": null,
+    "via": ""
+  },
+  "body": "同一個問題現在有好幾個地方各自回答，沒有東西保證它們一致：\n\n- 能不能 merge：main 的名詞 projectAcceptsMerge 仍然由例子直接給，定義是「完成了 G0、認證沒有失效、沒有封存」。現在三個名詞都有了，例子列可以給 projectSetupStage 是設定中、projectAcceptsMerge 是 true，不會被發現。\n- 要不要 fetch：這個變更集的 periodicFetchRuns 和這張表的 fetch 那幾格。\n- 收件匣：inboxIsOpen 和這張表的 read。\n- openChangeSet、writeToChangeSet、approveChangeSet、createToken、createReleaseTag 這些操作沒有狀態的條件。封存中呼叫 openChangeSet，模型的結果是成功；這張表說拒絕。\n\n我對過，現在的答案沒有不一致（發 token 見另一串）。Feature 的備註只有一句「之後可以改讀這張表」。請至少把 projectAcceptsMerge 改成由三個名詞算出來；做不到就加 #347-24 的標記，寫明補好後要改什麼。沒有條件的操作請在 Feature 的備註逐一列出來，不然看不出哪些還沒有接上。",
+  "createdAt": "2026-12-27T01:25:34.930Z",
+  "format": 1,
+  "id": "01a2b51a-6252-750a-b2ab-c30e39cdacff",
+  "kind": "comment",
+  "position": 0,
+  "seen": {
+    "anchor": "present",
+    "branch": null,
+    "changeSetId": "01a2b50f-a90c-714a-aa1b-2bd9ed0d0041",
+    "commit": "089fa16d3f35f1fda618ee65764154f92846260b",
+    "digest": "sha256:e5f7047f6c078f6144478390cd1b41f2f436ca83dce3849f8b86337a13d91ea8",
+    "writeSequence": 3
+  },
+  "thread": "01a2b51a-6252-7509-8ded-93bef3025c70"
+}

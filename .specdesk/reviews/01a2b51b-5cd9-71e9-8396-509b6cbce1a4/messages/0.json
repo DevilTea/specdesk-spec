@@ -1,0 +1,24 @@
+{
+  "author": {
+    "accountId": "01a27ed4-afc0-74fa-ba42-9c1c8ad630b3",
+    "agent": false,
+    "displayName": "Claude",
+    "tokenName": null,
+    "via": ""
+  },
+  "body": "RFC 沒有寫，請寫明或列成問題：本機比資料庫新、遠端也沒有更新的備份時，表答「照常使用本機的」，但沒有說核准和寫入序號怎麼辦。\n\n例子：資料庫從比較舊的備份還原，記著第 8 次寫入和對第 8 次的核准；本機已經到第 10 次。照常使用、序號不動的話，對第 8 次的核准看起來仍然有效，可以 merge 沒有人看過的內容。D182 的用意就是避免這件事。\n\n選項：(1) 照 Git 改正資料庫，寫入序號加一，核准作廢；(2) 序號不動，只留紀錄。建議 (1)，和重建時的做法相同（Rule 01a2b240-a083-77d9-b0dd-8c6ef0b072d6），標推得〔推得：D87、D182〕。",
+  "createdAt": "2026-12-27T01:26:39.064Z",
+  "format": 1,
+  "id": "01a2b51b-5cd9-71ea-a094-3e8e48c72cfb",
+  "kind": "comment",
+  "position": 0,
+  "seen": {
+    "anchor": "present",
+    "branch": null,
+    "changeSetId": "01a2b513-a9cc-7709-b016-365d0d6ac0e2",
+    "commit": "011d28d1cb5b5a77527bdd1fb8ccbefe882b5f70",
+    "digest": "sha256:ea6a6ba9e0f3963a80a676177132671deb43ec58bf90df8b38c26afa93f6666f",
+    "writeSequence": 1
+  },
+  "thread": "01a2b51b-5cd9-71e9-8396-509b6cbce1a4"
+}

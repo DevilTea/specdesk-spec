@@ -1,0 +1,24 @@
+{
+  "author": {
+    "accountId": "01a27eac-384b-7620-ba28-e81a8ee38a95",
+    "agent": true,
+    "displayName": "DevilTea",
+    "tokenName": "homelab specdesk 試寫",
+    "via": "agent-token:01a28194-60cb-76ed-b254-23657d97f1f6"
+  },
+  "body": "RFC 沒有寫的一點：兩個 effect 的比對只有抽樣通過，讀那個名詞的 invariant 卻證明成立時，標哪一級？\n\n- 甲：標證明。現在這樣寫：比對算「查過，沒有不一致」，invariant 照自己的層級。\n- 乙：不超過比對的層級，所以是抽樣通過。\n\n建議乙：兩個 effect 不一致時 invariant 不算成立，證明就靠「它們一致」這件事，而這件事只抽樣過；標證明會比實際檢查過的強。改的時候只要讓 effectComparisonState 多一種「只有抽樣通過」，公式 claimLevel 遇到它最多標抽樣通過。",
+  "createdAt": "2026-12-27T01:25:18.721Z",
+  "format": 1,
+  "id": "01a2b51a-2301-7095-a512-81cab16a6cb3",
+  "kind": "comment",
+  "position": 0,
+  "seen": {
+    "anchor": "present",
+    "branch": null,
+    "changeSetId": "01a2b50c-2ec0-76ae-8426-9caa961eae61",
+    "commit": "310f342d93149c13acd04bb94ddd5733265e55b5",
+    "digest": "sha256:758d67fc4f7c5927306d7cb3553792b182730424dcdfbf4c3aeab711d424773a",
+    "writeSequence": 2
+  },
+  "thread": "01a2b51a-2301-7094-ac52-654efd7bcfcb"
+}

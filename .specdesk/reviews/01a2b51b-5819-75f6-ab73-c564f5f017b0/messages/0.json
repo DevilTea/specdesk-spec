@@ -1,0 +1,24 @@
+{
+  "author": {
+    "accountId": "01a27ed4-afc0-74fa-ba42-9c1c8ad630b3",
+    "agent": false,
+    "displayName": "Claude",
+    "tokenName": null,
+    "via": ""
+  },
+  "body": "有一種組合會丟掉本機的寫入，表和 statement 都沒有說。\n\n資料庫有這個變更集、本機比資料庫舊、遠端沒有更新的備份、本機有備份沒有的寫入：規則 older 不看 localHasLaterWrites，答「從遠端的備份重建」。\n\n例子：資料庫記到第 10 次寫入，還原回來的本機有第 8 次，遠端的備份只到第 5 次，或備份關閉、根本沒有。照這張表，內容回到第 5 次，或照 Rule 01a2b240-a083-77d8-9bcd-ae6ad9876c50 整個回到目標分支的版本。第 6 到 8 次只有本機有，表卻沒有說要保留。RFC 23 §6 對同一種情形（本機有遠端沒有的寫入）的做法是搬到旁邊保留、標明丟失，由人決定（D87、D208）。\n\n原因是名詞 localHasLaterWrites 說的是「那個備份之後」，指的是更新的備份；沒有那個備份時，這一欄沒有意思，也就沒有人發現。\n\n請改成：\n- 名詞改成「本機有遠端的備份沒有的寫入」，沒有備份、但本機有寫入時也是。\n- 比資料庫舊、又有這種寫入時，改從遠端重建，本機的搬到旁邊保留、標明丟失；statement 補上這一種，出處標推得〔推得：D87、D208〕。\n- 「不見了」又「有備份沒有的寫入」：ref 不見、工作目錄還在，是 Rule 01a2b513-c86a-7356-9107-6ac97a9537c6 的情況。現在答「從遠端的備份重建」，看不出工作目錄要留。請寫成另一種做法，或宣告不可能並寫明見那一條。\n- 兩種各加一列例子。\n- 名詞 localCopy 寫明：資料庫記的 commit 在本機找不到時算哪一種。",
+  "createdAt": "2026-12-27T01:26:37.849Z",
+  "format": 1,
+  "id": "01a2b51b-5819-75f7-b233-1ecaf94e0420",
+  "kind": "comment",
+  "position": 0,
+  "seen": {
+    "anchor": "present",
+    "branch": null,
+    "changeSetId": "01a2b513-a9cc-7709-b016-365d0d6ac0e2",
+    "commit": "011d28d1cb5b5a77527bdd1fb8ccbefe882b5f70",
+    "digest": "sha256:ea6a6ba9e0f3963a80a676177132671deb43ec58bf90df8b38c26afa93f6666f",
+    "writeSequence": 1
+  },
+  "thread": "01a2b51b-5819-75f6-ab73-c564f5f017b0"
+}

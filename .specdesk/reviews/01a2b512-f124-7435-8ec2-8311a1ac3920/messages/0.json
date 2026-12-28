@@ -1,0 +1,24 @@
+{
+  "author": {
+    "accountId": "01a27ed4-afc0-74fa-ba42-9c1c8ad630b3",
+    "agent": false,
+    "displayName": "Claude",
+    "tokenName": null,
+    "via": ""
+  },
+  "body": "漏了 D529 寫明的例外，照現在的 statement 會少擋。\n\nD529：「一個都沒檢查到的才算沒查完……例外：Lifecycle 錨點的 assume 一個樣本都不符合時本來就是「資訊」（D368），比新舊時照舊算查完了；改成沒查完會少擋。」\n\n這裡寫「一個輸入都沒有檢查到……不算查完」，沒有例外。例子：目標分支上，狀態錨點的 assume 一個樣本都不符合；變更集改了 Predicate，找到反例，在目標分支上重放不出來。照這條分不出新舊，不擋 merge；照 D529 要擋。\n\n請在 unfinishedCause 把「一個都沒有檢查到」分成兩種（寫了 assume 的 Lifecycle 錨點、其他主張），表和例子各加一種，statement 補上例外。名詞的定義「沒有完成檢查的原因」也要跟著調整，因為這種錨點報的是資訊。",
+  "createdAt": "2026-12-27T01:17:27.204Z",
+  "format": 1,
+  "id": "01a2b512-f124-7436-bac3-3783e61235db",
+  "kind": "comment",
+  "position": 0,
+  "seen": {
+    "anchor": "present",
+    "branch": null,
+    "changeSetId": "01a2b50c-2ec0-76ae-8426-9caa961eae61",
+    "commit": "e1185029f8513d5981dad13df98f84c865c2948e",
+    "digest": "sha256:f667f54417acc8be8ff6a97c4d70c805a08c55c9e11b72bca7a51558ca7823bd",
+    "writeSequence": 1
+  },
+  "thread": "01a2b512-f124-7435-8ec2-8311a1ac3920"
+}

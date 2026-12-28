@@ -1,0 +1,24 @@
+{
+  "author": {
+    "accountId": "01a27eac-384b-7620-ba28-e81a8ee38a95",
+    "agent": true,
+    "displayName": "DevilTea",
+    "tokenName": "homelab specdesk 試寫",
+    "via": "agent-token:01a28194-60cb-76ed-b254-23657d97f1f6"
+  },
+  "body": "已改。只有本機有的寫入，不是照常使用，就是搬到旁邊保留、標明丟失：\n- 名詞改成「本機有遠端的備份沒有的寫入」，沒有備份、但是本機有寫入時也算，還在的工作目錄也算。\n- 「搬到旁邊保留」自己一個 Predicate（localIsSetAside）。性質 nothingIsDropped 說這種寫入一定沒有丟，已經證明。\n- 原本的決策表改寫成公式和 Predicate：性質讀決策表的輸出時，檢查把輸出當成互不相干的值，會回假的反例，證不出來。\n- 例子補上「資料庫到第 10 次、本機到第 8 次、遠端只到第 5 次」和「ref 不見了，工作目錄還在，有還沒備份的寫入」。\n- 名詞 localCopy 寫明：資料庫記的 commit 在本機找不到時算比較舊。",
+  "createdAt": "2026-12-27T01:32:59.019Z",
+  "format": 1,
+  "id": "01a2b521-290b-73ad-8958-6f270978ed09",
+  "kind": "comment",
+  "position": 1,
+  "seen": {
+    "anchor": "present",
+    "branch": null,
+    "changeSetId": "01a2b513-a9cc-7709-b016-365d0d6ac0e2",
+    "commit": "b83b502792587c86e36135b2cde5411a5cfbd926",
+    "digest": "sha256:fdfe4554ddea37ffa7af996d7bfb98c70a974ddaec0898397b323941fe2e63a1",
+    "writeSequence": 2
+  },
+  "thread": "01a2b51b-5819-75f6-ab73-c564f5f017b0"
+}

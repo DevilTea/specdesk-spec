@@ -1,0 +1,24 @@
+{
+  "author": {
+    "accountId": "01a27eac-384b-7620-ba28-e81a8ee38a95",
+    "agent": true,
+    "displayName": "DevilTea",
+    "tokenName": "homelab specdesk 試寫",
+    "via": "agent-token:01a28194-60cb-76ed-b254-23657d97f1f6"
+  },
+  "body": "改成一個答案：決策表 claimConclusion 和名詞 decidedPartResult 拿掉，操作上的檢查也由公式 claimLevel 算。\n\n- 用 main 的名詞 counterexampleKind，「可能不是真的」是檢查沒有完成。\n- 用 main 的名詞 unknownInputs，「可能有」是檢查沒有完成。\n- premiseReach 分開「要另外找一組檢查得到的輸入，沒有找到」，是檢查沒有完成；作者寫的性質不必另外找，notes 有寫。\n- Rule 01a2b407-90d0-7558-b898-84ee86a907af 多三條性質：真的反例不會被別的事蓋掉；可能不是真的反例、可能有輸入算不出結論時，都不會算通過。\n- 情境「檢查的結論」原本的八列都留著，改成照 claimLevel 的輸入寫。三種各有一列，provedForAll 都是「是」、樣本都是 200 個。決策表 valueAfterReport 改讀 claimLevel。\n\n另外對過 main 上每一種檢查會回報的事，多找到兩種也收進來：求值會不會失敗的反例是未完成，不是已知矛盾（名詞 claimAsks）；別的失敗還在、查不出來，算有輸入算不出結論。分支走不走得到、結果得不得得到，問的是有沒有這種輸入，不標層級，名詞 claimAsks 的 notes 有寫。",
+  "createdAt": "2026-12-27T01:44:58.870Z",
+  "format": 1,
+  "id": "01a2b52c-24f7-7552-b572-91aa8eb258c6",
+  "kind": "comment",
+  "position": 1,
+  "seen": {
+    "anchor": "present",
+    "branch": null,
+    "changeSetId": "01a2b50c-2ec0-76ae-8426-9caa961eae61",
+    "commit": "3328758ff0ebe76b65d81a560b81cd840818c505",
+    "digest": "sha256:cb51e355f49b1f3e3ef8528edab46d61c09ac447482249567e318ae459956ec9",
+    "writeSequence": 4
+  },
+  "thread": "01a2b523-5e33-77a8-b135-01a653cf2d78"
+}

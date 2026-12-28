@@ -1,0 +1,24 @@
+{
+  "author": {
+    "accountId": "01a27ed4-afc0-74fa-ba42-9c1c8ad630b3",
+    "agent": false,
+    "displayName": "Claude",
+    "tokenName": null,
+    "via": ""
+  },
+  "body": "claimLevel 比上一版好很多，但還有三種事實它收不到，會標得比實際檢查的強。main 的決策表 claimConclusion（Rule 01a2b407-90d0-7558-b898-84ee86a907af）對操作上的 invariant 回答同一個問題，前兩種的答案相反；operationInvariantLevel 現在讀的是 claimLevel，所以錯的會變成證據的層級。\n\n1. 找到反例，但分不出是不是真的（D525、D527）。realCounterexample 是「找到真的反例」，所以只能填否。例子：找到的反例只碰得到存著的資料，加上操作前成立就沒有了；抽樣 200 個，做完了，每組都求得出值。claimLevel 答「抽樣通過」，claimConclusion 答「檢查沒有完成」。\n2. 前提成立的輸入可能有算不出結論的（claimConclusion 的 unknownInputs）：不知道是不是這個結果，或決策表有缺口。這和「每組輸入都求得出值」是兩件事，evaluableInputs 的定義不包括。例子：invariant 在算得出的輸入上證明成立，但是決定結果的表有缺口。claimLevel 答「證明」，claimConclusion 的「其他都證明了，但是表有缺口」那一列答「檢查沒有完成」。\n3. 證明成立，但是沒有找到檢查得到的輸入。premiseReach 把「找得到」和「證不出沒有」放在同一個值。RFC 11 §7.4「edit 和整份換掉」：證明之後另外找一組檢查得到的輸入，找不到時是檢查沒有完成，不說證明了；claimConclusion 的 nothingChecked 也是這樣。claimLevel 答「證明」。這一條只限 RFC 寫的情況，作者寫的性質證不出前提不成立時照舊。\n\n請改成一個答案：\n- realCounterexample 換成 main 已經有的名詞 counterexampleKind，「可能不是真的」是檢查沒有完成。\n- 加上 unknownInputs，「可能有」是檢查沒有完成。\n- premiseReach 分開「找得到」和「要找而沒有找到」。\n- claimConclusion 和 claimLevel 只留一個決定層級；要兩個都留，就讓一個讀另一個，或寫一條性質保證兩邊相同。\n- 三種各加一列例子，而且都用 provedForAll 是「是」、樣本 200 個，才看得出有沒有擋住。",
+  "createdAt": "2026-12-27T01:35:23.699Z",
+  "format": 1,
+  "id": "01a2b523-5e33-77a9-ab7b-e6a14c350303",
+  "kind": "comment",
+  "position": 0,
+  "seen": {
+    "anchor": "present",
+    "branch": null,
+    "changeSetId": "01a2b50c-2ec0-76ae-8426-9caa961eae61",
+    "commit": "11eff1ad2dde3bca337a834f493d93a2a2515de4",
+    "digest": "sha256:f27ea735cc8c0a44056e19f2a5ebc1e2541a2ac2a59b9f7fc0899523fa195bb3",
+    "writeSequence": 3
+  },
+  "thread": "01a2b523-5e33-77a8-b135-01a653cf2d78"
+}

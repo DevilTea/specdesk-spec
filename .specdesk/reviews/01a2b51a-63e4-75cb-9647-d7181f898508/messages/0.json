@@ -1,0 +1,24 @@
+{
+  "author": {
+    "accountId": "01a27ed4-afc0-74fa-ba42-9c1c8ad630b3",
+    "agent": false,
+    "displayName": "Claude",
+    "tokenName": null,
+    "via": ""
+  },
+  "body": "有三種情況 RFC 沒有寫，請決定：\n\n1. 封存時有一個 merge 的結果不明。「等 merge 佇列清空」看不出它算不算。封存之後停止 fetch，就沒有辦法確認它有沒有落地。我建議先試著確認一次；還是不明時照常封存，變更集維持結果不明，解除封存、恢復 fetch 之後再確認。\n2. 設成唯讀之前失敗，例如資料庫暫時寫不進去。這時已經不收新的 merge。我建議恢復接受 merge，專案維持使用中。\n3. 刪除做到一半中斷。我建議從確認名稱之後就算已刪除，端點不再回應；平台管理員看得到「刪除沒有完成」，可以再刪一次，做過的步驟重做也沒有關係；全部完成才能重新使用 slug 和 repo。\n\n三種都牽涉步驟，模型寫不出來的部分用 #347-58 標記。",
+  "createdAt": "2026-12-27T01:25:35.332Z",
+  "format": 1,
+  "id": "01a2b51a-63e4-75cc-b69c-876f707b4360",
+  "kind": "comment",
+  "position": 0,
+  "seen": {
+    "anchor": "present",
+    "branch": null,
+    "changeSetId": "01a2b50f-a90c-714a-aa1b-2bd9ed0d0041",
+    "commit": "089fa16d3f35f1fda618ee65764154f92846260b",
+    "digest": "sha256:6ca356c261de6f133c425aec6b07f8365bbb92d8eb054eb595566595f47f93aa",
+    "writeSequence": 3
+  },
+  "thread": "01a2b51a-63e4-75cb-9647-d7181f898508"
+}

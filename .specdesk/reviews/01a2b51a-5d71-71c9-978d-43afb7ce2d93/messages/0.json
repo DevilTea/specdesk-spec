@@ -1,0 +1,24 @@
+{
+  "author": {
+    "accountId": "01a27ed4-afc0-74fa-ba42-9c1c8ad630b3",
+    "agent": false,
+    "displayName": "Claude",
+    "tokenName": null,
+    "via": ""
+  },
+  "body": "未初始化時不能發 token，這一格和同一張表的 MCP 那一格互相抵觸。\n\n表上未初始化時 mcp 和 initialize 都開放，RFC 29 §8 也寫「只開放初始化變更集需要的工具：Workspace 配置的寫入、變更集、核准和 merge」。但是 MCP 只收 token，而設定中和未初始化時都不能發 token。新專案走到未初始化時，一張 token 都不可能有，所以 Agent 連不上，也不能照 main 的 Rule 01a2b2ce-ac9e-71c8-8e2d-5b588b39d438 透過 MCP 寫 Workspace 配置。表說開放，實際上沒有人用得到。\n\n備註的理由是 D236 只列了成員和職責。D246 寫「增加和縮減存取（成員、職責、token）」，發 token 是增加存取的一種，和加成員、給職責同一類。未初始化時加成員是開放的，token 沒有理由不同。\n\n請把未初始化時發 token 改成開放，並改掉例子「未初始化，發 token」。設定中要不要開放，RFC 沒有寫清楚：我建議也照 grantAccess 開放，規則最簡單，那時 MCP 照樣回應「尚未設定」。這樣 issueToken 就能併進 grantAccess。",
+  "createdAt": "2026-12-27T01:25:33.680Z",
+  "format": 1,
+  "id": "01a2b51a-5d71-71ca-96ee-cf2d15f596e2",
+  "kind": "comment",
+  "position": 0,
+  "seen": {
+    "anchor": "present",
+    "branch": null,
+    "changeSetId": "01a2b50f-a90c-714a-aa1b-2bd9ed0d0041",
+    "commit": "089fa16d3f35f1fda618ee65764154f92846260b",
+    "digest": "sha256:e5f7047f6c078f6144478390cd1b41f2f436ca83dce3849f8b86337a13d91ea8",
+    "writeSequence": 3
+  },
+  "thread": "01a2b51a-5d71-71c9-978d-43afb7ce2d93"
+}
