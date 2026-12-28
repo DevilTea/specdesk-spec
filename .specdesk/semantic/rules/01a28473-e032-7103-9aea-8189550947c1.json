@@ -1,6 +1,148 @@
 {
+  "expression": {
+    "formulas": {
+      "01a2bbe5-da6c-732f-9c5b-18bb4037159b": {
+        "expression": {
+          "condition": {
+            "args": [
+              {
+                "output": "01a2bbdf-c24a-706b-9eab-cbe36fc40d87"
+              },
+              {
+                "literal": {
+                  "type": "enum",
+                  "value": "01a2bbdf-c24a-706d-bc35-8565931f30e5"
+                }
+              }
+            ],
+            "op": "eq"
+          },
+          "else": {
+            "condition": {
+              "args": [
+                {
+                  "output": "01a2bbdf-c24a-706b-9eab-cbe36fc40d87"
+                },
+                {
+                  "literal": {
+                    "type": "enum",
+                    "value": "01a2bbdf-c24a-706f-a650-77dae452407d"
+                  }
+                }
+              ],
+              "op": "eq"
+            },
+            "else": {
+              "condition": {
+                "args": [
+                  {
+                    "args": [
+                      {
+                        "output": "01a2bbdf-c24a-706b-9eab-cbe36fc40d87"
+                      },
+                      {
+                        "literal": {
+                          "type": "enum",
+                          "value": "01a2bbdf-c24a-706e-b56d-7792669e85f1"
+                        }
+                      }
+                    ],
+                    "op": "eq"
+                  },
+                  {
+                    "args": [
+                      {
+                        "noun": "01a28471-820a-778f-b9ac-21dc59f58952"
+                      },
+                      {
+                        "literal": {
+                          "type": "enum",
+                          "value": "01a28471-820d-75ad-9b89-d9264a580a14"
+                        }
+                      }
+                    ],
+                    "op": "eq"
+                  },
+                  {
+                    "args": [
+                      {
+                        "list": "01a2bbdf-b6f8-75d2-be10-2ae74173661e",
+                        "op": "count"
+                      },
+                      {
+                        "literal": {
+                          "type": "integer",
+                          "value": "2"
+                        }
+                      }
+                    ],
+                    "op": "gte"
+                  }
+                ],
+                "op": "all"
+              },
+              "else": {
+                "literal": {
+                  "type": "enum",
+                  "value": "01a2bbe5-da6c-7330-987a-ecc0d2103aef"
+                }
+              },
+              "op": "if",
+              "then": {
+                "literal": {
+                  "type": "enum",
+                  "value": "01a2bbe5-da6c-7332-8da9-b9a341821a54"
+                }
+              }
+            },
+            "op": "if",
+            "then": {
+              "literal": {
+                "type": "enum",
+                "value": "01a2bbe5-da6c-7333-9918-824acb7abcbb"
+              }
+            }
+          },
+          "op": "if",
+          "then": {
+            "literal": {
+              "type": "enum",
+              "value": "01a2bbe5-da6c-7331-82cc-fefefe563d23"
+            }
+          }
+        },
+        "key": "inputFinding",
+        "title": "檢查器對這組輸入的結論",
+        "type": {
+          "type": "enum",
+          "values": [
+            {
+              "id": "01a2bbe5-da6c-7330-987a-ecc0d2103aef",
+              "title": "沒有問題",
+              "value": "none"
+            },
+            {
+              "id": "01a2bbe5-da6c-7331-82cc-fefefe563d23",
+              "title": "缺口",
+              "value": "gap"
+            },
+            {
+              "id": "01a2bbe5-da6c-7332-8da9-b9a341821a54",
+              "title": "輸出一致的重疊",
+              "value": "overlap"
+            },
+            {
+              "id": "01a2bbe5-da6c-7333-9918-824acb7abcbb",
+              "title": "矛盾",
+              "value": "contradiction"
+            }
+          ]
+        }
+      }
+    }
+  },
   "id": "01a28473-e032-7103-9aea-8189550947c1",
-  "notes": "出處：11 §8「檢查」〔共識：D235〕（完整性，宣告為不可能的組合除外）、〔共識：D371〕（不可能的組合是值域之外）。",
+  "notes": "出處：11 §8「檢查」〔共識：D235〕（完整性，宣告為不可能的組合除外）、〔共識：D371〕（不可能的組合是值域之外）。 表怎麼回答，照決策表 answerForInput（Rule 01a28471-820a-77aa-bef9-603b189a470a）；這裡只加兩件事：不可能的組合什麼都不報，unique 命中兩條以上而輸出一致是重疊。公式也用在 unique、first 和 deny-overrides 的三條。",
   "parent": "01a28473-e032-7100-a77b-04ffe0ad92b2",
   "rank": "a2",
   "statement": [
