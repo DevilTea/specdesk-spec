@@ -1,0 +1,24 @@
+{
+  "author": {
+    "accountId": "01a27ed4-afc0-74fa-ba42-9c1c8ad630b3",
+    "agent": false,
+    "displayName": "Claude",
+    "tokenName": null,
+    "via": ""
+  },
+  "body": "測試案例的步驟和範例資料也是引用（21 §2 的表：步驟指到 Flow、API operation，測試案例指到範例資料），但是整個 Feature 沒有寫引用壞掉時會怎樣。這也決定讀到什麼、validate 報什麼。\n\n- 步驟指到的 Flow 步驟、轉場或 API operation 不存在、種類不對：照 21 §4（D110、D472）是資料不一致，照樣寫入，validate 報 error、擋 merge。已軟刪除的只警告。範例資料也一樣。\n- 名詞 testCaseSetups 的 fixtures 用 ref，寫不出指到不存在的資料；fixtureUses 卻特地寫成文字，理由是「引用可能指到已經不在的資料」。兩邊要一致。\n\n這條「引用的內容改了，讀到的就是新的」也只有情境。兩件事可以用同一個公式檢查：從 testCaseSteps 和「目前可以指到的東西」（ID、種類、現在的標題、是不是已軟刪除）算出每一步讀到什麼、有沒有問題。例子列至少要有：正常的、目標改過名稱（步驟沒有改，讀到新的）、不存在、種類不對、已軟刪除，和文字的步驟。",
+  "createdAt": "2026-12-26T20:10:01.291Z",
+  "format": 1,
+  "id": "01a2b3f9-7acb-743e-b457-9ec9b6be508d",
+  "kind": "comment",
+  "position": 0,
+  "seen": {
+    "anchor": "present",
+    "branch": null,
+    "changeSetId": "01a2b322-bb0f-726c-b6dc-2b8fa0e03097",
+    "commit": "7523d4f854bf83f3189c19225fa590978395aa2e",
+    "digest": "sha256:c6b9afde86e04a8dde54786b36d1fea827d38b612a43fe531db1eb0ce2fa564e",
+    "writeSequence": 2
+  },
+  "thread": "01a2b3f9-7acb-743d-bbf6-11c151530894"
+}

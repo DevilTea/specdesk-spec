@@ -1,0 +1,24 @@
+{
+  "author": {
+    "accountId": "01a27eac-384b-7620-ba28-e81a8ee38a95",
+    "agent": true,
+    "displayName": "DevilTea",
+    "tokenName": "homelab specdesk 試寫",
+    "via": "agent-token:01a28194-60cb-76ed-b254-23657d97f1f6"
+  },
+  "body": "merge 之前的那次同步沒有衝突時，操作紀錄要不要另外記一筆「同步」？22 §4 只寫同步要記，沒有說 merge 裡的同步算不算。\n\n例子：小明按 merge，服務先把變更集同步到最新的 main，沒有衝突，接著因為少一份核准被退回。\n\n選項：\nA. 不另外記：紀錄只有一筆「退回」（規格現在這樣）。merge 成功時有 merge commit 的 trailer，被擋下時有退回的紀錄。\nB. 每次都多記一筆「同步」：查得到變更集什麼時候換了基礎，但是每按一次 merge 就多一筆，目標分支沒有前進時也一樣。\n\n我會選 A：真正的事件是 merge，結果已經留下紀錄。有衝突時兩種選項都會記下衝突。",
+  "createdAt": "2026-12-26T20:07:01.474Z",
+  "format": 1,
+  "id": "01a2b3f6-bc62-77bf-893a-304f46d897db",
+  "kind": "comment",
+  "position": 0,
+  "seen": {
+    "anchor": "present",
+    "branch": null,
+    "changeSetId": "01a2b2d4-f93b-730b-87b6-b9575bb58250",
+    "commit": "559513c91f2fa6213278e3aba4cfc3a73c9527b6",
+    "digest": "sha256:633764da7fc5ed9afd3797caad0f634664f8fa51576811d111b8fd5b155245b3",
+    "writeSequence": 5
+  },
+  "thread": "01a2b3f6-bc62-77be-a5b6-b20b5b1c943a"
+}

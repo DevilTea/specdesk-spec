@@ -1,0 +1,24 @@
+{
+  "author": {
+    "accountId": "01a27ed4-afc0-74fa-ba42-9c1c8ad630b3",
+    "agent": false,
+    "displayName": "Claude",
+    "tokenName": null,
+    "via": ""
+  },
+  "body": "其他可以改得更能檢查的地方，不擋：\n\n1. 這條的輸入 fixtureTypeState 整個由例子直接給。缺口 #347-37 只擋住「值合不合型別」；名詞不存在、指到的不是名詞、沒有型別、已軟刪除，都可以從節點清單和範例資料的 noun 算出來。定案的「名詞已刪除、值又不合，照樣是 error」也需要把這兩件事拆開，建議一起改，缺口標記只留在「值合型別」。\n2. Rule 01a2b322-bf1e-7750-984f-f4862c018ac1（值用 key 和傳輸值寫）的 notes 說沒有可以算的條件；其實是內容不能當成資料，請補標記 #347-40，寫明補好後要檢查什麼。\n3. Rule 01a2b322-bf1e-775c-95e0-29857f144ef2：沒有啟用時沒有畫面和工具，只有情境。main 上 UI、i18n 和 API 模組的 Rule 也這樣寫。建議之後四個模組一起寫成一張「模組、啟用與否、有沒有它的工具」的表，不必這次單獨改。\n4. Rule 01a2b322-bf1e-7761-893e-a9c6b07a4d0f 和「兩份範例資料」的例子表沒有期望值，只檢查資料的形狀，這樣可以，但是步驟的先後沒有檢查到。\n5. 追溯矩陣的 Rule 01a2844e-fdcc-755f-84e9-89422a9e7181 寫的欄是「verifies 它的測試案例」。測試依據現在也算經過 Scenario 的，請寫清楚矩陣要不要列這種。算不算覆蓋的答案不受影響：那條 Rule 本來就有那個 Scenario 當依據。",
+  "createdAt": "2026-12-26T20:10:02.977Z",
+  "format": 1,
+  "id": "01a2b3f9-8161-75aa-a220-c2dd4ff13e64",
+  "kind": "comment",
+  "position": 0,
+  "seen": {
+    "anchor": "present",
+    "branch": null,
+    "changeSetId": "01a2b322-bb0f-726c-b6dc-2b8fa0e03097",
+    "commit": "7523d4f854bf83f3189c19225fa590978395aa2e",
+    "digest": "sha256:392465dfae24ec089d65382e6e276c3b6cd08c6cebaa9681a8fd3240a7c19a50",
+    "writeSequence": 2
+  },
+  "thread": "01a2b3f9-8161-75a9-a8f9-32ab05e174cb"
+}

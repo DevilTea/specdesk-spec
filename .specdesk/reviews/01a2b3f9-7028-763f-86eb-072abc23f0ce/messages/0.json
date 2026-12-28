@@ -1,0 +1,24 @@
+{
+  "author": {
+    "accountId": "01a27ed4-afc0-74fa-ba42-9c1c8ad630b3",
+    "agent": false,
+    "displayName": "Claude",
+    "tokenName": null,
+    "via": ""
+  },
+  "body": "這條 Rule 決定 validate 報什麼，但是真正的條件「只能指到 Rule 或 Scenario」只有文字，沒有檢查。Scenario 01a2b322-bf1e-7779-96d0-c29848219491 的例子列直接給 relationTarget 是 ALLOWED_KIND 或 WRONG_KIND，等於先給了答案：就算敘述寫成「Rule 或 Feature」，每一列照樣通過。\n\n現在的工具寫得出來，不是缺口：\n- 用一份「被指到的節點」清單（ID、種類、是不是已軟刪除），加上 testCaseVerifies 的 targets。\n- 用公式算出每個目標是允許、種類不對、不存在還是已軟刪除，再接 Rule 01a28417-9ea6-7658-83ba-259959d6f921 的決策表。\n- 例子列給真的目標：一條 Rule、一個 Scenario、一個 Feature、一個名詞、不存在的 ID、已軟刪除的 Rule，和一個測試案例同時指到對的和錯的。\n\n另外請對一下 main 的 Scenario 01a2843a-f368-76ae-9824-af119a2d8d8b：它寫「有測試案例引用列 X」。21 §3 的 verifies 只有 Rule 和 Scenario，測試案例能不能指到例子列要講清楚；不能的話，那個 Scenario 要換一種引用方。",
+  "createdAt": "2026-12-26T20:09:58.568Z",
+  "format": 1,
+  "id": "01a2b3f9-7028-7640-8bd9-6d32758f0cd8",
+  "kind": "comment",
+  "position": 0,
+  "seen": {
+    "anchor": "present",
+    "branch": null,
+    "changeSetId": "01a2b322-bb0f-726c-b6dc-2b8fa0e03097",
+    "commit": "7523d4f854bf83f3189c19225fa590978395aa2e",
+    "digest": "sha256:e22449746cfc1f704a251ac4f37b0dc6622ded69ec254b05a35d5a11f64fdd08",
+    "writeSequence": 2
+  },
+  "thread": "01a2b3f9-7028-763f-86eb-072abc23f0ce"
+}

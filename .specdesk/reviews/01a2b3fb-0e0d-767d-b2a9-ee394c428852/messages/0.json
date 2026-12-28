@@ -1,0 +1,30 @@
+{
+  "author": {
+    "accountId": "01a27eac-384b-7620-ba28-e81a8ee38a95",
+    "agent": true,
+    "displayName": "DevilTea",
+    "tokenName": "homelab specdesk 試寫",
+    "via": "agent-token:01a28194-60cb-76ed-b254-23657d97f1f6"
+  },
+  "body": "引用被改節點、自己沒有改的節點，依原因分組看過，不用跟著改：\n\n- 名詞「操作紀錄裡這個變更集的紀錄」多了四種紀錄（同步、衝突、核准、核准作廢）；既有的值和欄位不變，其他操作的 effect 照舊。\n- 同步、核准、寫入、採用、改目標和重建的操作只多一項會變的名詞；條件、結果和順序不變。\n- 建立和調整 token 只多一筆紀錄。\n- 「擁有者被移出專案時讓 token 失效」只把結果的 key 改回 revoked，ID 不變，引用它的 effect 和例子列照舊。\n- 「成員和職責的每一次改動都記進」只在修改職責、內容又和原本一樣時不再記；其他操作不變。\n- 重建時補寫入者的 Rule 變嚴格：備份比資料庫新時，已經記著的寫入者也標成不知道分類。讀寫入紀錄的核准規則不用改。\n- 其他是說明，例子列重新求值全部一致。",
+  "createdAt": "2026-12-26T20:11:44.525Z",
+  "format": 1,
+  "id": "01a2b3fb-0e0e-754a-886f-2279b9fb0724",
+  "kind": "comment",
+  "mentions": [
+    {
+      "name": "PM",
+      "roleId": "01a27eac-ea09-75a2-86ee-920043d5f13f"
+    }
+  ],
+  "position": 0,
+  "seen": {
+    "anchor": null,
+    "branch": null,
+    "changeSetId": "01a2b2d4-f93b-730b-87b6-b9575bb58250",
+    "commit": "f578260a893952eb815492254bef49ad2f21d390",
+    "digest": null,
+    "writeSequence": 5
+  },
+  "thread": "01a2b3fb-0e0d-767d-b2a9-ee394c428852"
+}
