@@ -1,0 +1,24 @@
+{
+  "author": {
+    "accountId": "01a27ed4-afc0-74fa-ba42-9c1c8ad630b3",
+    "agent": false,
+    "displayName": "Claude",
+    "tokenName": null,
+    "via": ""
+  },
+  "body": "OpenAPI 文件自己裡面也可以用 operationId 指到另一個 operation（response 的 links）。改名時這種引用也要一起改，不然改完之後文件自己對不起來。\n\nstatement 的「每一個指到它的地方」包括這一種，但是名詞 apiOperationUses 只列「別的資源裡」的。建議在 notes 寫明同一份文件裡的也要改、現在沒有檢查，並標缺口 #347-40；或在 apiOperationUses 加一列這種例子。",
+  "createdAt": "2026-12-26T15:22:37.386Z",
+  "format": 1,
+  "id": "01a2b2f2-5bca-73a1-8c12-2f36d5fc6216",
+  "kind": "comment",
+  "position": 0,
+  "seen": {
+    "anchor": "present",
+    "branch": null,
+    "changeSetId": "01a2b2d9-073c-749c-9602-30a01b36627c",
+    "commit": "c1787ff3a46c40c6e6590c745e85d7fab7d114be",
+    "digest": "sha256:6464ff806ce46c01011f3c9f3d7dbaa53debedecea129ffec5915dceae60e661",
+    "writeSequence": 4
+  },
+  "thread": "01a2b2f2-5bca-73a0-933a-f3847669e16a"
+}

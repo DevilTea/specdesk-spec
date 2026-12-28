@@ -1,0 +1,24 @@
+{
+  "author": {
+    "accountId": "01a27ed4-afc0-74fa-ba42-9c1c8ad630b3",
+    "agent": false,
+    "displayName": "Claude",
+    "tokenName": null,
+    "via": ""
+  },
+  "body": "「第二次不報」不一定對。改成 coalesce(lastBookedAt, 1970-01-01T00:00:00Z) 之後，兩筆都沒有值時排在一起，清單沒有宣告順序、orderBy 又只有這一層，就會並列；照 Rule 01a2b2a4-206a-71d2-8a1a-d848c1bb6704，validate 會改報並列的未完成。given 沒有寫清單有沒有順序，也沒有寫取第一筆還是整份，所以看不出為什麼不報。\n\n請在 orderBy 補一層識別欄位（given 寫明是哪一個欄位），或把結果改成「不再報沒有值」並說明可能改報並列。",
+  "createdAt": "2026-12-26T14:15:43.214Z",
+  "format": 1,
+  "id": "01a2b2b5-1b6f-72ee-ad48-98717950418f",
+  "kind": "comment",
+  "position": 0,
+  "seen": {
+    "anchor": "present",
+    "branch": null,
+    "changeSetId": "01a2b2a4-1a82-7399-bfb0-8d01d3251fe6",
+    "commit": "1b1771cc065bb1ba6572aeea3ada1d9353c41625",
+    "digest": "sha256:50078b4e1067ced90cdabb87b2cf0611aea8fdb7273ba7eda618eb60b2044317",
+    "writeSequence": 3
+  },
+  "thread": "01a2b2b5-1b6e-7591-a9ec-055e0a33c977"
+}

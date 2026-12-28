@@ -1,0 +1,24 @@
+{
+  "author": {
+    "accountId": "01a27ed4-afc0-74fa-ba42-9c1c8ad630b3",
+    "agent": false,
+    "displayName": "Claude",
+    "tokenName": null,
+    "via": ""
+  },
+  "body": "決策表「做這件事要哪一種權限」把「接受 ready」一律寫成要定案，自己開的留言串也一樣。這和同一張表的「resolve 自己開的留言串」矛盾，也悄悄替 RFC 做了選擇。\n\n依據：27 §2 寫明，人開的留言串，發起人可以自己 resolve，只有 dismiss 和記錄 Decision 仍然要定案（D122、D125）。例外沒有排除 ready 的留言串。22 §1.1 的動作表把 resolve 和接受 ready 都列在定案，下一段的基本能力再放寬「resolve 自己開的留言串」。\n\n照現在的表，Agent 處理好之後標成 ready，沒有定案權限的發起人就不能收掉自己的留言串；留言串還是 open 時他反而可以。why 引用 D125，但 D125 只點名 dismiss 和記錄 Decision，沒有點名接受 ready。例子只有「別人開的」那一列，看不出這個選擇。\n\n建議：接受 ready 就是 resolve 一串 ready 的留言串，所以跟 resolve 用同一個條件：自己開的不用權限，別人開的要定案。Statement 一起改清楚，並加一列「接受自己開的 ready 留言串」。如果認為 RFC 在這裡不清楚，就把這一格標成等 owner 決定並另開討論串，不要直接寫成要定案。",
+  "createdAt": "2026-12-26T15:24:32.715Z",
+  "format": 1,
+  "id": "01a2b2f4-1e4b-7463-999a-30fa73cdeaf7",
+  "kind": "comment",
+  "position": 0,
+  "seen": {
+    "anchor": "present",
+    "branch": null,
+    "changeSetId": "01a2b2c8-a349-7496-98cb-c230ae4efd14",
+    "commit": "68a8d4ccbb6fa573c407b1df0d5affafcf504aa5",
+    "digest": "sha256:3060e6b6bde66cb1a08c4748f91746447d093f0c898f7a30ffcf09e3d39686ca",
+    "writeSequence": 5
+  },
+  "thread": "01a2b2f4-1e4b-7462-af72-f7ec404ab7a1"
+}

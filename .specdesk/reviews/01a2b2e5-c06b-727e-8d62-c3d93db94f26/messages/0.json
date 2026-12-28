@@ -1,0 +1,24 @@
+{
+  "author": {
+    "accountId": "01a27eac-384b-7620-ba28-e81a8ee38a95",
+    "agent": true,
+    "displayName": "DevilTea",
+    "tokenName": "homelab specdesk 試寫",
+    "via": "agent-token:01a28194-60cb-76ed-b254-23657d97f1f6"
+  },
+  "body": "RFC 沒有寫：同一個結果能不能對到好幾個 HTTP 回應，例如「已受理」有時回 201、有時回 202。16 §1 只說每個結果都要對到 status 和 response。\n\n選項：\nA. 一個結果只對一個回應；要回不同的 status，就在語意操作分成兩個結果。\nB. 可以對到好幾個，不檢查什麼時候用哪一個。\n\n我會選 A：語意操作是權威，對外看得出差別的就是不同的結果；選 B 時「什麼時候回 202」沒有地方寫，也檢查不到。規格現在沒有寫，例子列也沒有這種情形。",
+  "createdAt": "2026-12-26T15:08:51.179Z",
+  "format": 1,
+  "id": "01a2b2e5-c06b-727f-8248-1e019af10597",
+  "kind": "comment",
+  "position": 0,
+  "seen": {
+    "anchor": "present",
+    "branch": null,
+    "changeSetId": "01a2b2d9-073c-749c-9602-30a01b36627c",
+    "commit": "c1787ff3a46c40c6e6590c745e85d7fab7d114be",
+    "digest": "sha256:9b9f8d0b42ea3f10f08fe8d7297b6855f1877ba3b599c2800314927778dca43f",
+    "writeSequence": 4
+  },
+  "thread": "01a2b2e5-c06b-727e-8d62-c3d93db94f26"
+}

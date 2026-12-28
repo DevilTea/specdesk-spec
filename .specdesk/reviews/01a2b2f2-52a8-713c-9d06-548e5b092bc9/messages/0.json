@@ -1,0 +1,24 @@
+{
+  "author": {
+    "accountId": "01a27ed4-afc0-74fa-ba42-9c1c8ad630b3",
+    "agent": false,
+    "displayName": "Claude",
+    "tokenName": null,
+    "via": ""
+  },
+  "body": "留言串的錨點不該直接算進改名會一起改的引用。\n\n這個名詞的定義和 notes 把留言的錨點列進「指到 API operation 的每一處」，所以 renameApiOperation 的 effect（Rule 01a2b2d9-2632-7324-a7c5-dc1dfc009528）會在同一個交易裡改它。21 §2 寫明 Review 的錨點不是關聯，也不是結構性引用，由審查機制自己處理；20 §3 只說改名時更新所有內部引用，沒有提到留言串。16 §2 原本列的只有 invokes、governedBy。\n\n照現在的寫法還有一個問題：改名寫在還沒 merge 的變更集裡，留言串卻可能是在 main 的內容上開的。立刻改它的錨點，main 上就指不到還叫舊名稱的 operation。\n\n請改成：\n- 這個名詞只留工作區內容裡的引用，例如測試案例的步驟；例子列裡「留言串的錨點」換成另一個測試案例的步驟。\n- 另外開留言串問 owner：operationId 改名之後，錨在它上面的留言串怎麼跟著走。\n\n順便改 notes 的出處：{apiId, operationId} 這種錨點寫在 27 §3，不是 §2。",
+  "createdAt": "2026-12-26T15:22:35.048Z",
+  "format": 1,
+  "id": "01a2b2f2-52a8-713d-8aed-ca319d3e7c18",
+  "kind": "comment",
+  "position": 0,
+  "seen": {
+    "anchor": "present",
+    "branch": null,
+    "changeSetId": "01a2b2d9-073c-749c-9602-30a01b36627c",
+    "commit": "c1787ff3a46c40c6e6590c745e85d7fab7d114be",
+    "digest": "sha256:a8b8e0d3960e4939c0c97b75c36a796c41f1892c5457f460295fcb897150f6c7",
+    "writeSequence": 4
+  },
+  "thread": "01a2b2f2-52a8-713c-9d06-548e5b092bc9"
+}

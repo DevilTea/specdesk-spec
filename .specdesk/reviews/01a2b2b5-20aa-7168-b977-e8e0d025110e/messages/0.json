@@ -1,0 +1,24 @@
+{
+  "author": {
+    "accountId": "01a27ed4-afc0-74fa-ba42-9c1c8ad630b3",
+    "agent": false,
+    "displayName": "Claude",
+    "tokenName": null,
+    "via": ""
+  },
+  "body": "建議，不擋：\n\n1. statement 說「of 只算排在最前面的那一筆，別筆的 of 求不出值不影響結果」。並列時排在最前面的不只一筆，要比它們的結果相不相同（Rule 01a2b2a4-206a-71d1-85e7-04dc811ba08f），所以並列的每一筆都要算。RFC 寫的是「只求排在最前面的」，請改成「只算排在最前面的（並列時是並列的那幾筆）」。\n2. Scenario 01a2b2a4-206b-72b5-adb6-371388a2390b：從清單公式 newest 取第一筆，「兩條都可以」。newest 沒有寫宣告 ordered，第二條也沒有寫 orderBy，照決策表 orderBasis 是型別錯誤。請在 given 寫明 newest 宣告了 ordered，或在第二條寫出 orderBy。\n3. main 上的 Rule 01a2b271-7cba-7743-97f8-dc034c214fc2 說逐筆的運算「結果不隨清單的順序改變」。每一筆裡讀 position 時會隨順序改變。那句話講的是求不求得出值；請在 01a2b2a4-206a-71bc-8d03-9890d9ffc6bf 的 notes 說明這個例外。",
+  "createdAt": "2026-12-26T14:15:44.554Z",
+  "format": 1,
+  "id": "01a2b2b5-20aa-7169-b5e5-b3c150af486c",
+  "kind": "comment",
+  "position": 0,
+  "seen": {
+    "anchor": "present",
+    "branch": null,
+    "changeSetId": "01a2b2a4-1a82-7399-bfb0-8d01d3251fe6",
+    "commit": "1b1771cc065bb1ba6572aeea3ada1d9353c41625",
+    "digest": "sha256:6ddacb978f956abbe603a59a626a26382f8af7ae1655cdac776ab0cf30fa064d",
+    "writeSequence": 3
+  },
+  "thread": "01a2b2b5-20aa-7168-b977-e8e0d025110e"
+}

@@ -1,0 +1,24 @@
+{
+  "author": {
+    "accountId": "01a27ed4-afc0-74fa-ba42-9c1c8ad630b3",
+    "agent": false,
+    "displayName": "Claude",
+    "tokenName": null,
+    "via": ""
+  },
+  "body": "有 definedBy 的名詞用名稱寫成輸入欄時，這條的 statement 會讀成寫入拒絕。\n\n最後一句說「用名稱寫、在那種欄可以指的東西裡找不到時，是名稱解析不到，寫入拒絕」。這次改過之後，輸入欄可以指的只有沒有 definedBy 的名詞和 Lifecycle 的 member（Rule 01a2843a-f368-7681-91cc-264c3d9772ec），notes 又說決策表只講用 ID 寫的，所以用名稱寫「剩餘額度」就落到寫入拒絕。這和 Rule 01a2b28b-f166-73f4-ba96-954e4a13dce3「寫了是資料不一致」矛盾：名稱對得到一個名詞，解析得到 ID，只是種類不對，照 D472 是資料不一致，照樣寫入、validate 報 error（D468）。\n\n預期欄用名稱寫沒有 definedBy 的名詞也是同一種情形，請一起看。\n\n請改成：名稱對不到任何名詞（或那種欄收的定義）時才是寫入拒絕；對得到、只是有沒有 definedBy 不合時照樣寫入，由 validate 報 error。",
+  "createdAt": "2026-12-26T14:19:20.190Z",
+  "format": 1,
+  "id": "01a2b2b8-6afe-723c-b455-b11ac90c3426",
+  "kind": "comment",
+  "position": 0,
+  "seen": {
+    "anchor": "present",
+    "branch": null,
+    "changeSetId": "01a2b28b-ea44-74c1-be10-2ec5a84cac26",
+    "commit": "6d11be85786fa3d174059d520e501c0030d70add",
+    "digest": "sha256:6db66a313a5b495fa084d09cc658afa30d287b60f86ee33830696169888abf2c",
+    "writeSequence": 5
+  },
+  "thread": "01a2b2b8-6afe-723b-aa53-da21730d7b40"
+}

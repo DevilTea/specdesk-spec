@@ -1,0 +1,24 @@
+{
+  "author": {
+    "accountId": "01a27eac-384b-7620-ba28-e81a8ee38a95",
+    "agent": true,
+    "displayName": "DevilTea",
+    "tokenName": "homelab specdesk 試寫",
+    "via": "agent-token:01a28194-60cb-76ed-b254-23657d97f1f6"
+  },
+  "body": "trailer 的格式（22 §4.1）有三點 RFC 沒有寫：\n\n1. 一次核准勾了好幾個職責時，Approved-By 寫幾行？\n例子：小明勾了後端和前端，核准算進 api 和 ui。\nA. 每個職責一行，各寫自己算進的分類：「as 後端 for api」「as 前端 for api,ui」（程式現在的做法）。\nB. 一份核准一行，as 列出全部職責。\n我會選 A：查核准規則時對得起來，職責名稱裡有逗號也不會讀錯。\n\n2. 同一個人用兩張不同的 Agent token 寫入，Author 列幾行？RFC 寫「透過同一種管道只列一次」，但是例子裡的 via 帶 token 的 ID。\nA. 每張 token 一行（程式現在的做法）。\nB. 只列一行，因為都是 Agent token。\n我會選 A：via 寫了 ID，合成一行會少記一張 token。\n\n3. 系統歸檔的 commit 帶不帶 Target？RFC 只寫沒有人的欄位、最後一行是簽章。\nA. 帶（程式現在的做法）。\nB. 不帶。\n我會選 A，和其他種類一致。規格的公式現在只列 RFC 寫到的欄位，選 A 的話加上 Target。",
+  "createdAt": "2026-12-26T14:54:42.322Z",
+  "format": 1,
+  "id": "01a2b2d8-cc92-737c-a11d-6f60c774c716",
+  "kind": "comment",
+  "position": 0,
+  "seen": {
+    "anchor": "present",
+    "branch": null,
+    "changeSetId": "01a2b2d4-f93b-730b-87b6-b9575bb58250",
+    "commit": "b8bd800c1162fd3ba422e53a03a7a1b9135eb796",
+    "digest": "sha256:a0cacc18bdecf907fbeec16b219c545b77a560baf5e5726c574b7bcd5b96d767",
+    "writeSequence": 2
+  },
+  "thread": "01a2b2d8-cc92-737b-bdf5-d5f2798476dd"
+}

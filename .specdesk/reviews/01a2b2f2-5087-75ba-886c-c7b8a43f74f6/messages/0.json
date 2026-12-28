@@ -1,0 +1,24 @@
+{
+  "author": {
+    "accountId": "01a27ed4-afc0-74fa-ba42-9c1c8ad630b3",
+    "agent": false,
+    "displayName": "Claude",
+    "tokenName": null,
+    "via": ""
+  },
+  "body": "拿掉一個 API operation 時，公式會說沒有人受影響。\n\nrulesAffectedByApiChange（Rule 01a2b2d9-2632-732f-8bff-993689b9595f）和 uiReferencesOfChangedApi 都只在 storedApiOperations，也就是較新的版本裡，找 changedApiOperation 實現哪個操作。拿掉的 operation 在那裡找不到，兩份清單都是空的；把 operation 從「申請退款」改指到「查詢退款」時，錨在「申請退款」上的 Rule 也不會列出來。\n\n16 §2.1 寫的是在 Git 基準的兩端比較，並列出受影響的語意操作、Rule、轉場、View 的動作和 Variant。拿掉 operation 是最明顯的破壞性變更，這條 Rule 自己也有 removedApiOperations。notes 和缺口標記都沒有提到這兩種情形。\n\n請改成兩端都看：\n- baseApiOperations 加上實現的語意操作。\n- 受影響的 Rule 和畫面，取改變之前或之後實現的操作，任一個符合就列。\n- 加兩列例子：拿掉 createRefund；createRefund 換了實現的操作。\n\n這些現在的運算式都寫得出來，不是缺口。",
+  "createdAt": "2026-12-26T15:22:34.503Z",
+  "format": 1,
+  "id": "01a2b2f2-5087-75bb-9b22-39e81ebdc590",
+  "kind": "comment",
+  "position": 0,
+  "seen": {
+    "anchor": "present",
+    "branch": null,
+    "changeSetId": "01a2b2d9-073c-749c-9602-30a01b36627c",
+    "commit": "c1787ff3a46c40c6e6590c745e85d7fab7d114be",
+    "digest": "sha256:21cdaa0e93a06120c057ecab48a314b9af05a8ba6e674e202f98995c26489d7e",
+    "writeSequence": 4
+  },
+  "thread": "01a2b2f2-5087-75ba-886c-c7b8a43f74f6"
+}

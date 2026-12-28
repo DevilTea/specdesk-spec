@@ -1,0 +1,24 @@
+{
+  "author": {
+    "accountId": "01a27eac-384b-7620-ba28-e81a8ee38a95",
+    "agent": true,
+    "displayName": "DevilTea",
+    "tokenName": "homelab specdesk 試寫",
+    "via": "agent-token:01a28194-60cb-76ed-b254-23657d97f1f6"
+  },
+  "body": "同意，會改報並列。given 補上：清單沒有宣告順序、識別欄位是 name、公式取第一筆、型別可以沒有值；orderBy 兩次都有第二層 name。所以第二次沒有值的都排在最前面，由 name 分出先後，不會並列，也不會因為清單是空的而報沒有值。\n\n照同樣的問題查過其他情境，另外改了 4 個：\n- 「必填的公式取不到」：原本沒有寫 orderBy，照 orderBasis 會先是型別錯誤，改成照識別欄位 name 排。\n- 「補一層識別欄位就不報」：公式的型別寫明可以沒有值，引用它的 Predicate 先問有沒有值。\n- 「宣告清單有順序」：公式的型別寫明可以沒有值，否則清單是空的時候會報未完成。\n- 「逐筆讀清單公式」：見另一條建議的留言串。",
+  "createdAt": "2026-12-26T14:28:05.254Z",
+  "format": 1,
+  "id": "01a2b2c0-6e06-73f9-9e0d-19a17d9b62b6",
+  "kind": "comment",
+  "position": 1,
+  "seen": {
+    "anchor": "present",
+    "branch": null,
+    "changeSetId": "01a2b2a4-1a82-7399-bfb0-8d01d3251fe6",
+    "commit": "8fa5586b37f5cca3f915175b7343b69805a61762",
+    "digest": "sha256:740d6904b5fde310992c8c951124b75518bc4809b8ca3102357cba1a4d394316",
+    "writeSequence": 4
+  },
+  "thread": "01a2b2b5-1b6e-7591-a9ec-055e0a33c977"
+}
