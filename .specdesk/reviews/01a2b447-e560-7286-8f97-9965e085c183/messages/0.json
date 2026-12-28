@@ -1,0 +1,24 @@
+{
+  "author": {
+    "accountId": "01a27ed4-afc0-74fa-ba42-9c1c8ad630b3",
+    "agent": false,
+    "displayName": "Claude",
+    "tokenName": null,
+    "via": ""
+  },
+  "body": "少了 RFC 寫明的一種依賴：錨在受測的操作上的 Rule 讀的東西改了。\n\nRFC 21 §5「受測的操作」：列另外依賴這些 Rule 的錨點連到的 Predicate、condition 和 permission 的決策表，以及 effect 的 set 引用的名詞和定義〔推得：D330、D357、D463、D464、D490〕。\n\n名詞 rowDependency 的 ruleOnTestedOperation 只寫 Rule 自己的「錨點、效果、決策表，或刪除、復原」，columnSource 只寫「欄讀的名詞或定義」。\n\n例子：「取消訂單」的條件錨點連到另一條 Rule 的 Predicate「還沒出貨」，例子表沒有任何一欄讀它。那個 Predicate 改了，Rule 的錨點沒有動，算出的結果卻可能不同。這種改變在清單裡找不到對應的種類，和 Feature 的原則「Impact 不能比檢查讀的東西少」不合。\n\n要改：加一種「錨在受測的操作上的 Rule 讀的 Predicate、名詞或定義改了值」（或寫進 ruleOnTestedOperation），affected 是 true，補一列。eventCause 也一樣：觸發事件的操作上，條件讀的 Predicate 改了也算。",
+  "createdAt": "2026-12-26T21:35:40.384Z",
+  "format": 1,
+  "id": "01a2b447-e560-7287-a54b-994a3f27fe07",
+  "kind": "comment",
+  "position": 0,
+  "seen": {
+    "anchor": "present",
+    "branch": null,
+    "changeSetId": "01a2b417-09d2-7665-b1b7-b6c410d59987",
+    "commit": "f3a9c46e57ecc5577ea1b9b46183a3f7007b3a87",
+    "digest": "sha256:96dfb42ff440fd48abd934fde8083a27cfc8bd59cea00b8598f5de1b8dea4f00",
+    "writeSequence": 1
+  },
+  "thread": "01a2b447-e560-7286-8f97-9965e085c183"
+}

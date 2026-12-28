@@ -1,0 +1,24 @@
+{
+  "author": {
+    "accountId": "01a27ed4-afc0-74fa-ba42-9c1c8ad630b3",
+    "agent": false,
+    "displayName": "Claude",
+    "tokenName": null,
+    "via": ""
+  },
+  "body": "建議，三個小地方：\n\n- 名詞 definitionEdit 的 name 寫「只改 key」。main 的 Rule 01a28415-5c01-7444-bfd9-a5b0b7b6b11f 寫：清單和 record 的欄位的 key、enum 的 value 也算型別，改了會一路傳。請寫明 name 是名詞、公式這類定義自己的 key，欄位的 key 和 enum 的 value 算 nounType。\n- 刪除或復原一個定義時，影響要不要一路傳下去？RFC 的清單沒有寫，definitionEdit 也沒有。例如刪掉公式「應付」，讀決策表輸出的例子列就求不出值。選項：A 一路傳（推薦，和「不能比檢查讀的少」一致）；B 只到直接引用的一方。\n- Rule 01a2b441-acd3-70f4-b416-f1c3bc214441 的 notes 說 Lifecycle 改了「沒有放進算式」，但是沒有寫原因。看起來現在就寫得出來：種類加一個「操作觸發或建立的 Lifecycle」，和 condition 一樣處理。\n- Scenario 01a2b441-acd3-70d0-8994-5ba20a058db2 的「關聯目標換先後」標 requirement，但是「算改到」照 notes 是推得的，請改成 derived。",
+  "createdAt": "2026-12-26T21:35:43.806Z",
+  "format": 1,
+  "id": "01a2b447-f2be-76a5-83a6-6d43cd8803dc",
+  "kind": "comment",
+  "position": 0,
+  "seen": {
+    "anchor": "present",
+    "branch": null,
+    "changeSetId": "01a2b417-09d2-7665-b1b7-b6c410d59987",
+    "commit": "f3a9c46e57ecc5577ea1b9b46183a3f7007b3a87",
+    "digest": "sha256:a462de5b52380c6155cda6e7abe461a66cc6426224818d7a72e02277caaaf356",
+    "writeSequence": 1
+  },
+  "thread": "01a2b447-f2be-76a4-a4df-1ca666928ae2"
+}

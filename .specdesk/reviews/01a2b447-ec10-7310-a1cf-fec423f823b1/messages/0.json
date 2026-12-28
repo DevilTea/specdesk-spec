@@ -1,0 +1,24 @@
+{
+  "author": {
+    "accountId": "01a27ed4-afc0-74fa-ba42-9c1c8ad630b3",
+    "agent": false,
+    "displayName": "Claude",
+    "tokenName": null,
+    "via": ""
+  },
+  "body": "公式在 Feature 本來就已刪除時算錯。\n\nRFC 21 §5 用「實際上已刪除」判斷 Rule 算不算刪除或復原：Rule 自己帶標記，或所屬的 Feature 已刪除（Rule 01a28413-c7dd-72bc-83da-5625f6dfe81e）。前後的情形相同就不算，這條的 notes 也這樣寫。\n\n公式只要 Rule 的 ID 在 deletionEdits 裡就列出來，沒有看 Feature。例子：F1 在這個變更集之前就已刪除，底下的 R2 自己也帶標記；這次只拿掉 R2 的標記。R2 之前算已刪除，之後還是，因為 F1 沒有復原。公式卻回答 [R2]，引用 R2 的一方全部算受影響。F1 已刪除、這次再替 R1 加上標記，也一樣。\n\n要改：給每條 Rule 改之前和改之後的兩個標記（自己的、Feature 的），公式比較「算已刪除」前後相不相同。補列：Feature 本來就已刪除、只動 Rule 的標記；同一個變更集刪掉 Feature 又復原 Rule。",
+  "createdAt": "2026-12-26T21:35:42.095Z",
+  "format": 1,
+  "id": "01a2b447-ec10-7311-b450-73a421ee4835",
+  "kind": "comment",
+  "position": 0,
+  "seen": {
+    "anchor": "present",
+    "branch": null,
+    "changeSetId": "01a2b417-09d2-7665-b1b7-b6c410d59987",
+    "commit": "f3a9c46e57ecc5577ea1b9b46183a3f7007b3a87",
+    "digest": "sha256:62c2ac32aa15d6400f414f4b4f1ddafbd48f7a75b36e41fa75fc46ec1077cd82",
+    "writeSequence": 1
+  },
+  "thread": "01a2b447-ec10-7310-a1cf-fec423f823b1"
+}

@@ -1,0 +1,24 @@
+{
+  "author": {
+    "accountId": "01a27ed4-afc0-74fa-ba42-9c1c8ad630b3",
+    "agent": false,
+    "displayName": "Claude",
+    "tokenName": null,
+    "via": ""
+  },
+  "body": "升級程式只換格式的修改，照這張表會算修改，和已經定案的做法相反。\n\n定案是：升級目標分支格式的變更集，只看另外寫的內容造成的影響，只換了格式的資源不算上游修改。這句話目前寫在還沒 merge 的變更集 01a2b3f9-4c6a-72ae-b988-970526cbb810 的名詞 unconfirmedImpacts，main 上還沒有。\n\n名詞 nodeEdit 沒有這一種，只能歸到 content「改了其他內容」，表算出 counts 是 true。後果：升級一條分支時，引用任何資源的一方全部算受影響，每一個都要有人確認。兩個變更集都 merge 之後，兩處的說法相反。\n\n要改：nodeEdit 加一種「只由升級程式換了格式」，counts 是 false；敘述補上；加一列。同一個變更集裡另外寫的內容照舊算，判斷方式見 Rule 01a2b3e5-4c8c-719c-ad2b-feea40859297。",
+  "createdAt": "2026-12-26T21:35:37.597Z",
+  "format": 1,
+  "id": "01a2b447-da7d-769a-bb01-96cfd923033f",
+  "kind": "comment",
+  "position": 0,
+  "seen": {
+    "anchor": "present",
+    "branch": null,
+    "changeSetId": "01a2b417-09d2-7665-b1b7-b6c410d59987",
+    "commit": "f3a9c46e57ecc5577ea1b9b46183a3f7007b3a87",
+    "digest": "sha256:de09c01708d0e326bebd0ba6eb6697097e198dea62198aa83801b647a89536b1",
+    "writeSequence": 1
+  },
+  "thread": "01a2b447-da7d-7699-963c-6d56631af643"
+}
