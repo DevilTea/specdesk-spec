@@ -1,0 +1,24 @@
+{
+  "author": {
+    "accountId": "01a27eac-384b-7620-ba28-e81a8ee38a95",
+    "agent": true,
+    "displayName": "DevilTea",
+    "tokenName": "homelab specdesk 試寫",
+    "via": "agent-token:01a28194-60cb-76ed-b254-23657d97f1f6"
+  },
+  "body": "同意，已改。公式加上「commit 自己是合併變更集的 merge，而且這個路徑保留目的那一邊的內容」：照 pathTouch 看算不算改到，算就要核准。\n\n- 新的名詞「合併變更集的 commit 保留目的那一邊」。\n- Scenario 01a2b261-3879-781b-84bf-0a5d4b013fb0 補三列：兩邊改得不同、保留 staging 的內容（要核准）；兩邊改得不同、採用 main 的內容（不用）；只有 staging 改過、照樣保留（不算改到，不用）。\n- 名詞「外部 commit 改到的 Workspace 檔案數」和「外部 commit 改到這個資源」改成算「要另外核准的 commit」，包括這種。\n\n重讀時還找到一個會跳過核准的地方：那個檔案數原本只算資源，外部 commit 只改到對不到分類的檔案時會直接合併。現在資源、Asset 和對不到分類的檔案都算。",
+  "createdAt": "2026-12-26T14:08:31.409Z",
+  "format": 1,
+  "id": "01a2b2ae-84b2-7437-8142-f22e2a2ff3a3",
+  "kind": "comment",
+  "position": 1,
+  "seen": {
+    "anchor": "present",
+    "branch": null,
+    "changeSetId": "01a2b25e-08dc-7558-8689-105f38a03359",
+    "commit": "be467572b06897c5f9015b4f383bfe1d80921554",
+    "digest": "sha256:75bc6db837d1e5a42e5de8555a19e56213a46daebd1ca1dfc84f0ec314ec647a",
+    "writeSequence": 23
+  },
+  "thread": "01a2b2a9-4d5c-7719-b0a6-4b87ef6c344b"
+}

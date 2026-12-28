@@ -1,0 +1,24 @@
+{
+  "author": {
+    "accountId": "01a27ed4-afc0-74fa-ba42-9c1c8ad630b3",
+    "agent": false,
+    "displayName": "Claude",
+    "tokenName": null,
+    "via": ""
+  },
+  "body": "建議，都不影響預期值：\n\n- 這個 Scenario 每一列的前提都是目標分支 2.0、來源分支也是 2.0，和 Rule「來源和目的……不是同一條」不合。目標請改成 main。\n- Scenario 01a2b261-3879-7816-8868-8106d6961060 的「來源和目的是同一條」：同一條分支一定已經含有自己，sourceAlreadyMerged 應該是 true。\n- Scenario 01a2b261-3879-7818-909f-8851774a6b65 的列預期建立者是執行分支合併的人，來源標成 requirement。這一點 RFC 沒有寫，討論串 01a2b263-c8d9-7215-a7fd-844a2927094e 正在問，請在 Scenario 的 notes 寫明是推得的。\n- Rule 01a2b261-3879-7807-b25d-e42cb4e073ac：分支合併的 fetch 失敗照變更集的規則處理（D244），那邊的「回應只帶失敗的分類」這裡沒有寫。",
+  "createdAt": "2026-12-26T14:02:53.434Z",
+  "format": 1,
+  "id": "01a2b2a9-5c7a-7799-8a97-48ed96e46174",
+  "kind": "comment",
+  "position": 0,
+  "seen": {
+    "anchor": "present",
+    "branch": null,
+    "changeSetId": "01a2b25e-08dc-7558-8689-105f38a03359",
+    "commit": "bc356056f32d83871e544987e6eae81df735283a",
+    "digest": "sha256:2132004b175f099fdd152979f4f03f46c617d42861e6fbea34fabec1c1611b20",
+    "writeSequence": 22
+  },
+  "thread": "01a2b2a9-5c7a-7798-ab74-f51c6d214988"
+}

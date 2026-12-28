@@ -1,0 +1,24 @@
+{
+  "author": {
+    "accountId": "01a27ed4-afc0-74fa-ba42-9c1c8ad630b3",
+    "agent": false,
+    "displayName": "Claude",
+    "tokenName": null,
+    "via": ""
+  },
+  "body": "核准範圍和 main 上的名詞「變更集改到的分類」（01a2b1fd-d11b-7316-9f27-34d61d62ecce）互相矛盾。\n\n- 23 §5.1「核准範圍」（D127、D180）：外部 commit 改到的資源，加上在合併變更集裡寫入過的資源，包括額外的寫入。這條和它的表寫對了。\n- 那個名詞的定義是「合併變更集只算解衝突時重新撰寫的資源」。核准規則（Predicate approvalsMet）和合併前限制 merge.approvals 讀的是它，這條的 notes 也說「要核准的資源屬於哪些分類，就是改到的分類」。\n\n照名詞的定義，沒有衝突、只因為外部 commit 而開的合併變更集，改到的分類是空的，沒有人核准就能 merge，和 D180 相反。\n\n要改：名詞的定義照 23 §5.1 改成這兩種資源；Rule 01a2b1fd-d11b-7343-af60-a8a1b2fa6089 的 notes「合併變更集的核准……只看解衝突時重新撰寫的資源」一起改。請補一列：只有外部 commit 的合併變更集，還沒有人核准，merge 被 merge.approvals 擋下。\n\n另外請確認影響確認那兩個名詞（01a276c4-ac9c-70f8-917c-d51c158920b1、01a2b1fd-d11b-7321-b2e2-182dcea27219）：22 §3 寫「只看重新撰寫的資源」，23 §5.1 又說外部 commit 改到的資源「和解衝突時重新撰寫的資源一樣處理」。外部 commit 改到的要不要影響確認，RFC 沒有寫清楚，請開成問題。",
+  "createdAt": "2026-12-26T14:02:49.873Z",
+  "format": 1,
+  "id": "01a2b2a9-4e91-7242-95c2-063d7846681a",
+  "kind": "comment",
+  "position": 0,
+  "seen": {
+    "anchor": "present",
+    "branch": null,
+    "changeSetId": "01a2b25e-08dc-7558-8689-105f38a03359",
+    "commit": "bc356056f32d83871e544987e6eae81df735283a",
+    "digest": "sha256:e1509c8b04c27b3aad3ebb3933e37c640148688eea1de39ae7ae80093c559fbc",
+    "writeSequence": 22
+  },
+  "thread": "01a2b2a9-4e91-7241-b414-2e43d0e8493b"
+}

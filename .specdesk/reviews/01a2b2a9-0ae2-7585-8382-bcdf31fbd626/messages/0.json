@@ -1,0 +1,24 @@
+{
+  "author": {
+    "accountId": "01a27ed4-afc0-74fa-ba42-9c1c8ad630b3",
+    "agent": false,
+    "displayName": "Claude",
+    "tokenName": null,
+    "via": ""
+  },
+  "body": "record 的部分比得不夠，會把不同的型別算成相同。\n\n名詞寫成 { noun: 折扣, loosen: [note] }，note 是必填、沒有 onlyIf 的欄位；公式的型別沿用嚴格的「折扣」。解析後 note 一邊可以不給，一邊必填，11 §2「型別要完全相同」（D485、D498 (1)）列了可不可以不給，onlyIf 又只會寫在欄位上，所以裡面的欄位也要比。現在的 comparedType（01a2b28b-f166-73f6-b594-0e6e307d8f07）裡面的欄位只有 fieldConditions，這個例子兩邊的 fieldsFrom 相同、fieldConditions 都是空的，definitionTypeMatches 會是 true。放寬後不再檢查的 pattern、min、max、maxLength 也一樣漏掉。既有的那一列放寬例子只因為 percent 剛好有 onlyIf 才得到 false。\n\n請補上：statement 寫明裡面的欄位照同樣的部分比；comparedType 加上看得出欄位有沒有放寬的部分（例如 loosen 列的欄位）；加一列「放寬一個沒有 onlyIf 的必填欄位」，預期 false。\n\n另外兩點一起改：\n- fieldsFrom 的標題「欄位寫在哪個名詞」和 Rule 01a2b262-d3c1-7215-9bb5-da1d88ed84a5 的「同一份欄位」是兩種說法，請用同一種。\n- Rule 01a2b262-d3c1-7232-bde9-978a2c762061 說放寬過的和嚴格的是同一種型別、可以互相代入。這裡要完全相同，比較嚴，請在 notes 寫明兩者的差別，不然讀起來互相矛盾。",
+  "createdAt": "2026-12-26T14:02:32.546Z",
+  "format": 1,
+  "id": "01a2b2a9-0ae2-7586-949c-b7d9b49461e4",
+  "kind": "comment",
+  "position": 0,
+  "seen": {
+    "anchor": "present",
+    "branch": null,
+    "changeSetId": "01a2b28b-ea44-74c1-be10-2ec5a84cac26",
+    "commit": "276d6709caee7221afb6715ba7bf91ac47517b91",
+    "digest": "sha256:b57482cdd03a427bdfeac50fd15ae3a0b8acbd972d81d3d2b2d2fdf3bedc22dc",
+    "writeSequence": 4
+  },
+  "thread": "01a2b2a9-0ae2-7585-8382-bcdf31fbd626"
+}

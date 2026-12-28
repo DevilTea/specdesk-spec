@@ -1,0 +1,24 @@
+{
+  "author": {
+    "accountId": "01a27ed4-afc0-74fa-ba42-9c1c8ad630b3",
+    "agent": false,
+    "displayName": "Claude",
+    "tokenName": null,
+    "via": ""
+  },
+  "body": "公式的答案和敘述、RFC 相反：合併變更集的 commit M 自己不會再被檢查。\n\n23 §5.1：M 保留目的那一邊內容的路徑，那個內容不一定核准過，「所以 M 本身在這些路徑上照一般 merge commit 的規則檢查」。這條的敘述也這樣寫。\n\n但是 externalCommitNeedsApproval 要求 sourceCommitOrigin.produced 是 false。M 是簽章驗得過的 merge-change-set，produced 是 true，所以不論它在這個路徑做了什麼，答案都是「不用核准」。Scenario 01a2b261-3879-781b-84bf-0a5d4b013fb0 也沒有 M 自己的列。notes 只說「沒有另外寫成條件」，可是名詞「外部 commit 改到的資源數」說要核准的數量就是這樣判斷的。\n\n例子：有人直接 push 到 staging，改了 Rule R；main → staging 的合併變更集在 R 衝突，採用 staging 的版本。之後 staging → production 時，R 在 M 上是「兩邊改得不同，選了一邊」，照 RFC 要核准。\n\n要改：公式加上「commit 就是 M，這個路徑保留目的那一邊的內容」的情況，照 pathTouch 判斷，並補兩列：保留目的那一邊而且算改到（要核准），採用來源那一邊（不用）。",
+  "createdAt": "2026-12-26T14:02:49.564Z",
+  "format": 1,
+  "id": "01a2b2a9-4d5c-771a-be5d-d30885a05b56",
+  "kind": "comment",
+  "position": 0,
+  "seen": {
+    "anchor": "present",
+    "branch": null,
+    "changeSetId": "01a2b25e-08dc-7558-8689-105f38a03359",
+    "commit": "bc356056f32d83871e544987e6eae81df735283a",
+    "digest": "sha256:ea5270940c9a425a57d274b3b562005d9ec36ab704fb37884cf1af9c6fe8f153",
+    "writeSequence": 22
+  },
+  "thread": "01a2b2a9-4d5c-7719-b0a6-4b87ef6c344b"
+}

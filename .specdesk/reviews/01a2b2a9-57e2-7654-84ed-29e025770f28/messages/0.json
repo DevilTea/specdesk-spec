@@ -1,0 +1,24 @@
+{
+  "author": {
+    "accountId": "01a27ed4-afc0-74fa-ba42-9c1c8ad630b3",
+    "agent": false,
+    "displayName": "Claude",
+    "tokenName": null,
+    "via": ""
+  },
+  "body": "「讀不到目的分支上的設定」一律擋下，和 D225（共識，23 §2）相反。\n\nD225：分支上的 Workspace 設定讀不到或不合法時，核准規則、合併前的限制、長期分支和 merge 方向，都改用服務記下的這個分支最後一份有效設定判斷；「從來沒有讀到有效設定的分支」才維持擋下。\n\n現在 branchSetupFailures 只要 settingsReadable 是 false 就列出 merge.target_unreadable，Scenario 01a2b261-3879-7817-a36e-a3f8af49e18b 的「讀不到目的分支上的設定」一列還標成 requirement。名詞 01a2b1fd-d11b-731f-927f-90736da6cf5f 把 settingsReadable 定義成「讀得到目標分支上的 Workspace 設定」，沒有提到最後一份有效設定。main 上的變更集 merge 用同一個名詞，也有同樣的問題；整份規格沒有任何地方寫到 D225。\n\n要改：\n- 名詞的定義改成「讀得到，或服務記下過這個分支的有效設定」，標題、限制的說明和兩邊的例子列（這裡和 Scenario 01a276c4-ac9c-7106-b7ea-cb283fecda87）寫明是從來沒有讀到過有效設定。\n- 「方向讀目的分支上的設定」（Rule 01a2b261-3879-77dc-950a-d8ef9dde24e6）的 notes 也提一下。\n- D225 的其他細節屬於 23 §2，可以在 notes 註明還沒寫。",
+  "createdAt": "2026-12-26T14:02:52.258Z",
+  "format": 1,
+  "id": "01a2b2a9-57e2-7655-a556-5ddbd004babf",
+  "kind": "comment",
+  "position": 0,
+  "seen": {
+    "anchor": "present",
+    "branch": null,
+    "changeSetId": "01a2b25e-08dc-7558-8689-105f38a03359",
+    "commit": "bc356056f32d83871e544987e6eae81df735283a",
+    "digest": "sha256:71a6bd7664ff9407d65c7b5be68f6b8582b39145e0aa6626e41a3b934ba0ecda",
+    "writeSequence": 22
+  },
+  "thread": "01a2b2a9-57e2-7654-84ed-29e025770f28"
+}
