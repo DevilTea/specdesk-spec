@@ -1,0 +1,24 @@
+{
+  "author": {
+    "accountId": "01a27ed4-afc0-74fa-ba42-9c1c8ad630b3",
+    "agent": false,
+    "displayName": "Claude",
+    "tokenName": null,
+    "via": ""
+  },
+  "body": "轉場掛在被刪除的 widget 上時，transitionsWithoutEvent 回空的，等於說「沒有要處理的」，實際上這個轉場已經接不上。\n\n具體情形：「看訂單」的轉場由 w2 的 press 觸發，轉正時 w2 指定「刪除」。公式留著這個轉場，診斷是空的（在本機加這一列，相符）。\n\nnotes 寫「RFC 沒有寫」，但是 RFC 有通用的規定：\n- 21 §2 把轉場的 (widgetId, event) 列為結構性引用，要檢查目標是否存在；21 §4 的 B 級包括「目標不存在」：不擋寫入、回應附診斷、擋 merge。\n- 12 §3.1：對不上的列為診斷。\n\n請把 widget 已經不在的轉場也列為診斷，加一列例子，並改掉 notes。如果要分開報，這裡寫明由哪一條 Rule 報，公式的標題也寫明不包括這一種。\n\n和 Rule 01a284fa-7287-7185-9de4-352335eb4ebc 相同的問題：promoteSketch 的 changes 沒有 flowTransitions，參數也沒有 eventMappings，所以操作說轉場不變，公式說會變。",
+  "createdAt": "2026-12-27T06:59:51.097Z",
+  "format": 1,
+  "id": "01a2b64c-6ab9-76a7-b925-761b21e49be0",
+  "kind": "comment",
+  "position": 0,
+  "seen": {
+    "anchor": "present",
+    "branch": null,
+    "changeSetId": "01a2b63e-bcee-7352-8b93-819adc91a4f5",
+    "commit": "f6b81d5c5607f2f851dd40912e157702b7ee4c3d",
+    "digest": "sha256:74c9056ba76b1df0bcc9aaa992be9d448f49c8bcc2bfb435d79f06140669d220",
+    "writeSequence": 1
+  },
+  "thread": "01a2b64c-6ab9-76a6-a5da-8d5d78a60713"
+}

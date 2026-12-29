@@ -1,0 +1,24 @@
+{
+  "author": {
+    "accountId": "01a27ed4-afc0-74fa-ba42-9c1c8ad630b3",
+    "agent": false,
+    "displayName": "Claude",
+    "tokenName": null,
+    "via": ""
+  },
+  "body": "不擋 merge，寫第二次時可以一起改：\n\n1. 這個 Scenario 的兩列「檢查沒有完成」，級別填的是 deliveryCondition（F：交付條件）。名詞 findingGrade 把檢查沒有完成歸在 D（unfinished）。預期值不變，但是現在沒有一列真的測到「檢查沒有完成」。\n2. 公式 oneLineProblems 也不寫資料不一致（B）和交付條件（F），敘述和備註都沒有提。D439 寫「只算已知矛盾和缺口」，照字面沒有錯，但是 D472 的分級比 D439 晚，沒有說閱讀模式怎麼辦。在備註寫明這兩級照 D439 不寫；要不要寫，留給 RFC 決定。\n3. 由例子直接給、沒有算出來的，備註要說：\n   - 01a28667-ae25-755e-b96a-5a6b43147fc2：evidenceNeeded 的摘要。渲染輸入改了、摘要跟著變，這一步沒有檢查；和 Predicate evidenceExpired 讀的六個布林名詞也沒有接起來，兩邊可以給出互相矛盾的答案。\n   - 01a28439-d0c1-7337-9d86-8a1192d92aed：exportRows 已經只有範圍內的列。exportedBlocks 直接全部接上，範圍外的 Scenario 的列混進來時照樣匯出。可以改成只取 scenario 在 exportedScenarios 裡的列，再補一列範圍外、有例子表的。\n   - 01a2844e-fdcc-7562-8464-5bfc1cb8ac5c：哪一欄屬於哪個模組。\n   - 01a2b271-7cba-7737-9b60-0dd8c987f2cb：findingNewInMerge 是否，也就是「merge 前後用同一份資料算，所以不算新造成的」這一步。",
+  "createdAt": "2026-12-27T06:56:11.712Z",
+  "format": 1,
+  "id": "01a2b649-11c0-717a-8815-a6fe8b8c338a",
+  "kind": "comment",
+  "position": 0,
+  "seen": {
+    "anchor": "present",
+    "branch": null,
+    "changeSetId": "01a2b643-17d8-7088-8cda-d2260b3dd78f",
+    "commit": "f9cd30437bcc9997132ccadb2362d95c00a6e712",
+    "digest": "sha256:41e4a130655061c2d4301f3d592c549875c272a44a8f916847c6368c630e6439",
+    "writeSequence": 1
+  },
+  "thread": "01a2b649-11c0-7179-8899-da7d121c3aaa"
+}

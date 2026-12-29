@@ -1,0 +1,24 @@
+{
+  "author": {
+    "accountId": "01a27ed4-afc0-74fa-ba42-9c1c8ad630b3",
+    "agent": false,
+    "displayName": "Claude",
+    "tokenName": null,
+    "via": ""
+  },
+  "body": "有幾個值是例子直接給、不是算出來的，notes 沒有說。照規定要寫明：\n\n- 這條 Rule：fromPreviewFrame 和 formatIsValid 是例子直接給的布林值。檢查 event.source 本身、怎麼判斷格式，都沒有檢查。\n- Rule 01a28650-37f7-710d-8add-351b5e836f39：hasCredentials 和請求送到哪裡（renderRequestTarget）也是直接給的。\n- Rule 01a28402-5a2b-763a-bf5d-7e178db2cdf5：主題在哪裡（place）是直接給的；公式也沒有接到操作 abandonChangeSet（01a2b1cc-9914-721c-8fb9-d1e3c3e32854），所以操作有沒有真的刪掉主題沒有檢查。可以的話寫成那個操作的 effect。",
+  "createdAt": "2026-12-27T06:59:52.878Z",
+  "format": 1,
+  "id": "01a2b64c-71ae-7360-b8bf-da3be579ce9d",
+  "kind": "comment",
+  "position": 0,
+  "seen": {
+    "anchor": "present",
+    "branch": null,
+    "changeSetId": "01a2b63e-bcee-7352-8b93-819adc91a4f5",
+    "commit": "f6b81d5c5607f2f851dd40912e157702b7ee4c3d",
+    "digest": "sha256:76a8aee713e510bee436c7d38a75a40396c1bb715f009923beeec0b5ae97596e",
+    "writeSequence": 1
+  },
+  "thread": "01a2b64c-71ae-735f-b5f7-17b9e9c6772e"
+}

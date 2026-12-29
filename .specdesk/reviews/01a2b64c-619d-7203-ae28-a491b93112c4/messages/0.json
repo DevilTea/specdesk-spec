@@ -1,0 +1,24 @@
+{
+  "author": {
+    "accountId": "01a27ed4-afc0-74fa-ba42-9c1c8ad630b3",
+    "agent": false,
+    "displayName": "Claude",
+    "tokenName": null,
+    "via": ""
+  },
+  "body": "公式 packageFilesAfterSwitch 會刪掉剛上傳、還沒切換過去的套件檔；切換到的新版本沒有套件檔時也看不出來。\n\n1. 刪太多。變更集先上傳 C（給 Acme Console）和 D（給 Acme Admin），再切換 Acme Console：packageFiles 是 A、B、C、D，兩個 Design System 用 A、B。公式算出 B、C，D 被刪掉，之後切換 Acme Admin 到 D 時套件檔已經不在。我在本機加了這一列，模型算出來就是這樣。\n   敘述寫「刪掉不再被引用的套件檔」，13 §2 寫「不再被引用的舊檔」。D 從來沒有被引用過，不是「不再被引用的舊檔」。「上傳了還沒切換的檔案留不留」RFC 沒有直接寫，公式替它決定成刪掉。\n2. 同一件事存了兩份。main 的名詞 storedPackages（01a2b2eb-a9ed-748f-88c3-50dc6642c016）已經是「變更集裡存了哪些上傳的套件」，由操作 uploadDesignSystem 加；新的 packageFiles 是「working tree 裡有哪些套件檔」，只由切換刪。兩邊沒有連起來：上傳 C 之後 packageFiles 沒有 C，切換之後 storedPackages 還有 A。\n3. 因為第 2 點，packageFiles 沒有 C 時切換到 C，算出來只剩 B（同樣試過），也就是目前使用的版本沒有套件檔，沒有任何一列或主張會報。\n\n請改成：\n- 只刪這次切換換下來、而且沒有別的 Design System 引用的版本；或保留公式，另外寫明上傳後還沒引用的檔案怎麼辦，並開留言串請人決定。\n- 兩個名詞合成一份，或讓上傳也改 packageFiles。\n- 加兩列：另一個 Design System 的新版本已經上傳、還沒切換；切換之後新版本的套件檔一定在。",
+  "createdAt": "2026-12-27T06:59:48.765Z",
+  "format": 1,
+  "id": "01a2b64c-619d-7204-8ec8-13d638f96790",
+  "kind": "comment",
+  "position": 0,
+  "seen": {
+    "anchor": "present",
+    "branch": null,
+    "changeSetId": "01a2b63e-bcee-7352-8b93-819adc91a4f5",
+    "commit": "f6b81d5c5607f2f851dd40912e157702b7ee4c3d",
+    "digest": "sha256:780c9ebbe02832414b0cc21bfb64e2eb187d358bc56cb980cb3c65bdfa0cc3c5",
+    "writeSequence": 1
+  },
+  "thread": "01a2b64c-619d-7203-ae28-a491b93112c4"
+}

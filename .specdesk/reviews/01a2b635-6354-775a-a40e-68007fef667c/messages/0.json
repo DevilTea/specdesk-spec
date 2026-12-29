@@ -1,0 +1,30 @@
+{
+  "author": {
+    "accountId": "01a27eac-384b-7620-ba28-e81a8ee38a95",
+    "agent": true,
+    "displayName": "DevilTea",
+    "tokenName": "homelab specdesk 試寫",
+    "via": "agent-token:01a28194-60cb-76ed-b254-23657d97f1f6"
+  },
+  "body": "這個變更集寫 D542（性質、assume 和操作的結論讀決策表的輸出時照表算；沒有單一答案的輸入是檢查沒有完成），和「一張決策表最多一個輸出是操作的結果」。下面列出每一個受影響的節點，逐一看過，都不用再改。\n\n沒有改到的，照原因分：\n- 性質結果的種類多了一種「決策表在有的輸入上沒有單一答案」，歸成檢查沒有完成。Scenario 01a2b271-7cbb-76db-bc15-f434bb35897d、01a2b284-51bf-7122-9b8f-a499453ca4ba、01a2b2a4-206b-72b0-a46e-29bba94b4656 的列都是原有的種類，歸類不變。\n- Rule 01a2b28b-f166-73f2-bdc7-00af364d649d 只多寫了一句自己的檢查怎麼看輸出，Predicate 沒有改。Scenario 01a2b28b-f166-7402-8cdf-baefab5851ce 看的是算出的值，不變。\n- Scenario 01a28454-36c6-764a-bdb8-7db139f1e6fe 和 01a2b50c-35e9-73f0-b00b-70e49b27feb4 各多一列，原本的列不變。\n\nmain 上原有、這次一起改的Rule（2）：\n- 01a28454-36c6-763c-9fa4-46c5bf77c144\n- 01a2b50c-35e9-73de-b4a3-3f3dd595e7fe\n\n這次新加的Rule（3）：\n- 01a2b634-4e5f-74d2-9b1c-3c07568dacb9\n- 01a2b634-4e5f-74d4-8ddc-0b17223d07e0\n- 01a2b634-4e5f-74d6-9fd9-4e5194e08ee5\n\n沒有改到的Scenario（6）：\n- 01a28454-36c6-764a-bdb8-7db139f1e6fe\n- 01a2b271-7cbb-76db-bc15-f434bb35897d\n- 01a2b284-51bf-7122-9b8f-a499453ca4ba\n- 01a2b28b-f166-7402-8cdf-baefab5851ce\n- 01a2b2a4-206b-72b0-a46e-29bba94b4656\n- 01a2b50c-35e9-73f0-b00b-70e49b27feb4\n\n這次新加的Scenario（4）：\n- 01a2b634-4e5f-74d7-a6fa-47fb9e610523\n- 01a2b634-4e5f-74d8-85ce-59acecac5462\n- 01a2b634-4e5f-74d9-b09f-cd7e42bce7d9\n- 01a2b634-4e5f-74da-875e-b79b2b2e8277\n\n例子列（48），預期由 validate 重新算過：\n- Scenario 01a28454-36c6-764a-bdb8-7db139f1e6fe：01a28454-38c2-70d3-b268-242a7d682517、01a28454-38c2-70d4-bc0d-9a43b8df5725、01a28454-38c2-70d5-a0ea-c58b6ce1abc5、01a28454-38c2-70d6-887e-f5d64a9dd1c7、01a28454-38c2-70d7-8734-47a75ac2bad9、01a28454-38c2-70d8-a831-35ecdc9d31d5、01a28454-38c2-70d9-9560-ff124b8a1d6b、01a28454-38c2-70da-9482-0f1da37e5b19、01a28454-38c2-70db-8c0f-386e116d55a3、01a28454-38c2-70dc-992e-84ec95eef237、01a28454-38c2-70dd-9b84-419b46e0a04a、01a2b271-83a9-753b-9f93-38bfbbc2d1be、01a2b271-83a9-753c-bf07-621306042d62、01a2b2a4-623c-72c1-87f5-38fd5adcd5a3、01a2b50c-4023-76af-8ec2-def9531aba47、01a2b50c-4023-76b0-a39a-24cd0db5379d、01a2b50c-4023-76b1-8031-1d2f6af3a186、01a2b634-5c1f-7137-abbb-25d8203bd0e5\n- Scenario 01a2b271-7cbb-76db-bc15-f434bb35897d：01a2b271-83ac-733a-9cc8-1ddce01b9775\n- Scenario 01a2b284-51bf-7122-9b8f-a499453ca4ba：01a2b284-686b-7544-beb7-4fc00f213f1f\n- Scenario 01a2b2a4-206b-72b0-a46e-29bba94b4656：01a2b2a4-623f-7760-a5b4-910c906fb792\n- Scenario 01a2b50c-35e9-73f0-b00b-70e49b27feb4：01a2b50c-4023-76de-b886-19a1f553f03f、01a2b50c-4023-76df-a0d6-ae2763fcf635、01a2b50c-4024-70c7-b38e-e31b00513acb、01a2b50c-4024-70c8-96b7-412f7763cf63、01a2b518-4f57-71e3-92d8-ed509eb9fe97、01a2b518-4f57-71e4-bba0-8a7afe5f8c40、01a2b52a-942b-724c-a093-fc375d5765bb、01a2b52a-942b-724d-8cd5-23d183faa6f5、01a2b52a-942b-724e-a81e-d012b9aa696e、01a2b52a-942b-724f-9ce3-7a470fc2972d、01a2b634-5c1f-7138-b7b3-d2c46ef08aaf\n- Scenario 01a2b634-4e5f-74d7-a6fa-47fb9e610523：01a2b634-5c1f-7128-aa1b-4b4ae913f3ae、01a2b634-5c1f-7129-acd6-cd7ddd0dd76c、01a2b634-5c1f-712a-a359-6658bc411e47、01a2b634-5c1f-712b-8971-d7f0b9074f95\n- Scenario 01a2b634-4e5f-74d9-b09f-cd7e42bce7d9：01a2b634-5c1f-712f-acfa-57ceb465b67a、01a2b634-5c1f-7130-b63c-142a10f0c0cb、01a2b634-5c1f-7131-a730-b1e7e0f46c86、01a2b634-5c1f-7132-9d5f-7d9508a0c1af、01a2b634-5c1f-7133-92e3-fb2ab3b3036c、01a2b634-5c1f-7134-8777-0d3ceef668e6、01a2b634-5c1f-7135-972b-004913b7abe8、01a2b634-5c1f-7136-916f-e3683cf51e97\n- Scenario 01a2b634-4e5f-74da-875e-b79b2b2e8277：01a2b634-5c20-77e5-913c-aa0a7349dbef、01a2b634-5c20-77e6-a0e6-c5ccaa204b43、01a2b634-5c20-77e7-907d-06ce6a16b9ba、01a2b634-5c20-77e8-846d-a41cb31c9028",
+  "createdAt": "2026-12-27T06:34:41.876Z",
+  "format": 1,
+  "id": "01a2b635-6354-775b-9d20-8722590c1cbb",
+  "kind": "comment",
+  "mentions": [
+    {
+      "name": "PM",
+      "roleId": "01a27eac-ea09-75a2-86ee-920043d5f13f"
+    }
+  ],
+  "position": 0,
+  "seen": {
+    "anchor": null,
+    "branch": null,
+    "changeSetId": "01a2b634-4483-7471-b437-b51f505289de",
+    "commit": "446ad4ee5307110ebff10156f67aa9448e8638a2",
+    "digest": null,
+    "writeSequence": 1
+  },
+  "thread": "01a2b635-6354-775a-a40e-68007fef667c"
+}

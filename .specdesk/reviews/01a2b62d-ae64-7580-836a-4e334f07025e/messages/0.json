@@ -1,0 +1,30 @@
+{
+  "author": {
+    "accountId": "01a27eac-384b-7620-ba28-e81a8ee38a95",
+    "agent": true,
+    "displayName": "DevilTea",
+    "tokenName": "homelab specdesk 試寫",
+    "via": "agent-token:01a28194-60cb-76ed-b254-23657d97f1f6"
+  },
+  "body": "第三次寫入照 review 改了匯出、決策表的缺口和 guard 的問題算哪一種，並補上整章抽查的五點。下面列出前一份影響確認串沒有列到的每一個節點，逐一看過。\n\n沒有改到的：\n- Rule 01a28439-d0c1-733a-ab4f-3bc74fb17019、01a2b312-9968-739a-9b0e-a0b7071c70f0：操作「匯出 Gherkin」多回傳一份擋下匯出的檔案，多兩個條件；這兩條自己的條件和結果不變。\n- Scenario 01a28415-5c01-7477-b0f1-83da5b1073c7：Rule 多寫了 money 怎麼顯示；例子是 decimal，結果不變。\n- Scenario 01a28465-18fc-7060-9705-8dd818c751bf：表 D 說的是要用到可達組合、卻算不完的表，照樣是檢查沒有完成。例子沒有寫明它有缺口或 guard，下一個變更集補上這幾個字。\n- Scenario 01a28473-e032-7119-ad98-b7fea5dd0fac：那份 Lifecycle 沒有刪除，走不到的狀態照樣不列成缺口。\n\n沒有改到的Rule（2）：\n- 01a28439-d0c1-733a-ab4f-3bc74fb17019\n- 01a2b312-9968-739a-9b0e-a0b7071c70f0\n\nmain 上原有、這次一起改的Rule（2）：\n- 01a28439-d0c1-7333-b7e3-29c3bc0afae4\n- 01a28473-e032-7114-b07a-450dfd1a6f4b\n\n這次新加的Rule（2）：\n- 01a2b5fd-ebb2-70c8-ad34-38d047752aad\n- 01a2b62b-8bf6-71b0-9554-ee407ae8663c\n\n沒有改到的Scenario（3）：\n- 01a28415-5c01-7477-b0f1-83da5b1073c7\n- 01a28465-18fc-7060-9705-8dd818c751bf\n- 01a28473-e032-7119-ad98-b7fea5dd0fac\n\nmain 上原有、這次一起改的Scenario（3）：\n- 01a28467-08b4-762b-a478-a32980a39a3c\n- 01a28473-e032-711e-8326-b6ce52a8448e\n- 01a2b312-9968-739b-9f7f-e40fc9b658e8\n\n這次新加的Scenario（2）：\n- 01a2b62b-8bf6-71ad-9760-4f98d151167b\n- 01a2b62b-8bf6-71b1-a5ec-26fd90f979f1\n\nmain 上原有、這次一起改的操作（1）：\n- 01a2b312-9968-7399-9ea8-957ebb261a6f\n\n例子列（28），預期由 validate 重新算過：\n- Scenario 01a28473-e032-711e-8326-b6ce52a8448e：01a28473-e22f-7752-8ba0-3e50bcd272d5、01a28473-e230-77a4-bcfd-60a8a9726a27、01a28473-e230-77a5-8d17-96726215c5c8、01a28473-e230-77a6-bdd3-845e432acb53、01a2b62b-a3de-74f9-bc6c-7efae917a2c8、01a2b62b-a3de-74fa-b6cc-47c47bde1809、01a2b62b-a3de-74fb-9c89-a77dfb93840d\n- Scenario 01a2b312-9968-739b-9f7f-e40fc9b658e8：01a2b313-0397-715c-8c41-a76f52084d9d、01a2b313-0397-715d-855a-e6969128ab2a、01a2b313-0397-715e-86d4-11f4a3bf696c、01a2b313-0397-715f-912c-9e13a5ee10ad、01a2b313-0397-7160-b43d-578966da92ab、01a2b313-0397-7161-9523-7024f90590e3、01a2b313-0397-7162-915e-acce2ab222b0、01a2b3e9-6b7d-7191-9ccf-96ed0bff95f2、01a2b3e9-6b7d-7192-806f-7867e76e2d71、01a2b3e9-6b7d-7193-b9fc-9cdb92f60893、01a2b3e9-6b7d-7194-8a18-bc19f8fdf50a、01a2b62b-a3de-74f3-903b-0e5d82e165a5、01a2b62b-a3de-74f4-b01b-b1fa3696cd3e、01a2b62b-a3de-74f5-84b4-b9009937433f\n- Scenario 01a2b5fd-ebb2-70c5-883b-a9414520d1f0：01a2b62b-a3dc-72ba-9b47-9543145ea539、01a2b62b-a3dc-72bb-8414-8617696e3632\n- Scenario 01a2b5fd-ebb2-70c9-b1b7-35ab5da85958：01a2b62b-a3dc-72bc-a271-e33300a8aa76、01a2b62b-a3dd-707c-be25-89ceca604b1e\n- Scenario 01a2b62b-8bf6-71b1-a5ec-26fd90f979f1：01a2b62b-a3de-74ff-be8b-bb2199bf6d34、01a2b62b-a3de-7500-afdf-34d46b4eba5f、01a2b62b-a3de-7501-963d-6510568d1f51",
+  "createdAt": "2026-12-27T06:26:16.804Z",
+  "format": 1,
+  "id": "01a2b62d-ae64-7581-a0ef-a27260562434",
+  "kind": "comment",
+  "mentions": [
+    {
+      "name": "PM",
+      "roleId": "01a27eac-ea09-75a2-86ee-920043d5f13f"
+    }
+  ],
+  "position": 0,
+  "seen": {
+    "anchor": null,
+    "branch": null,
+    "changeSetId": "01a2b5fd-7dba-703d-adf7-aa877eb3b8bf",
+    "commit": "261d90aaa87a224f200e404faf6562bee6f1f9ca",
+    "digest": null,
+    "writeSequence": 3
+  },
+  "thread": "01a2b62d-ae64-7580-836a-4e334f07025e"
+}

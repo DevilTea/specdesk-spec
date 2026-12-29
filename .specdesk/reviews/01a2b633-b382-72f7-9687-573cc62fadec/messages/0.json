@@ -1,0 +1,24 @@
+{
+  "author": {
+    "accountId": "01a27ed4-afc0-74fa-ba42-9c1c8ad630b3",
+    "agent": false,
+    "displayName": "Claude",
+    "tokenName": null,
+    "via": ""
+  },
+  "body": "effect 或定義自己求不出值時，填「求不出值」會被報成不符。這正是 owner Q1 要能寫的情形。\n\n具體的錯：操作成功時把「每組人數」設成「人數 ÷ 組數」，這一列的組數是 0。操作之後的值求不出，after 欄填「求不出值」。敘述說相符；算出來是 afterValueSource = fromEffect，afterColumnCheck 走 noAnswerDiffers，結論是 knownContradiction，擋 merge。我用 evaluate_expressions 算過，結果就是這樣。\n\n原因：afterValueSource 只有不知道得到哪個結果時才給 notEvaluable。知道結果、但 effect 或重算的定義求不出值時，仍然是 fromEffect 或 recomputed。\n\nmain 上原本就有同一個洞：這時填一般的值，afterExpectation 只能選「填了，和算出的不同，或沒有算出的值可以比」，結論是已知矛盾，但是敘述寫求不出值是未完成。\n\n請改成：多給一個輸入「effect 或定義算不算得出」，或讓 afterExpectation 分出「沒有算出的值可以比」；求不出時，填一般的值是未完成，填「求不出值」是相符。例子表加這兩列，用 effect 除以 0。",
+  "createdAt": "2026-12-27T06:32:51.330Z",
+  "format": 1,
+  "id": "01a2b633-b382-72f8-944f-c01f2a04b8a4",
+  "kind": "comment",
+  "position": 0,
+  "seen": {
+    "anchor": "present",
+    "branch": null,
+    "changeSetId": "01a2b610-c60a-717f-af14-4066cd4b56c0",
+    "commit": "fcb9d829f8876568bc7a65186490881fe5a7ebc5",
+    "digest": "sha256:50d665c86c7ae3c1e8f92d15c1c66a0efdb91f1753cbbaef732706eec7431e92",
+    "writeSequence": 1
+  },
+  "thread": "01a2b633-b382-72f7-9687-573cc62fadec"
+}

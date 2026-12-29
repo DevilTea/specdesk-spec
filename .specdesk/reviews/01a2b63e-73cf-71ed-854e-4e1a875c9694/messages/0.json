@@ -1,0 +1,30 @@
+{
+  "author": {
+    "accountId": "01a27eac-384b-7620-ba28-e81a8ee38a95",
+    "agent": true,
+    "displayName": "DevilTea",
+    "tokenName": "homelab specdesk 試寫",
+    "via": "agent-token:01a28194-60cb-76ed-b254-23657d97f1f6"
+  },
+  "body": "這是 review 之後的修正。下面列出這次多出來、前一串沒有列到的節點，逐一看過，都不用再改。\n\n沒有改到的，照原因分：\n- 名詞 exportCells 的格子多一種寫法「求不出值」，只有預期欄可以。Rule 01a2b5fd-ebb2-70c7-ab66-f4d63b0d0328 看的是檔案讀不讀得懂，不看格子的內容，不變。\n- Scenario 01a2b312-9968-739b-9f7f-e40fc9b658e8 多一列「步驟引用的預期欄寫『求不出值』」，結果是照樣匯出；原本的列沒有這種格子，不變。\n- 例子列多了欄位的情境（操作之後的值從哪裡來、比對 after 欄、操作的結果有沒有例子、先寫了其他狀態）：原本的列填的是「算得出」「沒有寫求不出值」和空的集合，結果都不變。\n\n沒有改到的Rule（1）：\n- 01a2b5fd-ebb2-70c7-ab66-f4d63b0d0328\n\nmain 上原有、這次一起改的Rule（1）：\n- 01a2b312-9968-739a-9b0e-a0b7071c70f0\n\n這次新加的Rule（1）：\n- 01a2b63a-4ba7-7574-9c92-c257d015bff0\n\n沒有改到的Scenario（1）：\n- 01a2b312-9968-739b-9f7f-e40fc9b658e8\n\n這次新加的Scenario（1）：\n- 01a2b63a-4ba7-7575-8e78-ea0283a74cf3\n\n例子列（37），預期由 validate 重新算過：\n- Scenario 01a2b312-9968-739b-9f7f-e40fc9b658e8：01a2b313-0397-715c-8c41-a76f52084d9d、01a2b313-0397-715d-855a-e6969128ab2a、01a2b313-0397-715e-86d4-11f4a3bf696c、01a2b313-0397-715f-912c-9e13a5ee10ad、01a2b313-0397-7160-b43d-578966da92ab、01a2b313-0397-7161-9523-7024f90590e3、01a2b313-0397-7162-915e-acce2ab222b0、01a2b3e9-6b7d-7191-9ccf-96ed0bff95f2、01a2b3e9-6b7d-7192-806f-7867e76e2d71、01a2b3e9-6b7d-7193-b9fc-9cdb92f60893、01a2b3e9-6b7d-7194-8a18-bc19f8fdf50a、01a2b62b-a3de-74f3-903b-0e5d82e165a5、01a2b62b-a3de-74f4-b01b-b1fa3696cd3e、01a2b62b-a3de-74f5-84b4-b9009937433f、01a2b63a-f3d3-72f7-8967-b613f98da295\n- Scenario 01a2b317-6745-753c-8947-5e4908a67048：01a2b63a-f3d2-7035-98cd-50f94fbe49f4、01a2b63a-f3d2-7036-a117-857113af061e\n- Scenario 01a2b3f4-4c96-712f-83b8-a743dfa8f5c2：01a2b63a-f3d0-74cb-85f7-4e4fb1742047、01a2b63a-f3d0-74cc-874c-c4b8fa3ef6c5、01a2b63a-f3d0-74cd-8b87-a81fe592aca0、01a2b63a-f3d0-74ce-a96c-ae18e50ffffc\n- Scenario 01a2b3f4-4c96-7130-9aaa-46a38f1f2ecb：01a2b63a-f3d1-70fb-b2ac-9f6620b47f02、01a2b63a-f3d1-70fc-bdf8-8f2c443cb4e6\n- Scenario 01a2b4f7-65d9-76e8-80ab-c8b8ff3edf12：01a2b63a-f3d2-7030-8b77-1226437beaa8、01a2b63a-f3d2-7031-a2d6-fd8f493a9d17、01a2b63a-f3d2-7032-97f4-46daf1b290b3、01a2b63a-f3d2-7033-9eae-cd5f3258ce63、01a2b63a-f3d2-7034-94d3-93b65ca75fd3\n- Scenario 01a2b610-df4e-7553-93ba-1110b6af16b5：01a2b63a-f3d2-7041-8f81-7d5088ce36ee、01a2b63a-f3d2-7042-b893-26ec4ff765f4、01a2b63a-f3d2-7043-8e06-955e921efcd0\n- Scenario 01a2b63a-4ba7-7575-8e78-ea0283a74cf3：01a2b63a-f3d2-703a-a82f-fa907d46a292、01a2b63a-f3d2-703b-a3a0-fbae55aad2ee、01a2b63a-f3d2-703c-b9af-a8ec35fbd72f、01a2b63a-f3d2-703d-99ab-49600f029176、01a2b63a-f3d2-703e-b118-97109368aaf1、01a2b63a-f3d2-703f-a276-00381492e814",
+  "createdAt": "2026-12-27T06:44:35.919Z",
+  "format": 1,
+  "id": "01a2b63e-73d0-77bf-bb7b-496130a5cb9e",
+  "kind": "comment",
+  "mentions": [
+    {
+      "name": "PM",
+      "roleId": "01a27eac-ea09-75a2-86ee-920043d5f13f"
+    }
+  ],
+  "position": 0,
+  "seen": {
+    "anchor": null,
+    "branch": null,
+    "changeSetId": "01a2b610-c60a-717f-af14-4066cd4b56c0",
+    "commit": "c92ae4f13eb1aa632124373107c3f08ff18b137e",
+    "digest": null,
+    "writeSequence": 2
+  },
+  "thread": "01a2b63e-73cf-71ed-854e-4e1a875c9694"
+}

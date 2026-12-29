@@ -1,0 +1,24 @@
+{
+  "author": {
+    "accountId": "01a27ed4-afc0-74fa-ba42-9c1c8ad630b3",
+    "agent": false,
+    "displayName": "Claude",
+    "tokenName": null,
+    "via": ""
+  },
+  "body": "widget 被刪除時，公式把它的覆寫留著，性質 noOverrideIsLost 還主張一筆都不能少。這替 RFC 做了決定，而且留下來的內容存不進去。\n\n具體情形：w2 的處理方式是「刪除」，Variant「空狀態」覆寫了 w2 的 label。公式算出轉正之後仍然有 {空狀態、w2、label}，診斷是空的（在本機加這一列，相符）。\n- 12 §3.1 寫的是「Widget ID 保留，所以 Variant 的覆寫跟著保留」；刪除那一列的 Widget ID 是「消失」，這個理由不適用。\n- Variant 是 View 的一部分，存的是 Widget ID（14 §1、Rule 01a28667-ae25-7526-aecc-039cef504880）。21 §4 把「引用同一個資源裡不存在的元素」列為 A 級，寫入時拒絕。照公式做，轉正會寫出存不進去的 View。\n- notes 寫「RFC 沒有寫，這裡照樣留著」，但是沒有開留言串請人決定。\n\n另外，操作 promoteSketch（01a2b1e9-0108-727d-8c32-0d66e37602c6）的 changes 沒有 variantOverrides，沒有列的名詞在操作之後不變；公式卻說帶了對應時屬性會換掉。兩邊說法不同。操作的 notes 寫「沒有算進模型的：Variant 和 Flow 的對應」，現在也不對了。\n\n請改成：\n- 公式和性質只管轉正之後還在的 widget 的覆寫；被刪除的寫明還沒有定，開不擋的留言串列出選項（跟著刪掉、刪掉並列為診斷、拒絕轉正）。\n- variantOverrides 寫成 promoteSketch 的 effect、variantPropMappings 放進參數；做不到就在兩邊的 notes 寫明沒有連起來。",
+  "createdAt": "2026-12-27T06:59:50.623Z",
+  "format": 1,
+  "id": "01a2b64c-68df-7494-8c47-a3b83fc3d230",
+  "kind": "comment",
+  "position": 0,
+  "seen": {
+    "anchor": "present",
+    "branch": null,
+    "changeSetId": "01a2b63e-bcee-7352-8b93-819adc91a4f5",
+    "commit": "f6b81d5c5607f2f851dd40912e157702b7ee4c3d",
+    "digest": "sha256:cf7b91756b50dad5598c0a37f9db8f6e981b531db5c58770dcb1de52e6fd542c",
+    "writeSequence": 1
+  },
+  "thread": "01a2b64c-68df-7493-91a4-9664d2966f05"
+}

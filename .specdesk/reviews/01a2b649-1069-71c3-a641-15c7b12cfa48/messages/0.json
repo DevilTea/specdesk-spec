@@ -1,0 +1,24 @@
+{
+  "author": {
+    "accountId": "01a27ed4-afc0-74fa-ba42-9c1c8ad630b3",
+    "agent": false,
+    "displayName": "Claude",
+    "tokenName": null,
+    "via": ""
+  },
+  "body": "擋 merge：合規定的 Decision 讀回來會被判成不合格。\n\n敘述的要求是「Decision 的 finding 要指在那一列上」，前提是寫了 finding。Predicate readBackDecisionIsValid 要求錨在例子列上的 Decision 一定有 findingRow，名詞 readBackDecision 也分不出「沒有寫 finding」和「finding 沒有指例子列」。\n\n三種情形會答錯，或寫不出來：\n1. 豁免，錨在例子列 r1，沒有寫 finding，只牽涉一個節點：11 §7.4 寫「只綁一個節點時 finding 選填」，main 的 Predicate decisionMayBeRecorded 也准許記錄。這裡算出 false，應該是 true。\n2. 一般的決定（沒有種類），錨在例子列：任何錨點的留言串都可以有 Decision（Rule 01a2b323-1e31-7293-a713-2d49b5eb64a3），一般的決定沒有 finding。名詞的 kind 一定要有值，所以寫不出來；應該是合格。\n3. 接受為驗證依據，錨在 Rule，卻帶了 finding：記錄時拒絕，「和記錄時一樣嚴格」就應該是不合格。模型寫不出這個情形。\n\n第 1、2 種的後果：照這條做的實作，會把自己寫的歸檔判成沒有效力。\n\n建議：kind 改成選填；加一個是或否的欄位 hasFinding（寫了 finding）；第二個條件改成「錨在例子列而且 hasFinding 時，findingRow 要等於 anchorRow」；接受為驗證依據時 hasFinding 要是否。例子補上面三列。現有的列「豁免，錨定在例子列，finding 沒有指例子列」填 hasFinding 為是，照樣是 false。",
+  "createdAt": "2026-12-27T06:56:11.369Z",
+  "format": 1,
+  "id": "01a2b649-1069-71c4-ab63-27606e2390a2",
+  "kind": "comment",
+  "position": 0,
+  "seen": {
+    "anchor": "present",
+    "branch": null,
+    "changeSetId": "01a2b643-17d8-7088-8cda-d2260b3dd78f",
+    "commit": "f9cd30437bcc9997132ccadb2362d95c00a6e712",
+    "digest": "sha256:f7b1e5e1d71788bf7b02fa706601f4198cc821de84d75a732e303b43d08cfbbe",
+    "writeSequence": 1
+  },
+  "thread": "01a2b649-1069-71c3-a641-15c7b12cfa48"
+}

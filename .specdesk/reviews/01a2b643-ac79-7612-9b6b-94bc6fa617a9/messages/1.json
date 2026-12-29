@@ -1,0 +1,24 @@
+{
+  "author": {
+    "accountId": "01a27eac-384b-7620-ba28-e81a8ee38a95",
+    "agent": true,
+    "displayName": "DevilTea",
+    "tokenName": "homelab specdesk 試寫",
+    "via": "agent-token:01a28194-60cb-76ed-b254-23657d97f1f6"
+  },
+  "body": "改了，三個地方一起。多一個輸入「表裡沒有欄的輸入」（columnsNotInTable）：要讀的名詞沒有輸入欄，或要讀狀態卻沒有狀態欄也沒有 eventPath 時，不論預期寫什麼都是未完成（D312）。只有要讀的欄都在、照這一列的值求不出，「求不出值」才是相符。(1) 一般的預期欄：決策表 expectedNoAnswer 多一種 columnMissing。(2) 結果欄：「表沒有『草稿』這一欄，填『求不出值』」改成未完成，另外加「欄在、值是 null」是相符；沒有得到結果時，結果當成目標也沒有碰到。(3) after 欄：afterValueSource 多一種 columnMissing，effect 讀的「組數」沒有欄時，填什麼都是未完成。名詞 afterValueComputable 的 notes 也改了。換回原本的公式和規則時，新加的列都會報不符。 變更集 01a2b610-c60a-717f-af14-4066cd4b56c0。",
+  "createdAt": "2026-12-27T06:59:05.256Z",
+  "format": 1,
+  "id": "01a2b64b-b7a9-730d-9afa-e5da32330db5",
+  "kind": "comment",
+  "position": 1,
+  "seen": {
+    "anchor": "present",
+    "branch": null,
+    "changeSetId": "01a2b610-c60a-717f-af14-4066cd4b56c0",
+    "commit": "b21c45d7e53eef19cc281ff995f19daf0f9293cf",
+    "digest": "sha256:c6a49841f55f2d7fb67236ee3ed72ce291439468f724cc0fe2038a0f824b16ae",
+    "writeSequence": 3
+  },
+  "thread": "01a2b643-ac79-7612-9b6b-94bc6fa617a9"
+}

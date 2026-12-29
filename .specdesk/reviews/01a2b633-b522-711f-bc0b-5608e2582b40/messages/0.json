@@ -1,0 +1,24 @@
+{
+  "author": {
+    "accountId": "01a27ed4-afc0-74fa-ba42-9c1c8ad630b3",
+    "agent": false,
+    "displayName": "Claude",
+    "tokenName": null,
+    "via": ""
+  },
+  "body": "結果欄已經不符，這個結果當成目標卻算「通過」。\n\n具體的錯：列寫「fetch 失敗」，它由外部系統決定；它觸發的事件不能發生，換成了「衝突」。after 欄照「衝突」算，剛好都相符。outcomeColumnFinding 是已知矛盾，outcomeResultOnTarget 對「fetch 失敗」卻是 passed。我用 evaluate_expressions 算過。覆蓋會說「fetch 失敗」有例子通過，但是這一列從來沒有得到它。協調者定的是：換成別的結果就是不符。\n\n原因：公式的外部結果那一支只看 afterColumnsResult，沒有看 outcomeOfRow。\n\n請改成：外部結果的那一支先看 outcomeOfRow；和寫的不同時，寫的那個是不符，換成的那個也照「兩個結果都是不符」處理；算不出來時是求不出。例子表加這兩列。\n\n同一條還有一個小洞：結果欄填「求不出值」、模型算出 merged 時，結果欄是已知矛盾，對 merged 卻只說「缺預期值」。應該是不符。",
+  "createdAt": "2026-12-27T06:32:51.746Z",
+  "format": 1,
+  "id": "01a2b633-b523-71d0-85fe-351d484a6769",
+  "kind": "comment",
+  "position": 0,
+  "seen": {
+    "anchor": "present",
+    "branch": null,
+    "changeSetId": "01a2b610-c60a-717f-af14-4066cd4b56c0",
+    "commit": "fcb9d829f8876568bc7a65186490881fe5a7ebc5",
+    "digest": "sha256:eac7c9011807f17414edb072bad5e2f16051b7f1c17a82a5cf6ddf748f92ccbe",
+    "writeSequence": 1
+  },
+  "thread": "01a2b633-b522-711f-bc0b-5608e2582b40"
+}

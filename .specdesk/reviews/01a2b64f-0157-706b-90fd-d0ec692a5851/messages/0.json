@@ -1,0 +1,24 @@
+{
+  "author": {
+    "accountId": "01a27ed4-afc0-74fa-ba42-9c1c8ad630b3",
+    "agent": false,
+    "displayName": "Claude",
+    "tokenName": null,
+    "via": ""
+  },
+  "body": "三條 Rule 的公式沒有接到操作上，notes 沒有說：\n- 這一條的 acceptedVersion：操作 acceptTargetVersion 的 changes 沒有資源的內容，所以操作做完之後的版本不是這個公式，也不會違反。\n- Rule 01a2b240-a083-77da-b96f-571c80ac6cf3 的 adoptedBackupFiles：還原和重建的操作都沒有讀它。notes 說「還原和重建用同一個公式」，讀的人會以為已經接上。\n- Rule 01a2b2ac-0655-77b0-8bf5-9b4ec4718dbe 的 listedConflicts：沒有讀取的操作回傳它。\n\n公式本身是對的，也真的會抓到錯。只是現在看起來像操作也檢查過。請各補一句：檢查的是算法，沒有接到哪個操作、所以操作做錯不會被抓到。能接的留到之後的變更集就寫明；工具做不到的加缺口標記。",
+  "createdAt": "2026-12-27T07:02:40.727Z",
+  "format": 1,
+  "id": "01a2b64f-0157-706c-83d9-cece5a7a5516",
+  "kind": "comment",
+  "position": 0,
+  "seen": {
+    "anchor": "present",
+    "branch": null,
+    "changeSetId": "01a2b635-a6b1-7148-a2c6-17d969bea118",
+    "commit": "ad99e31acd480f5da50ee1fb7ee55a78ce150885",
+    "digest": "sha256:8ea8cf0c37a0e6213eb6140906c735aadc68578b58729eefa6a382df1f2d978c",
+    "writeSequence": 1
+  },
+  "thread": "01a2b64f-0157-706b-90fd-d0ec692a5851"
+}

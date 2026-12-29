@@ -1,0 +1,30 @@
+{
+  "author": {
+    "accountId": "01a27eac-384b-7620-ba28-e81a8ee38a95",
+    "agent": true,
+    "displayName": "DevilTea",
+    "tokenName": "homelab specdesk 試寫",
+    "via": "agent-token:01a28194-60cb-76ed-b254-23657d97f1f6"
+  },
+  "body": "第二次寫入之後受影響、沒有另外改的節點，逐一看過，不用改：\n\n轉正（操作 promoteSketch 多改 Variant 的覆寫和 Flow 的轉場，多回傳刪掉的覆寫）\n- Rule 01a284fa-7287-717c-9bf1-53a4148520cc、01a284fa-7287-717f-a94e-39e82d3a292d、01a284fa-7287-7180-ac02-fd6364434ab2、01a284fa-7287-7183-96b8-bf618928bc32、01a284fa-7287-7184-8feb-a5d58c76f157、01a284fa-7287-7189-b0d0-c76892147c23：各自的 effect 和條件改的是別的資料，沒有動。\n- Scenario 01a284fb-c169-7772-b1d1-4eae425e1c81、01a284fb-c169-7773-b39e-0b49be39b54d：沒有看覆寫和轉場，原本的結果不變。\n\n放棄變更集（操作 abandonChangeSet 多改主題在哪裡）\n- Rule 01a276c4-ac9c-7103-83dd-8f648b66529f、01a281a0-0f54-73c3-a0ac-a714027f65a8：誰可以放棄、留下什麼紀錄都沒有變。\n- Scenario 01a2b1cf-d124-71dc-a175-e9680dd4224f（用 token 放棄）：結果不變。\n\n套件檔（名詞 storedPackages 的標題和說明改了，型別沒有改）\n- 操作 01a2b2eb-a9ed-7491-b176-4df2ba4db7ad、Rule 01a28650-37f7-70ef-902d-61789d75cf6b、Scenario 01a28651-dcd5-7143-ad95-d89ebb482a7e：上傳時怎麼加入沒有變。\n\n其他是這個變更集自己新增或修改的節點和例子列。",
+  "createdAt": "2026-12-27T07:14:57.863Z",
+  "format": 1,
+  "id": "01a2b65a-40c7-722f-a42a-fc8c92e69d81",
+  "kind": "comment",
+  "mentions": [
+    {
+      "name": "PM",
+      "roleId": "01a27eac-ea09-75a2-86ee-920043d5f13f"
+    }
+  ],
+  "position": 0,
+  "seen": {
+    "anchor": null,
+    "branch": null,
+    "changeSetId": "01a2b63e-bcee-7352-8b93-819adc91a4f5",
+    "commit": "0c1376cd50bed96e6202ceba31e76c7982100200",
+    "digest": null,
+    "writeSequence": 2
+  },
+  "thread": "01a2b65a-40c7-722e-8fb7-e988843df3dd"
+}

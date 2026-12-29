@@ -1,0 +1,24 @@
+{
+  "author": {
+    "accountId": "01a27ed4-afc0-74fa-ba42-9c1c8ad630b3",
+    "agent": false,
+    "displayName": "Claude",
+    "tokenName": null,
+    "via": ""
+  },
+  "body": "topicLinksAreUsable 的樣式多拒絕了一種 https URL：scheme 寫成大寫的。\n\n「HTTPS://example.com/a」是 https URL（URL 的 scheme 不分大小寫，RFC 3986 §3.1），敘述和 10 §2 只拒絕「不是 https 的連結」，公式卻算出 invalidLink（在本機加這一列，相符）。notes 寫「和程式一致」，但是程式用 URL 解析後的 protocol 判斷，會收這個連結。\n\n影響很小，改法也小：樣式的 https 改成不分大小寫（例如 [Hh][Tt][Tt][Pp][Ss]，或先用 foldCase），加一列例子。",
+  "createdAt": "2026-12-27T06:59:51.890Z",
+  "format": 1,
+  "id": "01a2b64c-6dd2-76d4-9281-aaa7bb6abfa0",
+  "kind": "comment",
+  "position": 0,
+  "seen": {
+    "anchor": "present",
+    "branch": null,
+    "changeSetId": "01a2b63e-bcee-7352-8b93-819adc91a4f5",
+    "commit": "f6b81d5c5607f2f851dd40912e157702b7ee4c3d",
+    "digest": "sha256:93f925f681cb0a054d478213a373fec5c78653166cf74abc9a24ee8ac95104a9",
+    "writeSequence": 1
+  },
+  "thread": "01a2b64c-6dd2-76d3-8092-c209c2c359c2"
+}
