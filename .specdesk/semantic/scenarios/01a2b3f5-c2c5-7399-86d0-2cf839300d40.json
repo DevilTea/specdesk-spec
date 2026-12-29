@@ -9,6 +9,12 @@
         "source": {
           "formula": "01a2b3f6-8ee5-7134-b58b-4eca24f4f804"
         }
+      },
+      {
+        "id": "01a2bbed-60fa-761e-939a-e85aee26de90",
+        "source": {
+          "predicate": "01a2bbed-5616-74e0-b44c-360c5ad96b86"
+        }
       }
     ],
     "inputs": [
@@ -22,7 +28,8 @@
     "rows": [
       {
         "expect": {
-          "01a2b3f6-a964-71a2-8b11-4e055ecb37f6": "50"
+          "01a2b3f6-a964-71a2-8b11-4e055ecb37f6": "50",
+          "01a2bbed-60fa-761e-939a-e85aee26de90": true
         },
         "id": "01a2b3f6-a964-71a3-a37d-0804cd1f8069",
         "source": "derived",
@@ -33,13 +40,26 @@
       },
       {
         "expect": {
-          "01a2b3f6-a964-71a2-8b11-4e055ecb37f6": "100"
+          "01a2b3f6-a964-71a2-8b11-4e055ecb37f6": "100",
+          "01a2bbed-60fa-761e-939a-e85aee26de90": true
         },
         "id": "01a2b3f6-a964-71a4-95b3-e418eb34678b",
         "source": "derived",
         "title": "指定上限",
         "values": {
           "01a2b3f6-a964-71a1-9383-cf7af097fece": "100"
+        }
+      },
+      {
+        "expect": {
+          "01a2b3f6-a964-71a2-8b11-4e055ecb37f6": "101",
+          "01a2bbed-60fa-761e-939a-e85aee26de90": false
+        },
+        "id": "01a2bbed-60fa-761f-a4f8-6ad5efd5035b",
+        "source": "requirement",
+        "title": "比上限多一筆，拒絕",
+        "values": {
+          "01a2b3f6-a964-71a1-9383-cf7af097fece": "101"
         }
       }
     ]
@@ -65,6 +85,16 @@
         },
         {
           "text": " 筆"
+        }
+      ]
+    },
+    {
+      "text": [
+        {
+          "text": "沒有超過上限："
+        },
+        {
+          "value": "01a2bbed-60fa-761e-939a-e85aee26de90"
         }
       ]
     }

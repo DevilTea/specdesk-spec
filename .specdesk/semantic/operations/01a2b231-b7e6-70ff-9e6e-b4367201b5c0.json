@@ -1,7 +1,7 @@
 {
   "id": "01a2b231-b7e6-70ff-9e6e-b4367201b5c0",
   "key": "cancelMergeWait",
-  "notes": "出處：23 §5 第 7 點；D218、D506。代碼照這裡取的名稱，RFC 沒有定。",
+  "notes": "出處：23 §5 第 7 點；D218、D506。代碼照這裡取的名稱，RFC 沒有定。封存時不能取消：D547 (8)。〔缺口 #347-8｜換了寫法〕補好後：標明失敗之間沒有規定先後。",
   "outcomes": [
     {
       "changes": [],
@@ -18,6 +18,14 @@
       "key": "forbidden",
       "kind": "failure",
       "title": "不能做這個動作"
+    },
+    {
+      "changes": [],
+      "code": "project.not_ready",
+      "id": "01a2bbed-49cb-76c0-927a-20d329ee263e",
+      "key": "projectNotReady",
+      "kind": "failure",
+      "title": "專案封存中，不能這樣做"
     },
     {
       "changes": [

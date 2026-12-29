@@ -3,212 +3,126 @@
     "formulas": {
       "01a2b401-5044-76fd-945d-af3fa6c1800b": {
         "expression": {
-          "condition": {
-            "as": "c",
-            "holds": {
+          "args": [
+            {
+              "as": "c",
+              "list": "01a2b3ff-a6a3-713f-9f9a-322cfed4e278",
+              "of": {
+                "field": "01a2b3ff-afd4-719e-931d-04edb4e40a1e",
+                "of": "c"
+              },
+              "op": "sum",
+              "where": {
+                "args": [
+                  {
+                    "field": "01a2b3ff-afd4-719a-9140-cadadbb3a84f",
+                    "of": "c"
+                  },
+                  {
+                    "literal": {
+                      "type": "enum",
+                      "value": "01a2b3ff-afd4-719b-9e36-a5db93332d1d"
+                    }
+                  }
+                ],
+                "op": "eq"
+              }
+            },
+            {
               "args": [
                 {
-                  "args": [
+                  "as": "c",
+                  "first": true,
+                  "list": "01a2b3ff-a6a3-713f-9f9a-322cfed4e278",
+                  "of": {
+                    "field": "01a2b3ff-afd4-719e-931d-04edb4e40a1e",
+                    "of": "c"
+                  },
+                  "op": "collect",
+                  "orderBy": [
                     {
-                      "field": "01a2b3ff-afd4-719a-9140-cadadbb3a84f",
-                      "of": "c"
-                    },
-                    {
-                      "literal": {
-                        "type": "enum",
-                        "value": "01a2b3ff-afd4-719c-924d-3abc64e9febf"
-                      }
+                      "by": {
+                        "field": "01a2b3ff-afd4-719e-931d-04edb4e40a1e",
+                        "of": "c"
+                      },
+                      "direction": "desc"
                     }
                   ],
-                  "op": "eq"
-                },
-                {
-                  "args": [
-                    {
-                      "as": "r",
-                      "holds": {
+                  "where": {
+                    "args": [
+                      {
                         "args": [
                           {
-                            "args": [
-                              {
-                                "field": "01a2b1cc-993e-75ea-921d-9e6533d0da50",
-                                "of": "r"
-                              },
-                              {
-                                "field": "01a2b437-742d-7066-a412-b6f03941a48d",
-                                "of": "c"
-                              }
-                            ],
-                            "op": "eq"
+                            "field": "01a2b3ff-afd4-719a-9140-cadadbb3a84f",
+                            "of": "c"
                           },
                           {
-                            "args": [
-                              {
-                                "field": "01a2b1cc-993e-75eb-99a6-fdbeb24085d4",
-                                "of": "r"
-                              },
-                              {
-                                "follow": [
-                                  "01a2b3ff-afd4-71a0-83e2-379355d61eb2"
-                                ],
-                                "noun": "01a2b3ff-a6a3-7140-a5c5-9677300216dc"
-                              }
-                            ],
-                            "op": "contains"
+                            "literal": {
+                              "type": "enum",
+                              "value": "01a2b3ff-afd4-719c-924d-3abc64e9febf"
+                            }
                           }
                         ],
-                        "op": "all"
+                        "op": "eq"
                       },
-                      "list": "01a2b1cc-9914-71f6-984f-9b7a4b363da3",
-                      "op": "exists"
-                    }
-                  ],
-                  "op": "not"
-                }
-              ],
-              "op": "all"
-            },
-            "list": "01a2b3ff-a6a3-713f-9f9a-322cfed4e278",
-            "op": "exists"
-          },
-          "else": {
-            "as": "c",
-            "list": "01a2b3ff-a6a3-713f-9f9a-322cfed4e278",
-            "of": {
-              "field": "01a2b3ff-afd4-719e-931d-04edb4e40a1e",
-              "of": "c"
-            },
-            "op": "sum",
-            "where": {
-              "args": [
-                {
-                  "field": "01a2b3ff-afd4-719a-9140-cadadbb3a84f",
-                  "of": "c"
+                      {
+                        "args": [
+                          {
+                            "as": "r",
+                            "holds": {
+                              "args": [
+                                {
+                                  "args": [
+                                    {
+                                      "field": "01a2b1cc-993e-75ea-921d-9e6533d0da50",
+                                      "of": "r"
+                                    },
+                                    {
+                                      "field": "01a2b437-742d-7066-a412-b6f03941a48d",
+                                      "of": "c"
+                                    }
+                                  ],
+                                  "op": "eq"
+                                },
+                                {
+                                  "args": [
+                                    {
+                                      "field": "01a2b1cc-993e-75eb-99a6-fdbeb24085d4",
+                                      "of": "r"
+                                    },
+                                    {
+                                      "follow": [
+                                        "01a2b3ff-afd4-71a0-83e2-379355d61eb2"
+                                      ],
+                                      "noun": "01a2b3ff-a6a3-7140-a5c5-9677300216dc"
+                                    }
+                                  ],
+                                  "op": "contains"
+                                }
+                              ],
+                              "op": "all"
+                            },
+                            "list": "01a2b1cc-9914-71f6-984f-9b7a4b363da3",
+                            "op": "exists"
+                          }
+                        ],
+                        "op": "not"
+                      }
+                    ],
+                    "op": "all"
+                  }
                 },
                 {
                   "literal": {
-                    "type": "enum",
-                    "value": "01a2b3ff-afd4-719b-9e36-a5db93332d1d"
+                    "type": "integer",
+                    "value": "0"
                   }
                 }
               ],
-              "op": "eq"
+              "op": "coalesce"
             }
-          },
-          "op": "if",
-          "then": {
-            "args": [
-              {
-                "as": "c",
-                "first": true,
-                "list": "01a2b3ff-a6a3-713f-9f9a-322cfed4e278",
-                "of": {
-                  "field": "01a2b3ff-afd4-719e-931d-04edb4e40a1e",
-                  "of": "c"
-                },
-                "op": "collect",
-                "orderBy": [
-                  {
-                    "by": {
-                      "field": "01a2b3ff-afd4-719e-931d-04edb4e40a1e",
-                      "of": "c"
-                    },
-                    "direction": "desc"
-                  }
-                ],
-                "where": {
-                  "args": [
-                    {
-                      "args": [
-                        {
-                          "field": "01a2b3ff-afd4-719a-9140-cadadbb3a84f",
-                          "of": "c"
-                        },
-                        {
-                          "literal": {
-                            "type": "enum",
-                            "value": "01a2b3ff-afd4-719b-9e36-a5db93332d1d"
-                          }
-                        }
-                      ],
-                      "op": "eq"
-                    },
-                    {
-                      "args": [
-                        {
-                          "args": [
-                            {
-                              "field": "01a2b3ff-afd4-719a-9140-cadadbb3a84f",
-                              "of": "c"
-                            },
-                            {
-                              "literal": {
-                                "type": "enum",
-                                "value": "01a2b3ff-afd4-719c-924d-3abc64e9febf"
-                              }
-                            }
-                          ],
-                          "op": "eq"
-                        },
-                        {
-                          "args": [
-                            {
-                              "as": "r",
-                              "holds": {
-                                "args": [
-                                  {
-                                    "args": [
-                                      {
-                                        "field": "01a2b1cc-993e-75ea-921d-9e6533d0da50",
-                                        "of": "r"
-                                      },
-                                      {
-                                        "field": "01a2b437-742d-7066-a412-b6f03941a48d",
-                                        "of": "c"
-                                      }
-                                    ],
-                                    "op": "eq"
-                                  },
-                                  {
-                                    "args": [
-                                      {
-                                        "field": "01a2b1cc-993e-75eb-99a6-fdbeb24085d4",
-                                        "of": "r"
-                                      },
-                                      {
-                                        "follow": [
-                                          "01a2b3ff-afd4-71a0-83e2-379355d61eb2"
-                                        ],
-                                        "noun": "01a2b3ff-a6a3-7140-a5c5-9677300216dc"
-                                      }
-                                    ],
-                                    "op": "contains"
-                                  }
-                                ],
-                                "op": "all"
-                              },
-                              "list": "01a2b1cc-9914-71f6-984f-9b7a4b363da3",
-                              "op": "exists"
-                            }
-                          ],
-                          "op": "not"
-                        }
-                      ],
-                      "op": "all"
-                    }
-                  ],
-                  "op": "any"
-                }
-              },
-              {
-                "literal": {
-                  "type": "integer",
-                  "value": "0"
-                }
-              }
-            ],
-            "op": "coalesce"
-          }
+          ],
+          "op": "max"
         },
         "key": "peopleNeededByPermission",
         "title": "要幾位有核准權限的人",
@@ -290,12 +204,12 @@
     }
   },
   "id": "01a2b3ff-a6a3-7148-bf25-a33762ea39b6",
-  "notes": "出處：22 §2.1；D173。這樣修正規則的變更集一定能核准，不會卡死。職責存在但沒有核准權限時一樣處理，是推得的（D173）：否則條件永遠滿足不了。取最大的人數是 owner 2026-12-26 決定（specdesk#347）：後端、前端各一位而兩個職責都刪了，專案只剩一個人能核准時，照樣核准得了。每個條件的職責都在時，看權限的條件照樣相加（Rule「計數時，一個人可以用不同的職責」）。Workbench 的標示屬於 UI 規格，沒有檢查。",
+  "notes": "出處：22 §2.1；D173。這樣修正規則的變更集一定能核准，不會卡死。職責存在但沒有核准權限時一樣處理，是推得的（D173）：否則條件永遠滿足不了。改過來的條件取最大的、不相加，是 owner 2026-12-26 決定（D546 (3)）；後端、前端各一位而兩個職責都刪了，專案只剩一個人能核准時，照樣核准得了。本來就有好幾個看權限的條件時照舊相加，是協調者照 RFC 22 §2.1 定的（D177、D546 (3) 的補充）：刪掉職責不能讓規則變得比本來寬。owner 選的那句話，照字面是連它們也只取最大的，需要的人更少；這一點 2026-12-28 向 owner 回報。看權限的條件怎麼相加（Rule「計數時，一個人可以用不同的職責」）。Workbench 的標示屬於 UI 規格，沒有檢查。",
   "parent": "01a2b1fd-d11b-732c-82bf-53143b953511",
   "rank": "aB",
   "statement": [
     {
-      "text": "條件裡的職責已經刪除，內部 ID 解析不到，或沒有這個分類的核准權限時，那個條件改成看核准權限，Workbench 標示規則需要修改。這時所有看權限的條件，連同改過來的，只取人數最多的那一個，不相加；規則修好之前，需要的人可能比原本少。"
+      "text": "條件裡的職責已經刪除，內部 ID 解析不到，或沒有這個分類的核准權限時，那個條件改成看核准權限，Workbench 標示規則需要修改。本來就看權限的條件照樣相加，再和每一個改過來的條件比，取人數最多的，不全部相加；規則修好之前，需要的人可能比原本少。"
     }
   ]
 }

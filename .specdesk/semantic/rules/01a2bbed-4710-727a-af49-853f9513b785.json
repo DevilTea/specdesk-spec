@@ -1,0 +1,117 @@
+{
+  "constrains": [
+    "01a2b240-a083-77d8-9bcd-ae6ad9876c50"
+  ],
+  "decisionTable": {
+    "hitPolicy": "unique",
+    "id": "01a2bbed-566b-73cc-ae6d-cef8d85e47e0",
+    "inputs": [
+      {
+        "id": "01a2bbed-566b-73cd-9eaf-bd3607fe63e0",
+        "source": {
+          "noun": "01a2bbed-4710-7278-80bb-48c61cc0acf8"
+        }
+      },
+      {
+        "id": "01a2bbed-566b-73ce-a44a-ce3cff1bb290",
+        "source": {
+          "noun": "01a2bbed-4710-7279-8261-c6619a0f7436"
+        }
+      }
+    ],
+    "key": "leftoverWorktree",
+    "outputs": [
+      {
+        "id": "01a2bbed-566b-73cf-8360-027c7c45877d",
+        "key": "kept",
+        "title": "搬到旁邊保留",
+        "type": {
+          "type": "boolean"
+        }
+      },
+      {
+        "id": "01a2bbed-566b-73d0-ae65-c15f9ddf7430",
+        "key": "marksLoss",
+        "title": "標明最後的寫入丟失",
+        "type": {
+          "type": "boolean"
+        }
+      }
+    ],
+    "rules": [
+      {
+        "id": "01a2bbed-566b-73d1-b22b-cb8019c52512",
+        "key": "ownSame",
+        "then": {
+          "01a2bbed-566b-73cf-8360-027c7c45877d": false,
+          "01a2bbed-566b-73d0-ae65-c15f9ddf7430": false
+        },
+        "when": {
+          "01a2bbed-566b-73cd-9eaf-bd3607fe63e0": true,
+          "01a2bbed-566b-73ce-a44a-ce3cff1bb290": true
+        },
+        "why": [
+          {
+            "text": "刪掉不會少任何內容。"
+          }
+        ]
+      },
+      {
+        "id": "01a2bbed-566b-73d2-959f-110143073251",
+        "key": "ownOther",
+        "then": {
+          "01a2bbed-566b-73cf-8360-027c7c45877d": true,
+          "01a2bbed-566b-73d0-ae65-c15f9ddf7430": false
+        },
+        "when": {
+          "01a2bbed-566b-73cd-9eaf-bd3607fe63e0": false,
+          "01a2bbed-566b-73ce-a44a-ce3cff1bb290": true
+        },
+        "why": [
+          {
+            "text": "只是建到一半。"
+          }
+        ]
+      },
+      {
+        "id": "01a2bbed-566b-73d3-a642-1641e229b0ff",
+        "key": "unknownSame",
+        "then": {
+          "01a2bbed-566b-73cf-8360-027c7c45877d": false,
+          "01a2bbed-566b-73d0-ae65-c15f9ddf7430": true
+        },
+        "when": {
+          "01a2bbed-566b-73cd-9eaf-bd3607fe63e0": true,
+          "01a2bbed-566b-73ce-a44a-ce3cff1bb290": false
+        }
+      },
+      {
+        "id": "01a2bbed-566b-73d4-9377-933176caf8e9",
+        "key": "unknownOther",
+        "then": {
+          "01a2bbed-566b-73cf-8360-027c7c45877d": true,
+          "01a2bbed-566b-73d0-ae65-c15f9ddf7430": true
+        },
+        "when": {
+          "01a2bbed-566b-73cd-9eaf-bd3607fe63e0": false,
+          "01a2bbed-566b-73ce-a44a-ce3cff1bb290": false
+        },
+        "why": [
+          {
+            "text": "可能有人寫過、資料庫不認得的內容。"
+          }
+        ]
+      }
+    ],
+    "title": "中斷的重建留下的工作目錄"
+  },
+  "id": "01a2bbed-4710-727a-af49-853f9513b785",
+  "notes": "出處：23 §3 第 7 點〔共識：D548〕。中斷是伺服器被強制停掉，或 git、資料庫失敗。接著做完還是從頭重來由實作決定，沒有檢查。分不出來時，名詞 01a2bbed-4710-7277-9803-17363854791e 是「是」，標示由 Rule 01a2b240-a083-77d8-9bcd-ae6ad9876c50 做。不自動清掉：23 §3 第 7 點寫搬到旁邊保留、由人決定〔共識：D208、D548〕，RFC 沒有寫服務會清；那裡可能是某個人的內容唯一的一份。人怎麼判斷可以刪，是給管理員的說明。",
+  "parent": "01a2b240-a083-77d1-bf9d-0d790b60d7a3",
+  "rank": "aU",
+  "statement": [
+    {
+      "text": "重建到一半中斷時，下一次 fetch 之後接著做完，或從頭重來。建到一半的工作目錄搬到旁邊保留，只有和重建結果完全相同的才刪。搬到旁邊的內容，服務之後也不會自動清掉。分不出是不是重建自己建的，就標明最後的寫入丟失，內容沒有少也標。"
+    }
+  ]
+}

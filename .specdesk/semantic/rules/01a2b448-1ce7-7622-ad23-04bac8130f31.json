@@ -74,64 +74,7 @@
                   "op": "eq"
                 },
                 {
-                  "as": "a",
-                  "holds": {
-                    "args": [
-                      {
-                        "args": [
-                          {
-                            "noun": "01a2b1cc-9914-71fa-9704-69e0e22ae658"
-                          }
-                        ],
-                        "op": "isPresent"
-                      },
-                      {
-                        "args": [
-                          {
-                            "field": "01a2b449-660f-7278-923e-ee686ef29cdf",
-                            "of": "a"
-                          },
-                          {
-                            "noun": "01a2b1cc-9914-71fa-9704-69e0e22ae658"
-                          }
-                        ],
-                        "op": "eq"
-                      },
-                      {
-                        "args": [
-                          {
-                            "field": "01a2b449-660f-727b-bee2-f8f503f43d9a",
-                            "of": "a"
-                          },
-                          {
-                            "literal": {
-                              "type": "boolean",
-                              "value": true
-                            }
-                          }
-                        ],
-                        "op": "eq"
-                      },
-                      {
-                        "args": [
-                          {
-                            "field": "01a2b449-660f-727a-a9fe-09ae315a3cb0",
-                            "of": "a"
-                          },
-                          {
-                            "literal": {
-                              "type": "boolean",
-                              "value": true
-                            }
-                          }
-                        ],
-                        "op": "eq"
-                      }
-                    ],
-                    "op": "all"
-                  },
-                  "list": "01a2b448-1ce7-7618-aabe-da193451e574",
-                  "op": "exists"
+                  "predicate": "01a2bbed-5616-74e1-a6ea-2f32fcd29163"
                 }
               ],
               "op": "all"
@@ -140,6 +83,70 @@
           "op": "any"
         },
         "title": "在 Workbench 登入的平台管理員，或主機上的 CLI"
+      },
+      "01a2bbed-5616-74e1-a6ea-2f32fcd29163": {
+        "key": "accountIsPlatformAdmin",
+        "predicate": {
+          "as": "a",
+          "holds": {
+            "args": [
+              {
+                "args": [
+                  {
+                    "noun": "01a2b1cc-9914-71fa-9704-69e0e22ae658"
+                  }
+                ],
+                "op": "isPresent"
+              },
+              {
+                "args": [
+                  {
+                    "field": "01a2b449-660f-7278-923e-ee686ef29cdf",
+                    "of": "a"
+                  },
+                  {
+                    "noun": "01a2b1cc-9914-71fa-9704-69e0e22ae658"
+                  }
+                ],
+                "op": "eq"
+              },
+              {
+                "args": [
+                  {
+                    "field": "01a2b449-660f-727b-bee2-f8f503f43d9a",
+                    "of": "a"
+                  },
+                  {
+                    "literal": {
+                      "type": "boolean",
+                      "value": true
+                    }
+                  }
+                ],
+                "op": "eq"
+              },
+              {
+                "args": [
+                  {
+                    "field": "01a2b449-660f-727a-a9fe-09ae315a3cb0",
+                    "of": "a"
+                  },
+                  {
+                    "literal": {
+                      "type": "boolean",
+                      "value": true
+                    }
+                  }
+                ],
+                "op": "eq"
+              }
+            ],
+            "op": "all"
+          },
+          "list": "01a2b448-1ce7-7618-aabe-da193451e574",
+          "op": "exists"
+        },
+        "title": "這次請求的帳號是沒有停用的平台管理員"
       }
     }
   },

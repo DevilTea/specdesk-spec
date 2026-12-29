@@ -1,23 +1,6 @@
 {
   "anchors": [
     {
-      "kind": "permission",
-      "operationId": "01a2b3e5-4c8c-7198-9658-fc2789ae9c81",
-      "outcome": "01a2b414-94b6-70b8-87d4-de48c35eabde",
-      "predicate": "01a2b414-981c-73b7-b586-fbda94e4984b"
-    },
-    {
-      "kind": "effect",
-      "operationId": "01a2b3e5-4c8c-7198-9658-fc2789ae9c81",
-      "outcome": "01a2b3e5-9fbf-7033-874c-7350d0e8cc48"
-    },
-    {
-      "kind": "invariant",
-      "operationId": "01a2b3e5-4c8c-7198-9658-fc2789ae9c81",
-      "outcome": "01a2b3e5-9fbf-7033-874c-7350d0e8cc48",
-      "predicate": "01a2b3e5-cb70-75fc-8e0f-dc69abd42437"
-    },
-    {
       "kind": "invariant",
       "operationId": "01a2b312-1226-74d7-bca0-c81b8cb59a34",
       "outcome": "01a2b312-b207-72a3-bac7-b3f148d96d40",
@@ -30,131 +13,10 @@
       "predicate": "01a2b3e5-cb70-75fc-8e0f-dc69abd42437"
     }
   ],
+  "constrains": [
+    "01a2b448-1ce7-7658-b186-d6b2cd5dc038"
+  ],
   "expression": {
-    "effects": [
-      {
-        "outcome": "01a2b3e5-9fbf-7033-874c-7350d0e8cc48",
-        "set": {
-          "01a2b305-db5c-72ec-b910-ea33b06a8671": {
-            "edit": {
-              "change": {
-                "as": "j",
-                "set": {
-                  "01a2b305-dc75-77dd-a972-a2bafe89979c": {
-                    "literal": {
-                      "type": "enum",
-                      "value": "01a2b305-dc75-77df-992d-fc1af1d92b71"
-                    }
-                  }
-                },
-                "where": {
-                  "as": "s",
-                  "holds": {
-                    "args": [
-                      {
-                        "field": "01a2b305-dc75-77dc-8da5-1eca36623865",
-                        "of": "s"
-                      },
-                      {
-                        "field": "01a2b305-dc75-77dc-8da5-1eca36623865",
-                        "of": "j"
-                      }
-                    ],
-                    "op": "eq"
-                  },
-                  "list": {
-                    "formula": "01a2b3e5-cb70-75fb-b04c-eaf1e813a600"
-                  },
-                  "op": "exists"
-                }
-              }
-            }
-          },
-          "01a2b305-db5c-72ed-bde4-8846335cfa86": {
-            "noun": "01a2b3e5-4c8c-7197-bec6-76be074627db"
-          }
-        }
-      }
-    ],
-    "formulas": {
-      "01a2b3e5-cb70-75fa-9435-bb9f28abac91": {
-        "expression": {
-          "args": [
-            {
-              "args": [
-                {
-                  "noun": "01a2b3e5-4c8c-7197-bec6-76be074627db"
-                },
-                {
-                  "as": "j",
-                  "list": "01a2b305-db5c-72ec-b910-ea33b06a8671",
-                  "op": "count",
-                  "where": {
-                    "args": [
-                      {
-                        "field": "01a2b305-dc75-77dd-a972-a2bafe89979c",
-                        "of": "j"
-                      },
-                      {
-                        "literal": {
-                          "type": "enum",
-                          "value": "01a2b305-dc75-77df-992d-fc1af1d92b71"
-                        }
-                      }
-                    ],
-                    "op": "eq"
-                  }
-                }
-              ],
-              "op": "sub"
-            },
-            {
-              "literal": {
-                "type": "integer",
-                "value": "0"
-              }
-            }
-          ],
-          "op": "max"
-        },
-        "key": "freeSnapshotPlaces",
-        "title": "改了上限之後的空位",
-        "type": {
-          "min": "0",
-          "type": "integer"
-        }
-      },
-      "01a2b3e5-cb70-75fb-b04c-eaf1e813a600": {
-        "expression": {
-          "as": "j",
-          "limit": {
-            "formula": "01a2b3e5-cb70-75fa-9435-bb9f28abac91"
-          },
-          "list": "01a2b305-db5c-72ec-b910-ea33b06a8671",
-          "op": "collect",
-          "where": {
-            "args": [
-              {
-                "field": "01a2b305-dc75-77dd-a972-a2bafe89979c",
-                "of": "j"
-              },
-              {
-                "literal": {
-                  "type": "enum",
-                  "value": "01a2b305-dc75-77de-8cd0-eaef8eec0b59"
-                }
-              }
-            ],
-            "op": "eq"
-          }
-        },
-        "key": "snapshotsToStart",
-        "title": "輪到的",
-        "type": {
-          "noun": "01a2b305-db5c-72ec-b910-ea33b06a8671"
-        }
-      }
-    },
     "predicates": {
       "01a2b3e5-cb70-75fc-8e0f-dc69abd42437": {
         "key": "nobodyWaitsForAFreePlace",
@@ -217,34 +79,16 @@
           "op": "any"
         },
         "title": "沒有空位還有人在等"
-      },
-      "01a2b414-981c-73b7-b586-fbda94e4984b": {
-        "key": "callerMayChangeSnapshotLimit",
-        "predicate": {
-          "args": [
-            {
-              "noun": "01a2b414-937a-7226-b5a8-a79ed9e67eaa"
-            },
-            {
-              "literal": {
-                "type": "boolean",
-                "value": true
-              }
-            }
-          ],
-          "op": "eq"
-        },
-        "title": "可以改上限"
       }
     }
   },
   "id": "01a2b3e5-4c8c-7199-81fa-6c4f2040de8f",
-  "notes": "出處：owner 2026-12-26 的原則（specdesk#347），由協調者定；28 §5〔共識：D98〕。",
+  "notes": "出處：28 §5〔共識：D98〕、29 §4〔共識：D121〕；owner 2026-12-26 的原則（specdesk#347），由協調者定。怎麼改平台設定在 Rule 01a2b448-1ce7-7658-b186-d6b2cd5dc038。重新啟動時還沒產生完的快照怎麼辦，RFC 沒有寫，這裡也不寫。",
   "parent": "01a2b305-db5c-72d5-a0f6-018bc79e4e5f",
   "rank": "aG",
   "statement": [
     {
-      "text": "同時產生快照的上限是服務的設定，由管理服務的人改；專案的成員和任何一種 token 都不能改。上限調低時，正在產生的照樣做完，數量低於新的上限之前不開始新的。上限調高時，照要求的先後先讓在等的開始，所以不會有空位還有人在等。"
+      "text": "同時產生快照的上限是平台設定，和其他平台設定一樣用環境變數改，重新啟動才生效；沒有改它的操作，專案的成員和任何一種 token 都不能改。正在產生的比生效的上限多時，照樣做完，低於上限之前不開始新的；所以服務執行時，不會有空位還有人在等。"
     }
   ]
 }

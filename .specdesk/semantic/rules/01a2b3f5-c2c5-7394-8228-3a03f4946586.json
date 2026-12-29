@@ -19,15 +19,34 @@
         "key": "effectiveInboxPageSize",
         "title": "一頁幾筆",
         "type": {
-          "max": "100",
           "min": "1",
           "type": "integer"
         }
       }
+    },
+    "predicates": {
+      "01a2bbed-5616-74e0-b44c-360c5ad96b86": {
+        "key": "inboxPageSizeIsAllowed",
+        "predicate": {
+          "args": [
+            {
+              "formula": "01a2b3f6-8ee5-7134-b58b-4eca24f4f804"
+            },
+            {
+              "literal": {
+                "type": "integer",
+                "value": "100"
+              }
+            }
+          ],
+          "op": "lte"
+        },
+        "title": "沒有超過一頁的上限"
+      }
     }
   },
   "id": "01a2b3f5-c2c5-7394-8228-3a03f4946586",
-  "notes": "出處：27 §5〔推得：D150〕。上限寫在名詞 inboxPageSize 的範圍。超過時怎麼回應是讀取工具的通用規則，隨 24 寫。",
+  "notes": "出處：27 §5〔推得：D150〕。超過時拒絕是owner 2026-12-26 的原則（specdesk#347），由協調者定，和取用材料相同（Rule 01a2b414-937a-7206-a576-bffab59d884c）。",
   "parent": "01a2b3f5-c2c5-738d-a55d-485f77e16b46",
   "rank": "a1",
   "statement": [
@@ -44,7 +63,13 @@
       "number": "100"
     },
     {
-      "text": " 筆。"
+      "text": " 筆。要求超過 "
+    },
+    {
+      "number": "100"
+    },
+    {
+      "text": " 筆時拒絕，不會悄悄少給。"
     }
   ]
 }

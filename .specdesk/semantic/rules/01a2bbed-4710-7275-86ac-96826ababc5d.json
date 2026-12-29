@@ -1,0 +1,246 @@
+{
+  "constrains": [
+    "01a2b448-1ce7-7628-92bb-aa7cded4fd90"
+  ],
+  "decisionTable": {
+    "hitPolicy": "unique",
+    "id": "01a2bbed-566b-73be-bbbf-284c083555e5",
+    "inputs": [
+      {
+        "id": "01a2bbed-566b-73bf-937a-3a52100a658a",
+        "source": {
+          "predicate": "01a2bbed-5617-7126-887c-a052a8ef1443"
+        }
+      },
+      {
+        "id": "01a2bbed-566b-73c0-a0c1-26797c0f6d7b",
+        "source": {
+          "predicate": "01a2b312-c5e5-7532-97aa-90a3ec27b86d"
+        }
+      },
+      {
+        "id": "01a2bbed-566b-73c1-b446-3d4e4ddf7560",
+        "source": {
+          "predicate": "01a2bbed-5617-7128-a8c3-28a6b435716e"
+        }
+      },
+      {
+        "id": "01a2bbed-566b-73c2-900c-eece0085701d",
+        "source": {
+          "predicate": "01a2bbed-5617-7127-aefd-cd0d69a1d8ad"
+        }
+      }
+    ],
+    "key": "lookupAnswer",
+    "outputs": [
+      {
+        "id": "01a2bbed-566b-73c3-83f9-0a56e0218c0f",
+        "key": "answer",
+        "title": "回答",
+        "type": {
+          "type": "enum",
+          "values": [
+            {
+              "id": "01a2bbed-566b-73c4-a939-058303318d2d",
+              "title": "找得到，照操作自己的規則處理",
+              "value": "proceed"
+            },
+            {
+              "id": "01a2bbed-566b-73c5-a9a2-4aec1dae0619",
+              "title": "專案不存在",
+              "value": "projectNotFound"
+            },
+            {
+              "id": "01a2bbed-566b-73c6-9bdc-df9662dd8aab",
+              "title": "留言串不存在",
+              "value": "threadNotFound"
+            }
+          ]
+        }
+      }
+    ],
+    "rules": [
+      {
+        "id": "01a2bbed-566b-73c7-86f3-fd43b6e316a3",
+        "key": "noProject",
+        "then": {
+          "01a2bbed-566b-73c3-83f9-0a56e0218c0f": "01a2bbed-566b-73c5-a9a2-4aec1dae0619"
+        },
+        "when": {
+          "01a2bbed-566b-73bf-937a-3a52100a658a": false
+        }
+      },
+      {
+        "id": "01a2bbed-566b-73c8-974d-70f5de253dde",
+        "key": "hidden",
+        "then": {
+          "01a2bbed-566b-73c3-83f9-0a56e0218c0f": "01a2bbed-566b-73c5-a9a2-4aec1dae0619"
+        },
+        "when": {
+          "01a2bbed-566b-73bf-937a-3a52100a658a": true,
+          "01a2bbed-566b-73c0-a0c1-26797c0f6d7b": false,
+          "01a2bbed-566b-73c1-b446-3d4e4ddf7560": false
+        },
+        "why": [
+          {
+            "text": "和不存在相同，才不會透露有這個專案。"
+          }
+        ]
+      },
+      {
+        "id": "01a2bbed-566b-73c9-b1a3-523d2edb9d4c",
+        "key": "manages",
+        "then": {
+          "01a2bbed-566b-73c3-83f9-0a56e0218c0f": "01a2bbed-566b-73c4-a939-058303318d2d"
+        },
+        "when": {
+          "01a2bbed-566b-73bf-937a-3a52100a658a": true,
+          "01a2bbed-566b-73c0-a0c1-26797c0f6d7b": false,
+          "01a2bbed-566b-73c1-b446-3d4e4ddf7560": true
+        },
+        "why": [
+          {
+            "text": "平台管理員本來就看得到有哪些專案（29 §2）。"
+          }
+        ]
+      },
+      {
+        "id": "01a2bbed-566b-73ca-8a85-df46fa2a6694",
+        "key": "noThread",
+        "then": {
+          "01a2bbed-566b-73c3-83f9-0a56e0218c0f": "01a2bbed-566b-73c6-9bdc-df9662dd8aab"
+        },
+        "when": {
+          "01a2bbed-566b-73bf-937a-3a52100a658a": true,
+          "01a2bbed-566b-73c0-a0c1-26797c0f6d7b": true,
+          "01a2bbed-566b-73c2-900c-eece0085701d": false
+        }
+      },
+      {
+        "id": "01a2bbed-566b-73cb-8aa8-edf462eaf331",
+        "key": "found",
+        "then": {
+          "01a2bbed-566b-73c3-83f9-0a56e0218c0f": "01a2bbed-566b-73c4-a939-058303318d2d"
+        },
+        "when": {
+          "01a2bbed-566b-73bf-937a-3a52100a658a": true,
+          "01a2bbed-566b-73c0-a0c1-26797c0f6d7b": true,
+          "01a2bbed-566b-73c2-900c-eece0085701d": true
+        }
+      }
+    ],
+    "title": "找專案和留言串時回答什麼"
+  },
+  "expression": {
+    "predicates": {
+      "01a2bbed-5617-7126-887c-a052a8ef1443": {
+        "key": "requestedProjectExists",
+        "predicate": {
+          "args": [
+            {
+              "args": [
+                {
+                  "noun": "01a2b1cc-9914-720a-81d5-2fe5bf4ca979"
+                }
+              ],
+              "op": "isPresent"
+            },
+            {
+              "as": "p",
+              "holds": {
+                "args": [
+                  {
+                    "field": "01a2b50f-d55f-770b-ab53-e59cdaf83a83",
+                    "of": "p"
+                  },
+                  {
+                    "noun": "01a2b1cc-9914-720a-81d5-2fe5bf4ca979"
+                  }
+                ],
+                "op": "eq"
+              },
+              "list": "01a2b50f-bf2c-757e-a315-200448308780",
+              "op": "exists"
+            }
+          ],
+          "op": "all"
+        },
+        "title": "有這個專案"
+      },
+      "01a2bbed-5617-7127-aefd-cd0d69a1d8ad": {
+        "key": "requestedThreadIsHere",
+        "predicate": {
+          "args": [
+            {
+              "args": [
+                {
+                  "args": [
+                    {
+                      "noun": "01a2bbed-4710-7273-a5ee-656210b1246d"
+                    }
+                  ],
+                  "op": "isPresent"
+                }
+              ],
+              "op": "not"
+            },
+            {
+              "as": "t",
+              "holds": {
+                "args": [
+                  {
+                    "field": "01a2b321-3921-7194-a6f3-873ac150aae8",
+                    "of": "t"
+                  },
+                  {
+                    "noun": "01a2bbed-4710-7273-a5ee-656210b1246d"
+                  }
+                ],
+                "op": "eq"
+              },
+              "list": "01a2b321-391a-739a-95ca-93670a96cab3",
+              "op": "exists"
+            }
+          ],
+          "op": "any"
+        },
+        "title": "沒有指名留言串，或留言串在這個專案裡"
+      },
+      "01a2bbed-5617-7128-a8c3-28a6b435716e": {
+        "key": "platformAdminManagesProject",
+        "predicate": {
+          "args": [
+            {
+              "args": [
+                {
+                  "noun": "01a2bbed-4710-7274-a73f-51b21252adc2"
+                },
+                {
+                  "literal": {
+                    "type": "boolean",
+                    "value": true
+                  }
+                }
+              ],
+              "op": "eq"
+            },
+            {
+              "predicate": "01a2b449-72f6-726f-9712-2234965a5334"
+            }
+          ],
+          "op": "all"
+        },
+        "title": "平台管理員在管理專案"
+      }
+    }
+  },
+  "id": "01a2bbed-4710-7275-86ac-96826ababc5d",
+  "notes": "出處：RFC 沒有寫，是owner 2026-12-26 的原則（specdesk#347），由協調者定，和程式相同：project.not_found 的訊息寫「沒有這個專案，或你不是成員」，留言串是 review.not_found。誰看得到專案由 Predicate callerMayReadProject 判斷（Rule 01a2b312-1226-74d9-ac7a-03152087748b）；平台管理員讀內容也要先是成員（Rule 01a2b448-1ce7-7628-92bb-aa7cded4fd90）。例外的動作誰能做，在 Rule 01a2b448-1ce7-7622-ad23-04bac8130f31 和 01a2b50f-bf2c-75a1-92a2-d4e547386ecb。這條適用所有專案裡的操作，各個操作不重複列這兩種結果；它們自己的「沒有權限」只說看得到專案的人。主機上的 CLI 不經過這一關，它能做什麼由各個操作寫。",
+  "parent": "01a2b2ce-ac9e-71c5-8334-8cf9e91d5170",
+  "rank": "aB",
+  "statement": [
+    {
+      "text": "看不到一個專案的人得到的回答，和專案不存在時完全相同，不會透露它存在；在 Workbench、API 和 MCP 都一樣，讀取和寫入也一樣。看得到專案、要找的留言串卻不在這個專案裡時，回答留言串不存在，不說它在不在別的專案。這一關最先看，過了才輪到操作自己的權限和條件。平台管理員管理專案的動作例外：封存、解除封存、刪除和指派專案管理，不是成員也可以做。"
+    }
+  ]
+}

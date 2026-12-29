@@ -1,0 +1,61 @@
+{
+  "anchors": [
+    {
+      "kind": "effect",
+      "operationId": "01a2b50f-bf2c-7584-a309-1d35761b6037",
+      "outcome": "01a2b50f-d560-76d7-8a23-604a35adb3a3"
+    }
+  ],
+  "constrains": [
+    "01a2b2d8-0cc6-74bd-84a0-3261cdc594a7"
+  ],
+  "expression": {
+    "effects": [
+      {
+        "outcome": "01a2b50f-d560-76d7-8a23-604a35adb3a3",
+        "set": {
+          "01a2b521-ecbc-740d-83c5-28de3fdec679": {
+            "edit": {
+              "add": [
+                {
+                  "record": {
+                    "01a2b521-fc0f-76dc-b0d7-fb5dec628432": {
+                      "literal": {
+                        "type": "enum",
+                        "value": "01a2bbed-49af-70cb-8dfb-a4d1e40416ad"
+                      }
+                    },
+                    "01a2b521-fc0f-76e3-b00f-9e2ddb9025c2": {
+                      "noun": "01a2b1cc-9914-71fa-9704-69e0e22ae658"
+                    }
+                  }
+                }
+              ],
+              "remove": {
+                "as": "l",
+                "where": {
+                  "args": [
+                    {
+                      "field": "01a2b521-fc0f-76dc-b0d7-fb5dec628432",
+                      "of": "l"
+                    }
+                  ],
+                  "op": "isPresent"
+                }
+              }
+            }
+          }
+        }
+      }
+    ]
+  },
+  "id": "01a2bbed-4710-7270-a8d1-f62a5571f247",
+  "notes": "出處：22 §4〔共識：D128〕的「建立專案」；記在專案的操作紀錄見 Rule 01a2b2d8-0cc6-74bd-84a0-3261cdc594a7。一開始的成員和職責寫在同一筆裡，不另外各記一筆，和程式相同〔推得：D128〕。〔缺口 #347-11｜只檢查一部分〕補好後：紀錄多一個欄位，列出一開始誰得到哪個職責，用例子檢查。",
+  "parent": "01a2b50f-bf2c-757d-a93b-9dac0069df40",
+  "rank": "a5",
+  "statement": [
+    {
+      "text": "建立專案時，在新專案的操作紀錄記第一筆，寫明是誰建立的，和一開始誰得到哪些職責；用主機上的 CLI 建立時沒有帳號。沒有建立成功的不記。"
+    }
+  ]
+}

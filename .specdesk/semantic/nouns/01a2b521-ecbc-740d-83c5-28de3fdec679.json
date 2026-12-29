@@ -1,12 +1,12 @@
 {
   "definition": [
     {
-      "text": "專案的操作紀錄裡，專案狀態每次改變的紀錄。"
+      "text": "專案的操作紀錄裡，建立專案和專案狀態每次改變的紀錄。"
     }
   ],
   "id": "01a2b521-ecbc-740d-83c5-28de3fdec679",
   "key": "projectStateLog",
-  "notes": "出處：29 §8（D181）、22 §4。就是 Rule 01a2b2d8-0cc6-74bd-84a0-3261cdc594a7 的「專案狀態轉換」；每一筆都有的時間等內容在名詞 logEntry。刪除只記在平台的 audit log。",
+  "notes": "出處：29 §8（D181）、22 §4。就是 Rule 01a2b2d8-0cc6-74bd-84a0-3261cdc594a7 的「建立專案」和「專案狀態轉換」；每一筆都有的時間等內容在名詞 logEntry。刪除只記在平台的 audit log。",
   "title": "操作紀錄裡專案狀態的紀錄",
   "type": {
     "fields": [
@@ -17,6 +17,11 @@
         "type": {
           "type": "enum",
           "values": [
+            {
+              "id": "01a2bbed-49af-70cb-8dfb-a4d1e40416ad",
+              "title": "建立專案，狀態是設定中",
+              "value": "created"
+            },
             {
               "id": "01a2b521-fc0f-76dd-9f37-92d3287f5151",
               "title": "接上規格 repo，變成未初始化",

@@ -20,12 +20,12 @@
         "predicate": {
           "args": [
             {
-              "noun": "01a2b206-c587-7180-8e2e-4b35721e9a89"
+              "noun": "01a2b446-b42a-71da-8a9a-5a186b4bb681"
             },
             {
               "literal": {
                 "type": "enum",
-                "value": "01a2b206-c588-759c-ae49-04147f904838"
+                "value": "01a2b446-b587-743c-8300-1e883e698183"
               }
             }
           ],
@@ -38,28 +38,36 @@
         "predicate": {
           "args": [
             {
-              "noun": "01a2b206-c587-7180-8e2e-4b35721e9a89"
+              "noun": "01a2b446-b42a-71da-8a9a-5a186b4bb681"
             },
-            {
-              "literal": {
-                "type": "enum",
-                "value": "01a2b206-c588-759b-a57a-0295e9645780"
+            [
+              {
+                "literal": {
+                  "type": "enum",
+                  "value": "01a2b446-b587-743b-98a0-5db0c2976b0f"
+                }
+              },
+              {
+                "literal": {
+                  "type": "enum",
+                  "value": "01a2b446-b587-7441-80f4-ebaa2d24145f"
+                }
               }
-            }
+            ]
           ],
-          "op": "eq"
+          "op": "in"
         },
         "title": "manifest 是目前的版本"
       }
     }
   },
   "id": "01a2b206-c587-718a-94a4-86b36b750ce6",
-  "notes": "出處：22 §3；D62。22 §3 只列了兩個代碼，沒有寫哪一種情況回哪一個；不見了回 workspace.manifest_missing，其他三種回 workspace.schema_unsupported，照程式現在的做法。",
+  "notes": "出處：22 §3；D62。22 §3 只列了兩個代碼，沒有寫哪一種情況回哪一個；不見了回 workspace.manifest_missing，其他幾種回 workspace.schema_unsupported，照程式現在的做法。設定不合法時逐筆列出，見 Rule 01a2b206-c587-7184-b614-ae4197214178。",
   "parent": "01a2b206-c587-7182-80f2-f1baa75acee4",
   "rank": "a7",
   "statement": [
     {
-      "text": "Workspace 的 manifest 不見、不是 JSON、沒有 schemaVersion 或是別的版本時，規格讀不了，驗證直接回錯誤，不回報 mergeBlocked；merge 同樣會擋。"
+      "text": "Workspace 的 manifest 不見、不是 JSON 或不是 object、沒有 schemaVersion、schemaVersion 不是整數或是別的版本時，規格讀不了，驗證直接回錯誤，不回報 mergeBlocked；merge 同樣會擋。只有設定不合法時，規格照樣讀得了，問題逐筆列出。"
     }
   ]
 }

@@ -1,0 +1,136 @@
+{
+  "constrains": [
+    "01a284fa-7287-7173-a59f-350d7ee5f98d",
+    "01a2b522-8b84-7462-841c-dfebe5660e49"
+  ],
+  "expression": {
+    "formulas": {
+      "01a2bbed-5616-74dd-88d6-a1bc804f2570": {
+        "expression": {
+          "as": "f",
+          "list": "01a2b3e5-4c8c-7194-92c0-0aa9b223a632",
+          "of": {
+            "record": {
+              "01a2bbed-5617-7129-9af4-d795c7c10497": {
+                "field": "01a2b3e5-8bd5-7630-83a6-d29c6a46ba98",
+                "of": "f"
+              }
+            }
+          },
+          "op": "collect",
+          "where": {
+            "args": [
+              {
+                "as": "m",
+                "holds": {
+                  "args": [
+                    {
+                      "field": "01a2b414-981d-7630-be9d-67e4da41a872",
+                      "of": "m"
+                    },
+                    {
+                      "field": "01a2b3e5-8bd5-7630-83a6-d29c6a46ba98",
+                      "of": "f"
+                    }
+                  ],
+                  "op": "eq"
+                },
+                "list": {
+                  "formula": "01a2b414-981c-73ae-a224-2f2b5305119e"
+                },
+                "op": "exists"
+              },
+              {
+                "as": "v",
+                "holds": {
+                  "args": [
+                    {
+                      "args": [
+                        {
+                          "field": "01a2b3e5-8bd5-7631-b286-350c68a33dc6",
+                          "of": "f"
+                        },
+                        {
+                          "field": "01a2b1e9-0978-736c-afbb-4e8af4ab62ba",
+                          "of": "v"
+                        }
+                      ],
+                      "op": "contains"
+                    },
+                    {
+                      "args": [
+                        {
+                          "field": "01a2b1e9-0978-736e-8375-cd81f341c221",
+                          "of": "v"
+                        },
+                        {
+                          "literal": {
+                            "type": "enum",
+                            "value": "01a28667-ae26-74e6-ac01-05df5153b9db"
+                          }
+                        }
+                      ],
+                      "op": "eq"
+                    }
+                  ],
+                  "op": "all"
+                },
+                "list": "01a2b1e9-0108-726f-a6bb-cd520352ffc3",
+                "op": "exists"
+              }
+            ],
+            "op": "all"
+          }
+        },
+        "key": "flowsLeadingToSketches",
+        "title": "走到草圖的 Flow",
+        "type": {
+          "fields": [
+            {
+              "id": "01a2bbed-5617-7129-9af4-d795c7c10497",
+              "key": "flow",
+              "title": "Flow",
+              "type": {
+                "type": "text"
+              }
+            }
+          ],
+          "type": "list"
+        }
+      }
+    },
+    "predicates": {
+      "01a2bbed-5616-74de-b05a-d33c667810a6": {
+        "key": "scopeFlowsAreFormal",
+        "predicate": {
+          "args": [
+            {
+              "as": "x",
+              "list": {
+                "formula": "01a2bbed-5616-74dd-88d6-a1bc804f2570"
+              },
+              "op": "count"
+            },
+            {
+              "literal": {
+                "type": "integer",
+                "value": "0"
+              }
+            }
+          ],
+          "op": "eq"
+        },
+        "title": "範圍內的 Flow 都只連到正式 View"
+      }
+    }
+  },
+  "id": "01a2bbed-4710-726e-8e3d-e531a20ffa19",
+  "notes": "出處：01 §3 的檢查項目（F 級）〔共識：D94、D472〕、12 §3.1「Flow 同時連到草圖和正式 View」。平常一條 Flow 可以同時連到草圖和正式 View（Rule 01a284fa-7287-7173-a59f-350d7ee5f98d），正式交付時才要求。範圍內的是帶進材料的 Flow（公式 materialInterface，Rule 01a2b414-937a-7215-844e-0c64212ea5d3）；只列參照的不算〔推得：D84〕。步驟指到 Variant 時看它所屬的 View。只在啟用 UI 模組時適用（01 §3）。問題的種類是 flowLeadsToSketch，級別在 Rule 01a2b23a-272d-7393-ba78-d15ae1f5deea。〔缺口 #347-24｜由例子直接給〕補好後：readinessFindings 裡這一種問題由公式 flowsLeadingToSketches 產生，不用例子直接給。",
+  "parent": "01a2b522-8b84-745e-81cb-7127c03a5bd2",
+  "rank": "a7",
+  "statement": [
+    {
+      "text": "範圍內的 Flow 每一步都要走到正式 View。有一步走到草圖時，列出是哪一條 Flow，算交付條件沒有滿足：擋住正式交付，不擋 merge，也不能豁免。範圍外的 Flow 不看。"
+    }
+  ]
+}

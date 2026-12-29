@@ -4,7 +4,7 @@
       "kind": "condition",
       "operationId": "01a2b500-964b-77c6-b086-c83b43dec9d0",
       "outcome": "01a2b501-10b2-7199-9c75-071e66267223",
-      "predicate": "01a2b501-1e4c-77c9-bbd1-6e0432efbea9"
+      "predicate": "01a2b1cc-9b3d-7073-b921-205d7af7ea0b"
     },
     {
       "kind": "condition",
@@ -393,24 +393,6 @@
       }
     },
     "predicates": {
-      "01a2b501-1e4c-77c9-bbd1-6e0432efbea9": {
-        "key": "projectIsStillInUse",
-        "predicate": {
-          "args": [
-            {
-              "noun": "01a2b1cc-9914-71fc-bb18-2464d0e43cdc"
-            },
-            {
-              "literal": {
-                "type": "boolean",
-                "value": false
-              }
-            }
-          ],
-          "op": "eq"
-        },
-        "title": "專案沒有封存"
-      },
       "01a2b501-1e4d-7097-845c-4d7a4d46f840": {
         "key": "roleGivesProjectAdmin",
         "predicate": {
@@ -455,7 +437,7 @@
     }
   },
   "id": "01a2b500-964b-77c7-855b-6adc3e470426",
-  "notes": "出處：29 §2〔共識：D117〕、§8〔共識：D197〕。停用的帳號不能指派是〔推得：D187〕：停用時成員關係不算數，指派了還是沒有人管。已經有這個職責時不會多一筆。專案的操作紀錄和其他成員改動相同（Rule 01a2b2d2-23a3-722d-a1b9-73c2a4292672），專案的成員看得到誰加進了專案。",
+  "notes": "出處：29 §2〔共識：D117〕、§8〔共識：D197〕。停用的帳號不能指派是〔推得：D187〕：停用時成員關係不算數，指派了還是沒有人管。已經有這個職責時不會多一筆。專案的操作紀錄和其他成員改動相同（Rule 01a2b2d2-23a3-722d-a1b9-73c2a4292672），專案的成員看得到誰加進了專案。「沒有封存」和發 token 的條件是同一個 Predicate projectIsNotArchived（Rule 01a2b1cc-9914-721f-96fa-400e335468f6）。",
   "parent": "01a2b448-1ce7-7621-a538-0c9f0cc937d3",
   "rank": "aA",
   "statement": [

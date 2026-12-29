@@ -1,0 +1,109 @@
+{
+  "anchors": [
+    {
+      "kind": "condition",
+      "operationId": "01a2b1cc-9914-721a-889a-0d0a15c5e383"
+    }
+  ],
+  "constrains": [
+    "01a2b1fd-d11b-7337-9609-b56aa9cb8598",
+    "01a2b44c-a376-7403-9421-5ad21751c506"
+  ],
+  "decisionTable": {
+    "hitPolicy": "unique",
+    "id": "01a2bbed-5666-7275-8bef-5bc384eade14",
+    "inputs": [
+      {
+        "id": "01a2bbed-5666-7276-a57d-714d784aa6ee",
+        "source": {
+          "predicate": "01a2bbed-5616-74df-8089-94dc220e80d7"
+        }
+      }
+    ],
+    "key": "renameResult",
+    "outputs": [
+      {
+        "id": "01a2bbed-5666-7277-a923-c5c51301e67c",
+        "key": "result",
+        "title": "結果",
+        "type": {
+          "outcome": true
+        }
+      }
+    ],
+    "rules": [
+      {
+        "id": "01a2bbed-5666-7278-afa0-428a3b32c33d",
+        "key": "changed",
+        "then": {
+          "01a2bbed-5666-7277-a923-c5c51301e67c": "01a2b1cc-9940-77a7-8033-cd5c480a8d9e"
+        },
+        "when": {
+          "01a2bbed-5666-7276-a57d-714d784aa6ee": true
+        }
+      },
+      {
+        "id": "01a2bbed-5666-7279-bb75-95ab05d5825b",
+        "key": "same",
+        "then": {
+          "01a2bbed-5666-7277-a923-c5c51301e67c": "01a2bbed-49b2-746e-8422-b32b5292b559"
+        },
+        "when": {
+          "01a2bbed-5666-7276-a57d-714d784aa6ee": false
+        },
+        "why": [
+          {
+            "text": "沒有東西可以改。"
+          }
+        ]
+      }
+    ],
+    "title": "改標題的結果"
+  },
+  "expression": {
+    "predicates": {
+      "01a2bbed-5616-74df-8089-94dc220e80d7": {
+        "key": "titleIsDifferent",
+        "predicate": {
+          "args": [
+            {
+              "args": [
+                {
+                  "args": [
+                    {
+                      "noun": "01a2b1fd-d11b-7308-a213-0b67126dadc5"
+                    }
+                  ],
+                  "op": "isPresent"
+                }
+              ],
+              "op": "not"
+            },
+            {
+              "args": [
+                {
+                  "noun": "01a2b1fd-d11b-7308-a213-0b67126dadc5"
+                },
+                {
+                  "noun": "01a2b1fd-d11b-7307-91cd-1a0f8606628c"
+                }
+              ],
+              "op": "neq"
+            }
+          ],
+          "op": "any"
+        },
+        "title": "標題和原本不同，或沒有給標題"
+      }
+    }
+  },
+  "id": "01a2bbed-4710-7272-8132-46b9ec45aa69",
+  "notes": "出處：22 §4〔推得：D128〕：沒有改動就不記。誰能改標題在 Rule 01a2b1fd-d11b-7337-9609-b56aa9cb8598，紀錄在 Rule 01a2b44c-a376-7403-9421-5ad21751c506。",
+  "parent": "01a276c4-ac9c-70f4-8ab7-ddb8ba18e2e7",
+  "rank": "a9",
+  "statement": [
+    {
+      "text": "標題改成和原本一樣時照樣成功，但是什麼都沒有改，也不記進操作紀錄。"
+    }
+  ]
+}

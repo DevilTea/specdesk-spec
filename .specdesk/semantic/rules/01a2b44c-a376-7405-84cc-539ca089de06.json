@@ -1,14 +1,46 @@
 {
+  "anchors": [
+    {
+      "kind": "effect",
+      "operationId": "01a2b240-a083-77f4-aeef-f56d9a1418e8",
+      "outcome": "01a2b240-b454-754d-a672-ab31b6c4cac6"
+    }
+  ],
   "constrains": [
     "01a276c4-ac9c-7102-9252-872432ae3cce"
   ],
+  "expression": {
+    "effects": [
+      {
+        "outcome": "01a2b240-b454-754d-a672-ab31b6c4cac6",
+        "set": {
+          "01a2b1fd-d11b-7313-b247-99ed041d216f": {
+            "edit": {
+              "add": [
+                {
+                  "record": {
+                    "01a2b1fd-d681-709b-b8d0-e66fe1889cef": {
+                      "literal": {
+                        "type": "enum",
+                        "value": "01a2b44c-a3ae-7434-a976-6f56488684bf"
+                      }
+                    }
+                  }
+                }
+              ]
+            }
+          }
+        }
+      }
+    ]
+  },
   "id": "01a2b44c-a376-7405-84cc-539ca089de06",
-  "notes": "出處：22 §4〔推得：D128〕、23 §5 第 5 點；D183、D219、D244。push 的回答和之後 fetch 的判定是環境的事件，所以沒有 effect 也沒有例子。落地的那次本身留在 merge commit 的 trailer；放棄之後才落地的，在 Rule 01a276c4-ac9c-7103-83dd-8f648b66529f。\n〔缺口 #347-43｜只寫文字〕補好後：替「push 沒有明確回答」和「確定有沒有落地」加上在操作紀錄加一筆的 effect。",
+  "notes": "出處：22 §4〔推得：D128〕、23 §5 第 5 點；D183、D219、D244。fetch 之後認出已經 merge，由操作 01a2b240-a083-77f4-aeef-f56d9a1418e8 記一筆，沒有哪個帳號做的。push 的回答是環境的事件，還沒有 effect；查明沒有落地的結論也一樣。落地的那次本身留在 merge commit 的 trailer；放棄之後才落地的，在 Rule 01a276c4-ac9c-7103-83dd-8f648b66529f。\n〔缺口 #347-43｜只檢查一部分〕補好後：替「push 沒有明確回答」和「查明沒有落地」加上在操作紀錄加一筆的 effect。",
   "parent": "01a2b2d8-0cc6-74bc-a5a6-5ca1b40f217c",
   "rank": "aD",
   "statement": [
     {
-      "text": "merge 的 push 沒有明確的回答、結果不明時記一筆；之後確定有沒有落地時，再記一筆結論。"
+      "text": "merge 的 push 沒有明確的回答、結果不明時記一筆；之後確定有沒有落地時，再記一筆結論。服務在目標分支上認出它的 merge 時也記，包括結果不明時放棄的，和資料庫比遠端舊的。"
     }
   ]
 }

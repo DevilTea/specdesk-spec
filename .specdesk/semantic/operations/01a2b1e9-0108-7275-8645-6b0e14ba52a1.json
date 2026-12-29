@@ -1,7 +1,7 @@
 {
   "id": "01a2b1e9-0108-7275-8645-6b0e14ba52a1",
   "key": "switchDesignSystemVersion",
-  "notes": "出處：13 §6（D157、D161）：切換 Design System 版本是變更集的一次變更；新版本讓 View 違反 G1 時照樣寫入、merge 時才擋（D81），所以沒有因為 G1 失敗的結果。代碼不是需求，RFC 沒有寫；MCP 工具的名稱和輸入隨 24 寫。指定的 Design System 或版本不存在、沒有權限、expectedRevision 不符時的結果是寫入工具的通用規則，隨 22、24 寫，這裡沒有列。",
+  "notes": "出處：13 §6（D157、D161）：切換 Design System 版本是變更集的一次變更；新版本讓 View 違反 G1 時照樣寫入、merge 時才擋（D81），所以沒有因為 G1 失敗的結果。代碼不是需求，RFC 沒有寫；MCP 工具的名稱和輸入由實作決定（Feature 01a2b52c-4363-7752-8ab1-b45dd9c25607）。沒有權限、expectedRevision 不符時的結果在操作 01a2b1fd-d11b-7328-b3eb-82dc26fd8ac1（權限、revision、變更集要開著）；指定的 Design System 不存在時怎麼回應，RFC 沒有寫，這裡也沒有列；版本沒有上傳過時照樣寫入，在 Rule 01a2b652-8d7d-7170-897e-6c99860ed683。",
   "outcomes": [
     {
       "changes": [

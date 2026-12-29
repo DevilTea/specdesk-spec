@@ -10,6 +10,12 @@
       "kind": "effect",
       "operationId": "01a2b231-b7e6-70ff-9e6e-b4367201b5c0",
       "outcome": "01a2b231-b8ee-7403-8c79-ac6d05a71a3c"
+    },
+    {
+      "kind": "condition",
+      "operationId": "01a2b231-b7e6-70ff-9e6e-b4367201b5c0",
+      "outcome": "01a2bbed-49cb-76c0-927a-20d329ee263e",
+      "predicate": "01a2b1cc-9b3d-7073-b921-205d7af7ea0b"
     }
   ],
   "expression": {
@@ -93,12 +99,12 @@
     }
   },
   "id": "01a2b231-b7e6-7106-96b6-a42dfce6642c",
-  "notes": "出處：23 §5 第 7 點；D218、D506。透過 token 也看同樣的三種人，按的人和建立者看 token 的擁有者，merge 變更集權限要 token 自己帶著（owner 2026-12-26 決定（specdesk#347））：取消只會少做一次 merge，Agent 可以及時停下來。透過 token 時，token 至少要有一個撰寫權限或 merge 變更集權限，寫在 Rule 01a281a0-0f54-73c3-a0ac-a714027f65a8；沒有選定任何權限的 token 只能讀（22 §1.2；D198）。",
+  "notes": "出處：23 §5 第 7 點；D218、D506。透過 token 也看同樣的三種人，按的人和建立者看 token 的擁有者，merge 變更集權限要 token 自己帶著（owner 2026-12-26 決定（specdesk#347））：取消只會少做一次 merge，Agent 可以及時停下來。透過 token 時，token 至少要有一個撰寫權限或 merge 變更集權限，寫在 Rule 01a281a0-0f54-73c3-a0ac-a714027f65a8；沒有選定任何權限的 token 只能讀（22 §1.2；D198）。封存和認證失效的部分出自 D547 (8)；「沒有封存」用 Rule 01a2b1cc-9914-721f-96fa-400e335468f6 的 Predicate projectIsNotArchived。專案狀態的表在 Rule 01a2b50f-bf2c-7593-b021-5ddd4ffc143f。",
   "parent": "01a2b231-b7e6-7100-a73e-ada7a1a37c0f",
   "rank": "a5",
   "statement": [
     {
-      "text": "按的人、變更集的建立者和有「merge 變更集」權限的人都能取消等待，在 Workbench 或透過 token 都可以，包括 Agent token；取消之後不會再 merge。"
+      "text": "按的人、變更集的建立者和有「merge 變更集」權限的人都能取消等待，在 Workbench 或透過 token 都可以，包括 Agent token；取消之後不會再 merge。專案封存時不能取消，因為封存是唯讀；認證失效時可以，因為取消只會讓 merge 不發生。透過 Workbench、API 和 MCP 都一樣。"
     }
   ]
 }

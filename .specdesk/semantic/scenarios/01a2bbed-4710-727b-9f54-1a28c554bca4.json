@@ -1,0 +1,140 @@
+{
+  "demonstrates": [
+    "01a2bbed-4710-727a-af49-853f9513b785"
+  ],
+  "examples": {
+    "expects": [
+      {
+        "id": "01a2bbed-6104-740c-9977-3de7aa47779a",
+        "source": {
+          "output": "01a2bbed-566b-73cf-8360-027c7c45877d"
+        }
+      },
+      {
+        "id": "01a2bbed-6104-740d-b6b8-de86ba5fd0e6",
+        "source": {
+          "output": "01a2bbed-566b-73d0-ae65-c15f9ddf7430"
+        }
+      }
+    ],
+    "inputs": [
+      {
+        "id": "01a2bbed-6104-740a-bd35-6044affee33a",
+        "source": {
+          "noun": "01a2bbed-4710-7278-80bb-48c61cc0acf8"
+        }
+      },
+      {
+        "id": "01a2bbed-6104-740b-811a-569072447fce",
+        "source": {
+          "noun": "01a2bbed-4710-7279-8261-c6619a0f7436"
+        }
+      }
+    ],
+    "rows": [
+      {
+        "expect": {
+          "01a2bbed-6104-740c-9977-3de7aa47779a": false,
+          "01a2bbed-6104-740d-b6b8-de86ba5fd0e6": false
+        },
+        "id": "01a2bbed-6104-740e-963f-175d276e7cb1",
+        "source": "requirement",
+        "title": "自己建的，和結果相同",
+        "values": {
+          "01a2bbed-6104-740a-bd35-6044affee33a": true,
+          "01a2bbed-6104-740b-811a-569072447fce": true
+        }
+      },
+      {
+        "expect": {
+          "01a2bbed-6104-740c-9977-3de7aa47779a": true,
+          "01a2bbed-6104-740d-b6b8-de86ba5fd0e6": false
+        },
+        "id": "01a2bbed-6104-740f-ba4c-76dca7527520",
+        "source": "requirement",
+        "title": "自己建的，只建到一半",
+        "values": {
+          "01a2bbed-6104-740a-bd35-6044affee33a": false,
+          "01a2bbed-6104-740b-811a-569072447fce": true
+        }
+      },
+      {
+        "expect": {
+          "01a2bbed-6104-740c-9977-3de7aa47779a": true,
+          "01a2bbed-6104-740d-b6b8-de86ba5fd0e6": true
+        },
+        "id": "01a2bbed-6104-7410-8a92-f0dc64d72b50",
+        "source": "requirement",
+        "title": "分不出是誰建的，內容不同",
+        "values": {
+          "01a2bbed-6104-740a-bd35-6044affee33a": false,
+          "01a2bbed-6104-740b-811a-569072447fce": false
+        }
+      },
+      {
+        "expect": {
+          "01a2bbed-6104-740c-9977-3de7aa47779a": false,
+          "01a2bbed-6104-740d-b6b8-de86ba5fd0e6": true
+        },
+        "id": "01a2bbed-6104-7411-ba3b-e298c6e732e4",
+        "source": "requirement",
+        "title": "分不出是誰建的，內容沒有少",
+        "values": {
+          "01a2bbed-6104-740a-bd35-6044affee33a": true,
+          "01a2bbed-6104-740b-811a-569072447fce": false
+        }
+      }
+    ]
+  },
+  "given": [
+    {
+      "text": [
+        {
+          "text": "重建變更集時伺服器被強制停掉，留下一個建到一半的工作目錄"
+        }
+      ]
+    }
+  ],
+  "id": "01a2bbed-4710-727b-9f54-1a28c554bca4",
+  "then": [
+    {
+      "text": [
+        {
+          "text": "搬到旁邊保留："
+        },
+        {
+          "value": "01a2bbed-6104-740c-9977-3de7aa47779a"
+        }
+      ]
+    },
+    {
+      "text": [
+        {
+          "text": "標明最後的寫入丟失："
+        },
+        {
+          "value": "01a2bbed-6104-740d-b6b8-de86ba5fd0e6"
+        }
+      ]
+    }
+  ],
+  "title": "重建到一半，伺服器被強制停掉",
+  "when": [
+    {
+      "text": [
+        {
+          "text": "下一次 fetch 之後服務把重建做完；留下的和結果完全相同："
+        },
+        {
+          "value": "01a2bbed-6104-740a-bd35-6044affee33a"
+        },
+        {
+          "text": "，確定是重建自己建的："
+        },
+        {
+          "value": "01a2bbed-6104-740b-811a-569072447fce"
+        }
+      ]
+    }
+  ]
+}
