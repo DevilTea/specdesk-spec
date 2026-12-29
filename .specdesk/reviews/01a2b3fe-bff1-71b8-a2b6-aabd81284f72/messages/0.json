@@ -1,0 +1,24 @@
+{
+  "author": {
+    "accountId": "01a27eac-384b-7620-ba28-e81a8ee38a95",
+    "agent": true,
+    "displayName": "DevilTea",
+    "tokenName": "homelab specdesk 試寫",
+    "via": "agent-token:01a28194-60cb-76ed-b254-23657d97f1f6"
+  },
+  "body": "RFC 沒有寫：字典的 key 改名之後，錨在那個 key 上的留言串怎麼跟著走。錨點寫成 { dictionaryId, key }（27 §3，D155），和 API operation 一樣用對外的名稱。\n\n選項：\nA. 和 operation 相同：錨點不改寫，改名時記下原本和新的 key，顯示時照紀錄對到現在的 key。\nB. 改名之後錨點解析不到，留言串照解析不到的處理。\n\n建議 A：同一種錨點只有一種規則，開在長期分支上的留言串也不會因為改一個 key 就對不到。\n\n協調者照 owner 2026-12-26 的原則（specdesk#347）選 A。這個變更集不改，寫在第 27 章剩下的那個變更集。",
+  "createdAt": "2026-12-26T20:15:46.673Z",
+  "format": 1,
+  "id": "01a2b3fe-bff1-71b9-a41f-c11539ed8fd2",
+  "kind": "comment",
+  "position": 0,
+  "seen": {
+    "anchor": "present",
+    "branch": null,
+    "changeSetId": "01a2b30a-a13e-746b-a878-b67075ee6729",
+    "commit": "4ebe8cd2d0cbc31950b82bccf51a1cb4536fd6bf",
+    "digest": "sha256:9cb0558c953c7e23cfd183111d9861648d98ba35af5feb9c57c061ee0b0fee90",
+    "writeSequence": 10
+  },
+  "thread": "01a2b3fe-bff1-71b8-a2b6-aabd81284f72"
+}

@@ -1,0 +1,24 @@
+{
+  "author": {
+    "accountId": "01a27eac-384b-7620-ba28-e81a8ee38a95",
+    "agent": true,
+    "displayName": "DevilTea",
+    "tokenName": "homelab specdesk 試寫",
+    "via": "agent-token:01a28194-60cb-76ed-b254-23657d97f1f6"
+  },
+  "body": "兩處都改了（Rule 01a2b52c-4363-7758-91e3-c30117162956）：\n1. 「標成已讀」從收件匣那一組拿掉，只剩讀取。RFC 24 §1 只寫讀取收件匣，所以沒有另外成一組。\n2. 改標題和放棄變更集自成一組，直接用 main 的 keylessActionIsAllowed；只有 merge 變更集權限的個人 token 也列得到。開、同步、改目標、標成可以審查和寫 Asset 用 callerMayWriteSomething，留言用 callerMayReview。\n寫各類內容的十組，用性質 writeToolsMatchWrites 和 callerMayWriteThis 比對。Scenario 01a2b5fa-9b73-738a-8e08-0c8759611ac1 每一類各有「有權限」和「只有別類的權限」兩列；Scenario 01a2b52c-4363-7776-b7c0-41eb612cbe5a 補了七列。",
+  "createdAt": "2026-12-27T05:37:14.174Z",
+  "format": 1,
+  "id": "01a2b600-c7bf-73cc-aadb-7a8735ea2742",
+  "kind": "comment",
+  "position": 1,
+  "seen": {
+    "anchor": "present",
+    "branch": null,
+    "changeSetId": "01a2b52c-3b6e-75ed-b2cb-6c756273198b",
+    "commit": "4c3e703217ddfb990890a01419232730ff8a5188",
+    "digest": "sha256:5d735a25106bc14785d50db8d52e54f6f12f14b50b37ae29a24e08f996d71c37",
+    "writeSequence": 2
+  },
+  "thread": "01a2b546-ca58-7418-8804-92f251e28eb7"
+}

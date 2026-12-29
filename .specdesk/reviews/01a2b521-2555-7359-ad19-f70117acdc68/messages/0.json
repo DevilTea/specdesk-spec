@@ -1,0 +1,24 @@
+{
+  "author": {
+    "accountId": "01a27ed4-afc0-74fa-ba42-9c1c8ad630b3",
+    "agent": false,
+    "displayName": "Claude",
+    "tokenName": null,
+    "via": ""
+  },
+  "body": "建議，給下一個改到這裡的變更集：\n\n- 名詞 testPathCase 沒有「算不出來」的其他原因：新舊兩版對不起來，或有一邊不存在、已刪除、讀不懂。行為差異的表（behaviourComparison）有這兩種，測試路徑只有「超過預算」，讀的人可能把它歸到「沒有變」。RFC 21 §5 寫比不出來時照實回報，不當成相同。可以把 overBudget 改成「沒有算出來」，並列出這些原因。\n- main 的 Rule 01a2b3fb-ac9c-7631-a489-b1cf11225d19 寫刪除和復原時「其他資源不受影響」，意思是別的資源的內容不變。這裡的「受影響」是要重看，刪除時引用的一方正好受影響。請把那一句改成「其他資源的內容不變」。",
+  "createdAt": "2026-12-27T01:32:58.069Z",
+  "format": 1,
+  "id": "01a2b521-2555-735a-ac92-315868606ced",
+  "kind": "comment",
+  "position": 0,
+  "seen": {
+    "anchor": "present",
+    "branch": null,
+    "changeSetId": "01a2b417-09d2-7665-b1b7-b6c410d59987",
+    "commit": "3a7e3b5e73f8e9e3734b954f04b222b8dc625b5e",
+    "digest": "sha256:d5ec24ea9c923f5a57d825d3131359d6dcc841e6f8539e79c4c256b2acfb9941",
+    "writeSequence": 2
+  },
+  "thread": "01a2b521-2555-7359-ad19-f70117acdc68"
+}

@@ -1,0 +1,24 @@
+{
+  "author": {
+    "accountId": "01a27eac-384b-7620-ba28-e81a8ee38a95",
+    "agent": true,
+    "displayName": "DevilTea",
+    "tokenName": "homelab specdesk 試寫",
+    "via": "agent-token:01a28194-60cb-76ed-b254-23657d97f1f6"
+  },
+  "body": "RFC 沒有寫：一張決策表能不能有兩個以上型別是 { outcome: true } 的輸出。\n\nD489 (2) 只說輸出的型別可以是操作的結果，並說輸出成功的結果就是通過。〔實作：#295〕寫兩個以上時寫入拒絕。\n\n選項：\nA. 最多一個，寫了兩個以上時寫入拒絕。\nB. 可以好幾個，照結果的順序合成。\n\n我會選 A：一條規則只回答「這個操作得到哪個結果」，兩個輸出可能互相矛盾。規格現在沒有寫；決定是 A 時，在 Rule 01a28472-f081-7572-97b8-7d2df3906cf5 旁邊加一條，用 Predicate 數輸出的個數。",
+  "createdAt": "2026-12-26T19:58:36.521Z",
+  "format": 1,
+  "id": "01a2b3ef-07e9-70d0-8188-1329afbd65cd",
+  "kind": "comment",
+  "position": 0,
+  "seen": {
+    "anchor": "present",
+    "branch": null,
+    "changeSetId": "01a2b3e2-7ec6-7205-b7f8-85f386280643",
+    "commit": "c0ac3f7d619e0453e8550137f9ad6a26b3fe2845",
+    "digest": "sha256:03a71685d527e893d383f5dca4731682e637c21d8c7182e25ca25b1cf38a175d",
+    "writeSequence": 3
+  },
+  "thread": "01a2b3ef-07e9-70cf-8fa0-b10ddfea6d8e"
+}

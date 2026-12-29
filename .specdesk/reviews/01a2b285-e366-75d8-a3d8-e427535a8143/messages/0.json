@@ -1,0 +1,24 @@
+{
+  "author": {
+    "accountId": "01a27eac-384b-7620-ba28-e81a8ee38a95",
+    "agent": true,
+    "displayName": "DevilTea",
+    "tokenName": "homelab specdesk 試寫",
+    "via": "agent-token:01a28194-60cb-76ed-b254-23657d97f1f6"
+  },
+  "body": "還原合併變更集之後，怎麼知道哪些資源在它裡面寫入過？23 §5.1 說寫入過的資源要核准，備份的 trailer（22 §4.1）只記寫入的人，沒有記資源。\n\n例子：2.0 → main 的合併變更集裡，「退款金額」這條 Rule 有衝突，小美重新撰寫了它；資料庫遺失，從備份還原。\n\n選項：\nA. 從內容判斷：和「以資源為單位合併來源和目的」的結果不同的，就算寫入過。「退款金額」照樣要核准（程式現在的做法，連平常也這樣算）。\nB. 備份多記一份寫入過的資源清單。\n\n我會選 A：不用改備份的格式，也不會因為清單漏記就少核准。規格現在只在 notes 寫明 RFC 沒有寫。",
+  "createdAt": "2026-12-26T13:24:08.678Z",
+  "format": 1,
+  "id": "01a2b285-e366-75d9-9e92-695fad823ebb",
+  "kind": "comment",
+  "position": 0,
+  "seen": {
+    "anchor": "present",
+    "branch": null,
+    "changeSetId": "01a2b25e-08dc-7558-8689-105f38a03359",
+    "commit": "12c980d62c18d46b44a32acd6aab37cc54bec848",
+    "digest": "sha256:5b3e12d4c89dfb3202ed66401da446d4ce53cd04e0337340ff971464e0ff4861",
+    "writeSequence": 22
+  },
+  "thread": "01a2b285-e366-75d8-a3d8-e427535a8143"
+}

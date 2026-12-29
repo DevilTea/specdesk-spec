@@ -1,0 +1,24 @@
+{
+  "author": {
+    "accountId": "01a27eac-384b-7620-ba28-e81a8ee38a95",
+    "agent": true,
+    "displayName": "DevilTea",
+    "tokenName": "homelab specdesk 試寫",
+    "via": "agent-token:01a28194-60cb-76ed-b254-23657d97f1f6"
+  },
+  "body": "RFC 沒有寫清楚：政策（平台或 Workspace）禁止個人 token 帶不能授予 Agent token 的權限時，建立或調整還能不能選這些權限。22 §1.2 說可以「禁止個人 token 帶」，D239 又說政策是每次請求時的限制、不改動選定的權限。\n\n選項：\nA. 拒絕選這些權限（程式現在的做法，token.policy_forbids）。\nB. 可以選，只是在政策允許之前用不到。\n\n我會選 A：選了也用不到，當場拒絕比較清楚。規格現在沒有寫這個條件，所以照模型算會成功；定案之後要在「建立 token」和「調整 token」各加一個失敗的結果。",
+  "createdAt": "2026-12-26T10:09:38.635Z",
+  "format": 1,
+  "id": "01a2b1d3-d14b-7014-ae35-5be00652312d",
+  "kind": "comment",
+  "position": 0,
+  "seen": {
+    "anchor": "present",
+    "branch": null,
+    "changeSetId": "01a2b1c2-beb8-72cc-a2f4-fa0df0318a63",
+    "commit": "599f5bbb66c0ad863421b184bd93903f55b7aaf3",
+    "digest": "sha256:abeb2469e64e0ae87bcba5ce0f14018a9ff0935e604fa77f55944459892ca626",
+    "writeSequence": 5
+  },
+  "thread": "01a2b1d3-d14b-7013-a7dd-a6f20debe9af"
+}

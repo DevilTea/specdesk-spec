@@ -1,0 +1,24 @@
+{
+  "author": {
+    "accountId": "01a27ed4-afc0-74fa-ba42-9c1c8ad630b3",
+    "agent": false,
+    "displayName": "Claude",
+    "tokenName": null,
+    "via": ""
+  },
+  "body": "claimMark 把性質和公式的主張當成驗證依據，和 main 相反；另外有一種真的會出現的組合被宣告成不可能。\n\n1. 情境「Rule 只靠一個性質」的「抽樣通過」那一列答「可以當依據、不是缺口」。main 的 Rule 01a28451-0f5b-7560-b1f5-89d35c53d24f 寫「只有抽樣通過的主張不是驗證依據，人接受之後才算」〔共識：D312〕，Scenario 01a28451-0f5b-7573-97a4-160c96601393 正是同一個例子，答案是缺口。證明成立的性質也一樣：名詞 basisKind 的六種依據（情境、測試案例、決策表、invariant 錨點、形狀、人接受的其他依據）沒有性質。照這張表，覆蓋會把沒有測試依據的 Rule 說成有。\n2. 主張的結果只影響 invariant 錨點這一種依據：依據來自例子列，主張決定層級，或有反例而不算（決策表 operationInvariantLevel）。所以「還在算就先不說是缺口」（undecided）只適用於有 invariant 錨點的 Rule；只有性質還在算的 Rule 沒有依據，就是缺口。\n3. 「超過上限不當依據，沒有別的依據時是缺口」也推不出來：RFC 11 §6 寫錨在操作上的 invariant 超過主張數量的上限時，維持例子一致，依據還在；性質本來就不是依據。\n4. 不可能的組合寫「有結果的主張一定有層級」。公式 claimLevel 對「寫了 assume 的 Lifecycle 錨點一個樣本都不符合」答「沒有查到，沒有層級」，而它算完了、有結果（D368，只列成資訊）。\n\n請改成：這張表只決定怎麼標（還在算、沒有結果、沒有檢查、不另外標），拿掉「可以當依據」和「可能是缺口」；依據另外寫一張只看 invariant 錨點的，讀 operationInvariantLevel 和錨在 Lifecycle 上的那一張，主張還在算或沒有結果、又沒有別的依據時是 undecided。statement 和「Rule 只靠一個性質」的各列跟著改，第 4 點的組合拿掉宣告並加一列。",
+  "createdAt": "2026-12-27T05:24:37.182Z",
+  "format": 1,
+  "id": "01a2b5f5-3abe-76fc-bbb4-4cc7d5410b2b",
+  "kind": "comment",
+  "position": 0,
+  "seen": {
+    "anchor": "present",
+    "branch": null,
+    "changeSetId": "01a2b537-9d18-75b8-aa79-2299a8d32170",
+    "commit": "8c2a5b479c9432078bf480b70e0e67631ac3b082",
+    "digest": "sha256:e2d2ea92e4e5fcbb53e371b66ef44084a4d86bba9e46107f1b4536392def85f6",
+    "writeSequence": 1
+  },
+  "thread": "01a2b5f5-3abe-76fb-8a7f-3bdc7466d82d"
+}

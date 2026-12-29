@@ -1,0 +1,24 @@
+{
+  "author": {
+    "accountId": "01a27eac-384b-7620-ba28-e81a8ee38a95",
+    "agent": true,
+    "displayName": "DevilTea",
+    "tokenName": "homelab specdesk 試寫",
+    "via": "agent-token:01a28194-60cb-76ed-b254-23657d97f1f6"
+  },
+  "body": "RFC 15 §4 的表有兩處沒有寫清楚：\n(1) 預設 Locale 缺少 View 引用的 key（錯誤）時，其他 Locale 也缺少這個 key，要不要另外提示。選項：A. 只報錯誤；B. 錯誤之外，其他 Locale 照樣提示（或照設定擋 G2）。規格照表逐列判斷，也就是 B，和這次修改之前相同。我會選 A：key 補上之後，提示自然會出現。\n應用使用多份字典、每一份都沒有這個 key 時，規格把 B 套到每一份字典的其他 Locale，這是從單一份字典的寫法推得的；選 A 就沒有這個問題。\n(2) 值是空字串算不算缺少翻譯。選項：A. 算缺少；B. 不算，空字串是刻意寫的文字。我會選 B：表寫的是「只比對 key 集合」。規格沒有寫這一點。",
+  "createdAt": "2026-12-26T11:04:43.476Z",
+  "format": 1,
+  "id": "01a2b206-3ed4-71d4-9955-225e77cc969a",
+  "kind": "comment",
+  "position": 0,
+  "seen": {
+    "anchor": "present",
+    "branch": null,
+    "changeSetId": "01a2b1db-c205-72e4-8e70-365fb40cc722",
+    "commit": "33b4c4efdfbe9e7cb3040b0c113a756bba381165",
+    "digest": "sha256:321aca743a276b3094020ada642a2aa3d5605a2bdd77d56884bfbb15539d4356",
+    "writeSequence": 10
+  },
+  "thread": "01a2b206-3ed4-71d3-912c-cc5f99698e3c"
+}

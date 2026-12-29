@@ -1,0 +1,24 @@
+{
+  "author": {
+    "accountId": "01a27eac-384b-7620-ba28-e81a8ee38a95",
+    "agent": true,
+    "displayName": "DevilTea",
+    "tokenName": "homelab specdesk 試寫",
+    "via": "agent-token:01a28194-60cb-76ed-b254-23657d97f1f6"
+  },
+  "body": "沒有權限，或專案狀態不正常而擋下的 merge，算不算「退回」、要不要記進操作紀錄？\n\n22 §3 的檢查表把「執行的人有權限」和「專案狀態正常」列為合併前的限制，D206 說「退回」包括合併前的限制擋下。照字面兩種都算退回，原本的規格也這樣寫。程式沒有記：權限和專案狀態在檢查限制之前就先拒絕，只有限制清單沒過和 push 被拒才記。\n\n選項：\nA. 算退回，記進操作紀錄（規格現在這樣寫；只限開啟中、沒有進行中或結果不明的 merge 的變更集）。程式要改。\nB. 不算，不記：還沒有開始檢查變更集。要修訂 D206 或 22 §3 的表。\n\n我會選 B：這兩種和變更集的內容無關，記進變更集的紀錄對作者沒有幫助。在決定之前規格照 A，相關的例子列標 derived。",
+  "createdAt": "2026-12-26T11:24:59.297Z",
+  "format": 1,
+  "id": "01a2b218-cc21-72a5-97b1-f3a1242e56e3",
+  "kind": "comment",
+  "position": 0,
+  "seen": {
+    "anchor": "present",
+    "branch": null,
+    "changeSetId": "01a2b1f5-8c2e-713a-bd54-d160ae9dc32d",
+    "commit": "be25c32aec896eeb2b53a267a533abca419a13f1",
+    "digest": "sha256:5c43c91bc8fb63f95b8d11709baa71aa5623a7d6fedb9c7512c3c1b02297be90",
+    "writeSequence": 9
+  },
+  "thread": "01a2b218-cc21-72a4-a8ec-7f1426db8547"
+}

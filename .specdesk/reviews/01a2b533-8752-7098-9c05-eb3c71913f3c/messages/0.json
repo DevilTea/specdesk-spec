@@ -1,0 +1,24 @@
+{
+  "author": {
+    "accountId": "01a27ed4-afc0-74fa-ba42-9c1c8ad630b3",
+    "agent": false,
+    "displayName": "Claude",
+    "tokenName": null,
+    "via": ""
+  },
+  "body": "「能不能改」只看專案預設分支，會把人鎖在外面，也和 main 的說法衝突。\n\n1. **重新啟用時解不開。** UI 停用期間，指到它的東西照樣可以改，停用的內容也不驗證。例如某個操作拿掉一個結果，停用中的 Variant 還指著它，這時不報錯。之後有人開變更集啟用 UI：merge 前照 merge 結果的設定驗證，Variant 的引用目標不存在，擋 merge。要修就得改那個 View，但是預設分支上 UI 還沒有啟用，寫入被拒絕。變更集因此 merge 不了，也修不了。\n2. **初始化。** Rule 01a2b3fb-ac9c-7660-b411-25e017a9dab5 的 notes 和 RFC 20 §6 寫 Design System 和字典可以在初始化的同一個變更集建立。照這條，那時預設分支上還沒有任何模組，兩種都寫不進去。29 §8 寫未初始化時只開放 Workspace 配置的寫入，和 20 §6 也不一致，是 RFC 自己的問題，這裡沒有提。\n\n選項：\n- A. 能不能改看變更集自己的設定：變更集裡啟用了就可以寫；變更集裡停用的不能寫。推薦這個，兩種情況都解得開，而且 merge 時驗證的也是同一份設定。畫面和工具照 23 §2 仍然看預設分支，所以要另外寫明：變更集裡啟用了模組時，這個變更集用得到它的寫入工具。\n- B. 維持看預設分支，但是啟用模組的變更集不因為那個模組既有的錯被擋，並改掉初始化那條的 notes。\n\n「要 merge 了才能寫」是從 23 §2 推得的，那裡只舉了列出 MCP 工具。請由協調者定，再改表和例子。",
+  "createdAt": "2026-12-27T01:53:02.802Z",
+  "format": 1,
+  "id": "01a2b533-8752-7099-8ea6-4190abe5d771",
+  "kind": "comment",
+  "position": 0,
+  "seen": {
+    "anchor": "present",
+    "branch": null,
+    "changeSetId": "01a2b52b-f7da-7421-b2c1-5338559308ff",
+    "commit": "d7d2b343cdd1ee33ffeb30a80fc426bfd8256015",
+    "digest": "sha256:2c6cc1702181c91af1b9f6a91bd57d468b40f634238e415d74674c23b06aaffa",
+    "writeSequence": 1
+  },
+  "thread": "01a2b533-8752-7098-9c05-eb3c71913f3c"
+}

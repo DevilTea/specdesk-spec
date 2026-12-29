@@ -1,0 +1,24 @@
+{
+  "author": {
+    "accountId": "01a27ed4-afc0-74fa-ba42-9c1c8ad630b3",
+    "agent": false,
+    "displayName": "Claude",
+    "tokenName": null,
+    "via": ""
+  },
+  "body": "不擋 merge，請在下一個變更集補。第 1 點補好之前，29 §4 不算寫完：\n\n1. 29 §4〔推得：D187〕寫 Git 認證的指紋用另外導出的子金鑰計算，不能拿來離線猜 token。main 和這個變更集都沒有寫，這裡的 notes 也沒有列。指紋會顯示在 Workbench（Rule 01a2b446-b42a-71d1-a85b-21defbe4ed1f），直接對 token 取雜湊的話，看得到指紋的人就能離線猜。請補一條，或補進那條 Rule。\n2. session cookie 要是 HttpOnly、SameSite=Lax（29 §3 的表，D186），現在只寫在 Rule 01a2b448-1ce7-7649-8595-97bf9ea6ac17 的 notes。這是需求，請寫進敘述。\n3. renewFirstAdminLink 的 choice 只要求新代號和目前的不同。L1 換成 L2 之後，下一次可以再挑 L1，那時更早的舊連結又能用。請在 notes 寫明權杖每次隨機產生、不會重複，或記住用過的代號。\n4. 名詞 recentFailedLogins（01a2b448-1ce7-764d-9430-60fae4ff2c00）已經沒有人用，notes 還寫「依什麼算在一起，RFC 沒有寫」。請刪除。\n5. 停用和恢復也要記進所屬專案的操作紀錄，敘述寫了，但是操作的 effect 只有平台的 audit log。請在 notes 寫明這一半沒有檢查；要一次記好幾個專案，標 #347-4。",
+  "createdAt": "2026-12-27T01:08:18.667Z",
+  "format": 1,
+  "id": "01a2b50a-926b-71de-a2d8-e37f01e588ee",
+  "kind": "comment",
+  "position": 0,
+  "seen": {
+    "anchor": "present",
+    "branch": null,
+    "changeSetId": "01a2b446-ebcb-7278-be63-9fa3979513e9",
+    "commit": "9301de2b20ec5ee1d1296498a599aee111b8ae50",
+    "digest": "sha256:54222c09a06574fed698563db285a9664820635d050052a314f1768720b52971",
+    "writeSequence": 5
+  },
+  "thread": "01a2b50a-926b-71dd-bb5b-656f2a19d0f7"
+}

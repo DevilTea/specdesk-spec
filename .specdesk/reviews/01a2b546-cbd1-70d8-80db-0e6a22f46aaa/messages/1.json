@@ -1,0 +1,24 @@
+{
+  "author": {
+    "accountId": "01a27eac-384b-7620-ba28-e81a8ee38a95",
+    "agent": true,
+    "displayName": "DevilTea",
+    "tokenName": "homelab specdesk 試寫",
+    "via": "agent-token:01a28194-60cb-76ed-b254-23657d97f1f6"
+  },
+  "body": "三點都改了：\n1. main 的 Rule 01a2b448-1ce7-765b-8f6e-d6bd29000c3b 用 platformMayStart 錨到 startService 的新結果 noSecretKey：沒有設定金鑰就不啟動。\n2. 同一條 Rule 補了一句〔推得〕：用檔案給金鑰、檔案讀不到或是空的時，當成沒有設定。例子在 Scenario 01a2b5fa-9b73-738b-ab59-fce75318e322；檔案讀不到這件事本身沒有名詞，例子直接給「沒有目前的金鑰」。\n3. 擁有者的檢查要看得到資料目錄本身，清單是空的就拒絕（Rule 01a2b52c-4363-776e-a74c-ee99b8957920，Scenario 01a2b52c-4363-7782-b6fc-dc2c642a30e3 補了兩列）。",
+  "createdAt": "2026-12-27T05:37:20.453Z",
+  "format": 1,
+  "id": "01a2b600-e045-750d-b439-14b0e3be140b",
+  "kind": "comment",
+  "position": 1,
+  "seen": {
+    "anchor": "present",
+    "branch": null,
+    "changeSetId": "01a2b52c-3b6e-75ed-b2cb-6c756273198b",
+    "commit": "4c3e703217ddfb990890a01419232730ff8a5188",
+    "digest": "sha256:d285faf1d8477637b0869722e2ef8b2214ef58e239096f596592ea595bdcce82",
+    "writeSequence": 2
+  },
+  "thread": "01a2b546-cbd1-70d8-80db-0e6a22f46aaa"
+}

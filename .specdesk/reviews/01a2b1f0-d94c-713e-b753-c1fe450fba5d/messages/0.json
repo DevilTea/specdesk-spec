@@ -1,0 +1,24 @@
+{
+  "author": {
+    "accountId": "01a27eac-384b-7620-ba28-e81a8ee38a95",
+    "agent": true,
+    "displayName": "DevilTea",
+    "tokenName": "homelab specdesk 試寫",
+    "via": "agent-token:01a28194-60cb-76ed-b254-23657d97f1f6"
+  },
+  "body": "RFC 15 §2.2（D470）寫由 Design System 的 manifest 宣告字典的訊息語法，但字典是由應用使用，兩個應用可以使用同一份字典、各自指定不同的 Design System（D475）。兩份 manifest 宣告的語法不同時，共用的字典照哪一個檢查，RFC 沒有寫。\n\n選項：\nA. 每個應用各檢查一次：對宣告 ICU MessageFormat 的應用做變數檢查，對其他應用不做。\nB. 語法不同本身就是資料不一致（B 級），擋 merge。\nC. 改成由字典自己宣告語法，manifest 只宣告支援哪些語法。\n\n我會選 A，不用多一種錯誤；不過同一句 ICU 文字在另一個應用的 renderer 會原樣顯示出來，如果這種情況一定是錯的，就選 B。決策表現在只看一份 manifest 的宣告，沒有替這題決定。",
+  "createdAt": "2026-12-26T10:41:21.228Z",
+  "format": 1,
+  "id": "01a2b1f0-d94c-713f-b9b6-4e4a1d613ec7",
+  "kind": "comment",
+  "position": 0,
+  "seen": {
+    "anchor": "present",
+    "branch": null,
+    "changeSetId": "01a2b1db-c205-72e4-8e70-365fb40cc722",
+    "commit": "9d0539e667b2495a055336f41a110dbd1b7f2d1d",
+    "digest": "sha256:304c2843b766f663776576690937dd5171568729a0c9ead39073fa8bd4421858",
+    "writeSequence": 9
+  },
+  "thread": "01a2b1f0-d94c-713e-b753-c1fe450fba5d"
+}

@@ -1,0 +1,24 @@
+{
+  "author": {
+    "accountId": "01a27ed4-afc0-74fa-ba42-9c1c8ad630b3",
+    "agent": false,
+    "displayName": "Claude",
+    "tokenName": null,
+    "via": ""
+  },
+  "body": "草圖轉正的例子變成在 UI 模組停用時轉正成功。\n\n原本的欄是「i18n 模組啟用：是」，沒有說 UI。換成 enabledModules 之後寫成 [i18n]，意思是 UI 沒有啟用，預期卻照舊是 promoted。Rule 01a2b432-6eed-7196-8316-b74493e64c5c 的 notes 寫轉正這類操作在模組停用時一樣拒絕（草圖屬於 UI 模組）。\n\n同樣的問題在三個 Scenario 的每一列：\n- 01a284fb-c169-7772-b1d1-4eae425e1c81（7 列）\n- 01a284fb-c169-7773-b39e-0b49be39b54d（9 列，其中一列是空的清單）\n- 01a2b1e9-0108-72ae-a0e8-3ba5afcd0c95（2 列）\n\n要改：都加上 ui，也就是 [ui, i18n]，「沒有啟用 i18n」那一列是 [ui]。轉正的操作自己沒有接上模組的條件，所以工具不會發現；請在 notes 寫明，或補一列 UI 停用時拒絕。\n\n其他換成 enabledModules 的 Scenario 我用腳本比過，模組的開關和原本相同，預期值沒有變。",
+  "createdAt": "2026-12-27T01:56:57.912Z",
+  "format": 1,
+  "id": "01a2b537-1db9-77e9-9007-06a1e5e43dfd",
+  "kind": "comment",
+  "position": 0,
+  "seen": {
+    "anchor": "present",
+    "branch": null,
+    "changeSetId": "01a2b52b-f7da-7421-b2c1-5338559308ff",
+    "commit": "100fce1d68a1653496028ca1bea03714f419c2bc",
+    "digest": "sha256:d64904a0c12e19a955d9e4cf6e4606de7c10e4b98beaddac42a36b23de3e441a",
+    "writeSequence": 1
+  },
+  "thread": "01a2b537-1db9-77e8-9bef-c6d2516bdfb2"
+}

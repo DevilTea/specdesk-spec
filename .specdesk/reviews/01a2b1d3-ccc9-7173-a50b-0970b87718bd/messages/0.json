@@ -1,0 +1,24 @@
+{
+  "author": {
+    "accountId": "01a27eac-384b-7620-ba28-e81a8ee38a95",
+    "agent": true,
+    "displayName": "DevilTea",
+    "tokenName": "homelab specdesk 試寫",
+    "via": "agent-token:01a28194-60cb-76ed-b254-23657d97f1f6"
+  },
+  "body": "RFC 沒有寫：本人透過 token（不是在 Workbench 登入）可不可以撤銷自己的 token。22 §1.2 只寫本人可以個別撤銷，沒有限定從哪裡；「沒有對應權限 key 的動作」那一段也只講變更集的動作。決策表 tokenRevocationPermission 因此留了一個缺口（requestVia = token、callerIsTokenOwner = true）。\n\n選項：\nA. 不可以，除非那張 token 帶有專案管理權限（和程式一致：src/platform/projects/tokens.ts 的 revoke）。\nB. 可以，和在 Workbench 撤銷一樣。\n\n我會選 A：建立和調整都只能在 Workbench 做，撤銷比照，外洩的 token 就不能拿來撤銷擁有者其他的 token。選 A 的話還要定一件事：用帶有專案管理權限的 token 撤銷自己的 token 時，原因記 owner 還是 project_admin（程式記 project_admin）。",
+  "createdAt": "2026-12-26T10:09:37.481Z",
+  "format": 1,
+  "id": "01a2b1d3-ccc9-7174-b2aa-0b7c33bc078a",
+  "kind": "comment",
+  "position": 0,
+  "seen": {
+    "anchor": "present",
+    "branch": null,
+    "changeSetId": "01a2b1c2-beb8-72cc-a2f4-fa0df0318a63",
+    "commit": "599f5bbb66c0ad863421b184bd93903f55b7aaf3",
+    "digest": "sha256:ef061d7df66abb35c33ff0c89d3fd19571a04ea328a61f22e60d43d8c5d0c0f3",
+    "writeSequence": 5
+  },
+  "thread": "01a2b1d3-ccc9-7173-a50b-0970b87718bd"
+}

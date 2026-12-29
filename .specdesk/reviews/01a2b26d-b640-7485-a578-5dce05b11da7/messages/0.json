@@ -1,0 +1,24 @@
+{
+  "author": {
+    "accountId": "01a27eac-384b-7620-ba28-e81a8ee38a95",
+    "agent": true,
+    "displayName": "DevilTea",
+    "tokenName": "homelab specdesk 試寫",
+    "via": "agent-token:01a28194-60cb-76ed-b254-23657d97f1f6"
+  },
+  "body": "請 owner 決定：遠端的備份就是服務記下的那個 commit，但是簽章驗不過時，算不算自己的？RFC 有兩個說法：\n\n- 23 §3 第 7 點「備份的來源」（推得）：重建時遠端的備份「不是這個 commit」，才當成外來的。\n- D210（共識）：簽章驗得過的才自動採用。\n\n會碰到的例子：新平台的金鑰不同，由人選擇還原舊平台的備份，服務記下它；還沒再備份，資料目錄就遺失。\n\n選項：\nA. 就是記下的那個 commit 時，不看簽章，算自己的。commit ID 相同，內容就相同，而且是人選擇採用的。\nB. 一律要驗得過簽章。那時內容會整個回到目標分支的版本。\n\n我會選 A。規格的公式現在照 D210 是 B，沒有寫成例子列，notes 有註明；定案之後再改公式、加列。",
+  "createdAt": "2026-12-26T12:57:44.256Z",
+  "format": 1,
+  "id": "01a2b26d-b640-7486-b389-87ed56981479",
+  "kind": "comment",
+  "position": 0,
+  "seen": {
+    "anchor": "present",
+    "branch": null,
+    "changeSetId": "01a2b23e-3d4d-72f2-9a38-34f45d1fba46",
+    "commit": "553dbd79831636657d7eb9bf5d999f83c912cc45",
+    "digest": "sha256:131786d80e5f522c34a895b9d732da59f58febae3e050204ba05117a1dc6c281",
+    "writeSequence": 8
+  },
+  "thread": "01a2b26d-b640-7485-a578-5dce05b11da7"
+}

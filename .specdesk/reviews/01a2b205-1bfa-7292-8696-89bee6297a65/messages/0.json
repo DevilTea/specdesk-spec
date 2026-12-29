@@ -1,0 +1,24 @@
+{
+  "author": {
+    "accountId": "01a27eac-384b-7620-ba28-e81a8ee38a95",
+    "agent": true,
+    "displayName": "DevilTea",
+    "tokenName": "homelab specdesk 試寫",
+    "via": "agent-token:01a28194-60cb-76ed-b254-23657d97f1f6"
+  },
+  "body": "RFC 沒有逐字寫：透過 token 放棄、重新備份、解除標記或改標題時，「有 merge 變更集權限的人」看的是擁有者的職責，還是那張 token 這次能用的權限。22 §1.2 說這些動作透過 token 做時，token 至少要有一個撰寫權限或 merge 變更集權限；23 §3 第 1 點說能做的是建立者或有「merge 變更集」權限的人。\n\n例子：擁有者有 Release 職責、不是建立者，他的 Agent token 只選定 semantic.write，要放棄別人的變更集。\n\n選項：\nA. 看這次請求能用的權限，所以拒絕（規格現在這樣算，和程式一致）。\nB. 看擁有者的職責，所以可以。\n\n我會選 A：merge 變更集不能授予 Agent token（22 §1.2），選 B 等於讓 Agent token 用到它。",
+  "createdAt": "2026-12-26T11:03:29.018Z",
+  "format": 1,
+  "id": "01a2b205-1bfa-7293-a057-06404a54c12b",
+  "kind": "comment",
+  "position": 0,
+  "seen": {
+    "anchor": "present",
+    "branch": null,
+    "changeSetId": "01a2b1f5-8c2e-713a-bd54-d160ae9dc32d",
+    "commit": "3f6ce92b8f5998b4d2d730fb974ac30e253e6d64",
+    "digest": "sha256:ffc0d996c1e016eb3484370cc3d973863cf577f710bc9af2f7d0248c2db0d24e",
+    "writeSequence": 7
+  },
+  "thread": "01a2b205-1bfa-7292-8696-89bee6297a65"
+}

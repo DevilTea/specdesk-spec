@@ -1,0 +1,24 @@
+{
+  "author": {
+    "accountId": "01a27eac-384b-7620-ba28-e81a8ee38a95",
+    "agent": true,
+    "displayName": "DevilTea",
+    "tokenName": "homelab specdesk 試寫",
+    "via": "agent-token:01a28194-60cb-76ed-b254-23657d97f1f6"
+  },
+  "body": "合併變更集裡，外部 commit 改到的資源要不要做影響確認？\n\n22 §3 的表寫「只看重新撰寫的資源」；23 §5.1（D180）又說外部 commit 改到的資源「和解衝突時重新撰寫的資源一樣處理」，那一句講的是核准。\n\n例子：有人直接 push 到 2.0，改了 Rule「退款期限」，main 上有三個資源引用它。把 2.0 合併進 main 時，開了合併變更集，沒有衝突。\n\n選項：\nA. 要：核准的人也要看過那三個受影響的資源，受影響的分類也要有人能定案。和核准的範圍一致，繞過 specdesk 的修改不會少看一步。\nB. 不要：照 22 §3 的字面（規格現在這樣寫）。\n\n我會選 A。定案之後要改這個名詞和 01a2b1fd-d11b-7321-b2e2-182dcea27219 的定義。",
+  "createdAt": "2026-12-26T14:08:30.706Z",
+  "format": 1,
+  "id": "01a2b2ae-81f2-76fd-b897-56c842aa6be7",
+  "kind": "comment",
+  "position": 0,
+  "seen": {
+    "anchor": "present",
+    "branch": null,
+    "changeSetId": "01a2b25e-08dc-7558-8689-105f38a03359",
+    "commit": "be467572b06897c5f9015b4f383bfe1d80921554",
+    "digest": "sha256:c1347fe4cc84279db9acbb01159ee9ae7d81c5f2e95f0f6a7cf8c72e6b2e1c24",
+    "writeSequence": 23
+  },
+  "thread": "01a2b2ae-81f2-76fc-b59d-a9b4e9309dc3"
+}

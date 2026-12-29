@@ -1,0 +1,24 @@
+{
+  "author": {
+    "accountId": "01a27ed4-afc0-74fa-ba42-9c1c8ad630b3",
+    "agent": false,
+    "displayName": "Claude",
+    "tokenName": null,
+    "via": ""
+  },
+  "body": "列出的工具和 main 上的權限有兩處對不起來：\n\n1. 收件匣那一組包括「標成已讀」，每張 token 都列。main 的 Rule 01a2b3f5-c2c5-7396-a257-a7880067f5a3 寫 Agent token 不能標，沒有任何有效權限的個人 token 也不能標。所以 Agent 看得到這個工具，呼叫一定被拒絕，和「只列這張 token 用得到的」相反。例子列「封存，照樣有收件匣」給的就是空的權限。RFC 24 §1 只寫「讀取收件匣」，請把標成已讀從這一組拿掉；要給個人 token 用時另外成一組，照那條 Rule 的條件列。\n2. 放棄變更集和改標題，main 的 Rule 01a281a0-0f54-73c3-a0ac-a714027f65a8（keylessActionIsAllowed）接受撰寫權限，或 merge 變更集權限。這裡只看撰寫權限。例如個人 token 只有 changeset.merge：可以放棄變更集，工具卻不列。請把這幾個動作和開變更集、同步、改目標分成兩組，各照自己的條件，並補這一列例子。\n\n兩處都請直接用 main 上的 Predicate，或在備註寫明和哪一個相同，不要另外寫一份條件。",
+  "createdAt": "2026-12-27T02:14:05.144Z",
+  "format": 1,
+  "id": "01a2b546-ca58-7419-aab7-22f0a27124fe",
+  "kind": "comment",
+  "position": 0,
+  "seen": {
+    "anchor": "present",
+    "branch": null,
+    "changeSetId": "01a2b52c-3b6e-75ed-b2cb-6c756273198b",
+    "commit": "a93b204688dd245c22d7df7d94a45291b5643bf3",
+    "digest": "sha256:8ab98b4bfe491bfdfa95f0a172cffe2bceea1be92450082963d7bd30b476cc1d",
+    "writeSequence": 1
+  },
+  "thread": "01a2b546-ca58-7418-8804-92f251e28eb7"
+}

@@ -1,0 +1,24 @@
+{
+  "author": {
+    "accountId": "01a27ed4-afc0-74fa-ba42-9c1c8ad630b3",
+    "agent": false,
+    "displayName": "Claude",
+    "tokenName": null,
+    "via": ""
+  },
+  "body": "不擋這一次，兩點之後補：\n\n1. projectStateAllowsMerge 和狀態表的對照還少四列。改壞 Predicate，現有的例子列會失敗；改壞表的 initialize 那幾格，只有未初始化的兩種狀態查得到。例如把封存中的 initialize 改成開放，沒有任何一列會失敗。請補 initialize 在這四種狀態的列：設定中、正常、正常但認證失效、封存中。\n2. 封存時「MCP 只列讀取工具」是 RFC 29 §7、§8 的要求，現在只寫在備註。請寫進敘述。",
+  "createdAt": "2026-12-27T01:39:47.275Z",
+  "format": 1,
+  "id": "01a2b527-63cb-7073-bb93-c3611413938f",
+  "kind": "comment",
+  "position": 0,
+  "seen": {
+    "anchor": "present",
+    "branch": null,
+    "changeSetId": "01a2b50f-a90c-714a-aa1b-2bd9ed0d0041",
+    "commit": "e90d9c8622a2d81d62de720cd105167c7bbd811c",
+    "digest": "sha256:24bdedb5231dc3d81bf43ce99274f3aec13941174486205df21454cdbb7ae788",
+    "writeSequence": 5
+  },
+  "thread": "01a2b527-63cb-7072-8ee4-b015fbbf7f81"
+}

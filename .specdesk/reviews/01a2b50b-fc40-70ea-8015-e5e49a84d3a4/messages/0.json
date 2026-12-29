@@ -1,0 +1,24 @@
+{
+  "author": {
+    "accountId": "01a27ed4-afc0-74fa-ba42-9c1c8ad630b3",
+    "agent": false,
+    "displayName": "Claude",
+    "tokenName": null,
+    "via": ""
+  },
+  "body": "不擋這一次，可以在第二部分補。\n\n範圍不是那個 View 自己時，帶進來的 View 用到的操作可能既不帶，也不列參照。\n\n例子：Flow「訪客進門」走過「櫃台」，「櫃台」的動作呼叫「取消訪客」，上面還沒有 Rule。範圍是這條 Flow 時，「櫃台」的內容帶進來了，scopeOperations 和 materialDefinitions 都是空的（用 evaluate_expressions 試過），看不到「取消訪客」。範圍是 Feature、View 因為 realizes 帶進來時也一樣。\n\n選項：(a) 範圍是 Flow 時，走過的 View 用到的操作也帶進來；其他情形列參照。(b) 一律只列參照。我建議 (a)：帶 View 的內容，是因為沒有畫面做不出 Flow；畫面呼叫的操作也是同一個理由。至少要列參照，這是 18 §2 第 1 步的一般規則。",
+  "createdAt": "2026-12-27T01:09:51.296Z",
+  "format": 1,
+  "id": "01a2b50b-fc40-70eb-b05e-92130fc8e779",
+  "kind": "comment",
+  "position": 0,
+  "seen": {
+    "anchor": "present",
+    "branch": null,
+    "changeSetId": "01a2b3f9-4c6a-72ae-b988-970526cbb810",
+    "commit": "fd8bf4b8add71c743ecdecf68af5bd460d4b55fc",
+    "digest": "sha256:bc401a5587cf325ee339f354a11df6583be85eef81ae48c60fe666b49623c2d5",
+    "writeSequence": 5
+  },
+  "thread": "01a2b50b-fc40-70ea-8015-e5e49a84d3a4"
+}

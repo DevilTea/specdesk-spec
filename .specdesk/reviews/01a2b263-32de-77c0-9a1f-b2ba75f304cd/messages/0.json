@@ -1,0 +1,24 @@
+{
+  "author": {
+    "accountId": "01a27eac-384b-7620-ba28-e81a8ee38a95",
+    "agent": true,
+    "displayName": "DevilTea",
+    "tokenName": "homelab specdesk 試寫",
+    "via": "agent-token:01a28194-60cb-76ed-b254-23657d97f1f6"
+  },
+  "body": "RFC 沒有定：寫入操作時，結果的 changes 和操作的 params 能不能省略。\n\nD463 (1) 的結果形狀裡 changes 沒有問號，操作的 params 只列在欄位裡，沒有說選填。「寫入時省略的 changes 存成空的」只出現在〔實作〕段落。\n\n選項：\nA. 兩個都可以省略，省略就是空的，讀回時寫成空的清單。\nB. 兩個都一定要寫，沒有名詞時寫空的清單；省略時寫入拒絕。\n\n我會選 A：很多失敗的結果不改任何名詞，有些操作沒有參數，每次都寫空的清單沒有多說什麼。規格現在把 changes 列為每個結果都有的欄位，沒有寫能不能省略。",
+  "createdAt": "2026-12-26T12:46:15.262Z",
+  "format": 1,
+  "id": "01a2b263-32de-77c1-b0dd-7fff35ad2e32",
+  "kind": "comment",
+  "position": 0,
+  "seen": {
+    "anchor": "present",
+    "branch": null,
+    "changeSetId": "01a2b24d-c444-773a-8d4c-d4d2fb89d4dc",
+    "commit": "78b057731fd1b59201206d22c509f08b625d21df",
+    "digest": "sha256:2cb9213e046c2c298a5eb762aa20dc58b27be19685004a017b249e3d896ae7b7",
+    "writeSequence": 3
+  },
+  "thread": "01a2b263-32de-77c0-9a1f-b2ba75f304cd"
+}

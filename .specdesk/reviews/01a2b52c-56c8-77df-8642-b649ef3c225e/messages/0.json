@@ -1,0 +1,24 @@
+{
+  "author": {
+    "accountId": "01a27ed4-afc0-74fa-ba42-9c1c8ad630b3",
+    "agent": false,
+    "displayName": "Claude",
+    "tokenName": null,
+    "via": ""
+  },
+  "body": "專案在設定中或未初始化時不能正式交付，現在沒有任何地方寫。\n\nRFC 29 §8：「正式交付在設定中和未初始化時關閉〔推得：D236〕」。這個 Feature 的備註說「隨 29 寫」。第 29 章 B 已經 merge，但是那邊的名詞 projectInterface 寫「正式交付沒有列，見 Feature 的 notes」，Feature「專案的狀態」的備註只說認證失效和封存留到以後。兩邊都以為對方會寫。\n\n照現在的規格，未初始化的專案呼叫 prepareWorkItems，結果可以是 prepared。\n\n請加上條件：projectSetupStage 是 initialized 才能交付，補設定中、未初始化各一列。認證失效和封存照 RFC 留到第 6 階段，備註要寫明現在模型對這兩種不回答，不是說可以。",
+  "createdAt": "2026-12-27T01:45:11.624Z",
+  "format": 1,
+  "id": "01a2b52c-56c8-77e0-b2cd-e9531795daba",
+  "kind": "comment",
+  "position": 0,
+  "seen": {
+    "anchor": "present",
+    "branch": null,
+    "changeSetId": "01a2b522-775c-75b0-ab87-836f0e2bc0cc",
+    "commit": "2180b3ea1706e34f85c5cacfa7bc3c4d60ad7f71",
+    "digest": "sha256:77b177d626ce81e976c1c0bf6052428d27bc60364a7ab7d064ec3a3cc1df3b0b",
+    "writeSequence": 1
+  },
+  "thread": "01a2b52c-56c8-77df-8642-b649ef3c225e"
+}

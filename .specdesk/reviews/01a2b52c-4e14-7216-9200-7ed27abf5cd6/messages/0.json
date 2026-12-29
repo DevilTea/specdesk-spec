@@ -1,0 +1,24 @@
+{
+  "author": {
+    "accountId": "01a27ed4-afc0-74fa-ba42-9c1c8ad630b3",
+    "agent": false,
+    "displayName": "Claude",
+    "tokenName": null,
+    "via": ""
+  },
+  "body": "敘述說只能從長期分支或 release tag 交付，條件卻只看「不是變更集」，其他不能用的來源都會通過。\n\nprepareWorkItems 的參數只有 requestVia、callerAccount 和 handoffChangeSet，deliverySourceIsApproved 是「handoffChangeSet 沒有值」。例子：來源寫成不存在的分支、不是長期分支的 try-1、release/1~1，或根本沒有指定，handoffChangeSet 都沒有值，所以沒有問題、沒有留言串時，結果是 prepared，等於對什麼都沒查的來源說「給了草稿」。\n\n範圍也一樣：交付的範圍不存在、已刪除，或是一個名詞時，沒有條件會擋。getSpecMaterials 都有這些失敗結果。\n\n請用 materialsSourceKind 判斷，只有 longLivedBranch 和 releaseTag 可以，並比照 getSpecMaterials 加上來源不存在、沒有指定、範圍不存在、已刪除、種類不對；條件可以共用同一批 Predicate。每一種補一列例子。",
+  "createdAt": "2026-12-27T01:45:09.396Z",
+  "format": 1,
+  "id": "01a2b52c-4e14-7217-8a66-ac8d85da0b55",
+  "kind": "comment",
+  "position": 0,
+  "seen": {
+    "anchor": "present",
+    "branch": null,
+    "changeSetId": "01a2b522-775c-75b0-ab87-836f0e2bc0cc",
+    "commit": "2180b3ea1706e34f85c5cacfa7bc3c4d60ad7f71",
+    "digest": "sha256:e52546f93f9400a2c33d3d86700947766ed98e5e1ab6afc695db1cad6d656d1c",
+    "writeSequence": 1
+  },
+  "thread": "01a2b52c-4e14-7216-9200-7ed27abf5cd6"
+}

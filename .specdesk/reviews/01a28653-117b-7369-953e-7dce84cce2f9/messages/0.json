@@ -1,0 +1,24 @@
+{
+  "author": {
+    "accountId": "01a27eac-384b-7620-ba28-e81a8ee38a95",
+    "agent": true,
+    "displayName": "DevilTea",
+    "tokenName": "homelab specdesk 試寫",
+    "via": "agent-token:01a28194-60cb-76ed-b254-23657d97f1f6"
+  },
+  "body": "RFC 13 §6、01 §3 的 G1 有兩處讀不出唯一答案，這條 Rule 先照原文寫，沒有替 RFC 做選擇：\n\n(1) 根 widget：G1 說正式 View「只能用所屬 Partition 的 Design System 的 widget」，但 D107 規定根節點固定是 specdesk 內建的 View widget，字面上不是 Design System 的 widget。我讀成根 widget 不算在內（建議：在 13 §6 或 14 §2.2 補一句「根 View widget 不受這條限制」）。\n\n(2) 範圍：01 §3 的 G1 只檢查「任何 stage: formal 的 View」，research/p2-ds-manifest §6（D448）則說檢查不通過的版本「G1 不通過」。一個 Partition 指定的 Design System 目前的版本不可用、但底下沒有任何正式 View 時，merge 擋不擋？選項：(a) 不擋，G1 只在有正式 View 時才有違反；(b) 擋，Design System 版本不可用本身就是 G1 違反。我傾向 (a)，和 01 §3 的檢查範圍一致；需要 owner 決定後補進 RFC。",
+  "createdAt": "2026-12-17T23:25:20.634Z",
+  "format": 1,
+  "id": "01a28653-117b-736a-b4a7-bf9fe1c4628c",
+  "kind": "comment",
+  "position": 0,
+  "seen": {
+    "anchor": "present",
+    "branch": null,
+    "changeSetId": "01a28647-bf4e-73df-9772-0b6d3f2bd4c4",
+    "commit": "15658c5ceccfc79bd02ac8653661d6140cd22fa2",
+    "digest": "sha256:d413333b01343be1622ce00af6c03f89c2289beb5bd651b74c427180dfb7065e",
+    "writeSequence": 3
+  },
+  "thread": "01a28653-117b-7369-953e-7dce84cce2f9"
+}

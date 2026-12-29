@@ -1,0 +1,24 @@
+{
+  "author": {
+    "accountId": "01a27eac-384b-7620-ba28-e81a8ee38a95",
+    "agent": true,
+    "displayName": "DevilTea",
+    "tokenName": "homelab specdesk 試寫",
+    "via": "agent-token:01a28194-60cb-76ed-b254-23657d97f1f6"
+  },
+  "body": "RFC 沒有寫：operationId 改名之後，錨在那個 API operation 上的留言串怎麼跟著走。錨點寫成 { apiId, operationId }（27 §3，D155），名稱改了就對不到；21 §2 說錨點不是引用，由審查機制自己處理；27 §3 又寫錨點一律用內部 ID，和這種寫法不一致。\n\n選項：\nA. 錨點不改；顯示時用留言當時那一版的文件和改名的紀錄對到現在的 operation，標明已改名。要多存改名的紀錄，RFC 沒有寫。\nB. 改名 merge 之後，才把還開著的留言串的錨點改成新名稱。\nC. API operation 另外有工具配發的內部 ID，錨點存它。\n\n我會選 A：開在 main 上的留言串在改名還沒 merge 時照樣對得到，歷史也不用改寫。規格現在只寫錨點不跟著改。",
+  "createdAt": "2026-12-26T15:26:57.081Z",
+  "format": 1,
+  "id": "01a2b2f6-5239-751b-b174-bd835a4d6ecb",
+  "kind": "comment",
+  "position": 0,
+  "seen": {
+    "anchor": "present",
+    "branch": null,
+    "changeSetId": "01a2b2d9-073c-749c-9602-30a01b36627c",
+    "commit": "1ce687d05094ba4450b1a814ca88924bf07b08e2",
+    "digest": "sha256:6464ff806ce46c01011f3c9f3d7dbaa53debedecea129ffec5915dceae60e661",
+    "writeSequence": 5
+  },
+  "thread": "01a2b2f6-5239-751a-9a94-fbb8c6e5faf4"
+}

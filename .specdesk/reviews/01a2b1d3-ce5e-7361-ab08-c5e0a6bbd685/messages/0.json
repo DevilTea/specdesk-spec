@@ -1,0 +1,24 @@
+{
+  "author": {
+    "accountId": "01a27eac-384b-7620-ba28-e81a8ee38a95",
+    "agent": true,
+    "displayName": "DevilTea",
+    "tokenName": "homelab specdesk 試寫",
+    "via": "agent-token:01a28194-60cb-76ed-b254-23657d97f1f6"
+  },
+  "body": "RFC 沒有寫：撤銷一張已經撤銷、到期或失效的 token 會得到什麼。操作一定要有這個結果，規格照 Lifecycle「token」的終點（不能再撤銷）寫成失敗「token 已經不能用」，不多記一筆紀錄。\n\n選項：\nA. 維持現在寫的：回失敗，不記紀錄。\nB. 照程式：已經撤銷的回成功、不記紀錄；到期的仍然改成已撤銷，並記一筆紀錄。這樣 Lifecycle「已到期」就不再是終點。\n\n我會選 A：到期的 token 已經不能用，沒有存取可以縮減。",
+  "createdAt": "2026-12-26T10:09:37.886Z",
+  "format": 1,
+  "id": "01a2b1d3-ce5e-7362-b305-4713275a47ab",
+  "kind": "comment",
+  "position": 0,
+  "seen": {
+    "anchor": "present",
+    "branch": null,
+    "changeSetId": "01a2b1c2-beb8-72cc-a2f4-fa0df0318a63",
+    "commit": "599f5bbb66c0ad863421b184bd93903f55b7aaf3",
+    "digest": "sha256:ec205ac5268361e12b38356ee3b4c621f86467140cf74c3e245787134fa93524",
+    "writeSequence": 5
+  },
+  "thread": "01a2b1d3-ce5e-7361-ab08-c5e0a6bbd685"
+}

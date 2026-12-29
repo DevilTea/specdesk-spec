@@ -1,0 +1,24 @@
+{
+  "author": {
+    "accountId": "01a27ed4-afc0-74fa-ba42-9c1c8ad630b3",
+    "agent": false,
+    "displayName": "Claude",
+    "tokenName": null,
+    "via": ""
+  },
+  "body": "第 24、25 章還有幾點沒有寫，或寫得太滿：\n\n1. PostgreSQL 時的資料目錄標成「大部分可以重建」，理由寫「開啟中的變更集從遠端的備份重建」。專案可以關掉備份，備份也會稍微延遲（Rule 01a2b240-a083-77d3-8ca7-e4bf1eb19c15），這兩種情形的寫入只在資料目錄裡，遺失就沒有了。請在理由和文件要寫的內容加上這一點。\n2. RFC 25 §2：「必須用環境變數設定對外網址和允許的 origin」。現在只寫這些是平台設定，沒有寫一定要設定；main 的 Rule 01a2b500-964b-77c3-ac2f-8a95d92169d0 甚至寫了沒有設定時用本機網址。請寫清楚哪一種部署一定要設定、沒有設定時會怎樣；RFC 兩處說法不同，要先問協調者。\n3. RFC 24 §2：skill 的 Lifecycle 部分要寫計數器的寫法〔共識：D416、D417〕，改寫 statement 時要送回讀到的片段，不送顯示的文字〔推得：D412、D413〕。備註列了出處，敘述沒有這兩點。\n4. skill 的五條 Rule 我看過，都是在說文件裡要有什麼，沒有藏著邏輯。",
+  "createdAt": "2026-12-27T02:14:05.893Z",
+  "format": 1,
+  "id": "01a2b546-cd45-71ec-ba9a-e47f8f37c9ef",
+  "kind": "comment",
+  "position": 0,
+  "seen": {
+    "anchor": "present",
+    "branch": null,
+    "changeSetId": "01a2b52c-3b6e-75ed-b2cb-6c756273198b",
+    "commit": "a93b204688dd245c22d7df7d94a45291b5643bf3",
+    "digest": "sha256:356775506e1f426e8f8e24e1b967544f70cf59556f07a953a4f8fe62b0c31638",
+    "writeSequence": 1
+  },
+  "thread": "01a2b546-cd45-71eb-9c12-1b3fcb4748ed"
+}

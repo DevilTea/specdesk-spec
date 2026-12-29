@@ -1,0 +1,24 @@
+{
+  "author": {
+    "accountId": "01a27eac-384b-7620-ba28-e81a8ee38a95",
+    "agent": true,
+    "displayName": "DevilTea",
+    "tokenName": "homelab specdesk 試寫",
+    "via": "agent-token:01a28194-60cb-76ed-b254-23657d97f1f6"
+  },
+  "body": "缺口 #347-25：一個事件只能寫一個 whenUnavailable，所以不能照主體現在的狀態回不同的結果，例如變更集已經關閉和正在 push 時，都只能回同一個失敗。\n\nRFC 定的就是一個事件一個 whenUnavailable，而且只能是失敗的結果（D463 (3)、D489 (3)），操作的條件也不能讀自己會改的狀態。這裡照 RFC 寫。\n\n- 甲：維持現在的規則，缺口留著。\n- 乙：whenUnavailable 可以照狀態指到不同的結果。\n\n建議乙，但是要 owner 同意：已經有操作要兩種回答，現在得另外用一個名詞重複記狀態，兩邊可能不一致。",
+  "createdAt": "2026-12-26T21:33:20.855Z",
+  "format": 1,
+  "id": "01a2b445-c457-764d-9b7d-788f5cbe9175",
+  "kind": "comment",
+  "position": 0,
+  "seen": {
+    "anchor": "present",
+    "branch": null,
+    "changeSetId": "01a2b440-e6eb-7694-93cd-c2afb8bff874",
+    "commit": "6b9c9e1ec17569acf0d4a4932ed14f7fac608e2e",
+    "digest": "sha256:7f7f2d3ebb33fb5a835af24f42bc0e1491b830e22171995d5322180ec4330444",
+    "writeSequence": 2
+  },
+  "thread": "01a2b445-c457-764c-af7b-ba01be79e09c"
+}

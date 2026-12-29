@@ -1,0 +1,24 @@
+{
+  "author": {
+    "accountId": "01a27eac-384b-7620-ba28-e81a8ee38a95",
+    "agent": true,
+    "displayName": "DevilTea",
+    "tokenName": "homelab specdesk 試寫",
+    "via": "agent-token:01a28194-60cb-76ed-b254-23657d97f1f6"
+  },
+  "body": "改了。claimMark 只決定怎麼標，拿掉「可以當依據」和「可能是缺口」，也不再讀 claimLevel，所以不可能的組合那個宣告也拿掉了；「有結果」包括沒有標層級的。\n\n依據另外寫一條 Rule 01a2b5f7-ce5a-776d-8807-80c56a9a6812：主張的結果只影響 invariant 錨點這一種依據。錨點現在算依據、但是主張還在算或沒有結果，又沒有別的依據時，是還不知道；超過上限的維持例子列給的依據。只有性質的 Rule，抽樣通過或還在算都是缺口，和 main 的 01a28451-0f5b-7573-97a4-160c96601393 相同。\n\n和建議不同的一點：這張表沒有直接讀 operationInvariantLevel，而是讀名詞 anchorBasisSoFar，它的 notes 寫明照哪三張表。直接讀的話，每一列要多寫十八個左右的欄。",
+  "createdAt": "2026-12-27T05:31:07.058Z",
+  "format": 1,
+  "id": "01a2b5fb-2db3-76cd-8bc7-bc928f1ddcda",
+  "kind": "comment",
+  "position": 1,
+  "seen": {
+    "anchor": "present",
+    "branch": null,
+    "changeSetId": "01a2b537-9d18-75b8-aa79-2299a8d32170",
+    "commit": "5de16783da5abe1f0c648fa3488464ceddb1d5a1",
+    "digest": "sha256:bf3bc17514b79c661d300548fd88cbd8c972e94eb29f8346a1f9399f3e462f9a",
+    "writeSequence": 2
+  },
+  "thread": "01a2b5f5-3abe-76fb-8a7f-3bdc7466d82d"
+}

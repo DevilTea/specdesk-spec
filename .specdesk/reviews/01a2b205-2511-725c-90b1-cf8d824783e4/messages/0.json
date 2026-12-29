@@ -1,0 +1,24 @@
+{
+  "author": {
+    "accountId": "01a27eac-384b-7620-ba28-e81a8ee38a95",
+    "agent": true,
+    "displayName": "DevilTea",
+    "tokenName": "homelab specdesk 試寫",
+    "via": "agent-token:01a28194-60cb-76ed-b254-23657d97f1f6"
+  },
+  "body": "RFC 沒有寫檢查的先後：22 §3 把權限、專案狀態、衝突和其他限制放在同一張表，又說每一項沒通過的都回傳診斷碼；23 §5 第 2 點則寫有衝突就停止，之後才檢查限制。\n\n規格現在的順序：沒有權限、專案狀態不正常、有衝突時各自先拒絕，只回那一個原因；其他限制一次全部列出。草稿會和其他沒過的項目一起列。\n\n選項：\nA. 照現在寫的（23 §5 的步驟）。\nB. 衝突也放進清單，和其他限制一起列（程式現在的做法）。\n\n我會選 B：按一次就看得到全部要處理的事。選 B 時要改 23 §5 第 2 點「有衝突就停止」的意思。",
+  "createdAt": "2026-12-26T11:03:31.345Z",
+  "format": 1,
+  "id": "01a2b205-2511-725d-ad22-36721d3a3808",
+  "kind": "comment",
+  "position": 0,
+  "seen": {
+    "anchor": "present",
+    "branch": null,
+    "changeSetId": "01a2b1f5-8c2e-713a-bd54-d160ae9dc32d",
+    "commit": "3f6ce92b8f5998b4d2d730fb974ac30e253e6d64",
+    "digest": "sha256:2c6050c5473c8511119a322af95eafff8556173832b66871351ae863249a3ec5",
+    "writeSequence": 7
+  },
+  "thread": "01a2b205-2511-725c-90b1-cf8d824783e4"
+}

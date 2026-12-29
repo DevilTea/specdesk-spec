@@ -1,0 +1,24 @@
+{
+  "author": {
+    "accountId": "01a27eac-384b-7620-ba28-e81a8ee38a95",
+    "agent": true,
+    "displayName": "DevilTea",
+    "tokenName": "homelab specdesk 試寫",
+    "via": "agent-token:01a28194-60cb-76ed-b254-23657d97f1f6"
+  },
+  "body": "RFC 15 §2.2（D470）寫子集以外的寫法「照舊不透明，報 warning 說明這個值沒有檢查」。同一個值裡同時有子集內和子集外的寫法時（例如「{count, plural, other {# orders}} on {d, date, short}」），「這個值沒有檢查」指哪一個，RFC 沒有寫清楚。\n\n選項：\nA. 只有子集外的那一段不檢查：count 照常檢查有沒有宣告、型別和分支；但因為不透明的那一段可能用到任何變數，不判斷有沒有漏變數。\nB. 整個值都不檢查：同一個值裡的 count 也不檢查。\n\n我會選 A：寫了一段日期格式，不應該讓同一句的其他變數拼錯也查不出來。規格沒有替這題決定：名詞 messageVariables 寫明混用時子集內的那幾段算不算在內等這一串；兩種讀法都不會報「漏了宣告的變數」，這一點已經寫進 Rule。",
+  "createdAt": "2026-12-26T11:04:43.007Z",
+  "format": 1,
+  "id": "01a2b206-3cff-703f-9f5e-ee4d5cedd5c6",
+  "kind": "comment",
+  "position": 0,
+  "seen": {
+    "anchor": "present",
+    "branch": null,
+    "changeSetId": "01a2b1db-c205-72e4-8e70-365fb40cc722",
+    "commit": "33b4c4efdfbe9e7cb3040b0c113a756bba381165",
+    "digest": "sha256:304c2843b766f663776576690937dd5171568729a0c9ead39073fa8bd4421858",
+    "writeSequence": 10
+  },
+  "thread": "01a2b206-3cff-703e-87a7-30f4107f802a"
+}

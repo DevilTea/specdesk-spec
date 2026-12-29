@@ -1,0 +1,24 @@
+{
+  "author": {
+    "accountId": "01a27eac-384b-7620-ba28-e81a8ee38a95",
+    "agent": true,
+    "displayName": "DevilTea",
+    "tokenName": "homelab specdesk 試寫",
+    "via": "agent-token:01a28194-60cb-76ed-b254-23657d97f1f6"
+  },
+  "body": "補一個同樣要決定的情況（來自討論串 01a2b1da-ac43-754c-8002-61b6821b15e2）：調整時把 token 改成限定職責，但沒有拿掉那個職責沒給的權限。例如沒有限定職責的 token 選了 test.write，改成只限定後端，後端沒有給 test.write。\n\n照選項 A，這次沒有加上任何權限，所以會成功，test.write 留在選定的權限裡，只是用不到；照選項 B 會被拒絕，要同時拿掉 test.write。我還是會選 A，理由相同：實際能用的權限每次請求都會和上限取交集。",
+  "createdAt": "2026-12-26T10:23:11.219Z",
+  "format": 1,
+  "id": "01a2b1e0-3773-7450-9238-fd71803e54c4",
+  "kind": "comment",
+  "position": 1,
+  "seen": {
+    "anchor": "present",
+    "branch": null,
+    "changeSetId": "01a2b1c2-beb8-72cc-a2f4-fa0df0318a63",
+    "commit": "2d19584c9edef230892e622d79bc73628d5540b7",
+    "digest": "sha256:d78f24f2f0d319123866ff3790cb5e040e0740e0785d5324631016faa8568631",
+    "writeSequence": 9
+  },
+  "thread": "01a2b1d3-cfcc-765e-9bef-7bfe916a6345"
+}
