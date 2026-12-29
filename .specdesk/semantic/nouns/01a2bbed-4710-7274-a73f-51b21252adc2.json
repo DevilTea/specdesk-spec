@@ -1,14 +1,36 @@
 {
   "definition": [
     {
-      "text": "這次請求是封存、解除封存、刪除專案，或替專案指派專案管理。"
+      "text": "送到一個專案的請求是要管理專案，還是要它的內容。"
     }
   ],
   "id": "01a2bbed-4710-7274-a73f-51b21252adc2",
-  "key": "requestManagesProject",
-  "notes": "出處：29 §2、§7（D117、D120）。",
-  "title": "是平台管理員管理專案的動作",
+  "key": "requestAbout",
+  "notes": "出處：29 §2、§7（D117、D120）。平台管理員本來就看得到有哪些專案，但是不會自動看到內容（29 §2）。token 和收件匣算內容，是照程式：不是成員時一樣回專案不存在。",
+  "title": "這次請求要專案的哪一部分",
   "type": {
-    "type": "boolean"
+    "type": "enum",
+    "values": [
+      {
+        "id": "01a2bf75-d721-72dc-9654-61a214ac9953",
+        "title": "封存、解除封存、刪除專案，或指派專案管理",
+        "value": "projectAction"
+      },
+      {
+        "id": "01a2bf75-d721-72dd-b99a-fc597629b1e5",
+        "title": "設定規格 repo 和認證，或改成員和職責",
+        "value": "projectSetup"
+      },
+      {
+        "id": "01a2bf75-d721-72de-8839-661cc0219fa9",
+        "title": "讀專案的基本資料、成員和職責的清單",
+        "value": "projectInfo"
+      },
+      {
+        "id": "01a2bf75-d721-72df-a894-0e3747f66e29",
+        "title": "專案的內容：規格、變更集、留言串、收件匣、token 和操作紀錄",
+        "value": "content"
+      }
+    ]
   }
 }
