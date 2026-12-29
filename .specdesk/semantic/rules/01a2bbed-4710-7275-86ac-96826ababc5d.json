@@ -235,7 +235,7 @@
     }
   },
   "id": "01a2bbed-4710-7275-86ac-96826ababc5d",
-  "notes": "出處：RFC 沒有寫，是owner 2026-12-26 的原則（specdesk#347），由協調者定；平台管理員的部分由 29 §2 推得：平台管理員管理專案，但是不會自動看到內容〔推得：D117〕。和程式相同（specdesk 5f24450）：project.not_found 的訊息寫「沒有這個專案，或你不是成員」，留言串是 review.not_found。誰看得到專案由 Predicate callerMayReadProject 判斷（Rule 01a2b312-1226-74d9-ac7a-03152087748b）；平台管理員讀內容也要先是成員（Rule 01a2b448-1ce7-7628-92bb-aa7cded4fd90）。管理專案的動作誰能做，在 Rule 01a2b448-1ce7-7622-ad23-04bac8130f31、01a2b50f-bf2c-75a1-92a2-d4e547386ecb、01a2b446-b42a-71af-933d-5559648c0def 和 01a2b2ce-ac9f-73d3-a99f-f63d2f48f8bd。平台管理員的 token 不帶平台的身分，所以和其他人一樣。這條適用所有專案裡的操作，各個操作不重複列這兩種結果；它們自己的「沒有權限」只說看得到專案的人。主機上的 CLI 不經過這一關，它能做什麼由各個操作寫。",
+  "notes": "出處：RFC 沒有寫，是owner 2026-12-26 的原則（specdesk#347），由協調者定；平台管理員的部分由 29 §2 推得：平台管理員管理專案，但是不會自動看到內容〔推得：D117〕。和程式相同（specdesk 5f24450）：project.not_found 的訊息寫「沒有這個專案，或你不是成員」，留言串是 review.not_found。只有刪除專案和指派專案管理不同：程式先看呼叫的人是不是平台管理員，不是就回答沒有權限（platform.admin_required），不管專案在不在，所以不會透露專案存在，只是回答和這條不一樣（記在 specdesk#347）。誰看得到專案由 Predicate callerMayReadProject 判斷（Rule 01a2b312-1226-74d9-ac7a-03152087748b）；平台管理員讀內容也要先是成員（Rule 01a2b448-1ce7-7628-92bb-aa7cded4fd90）。管理專案的動作誰能做，在 Rule 01a2b448-1ce7-7622-ad23-04bac8130f31、01a2b50f-bf2c-75a1-92a2-d4e547386ecb、01a2b446-b42a-71af-933d-5559648c0def 和 01a2b2ce-ac9f-73d3-a99f-f63d2f48f8bd。平台管理員的 token 不帶平台的身分，所以和其他人一樣。這條適用所有專案裡的操作，各個操作不重複列這兩種結果；它們自己的「沒有權限」只說看得到專案的人。主機上的 CLI 不經過這一關，它能做什麼由各個操作寫。",
   "parent": "01a2b2ce-ac9e-71c5-8334-8cf9e91d5170",
   "rank": "aB",
   "statement": [
