@@ -1,0 +1,62 @@
+{
+  "demonstrates": [
+    "01a2b3fb-ac9c-7613-a3ae-ff40c2e2eaf0"
+  ],
+  "given": [
+    {
+      "text": [
+        {
+          "text": "規格 repo 的 Workspace 資料夾以外有一份 README.md"
+        }
+      ]
+    },
+    {
+      "text": [
+        {
+          "text": "有人直接在 main 上把 README.md 改寫了一段"
+        }
+      ]
+    }
+  ],
+  "id": "01a2bf71-ce60-77b7-ae75-5e8d7cbf8acd",
+  "then": [
+    {
+      "text": [
+        {
+          "text": "validate 沒有提到 README.md"
+        }
+      ]
+    },
+    {
+      "text": [
+        {
+          "text": "merge 進 main 的修改都在 Workspace 資料夾裡"
+        }
+      ]
+    },
+    {
+      "text": [
+        {
+          "text": "main 上的 README.md 還是那個人改寫的版本"
+        }
+      ]
+    }
+  ],
+  "title": "規格 repo 裡的 README 由人維護",
+  "when": [
+    {
+      "text": [
+        {
+          "text": "Agent 在變更集裡改一條 Rule，執行 validate"
+        }
+      ]
+    },
+    {
+      "text": [
+        {
+          "text": "變更集通過核准後 merge"
+        }
+      ]
+    }
+  ]
+}

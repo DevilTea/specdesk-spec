@@ -1,6 +1,51 @@
 {
+  "expression": {
+    "formulas": {
+      "01a2bf71-d6a3-76c4-a778-e97e0d6ffc61": {
+        "expression": {
+          "as": "r",
+          "list": "01a2bf71-ce60-77bc-9f54-9d2f205e775e",
+          "of": {
+            "record": {
+              "01a2b434-e3b4-721c-b356-d9769dcee54d": {
+                "field": "01a2bf71-ce8b-7788-b35e-e6aa45c6fe31",
+                "of": "r"
+              },
+              "01a2b434-e3b4-721d-b984-046ae35a32ff": {
+                "field": "01a2bf71-ce8c-76a1-84e0-0d2d474cd37c",
+                "of": "r"
+              }
+            }
+          },
+          "op": "collect"
+        },
+        "key": "fragmentsKept",
+        "title": "寫回之後存下的片段",
+        "type": {
+          "noun": "01a2b434-e390-7266-bb22-b7347a33d5d0"
+        }
+      }
+    },
+    "predicates": {
+      "01a2bf71-d6a3-76c5-a340-1a08f2d06cb4": {
+        "key": "writingBackChangesNothing",
+        "predicate": {
+          "args": [
+            {
+              "formula": "01a2bf71-d6a3-76c4-a778-e97e0d6ffc61"
+            },
+            {
+              "noun": "01a2b434-e390-7266-bb22-b7347a33d5d0"
+            }
+          ],
+          "op": "eq"
+        },
+        "title": "寫回之後內容不變"
+      }
+    }
+  },
   "id": "01a2b411-ce6b-71c3-885d-3232bc36a79b",
-  "notes": "出處：21 §2「顯示」〔推得：D258、D324〕。大綱和搜尋只回傳顯示用的文字。只寫文字：讀和寫是兩次執行，比不出「前後相同」。〔缺口 #347-57｜只寫文字〕補好後：主張讀出來再原樣寫回，存下的片段和原本相同。",
+  "notes": "出處：21 §2「顯示」〔推得：D258、D324〕。大綱和搜尋只回傳顯示用的文字。寫回的時候留下什麼，由公式 fragmentsKept 檢查，和原本相不相同由 Predicate writingBackChangesNothing 檢查；例子裡送回的片段由例子列直接給。讀取時引用的片段另外附上目標的種類、key、顯示的文字和狀態，寫回時都忽略；例子只用顯示的文字代表。〔缺口 #347-57｜只檢查一部分〕補好後：主張讀出來再原樣寫回，存下的片段和原本相同。",
   "parent": "01a2b411-ce6b-71b0-91a3-236cf576a12e",
   "rank": "a6",
   "statement": [

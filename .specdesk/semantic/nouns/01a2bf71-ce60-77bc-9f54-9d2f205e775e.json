@@ -1,0 +1,41 @@
+{
+  "definition": [
+    {
+      "text": "Agent 讀到一段文字之後送回來的片段，照句子的順序；引用的片段帶著讀取時附上的欄位。"
+    }
+  ],
+  "id": "01a2bf71-ce60-77bc-9f54-9d2f205e775e",
+  "key": "returnedFragments",
+  "title": "送回的片段",
+  "type": {
+    "fields": [
+      {
+        "id": "01a2bf71-ce8b-7788-b35e-e6aa45c6fe31",
+        "key": "kind",
+        "title": "是哪一種",
+        "type": {
+          "noun": "01a2b411-ce6b-71b2-bd40-b852fdc7377d"
+        }
+      },
+      {
+        "id": "01a2bf71-ce8c-76a1-84e0-0d2d474cd37c",
+        "key": "content",
+        "title": "引用的 ID，或原文",
+        "type": {
+          "type": "text"
+        }
+      },
+      {
+        "id": "01a2bf71-ce8c-76a2-9866-0806f6671d90",
+        "key": "display",
+        "title": "只給人看的欄位：引用的地方顯示的文字；讀取時附上，沒有帶時沒有值",
+        "type": {
+          "optional": true,
+          "type": "text"
+        }
+      }
+    ],
+    "ordered": true,
+    "type": "list"
+  }
+}

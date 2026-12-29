@@ -1,6 +1,36 @@
 {
+  "expression": {
+    "predicates": {
+      "01a2bf71-d6a3-76c6-abf7-0e765c918831": {
+        "key": "featureTitleIsOneLine",
+        "predicate": {
+          "as": "c",
+          "holds": {
+            "args": [
+              {
+                "args": [
+                  {
+                    "formula": "01a2bbe9-3ece-73d1-bd77-31a23f0d3675"
+                  },
+                  {
+                    "field": "01a2bbe9-3339-714c-93a6-69d9ec2f2611",
+                    "of": "c"
+                  }
+                ],
+                "op": "contains"
+              }
+            ],
+            "op": "not"
+          },
+          "list": "01a2bbe9-32ef-7799-9c09-e1892c597426",
+          "op": "forall"
+        },
+        "title": "Feature 的 title 只有一行"
+      }
+    }
+  },
   "id": "01a28438-6612-7099-978b-16029ff97c03",
-  "notes": "出處：11 §2「沿用 spec-tool 的結構驗證」〔共識：D253〕：較長的說明放 summary，Gherkin 匯出的 Feature: 標頭因此一定是一行。換行字元的範圍和 Scenario 的 title 相同（Feature「Scenario 的步驟」）。",
+  "notes": "出處：11 §2「沿用 spec-tool 的結構驗證」〔共識：D253〕：較長的說明放 summary，Gherkin 匯出的 Feature: 標頭因此一定是一行。換行字元的範圍和 Scenario 的 title 相同（Feature「Scenario 的步驟」）。由 Predicate featureTitleIsOneLine 檢查；換行字元由 Rule 01a28439-d0c1-731b-983e-b2075e8e79b2 的公式 lineBreakCodePoints 列出。",
   "parent": "01a28413-c7dd-72a7-87d3-9c16e5e30d62",
   "rank": "aO",
   "statement": [
