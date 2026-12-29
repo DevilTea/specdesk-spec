@@ -1,6 +1,115 @@
 {
+  "expression": {
+    "formulas": {
+      "01a2bf70-019f-70ac-be94-7c7284ccc715": {
+        "expression": {
+          "as": "l",
+          "list": "01a2bf6f-f966-734f-a6d2-f1e63d8d206a",
+          "of": {
+            "record": {
+              "01a2bf70-01a4-7340-890b-2f4db1b43923": {
+                "field": "01a2bf6f-f9b3-75a5-a900-bc3fd4b90ebc",
+                "of": "l"
+              }
+            }
+          },
+          "op": "collect",
+          "where": {
+            "args": [
+              {
+                "args": [
+                  {
+                    "field": "01a2bf6f-f9b3-75ac-a5b4-9c14d535e521",
+                    "of": "l"
+                  },
+                  {
+                    "literal": {
+                      "type": "boolean",
+                      "value": false
+                    }
+                  }
+                ],
+                "op": "eq"
+              },
+              {
+                "args": [
+                  {
+                    "args": [
+                      {
+                        "field": "01a2bf6f-f9b3-75a7-9dfb-92588cc3d7c3",
+                        "of": "l"
+                      },
+                      {
+                        "literal": {
+                          "type": "enum",
+                          "value": "01a2bf6f-f9b3-75a8-8da4-af601f1413e8"
+                        }
+                      }
+                    ],
+                    "op": "eq"
+                  },
+                  {
+                    "args": [
+                      {
+                        "args": [
+                          {
+                            "field": "01a2bf6f-f9b3-75a6-9bf8-8781fd17fb44",
+                            "of": "l"
+                          },
+                          {
+                            "literal": {
+                              "type": "boolean",
+                              "value": false
+                            }
+                          }
+                        ],
+                        "op": "eq"
+                      },
+                      {
+                        "args": [
+                          {
+                            "field": "01a2bf6f-f9b3-75a7-9dfb-92588cc3d7c3",
+                            "of": "l"
+                          },
+                          {
+                            "literal": {
+                              "type": "enum",
+                              "value": "01a2bf6f-f9b3-75a9-ac68-1cc46ab884f9"
+                            }
+                          }
+                        ],
+                        "op": "eq"
+                      }
+                    ],
+                    "op": "all"
+                  }
+                ],
+                "op": "any"
+              }
+            ],
+            "op": "all"
+          }
+        },
+        "key": "definitionsCompared",
+        "title": "拿來比數值的定義",
+        "type": {
+          "fields": [
+            {
+              "id": "01a2bf70-01a4-7340-890b-2f4db1b43923",
+              "key": "definition",
+              "title": "定義",
+              "type": {
+                "type": "text"
+              }
+            }
+          ],
+          "type": "list"
+        }
+      }
+    }
+  },
   "id": "01a28455-6d6f-74ff-99bd-6f2e3f2c517d",
-  "notes": "出處：11 §6〔推得：D312、D368、D384、D413〕和 W-08 的實作細節〔推得：D413〕，比照 D384。",
+  "notes": "出處：11 §6〔推得：D312、D368、D384、D413〕和 W-08 的實作細節〔推得：D413〕，比照 D384。直接連到的那一個不算時，沿著它遞移的也不在名詞 linkedDefinitions 裡；遞移用到的不算時，只少那一個。assume 用到的也算，見 Rule 01a28455-6d6f-74fe-a47b-bc8bc157f58d。遞移用到哪些定義由例子直接給。",
   "parent": "01a28455-6d6f-74f8-9528-be5a6dd9dd8d",
   "rank": "a6",
   "statement": [

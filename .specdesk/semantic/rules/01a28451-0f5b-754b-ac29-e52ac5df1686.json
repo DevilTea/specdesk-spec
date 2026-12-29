@@ -1,11 +1,119 @@
 {
+  "expression": {
+    "properties": {
+      "01a2bf70-019f-7095-a1e4-6d7660adbdb9": {
+        "holds": {
+          "args": [
+            {
+              "args": [
+                {
+                  "args": [
+                    {
+                      "args": [
+                        {
+                          "args": [
+                            {
+                              "noun": "01a2bbc1-9081-7548-9cf4-5fb416a7a20e"
+                            },
+                            [
+                              {
+                                "literal": {
+                                  "type": "enum",
+                                  "value": "01a2bbc1-92c0-70cb-8966-528dbb35f1eb"
+                                }
+                              },
+                              {
+                                "literal": {
+                                  "type": "enum",
+                                  "value": "01a2bbc1-92c0-70cc-9bfb-0cb93570f8c0"
+                                }
+                              }
+                            ]
+                          ],
+                          "op": "in"
+                        },
+                        {
+                          "args": [
+                            {
+                              "noun": "01a2b62b-8bf6-71ae-be81-cdc869b2ac89"
+                            },
+                            {
+                              "literal": {
+                                "type": "boolean",
+                                "value": false
+                              }
+                            }
+                          ],
+                          "op": "eq"
+                        },
+                        {
+                          "args": [
+                            {
+                              "predicate": "01a2b62b-9ad1-7776-965c-351696e168ec"
+                            }
+                          ],
+                          "op": "not"
+                        }
+                      ],
+                      "op": "all"
+                    },
+                    {
+                      "args": [
+                        {
+                          "noun": "01a2bf6f-f966-7343-83f4-7233b789dc45"
+                        },
+                        {
+                          "literal": {
+                            "type": "integer",
+                            "value": "0"
+                          }
+                        }
+                      ],
+                      "op": "gt"
+                    },
+                    {
+                      "args": [
+                        {
+                          "args": [
+                            {
+                              "noun": "01a2b5fd-ebb2-70bd-be2a-313cd186a866"
+                            },
+                            {
+                              "literal": {
+                                "type": "enum",
+                                "value": "01a2b600-9980-7379-a811-db02aee1a685"
+                              }
+                            }
+                          ],
+                          "op": "eq"
+                        }
+                      ],
+                      "op": "not"
+                    }
+                  ],
+                  "op": "all"
+                }
+              ],
+              "op": "not"
+            },
+            {
+              "predicate": "01a2bf70-019f-7094-a879-8590489bcdd7"
+            }
+          ],
+          "op": "any"
+        },
+        "key": "otherFindingsDoNotMatter",
+        "title": "查完了、沒有缺口和矛盾，就是依據，其他結果都不影響"
+      }
+    }
+  },
   "id": "01a28451-0f5b-754b-ac29-e52ac5df1686",
-  "notes": "出處：11 §6〔推得：D264、D257〕。",
+  "notes": "出處：11 §6〔推得：D264、D257〕。重疊、到不了的規則和 guard 檢查的結果，都不是 Predicate tablePassesChecker 看的欄，所以改不到。",
   "parent": "01a28451-0f5b-7541-b28f-0f60a41fed0f",
   "rank": "a9",
   "statement": [
     {
-      "text": "判斷決策表通過檢查器時只看缺口和矛盾：重疊、到不了的規則和 guard 檢查的結果不影響。"
+      "text": "至少有一種可能的組合、檢查有做完、沒有缺口也沒有矛盾時，決策表就通過檢查器；重疊、到不了的規則和 guard 檢查的結果不影響。"
     }
   ]
 }

@@ -1,4 +1,113 @@
 {
+  "decisionTable": {
+    "hitPolicy": "unique",
+    "id": "01a2bf70-01dc-7467-ae3f-60ee1f14ce11",
+    "inputs": [
+      {
+        "id": "01a2bf70-01e0-730d-81ad-35f3dceafbf7",
+        "source": {
+          "noun": "01a28463-11fc-7063-8e4a-aa06e737a9b4"
+        }
+      },
+      {
+        "id": "01a2bf70-01e0-730e-92b1-9a0e0ce7b7fe",
+        "source": {
+          "noun": "01a2bf6f-f966-7344-b0ad-0e0173785ce4"
+        }
+      }
+    ],
+    "key": "anchorInCoverage",
+    "outputs": [
+      {
+        "id": "01a2bf70-01e0-730f-b1fc-575c905e7dcf",
+        "key": "mayBeBasis",
+        "title": "可能是驗證依據",
+        "type": {
+          "type": "boolean"
+        }
+      },
+      {
+        "id": "01a2bf70-01e0-7310-b12d-4c8425c8ccc2",
+        "key": "showsReachable",
+        "title": "顯示「事件可達」",
+        "type": {
+          "type": "boolean"
+        }
+      }
+    ],
+    "rules": [
+      {
+        "id": "01a2bf70-01e0-7311-8106-39523efdd94b",
+        "key": "basis",
+        "then": {
+          "01a2bf70-01e0-730f-b1fc-575c905e7dcf": true,
+          "01a2bf70-01e0-7310-b12d-4c8425c8ccc2": false
+        },
+        "when": {
+          "01a2bf70-01e0-730d-81ad-35f3dceafbf7": [
+            "01a28463-11ff-7493-9787-626677ca8376",
+            "01a2b2ed-f5c1-771b-861b-656eb26d32ff"
+          ]
+        },
+        "why": [
+          {
+            "text": "算不算還要看各自的條件。"
+          }
+        ]
+      },
+      {
+        "id": "01a2bf70-01e1-74e5-b545-cc229638a0c3",
+        "key": "permission",
+        "then": {
+          "01a2bf70-01e0-730f-b1fc-575c905e7dcf": false,
+          "01a2bf70-01e0-7310-b12d-4c8425c8ccc2": true
+        },
+        "when": {
+          "01a2bf70-01e0-730d-81ad-35f3dceafbf7": "01a28463-11ff-7492-9ecf-0516eb7f9e6d",
+          "01a2bf70-01e0-730e-92b1-9a0e0ce7b7fe": true
+        },
+        "why": [
+          {
+            "text": "事件走得到，不代表權限檢查過。"
+          }
+        ]
+      },
+      {
+        "id": "01a2bf70-01e1-74e6-b82b-55f5e4f2371b",
+        "key": "permissionNot",
+        "then": {
+          "01a2bf70-01e0-730f-b1fc-575c905e7dcf": false,
+          "01a2bf70-01e0-7310-b12d-4c8425c8ccc2": false
+        },
+        "when": {
+          "01a2bf70-01e0-730d-81ad-35f3dceafbf7": "01a28463-11ff-7492-9ecf-0516eb7f9e6d",
+          "01a2bf70-01e0-730e-92b1-9a0e0ce7b7fe": false
+        }
+      },
+      {
+        "id": "01a2bf70-01e1-74e7-a243-07cf2c3ed8ee",
+        "key": "other",
+        "then": {
+          "01a2bf70-01e0-730f-b1fc-575c905e7dcf": false,
+          "01a2bf70-01e0-7310-b12d-4c8425c8ccc2": false
+        },
+        "when": {
+          "01a2bf70-01e0-730d-81ad-35f3dceafbf7": [
+            "01a28463-11ff-7490-a6b5-4a0b09b37436",
+            "01a28463-11ff-7491-94f9-2541c6be87ea",
+            "01a2b2ed-f5c1-7719-9fbd-61612fd32192",
+            "01a2b2ed-f5c1-771a-88f0-30cca10aebd2"
+          ]
+        },
+        "why": [
+          {
+            "text": "11 §6 的表沒有列這幾種。"
+          }
+        ]
+      }
+    ],
+    "title": "錨點在覆蓋裡算什麼"
+  },
   "id": "01a28451-0f5b-754e-864d-1d97b70d0dbc",
   "notes": "出處：11 §6〔共識：D264〕：permission Rule 不再算「衍生」覆蓋。追溯矩陣的 Lifecycle 欄照樣標「事件可達」（11 §6「追溯矩陣的欄位」〔共識：D264〕）。",
   "parent": "01a28451-0f5b-7541-b28f-0f60a41fed0f",

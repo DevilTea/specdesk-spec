@@ -1,6 +1,84 @@
 {
+  "expression": {
+    "properties": {
+      "01a2bf70-019f-7088-b249-9eb0d6120454": {
+        "holds": {
+          "args": [
+            {
+              "formula": "01a2bf70-019f-7087-aca2-53ad554d7e16"
+            },
+            [
+              {
+                "literal": {
+                  "type": "enum",
+                  "value": "01a2bf6f-f9b2-74ee-8751-95b3eeef6a98"
+                }
+              },
+              {
+                "literal": {
+                  "type": "enum",
+                  "value": "01a2bf6f-f9b2-74f0-8607-a4c27500d5f2"
+                }
+              },
+              {
+                "literal": {
+                  "type": "enum",
+                  "value": "01a2bf6f-f9b2-74f1-98d0-dea08aa30cd1"
+                }
+              }
+            ]
+          ],
+          "op": "in"
+        },
+        "key": "highestIsSampled",
+        "title": "最高到抽樣通過"
+      },
+      "01a2bf70-019f-7089-8a41-c84ae9091892": {
+        "holds": {
+          "args": [
+            {
+              "args": [
+                {
+                  "args": [
+                    {
+                      "noun": "01a2bf6f-f966-733f-ab53-41338fd409a8"
+                    },
+                    {
+                      "literal": {
+                        "type": "boolean",
+                        "value": false
+                      }
+                    }
+                  ],
+                  "op": "eq"
+                }
+              ],
+              "op": "not"
+            },
+            {
+              "args": [
+                {
+                  "formula": "01a2bf70-019f-7087-aca2-53ad554d7e16"
+                },
+                {
+                  "literal": {
+                    "type": "enum",
+                    "value": "01a2bf6f-f9b2-74f0-8607-a4c27500d5f2"
+                  }
+                }
+              ],
+              "op": "eq"
+            }
+          ],
+          "op": "any"
+        },
+        "key": "noAssumeNoSampling",
+        "title": "沒有寫 assume 時，層級就是例子求值一致"
+      }
+    }
+  },
   "id": "01a28452-bea0-74fa-818a-7a08d08163c8",
-  "notes": "出處：11 §6「抽樣和 assume」〔共識：D368〕：模型不含資料（D263），隨機的輸入不代表「在這個狀態下的資料」。 錨在操作上的 invariant 不收 assume，前提是得到那個結果，照樣在模型上檢查〔共識：D464 (2)、D491 (1)、D495 (1)〕，見 Feature「操作之後 invariant 成不成立」。",
+  "notes": "出處：11 §6「抽樣和 assume」〔共識：D368〕：模型不含資料（D263），隨機的輸入不代表「在這個狀態下的資料」。 錨在操作上的 invariant 不收 assume，前提是得到那個結果，照樣在模型上檢查〔共識：D464 (2)、D491 (1)、D495 (1)〕，見 Feature「操作之後 invariant 成不成立」。性質只有抽樣，沒有證明，因為清單的長度沒有上限。",
   "parent": "01a28452-bea0-74e9-ba56-2098d453a8cf",
   "rank": "aG",
   "statement": [

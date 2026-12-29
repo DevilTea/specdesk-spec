@@ -1,0 +1,120 @@
+{
+  "demonstrates": [
+    "01a28452-bea0-74fe-813c-133c02b84085"
+  ],
+  "examples": {
+    "expects": [
+      {
+        "id": "01a2bf70-07e3-7605-adf9-e6d6a3d9b666",
+        "source": {
+          "predicate": "01a2bf70-01a0-76e6-a44b-642bbb49230d"
+        }
+      }
+    ],
+    "inputs": [
+      {
+        "id": "01a2bf70-07e3-7604-91ca-272a5c118afd",
+        "source": {
+          "noun": "01a2bf6f-f966-7355-9e31-174d4d39fef9"
+        }
+      }
+    ],
+    "rows": [
+      {
+        "expect": {
+          "01a2bf70-07e3-7605-adf9-e6d6a3d9b666": true
+        },
+        "id": "01a2bf70-07e3-7606-94d5-fe51b3e5879f",
+        "source": "requirement",
+        "title": "都存在",
+        "values": {
+          "01a2bf70-07e3-7604-91ca-272a5c118afd": [
+            {
+              "01a2bf6f-f9b8-7642-a4f9-248d6fde44c0": "orderTotal",
+              "01a2bf6f-f9b8-7643-a1bc-b3c3aa787065": "01a2bf6f-f9b8-7644-97ea-4dd9fa8a8d50"
+            },
+            {
+              "01a2bf6f-f9b8-7642-a4f9-248d6fde44c0": "isMember",
+              "01a2bf6f-f9b8-7643-a1bc-b3c3aa787065": "01a2bf6f-f9b8-7644-97ea-4dd9fa8a8d50"
+            }
+          ]
+        }
+      },
+      {
+        "expect": {
+          "01a2bf70-07e3-7605-adf9-e6d6a3d9b666": false
+        },
+        "id": "01a2bf70-07e3-7607-9e23-322d1bc239ec",
+        "source": "requirement",
+        "title": "其中一個不存在",
+        "values": {
+          "01a2bf70-07e3-7604-91ca-272a5c118afd": [
+            {
+              "01a2bf6f-f9b8-7642-a4f9-248d6fde44c0": "orderTotal",
+              "01a2bf6f-f9b8-7643-a1bc-b3c3aa787065": "01a2bf6f-f9b8-7644-97ea-4dd9fa8a8d50"
+            },
+            {
+              "01a2bf6f-f9b8-7642-a4f9-248d6fde44c0": "isMember",
+              "01a2bf6f-f9b8-7643-a1bc-b3c3aa787065": "01a2bf6f-f9b8-7646-941d-7b68896a47bc"
+            }
+          ]
+        }
+      },
+      {
+        "expect": {
+          "01a2bf70-07e3-7605-adf9-e6d6a3d9b666": true
+        },
+        "id": "01a2bf70-07e3-7608-9be5-3c54172b75ff",
+        "source": "derived",
+        "title": "已軟刪除，還找得到",
+        "values": {
+          "01a2bf70-07e3-7604-91ca-272a5c118afd": [
+            {
+              "01a2bf6f-f9b8-7642-a4f9-248d6fde44c0": "orderTotal",
+              "01a2bf6f-f9b8-7643-a1bc-b3c3aa787065": "01a2bf6f-f9b8-7645-b884-0a2d0cf45b99"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "given": [
+    {
+      "text": [
+        {
+          "text": "一個錨點的 assume 引用 "
+        },
+        {
+          "value": "01a2bf70-07e3-7604-91ca-272a5c118afd"
+        }
+      ]
+    }
+  ],
+  "id": "01a2bf6f-f966-7368-bd14-eae51fa8df3f",
+  "notes": "期望值出自 11 §6（D110、D250、D324、D368）。",
+  "then": [
+    {
+      "text": [
+        {
+          "text": "引用的目標都存在："
+        },
+        {
+          "value": "01a2bf70-07e3-7605-adf9-e6d6a3d9b666"
+        },
+        {
+          "text": "；不成立時報 error，擋 merge"
+        }
+      ]
+    }
+  ],
+  "title": "assume 引用的目標不見了",
+  "when": [
+    {
+      "text": [
+        {
+          "text": "執行 validate"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,119 @@
+{
+  "demonstrates": [
+    "01a28455-6d6f-7506-b5f6-f65062fa067e"
+  ],
+  "examples": {
+    "expects": [
+      {
+        "id": "01a2bf70-07e3-75f4-9f2a-74d4a3baef0d",
+        "source": {
+          "formula": "01a2bf70-01a0-76e2-b23c-a4445ac6fc0b"
+        }
+      }
+    ],
+    "inputs": [
+      {
+        "id": "01a2bf70-07e3-75f3-97d2-d77993d08ef4",
+        "source": {
+          "noun": "01a2bf6f-f966-7352-bbac-a1bfb1c8710e"
+        }
+      }
+    ],
+    "rows": [
+      {
+        "expect": {
+          "01a2bf70-07e3-75f4-9f2a-74d4a3baef0d": [
+            {
+              "01a2bf70-01a4-7341-8c97-ccf841aa63bd": "滿 1000 免運"
+            }
+          ]
+        },
+        "id": "01a2bf70-07e3-75f5-b70c-222a6ace9ea1",
+        "source": "requirement",
+        "title": "只列 Rule 的 statement",
+        "values": {
+          "01a2bf70-07e3-75f3-97d2-d77993d08ef4": [
+            {
+              "01a2bf6f-f9b4-713c-9237-8f0de2093058": "滿 1000 免運",
+              "01a2bf6f-f9b4-713d-930c-ae1239e20135": "01a2bf6f-f9b4-713e-8a3f-f2994a8d72b2",
+              "01a2bf6f-f9b4-7141-8401-ea49bde336ee": false,
+              "01a2bf6f-f9b4-7142-bedd-0bb5f6dca65b": false
+            },
+            {
+              "01a2bf6f-f9b4-713c-9237-8f0de2093058": "最多 99 件",
+              "01a2bf6f-f9b4-713d-930c-ae1239e20135": "01a2bf6f-f9b4-713f-83bf-dac46dcec904",
+              "01a2bf6f-f9b4-7141-8401-ea49bde336ee": false,
+              "01a2bf6f-f9b4-7142-bedd-0bb5f6dca65b": false
+            },
+            {
+              "01a2bf6f-f9b4-713c-9237-8f0de2093058": "加入 3 件",
+              "01a2bf6f-f9b4-713d-930c-ae1239e20135": "01a2bf6f-f9b4-7140-afa5-52a9a213865d",
+              "01a2bf6f-f9b4-7141-8401-ea49bde336ee": false,
+              "01a2bf6f-f9b4-7142-bedd-0bb5f6dca65b": false
+            }
+          ]
+        }
+      },
+      {
+        "expect": {
+          "01a2bf70-07e3-75f4-9f2a-74d4a3baef0d": []
+        },
+        "id": "01a2bf70-07e3-75f6-9a62-73e8155974c8",
+        "source": "requirement",
+        "title": "已刪除的，和標了不需要正規化的不列",
+        "values": {
+          "01a2bf70-07e3-75f3-97d2-d77993d08ef4": [
+            {
+              "01a2bf6f-f9b4-713c-9237-8f0de2093058": "舊的 5 天",
+              "01a2bf6f-f9b4-713d-930c-ae1239e20135": "01a2bf6f-f9b4-713e-8a3f-f2994a8d72b2",
+              "01a2bf6f-f9b4-7141-8401-ea49bde336ee": true,
+              "01a2bf6f-f9b4-7142-bedd-0bb5f6dca65b": false
+            },
+            {
+              "01a2bf6f-f9b4-713c-9237-8f0de2093058": "約 2 秒",
+              "01a2bf6f-f9b4-713d-930c-ae1239e20135": "01a2bf6f-f9b4-713e-8a3f-f2994a8d72b2",
+              "01a2bf6f-f9b4-7141-8401-ea49bde336ee": false,
+              "01a2bf6f-f9b4-7142-bedd-0bb5f6dca65b": true
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "given": [
+    {
+      "text": [
+        {
+          "text": "帶有沒標示的數字的文字有 "
+        },
+        {
+          "value": "01a2bf70-07e3-75f3-97d2-d77993d08ef4"
+        }
+      ]
+    }
+  ],
+  "id": "01a2bf6f-f966-7365-9413-2b0713f2ec13",
+  "notes": "期望值出自 11 §6（D402、D413）。",
+  "then": [
+    {
+      "text": [
+        {
+          "text": "列出來的是 "
+        },
+        {
+          "value": "01a2bf70-07e3-75f4-9f2a-74d4a3baef0d"
+        }
+      ]
+    }
+  ],
+  "title": "哪些文字列出沒有標示的數字",
+  "when": [
+    {
+      "text": [
+        {
+          "text": "執行 validate"
+        }
+      ]
+    }
+  ]
+}

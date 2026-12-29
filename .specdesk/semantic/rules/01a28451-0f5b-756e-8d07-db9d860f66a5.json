@@ -1,6 +1,132 @@
 {
+  "expression": {
+    "formulas": {
+      "01a2bf70-019f-70a5-b668-e8da2938aa81": {
+        "expression": {
+          "as": "r",
+          "list": "01a2b288-001c-74f6-b476-11504a6aa020",
+          "of": {
+            "record": {
+              "01a2bf70-01a4-733f-9e09-d605f3dc9938": {
+                "field": "01a2b288-07a1-775b-af87-99a87c14a82b",
+                "of": "r"
+              }
+            }
+          },
+          "op": "collect",
+          "where": {
+            "args": [
+              {
+                "args": [
+                  {
+                    "args": [
+                      {
+                        "follow": [
+                          "01a2bf6f-f9b3-7591-bc3d-ed9c63fe6f34"
+                        ],
+                        "noun": "01a2bf6f-f966-7347-98b1-c0e6d3f2df36"
+                      },
+                      {
+                        "literal": {
+                          "type": "integer",
+                          "value": "0"
+                        }
+                      }
+                    ],
+                    "op": "gt"
+                  },
+                  {
+                    "args": [
+                      {
+                        "follow": [
+                          "01a2bf6f-f9b3-7592-8978-e42575fb71c0"
+                        ],
+                        "noun": "01a2bf6f-f966-7347-98b1-c0e6d3f2df36"
+                      },
+                      {
+                        "follow": [
+                          "01a2bf6f-f9b3-7591-bc3d-ed9c63fe6f34"
+                        ],
+                        "noun": "01a2bf6f-f966-7347-98b1-c0e6d3f2df36"
+                      }
+                    ],
+                    "op": "eq"
+                  },
+                  {
+                    "args": [
+                      {
+                        "noun": "01a2bf6f-f966-734a-bb40-775f274d6079"
+                      },
+                      {
+                        "literal": {
+                          "type": "enum",
+                          "value": "01a2bf76-2530-7497-b119-8e023a8b99d9"
+                        }
+                      }
+                    ],
+                    "op": "eq"
+                  },
+                  {
+                    "args": [
+                      {
+                        "noun": "01a2bba0-d936-7055-8870-8cedd5cb8b99"
+                      },
+                      [
+                        {
+                          "literal": {
+                            "type": "enum",
+                            "value": "01a2bba0-d960-7215-8b1b-e0065ed46c5c"
+                          }
+                        },
+                        {
+                          "literal": {
+                            "type": "enum",
+                            "value": "01a2bf6f-f9b3-7593-8bb7-eacbb6ca0d1e"
+                          }
+                        }
+                      ]
+                    ],
+                    "op": "in"
+                  }
+                ],
+                "op": "all"
+              },
+              {
+                "args": [
+                  {
+                    "noun": "01a2bf6f-f966-734b-9c8b-039caf033187"
+                  },
+                  {
+                    "field": "01a2b288-07a1-775b-af87-99a87c14a82b",
+                    "of": "r"
+                  }
+                ],
+                "op": "contains"
+              }
+            ],
+            "op": "all"
+          }
+        },
+        "key": "rulesMarkedByRows",
+        "title": "因為例子表一致加上標示的 Rule",
+        "type": {
+          "fields": [
+            {
+              "id": "01a2bf70-01a4-733f-9e09-d605f3dc9938",
+              "key": "rule",
+              "title": "Rule",
+              "type": {
+                "type": "text"
+              }
+            }
+          ],
+          "type": "list"
+        }
+      }
+    }
+  },
   "id": "01a28451-0f5b-756e-8d07-db9d860f66a5",
-  "notes": "出處：11 §6〔推得：D250、D265、D312〕W-03 加上的第四種來源；N 是實際的列數。",
+  "notes": "出處：11 §6〔推得：D250、D265、D312〕W-03 加上的第四種來源；N 是實際的列數。標示寫的 N 就是例子表的列數。Lifecycle 已軟刪除時不加標示〔推得：D257、D264〕；eventPath 走不通或超過預算時，沒有在 Lifecycle 上查完，也不加。eventPath 和狀態欄用的 Lifecycle 都算。",
   "parent": "01a28451-0f5b-755d-a24a-7f50ee6cce5d",
   "rank": "aG",
   "statement": [

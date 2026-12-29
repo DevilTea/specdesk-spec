@@ -1,0 +1,312 @@
+{
+  "demonstrates": [
+    "01a28451-0f5b-7551-a9f9-7d2f09cd6848"
+  ],
+  "examples": {
+    "expects": [
+      {
+        "id": "01a2bf70-07e1-72d0-b0cb-50f5f98f7ef2",
+        "source": {
+          "formula": "01a2bf70-019f-7098-80f7-893d6a6fb408"
+        }
+      },
+      {
+        "id": "01a2bf70-07e1-72d1-a216-65ea3bb2718b",
+        "source": {
+          "formula": "01a2bf70-019f-7099-9408-a784d4363218"
+        }
+      },
+      {
+        "id": "01a2bf70-07e1-72d2-9af3-4b4379d3a587",
+        "source": {
+          "predicate": "01a2bf70-019f-709a-9089-db52122b4a03"
+        }
+      }
+    ],
+    "inputs": [
+      {
+        "id": "01a2bf70-07e1-72ce-a6c3-983ccac772f5",
+        "source": {
+          "noun": "01a2bf6f-f966-7345-93f1-d561b3b50858"
+        }
+      },
+      {
+        "id": "01a2bf70-07e1-72cf-9d79-d458c5750874",
+        "source": {
+          "noun": "01a2bf6f-f966-7346-8b93-dfe45101a050"
+        }
+      }
+    ],
+    "rows": [
+      {
+        "expect": {
+          "01a2bf70-07e1-72d0-b0cb-50f5f98f7ef2": [],
+          "01a2bf70-07e1-72d1-a216-65ea3bb2718b": [
+            {
+              "01a2bf70-01a3-749a-a531-e65cf6ca97ed": "D7"
+            }
+          ],
+          "01a2bf70-07e1-72d2-9af3-4b4379d3a587": false
+        },
+        "id": "01a2bf70-07e1-72d3-8399-aa6f257cec89",
+        "source": "requirement",
+        "title": "一份涵蓋同一個 digest 下的兩個",
+        "values": {
+          "01a2bf70-07e1-72ce-a6c3-983ccac772f5": [
+            {
+              "01a2bf6f-f9b2-74f9-b9b8-e0d997e219b5": "A1",
+              "01a2bf6f-f9b2-74fa-ac86-a65b5f86c499": "m1"
+            },
+            {
+              "01a2bf6f-f9b2-74f9-b9b8-e0d997e219b5": "A2",
+              "01a2bf6f-f9b2-74fa-ac86-a65b5f86c499": "m1"
+            }
+          ],
+          "01a2bf70-07e1-72cf-9d79-d458c5750874": [
+            {
+              "01a2bf6f-f9b2-74fb-bb08-bb8da66ed2ca": "D7",
+              "01a2bf6f-f9b2-74fc-bdd6-643caf0f1847": "m1"
+            }
+          ]
+        }
+      },
+      {
+        "expect": {
+          "01a2bf70-07e1-72d0-b0cb-50f5f98f7ef2": [
+            {
+              "01a2bf70-01a3-7499-b8a3-78854c7d814e": "A2"
+            }
+          ],
+          "01a2bf70-07e1-72d1-a216-65ea3bb2718b": [
+            {
+              "01a2bf70-01a3-749a-a531-e65cf6ca97ed": "D7"
+            }
+          ],
+          "01a2bf70-07e1-72d2-9af3-4b4379d3a587": true
+        },
+        "id": "01a2bf70-07e2-7419-ad16-81a367f8a785",
+        "source": "requirement",
+        "title": "兩個 FAIL，豁免寫明只管其中一個",
+        "values": {
+          "01a2bf70-07e1-72ce-a6c3-983ccac772f5": [
+            {
+              "01a2bf6f-f9b2-74f9-b9b8-e0d997e219b5": "A1",
+              "01a2bf6f-f9b2-74fa-ac86-a65b5f86c499": "m1"
+            },
+            {
+              "01a2bf6f-f9b2-74f9-b9b8-e0d997e219b5": "A2",
+              "01a2bf6f-f9b2-74fa-ac86-a65b5f86c499": "m1"
+            }
+          ],
+          "01a2bf70-07e1-72cf-9d79-d458c5750874": [
+            {
+              "01a2bf6f-f9b2-74fb-bb08-bb8da66ed2ca": "D7",
+              "01a2bf6f-f9b2-74fc-bdd6-643caf0f1847": "m1",
+              "01a2bf6f-f9b2-74fd-baf4-1a747ebccbf2": "A1"
+            }
+          ]
+        }
+      },
+      {
+        "expect": {
+          "01a2bf70-07e1-72d0-b0cb-50f5f98f7ef2": [
+            {
+              "01a2bf70-01a3-7499-b8a3-78854c7d814e": "A1"
+            }
+          ],
+          "01a2bf70-07e1-72d1-a216-65ea3bb2718b": [],
+          "01a2bf70-07e1-72d2-9af3-4b4379d3a587": true
+        },
+        "id": "01a2bf70-07e2-741a-ae37-589a5dc36a2d",
+        "source": "derived",
+        "title": "寫明的那一個沒有 FAIL",
+        "values": {
+          "01a2bf70-07e1-72ce-a6c3-983ccac772f5": [
+            {
+              "01a2bf6f-f9b2-74f9-b9b8-e0d997e219b5": "A1",
+              "01a2bf6f-f9b2-74fa-ac86-a65b5f86c499": "m1"
+            }
+          ],
+          "01a2bf70-07e1-72cf-9d79-d458c5750874": [
+            {
+              "01a2bf6f-f9b2-74fb-bb08-bb8da66ed2ca": "D7",
+              "01a2bf6f-f9b2-74fc-bdd6-643caf0f1847": "m1",
+              "01a2bf6f-f9b2-74fd-baf4-1a747ebccbf2": "A9"
+            }
+          ]
+        }
+      },
+      {
+        "expect": {
+          "01a2bf70-07e1-72d0-b0cb-50f5f98f7ef2": [
+            {
+              "01a2bf70-01a3-7499-b8a3-78854c7d814e": "A1"
+            }
+          ],
+          "01a2bf70-07e1-72d1-a216-65ea3bb2718b": [],
+          "01a2bf70-07e1-72d2-9af3-4b4379d3a587": true
+        },
+        "id": "01a2bf70-07e2-741b-9ca3-cf510781fcfe",
+        "source": "derived",
+        "title": "寫明的那一個，模型已經改了",
+        "values": {
+          "01a2bf70-07e1-72ce-a6c3-983ccac772f5": [
+            {
+              "01a2bf6f-f9b2-74f9-b9b8-e0d997e219b5": "A1",
+              "01a2bf6f-f9b2-74fa-ac86-a65b5f86c499": "m2"
+            }
+          ],
+          "01a2bf70-07e1-72cf-9d79-d458c5750874": [
+            {
+              "01a2bf6f-f9b2-74fb-bb08-bb8da66ed2ca": "D7",
+              "01a2bf6f-f9b2-74fc-bdd6-643caf0f1847": "m1",
+              "01a2bf6f-f9b2-74fd-baf4-1a747ebccbf2": "A1"
+            }
+          ]
+        }
+      },
+      {
+        "expect": {
+          "01a2bf70-07e1-72d0-b0cb-50f5f98f7ef2": [
+            {
+              "01a2bf70-01a3-7499-b8a3-78854c7d814e": "A1"
+            }
+          ],
+          "01a2bf70-07e1-72d1-a216-65ea3bb2718b": [],
+          "01a2bf70-07e1-72d2-9af3-4b4379d3a587": true
+        },
+        "id": "01a2bf70-07e2-741c-85ec-bd46d0966942",
+        "source": "requirement",
+        "title": "模型改了，digest 不同",
+        "values": {
+          "01a2bf70-07e1-72ce-a6c3-983ccac772f5": [
+            {
+              "01a2bf6f-f9b2-74f9-b9b8-e0d997e219b5": "A1",
+              "01a2bf6f-f9b2-74fa-ac86-a65b5f86c499": "m2"
+            }
+          ],
+          "01a2bf70-07e1-72cf-9d79-d458c5750874": [
+            {
+              "01a2bf6f-f9b2-74fb-bb08-bb8da66ed2ca": "D7",
+              "01a2bf6f-f9b2-74fc-bdd6-643caf0f1847": "m1"
+            }
+          ]
+        }
+      },
+      {
+        "expect": {
+          "01a2bf70-07e1-72d0-b0cb-50f5f98f7ef2": [
+            {
+              "01a2bf70-01a3-7499-b8a3-78854c7d814e": "A3"
+            }
+          ],
+          "01a2bf70-07e1-72d1-a216-65ea3bb2718b": [
+            {
+              "01a2bf70-01a3-749a-a531-e65cf6ca97ed": "D7"
+            }
+          ],
+          "01a2bf70-07e1-72d2-9af3-4b4379d3a587": true
+        },
+        "id": "01a2bf70-07e2-741d-b102-9ff936b77cdd",
+        "source": "derived",
+        "title": "兩個 digest，豁免只涵蓋一個",
+        "values": {
+          "01a2bf70-07e1-72ce-a6c3-983ccac772f5": [
+            {
+              "01a2bf6f-f9b2-74f9-b9b8-e0d997e219b5": "A1",
+              "01a2bf6f-f9b2-74fa-ac86-a65b5f86c499": "m1"
+            },
+            {
+              "01a2bf6f-f9b2-74f9-b9b8-e0d997e219b5": "A3",
+              "01a2bf6f-f9b2-74fa-ac86-a65b5f86c499": "m3"
+            }
+          ],
+          "01a2bf70-07e1-72cf-9d79-d458c5750874": [
+            {
+              "01a2bf6f-f9b2-74fb-bb08-bb8da66ed2ca": "D7",
+              "01a2bf6f-f9b2-74fc-bdd6-643caf0f1847": "m1"
+            }
+          ]
+        }
+      },
+      {
+        "expect": {
+          "01a2bf70-07e1-72d0-b0cb-50f5f98f7ef2": [
+            {
+              "01a2bf70-01a3-7499-b8a3-78854c7d814e": "A1"
+            }
+          ],
+          "01a2bf70-07e1-72d1-a216-65ea3bb2718b": [],
+          "01a2bf70-07e1-72d2-9af3-4b4379d3a587": true
+        },
+        "id": "01a2bf70-07e2-741e-844a-45b92c8c2ffb",
+        "source": "derived",
+        "title": "沒有豁免",
+        "values": {
+          "01a2bf70-07e1-72ce-a6c3-983ccac772f5": [
+            {
+              "01a2bf6f-f9b2-74f9-b9b8-e0d997e219b5": "A1",
+              "01a2bf6f-f9b2-74fa-ac86-a65b5f86c499": "m1"
+            }
+          ],
+          "01a2bf70-07e1-72cf-9d79-d458c5750874": []
+        }
+      }
+    ]
+  },
+  "given": [
+    {
+      "text": [
+        {
+          "text": "Lifecycle 的必要 assertion 有這些 FAIL："
+        },
+        {
+          "value": "01a2bf70-07e1-72ce-a6c3-983ccac772f5"
+        }
+      ]
+    }
+  ],
+  "id": "01a2bf6f-f966-735d-97ba-f6ffbccb4f48",
+  "notes": "期望值出自 11 §6、§7.4（D265、D278、D329）。",
+  "then": [
+    {
+      "text": [
+        {
+          "text": "沒有豁免的是 "
+        },
+        {
+          "value": "01a2bf70-07e1-72d0-b0cb-50f5f98f7ef2"
+        },
+        {
+          "text": "；主張寫出的豁免是 "
+        },
+        {
+          "value": "01a2bf70-07e1-72d1-a216-65ea3bb2718b"
+        }
+      ]
+    },
+    {
+      "text": [
+        {
+          "text": "還有沒豁免的："
+        },
+        {
+          "value": "01a2bf70-07e1-72d2-9af3-4b4379d3a587"
+        }
+      ]
+    }
+  ],
+  "title": "豁免涵蓋哪些 FAIL",
+  "when": [
+    {
+      "text": [
+        {
+          "text": "讀覆蓋，還有效的豁免有 "
+        },
+        {
+          "value": "01a2bf70-07e1-72cf-9d79-d458c5750874"
+        }
+      ]
+    }
+  ]
+}

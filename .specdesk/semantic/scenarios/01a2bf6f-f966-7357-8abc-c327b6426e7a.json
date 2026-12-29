@@ -1,0 +1,118 @@
+{
+  "demonstrates": [
+    "01a28452-bea0-74f0-877d-85a13a9c22d4"
+  ],
+  "examples": {
+    "expects": [
+      {
+        "id": "01a2bf70-07e0-727f-96a4-fcbd9c7a160b",
+        "source": {
+          "formula": "01a2bf70-019f-7086-b8d2-f0826edb6cbc"
+        }
+      }
+    ],
+    "inputs": [
+      {
+        "id": "01a2bf70-07e0-727d-8b45-3674e60f7c21",
+        "source": {
+          "noun": "01a2bf6f-f966-733e-a942-83a93e419a61"
+        }
+      },
+      {
+        "id": "01a2bf70-07e0-727e-85dd-e1b0d5d003f5",
+        "source": {
+          "noun": "01a2bf6f-f966-733d-bcd5-4b0f7f1a4312"
+        }
+      }
+    ],
+    "rows": [
+      {
+        "expect": {
+          "01a2bf70-07e0-727f-96a4-fcbd9c7a160b": [
+            {
+              "01a2bf70-01a0-76ea-914d-9e87511b84e4": "超出範圍"
+            }
+          ]
+        },
+        "id": "01a2bf70-07e0-7280-956b-d8df3b3ccc11",
+        "source": "requirement",
+        "title": "依賴的公式上有，別的公式上的不算",
+        "values": {
+          "01a2bf70-07e0-727d-8b45-3674e60f7c21": [
+            "paidInFull",
+            "orderTotal"
+          ],
+          "01a2bf70-07e0-727e-85dd-e1b0d5d003f5": [
+            {
+              "01a2bf6f-f9b2-74ec-a854-30214b9040fa": "超出範圍",
+              "01a2bf6f-f9b2-74ed-b63c-c22e7b30a09f": "orderTotal"
+            },
+            {
+              "01a2bf6f-f9b2-74ec-a854-30214b9040fa": "例子不符",
+              "01a2bf6f-f9b2-74ed-b63c-c22e7b30a09f": "shippingFee"
+            }
+          ]
+        }
+      },
+      {
+        "expect": {
+          "01a2bf70-07e0-727f-96a4-fcbd9c7a160b": []
+        },
+        "id": "01a2bf70-07e0-7281-96fe-8934db7bbc2e",
+        "source": "requirement",
+        "title": "矛盾都在別的值上",
+        "values": {
+          "01a2bf70-07e0-727d-8b45-3674e60f7c21": [
+            "paidInFull",
+            "orderTotal"
+          ],
+          "01a2bf70-07e0-727e-85dd-e1b0d5d003f5": [
+            {
+              "01a2bf6f-f9b2-74ec-a854-30214b9040fa": "例子不符",
+              "01a2bf6f-f9b2-74ed-b63c-c22e7b30a09f": "shippingFee"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "given": [
+    {
+      "text": [
+        {
+          "text": "Predicate 和它依賴的定義有 "
+        },
+        {
+          "value": "01a2bf70-07e0-727d-8b45-3674e60f7c21"
+        }
+      ]
+    }
+  ],
+  "id": "01a2bf6f-f966-7357-8abc-c327b6426e7a",
+  "notes": "期望值出自 11 §6（D355）。",
+  "then": [
+    {
+      "text": [
+        {
+          "text": "算在 Predicate 上的是 "
+        },
+        {
+          "value": "01a2bf70-07e0-727f-96a4-fcbd9c7a160b"
+        }
+      ]
+    }
+  ],
+  "title": "哪些矛盾算在錨點的 Predicate 上",
+  "when": [
+    {
+      "text": [
+        {
+          "text": "檢查錨點，已知矛盾有 "
+        },
+        {
+          "value": "01a2bf70-07e0-727e-85dd-e1b0d5d003f5"
+        }
+      ]
+    }
+  ]
+}

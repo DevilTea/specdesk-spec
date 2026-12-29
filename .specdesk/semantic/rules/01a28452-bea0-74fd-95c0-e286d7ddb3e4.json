@@ -1,11 +1,228 @@
 {
+  "expression": {
+    "formulas": {
+      "01a2bf70-019f-708c-a77e-8606d882d95d": {
+        "expression": {
+          "as": "s",
+          "list": "01a2bf6f-f966-7341-a204-17c17fcc5f7c",
+          "op": "count",
+          "where": {
+            "args": [
+              {
+                "field": "01a2bf6f-f9b2-74f5-bda3-dd6882db87ba",
+                "of": "s"
+              },
+              {
+                "literal": {
+                  "type": "boolean",
+                  "value": false
+                }
+              }
+            ],
+            "op": "eq"
+          }
+        },
+        "key": "discardedSamples",
+        "title": "捨棄的樣本數",
+        "type": {
+          "min": "0",
+          "type": "integer"
+        }
+      }
+    },
+    "predicates": {
+      "01a2bf70-019f-708d-946f-1ae0de0f3c7a": {
+        "key": "everySampleDiscarded",
+        "predicate": {
+          "args": [
+            {
+              "args": [
+                {
+                  "as": "s",
+                  "list": "01a2bf6f-f966-7341-a204-17c17fcc5f7c",
+                  "op": "count"
+                },
+                {
+                  "literal": {
+                    "type": "integer",
+                    "value": "0"
+                  }
+                }
+              ],
+              "op": "gt"
+            },
+            {
+              "args": [
+                {
+                  "formula": "01a2bf70-019f-708c-a77e-8606d882d95d"
+                },
+                {
+                  "as": "s",
+                  "list": "01a2bf6f-f966-7341-a204-17c17fcc5f7c",
+                  "op": "count"
+                }
+              ],
+              "op": "eq"
+            }
+          ],
+          "op": "all"
+        },
+        "title": "樣本全部捨棄，列一筆資訊"
+      },
+      "01a2bf70-019f-708e-8a36-0e11f3f3421b": {
+        "key": "assumeNeverHolds",
+        "predicate": {
+          "args": [
+            {
+              "args": [
+                {
+                  "noun": "01a2bf6f-f966-733f-ab53-41338fd409a8"
+                },
+                {
+                  "literal": {
+                    "type": "boolean",
+                    "value": true
+                  }
+                }
+              ],
+              "op": "eq"
+            },
+            {
+              "args": [
+                {
+                  "noun": "01a2b51f-3bf1-76eb-b777-e2021f4366fe"
+                },
+                {
+                  "literal": {
+                    "type": "enum",
+                    "value": "01a2b51f-3c06-7428-a16f-93e1412a20af"
+                  }
+                }
+              ],
+              "op": "eq"
+            }
+          ],
+          "op": "all"
+        },
+        "title": "證明了 assume 永遠不成立"
+      }
+    },
+    "properties": {
+      "01a2bf70-019f-708a-b041-4c25221d62d2": {
+        "holds": {
+          "args": [
+            {
+              "args": [
+                {
+                  "predicate": "01a2bf70-019f-708d-946f-1ae0de0f3c7a"
+                }
+              ],
+              "op": "not"
+            },
+            {
+              "args": [
+                {
+                  "formula": "01a2bf70-019f-7087-aca2-53ad554d7e16"
+                },
+                {
+                  "literal": {
+                    "type": "enum",
+                    "value": "01a2bf6f-f9b2-74f1-98d0-dea08aa30cd1"
+                  }
+                }
+              ],
+              "op": "neq"
+            }
+          ],
+          "op": "any"
+        },
+        "key": "allDiscardedIsNotSampled",
+        "title": "樣本全部捨棄時，層級不是抽樣通過"
+      },
+      "01a2bf70-019f-708b-a314-4a7afc5d94d3": {
+        "holds": {
+          "args": [
+            {
+              "args": [
+                {
+                  "args": [
+                    {
+                      "args": [
+                        {
+                          "noun": "01a2bf6f-f966-733f-ab53-41338fd409a8"
+                        },
+                        {
+                          "literal": {
+                            "type": "boolean",
+                            "value": true
+                          }
+                        }
+                      ],
+                      "op": "eq"
+                    },
+                    {
+                      "args": [
+                        {
+                          "noun": "01a2b51f-3bf1-76eb-b777-e2021f4366fe"
+                        },
+                        {
+                          "literal": {
+                            "type": "enum",
+                            "value": "01a2b52a-8c39-70e5-acca-a830aa3e59ec"
+                          }
+                        }
+                      ],
+                      "op": "eq"
+                    },
+                    {
+                      "args": [
+                        {
+                          "noun": "01a2b407-90d0-7553-8d4d-1a4de7469f98"
+                        },
+                        {
+                          "literal": {
+                            "type": "enum",
+                            "value": "01a2b408-5a61-75a5-83d3-b91eb29aefc4"
+                          }
+                        }
+                      ],
+                      "op": "neq"
+                    }
+                  ],
+                  "op": "all"
+                }
+              ],
+              "op": "not"
+            },
+            {
+              "args": [
+                {
+                  "formula": "01a2bf70-019f-7087-aca2-53ad554d7e16"
+                },
+                {
+                  "literal": {
+                    "type": "enum",
+                    "value": "01a2bf6f-f9b2-74f0-8607-a4c27500d5f2"
+                  }
+                }
+              ],
+              "op": "eq"
+            }
+          ],
+          "op": "any"
+        },
+        "key": "neverMetKeepsExamples",
+        "title": "寫了 assume、一個樣本都不符合、也沒有反例時，層級維持例子求值一致"
+      }
+    }
+  },
   "id": "01a28452-bea0-74fd-95c0-e286d7ddb3e4",
-  "notes": "出處：11 §6〔推得：D361、D368〕，和作者撰寫的性質相同。 證明了永遠不成立：owner 2026-12-26 的原則（specdesk#347），由協調者定，和作者撰寫的性質、操作後的 invariant 相同（公式 claimLevel）；RFC 只寫樣本全部不符合時是資訊〔共識：D368〕。",
+  "notes": "出處：11 §6〔推得：D361、D368〕，和作者撰寫的性質相同。 證明了永遠不成立：owner 2026-12-26 的原則（specdesk#347），由協調者定，和作者撰寫的性質、操作後的 invariant 相同（公式 claimLevel）；RFC 只寫樣本全部不符合時是資訊〔共識：D368〕。永遠不成立時不算驗證依據：由協調者定，依同一個原則；公式 lifecycleAnchorLevel 和 Rule 01a28452-bea0-74ea-8a06-f31d4d2550fd 的表都照這樣。每個樣本滿不滿足 assume 由例子直接給。性質只有抽樣，沒有證明，因為清單的長度沒有上限。",
   "parent": "01a28452-bea0-74e9-ba56-2098d453a8cf",
   "rank": "aJ",
   "statement": [
     {
-      "text": "不滿足 assume 的樣本捨棄並計數；樣本全部被捨棄時，證據維持例子求值一致，另外列一筆資訊。證明了 assume 永遠不成立時，是未完成。"
+      "text": "不滿足 assume 的樣本捨棄並計數；樣本全部被捨棄時，證據維持例子求值一致，另外列一筆資訊。證明了 assume 永遠不成立時，是未完成，這個錨點不算驗證依據。"
     }
   ]
 }

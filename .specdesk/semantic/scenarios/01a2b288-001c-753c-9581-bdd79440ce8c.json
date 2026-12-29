@@ -19,9 +19,21 @@
     ],
     "inputs": [
       {
-        "id": "01a2b288-9b42-7523-952e-0ba3d2ee288a",
+        "id": "01a2bf70-07de-75ee-a3cd-9014dd655fcc",
         "source": {
-          "noun": "01a2b288-001c-74fc-a678-4d8a5544907c"
+          "noun": "01a2b288-001c-74fb-9b9d-e934bd2d4b59"
+        }
+      },
+      {
+        "id": "01a2bf70-07de-75ef-9237-ad69d49a5cbc",
+        "source": {
+          "noun": "01a2b288-001c-74fa-8894-127ab5acb9bf"
+        }
+      },
+      {
+        "id": "01a2bf70-07de-75f0-b74e-df763e90dab5",
+        "source": {
+          "noun": "01a2b288-001c-74f7-9b7e-aeafc490bc28"
         }
       },
       {
@@ -41,8 +53,24 @@
         "source": "requirement",
         "title": "示範它",
         "values": {
-          "01a2b288-9b42-7523-952e-0ba3d2ee288a": true,
-          "01a2b288-9b42-7524-b5c4-08c823d21ae2": false
+          "01a2b288-9b42-7524-b5c4-08c823d21ae2": false,
+          "01a2bf70-07de-75ee-a3cd-9014dd655fcc": "X",
+          "01a2bf70-07de-75ef-9237-ad69d49a5cbc": "R1",
+          "01a2bf70-07de-75f0-b74e-df763e90dab5": [
+            {
+              "01a2b288-07a1-775f-842a-aa41a22eed9b": "X",
+              "01a2b288-07a1-7760-a06e-0ba36de533e4": [
+                "R1",
+                "結帳"
+              ]
+            },
+            {
+              "01a2b288-07a1-775f-842a-aa41a22eed9b": "Y",
+              "01a2b288-07a1-7760-a06e-0ba36de533e4": [
+                "R2"
+              ]
+            }
+          ]
         }
       },
       {
@@ -54,8 +82,24 @@
         "source": "requirement",
         "title": "只有路徑經過",
         "values": {
-          "01a2b288-9b42-7523-952e-0ba3d2ee288a": false,
-          "01a2b288-9b42-7524-b5c4-08c823d21ae2": true
+          "01a2b288-9b42-7524-b5c4-08c823d21ae2": true,
+          "01a2bf70-07de-75ee-a3cd-9014dd655fcc": "X",
+          "01a2bf70-07de-75ef-9237-ad69d49a5cbc": "R2",
+          "01a2bf70-07de-75f0-b74e-df763e90dab5": [
+            {
+              "01a2b288-07a1-775f-842a-aa41a22eed9b": "X",
+              "01a2b288-07a1-7760-a06e-0ba36de533e4": [
+                "R1",
+                "結帳"
+              ]
+            },
+            {
+              "01a2b288-07a1-775f-842a-aa41a22eed9b": "Y",
+              "01a2b288-07a1-7760-a06e-0ba36de533e4": [
+                "R2"
+              ]
+            }
+          ]
         }
       },
       {
@@ -67,8 +111,24 @@
         "source": "derived",
         "title": "示範它，路徑也經過",
         "values": {
-          "01a2b288-9b42-7523-952e-0ba3d2ee288a": true,
-          "01a2b288-9b42-7524-b5c4-08c823d21ae2": true
+          "01a2b288-9b42-7524-b5c4-08c823d21ae2": true,
+          "01a2bf70-07de-75ee-a3cd-9014dd655fcc": "X",
+          "01a2bf70-07de-75ef-9237-ad69d49a5cbc": "R1",
+          "01a2bf70-07de-75f0-b74e-df763e90dab5": [
+            {
+              "01a2b288-07a1-775f-842a-aa41a22eed9b": "X",
+              "01a2b288-07a1-7760-a06e-0ba36de533e4": [
+                "R1",
+                "結帳"
+              ]
+            },
+            {
+              "01a2b288-07a1-775f-842a-aa41a22eed9b": "Y",
+              "01a2b288-07a1-7760-a06e-0ba36de533e4": [
+                "R2"
+              ]
+            }
+          ]
         }
       },
       {
@@ -80,8 +140,75 @@
         "source": "requirement",
         "title": "都沒有",
         "values": {
-          "01a2b288-9b42-7523-952e-0ba3d2ee288a": false,
-          "01a2b288-9b42-7524-b5c4-08c823d21ae2": false
+          "01a2b288-9b42-7524-b5c4-08c823d21ae2": false,
+          "01a2bf70-07de-75ee-a3cd-9014dd655fcc": "X",
+          "01a2bf70-07de-75ef-9237-ad69d49a5cbc": "R2",
+          "01a2bf70-07de-75f0-b74e-df763e90dab5": [
+            {
+              "01a2b288-07a1-775f-842a-aa41a22eed9b": "X",
+              "01a2b288-07a1-7760-a06e-0ba36de533e4": [
+                "R1",
+                "結帳"
+              ]
+            },
+            {
+              "01a2b288-07a1-775f-842a-aa41a22eed9b": "Y",
+              "01a2b288-07a1-7760-a06e-0ba36de533e4": [
+                "R2"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "expect": {
+          "01a2b288-9b42-7525-ba61-1827a5d5e63f": "01a2b288-622d-721d-b2f4-3de38ca33508",
+          "01a2b288-9b42-7526-a718-2deeecffbb40": false
+        },
+        "id": "01a2bf70-07de-75f1-9d4d-d32a480c39a3",
+        "source": "derived",
+        "title": "只示範它所屬的 Feature",
+        "values": {
+          "01a2b288-9b42-7524-b5c4-08c823d21ae2": false,
+          "01a2bf70-07de-75ee-a3cd-9014dd655fcc": "X",
+          "01a2bf70-07de-75ef-9237-ad69d49a5cbc": "R9",
+          "01a2bf70-07de-75f0-b74e-df763e90dab5": [
+            {
+              "01a2b288-07a1-775f-842a-aa41a22eed9b": "X",
+              "01a2b288-07a1-7760-a06e-0ba36de533e4": [
+                "結帳"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "expect": {
+          "01a2b288-9b42-7525-ba61-1827a5d5e63f": "01a2b288-622d-721d-b2f4-3de38ca33508",
+          "01a2b288-9b42-7526-a718-2deeecffbb40": false
+        },
+        "id": "01a2bf70-07de-75f2-8830-b57cc7bb507b",
+        "source": "derived",
+        "title": "選「全部」，沒有選到情境",
+        "values": {
+          "01a2b288-9b42-7524-b5c4-08c823d21ae2": false,
+          "01a2bf70-07de-75ee-a3cd-9014dd655fcc": null,
+          "01a2bf70-07de-75ef-9237-ad69d49a5cbc": "R1",
+          "01a2bf70-07de-75f0-b74e-df763e90dab5": [
+            {
+              "01a2b288-07a1-775f-842a-aa41a22eed9b": "X",
+              "01a2b288-07a1-7760-a06e-0ba36de533e4": [
+                "R1",
+                "結帳"
+              ]
+            },
+            {
+              "01a2b288-07a1-775f-842a-aa41a22eed9b": "Y",
+              "01a2b288-07a1-7760-a06e-0ba36de533e4": [
+                "R2"
+              ]
+            }
+          ]
         }
       }
     ]
@@ -90,10 +217,22 @@
     {
       "text": [
         {
-          "text": "選到的情境 demonstrates 這條 Rule："
+          "text": "選到的情境是 "
         },
         {
-          "value": "01a2b288-9b42-7523-952e-0ba3d2ee288a"
+          "value": "01a2bf70-07de-75ee-a3cd-9014dd655fcc"
+        },
+        {
+          "text": "，看的 Rule 是 "
+        },
+        {
+          "value": "01a2bf70-07de-75ef-9237-ad69d49a5cbc"
+        },
+        {
+          "text": "；情境有 "
+        },
+        {
+          "value": "01a2bf70-07de-75f0-b74e-df763e90dab5"
         }
       ]
     },

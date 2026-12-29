@@ -1,4 +1,88 @@
 {
+  "expression": {
+    "formulas": {
+      "01a2bf70-01a0-76e2-b23c-a4445ac6fc0b": {
+        "expression": {
+          "as": "t",
+          "list": "01a2bf6f-f966-7352-bbac-a1bfb1c8710e",
+          "of": {
+            "record": {
+              "01a2bf70-01a4-7341-8c97-ccf841aa63bd": {
+                "field": "01a2bf6f-f9b4-713c-9237-8f0de2093058",
+                "of": "t"
+              }
+            }
+          },
+          "op": "collect",
+          "where": {
+            "args": [
+              {
+                "args": [
+                  {
+                    "field": "01a2bf6f-f9b4-713d-930c-ae1239e20135",
+                    "of": "t"
+                  },
+                  {
+                    "literal": {
+                      "type": "enum",
+                      "value": "01a2bf6f-f9b4-713e-8a3f-f2994a8d72b2"
+                    }
+                  }
+                ],
+                "op": "eq"
+              },
+              {
+                "args": [
+                  {
+                    "field": "01a2bf6f-f9b4-7141-8401-ea49bde336ee",
+                    "of": "t"
+                  },
+                  {
+                    "literal": {
+                      "type": "boolean",
+                      "value": false
+                    }
+                  }
+                ],
+                "op": "eq"
+              },
+              {
+                "args": [
+                  {
+                    "field": "01a2bf6f-f9b4-7142-bedd-0bb5f6dca65b",
+                    "of": "t"
+                  },
+                  {
+                    "literal": {
+                      "type": "boolean",
+                      "value": false
+                    }
+                  }
+                ],
+                "op": "eq"
+              }
+            ],
+            "op": "all"
+          }
+        },
+        "key": "unmarkedTextsListed",
+        "title": "列出來的文字",
+        "type": {
+          "fields": [
+            {
+              "id": "01a2bf70-01a4-7341-8c97-ccf841aa63bd",
+              "key": "text",
+              "title": "哪一段",
+              "type": {
+                "type": "text"
+              }
+            }
+          ],
+          "type": "list"
+        }
+      }
+    }
+  },
   "id": "01a28455-6d6f-7506-b5f6-f65062fa067e",
   "notes": "出處：11 §6「範圍」〔推得：D402、D413〕：標了的 Rule 不進分母也不提示；定義和步驟不在正規化覆蓋率裡。",
   "parent": "01a28455-6d6f-74f8-9528-be5a6dd9dd8d",

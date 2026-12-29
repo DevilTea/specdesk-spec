@@ -1,6 +1,104 @@
 {
+  "expression": {
+    "properties": {
+      "01a2bf70-01a0-76e1-9c6f-585ac6499c32": {
+        "holds": {
+          "as": "n",
+          "holds": {
+            "args": [
+              {
+                "args": [
+                  {
+                    "args": [
+                      {
+                        "args": [
+                          {
+                            "field": "01a2bf6f-f9b3-75af-9ba1-9dc307adeaf0",
+                            "of": "n"
+                          },
+                          {
+                            "literal": {
+                              "type": "boolean",
+                              "value": false
+                            }
+                          }
+                        ],
+                        "op": "eq"
+                      },
+                      {
+                        "args": [
+                          {
+                            "field": "01a2bf6f-f9b3-75ad-b84f-3472becdc06f",
+                            "of": "n"
+                          },
+                          {
+                            "literal": {
+                              "type": "integer",
+                              "value": "0"
+                            }
+                          }
+                        ],
+                        "op": "gt"
+                      },
+                      {
+                        "as": "v",
+                        "holds": {
+                          "args": [
+                            {
+                              "field": "01a2bf6f-f9b4-713b-8dca-00c0b8badc32",
+                              "of": "v"
+                            },
+                            {
+                              "literal": {
+                                "type": "integer",
+                                "value": "0"
+                              }
+                            }
+                          ],
+                          "op": "lt"
+                        },
+                        "list": "01a2bf6f-f966-7351-83cf-071f764d89a6",
+                        "op": "forall"
+                      }
+                    ],
+                    "op": "all"
+                  }
+                ],
+                "op": "not"
+              },
+              {
+                "as": "m",
+                "holds": {
+                  "args": [
+                    {
+                      "field": "01a2bf6f-f9b3-75ad-b84f-3472becdc06f",
+                      "of": "m"
+                    },
+                    {
+                      "field": "01a2bf6f-f9b3-75ad-b84f-3472becdc06f",
+                      "of": "n"
+                    }
+                  ],
+                  "op": "eq"
+                },
+                "list": {
+                  "formula": "01a2bf70-01a0-76e0-ba62-8ae2c562f5b0"
+                },
+                "op": "exists"
+              }
+            ],
+            "op": "any"
+          },
+          "list": "01a2bf6f-f966-7350-a6e2-ff16e6470387",
+          "op": "forall"
+        },
+        "key": "unsignedIsNotNegative",
+        "title": "沒有負號的數字，只有負的字面值時算沒有出現"
+      }
+    }
+  },
   "id": "01a28455-6d6f-7502-8151-be7245ec2a0e",
-  "notes": "出處：11 §6 W-08 的實作細節〔推得：D413〕：「3-5」的連字號分不出來。",
+  "notes": "出處：11 §6 W-08 的實作細節〔推得：D413〕：「3-5」的連字號分不出來。性質只有抽樣，沒有證明，因為清單的長度沒有上限。",
   "parent": "01a28455-6d6f-74f8-9528-be5a6dd9dd8d",
   "rank": "a9",
   "statement": [

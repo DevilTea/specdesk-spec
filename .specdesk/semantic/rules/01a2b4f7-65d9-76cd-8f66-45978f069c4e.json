@@ -1,6 +1,88 @@
 {
+  "expression": {
+    "formulas": {
+      "01a2bf70-01a0-76e3-9351-363fe0b352e5": {
+        "expression": {
+          "as": "g",
+          "list": "01a2bf6f-f966-7353-bea4-1d73a63e533b",
+          "of": {
+            "record": {
+              "01a2bf70-01a4-7342-8d3d-5bb7c8857298": {
+                "field": "01a2bf6f-f9b4-7143-bb3e-4d53be969b09",
+                "of": "g"
+              },
+              "01a2bf70-01a4-7343-bcfa-8b9aab544362": {
+                "field": "01a2bf6f-f9b4-7144-86ae-2ce30355c466",
+                "of": "g"
+              }
+            }
+          },
+          "op": "collect",
+          "where": {
+            "as": "t",
+            "holds": {
+              "args": [
+                {
+                  "args": [
+                    {
+                      "field": "01a2bf6f-f9b4-7146-85fe-a758812e0bab",
+                      "of": "t"
+                    },
+                    {
+                      "field": "01a2bf6f-f9b4-7143-bb3e-4d53be969b09",
+                      "of": "g"
+                    }
+                  ],
+                  "op": "eq"
+                },
+                {
+                  "args": [
+                    {
+                      "field": "01a2bf6f-f9b4-7147-83c0-d0ef618f8c7e",
+                      "of": "t"
+                    },
+                    {
+                      "field": "01a2bf6f-f9b4-7144-86ae-2ce30355c466",
+                      "of": "g"
+                    }
+                  ],
+                  "op": "eq"
+                }
+              ],
+              "op": "all"
+            },
+            "list": "01a2bf6f-f966-7354-ae92-e86381fb5e4c",
+            "op": "exists"
+          }
+        },
+        "key": "oldOutcomeGaps",
+        "title": "原本就有的缺口",
+        "type": {
+          "fields": [
+            {
+              "id": "01a2bf70-01a4-7342-8d3d-5bb7c8857298",
+              "key": "operation",
+              "title": "操作",
+              "type": {
+                "type": "text"
+              }
+            },
+            {
+              "id": "01a2bf70-01a4-7343-bcfa-8b9aab544362",
+              "key": "outcome",
+              "title": "結果的 ID",
+              "type": {
+                "type": "text"
+              }
+            }
+          ],
+          "type": "list"
+        }
+      }
+    }
+  },
   "id": "01a2b4f7-65d9-76cd-8f66-45978f069c4e",
-  "notes": "出處：11 §6「範例的目標、命中和斷言」〔推得：D459、D463 (1)、D483 (2)〕。",
+  "notes": "出處：11 §6「範例的目標、命中和斷言」〔推得：D459、D463 (1)、D483 (2)〕。兩邊各有哪些缺口由例子直接給。",
   "parent": "01a2b4f7-65d8-74bc-b2f0-d0f4c244921d",
   "rank": "a9",
   "statement": [

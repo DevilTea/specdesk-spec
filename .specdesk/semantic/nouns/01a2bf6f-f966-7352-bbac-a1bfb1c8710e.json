@@ -1,0 +1,65 @@
+{
+  "definition": [
+    {
+      "text": "每一段帶有沒有標示的數字的文字，在哪一種節點上。"
+    }
+  ],
+  "id": "01a2bf6f-f966-7352-bbac-a1bfb1c8710e",
+  "key": "textsWithNumbers",
+  "title": "帶有沒標示的數字的文字",
+  "type": {
+    "fields": [
+      {
+        "id": "01a2bf6f-f9b4-713c-9237-8f0de2093058",
+        "key": "text",
+        "title": "哪一段",
+        "type": {
+          "type": "text"
+        }
+      },
+      {
+        "id": "01a2bf6f-f9b4-713d-930c-ae1239e20135",
+        "key": "place",
+        "title": "在哪裡",
+        "type": {
+          "type": "enum",
+          "values": [
+            {
+              "id": "01a2bf6f-f9b4-713e-8a3f-f2994a8d72b2",
+              "title": "Rule 的 statement",
+              "value": "ruleStatement"
+            },
+            {
+              "id": "01a2bf6f-f9b4-713f-83bf-dac46dcec904",
+              "title": "名詞的 definition",
+              "value": "nounDefinition"
+            },
+            {
+              "id": "01a2bf6f-f9b4-7140-afa5-52a9a213865d",
+              "title": "Scenario 的步驟",
+              "value": "scenarioStep"
+            }
+          ]
+        }
+      },
+      {
+        "id": "01a2bf6f-f9b4-7141-8401-ea49bde336ee",
+        "key": "deleted",
+        "title": "節點實際上已刪除",
+        "type": {
+          "type": "boolean"
+        }
+      },
+      {
+        "id": "01a2bf6f-f9b4-7142-bedd-0bb5f6dca65b",
+        "key": "notNeeded",
+        "title": "Rule 標了不需要正規化",
+        "type": {
+          "type": "boolean"
+        }
+      }
+    ],
+    "identity": "01a2bf6f-f9b4-713c-9237-8f0de2093058",
+    "type": "list"
+  }
+}

@@ -1,0 +1,193 @@
+{
+  "demonstrates": [
+    "01a28455-6d6f-74ff-99bd-6f2e3f2c517d"
+  ],
+  "examples": {
+    "expects": [
+      {
+        "id": "01a2bf70-07e3-75e0-83fc-9bee0862ee78",
+        "source": {
+          "formula": "01a2bf70-019f-70ac-be94-7c7284ccc715"
+        }
+      }
+    ],
+    "inputs": [
+      {
+        "id": "01a2bf70-07e3-75df-8d7b-2933fbcb8260",
+        "source": {
+          "noun": "01a2bf6f-f966-734f-a6d2-f1e63d8d206a"
+        }
+      }
+    ],
+    "rows": [
+      {
+        "expect": {
+          "01a2bf70-07e3-75e0-83fc-9bee0862ee78": [
+            {
+              "01a2bf70-01a4-7340-890b-2f4db1b43923": "paidInFull"
+            },
+            {
+              "01a2bf70-01a4-7340-890b-2f4db1b43923": "orderTotal"
+            }
+          ]
+        },
+        "id": "01a2bf70-07e3-75e1-8ce1-31532db08631",
+        "source": "requirement",
+        "title": "遞移用到的有一個不存在，只跳過它",
+        "values": {
+          "01a2bf70-07e3-75df-8d7b-2933fbcb8260": [
+            {
+              "01a2bf6f-f9b3-75a5-a900-bc3fd4b90ebc": "paidInFull",
+              "01a2bf6f-f9b3-75a6-9bf8-8781fd17fb44": true,
+              "01a2bf6f-f9b3-75a7-9dfb-92588cc3d7c3": "01a2bf6f-f9b3-75a8-8da4-af601f1413e8",
+              "01a2bf6f-f9b3-75ac-a5b4-9c14d535e521": false
+            },
+            {
+              "01a2bf6f-f9b3-75a5-a900-bc3fd4b90ebc": "orderTotal",
+              "01a2bf6f-f9b3-75a6-9bf8-8781fd17fb44": false,
+              "01a2bf6f-f9b3-75a7-9dfb-92588cc3d7c3": "01a2bf6f-f9b3-75a9-ac68-1cc46ab884f9",
+              "01a2bf6f-f9b3-75ac-a5b4-9c14d535e521": false
+            },
+            {
+              "01a2bf6f-f9b3-75a5-a900-bc3fd4b90ebc": "舊公式",
+              "01a2bf6f-f9b3-75a6-9bf8-8781fd17fb44": false,
+              "01a2bf6f-f9b3-75a7-9dfb-92588cc3d7c3": "01a2bf6f-f9b3-75ab-b324-c4b08b64567a",
+              "01a2bf6f-f9b3-75ac-a5b4-9c14d535e521": false
+            }
+          ]
+        }
+      },
+      {
+        "expect": {
+          "01a2bf70-07e3-75e0-83fc-9bee0862ee78": []
+        },
+        "id": "01a2bf70-07e3-75e2-a68c-b37591d08bba",
+        "source": "requirement",
+        "title": "直接寫的是公式，不是 Predicate",
+        "values": {
+          "01a2bf70-07e3-75df-8d7b-2933fbcb8260": [
+            {
+              "01a2bf6f-f9b3-75a5-a900-bc3fd4b90ebc": "orderTotal",
+              "01a2bf6f-f9b3-75a6-9bf8-8781fd17fb44": true,
+              "01a2bf6f-f9b3-75a7-9dfb-92588cc3d7c3": "01a2bf6f-f9b3-75a9-ac68-1cc46ab884f9",
+              "01a2bf6f-f9b3-75ac-a5b4-9c14d535e521": false
+            }
+          ]
+        }
+      },
+      {
+        "expect": {
+          "01a2bf70-07e3-75e0-83fc-9bee0862ee78": []
+        },
+        "id": "01a2bf70-07e3-75e3-acc6-e0b7c142876c",
+        "source": "requirement",
+        "title": "Predicate 所在的 Rule 已刪除",
+        "values": {
+          "01a2bf70-07e3-75df-8d7b-2933fbcb8260": [
+            {
+              "01a2bf6f-f9b3-75a5-a900-bc3fd4b90ebc": "paidInFull",
+              "01a2bf6f-f9b3-75a6-9bf8-8781fd17fb44": true,
+              "01a2bf6f-f9b3-75a7-9dfb-92588cc3d7c3": "01a2bf6f-f9b3-75a8-8da4-af601f1413e8",
+              "01a2bf6f-f9b3-75ac-a5b4-9c14d535e521": true
+            }
+          ]
+        }
+      },
+      {
+        "expect": {
+          "01a2bf70-07e3-75e0-83fc-9bee0862ee78": [
+            {
+              "01a2bf70-01a4-7340-890b-2f4db1b43923": "paidInFull"
+            }
+          ]
+        },
+        "id": "01a2bf70-07e3-75e4-b32e-54ddf7901bde",
+        "source": "derived",
+        "title": "遞移用到的 Predicate 所在的 Rule 已刪除",
+        "values": {
+          "01a2bf70-07e3-75df-8d7b-2933fbcb8260": [
+            {
+              "01a2bf6f-f9b3-75a5-a900-bc3fd4b90ebc": "paidInFull",
+              "01a2bf6f-f9b3-75a6-9bf8-8781fd17fb44": true,
+              "01a2bf6f-f9b3-75a7-9dfb-92588cc3d7c3": "01a2bf6f-f9b3-75a8-8da4-af601f1413e8",
+              "01a2bf6f-f9b3-75ac-a5b4-9c14d535e521": false
+            },
+            {
+              "01a2bf6f-f9b3-75a5-a900-bc3fd4b90ebc": "isMember",
+              "01a2bf6f-f9b3-75a6-9bf8-8781fd17fb44": false,
+              "01a2bf6f-f9b3-75a7-9dfb-92588cc3d7c3": "01a2bf6f-f9b3-75a8-8da4-af601f1413e8",
+              "01a2bf6f-f9b3-75ac-a5b4-9c14d535e521": true
+            }
+          ]
+        }
+      },
+      {
+        "expect": {
+          "01a2bf70-07e3-75e0-83fc-9bee0862ee78": [
+            {
+              "01a2bf70-01a4-7340-890b-2f4db1b43923": "paidInFull"
+            },
+            {
+              "01a2bf70-01a4-7340-890b-2f4db1b43923": "minimumAge"
+            }
+          ]
+        },
+        "id": "01a2bf70-07e3-75e5-9787-ac7c15d99538",
+        "source": "requirement",
+        "title": "assume 用到的公式",
+        "values": {
+          "01a2bf70-07e3-75df-8d7b-2933fbcb8260": [
+            {
+              "01a2bf6f-f9b3-75a5-a900-bc3fd4b90ebc": "paidInFull",
+              "01a2bf6f-f9b3-75a6-9bf8-8781fd17fb44": true,
+              "01a2bf6f-f9b3-75a7-9dfb-92588cc3d7c3": "01a2bf6f-f9b3-75a8-8da4-af601f1413e8",
+              "01a2bf6f-f9b3-75ac-a5b4-9c14d535e521": false
+            },
+            {
+              "01a2bf6f-f9b3-75a5-a900-bc3fd4b90ebc": "minimumAge",
+              "01a2bf6f-f9b3-75a6-9bf8-8781fd17fb44": false,
+              "01a2bf6f-f9b3-75a7-9dfb-92588cc3d7c3": "01a2bf6f-f9b3-75a9-ac68-1cc46ab884f9",
+              "01a2bf6f-f9b3-75ac-a5b4-9c14d535e521": false
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "given": [
+    {
+      "text": [
+        {
+          "text": "錨點連到的定義有 "
+        },
+        {
+          "value": "01a2bf70-07e3-75df-8d7b-2933fbcb8260"
+        }
+      ]
+    }
+  ],
+  "id": "01a2bf6f-f966-7363-a2a1-b5cc6d04392f",
+  "notes": "期望值出自 11 §6（D312、D368、D384、D413）。",
+  "then": [
+    {
+      "text": [
+        {
+          "text": "拿來比的是 "
+        },
+        {
+          "value": "01a2bf70-07e3-75e0-83fc-9bee0862ee78"
+        }
+      ]
+    }
+  ],
+  "title": "哪些定義拿來比數值",
+  "when": [
+    {
+      "text": [
+        {
+          "text": "檢查數值片段有沒有出現在連到的 Predicate 裡"
+        }
+      ]
+    }
+  ]
+}

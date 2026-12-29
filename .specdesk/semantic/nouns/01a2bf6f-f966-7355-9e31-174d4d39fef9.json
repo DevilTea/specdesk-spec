@@ -1,0 +1,49 @@
+{
+  "definition": [
+    {
+      "text": "一個錨點的 assume 引用的每個名詞、公式和 Predicate，存的是 ID，和目標現在怎麼樣。"
+    }
+  ],
+  "id": "01a2bf6f-f966-7355-9e31-174d4d39fef9",
+  "key": "assumeReferences",
+  "notes": "出處：11 §6〔推得：D110、D250、D324、D368〕。",
+  "title": "assume 裡的引用",
+  "type": {
+    "fields": [
+      {
+        "id": "01a2bf6f-f9b8-7642-a4f9-248d6fde44c0",
+        "key": "target",
+        "title": "存的 ID",
+        "type": {
+          "type": "text"
+        }
+      },
+      {
+        "id": "01a2bf6f-f9b8-7643-a1bc-b3c3aa787065",
+        "key": "state",
+        "title": "目標現在怎麼樣",
+        "type": {
+          "type": "enum",
+          "values": [
+            {
+              "id": "01a2bf6f-f9b8-7644-97ea-4dd9fa8a8d50",
+              "title": "存在",
+              "value": "present"
+            },
+            {
+              "id": "01a2bf6f-f9b8-7645-b884-0a2d0cf45b99",
+              "title": "已軟刪除",
+              "value": "softDeleted"
+            },
+            {
+              "id": "01a2bf6f-f9b8-7646-941d-7b68896a47bc",
+              "title": "不存在",
+              "value": "missing"
+            }
+          ]
+        }
+      }
+    ],
+    "type": "list"
+  }
+}

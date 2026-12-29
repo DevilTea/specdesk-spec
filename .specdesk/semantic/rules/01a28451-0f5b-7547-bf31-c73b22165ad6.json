@@ -22,9 +22,15 @@
         }
       },
       {
-        "id": "01a28451-1085-7487-b47f-3bd447ab5aed",
+        "id": "01a2bf70-01e1-74fc-aacd-8ce180ceb5cc",
         "source": {
-          "noun": "01a28451-0f5b-7540-8dcf-445507c9ede0"
+          "predicate": "01a2bf70-019f-709a-9089-db52122b4a03"
+        }
+      },
+      {
+        "id": "01a2bf70-01e2-71bc-b70c-a5fbfbf76fe0",
+        "source": {
+          "noun": "01a2bf6f-f966-7369-b43f-af1f581b742c"
         }
       }
     ],
@@ -107,11 +113,26 @@
           "01a28451-1085-7488-922d-afb3297feed3": false
         },
         "when": {
-          "01a28451-1085-7487-b47f-3bd447ab5aed": true
+          "01a2bf70-01e1-74fc-aacd-8ce180ceb5cc": true
         },
         "why": [
           {
             "text": "第三個條件：沒有未豁免的必要 assertion FAIL（D279）。"
+          }
+        ]
+      },
+      {
+        "id": "01a2bf70-01e2-71bd-8259-05a3087c17e6",
+        "key": "necessaryUnfinished",
+        "then": {
+          "01a28451-1085-7488-922d-afb3297feed3": false
+        },
+        "when": {
+          "01a2bf70-01e2-71bc-b70c-a5fbfbf76fe0": true
+        },
+        "why": [
+          {
+            "text": "結論要看不確定的邊（D568），算檢查沒有完成；有豁免也一樣。"
           }
         ]
       },
@@ -131,7 +152,7 @@
     "title": "沒有連到 Predicate 的 invariant 錨點算不算驗證依據"
   },
   "id": "01a28451-0f5b-7547-bf31-c73b22165ad6",
-  "notes": "出處：11 §6 的表〔共識：D264、D279〕：三個條件同時滿足才算「檢查通過」。和 merifold assertion 的精確連結照 D261 的時機決定，在那之前只對錨定在狀態或事件上的 invariant Rule。決策表也寫了 Lifecycle 已軟刪除（Rule 01a28451-0f5b-754a-8060-7ae9d66c0723）和衍生路徑被截斷（Rule 01a28451-0f5b-754c-8c44-966a7288b690）的情形。連到 Predicate 時見 Feature「連到 Predicate 的 invariant 錨點」。",
+  "notes": "出處：11 §6 的表〔共識：D264、D279〕：三個條件同時滿足才算「檢查通過」。和 merifold assertion 的精確連結照 D261 的時機決定，在那之前只對錨定在狀態或事件上的 invariant Rule。決策表也寫了 Lifecycle 已軟刪除（Rule 01a28451-0f5b-754a-8060-7ae9d66c0723）和衍生路徑被截斷（Rule 01a28451-0f5b-754c-8c44-966a7288b690）的情形。連到 Predicate 時見 Feature「連到 Predicate 的 invariant 錨點」。必要 assertion 要看不確定的邊〔推得：D279、D568〕，見 Rule 01a28467-08b4-7624-8fee-8d2e1883326e。還有沒有沒豁免的 FAIL，由 Rule 01a28451-0f5b-7551-a9f9-7d2f09cd6848 的 Predicate someFailNotWaived 算。",
   "parent": "01a28451-0f5b-7541-b28f-0f60a41fed0f",
   "rank": "a5",
   "statement": [
@@ -142,7 +163,7 @@
       "ref": "01a28451-0f5b-7539-aab4-c3758d123942"
     },
     {
-      "text": "，種類是 invariant 錨點。"
+      "text": "，種類是 invariant 錨點。有必要 assertion 的結論要看不確定的邊、沒有查完時不算，有豁免也一樣。"
     }
   ]
 }

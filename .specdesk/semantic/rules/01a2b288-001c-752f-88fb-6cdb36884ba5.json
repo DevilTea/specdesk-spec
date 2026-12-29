@@ -4,9 +4,9 @@
     "id": "01a2b288-622c-720b-a090-d3f0e8f21ef2",
     "inputs": [
       {
-        "id": "01a2b288-622d-7218-857c-2dabf33cbe3c",
+        "id": "01a2bf70-01e1-74f7-8e80-91f79d91512e",
         "source": {
-          "noun": "01a2b288-001c-74fc-a678-4d8a5544907c"
+          "predicate": "01a2bf70-01a0-76e4-9108-59e52a0d0581"
         }
       },
       {
@@ -61,7 +61,7 @@
           "01a2b288-622d-721e-bf42-b50c10263672": false
         },
         "when": {
-          "01a2b288-622d-7218-857c-2dabf33cbe3c": true
+          "01a2bf70-01e1-74f7-8e80-91f79d91512e": true
         },
         "why": [
           {
@@ -77,8 +77,8 @@
           "01a2b288-622d-721e-bf42-b50c10263672": true
         },
         "when": {
-          "01a2b288-622d-7218-857c-2dabf33cbe3c": false,
-          "01a2b288-622d-7219-9267-b4433a1a6664": true
+          "01a2b288-622d-7219-9267-b4433a1a6664": true,
+          "01a2bf70-01e1-74f7-8e80-91f79d91512e": false
         },
         "why": [
           {
@@ -94,15 +94,70 @@
           "01a2b288-622d-721e-bf42-b50c10263672": false
         },
         "when": {
-          "01a2b288-622d-7218-857c-2dabf33cbe3c": false,
-          "01a2b288-622d-7219-9267-b4433a1a6664": false
+          "01a2b288-622d-7219-9267-b4433a1a6664": false,
+          "01a2bf70-01e1-74f7-8e80-91f79d91512e": false
         }
       }
     ],
     "title": "選到的情境和一條 Rule 的關聯"
   },
+  "expression": {
+    "predicates": {
+      "01a2bf70-01a0-76e4-9108-59e52a0d0581": {
+        "key": "selectedScenarioDemonstrates",
+        "predicate": {
+          "args": [
+            {
+              "args": [
+                {
+                  "noun": "01a2b288-001c-74fb-9b9d-e934bd2d4b59"
+                }
+              ],
+              "op": "isPresent"
+            },
+            {
+              "as": "s",
+              "holds": {
+                "args": [
+                  {
+                    "args": [
+                      {
+                        "field": "01a2b288-07a1-775f-842a-aa41a22eed9b",
+                        "of": "s"
+                      },
+                      {
+                        "noun": "01a2b288-001c-74fb-9b9d-e934bd2d4b59"
+                      }
+                    ],
+                    "op": "eq"
+                  },
+                  {
+                    "args": [
+                      {
+                        "field": "01a2b288-07a1-7760-a06e-0ba36de533e4",
+                        "of": "s"
+                      },
+                      {
+                        "noun": "01a2b288-001c-74fa-8894-127ab5acb9bf"
+                      }
+                    ],
+                    "op": "contains"
+                  }
+                ],
+                "op": "all"
+              },
+              "list": "01a2b288-001c-74f7-9b7e-aeafc490bc28",
+              "op": "exists"
+            }
+          ],
+          "op": "all"
+        },
+        "title": "選到的情境示範這條 Rule"
+      }
+    }
+  },
   "id": "01a2b288-001c-752f-88fb-6cdb36884ba5",
-  "notes": "出處：11 §6「Feature 頁」和情境有關的判斷〔共識：D457〕、畫面〔共識：D460〕。兩種都符合時算強關聯〔推得：D460〕：小標是用來標出情境沒有宣告示範的 Rule。",
+  "notes": "出處：11 §6「Feature 頁」和情境有關的判斷〔共識：D457〕、畫面〔共識：D460〕。兩種都符合時算強關聯〔推得：D460〕：小標是用來標出情境沒有宣告示範的 Rule。情境只指向所屬的 Feature 時，不算示範這條 Rule。",
   "parent": "01a2b288-001c-7526-b9b6-c99da920b8b2",
   "rank": "a8",
   "statement": [

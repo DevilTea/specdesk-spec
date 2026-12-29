@@ -1,6 +1,191 @@
 {
+  "expression": {
+    "formulas": {
+      "01a2bf70-019f-7083-84ec-9f5fd7d31d2c": {
+        "expression": {
+          "as": "c",
+          "list": "01a2bf6f-f966-733c-9d23-fa72d1007633",
+          "of": {
+            "record": {
+              "01a2bf70-01a0-76e8-be28-28e8c2cda424": {
+                "field": "01a2bf6f-f9b2-74e9-8003-87f0097ff244",
+                "of": "c"
+              }
+            }
+          },
+          "op": "collect",
+          "where": {
+            "args": [
+              {
+                "args": [
+                  {
+                    "field": "01a2bf6f-f9b2-74ea-94c7-bf9312667be7",
+                    "of": "c"
+                  },
+                  {
+                    "literal": {
+                      "type": "boolean",
+                      "value": true
+                    }
+                  }
+                ],
+                "op": "eq"
+              },
+              {
+                "args": [
+                  {
+                    "as": "k",
+                    "holds": {
+                      "args": [
+                        {
+                          "args": [
+                            {
+                              "field": "01a2bf6f-f9b1-7597-8751-8fe457b965fc",
+                              "of": "k"
+                            },
+                            {
+                              "field": "01a2bf6f-f9b2-74e9-8003-87f0097ff244",
+                              "of": "c"
+                            }
+                          ],
+                          "op": "eq"
+                        },
+                        {
+                          "args": [
+                            {
+                              "args": [
+                                {
+                                  "field": "01a2bf6f-f9b1-7598-bdfe-5db498ca2058",
+                                  "of": "k"
+                                },
+                                [
+                                  {
+                                    "literal": {
+                                      "type": "enum",
+                                      "value": "01a2bf6f-f9b1-7599-990e-8cd8623c7bd2"
+                                    }
+                                  },
+                                  {
+                                    "literal": {
+                                      "type": "enum",
+                                      "value": "01a2bf6f-f9b1-759b-a40b-df5d851b4c49"
+                                    }
+                                  }
+                                ]
+                              ],
+                              "op": "in"
+                            },
+                            {
+                              "args": [
+                                {
+                                  "args": [
+                                    {
+                                      "follow": [
+                                        "01a2bf6f-f9b1-7592-b90b-3d93d7db04ea"
+                                      ],
+                                      "noun": "01a2bf6f-f966-733a-b321-0a72bb1df3de"
+                                    },
+                                    {
+                                      "literal": {
+                                        "type": "enum",
+                                        "value": "01a2bf6f-f9b1-7593-84d5-826368935e37"
+                                      }
+                                    }
+                                  ],
+                                  "op": "eq"
+                                },
+                                {
+                                  "args": [
+                                    {
+                                      "field": "01a2bf6f-f9b1-759c-b974-2b0b52ced58a",
+                                      "of": "k"
+                                    },
+                                    {
+                                      "follow": [
+                                        "01a2bf6f-f9b1-7595-a1d6-7d00cd6040ba"
+                                      ],
+                                      "noun": "01a2bf6f-f966-733a-b321-0a72bb1df3de"
+                                    }
+                                  ],
+                                  "op": "eq"
+                                }
+                              ],
+                              "op": "all"
+                            }
+                          ],
+                          "op": "any"
+                        }
+                      ],
+                      "op": "all"
+                    },
+                    "list": "01a2bf6f-f966-733b-8dce-a12a47f3cfa9",
+                    "op": "exists"
+                  }
+                ],
+                "op": "not"
+              }
+            ],
+            "op": "all"
+          }
+        },
+        "key": "rowsByDemonstrates",
+        "title": "沒有位置、依 demonstrates 進來的列",
+        "type": {
+          "fields": [
+            {
+              "id": "01a2bf70-01a0-76e8-be28-28e8c2cda424",
+              "key": "row",
+              "title": "例子列",
+              "type": {
+                "type": "text"
+              }
+            }
+          ],
+          "type": "list"
+        }
+      }
+    },
+    "properties": {
+      "01a2bf70-019f-7082-b05e-023dab2e5251": {
+        "holds": {
+          "args": [
+            {
+              "as": "d",
+              "holds": {
+                "as": "r",
+                "holds": {
+                  "args": [
+                    {
+                      "field": "01a2bf70-01a0-76e7-ad84-91e91b10c835",
+                      "of": "r"
+                    },
+                    {
+                      "field": "01a2bf70-01a0-76e8-be28-28e8c2cda424",
+                      "of": "d"
+                    }
+                  ],
+                  "op": "eq"
+                },
+                "list": {
+                  "formula": "01a2bf70-019f-707f-8394-21bdc477281a"
+                },
+                "op": "exists"
+              },
+              "list": {
+                "formula": "01a2bf70-019f-7083-84ec-9f5fd7d31d2c"
+              },
+              "op": "exists"
+            }
+          ],
+          "op": "not"
+        },
+        "key": "noRowEntersTwice",
+        "title": "一列不會又依位置、又依 demonstrates 進來"
+      }
+    }
+  },
   "id": "01a28452-bea0-74f4-a834-93c0b2bdcad4",
-  "notes": "出處：11 §6「事件錨點和狀態欄」〔共識：D385〕：狀態欄只說明在哪個狀態，說明不了事件史。",
+  "notes": "出處：11 §6「事件錨點和狀態欄」〔共識：D385〕：狀態欄只說明在哪個狀態，說明不了事件史。有 eventPath、但是沒有經過錨定處的列位置是知道的，兩種方式都不進來。eventPath 走不通時不算落在錨定處〔推得：D355、D493〕，重放自己有診斷；也不依 demonstrates 進來，RFC 沒有寫，照程式。性質只有抽樣，沒有證明，因為清單的長度沒有上限。",
   "parent": "01a28452-bea0-74e9-ba56-2098d453a8cf",
   "rank": "aA",
   "statement": [

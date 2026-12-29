@@ -1,0 +1,70 @@
+{
+  "definition": [
+    {
+      "text": "一條 Rule 的 invariant 錨點直接連到的、錨點的 assume 用到的，和沿引用遞移用到的每個定義。"
+    }
+  ],
+  "id": "01a2bf6f-f966-734f-a6d2-f1e63d8d206a",
+  "key": "linkedDefinitions",
+  "title": "錨點連到的定義",
+  "type": {
+    "fields": [
+      {
+        "id": "01a2bf6f-f9b3-75a5-a900-bc3fd4b90ebc",
+        "key": "definition",
+        "title": "定義",
+        "type": {
+          "type": "text"
+        }
+      },
+      {
+        "id": "01a2bf6f-f9b3-75a6-9bf8-8781fd17fb44",
+        "key": "direct",
+        "title": "錨點的 predicate 直接寫的",
+        "type": {
+          "type": "boolean"
+        }
+      },
+      {
+        "id": "01a2bf6f-f9b3-75a7-9dfb-92588cc3d7c3",
+        "key": "kind",
+        "title": "現在是哪一種",
+        "type": {
+          "type": "enum",
+          "values": [
+            {
+              "id": "01a2bf6f-f9b3-75a8-8da4-af601f1413e8",
+              "title": "Predicate",
+              "value": "predicate"
+            },
+            {
+              "id": "01a2bf6f-f9b3-75a9-ac68-1cc46ab884f9",
+              "title": "公式",
+              "value": "formula"
+            },
+            {
+              "id": "01a2bf6f-f9b3-75aa-ba82-875c88d4745d",
+              "title": "別種東西",
+              "value": "other"
+            },
+            {
+              "id": "01a2bf6f-f9b3-75ab-b324-c4b08b64567a",
+              "title": "不存在",
+              "value": "missing"
+            }
+          ]
+        }
+      },
+      {
+        "id": "01a2bf6f-f9b3-75ac-a5b4-9c14d535e521",
+        "key": "holderDeleted",
+        "title": "所在的 Rule 實際上已軟刪除",
+        "type": {
+          "type": "boolean"
+        }
+      }
+    ],
+    "identity": "01a2bf6f-f9b3-75a5-a900-bc3fd4b90ebc",
+    "type": "list"
+  }
+}

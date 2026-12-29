@@ -1,6 +1,138 @@
 {
+  "expression": {
+    "formulas": {
+      "01a2bf70-01a0-76e0-ba62-8ae2c562f5b0": {
+        "expression": {
+          "as": "n",
+          "list": "01a2bf6f-f966-7350-a6e2-ff16e6470387",
+          "op": "collect",
+          "where": {
+            "args": [
+              {
+                "as": "v",
+                "holds": {
+                  "args": [
+                    {
+                      "args": [
+                        {
+                          "field": "01a2bf6f-f9b4-713b-8dca-00c0b8badc32",
+                          "of": "v"
+                        },
+                        {
+                          "field": "01a2bf6f-f9b3-75ad-b84f-3472becdc06f",
+                          "of": "n"
+                        }
+                      ],
+                      "op": "eq"
+                    },
+                    {
+                      "args": [
+                        {
+                          "args": [
+                            {
+                              "field": "01a2bf6f-f9b3-75ae-b335-c505fca2a638",
+                              "of": "n"
+                            },
+                            {
+                              "literal": {
+                                "type": "boolean",
+                                "value": true
+                              }
+                            }
+                          ],
+                          "op": "eq"
+                        },
+                        {
+                          "args": [
+                            {
+                              "args": [
+                                {
+                                  "field": "01a2bf6f-f9b4-713b-8dca-00c0b8badc32",
+                                  "of": "v"
+                                },
+                                {
+                                  "literal": {
+                                    "type": "integer",
+                                    "value": "100"
+                                  }
+                                }
+                              ],
+                              "op": "mul"
+                            },
+                            {
+                              "field": "01a2bf6f-f9b3-75ad-b84f-3472becdc06f",
+                              "of": "n"
+                            }
+                          ],
+                          "op": "eq"
+                        }
+                      ],
+                      "op": "all"
+                    },
+                    {
+                      "args": [
+                        {
+                          "args": [
+                            {
+                              "field": "01a2bf6f-f9b3-75af-9ba1-9dc307adeaf0",
+                              "of": "n"
+                            },
+                            {
+                              "literal": {
+                                "type": "boolean",
+                                "value": true
+                              }
+                            }
+                          ],
+                          "op": "eq"
+                        },
+                        {
+                          "args": [
+                            {
+                              "args": [
+                                {
+                                  "field": "01a2bf6f-f9b4-713b-8dca-00c0b8badc32",
+                                  "of": "v"
+                                },
+                                {
+                                  "field": "01a2bf6f-f9b3-75ad-b84f-3472becdc06f",
+                                  "of": "n"
+                                }
+                              ],
+                              "op": "add"
+                            },
+                            {
+                              "literal": {
+                                "type": "integer",
+                                "value": "0"
+                              }
+                            }
+                          ],
+                          "op": "eq"
+                        }
+                      ],
+                      "op": "all"
+                    }
+                  ],
+                  "op": "any"
+                },
+                "list": "01a2bf6f-f966-7351-83cf-071f764d89a6",
+                "op": "exists"
+              }
+            ],
+            "op": "not"
+          }
+        },
+        "key": "numbersNotFound",
+        "title": "沒有出現在連到的定義裡的數字",
+        "type": {
+          "noun": "01a2bf6f-f966-7350-a6e2-ff16e6470387"
+        }
+      }
+    }
+  },
   "id": "01a28455-6d6f-7501-8b45-92e0deb8dfb7",
-  "notes": "出處：11 §6〔推得：D359、D369、D413〕和 W-08 的實作細節〔推得：D413〕。",
+  "notes": "出處：11 §6〔推得：D359、D369、D413〕和 W-08 的實作細節〔推得：D413〕。同時有負號和百分比符號的數字，和「負的 x 的百分之一」算不算相同，RFC 沒有寫，這裡不算。",
   "parent": "01a28455-6d6f-74f8-9528-be5a6dd9dd8d",
   "rank": "a8",
   "statement": [

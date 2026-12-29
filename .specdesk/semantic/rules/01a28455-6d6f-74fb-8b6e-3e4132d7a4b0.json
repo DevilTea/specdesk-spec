@@ -1,6 +1,69 @@
 {
+  "decisionTable": {
+    "hitPolicy": "unique",
+    "id": "01a2bf70-01e1-74f2-8f5b-a4dab18e5931",
+    "inputs": [
+      {
+        "id": "01a2bf70-01e1-74f3-897e-b66f25c58de2",
+        "source": {
+          "noun": "01a2bf6f-f966-734e-9e9c-5dcb56f710de"
+        }
+      }
+    ],
+    "key": "ruleEditCounts",
+    "outputs": [
+      {
+        "id": "01a2bf70-01e1-74f4-aae5-94616c806572",
+        "key": "changesDigest",
+        "title": "digest 改變",
+        "type": {
+          "type": "boolean"
+        }
+      }
+    ],
+    "rules": [
+      {
+        "id": "01a2bf70-01e1-74f5-bb91-8bffd42bcbf3",
+        "key": "content",
+        "then": {
+          "01a2bf70-01e1-74f4-aae5-94616c806572": true
+        },
+        "when": {
+          "01a2bf70-01e1-74f3-897e-b66f25c58de2": [
+            "01a2bf6f-f9b3-759b-bd74-e7d698383370",
+            "01a2bf6f-f9b3-759c-b4bd-905d3078b5b0",
+            "01a2bf6f-f9b3-759d-895c-8b5fb01e017f",
+            "01a2bf6f-f9b3-759e-9981-8f484f6313a3",
+            "01a2bf6f-f9b3-759f-b5c1-38bc5568a742"
+          ]
+        }
+      },
+      {
+        "id": "01a2bf70-01e1-74f6-a371-5c5bbda6f5a5",
+        "key": "quiet",
+        "then": {
+          "01a2bf70-01e1-74f4-aae5-94616c806572": false
+        },
+        "when": {
+          "01a2bf70-01e1-74f3-897e-b66f25c58de2": [
+            "01a2bf6f-f9b3-75a0-a377-57c4be001e71",
+            "01a2bf6f-f9b3-75a1-85ac-e126508521dc",
+            "01a2bf6f-f9b3-75a2-b576-ace721276fb9",
+            "01a2bf6f-f9b3-75a3-8d00-e6be581735d1",
+            "01a2bf6f-f9b3-75a4-9f46-3fa19974febc"
+          ]
+        },
+        "why": [
+          {
+            "text": "這些不改變 Rule 說的事。"
+          }
+        ]
+      }
+    ],
+    "title": "改 Rule 的哪些部分會改變 digest"
+  },
   "id": "01a28455-6d6f-74fb-8b6e-3e4132d7a4b0",
-  "notes": "出處：11 §6〔共識：D412〕，和「不需要 UI」相同。",
+  "notes": "出處：11 §6〔共識：D412〕，和「不需要 UI」相同。digest 改變之後，豁免和「接受為驗證依據」失效見 Rule 01a28465-18fc-706d-9505-78793572d519，材料過期見 Rule 01a2b414-937a-721a-a468-0ca72b05ab62。其他幾種修改見 Rule 01a2b441-acd3-70cf-834b-1ea383f6c8e2、01a28463-11fd-753e-8d3b-515032338448 和 01a28472-362b-747a-b9df-77c215e1984c。",
   "parent": "01a28455-6d6f-74f8-9528-be5a6dd9dd8d",
   "rank": "a2",
   "statement": [

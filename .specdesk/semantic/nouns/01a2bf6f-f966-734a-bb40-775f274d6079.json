@@ -1,0 +1,31 @@
+{
+  "definition": [
+    {
+      "text": "eventPath 或狀態欄用的 Lifecycle 有沒有已經軟刪除的；兩種都沒有用時是「沒有」。"
+    }
+  ],
+  "id": "01a2bf6f-f966-734a-bb40-775f274d6079",
+  "key": "scenarioLifecycleDeleted",
+  "notes": "同一份 Lifecycle 不能又有 eventPath、又有狀態欄（Rule 01a2843a-f368-7693-b621-2064001abc54），所以兩邊用的是不同的 Lifecycle。",
+  "title": "情境用的 Lifecycle 有沒有軟刪除",
+  "type": {
+    "type": "enum",
+    "values": [
+      {
+        "id": "01a2bf76-2530-7497-b119-8e023a8b99d9",
+        "title": "沒有",
+        "value": "none"
+      },
+      {
+        "id": "01a2bf76-2530-7498-b76e-c0c979c8b257",
+        "title": "eventPath 用的已軟刪除",
+        "value": "onPath"
+      },
+      {
+        "id": "01a2bf76-2530-7499-acac-08ecbf116518",
+        "title": "只有狀態欄用的已軟刪除",
+        "value": "onlyInColumn"
+      }
+    ]
+  }
+}

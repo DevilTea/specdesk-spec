@@ -2,8 +2,105 @@
   "constrains": [
     "01a28413-c7dd-72b6-b648-bdf851de5c9d"
   ],
+  "expression": {
+    "formulas": {
+      "01a2bf70-019f-70a9-9c00-bd8daa99cf9d": {
+        "expression": {
+          "as": "r",
+          "list": "01a2bf6f-f966-734d-9c09-517e002f2521",
+          "op": "count",
+          "where": {
+            "args": [
+              {
+                "field": "01a2bf6f-f9b3-7598-bf27-88e5a7be979e",
+                "of": "r"
+              },
+              {
+                "literal": {
+                  "type": "boolean",
+                  "value": false
+                }
+              }
+            ],
+            "op": "eq"
+          }
+        },
+        "key": "normalizationTotal",
+        "title": "正規化覆蓋率的分母",
+        "type": {
+          "min": "0",
+          "type": "integer"
+        }
+      },
+      "01a2bf70-019f-70aa-8101-1fd4bd67a320": {
+        "expression": {
+          "as": "r",
+          "list": "01a2bf6f-f966-734d-9c09-517e002f2521",
+          "op": "count",
+          "where": {
+            "args": [
+              {
+                "args": [
+                  {
+                    "field": "01a2bf6f-f9b3-7598-bf27-88e5a7be979e",
+                    "of": "r"
+                  },
+                  {
+                    "literal": {
+                      "type": "boolean",
+                      "value": false
+                    }
+                  }
+                ],
+                "op": "eq"
+              },
+              {
+                "args": [
+                  {
+                    "field": "01a2bf6f-f9b3-7599-9145-3ddc1519480a",
+                    "of": "r"
+                  },
+                  {
+                    "literal": {
+                      "type": "boolean",
+                      "value": true
+                    }
+                  }
+                ],
+                "op": "eq"
+              }
+            ],
+            "op": "all"
+          }
+        },
+        "key": "normalizationStructured",
+        "title": "有結構化內文的 Rule 數",
+        "type": {
+          "min": "0",
+          "type": "integer"
+        }
+      }
+    },
+    "properties": {
+      "01a2bf70-019f-70a8-ae08-aa1130c343c0": {
+        "holds": {
+          "args": [
+            {
+              "formula": "01a2bf70-019f-70aa-8101-1fd4bd67a320"
+            },
+            {
+              "formula": "01a2bf70-019f-70a9-9c00-bd8daa99cf9d"
+            }
+          ],
+          "op": "lte"
+        },
+        "key": "partIsNotMoreThanTotal",
+        "title": "分子不超過分母"
+      }
+    }
+  },
   "id": "01a28455-6d6f-74fa-beb9-e2d720e02f6b",
-  "notes": "出處：11 §6〔共識：D402〕。領域定義是名詞、不是 Rule（D321），沒有東西要排除。",
+  "notes": "出處：11 §6〔共識：D402〕。領域定義是名詞、不是 Rule（D321），沒有東西要排除。分母是 0 時怎麼顯示，RFC 沒有寫。性質只有抽樣，沒有證明，因為清單的長度沒有上限。",
   "parent": "01a28455-6d6f-74f8-9528-be5a6dd9dd8d",
   "rank": "a1",
   "statement": [

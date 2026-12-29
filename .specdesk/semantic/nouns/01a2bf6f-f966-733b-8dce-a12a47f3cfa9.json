@@ -1,0 +1,74 @@
+{
+  "definition": [
+    {
+      "text": "每一列在錨點所在的那份 Lifecycle 上的每個位置：重放 eventPath 經過的每個快照各一筆，每個 member 分開；狀態欄寫的狀態一筆。eventPath 走不通時不知道位置，只有一筆，狀態和 member 是空的文字。"
+    }
+  ],
+  "id": "01a2bf6f-f966-733b-8dce-a12a47f3cfa9",
+  "key": "rowPositions",
+  "notes": "出處：11 §6「落在錨定處」〔共識：D355〕〔推得：D327、D354〕。受測的操作走到的狀態不在這裡，見 Feature「操作前後的 Lifecycle 狀態」。",
+  "title": "例子列在 Lifecycle 上的位置",
+  "type": {
+    "fields": [
+      {
+        "id": "01a2bf6f-f9b1-7597-8751-8fe457b965fc",
+        "key": "row",
+        "title": "例子列",
+        "type": {
+          "type": "text"
+        }
+      },
+      {
+        "id": "01a2bf6f-f9b1-7598-bdfe-5db498ca2058",
+        "key": "source",
+        "title": "從哪裡來",
+        "type": {
+          "type": "enum",
+          "values": [
+            {
+              "id": "01a2bf6f-f9b1-7599-990e-8cd8623c7bd2",
+              "title": "重放 eventPath",
+              "value": "eventPath"
+            },
+            {
+              "id": "01a2bf6f-f9b1-759a-8cb5-919197fa9f50",
+              "title": "狀態欄",
+              "value": "stateColumn"
+            },
+            {
+              "id": "01a2bf6f-f9b1-759b-a40b-df5d851b4c49",
+              "title": "eventPath 走不通",
+              "value": "blockedPath"
+            }
+          ]
+        }
+      },
+      {
+        "id": "01a2bf6f-f9b1-759c-b974-2b0b52ced58a",
+        "key": "member",
+        "title": "member 的路徑",
+        "type": {
+          "type": "text"
+        }
+      },
+      {
+        "id": "01a2bf6f-f9b1-759d-8e6a-45c169c82c38",
+        "key": "state",
+        "title": "在哪個狀態",
+        "type": {
+          "type": "text"
+        }
+      },
+      {
+        "id": "01a2bf6f-f9b1-759e-a3d7-e7d282cdf7ce",
+        "key": "event",
+        "title": "由哪個事件走到；起點和狀態欄沒有值",
+        "type": {
+          "optional": true,
+          "type": "text"
+        }
+      }
+    ],
+    "type": "list"
+  }
+}

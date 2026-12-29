@@ -1,0 +1,146 @@
+{
+  "demonstrates": [
+    "01a28451-0f5b-7544-bc59-a6cb8b6d2158",
+    "01a28451-0f5b-754f-acbe-a38809c639f0"
+  ],
+  "examples": {
+    "expects": [
+      {
+        "id": "01a2bf70-07e1-729f-bb03-1058510e8587",
+        "source": {
+          "formula": "01a2bf70-019f-7090-8417-810aa60411f9"
+        }
+      }
+    ],
+    "inputs": [
+      {
+        "id": "01a2bf70-07e1-729d-80f8-d5b69f6424ba",
+        "source": {
+          "noun": "01a2b288-001c-74f7-9b7e-aeafc490bc28"
+        }
+      },
+      {
+        "id": "01a2bf70-07e1-729e-b9f4-ba75628cf55e",
+        "source": {
+          "noun": "01a2b322-bf1e-7769-922e-c0f333b35c0e"
+        }
+      }
+    ],
+    "rows": [
+      {
+        "expect": {
+          "01a2bf70-07e1-729f-bb03-1058510e8587": [
+            {
+              "01a2bf70-01a3-7498-8af7-86c0587a84af": "S1"
+            }
+          ]
+        },
+        "id": "01a2bf70-07e1-72a0-9333-7338eb823e3e",
+        "source": "requirement",
+        "title": "示範這條 Rule",
+        "values": {
+          "01a2bf70-07e1-729d-80f8-d5b69f6424ba": [
+            {
+              "01a2b288-07a1-775f-842a-aa41a22eed9b": "S1",
+              "01a2b288-07a1-7760-a06e-0ba36de533e4": [
+                "滿額免運"
+              ]
+            },
+            {
+              "01a2b288-07a1-775f-842a-aa41a22eed9b": "S2",
+              "01a2b288-07a1-7760-a06e-0ba36de533e4": [
+                "退款期限"
+              ]
+            }
+          ],
+          "01a2bf70-07e1-729e-b9f4-ba75628cf55e": "滿額免運"
+        }
+      },
+      {
+        "expect": {
+          "01a2bf70-07e1-729f-bb03-1058510e8587": []
+        },
+        "id": "01a2bf70-07e1-72a1-887f-6ff32d7738b7",
+        "source": "requirement",
+        "title": "只示範所屬的 Feature",
+        "values": {
+          "01a2bf70-07e1-729d-80f8-d5b69f6424ba": [
+            {
+              "01a2b288-07a1-775f-842a-aa41a22eed9b": "S3",
+              "01a2b288-07a1-7760-a06e-0ba36de533e4": [
+                "結帳"
+              ]
+            }
+          ],
+          "01a2bf70-07e1-729e-b9f4-ba75628cf55e": "滿額免運"
+        }
+      },
+      {
+        "expect": {
+          "01a2bf70-07e1-729f-bb03-1058510e8587": [
+            {
+              "01a2bf70-01a3-7498-8af7-86c0587a84af": "S4"
+            }
+          ]
+        },
+        "id": "01a2bf70-07e1-72a2-b636-5455171180c6",
+        "source": "derived",
+        "title": "同時示範 Feature 和 Rule",
+        "values": {
+          "01a2bf70-07e1-729d-80f8-d5b69f6424ba": [
+            {
+              "01a2b288-07a1-775f-842a-aa41a22eed9b": "S4",
+              "01a2b288-07a1-7760-a06e-0ba36de533e4": [
+                "結帳",
+                "滿額免運"
+              ]
+            }
+          ],
+          "01a2bf70-07e1-729e-b9f4-ba75628cf55e": "滿額免運"
+        }
+      }
+    ]
+  },
+  "given": [
+    {
+      "text": [
+        {
+          "text": "規格的 Scenario 有 "
+        },
+        {
+          "value": "01a2bf70-07e1-729d-80f8-d5b69f6424ba"
+        }
+      ]
+    }
+  ],
+  "id": "01a2bf6f-f966-7359-baab-5f04bf562d0c",
+  "notes": "期望值出自 11 §6（D84、D264、D265、D278）。",
+  "then": [
+    {
+      "text": [
+        {
+          "text": "當依據的 Scenario 是 "
+        },
+        {
+          "value": "01a2bf70-07e1-729f-bb03-1058510e8587"
+        }
+      ]
+    }
+  ],
+  "title": "哪些 Scenario 是一條 Rule 的依據",
+  "when": [
+    {
+      "text": [
+        {
+          "text": "讀 Rule "
+        },
+        {
+          "value": "01a2bf70-07e1-729e-b9f4-ba75628cf55e"
+        },
+        {
+          "text": " 的覆蓋"
+        }
+      ]
+    }
+  ]
+}

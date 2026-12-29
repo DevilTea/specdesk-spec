@@ -1,6 +1,129 @@
 {
+  "expression": {
+    "formulas": {
+      "01a2bf70-019f-7084-8edf-77035fb8697a": {
+        "expression": {
+          "args": [
+            {
+              "as": "r",
+              "list": {
+                "formula": "01a2bf70-019f-707f-8394-21bdc477281a"
+              },
+              "of": {
+                "record": {
+                  "01a2bf70-01a0-76e9-96bc-efaf39bdbe9a": {
+                    "field": "01a2bf70-01a0-76e7-ad84-91e91b10c835",
+                    "of": "r"
+                  }
+                }
+              },
+              "op": "collect",
+              "where": {
+                "args": [
+                  {
+                    "as": "c",
+                    "holds": {
+                      "args": [
+                        {
+                          "args": [
+                            {
+                              "field": "01a2bf6f-f9b2-74e9-8003-87f0097ff244",
+                              "of": "c"
+                            },
+                            {
+                              "field": "01a2bf70-01a0-76e7-ad84-91e91b10c835",
+                              "of": "r"
+                            }
+                          ],
+                          "op": "eq"
+                        },
+                        {
+                          "args": [
+                            {
+                              "field": "01a2bf6f-f9b2-74eb-980d-10ac0622281d",
+                              "of": "c"
+                            },
+                            {
+                              "literal": {
+                                "type": "enum",
+                                "value": "01a28452-bea2-752d-a5db-fc0d6c48e111"
+                              }
+                            }
+                          ],
+                          "op": "eq"
+                        }
+                      ],
+                      "op": "all"
+                    },
+                    "list": "01a2bf6f-f966-733c-9d23-fa72d1007633",
+                    "op": "exists"
+                  }
+                ],
+                "op": "not"
+              }
+            },
+            {
+              "as": "d",
+              "list": {
+                "formula": "01a2bf70-019f-7083-84ec-9f5fd7d31d2c"
+              },
+              "of": {
+                "record": {
+                  "01a2bf70-01a0-76e9-96bc-efaf39bdbe9a": {
+                    "field": "01a2bf70-01a0-76e8-be28-28e8c2cda424",
+                    "of": "d"
+                  }
+                }
+              },
+              "op": "collect"
+            }
+          ],
+          "op": "concat"
+        },
+        "key": "scopeRowsKept",
+        "title": "留在範圍裡的列",
+        "type": {
+          "fields": [
+            {
+              "id": "01a2bf70-01a0-76e9-96bc-efaf39bdbe9a",
+              "key": "row",
+              "title": "例子列",
+              "type": {
+                "type": "text"
+              }
+            }
+          ],
+          "type": "list"
+        }
+      }
+    },
+    "predicates": {
+      "01a2bf70-019f-7085-9c00-6fe4174b3bf8": {
+        "key": "anchorScopeIsEmpty",
+        "predicate": {
+          "args": [
+            {
+              "as": "r",
+              "list": {
+                "formula": "01a2bf70-019f-7084-8edf-77035fb8697a"
+              },
+              "op": "count"
+            },
+            {
+              "literal": {
+                "type": "integer",
+                "value": "0"
+              }
+            }
+          ],
+          "op": "eq"
+        },
+        "title": "範圍是空的，算未完成"
+      }
+    }
+  },
   "id": "01a28452-bea0-74f1-b3c5-f93c346c207a",
-  "notes": "出處：11 §6〔推得：D276、D327、D355〕：D327 要求至少一列，作者還沒寫完（D276）。",
+  "notes": "出處：11 §6〔推得：D276、D327、D355〕：D327 要求至少一列，作者還沒寫完（D276）。空的範圍不算驗證依據，在 Rule 01a28452-bea0-74ea-8a06-f31d4d2550fd 的表 predicateAnchorEvidence（emptyScope）。",
   "parent": "01a28452-bea0-74e9-ba56-2098d453a8cf",
   "rank": "a7",
   "statement": [

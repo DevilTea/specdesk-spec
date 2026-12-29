@@ -1,0 +1,52 @@
+{
+  "definition": [
+    {
+      "text": "一個 invariant 錨點錨在 Lifecycle 的哪個狀態或事件上，和它在哪個 member。"
+    }
+  ],
+  "id": "01a2bf6f-f966-733a-b321-0a72bb1df3de",
+  "key": "anchoredSpot",
+  "notes": "出處：11 §6「落在錨定處」〔共識：D355〕。",
+  "title": "錨定處",
+  "type": {
+    "fields": [
+      {
+        "id": "01a2bf6f-f9b1-7592-b90b-3d93d7db04ea",
+        "key": "kind",
+        "title": "狀態還是事件",
+        "type": {
+          "type": "enum",
+          "values": [
+            {
+              "id": "01a2bf6f-f9b1-7593-84d5-826368935e37",
+              "title": "狀態",
+              "value": "state"
+            },
+            {
+              "id": "01a2bf6f-f9b1-7594-9864-a2eee5d1867f",
+              "title": "事件",
+              "value": "event"
+            }
+          ]
+        }
+      },
+      {
+        "id": "01a2bf6f-f9b1-7595-a1d6-7d00cd6040ba",
+        "key": "member",
+        "title": "member 的路徑；沒有合成時是空的文字",
+        "type": {
+          "type": "text"
+        }
+      },
+      {
+        "id": "01a2bf6f-f9b1-7596-9312-31505add8118",
+        "key": "name",
+        "title": "哪個狀態或事件",
+        "type": {
+          "type": "text"
+        }
+      }
+    ],
+    "type": "record"
+  }
+}

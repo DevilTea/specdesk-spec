@@ -1,11 +1,242 @@
 {
+  "expression": {
+    "formulas": {
+      "01a2bf70-019f-7098-80f7-893d6a6fb408": {
+        "expression": {
+          "as": "f",
+          "list": "01a2bf6f-f966-7345-93f1-d561b3b50858",
+          "of": {
+            "record": {
+              "01a2bf70-01a3-7499-b8a3-78854c7d814e": {
+                "field": "01a2bf6f-f9b2-74f9-b9b8-e0d997e219b5",
+                "of": "f"
+              }
+            }
+          },
+          "op": "collect",
+          "where": {
+            "args": [
+              {
+                "as": "w",
+                "holds": {
+                  "args": [
+                    {
+                      "args": [
+                        {
+                          "field": "01a2bf6f-f9b2-74fc-bdd6-643caf0f1847",
+                          "of": "w"
+                        },
+                        {
+                          "field": "01a2bf6f-f9b2-74fa-ac86-a65b5f86c499",
+                          "of": "f"
+                        }
+                      ],
+                      "op": "eq"
+                    },
+                    {
+                      "args": [
+                        {
+                          "args": [
+                            {
+                              "args": [
+                                {
+                                  "field": "01a2bf6f-f9b2-74fd-baf4-1a747ebccbf2",
+                                  "of": "w"
+                                }
+                              ],
+                              "op": "isPresent"
+                            }
+                          ],
+                          "op": "not"
+                        },
+                        {
+                          "args": [
+                            {
+                              "args": [
+                                {
+                                  "field": "01a2bf6f-f9b2-74fd-baf4-1a747ebccbf2",
+                                  "of": "w"
+                                }
+                              ],
+                              "op": "isPresent"
+                            },
+                            {
+                              "args": [
+                                {
+                                  "field": "01a2bf6f-f9b2-74fd-baf4-1a747ebccbf2",
+                                  "of": "w"
+                                },
+                                {
+                                  "field": "01a2bf6f-f9b2-74f9-b9b8-e0d997e219b5",
+                                  "of": "f"
+                                }
+                              ],
+                              "op": "eq"
+                            }
+                          ],
+                          "op": "all"
+                        }
+                      ],
+                      "op": "any"
+                    }
+                  ],
+                  "op": "all"
+                },
+                "list": "01a2bf6f-f966-7346-8b93-dfe45101a050",
+                "op": "exists"
+              }
+            ],
+            "op": "not"
+          }
+        },
+        "key": "failsNotWaived",
+        "title": "沒有豁免的 FAIL",
+        "type": {
+          "fields": [
+            {
+              "id": "01a2bf70-01a3-7499-b8a3-78854c7d814e",
+              "key": "assertion",
+              "title": "assertion",
+              "type": {
+                "type": "text"
+              }
+            }
+          ],
+          "type": "list"
+        }
+      },
+      "01a2bf70-019f-7099-9408-a784d4363218": {
+        "expression": {
+          "as": "w",
+          "list": "01a2bf6f-f966-7346-8b93-dfe45101a050",
+          "of": {
+            "record": {
+              "01a2bf70-01a3-749a-a531-e65cf6ca97ed": {
+                "field": "01a2bf6f-f9b2-74fb-bb08-bb8da66ed2ca",
+                "of": "w"
+              }
+            }
+          },
+          "op": "collect",
+          "where": {
+            "as": "f",
+            "holds": {
+              "args": [
+                {
+                  "args": [
+                    {
+                      "field": "01a2bf6f-f9b2-74fc-bdd6-643caf0f1847",
+                      "of": "w"
+                    },
+                    {
+                      "field": "01a2bf6f-f9b2-74fa-ac86-a65b5f86c499",
+                      "of": "f"
+                    }
+                  ],
+                  "op": "eq"
+                },
+                {
+                  "args": [
+                    {
+                      "args": [
+                        {
+                          "args": [
+                            {
+                              "field": "01a2bf6f-f9b2-74fd-baf4-1a747ebccbf2",
+                              "of": "w"
+                            }
+                          ],
+                          "op": "isPresent"
+                        }
+                      ],
+                      "op": "not"
+                    },
+                    {
+                      "args": [
+                        {
+                          "args": [
+                            {
+                              "field": "01a2bf6f-f9b2-74fd-baf4-1a747ebccbf2",
+                              "of": "w"
+                            }
+                          ],
+                          "op": "isPresent"
+                        },
+                        {
+                          "args": [
+                            {
+                              "field": "01a2bf6f-f9b2-74fd-baf4-1a747ebccbf2",
+                              "of": "w"
+                            },
+                            {
+                              "field": "01a2bf6f-f9b2-74f9-b9b8-e0d997e219b5",
+                              "of": "f"
+                            }
+                          ],
+                          "op": "eq"
+                        }
+                      ],
+                      "op": "all"
+                    }
+                  ],
+                  "op": "any"
+                }
+              ],
+              "op": "all"
+            },
+            "list": "01a2bf6f-f966-7345-93f1-d561b3b50858",
+            "op": "exists"
+          }
+        },
+        "key": "waiversInClaim",
+        "title": "主張寫出的豁免",
+        "type": {
+          "fields": [
+            {
+              "id": "01a2bf70-01a3-749a-a531-e65cf6ca97ed",
+              "key": "decision",
+              "title": "Decision",
+              "type": {
+                "type": "text"
+              }
+            }
+          ],
+          "type": "list"
+        }
+      }
+    },
+    "predicates": {
+      "01a2bf70-019f-709a-9089-db52122b4a03": {
+        "key": "someFailNotWaived",
+        "predicate": {
+          "args": [
+            {
+              "as": "f",
+              "list": {
+                "formula": "01a2bf70-019f-7098-80f7-893d6a6fb408"
+              },
+              "op": "count"
+            },
+            {
+              "literal": {
+                "type": "integer",
+                "value": "0"
+              }
+            }
+          ],
+          "op": "gt"
+        },
+        "title": "還有沒豁免的必要 assertion FAIL"
+      }
+    }
+  },
   "id": "01a28451-0f5b-7551-a9f9-7d2f09cd6848",
-  "notes": "出處：11 §6〔推得：D84、D265、D278〕。豁免本身的綁定和失效（11 §7.4，D278、D329）寫在 Feature「豁免已知矛盾」。",
+  "notes": "出處：11 §6〔推得：D84、D265、D278〕。豁免本身的綁定和失效（11 §7.4，D278、D329）寫在 Feature「豁免已知矛盾」。寫了 finding 就只涵蓋那一個，照 Rule 01a28465-18fc-7070-b96b-425d90cd5daa〔推得：D265、D329〕，由協調者定；RFC 11 §6 這一句和程式都只比 digest，不看 finding（specdesk#347）。",
   "parent": "01a28451-0f5b-7541-b28f-0f60a41fed0f",
   "rank": "aF",
   "statement": [
     {
-      "text": "一份豁免涵蓋那份 Lifecycle 的模型 digest 下全部的必要 assertion FAIL；invariant 錨點的主張寫出豁免的 Decision。"
+      "text": "沒有寫 finding 的豁免，涵蓋那份 Lifecycle 的模型 digest 下全部的必要 assertion FAIL，寫了 finding 就只涵蓋那一個；invariant 錨點的主張寫出豁免的 Decision。"
     }
   ]
 }

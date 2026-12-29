@@ -1,6 +1,141 @@
 {
+  "expression": {
+    "formulas": {
+      "01a2bf70-019f-7087-aca2-53ad554d7e16": {
+        "expression": {
+          "condition": {
+            "args": [
+              {
+                "noun": "01a2bf6f-f966-733f-ab53-41338fd409a8"
+              },
+              {
+                "literal": {
+                  "type": "boolean",
+                  "value": false
+                }
+              }
+            ],
+            "op": "eq"
+          },
+          "else": {
+            "condition": {
+              "args": [
+                {
+                  "args": [
+                    {
+                      "formula": "01a2b518-4c4b-7667-a37f-8e5906b5d3de"
+                    },
+                    {
+                      "literal": {
+                        "type": "enum",
+                        "value": "01a2b518-45ab-74ac-8344-7aec3e8060bc"
+                      }
+                    }
+                  ],
+                  "op": "eq"
+                },
+                {
+                  "predicate": "01a2bf70-019f-708e-8a36-0e11f3f3421b"
+                }
+              ],
+              "op": "any"
+            },
+            "else": {
+              "condition": {
+                "args": [
+                  {
+                    "args": [
+                      {
+                        "noun": "01a2b52a-8c10-710d-ad30-4861d147a14a"
+                      },
+                      {
+                        "literal": {
+                          "type": "enum",
+                          "value": "01a2b52a-8c39-70e6-89af-06f69d500a43"
+                        }
+                      }
+                    ],
+                    "op": "eq"
+                  },
+                  {
+                    "args": [
+                      {
+                        "predicate": "01a2bf70-019f-708d-946f-1ae0de0f3c7a"
+                      }
+                    ],
+                    "op": "not"
+                  },
+                  {
+                    "args": [
+                      {
+                        "formula": "01a2b518-4c4b-7667-a37f-8e5906b5d3de"
+                      },
+                      [
+                        {
+                          "literal": {
+                            "type": "enum",
+                            "value": "01a2b518-45ab-74af-ab93-59f20fa64179"
+                          }
+                        },
+                        {
+                          "literal": {
+                            "type": "enum",
+                            "value": "01a2b518-45ab-74b0-980c-f067b59f417c"
+                          }
+                        },
+                        {
+                          "literal": {
+                            "type": "enum",
+                            "value": "01a2b518-45ab-74b1-be56-570e2f06eb76"
+                          }
+                        }
+                      ]
+                    ],
+                    "op": "in"
+                  }
+                ],
+                "op": "all"
+              },
+              "else": {
+                "literal": {
+                  "type": "enum",
+                  "value": "01a2bf6f-f9b2-74f0-8607-a4c27500d5f2"
+                }
+              },
+              "op": "if",
+              "then": {
+                "literal": {
+                  "type": "enum",
+                  "value": "01a2bf6f-f9b2-74f1-98d0-dea08aa30cd1"
+                }
+              }
+            },
+            "op": "if",
+            "then": {
+              "literal": {
+                "type": "enum",
+                "value": "01a2bf6f-f9b2-74ee-8751-95b3eeef6a98"
+              }
+            }
+          },
+          "op": "if",
+          "then": {
+            "literal": {
+              "type": "enum",
+              "value": "01a2bf6f-f9b2-74f0-8607-a4c27500d5f2"
+            }
+          }
+        },
+        "key": "lifecycleAnchorLevel",
+        "title": "Lifecycle 錨點的證據層級",
+        "type": {
+          "noun": "01a2bf6f-f966-7340-860f-b3e0ac339efb"
+        }
+      }
+    }
+  },
   "id": "01a28452-bea0-74fb-9fb3-a68275715486",
-  "notes": "出處：11 §6〔共識：D368〕。assume 是 Predicate 的運算式，寫法和作者撰寫的性質的 assume 相同。 夠多是至少 10 個不同的〔共識：D526〕，見 Feature「公式的 property-based testing」。 assume 和 Predicate 讀到決策表的輸出時照表算，沒有單一答案的輸入和性質相同〔共識：D542〕，見決策表 outputReading 和 propertyInputByTable。",
+  "notes": "出處：11 §6〔共識：D368〕。assume 是 Predicate 的運算式，寫法和作者撰寫的性質的 assume 相同。 夠多是至少 10 個不同的〔共識：D526〕，見 Feature「公式的 property-based testing」。 assume 和 Predicate 讀到決策表的輸出時照表算，沒有單一答案的輸入和性質相同〔共識：D542〕，見決策表 outputReading 和 propertyInputByTable。最高到抽樣通過：RFC 寫沒有反例時是抽樣通過〔共識：D368〕，18 §2.1 也只列例子求值一致和抽樣通過；證明成立時也一樣，由協調者定，依 owner 2026-12-26 的原則（specdesk#347）。只有錨在操作上的 invariant 升得到證明，見 Rule 01a2b50c-35e9-73d4-8b86-d7a7987f0585。只看「說的事成不成立」的主張；證明了求值不會失敗，不說明 Predicate 成立。公式 claimLevel 是在 assume 之下查 Predicate 得到的結論，見 Rule 01a2b50c-35e9-73d0-a0df-25a3d63c477a。列有沒有都成立另外看表 predicateAnchorEvidence。",
   "parent": "01a28452-bea0-74e9-ba56-2098d453a8cf",
   "rank": "aH",
   "statement": [

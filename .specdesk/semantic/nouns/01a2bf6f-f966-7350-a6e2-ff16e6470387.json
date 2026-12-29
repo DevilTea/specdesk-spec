@@ -1,0 +1,41 @@
+{
+  "definition": [
+    {
+      "text": "一條 Rule 的數值片段裡取出的每個數字，不含負號和百分比符號。"
+    }
+  ],
+  "id": "01a2bf6f-f966-7350-a6e2-ff16e6470387",
+  "key": "fragmentNumbers",
+  "notes": "出處：11 §6〔推得：D359、D369、D413〕。怎麼從文字取出數字，在 Rule 01a28455-6d6f-7500-9892-0f0d963ea635。",
+  "title": "數值片段裡的數字",
+  "type": {
+    "fields": [
+      {
+        "id": "01a2bf6f-f9b3-75ad-b84f-3472becdc06f",
+        "key": "value",
+        "title": "數字",
+        "type": {
+          "scale": 4,
+          "type": "decimal"
+        }
+      },
+      {
+        "id": "01a2bf6f-f9b3-75ae-b335-c505fca2a638",
+        "key": "percent",
+        "title": "後面緊接著百分比符號",
+        "type": {
+          "type": "boolean"
+        }
+      },
+      {
+        "id": "01a2bf6f-f9b3-75af-9ba1-9dc307adeaf0",
+        "key": "negative",
+        "title": "前面緊接著負號",
+        "type": {
+          "type": "boolean"
+        }
+      }
+    ],
+    "type": "list"
+  }
+}

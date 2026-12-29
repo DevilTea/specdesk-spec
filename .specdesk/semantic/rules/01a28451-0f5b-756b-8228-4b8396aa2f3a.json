@@ -1,6 +1,90 @@
 {
+  "expression": {
+    "formulas": {
+      "01a2bf70-019f-70a4-afd9-8b4bb91dff1a": {
+        "expression": {
+          "as": "r",
+          "list": "01a2b288-001c-74f6-b476-11504a6aa020",
+          "of": {
+            "record": {
+              "01a2bf70-01a3-749b-b319-6661bddfd30b": {
+                "field": "01a2b288-07a1-775b-af87-99a87c14a82b",
+                "of": "r"
+              }
+            }
+          },
+          "op": "collect",
+          "where": {
+            "args": [
+              {
+                "args": [
+                  {
+                    "args": [
+                      {
+                        "noun": "01a2bba0-d936-7055-8870-8cedd5cb8b99"
+                      },
+                      {
+                        "literal": {
+                          "type": "enum",
+                          "value": "01a2bba0-d960-7215-8b1b-e0065ed46c5c"
+                        }
+                      }
+                    ],
+                    "op": "eq"
+                  },
+                  {
+                    "args": [
+                      {
+                        "noun": "01a2bf6f-f966-734a-bb40-775f274d6079"
+                      },
+                      {
+                        "literal": {
+                          "type": "enum",
+                          "value": "01a2bf76-2530-7498-b76e-c0c979c8b257"
+                        }
+                      }
+                    ],
+                    "op": "neq"
+                  }
+                ],
+                "op": "all"
+              },
+              {
+                "args": [
+                  {
+                    "noun": "01a2bf6f-f966-734b-9c8b-039caf033187"
+                  },
+                  {
+                    "field": "01a2b288-07a1-775b-af87-99a87c14a82b",
+                    "of": "r"
+                  }
+                ],
+                "op": "contains"
+              }
+            ],
+            "op": "all"
+          }
+        },
+        "key": "rulesMarkedByReplay",
+        "title": "因為重放成功加上標示的 Rule",
+        "type": {
+          "fields": [
+            {
+              "id": "01a2bf70-01a3-749b-b319-6661bddfd30b",
+              "key": "rule",
+              "title": "Rule",
+              "type": {
+                "type": "text"
+              }
+            }
+          ],
+          "type": "list"
+        }
+      }
+    }
+  },
   "id": "01a28451-0f5b-756b-8228-4b8396aa2f3a",
-  "notes": "出處：11 §6〔共識：D250、D265〕第一種來源。",
+  "notes": "出處：11 §6〔共識：D250、D265〕第一種來源。重放的結果由例子直接給。只看 eventPath 用的 Lifecycle 有沒有軟刪除；狀態欄用的是另一份，不影響重放。",
   "parent": "01a28451-0f5b-755d-a24a-7f50ee6cce5d",
   "rank": "aD",
   "statement": [

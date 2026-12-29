@@ -1,6 +1,117 @@
 {
+  "decisionTable": {
+    "hitPolicy": "unique",
+    "id": "01a2bf70-01e1-74e8-b7b1-526a451d9d0e",
+    "inputs": [
+      {
+        "id": "01a2bf70-01e1-74e9-bc10-0e2ab5c60a80",
+        "source": {
+          "noun": "01a2b4f7-65d9-76d8-97f0-1276fdc25884"
+        }
+      },
+      {
+        "id": "01a2bf70-01e1-74ea-af22-c6fd3e60ba18",
+        "source": {
+          "noun": "01a2bf6f-f966-7349-b2a2-0b2f9963d110"
+        }
+      }
+    ],
+    "key": "basisLevelSource",
+    "outputs": [
+      {
+        "id": "01a2bf70-01e1-74eb-80cd-127ce9ca554e",
+        "key": "from",
+        "title": "層級",
+        "type": {
+          "type": "enum",
+          "values": [
+            {
+              "id": "01a2bf70-01e1-74ec-a0e0-09a71f81a163",
+              "title": "固定是結構正確",
+              "value": "structure"
+            },
+            {
+              "id": "01a2bf70-01e1-74ed-ad22-849aa06da7d1",
+              "title": "另外算",
+              "value": "computed"
+            }
+          ]
+        }
+      }
+    ],
+    "rules": [
+      {
+        "id": "01a2bf70-01e1-74ee-8211-548e1d6e4953",
+        "key": "plainAnchor",
+        "then": {
+          "01a2bf70-01e1-74eb-80cd-127ce9ca554e": "01a2bf70-01e1-74ec-a0e0-09a71f81a163"
+        },
+        "when": {
+          "01a2bf70-01e1-74e9-bc10-0e2ab5c60a80": "01a2b4f7-6768-7761-8da3-d161c4b7ce9c",
+          "01a2bf70-01e1-74ea-af22-c6fd3e60ba18": false
+        },
+        "why": [
+          {
+            "text": "只有衍生路徑的依據。"
+          }
+        ]
+      },
+      {
+        "id": "01a2bf70-01e1-74ef-83d6-a01576ac4487",
+        "key": "predicateAnchor",
+        "then": {
+          "01a2bf70-01e1-74eb-80cd-127ce9ca554e": "01a2bf70-01e1-74ed-ad22-849aa06da7d1"
+        },
+        "when": {
+          "01a2bf70-01e1-74e9-bc10-0e2ab5c60a80": "01a2b4f7-6768-7761-8da3-d161c4b7ce9c",
+          "01a2bf70-01e1-74ea-af22-c6fd3e60ba18": true
+        },
+        "why": [
+          {
+            "text": "看範圍裡的列和 assume。"
+          }
+        ]
+      },
+      {
+        "id": "01a2bf70-01e1-74f0-b304-1334f589381f",
+        "key": "accepted",
+        "then": {
+          "01a2bf70-01e1-74eb-80cd-127ce9ca554e": "01a2bf70-01e1-74ec-a0e0-09a71f81a163"
+        },
+        "when": {
+          "01a2bf70-01e1-74e9-bc10-0e2ab5c60a80": "01a2b4f7-6768-7763-b9d3-38d29ba75510"
+        },
+        "why": [
+          {
+            "text": "人接受的，工具沒有檢查。"
+          }
+        ]
+      },
+      {
+        "id": "01a2bf70-01e1-74f1-b54e-40fa761ecbe7",
+        "key": "rest",
+        "then": {
+          "01a2bf70-01e1-74eb-80cd-127ce9ca554e": "01a2bf70-01e1-74ed-ad22-849aa06da7d1"
+        },
+        "when": {
+          "01a2bf70-01e1-74e9-bc10-0e2ab5c60a80": [
+            "01a2b4f7-6768-775e-93f1-f4d279130a43",
+            "01a2b4f7-6768-775f-ae58-3871edae7b88",
+            "01a2b4f7-6768-7760-91b1-3bf770303409",
+            "01a2b4f7-6768-7762-92d0-f23d6d770c8f"
+          ]
+        },
+        "why": [
+          {
+            "text": "Scenario 和形狀各有自己的公式；測試案例和決策表見第 19、18 章。"
+          }
+        ]
+      }
+    ],
+    "title": "依據的層級從哪裡來"
+  },
   "id": "01a28451-0f5b-7565-99e7-e1b830ecbef2",
-  "notes": "出處：11 §6〔推得：D265、D306、D312〕：只是被 demonstrates、列只檢查別的定義時是結構正確，標示寫出實際檢查了什麼（D265）。RFC 沒有分開寫例子表有列不一致時的層級，這裡照「其他 Scenario」讀。 形狀的層級見 Rule「Rule 說的是資料的形狀」那一條。",
+  "notes": "出處：11 §6〔推得：D265、D306、D312〕：只是被 demonstrates、列只檢查別的定義時是結構正確，標示寫出實際檢查了什麼（D265）。RFC 沒有分開寫例子表有列不一致時的層級，這裡照「其他 Scenario」讀。 形狀的層級見 Rule「Rule 說的是資料的形狀」那一條。Scenario 的層級是公式 scenarioBasisLevel：不符合「例子求值一致」的條件就是結構正確。",
   "parent": "01a28451-0f5b-755d-a24a-7f50ee6cce5d",
   "rank": "a7",
   "statement": [

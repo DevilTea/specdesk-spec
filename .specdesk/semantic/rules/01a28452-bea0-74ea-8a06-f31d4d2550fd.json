@@ -36,9 +36,9 @@
         }
       },
       {
-        "id": "01a28452-bfee-7506-ad95-120158866c21",
+        "id": "01a2bf70-01e1-74f9-89e9-990fad2f5775",
         "source": {
-          "noun": "01a28451-0f5b-7540-8dcf-445507c9ede0"
+          "predicate": "01a2bf70-019f-709a-9089-db52122b4a03"
         }
       },
       {
@@ -63,6 +63,12 @@
         "id": "01a28452-bfee-750a-acff-cd10096dbe71",
         "source": {
           "noun": "01a28452-bea0-74e6-b6da-b32b3ae89d7b"
+        }
+      },
+      {
+        "id": "01a2bf70-01e1-74fa-a4a2-1492f6874ad0",
+        "source": {
+          "predicate": "01a2bf70-019f-708e-8a36-0e11f3f3421b"
         }
       }
     ],
@@ -145,7 +151,7 @@
           "01a28452-bfee-750b-8946-bff4b8b9f26d": false
         },
         "when": {
-          "01a28452-bfee-7506-ad95-120158866c21": true
+          "01a2bf70-01e1-74f9-89e9-990fad2f5775": true
         },
         "why": [
           {
@@ -214,6 +220,21 @@
         ]
       },
       {
+        "id": "01a2bf70-01e1-74fb-be00-45d85f872630",
+        "key": "assumeNeverHolds",
+        "then": {
+          "01a28452-bfee-750b-8946-bff4b8b9f26d": false
+        },
+        "when": {
+          "01a2bf70-01e1-74fa-a4a2-1492f6874ad0": true
+        },
+        "why": [
+          {
+            "text": "沒有任何輸入符合 assume，成立不說明什麼（由協調者定）。"
+          }
+        ]
+      },
+      {
         "id": "01a28452-bfee-7515-87ee-e5adbcef31af",
         "key": "passed",
         "then": {
@@ -229,7 +250,7 @@
     "title": "連到 Predicate 的 invariant 錨點算不算驗證依據"
   },
   "id": "01a28452-bea0-74ea-8a06-f31d4d2550fd",
-  "notes": "出處：11 §6〔共識：D312〕。範圍裡有列 Predicate 不成立時，那就是已知矛盾（Rule 01a28452-bea0-74ef-9e6e-1b38d91060d6），所以決策表只看「有沒有已知矛盾」。決策表也寫了 Predicate 已軟刪除（Rule 01a28452-bea0-74f7-9d03-db558db24325）、範圍是空的（Rule 01a28452-bea0-74f1-b3c5-f93c346c207a）、預算用完（Rule 01a28452-bea0-74f5-b2b3-4832fa4bac49）的情形。",
+  "notes": "出處：11 §6〔共識：D312〕。範圍裡有列 Predicate 不成立時，那就是已知矛盾（Rule 01a28452-bea0-74ef-9e6e-1b38d91060d6），所以決策表只看「有沒有已知矛盾」。決策表也寫了 Predicate 已軟刪除（Rule 01a28452-bea0-74f7-9d03-db558db24325）、範圍是空的（Rule 01a28452-bea0-74f1-b3c5-f93c346c207a）、預算用完（Rule 01a28452-bea0-74f5-b2b3-4832fa4bac49）的情形。有必要 assertion 沒有查完時，這裡照 D312 只看已經得到的 FAIL（Rule 01a28452-bea0-74f6-9701-f1f9c8fd1ac5）；沒有連到 Predicate 的錨點這時不算依據（Rule 01a28451-0f5b-7547-bf31-c73b22165ad6）。assume 永遠不成立見 Rule 01a28452-bea0-74fd-95c0-e286d7ddb3e4。",
   "parent": "01a28452-bea0-74e9-ba56-2098d453a8cf",
   "rank": "a0",
   "statement": [
