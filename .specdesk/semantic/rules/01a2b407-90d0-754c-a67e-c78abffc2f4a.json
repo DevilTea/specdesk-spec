@@ -122,8 +122,1020 @@
     ],
     "title": "一組輸入算不算"
   },
+  "expression": {
+    "formulas": {
+      "01a2bf85-4e2c-73e7-b8c2-336706cdbd3e": {
+        "expression": {
+          "condition": {
+            "args": [
+              {
+                "args": [
+                  {
+                    "formula": "01a2b319-9110-7703-ae2c-b60d0aa49216"
+                  }
+                ],
+                "op": "isPresent"
+              },
+              {
+                "args": [
+                  {
+                    "args": [
+                      {
+                        "formula": "01a2b319-9110-7703-ae2c-b60d0aa49216"
+                      },
+                      {
+                        "literal": {
+                          "type": "text",
+                          "value": ""
+                        }
+                      }
+                    ],
+                    "op": "coalesce"
+                  },
+                  {
+                    "noun": "01a2bf85-426f-7320-937a-170e91303bfe"
+                  }
+                ],
+                "op": "eq"
+              }
+            ],
+            "op": "all"
+          },
+          "else": {
+            "condition": {
+              "predicate": "01a2bf85-4e2c-73e8-b95b-dc0eb4f3427e"
+            },
+            "else": {
+              "condition": {
+                "predicate": "01a2bf85-4e2c-73e9-988d-29ac5eb40f47"
+              },
+              "else": {
+                "literal": {
+                  "type": "enum",
+                  "value": "01a2b407-9568-72ee-b6d0-8f43d3dd53fb"
+                }
+              },
+              "op": "if",
+              "then": {
+                "literal": {
+                  "type": "enum",
+                  "value": "01a2b407-9568-72ec-b4e0-120121ae8bed"
+                }
+              }
+            },
+            "op": "if",
+            "then": {
+              "literal": {
+                "type": "enum",
+                "value": "01a2b407-9568-72ed-a7e5-eac7587a2217"
+              }
+            }
+          },
+          "op": "if",
+          "then": {
+            "literal": {
+              "type": "enum",
+              "value": "01a2b407-9567-73d8-8bbe-0f27aaceffcc"
+            }
+          }
+        },
+        "key": "outcomeForInput",
+        "title": "從每條 Rule 給的結果，算出和這個結果的關係",
+        "type": {
+          "noun": "01a2b407-90d0-7546-a887-39805acd7ac8"
+        }
+      }
+    },
+    "predicates": {
+      "01a2bf85-4e2c-73e8-b95b-dc0eb4f3427e": {
+        "key": "checkedOutcomeIsRuledOut",
+        "predicate": {
+          "as": "c",
+          "holds": {
+            "args": [
+              {
+                "args": [
+                  {
+                    "field": "01a2b253-8dac-7380-add6-daefcf6808c6",
+                    "of": "c"
+                  },
+                  {
+                    "noun": "01a2bf85-426f-7320-937a-170e91303bfe"
+                  }
+                ],
+                "op": "eq"
+              },
+              {
+                "args": [
+                  {
+                    "args": [
+                      {
+                        "args": [
+                          {
+                            "field": "01a2b253-8dac-7382-8aa9-b2410a7e5135",
+                            "of": "c"
+                          },
+                          {
+                            "literal": {
+                              "type": "enum",
+                              "value": "01a2b253-8daa-7533-a200-fafbefe7aa8b"
+                            }
+                          }
+                        ],
+                        "op": "eq"
+                      },
+                      {
+                        "args": [
+                          {
+                            "as": "e",
+                            "holds": {
+                              "args": [
+                                {
+                                  "args": [
+                                    {
+                                      "field": "01a2b253-8dac-7382-8aa9-b2410a7e5135",
+                                      "of": "e"
+                                    },
+                                    {
+                                      "literal": {
+                                        "type": "enum",
+                                        "value": "01a2b253-8daa-7533-a200-fafbefe7aa8b"
+                                      }
+                                    }
+                                  ],
+                                  "op": "eq"
+                                },
+                                {
+                                  "args": [
+                                    {
+                                      "position": "e"
+                                    },
+                                    {
+                                      "position": "c"
+                                    }
+                                  ],
+                                  "op": "lt"
+                                },
+                                {
+                                  "as": "g",
+                                  "holds": {
+                                    "args": [
+                                      {
+                                        "field": "01a2b317-6afc-7245-9fca-2c9d3d9b00fb",
+                                        "of": "g"
+                                      },
+                                      {
+                                        "field": "01a2b253-8dac-7380-add6-daefcf6808c6",
+                                        "of": "e"
+                                      }
+                                    ],
+                                    "op": "eq"
+                                  },
+                                  "list": "01a2b317-6745-7521-b48d-5c3413c238d4",
+                                  "op": "exists"
+                                }
+                              ],
+                              "op": "all"
+                            },
+                            "list": "01a2b253-86ba-733d-961e-60318599b365",
+                            "op": "exists"
+                          },
+                          {
+                            "args": [
+                              {
+                                "args": [
+                                  {
+                                    "as": "h",
+                                    "holds": {
+                                      "args": [
+                                        {
+                                          "field": "01a2b317-6afc-7245-9fca-2c9d3d9b00fb",
+                                          "of": "h"
+                                        },
+                                        {
+                                          "field": "01a2b253-8dac-7380-add6-daefcf6808c6",
+                                          "of": "c"
+                                        }
+                                      ],
+                                      "op": "eq"
+                                    },
+                                    "list": "01a2b317-6745-7521-b48d-5c3413c238d4",
+                                    "op": "exists"
+                                  },
+                                  {
+                                    "as": "u",
+                                    "holds": {
+                                      "args": [
+                                        {
+                                          "args": [
+                                            {
+                                              "field": "01a2b3e2-ecee-7021-ac76-647063f334ce",
+                                              "of": "u"
+                                            },
+                                            {
+                                              "field": "01a2b253-8dac-7380-add6-daefcf6808c6",
+                                              "of": "c"
+                                            }
+                                          ],
+                                          "op": "contains"
+                                        }
+                                      ],
+                                      "op": "all"
+                                    },
+                                    "list": "01a2b3e2-d2a6-76e0-8dec-16e4e1b1d7f5",
+                                    "op": "exists"
+                                  }
+                                ],
+                                "op": "any"
+                              }
+                            ],
+                            "op": "not"
+                          }
+                        ],
+                        "op": "any"
+                      }
+                    ],
+                    "op": "all"
+                  },
+                  {
+                    "args": [
+                      {
+                        "args": [
+                          {
+                            "args": [
+                              {
+                                "field": "01a2b253-8dac-7382-8aa9-b2410a7e5135",
+                                "of": "c"
+                              },
+                              {
+                                "literal": {
+                                  "type": "enum",
+                                  "value": "01a2b253-8daa-7533-a200-fafbefe7aa8b"
+                                }
+                              }
+                            ],
+                            "op": "eq"
+                          }
+                        ],
+                        "op": "not"
+                      },
+                      {
+                        "args": [
+                          {
+                            "as": "f",
+                            "holds": {
+                              "args": [
+                                {
+                                  "args": [
+                                    {
+                                      "field": "01a2b253-8dac-7382-8aa9-b2410a7e5135",
+                                      "of": "f"
+                                    },
+                                    {
+                                      "literal": {
+                                        "type": "enum",
+                                        "value": "01a2b253-8daa-7533-a200-fafbefe7aa8b"
+                                      }
+                                    }
+                                  ],
+                                  "op": "eq"
+                                },
+                                {
+                                  "as": "i",
+                                  "holds": {
+                                    "args": [
+                                      {
+                                        "field": "01a2b317-6afc-7245-9fca-2c9d3d9b00fb",
+                                        "of": "i"
+                                      },
+                                      {
+                                        "field": "01a2b253-8dac-7380-add6-daefcf6808c6",
+                                        "of": "f"
+                                      }
+                                    ],
+                                    "op": "eq"
+                                  },
+                                  "list": "01a2b317-6745-7521-b48d-5c3413c238d4",
+                                  "op": "exists"
+                                }
+                              ],
+                              "op": "all"
+                            },
+                            "list": "01a2b253-86ba-733d-961e-60318599b365",
+                            "op": "exists"
+                          },
+                          {
+                            "args": [
+                              {
+                                "noun": "01a2b610-df4e-754c-a511-b1efe248901e"
+                              },
+                              {
+                                "noun": "01a2bf85-426f-7320-937a-170e91303bfe"
+                              }
+                            ],
+                            "op": "contains"
+                          },
+                          {
+                            "args": [
+                              {
+                                "args": [
+                                  {
+                                    "noun": "01a2b317-6745-7522-bd65-edb10a213dd8"
+                                  }
+                                ],
+                                "op": "isPresent"
+                              },
+                              {
+                                "args": [
+                                  {
+                                    "args": [
+                                      {
+                                        "args": [
+                                          {
+                                            "noun": "01a2b317-6745-7522-bd65-edb10a213dd8"
+                                          },
+                                          {
+                                            "literal": {
+                                              "type": "text",
+                                              "value": ""
+                                            }
+                                          }
+                                        ],
+                                        "op": "coalesce"
+                                      },
+                                      {
+                                        "noun": "01a2bf85-426f-7320-937a-170e91303bfe"
+                                      }
+                                    ],
+                                    "op": "eq"
+                                  }
+                                ],
+                                "op": "not"
+                              },
+                              {
+                                "args": [
+                                  {
+                                    "as": "z",
+                                    "holds": {
+                                      "args": [
+                                        {
+                                          "args": [
+                                            {
+                                              "args": [
+                                                {
+                                                  "field": "01a2b253-8dac-7382-8aa9-b2410a7e5135",
+                                                  "of": "z"
+                                                },
+                                                {
+                                                  "literal": {
+                                                    "type": "enum",
+                                                    "value": "01a2b253-8daa-7533-a200-fafbefe7aa8b"
+                                                  }
+                                                }
+                                              ],
+                                              "op": "eq"
+                                            }
+                                          ],
+                                          "op": "not"
+                                        },
+                                        {
+                                          "as": "j",
+                                          "holds": {
+                                            "args": [
+                                              {
+                                                "args": [
+                                                  {
+                                                    "field": "01a2b3e2-ecee-7021-ac76-647063f334ce",
+                                                    "of": "j"
+                                                  },
+                                                  {
+                                                    "field": "01a2b253-8dac-7380-add6-daefcf6808c6",
+                                                    "of": "z"
+                                                  }
+                                                ],
+                                                "op": "contains"
+                                              }
+                                            ],
+                                            "op": "all"
+                                          },
+                                          "list": "01a2b3e2-d2a6-76e0-8dec-16e4e1b1d7f5",
+                                          "op": "exists"
+                                        }
+                                      ],
+                                      "op": "all"
+                                    },
+                                    "list": "01a2b253-86ba-733d-961e-60318599b365",
+                                    "op": "exists"
+                                  }
+                                ],
+                                "op": "not"
+                              }
+                            ],
+                            "op": "all"
+                          }
+                        ],
+                        "op": "any"
+                      }
+                    ],
+                    "op": "all"
+                  }
+                ],
+                "op": "any"
+              }
+            ],
+            "op": "all"
+          },
+          "list": "01a2b253-86ba-733d-961e-60318599b365",
+          "op": "exists"
+        },
+        "title": "不管沒有答案的條件怎樣，都不會是這個結果"
+      },
+      "01a2bf85-4e2c-73e9-988d-29ac5eb40f47": {
+        "key": "onlyTextIsMissing",
+        "predicate": {
+          "args": [
+            {
+              "as": "x",
+              "holds": {
+                "as": "k",
+                "holds": {
+                  "args": [
+                    {
+                      "args": [
+                        {
+                          "field": "01a2b253-8dac-7382-8aa9-b2410a7e5135",
+                          "of": "k"
+                        },
+                        {
+                          "literal": {
+                            "type": "enum",
+                            "value": "01a2b253-8daa-7533-a200-fafbefe7aa8b"
+                          }
+                        }
+                      ],
+                      "op": "eq"
+                    },
+                    {
+                      "args": [
+                        {
+                          "field": "01a2b253-8dac-7380-add6-daefcf6808c6",
+                          "of": "k"
+                        },
+                        {
+                          "field": "01a2b317-6afc-7245-9fca-2c9d3d9b00fb",
+                          "of": "x"
+                        }
+                      ],
+                      "op": "eq"
+                    }
+                  ],
+                  "op": "all"
+                },
+                "list": "01a2b253-86ba-733d-961e-60318599b365",
+                "op": "exists"
+              },
+              "list": "01a2b317-6745-7521-b48d-5c3413c238d4",
+              "op": "forall"
+            },
+            {
+              "as": "c",
+              "holds": {
+                "args": [
+                  {
+                    "args": [
+                      {
+                        "field": "01a2b253-8dac-7380-add6-daefcf6808c6",
+                        "of": "c"
+                      },
+                      {
+                        "noun": "01a2bf85-426f-7320-937a-170e91303bfe"
+                      }
+                    ],
+                    "op": "eq"
+                  },
+                  {
+                    "args": [
+                      {
+                        "args": [
+                          {
+                            "args": [
+                              {
+                                "field": "01a2b253-8dac-7382-8aa9-b2410a7e5135",
+                                "of": "c"
+                              },
+                              {
+                                "literal": {
+                                  "type": "enum",
+                                  "value": "01a2b253-8daa-7533-a200-fafbefe7aa8b"
+                                }
+                              }
+                            ],
+                            "op": "eq"
+                          },
+                          {
+                            "args": [
+                              {
+                                "args": [
+                                  {
+                                    "as": "h",
+                                    "holds": {
+                                      "args": [
+                                        {
+                                          "field": "01a2b317-6afc-7245-9fca-2c9d3d9b00fb",
+                                          "of": "h"
+                                        },
+                                        {
+                                          "field": "01a2b253-8dac-7380-add6-daefcf6808c6",
+                                          "of": "c"
+                                        }
+                                      ],
+                                      "op": "eq"
+                                    },
+                                    "list": "01a2b317-6745-7521-b48d-5c3413c238d4",
+                                    "op": "exists"
+                                  },
+                                  {
+                                    "as": "u",
+                                    "holds": {
+                                      "args": [
+                                        {
+                                          "args": [
+                                            {
+                                              "field": "01a2b3e2-ecee-7021-ac76-647063f334ce",
+                                              "of": "u"
+                                            },
+                                            {
+                                              "field": "01a2b253-8dac-7380-add6-daefcf6808c6",
+                                              "of": "c"
+                                            }
+                                          ],
+                                          "op": "contains"
+                                        },
+                                        {
+                                          "args": [
+                                            {
+                                              "noun": "01a2bf85-426f-7321-b4cb-709529176c4c"
+                                            },
+                                            {
+                                              "field": "01a2b3e2-ecee-7020-ae1e-323d3b0778a4",
+                                              "of": "u"
+                                            }
+                                          ],
+                                          "op": "contains"
+                                        }
+                                      ],
+                                      "op": "all"
+                                    },
+                                    "list": "01a2b3e2-d2a6-76e0-8dec-16e4e1b1d7f5",
+                                    "op": "exists"
+                                  }
+                                ],
+                                "op": "any"
+                              },
+                              {
+                                "args": [
+                                  {
+                                    "as": "e",
+                                    "holds": {
+                                      "args": [
+                                        {
+                                          "args": [
+                                            {
+                                              "field": "01a2b253-8dac-7382-8aa9-b2410a7e5135",
+                                              "of": "e"
+                                            },
+                                            {
+                                              "literal": {
+                                                "type": "enum",
+                                                "value": "01a2b253-8daa-7533-a200-fafbefe7aa8b"
+                                              }
+                                            }
+                                          ],
+                                          "op": "eq"
+                                        },
+                                        {
+                                          "args": [
+                                            {
+                                              "position": "e"
+                                            },
+                                            {
+                                              "position": "c"
+                                            }
+                                          ],
+                                          "op": "lt"
+                                        },
+                                        {
+                                          "as": "v",
+                                          "holds": {
+                                            "args": [
+                                              {
+                                                "args": [
+                                                  {
+                                                    "field": "01a2b3e2-ecee-7021-ac76-647063f334ce",
+                                                    "of": "v"
+                                                  },
+                                                  {
+                                                    "field": "01a2b253-8dac-7380-add6-daefcf6808c6",
+                                                    "of": "e"
+                                                  }
+                                                ],
+                                                "op": "contains"
+                                              },
+                                              {
+                                                "args": [
+                                                  {
+                                                    "args": [
+                                                      {
+                                                        "noun": "01a2bf85-426f-7321-b4cb-709529176c4c"
+                                                      },
+                                                      {
+                                                        "field": "01a2b3e2-ecee-7020-ae1e-323d3b0778a4",
+                                                        "of": "v"
+                                                      }
+                                                    ],
+                                                    "op": "contains"
+                                                  }
+                                                ],
+                                                "op": "not"
+                                              }
+                                            ],
+                                            "op": "all"
+                                          },
+                                          "list": "01a2b3e2-d2a6-76e0-8dec-16e4e1b1d7f5",
+                                          "op": "exists"
+                                        }
+                                      ],
+                                      "op": "all"
+                                    },
+                                    "list": "01a2b253-86ba-733d-961e-60318599b365",
+                                    "op": "exists"
+                                  }
+                                ],
+                                "op": "not"
+                              }
+                            ],
+                            "op": "all"
+                          }
+                        ],
+                        "op": "all"
+                      },
+                      {
+                        "args": [
+                          {
+                            "args": [
+                              {
+                                "args": [
+                                  {
+                                    "field": "01a2b253-8dac-7382-8aa9-b2410a7e5135",
+                                    "of": "c"
+                                  },
+                                  {
+                                    "literal": {
+                                      "type": "enum",
+                                      "value": "01a2b253-8daa-7533-a200-fafbefe7aa8b"
+                                    }
+                                  }
+                                ],
+                                "op": "eq"
+                              }
+                            ],
+                            "op": "not"
+                          },
+                          {
+                            "args": [
+                              {
+                                "args": [
+                                  {
+                                    "as": "f",
+                                    "holds": {
+                                      "args": [
+                                        {
+                                          "args": [
+                                            {
+                                              "field": "01a2b253-8dac-7382-8aa9-b2410a7e5135",
+                                              "of": "f"
+                                            },
+                                            {
+                                              "literal": {
+                                                "type": "enum",
+                                                "value": "01a2b253-8daa-7533-a200-fafbefe7aa8b"
+                                              }
+                                            }
+                                          ],
+                                          "op": "eq"
+                                        },
+                                        {
+                                          "as": "w",
+                                          "holds": {
+                                            "args": [
+                                              {
+                                                "args": [
+                                                  {
+                                                    "field": "01a2b3e2-ecee-7021-ac76-647063f334ce",
+                                                    "of": "w"
+                                                  },
+                                                  {
+                                                    "field": "01a2b253-8dac-7380-add6-daefcf6808c6",
+                                                    "of": "f"
+                                                  }
+                                                ],
+                                                "op": "contains"
+                                              },
+                                              {
+                                                "args": [
+                                                  {
+                                                    "args": [
+                                                      {
+                                                        "noun": "01a2bf85-426f-7321-b4cb-709529176c4c"
+                                                      },
+                                                      {
+                                                        "field": "01a2b3e2-ecee-7020-ae1e-323d3b0778a4",
+                                                        "of": "w"
+                                                      }
+                                                    ],
+                                                    "op": "contains"
+                                                  }
+                                                ],
+                                                "op": "not"
+                                              }
+                                            ],
+                                            "op": "all"
+                                          },
+                                          "list": "01a2b3e2-d2a6-76e0-8dec-16e4e1b1d7f5",
+                                          "op": "exists"
+                                        }
+                                      ],
+                                      "op": "all"
+                                    },
+                                    "list": "01a2b253-86ba-733d-961e-60318599b365",
+                                    "op": "exists"
+                                  }
+                                ],
+                                "op": "not"
+                              },
+                              {
+                                "args": [
+                                  {
+                                    "args": [
+                                      {
+                                        "as": "n",
+                                        "list": "01a2b253-86ba-733d-961e-60318599b365",
+                                        "op": "count",
+                                        "where": {
+                                          "args": [
+                                            {
+                                              "args": [
+                                                {
+                                                  "args": [
+                                                    {
+                                                      "field": "01a2b253-8dac-7382-8aa9-b2410a7e5135",
+                                                      "of": "n"
+                                                    },
+                                                    {
+                                                      "literal": {
+                                                        "type": "enum",
+                                                        "value": "01a2b253-8daa-7533-a200-fafbefe7aa8b"
+                                                      }
+                                                    }
+                                                  ],
+                                                  "op": "eq"
+                                                }
+                                              ],
+                                              "op": "not"
+                                            },
+                                            {
+                                              "args": [
+                                                {
+                                                  "args": [
+                                                    {
+                                                      "noun": "01a2b610-df4e-754c-a511-b1efe248901e"
+                                                    },
+                                                    {
+                                                      "field": "01a2b253-8dac-7380-add6-daefcf6808c6",
+                                                      "of": "n"
+                                                    }
+                                                  ],
+                                                  "op": "contains"
+                                                }
+                                              ],
+                                              "op": "not"
+                                            }
+                                          ],
+                                          "op": "all"
+                                        }
+                                      },
+                                      {
+                                        "literal": {
+                                          "type": "integer",
+                                          "value": "1"
+                                        }
+                                      }
+                                    ],
+                                    "op": "eq"
+                                  },
+                                  {
+                                    "args": [
+                                      {
+                                        "args": [
+                                          {
+                                            "args": [
+                                              {
+                                                "noun": "01a2b317-6745-7522-bd65-edb10a213dd8"
+                                              },
+                                              {
+                                                "literal": {
+                                                  "type": "text",
+                                                  "value": ""
+                                                }
+                                              }
+                                            ],
+                                            "op": "coalesce"
+                                          },
+                                          {
+                                            "noun": "01a2bf85-426f-7320-937a-170e91303bfe"
+                                          }
+                                        ],
+                                        "op": "eq"
+                                      },
+                                      {
+                                        "args": [
+                                          {
+                                            "as": "y",
+                                            "holds": {
+                                              "args": [
+                                                {
+                                                  "args": [
+                                                    {
+                                                      "noun": "01a2bf85-426f-7321-b4cb-709529176c4c"
+                                                    },
+                                                    {
+                                                      "field": "01a2b3e2-ecee-7020-ae1e-323d3b0778a4",
+                                                      "of": "y"
+                                                    }
+                                                  ],
+                                                  "op": "contains"
+                                                }
+                                              ],
+                                              "op": "not"
+                                            },
+                                            "list": "01a2b3e2-d2a6-76e0-8dec-16e4e1b1d7f5",
+                                            "op": "exists"
+                                          }
+                                        ],
+                                        "op": "not"
+                                      }
+                                    ],
+                                    "op": "all"
+                                  }
+                                ],
+                                "op": "any"
+                              }
+                            ],
+                            "op": "all"
+                          }
+                        ],
+                        "op": "all"
+                      }
+                    ],
+                    "op": "any"
+                  }
+                ],
+                "op": "all"
+              },
+              "list": "01a2b253-86ba-733d-961e-60318599b365",
+              "op": "exists"
+            }
+          ],
+          "op": "all"
+        },
+        "title": "寫成文字的條件照一種情形成立，就得到這個結果"
+      }
+    },
+    "properties": {
+      "01a2bf85-4e2c-73e5-983e-b5421e772098": {
+        "holds": {
+          "args": [
+            {
+              "args": [
+                {
+                  "predicate": "01a2b3e3-752f-7745-b392-de977993c791"
+                }
+              ],
+              "op": "not"
+            },
+            {
+              "args": [
+                {
+                  "as": "q",
+                  "holds": {
+                    "args": [
+                      {
+                        "field": "01a2b253-8dac-7380-add6-daefcf6808c6",
+                        "of": "q"
+                      },
+                      {
+                        "noun": "01a2bf85-426f-7320-937a-170e91303bfe"
+                      }
+                    ],
+                    "op": "eq"
+                  },
+                  "list": "01a2b253-86ba-733d-961e-60318599b365",
+                  "op": "exists"
+                }
+              ],
+              "op": "not"
+            },
+            {
+              "args": [
+                {
+                  "formula": "01a2bf85-4e2c-73e7-b8c2-336706cdbd3e"
+                },
+                {
+                  "literal": {
+                    "type": "enum",
+                    "value": "01a2b407-9567-73d8-8bbe-0f27aaceffcc"
+                  }
+                }
+              ],
+              "op": "eq"
+            },
+            {
+              "args": [
+                {
+                  "formula": "01a2bf85-4e2c-73e7-b8c2-336706cdbd3e"
+                },
+                {
+                  "literal": {
+                    "type": "enum",
+                    "value": "01a2b407-9568-72ed-a7e5-eac7587a2217"
+                  }
+                }
+              ],
+              "op": "eq"
+            }
+          ],
+          "op": "any"
+        },
+        "key": "knownMeansNoDoubt",
+        "title": "知道得到哪個結果時，只有確定是它，或確定不是它"
+      },
+      "01a2bf85-4e2c-73e6-90e9-587179259e10": {
+        "holds": {
+          "args": [
+            {
+              "args": [
+                {
+                  "formula": "01a2bf85-4e2c-73e7-b8c2-336706cdbd3e"
+                },
+                {
+                  "literal": {
+                    "type": "enum",
+                    "value": "01a2b407-9567-73d8-8bbe-0f27aaceffcc"
+                  }
+                }
+              ],
+              "op": "neq"
+            },
+            {
+              "args": [
+                {
+                  "predicate": "01a2b3e3-752f-7745-b392-de977993c791"
+                },
+                {
+                  "args": [
+                    {
+                      "args": [
+                        {
+                          "formula": "01a2b319-9110-7703-ae2c-b60d0aa49216"
+                        },
+                        {
+                          "literal": {
+                            "type": "text",
+                            "value": ""
+                          }
+                        }
+                      ],
+                      "op": "coalesce"
+                    },
+                    {
+                      "noun": "01a2bf85-426f-7320-937a-170e91303bfe"
+                    }
+                  ],
+                  "op": "eq"
+                }
+              ],
+              "op": "all"
+            }
+          ],
+          "op": "any"
+        },
+        "key": "selectedMatchesComposition",
+        "title": "確定得到它時，合成出來的就是它"
+      }
+    }
+  },
   "id": "01a2b407-90d0-754c-a67e-c78abffc2f4a",
-  "notes": "出處：11 §7.4「結論衝突的比對」〔共識：D495 (1)、D517〕，寫成文字的條件〔推得：D361、D463 (3)、D495 (1)〕：作者把它寫成 Predicate，就不會在它其實排除掉的輸入上報矛盾（D525 說明的代價）。表讀不到時，別的 Rule 已經確定的結果不變〔推得：D517、D495 (1)〕。兩個 effect 的比對、invariant、讀到沒有給的值和值合不合型別都用這個前提。",
+  "notes": "出處：11 §7.4「結論衝突的比對」〔共識：D495 (1)、D517〕，寫成文字的條件〔推得：D361、D463 (3)、D495 (1)〕：作者把它寫成 Predicate，就不會在它其實排除掉的輸入上報矛盾（D525 說明的代價）。表讀不到時，別的 Rule 已經確定的結果不變〔推得：D517、D495 (1)〕。兩個 effect 的比對、invariant、讀到沒有給的值和值合不合型別都用這個前提。公式 outcomeForInput 從每條 Rule 給出的失敗和沒有答案的條件算出名詞 outcomeOnInput 的四個值：公式 composedOutcome 得到它時是「確定得到它」；其他的再分「確定不是它」「只差寫成文字的條件」和「可能是它」。事件不能發生而換結果時怎麼算不在這裡。兩條性質守住它和 Predicate compositionIsKnown（Rule 01a2b3e2-d2a6-76e1-a4da-bd0331e36dcf）一致；性質只有抽樣，沒有證明，因為清單的長度沒有上限。",
   "parent": "01a2b407-90d0-7545-8569-bcafecaa023a",
   "rank": "a1",
   "statement": [

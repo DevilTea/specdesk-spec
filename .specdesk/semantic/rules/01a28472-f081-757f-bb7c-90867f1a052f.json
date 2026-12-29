@@ -114,12 +114,12 @@
     "title": "決策表收不收這種型別"
   },
   "id": "01a28472-f081-757f-bb7c-90867f1a052f",
-  "notes": "出處：11 §8「validate 的 error」〔推得：D110、D257〕；只收五種〔共識：D484 (4)〕，list 名詞原本就不收，record 也不收〔推得：D498 (3)〕。輸出直接寫別的種類是形狀不對，寫入拒絕〔推得：D472〕。Lifecycle、member、狀態不存在見 Rule 01a28417-9ea6-765d-ae6b-4e967cb58cbf。",
+  "notes": "出處：11 §8「validate 的 error」〔推得：D110、D257〕；只收五種〔共識：D484 (4)〕，list 名詞原本就不收，record 也不收〔推得：D498 (3)〕。輸出直接寫別的種類是形狀不對，寫入拒絕〔推得：D472〕。Lifecycle、member、狀態不存在見 Rule 01a28417-9ea6-765d-ae6b-4e967cb58cbf。不在這五種裡的另外算：Predicate、Lifecycle 的狀態和錨定的操作可以當輸入欄，輸出可以是操作的結果，見 Rule 01a28472-362b-746f-aa83-2355bf878bf3 和 01a2b2eb-e7cf-7403-9d76-f6c273ecfcc9。",
   "parent": "01a28472-f081-756f-be33-2c48181bbed8",
   "rank": "aF",
   "statement": [
     {
-      "text": "決策表的輸入欄和輸出只收 boolean、integer、decimal、money 和 enum 這五種型別。來源不存在，或來源的型別是別的種類時，寫入照樣成功，validate 報 error、擋 merge；輸出直接寫了別的種類時，寫入拒絕。別的型別要先寫成公式或 Predicate，再拿它當欄。"
+      "text": "決策表的輸入欄讀名詞、公式或別張表的輸出時，和輸出直接寫型別時，只收 boolean、integer、decimal、money 和 enum 這五種型別。來源不存在，或來源的型別是別的種類時，寫入照樣成功，validate 報 error、擋 merge；輸出直接寫了別的種類時，寫入拒絕。別的型別要先寫成公式或 Predicate，再拿它當欄。"
     }
   ]
 }
