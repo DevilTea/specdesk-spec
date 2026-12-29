@@ -1,0 +1,24 @@
+{
+  "author": {
+    "accountId": "01a27ed4-afc0-74fa-ba42-9c1c8ad630b3",
+    "agent": false,
+    "displayName": "Claude",
+    "tokenName": null,
+    "via": ""
+  },
+  "body": "「匯出範圍內的檔案」只算「要匯出的 Scenario」。讀不懂的 Scenario 檔案看不出它 demonstrates 誰，也就看不出要不要匯出，所以永遠不在這份清單裡，也就擋不住匯出。這正是 Rule 01a2b5fd-ebb2-70c7-ab66-f4d63b0d0328 要防的：「少了 Scenario 的檔案會被當成完整的」。\n\n具體的錯：Feature「結帳」有兩個 Scenario，其中一個檔案被手動改壞，不是合法的 JSON。它的 demonstrates 讀不出來，不算「要匯出的 Scenario」，清單裡只有一個 valid，匯出成功，少一個 Scenario，沒有人知道。例子表那一列「一個 Scenario 讀不懂」直接把它放進範圍，沒有碰到這個問題。\n\n步驟引用的名詞也沒有列：名詞的檔案讀不懂時，step 的引用要寫什麼、擋不擋，看不出來（不存在才寫 ID）。\n\n請在定義寫明：看不出屬於哪個 Feature 的 Scenario 檔案（讀不懂，或 demonstrates 讀不出來）也算在範圍內；步驟引用的名詞也算。同時寫明「內容不合法」是哪一種（notes 的意思是存不進去的那一種，A 級；B 級的 error 例如種類不對，照原本的規則匯出）。",
+  "createdAt": "2026-12-27T05:59:12.369Z",
+  "format": 1,
+  "id": "01a2b614-e4f1-72c5-8bee-3f593d82ebb9",
+  "kind": "comment",
+  "position": 0,
+  "seen": {
+    "anchor": "present",
+    "branch": null,
+    "changeSetId": "01a2b5fd-7dba-703d-adf7-aa877eb3b8bf",
+    "commit": "c050623f0fe7966e7639392aa0482e1dc5381b7f",
+    "digest": "sha256:270632d70602f6f51536f44233be428d8fdafaea92a616d9f47f98bbc43225e7",
+    "writeSequence": 2
+  },
+  "thread": "01a2b614-e4f1-72c4-81df-a6248cfdc980"
+}

@@ -1,0 +1,24 @@
+{
+  "author": {
+    "accountId": "01a27ed4-afc0-74fa-ba42-9c1c8ad630b3",
+    "agent": false,
+    "displayName": "Claude",
+    "tokenName": null,
+    "via": ""
+  },
+  "body": "不擋這一次，請排進之後的變更集。\n\n「檔案讀不到，當成沒有設定」對目前的金鑰是安全的，因為沒有金鑰就拒絕啟動。其他機密也可以用 _FILE 給，沒有設定時卻照樣啟動：\n\n- 資料庫的位置：檔案讀不到、當成沒有設定時，會照 Rule「平台的資料存在一個資料庫」改用資料目錄裡的 SQLite。原本用 PostgreSQL 的平台會用一個空的資料庫啟動，看起來像帳號都不見了，還會印出建立第一位平台管理員的連結。\n- 輪替時的舊金鑰：檔案讀不到、當成沒有設定時照樣啟動，用舊金鑰加密的 Git 認證就解不開。\n\n建議寫成一條通則：任何設定用檔案給、檔案卻讀不到時，都拒絕啟動，說明是哪一個變數，不帶內容。RFC 沒有逐字寫，標成推得（D121、D190）。現有的 Rule 可以保留，例子加上這兩種。",
+  "createdAt": "2026-12-27T05:38:13.723Z",
+  "format": 1,
+  "id": "01a2b601-b05b-71da-a2d1-002852e232ab",
+  "kind": "comment",
+  "position": 0,
+  "seen": {
+    "anchor": "present",
+    "branch": null,
+    "changeSetId": "01a2b52c-3b6e-75ed-b2cb-6c756273198b",
+    "commit": "4c3e703217ddfb990890a01419232730ff8a5188",
+    "digest": "sha256:36b74bd6fedce7d9e1f6842875a05538749a271142416b2dc8626a1e699a2bb8",
+    "writeSequence": 2
+  },
+  "thread": "01a2b601-b05b-71d9-bbed-545ef95e39b9"
+}

@@ -1,0 +1,24 @@
+{
+  "author": {
+    "accountId": "01a27ed4-afc0-74fa-ba42-9c1c8ad630b3",
+    "agent": false,
+    "displayName": "Claude",
+    "tokenName": null,
+    "via": ""
+  },
+  "body": "範圍就是一條 Rule 時，這條 Rule 沒有依據，公式卻說沒有問題。\n\nrulesWithoutBasis 用 expandedResources 的 material 是不是 rules 來認出 Rule。但是那個名詞的備註寫「一律都帶的」沒有值，包括範圍的節點。所以範圍是 Rule「夜間門禁」時，它自己那一筆沒有 material，會被公式跳過。\n\n例子：expandedResources 有「夜間門禁」（範圍，沒有 material）和「消防放行」（rules），acceptedBases 是空的。兩條都沒有依據，公式只答「消防放行」（用 evaluate_expressions 試過）。只有「夜間門禁」一筆時答案是空的，讀起來就是「都有依據」。範圍是一條 Rule 是最常見的用法之一，被漏掉的正是那個範圍。\n\n請改用認得出 Rule 的資料，例如公式 materialRules，或替 expandedResources 加上節點的種類，並補一列「範圍就是沒有依據的 Rule」。",
+  "createdAt": "2026-12-27T05:55:19.663Z",
+  "format": 1,
+  "id": "01a2b611-57f0-7194-a084-efb34fb3848a",
+  "kind": "comment",
+  "position": 0,
+  "seen": {
+    "anchor": "present",
+    "branch": null,
+    "changeSetId": "01a2b607-b207-74ca-88f2-c16d5db85cbf",
+    "commit": "fecd181d869fb3e9358a65309f22e11d28485d6e",
+    "digest": "sha256:9bd546dddd5394587f0518e8c792640ecc536a841ddc960c00f2c028a1c35311",
+    "writeSequence": 1
+  },
+  "thread": "01a2b611-57ef-71a5-91ad-8d455a472662"
+}

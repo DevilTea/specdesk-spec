@@ -1,0 +1,24 @@
+{
+  "author": {
+    "accountId": "01a27ed4-afc0-74fa-ba42-9c1c8ad630b3",
+    "agent": false,
+    "displayName": "Claude",
+    "tokenName": null,
+    "via": ""
+  },
+  "body": "P1-33 的讀法還有一點沒有寫，main 上這條 Rule 的結論因此和 RFC 相反。RFC 11 §8：「分析結果的 gap、gaps 換成可達組合上的結果，覆蓋的『通過檢查器』、Workbench 和交接都用它……D388 判斷種類時看的缺口也是可達組合上的。」owner 2026-12-27 已經同意這份讀法。\n\n具體的錯：退款表在每一個走得到的狀態都輸出不退款，refundApproved 的 guard 在表本身就永遠不產生；唯一的缺口在走不到的「已封存」。照 RFC 沒有缺口，是已知矛盾，新造成的擋 merge。照這條 Rule 讀的 tableHasGapOrContradiction（«decisionTableGap» 的定義是 possibleDomain 裡沒有規則命中的輸入，也就是全部的狀態；notes 又寫「不看 Lifecycle 的可達快照」），是有缺口，只算未完成，不擋 merge。\n\n請改成：\n1. 這條 Rule 和名詞 01a28471-820a-77a0-8871-2f383187f6e0 寫明：這裡的缺口也是 gapStates 決定的那一份（可達的組合；Lifecycle 已刪除或列不出來時是全部狀態），矛盾照全部狀態。加一個例子：只有走不到的狀態有缺口時是已知矛盾。\n2. Rule 01a2b5fd-ebb2-70be-abf9-2cc1e852446c 只寫覆蓋用同一份缺口，補上 Workbench、交接和這裡的判斷。\n3. 同一段還有一句沒有寫：表照全部狀態看本來就沒有缺口、也沒有 guard 時，不列可達快照，Lifecycle 超過預算也不產生診斷。main 的 Rule 01a28465-18fb-7163-a35c-63a85774e26d 和 01a28467-08b4-7610-bacd-5adafa69640c 照字面會報檢查沒有完成。",
+  "createdAt": "2026-12-27T05:59:13.928Z",
+  "format": 1,
+  "id": "01a2b614-eb08-77f9-82b9-ded8f2f241ba",
+  "kind": "comment",
+  "position": 0,
+  "seen": {
+    "anchor": "present",
+    "branch": null,
+    "changeSetId": "01a2b5fd-7dba-703d-adf7-aa877eb3b8bf",
+    "commit": "c050623f0fe7966e7639392aa0482e1dc5381b7f",
+    "digest": "sha256:d614d97ff12892dbf19a16f13d21839392e6625db6d5da8a7afb6bd909ff363f",
+    "writeSequence": 2
+  },
+  "thread": "01a2b614-eb08-77f8-8e5c-17e0e97cc73c"
+}

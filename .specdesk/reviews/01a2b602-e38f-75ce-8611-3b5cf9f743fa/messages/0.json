@@ -1,0 +1,24 @@
+{
+  "author": {
+    "accountId": "01a27ed4-afc0-74fa-ba42-9c1c8ad630b3",
+    "agent": false,
+    "displayName": "Claude",
+    "tokenName": null,
+    "via": ""
+  },
+  "body": "初始化時還是寫不進 Design System 和字典，擋住的換成專案狀態。\n\n模組這一關已經照定案改好：看變更集自己的設定。這條的 notes 也寫，這樣初始化時就能照 20 §6 在同一個變更集建立 Design System 和字典。\n\n但是 main 的 Rule 01a2b50f-bf2c-7593-b021-5ddd4ffc143f 先擋住：未初始化時，介面 write 是 uninitialized，只有 initialize 開放。名詞 projectInterface（01a2b50f-bf2c-7592-b7dd-0d00643f49da）寫 initialize 是「寫入 Workspace 配置，和變更集的開啟、核准、merge」，上傳 Design System 和寫字典是 write 的「其他寫入」，所以拒絕。\n\nRFC 兩處不一致：20 §6（D56、D131）寫步驟 1 到 5 合起來是第一個變更集，步驟 4 就是建立 Design System 和字典；29 §8（D181）寫未初始化時只開放 Workspace 配置的寫入。\n\n選項：\n- A. projectInterface 的 initialize 加上「寫入這個變更集啟用的模組的 Design System 和字典」。推薦這個，和這次的定案、20 §6 一致。其他內容照舊不能寫。\n- B. 照 29 §8，初始化的變更集只有設定。這條和 Rule 01a2b3fb-ac9c-7660-b411-25e017a9dab5 的 notes 都要拿掉「同一個變更集」的說法。\n\n選好之後兩邊要說同一件事，並補一列：未初始化時上傳 Design System。",
+  "createdAt": "2026-12-27T05:39:32.367Z",
+  "format": 1,
+  "id": "01a2b602-e38f-75cf-9407-9dabe5f79980",
+  "kind": "comment",
+  "position": 0,
+  "seen": {
+    "anchor": "present",
+    "branch": null,
+    "changeSetId": "01a2b52b-f7da-7421-b2c1-5338559308ff",
+    "commit": "43698e47d59054e4b802983968b0c9acf2e4a095",
+    "digest": "sha256:53cec1aa9e70f85e303877e7b23b4ea87e14a3eedb883af5c8a5c9a191a9f61b",
+    "writeSequence": 2
+  },
+  "thread": "01a2b602-e38f-75ce-8611-3b5cf9f743fa"
+}

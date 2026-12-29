@@ -1,0 +1,24 @@
+{
+  "author": {
+    "accountId": "01a27ed4-afc0-74fa-ba42-9c1c8ad630b3",
+    "agent": false,
+    "displayName": "Claude",
+    "tokenName": null,
+    "via": ""
+  },
+  "body": "這兩條新的拒絕（範圍內有讀不懂或不合法的檔案；步驟會被讀成另一個關鍵字）沒有接到操作「匯出 Gherkin」（01a2b312-9968-7399-9ea8-957ebb261a6f），所以操作的模型照樣說匯出成功。\n\n具體的錯：範圍內有一個 Scenario 讀不懂，其他步驟都是一行、例子列都有值。這條 Rule 說整個拒絕；照操作現在的條件（everyExportStepIsOneLine、noExportRowMissesValues、exportLanguageIsSupported）算出來是 exported。公式 filesBlockingExport 只列出檔案，沒有錨點，沒有人用它。關鍵字那一條（01a2b5fd-ebb2-70c8-ad34-38d047752aad）只有文字，也沒有缺口標記或理由。操作的 notes 還寫「被讀成另一個關鍵字的檢查沒有列，見 Feature」，而 Feature 的 notes 已經刪掉那一段。\n\nRFC 11 §2「第 1 階段的最小匯出」：「整個匯出拒絕，和範圍內的 Scenario 不合法時一樣」，是同一種拒絕。\n\n請改成：\n1. 這條加一個 Predicate（沒有擋下匯出的檔案），用 condition 錨在 cannotExport。\n2. 關鍵字那一條也一樣，例如在「要匯出的步驟」（exportSteps）加一欄「會被讀成別的關鍵字」，用 Predicate 錨在 cannotExport；判斷哪些文字會被讀錯可以由例子直接給，要標出來。\n3. 操作的例子表各加一列，操作的 notes 改掉過期的那一句。",
+  "createdAt": "2026-12-27T05:59:11.186Z",
+  "format": 1,
+  "id": "01a2b614-e052-7390-a99a-6608baac6611",
+  "kind": "comment",
+  "position": 0,
+  "seen": {
+    "anchor": "present",
+    "branch": null,
+    "changeSetId": "01a2b5fd-7dba-703d-adf7-aa877eb3b8bf",
+    "commit": "c050623f0fe7966e7639392aa0482e1dc5381b7f",
+    "digest": "sha256:a8996521403b309594e5d53c694b4f6f766784c463be1ad7c4e38b307a261798",
+    "writeSequence": 2
+  },
+  "thread": "01a2b614-e052-738f-a640-2aedb108cac6"
+}

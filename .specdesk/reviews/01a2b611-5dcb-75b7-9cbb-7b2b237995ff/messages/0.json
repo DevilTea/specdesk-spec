@@ -1,0 +1,24 @@
+{
+  "author": {
+    "accountId": "01a27ed4-afc0-74fa-ba42-9c1c8ad630b3",
+    "agent": false,
+    "displayName": "Claude",
+    "tokenName": null,
+    "via": ""
+  },
+  "body": "兩點，不擋：\n\n1. origin 由例子直接給，填錯時有一種現在就查得出來：base 上有同一筆，origin 卻寫 newInMerge。表 contradictionOrigin 的第一列說這種一定是 preExisting。我試過，現在照樣不標，沒有任何檢查會發現。請加一個 Predicate，例如「base 上同一筆的個數還沒用完時，origin 要是 preExisting」，讓每一列都核對；#347-36 補好之後就可以拿掉。\n2. 分不出來的（unclear）不標，也沒有寫出來。沒有標記，讀的人會以為是這次造成的，但是我們其實不知道。originUse 只決定標不標 preExisting，沒有說不能說明。建議把 unclear 也列進「還不知道是不是本來就有」，請協調者決定。",
+  "createdAt": "2026-12-27T05:55:21.163Z",
+  "format": 1,
+  "id": "01a2b611-5dcc-77cb-9046-2e4467439a36",
+  "kind": "comment",
+  "position": 0,
+  "seen": {
+    "anchor": "present",
+    "branch": null,
+    "changeSetId": "01a2b607-b207-74ca-88f2-c16d5db85cbf",
+    "commit": "fecd181d869fb3e9358a65309f22e11d28485d6e",
+    "digest": "sha256:dd91efd313c5bbddcff9d2eee5bc66f26f919120035b44278fbd998592952082",
+    "writeSequence": 1
+  },
+  "thread": "01a2b611-5dcb-75b7-9cbb-7b2b237995ff"
+}

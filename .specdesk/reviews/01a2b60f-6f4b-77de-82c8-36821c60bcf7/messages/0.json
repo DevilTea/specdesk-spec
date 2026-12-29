@@ -1,0 +1,30 @@
+{
+  "author": {
+    "accountId": "01a27eac-384b-7620-ba28-e81a8ee38a95",
+    "agent": true,
+    "displayName": "DevilTea",
+    "tokenName": "homelab specdesk 試寫",
+    "via": "agent-token:01a28194-60cb-76ed-b254-23657d97f1f6"
+  },
+  "body": "這個變更集寫撰寫原則、匯出、決策表可達組合的讀法，和第 11 章整章核對後補上的幾點（11 §2、§6、§7.3、§7.4、§8；D407、D463、D471、D531）。下面列出每一個受影響的節點，逐一看過，都不用再改。\n\n沒有改到的：\n- Scenario 01a2843b-ac7b-75d2-89b8-d8d62dc4f70e：Rule 只改成「還不能指定屬於哪些應用之前」，介面 Feature 的 Rule 照樣標「不需要 UI」。\n- Scenario 01a2844e-fdcc-7574-8f9c-03e689f8b840：不存在的目標和語意規格以外的資源照樣列出來，現在寫明不做成連結，例子相符。\n- Scenario 01a28463-11fd-754e-8891-0a51d1dc61bb：指向內部事件的錨點照樣不被接受；現在寫明用 key 寫時拒絕寫入，寫成 ID 時 validate 報 error、擋 merge。\n- Scenario 01a28465-18fb-7159-8de2-7ac63c4bd6f4：例子用的就是發動者是使用者、不是條件事件的意思，結果不變。\n- Scenario 01a2b50c-35e9-73ee-92a8-047b765670be：訊息多寫一種情形（有重複時另外寫有幾種），這個例子沒有重複，不變。\n- Story 01a28413-c7dd-72a6-9de4-6ff81a894d1b：Feature「Gherkin 匯出」的 summary 多寫了什麼時候整個拒絕，Story 的目標不變。\n\nmain 上原有、這次一起改的Rule（1）：\n- 01a2b317-6745-7531-bfb1-7b7ac66a677c\n\n這次新加的Rule（3）：\n- 01a2b5fd-ebb2-70bc-a341-d25fac43eb48\n- 01a2b5fd-ebb2-70be-abf9-2cc1e852446c\n- 01a2b5fd-ebb2-70c7-ab66-f4d63b0d0328\n\n沒有改到的Scenario（5）：\n- 01a2843b-ac7b-75d2-89b8-d8d62dc4f70e\n- 01a2844e-fdcc-7574-8f9c-03e689f8b840\n- 01a28463-11fd-754e-8891-0a51d1dc61bb\n- 01a28465-18fb-7159-8de2-7ac63c4bd6f4\n- 01a2b50c-35e9-73ee-92a8-047b765670be\n\nmain 上原有、這次一起改的Scenario（3）：\n- 01a2844e-fdcc-7598-9253-64a23385c7fd\n- 01a28452-bea0-750c-a83d-119722630526\n- 01a2b317-6745-753d-8556-ea997fbfd9ac\n\n這次新加的Scenario（9）：\n- 01a2b5fd-ebb2-70c0-b6cb-1100b2c00862\n- 01a2b5fd-ebb2-70c1-8c89-061374a10f2b\n- 01a2b5fd-ebb2-70c2-94cd-f571e84a3887\n- 01a2b5fd-ebb2-70c3-8ba2-0f73aec284fa\n- 01a2b5fd-ebb2-70c4-9323-607ecc900f52\n- 01a2b5fd-ebb2-70c5-883b-a9414520d1f0\n- 01a2b5fd-ebb2-70c9-b1b7-35ab5da85958\n- 01a2b5fd-ebb2-70ca-aa0d-5e3ad16b15d8\n- 01a2b5fd-ebb2-70cc-84a1-54163c10697f\n\n沒有改到的Story（1）：\n- 01a28413-c7dd-72a6-9de4-6ff81a894d1b\n\n例子列（25），預期由 validate 重新算過：\n- Scenario 01a2b317-6745-753d-8556-ea997fbfd9ac：01a2b319-9b9a-7798-9534-3fb3b45e58ba、01a2b319-9b9a-7799-b2e1-9e33843cd9ec、01a2b319-9b9a-779a-a873-924c032a5ba3、01a2b319-9b9a-779b-ae53-9ea905802b1c、01a2b319-9b9b-7338-af58-e6c02d77ef82、01a2b319-9b9b-7339-80af-b7fcd337e7c0、01a2b319-9b9b-733a-b33d-a66c04f453c6、01a2b3f0-5da6-75b5-b218-7ba92880cdde\n- Scenario 01a2b5fd-ebb2-70c1-8c89-061374a10f2b：01a2b601-b282-7634-983f-9e7499f86065、01a2b601-b283-7304-8464-ed35ba8e23f6、01a2b601-b283-7305-80a9-932ca045df79、01a2b601-b283-7306-9463-ce5a7c8f4966、01a2b601-b283-7307-85b2-28e13a747733、01a2b601-b283-7308-af48-a178538f6d5b、01a2b601-b283-7309-8589-a436d7cb7981、01a2b601-b283-730a-90fb-6802b75dc900、01a2b601-b283-730b-97c2-35139f6ae58c、01a2b601-b283-730c-a2f7-a9626ba94fc1\n- Scenario 01a2b5fd-ebb2-70c5-883b-a9414520d1f0：01a2b601-b283-7310-a33d-03923d1ab885、01a2b601-b283-7311-a086-85cf3fcd6e6f、01a2b601-b283-7312-ac7b-20adbd781313\n- Scenario 01a2b5fd-ebb2-70c9-b1b7-35ab5da85958：01a2b601-b284-7265-b929-cf019d8046c8、01a2b601-b284-7266-b0a9-bf90ecbab7a7、01a2b601-b284-7267-bc5b-0b73b771e5b2、01a2b601-b284-7268-86d1-386346f763ba",
+  "createdAt": "2026-12-27T05:53:14.571Z",
+  "format": 1,
+  "id": "01a2b60f-6f4b-77df-9503-501d0fc02a8d",
+  "kind": "comment",
+  "mentions": [
+    {
+      "name": "PM",
+      "roleId": "01a27eac-ea09-75a2-86ee-920043d5f13f"
+    }
+  ],
+  "position": 0,
+  "seen": {
+    "anchor": null,
+    "branch": null,
+    "changeSetId": "01a2b5fd-7dba-703d-adf7-aa877eb3b8bf",
+    "commit": "b4c0794dfa6c959874f679ccc02fc03926182350",
+    "digest": null,
+    "writeSequence": 2
+  },
+  "thread": "01a2b60f-6f4b-77de-82c8-36821c60bcf7"
+}

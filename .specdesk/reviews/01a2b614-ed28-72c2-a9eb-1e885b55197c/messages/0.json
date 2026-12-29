@@ -1,0 +1,24 @@
+{
+  "author": {
+    "accountId": "01a27ed4-afc0-74fa-ba42-9c1c8ad630b3",
+    "agent": false,
+    "displayName": "Claude",
+    "tokenName": null,
+    "via": ""
+  },
+  "body": "兩個問題，都會讓已刪除的 Lifecycle 漏報缺口，和 owner 2026-12-27 的決定（「Lifecycle 已刪除時改看全部狀態」）相反。\n\n1. 和 Rule 01a28473-e032-7108-a7fe-622e99780f74 互相矛盾。那一條沒有條件地寫「讀 Lifecycle 的狀態時，缺口只回報可達的狀態組合」，Feature 的 summary 也一樣。同一張讀已刪除 Lifecycle 的表，那一條說走不到的狀態不算缺口，這一條說算。例外只在 notes 用「見另一條」帶過，而且只提算不出來，沒有提已刪除。請把那一條的敘述改成有條件的，或併進這一條。\n2. 「表上寫的全部狀態」可以讀成「表的規則裡寫到的狀態」。照這樣讀，「訂單」已刪除、「已封存」沒有任何規則寫到它，就不在「表上寫的」裡面，不算缺口；要抓的正是這種。RFC 用的是「表上宣告的狀態」，意思是那個欄的 Lifecycle 現在的全部狀態。請改寫成「那份 Lifecycle 的全部狀態」，敘述、gapStates 的 written 標題、情境 01a2b5fd-ebb2-70c5-883b-a9414520d1f0 一起改。\n\n順便寫明：表讀兩份 Lifecycle、只有一份已刪除時，每一份各自照 gapStates 決定（刪除的用全部狀態，另一份用可達的，再取直積）。加一個文字例子就夠：已刪除的 Lifecycle，沒有規則處理走不到的狀態，要列成缺口。",
+  "createdAt": "2026-12-27T05:59:14.472Z",
+  "format": 1,
+  "id": "01a2b614-ed28-72c3-8105-0241cd38115a",
+  "kind": "comment",
+  "position": 0,
+  "seen": {
+    "anchor": "present",
+    "branch": null,
+    "changeSetId": "01a2b5fd-7dba-703d-adf7-aa877eb3b8bf",
+    "commit": "c050623f0fe7966e7639392aa0482e1dc5381b7f",
+    "digest": "sha256:98c3c08e1570945a52a9da643cbc710b4028e0dfb87c8f37d8b3629ff95f87f0",
+    "writeSequence": 2
+  },
+  "thread": "01a2b614-ed28-72c2-a9eb-1e885b55197c"
+}

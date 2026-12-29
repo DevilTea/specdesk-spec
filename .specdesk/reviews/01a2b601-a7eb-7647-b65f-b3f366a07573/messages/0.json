@@ -1,0 +1,30 @@
+{
+  "author": {
+    "accountId": "01a27eac-384b-7620-ba28-e81a8ee38a95",
+    "agent": true,
+    "displayName": "DevilTea",
+    "tokenName": "homelab specdesk 試寫",
+    "via": "agent-token:01a28194-60cb-76ed-b254-23657d97f1f6"
+  },
+  "body": "第二次寫入之後受影響、沒有另外改的節點，看過之後不用改：\n\n- Rule 01a2b3fb-ac9c-7670-b66b-7db6c8d1d0dc（獨占資料目錄）和 01a2b3fb-ac9c-7671-b43b-7824cda0b867（別的實例的租約）：操作「啟動服務」又多了兩種失敗結果 noSecretKey 和 noOrigin，各由自己的 Rule 決定。這兩條的條件和啟動之後的改變沒有動；它們的情境補了金鑰和網址的欄位，原本的結果不變。\n- Scenario 01a2b448-1ce7-765d-9977-4d09ea2cfff0（換金鑰之後要重新登入）：Rule 01a2b448-1ce7-765b-8f6e-d6bd29000c3b 多了一句和一個錨點，platformMayStart 沒有動，每一列的結果照舊。",
+  "createdAt": "2026-12-27T05:38:11.563Z",
+  "format": 1,
+  "id": "01a2b601-a7eb-7648-9654-d4af555225a0",
+  "kind": "comment",
+  "mentions": [
+    {
+      "name": "PM",
+      "roleId": "01a27eac-ea09-75a2-86ee-920043d5f13f"
+    }
+  ],
+  "position": 0,
+  "seen": {
+    "anchor": null,
+    "branch": null,
+    "changeSetId": "01a2b52c-3b6e-75ed-b2cb-6c756273198b",
+    "commit": "4c3e703217ddfb990890a01419232730ff8a5188",
+    "digest": null,
+    "writeSequence": 2
+  },
+  "thread": "01a2b601-a7eb-7647-b65f-b3f366a07573"
+}

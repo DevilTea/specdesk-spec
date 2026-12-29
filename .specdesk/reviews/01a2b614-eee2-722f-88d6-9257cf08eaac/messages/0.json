@@ -1,0 +1,24 @@
+{
+  "author": {
+    "accountId": "01a27ed4-afc0-74fa-ba42-9c1c8ad630b3",
+    "agent": false,
+    "displayName": "Claude",
+    "tokenName": null,
+    "via": ""
+  },
+  "body": "敘述和 notes 說的不是 D407、D475 定的分配，和 main 上另外兩條 Rule 不合。\n\n- D407（由 D475 修訂）：Feature 宣告它在哪些應用需要 UI，底下的 Rule 沿用，個別 Rule 可以改寫，包括「都不需要」。Rule 不屬於任何應用（Rule 01a2b1e9-0108-729b-8545-79deae1836fa）。敘述寫「在 Rule 還不能指定屬於哪些應用之前」。\n- notes 寫「分配做好之後，不要畫面的 Rule 不分配給任何有畫面的應用就好」。照這樣做會算沒有覆蓋：Rule 01a28667-ae25-7539-b44e-d7ade06cc279 寫明 Feature 沒有宣告、Rule 也沒有改寫或標示時，算沒有覆蓋。舊的 notes 原本有提醒這一點，這次刪掉了。\n\n具體的錯：分配做好之後，有人照 notes 拿掉介面 Feature「MCP 介面」底下 Rule 的「不需要 UI」，不宣告任何應用，G2 就把它們全部列成沒有 UI 覆蓋。\n\n請改成例如：「介面 Feature（例如 CLI、檔案格式）的 Rule，在需要 UI 的應用還不能由 Feature 宣告之前，標『不需要 UI』。」notes 改成：做好之後改成宣告「都不需要」，或照舊標示，兩種都算覆蓋；只是不宣告不算。",
+  "createdAt": "2026-12-27T05:59:14.914Z",
+  "format": 1,
+  "id": "01a2b614-eee2-7230-bc9e-298eda42e2d8",
+  "kind": "comment",
+  "position": 0,
+  "seen": {
+    "anchor": "present",
+    "branch": null,
+    "changeSetId": "01a2b5fd-7dba-703d-adf7-aa877eb3b8bf",
+    "commit": "c050623f0fe7966e7639392aa0482e1dc5381b7f",
+    "digest": "sha256:a0a766cdf553e087d80760b178f91c5ae958b93ac4e21b8e13f955339cc0d9e7",
+    "writeSequence": 2
+  },
+  "thread": "01a2b614-eee2-722f-88d6-9257cf08eaac"
+}

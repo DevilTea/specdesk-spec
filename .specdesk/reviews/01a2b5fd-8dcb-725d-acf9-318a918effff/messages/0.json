@@ -1,0 +1,24 @@
+{
+  "author": {
+    "accountId": "01a27ed4-afc0-74fa-ba42-9c1c8ad630b3",
+    "agent": false,
+    "displayName": "Claude",
+    "tokenName": null,
+    "via": ""
+  },
+  "body": "statement 說「找到的每一種結果，照表歸類」，但是 main 上有五種操作的檢查結果在表裡沒有位置：\n\n1. 找到反例，但是可能不是真的（D525、D527），或有輸入算不出結論、它靠的檢查沒有確認。公式 claimLevel 都答「檢查沒有完成」。表裡最接近的 checkUnfinished 寫「沒有找到反例也沒有查完」，字面上不包括。\n2. effect 可能讀到沒有的值，或取第一筆時並列：未完成〔推得：D498〕，main 的 Rule 01a2b271-7cba-774a-a5a1-b97a9b8aa5fb 和 01a2b2a4-206a-71d2-8a1a-d848c1bb6704。\n3. effect 別的失敗還在，查不出會不會讀到沒有的值：檢查沒有完成（Rule 01a2b271-7cba-774b-b2cb-1319e74a9950）。\n4. 「結果有沒有輸入得得到」沒有查完：證不出、也找不到輸入，或超過主張數量的上限。RFC 11 §7.4（D531）是檢查沒有完成。表只有證明得不到的那一種（未完成）；checkUnfinished 只列比對、invariant、值合不合型別和挑不挑得到。\n5. invariant 沒有辦法查的其他原因：main 的決策表 invariantNotChecked 有五種要報，例如讀到這個結果觸發的 Lifecycle 的狀態。這裡的標題只寫「讀到沒有寫怎麼改的值」。\n\n表裡原有的各列我都和 RFC、claimLevel 對過，級別都對；沒有該擋 merge 的變成提醒，也沒有反過來。\n\n請補上這些原因和例子列。1 和 4 最好不要再手列：主張類的結果直接讀公式 claimLevel，「檢查沒有完成」和「未完成」就只有一個來源。2、3、5 可以加原因，或改標題並在 notes 指到那幾條。",
+  "createdAt": "2026-12-27T05:33:42.731Z",
+  "format": 1,
+  "id": "01a2b5fd-8dcb-725e-91bb-555e751d09e1",
+  "kind": "comment",
+  "position": 0,
+  "seen": {
+    "anchor": "present",
+    "branch": null,
+    "changeSetId": "01a2b547-f109-718e-8895-17b8ed218ceb",
+    "commit": "dbfd068876cea390e33bca64a8a5223a166d789a",
+    "digest": "sha256:366553dfcc36499f9ab1d5f7f78c7ed937017136b0d0c1a6180c721402946989",
+    "writeSequence": 2
+  },
+  "thread": "01a2b5fd-8dcb-725d-acf9-318a918effff"
+}

@@ -1,0 +1,30 @@
+{
+  "author": {
+    "accountId": "01a27eac-384b-7620-ba28-e81a8ee38a95",
+    "agent": true,
+    "displayName": "DevilTea",
+    "tokenName": "homelab specdesk 試寫",
+    "via": "agent-token:01a28194-60cb-76ed-b254-23657d97f1f6"
+  },
+  "body": "受影響、沒有另外改的節點，看過之後不用改：\n\n- 操作「啟動服務」多了一種失敗結果 secretFileUnreadable，由新的 Rule 01a2b607-caac-71fe-a30a-a730a2777b7b 決定。同一個操作上的其他 Rule 條件都沒有動：01a2b3fb-ac9c-7670-b66b-7db6c8d1d0dc（獨占資料目錄）、01a2b3fb-ac9c-7671-b43b-7824cda0b867（別的實例的租約）、01a2b448-1ce7-765b-8f6e-d6bd29000c3b（平台的金鑰）、01a2b52c-4363-776e-a74c-ee99b8957920（擁有者）、01a2b5fa-9b73-7389-8edc-5e1e54732bec（監聽位址和網址）。\n- Rule 01a2b448-1ce7-765b-8f6e-d6bd29000c3b 說金鑰檔讀不到時當成沒有設定、一樣拒絕啟動，照舊成立；現在先回報檔案讀不到。\n\n這個變更集自己改的節點也因為彼此而受影響：\n- 名詞「來源上的問題」的欄位換成 origin，用它的 Rule 01a2b522-8b84-746a-85de-4e07f92119cb 和 Scenario 01a2b522-8b84-7484-acd2-382b31a18135 一起改了。\n- 三個啟動服務的 Scenario 補了一欄「用檔案給的機密」：01a2b3fb-ac9c-7673-813c-2d47064826e9、01a2b52c-4363-7782-b6fc-dc2c642a30e3、01a2b5fa-9b73-738b-ab59-fce75318e322。只有「金鑰檔讀不到」那一列的結果改成新的失敗結果。",
+  "createdAt": "2026-12-27T05:48:09.785Z",
+  "format": 1,
+  "id": "01a2b60a-c8ba-74f2-b2b9-0fa35df9811e",
+  "kind": "comment",
+  "mentions": [
+    {
+      "name": "PM",
+      "roleId": "01a27eac-ea09-75a2-86ee-920043d5f13f"
+    }
+  ],
+  "position": 0,
+  "seen": {
+    "anchor": null,
+    "branch": null,
+    "changeSetId": "01a2b607-b207-74ca-88f2-c16d5db85cbf",
+    "commit": "08c95313450e79241fb7d007db78b3ac8b6c3384",
+    "digest": null,
+    "writeSequence": 1
+  },
+  "thread": "01a2b60a-c8b9-7580-917f-a8522649fca6"
+}

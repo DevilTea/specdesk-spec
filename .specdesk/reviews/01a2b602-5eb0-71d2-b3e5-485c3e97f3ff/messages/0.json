@@ -1,0 +1,24 @@
+{
+  "author": {
+    "accountId": "01a27ed4-afc0-74fa-ba42-9c1c8ad630b3",
+    "agent": false,
+    "displayName": "Claude",
+    "tokenName": null,
+    "via": ""
+  },
+  "body": "「改回目標分支的版本不拒絕」只接在 writeToChangeSet。刪除、復原、改名沒有例外，新建立的資源也沒有「目標分支的版本」，所以還是有人會被鎖住。\n\n例子：變更集改過停用前的 UI 內容，之後 main 停用了 UI，同步進來。Rule 01a2b5f7-29bb-729a-8d20-abd7422069df 擋 merge，說「作者拿掉那些修改就可以」。\n\n1. 變更集之前刪除了 View V。要拿掉這個修改就得復原 V，但是 restoreResource 看 resourceModuleIsOn，結果是 moduleOff。改名也一樣，改不回原本的名稱。這條的敘述說改回目標分支的版本不拒絕，算式的答案相反。\n2. 變更集新建立了 View N。目標分支上沒有 N，writeRestoresTarget 永遠是 false；刪除 N 被拒絕，就算刪得掉，軟刪除的 N 還留在變更集裡，照樣算改到停用的模組。唯一的路是放棄整個變更集，連其他核心的內容一起重做，或在裡面重新啟用 UI。\n\n第 1 種可以先在變更集裡啟用、改回來、再停用，繞得過去，但是要有 Workspace 配置的撰寫權限。第 2 種繞不過去。\n\n選項：\n- A. 刪除、復原、改名也加上「做完之後和目標分支相同就不拒絕」；變更集新建立的資源可以整個拿掉，不留刪除標記，因為目標分支上從來沒有它。推薦這個。第二點是新的動作，RFC 沒有寫，要由協調者定。\n- B. 不加新的動作：merge 前的檢查不算「目標分支上沒有、而且已經軟刪除」的資源，並讓這種刪除不受模組限制。代價是停用的模組裡會留下一筆已刪除的資源。\n\n補列：停用後復原變更集裡刪除的 View；停用後處理變更集裡新建立的 View。",
+  "createdAt": "2026-12-27T05:38:58.352Z",
+  "format": 1,
+  "id": "01a2b602-5eb1-70f7-a481-1e56df3f7115",
+  "kind": "comment",
+  "position": 0,
+  "seen": {
+    "anchor": "present",
+    "branch": null,
+    "changeSetId": "01a2b52b-f7da-7421-b2c1-5338559308ff",
+    "commit": "43698e47d59054e4b802983968b0c9acf2e4a095",
+    "digest": "sha256:8c2746e3699ffa999f1f3270e384a8d6e925f19444c7fbd6dac393acaa273009",
+    "writeSequence": 2
+  },
+  "thread": "01a2b602-5eb0-71d2-b3e5-485c3e97f3ff"
+}

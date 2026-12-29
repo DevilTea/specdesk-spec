@@ -1,0 +1,24 @@
+{
+  "author": {
+    "accountId": "01a27ed4-afc0-74fa-ba42-9c1c8ad630b3",
+    "agent": false,
+    "displayName": "Claude",
+    "tokenName": null,
+    "via": ""
+  },
+  "body": "「新的節點不在綁定裡，豁免就不涵蓋」沒有例子碰到，也和 main 的失效條件對不起來。\n\n情境 01a2b547-f6f4-73b6-9d02-e86dab20b5bf 是改 Rule R 的表：R 本來就在綁定裡，digest 變了，豁免照 Rule 01a28465-18fc-706d-9505-78793572d519 失效。這和新的節點沒有關係，所以這條 Rule 說的事沒有被示範。\n\n真正只靠這條 Rule 的例子：操作「移除使用者」的矛盾已經豁免，之後有人新寫一條 Rule 錨在同一個操作上。綁定裡每個節點的 digest 都沒有變，矛盾也還在，但是牽涉的節點多了那條新的 Rule。照這條，豁免不再涵蓋，矛盾回來擋；照 01a28465-18fc-706d-9505-78793572d519 只有兩種情況會失效（digest 改變、finding 不再出現），豁免仍然有效。讀的人會得到兩個答案。\n\n請改成：\n- Rule 01a28465-18fc-706d-9505-78793572d519 加第三種情況：現在牽涉的節點有不在綁定裡的。\n- 情境換成上面的例子；原本的可以留給 01a28465-18fc-706d-9505-78793572d519。\n- 能的話把「還有沒有涵蓋」寫成 Predicate：每個牽涉的節點都在綁定裡、digest 都相同、finding 還在。18 第二部分讀它就不必再寫一次。",
+  "createdAt": "2026-12-27T05:33:47.545Z",
+  "format": 1,
+  "id": "01a2b5fd-a099-751a-9609-8af418be0553",
+  "kind": "comment",
+  "position": 0,
+  "seen": {
+    "anchor": "present",
+    "branch": null,
+    "changeSetId": "01a2b547-f109-718e-8895-17b8ed218ceb",
+    "commit": "dbfd068876cea390e33bca64a8a5223a166d789a",
+    "digest": "sha256:f49c72749150aa41f80c0604063fecd9b760ef974eddc402068e375e1b4e384b",
+    "writeSequence": 2
+  },
+  "thread": "01a2b5fd-a099-7519-a774-e391da469a50"
+}
