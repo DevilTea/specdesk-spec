@@ -6,7 +6,7 @@
   ],
   "id": "01a2b407-90d0-757c-84d1-58f339f5a5e9",
   "key": "valueAfterProblem",
-  "notes": "單一的值、record，和清單的逐筆改、整份換掉都算。〔缺口 #347-37｜由例子直接給〕補好後：改成名詞的型別和算出的值兩個名詞，合不合由 Predicate 比。",
+  "notes": "單一的值、record，和清單的逐筆改、整份換掉都算。〔缺口 #347-37｜由例子直接給〕補好後：改成名詞的型別和算出的值兩個名詞，合不合由 Predicate 比。 例子列（決策表 rowEffectValueCheck）和模型上的檢查（決策表 valueAfterCheck）都用這一份清單。",
   "title": "操作後的值哪裡不對",
   "type": {
     "type": "enum",
@@ -45,6 +45,11 @@
         "id": "01a2b408-5a6d-7593-b186-828c95678905",
         "title": "清單的筆數超過上限",
         "value": "tooManyItems"
+      },
+      {
+        "id": "01a2bf90-6a44-76ba-b9c9-40a7bde9fb24",
+        "title": "ref 指不到清單裡的一筆",
+        "value": "danglingRef"
       }
     ]
   }

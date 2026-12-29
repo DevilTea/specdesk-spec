@@ -1,11 +1,165 @@
 {
+  "decisionTable": {
+    "hitPolicy": "unique",
+    "id": "01a2bf90-74fa-71d4-8dac-12dcc642cb35",
+    "inputs": [
+      {
+        "id": "01a2bf90-74fa-71d5-9f8c-36660e335f25",
+        "source": {
+          "noun": "01a2bf90-69bb-708e-9872-a01ea2c31db4"
+        }
+      }
+    ],
+    "key": "keptIdMatch",
+    "outputs": [
+      {
+        "id": "01a2bf90-74fa-71d6-bfcd-859949e9a649",
+        "key": "matchedBy",
+        "title": "比什麼",
+        "type": {
+          "type": "enum",
+          "values": [
+            {
+              "id": "01a2bf90-74fa-71d7-932a-17377fcda466",
+              "title": "key，不分大小寫",
+              "value": "keyIgnoringCase"
+            },
+            {
+              "id": "01a2bf90-74fa-71d8-9395-83f4950ac71d",
+              "title": "value，分大小寫",
+              "value": "valueExactly"
+            },
+            {
+              "id": "01a2bf90-74fa-71d9-9af2-7f53218a7b43",
+              "title": "title",
+              "value": "title"
+            },
+            {
+              "id": "01a2bf90-74fa-71da-ac3c-b77d8c0c8223",
+              "title": "來源",
+              "value": "source"
+            },
+            {
+              "id": "01a2bf90-74fa-71db-9579-9f9140b9ac10",
+              "title": "when 的內容",
+              "value": "when"
+            },
+            {
+              "id": "01a2bf90-74fa-71dc-b0c2-3167344fadb4",
+              "title": "不用比，原本只有一張",
+              "value": "onlyOne"
+            }
+          ]
+        }
+      }
+    ],
+    "rules": [
+      {
+        "id": "01a2bf90-74fa-71dd-98e2-bd7dd86b4b11",
+        "key": "byKey",
+        "then": {
+          "01a2bf90-74fa-71d6-bfcd-859949e9a649": "01a2bf90-74fa-71d7-932a-17377fcda466"
+        },
+        "when": {
+          "01a2bf90-74fa-71d5-9f8c-36660e335f25": [
+            "01a2bf90-6a3f-7527-8bab-d6e75a6e68ed",
+            "01a2bf90-6a3f-7529-9d75-cfad95f3b338",
+            "01a2bf90-6a3f-752a-8a3f-bc6d6b38713f",
+            "01a2bf90-6a3f-752b-bfa2-1d472dbd54f1",
+            "01a2bf90-6a3f-752e-bb6f-98c660220045",
+            "01a2bf90-6a3f-752f-99c8-a4c4e9c0a259",
+            "01a2bf90-6a3f-7533-915d-8f52817dfe78"
+          ]
+        },
+        "why": [
+          {
+            "text": "只改大小寫是改名，不是換一個（D378）。欄位只和同一份欄位裡的比（D551）；公式和 Predicate 只和同一種的比。"
+          }
+        ]
+      },
+      {
+        "id": "01a2bf90-74fa-71de-838b-65417b012a48",
+        "key": "byValue",
+        "then": {
+          "01a2bf90-74fa-71d6-bfcd-859949e9a649": "01a2bf90-74fa-71d8-9395-83f4950ac71d"
+        },
+        "when": {
+          "01a2bf90-74fa-71d5-9f8c-36660e335f25": "01a2bf90-6a3f-7528-9fca-a4e1f8c5e3e6"
+        },
+        "why": [
+          {
+            "text": "value 是資料（D374）。"
+          }
+        ]
+      },
+      {
+        "id": "01a2bf90-74fa-71df-9836-71985c916183",
+        "key": "byTitle",
+        "then": {
+          "01a2bf90-74fa-71d6-bfcd-859949e9a649": "01a2bf90-74fa-71d9-9af2-7f53218a7b43"
+        },
+        "when": {
+          "01a2bf90-74fa-71d5-9f8c-36660e335f25": "01a2bf90-6a3f-7532-8e12-5856a8d7bae8"
+        },
+        "why": [
+          {
+            "text": "沒有 title 的列是新的列（D356）。"
+          }
+        ]
+      },
+      {
+        "id": "01a2bf90-74fa-71e0-a3fc-be79c424aae2",
+        "key": "bySource",
+        "then": {
+          "01a2bf90-74fa-71d6-bfcd-859949e9a649": "01a2bf90-74fa-71da-ac3c-b77d8c0c8223"
+        },
+        "when": {
+          "01a2bf90-74fa-71d5-9f8c-36660e335f25": [
+            "01a2bf90-6a3f-752d-a696-cd3f7a174048",
+            "01a2bf90-6a3f-7531-8934-5094a2ec81ed"
+          ]
+        },
+        "why": [
+          {
+            "text": "同一個來源在一張表裡只有一欄。"
+          }
+        ]
+      },
+      {
+        "id": "01a2bf90-74fa-71e1-a7bd-ec5165757857",
+        "key": "byWhen",
+        "then": {
+          "01a2bf90-74fa-71d6-bfcd-859949e9a649": "01a2bf90-74fa-71db-9579-9f9140b9ac10"
+        },
+        "when": {
+          "01a2bf90-74fa-71d5-9f8c-36660e335f25": "01a2bf90-6a3f-7530-b9fe-da512621e81b"
+        }
+      },
+      {
+        "id": "01a2bf90-74fa-71e2-9f5b-db24f839c609",
+        "key": "theTable",
+        "then": {
+          "01a2bf90-74fa-71d6-bfcd-859949e9a649": "01a2bf90-74fa-71dc-b0c2-3167344fadb4"
+        },
+        "when": {
+          "01a2bf90-74fa-71d5-9f8c-36660e335f25": "01a2bf90-6a3f-752c-b6db-78b8231fdd65"
+        },
+        "why": [
+          {
+            "text": "一條 Rule 最多一張決策表。"
+          }
+        ]
+      }
+    ],
+    "title": "沒帶 ID 的元素，用什麼找原本的那一個"
+  },
   "id": "01a28416-f7d7-70d7-b712-87a374c9185c",
-  "notes": "出處：11 §2〔推得：D57、D321〕；20 §7 的 ID 唯一；例子列〔共識：D356〕：兩個變更集可能各自把同一個列 ID 帶進不同的 Scenario，merge 之前由 validate 報出重複、擋 merge。 操作的結果：11 §2「操作」〔共識：D463〕。",
+  "notes": "出處：11 §2〔推得：D57、D321、D342、D352〕；名詞的欄位和 enum 的值〔共識：D374、D551〕，例子列〔共識：D356〕，決策表的輸出和規則〔共識：D378〕，操作的結果〔共識：D463〕，比 key 只寫在 RFC 11 §2「操作」的〔實作〕段落。公式、Predicate、性質、決策表自己、兩種欄和不可能的組合，RFC 只說「照 ID 保留」；比什麼照平台的做法，由協調者定。直接寫在公式和決策表輸出的型別，欄位和 enum 的值照名詞的規則。理由：引用存的是 ID，改寫時換掉就斷了。這裡只有通則：名詞、例子列和決策表怎麼對應，見 Rule 01a28415-5c01-744a-8bea-b9b0200482d7、01a2843a-f368-768e-9b29-efea40c61b41、01a28472-362b-7473-abbd-57bbf04534e5。帶的 ID 原本沒有、別人也沒有用時，就當成這個元素的 ID，見 Rule 01a28416-f7d7-70d8-8011-827dc786bfb2。沿用的 ID 又被另一個元素明寫時寫入拒絕。兩個變更集可能各自把同一個列 ID 帶進不同的 Scenario，merge 之前由 validate 報出重複、擋 merge（20 §7；D356）。",
   "parent": "01a28416-f7d6-7359-8f52-696598ae82f9",
   "rank": "a9",
   "statement": [
     {
-      "text": "公式、Predicate、決策表、操作的結果和例子列各有工具配發的 ID，同一個資源改寫時照 ID 保留。"
+      "text": "元素的 ID 由工具配發。整份改寫一個資源時，元素帶了 ID 就照那個 ID，原本沒有這個 ID 也一樣；沒有帶 ID 的，照種類在同一個資源裡找原本的元素，找到就沿用它的 ID，找不到就是新的元素。型別的欄位、公式、Predicate、性質、操作的結果，和決策表的輸出、規則比 key，不分大小寫；enum 的值比 value，分大小寫；例子列比 title；決策表和例子表的欄比來源；不可能的組合比 when；決策表沿用這條 Rule 原本的那張。"
     }
   ]
 }

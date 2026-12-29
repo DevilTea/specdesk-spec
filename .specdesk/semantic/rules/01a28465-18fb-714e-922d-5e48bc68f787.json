@@ -380,6 +380,36 @@
         ]
       },
       {
+        "id": "01a2bf90-74fa-71e3-851c-6a96ddd76739",
+        "key": "refutedNotReachable",
+        "then": {
+          "01a28465-1a59-72e3-8bdc-abaabfef49c6": "01a28465-1a5a-76d6-8f32-dd6f67387066"
+        },
+        "when": {
+          "01a28465-1a59-72e2-949a-78e0dba74500": "01a2bf90-6a3f-7536-bac0-789fb2724935"
+        },
+        "why": [
+          {
+            "text": "反例要 guard 讀的值中途改變才走得到，寫明這個假設（D405）。"
+          }
+        ]
+      },
+      {
+        "id": "01a2bf90-74fa-71e4-ab81-513130d3feac",
+        "key": "dependsOnUncertain",
+        "then": {
+          "01a28465-1a59-72e3-8bdc-abaabfef49c6": "01a28465-1a59-72e6-bd08-f2258b06f25d"
+        },
+        "when": {
+          "01a28465-1a59-72e2-949a-78e0dba74500": "01a2bf90-6a3f-7537-8fd9-3472a10555d7"
+        },
+        "why": [
+          {
+            "text": "不知道那個事件會不會發生，沒有證據說成立或不成立（D568）。"
+          }
+        ]
+      },
+      {
         "id": "01a2b605-343d-7653-a47b-6c89c82a5134",
         "key": "unreachableWithGuard",
         "then": {
@@ -443,7 +473,7 @@
     "title": "Lifecycle 檢查結果的處理"
   },
   "id": "01a28465-18fb-714e-922d-5e48bc68f787",
-  "notes": "出處：11 §7.4 的檢查表和「各診斷的歸屬」〔共識：D241、D265、D276、D296〕及推得的各條；每一條規則的出處寫在 why。四種診斷擋不擋 merge 和 G2 在 Feature「四種診斷」。 沒有用到的事件見 Rule 01a28461-30fd-7378-825f-4a3dc5749890；由操作推出條件見 Feature「guard 的跨模型檢查和 guard 抽象」。 fold 循環、衍生的 Scenario 截斷和加上 guard 才被推翻的探索性 assertion：owner 2026-12-26 的原則（specdesk#347），由協調者定。 加上 guard 之後的幾種，什麼時候算找到見 Feature「guard 的跨模型檢查和 guard 抽象」。",
+  "notes": "出處：11 §7.4 的檢查表和「各診斷的歸屬」〔共識：D241、D265、D276、D296〕及推得的各條；每一條規則的出處寫在 why。四種診斷擋不擋 merge 和 G2 在 Feature「四種診斷」。 沒有用到的事件見 Rule 01a28461-30fd-7378-825f-4a3dc5749890；由操作推出條件見 Feature「guard 的跨模型檢查和 guard 抽象」。 fold 循環、衍生的 Scenario 截斷和加上 guard 才被推翻的探索性 assertion：owner 2026-12-26 的原則（specdesk#347），由協調者定。 加上 guard 之後的幾種，什麼時候算找到見 Feature「guard 的跨模型檢查和 guard 抽象」。 assertion 的幾種，什麼時候是哪一種照決策表 guardedAssertionFinding（Rule 01a28467-08b4-7615-9ce8-789110e5ed18）。",
   "parent": "01a28465-18fb-714d-9bbd-c12af5e2c597",
   "rank": "a0",
   "statement": [

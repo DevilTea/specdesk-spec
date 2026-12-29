@@ -110,7 +110,7 @@
         },
         "why": [
           {
-            "text": "每個數值都出現在 invariant 錨點連到的 Predicate 裡（D413）。"
+            "text": "每個數值都有東西檢查：在 effect 裡，或在 invariant、choice 錨點連到的 Predicate 裡（D413）。"
           }
         ]
       },
@@ -130,7 +130,7 @@
     "title": "Rule 要不要給正規化的提示"
   },
   "id": "01a28455-6d6f-74fc-abae-e8a1b099a6a6",
-  "notes": "出處：11 §6「提示的條件」〔共識：D413〕（修訂 D402 第 3 點）、分母〔共識：D402〕。",
+  "notes": "出處：11 §6「提示的條件」〔共識：D413〕（修訂 D402 第 3 點）、分母〔共識：D402〕。 effect 和 choice 裡的數值也算檢查到：RFC 沒有寫，由協調者定，依 owner 2026-12-26 的原則（specdesk#347）。平台還只看 invariant 錨點連到的 Predicate。〔缺口 #347-73｜只檢查一部分〕補好後：對照平台的行為，拿掉這一句。",
   "parent": "01a28455-6d6f-74f8-9528-be5a6dd9dd8d",
   "rank": "a3",
   "statement": [
@@ -141,7 +141,7 @@
       "ref": "01a28455-6d6f-74f1-ad13-a8f63ff710ae"
     },
     {
-      "text": "、卻沒有決策表、公式或 Predicate 的 Rule 給正規化的提示；只有錨點的 Rule 照樣提示，但出現在 invariant 錨點連到的 Predicate 裡的數值不算；沒有 "
+      "text": "、卻沒有決策表、公式或 Predicate 的 Rule 給正規化的提示；只有錨點的 Rule 照樣提示，但是 effect 裡有的數值，和 invariant 或 choice 錨點連到的 Predicate 裡有的數值不算；沒有 "
     },
     {
       "ref": "01a28455-6d6f-74f1-ad13-a8f63ff710ae"

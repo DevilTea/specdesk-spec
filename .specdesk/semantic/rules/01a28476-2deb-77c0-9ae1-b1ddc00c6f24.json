@@ -25,6 +25,11 @@
               "value": "showProved"
             },
             {
+              "id": "01a2bf90-74fa-71d2-bd57-b9b55fe794e3",
+              "title": "標限定大小，寫出是幾筆，照樣抽樣",
+              "value": "showBounded"
+            },
+            {
               "id": "01a2bba0-f1a7-73c8-a738-29a4793ec1b8",
               "title": "報反例",
               "value": "report"
@@ -48,6 +53,21 @@
         "when": {
           "01a2bba0-f1a7-73c5-8e53-233015b3ccf2": "01a2bba0-d95f-7269-a858-e0fd58fd3cca"
         }
+      },
+      {
+        "id": "01a2bf90-74fa-71d3-8b76-d8392efdd774",
+        "key": "bounded",
+        "then": {
+          "01a2bba0-f1a7-73c6-a985-d8aa13a56416": "01a2bf90-74fa-71d2-bd57-b9b55fe794e3"
+        },
+        "when": {
+          "01a2bba0-f1a7-73c5-8e53-233015b3ccf2": "01a2bf90-6a3e-766c-9889-78a215668035"
+        },
+        "why": [
+          {
+            "text": "更多筆沒有查完，所以不是證明（D496）。"
+          }
+        ]
       },
       {
         "id": "01a2bba0-f1a7-73cb-951f-ada56277b675",
@@ -76,12 +96,12 @@
     "title": "證明之後接著做什麼"
   },
   "id": "01a28476-2deb-77c0-9ae1-b1ddc00c6f24",
-  "notes": "出處：11 §7.4〔推得：D421〕、D421 第 (3) 點。抽樣之後的證據層級和診斷見 §6 的 Feature「公式的 property-based testing」。 標證明還要每組輸入都求得出值，見公式 claimLevel（Rule 01a2b50c-35e9-73d0-a0df-25a3d63c477a）。",
+  "notes": "出處：11 §7.4〔推得：D421〕、D421 第 (3) 點。抽樣之後的證據層級和診斷見 §6 的 Feature「公式的 property-based testing」。 標證明還要每組輸入都求得出值，見公式 claimLevel（Rule 01a2b50c-35e9-73d0-a0df-25a3d63c477a）。 限定大小的條件見 Predicate sizeProofCounts（Rule 01a2b518-4581-72c5-a766-a1729c32ef40）〔共識：D496〕。",
   "parent": "01a28463-11fd-7520-8857-a49dd341118d",
   "rank": "aE",
   "statement": [
     {
-      "text": "一個主張超過證明的上限時，那個主張改用抽樣，不算證明。"
+      "text": "一個主張超過證明的上限，或證不出時，改用抽樣，不算證明。主張讀清單，而且某個筆數以內都證得出時，標限定大小；照樣抽樣，找到反例照樣報，不分筆數。"
     }
   ]
 }

@@ -6,7 +6,7 @@
   ],
   "id": "01a2b23a-272d-7392-80e5-7302cdee7623",
   "key": "specProblemKind",
-  "notes": "出處：21 §4「問題的分級」的性質欄、11 §2「寫入時就拒絕的錯誤」（D472）；顯示提示見 21 §4。RFC 的性質欄最後寫「等」，沒有列到的問題照性質歸類。公式算出的結果超出範圍不是 valueDoesNotFitType，是 definitionsConflict（D314，Rule 01a28465-18fb-7165-b62b-f809a6666a63）。顯示提示的目標已軟刪除時屬於哪一級，RFC 沒有寫，只寫了 validate 給 warning（11 §2「Feature 的關鍵情境」），這裡沒有列。 和操作有關的三種出自 11 §2「操作」（D515、D524、D528）：名詞在不同操作裡的用法衝突（系統挑的名詞由定義算出也算）、讀到還沒有值的名詞、系統挑的名詞沒有限制，RFC 都寫明是 B 級。同一個操作裡的衝突（例如同一個名詞又在 returns、又在 changes）是 fieldsNotAllowedTogether，寫入拒絕。 expandedTypeTooLarge 出自 11 §2「record」的分級和「裡面的清單」的大小〔推得：D472、D498、D508〕：存得下，展開才太大，所以是 B 級，和 tooLargeToStore 不同。型別的 onlyIf 繞回自己是形狀不對，不是 definitionCycle。 正式證據缺少和過期是同一種缺口：owner 2026-12-26 決定（specdesk#347）。 檔案和 ID 的五種問題（20 §2、§8；21 §4）是哪一級：owner 2026-12-26 的原則（specdesk#347），由協調者定。超過單檔大小、深度或總量上限的檔案就是 tooLargeToStore。資源不見放在無法存放，因為那個資源已經不在，沒有「已軟刪除就只警告」的餘地，一律擋。",
+  "notes": "出處：21 §4「問題的分級」的性質欄、11 §2「寫入時就拒絕的錯誤」（D472）；顯示提示見 21 §4。RFC 的性質欄最後寫「等」，沒有列到的問題照性質歸類。公式算出的結果超出範圍不是 valueDoesNotFitType，是 definitionsConflict（D314，Rule 01a28465-18fb-7165-b62b-f809a6666a63）。顯示提示的目標已軟刪除時屬於哪一級，RFC 沒有寫，只寫了 validate 給 warning（11 §2「Feature 的關鍵情境」），這裡沒有列。 和操作有關的三種出自 11 §2「操作」（D515、D524、D528）：名詞在不同操作裡的用法衝突（系統挑的名詞由定義算出也算）、讀到還沒有值的名詞、系統挑的名詞沒有限制，RFC 都寫明是 B 級。同一個操作裡的衝突（例如同一個名詞又在 returns、又在 changes）是 fieldsNotAllowedTogether，寫入拒絕。 expandedTypeTooLarge 出自 11 §2「record」的分級和「裡面的清單」的大小〔推得：D472、D498、D508〕：存得下，展開才太大，所以是 B 級，和 tooLargeToStore 不同。型別的 onlyIf 繞回自己是形狀不對，不是 definitionCycle。 正式證據缺少和過期是同一種缺口：owner 2026-12-26 決定（specdesk#347）。 檔案和 ID 的五種問題（20 §2、§8；21 §4）是哪一級：owner 2026-12-26 的原則（specdesk#347），由協調者定。超過單檔大小、深度或總量上限的檔案就是 tooLargeToStore。資源不見放在無法存放，因為那個資源已經不在，沒有「已軟刪除就只警告」的餘地，一律擋。 Lifecycle 的兩種都是寫入拒絕（11 §7.2、§7.4；D241、D250），所以是無法存放：由協調者定，依 owner 2026-12-26 的原則（specdesk#347）。哪些結果算這兩種，見決策表 lifecycleFindingHandling（Rule 01a28465-18fb-714e-922d-5e48bc68f787）。",
   "title": "問題是什麼",
   "type": {
     "type": "enum",
@@ -180,6 +180,16 @@
         "id": "01a2b432-7052-70f9-8cd3-6e85773cabe5",
         "title": "目標分支上的資源在 merge 的結果裡不見",
         "value": "resourceGone"
+      },
+      {
+        "id": "01a2bf90-6a3f-7534-ad7b-8baffe3b908c",
+        "title": "Lifecycle 的模型無效",
+        "value": "lifecycleInvalid"
+      },
+      {
+        "id": "01a2bf90-6a3f-7535-b033-baeb9eed92ab",
+        "title": "太大，檢查不了是不是有效",
+        "value": "validityUnknown"
       },
       {
         "id": "01a2b432-7052-70fa-b9a6-f64f7ba9d95f",

@@ -43,12 +43,12 @@
       },
       {
         "id": "01a28465-18fc-708d-967a-ff4c4fb62d20",
-        "title": "必要 assertion FAIL",
+        "title": "必要 assertion 不成立，加上 guard 之後也不成立，或沒有 guard 可以看，或 guard 抽象沒有查完",
         "value": "NECESSARY_ASSERTION_FAIL"
       },
       {
         "id": "01a28465-18fc-708e-9d79-d0961013a391",
-        "title": "探索性 assertion FAIL",
+        "title": "探索性 assertion 不成立，加上 guard 之後也不成立，或沒有 guard 可以看，或 guard 抽象沒有查完",
         "value": "EXPLORATORY_ASSERTION_FAIL"
       },
       {
@@ -127,6 +127,16 @@
         "value": "NECESSARY_REFUTED_BY_GUARD"
       },
       {
+        "id": "01a2bf90-6a3f-7536-bac0-789fb2724935",
+        "title": "assertion 原本不成立，加上 guard 之後反例走不到",
+        "value": "REFUTED_NOT_REACHABLE"
+      },
+      {
+        "id": "01a2bf90-6a3f-7537-8fd9-3472a10555d7",
+        "title": "assertion 的結論要看不確定的邊在不在",
+        "value": "DEPENDS_ON_UNCERTAIN_EDGE"
+      },
+      {
         "id": "01a2b605-2fa9-7759-932c-006f54419bee",
         "title": "加上 guard 之後走不到的狀態",
         "value": "STATE_UNREACHABLE_WITH_GUARD"
@@ -138,12 +148,12 @@
       },
       {
         "id": "01a2b605-2fa9-775b-abcd-7ac8f3451f34",
-        "title": "guard 在可達的狀態上永遠或永遠不產生事件，表沒有缺口也沒有矛盾",
+        "title": "guard 在可達的狀態上永遠產生事件，或永遠不產生，表沒有缺口也沒有矛盾",
         "value": "GUARD_FIXED_ON_REACHABLE"
       },
       {
         "id": "01a2b605-2fa9-775c-ba3f-1785cb800b71",
-        "title": "guard 在可達的狀態上永遠或永遠不產生事件，表還有缺口或矛盾",
+        "title": "guard 在可達的狀態上永遠產生事件，或永遠不產生，表還有缺口或矛盾",
         "value": "GUARD_FIXED_TABLE_OPEN"
       }
     ]
