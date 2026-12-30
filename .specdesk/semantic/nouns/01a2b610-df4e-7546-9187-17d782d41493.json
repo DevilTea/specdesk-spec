@@ -6,6 +6,7 @@
   ],
   "id": "01a2b610-df4e-7546-9187-17d782d41493",
   "key": "afterColumnsResult",
+  "notes": "同時有不符和求不出時算不符，和一列取最強的結果相同（Rule 01a2b4f7-65d8-74c4-ba28-c9ad1d79e98a）。",
   "title": "同一列的 after 欄",
   "type": {
     "type": "enum",
@@ -22,8 +23,13 @@
       },
       {
         "id": "01a2b610-e421-76c8-acd8-6a1bc07333d6",
-        "title": "有不符，或有比不了的",
-        "value": "notAll"
+        "title": "至少一個不符",
+        "value": "someMismatch"
+      },
+      {
+        "id": "01a2c5de-cdc2-71b9-b0e4-f798c2509609",
+        "title": "沒有不符，但至少一個求不出值或比不了",
+        "value": "someNotEvaluable"
       }
     ]
   }
