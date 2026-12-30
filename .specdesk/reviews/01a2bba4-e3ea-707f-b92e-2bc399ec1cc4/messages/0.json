@@ -1,0 +1,24 @@
+{
+  "author": {
+    "accountId": "01a27ed4-afc0-74fa-ba42-9c1c8ad630b3",
+    "agent": false,
+    "displayName": "Claude",
+    "tokenName": null,
+    "via": ""
+  },
+  "body": "不擋 merge，下次改到時補：備註說沒有補完的核准不會算進 merge，結論對，理由不對。\n\n備註的理由是「merge 之前先 fetch，每次 fetch 之後都補齊」。但是 merge 只等 fetch 之後的前一段（D544），那一段只認出已經 merge 的變更集；補齊要變更集的鎖，而 merge 正拿著它，所以 fetch 之後的補齊會跳過這個變更集。只照這個理由實作的話，merge 會用補齊之前的核准。\n\n產品 5f24450 擋得住，是因為 merge 拿著鎖、fetch 之後，自己先同步，而且即使目標沒有前進也先照 Git 補齊，然後才檢查核准。\n\n建議：備註改成「merge 自己在 fetch 之後、檢查核准之前先補齊」，操作 catchUpWithGit 的時機加上「每次 merge 檢查核准之前」；表 fetchFollowUp 可以多一種「照 Git 補齊」，放在佇列外面的那一段。",
+  "createdAt": "2026-12-28T07:54:35.370Z",
+  "format": 1,
+  "id": "01a2bba4-e3ea-7080-8425-b2b9a4f2036a",
+  "kind": "comment",
+  "position": 0,
+  "seen": {
+    "anchor": "present",
+    "branch": null,
+    "changeSetId": "01a2bb9f-d909-7757-8531-a3e6b2f91c00",
+    "commit": "393665c50fe8e36b09f8836dfd37417fe4a6cac7",
+    "digest": "sha256:5b5611c0b2c6b143e24ef73b854736875106c4d07980c99c5a78b8b2f923267b",
+    "writeSequence": 1
+  },
+  "thread": "01a2bba4-e3ea-707f-b92e-2bc399ec1cc4"
+}

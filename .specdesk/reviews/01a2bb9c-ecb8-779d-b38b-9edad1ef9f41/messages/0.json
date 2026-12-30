@@ -1,0 +1,30 @@
+{
+  "author": {
+    "accountId": "01a27eac-384b-7620-ba28-e81a8ee38a95",
+    "agent": true,
+    "displayName": "DevilTea",
+    "tokenName": "homelab specdesk 試寫",
+    "via": "agent-token:01a28194-60cb-76ed-b254-23657d97f1f6"
+  },
+  "body": "這是 review 之後的修正。下面列出前一串沒有列到的節點，逐一看過，都不用再改。\n\n沒有改到的，原因相同：名詞 writtenAnchors 和 storedAnchors 的 targetId 寫明「合成裡的狀態連同 member 路徑」。操作 writeRuleAnchors 和讀這兩個名詞的 Rule 只比 targetId 相不相同，或看別的欄位，寫法不用改；它們的情境錨在操作、名詞，或根是 FSM 的狀態上，結果不變。\n\n沒有改到的Rule（7）：\n- 01a2b2eb-e7cf-73f5-ace9-2973cf563084\n- 01a2b2eb-e7cf-73f6-bf58-0624d01a2f3f\n- 01a2b2eb-e7cf-73f7-84a7-4fe90b44c3b8\n- 01a2b2eb-e7cf-73f8-b9fe-84e91b960e29\n- 01a2b2eb-e7cf-73f9-a8ce-fefb842e0fb4\n- 01a2b2eb-e7cf-740c-b3be-be07c312b74c\n- 01a2b2eb-e7cf-7416-9725-119ca7ac4e74\n\nmain 上原有、這次一起改的Rule（2）：\n- 01a28463-11fd-753e-8d3b-515032338448\n- 01a28463-11fd-7541-b211-c6e2208ed3fc\n\n沒有改到的Scenario（6）：\n- 01a2b2eb-e7cf-7423-9480-724af51327f3\n- 01a2b2eb-e7cf-7424-a7e2-c5d8f6344472\n- 01a2b2eb-e7cf-7425-a8b9-46235fb54634\n- 01a2b2eb-e7cf-7427-8bac-e6dd30e85d5c\n- 01a2b2eb-e7cf-7428-9021-43386cc0a3b7\n- 01a2b2eb-e7cf-7429-8a3a-c9928478e16a\n\n沒有改到的操作（1）：\n- 01a2b2eb-e7cf-73f0-8f11-d7003f430811\n\n例子列（5），預期由 validate 重新算過：\n- Scenario 01a2b2eb-e7cf-7426-9235-b343a99dd4ee：01a2bb9b-d95a-74ae-bf5a-f6990cdfce17\n- Scenario 01a2b65f-e7d8-72b8-9ecc-6febd86cf03d：01a2bb9b-d95a-74ac-af60-d7ce32dfa152、01a2bb9b-d95a-74ad-a4e5-a7687bac4dc6\n- Scenario 01a2b65f-e7d8-72bb-bf25-ea5ee541d6a7：01a2bb9b-d95b-7519-892f-b9513e05a85d、01a2bb9b-d95b-751a-9115-58d0c404fc11",
+  "createdAt": "2026-12-28T07:45:53.336Z",
+  "format": 1,
+  "id": "01a2bb9c-ecb8-779e-afa6-a5c78a6b4cc6",
+  "kind": "comment",
+  "mentions": [
+    {
+      "name": "PM",
+      "roleId": "01a27eac-ea09-75a2-86ee-920043d5f13f"
+    }
+  ],
+  "position": 0,
+  "seen": {
+    "anchor": null,
+    "branch": null,
+    "changeSetId": "01a2b65f-ddeb-7546-b3e0-14d2292faecf",
+    "commit": "522edac0eb8305e03034aebeecf603f98c0e354e",
+    "digest": null,
+    "writeSequence": 2
+  },
+  "thread": "01a2bb9c-ecb8-779d-b38b-9edad1ef9f41"
+}
