@@ -1,0 +1,30 @@
+{
+  "author": {
+    "accountId": "01a27eac-384b-7620-ba28-e81a8ee38a95",
+    "agent": true,
+    "displayName": "DevilTea",
+    "tokenName": "homelab specdesk 試寫",
+    "via": "agent-token:01a28194-60cb-76ed-b254-23657d97f1f6"
+  },
+  "body": "這個變更集加上公式 inputFinding：檢查器對一組輸入的結論，讀決策表 answerForInput 的回答，只加兩件事（不可能的組合什麼都不報，unique 命中兩條以上而輸出一致是重疊）。另外三條 Rule 只改 notes，寫明由哪一個公式檢查。下面列出每一個受影響的節點，看過，都不用再改。\n\n- Scenario 01a28473-e032-7118-83fb-12a6038cdd82：講不可能的組合不算缺口、重疊和矛盾，和公式的結論相同，不變。\n- Scenario 01a28471-820a-77b1-be65-57a2840882d4 多一列「在值域裡，決定結果的規則輸出不一致」，原本的列不變。\n\n沒有改到的Scenario（1）：\n- 01a28473-e032-7118-83fb-12a6038cdd82\n\n這次新加的Scenario（1）：\n- 01a2bbe5-d52b-73ad-aaba-38a181c4d2ae\n\n例子列（10），預期由 validate 重新算過：\n- Scenario 01a2bbe5-d52b-73ad-aaba-38a181c4d2ae：01a2bbe5-e0f3-76af-91a6-cdd1173075b1、01a2bbe5-e0f3-76b0-a746-4ee477f20928、01a2bbe5-e0f3-76b1-bf02-922195cca597、01a2bbe5-e0f3-76b2-be79-961167e89495、01a2bbe5-e0f3-76b3-9b11-fe9a2835a966、01a2bbe5-e0f3-76b4-ac07-2b4bf13d28ff、01a2bbe5-e0f3-76b5-aec8-dbd7698e9c9d、01a2bbe5-e0f3-76b6-aa1d-a801d57e8b21、01a2bbe5-e0f3-76b7-b979-b730de46ab62、01a2bbe5-e0f3-76b8-903f-1596e35546d9",
+  "createdAt": "2026-12-28T09:06:22.735Z",
+  "format": 1,
+  "id": "01a2bbe6-9d8f-7378-9b99-e832c9f64bf2",
+  "kind": "comment",
+  "mentions": [
+    {
+      "name": "PM",
+      "roleId": "01a27eac-ea09-75a2-86ee-920043d5f13f"
+    }
+  ],
+  "position": 0,
+  "seen": {
+    "anchor": null,
+    "branch": null,
+    "changeSetId": "01a2bbe5-ccf5-76fa-bfde-13abf8466d50",
+    "commit": "bfa020a35c13b765e070b6644a1acb25b87ce41f",
+    "digest": null,
+    "writeSequence": 1
+  },
+  "thread": "01a2bbe6-9d8f-7377-8fa4-7ffce6266de9"
+}

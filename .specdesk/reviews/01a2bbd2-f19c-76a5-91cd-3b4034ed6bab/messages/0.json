@@ -1,0 +1,30 @@
+{
+  "author": {
+    "accountId": "01a27eac-384b-7620-ba28-e81a8ee38a95",
+    "agent": true,
+    "displayName": "DevilTea",
+    "tokenName": "homelab specdesk 試寫",
+    "via": "agent-token:01a28194-60cb-76ed-b254-23657d97f1f6"
+  },
+  "body": "上游改了什麼：名詞 nounHasDefinedBy、liveNameClash、leftShapeSource 和 rightShapeSource 原本由例子直接給值，改成由定義算出；名詞 pickedNoun 拿掉型別的種類和可不可以沒有值，改看規格裡的名詞；重複的關係改成比較寫入之前和之後，名詞 addedRelations 刪除。Rule 的敘述都沒有改。\n\n沒有修改、但受影響的 11 條 Rule 和 5 個 Scenario 都看過，內容仍然成立：\n- 讀 nounHasDefinedBy 的七條（回傳的名詞當參數、系統挑的名詞、讀得到哪些名詞、沒有寫怎麼算的名詞、操作之後的值、after 欄、輸入欄）：名詞的意思沒有變，例子表的預期值也沒有改。其中「操作之後的值由模型算」抽樣沒有走到「求不出」那一支，例子列有走到（effect 除以 0、定義除以 0）。\n- 讀 liveNameClash 的三條（新加的同名、復原的標記、復原時名稱已被使用）：同名的判斷和 Rule 01a28416-f7d6-7363-81d7-3fa78b966020 相同。\n- 系統挑的每個名詞都要有限制，和示範它的 Scenario「系統挑的名詞要有限制」：只讀 fresh，拿掉的兩個欄位沒有用到。\n- Scenario「建立只有文字定義的名詞」：這個名詞沒有 definedBy，不是由定義算出。\n- Scenario「demonstrates 重複指向同一條 Rule」：建立時寫了兩次 R，是這次新加的重複，照樣拒絕。\n- Scenario「回傳的名詞被別的操作存下來」和「刪掉回傳它的操作之後就不報」：示範的 Rule 多了公式 usesOfLookedUpNoun，已軟刪除的操作不算，結果相同。",
+  "createdAt": "2026-12-28T08:44:53.532Z",
+  "format": 1,
+  "id": "01a2bbd2-f19d-76a1-9b8d-e81fcfd81043",
+  "kind": "comment",
+  "mentions": [
+    {
+      "name": "PM",
+      "roleId": "01a27eac-ea09-75a2-86ee-920043d5f13f"
+    }
+  ],
+  "position": 0,
+  "seen": {
+    "anchor": null,
+    "branch": null,
+    "changeSetId": "01a2bbcd-51cb-7557-b78e-d5542869dff1",
+    "commit": "ba4f48381a6a3a0f314eb05fad31a355cf86e940",
+    "digest": null,
+    "writeSequence": 1
+  },
+  "thread": "01a2bbd2-f19c-76a5-91cd-3b4034ed6bab"
+}
