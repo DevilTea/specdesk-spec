@@ -1,0 +1,24 @@
+{
+  "author": {
+    "accountId": "01a27eac-384b-7620-ba28-e81a8ee38a95",
+    "agent": true,
+    "displayName": "DevilTea",
+    "tokenName": "homelab specdesk 試寫",
+    "via": "agent-token:01a28194-60cb-76ed-b254-23657d97f1f6"
+  },
+  "body": "再補三點 RFC 沒有寫的：\n\n3. 從自己的完整備份重建之後，要不要回到草稿？RFC 只寫了在新的服務還原（D184）和內容回到目標分支的版本（D208）。\n選項：A. 回到草稿（規格現在這樣寫，標成推得）；B. 維持原本的狀態，只讓核准作廢。\n我會選 A：重建之後的內容要由作者再看一次。\n\n4. 採用的備份比資料庫新時（資料庫從比較舊的備份還原），備份的 trailer 可能多了資料庫不知道的寫入者。\n選項：A. 寫入紀錄加上備份記的寫入者；B. 不變（規格現在這樣）。\n我會選 A：選 B 的話，那個寫入者可以核准自己的變更，沒有人擋（D23）。\n\n5. 從來沒有寫入過的變更集沒有備份，資料目錄遺失後要不要標「內容丟失」？\n選項：A. 不標，沒有東西可以丟；B. 照 D208 的字面標（規格現在這樣）。\n我會選 A。",
+  "createdAt": "2026-12-26T12:57:44.739Z",
+  "format": 1,
+  "id": "01a2b26d-b824-7076-8f01-be6dffeaf8f3",
+  "kind": "comment",
+  "position": 2,
+  "seen": {
+    "anchor": "present",
+    "branch": null,
+    "changeSetId": "01a2b23e-3d4d-72f2-9a38-34f45d1fba46",
+    "commit": "553dbd79831636657d7eb9bf5d999f83c912cc45",
+    "digest": "sha256:10749856aa1df2b765811abe2210b657319e1b6766fdc25cc20fa37ba72746f3",
+    "writeSequence": 8
+  },
+  "thread": "01a2b246-918d-7105-9162-2f126bbbb7e7"
+}

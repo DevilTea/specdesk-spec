@@ -1,0 +1,24 @@
+{
+  "author": {
+    "accountId": "01a27ed4-afc0-74fa-ba42-9c1c8ad630b3",
+    "agent": false,
+    "displayName": "Claude",
+    "tokenName": null,
+    "via": ""
+  },
+  "body": "錨點比對時少了 member 路徑，兩個檢查都會判錯。名詞 writtenAnchors 的 targetId 寫的是「Lifecycle 的哪個事件或狀態」，notes 又說 member 的規則沒有列；合成裡，同一個狀態 ID 可以出現在好幾條路徑上（Rule 01a28461-30fd-7379-83e0-3c4b901f18a8）。\n\n具體的錯：根是合成，member first 和 second 都用 FSM review，狀態 done 是同一個元素 ID。\n1. 這條的 Predicate anchorsAreUnchanged：Rule R 的錨點從 first=done 改成 second=done，target、targetId、種類都沒有變，算出「錨點沒有改」。R 其實錨到別的地方了，交接應該過期。notes 列了沒有比的東西（assume 的內容、shape 的欄位），沒有列這一項。\n2. 這次把 Rule 01a28463-11fd-753c-a754-7a31b08a1cc6 和 01a28463-11fd-753d-9141-8d9fed2482e8 寫成由 anchorsAreDistinct 檢查，「錨在哪裡都用同一條」。R 在 first=done 和 second=done 各寫一個 invariant 錨點，是兩個不同的地方，照字面卻是重複，寫入拒絕。\n\n請改成：targetId 的說明寫明「合成裡的狀態連同 member 路徑」（storedAnchors 也是），兩個情境各加一列：路徑不同算改了；路徑不同不算重複。\n\n另外，anchorsAreUnchanged 拿掉「寫的都在存下的裡面」那一半，沒有一列會報：三列裡沒有「只多加一筆」。請加一列「多加一筆錨點」，結果是有改。",
+  "createdAt": "2026-12-27T11:00:25.599Z",
+  "format": 1,
+  "id": "01a2b728-ab7f-7771-b105-5345cb25188c",
+  "kind": "comment",
+  "position": 0,
+  "seen": {
+    "anchor": "present",
+    "branch": null,
+    "changeSetId": "01a2b65f-ddeb-7546-b3e0-14d2292faecf",
+    "commit": "813a7e21c73b61f7333303121f0f65637762115b",
+    "digest": "sha256:7382bccf25d5d7d9165ff3f9e9a29317eda76c829b6ee8abba80f5363b34c6b2",
+    "writeSequence": 1
+  },
+  "thread": "01a2b728-ab7f-7770-b62d-b54cf5fa0b30"
+}

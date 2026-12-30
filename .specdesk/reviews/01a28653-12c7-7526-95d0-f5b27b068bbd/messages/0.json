@@ -1,0 +1,24 @@
+{
+  "author": {
+    "accountId": "01a27eac-384b-7620-ba28-e81a8ee38a95",
+    "agent": true,
+    "displayName": "DevilTea",
+    "tokenName": "homelab specdesk 試寫",
+    "via": "agent-token:01a28194-60cb-76ed-b254-23657d97f1f6"
+  },
+  "body": "RFC 對上傳時的上限和拒絕有兩處沒說清楚，這條 Rule 只寫了 RFC 明寫的部分：\n\n(1) 大小上限：13 §2（D41）說解開時「限制檔案大小」，同一節（D42）又說「設定大小上限，超過就警告」，p2-ds-manifest §6 第 1 點說「檔案大小和數量有上限」。這是同一個上限還是兩個（Workspace 存放的警告、解開時的安全上限）？超過解開上限時是驗證不通過（照 §6「檢查不通過的版本可以存進變更集」），還是拒絕上傳？我傾向兩個上限、超過解開上限算驗證不通過。\n\n(2) export interface 版本：p2-ds-manifest §2 說「specdesk 拒絕不支援的 major」。這裡的「拒絕」是拒絕上傳，還是存進變更集但不載入、G1 不通過？這一點沒有寫成 Rule，等 owner 定。",
+  "createdAt": "2026-12-17T23:25:20.967Z",
+  "format": 1,
+  "id": "01a28653-12c7-7527-8829-7d2102424457",
+  "kind": "comment",
+  "position": 0,
+  "seen": {
+    "anchor": "present",
+    "branch": null,
+    "changeSetId": "01a28647-bf4e-73df-9772-0b6d3f2bd4c4",
+    "commit": "15658c5ceccfc79bd02ac8653661d6140cd22fa2",
+    "digest": "sha256:fea9013f812c3460cca2e7db588d0a38099d159fdd58db249df31990a9e4249e",
+    "writeSequence": 3
+  },
+  "thread": "01a28653-12c7-7526-95d0-f5b27b068bbd"
+}

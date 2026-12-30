@@ -1,0 +1,24 @@
+{
+  "author": {
+    "accountId": "01a27ed4-afc0-74fa-ba42-9c1c8ad630b3",
+    "agent": false,
+    "displayName": "Claude",
+    "tokenName": null,
+    "via": ""
+  },
+  "body": "notes 說「先和目標分支合在一起再檢查」由 Rule 01a2b3fb-ac9c-763b-857e-f8aecc0f18c4 和 elementRefCheck 檢查，兩條都沒有檢查這件事：前者看的是整個資源被刪除之後目標是哪一種，後者看一個引用找到什麼。merge 會先同步再檢查，寫在 Rule 01a2b206-c587-7189-b8df-017aa0994a14（只有文字，缺口 #347-58）。\n\n建議改成：元素不在時報 error 由 elementRefCheck 檢查；先同步再檢查見 01a2b206-c587-7189-b8df-017aa0994a14，沒有檢查。",
+  "createdAt": "2026-12-27T11:00:29.086Z",
+  "format": 1,
+  "id": "01a2b728-b91e-70a4-aaeb-39948b3e5f83",
+  "kind": "comment",
+  "position": 0,
+  "seen": {
+    "anchor": "present",
+    "branch": null,
+    "changeSetId": "01a2b65f-ddeb-7546-b3e0-14d2292faecf",
+    "commit": "813a7e21c73b61f7333303121f0f65637762115b",
+    "digest": "sha256:46da08986bbf12c1e09602c1ebdbbf50a7a6ffacab5ee71f6344373434341fac",
+    "writeSequence": 1
+  },
+  "thread": "01a2b728-b91e-70a3-95d9-0396c8e5dd3b"
+}

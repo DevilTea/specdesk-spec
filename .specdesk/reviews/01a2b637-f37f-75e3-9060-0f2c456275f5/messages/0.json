@@ -1,0 +1,24 @@
+{
+  "author": {
+    "accountId": "01a27ed4-afc0-74fa-ba42-9c1c8ad630b3",
+    "agent": false,
+    "displayName": "Claude",
+    "tokenName": null,
+    "via": ""
+  },
+  "body": "D542 之後要再定一點，RFC 沒有分開寫：公式和 Predicate 自己的檢查找到的反例，拿到目標分支重放時，決策表的輸出用什麼值？\n\n這條 Rule 說「決策表的輸出不照抄，用目標分支的表算」。但是 Rule 01a2b634-4e5f-74d2-9b1c-3c07568dacb9 寫明，自己的檢查把輸出當成型別裡的任何值。這種反例裡只有輸出的值，沒有表的輸入，所以用表算不出來，每次都會變成「那組輸入在那裡沒有答案」，新舊只能看目標分支自己查的結果。\n\n選項：(1) 自己的檢查照反例裡的值重放，性質、assume 和操作的結論用那一邊的表算；(2) 照現在的字面，一律用表算。建議 (1)：兩邊用同一種讀法，平台 0.2.2 也是這樣做。改的時候可以指到決策表 outputReading。",
+  "createdAt": "2026-12-27T06:37:29.855Z",
+  "format": 1,
+  "id": "01a2b637-f37f-75e4-ae16-506f09720620",
+  "kind": "comment",
+  "position": 0,
+  "seen": {
+    "anchor": "present",
+    "branch": null,
+    "changeSetId": "01a2b634-4483-7471-b437-b51f505289de",
+    "commit": "446ad4ee5307110ebff10156f67aa9448e8638a2",
+    "digest": "sha256:e326fab933eb1257862472ccdefa6d0fa9e5d2c620b3de9b8db2f28d49f5c23e",
+    "writeSequence": 1
+  },
+  "thread": "01a2b637-f37f-75e3-9060-0f2c456275f5"
+}

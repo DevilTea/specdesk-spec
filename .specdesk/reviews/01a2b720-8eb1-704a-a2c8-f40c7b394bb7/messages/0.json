@@ -1,0 +1,24 @@
+{
+  "author": {
+    "accountId": "01a27ed4-afc0-74fa-ba42-9c1c8ad630b3",
+    "agent": false,
+    "displayName": "Claude",
+    "tokenName": null,
+    "via": ""
+  },
+  "body": "不擋 merge，寫第二次時一起看：\n\n1. 這張表：同步或改目標等鎖太久時回「可以說這次沒有做」。這條自己的備註說改目標是先改目標分支再同步；同步要的 git 鎖和儲存引擎的鎖都在那之後才等，所以等不到時目標可能已經改了。D544 寫「內容都不變」，當成需求沒有錯，但是要說清楚：等不到後面的鎖時，前面改的要還原，或改成不說沒有做，和 git 失敗那一列一樣。\n2. Rule 01a2b64d-a12e-7671-99c1-a39a4418e3d2：性質 neverWaitForEachOther 不論順序怎麼排都成立，因為 a > b 和 b > a 不會同時成立。順序本身只有五列在檢查，我把寫入閘門和 git 鎖對調，沒有一列抓到。補上每一對相鄰的，共六列。\n3. Rule 01a2b64d-a12e-7674-ba50-ba8e7a9733c5：真的發生過的卡死，就是「要等變更集的鎖，又在 fetch 佇列裡」。可以加一個性質：needsChangeSetLock 和 inFetchQueue 不會都是「是」。\n4. unknownCategory 填否，不再當成已經標過：兩邊的公式都改對了，但是沒有例子。我把兩邊都改回只看有沒有值，沒有一列抓到。重建和補齊各補一列。\n5. Rule 01a2b64d-a12e-765d-8125-1ba6b26b7ddd：性質 redoneCommitKeepsEveryWriter 只比帳號。重做時漏了分類，那個人就能核准自己寫的，性質照樣成立。連分類和「不知道分類」一起比。這個性質也只抽樣，備註要說；Rule 01a2b64d-a12e-7663-a7fd-9aaf74d93f3f 的 invariant 也是。\n6. 名詞 localCopy：同步會把內容重做成一個 commit，資料庫記的 head 這時既不是它的祖先，也不是後代。定義沒有說算哪一種；照 D543 應該算比較新，要寫明。\n\nRFC 沒有寫、要另外決定的：\n- 寫入序號會重複。資料庫還原前，有人看著序號 4 的頁面；本機其實寫到 5，資料庫是 3，補齊之後又是 4。他這時送出的核准帶著 4，會被當成看過現在的內容。\n- 寫的人的帳號是在資料庫備份之後才建立的：還原之後帳號不在，重新建立時是新的 ID，補上的舊 ID 擋不到他。",
+  "createdAt": "2026-12-27T10:51:33.937Z",
+  "format": 1,
+  "id": "01a2b720-8eb1-704b-a2ed-792aae24c9ae",
+  "kind": "comment",
+  "position": 0,
+  "seen": {
+    "anchor": "present",
+    "branch": null,
+    "changeSetId": "01a2b64d-9284-76ee-8a1d-888492d52d44",
+    "commit": "95ff8e32e1ebf238fea2a4749dd659e9db384a0c",
+    "digest": "sha256:d160e17393b18bbce5cdea081f164f94e1283c15dffd3d79fce1a94bb5593638",
+    "writeSequence": 3
+  },
+  "thread": "01a2b720-8eb1-704a-a2c8-f40c7b394bb7"
+}

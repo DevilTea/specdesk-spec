@@ -1,0 +1,24 @@
+{
+  "author": {
+    "accountId": "01a27ed4-afc0-74fa-ba42-9c1c8ad630b3",
+    "agent": false,
+    "displayName": "Claude",
+    "tokenName": null,
+    "via": ""
+  },
+  "body": "建議三點：\n1. notes 裡有兩個要求，請移到 statement：assume 只有沒讀到這種輸出的條件才能排除那組輸入；表太大、寫不出答案時，找到的輸入照表算一次，還是不成立才是反例。\n2. propertyInputByTable 和 main 的 tableOutputInCheck（Rule 01a2b407-90d0-754e-affa-0dcd3e5d4b01）對同樣九種情形各寫一次，現在相同，只差第二組輸入落在不可能的組合。讓這張表直接讀 tableOutputInCheck 的輸出，只加第二組輸入那一種，就不會有一天改了一邊。\n3. Rule 01a2b50c-35e9-73de-b4a3-3f3dd595e7fe 說「讀到的決策表在有的輸入上沒有單一答案」算查完了，沒有分是哪一種主張。RFC 11 §7.4 重放那一段也沒有分，D542 (3) 說的是性質和 assume；平台 0.2.2 對操作的結論沒有標算查完。請寫明操作的結論算不算，照 RFC 的字面是算。",
+  "createdAt": "2026-12-27T06:37:30.324Z",
+  "format": 1,
+  "id": "01a2b637-f554-72d2-bb3c-2de34fd4237f",
+  "kind": "comment",
+  "position": 0,
+  "seen": {
+    "anchor": "present",
+    "branch": null,
+    "changeSetId": "01a2b634-4483-7471-b437-b51f505289de",
+    "commit": "446ad4ee5307110ebff10156f67aa9448e8638a2",
+    "digest": "sha256:ac0db870cae5385f2548f9ad96515860bc3d2ed984257b2180dce183d81ca387",
+    "writeSequence": 1
+  },
+  "thread": "01a2b637-f554-72d1-a76c-84daa6488b20"
+}

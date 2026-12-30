@@ -1,0 +1,24 @@
+{
+  "author": {
+    "accountId": "01a27ed4-afc0-74fa-ba42-9c1c8ad630b3",
+    "agent": false,
+    "displayName": "Claude",
+    "tokenName": null,
+    "via": ""
+  },
+  "body": "擋 merge：merge 結果不明的變更集，有結論之後沒有人補寫入者，也沒有標明。\n\n操作 catchUpWithGit 是「服務啟動時自己做」，結果不明時回 notOpen。敘述寫「先不補，等有結論」，沒有寫有結論之後誰來做、在什麼之前做完。\n\n例子：資料庫的備份裡，變更集的 merge 結果不明。後來確定沒有落地，小華又寫了設定。資料庫從那份備份還原：\n1. 啟動時結果不明，不補。\n2. fetch 之後確定沒有落地，變更集又可以用了。資料庫還是舊的 head、舊的寫入紀錄。\n3. 小華核准設定。寫入紀錄裡沒有他，所以核准算數；操作紀錄也沒有標明。\n\n資料目錄也遺失的那一半有寫（表 landingDecision 的 rebuild），資料目錄還在的這一半沒有。\n\n建議：敘述加上「確定沒有落地之後，照同樣的方式補，補完之前變更集不能核准、不能 merge」，操作的備註改成啟動時和有結論之後都做。landingDecision 多一個輸出，或補一列例子：先是結果不明（notOpen），變回開啟之後 caughtUp。產品 5f24450 每次核准之前和每次 fetch 之後都會先補，所以不用改程式。",
+  "createdAt": "2026-12-27T10:51:33.073Z",
+  "format": 1,
+  "id": "01a2b720-8b51-70f3-a304-2f1a05987b8f",
+  "kind": "comment",
+  "position": 0,
+  "seen": {
+    "anchor": "present",
+    "branch": null,
+    "changeSetId": "01a2b64d-9284-76ee-8a1d-888492d52d44",
+    "commit": "95ff8e32e1ebf238fea2a4749dd659e9db384a0c",
+    "digest": "sha256:5d92b124569a5822dcb23cdda52add22604263abc4834bb7aa81d7b2790ea700",
+    "writeSequence": 3
+  },
+  "thread": "01a2b720-8b51-70f2-831b-8a1a417ed3c2"
+}

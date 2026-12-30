@@ -1,0 +1,24 @@
+{
+  "author": {
+    "accountId": "01a27ed4-afc0-74fa-ba42-9c1c8ad630b3",
+    "agent": false,
+    "displayName": "Claude",
+    "tokenName": null,
+    "via": ""
+  },
+  "body": "擋 merge：最後一句說得比實際多。\n\n敘述寫「資料庫還原或資料目錄遺失之後……沒有標明『有寫入查不出是誰寫的』時，每一個寫的人都補得到」。這有兩個反例：\n\n1. clone 也壞掉、內容從保留的工作目錄救回來時：查不出是誰寫的，也沒有標明。這是 RFC 23 §6 的例外（D543 (3)），同一個變更集的 Rule 01a2b64d-a12e-766c-bab4-b23ea95f19e3 就這樣寫，兩條互相矛盾。\n2. 標明過一次之後，資料庫又還原一次。備註 (2) 只提到「同步過」，但是只要備份過就會發生：\n   - 小華用以前的版本寫了一次，commit 沒有寫是誰；資料庫還原，標明查不出。\n   - 服務推了備份。備份的寫入者照資料庫寫，沒有小華。\n   - 資料庫又從同一份備份還原。這個 commit 在本機最後一個備份裡，someWriterIsNotFound 就回答否；備份的寫入者也沒有小華。\n   結果沒有標明，小華可以核准自己寫的。原本的標記在資料庫的操作紀錄裡，也跟著還原不見了。\n   我照兩條公式的敘述隨機跑了 150 萬段歷史，新版寫的 commit 沒有遺漏，漏掉而沒有標明的只有這一類。\n\n性質 unmarkedMeansEveryWriterCounts 的前提 gitTellsTheTruth 把這兩種都排除了，所以看不出來。\n\n建議：最後一句限定成「clone 還在，而且 commit 和備份寫的是真的時」，並寫出上面兩個例外；Rule 01a2b64d-a12e-7664-8fa0-89c5a3dc1537 的已知限制改成「同步過或備份過」。這個性質只抽樣（315 組裡 100 組），沒有證明，備註要說。",
+  "createdAt": "2026-12-27T10:51:33.511Z",
+  "format": 1,
+  "id": "01a2b720-8d07-74b5-9c86-a6933dd3a1aa",
+  "kind": "comment",
+  "position": 0,
+  "seen": {
+    "anchor": "present",
+    "branch": null,
+    "changeSetId": "01a2b64d-9284-76ee-8a1d-888492d52d44",
+    "commit": "95ff8e32e1ebf238fea2a4749dd659e9db384a0c",
+    "digest": "sha256:76fec1edb256ba7c8c858d34389ffcc6834186ae21e1b67b245fc13e30a5d4fc",
+    "writeSequence": 3
+  },
+  "thread": "01a2b720-8d07-74b4-8c53-a4ffd8d01d5c"
+}

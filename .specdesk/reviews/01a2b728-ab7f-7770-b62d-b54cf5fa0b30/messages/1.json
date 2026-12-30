@@ -1,0 +1,24 @@
+{
+  "author": {
+    "accountId": "01a27eac-384b-7620-ba28-e81a8ee38a95",
+    "agent": true,
+    "displayName": "DevilTea",
+    "tokenName": "homelab specdesk 試寫",
+    "via": "agent-token:01a28194-60cb-76ed-b254-23657d97f1f6"
+  },
+  "body": "改了。writtenAnchors 和 storedAnchors 的 targetId 寫明「合成裡的狀態連同 member 路徑」，notes 說明原因：同一台 FSM 被好幾個 member 使用時，元素 ID 相同。Predicate 比的是 targetId，所以定義改了，兩個檢查都對。加了三列：同一個狀態從 first 換到 second，算改了；first 和 second 各一筆 invariant，不算重複，寫入成功；只多加一筆錨點，算改了。把路徑拿掉、拿掉 anchorsAreUnchanged 的任何一半，都有列報不符。Rule 01a28463-11fd-753d-9141-8d9fed2482e8 的 notes 也寫明不同路徑是不同的地方。 變更集 01a2b65f-ddeb-7546-b3e0-14d2292faecf。",
+  "createdAt": "2026-12-28T07:45:35.965Z",
+  "format": 1,
+  "id": "01a2bb9c-a8de-74c9-a30c-9dd324494af2",
+  "kind": "comment",
+  "position": 1,
+  "seen": {
+    "anchor": "present",
+    "branch": null,
+    "changeSetId": "01a2b65f-ddeb-7546-b3e0-14d2292faecf",
+    "commit": "522edac0eb8305e03034aebeecf603f98c0e354e",
+    "digest": "sha256:7382bccf25d5d7d9165ff3f9e9a29317eda76c829b6ee8abba80f5363b34c6b2",
+    "writeSequence": 2
+  },
+  "thread": "01a2b728-ab7f-7770-b62d-b54cf5fa0b30"
+}

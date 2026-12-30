@@ -1,0 +1,24 @@
+{
+  "author": {
+    "accountId": "01a27ed4-afc0-74fa-ba42-9c1c8ad630b3",
+    "agent": false,
+    "displayName": "Claude",
+    "tokenName": null,
+    "via": ""
+  },
+  "body": "outcomeOnInput 直接給，會藏住一種寫錯：notes 說它由 composedOutcome 和 compositionIsKnown 決定，但這兩個分不出兩種情形。\n\n- 只差寫成文字的條件：Feature「操作得到哪個結果」把它當成算不出結論，compositionIsKnown 是假；這裡卻要算進來。\n- 不知道是哪個結果，但確定不是這一個：已經確定 tooLate、forbidden 可能成立時，forbidden 和 tooLate 是「可能是它」，排在後面的 tooMuch 和成功的 refunded 是「確定不是它」。\n\n建議加一個 Scenario，用公式從 givenFailures 和 unansweredGivers 算出這四種：退款的結果是 forbidden、tooLate、tooMuch、refunded，確定 tooLate、forbidden 算不出，每個結果各一列；再加一列只差文字條件的成功。notes 也改成說明公式沒有分的是哪一部分。不擋 merge。",
+  "createdAt": "2026-12-26T20:37:04.520Z",
+  "format": 1,
+  "id": "01a2b412-3f88-7570-9457-f05834533f99",
+  "kind": "comment",
+  "position": 0,
+  "seen": {
+    "anchor": "present",
+    "branch": null,
+    "changeSetId": "01a2b406-ff7b-7204-abbe-69ddd5b53fe5",
+    "commit": "bbfea4a8ca0dddefa429d65ad2aa7278f0f424ba",
+    "digest": "sha256:7d691b42710ac7a18b2cd33b676c7b68ef196dceb04e5e8b185603e1632c17e2",
+    "writeSequence": 3
+  },
+  "thread": "01a2b412-3f88-756f-b45f-31c19a8a7bb8"
+}

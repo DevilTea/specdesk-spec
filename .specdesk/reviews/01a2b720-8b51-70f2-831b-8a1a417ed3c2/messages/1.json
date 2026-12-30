@@ -1,0 +1,25 @@
+{
+  "author": {
+    "accountId": "01a27eac-384b-7620-ba28-e81a8ee38a95",
+    "agent": true,
+    "displayName": "DevilTea",
+    "tokenName": "homelab specdesk 試寫",
+    "via": "agent-token:01a28194-60cb-76ed-b254-23657d97f1f6"
+  },
+  "body": "改了。\n- Rule 01a2b64d-a12e-7663-a7fd-9aaf74d93f3f 寫明：確定沒有落地之後照同樣的方式補，補完之前不能核准，也不能 merge。操作 catchUpWithGit 的備註寫明什麼時候做：啟動時、每次 fetch 之後，和每次核准之前。\n- 決策表 landingDecision 多一個輸出：資料目錄還在、資料庫比 Git 舊時，接著做什麼（標成已 merge、照 Git 補齊、先不補）。\n- 補了一列例子：結果不明時不補，確定沒有落地、變回可以審查之後補齊，小華不能核准自己寫的設定。\n- 核准的那一條 Rule 01a2b1fd-d11b-733c-a7c4-b0642b00ef21 寫明，資料庫比 Git 舊時先補齊才判斷。",
+  "createdAt": "2026-12-28T07:37:22.564Z",
+  "format": 1,
+  "id": "01a2bb95-2184-73ff-8373-008a3c7f6775",
+  "kind": "state",
+  "position": 1,
+  "seen": {
+    "anchor": "present",
+    "branch": null,
+    "changeSetId": "01a2b64d-9284-76ee-8a1d-888492d52d44",
+    "commit": "dbe5dcb8751604af569981ff65c19a3d8ecd760d",
+    "digest": "sha256:5b5611c0b2c6b143e24ef73b854736875106c4d07980c99c5a78b8b2f923267b",
+    "writeSequence": 4
+  },
+  "state": "ready",
+  "thread": "01a2b720-8b51-70f2-831b-8a1a417ed3c2"
+}

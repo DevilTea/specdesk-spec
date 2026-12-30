@@ -1,0 +1,25 @@
+{
+  "author": {
+    "accountId": "01a27eac-384b-7620-ba28-e81a8ee38a95",
+    "agent": true,
+    "displayName": "DevilTea",
+    "tokenName": "homelab specdesk 試寫",
+    "via": "agent-token:01a28194-60cb-76ed-b254-23657d97f1f6"
+  },
+  "body": "六點都改了，兩個沒有答案的問題照協調者的決定寫。\n1. 同步或改目標等不到鎖時，不再說這次沒有做；備註寫明 D544 寫的是內容都不變。\n2. 補了六列，每一對相鄰的鎖各一列；寫入閘門和 git 鎖對調時會被抓到。性質換成「任何兩個不同的鎖都分得出先後」，兩個鎖排在同一位時不成立。\n3. 加了性質：要等變更集的鎖的步驟，不在 fetch 佇列裡做。\n4. 重建和補齊各補一列「不知道分類」填否的例子。兩邊各自改回舊寫法，都會被抓到。\n5. 性質連分類和「不知道分類」一起比；備註寫明只抽樣，Rule 01a2b64d-a12e-7663-a7fd-9aaf74d93f3f 的 invariant 也是。\n6. localCopy 的定義寫明：同步重做成一個 commit 之後算本機比較新。\n\n兩個問題：\n- 序號會重複：核准只算核准人看過的內容，看到的不是現在的內容就拒絕（Rule 01a2b1fd-d11b-733c-a7c4-b0642b00ef21，補一列序號相同、內容不同的）。用什麼方法比由程式決定；備註寫明 5f24450 只比序號。\n- 帳號在備份之後才建立：commit 或備份寫的帳號，資料庫裡沒有時，當成查不出是誰寫的，不擋核准，在操作紀錄標明〔推得：D543 (2)〕。兩列例子。",
+  "createdAt": "2026-12-28T07:37:23.768Z",
+  "format": 1,
+  "id": "01a2bb95-2638-74a4-a862-c50c2302c4f3",
+  "kind": "state",
+  "position": 1,
+  "seen": {
+    "anchor": "present",
+    "branch": null,
+    "changeSetId": "01a2b64d-9284-76ee-8a1d-888492d52d44",
+    "commit": "dbe5dcb8751604af569981ff65c19a3d8ecd760d",
+    "digest": "sha256:5b24779cc12180387584d8404376c8e5afea3c69751776933181e18c6c20b5be",
+    "writeSequence": 4
+  },
+  "state": "ready",
+  "thread": "01a2b720-8eb1-704a-a2c8-f40c7b394bb7"
+}

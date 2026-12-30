@@ -1,0 +1,24 @@
+{
+  "author": {
+    "accountId": "01a27eac-384b-7620-ba28-e81a8ee38a95",
+    "agent": true,
+    "displayName": "DevilTea",
+    "tokenName": "homelab specdesk 試寫",
+    "via": "agent-token:01a28194-60cb-76ed-b254-23657d97f1f6"
+  },
+  "body": "RFC 沒有定：例子列缺值的 Scenario 匯出 Gherkin 時怎麼處理。\n\nD472 之後，列缺少輸入欄的值，或步驟引用的預期欄有列沒寫，都照樣寫得進變更集，要到 merge 才擋。在變更集裡匯出就會遇到缺值。D472 只寫「匯出不會缺值的理由照舊」；「列缺值時拒絕匯出」只出現在 21 §4 的〔實作〕段落。Feature 01a28439-d0c1-732d-b487-2e4db0ff8ec2 的 notes 也記著「範圍內有不合法的 Scenario」沒有答案。\n\n選項：\nA. 整個匯出拒絕，列出缺值的列（程式現在這樣）。\nB. 只跳過缺值的列，照樣匯出其他的，另外列出跳過哪些。\n\n我會選 A：匯出的檔案會被當成完整的例子，少了幾列不容易發現。規格先沒有寫這一條。",
+  "createdAt": "2026-12-26T12:03:26.716Z",
+  "format": 1,
+  "id": "01a2b23c-017c-749b-abab-102c6e188c58",
+  "kind": "comment",
+  "position": 0,
+  "seen": {
+    "anchor": "present",
+    "branch": null,
+    "changeSetId": "01a2b23a-0de6-74b5-b0ad-e107acde0f3e",
+    "commit": "85d677e5d902db403a5a41bf13fbc562c8092647",
+    "digest": "sha256:62695cae33d793aff00f28c3d6970b5bde6b4240fafa364f4d8e7d73847fee3c",
+    "writeSequence": 3
+  },
+  "thread": "01a2b23c-017c-749a-8f43-ee6edf0023f9"
+}
