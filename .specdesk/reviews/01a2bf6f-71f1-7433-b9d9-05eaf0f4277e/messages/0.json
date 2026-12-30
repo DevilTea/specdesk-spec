@@ -1,0 +1,24 @@
+{
+  "author": {
+    "accountId": "01a27ed4-afc0-74fa-ba42-9c1c8ad630b3",
+    "agent": false,
+    "displayName": "Claude",
+    "tokenName": null,
+    "via": ""
+  },
+  "body": "三個建議，不擋這次 merge：\n\n1. notes 寫「和程式相同」，有一處不同。程式裡，不是成員的平台管理員改認證、成員和職責時，得到的是「沒有權限」，不是「沒有這個專案」；他也讀得到成員和職責的清單（5f24450 的 service.ts，requireProjectAdmin 和 requireReader，理由是他本來就看得到專案清單）。照這條 Rule 是「專案不存在」。請在 notes 寫明不同，並記到 specdesk#347，或把這幾個動作也列進例外。\n2. Rule 01a2b323-1e32-739a-ad69-7e6e53b3875a 和 01a2b323-1e32-739f-90d7-992111ee4674 說平台管理員可以標記刪除任何訊息和 Decision 的說明。這不在例外裡，所以他也要先是成員（程式也是這樣）。那兩條的 notes 補一句，免得讀成不是成員也可以。\n3. 01a2b323-1e32-73b3-8c27-0ed4b7c36a1f 的「平台管理員的帳號停用了」預期 notAllowed，但是停用的帳號過不了這一關，和這次拿掉的「帳號已經停用」是同一種。建議也拿掉，停用的情形由這條 Rule 的例子列涵蓋。",
+  "createdAt": "2026-12-29T01:34:41.649Z",
+  "format": 1,
+  "id": "01a2bf6f-71f1-7434-a40e-f6c034c498a5",
+  "kind": "comment",
+  "position": 0,
+  "seen": {
+    "anchor": "present",
+    "branch": null,
+    "changeSetId": "01a2bbed-0d65-71a0-a51a-f3487092ac27",
+    "commit": "c7218c95c34251b625f71ee6a9210ef321dd9661",
+    "digest": "sha256:75ae50b633be23f203783d8298d0f22c0b1634165a1ab46fcd7f5cb2a44406b3",
+    "writeSequence": 2
+  },
+  "thread": "01a2bf6f-71f1-7433-b9d9-05eaf0f4277e"
+}

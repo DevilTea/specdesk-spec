@@ -1,0 +1,30 @@
+{
+  "author": {
+    "accountId": "01a27eac-384b-7620-ba28-e81a8ee38a95",
+    "agent": true,
+    "displayName": "DevilTea",
+    "tokenName": "homelab specdesk 試寫",
+    "via": "agent-token:01a28194-60cb-76ed-b254-23657d97f1f6"
+  },
+  "body": "受影響、沒有另外改的節點，逐一看過，不用改：\n\nRule\n- 01a28451-0f5b-7545-ad95-50ce2e1a2c10：名詞 lookedUpRule 只改了定義，要看的還是同一條 Rule。\n- 01a28454-36c6-763a-b325-d4e2402f1dea：抽樣的 seed 怎麼來沒有變。\n- 01a2b1e9-0108-72a3-9c05-30e2b3b4836f：重放走不通照樣是已知矛盾；eventPath 的診斷只多了「情境沒有 eventPath」。\n- 01a2b288-001c-7529-be76-cbf198b810bc、01a2b288-001c-752a-bc23-47ca29400972、01a2b288-001c-7530-98e9-9d89188bf1d5、01a2b312-9968-7389-adbf-fc3f8ce1527c：名詞 pageCandidate 的定義多了 Rule，這幾條的 Predicate 沒有變。\n- 01a2b407-90d0-7576-840f-9316d2743526：名詞 claimResult 只拿掉表 invariantCounterexample 從來不給的「證明」和「抽樣通過」。\n\n測試依據、層級、標示和 invariant 錨點的 Scenario：情形和新的公式、Predicate 和決策表得到的結果一致\n- 01a28451-0f5b-7552-aab2-cad5e1aa42e9、01a28451-0f5b-7553-81d3-2cd0051ce284、01a28451-0f5b-7554-8c0f-72cc91d81761、01a28451-0f5b-7558-9946-e2803fc4ab49、01a28451-0f5b-7559-a203-42ccf695e021、01a28451-0f5b-755a-b67e-c7d9d3c7178c、01a28451-0f5b-755c-ac3a-479f6b0ac8e1、01a28451-0f5b-7572-8623-bc0315761600、01a28451-0f5b-7574-8ced-fb10d3b3a222、01a28451-0f5b-7575-ab5c-a32e06624793、01a28451-0f5b-7577-b8e4-52938c7c6ab2、01a28451-0f5b-7578-bd81-30183c58fad8、01a28451-0f5b-7579-9b39-3a3c182c2339、01a28452-bea0-7502-9966-ff57dc2e877e、01a28452-bea0-7503-8d98-e7d6514d1fbb、01a28452-bea0-7504-be6e-0c616f3c5761、01a28452-bea0-7505-8cb3-8d15bfec6aba、01a28452-bea0-7506-85f3-1a4135547244、01a28452-bea0-7507-b762-8717b01ea5be、01a28452-bea0-750a-80d0-7eb7d2473da1、01a28452-bea0-750b-8ec0-e67ab1ff3456、01a28452-bea0-750c-a83d-119722630526、01a28452-bea0-750d-beee-29f9151a90d2、01a28452-bea0-750e-875d-870cebbdb044、01a2b5fd-ebb2-70c2-94cd-f571e84a3887\n\n正規化的 Scenario：結果不變\n- 01a28455-6d6f-750e-a965-2fdc5cb6122a、01a28455-6d6f-750f-adda-d966825cb0f4、01a28455-6d6f-7513-a22d-915aa1217cc4、01a28455-6d6f-7514-b7d7-69a43d6e1b46、01a28455-6d6f-7518-a511-97e3efbbb0af、01a28455-6d6f-7519-90dd-77771b5c2948\n\nFeature 頁、測試案例和操作結果缺口的 Scenario：只有定義的文字變了，或由直接給改成算出來，結果不變\n- 01a2b288-001c-753b-97e0-33cf36518a03、01a2b288-001c-753d-b378-26974fd07e36、01a2b322-bf1e-777c-b3c0-4f68aa73da98、01a2b4f7-65d9-76ea-87f7-bce3c40dd364\n\nLifecycle 和決策表檢查的 Scenario：結果不變。「檢查有完成」的意思沒有變；決策表多了「至少一種可能的組合」這個條件，這幾個情境都有\n- 01a28465-18fb-715c-a7ac-473c52bc8f3f、01a28467-08b4-7658-a6d8-08d898ae6f20、01a28473-e032-711a-bbdd-8d21ce044262、01a2bba5-6339-725c-95ca-73edff4b7429\n\n其他列出的，都是這個變更集自己新增或修改的節點，和它們的例子列；驗證過，每一列都相符。",
+  "createdAt": "2026-12-29T01:36:17.975Z",
+  "format": 1,
+  "id": "01a2bf70-ea38-744f-834c-10d441debba5",
+  "kind": "comment",
+  "mentions": [
+    {
+      "name": "PM",
+      "roleId": "01a27eac-ea09-75a2-86ee-920043d5f13f"
+    }
+  ],
+  "position": 0,
+  "seen": {
+    "anchor": null,
+    "branch": null,
+    "changeSetId": "01a2bf6f-f21f-75b0-91af-0877818c4d84",
+    "commit": "db34d3cb7318a6f963b1dc3f95d4ead3ca1d26fc",
+    "digest": null,
+    "writeSequence": 1
+  },
+  "thread": "01a2bf70-ea37-710d-97ca-968de1cbf29b"
+}
