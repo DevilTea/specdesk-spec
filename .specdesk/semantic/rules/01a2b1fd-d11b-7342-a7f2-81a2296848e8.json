@@ -17,7 +17,7 @@
     }
   ],
   "id": "01a2b1fd-d11b-7342-a7f2-81a2296848e8",
-  "notes": "等太久、等不到鎖和服務停止也一樣停止：〔共識：D544〕，回什麼在 Rule 01a2b64d-a12e-767c-964a-abb976a80de7。\n出處：23 §5 第 2 點；D205、D206、D244。失敗由環境決定，這條只有宣告；沒有列出改變的名詞就是維持不變。已經有結果不明的 merge 時改回「結果不明」，由結果 fetchFailed 的 whenUnavailable 檢查。認證失敗讓專案進入認證失效，哪些失敗算是在 Feature「repo 的認證」。分支合併的 fetch 失敗照同樣的規則，在 Feature「分支合併與合併變更集」。\n〔缺口 #347-59｜只寫文字〕補好後：加例子列：環境回「fetch 失敗」，核准、寫入序號和狀態都不變，操作紀錄沒有多一筆。",
+  "notes": "等太久、等不到鎖和服務停止也一樣停止：〔共識：D544〕，回什麼在 Rule 01a2b64d-a12e-767c-964a-abb976a80de7。\n出處：23 §5 第 2 點；D205、D206、D244。失敗由環境決定；沒有列出改變的名詞就是維持不變，Scenario「fetch 目標分支時網路中斷」用例子檢查核准、寫入序號、操作紀錄和要 push 的 commit。狀態維持「可以審查」由變更集 Lifecycle 的性質 mergeFetchFailedKeepsReady 檢查。回應只帶失敗的分類這一句沒有檢查，通則在 Rule 01a2b446-b42a-71d6-b3b0-da1b629d756e。已經有結果不明的 merge 時改回「結果不明」，由結果 fetchFailed 的 whenUnavailable 檢查。認證失敗讓專案進入認證失效，哪些失敗算是在 Feature「repo 的認證」。分支合併的 fetch 失敗照同樣的規則，在 Feature「分支合併與合併變更集」。",
   "parent": "01a276c4-ac9c-70f4-8ab7-ddb8ba18e2e7",
   "rank": "a2x",
   "statement": [
