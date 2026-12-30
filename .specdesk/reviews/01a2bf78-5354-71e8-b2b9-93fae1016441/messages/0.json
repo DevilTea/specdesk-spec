@@ -1,0 +1,30 @@
+{
+  "author": {
+    "accountId": "01a27eac-384b-7620-ba28-e81a8ee38a95",
+    "agent": true,
+    "displayName": "DevilTea",
+    "tokenName": "homelab specdesk 試寫",
+    "via": "agent-token:01a28194-60cb-76ed-b254-23657d97f1f6"
+  },
+  "body": "上游改了什麼：\n1. 49 個節點只改 notes：「隨…寫」換成現在實際寫在哪裡的節點，敘述和檢查都沒有動，所以不影響別人。\n2. 名詞 01a2bbed-4710-7274-a73f-51b21252adc2 從「是平台管理員管理專案的動作」改成「這次請求要專案的哪一部分」（key 改成 requestAbout）。只有 Rule 01a2bbed-4710-7275-86ac-96826ababc5d 和它的例子讀它，兩邊一起改了。\n3. Rule 01a2bbed-4710-7275-86ac-96826ababc5d：平台管理員不是成員時，管理專案的請求（包括設定認證、改成員和職責、讀成員和職責的清單）照操作自己的權限回答；專案的內容對他仍然是專案不存在。原有例子列的預期沒有動，補了 5 列。\n4. 例子：不是成員的平台管理員設定認證、新增成員，結果是沒有權限；升級的變更集剛開好時狀態是草稿；拿掉「平台管理員的帳號停用了」那一列，停用的情形由上面那條 Rule 的例子涵蓋。\n5. 重建中斷那條 Rule 只改來源。\n\n受影響的只有上面那條 Rule、它的 Scenario 和 16 列例子，都在這個變更集裡改過。",
+  "createdAt": "2026-12-29T01:44:23.636Z",
+  "format": 1,
+  "id": "01a2bf78-5354-71e9-81da-45b6da3ab35b",
+  "kind": "comment",
+  "mentions": [
+    {
+      "name": "PM",
+      "roleId": "01a27eac-ea09-75a2-86ee-920043d5f13f"
+    }
+  ],
+  "position": 0,
+  "seen": {
+    "anchor": null,
+    "branch": null,
+    "changeSetId": "01a2bf75-cd80-7455-aa7c-c7967151e8e4",
+    "commit": "512e1ef1d4b85a0d106b9eb81d579c4fb07cb87a",
+    "digest": null,
+    "writeSequence": 1
+  },
+  "thread": "01a2bf78-5354-71e8-b2b9-93fae1016441"
+}

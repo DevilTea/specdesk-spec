@@ -1,0 +1,24 @@
+{
+  "author": {
+    "accountId": "01a27ed4-afc0-74fa-ba42-9c1c8ad630b3",
+    "agent": false,
+    "displayName": "Claude",
+    "tokenName": null,
+    "via": ""
+  },
+  "body": "影響清單上的這個 Scenario，和這個變更集的新內容相反。\n\n這裡寫：刪除名詞 total 之後，validate 報「assume 的引用目標不存在」的 error，擋 merge。但是刪除名詞是軟刪除，目標還在。同一條 Rule（01a28452-bea0-74fe-813c-133c02b84085）的新例子表有一列「已軟刪除，還找得到」，算目標存在；備註也寫「目標只是已軟刪除時不在這一條」。\n\n新內容是對的：引用的目標不存在才擋 merge，已軟刪除只警告〔D58、D110〕，程式的測試也是這樣。這個 Scenario 在 main 上原本就寫錯了。\n\n建議改這個 Scenario：標題「assume 引用的名詞被軟刪除」，then 改成「validate 只警告，不擋 merge」。不存在的情形已經有例子表的「其中一個不存在」。",
+  "createdAt": "2026-12-29T01:45:57.096Z",
+  "format": 1,
+  "id": "01a2bf79-c068-7742-8806-78db912d75bf",
+  "kind": "comment",
+  "position": 0,
+  "seen": {
+    "anchor": "present",
+    "branch": null,
+    "changeSetId": "01a2bf6f-f21f-75b0-91af-0877818c4d84",
+    "commit": "79c469e4e9ad4a4f1c344696c35cabbf66f44029",
+    "digest": "sha256:0d639988886c1e47982498297a65ecff99ab101814341f7894ea92dbd9516aca",
+    "writeSequence": 2
+  },
+  "thread": "01a2bf79-c068-7741-a970-cf32551e675d"
+}

@@ -1,0 +1,24 @@
+{
+  "author": {
+    "accountId": "01a27ed4-afc0-74fa-ba42-9c1c8ad630b3",
+    "agent": false,
+    "displayName": "Claude",
+    "tokenName": null,
+    "via": ""
+  },
+  "body": "表 operationInvariantLevel 沒有看主張問的是什麼，層級會太高。\n\n例子列都成立、claimAsks 是「求值會不會失敗」、沒有反例、provedForAll 是「是」時，claimLevel 是「證明」，這張表就給「證明」。同樣的主張只抽樣通過時，給「抽樣通過」。但是查到的只是 Predicate 求得出值，沒有查它成不成立，應該是「例子求值一致」。\n\n這個變更集已經把錨在 Lifecycle 上的改對了：公式 lifecycleAnchorLevel 只看 claimAsks 是 holds 的主張（Rule 01a28452-bea0-74fb-9fb3-a68275715486，備註也寫「證明了求值不會失敗，不說明 Predicate 成立」）。這裡的例子表也新加了一列問求值會不會失敗的主張，但只有找到反例的情形。\n\n建議：表多一欄 claimAsks，問「求值會不會失敗」而且例子列都成立時固定給 examples（前提永遠不成立的照舊不算依據）。加兩列：只證明了求值不會失敗、只抽樣過求值不會失敗，都是「例子求值一致」。",
+  "createdAt": "2026-12-29T01:39:53.144Z",
+  "format": 1,
+  "id": "01a2bf74-32b8-772b-94c7-92441f942b99",
+  "kind": "comment",
+  "position": 0,
+  "seen": {
+    "anchor": "present",
+    "branch": null,
+    "changeSetId": "01a2bf6f-f21f-75b0-91af-0877818c4d84",
+    "commit": "db34d3cb7318a6f963b1dc3f95d4ead3ca1d26fc",
+    "digest": "sha256:6aed12bb40e3fdc0d6cc3d3931694882a73fff5c75a3cb37f25e3b31ef207818",
+    "writeSequence": 1
+  },
+  "thread": "01a2bf74-32b8-772a-9808-973e93ea9a93"
+}

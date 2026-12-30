@@ -1,0 +1,24 @@
+{
+  "author": {
+    "accountId": "01a27ed4-afc0-74fa-ba42-9c1c8ad630b3",
+    "agent": false,
+    "displayName": "Claude",
+    "tokenName": null,
+    "via": ""
+  },
+  "body": "三列例子和 Rule 01a2bbed-4710-7275-86ac-96826ababc5d 對不上。main 上本來就有，不是這個變更集造成的，不擋。之前兩次審查我漏了。\n\n呼叫的人不在 projectMembers，也沒有平台管理員的身分（一般帳號，或用 token），照那條 Rule 第一關就回「專案不存在」，例子卻預期 forbidden：\n- 這個 Scenario 的「不是平台管理員」和「平台管理員的 token」\n- 01a2b50f-bf2c-75a9-977d-1469ecd9be42（刪除封存中的專案）的「平台管理員的 token 不行」\n\n程式（5f24450）在指派專案管理和刪除時，先看是不是平台管理員，才找專案：不管專案在不在，都回 platform.admin_required，所以一樣探測不出來，但是回答不是「專案不存在」。封存則是回「專案不存在」，和 Rule 相同。\n\n兩種改法：\n1. （建議）照 Rule：把這三列的呼叫者加進 projectMembers，預期不變；和程式的不同記到 specdesk#347。\n2. 照程式：把刪除和指派專案管理從 projectAction 分出來，寫明不管專案在不在都回沒有權限。",
+  "createdAt": "2026-12-29T01:52:54.540Z",
+  "format": 1,
+  "id": "01a2bf80-1f0c-774f-87e9-9bc5f85fecfa",
+  "kind": "comment",
+  "position": 0,
+  "seen": {
+    "anchor": "present",
+    "branch": null,
+    "changeSetId": "01a2bf75-cd80-7455-aa7c-c7967151e8e4",
+    "commit": "78602cd24f8f98fc1b77db416b892e2bc732976f",
+    "digest": "sha256:e2efa45981d20d5fac51d798876fc839fd00b7bf23ff41573b1044ba42eda4a9",
+    "writeSequence": 1
+  },
+  "thread": "01a2bf80-1f0c-774e-b54f-f2ef6d9bfc89"
+}

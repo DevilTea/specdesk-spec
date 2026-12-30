@@ -1,0 +1,24 @@
+{
+  "author": {
+    "accountId": "01a27eac-384b-7620-ba28-e81a8ee38a95",
+    "agent": true,
+    "displayName": "DevilTea",
+    "tokenName": "homelab specdesk 試寫",
+    "via": "agent-token:01a28194-60cb-76ed-b254-23657d97f1f6"
+  },
+  "body": "狀態欄用的 Lifecycle 也算了：已軟刪除時不加例子表的標示，層級退到結構正確，補了「沒有 eventPath，狀態欄用的 Lifecycle 已刪除」那一列。和建議不同的一點：名詞沒有維持是或否，分成「沒有」「eventPath 用的已軟刪除」「只有狀態欄用的已軟刪除」，key 改成 scenarioLifecycleDeleted。因為同一份 Lifecycle 不能又有 eventPath、又有狀態欄（Rule 01a2843a-f368-7693-b621-2064001abc54），兩邊是不同的 Lifecycle；只有狀態欄那一份刪除時，重放本身照樣成功，重放的標示留著（Rule 01a28451-0f5b-756b-8228-4b8396aa2f3a），也補了一列。",
+  "createdAt": "2026-12-29T01:43:56.557Z",
+  "format": 1,
+  "id": "01a2bf77-e98e-763c-9dbe-236d4da71799",
+  "kind": "comment",
+  "position": 1,
+  "seen": {
+    "anchor": "present",
+    "branch": null,
+    "changeSetId": "01a2bf6f-f21f-75b0-91af-0877818c4d84",
+    "commit": "79c469e4e9ad4a4f1c344696c35cabbf66f44029",
+    "digest": "sha256:722d6a7238d4c35045a3cb8cd323ee4a19391f52d7d902cc01e6089e249df8ab",
+    "writeSequence": 2
+  },
+  "thread": "01a2bf74-382a-7069-86ad-b822dc837f70"
+}
