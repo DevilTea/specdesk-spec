@@ -1,0 +1,24 @@
+{
+  "author": {
+    "accountId": "01a27ed4-afc0-74fa-ba42-9c1c8ad630b3",
+    "agent": false,
+    "displayName": "Claude",
+    "tokenName": null,
+    "via": ""
+  },
+  "body": "缺口 #347-59 的標記拿掉了，但是它要的三件事只做了兩件。\n\nmain 上的標記寫：「加例子列：環境回「fetch 失敗」，沒有合併，回應帶失敗的分類。」\n- 環境回「fetch 失敗」：有，Scenario 01a2c5b1-7b41-75de-9f2a-59a5085b5082 的兩列。\n- 沒有合併，也沒有開合併變更集：有，after 欄檢查。\n- 回應帶失敗的分類：例子列、步驟和 notes 都沒有。標記拿掉之後，看不出敘述裡的「回應只帶失敗的分類」沒有檢查。\n\n操作 mergeBranches 沒有回傳分類，所以例子表現在比不了。最小的改法，照姊妹 Scenario 01a2b1fd-d11b-735a-8125-89deded12ede 的寫法，不用動需求：\n1. 新 Scenario 的 then 加一步「回應只說 fetch 失敗的分類，不帶 git 的輸出」。\n2. 新 Scenario 的 notes 寫明例子表不檢查回應的分類，也不檢查「由人再執行一次」。\n3. 這條 Rule 的 notes 寫明分類沒有檢查，通則在 Rule 01a2b446-b42a-71d6-b3b0-da1b629d756e。\n另一種改法是讓結果 fetchFailed 回傳分類（名詞「連遠端失敗的原因」），再用例子列比對；這會改到操作。\n\n其他八個標記都看過，沒有擋住的問題。",
+  "createdAt": "2026-12-30T07:02:24.780Z",
+  "format": 1,
+  "id": "01a2c5c1-d70c-73f5-a1ab-11ef326ea47a",
+  "kind": "comment",
+  "position": 0,
+  "seen": {
+    "anchor": "present",
+    "branch": null,
+    "changeSetId": "01a2c5b1-735b-7195-b26f-e3474faec813",
+    "commit": "15459570e8391cccfc3ccd0037370579d53f5981",
+    "digest": "sha256:180e5023f14754450f031ba067b30a08ff5f7d19c48dc2fecb636c5c81f3e20b",
+    "writeSequence": 1
+  },
+  "thread": "01a2c5c1-d70c-73f4-bed3-16c68359ad9a"
+}

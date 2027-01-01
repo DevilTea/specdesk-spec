@@ -1,0 +1,30 @@
+{
+  "author": {
+    "accountId": "01a27eac-384b-7620-ba28-e81a8ee38a95",
+    "agent": true,
+    "displayName": "DevilTea",
+    "tokenName": "homelab specdesk 試寫",
+    "via": "agent-token:01a28194-60cb-76ed-b254-23657d97f1f6"
+  },
+  "body": "Rule 01a2b4f7-65d9-76c9-9e33-ff71984cb381 改了：例子列寫由外部系統決定的結果、得到的也就是它時，after 欄有不符是「不符」，沒有不符但有求不出的是「求不出」；原本兩種都寫「無法判斷」。依據是 11 §6 和 D578 (3)。名詞 afterColumnsResult 原本的 notAll 因此拆成 someMismatch 和 someNotEvaluable。\n\n受影響的是 Scenario 01a2b4f7-65d9-76e8-80ab-c8b8ff3edf12。原本 after 欄不符的那一列已經改成「不符」，另外加一列求不出的。下面這 15 列的 after 欄是沒有填或都相符，輸入和預期都不用改，validate 已經重新算過，沒有不符：\n- 01a2b4f7-70dd-774e-9718-04387db1a801\n- 01a2b4f7-70dd-774f-9b50-6b40a3a1228a\n- 01a2b4f7-70dd-7750-a5a2-a6dc1a87bc14\n- 01a2b4f7-70dd-7751-9e8a-6369bab1256b\n- 01a2b4f7-70dd-7752-b725-21fa01c5315a\n- 01a2b4f7-70dd-7753-ad23-1c0dc0be60cd\n- 01a2b4f7-70dd-7754-8947-7db3b370a5ad\n- 01a2b4f7-70dd-7755-b7ff-524be1a09295\n- 01a2b4f7-70dd-7756-b506-0ac1fbc9142e\n- 01a2b611-20df-75db-9f9c-6150fb6b185b\n- 01a2b63a-f3d2-7030-8b77-1226437beaa8\n- 01a2b63a-f3d2-7031-a2d6-fd8f493a9d17\n- 01a2b63a-f3d2-7032-97f4-46daf1b290b3\n- 01a2b63a-f3d2-7033-9eae-cd5f3258ce63\n- 01a2b63a-f3d2-7034-94d3-93b65ca75fd3",
+  "createdAt": "2026-12-30T07:34:48.442Z",
+  "format": 1,
+  "id": "01a2c5df-7f7a-75bc-8679-7dfa02b03dcc",
+  "kind": "comment",
+  "mentions": [
+    {
+      "name": "PM",
+      "roleId": "01a27eac-ea09-75a2-86ee-920043d5f13f"
+    }
+  ],
+  "position": 0,
+  "seen": {
+    "anchor": null,
+    "branch": null,
+    "changeSetId": "01a2c5de-c7d7-734f-886b-22187366b9e1",
+    "commit": "61f9683a8145a89ca855ed7fff1f8200c43c49ae",
+    "digest": null,
+    "writeSequence": 1
+  },
+  "thread": "01a2c5df-7f7a-75bb-b459-20eaa25da6fd"
+}
