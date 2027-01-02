@@ -1,10 +1,11 @@
 {
+  "chapter": "01a2d677-954d-75ad-af53-db0cfd34638e",
   "id": "01a28650-37f7-70ce-99d5-cff49a56e7d5",
   "keyScenarios": [
     "01a28651-dcd5-7127-b5af-f6d41a6739c1"
   ],
   "notes": "出處：RFC 13 §1、§2、§3、§4（D14、D30、D33、D34、D35、D36、D39、D40、D41、D48、D102、D103、D105、D107、D157、D446、D448、D470、D475），manifest 的欄位見 research/p2-ds-manifest（D448 整份定案）。沒有寫的：(1) 13 §3.2「之後再加」的內容（草圖 widget 的對應建議、版面範本、使用指南、授權清單）不是第一版的要求。(2) 從 npm registry 直接安裝在 backlog。(3) 寫在別處的：誰能上傳套件（design-system 分類的 write 權限，22 §1）在 Rule 01a2b2ce-ac9e-71d1-a098-b9cf04dd7d6c；交接的 widgets[].implementationReferences（18）在 Rule 01a2b500-3cdf-70c2-b452-1bd1dc90d7ab；MCP 工具的名稱、參數和格式由實作決定（Feature 01a2b52c-4363-7752-8ab1-b45dd9c25607）。(4) Flow 的轉場和導覽只能引用 widget catalog 宣告過的事件（D105、D472），是正式 UI 規格（14）的規則；這裡只寫套件這一側要宣告事件。(5) 整套視覺系統的政策「不寫在各個 View」、widget 共通的語意「不寫在 View」（D103）是撰寫 View 的規則，在 Rule 01a28667-ae25-7552-8bcb-9f9353b2c9db 和 01a28667-ae25-7553-9a37-c43d4290ff3b；這裡只寫 DESIGN.md 和 catalog 要放什麼。(6) 交給 renderer 的字典內容和退回策略的細節是 15 的範圍（D102、D15），這裡只寫 export interface 這一側。(7) export interface「minor 只能加選用欄位」（p2-ds-manifest §2）是 specdesk 給自己的限制，不寫成 Rule；主版本不支援時怎麼處理寫在 Rule 01a28686-1d42-7469-9f7e-1a41eb04534f。",
-  "rank": "ad",
+  "rank": "a0",
   "summary": "Design System 套件就是完整的 Design System：在 specdesk 之外建置的 npm tarball，靜態 manifest 描述 widget catalog、tokens、主題、viewport、DESIGN.md 和每個 widget 的範例；套件的 JS 依 export interface 提供 widget 的實作。specdesk 只讀取、驗證和瀏覽套件，不撰寫也不建置；人在 Workbench 或 Agent 透過 MCP 把套件上傳到變更集。",
   "title": "Design System 套件"
 }
